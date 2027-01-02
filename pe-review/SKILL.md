@@ -1,12 +1,6 @@
 ---
 name: pe-review
-description: >
-  Checks construction drawings and specs for what's missing, cross-trade
-  coordination conflicts and scope gaps, with PE judgment. Use for 'what's
-  missing', 'check coordination', 'scope gap', or researching an RFI before
-  answering it. Not for drafting RFIs (rfi-drafter), code research
-  (code-researcher) or reviewing a submittal package (the user runs
-  /construction:submittal-review).
+description: Checks construction drawings and specs for what's missing, cross-trade coordination conflicts and scope gaps, with PE judgment. Use for 'what's missing', 'check coordination', 'scope gap', or researching an RFI before answering it. Not for drafting RFIs (rfi-drafter), code research (code-researcher) or reviewing a submittal package (the user runs /construction:submittal-review).
 ---
 
 # PE Document Review

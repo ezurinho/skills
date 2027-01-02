@@ -1,8 +1,6 @@
 ---
 name: payroll-services-mentoring-training
-description: |
-  Train and mentor junior colleagues toward competent, safe payroll specialist practice.
-  TRIGGERS - Use when a payroll specialist needs a mentoring & training junior staff for employers and their staff in a payroll bureau or finance department.
+description: Train and mentor junior colleagues toward competent, safe payroll specialist practice. TRIGGERS - Use when a payroll specialist needs a mentoring & training junior staff for employers and their staff in a payroll bureau or finance department.
 category: Payroll Services
 license: MIT
 version: 1.0

@@ -1,5 +1,5 @@
 ---
-name: orchata-rag
+name: orchata
 description: Knowledge management and RAG platform with tree-based document indexing. Use this skill to search, browse, and manage Orchata knowledge bases via MCP tools.
 metadata:
   version: 1.0.0

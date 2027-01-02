@@ -1,7 +1,6 @@
 ---
 name: onenote-local-dev-loop
-description: >-
-  Create a repeatable local OneNote development loop using synthetic fixtures, mocks, and an explicitly approved delegated sandbox. Use when implementing or debugging without touching real notebooks. Trigger with "develop OneNote locally", "mock OneNote API", or "set up OneNote sandbox".
+description: Create a repeatable local OneNote development loop using synthetic fixtures, mocks, and an explicitly approved delegated sandbox. Use when implementing or debugging without touching real notebooks. Trigger with "develop OneNote locally", "mock OneNote API", or "set up OneNote sandbox".
 allowed-tools: Read,Glob,Grep,Write,Edit
 argument-hint: "<repository> <feature> <sandbox-user>"
 version: 1.7.0

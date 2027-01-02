@@ -1,7 +1,6 @@
 ---
 name: procore-data-handling
-description: >-
-  Transfer Procore documents, images, and attachments through the documented upload and secure-download contracts with checksums, bounded retention, and resource association. Use when importing, exporting, or migrating construction files. Trigger with: "upload a file to Procore", "download Procore documents securely", "migrate Procore attachments".
+description: "Transfer Procore documents, images, and attachments through the documented upload and secure-download contracts with checksums, bounded retention, and resource association. Use when importing, exporting, or migrating construction files. Trigger with: \"upload a file to Procore\", \"download Procore documents securely\", \"migrate Procore attachments\"."
 allowed-tools: Read, Grep, Write, Edit
 version: 2.0.0
 argument-hint: '[file-operation-and-resource-type]'

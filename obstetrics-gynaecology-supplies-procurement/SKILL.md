@@ -1,8 +1,6 @@
 ---
 name: obstetrics-gynaecology-supplies-procurement
-description: |
-  Specify, source and manage the supplies and materials used in a maternity unit and gynaecology clinic.
-  TRIGGERS - Use when a obstetrician-gynaecologist needs a supplies & procurement for pregnant women and patients with reproductive health conditions in a maternity unit and gynaecology clinic.
+description: Specify, source and manage the supplies and materials used in a maternity unit and gynaecology clinic. TRIGGERS - Use when a obstetrician-gynaecologist needs a supplies & procurement for pregnant women and patients with reproductive health conditions in a maternity unit and gynaecology clinic.
 category: Obstetrics & Gynaecology
 license: MIT
 version: 1.0

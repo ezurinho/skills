@@ -1,8 +1,6 @@
 ---
 name: paramedic-services-tools-equipment-checklist
-description: |
-  Select, check and maintain the tools and equipment a paramedic relies on.
-  TRIGGERS - Use when a paramedic needs a tools & equipment checklist for patients with emergency and urgent care needs in the community in ambulances and community settings.
+description: Select, check and maintain the tools and equipment a paramedic relies on. TRIGGERS - Use when a paramedic needs a tools & equipment checklist for patients with emergency and urgent care needs in the community in ambulances and community settings.
 category: Paramedic Services
 license: MIT
 version: 1.0

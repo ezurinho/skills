@@ -1,8 +1,6 @@
 ---
 name: postmortem-outline
-description: >-
-  Outlines a postmortem from timeline and impact facts the user supplies. Use
-  when the user asks for a postmortem structure after an incident.
+description: Outlines a postmortem from timeline and impact facts the user supplies. Use when the user asks for a postmortem structure after an incident.
 license: Apache-2.0
 metadata:
   category: security-ops

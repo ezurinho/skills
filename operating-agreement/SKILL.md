@@ -1,8 +1,6 @@
 ---
 name: operating-agreement
-description: |
-  Draft LLC operating agreement outlines.
-  TRIGGERS - Use when user needs help with operating-agreement related tasks.
+description: Draft LLC operating agreement outlines. TRIGGERS - Use when user needs help with operating-agreement related tasks.
 category: Legal
 version: 1.0
 ---

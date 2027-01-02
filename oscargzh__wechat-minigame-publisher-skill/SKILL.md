@@ -1,5 +1,5 @@
 ---
-name: wechat-minigame-publisher
+name: oscargzh__wechat-minigame-publisher-skill
 description: Take an authorized existing Cocos Creator project through environment setup, compliance cleanup, marketing assets, WeChat Mini Game build optimization, protected post-build JavaScript obfuscation, testing, and user-confirmed upload of a development version. Use for novice-friendly end-to-end WeChat Mini Game publishing; do not use to disguise copied work or evade platform review.
 ---
 

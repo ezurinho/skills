@@ -1,5 +1,5 @@
 ---
-name: DEV-067-node-affinity-planner
+name: node-affinity-planner
 description: "Generated Analytical skill for DevOps. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

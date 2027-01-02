@@ -1,15 +1,9 @@
 ---
 name: oraclecloud-install-auth
-description: 'Install and configure Oracle Cloud Infrastructure (OCI) SDK and CLI
-  authentication.
+description: "'Install and configure Oracle Cloud Infrastructure (OCI) SDK and CLI authentication. Use when setting up a new OCI integration, generating API signing keys, or debugging config file errors. Trigger with \"install oraclecloud\", \"setup oci auth\", \"oraclecloud credentials\", \"oci config\". '"
 
-  Use when setting up a new OCI integration, generating API signing keys, or debugging
-  config file errors.
 
-  Trigger with "install oraclecloud", "setup oci auth", "oraclecloud credentials",
-  "oci config".
 
-  '
 allowed-tools: Read, Write, Edit, Bash(pip:*), Bash(oci:*), Grep
 version: 1.9.0
 license: MIT

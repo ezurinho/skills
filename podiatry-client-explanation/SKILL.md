@@ -1,8 +1,6 @@
 ---
 name: podiatry-client-explanation
-description: |
-  Explain complex podiatrist matters to patients with foot and lower limb conditions in plain, honest language.
-  TRIGGERS - Use when a podiatrist needs a client explanation & communication guide for patients with foot and lower limb conditions in a podiatry clinic and community settings.
+description: Explain complex podiatrist matters to patients with foot and lower limb conditions in plain, honest language. TRIGGERS - Use when a podiatrist needs a client explanation & communication guide for patients with foot and lower limb conditions in a podiatry clinic and community settings.
 category: Podiatry
 license: MIT
 version: 1.0

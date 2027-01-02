@@ -1,18 +1,6 @@
 ---
 name: personal-voice
-description: >-
-  Make all writing output match the user's own voice, calibrated from 5
-  real writing samples plus their explicit rules on sentence length,
-  rhythm, forbidden phrases, and tone. Has two modes: a one-time
-  calibration that builds a voice profile from samples, and an
-  application mode where every draft is written and verified against
-  that profile. Use this skill whenever the user asks for writing "in my
-  voice", "like I'd write it", "sound like me", wants to set up or
-  update their voice profile, or whenever drafting anything that will be
-  published or sent under the user's name (emails, posts, articles,
-  bios) once a profile exists. Do NOT use to imitate the voice of any
-  person other than the user, and do not use for content where a house
-  style overrides personal style (legal filings, API docs).
+description: "Make all writing output match the user's own voice, calibrated from 5 real writing samples plus their explicit rules on sentence length, rhythm, forbidden phrases, and tone. Has two modes: a one-time calibration that builds a voice profile from samples, and an application mode where every draft is written and verified against that profile. Use this skill whenever the user asks for writing \"in my voice\", \"like I'd write it\", \"sound like me\", wants to set up or update their voice profile, or whenever drafting anything that will be published or sent under the user's name (emails, posts, articles, bios) once a profile exists. Do NOT use to imitate the voice of any person other than the user, and do not use for content where a house style overrides personal style (legal filings, API docs)."
 ---
 
 # Personal Voice

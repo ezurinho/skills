@@ -1,8 +1,6 @@
 ---
 name: product-team-structure
-description: |
-  Design product team structures.
-  TRIGGERS - Use when user needs help with product-team-structure related tasks.
+description: Design product team structures. TRIGGERS - Use when user needs help with product-team-structure related tasks.
 category: Product Management
 version: 1.0
 ---

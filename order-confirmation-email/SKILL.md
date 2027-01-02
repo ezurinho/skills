@@ -1,8 +1,6 @@
 ---
 name: order-confirmation-email
-description: |
-  Write order confirmation emails with details and upsells.
-  TRIGGERS - Use when user needs help with order-confirmation-email related tasks.
+description: Write order confirmation emails with details and upsells. TRIGGERS - Use when user needs help with order-confirmation-email related tasks.
 category: Ecommerce
 version: 1.0
 ---

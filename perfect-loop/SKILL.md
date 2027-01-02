@@ -1,7 +1,6 @@
 ---
 name: perfect-loop
-description: >
-  Seamless looping 360-degree turntable. First and last frames match perfectly for infinite loop playback.
+description: Seamless looping 360-degree turntable. First and last frames match perfectly for infinite loop playback.
 license: MIT
 author: https://github.com/kevinbadi/blender-skills
 depends_on_skill:

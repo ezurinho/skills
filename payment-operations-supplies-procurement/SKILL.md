@@ -1,8 +1,6 @@
 ---
 name: payment-operations-supplies-procurement
-description: |
-  Specify, source and manage the supplies and materials used in payment operations centres.
-  TRIGGERS - Use when a payments operations specialist needs a supplies & procurement for banks, fintechs and their customers in payment operations centres.
+description: Specify, source and manage the supplies and materials used in payment operations centres. TRIGGERS - Use when a payments operations specialist needs a supplies & procurement for banks, fintechs and their customers in payment operations centres.
 category: Payment Operations
 license: MIT
 version: 1.0

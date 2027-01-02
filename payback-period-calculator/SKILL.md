@@ -1,8 +1,6 @@
 ---
 name: payback-period-calculator
-description: |
-  Calculate customer payback periods.
-  TRIGGERS - Use when user needs help with payback-period-calculator related tasks.
+description: Calculate customer payback periods. TRIGGERS - Use when user needs help with payback-period-calculator related tasks.
 category: Finance
 version: 1.0
 ---

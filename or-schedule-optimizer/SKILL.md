@@ -1,5 +1,5 @@
 ---
-name: HEA-054-or-schedule-optimizer
+name: or-schedule-optimizer
 description: "Generated Conversational skill for Healthcare. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

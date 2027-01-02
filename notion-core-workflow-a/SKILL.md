@@ -1,7 +1,6 @@
 ---
 name: notion-core-workflow-a
-description: >-
-  Analyze and query a Notion data source with version-correct filters, pagination, and completeness evidence. Use when retrieving structured workspace records. Trigger with "query Notion data source", "filter Notion records", or "paginate Notion data".
+description: Analyze and query a Notion data source with version-correct filters, pagination, and completeness evidence. Use when retrieving structured workspace records. Trigger with "query Notion data source", "filter Notion records", or "paginate Notion data".
 allowed-tools: Read,Glob,Grep,Write,Edit
 argument-hint: "<data-source-id> <filter-intent> <output-scope>"
 version: 1.41.0

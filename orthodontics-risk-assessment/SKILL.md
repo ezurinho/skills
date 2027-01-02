@@ -1,8 +1,6 @@
 ---
 name: orthodontics-risk-assessment
-description: |
-  Identify, score and control the risks in work for patients needing teeth alignment and bite correction in an orthodontic practice.
-  TRIGGERS - Use when a orthodontist needs a risk assessment for patients needing teeth alignment and bite correction in an orthodontic practice.
+description: Identify, score and control the risks in work for patients needing teeth alignment and bite correction in an orthodontic practice. TRIGGERS - Use when a orthodontist needs a risk assessment for patients needing teeth alignment and bite correction in an orthodontic practice.
 category: Orthodontics
 license: MIT
 version: 1.0

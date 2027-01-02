@@ -1,8 +1,6 @@
 ---
 name: process-map
-description: |
-  Create process maps with steps, decisions, and handoffs.
-  TRIGGERS - Use when user needs help with process-map related tasks.
+description: Create process maps with steps, decisions, and handoffs. TRIGGERS - Use when user needs help with process-map related tasks.
 category: Operations
 version: 1.0
 ---

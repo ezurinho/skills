@@ -1,12 +1,6 @@
 ---
-name: claude-to-codex
-description: >
-  Converts any Claude skill into a Codex-compatible skill. Searches the
-  Claude skill marketplace by name, fetches the SKILL.md, rewrites
-  Claude-specific tool references, generates agents/openai.yaml, and
-  writes output to .codex/skills/. Use when asked to convert, port, or
-  transform a Claude skill for use in Codex. Invoke with
-  $claude-to-codex <skill-name>.
+name: padmilkhandelwal__convert-claude-to-codex-skill
+description: Converts any Claude skill into a Codex-compatible skill. Searches the Claude skill marketplace by name, fetches the SKILL.md, rewrites Claude-specific tool references, generates agents/openai.yaml, and writes output to .codex/skills/. Use when asked to convert, port, or transform a Claude skill for use in Codex. Invoke with $claude-to-codex <skill-name>.
 ---
 
 # claude-to-codex

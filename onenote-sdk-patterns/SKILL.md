@@ -1,7 +1,6 @@
 ---
 name: onenote-sdk-patterns
-description: >-
-  Build a testable Microsoft Graph OneNote client boundary with delegated auth, opaque pagination, HTML operations, errors, and throttling. Use when writing or reviewing integration code. Trigger with "design OneNote client", "review OneNote SDK", or "update OneNote patterns".
+description: Build a testable Microsoft Graph OneNote client boundary with delegated auth, opaque pagination, HTML operations, errors, and throttling. Use when writing or reviewing integration code. Trigger with "design OneNote client", "review OneNote SDK", or "update OneNote patterns".
 allowed-tools: Read,Glob,Grep,Write,Edit
 argument-hint: "<language> <operations> <location-types>"
 version: 1.7.0

@@ -1,7 +1,6 @@
 ---
 name: openevidence-migration-deep-dive
-description: >-
-  Migrate saved Deep Consult practices to the current Snow model workflow while revalidating output and governance. Use when working with OpenEvidence in a healthcare organization. Trigger with "openevidence migration deep dive", "OpenEvidence migration", or a matching workflow request.
+description: Migrate saved Deep Consult practices to the current Snow model workflow while revalidating output and governance. Use when working with OpenEvidence in a healthcare organization. Trigger with "openevidence migration deep dive", "OpenEvidence migration", or a matching workflow request.
 argument-hint: "[workflow-inventory-path] [pilot-owner]"
 allowed-tools: Read, Glob, Grep, WebFetch, Write, Edit
 version: 1.14.0

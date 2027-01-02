@@ -1,16 +1,7 @@
 ---
 name: pf-utility-styles-audit
 version: 0.1.0
-description: >-
-  Audit SCSS, CSS, and inline styles in the current project and report which
-  declarations can be replaced by that project's PatternFly utility classes
-  (pf-v5-u-* or pf-v6-u-*, matching the installed @patternfly/patternfly).
-  Use when the user asks whether custom styles, CSS, SCSS, or inline styles
-  can use PatternFly utilities, PF utility classes, or pf-v*-u classes, asks
-  to replace stylesheet rules with utilities, or asks to walk through or
-  implement the suggested updates. After a run, ask whether to summarize
-  the changes that actually landed on the branch. Works in any project
-  that depends on PatternFly.
+description: Audit SCSS, CSS, and inline styles in the current project and report which declarations can be replaced by that project's PatternFly utility classes (pf-v5-u-* or pf-v6-u-*, matching the installed @patternfly/patternfly). Use when the user asks whether custom styles, CSS, SCSS, or inline styles can use PatternFly utilities, PF utility classes, or pf-v*-u classes, asks to replace stylesheet rules with utilities, or asks to walk through or implement the suggested updates. After a run, ask whether to summarize the changes that actually landed on the branch. Works in any project that depends on PatternFly.
 ---
 
 # PatternFly utility styles audit

@@ -1,11 +1,6 @@
 ---
 name: pr-new
-description: >
-  Prepare and submit a pull request for the ai-forge project. Syncs with
-  upstream, runs quality gates (tox -e lint), commits with proper attribution,
-  then creates the PR via gh against the upstream repo. Use when the user asks
-  to submit, create, or open a pull request, or says "make a PR", "open PR",
-  "create PR", "new PR".
+description: Prepare and submit a pull request for the ai-forge project. Syncs with upstream, runs quality gates (tox -e lint), commits with proper attribution, then creates the PR via gh against the upstream repo. Use when the user asks to submit, create, or open a pull request, or says "make a PR", "open PR", "create PR", "new PR".
 user-invocable: true
 metadata:
   author: ai-forge

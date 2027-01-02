@@ -1,8 +1,6 @@
 ---
 name: pharmacy-technician-practice-records-documentation
-description: |
-  Create and maintain accurate, auditable records for work with patients and customers collecting medicines and advice.
-  TRIGGERS - Use when a pharmacy technician needs a records & documentation for patients and customers collecting medicines and advice in a community pharmacy.
+description: Create and maintain accurate, auditable records for work with patients and customers collecting medicines and advice. TRIGGERS - Use when a pharmacy technician needs a records & documentation for patients and customers collecting medicines and advice in a community pharmacy.
 category: Pharmacy Practice
 license: MIT
 version: 1.0

@@ -1,7 +1,6 @@
 ---
 name: onenote-performance-tuning
-description: >-
-  Improve OneNote read and write latency from measured evidence while preserving completeness and service limits. Use when an integration misses a latency or throughput objective. Trigger with "tune OneNote performance", "reduce OneNote calls", or "optimize OneNote paging".
+description: Improve OneNote read and write latency from measured evidence while preserving completeness and service limits. Use when an integration misses a latency or throughput objective. Trigger with "tune OneNote performance", "reduce OneNote calls", or "optimize OneNote paging".
 allowed-tools: Read,Glob,Grep,Write,Edit
 argument-hint: "<operation> <measurement-window> <objective>"
 version: 1.7.0

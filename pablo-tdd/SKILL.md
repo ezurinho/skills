@@ -1,7 +1,6 @@
 ---
 name: pablo-tdd
-description: >-
-  Writes and plans unit tests test-first (TDD, red-green loop): seams, test anti-patterns, mocking at boundaries. Use for "TDD", "write tests", "add tests" or "test plan for this change". [DO NOT] use for reviewing existing tests or "what tests are missing" (use pablo-test-review), or for a bare snippet with no repo or change context.
+description: "Writes and plans unit tests test-first (TDD, red-green loop): seams, test anti-patterns, mocking at boundaries. Use for \"TDD\", \"write tests\", \"add tests\" or \"test plan for this change\". [DO NOT] use for reviewing existing tests or \"what tests are missing\" (use pablo-test-review), or for a bare snippet with no repo or change context."
 ---
 
 <!-- Attribution: adapted from mattpocock/skills -->

@@ -1,8 +1,6 @@
 ---
 name: plumbing-mentoring-training
-description: |
-  Train and mentor junior colleagues toward competent, safe plumber practice.
-  TRIGGERS - Use when a plumber needs a mentoring & training junior staff for homeowners, landlords and commercial clients in homes, building sites and commercial premises.
+description: Train and mentor junior colleagues toward competent, safe plumber practice. TRIGGERS - Use when a plumber needs a mentoring & training junior staff for homeowners, landlords and commercial clients in homes, building sites and commercial premises.
 category: Plumbing
 license: MIT
 version: 1.0

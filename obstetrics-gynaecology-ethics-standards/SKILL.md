@@ -1,8 +1,6 @@
 ---
 name: obstetrics-gynaecology-ethics-standards
-description: |
-  Apply the ethical codes and professional standards that govern a obstetrician-gynaecologist.
-  TRIGGERS - Use when a obstetrician-gynaecologist needs a ethics & professional standards for pregnant women and patients with reproductive health conditions in a maternity unit and gynaecology clinic.
+description: Apply the ethical codes and professional standards that govern a obstetrician-gynaecologist. TRIGGERS - Use when a obstetrician-gynaecologist needs a ethics & professional standards for pregnant women and patients with reproductive health conditions in a maternity unit and gynaecology clinic.
 category: Obstetrics & Gynaecology
 license: MIT
 version: 1.0

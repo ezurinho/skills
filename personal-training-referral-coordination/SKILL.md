@@ -1,8 +1,6 @@
 ---
 name: personal-training-referral-coordination
-description: |
-  Refer fitness clients of all levels onward and coordinate with other professionals and services.
-  TRIGGERS - Use when a personal trainer needs a referral & coordination for fitness clients of all levels in gyms, studios, parks and online.
+description: Refer fitness clients of all levels onward and coordinate with other professionals and services. TRIGGERS - Use when a personal trainer needs a referral & coordination for fitness clients of all levels in gyms, studios, parks and online.
 category: Personal Training
 license: MIT
 version: 1.0

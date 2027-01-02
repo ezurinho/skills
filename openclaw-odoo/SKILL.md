@@ -1,5 +1,5 @@
 ---
-name: odoo
+name: openclaw-odoo
 description: Full-featured Odoo 17/18/19 ERP connector for OpenClaw — Sales, CRM, Purchase, Inventory, Projects, HR, Fleet, Manufacturing (80+ operations, TypeScript plugin, XML-RPC integration).
 repository: https://github.com/tuanle96/openclaw-odoo
 ---

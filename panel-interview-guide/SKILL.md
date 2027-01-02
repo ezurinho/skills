@@ -1,8 +1,6 @@
 ---
 name: panel-interview-guide
-description: |
-  Structure panel interviews with role assignments.
-  TRIGGERS - Use when user needs help with panel-interview-guide related tasks.
+description: Structure panel interviews with role assignments. TRIGGERS - Use when user needs help with panel-interview-guide related tasks.
 category: HR & People
 version: 1.0
 ---

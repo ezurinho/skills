@@ -1,7 +1,6 @@
 ---
 name: pkulaw-mcp-semantic-nlsql
-description: >
-  使用约 125 积分的 `semantic-nlsql` 做跨库语义检索。Use when：复杂问题无法可靠拆成法规和案例关键词路径，或约 25 积分的定向检索后仍有关键缺口。NOT for：普通综合研究的默认首轮、单一法规/案例或已知法条查询。必须确认工具可用，不得伪造结果。
+description: 使用约 125 积分的 `semantic-nlsql` 做跨库语义检索。Use when：复杂问题无法可靠拆成法规和案例关键词路径，或约 25 积分的定向检索后仍有关键缺口。NOT for：普通综合研究的默认首轮、单一法规/案例或已知法条查询。必须确认工具可用，不得伪造结果。
 license: MIT
 metadata:
   version: "1.2.0"

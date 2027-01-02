@@ -1,8 +1,6 @@
 ---
 name: pharmacy-technician-practice-compliance-checklist
-description: |
-  Check work in a community pharmacy against the laws, standards and codes that govern a pharmacy technician.
-  TRIGGERS - Use when a pharmacy technician needs a compliance & standards checklist for patients and customers collecting medicines and advice in a community pharmacy.
+description: Check work in a community pharmacy against the laws, standards and codes that govern a pharmacy technician. TRIGGERS - Use when a pharmacy technician needs a compliance & standards checklist for patients and customers collecting medicines and advice in a community pharmacy.
 category: Pharmacy Practice
 license: MIT
 version: 1.0

@@ -1,8 +1,6 @@
 ---
 name: pet-blog-writer
-description: |
-  Write pet blog content for engagement.
-  TRIGGERS - Use when user needs help with pet-blog-writer related tasks.
+description: Write pet blog content for engagement. TRIGGERS - Use when user needs help with pet-blog-writer related tasks.
 category: Pet & Veterinary
 version: 1.0
 ---

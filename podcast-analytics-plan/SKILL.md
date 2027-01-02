@@ -1,8 +1,6 @@
 ---
 name: podcast-analytics-plan
-description: |
-  Design podcast analytics.
-  TRIGGERS - Use when user needs help with podcast-analytics-plan related tasks.
+description: Design podcast analytics. TRIGGERS - Use when user needs help with podcast-analytics-plan related tasks.
 category: Podcast
 version: 1.0
 ---

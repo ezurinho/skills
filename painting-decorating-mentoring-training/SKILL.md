@@ -1,8 +1,6 @@
 ---
 name: painting-decorating-mentoring-training
-description: |
-  Train and mentor junior colleagues toward competent, safe painter and decorator practice.
-  TRIGGERS - Use when a painter and decorator needs a mentoring & training junior staff for homeowners, landlords and commercial clients in homes, offices and building sites.
+description: Train and mentor junior colleagues toward competent, safe painter and decorator practice. TRIGGERS - Use when a painter and decorator needs a mentoring & training junior staff for homeowners, landlords and commercial clients in homes, offices and building sites.
 category: Painting & Decorating
 license: MIT
 version: 1.0

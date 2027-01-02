@@ -1,8 +1,6 @@
 ---
 name: neurology-service-plan
-description: |
-  Design a realistic, measurable service plan for patients with brain, spinal cord and nerve disorders as a neurologist.
-  TRIGGERS - Use when a neurologist needs a service plan design for patients with brain, spinal cord and nerve disorders in a neurology department and outpatient clinic.
+description: Design a realistic, measurable service plan for patients with brain, spinal cord and nerve disorders as a neurologist. TRIGGERS - Use when a neurologist needs a service plan design for patients with brain, spinal cord and nerve disorders in a neurology department and outpatient clinic.
 category: Neurology
 license: MIT
 version: 1.0

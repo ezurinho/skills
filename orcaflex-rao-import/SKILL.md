@@ -1,8 +1,6 @@
 ---
 name: orcaflex-rao-import
-description: Import RAO (Response Amplitude Operator) data from external sources including
-  AQWA, OrcaFlex, and CSV files. Includes validation, interpolation, and conversion
-  for OrcaFlex vessel type creation.
+description: Import RAO (Response Amplitude Operator) data from external sources including AQWA, OrcaFlex, and CSV files. Includes validation, interpolation, and conversion for OrcaFlex vessel type creation.
 version: 1.0.0
 updated: 2026-01-17
 category: offshore-engineering

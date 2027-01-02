@@ -1,8 +1,6 @@
 ---
 name: oncology-supplies-procurement
-description: |
-  Specify, source and manage the supplies and materials used in a cancer centre and oncology day unit.
-  TRIGGERS - Use when a oncologist needs a supplies & procurement for patients diagnosed with cancer and their families in a cancer centre and oncology day unit.
+description: Specify, source and manage the supplies and materials used in a cancer centre and oncology day unit. TRIGGERS - Use when a oncologist needs a supplies & procurement for patients diagnosed with cancer and their families in a cancer centre and oncology day unit.
 category: Oncology
 license: MIT
 version: 1.0

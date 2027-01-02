@@ -1,8 +1,6 @@
 ---
 name: power-grid-operations-stakeholder-presentation
-description: |
-  Present grid control engineer findings and proposals to decision-makers and stakeholders.
-  TRIGGERS - Use when a grid control engineer needs a stakeholder presentation for energy suppliers, generators and consumers in control rooms and substations.
+description: Present grid control engineer findings and proposals to decision-makers and stakeholders. TRIGGERS - Use when a grid control engineer needs a stakeholder presentation for energy suppliers, generators and consumers in control rooms and substations.
 category: Power Grid Operations
 license: MIT
 version: 1.0

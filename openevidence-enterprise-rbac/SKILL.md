@@ -1,7 +1,6 @@
 ---
 name: openevidence-enterprise-rbac
-description: >-
-  Define and verify institutional OpenEvidence access governance without inventing RBAC, SCIM, or administration APIs. Use when working with OpenEvidence in a healthcare organization. Trigger with "openevidence enterprise rbac", "OpenEvidence access", or a matching workflow request.
+description: Define and verify institutional OpenEvidence access governance without inventing RBAC, SCIM, or administration APIs. Use when working with OpenEvidence in a healthcare organization. Trigger with "openevidence enterprise rbac", "OpenEvidence access", or a matching workflow request.
 argument-hint: "[access-matrix-path] [institution]"
 allowed-tools: Read, Glob, Grep, WebFetch, Write, Edit
 version: 1.14.0

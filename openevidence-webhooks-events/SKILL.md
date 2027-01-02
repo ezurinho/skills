@@ -1,7 +1,6 @@
 ---
 name: openevidence-webhooks-events
-description: >-
-  Design safe OpenEvidence workflow handoffs while explicitly rejecting undocumented public webhooks and event schemas. Use when working with OpenEvidence in a healthcare organization. Trigger with "openevidence webhooks events", "OpenEvidence handoffs", or a matching workflow request.
+description: Design safe OpenEvidence workflow handoffs while explicitly rejecting undocumented public webhooks and event schemas. Use when working with OpenEvidence in a healthcare organization. Trigger with "openevidence webhooks events", "OpenEvidence handoffs", or a matching workflow request.
 argument-hint: "[event-or-handoff] [destination]"
 allowed-tools: Read, Glob, Grep, WebFetch, Write, Edit
 version: 1.14.0

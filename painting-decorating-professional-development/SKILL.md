@@ -1,8 +1,6 @@
 ---
 name: painting-decorating-professional-development
-description: |
-  Plan and evidence continuing professional development for a practising painter and decorator.
-  TRIGGERS - Use when a painter and decorator needs a continuing professional development plan for homeowners, landlords and commercial clients in homes, offices and building sites.
+description: Plan and evidence continuing professional development for a practising painter and decorator. TRIGGERS - Use when a painter and decorator needs a continuing professional development plan for homeowners, landlords and commercial clients in homes, offices and building sites.
 category: Painting & Decorating
 license: MIT
 version: 1.0

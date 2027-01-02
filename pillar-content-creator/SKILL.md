@@ -1,8 +1,6 @@
 ---
 name: pillar-content-creator
-description: |
-  Create comprehensive pillar pages that establish topical authority.
-  TRIGGERS - Use when user needs help with pillar-content-creator related tasks.
+description: Create comprehensive pillar pages that establish topical authority. TRIGGERS - Use when user needs help with pillar-content-creator related tasks.
 category: Content Creation
 version: 1.0
 ---

@@ -1,16 +1,6 @@
 ---
 name: paper-workflow
-description: >-
-  Route general manuscript requests such as improve my paper, revise this draft,
-  优化论文, 润色论文 or 投稿前检查. Identify the article type, requested scope, the
-  sections in scope and available evidence, then choose the necessary writing or checking steps.
-  Also use when one section is named, such as rewrite the Abstract, 改摘要, 写引言 or 讨论怎么写,
-  or when a draft must reach a broad reader (面向大同行, 写给非本领域读者, too technical), so that
-  the section's contract, its reader and its dependencies on other sections apply. Also use when
-  prose reads as AI-generated (去 AI 味, AI 味重, 像 AI 写的, sounds AI-generated), and for the
-  发布会原则 (论文是发布会，不是工作汇报). Go to a specialist directly when the user names one or a narrow job such as a
-  citation style. Do not route ordinary
-  emails, code documentation or non-manuscript writing through this workflow.
+description: Route general manuscript requests such as improve my paper, revise this draft, 优化论文, 润色论文 or 投稿前检查. Identify the article type, requested scope, the sections in scope and available evidence, then choose the necessary writing or checking steps. Also use when one section is named, such as rewrite the Abstract, 改摘要, 写引言 or 讨论怎么写, or when a draft must reach a broad reader (面向大同行, 写给非本领域读者, too technical), so that the section's contract, its reader and its dependencies on other sections apply. Also use when prose reads as AI-generated (去 AI 味, AI 味重, 像 AI 写的, sounds AI-generated), and for the 发布会原则 (论文是发布会，不是工作汇报). Go to a specialist directly when the user names one or a narrow job such as a citation style. Do not route ordinary emails, code documentation or non-manuscript writing through this workflow.
 ---
 
 # Paper Workflow: Dispatcher

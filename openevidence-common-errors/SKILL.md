@@ -1,7 +1,6 @@
 ---
 name: openevidence-common-errors
-description: >-
-  Diagnose weak, incomplete, or poorly grounded OpenEvidence results using prompt, model, citation, and workflow checks. Use when working with OpenEvidence in a healthcare organization. Trigger with "openevidence common errors", "OpenEvidence troubleshooting", or a matching workflow request.
+description: Diagnose weak, incomplete, or poorly grounded OpenEvidence results using prompt, model, citation, and workflow checks. Use when working with OpenEvidence in a healthcare organization. Trigger with "openevidence common errors", "OpenEvidence troubleshooting", or a matching workflow request.
 argument-hint: "[redacted-query] [symptom]"
 allowed-tools: Read, Glob, Grep, WebFetch, Write, Edit
 version: 1.14.0

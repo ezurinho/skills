@@ -1,8 +1,6 @@
 ---
 name: obstetrics-gynaecology-follow-up-maintenance
-description: |
-  Plan follow-up and maintenance so gains for pregnant women and patients with reproductive health conditions are checked and sustained.
-  TRIGGERS - Use when a obstetrician-gynaecologist needs a follow-up & maintenance schedule for pregnant women and patients with reproductive health conditions in a maternity unit and gynaecology clinic.
+description: Plan follow-up and maintenance so gains for pregnant women and patients with reproductive health conditions are checked and sustained. TRIGGERS - Use when a obstetrician-gynaecologist needs a follow-up & maintenance schedule for pregnant women and patients with reproductive health conditions in a maternity unit and gynaecology clinic.
 category: Obstetrics & Gynaecology
 license: MIT
 version: 1.0

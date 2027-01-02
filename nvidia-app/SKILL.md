@@ -1,8 +1,6 @@
 ---
 name: nvidia-app
-description: >
-  NVIDIA App MCP: drivers, games, laptops, overlay. Check drivers, manage and
-  optimize games, configure laptop features.
+description: "NVIDIA App MCP: drivers, games, laptops, overlay. Check drivers, manage and optimize games, configure laptop features."
 metadata:
   author: "NVIDIA CORPORATION <info@nvidia.com>"
   tags:

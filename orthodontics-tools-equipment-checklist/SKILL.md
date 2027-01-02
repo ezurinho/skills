@@ -1,8 +1,6 @@
 ---
 name: orthodontics-tools-equipment-checklist
-description: |
-  Select, check and maintain the tools and equipment a orthodontist relies on.
-  TRIGGERS - Use when a orthodontist needs a tools & equipment checklist for patients needing teeth alignment and bite correction in an orthodontic practice.
+description: Select, check and maintain the tools and equipment a orthodontist relies on. TRIGGERS - Use when a orthodontist needs a tools & equipment checklist for patients needing teeth alignment and bite correction in an orthodontic practice.
 category: Orthodontics
 license: MIT
 version: 1.0

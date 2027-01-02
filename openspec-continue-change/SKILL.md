@@ -1,12 +1,6 @@
 ---
 name: openspec-continue-change
-description: >-
-  Creates exactly the next ready OpenSpec artifact for a change, one at a
-  time — proposal, then specs or design (siblings), then tasks. Use for
-  "what's the next artifact", "create the next artifact", "draft the next
-  OpenSpec file", or when the user wants to progress artifacts step by step
-  rather than generating everything at once. Stops after one artifact. Does
-  not implement code.
+description: Creates exactly the next ready OpenSpec artifact for a change, one at a time — proposal, then specs or design (siblings), then tasks. Use for "what's the next artifact", "create the next artifact", "draft the next OpenSpec file", or when the user wants to progress artifacts step by step rather than generating everything at once. Stops after one artifact. Does not implement code.
 compatibility: "Requires the openspec CLI on PATH."
 ---
 

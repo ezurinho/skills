@@ -1,9 +1,6 @@
 ---
 name: new-book
-description: >-
-  Write the next book of a learnable course, every chapter and lesson, researching only where a
-  chapter needs it. Triggers: «کتاب بعدی», «درس‌های بعدی رو بنویس», "write the next book", a
-  missing chapter file. Needs a course from new-course.
+description: "Write the next book of a learnable course, every chapter and lesson, researching only where a chapter needs it. Triggers: «کتاب بعدی», «درس‌های بعدی رو بنویس», \"write the next book\", a missing chapter file. Needs a course from new-course."
 ---
 
 # new-book: turn the plan into lessons

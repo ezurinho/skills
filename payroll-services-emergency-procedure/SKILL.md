@@ -1,8 +1,6 @@
 ---
 name: payroll-services-emergency-procedure
-description: |
-  Respond to emergencies in a payroll bureau or finance department calmly, in role and in the right order.
-  TRIGGERS - Use when a payroll specialist needs a emergency response procedure for employers and their staff in a payroll bureau or finance department.
+description: Respond to emergencies in a payroll bureau or finance department calmly, in role and in the right order. TRIGGERS - Use when a payroll specialist needs a emergency response procedure for employers and their staff in a payroll bureau or finance department.
 category: Payroll Services
 license: MIT
 version: 1.0

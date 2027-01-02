@@ -1,8 +1,6 @@
 ---
 name: print-on-demand-strategy
-description: |
-  Design print-on-demand business strategies.
-  TRIGGERS - Use when user needs help with print-on-demand-strategy related tasks.
+description: Design print-on-demand business strategies. TRIGGERS - Use when user needs help with print-on-demand-strategy related tasks.
 category: Ecommerce
 version: 1.0
 ---

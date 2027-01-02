@@ -1,8 +1,6 @@
 ---
 name: obstetrics-gynaecology-handover-briefing
-description: |
-  Hand over pregnant women and patients with reproductive health conditions or active work to another professional without losing critical detail.
-  TRIGGERS - Use when a obstetrician-gynaecologist needs a handover briefing for pregnant women and patients with reproductive health conditions in a maternity unit and gynaecology clinic.
+description: Hand over pregnant women and patients with reproductive health conditions or active work to another professional without losing critical detail. TRIGGERS - Use when a obstetrician-gynaecologist needs a handover briefing for pregnant women and patients with reproductive health conditions in a maternity unit and gynaecology clinic.
 category: Obstetrics & Gynaecology
 license: MIT
 version: 1.0

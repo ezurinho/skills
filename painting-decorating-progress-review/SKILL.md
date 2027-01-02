@@ -1,8 +1,6 @@
 ---
 name: painting-decorating-progress-review
-description: |
-  Review progress for homeowners, landlords and commercial clients against their plan and adjust it with evidence.
-  TRIGGERS - Use when a painter and decorator needs a progress review & adjustment for homeowners, landlords and commercial clients in homes, offices and building sites.
+description: Review progress for homeowners, landlords and commercial clients against their plan and adjust it with evidence. TRIGGERS - Use when a painter and decorator needs a progress review & adjustment for homeowners, landlords and commercial clients in homes, offices and building sites.
 category: Painting & Decorating
 license: MIT
 version: 1.0

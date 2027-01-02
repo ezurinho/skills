@@ -1,8 +1,6 @@
 ---
 name: neurology-records-documentation
-description: |
-  Create and maintain accurate, auditable records for work with patients with brain, spinal cord and nerve disorders.
-  TRIGGERS - Use when a neurologist needs a records & documentation for patients with brain, spinal cord and nerve disorders in a neurology department and outpatient clinic.
+description: Create and maintain accurate, auditable records for work with patients with brain, spinal cord and nerve disorders. TRIGGERS - Use when a neurologist needs a records & documentation for patients with brain, spinal cord and nerve disorders in a neurology department and outpatient clinic.
 category: Neurology
 license: MIT
 version: 1.0

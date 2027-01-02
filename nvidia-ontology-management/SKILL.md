@@ -1,9 +1,6 @@
 ---
 name: nvidia-ontology-management
-description: >-
-  Model and publish Auto Ontology semantics. Use for terms, relationships,
-  measures, imports, MCP write requests, and governed results; not deployment
-  or querying.
+description: Model and publish Auto Ontology semantics. Use for terms, relationships, measures, imports, MCP write requests, and governed results; not deployment or querying.
 license: Apache-2.0
 metadata:
   version: "0.2.2"

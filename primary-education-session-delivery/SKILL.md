@@ -1,8 +1,6 @@
 ---
 name: primary-education-session-delivery
-description: |
-  Prepare for and deliver a professional session or appointment for primary-aged pupils and their parents in a primary school classroom.
-  TRIGGERS - Use when a primary school teacher needs a session delivery guide for primary-aged pupils and their parents in a primary school classroom.
+description: Prepare for and deliver a professional session or appointment for primary-aged pupils and their parents in a primary school classroom. TRIGGERS - Use when a primary school teacher needs a session delivery guide for primary-aged pupils and their parents in a primary school classroom.
 category: Primary Education
 license: MIT
 version: 1.0

@@ -1,10 +1,6 @@
 ---
 name: nix-develop-shell
-description: >-
-  Use when running project toolchain commands (pnpm, npm, make, cargo, pytest,
-  etc.) in a repo that has flake.nix or .envrc. Default: NEVER wrap with nix
-  develop. Prefer host PATH, direnv, or activated Mise. nix develop -c is a
-  last-resort fallback only — never wrap git/gh/system tools or every command.
+description: "Use when running project toolchain commands (pnpm, npm, make, cargo, pytest, etc.) in a repo that has flake.nix or .envrc. Default: NEVER wrap with nix develop. Prefer host PATH, direnv, or activated Mise. nix develop -c is a last-resort fallback only — never wrap git/gh/system tools or every command."
 ---
 
 # Nix development shell

@@ -1,11 +1,6 @@
 ---
 name: product-metadata-schema
-description: >-
-  Xituan product metadata architecture—definitions vs jsonb values, platform industry/domain
-  and platform parent/child templates, per-merchant-parent bindings, merged effective schema,
-  jsonKey vs platform ref, enums, migration wizard states, schemaVersion and LRU-then-Redis
-  cache, and OpenSearch prep. Use when implementing product metadata, category-bound schemas,
-  CMS dynamic metadata, form-rule merge, print entityFields, validation APIs, migrations, or search facets.
+description: Xituan product metadata architecture—definitions vs jsonb values, platform industry/domain and platform parent/child templates, per-merchant-parent bindings, merged effective schema, jsonKey vs platform ref, enums, migration wizard states, schemaVersion and LRU-then-Redis cache, and OpenSearch prep. Use when implementing product metadata, category-bound schemas, CMS dynamic metadata, form-rule merge, print entityFields, validation APIs, migrations, or search facets.
 ---
 
 # Product metadata schema (xituan)

@@ -1,8 +1,6 @@
 ---
 name: podiatry-stakeholder-presentation
-description: |
-  Present podiatrist findings and proposals to decision-makers and stakeholders.
-  TRIGGERS - Use when a podiatrist needs a stakeholder presentation for patients with foot and lower limb conditions in a podiatry clinic and community settings.
+description: Present podiatrist findings and proposals to decision-makers and stakeholders. TRIGGERS - Use when a podiatrist needs a stakeholder presentation for patients with foot and lower limb conditions in a podiatry clinic and community settings.
 category: Podiatry
 license: MIT
 version: 1.0

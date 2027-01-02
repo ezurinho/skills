@@ -1,4 +1,5 @@
 ---
+name: phpstan
 description: Run PHPStan static analysis on PHP/Laravel projects. Configure rules, baselines, custom extensions, and fix reported issues.
 ---
 

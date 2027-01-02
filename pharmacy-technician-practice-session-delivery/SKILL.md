@@ -1,8 +1,6 @@
 ---
 name: pharmacy-technician-practice-session-delivery
-description: |
-  Prepare for and deliver a professional session or appointment for patients and customers collecting medicines and advice in a community pharmacy.
-  TRIGGERS - Use when a pharmacy technician needs a session delivery guide for patients and customers collecting medicines and advice in a community pharmacy.
+description: Prepare for and deliver a professional session or appointment for patients and customers collecting medicines and advice in a community pharmacy. TRIGGERS - Use when a pharmacy technician needs a session delivery guide for patients and customers collecting medicines and advice in a community pharmacy.
 category: Pharmacy Practice
 license: MIT
 version: 1.0

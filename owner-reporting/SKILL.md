@@ -1,7 +1,6 @@
 ---
 name: owner-reporting
-description: >
-  Hotel owner and asset manager reporting. Use when the user asks to 'build an owner report', 'quarterly business review', 'asset manager update', 'investor report', 'management report', 'capital planning report', or any reporting package for hotel ownership groups.
+description: Hotel owner and asset manager reporting. Use when the user asks to 'build an owner report', 'quarterly business review', 'asset manager update', 'investor report', 'management report', 'capital planning report', or any reporting package for hotel ownership groups.
 metadata:
   version: "1.0.0"
   author: "HospitalityOS"

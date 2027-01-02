@@ -1,8 +1,6 @@
 ---
 name: photography-seo
-description: |
-  Optimize photography websites for SEO.
-  TRIGGERS - Use when user needs help with photography-seo related tasks.
+description: Optimize photography websites for SEO. TRIGGERS - Use when user needs help with photography-seo related tasks.
 category: Photography
 version: 1.0
 ---

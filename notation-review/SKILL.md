@@ -1,7 +1,6 @@
 ---
 name: notation-review
-description: >-
-  Use when the user asks to review, simplify, or standardize mathematical notation. Do not use for proof, prose, or document-flow review.
+description: Use when the user asks to review, simplify, or standardize mathematical notation. Do not use for proof, prose, or document-flow review.
 ---
 
 <!-- BEGIN BLUEPRINT INTERFACES -->

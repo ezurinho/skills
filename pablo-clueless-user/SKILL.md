@@ -1,7 +1,6 @@
 ---
 name: pablo-clueless-user
-description: >-
-  Reviews the current changes the way an honest but clueless user would use them: finds the entry points the diff touches (API params, operator endpoints, CLI, UI, public functions), then skips or abandons steps, carries on after errors, sends another entity's id and trusts misleading defaults. Read-only; never runs code or tests. Use for "clueless user review", "dumb user test" or "how would a confused user misuse this". [DO NOT] use for logic, boundary, null, format or attack bugs (use qa-adversary), or for style (use code-review-checklist).
+description: "Reviews the current changes the way an honest but clueless user would use them: finds the entry points the diff touches (API params, operator endpoints, CLI, UI, public functions), then skips or abandons steps, carries on after errors, sends another entity's id and trusts misleading defaults. Read-only; never runs code or tests. Use for \"clueless user review\", \"dumb user test\" or \"how would a confused user misuse this\". [DO NOT] use for logic, boundary, null, format or attack bugs (use qa-adversary), or for style (use code-review-checklist)."
 ---
 
 # Clueless user

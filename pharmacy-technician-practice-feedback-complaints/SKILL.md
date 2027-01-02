@@ -1,8 +1,6 @@
 ---
 name: pharmacy-technician-practice-feedback-complaints
-description: |
-  Collect feedback from patients and customers collecting medicines and advice and handle complaints fairly and visibly.
-  TRIGGERS - Use when a pharmacy technician needs a feedback & complaints handling for patients and customers collecting medicines and advice in a community pharmacy.
+description: Collect feedback from patients and customers collecting medicines and advice and handle complaints fairly and visibly. TRIGGERS - Use when a pharmacy technician needs a feedback & complaints handling for patients and customers collecting medicines and advice in a community pharmacy.
 category: Pharmacy Practice
 license: MIT
 version: 1.0

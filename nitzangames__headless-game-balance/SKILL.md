@@ -1,5 +1,5 @@
 ---
-name: headless-game-balance
+name: nitzangames__headless-game-balance
 description: Build and use deterministic headless simulations to tune game difficulty, progression, economies, drops, shops, encounters, and win rates without rendering. Use when balancing roguelites, puzzle games, strategy games, procedural runs, score curves, reward systems, or any game where seeded automated players can expose impossible stages, dominant choices, excessive variance, or regressions across balance versions.
 ---
 

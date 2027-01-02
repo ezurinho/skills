@@ -1,8 +1,6 @@
 ---
 name: paediatrics-case-conference-notes
-description: |
-  Prepare for, contribute to and record case conferences and multi-professional meetings.
-  TRIGGERS - Use when a paediatrician needs a case conference & meeting notes for infants, children and adolescents and their parents in a children's hospital ward and paediatric clinic.
+description: Prepare for, contribute to and record case conferences and multi-professional meetings. TRIGGERS - Use when a paediatrician needs a case conference & meeting notes for infants, children and adolescents and their parents in a children's hospital ward and paediatric clinic.
 category: Paediatrics
 license: MIT
 version: 1.0

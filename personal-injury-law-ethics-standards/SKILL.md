@@ -1,8 +1,6 @@
 ---
 name: personal-injury-law-ethics-standards
-description: |
-  Apply the ethical codes and professional standards that govern a personal injury solicitor.
-  TRIGGERS - Use when a personal injury solicitor needs a ethics & professional standards for clients injured in accidents or through negligence in a law firm.
+description: Apply the ethical codes and professional standards that govern a personal injury solicitor. TRIGGERS - Use when a personal injury solicitor needs a ethics & professional standards for clients injured in accidents or through negligence in a law firm.
 category: Personal Injury Law
 license: MIT
 version: 1.0

@@ -1,8 +1,6 @@
 ---
 name: personal-training-intake-assessment
-description: |
-  Run a structured intake and initial assessment for fitness clients of all levels in gyms, studios, parks and online.
-  TRIGGERS - Use when a personal trainer needs a intake & initial assessment for fitness clients of all levels in gyms, studios, parks and online.
+description: Run a structured intake and initial assessment for fitness clients of all levels in gyms, studios, parks and online. TRIGGERS - Use when a personal trainer needs a intake & initial assessment for fitness clients of all levels in gyms, studios, parks and online.
 category: Personal Training
 license: MIT
 version: 1.0

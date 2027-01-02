@@ -1,8 +1,6 @@
 ---
 name: parent-engagement-education
-description: |
-  Design parent engagement strategies.
-  TRIGGERS - Use when user needs help with parent-engagement-education related tasks.
+description: Design parent engagement strategies. TRIGGERS - Use when user needs help with parent-engagement-education related tasks.
 category: Education
 version: 1.0
 ---

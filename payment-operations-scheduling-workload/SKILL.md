@@ -1,8 +1,6 @@
 ---
 name: payment-operations-scheduling-workload
-description: |
-  Plan schedules, caseloads and turnaround times for a payments operations specialist in payment operations centres.
-  TRIGGERS - Use when a payments operations specialist needs a scheduling & workload management for banks, fintechs and their customers in payment operations centres.
+description: Plan schedules, caseloads and turnaround times for a payments operations specialist in payment operations centres. TRIGGERS - Use when a payments operations specialist needs a scheduling & workload management for banks, fintechs and their customers in payment operations centres.
 category: Payment Operations
 license: MIT
 version: 1.0

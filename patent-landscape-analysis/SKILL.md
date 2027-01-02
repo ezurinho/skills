@@ -1,8 +1,6 @@
 ---
 name: patent-landscape-analysis
-description: |
-  Conduct patent landscape analyses.
-  TRIGGERS - Use when user needs help with patent-landscape-analysis related tasks.
+description: Conduct patent landscape analyses. TRIGGERS - Use when user needs help with patent-landscape-analysis related tasks.
 category: Legal
 version: 1.0
 ---

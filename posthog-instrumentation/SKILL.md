@@ -1,9 +1,6 @@
 ---
 name: posthog-instrumentation
-description: |
-  Product analytics with posthog.
-  Use when adding a meaningful user action or feature in `web/**`, touching PostHog capture code,
-  changing session replay or its privacy boundaries, or answering product-usage questions.
+description: Product analytics with posthog. Use when adding a meaningful user action or feature in `web/**`, touching PostHog capture code, changing session replay or its privacy boundaries, or answering product-usage questions.
 ---
 
 # PostHog Instrumentation

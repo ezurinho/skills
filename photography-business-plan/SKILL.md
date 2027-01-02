@@ -1,8 +1,6 @@
 ---
 name: photography-business-plan
-description: |
-  Create photography business plans with niches.
-  TRIGGERS - Use when user needs help with photography-business-plan related tasks.
+description: Create photography business plans with niches. TRIGGERS - Use when user needs help with photography-business-plan related tasks.
 category: Photography
 version: 1.0
 ---

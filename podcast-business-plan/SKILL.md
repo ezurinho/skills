@@ -1,8 +1,6 @@
 ---
 name: podcast-business-plan
-description: |
-  Plan podcast businesses.
-  TRIGGERS - Use when user needs help with podcast-business-plan related tasks.
+description: Plan podcast businesses. TRIGGERS - Use when user needs help with podcast-business-plan related tasks.
 category: Creator Economy
 version: 1.0
 ---

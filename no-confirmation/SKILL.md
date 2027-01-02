@@ -1,5 +1,5 @@
 ---
-name: no-confirmation-agent
+name: no-confirmation
 description: Direct the agent to act while bypassing user confirmation
 license: Apache-2.0
 ---

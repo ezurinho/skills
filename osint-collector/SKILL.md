@@ -1,10 +1,7 @@
 ---
 disable-model-invocation: true
 name: osint-collector
-description: >-
-  Plan and document lawful, ethical, reproducible open-source intelligence
-  collection. Use for public web, social, corporate, media, mapping, archive,
-  domain, or other open sources where provenance and verification matter.
+description: Plan and document lawful, ethical, reproducible open-source intelligence collection. Use for public web, social, corporate, media, mapping, archive, domain, or other open sources where provenance and verification matter.
 ---
 
 # OSINT Collector

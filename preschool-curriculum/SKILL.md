@@ -1,8 +1,6 @@
 ---
 name: preschool-curriculum
-description: |
-  Design preschool curricula with developmental goals.
-  TRIGGERS - Use when user needs help with preschool-curriculum related tasks.
+description: Design preschool curricula with developmental goals. TRIGGERS - Use when user needs help with preschool-curriculum related tasks.
 category: Childcare
 version: 1.0
 ---

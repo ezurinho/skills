@@ -1,8 +1,6 @@
 ---
 name: payment-operations-referral-coordination
-description: |
-  Refer banks, fintechs and their customers onward and coordinate with other professionals and services.
-  TRIGGERS - Use when a payments operations specialist needs a referral & coordination for banks, fintechs and their customers in payment operations centres.
+description: Refer banks, fintechs and their customers onward and coordinate with other professionals and services. TRIGGERS - Use when a payments operations specialist needs a referral & coordination for banks, fintechs and their customers in payment operations centres.
 category: Payment Operations
 license: MIT
 version: 1.0

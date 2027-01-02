@@ -1,8 +1,6 @@
 ---
 name: onboarding-program-designer
-description: |
-  Design employee onboarding programs.
-  TRIGGERS - Use when user needs help with onboarding-program-designer related tasks.
+description: Design employee onboarding programs. TRIGGERS - Use when user needs help with onboarding-program-designer related tasks.
 category: HR & People
 version: 1.0
 ---

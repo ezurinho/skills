@@ -1,10 +1,6 @@
 ---
 name: plan-tickets
-description: |
-  Use when the user asks to plan a feature or change by breaking it into
-  GitHub Issues for this repo's ticket tracker. Triggers: "plan this
-  feature", "break this into tickets", "create tickets for", "draft
-  tickets", "what tickets do we need".
+description: "Use when the user asks to plan a feature or change by breaking it into GitHub Issues for this repo's ticket tracker. Triggers: \"plan this feature\", \"break this into tickets\", \"create tickets for\", \"draft tickets\", \"what tickets do we need\"."
 ---
 
 # Planning and creating tickets

@@ -1,8 +1,6 @@
 ---
 name: periodization-plan
-description: |
-  Design periodization plans for peak performance.
-  TRIGGERS - Use when user needs help with periodization-plan related tasks.
+description: Design periodization plans for peak performance. TRIGGERS - Use when user needs help with periodization-plan related tasks.
 category: Sports & Fitness
 version: 1.0
 ---

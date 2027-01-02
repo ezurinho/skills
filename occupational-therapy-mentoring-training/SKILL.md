@@ -1,8 +1,6 @@
 ---
 name: occupational-therapy-mentoring-training
-description: |
-  Train and mentor junior colleagues toward competent, safe occupational therapist practice.
-  TRIGGERS - Use when a occupational therapist needs a mentoring & training junior staff for people whose illness or disability affects daily activities in hospital wards, rehabilitation units and homes.
+description: Train and mentor junior colleagues toward competent, safe occupational therapist practice. TRIGGERS - Use when a occupational therapist needs a mentoring & training junior staff for people whose illness or disability affects daily activities in hospital wards, rehabilitation units and homes.
 category: Occupational Therapy
 license: MIT
 version: 1.0

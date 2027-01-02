@@ -1,8 +1,6 @@
 ---
 name: playground-design
-description: |
-  Guide playground design with safety standards.
-  TRIGGERS - Use when user needs help with playground-design related tasks.
+description: Guide playground design with safety standards. TRIGGERS - Use when user needs help with playground-design related tasks.
 category: Childcare
 version: 1.0
 ---

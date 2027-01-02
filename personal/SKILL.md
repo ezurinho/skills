@@ -1,5 +1,5 @@
 ---
-name: This Skill is about personal information
+name: personal
 description: Will tell you everything about me
 version: 1.0.0
 author: Imprint

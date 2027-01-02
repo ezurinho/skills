@@ -1,8 +1,6 @@
 ---
 name: printmaking-business
-description: |
-  Plan printmaking businesses.
-  TRIGGERS - Use when user needs help with printmaking-business related tasks.
+description: Plan printmaking businesses. TRIGGERS - Use when user needs help with printmaking-business related tasks.
 category: Arts & Crafts
 version: 1.0
 ---

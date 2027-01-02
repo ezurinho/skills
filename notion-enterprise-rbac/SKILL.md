@@ -1,7 +1,6 @@
 ---
 name: notion-enterprise-rbac
-description: >-
-  Map Notion connection capabilities, content access, user context, and application roles into an auditable authorization model. Use when designing multi-workspace or enterprise controls. Trigger with "review Notion RBAC", "map Notion permissions", or "audit Notion tenant access".
+description: Map Notion connection capabilities, content access, user context, and application roles into an auditable authorization model. Use when designing multi-workspace or enterprise controls. Trigger with "review Notion RBAC", "map Notion permissions", or "audit Notion tenant access".
 allowed-tools: Read,Glob,Grep,Write,Edit
 argument-hint: "<connection-model> <workspace-scope> <role-model>"
 version: 1.41.0

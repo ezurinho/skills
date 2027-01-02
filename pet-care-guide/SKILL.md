@@ -1,8 +1,6 @@
 ---
 name: pet-care-guide
-description: |
-  Write pet care guides for different species.
-  TRIGGERS - Use when user needs help with pet-care-guide related tasks.
+description: Write pet care guides for different species. TRIGGERS - Use when user needs help with pet-care-guide related tasks.
 category: Pet & Veterinary
 version: 1.0
 ---

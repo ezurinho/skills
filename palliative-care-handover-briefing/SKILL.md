@@ -1,8 +1,6 @@
 ---
 name: palliative-care-handover-briefing
-description: |
-  Hand over people with life-limiting illness and their families or active work to another professional without losing critical detail.
-  TRIGGERS - Use when a palliative care nurse and doctor needs a handover briefing for people with life-limiting illness and their families in hospices, hospitals and homes.
+description: Hand over people with life-limiting illness and their families or active work to another professional without losing critical detail. TRIGGERS - Use when a palliative care nurse and doctor needs a handover briefing for people with life-limiting illness and their families in hospices, hospitals and homes.
 category: Palliative Care
 license: MIT
 version: 1.0

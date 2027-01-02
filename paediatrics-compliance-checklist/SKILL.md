@@ -1,8 +1,6 @@
 ---
 name: paediatrics-compliance-checklist
-description: |
-  Check work in a children's hospital ward and paediatric clinic against the laws, standards and codes that govern a paediatrician.
-  TRIGGERS - Use when a paediatrician needs a compliance & standards checklist for infants, children and adolescents and their parents in a children's hospital ward and paediatric clinic.
+description: Check work in a children's hospital ward and paediatric clinic against the laws, standards and codes that govern a paediatrician. TRIGGERS - Use when a paediatrician needs a compliance & standards checklist for infants, children and adolescents and their parents in a children's hospital ward and paediatric clinic.
 category: Paediatrics
 license: MIT
 version: 1.0

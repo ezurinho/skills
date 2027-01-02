@@ -1,8 +1,6 @@
 ---
 name: private-banking-strategy
-description: |
-  Design private banking strategies.
-  TRIGGERS - Use when user needs help with private-banking-strategy related tasks.
+description: Design private banking strategies. TRIGGERS - Use when user needs help with private-banking-strategy related tasks.
 category: Banking
 version: 1.0
 ---

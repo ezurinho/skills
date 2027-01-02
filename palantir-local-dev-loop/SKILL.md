@@ -1,7 +1,6 @@
 ---
 name: palantir-local-dev-loop
-description: >-
-  Run a safe Foundry development loop using the Palantir VS Code extension, unit tests, preview/debug, repository synchronization, and remote builds. Use when iterating on transforms or OSDK code. Trigger with "Foundry local development".
+description: Run a safe Foundry development loop using the Palantir VS Code extension, unit tests, preview/debug, repository synchronization, and remote builds. Use when iterating on transforms or OSDK code. Trigger with "Foundry local development".
 allowed-tools: Read,Glob,Grep,Write,Edit
 version: 2.0.0
 argument-hint: "[code-repository-or-application]"

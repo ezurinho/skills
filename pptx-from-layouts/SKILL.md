@@ -1,12 +1,6 @@
 ---
 name: pptx-from-layouts
-description: >-
-  Generate and edit consultant-grade PowerPoint decks from markdown outlines
-  using a template's real slide-master layouts (not text overlays). Use when
-  the user wants to create slides/a deck/a presentation from an outline or
-  brief, modify an existing .pptx, turn their own PowerPoint into a reusable
-  template, or check a deck's quality. Triggers: "make a deck", "build a
-  presentation", "slides for…", "use my company template", "fix slide N".
+description: "Generate and edit consultant-grade PowerPoint decks from markdown outlines using a template's real slide-master layouts (not text overlays). Use when the user wants to create slides/a deck/a presentation from an outline or brief, modify an existing .pptx, turn their own PowerPoint into a reusable template, or check a deck's quality. Triggers: \"make a deck\", \"build a presentation\", \"slides for…\", \"use my company template\", \"fix slide N\"."
 ---
 
 # PPTX from Layouts — Step 3: Render

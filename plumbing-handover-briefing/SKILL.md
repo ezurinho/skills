@@ -1,8 +1,6 @@
 ---
 name: plumbing-handover-briefing
-description: |
-  Hand over homeowners, landlords and commercial clients or active work to another professional without losing critical detail.
-  TRIGGERS - Use when a plumber needs a handover briefing for homeowners, landlords and commercial clients in homes, building sites and commercial premises.
+description: Hand over homeowners, landlords and commercial clients or active work to another professional without losing critical detail. TRIGGERS - Use when a plumber needs a handover briefing for homeowners, landlords and commercial clients in homes, building sites and commercial premises.
 category: Plumbing
 license: MIT
 version: 1.0

@@ -1,15 +1,9 @@
 ---
 name: password-hash-generator
-description: 'Generate password hash generator operations. Auto-activating skill for
-  Security Fundamentals.
+description: "'Generate password hash generator operations. Auto-activating skill for Security Fundamentals. Triggers on: password hash generator, password hash generator Part of the Security Fundamentals skill category. Use when working with password hash generator functionality. Trigger with phrases like \"password hash generator\", \"password generator\", \"password\". '"
 
-  Triggers on: password hash generator, password hash generator
 
-  Part of the Security Fundamentals skill category. Use when working with password
-  hash generator functionality. Trigger with phrases like "password hash generator",
-  "password generator", "password".
 
-  '
 allowed-tools: Read, Write, Grep, Bash(npm:*)
 version: 1.0.0
 license: MIT

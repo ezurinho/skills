@@ -1,8 +1,6 @@
 ---
 name: pharmacy-technician-practice-handover-briefing
-description: |
-  Hand over patients and customers collecting medicines and advice or active work to another professional without losing critical detail.
-  TRIGGERS - Use when a pharmacy technician needs a handover briefing for patients and customers collecting medicines and advice in a community pharmacy.
+description: Hand over patients and customers collecting medicines and advice or active work to another professional without losing critical detail. TRIGGERS - Use when a pharmacy technician needs a handover briefing for patients and customers collecting medicines and advice in a community pharmacy.
 category: Pharmacy Practice
 license: MIT
 version: 1.0

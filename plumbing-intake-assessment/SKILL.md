@@ -1,8 +1,6 @@
 ---
 name: plumbing-intake-assessment
-description: |
-  Run a structured intake and initial assessment for homeowners, landlords and commercial clients in homes, building sites and commercial premises.
-  TRIGGERS - Use when a plumber needs a intake & initial assessment for homeowners, landlords and commercial clients in homes, building sites and commercial premises.
+description: Run a structured intake and initial assessment for homeowners, landlords and commercial clients in homes, building sites and commercial premises. TRIGGERS - Use when a plumber needs a intake & initial assessment for homeowners, landlords and commercial clients in homes, building sites and commercial premises.
 category: Plumbing
 license: MIT
 version: 1.0

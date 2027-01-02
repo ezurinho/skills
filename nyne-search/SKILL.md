@@ -1,9 +1,6 @@
 ---
 name: nyne-search
-description: >
-  Search for people using natural language queries with the Nyne Search API. Find professionals by
-  role, company, location, industry, or any combination. Supports custom filters, AI relevance scoring,
-  contact enrichment (emails + phones), pagination, and three search tiers (light, medium, premium). Async with polling.
+description: Search for people using natural language queries with the Nyne Search API. Find professionals by role, company, location, industry, or any combination. Supports custom filters, AI relevance scoring, contact enrichment (emails + phones), pagination, and three search tiers (light, medium, premium). Async with polling.
 ---
 
 # Nyne Search Skill

@@ -1,5 +1,5 @@
 ---
-name: "firebase"
+name: nodejs__firebase
 description: "Firebase: Firestore database, Authentication, Realtime Database, Cloud Functions, Firebase Storage, and security rules — for web and mobile apps"
 ---
 

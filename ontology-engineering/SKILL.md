@@ -1,13 +1,6 @@
 ---
 name: ontology-engineering
-description: >-
-  Design, align, test and evolve ontologies, concept schemes and semantic mappings.
-  Use for competency questions, disputed definitions, identity and role modeling,
-  taxonomy or thesaurus design, ontology reuse, SKOS alignment, OWL inference,
-  SHACL constraints, semantic interoperability and historical meaning changes.
-  Do not use for graph storage operations, general platform selection, retrieval
-  tuning or Semantic Spacetime analysis alone. Route those to data-engineering,
-  data-architect, rag-design or semantic-spacetime.
+description: Design, align, test and evolve ontologies, concept schemes and semantic mappings. Use for competency questions, disputed definitions, identity and role modeling, taxonomy or thesaurus design, ontology reuse, SKOS alignment, OWL inference, SHACL constraints, semantic interoperability and historical meaning changes. Do not use for graph storage operations, general platform selection, retrieval tuning or Semantic Spacetime analysis alone. Route those to data-engineering, data-architect, rag-design or semantic-spacetime.
 license: MIT
 ---
 

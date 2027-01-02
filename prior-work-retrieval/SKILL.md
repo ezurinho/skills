@@ -1,11 +1,6 @@
 ---
 name: prior-work-retrieval
-description: >-
-  Only for explicit prior-work/reuse/history requests, not status checks. Finds and verifies
-  existing work before new production when reuse is plausible. Use when the user explicitly
-  references earlier work, existing code, history, or prior decisions, or says 以前做过, 已有代码, 别重复造轮子.
-  Not for current tests, files, bug fixes, or mechanical verification. Produces a reuse/adapt/reject
-  receipt; zero hits never prove absence.
+description: Only for explicit prior-work/reuse/history requests, not status checks. Finds and verifies existing work before new production when reuse is plausible. Use when the user explicitly references earlier work, existing code, history, or prior decisions, or says 以前做过, 已有代码, 别重复造轮子. Not for current tests, files, bug fixes, or mechanical verification. Produces a reuse/adapt/reject receipt; zero hits never prove absence.
 argument-hint: "<task or question>"
 ---
 

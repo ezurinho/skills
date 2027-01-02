@@ -1,8 +1,6 @@
 ---
 name: palliative-care-ethics-standards
-description: |
-  Apply the ethical codes and professional standards that govern a palliative care nurse and doctor.
-  TRIGGERS - Use when a palliative care nurse and doctor needs a ethics & professional standards for people with life-limiting illness and their families in hospices, hospitals and homes.
+description: Apply the ethical codes and professional standards that govern a palliative care nurse and doctor. TRIGGERS - Use when a palliative care nurse and doctor needs a ethics & professional standards for people with life-limiting illness and their families in hospices, hospitals and homes.
 category: Palliative Care
 license: MIT
 version: 1.0

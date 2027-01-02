@@ -1,5 +1,5 @@
 ---
-name: todoist
+name: openclaw-todoist
 description: "Todoist task management for OpenClaw. Unified todo API with multi-agent identity, scheduled checks and reminders."
 metadata:
   openclaw:

@@ -1,8 +1,6 @@
 ---
 name: parent-handbook
-description: |
-  Write parent handbooks for childcare centers.
-  TRIGGERS - Use when user needs help with parent-handbook related tasks.
+description: Write parent handbooks for childcare centers. TRIGGERS - Use when user needs help with parent-handbook related tasks.
 category: Childcare
 version: 1.0
 ---

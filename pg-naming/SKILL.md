@@ -1,13 +1,6 @@
 ---
 name: pg-naming
-description: >
-  Paul Graham's perspective on naming, from "Change Your Name" — not generic
-  "check availability," but his two opinionated claims: get the .com or change
-  the name (a missing .com signals weakness), and names barely matter so stop
-  agonizing ("almost any word or word pair that is not an obviously bad name is
-  sufficiently good"). Naming is a separate ~20-minute skill, not deep creative
-  work. USE WHEN naming or renaming a project, product, package, service, or repo.
-  Applies even when not explicitly requested.
+description: "Paul Graham's perspective on naming, from \"Change Your Name\" — not generic \"check availability,\" but his two opinionated claims: get the .com or change the name (a missing .com signals weakness), and names barely matter so stop agonizing (\"almost any word or word pair that is not an obviously bad name is sufficiently good\"). Naming is a separate ~20-minute skill, not deep creative work. USE WHEN naming or renaming a project, product, package, service, or repo. Applies even when not explicitly requested."
 ---
 
 # PG: Naming (for builders)

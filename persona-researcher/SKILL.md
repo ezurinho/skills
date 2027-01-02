@@ -1,5 +1,5 @@
 ---
-name: gworkspace-persona-researcher
+name: persona-researcher
 description: "Organize research — manage references, notes, and collaboration."
 metadata:
   version: 0.22.5

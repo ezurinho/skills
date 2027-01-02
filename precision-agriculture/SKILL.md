@@ -1,8 +1,6 @@
 ---
 name: precision-agriculture
-description: |
-  Implement precision agriculture with sensors and data analytics.
-  TRIGGERS - Use when user needs help with precision-agriculture related tasks.
+description: Implement precision agriculture with sensors and data analytics. TRIGGERS - Use when user needs help with precision-agriculture related tasks.
 category: Agriculture
 version: 1.0
 ---

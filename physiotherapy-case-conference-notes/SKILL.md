@@ -1,8 +1,6 @@
 ---
 name: physiotherapy-case-conference-notes
-description: |
-  Prepare for, contribute to and record case conferences and multi-professional meetings.
-  TRIGGERS - Use when a physiotherapist needs a case conference & meeting notes for patients recovering movement, strength and function in a physiotherapy department, gym and patients' homes.
+description: Prepare for, contribute to and record case conferences and multi-professional meetings. TRIGGERS - Use when a physiotherapist needs a case conference & meeting notes for patients recovering movement, strength and function in a physiotherapy department, gym and patients' homes.
 category: Physiotherapy
 license: MIT
 version: 1.0

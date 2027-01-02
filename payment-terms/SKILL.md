@@ -1,8 +1,6 @@
 ---
 name: payment-terms
-description: |
-  Design payment terms and conditions for agreements.
-  TRIGGERS - Use when user needs help with payment-terms related tasks.
+description: Design payment terms and conditions for agreements. TRIGGERS - Use when user needs help with payment-terms related tasks.
 category: Finance
 version: 1.0
 ---

@@ -1,8 +1,6 @@
 ---
 name: obstetrics-gynaecology-referral-coordination
-description: |
-  Refer pregnant women and patients with reproductive health conditions onward and coordinate with other professionals and services.
-  TRIGGERS - Use when a obstetrician-gynaecologist needs a referral & coordination for pregnant women and patients with reproductive health conditions in a maternity unit and gynaecology clinic.
+description: Refer pregnant women and patients with reproductive health conditions onward and coordinate with other professionals and services. TRIGGERS - Use when a obstetrician-gynaecologist needs a referral & coordination for pregnant women and patients with reproductive health conditions in a maternity unit and gynaecology clinic.
 category: Obstetrics & Gynaecology
 license: MIT
 version: 1.0

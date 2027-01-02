@@ -1,8 +1,6 @@
 ---
 name: payroll-services-troubleshooting-guide
-description: |
-  Diagnose and resolve common problems a payroll specialist meets in a payroll bureau or finance department.
-  TRIGGERS - Use when a payroll specialist needs a troubleshooting & problem solving for employers and their staff in a payroll bureau or finance department.
+description: Diagnose and resolve common problems a payroll specialist meets in a payroll bureau or finance department. TRIGGERS - Use when a payroll specialist needs a troubleshooting & problem solving for employers and their staff in a payroll bureau or finance department.
 category: Payroll Services
 license: MIT
 version: 1.0

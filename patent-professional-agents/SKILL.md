@@ -1,27 +1,12 @@
 ---
 name: patent-professional-agents
 version: 1.0.1
-description: |-
-    📜 专利专业代理 - Patent Professional Agents
+description: 📜 专利专业代理 - Patent Professional Agents 一个专业的多代理专利撰写与优化技能套件，覆盖专利申请全流程。 🎯 核心功能： • 场景一：用户想法 → 技术挖掘 → 检索分析 → 专利撰写 → 质量审核 • 场景二：用户初稿 → 问题分析 → 优化建议 → 强化权利要求 • 场景三：代理机构反馈 → 风险评估 → 优化/取消建议 🤖 9个专业代理： tech-miner (技术挖掘)、prior-art-researcher (现有技术检索)、inventiveness-evaluator (创造性评估)、patent-drafter (专利撰写)、claims-architect (权利要求架构)、patent-analyst (专利分析)、patent-auditor (专利审核)、patent-value-appraiser (价值评估)、patent-converter (文档转换) ✨ 特色： • 中英文双语支持 • 7章节标准专利模板 • 授权率预判 • 自动Word文档转换 • 持续学习能力 🔍 搜索关键词：专利, patent, 专利撰写, 专利优化, 现有技术检索, 知识产权, IP, 权利要求, 技术交底书, 创造性评估, 授权率, patent drafting, prior art search, claims, patent prosecution
     
-    一个专业的多代理专利撰写与优化技能套件，覆盖专利申请全流程。
     
-    🎯 核心功能：
-    • 场景一：用户想法 → 技术挖掘 → 检索分析 → 专利撰写 → 质量审核
-    • 场景二：用户初稿 → 问题分析 → 优化建议 → 强化权利要求
-    • 场景三：代理机构反馈 → 风险评估 → 优化/取消建议
     
-    🤖 9个专业代理：
-    tech-miner (技术挖掘)、prior-art-researcher (现有技术检索)、inventiveness-evaluator (创造性评估)、patent-drafter (专利撰写)、claims-architect (权利要求架构)、patent-analyst (专利分析)、patent-auditor (专利审核)、patent-value-appraiser (价值评估)、patent-converter (文档转换)
     
-    ✨ 特色：
-    • 中英文双语支持
-    • 7章节标准专利模板
-    • 授权率预判
-    • 自动Word文档转换
-    • 持续学习能力
     
-    🔍 搜索关键词：专利, patent, 专利撰写, 专利优化, 现有技术检索, 知识产权, IP, 权利要求, 技术交底书, 创造性评估, 授权率, patent drafting, prior art search, claims, patent prosecution
 dependencies:
   skills:
     - tavily-search

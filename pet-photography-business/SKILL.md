@@ -1,8 +1,6 @@
 ---
 name: pet-photography-business
-description: |
-  Plan pet photography.
-  TRIGGERS - Use when user needs help with pet-photography-business related tasks.
+description: Plan pet photography. TRIGGERS - Use when user needs help with pet-photography-business related tasks.
 category: Pet Business
 version: 1.0
 ---

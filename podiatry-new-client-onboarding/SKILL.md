@@ -1,8 +1,6 @@
 ---
 name: podiatry-new-client-onboarding
-description: |
-  Onboard patients with foot and lower limb conditions smoothly into a podiatrist's service in a podiatry clinic and community settings.
-  TRIGGERS - Use when a podiatrist needs a new client onboarding pack for patients with foot and lower limb conditions in a podiatry clinic and community settings.
+description: Onboard patients with foot and lower limb conditions smoothly into a podiatrist's service in a podiatry clinic and community settings. TRIGGERS - Use when a podiatrist needs a new client onboarding pack for patients with foot and lower limb conditions in a podiatry clinic and community settings.
 category: Podiatry
 license: MIT
 version: 1.0

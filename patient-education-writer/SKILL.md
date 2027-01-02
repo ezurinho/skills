@@ -1,5 +1,5 @@
 ---
-name: HEA-014-patient-education-writer
+name: patient-education-writer
 description: "Generated Conversational skill for Healthcare. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

@@ -1,7 +1,6 @@
 ---
 name: procore-migration-deep-dive
-description: >-
-  Plan and execute a resumable Procore data migration with dependency ordering, stable origin identifiers, sync actions where supported, file transfer, checkpoints, reconciliation, and rollback. Use when importing or exporting construction records at scale. Trigger with: "migrate data to Procore", "build a Procore backfill", "reconcile a Procore migration".
+description: "Plan and execute a resumable Procore data migration with dependency ordering, stable origin identifiers, sync actions where supported, file transfer, checkpoints, reconciliation, and rollback. Use when importing or exporting construction records at scale. Trigger with: \"migrate data to Procore\", \"build a Procore backfill\", \"reconcile a Procore migration\"."
 allowed-tools: Read, Grep, Write, Edit
 version: 2.0.0
 argument-hint: '[source-target-and-resource-domains]'

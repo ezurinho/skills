@@ -1,5 +1,5 @@
 ---
-name: brand-naming-identity
+name: noumanzindani__brand-naming-identity-skill
 description: Runs the top-agency brand process (Lexicon/Catchword naming funnel + Pentagram/Wolff Olins/Collins identity method) as an interactive workshop — brief, strategy, name generation, screening, shortlist, visual identity, and a token-driven Flutter app theme. Use this whenever the user wants to name or rename anything (an app, startup, product, feature, company, studio, sub-brand), asks "what should I call…", wants name ideas, a tagline, a logo direction, brand colours, a brand identity, a rebrand, a visual theme or design language, an app icon concept, or wants to turn a brand into a Flutter ThemeData/ColorScheme or design tokens — even if they never say "branding". Also use when they ask whether an existing name/theme is good, trademark-safe, or app-store-ready.
 ---
 

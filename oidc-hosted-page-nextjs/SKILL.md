@@ -1,5 +1,5 @@
 ---
-name: mojoauth-oidc-hosted-page-nextjs
+name: oidc-hosted-page-nextjs
 description: Implement passwordless authentication in Next.js applications using MojoAuth OIDC Hosted Login Page with the App Router.
 ---
 

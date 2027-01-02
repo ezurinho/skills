@@ -1,8 +1,6 @@
 ---
 name: pet-grooming-operations
-description: |
-  Design pet grooming operations with standards.
-  TRIGGERS - Use when user needs help with pet-grooming-operations related tasks.
+description: Design pet grooming operations with standards. TRIGGERS - Use when user needs help with pet-grooming-operations related tasks.
 category: Pet Industry
 version: 1.0
 ---

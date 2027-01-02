@@ -1,8 +1,6 @@
 ---
 name: photography-mentorship-plan
-description: |
-  Design photography mentorship programs.
-  TRIGGERS - Use when user needs help with photography-mentorship-plan related tasks.
+description: Design photography mentorship programs. TRIGGERS - Use when user needs help with photography-mentorship-plan related tasks.
 category: Photography
 version: 1.0
 ---

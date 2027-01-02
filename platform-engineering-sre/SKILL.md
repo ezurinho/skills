@@ -1,7 +1,6 @@
 ---
 name: platform-engineering-sre
-description: >-
-  Apply platform engineering through an SRE lens: paved paths, guardrails, cognitive load, and shift-down — from SRE Book 2e. Use when building internal platforms and developer reliability paths.
+description: "Apply platform engineering through an SRE lens: paved paths, guardrails, cognitive load, and shift-down — from SRE Book 2e. Use when building internal platforms and developer reliability paths."
 ---
 
 # Platform Engineering SRE

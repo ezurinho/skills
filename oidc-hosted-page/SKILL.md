@@ -1,5 +1,5 @@
 ---
-name: mojoauth-oidc-hosted-page
+name: oidc-hosted-page
 description: Implement OIDC authentication using the MojoAuth Hosted Login Page — covers client configuration, user redirect, and callback token validation.
 ---
 

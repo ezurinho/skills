@@ -1,8 +1,6 @@
 ---
 name: payroll-services-assessment-report
-description: |
-  Assess employers and their staff and write a defensible findings report as a payroll specialist.
-  TRIGGERS - Use when a payroll specialist needs a assessment & findings report for employers and their staff in a payroll bureau or finance department.
+description: Assess employers and their staff and write a defensible findings report as a payroll specialist. TRIGGERS - Use when a payroll specialist needs a assessment & findings report for employers and their staff in a payroll bureau or finance department.
 category: Payroll Services
 license: MIT
 version: 1.0

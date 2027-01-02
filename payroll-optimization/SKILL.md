@@ -1,8 +1,6 @@
 ---
 name: payroll-optimization
-description: |
-  Optimize payroll processes.
-  TRIGGERS - Use when user needs help with payroll-optimization related tasks.
+description: Optimize payroll processes. TRIGGERS - Use when user needs help with payroll-optimization related tasks.
 category: HR & People
 version: 1.0
 ---

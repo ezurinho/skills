@@ -1,9 +1,6 @@
 ---
 name: notify-wecom
-description: >-
-  Send a single one-off message to a WeCom (Enterprise WeChat) group bot. Use this skill whenever
-  the user says "/notify-wecom", "send a quick WeCom message", "企微通知一下", "临时发一条企业微信",
-  or any one-shot notification that does not need a reusable template or setup workflow.
+description: Send a single one-off message to a WeCom (Enterprise WeChat) group bot. Use this skill whenever the user says "/notify-wecom", "send a quick WeCom message", "企微通知一下", "临时发一条企业微信", or any one-shot notification that does not need a reusable template or setup workflow.
 argument-hint: "[message]"
 ---
 

@@ -1,7 +1,6 @@
 ---
 name: onenote-upgrade-migration
-description: >-
-  Migrate a OneNote integration across auth, SDK, request, or unsupported-feature assumptions with canaries and rollback. Use when replacing app-only access, upgrading dependencies, or removing undocumented polling shortcuts. Trigger with "upgrade OneNote integration", "migrate OneNote auth", or "remove OneNote delta".
+description: Migrate a OneNote integration across auth, SDK, request, or unsupported-feature assumptions with canaries and rollback. Use when replacing app-only access, upgrading dependencies, or removing undocumented polling shortcuts. Trigger with "upgrade OneNote integration", "migrate OneNote auth", or "remove OneNote delta".
 allowed-tools: Read,Glob,Grep,Write,Edit
 argument-hint: "<current-contract> <target-contract> <migration-window>"
 version: 1.7.0

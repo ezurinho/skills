@@ -1,9 +1,6 @@
 ---
 name: photoreal-stills
-description: >
-  Produce realistic, non-AI-looking still imagery via NexLLM MCP
-  generate_image. Use for "photoreal", "realistic photo", "natural looking
-  image", "documentary still", "camera-like photo", or "no AI look".
+description: Produce realistic, non-AI-looking still imagery via NexLLM MCP generate_image. Use for "photoreal", "realistic photo", "natural looking image", "documentary still", "camera-like photo", or "no AI look".
 ---
 
 # Photoreal stills

@@ -1,13 +1,7 @@
 ---
 license: CC-BY-4.0 AND Apache-2.0
 name: nsight-port-cpu-to-gpu
-description: >-
-  Guide an agent through GPU-accelerating a codebase: setup interview,
-  flavor-specific translation (Fortran OpenACC, Fortran OpenMP, C++
-  CUDA, C++ Kokkos), and NVIDIA Nsight Systems (nsys) profile-guided
-  orchestration. Use when porting HPC applications to GPU. Do not use
-  for porting or optimizing 
-  individual standalone kernels.
+description: "Guide an agent through GPU-accelerating a codebase: setup interview, flavor-specific translation (Fortran OpenACC, Fortran OpenMP, C++ CUDA, C++ Kokkos), and NVIDIA Nsight Systems (nsys) profile-guided orchestration. Use when porting HPC applications to GPU. Do not use for porting or optimizing individual standalone kernels."
 metadata:
   author: Ben Ryan <beryan@nvidia.com>
   contributors:

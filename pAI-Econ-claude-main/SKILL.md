@@ -1,5 +1,5 @@
 ---
-name: theoretical-economics-claude-skill
+name: pAI-Econ-claude-main
 description: "Human-in-the-loop theoretical economics research pipeline: from economic intuition to manuscript skeleton in 10 structured stages with quality gates."
 user-invocable: true
 ---

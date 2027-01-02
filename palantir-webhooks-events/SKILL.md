@@ -1,7 +1,6 @@
 ---
 name: palantir-webhooks-events
-description: >-
-  Choose and implement a supported Foundry event path using OSDK object subscriptions, direct WebSocket subscriptions, monitoring webhooks, or Data Connection webhooks. Use when reacting to object or monitoring changes. Trigger with "Palantir events" or "Foundry subscription".
+description: Choose and implement a supported Foundry event path using OSDK object subscriptions, direct WebSocket subscriptions, monitoring webhooks, or Data Connection webhooks. Use when reacting to object or monitoring changes. Trigger with "Palantir events" or "Foundry subscription".
 allowed-tools: Read,Glob,Grep,Write,Edit
 version: 2.0.0
 argument-hint: "[object-set-or-monitoring-view]"

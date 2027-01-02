@@ -1,9 +1,6 @@
 ---
 name: openapi-first
-description: >
-  Use when the project follows API-first / OpenAPI-first approach: generating controller
-  interfaces, DTOs, and clients from an OpenAPI spec. Use when you see openapi.yaml,
-  openapi-generator-maven-plugin, or ApiDelegate pattern in the project.
+description: "Use when the project follows API-first / OpenAPI-first approach: generating controller interfaces, DTOs, and clients from an OpenAPI spec. Use when you see openapi.yaml, openapi-generator-maven-plugin, or ApiDelegate pattern in the project."
 ---
 
 # OpenAPI-First Development

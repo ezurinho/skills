@@ -1,5 +1,5 @@
 ---
-name: cost-optimizer
+name: open-optimise
 version: 7.0.0
 description: Smart cost optimization skill for OpenClaw. Reduces API costs by 70-97% through intelligent model routing, session management, output efficiency, and free model usage. Includes 29 executable scripts for auditing, monitoring, backup/restore, health checks, and automated reporting. Walks user through setup on first activation.
 tags:

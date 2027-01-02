@@ -1,8 +1,6 @@
 ---
 name: palliative-care-client-explanation
-description: |
-  Explain complex palliative care nurse and doctor matters to people with life-limiting illness and their families in plain, honest language.
-  TRIGGERS - Use when a palliative care nurse and doctor needs a client explanation & communication guide for people with life-limiting illness and their families in hospices, hospitals and homes.
+description: Explain complex palliative care nurse and doctor matters to people with life-limiting illness and their families in plain, honest language. TRIGGERS - Use when a palliative care nurse and doctor needs a client explanation & communication guide for people with life-limiting illness and their families in hospices, hospitals and homes.
 category: Palliative Care
 license: MIT
 version: 1.0

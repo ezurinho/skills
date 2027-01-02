@@ -1,8 +1,6 @@
 ---
 name: palliative-care-service-plan
-description: |
-  Design a realistic, measurable service plan for people with life-limiting illness and their families as a palliative care nurse and doctor.
-  TRIGGERS - Use when a palliative care nurse and doctor needs a service plan design for people with life-limiting illness and their families in hospices, hospitals and homes.
+description: Design a realistic, measurable service plan for people with life-limiting illness and their families as a palliative care nurse and doctor. TRIGGERS - Use when a palliative care nurse and doctor needs a service plan design for people with life-limiting illness and their families in hospices, hospitals and homes.
 category: Palliative Care
 license: MIT
 version: 1.0

@@ -1,16 +1,11 @@
 ---
 name: obsidian-ci-integration
-description: 'Set up GitHub Actions CI/CD for Obsidian plugin development.
+description: "'Set up GitHub Actions CI/CD for Obsidian plugin development. Use when automating builds, tests, and releases for your plugin, or setting up continuous integration for Obsidian projects. Trigger with phrases like \"obsidian CI\", \"obsidian github actions\", \"obsidian automated build\", \"obsidian CI/CD\". '"
 
-  Use when automating builds, tests, and releases for your plugin,
 
-  or setting up continuous integration for Obsidian projects.
 
-  Trigger with phrases like "obsidian CI", "obsidian github actions",
 
-  "obsidian automated build", "obsidian CI/CD".
 
-  '
 allowed-tools: Read, Write, Edit, Bash(npm:*)
 version: 1.17.0
 license: MIT

@@ -1,8 +1,6 @@
 ---
 name: orthopaedics-compliance-checklist
-description: |
-  Check work in an orthopaedic theatre and fracture clinic against the laws, standards and codes that govern a orthopaedic surgeon.
-  TRIGGERS - Use when a orthopaedic surgeon needs a compliance & standards checklist for patients with bone, joint and muscle injuries or conditions in an orthopaedic theatre and fracture clinic.
+description: Check work in an orthopaedic theatre and fracture clinic against the laws, standards and codes that govern a orthopaedic surgeon. TRIGGERS - Use when a orthopaedic surgeon needs a compliance & standards checklist for patients with bone, joint and muscle injuries or conditions in an orthopaedic theatre and fracture clinic.
 category: Orthopaedics
 license: MIT
 version: 1.0

@@ -1,5 +1,5 @@
 ---
-name: "sveltekit"
+name: nodejs__sveltekit
 description: "SvelteKit full-stack framework: file-based routing, server and universal load functions, form actions with progressive enhancement, hooks, route groups, adapters, and REST endpoints via +server.ts"
 ---
 

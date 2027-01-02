@@ -1,8 +1,6 @@
 ---
 name: occupational-therapy-formal-report-writing
-description: |
-  Write formal reports as a occupational therapist that stand up to scrutiny from any reader.
-  TRIGGERS - Use when a occupational therapist needs a formal report writing for people whose illness or disability affects daily activities in hospital wards, rehabilitation units and homes.
+description: Write formal reports as a occupational therapist that stand up to scrutiny from any reader. TRIGGERS - Use when a occupational therapist needs a formal report writing for people whose illness or disability affects daily activities in hospital wards, rehabilitation units and homes.
 category: Occupational Therapy
 license: MIT
 version: 1.0

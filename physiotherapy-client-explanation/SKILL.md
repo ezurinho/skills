@@ -1,8 +1,6 @@
 ---
 name: physiotherapy-client-explanation
-description: |
-  Explain complex physiotherapist matters to patients recovering movement, strength and function in plain, honest language.
-  TRIGGERS - Use when a physiotherapist needs a client explanation & communication guide for patients recovering movement, strength and function in a physiotherapy department, gym and patients' homes.
+description: Explain complex physiotherapist matters to patients recovering movement, strength and function in plain, honest language. TRIGGERS - Use when a physiotherapist needs a client explanation & communication guide for patients recovering movement, strength and function in a physiotherapy department, gym and patients' homes.
 category: Physiotherapy
 license: MIT
 version: 1.0

@@ -1,8 +1,6 @@
 ---
 name: patient-education
-description: |
-  Create patient education materials for conditions and treatments.
-  TRIGGERS - Use when user needs help with patient-education related tasks.
+description: Create patient education materials for conditions and treatments. TRIGGERS - Use when user needs help with patient-education related tasks.
 category: Healthcare
 version: 1.0
 ---

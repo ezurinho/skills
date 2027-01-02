@@ -1,8 +1,6 @@
 ---
 name: payment-operations-troubleshooting-guide
-description: |
-  Diagnose and resolve common problems a payments operations specialist meets in payment operations centres.
-  TRIGGERS - Use when a payments operations specialist needs a troubleshooting & problem solving for banks, fintechs and their customers in payment operations centres.
+description: Diagnose and resolve common problems a payments operations specialist meets in payment operations centres. TRIGGERS - Use when a payments operations specialist needs a troubleshooting & problem solving for banks, fintechs and their customers in payment operations centres.
 category: Payment Operations
 license: MIT
 version: 1.0

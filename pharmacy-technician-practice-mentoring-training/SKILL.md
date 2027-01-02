@@ -1,8 +1,6 @@
 ---
 name: pharmacy-technician-practice-mentoring-training
-description: |
-  Train and mentor junior colleagues toward competent, safe pharmacy technician practice.
-  TRIGGERS - Use when a pharmacy technician needs a mentoring & training junior staff for patients and customers collecting medicines and advice in a community pharmacy.
+description: Train and mentor junior colleagues toward competent, safe pharmacy technician practice. TRIGGERS - Use when a pharmacy technician needs a mentoring & training junior staff for patients and customers collecting medicines and advice in a community pharmacy.
 category: Pharmacy Practice
 license: MIT
 version: 1.0

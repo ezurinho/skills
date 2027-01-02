@@ -1,8 +1,6 @@
 ---
 name: personal-training-quality-audit
-description: |
-  Audit the quality of personal trainer work in gyms, studios, parks and online and drive measurable improvement.
-  TRIGGERS - Use when a personal trainer needs a quality audit for fitness clients of all levels in gyms, studios, parks and online.
+description: Audit the quality of personal trainer work in gyms, studios, parks and online and drive measurable improvement. TRIGGERS - Use when a personal trainer needs a quality audit for fitness clients of all levels in gyms, studios, parks and online.
 category: Personal Training
 license: MIT
 version: 1.0

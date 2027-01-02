@@ -1,8 +1,6 @@
 ---
 name: pastry-baking-follow-up-maintenance
-description: |
-  Plan follow-up and maintenance so gains for cafe and restaurant customers, retailers are checked and sustained.
-  TRIGGERS - Use when a pastry chef and baker needs a follow-up & maintenance schedule for cafe and restaurant customers, retailers in bakeries and patisserie kitchens.
+description: Plan follow-up and maintenance so gains for cafe and restaurant customers, retailers are checked and sustained. TRIGGERS - Use when a pastry chef and baker needs a follow-up & maintenance schedule for cafe and restaurant customers, retailers in bakeries and patisserie kitchens.
 category: Pastry & Baking
 license: MIT
 version: 1.0

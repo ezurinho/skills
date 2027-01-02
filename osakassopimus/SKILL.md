@@ -1,15 +1,6 @@
 ---
 name: osakassopimus
-description: >
-  Osakassopimuksen laatiminen ja riskitarkistus Suomen oikeuden mukaan.
-  Käytä tätä skilliä, kun käyttäjä laatii, neuvottelee, tarkistaa tai
-  tulkitsee osakassopimusta tai sen lausekkeita: päätöksenteko ja
-  hallituspaikat, osakkeiden luovutusrajoitukset, etuosto-oikeus,
-  myötämyynti (drag along / tag along), vesting ja leaver-ehdot,
-  kilpailukielto, osinkopolitiikka, rahoituskierrokset, deadlock, exit ja
-  riidanratkaisu. Triggeröi sanoista: osakassopimus, shareholders agreement,
-  SHA, drag along, tag along, vesting, good leaver, bad leaver, lunastus,
-  etuosto, deadlock, perustajaosakas, sijoittaja, term sheet.
+description: "Osakassopimuksen laatiminen ja riskitarkistus Suomen oikeuden mukaan. Käytä tätä skilliä, kun käyttäjä laatii, neuvottelee, tarkistaa tai tulkitsee osakassopimusta tai sen lausekkeita: päätöksenteko ja hallituspaikat, osakkeiden luovutusrajoitukset, etuosto-oikeus, myötämyynti (drag along / tag along), vesting ja leaver-ehdot, kilpailukielto, osinkopolitiikka, rahoituskierrokset, deadlock, exit ja riidanratkaisu. Triggeröi sanoista: osakassopimus, shareholders agreement, SHA, drag along, tag along, vesting, good leaver, bad leaver, lunastus, etuosto, deadlock, perustajaosakas, sijoittaja, term sheet."
 ---
 
 # Osakassopimus — laatiminen ja riskitarkistus

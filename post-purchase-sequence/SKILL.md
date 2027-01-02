@@ -1,8 +1,6 @@
 ---
 name: post-purchase-sequence
-description: |
-  Create post-purchase email sequences for onboarding, cross-sell, and advocacy.
-  TRIGGERS - Use when user needs help with post-purchase-sequence related tasks.
+description: Create post-purchase email sequences for onboarding, cross-sell, and advocacy. TRIGGERS - Use when user needs help with post-purchase-sequence related tasks.
 category: Sales & Marketing
 version: 1.0
 ---

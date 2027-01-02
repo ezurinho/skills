@@ -1,5 +1,5 @@
 ---
-name: seo-30-onpage-audit
+name: onpage-audit
 description: On-page audit (SEO). Use when the request involves: on-page audit. Not for topics owned by sibling SEO skills or other categories; routed by seo-master.
 ---
 

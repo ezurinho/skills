@@ -1,8 +1,6 @@
 ---
 name: orthopaedics-tools-equipment-checklist
-description: |
-  Select, check and maintain the tools and equipment a orthopaedic surgeon relies on.
-  TRIGGERS - Use when a orthopaedic surgeon needs a tools & equipment checklist for patients with bone, joint and muscle injuries or conditions in an orthopaedic theatre and fracture clinic.
+description: Select, check and maintain the tools and equipment a orthopaedic surgeon relies on. TRIGGERS - Use when a orthopaedic surgeon needs a tools & equipment checklist for patients with bone, joint and muscle injuries or conditions in an orthopaedic theatre and fracture clinic.
 category: Orthopaedics
 license: MIT
 version: 1.0

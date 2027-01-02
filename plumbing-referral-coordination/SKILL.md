@@ -1,8 +1,6 @@
 ---
 name: plumbing-referral-coordination
-description: |
-  Refer homeowners, landlords and commercial clients onward and coordinate with other professionals and services.
-  TRIGGERS - Use when a plumber needs a referral & coordination for homeowners, landlords and commercial clients in homes, building sites and commercial premises.
+description: Refer homeowners, landlords and commercial clients onward and coordinate with other professionals and services. TRIGGERS - Use when a plumber needs a referral & coordination for homeowners, landlords and commercial clients in homes, building sites and commercial premises.
 category: Plumbing
 license: MIT
 version: 1.0

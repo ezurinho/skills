@@ -1,8 +1,6 @@
 ---
 name: pipefy-members-email-webhooks
-description: >
-  Use this skill when the user wants to manage pipe membership, send or read
-  card inbox emails, use email templates, or manage webhooks.
+description: Use this skill when the user wants to manage pipe membership, send or read card inbox emails, use email templates, or manage webhooks.
 tags: [pipefy, members, email, webhooks, inbox]
 ---
 

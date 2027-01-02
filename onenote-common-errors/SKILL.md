@@ -1,7 +1,6 @@
 ---
 name: onenote-common-errors
-description: >-
-  Classify Microsoft Graph OneNote failures from redacted response evidence and choose a bounded recovery path. Use when handling authentication, permission, provisioning, validation, throttling, or content errors. Trigger with "fix OneNote error", "classify OneNote 403", or "debug OneNote request".
+description: Classify Microsoft Graph OneNote failures from redacted response evidence and choose a bounded recovery path. Use when handling authentication, permission, provisioning, validation, throttling, or content errors. Trigger with "fix OneNote error", "classify OneNote 403", or "debug OneNote request".
 allowed-tools: Read,Glob,Grep,Write,Edit
 argument-hint: "<status-or-code> <operation> <location>"
 version: 1.7.0

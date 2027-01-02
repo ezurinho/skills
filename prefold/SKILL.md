@@ -1,11 +1,6 @@
 ---
 name: prefold
-description: >-
-  Use when creating, choosing, or anchoring a dedicated project folder/working
-  directory before coding or running other workflows (e.g., "prefold",
-  "prepara carpeta", "crea directorio de proyecto", "new project folder"). Runs
-  a short interview to set base path, safe folder name, and optional follow-up
-  skills.
+description: Use when creating, choosing, or anchoring a dedicated project folder/working directory before coding or running other workflows (e.g., "prefold", "prepara carpeta", "crea directorio de proyecto", "new project folder"). Runs a short interview to set base path, safe folder name, and optional follow-up skills.
 ---
 
 # Prefold

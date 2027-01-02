@@ -1,14 +1,6 @@
 ---
 name: podium-webhook-reliability
-description: Operate a Podium webhook receiver that survives the delivery-side failures —
-  forged events without signature verification, replay attacks against a stateless handler,
-  duplicate processing from Podium's 24h retry policy, lost events with no dead-letter queue,
-  out-of-order batch deliveries, and timing-attack-vulnerable HMAC compares. Use when building
-  a webhook endpoint for call transcripts, webchat events, conversation lifecycle, or review
-  notifications; hardening an existing handler that processes events twice or drops them
-  silently; or wiring a DLQ + replay path before the on-call rotation starts. Trigger with
-  "podium webhook", "podium hmac", "podium signature", "podium webhook idempotency",
-  "podium webhook replay", "podium dlq", "podium webhook retries".
+description: Operate a Podium webhook receiver that survives the delivery-side failures — forged events without signature verification, replay attacks against a stateless handler, duplicate processing from Podium's 24h retry policy, lost events with no dead-letter queue, out-of-order batch deliveries, and timing-attack-vulnerable HMAC compares. Use when building a webhook endpoint for call transcripts, webchat events, conversation lifecycle, or review notifications; hardening an existing handler that processes events twice or drops them silently; or wiring a DLQ + replay path before the on-call rotation starts. Trigger with "podium webhook", "podium hmac", "podium signature", "podium webhook idempotency", "podium webhook replay", "podium dlq", "podium webhook retries".
 allowed-tools: Read, Write, Edit, Bash(curl:*), Bash(jq:*), Bash(python3:*), Bash(redis-cli:*), Grep
 version: 2.12.0
 license: MIT

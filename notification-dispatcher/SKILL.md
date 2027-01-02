@@ -1,15 +1,9 @@
 ---
 name: notification-dispatcher
-description: 'Manage notification dispatcher operations. Auto-activating skill for
-  Business Automation.
+description: "'Manage notification dispatcher operations. Auto-activating skill for Business Automation. Triggers on: notification dispatcher, notification dispatcher Part of the Business Automation skill category. Use when working with notification dispatcher functionality. Trigger with phrases like \"notification dispatcher\", \"notification dispatcher\", \"notification\". '"
 
-  Triggers on: notification dispatcher, notification dispatcher
 
-  Part of the Business Automation skill category. Use when working with notification
-  dispatcher functionality. Trigger with phrases like "notification dispatcher", "notification
-  dispatcher", "notification".
 
-  '
 allowed-tools: Read, Write, Edit, Bash(cmd:*)
 version: 1.0.0
 license: MIT

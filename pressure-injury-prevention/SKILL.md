@@ -1,8 +1,6 @@
 ---
 name: pressure-injury-prevention
-description: |
-  Design pressure injury prevention programs.
-  TRIGGERS - Use when user needs help with pressure-injury-prevention related tasks.
+description: Design pressure injury prevention programs. TRIGGERS - Use when user needs help with pressure-injury-prevention related tasks.
 category: Healthcare
 version: 1.0
 ---

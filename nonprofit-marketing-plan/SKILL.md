@@ -1,8 +1,6 @@
 ---
 name: nonprofit-marketing-plan
-description: |
-  Create nonprofit marketing plans.
-  TRIGGERS - Use when user needs help with nonprofit-marketing-plan related tasks.
+description: Create nonprofit marketing plans. TRIGGERS - Use when user needs help with nonprofit-marketing-plan related tasks.
 category: Nonprofit
 version: 1.0
 ---

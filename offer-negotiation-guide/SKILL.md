@@ -1,8 +1,6 @@
 ---
 name: offer-negotiation-guide
-description: |
-  Guide offer negotiation processes.
-  TRIGGERS - Use when user needs help with offer-negotiation-guide related tasks.
+description: Guide offer negotiation processes. TRIGGERS - Use when user needs help with offer-negotiation-guide related tasks.
 category: HR & People
 version: 1.0
 ---

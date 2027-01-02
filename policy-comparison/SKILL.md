@@ -1,8 +1,6 @@
 ---
 name: policy-comparison
-description: |
-  Compare insurance policies across carriers with coverage and cost analysis.
-  TRIGGERS - Use when user needs help with policy-comparison related tasks.
+description: Compare insurance policies across carriers with coverage and cost analysis. TRIGGERS - Use when user needs help with policy-comparison related tasks.
 category: Insurance
 version: 1.0
 ---

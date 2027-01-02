@@ -1,8 +1,6 @@
 ---
 name: personal-injury-law-tools-equipment-checklist
-description: |
-  Select, check and maintain the tools and equipment a personal injury solicitor relies on.
-  TRIGGERS - Use when a personal injury solicitor needs a tools & equipment checklist for clients injured in accidents or through negligence in a law firm.
+description: Select, check and maintain the tools and equipment a personal injury solicitor relies on. TRIGGERS - Use when a personal injury solicitor needs a tools & equipment checklist for clients injured in accidents or through negligence in a law firm.
 category: Personal Injury Law
 license: MIT
 version: 1.0

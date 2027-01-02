@@ -1,7 +1,6 @@
 ---
 name: procore-performance-tuning
-description: >-
-  Reduce Procore synchronization latency through measured call sequencing, endpoint-specific pagination, caching, batching, and bounded concurrency. Use when a connector is slow, request-heavy, or accumulating lag. Trigger with: "speed up Procore sync", "optimize Procore pagination", "reduce Procore integration latency".
+description: "Reduce Procore synchronization latency through measured call sequencing, endpoint-specific pagination, caching, batching, and bounded concurrency. Use when a connector is slow, request-heavy, or accumulating lag. Trigger with: \"speed up Procore sync\", \"optimize Procore pagination\", \"reduce Procore integration latency\"."
 allowed-tools: Read, Grep, Write, Edit
 version: 2.0.0
 argument-hint: '[sync-workload-and-latency-objective]'

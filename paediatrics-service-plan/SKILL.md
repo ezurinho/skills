@@ -1,8 +1,6 @@
 ---
 name: paediatrics-service-plan
-description: |
-  Design a realistic, measurable service plan for infants, children and adolescents and their parents as a paediatrician.
-  TRIGGERS - Use when a paediatrician needs a service plan design for infants, children and adolescents and their parents in a children's hospital ward and paediatric clinic.
+description: Design a realistic, measurable service plan for infants, children and adolescents and their parents as a paediatrician. TRIGGERS - Use when a paediatrician needs a service plan design for infants, children and adolescents and their parents in a children's hospital ward and paediatric clinic.
 category: Paediatrics
 license: MIT
 version: 1.0

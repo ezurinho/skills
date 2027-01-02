@@ -1,9 +1,6 @@
 ---
-name: k9-ownership-byod-setup
-description: >
-  Generate a BYOD ownership preferences reference table for a customer.
-  Walks through preference types, generates CSV, and provides upload instructions (UI, API, cloud storage, or Terraform).
-  Use when asked about BYOD setup, preferences reference table, k9_ownership_preferences, or ownership customization.
+name: ownership-agent
+description: Generate a BYOD ownership preferences reference table for a customer. Walks through preference types, generates CSV, and provides upload instructions (UI, API, cloud storage, or Terraform). Use when asked about BYOD setup, preferences reference table, k9_ownership_preferences, or ownership customization.
 argument-hint: "[csv|api|help]"
 model: sonnet
 allowed-tools: Read, Bash

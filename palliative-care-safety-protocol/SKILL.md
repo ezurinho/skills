@@ -1,8 +1,6 @@
 ---
 name: palliative-care-safety-protocol
-description: |
-  Work safely in hospices, hospitals and homes: a practical safety protocol for a palliative care nurse and doctor and people with life-limiting illness and their families.
-  TRIGGERS - Use when a palliative care nurse and doctor needs a safety protocol for people with life-limiting illness and their families in hospices, hospitals and homes.
+description: "Work safely in hospices, hospitals and homes: a practical safety protocol for a palliative care nurse and doctor and people with life-limiting illness and their families. TRIGGERS - Use when a palliative care nurse and doctor needs a safety protocol for people with life-limiting illness and their families in hospices, hospitals and homes."
 category: Palliative Care
 license: MIT
 version: 1.0

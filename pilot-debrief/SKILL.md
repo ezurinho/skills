@@ -1,12 +1,6 @@
 ---
 name: pilot-debrief
-description: |
-  Synthesize pilot observations into structured debrief reports and spec updates. Use this skill when:
-  - A pilot has completed and you have observation notes, tickets, or feedback transcripts
-  - You need to turn messy pilot data into actionable spec changes
-  - You want to generate edge case user stories from field observations
-  - You need negative acceptance criteria from pilot bugs
-  - You want a structured debrief report for stakeholder communication
+description: "Synthesize pilot observations into structured debrief reports and spec updates. Use this skill when: - A pilot has completed and you have observation notes, tickets, or feedback transcripts - You need to turn messy pilot data into actionable spec changes - You want to generate edge case user stories from field observations - You need negative acceptance criteria from pilot bugs - You want a structured debrief report for stakeholder communication"
 ---
 
 # Pilot Debrief

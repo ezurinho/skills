@@ -1,8 +1,6 @@
 ---
 name: photo-editing-workflow
-description: |
-  Design photo editing workflows with batch processing.
-  TRIGGERS - Use when user needs help with photo-editing-workflow related tasks.
+description: Design photo editing workflows with batch processing. TRIGGERS - Use when user needs help with photo-editing-workflow related tasks.
 category: Photography
 version: 1.0
 ---

@@ -1,8 +1,6 @@
 ---
 name: product-faq-builder
-description: |
-  Build product FAQ documents.
-  TRIGGERS - Use when user needs help with product-faq-builder related tasks.
+description: Build product FAQ documents. TRIGGERS - Use when user needs help with product-faq-builder related tasks.
 category: Product Management
 version: 1.0
 ---

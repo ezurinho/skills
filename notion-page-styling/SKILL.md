@@ -1,4 +1,5 @@
 ---
+name: notion-page-styling
 description: Rendering summary content with native Notion blocks through the Notion MCP's enhanced Markdown — full-width tables with header row and column, colored headings, callouts with native icons, table of contents, toggles and toggle headings, columns, dividers, code and equation blocks, the tab-indentation rule for nested blocks, escaping, a copy-ready page template, and how to restyle existing pages without losing content. Use before writing or restyling any summary page in Notion.
 ---
 

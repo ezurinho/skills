@@ -1,5 +1,5 @@
 ---
-name: SEC-042-phishing-simulation-designer
+name: phishing-simulation-designer
 description: "Generated Analytical skill for Cybersecurity. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

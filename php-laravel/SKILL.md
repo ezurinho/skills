@@ -1,11 +1,7 @@
 ---
 name: php-laravel
 class: language
-description: >-
-  Modern PHP 8.4/8.5 and Laravel patterns: architecture, Eloquent, migrations, queues, testing.
-  Use when working with Laravel, Eloquent, Blade, artisan, or building/testing a
-  framework-based PHP app. Not for php-src internals, standalone PHP libraries, or
-  general PHP language discussion.
+description: "Modern PHP 8.4/8.5 and Laravel patterns: architecture, Eloquent, migrations, queues, testing. Use when working with Laravel, Eloquent, Blade, artisan, or building/testing a framework-based PHP app. Not for php-src internals, standalone PHP libraries, or general PHP language discussion."
 paths: "**/*.php"
 ---
 

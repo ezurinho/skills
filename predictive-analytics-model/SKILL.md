@@ -1,8 +1,6 @@
 ---
 name: predictive-analytics-model
-description: |
-  Build predictive analytics models.
-  TRIGGERS - Use when user needs help with predictive-analytics-model related tasks.
+description: Build predictive analytics models. TRIGGERS - Use when user needs help with predictive-analytics-model related tasks.
 category: Data & Analytics
 version: 1.0
 ---

@@ -1,5 +1,5 @@
 ---
-name: seo-08-product-seo
+name: product-seo
 description: Product SEO (SEO). Use when the request involves: product page seo, product title, product description. Not for topics owned by sibling SEO skills or other categories; routed by seo-master.
 ---
 

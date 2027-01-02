@@ -1,7 +1,6 @@
 ---
 name: palantir-install-auth
-description: >-
-  Select and configure a Palantir OSDK or Platform SDK with the correct Developer Console OAuth grant and restrictions. Use when bootstrapping a user application, backend service, or direct platform API client. Trigger with "install Palantir SDK" or "Foundry OAuth".
+description: Select and configure a Palantir OSDK or Platform SDK with the correct Developer Console OAuth grant and restrictions. Use when bootstrapping a user application, backend service, or direct platform API client. Trigger with "install Palantir SDK" or "Foundry OAuth".
 allowed-tools: Read,Glob,Grep,Write,Edit
 version: 2.0.0
 argument-hint: "[application-and-language]"

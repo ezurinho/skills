@@ -1,8 +1,6 @@
 ---
 name: neurology-troubleshooting-guide
-description: |
-  Diagnose and resolve common problems a neurologist meets in a neurology department and outpatient clinic.
-  TRIGGERS - Use when a neurologist needs a troubleshooting & problem solving for patients with brain, spinal cord and nerve disorders in a neurology department and outpatient clinic.
+description: Diagnose and resolve common problems a neurologist meets in a neurology department and outpatient clinic. TRIGGERS - Use when a neurologist needs a troubleshooting & problem solving for patients with brain, spinal cord and nerve disorders in a neurology department and outpatient clinic.
 category: Neurology
 license: MIT
 version: 1.0

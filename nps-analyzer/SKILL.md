@@ -1,5 +1,5 @@
 ---
-name: MAR-044-nps-analyzer
+name: nps-analyzer
 description: "Generated Conversational skill for Marketing. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

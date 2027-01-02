@@ -1,8 +1,6 @@
 ---
 name: podiatry-assessment-report
-description: |
-  Assess patients with foot and lower limb conditions and write a defensible findings report as a podiatrist.
-  TRIGGERS - Use when a podiatrist needs a assessment & findings report for patients with foot and lower limb conditions in a podiatry clinic and community settings.
+description: Assess patients with foot and lower limb conditions and write a defensible findings report as a podiatrist. TRIGGERS - Use when a podiatrist needs a assessment & findings report for patients with foot and lower limb conditions in a podiatry clinic and community settings.
 category: Podiatry
 license: MIT
 version: 1.0

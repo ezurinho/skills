@@ -1,8 +1,6 @@
 ---
 name: payment-operations-professional-development
-description: |
-  Plan and evidence continuing professional development for a practising payments operations specialist.
-  TRIGGERS - Use when a payments operations specialist needs a continuing professional development plan for banks, fintechs and their customers in payment operations centres.
+description: Plan and evidence continuing professional development for a practising payments operations specialist. TRIGGERS - Use when a payments operations specialist needs a continuing professional development plan for banks, fintechs and their customers in payment operations centres.
 category: Payment Operations
 license: MIT
 version: 1.0

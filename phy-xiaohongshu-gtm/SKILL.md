@@ -1,5 +1,5 @@
 ---
-name: xiaohongshu-gtm
+name: phy-xiaohongshu-gtm
 description: 小红书 go-to-market strategy for founders and product builders. Use when planning Xiaohongshu content, targeting Chinese cross-border sellers, tech/startup community, or creating Chinese social content. Triggers on "小红书策略", "Xiaohongshu marketing", "cross-border ecommerce content", "跨境电商内容", or any 小红书 planning.
 metadata: {"openclaw": {"emoji": "📕", "os": ["darwin", "linux"]}}
 ---

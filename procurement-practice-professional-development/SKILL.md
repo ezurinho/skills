@@ -1,8 +1,6 @@
 ---
 name: procurement-practice-professional-development
-description: |
-  Plan and evidence continuing professional development for a practising procurement officer.
-  TRIGGERS - Use when a procurement officer needs a continuing professional development plan for businesses and public bodies buying goods and services in procurement departments.
+description: Plan and evidence continuing professional development for a practising procurement officer. TRIGGERS - Use when a procurement officer needs a continuing professional development plan for businesses and public bodies buying goods and services in procurement departments.
 category: Procurement Practice
 license: MIT
 version: 1.0

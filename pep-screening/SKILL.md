@@ -1,10 +1,6 @@
 ---
 name: pep-screening
-description: >
-  PEP (Politically Exposed Persons) screening. РФ 115-ФЗ — иностранные публичные
-  должностные лица (IPEP), должностные лица международных организаций (IOPEP),
-  и российские публичные должностные лица (DPEP). Все требуют Enhanced Due
-  Diligence (EDD).
+description: PEP (Politically Exposed Persons) screening. РФ 115-ФЗ — иностранные публичные должностные лица (IPEP), должностные лица международных организаций (IOPEP), и российские публичные должностные лица (DPEP). Все требуют Enhanced Due Diligence (EDD).
 argument-hint: "[name / position]"
 user_invocable: true
 ported_at: 2026-05-19

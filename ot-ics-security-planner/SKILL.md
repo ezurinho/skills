@@ -1,5 +1,5 @@
 ---
-name: SEC-094-ot-ics-security-planner
+name: ot-ics-security-planner
 description: "Generated Conversational skill for Cybersecurity. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

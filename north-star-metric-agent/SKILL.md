@@ -1,5 +1,5 @@
 ---
-name: north-star-metric-advisor
+name: north-star-metric-agent
 description: Strategic framing and KPI setting specialist that helps identify and validate the single most important metric capturing customer value delivery and predicting business success. Use when starting a new team or product, when existing product lacks clear success metric, when team seeks to define what success means, or when metrics don't align with customer value and/or business goals.
 ---
 

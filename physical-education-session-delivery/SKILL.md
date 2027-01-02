@@ -1,8 +1,6 @@
 ---
 name: physical-education-session-delivery
-description: |
-  Prepare for and deliver a professional session or appointment for school pupils and sports teams in school sports facilities and playing fields.
-  TRIGGERS - Use when a PE teacher needs a session delivery guide for school pupils and sports teams in school sports facilities and playing fields.
+description: Prepare for and deliver a professional session or appointment for school pupils and sports teams in school sports facilities and playing fields. TRIGGERS - Use when a PE teacher needs a session delivery guide for school pupils and sports teams in school sports facilities and playing fields.
 category: Physical Education
 license: MIT
 version: 1.0

@@ -1,9 +1,6 @@
 ---
 name: pipefy-reports
-description: >
-  Use this skill when the user wants to create, read, update, delete, or
-  export pipe reports or organization reports. Covers the async export
-  workflow (trigger, poll, download).
+description: Use this skill when the user wants to create, read, update, delete, or export pipe reports or organization reports. Covers the async export workflow (trigger, poll, download).
 tags: [pipefy, reports, exports, pipe-reports, organization-reports]
 ---
 

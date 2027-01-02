@@ -1,8 +1,6 @@
 ---
 name: offline-strategy
-description: |
-  Design offline strategies for web and mobile apps.
-  TRIGGERS - Use when user needs help with offline-strategy related tasks.
+description: Design offline strategies for web and mobile apps. TRIGGERS - Use when user needs help with offline-strategy related tasks.
 category: Development
 version: 1.0
 ---

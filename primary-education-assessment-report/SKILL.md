@@ -1,8 +1,6 @@
 ---
 name: primary-education-assessment-report
-description: |
-  Assess primary-aged pupils and their parents and write a defensible findings report as a primary school teacher.
-  TRIGGERS - Use when a primary school teacher needs a assessment & findings report for primary-aged pupils and their parents in a primary school classroom.
+description: Assess primary-aged pupils and their parents and write a defensible findings report as a primary school teacher. TRIGGERS - Use when a primary school teacher needs a assessment & findings report for primary-aged pupils and their parents in a primary school classroom.
 category: Primary Education
 license: MIT
 version: 1.0

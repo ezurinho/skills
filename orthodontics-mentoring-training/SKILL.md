@@ -1,8 +1,6 @@
 ---
 name: orthodontics-mentoring-training
-description: |
-  Train and mentor junior colleagues toward competent, safe orthodontist practice.
-  TRIGGERS - Use when a orthodontist needs a mentoring & training junior staff for patients needing teeth alignment and bite correction in an orthodontic practice.
+description: Train and mentor junior colleagues toward competent, safe orthodontist practice. TRIGGERS - Use when a orthodontist needs a mentoring & training junior staff for patients needing teeth alignment and bite correction in an orthodontic practice.
 category: Orthodontics
 license: MIT
 version: 1.0

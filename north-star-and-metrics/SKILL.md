@@ -1,4 +1,5 @@
 ---
+name: north-star-and-metrics
 description: The measurement system for growth — choosing a north star metric that resists gaming, building a KPI tree from it, the AARRR pirate metrics with the questions each answers, cohort and retention analysis, unit economics (CAC, LTV, payback, contribution margin), leading versus lagging indicators, benchmarks and why to distrust them, and dashboard discipline. Use when defining a north star metric, a KPI tree or unit economics.
 ---
 

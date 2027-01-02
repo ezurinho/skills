@@ -1,8 +1,6 @@
 ---
 name: port-operations-ethics-standards
-description: |
-  Apply the ethical codes and professional standards that govern a port operations manager.
-  TRIGGERS - Use when a port operations manager needs a ethics & professional standards for shipping lines, hauliers and cargo owners in ports and container terminals.
+description: Apply the ethical codes and professional standards that govern a port operations manager. TRIGGERS - Use when a port operations manager needs a ethics & professional standards for shipping lines, hauliers and cargo owners in ports and container terminals.
 category: Port Operations
 license: MIT
 version: 1.0

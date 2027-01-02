@@ -1,8 +1,6 @@
 ---
 name: physical-education-assessment-report
-description: |
-  Assess school pupils and sports teams and write a defensible findings report as a PE teacher.
-  TRIGGERS - Use when a PE teacher needs a assessment & findings report for school pupils and sports teams in school sports facilities and playing fields.
+description: Assess school pupils and sports teams and write a defensible findings report as a PE teacher. TRIGGERS - Use when a PE teacher needs a assessment & findings report for school pupils and sports teams in school sports facilities and playing fields.
 category: Physical Education
 license: MIT
 version: 1.0

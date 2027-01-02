@@ -1,11 +1,7 @@
 ---
 name: openrouter-audit-logging
-description: 'Implement audit logging for OpenRouter API calls. Use when building
-  compliance trails, debugging production issues, or tracking model usage. Triggers:
-  ''openrouter audit'', ''openrouter logging'', ''audit trail openrouter'', ''log
-  openrouter requests''.
+description: "'Implement audit logging for OpenRouter API calls. Use when building compliance trails, debugging production issues, or tracking model usage. Triggers: ''openrouter audit'', ''openrouter logging'', ''audit trail openrouter'', ''log openrouter requests''. '"
 
-  '
 allowed-tools: Read, Write, Edit, Grep, Bash(python3:*), Bash(sqlite3:*)
 version: 1.20.0
 license: MIT

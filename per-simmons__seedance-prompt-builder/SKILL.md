@@ -1,5 +1,5 @@
 ---
-name: seedance-prompt-builder
+name: per-simmons__seedance-prompt-builder
 description: Writes paste-ready Seedance 2.0 video prompts in the correct format for the brief — continuous-mode flowing prose for single-take hero shots (product macro, seamless cinematic single takes) OR cut-mode SHOT bullet templates for multi-scene edits (UGC with beats, transformations, brand films). Use whenever the user wants a Seedance prompt, plan a shot, build a product ad, create a brand film, animate a scene, or mentions Seedance, Higgsfield, ByteDance video, or AI video generation. Also trigger when the user describes a visual sequence, ad concept, character action, product demo, or any video they want turned into a generation-ready prompt — even without saying "Seedance." Trigger phrases include "write a video prompt", "Seedance prompt", "make a video of", "animate this", "product ad with AI video", "turn this product photo into a video", "one continuous shot", "seamless shot", or any brief that needs to become a video generation prompt.
 ---
 

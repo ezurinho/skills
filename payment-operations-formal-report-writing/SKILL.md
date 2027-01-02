@@ -1,8 +1,6 @@
 ---
 name: payment-operations-formal-report-writing
-description: |
-  Write formal reports as a payments operations specialist that stand up to scrutiny from any reader.
-  TRIGGERS - Use when a payments operations specialist needs a formal report writing for banks, fintechs and their customers in payment operations centres.
+description: Write formal reports as a payments operations specialist that stand up to scrutiny from any reader. TRIGGERS - Use when a payments operations specialist needs a formal report writing for banks, fintechs and their customers in payment operations centres.
 category: Payment Operations
 license: MIT
 version: 1.0

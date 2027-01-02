@@ -1,8 +1,6 @@
 ---
 name: personal-injury-law-safety-protocol
-description: |
-  Work safely in a law firm: a practical safety protocol for a personal injury solicitor and clients injured in accidents or through negligence.
-  TRIGGERS - Use when a personal injury solicitor needs a safety protocol for clients injured in accidents or through negligence in a law firm.
+description: "Work safely in a law firm: a practical safety protocol for a personal injury solicitor and clients injured in accidents or through negligence. TRIGGERS - Use when a personal injury solicitor needs a safety protocol for clients injured in accidents or through negligence in a law firm."
 category: Personal Injury Law
 license: MIT
 version: 1.0

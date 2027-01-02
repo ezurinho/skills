@@ -1,8 +1,6 @@
 ---
 name: patient-enrollment-strategy
-description: |
-  Design patient enrollment strategies.
-  TRIGGERS - Use when user needs help with patient-enrollment-strategy related tasks.
+description: Design patient enrollment strategies. TRIGGERS - Use when user needs help with patient-enrollment-strategy related tasks.
 category: Biotech
 version: 1.0
 ---

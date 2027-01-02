@@ -1,8 +1,6 @@
 ---
 name: ophthalmology-metrics-review
-description: |
-  Track, interpret and act on the outcome metrics that matter for a ophthalmologist.
-  TRIGGERS - Use when a ophthalmologist needs a metrics & outcomes review for patients with eye conditions and vision problems in an eye hospital clinic and theatre.
+description: Track, interpret and act on the outcome metrics that matter for a ophthalmologist. TRIGGERS - Use when a ophthalmologist needs a metrics & outcomes review for patients with eye conditions and vision problems in an eye hospital clinic and theatre.
 category: Ophthalmology
 license: MIT
 version: 1.0

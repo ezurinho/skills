@@ -1,8 +1,6 @@
 ---
 name: office-lease-strategy
-description: |
-  Design office lease strategies.
-  TRIGGERS - Use when user needs help with office-lease-strategy related tasks.
+description: Design office lease strategies. TRIGGERS - Use when user needs help with office-lease-strategy related tasks.
 category: Real Estate
 version: 1.0
 ---

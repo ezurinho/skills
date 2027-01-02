@@ -1,8 +1,6 @@
 ---
 name: orthopaedics-safety-protocol
-description: |
-  Work safely in an orthopaedic theatre and fracture clinic: a practical safety protocol for a orthopaedic surgeon and patients with bone, joint and muscle injuries or conditions.
-  TRIGGERS - Use when a orthopaedic surgeon needs a safety protocol for patients with bone, joint and muscle injuries or conditions in an orthopaedic theatre and fracture clinic.
+description: "Work safely in an orthopaedic theatre and fracture clinic: a practical safety protocol for a orthopaedic surgeon and patients with bone, joint and muscle injuries or conditions. TRIGGERS - Use when a orthopaedic surgeon needs a safety protocol for patients with bone, joint and muscle injuries or conditions in an orthopaedic theatre and fracture clinic."
 category: Orthopaedics
 license: MIT
 version: 1.0

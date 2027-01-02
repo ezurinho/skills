@@ -1,8 +1,6 @@
 ---
 name: nonprofit-board-development
-description: |
-  Design board development strategies.
-  TRIGGERS - Use when user needs help with nonprofit-board-development related tasks.
+description: Design board development strategies. TRIGGERS - Use when user needs help with nonprofit-board-development related tasks.
 category: Nonprofit
 version: 1.0
 ---

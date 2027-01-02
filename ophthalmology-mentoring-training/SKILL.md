@@ -1,8 +1,6 @@
 ---
 name: ophthalmology-mentoring-training
-description: |
-  Train and mentor junior colleagues toward competent, safe ophthalmologist practice.
-  TRIGGERS - Use when a ophthalmologist needs a mentoring & training junior staff for patients with eye conditions and vision problems in an eye hospital clinic and theatre.
+description: Train and mentor junior colleagues toward competent, safe ophthalmologist practice. TRIGGERS - Use when a ophthalmologist needs a mentoring & training junior staff for patients with eye conditions and vision problems in an eye hospital clinic and theatre.
 category: Ophthalmology
 license: MIT
 version: 1.0

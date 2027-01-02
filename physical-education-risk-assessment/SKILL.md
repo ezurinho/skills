@@ -1,8 +1,6 @@
 ---
 name: physical-education-risk-assessment
-description: |
-  Identify, score and control the risks in work for school pupils and sports teams in school sports facilities and playing fields.
-  TRIGGERS - Use when a PE teacher needs a risk assessment for school pupils and sports teams in school sports facilities and playing fields.
+description: Identify, score and control the risks in work for school pupils and sports teams in school sports facilities and playing fields. TRIGGERS - Use when a PE teacher needs a risk assessment for school pupils and sports teams in school sports facilities and playing fields.
 category: Physical Education
 license: MIT
 version: 1.0

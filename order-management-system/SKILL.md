@@ -1,8 +1,6 @@
 ---
 name: order-management-system
-description: |
-  Design order management systems.
-  TRIGGERS - Use when user needs help with order-management-system related tasks.
+description: Design order management systems. TRIGGERS - Use when user needs help with order-management-system related tasks.
 category: Operations
 version: 1.0
 ---

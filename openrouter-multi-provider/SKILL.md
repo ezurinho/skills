@@ -1,11 +1,7 @@
 ---
 name: openrouter-multi-provider
-description: 'Use multiple AI providers (OpenAI, Anthropic, Google, Meta) through
-  OpenRouter''s unified API. Use when comparing providers, building cross-provider
-  workflows, or maximizing availability. Triggers: ''openrouter providers'', ''multi
-  provider'', ''openrouter openai anthropic'', ''compare models openrouter''.
+description: "'Use multiple AI providers (OpenAI, Anthropic, Google, Meta) through OpenRouter''s unified API. Use when comparing providers, building cross-provider workflows, or maximizing availability. Triggers: ''openrouter providers'', ''multi provider'', ''openrouter openai anthropic'', ''compare models openrouter''. '"
 
-  '
 allowed-tools: Read, Write, Edit, Grep, Bash(python3:*), Bash(curl:*), Bash(jq:*)
 version: 1.20.0
 license: MIT

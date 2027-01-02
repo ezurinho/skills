@@ -1,5 +1,5 @@
 ---
-name: WEB-006-next-js-page-generator
+name: next-js-page-generator
 description: "Generated Generative skill for Web Development. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

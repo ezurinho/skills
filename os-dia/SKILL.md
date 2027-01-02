@@ -1,12 +1,6 @@
 ---
 name: os-dia
-description: >-
-  Gera o descritivo das atividades de um dia para registrar na ordem de serviço
-  (OS), a partir das conversas e dos commits da data, inclusive trabalho sem
-  commit (testes, investigação, servidor, tratativas). Use quando o usuário
-  rodar /os-dia ou pedir "descritivo das atividades de hoje", "descrição do que
-  fizemos hoje para a OS", "resumo do dia para a ordem de serviço". Para
-  descrever um commit específico, use descricao-os-gruppe.
+description: Gera o descritivo das atividades de um dia para registrar na ordem de serviço (OS), a partir das conversas e dos commits da data, inclusive trabalho sem commit (testes, investigação, servidor, tratativas). Use quando o usuário rodar /os-dia ou pedir "descritivo das atividades de hoje", "descrição do que fizemos hoje para a OS", "resumo do dia para a ordem de serviço". Para descrever um commit específico, use descricao-os-gruppe.
 argument-hint: "[hoje|ontem|DD/MM] [todos | projeto | assunto]"
 ---
 

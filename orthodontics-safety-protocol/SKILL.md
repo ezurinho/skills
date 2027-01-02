@@ -1,8 +1,6 @@
 ---
 name: orthodontics-safety-protocol
-description: |
-  Work safely in an orthodontic practice: a practical safety protocol for a orthodontist and patients needing teeth alignment and bite correction.
-  TRIGGERS - Use when a orthodontist needs a safety protocol for patients needing teeth alignment and bite correction in an orthodontic practice.
+description: "Work safely in an orthodontic practice: a practical safety protocol for a orthodontist and patients needing teeth alignment and bite correction. TRIGGERS - Use when a orthodontist needs a safety protocol for patients needing teeth alignment and bite correction in an orthodontic practice."
 category: Orthodontics
 license: MIT
 version: 1.0

@@ -1,8 +1,6 @@
 ---
 name: pet-training-program
-description: |
-  Design pet training programs with methods.
-  TRIGGERS - Use when user needs help with pet-training-program related tasks.
+description: Design pet training programs with methods. TRIGGERS - Use when user needs help with pet-training-program related tasks.
 category: Pet Industry
 version: 1.0
 ---

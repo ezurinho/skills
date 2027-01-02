@@ -1,16 +1,11 @@
 ---
 name: obsidian-enterprise-rbac
-description: 'Implement team vault access patterns and role-based controls.
+description: "'Implement team vault access patterns and role-based controls. Use when managing shared vaults, implementing access controls, or building team collaboration features for Obsidian. Trigger with phrases like \"obsidian team\", \"obsidian access control\", \"obsidian enterprise\", \"shared vault permissions\". '"
 
-  Use when managing shared vaults, implementing access controls,
 
-  or building team collaboration features for Obsidian.
 
-  Trigger with phrases like "obsidian team", "obsidian access control",
 
-  "obsidian enterprise", "shared vault permissions".
 
-  '
 allowed-tools: Read, Write, Edit
 version: 1.17.0
 license: MIT

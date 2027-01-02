@@ -1,8 +1,6 @@
 ---
 name: pet-insurance-comparison
-description: |
-  Compare pet insurance options with coverage.
-  TRIGGERS - Use when user needs help with pet-insurance-comparison related tasks.
+description: Compare pet insurance options with coverage. TRIGGERS - Use when user needs help with pet-insurance-comparison related tasks.
 category: Pet Industry
 version: 1.0
 ---

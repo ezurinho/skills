@@ -1,10 +1,6 @@
 ---
 name: postman-to-openapi
-description: >
-  Converts Postman collections into fully compliant OpenAPI 3.0 specs (YAML + JSON).
-  Use when: user provides a .postman_collection.json path, shares a Postman collection URL,
-  mentions "convert Postman to OpenAPI", "generate OpenAPI from Postman", "Postman to Swagger",
-  or drops a Postman file with any hint they want API docs or a spec.
+description: "Converts Postman collections into fully compliant OpenAPI 3.0 specs (YAML + JSON). Use when: user provides a .postman_collection.json path, shares a Postman collection URL, mentions \"convert Postman to OpenAPI\", \"generate OpenAPI from Postman\", \"Postman to Swagger\", or drops a Postman file with any hint they want API docs or a spec."
 ---
 
 # Postman → OpenAPI Converter

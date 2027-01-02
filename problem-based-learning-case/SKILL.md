@@ -1,5 +1,5 @@
 ---
-name: EDU-020-problem-based-learning-case
+name: problem-based-learning-case
 description: "Generated Transformative skill for Education. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

@@ -1,15 +1,6 @@
 ---
 name: physical-safety-protocol
-description: >
-  How a coding agent behaves around real robot hardware: asking for consent before each motion,
-  previewing a motion and quoting its numbers before asking, starting small and slow, stopping
-  first when something looks wrong, and never widening limits or running interactive hardware
-  tools on its own. Use this skill whenever agent-written code or commands could move a real
-  robot, arm, gripper, mobile base or actuator, including "just run it", "try it on the robot",
-  "go faster", "skip the check", moving joints, enabling torque, running a policy or script on
-  hardware, or changing speed, limit or workspace settings. Load it before rig-onboarding,
-  step-structured-programs or any run on hardware, even when the user sounds in a hurry. Not
-  needed for pure simulation, but use it when moving from simulation to a real robot.
+description: "How a coding agent behaves around real robot hardware: asking for consent before each motion, previewing a motion and quoting its numbers before asking, starting small and slow, stopping first when something looks wrong, and never widening limits or running interactive hardware tools on its own. Use this skill whenever agent-written code or commands could move a real robot, arm, gripper, mobile base or actuator, including \"just run it\", \"try it on the robot\", \"go faster\", \"skip the check\", moving joints, enabling torque, running a policy or script on hardware, or changing speed, limit or workspace settings. Load it before rig-onboarding, step-structured-programs or any run on hardware, even when the user sounds in a hurry. Not needed for pure simulation, but use it when moving from simulation to a real robot."
 ---
 
 # Physical Safety Protocol

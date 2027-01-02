@@ -1,7 +1,6 @@
 ---
 name: openevidence-security-basics
-description: >-
-  Assess OpenEvidence security claims and institution-specific controls using current first-party evidence and accountable review. Use when working with OpenEvidence in a healthcare organization. Trigger with "openevidence security basics", "OpenEvidence security", or a matching workflow request.
+description: Assess OpenEvidence security claims and institution-specific controls using current first-party evidence and accountable review. Use when working with OpenEvidence in a healthcare organization. Trigger with "openevidence security basics", "OpenEvidence security", or a matching workflow request.
 argument-hint: "[assessment-path] [workflow]"
 allowed-tools: Read, Glob, Grep, WebFetch, Write, Edit
 version: 1.14.0

@@ -1,12 +1,6 @@
 ---
-name: niulai
-description: >-
-  Master Academic Paper Polishing & Evidence-Preserving Rhetorical Guard Skill (牛来.skill).
-  Synthesizes the empirical findings of AI peer-review research (120 papers, 4,200 variants, 42k reviews)
-  with frontier LLM cognition insights. Applies Tier-1 rhetorical leverage (Evidence Framing & Confident Novelty Stance),
-  enforces the strict GPT-5.6 Sol anti-AI syntax firewall (15-25 char sentences, zero nested "的", 50+ banned words purge,
-  zero defensive self-sabotage), builds Claim-Evidence-Limit ledgers, and runs AST-level LaTeX structural guardrails.
-  Use whenever polishing, refactoring, packaging, or auditing complete research manuscripts for top-tier conference/journal submissions.
+name: niulai-paper-polish-main
+description: Master Academic Paper Polishing & Evidence-Preserving Rhetorical Guard Skill (牛来.skill). Synthesizes the empirical findings of AI peer-review research (120 papers, 4,200 variants, 42k reviews) with frontier LLM cognition insights. Applies Tier-1 rhetorical leverage (Evidence Framing & Confident Novelty Stance), enforces the strict GPT-5.6 Sol anti-AI syntax firewall (15-25 char sentences, zero nested "的", 50+ banned words purge, zero defensive self-sabotage), builds Claim-Evidence-Limit ledgers, and runs AST-level LaTeX structural guardrails. Use whenever polishing, refactoring, packaging, or auditing complete research manuscripts for top-tier conference/journal submissions.
 ---
 
 # 牛来 (Niulai) — 顶会论文终稿高杠杆润色与证据守卫 Skill

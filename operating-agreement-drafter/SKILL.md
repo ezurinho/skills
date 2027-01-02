@@ -1,5 +1,5 @@
 ---
-name: LEG-040-operating-agreement-drafter
+name: operating-agreement-drafter
 description: "Generated Transformative skill for Legal. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

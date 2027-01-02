@@ -1,8 +1,6 @@
 ---
 name: online-course-design
-description: |
-  Design online courses with engagement.
-  TRIGGERS - Use when user needs help with online-course-design related tasks.
+description: Design online courses with engagement. TRIGGERS - Use when user needs help with online-course-design related tasks.
 category: Education
 version: 1.0
 ---

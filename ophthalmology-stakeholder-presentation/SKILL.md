@@ -1,8 +1,6 @@
 ---
 name: ophthalmology-stakeholder-presentation
-description: |
-  Present ophthalmologist findings and proposals to decision-makers and stakeholders.
-  TRIGGERS - Use when a ophthalmologist needs a stakeholder presentation for patients with eye conditions and vision problems in an eye hospital clinic and theatre.
+description: Present ophthalmologist findings and proposals to decision-makers and stakeholders. TRIGGERS - Use when a ophthalmologist needs a stakeholder presentation for patients with eye conditions and vision problems in an eye hospital clinic and theatre.
 category: Ophthalmology
 license: MIT
 version: 1.0

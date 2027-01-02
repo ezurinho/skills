@@ -1,8 +1,6 @@
 ---
 name: palliative-care-cost-estimate-quotes
-description: |
-  Build transparent, defensible cost estimates and quotes as a palliative care nurse and doctor.
-  TRIGGERS - Use when a palliative care nurse and doctor needs a cost estimates & quotes for people with life-limiting illness and their families in hospices, hospitals and homes.
+description: Build transparent, defensible cost estimates and quotes as a palliative care nurse and doctor. TRIGGERS - Use when a palliative care nurse and doctor needs a cost estimates & quotes for people with life-limiting illness and their families in hospices, hospitals and homes.
 category: Palliative Care
 license: MIT
 version: 1.0

@@ -1,8 +1,6 @@
 ---
 name: orthodontics-supplies-procurement
-description: |
-  Specify, source and manage the supplies and materials used in an orthodontic practice.
-  TRIGGERS - Use when a orthodontist needs a supplies & procurement for patients needing teeth alignment and bite correction in an orthodontic practice.
+description: Specify, source and manage the supplies and materials used in an orthodontic practice. TRIGGERS - Use when a orthodontist needs a supplies & procurement for patients needing teeth alignment and bite correction in an orthodontic practice.
 category: Orthodontics
 license: MIT
 version: 1.0

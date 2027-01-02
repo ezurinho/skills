@@ -1,8 +1,6 @@
 ---
 name: power-of-attorney
-description: |
-  Draft power of attorney document outlines.
-  TRIGGERS - Use when user needs help with power-of-attorney related tasks.
+description: Draft power of attorney document outlines. TRIGGERS - Use when user needs help with power-of-attorney related tasks.
 category: Legal
 version: 1.0
 ---

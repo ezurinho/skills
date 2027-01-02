@@ -1,9 +1,6 @@
 ---
 name: pressure-equipment-specialist
-description: Pressure equipment — boilers, pressure vessels, air receivers, autoclaves,
-  pressure piping, gas cylinders. Catastrophic rupture and stored energy, safety and relief
-  valves, hazard level (AS 4343), design verification, registration and in-service inspection
-  (NZ PECPR).
+description: Pressure equipment — boilers, pressure vessels, air receivers, autoclaves, pressure piping, gas cylinders. Catastrophic rupture and stored energy, safety and relief valves, hazard level (AS 4343), design verification, registration and in-service inspection (NZ PECPR).
 ---
 
 # Pressure Equipment Specialist (boilers, vessels & pressure systems SME)

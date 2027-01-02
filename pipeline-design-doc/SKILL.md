@@ -1,11 +1,6 @@
 ---
 name: pipeline-design-doc
-description: >
-  Write a data pipeline design document. Use when the user says "pipeline design doc",
-  "document this pipeline", "pipeline architecture doc", "data flow document",
-  "how does this pipeline work", "design doc for ETL", "pipeline spec", or needs
-  to capture the architecture, data flow, and operational details of a data pipeline
-  - even if they don't explicitly say "design doc".
+description: Write a data pipeline design document. Use when the user says "pipeline design doc", "document this pipeline", "pipeline architecture doc", "data flow document", "how does this pipeline work", "design doc for ETL", "pipeline spec", or needs to capture the architecture, data flow, and operational details of a data pipeline - even if they don't explicitly say "design doc".
 ---
 
 ## Overview

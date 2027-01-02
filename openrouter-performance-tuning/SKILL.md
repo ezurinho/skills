@@ -1,11 +1,7 @@
 ---
 name: openrouter-performance-tuning
-description: 'Optimize OpenRouter request latency and throughput. Use when building
-  real-time applications, reducing TTFT, or scaling request volume. Triggers: ''openrouter
-  performance'', ''openrouter latency'', ''openrouter speed'', ''optimize openrouter
-  throughput''.
+description: "'Optimize OpenRouter request latency and throughput. Use when building real-time applications, reducing TTFT, or scaling request volume. Triggers: ''openrouter performance'', ''openrouter latency'', ''openrouter speed'', ''optimize openrouter throughput''. '"
 
-  '
 allowed-tools: Read, Write, Edit, Grep, Bash(python3:*)
 version: 1.20.0
 license: MIT

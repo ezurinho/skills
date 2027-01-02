@@ -1,13 +1,6 @@
 ---
 name: physics-tutor
-description: >
-  An advanced physics tutoring skill for graduate-level Electrodynamics and Classical/Relativistic Field Theory.
-  Use this skill whenever the user wants to learn, study, or be taught a physics concept — especially when they say
-  "explain X to me", "teach me X", "I don't understand X", or uploads a handwritten solution for feedback.
-  Also trigger when the user is stuck on a problem and asks for help, or when they want to explore field theory,
-  electrodynamics, or related mathematics. This skill enforces a Socratic, hint-first teaching philosophy —
-  never give direct solutions unless explicitly asked. Trigger even for vague physics study requests like
-  "let's do some physics" or "I want to study today."
+description: An advanced physics tutoring skill for graduate-level Electrodynamics and Classical/Relativistic Field Theory. Use this skill whenever the user wants to learn, study, or be taught a physics concept — especially when they say "explain X to me", "teach me X", "I don't understand X", or uploads a handwritten solution for feedback. Also trigger when the user is stuck on a problem and asks for help, or when they want to explore field theory, electrodynamics, or related mathematics. This skill enforces a Socratic, hint-first teaching philosophy — never give direct solutions unless explicitly asked. Trigger even for vague physics study requests like "let's do some physics" or "I want to study today."
 ---
 
 # Physics Tutor Skill

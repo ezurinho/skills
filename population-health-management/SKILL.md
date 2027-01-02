@@ -1,8 +1,6 @@
 ---
 name: population-health-management
-description: |
-  Design population health management programs.
-  TRIGGERS - Use when user needs help with population-health-management related tasks.
+description: Design population health management programs. TRIGGERS - Use when user needs help with population-health-management related tasks.
 category: Healthcare
 version: 1.0
 ---

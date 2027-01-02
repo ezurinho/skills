@@ -1,11 +1,6 @@
 ---
 name: product-growth
-description: >-
-  Diagnoses product growth using business data and actively discovered customer
-  feedback, separates attribution from causal effects, and turns findings into
-  measurable actions. Use for organic growth sources, missing channels or
-  metrics, activation/retention/revenue problems, ecosystem adoption, or a growth
-  audit (增长来源、增长诊断、用户反馈、渠道归因、留存、增长优化).
+description: Diagnoses product growth using business data and actively discovered customer feedback, separates attribution from causal effects, and turns findings into measurable actions. Use for organic growth sources, missing channels or metrics, activation/retention/revenue problems, ecosystem adoption, or a growth audit (增长来源、增长诊断、用户反馈、渠道归因、留存、增长优化).
 ---
 
 # Product Growth

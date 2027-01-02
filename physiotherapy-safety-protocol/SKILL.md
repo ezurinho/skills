@@ -1,8 +1,6 @@
 ---
 name: physiotherapy-safety-protocol
-description: |
-  Work safely in a physiotherapy department, gym and patients' homes: a practical safety protocol for a physiotherapist and patients recovering movement, strength and function.
-  TRIGGERS - Use when a physiotherapist needs a safety protocol for patients recovering movement, strength and function in a physiotherapy department, gym and patients' homes.
+description: "Work safely in a physiotherapy department, gym and patients' homes: a practical safety protocol for a physiotherapist and patients recovering movement, strength and function. TRIGGERS - Use when a physiotherapist needs a safety protocol for patients recovering movement, strength and function in a physiotherapy department, gym and patients' homes."
 category: Physiotherapy
 license: MIT
 version: 1.0

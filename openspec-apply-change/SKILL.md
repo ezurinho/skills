@@ -1,12 +1,6 @@
 ---
 name: openspec-apply-change
-description: >-
-  Implements the pending tasks of an OpenSpec change against its proposal,
-  specs, and design, looping until done or blocked. Use for "implement this
-  change", "start/continue implementing", "work through the tasks", or "keep
-  going on <change>". Can be invoked any time tasks exist, before or after
-  other artifacts are finished, and interleaved with artifact updates — it is
-  not phase-locked to a single point in the change's lifecycle.
+description: Implements the pending tasks of an OpenSpec change against its proposal, specs, and design, looping until done or blocked. Use for "implement this change", "start/continue implementing", "work through the tasks", or "keep going on <change>". Can be invoked any time tasks exist, before or after other artifacts are finished, and interleaved with artifact updates — it is not phase-locked to a single point in the change's lifecycle.
 compatibility: "Requires the openspec CLI on PATH."
 ---
 

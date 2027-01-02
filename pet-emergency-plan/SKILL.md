@@ -1,8 +1,6 @@
 ---
 name: pet-emergency-plan
-description: |
-  Design pet emergency preparedness plans.
-  TRIGGERS - Use when user needs help with pet-emergency-plan related tasks.
+description: Design pet emergency preparedness plans. TRIGGERS - Use when user needs help with pet-emergency-plan related tasks.
 category: Pet & Veterinary
 version: 1.0
 ---

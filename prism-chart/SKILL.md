@@ -1,9 +1,6 @@
 ---
 name: prism-chart
-description: |
-  Use when asked to implement a chart, select a visualization type, or build a
-  data display component. Examples: "implement chart for time series", "best
-  visualization for comparison data", "chart component for analytics"
+description: "Use when asked to implement a chart, select a visualization type, or build a data display component. Examples: \"implement chart for time series\", \"best visualization for comparison data\", \"chart component for analytics\""
 allowed-tools: Read, Bash, Glob, Grep
 version: 0.6.6
 author: tonone-ai <hello@tonone.ai>

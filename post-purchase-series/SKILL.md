@@ -1,8 +1,6 @@
 ---
 name: post-purchase-series
-description: |
-  Write post-purchase email series.
-  TRIGGERS - Use when user needs help with post-purchase-series related tasks.
+description: Write post-purchase email series. TRIGGERS - Use when user needs help with post-purchase-series related tasks.
 category: Content Creation
 version: 1.0
 ---

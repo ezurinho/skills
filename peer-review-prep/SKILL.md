@@ -1,8 +1,6 @@
 ---
 name: peer-review-prep
-description: |
-  Prepare for accounting peer reviews.
-  TRIGGERS - Use when user needs help with peer-review-prep related tasks.
+description: Prepare for accounting peer reviews. TRIGGERS - Use when user needs help with peer-review-prep related tasks.
 category: Accounting
 version: 1.0
 ---

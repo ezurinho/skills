@@ -1,5 +1,5 @@
 ---
-name: unixplay-management
+name: playkeen-management
 description: Управление Unixplay через MCP: каталог, установки, обновления, диагностика и терминал.
 ---
 

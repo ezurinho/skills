@@ -1,5 +1,5 @@
 ---
-name: EDU-041-plagiarism-prevention-guide
+name: plagiarism-prevention-guide
 description: "Generated Generative skill for Education. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

@@ -1,8 +1,6 @@
 ---
 name: outside-counsel-management
-description: |
-  Manage outside counsel.
-  TRIGGERS - Use when user needs help with outside-counsel-management related tasks.
+description: Manage outside counsel. TRIGGERS - Use when user needs help with outside-counsel-management related tasks.
 category: Legal
 version: 1.0
 ---

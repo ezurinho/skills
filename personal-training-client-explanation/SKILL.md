@@ -1,8 +1,6 @@
 ---
 name: personal-training-client-explanation
-description: |
-  Explain complex personal trainer matters to fitness clients of all levels in plain, honest language.
-  TRIGGERS - Use when a personal trainer needs a client explanation & communication guide for fitness clients of all levels in gyms, studios, parks and online.
+description: Explain complex personal trainer matters to fitness clients of all levels in plain, honest language. TRIGGERS - Use when a personal trainer needs a client explanation & communication guide for fitness clients of all levels in gyms, studios, parks and online.
 category: Personal Training
 license: MIT
 version: 1.0

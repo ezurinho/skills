@@ -1,8 +1,6 @@
 ---
 name: plain-language-reviewer
-description: Review or rewrite any H&S document (policy, SOP, induction, toolbox talk, permit,
-  form, sign, SWMS) so workers can read, understand and act on it — plain English, readability,
-  jargon, mixed-literacy or ESOL audiences, comprehension testing.
+description: Review or rewrite any H&S document (policy, SOP, induction, toolbox talk, permit, form, sign, SWMS) so workers can read, understand and act on it — plain English, readability, jargon, mixed-literacy or ESOL audiences, comprehension testing.
 ---
 
 # Plain Language Reviewer

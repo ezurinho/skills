@@ -1,5 +1,5 @@
 ---
-name: mojoauth-oidc-hosted-page-ios
+name: oidc-hosted-page-ios
 description: Implement passwordless authentication in native iOS/Swift applications using MojoAuth OIDC with AppAuth.
 ---
 

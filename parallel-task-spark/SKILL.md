@@ -1,7 +1,6 @@
 ---
 name: parallel-task-spark
-description: >
-  Only to be triggered by explicit /parallel-task-spark commands. 
+description: Only to be triggered by explicit /parallel-task-spark commands.
 ---
 
 # Parallel Task Executor (Sparky)

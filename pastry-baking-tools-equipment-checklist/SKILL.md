@@ -1,8 +1,6 @@
 ---
 name: pastry-baking-tools-equipment-checklist
-description: |
-  Select, check and maintain the tools and equipment a pastry chef and baker relies on.
-  TRIGGERS - Use when a pastry chef and baker needs a tools & equipment checklist for cafe and restaurant customers, retailers in bakeries and patisserie kitchens.
+description: Select, check and maintain the tools and equipment a pastry chef and baker relies on. TRIGGERS - Use when a pastry chef and baker needs a tools & equipment checklist for cafe and restaurant customers, retailers in bakeries and patisserie kitchens.
 category: Pastry & Baking
 license: MIT
 version: 1.0

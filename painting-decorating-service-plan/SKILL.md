@@ -1,8 +1,6 @@
 ---
 name: painting-decorating-service-plan
-description: |
-  Design a realistic, measurable service plan for homeowners, landlords and commercial clients as a painter and decorator.
-  TRIGGERS - Use when a painter and decorator needs a service plan design for homeowners, landlords and commercial clients in homes, offices and building sites.
+description: Design a realistic, measurable service plan for homeowners, landlords and commercial clients as a painter and decorator. TRIGGERS - Use when a painter and decorator needs a service plan design for homeowners, landlords and commercial clients in homes, offices and building sites.
 category: Painting & Decorating
 license: MIT
 version: 1.0

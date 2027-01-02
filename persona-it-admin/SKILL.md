@@ -1,5 +1,5 @@
 ---
-name: gworkspace-persona-it-admin
+name: persona-it-admin
 description: "Administer IT — monitor security and configure Workspace."
 metadata:
   version: 0.22.5

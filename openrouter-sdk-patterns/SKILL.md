@@ -1,10 +1,7 @@
 ---
 name: openrouter-sdk-patterns
-description: 'Build reusable OpenRouter client wrappers with retries, typing, and
-  middleware. Use when creating SDKs or client libraries. Triggers: ''openrouter sdk'',
-  ''openrouter client wrapper'', ''openrouter patterns'', ''openrouter library''.
+description: "'Build reusable OpenRouter client wrappers with retries, typing, and middleware. Use when creating SDKs or client libraries. Triggers: ''openrouter sdk'', ''openrouter client wrapper'', ''openrouter patterns'', ''openrouter library''. '"
 
-  '
 allowed-tools: Read, Write, Edit, Grep, Bash(python3:*), Bash(node:*)
 version: 1.20.0
 license: MIT

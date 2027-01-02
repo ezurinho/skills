@@ -1,8 +1,6 @@
 ---
 name: physical-education-quality-audit
-description: |
-  Audit the quality of PE teacher work in school sports facilities and playing fields and drive measurable improvement.
-  TRIGGERS - Use when a PE teacher needs a quality audit for school pupils and sports teams in school sports facilities and playing fields.
+description: Audit the quality of PE teacher work in school sports facilities and playing fields and drive measurable improvement. TRIGGERS - Use when a PE teacher needs a quality audit for school pupils and sports teams in school sports facilities and playing fields.
 category: Physical Education
 license: MIT
 version: 1.0

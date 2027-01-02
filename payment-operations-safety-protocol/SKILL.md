@@ -1,8 +1,6 @@
 ---
 name: payment-operations-safety-protocol
-description: |
-  Work safely in payment operations centres: a practical safety protocol for a payments operations specialist and banks, fintechs and their customers.
-  TRIGGERS - Use when a payments operations specialist needs a safety protocol for banks, fintechs and their customers in payment operations centres.
+description: "Work safely in payment operations centres: a practical safety protocol for a payments operations specialist and banks, fintechs and their customers. TRIGGERS - Use when a payments operations specialist needs a safety protocol for banks, fintechs and their customers in payment operations centres."
 category: Payment Operations
 license: MIT
 version: 1.0

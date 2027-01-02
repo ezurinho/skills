@@ -1,11 +1,6 @@
 ---
 name: operational-review
-description: >
-  Check whether a design or change is practical to operate. Use during
-  planning, implementation or review when a change affects customer
-  workflows, shared infrastructure, feature activation, deployment,
-  migration or recovery.
-  Skip changes that leave those behaviors alone.
+description: Check whether a design or change is practical to operate. Use during planning, implementation or review when a change affects customer workflows, shared infrastructure, feature activation, deployment, migration or recovery. Skip changes that leave those behaviors alone.
 allowed-tools:
   - Bash(git:*)
   - Bash(gh:*)

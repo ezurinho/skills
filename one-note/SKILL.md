@@ -1,9 +1,6 @@
 ---
 name: one-note
-description: |
-  OneNote API integration with managed OAuth via Microsoft Graph. Access notebooks, sections, section groups, and pages.
-  Use this skill when users want to create or manage OneNote notebooks, organize notes, or work with page content.
-  For other third party apps, use the api-gateway skill (https://clawhub.ai/byungkyu/api-gateway).
+description: OneNote API integration with managed OAuth via Microsoft Graph. Access notebooks, sections, section groups, and pages. Use this skill when users want to create or manage OneNote notebooks, organize notes, or work with page content. For other third party apps, use the api-gateway skill (https://clawhub.ai/byungkyu/api-gateway).
 compatibility: Requires network access and valid Maton API key
 metadata:
   author: maton

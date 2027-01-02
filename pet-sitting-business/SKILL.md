@@ -1,8 +1,6 @@
 ---
 name: pet-sitting-business
-description: |
-  Plan pet sitting businesses.
-  TRIGGERS - Use when user needs help with pet-sitting-business related tasks.
+description: Plan pet sitting businesses. TRIGGERS - Use when user needs help with pet-sitting-business related tasks.
 category: Pet Business
 version: 1.0
 ---

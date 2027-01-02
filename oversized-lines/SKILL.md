@@ -1,5 +1,5 @@
 ---
-name: fixture-oversized-lines
+name: oversized-lines
 description: Inert oversized-line artifact fixture for PR349 offline verification. Use when testing skill line limits.
 ---
 # Fixture Oversized Lines

@@ -1,8 +1,6 @@
 ---
 name: podiatry-scheduling-workload
-description: |
-  Plan schedules, caseloads and turnaround times for a podiatrist in a podiatry clinic and community settings.
-  TRIGGERS - Use when a podiatrist needs a scheduling & workload management for patients with foot and lower limb conditions in a podiatry clinic and community settings.
+description: Plan schedules, caseloads and turnaround times for a podiatrist in a podiatry clinic and community settings. TRIGGERS - Use when a podiatrist needs a scheduling & workload management for patients with foot and lower limb conditions in a podiatry clinic and community settings.
 category: Podiatry
 license: MIT
 version: 1.0

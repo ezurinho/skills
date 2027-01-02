@@ -1,8 +1,6 @@
 ---
 name: photo-studio-setup
-description: |
-  Plan photo studio setup with equipment and layout.
-  TRIGGERS - Use when user needs help with photo-studio-setup related tasks.
+description: Plan photo studio setup with equipment and layout. TRIGGERS - Use when user needs help with photo-studio-setup related tasks.
 category: Photography
 version: 1.0
 ---

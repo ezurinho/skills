@@ -1,8 +1,6 @@
 ---
 name: online-course-launch
-description: |
-  Launch online courses with marketing and delivery.
-  TRIGGERS - Use when user needs help with online-course-launch related tasks.
+description: Launch online courses with marketing and delivery. TRIGGERS - Use when user needs help with online-course-launch related tasks.
 category: Freelance
 version: 1.0
 ---

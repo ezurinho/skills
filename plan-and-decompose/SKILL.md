@@ -1,14 +1,6 @@
 ---
 name: plan-and-decompose
-description: >-
-  Break a non-trivial task into ordered, verifiable steps: decide whether a
-  plan is worth making, find dependencies, sequence risky and uncertain work
-  first, define milestones that each leave the system working, and re-plan
-  when reality diverges. Use when a task has more than a few steps, spans
-  several files or systems, mixes unknowns with routine work, will run long
-  or be handed off, or when someone asks "how should we approach this?" or
-  "what's the plan?". Not for time estimates (see estimate-effort) or
-  long-term product roadmaps (see roadmap-and-prioritization).
+description: "Break a non-trivial task into ordered, verifiable steps: decide whether a plan is worth making, find dependencies, sequence risky and uncertain work first, define milestones that each leave the system working, and re-plan when reality diverges. Use when a task has more than a few steps, spans several files or systems, mixes unknowns with routine work, will run long or be handed off, or when someone asks \"how should we approach this?\" or \"what's the plan?\". Not for time estimates (see estimate-effort) or long-term product roadmaps (see roadmap-and-prioritization)."
 metadata:
   category: meta
   related: clarify-requirements, estimate-effort, manage-context, verify-before-done, technical-decision-making, project-management, roadmap-and-prioritization

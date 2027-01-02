@@ -1,8 +1,6 @@
 ---
 name: operating-rhythm
-description: |
-  Design operating rhythms for organizations.
-  TRIGGERS - Use when user needs help with operating-rhythm related tasks.
+description: Design operating rhythms for organizations. TRIGGERS - Use when user needs help with operating-rhythm related tasks.
 category: Operations
 version: 1.0
 ---

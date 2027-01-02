@@ -1,8 +1,6 @@
 ---
 name: outdoor-gear-guide
-description: |
-  Guide outdoor gear selection.
-  TRIGGERS - Use when user needs help with outdoor-gear-guide related tasks.
+description: Guide outdoor gear selection. TRIGGERS - Use when user needs help with outdoor-gear-guide related tasks.
 category: Outdoor & Adventure
 version: 1.0
 ---

@@ -1,8 +1,6 @@
 ---
 name: oncology-metrics-review
-description: |
-  Track, interpret and act on the outcome metrics that matter for a oncologist.
-  TRIGGERS - Use when a oncologist needs a metrics & outcomes review for patients diagnosed with cancer and their families in a cancer centre and oncology day unit.
+description: Track, interpret and act on the outcome metrics that matter for a oncologist. TRIGGERS - Use when a oncologist needs a metrics & outcomes review for patients diagnosed with cancer and their families in a cancer centre and oncology day unit.
 category: Oncology
 license: MIT
 version: 1.0

@@ -1,6 +1,6 @@
 ---
 version: "2.0.0"
-name: Event Planner
+name: partycraft
 description: "Plan events with budgets, guest lists, and timelines. Use when organizing weddings, coordinating birthdays, managing vendors, drafting invitations."
 author: BytesAgain
 homepage: https://bytesagain.com

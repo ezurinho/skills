@@ -1,8 +1,6 @@
 ---
 name: new-manager-playbook
-description: |
-  Create new manager onboarding playbooks.
-  TRIGGERS - Use when user needs help with new-manager-playbook related tasks.
+description: Create new manager onboarding playbooks. TRIGGERS - Use when user needs help with new-manager-playbook related tasks.
 category: HR & People
 version: 1.0
 ---

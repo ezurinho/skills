@@ -1,9 +1,6 @@
 ---
 name: numeric-column-summary
-description: >-
-  Summarizes one numeric CSV column with count, min, max, mean, and nearest-rank
-  quartiles. Use when the user asks for the distribution of a column in a file
-  they already have.
+description: Summarizes one numeric CSV column with count, min, max, mean, and nearest-rank quartiles. Use when the user asks for the distribution of a column in a file they already have.
 license: Apache-2.0
 compatibility: >-
   Python 3.10 or newer for scripts/summarize_column.py. No network and no extra

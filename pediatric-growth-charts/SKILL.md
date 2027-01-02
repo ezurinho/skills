@@ -1,9 +1,6 @@
 ---
 name: pediatric-growth-charts
-description: >
-  Interpret pediatric growth measurements using CDC and WHO growth charts.
-  Plots height, weight, BMI, and head circumference percentiles for age and
-  gender.
+description: Interpret pediatric growth measurements using CDC and WHO growth charts. Plots height, weight, BMI, and head circumference percentiles for age and gender.
 ---
 
 # Pediatric Growth Chart Analyzer

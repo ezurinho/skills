@@ -1,8 +1,6 @@
 ---
 name: procurement-practice-compliance-checklist
-description: |
-  Check work in procurement departments against the laws, standards and codes that govern a procurement officer.
-  TRIGGERS - Use when a procurement officer needs a compliance & standards checklist for businesses and public bodies buying goods and services in procurement departments.
+description: Check work in procurement departments against the laws, standards and codes that govern a procurement officer. TRIGGERS - Use when a procurement officer needs a compliance & standards checklist for businesses and public bodies buying goods and services in procurement departments.
 category: Procurement Practice
 license: MIT
 version: 1.0

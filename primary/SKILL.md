@@ -1,5 +1,5 @@
 ---
-name: ticket-triage
+name: primary
 description: Use when classifying customer support tickets by topic, urgency, sentiment, and routing team. Not for drafting customer replies.
 ---
 

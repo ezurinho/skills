@@ -1,8 +1,6 @@
 ---
 name: palliative-care-feedback-complaints
-description: |
-  Collect feedback from people with life-limiting illness and their families and handle complaints fairly and visibly.
-  TRIGGERS - Use when a palliative care nurse and doctor needs a feedback & complaints handling for people with life-limiting illness and their families in hospices, hospitals and homes.
+description: Collect feedback from people with life-limiting illness and their families and handle complaints fairly and visibly. TRIGGERS - Use when a palliative care nurse and doctor needs a feedback & complaints handling for people with life-limiting illness and their families in hospices, hospitals and homes.
 category: Palliative Care
 license: MIT
 version: 1.0

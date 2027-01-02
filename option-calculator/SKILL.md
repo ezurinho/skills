@@ -1,6 +1,6 @@
 ---
 version: "2.4.0"
-name: Option Calculator
+name: option-calculator
 description: "Price options, compute Greeks, and plot P&L diagrams with exercise analysis. Use when pricing options, calculating Greeks, visualizing profit-loss curves."
 author: BytesAgain
 homepage: https://bytesagain.com

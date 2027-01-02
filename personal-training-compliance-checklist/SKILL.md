@@ -1,8 +1,6 @@
 ---
 name: personal-training-compliance-checklist
-description: |
-  Check work in gyms, studios, parks and online against the laws, standards and codes that govern a personal trainer.
-  TRIGGERS - Use when a personal trainer needs a compliance & standards checklist for fitness clients of all levels in gyms, studios, parks and online.
+description: Check work in gyms, studios, parks and online against the laws, standards and codes that govern a personal trainer. TRIGGERS - Use when a personal trainer needs a compliance & standards checklist for fitness clients of all levels in gyms, studios, parks and online.
 category: Personal Training
 license: MIT
 version: 1.0

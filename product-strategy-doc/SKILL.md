@@ -1,8 +1,6 @@
 ---
 name: product-strategy-doc
-description: |
-  Write product strategy documents.
-  TRIGGERS - Use when user needs help with product-strategy-doc related tasks.
+description: Write product strategy documents. TRIGGERS - Use when user needs help with product-strategy-doc related tasks.
 category: Product Management
 version: 1.0
 ---

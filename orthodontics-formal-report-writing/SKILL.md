@@ -1,8 +1,6 @@
 ---
 name: orthodontics-formal-report-writing
-description: |
-  Write formal reports as a orthodontist that stand up to scrutiny from any reader.
-  TRIGGERS - Use when a orthodontist needs a formal report writing for patients needing teeth alignment and bite correction in an orthodontic practice.
+description: Write formal reports as a orthodontist that stand up to scrutiny from any reader. TRIGGERS - Use when a orthodontist needs a formal report writing for patients needing teeth alignment and bite correction in an orthodontic practice.
 category: Orthodontics
 license: MIT
 version: 1.0

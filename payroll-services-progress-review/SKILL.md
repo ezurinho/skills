@@ -1,8 +1,6 @@
 ---
 name: payroll-services-progress-review
-description: |
-  Review progress for employers and their staff against their plan and adjust it with evidence.
-  TRIGGERS - Use when a payroll specialist needs a progress review & adjustment for employers and their staff in a payroll bureau or finance department.
+description: Review progress for employers and their staff against their plan and adjust it with evidence. TRIGGERS - Use when a payroll specialist needs a progress review & adjustment for employers and their staff in a payroll bureau or finance department.
 category: Payroll Services
 license: MIT
 version: 1.0

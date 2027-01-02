@@ -1,17 +1,7 @@
 ---
 name: new-product-development
 version: 4.0
-description: >
-  Expert orchestration system for complex product development across any industry domain.
-  Applies a 5-layer framework: core NPD lifecycle + domain overlays + capability modules +
-  decision frameworks + reusable templates. Use for any product type — software, hardware,
-  connected device, regulated system, or platform. Triggers on: product ideation, concept
-  validation, business case, architecture design, prototyping, market testing, launch
-  planning, pilot governance, fleet operations, post-launch review. Automatically detects
-  domain (IoT, Healthcare, FinTech, Retail, AgriTech, EdTech, Logistics, Energy, PropTech,
-  GovTech), product type, lifecycle stage, and capability lens — then routes to the minimum
-  necessary reference set. Use this skill whenever anyone mentions building, launching,
-  scaling, or operating any product of any kind.
+description: "Expert orchestration system for complex product development across any industry domain. Applies a 5-layer framework: core NPD lifecycle + domain overlays + capability modules + decision frameworks + reusable templates. Use for any product type — software, hardware, connected device, regulated system, or platform. Triggers on: product ideation, concept validation, business case, architecture design, prototyping, market testing, launch planning, pilot governance, fleet operations, post-launch review. Automatically detects domain (IoT, Healthcare, FinTech, Retail, AgriTech, EdTech, Logistics, Energy, PropTech, GovTech), product type, lifecycle stage, and capability lens — then routes to the minimum necessary reference set. Use this skill whenever anyone mentions building, launching, scaling, or operating any product of any kind."
 ---
 
 # New Product Development — V4

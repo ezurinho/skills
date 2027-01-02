@@ -1,8 +1,6 @@
 ---
 name: procurement-practice-stakeholder-presentation
-description: |
-  Present procurement officer findings and proposals to decision-makers and stakeholders.
-  TRIGGERS - Use when a procurement officer needs a stakeholder presentation for businesses and public bodies buying goods and services in procurement departments.
+description: Present procurement officer findings and proposals to decision-makers and stakeholders. TRIGGERS - Use when a procurement officer needs a stakeholder presentation for businesses and public bodies buying goods and services in procurement departments.
 category: Procurement Practice
 license: MIT
 version: 1.0

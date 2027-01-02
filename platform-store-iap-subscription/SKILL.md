@@ -1,11 +1,6 @@
 ---
 name: platform-store-iap-subscription
-description: >-
-  Platform merchant subscription store channel (Apple IAP / Google Play): verify
-  purchase, ASN/RTDN webhooks, StoreSubscriptionEntitlementService, originalTransactionId
-  occupancy/rebind, merchant app StoreKit purchase freshness, cloudflared sandbox ASN.
-  Use when changing apple-iap-*, store-subscription-entitlement, merchant IAP checkout,
-  Apple ASN, Google Play billing events, subscription webhooks, or cross-merchant Apple bind.
+description: "Platform merchant subscription store channel (Apple IAP / Google Play): verify purchase, ASN/RTDN webhooks, StoreSubscriptionEntitlementService, originalTransactionId occupancy/rebind, merchant app StoreKit purchase freshness, cloudflared sandbox ASN. Use when changing apple-iap-*, store-subscription-entitlement, merchant IAP checkout, Apple ASN, Google Play billing events, subscription webhooks, or cross-merchant Apple bind."
 ---
 
 # Platform store IAP subscription (Apple / Google)

@@ -1,8 +1,6 @@
 ---
 name: plumbing-tools-equipment-checklist
-description: |
-  Select, check and maintain the tools and equipment a plumber relies on.
-  TRIGGERS - Use when a plumber needs a tools & equipment checklist for homeowners, landlords and commercial clients in homes, building sites and commercial premises.
+description: Select, check and maintain the tools and equipment a plumber relies on. TRIGGERS - Use when a plumber needs a tools & equipment checklist for homeowners, landlords and commercial clients in homes, building sites and commercial premises.
 category: Plumbing
 license: MIT
 version: 1.0

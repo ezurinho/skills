@@ -1,12 +1,6 @@
 ---
 name: pipefy-api-fallback
-description: >
-  Use this skill when a toolkit operation fails AND the introspection skill could
-  not resolve the problem. This is the last-resort fallback (Tier 3):
-  call the Pipefy GraphQL API directly using curl or httpx, authenticating
-  with the Service Account (OAuth2) or a Personal Access Token (PAT)
-  available as env var. Follow the 3-tier resolution strategy before
-  reaching this point.
+description: "Use this skill when a toolkit operation fails AND the introspection skill could not resolve the problem. This is the last-resort fallback (Tier 3): call the Pipefy GraphQL API directly using curl or httpx, authenticating with the Service Account (OAuth2) or a Personal Access Token (PAT) available as env var. Follow the 3-tier resolution strategy before reaching this point."
 tags: [pipefy, graphql, api, fallback, troubleshooting, curl]
 ---
 

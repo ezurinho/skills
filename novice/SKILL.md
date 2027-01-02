@@ -1,5 +1,5 @@
 ---
-name: Animation Principles - Novice
+name: novice
 description: Use when someone has basic awareness of animation principles and wants to start applying them in simple projects
 ---
 

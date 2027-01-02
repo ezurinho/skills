@@ -1,8 +1,6 @@
 ---
 name: procurement-optimization
-description: |
-  Optimize procurement processes.
-  TRIGGERS - Use when user needs help with procurement-optimization related tasks.
+description: Optimize procurement processes. TRIGGERS - Use when user needs help with procurement-optimization related tasks.
 category: Operations
 version: 1.0
 ---

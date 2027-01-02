@@ -1,10 +1,6 @@
 ---
 name: oss-review
-description: >
-  Open source license compliance check for a dependency list, a single
-  library, or outbound code. Use when reviewing a manifest, SBOM, or repo for
-  copyleft obligations and license compatibility, when asked whether a library
-  can ship, or when preparing code to be open-sourced.
+description: Open source license compliance check for a dependency list, a single library, or outbound code. Use when reviewing a manifest, SBOM, or repo for copyleft obligations and license compatibility, when asked whether a library can ship, or when preparing code to be open-sourced.
 argument-hint: "[file path to manifest / SBOM | package name | repo path | paste text]"
 ---
 

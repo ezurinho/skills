@@ -1,11 +1,6 @@
 ---
 name: posd-code-review
-description: >
-  Review a codebase, directory, or PR diff using John Ousterhout’s “A Philosophy of Software Design”
-  principles. Use when the user wants design/maintainability feedback: complexity (dependencies/obscurity),
-  deep modules, information hiding/leakage, interface design (common case), layering, error-handling strategy,
-  comments and naming/obviousness. Do NOT use for formatting-only or lint-only requests, or when the user is
-  explicitly asking for performance benchmarking, a pure security audit, or purely stylistic rewrites.
+description: "Review a codebase, directory, or PR diff using John Ousterhout’s “A Philosophy of Software Design” principles. Use when the user wants design/maintainability feedback: complexity (dependencies/obscurity), deep modules, information hiding/leakage, interface design (common case), layering, error-handling strategy, comments and naming/obviousness. Do NOT use for formatting-only or lint-only requests, or when the user is explicitly asking for performance benchmarking, a pure security audit, or purely stylistic rewrites."
 ---
 
 # POSD Code Review Skill

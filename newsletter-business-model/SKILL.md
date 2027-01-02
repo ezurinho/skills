@@ -1,8 +1,6 @@
 ---
 name: newsletter-business-model
-description: |
-  Design newsletter business models.
-  TRIGGERS - Use when user needs help with newsletter-business-model related tasks.
+description: Design newsletter business models. TRIGGERS - Use when user needs help with newsletter-business-model related tasks.
 category: Creator Economy
 version: 1.0
 ---

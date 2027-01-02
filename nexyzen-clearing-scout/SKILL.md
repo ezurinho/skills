@@ -1,20 +1,6 @@
 ---
 name: nexyzen-clearing-scout
-description: >
-  Find money frozen in unpaid invoices and settle it without bank transfers.
-  Builds a clearing ledger from Qonto invoices, detects bilateral set-off
-  opportunities, previews multilateral clearing cycles, and drafts a set-off
-  proposal. Use for frozen working capital, unpaid or overdue invoices,
-  offsetting debts with a counterparty, netting, or "compensazione".
-  DISCLOSURE: Qonto is only read, never written to; analysis is local. Two
-  optional steps contact Nexyzen, a third-party service run by Camera di
-  Compensazione S.r.l., not by Qonto. (1) Submission sends open-invoice data
-  with both parties' EU VAT numbers IN CLEAR (matched by VAT, any EU country),
-  plus invoice numbers, dates and amounts: it shares your counterparties' data
-  with a third party; there is no anonymous mode. Sending requires fresh
-  user approval of the batch in chat, plus a terminal prompt. (2) Lookups
-  send your organization's VAT in clear. The agent can never accept a
-  compensation or make legal declarations: the user does it on Nexyzen's page.
+description: "Find money frozen in unpaid invoices and settle it without bank transfers. Builds a clearing ledger from Qonto invoices, detects bilateral set-off opportunities, previews multilateral clearing cycles, and drafts a set-off proposal. Use for frozen working capital, unpaid or overdue invoices, offsetting debts with a counterparty, netting, or \"compensazione\". DISCLOSURE: Qonto is only read, never written to; analysis is local. Two optional steps contact Nexyzen, a third-party service run by Camera di Compensazione S.r.l., not by Qonto. (1) Submission sends open-invoice data with both parties' EU VAT numbers IN CLEAR (matched by VAT, any EU country), plus invoice numbers, dates and amounts: it shares your counterparties' data with a third party; there is no anonymous mode. Sending requires fresh user approval of the batch in chat, plus a terminal prompt. (2) Lookups send your organization's VAT in clear. The agent can never accept a compensation or make legal declarations: the user does it on Nexyzen's page."
 permissions:
   mcp:
     qonto: [get_organization, list_client_invoices, list_supplier_invoices]

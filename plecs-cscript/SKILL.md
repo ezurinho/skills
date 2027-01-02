@@ -1,12 +1,6 @@
 ---
 name: plecs-cscript
-description: >
-  Write, review, debug, and explain PLECS C-Script code for custom control blocks in PLECS simulations.
-  Use this skill whenever the user asks about C-Script, wants to implement a custom block in PLECS,
-  needs help with PLECS macros (InputSignal, OutputSignal, ContState, DiscState, ZCSignal, etc.),
-  asks about sample time configuration, state variables, zero-crossing detection, user parameters,
-  or needs to port controller C code into a PLECS simulation. Trigger even if the user just mentions
-  "PLECS block", "custom block", "C-Script", or "cscript".
+description: Write, review, debug, and explain PLECS C-Script code for custom control blocks in PLECS simulations. Use this skill whenever the user asks about C-Script, wants to implement a custom block in PLECS, needs help with PLECS macros (InputSignal, OutputSignal, ContState, DiscState, ZCSignal, etc.), asks about sample time configuration, state variables, zero-crossing detection, user parameters, or needs to port controller C code into a PLECS simulation. Trigger even if the user just mentions "PLECS block", "custom block", "C-Script", or "cscript".
 ---
 
 # PLECS C-Script Skill

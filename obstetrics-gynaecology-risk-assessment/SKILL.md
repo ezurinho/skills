@@ -1,8 +1,6 @@
 ---
 name: obstetrics-gynaecology-risk-assessment
-description: |
-  Identify, score and control the risks in work for pregnant women and patients with reproductive health conditions in a maternity unit and gynaecology clinic.
-  TRIGGERS - Use when a obstetrician-gynaecologist needs a risk assessment for pregnant women and patients with reproductive health conditions in a maternity unit and gynaecology clinic.
+description: Identify, score and control the risks in work for pregnant women and patients with reproductive health conditions in a maternity unit and gynaecology clinic. TRIGGERS - Use when a obstetrician-gynaecologist needs a risk assessment for pregnant women and patients with reproductive health conditions in a maternity unit and gynaecology clinic.
 category: Obstetrics & Gynaecology
 license: MIT
 version: 1.0

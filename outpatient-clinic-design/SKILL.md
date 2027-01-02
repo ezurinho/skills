@@ -1,8 +1,6 @@
 ---
 name: outpatient-clinic-design
-description: |
-  Design outpatient clinic operations.
-  TRIGGERS - Use when user needs help with outpatient-clinic-design related tasks.
+description: Design outpatient clinic operations. TRIGGERS - Use when user needs help with outpatient-clinic-design related tasks.
 category: Healthcare
 version: 1.0
 ---

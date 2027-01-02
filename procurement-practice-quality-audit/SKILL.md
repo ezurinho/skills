@@ -1,8 +1,6 @@
 ---
 name: procurement-practice-quality-audit
-description: |
-  Audit the quality of procurement officer work in procurement departments and drive measurable improvement.
-  TRIGGERS - Use when a procurement officer needs a quality audit for businesses and public bodies buying goods and services in procurement departments.
+description: Audit the quality of procurement officer work in procurement departments and drive measurable improvement. TRIGGERS - Use when a procurement officer needs a quality audit for businesses and public bodies buying goods and services in procurement departments.
 category: Procurement Practice
 license: MIT
 version: 1.0

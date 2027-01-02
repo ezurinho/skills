@@ -1,11 +1,6 @@
 ---
-name: oregano-query
-description: >
-  Query the OREGANO knowledge graph for computational drug repurposing.
-  Use whenever the user asks about drug–target–disease–gene–pathway
-  relationships, compound cross-references, drug repurposing hypotheses,
-  or wants to explore neighbors of any biomedical entity in a knowledge
-  graph that includes natural compounds.
+name: oregano
+description: Query the OREGANO knowledge graph for computational drug repurposing. Use whenever the user asks about drug–target–disease–gene–pathway relationships, compound cross-references, drug repurposing hypotheses, or wants to explore neighbors of any biomedical entity in a knowledge graph that includes natural compounds.
 ---
 
 # OREGANO Query Skill

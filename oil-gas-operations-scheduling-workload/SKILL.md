@@ -1,8 +1,6 @@
 ---
 name: oil-gas-operations-scheduling-workload
-description: |
-  Plan schedules, caseloads and turnaround times for a petroleum operations engineer in offshore platforms and onshore terminals.
-  TRIGGERS - Use when a petroleum operations engineer needs a scheduling & workload management for energy companies and regulators in offshore platforms and onshore terminals.
+description: Plan schedules, caseloads and turnaround times for a petroleum operations engineer in offshore platforms and onshore terminals. TRIGGERS - Use when a petroleum operations engineer needs a scheduling & workload management for energy companies and regulators in offshore platforms and onshore terminals.
 category: Oil & Gas Operations
 license: MIT
 version: 1.0

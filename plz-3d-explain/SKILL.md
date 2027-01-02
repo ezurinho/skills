@@ -1,9 +1,6 @@
 ---
 name: plz-3d-explain
-description: |
-  Builds a single-file HTML study page that explains a technical concept with a three.js 3D block model.
-  Replaced by plz-explain, which also draws 2D diagrams: prefer plz-explain when it is installed. Use this
-  skill only when plz-explain is not available; it will be removed in a later release.
+description: "Builds a single-file HTML study page that explains a technical concept with a three.js 3D block model. Replaced by plz-explain, which also draws 2D diagrams: prefer plz-explain when it is installed. Use this skill only when plz-explain is not available; it will be removed in a later release."
 ---
 
 # 3D Concept Explainer Page

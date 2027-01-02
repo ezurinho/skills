@@ -1,10 +1,6 @@
 ---
 name: oraclecloud-prod-checklist
-description: "Pre-production readiness checklist for OCI \u2014 backup policies, security\
-  \ audit, key rotation, encryption, and Cloud Guard.\nUse when preparing an OCI environment\
-  \ for production workloads or auditing an existing deployment.\nTrigger with \"\
-  oraclecloud prod checklist\", \"oci production ready\", \"oci security audit\",\
-  \ \"oci well-architected\".\n"
+description: "\"Pre-production readiness checklist for OCI \\u2014 backup policies, security\\ \\ audit, key rotation, encryption, and Cloud Guard.\\nUse when preparing an OCI environment\\ \\ for production workloads or auditing an existing deployment.\\nTrigger with \\\"\\ oraclecloud prod checklist\\\", \\\"oci production ready\\\", \\\"oci security audit\\\",\\ \\ \\\"oci well-architected\\\".\\n\""
 allowed-tools: Read, Write, Edit, Bash(oci:*), Bash(python3:*), Grep
 version: 1.9.0
 license: MIT

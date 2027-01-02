@@ -1,8 +1,6 @@
 ---
 name: personal-training-new-client-onboarding
-description: |
-  Onboard fitness clients of all levels smoothly into a personal trainer's service in gyms, studios, parks and online.
-  TRIGGERS - Use when a personal trainer needs a new client onboarding pack for fitness clients of all levels in gyms, studios, parks and online.
+description: Onboard fitness clients of all levels smoothly into a personal trainer's service in gyms, studios, parks and online. TRIGGERS - Use when a personal trainer needs a new client onboarding pack for fitness clients of all levels in gyms, studios, parks and online.
 category: Personal Training
 license: MIT
 version: 1.0

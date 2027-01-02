@@ -1,8 +1,6 @@
 ---
 name: port-operations-formal-report-writing
-description: |
-  Write formal reports as a port operations manager that stand up to scrutiny from any reader.
-  TRIGGERS - Use when a port operations manager needs a formal report writing for shipping lines, hauliers and cargo owners in ports and container terminals.
+description: Write formal reports as a port operations manager that stand up to scrutiny from any reader. TRIGGERS - Use when a port operations manager needs a formal report writing for shipping lines, hauliers and cargo owners in ports and container terminals.
 category: Port Operations
 license: MIT
 version: 1.0

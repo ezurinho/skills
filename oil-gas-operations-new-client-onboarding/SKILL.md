@@ -1,8 +1,6 @@
 ---
 name: oil-gas-operations-new-client-onboarding
-description: |
-  Onboard energy companies and regulators smoothly into a petroleum operations engineer's service in offshore platforms and onshore terminals.
-  TRIGGERS - Use when a petroleum operations engineer needs a new client onboarding pack for energy companies and regulators in offshore platforms and onshore terminals.
+description: Onboard energy companies and regulators smoothly into a petroleum operations engineer's service in offshore platforms and onshore terminals. TRIGGERS - Use when a petroleum operations engineer needs a new client onboarding pack for energy companies and regulators in offshore platforms and onshore terminals.
 category: Oil & Gas Operations
 license: MIT
 version: 1.0

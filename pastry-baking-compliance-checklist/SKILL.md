@@ -1,8 +1,6 @@
 ---
 name: pastry-baking-compliance-checklist
-description: |
-  Check work in bakeries and patisserie kitchens against the laws, standards and codes that govern a pastry chef and baker.
-  TRIGGERS - Use when a pastry chef and baker needs a compliance & standards checklist for cafe and restaurant customers, retailers in bakeries and patisserie kitchens.
+description: Check work in bakeries and patisserie kitchens against the laws, standards and codes that govern a pastry chef and baker. TRIGGERS - Use when a pastry chef and baker needs a compliance & standards checklist for cafe and restaurant customers, retailers in bakeries and patisserie kitchens.
 category: Pastry & Baking
 license: MIT
 version: 1.0

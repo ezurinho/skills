@@ -1,8 +1,6 @@
 ---
 name: photography-tourism-plan
-description: |
-  Design photography tourism.
-  TRIGGERS - Use when user needs help with photography-tourism-plan related tasks.
+description: Design photography tourism. TRIGGERS - Use when user needs help with photography-tourism-plan related tasks.
 category: Travel & Tourism
 version: 1.0
 ---

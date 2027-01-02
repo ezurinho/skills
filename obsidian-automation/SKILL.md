@@ -1,5 +1,5 @@
 ---
-name: Obsidian Automation
+name: obsidian-automation
 description: Automate Obsidian knowledge management, note linking, and personal knowledge base workflows
 version: 1.0.0
 author: Claude Office Skills

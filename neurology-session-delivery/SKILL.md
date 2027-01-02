@@ -1,8 +1,6 @@
 ---
 name: neurology-session-delivery
-description: |
-  Prepare for and deliver a professional session or appointment for patients with brain, spinal cord and nerve disorders in a neurology department and outpatient clinic.
-  TRIGGERS - Use when a neurologist needs a session delivery guide for patients with brain, spinal cord and nerve disorders in a neurology department and outpatient clinic.
+description: Prepare for and deliver a professional session or appointment for patients with brain, spinal cord and nerve disorders in a neurology department and outpatient clinic. TRIGGERS - Use when a neurologist needs a session delivery guide for patients with brain, spinal cord and nerve disorders in a neurology department and outpatient clinic.
 category: Neurology
 license: MIT
 version: 1.0

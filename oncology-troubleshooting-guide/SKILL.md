@@ -1,8 +1,6 @@
 ---
 name: oncology-troubleshooting-guide
-description: |
-  Diagnose and resolve common problems a oncologist meets in a cancer centre and oncology day unit.
-  TRIGGERS - Use when a oncologist needs a troubleshooting & problem solving for patients diagnosed with cancer and their families in a cancer centre and oncology day unit.
+description: Diagnose and resolve common problems a oncologist meets in a cancer centre and oncology day unit. TRIGGERS - Use when a oncologist needs a troubleshooting & problem solving for patients diagnosed with cancer and their families in a cancer centre and oncology day unit.
 category: Oncology
 license: MIT
 version: 1.0

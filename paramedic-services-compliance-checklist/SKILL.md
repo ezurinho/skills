@@ -1,8 +1,6 @@
 ---
 name: paramedic-services-compliance-checklist
-description: |
-  Check work in ambulances and community settings against the laws, standards and codes that govern a paramedic.
-  TRIGGERS - Use when a paramedic needs a compliance & standards checklist for patients with emergency and urgent care needs in the community in ambulances and community settings.
+description: Check work in ambulances and community settings against the laws, standards and codes that govern a paramedic. TRIGGERS - Use when a paramedic needs a compliance & standards checklist for patients with emergency and urgent care needs in the community in ambulances and community settings.
 category: Paramedic Services
 license: MIT
 version: 1.0

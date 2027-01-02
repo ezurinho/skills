@@ -1,14 +1,6 @@
 ---
 name: owasp-agentic
-description: >-
-  OWASP Agentic Security Top 10 (2026) vulnerability knowledge base for identifying, assessing,
-  and remediating security risks in AI agent systems. Use during agentic threat models, agent
-  security reviews, and MAF / Copilot / MCP security assessments. Triggers: "OWASP agentic",
-  "ASI01"–"ASI10", "agentic threat model", "agent security review", "prompt injection review",
-  "agent goal hijack", "tool misuse", "rogue agent", "memory poisoning", "inter-agent
-  communication security", "agentic supply chain", "cascading agent failure", "human-agent trust",
-  "MCP security assessment", "agent red team scenarios", "AIVSS scoring", "A2A protocol security",
-  "agent card poisoning", "EchoLeak".
+description: "OWASP Agentic Security Top 10 (2026) vulnerability knowledge base for identifying, assessing, and remediating security risks in AI agent systems. Use during agentic threat models, agent security reviews, and MAF / Copilot / MCP security assessments. Triggers: \"OWASP agentic\", \"ASI01\"–\"ASI10\", \"agentic threat model\", \"agent security review\", \"prompt injection review\", \"agent goal hijack\", \"tool misuse\", \"rogue agent\", \"memory poisoning\", \"inter-agent communication security\", \"agentic supply chain\", \"cascading agent failure\", \"human-agent trust\", \"MCP security assessment\", \"agent red team scenarios\", \"AIVSS scoring\", \"A2A protocol security\", \"agent card poisoning\", \"EchoLeak\"."
 license: CC-BY-SA-4.0
 
 cowork:

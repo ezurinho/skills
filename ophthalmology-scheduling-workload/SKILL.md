@@ -1,8 +1,6 @@
 ---
 name: ophthalmology-scheduling-workload
-description: |
-  Plan schedules, caseloads and turnaround times for a ophthalmologist in an eye hospital clinic and theatre.
-  TRIGGERS - Use when a ophthalmologist needs a scheduling & workload management for patients with eye conditions and vision problems in an eye hospital clinic and theatre.
+description: Plan schedules, caseloads and turnaround times for a ophthalmologist in an eye hospital clinic and theatre. TRIGGERS - Use when a ophthalmologist needs a scheduling & workload management for patients with eye conditions and vision problems in an eye hospital clinic and theatre.
 category: Ophthalmology
 license: MIT
 version: 1.0

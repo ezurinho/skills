@@ -2,7 +2,7 @@
 name: predictive-personalization
 description: "Use machine learning models to predict customer preferences and deliver personalized product recommendations, content, and offers based on behavioral signals"
 category: marketing-growth
-risk: safe
+risk: low
 source: curated
 date_added: "2026-03-12"
 tags: [personalization, ml, recommendations]

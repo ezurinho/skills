@@ -1,14 +1,9 @@
 ---
 name: oraclecloud-cost-tuning
-description: 'Track OCI spend with the Usage API and set up budget alerts.
+description: "'Track OCI spend with the Usage API and set up budget alerts. Use when monitoring Oracle Cloud costs, creating budgets, analyzing spend by compartment or service, or optimizing Universal Credits consumption. Trigger with \"oraclecloud cost\", \"oci budget\", \"oci usage api\", \"oci spending\", \"oracle cloud cost tuning\". '"
 
-  Use when monitoring Oracle Cloud costs, creating budgets, analyzing spend by compartment
-  or service, or optimizing Universal Credits consumption.
 
-  Trigger with "oraclecloud cost", "oci budget", "oci usage api", "oci spending",
-  "oracle cloud cost tuning".
 
-  '
 allowed-tools: Read, Write, Edit, Bash(pip:*), Grep
 version: 1.9.0
 license: MIT

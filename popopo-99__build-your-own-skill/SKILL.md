@@ -1,5 +1,5 @@
 ---
-name: build-your-own-skill
+name: popopo-99__build-your-own-skill
 description: Helps users clarify which repeatable work is worth turning into an AI Skill, capture their methods, and evaluate whether the Skill adds value. Use for discovering, designing, building, reviewing, repairing, testing, comparing, optimizing, or preparing Agent Skills for publishing, including users with little or no programming experience; not for general interviews or unrelated benchmarks.
 ---
 

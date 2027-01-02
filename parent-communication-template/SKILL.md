@@ -1,5 +1,5 @@
 ---
-name: EDU-036-parent-communication-template
+name: parent-communication-template
 description: "Generated Generative skill for Education. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

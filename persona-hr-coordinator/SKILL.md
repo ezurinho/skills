@@ -1,5 +1,5 @@
 ---
-name: gworkspace-persona-hr-coordinator
+name: persona-hr-coordinator
 description: "Handle HR workflows — onboarding, announcements, and employee comms."
 metadata:
   version: 0.22.5

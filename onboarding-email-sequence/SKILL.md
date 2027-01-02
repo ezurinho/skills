@@ -1,8 +1,6 @@
 ---
 name: onboarding-email-sequence
-description: |
-  Write onboarding email sequences.
-  TRIGGERS - Use when user needs help with onboarding-email-sequence related tasks.
+description: Write onboarding email sequences. TRIGGERS - Use when user needs help with onboarding-email-sequence related tasks.
 category: Content Creation
 version: 1.0
 ---

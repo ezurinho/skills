@@ -1,8 +1,6 @@
 ---
 name: occupational-therapy-professional-development
-description: |
-  Plan and evidence continuing professional development for a practising occupational therapist.
-  TRIGGERS - Use when a occupational therapist needs a continuing professional development plan for people whose illness or disability affects daily activities in hospital wards, rehabilitation units and homes.
+description: Plan and evidence continuing professional development for a practising occupational therapist. TRIGGERS - Use when a occupational therapist needs a continuing professional development plan for people whose illness or disability affects daily activities in hospital wards, rehabilitation units and homes.
 category: Occupational Therapy
 license: MIT
 version: 1.0

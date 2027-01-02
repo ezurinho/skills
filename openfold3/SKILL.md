@@ -1,10 +1,6 @@
 ---
 name: openfold3
-description: >
-  Structure prediction using OpenFold3, an open-weights PyTorch reproduction of
-  AlphaFold3 from the AlQuraishi Lab.
-  Use this skill when predicting protein/nucleic-acid/ligand complex
-  structures with an Apache-2.0-licensed AF3 reimplementation.
+description: Structure prediction using OpenFold3, an open-weights PyTorch reproduction of AlphaFold3 from the AlQuraishi Lab. Use this skill when predicting protein/nucleic-acid/ligand complex structures with an Apache-2.0-licensed AF3 reimplementation.
 license: Apache-2.0
 category: biomodels
 requirements: [gpu]

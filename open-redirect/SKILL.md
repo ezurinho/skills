@@ -1,13 +1,6 @@
 ---
 name: open-redirect
-description: >
-  Use when testing redirect or return-URL parameters for open redirect vulnerabilities.
-  Trigger on: ?redirect=, ?url=, ?next=, ?return_to=, ?continue=, ?dest=, ?destination=,
-  ?return=, ?go= parameters; post-login/logout redirect flows; OAuth callback ?state=;
-  any endpoint that reads a URL from input and issues a 301/302/307. Detects filter
-  bypass via @-symbol, subdomain abuse, backslash normalization, double URL encoding,
-  unicode homographs, null bytes, protocol-relative URLs, data:/javascript: schemes,
-  fragment confusion, and DNS rebinding tricks.
+description: "Use when testing redirect or return-URL parameters for open redirect vulnerabilities. Trigger on: ?redirect=, ?url=, ?next=, ?return_to=, ?continue=, ?dest=, ?destination=, ?return=, ?go= parameters; post-login/logout redirect flows; OAuth callback ?state=; any endpoint that reads a URL from input and issues a 301/302/307. Detects filter bypass via @-symbol, subdomain abuse, backslash normalization, double URL encoding, unicode homographs, null bytes, protocol-relative URLs, data:/javascript: schemes, fragment confusion, and DNS rebinding tricks."
 license: Apache-2.0
 compatibility: Designed for Claude Code. Tools: Burp Suite, ffuf.
 metadata:

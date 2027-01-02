@@ -1,8 +1,6 @@
 ---
 name: post-occupancy-evaluation
-description: |
-  Conduct post-occupancy evaluations.
-  TRIGGERS - Use when user needs help with post-occupancy-evaluation related tasks.
+description: Conduct post-occupancy evaluations. TRIGGERS - Use when user needs help with post-occupancy-evaluation related tasks.
 category: Architecture
 version: 1.0
 ---

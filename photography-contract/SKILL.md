@@ -1,8 +1,6 @@
 ---
 name: photography-contract
-description: |
-  Create photography contracts with terms and usage.
-  TRIGGERS - Use when user needs help with photography-contract related tasks.
+description: Create photography contracts with terms and usage. TRIGGERS - Use when user needs help with photography-contract related tasks.
 category: Photography
 version: 1.0
 ---

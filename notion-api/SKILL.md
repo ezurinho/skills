@@ -1,10 +1,6 @@
 ---
 name: notion-api
-description: >
-  This skill provides comprehensive instructions for interacting with the Notion API via REST calls.
-  This skill should be used whenever the user asks to interact with Notion, including reading, creating,
-  updating, or deleting pages, databases, blocks, comments, or any other Notion content. The skill
-  covers authentication, all available endpoints, pagination, error handling, and best practices.
+description: This skill provides comprehensive instructions for interacting with the Notion API via REST calls. This skill should be used whenever the user asks to interact with Notion, including reading, creating, updating, or deleting pages, databases, blocks, comments, or any other Notion content. The skill covers authentication, all available endpoints, pagination, error handling, and best practices.
 ---
 
 # Notion API Skill

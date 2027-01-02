@@ -1,8 +1,6 @@
 ---
 name: painting-decorating-case-conference-notes
-description: |
-  Prepare for, contribute to and record case conferences and multi-professional meetings.
-  TRIGGERS - Use when a painter and decorator needs a case conference & meeting notes for homeowners, landlords and commercial clients in homes, offices and building sites.
+description: Prepare for, contribute to and record case conferences and multi-professional meetings. TRIGGERS - Use when a painter and decorator needs a case conference & meeting notes for homeowners, landlords and commercial clients in homes, offices and building sites.
 category: Painting & Decorating
 license: MIT
 version: 1.0

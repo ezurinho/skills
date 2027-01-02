@@ -1,5 +1,5 @@
 ---
-name: fixture-oversized-block
+name: oversized-block
 description: Inert oversized-block artifact fixture for PR349 offline verification. Use when testing fenced block limits.
 ---
 # Fixture Oversized Block

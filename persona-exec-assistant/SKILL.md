@@ -1,5 +1,5 @@
 ---
-name: gworkspace-persona-exec-assistant
+name: persona-exec-assistant
 description: "Manage an executive's schedule, inbox, and communications."
 metadata:
   version: 0.22.5

@@ -1,8 +1,6 @@
 ---
 name: product-discovery-plan
-description: |
-  Plan product discovery with research.
-  TRIGGERS - Use when user needs help with product-discovery-plan related tasks.
+description: Plan product discovery with research. TRIGGERS - Use when user needs help with product-discovery-plan related tasks.
 category: Product Management
 version: 1.0
 ---

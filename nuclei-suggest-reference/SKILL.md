@@ -1,5 +1,5 @@
 ---
-name: nuclei-suggest
+name: nuclei-suggest-reference
 description: Browse the nuclei-templates library, recommend a scoped template set for a given stack, target, or CVE, then run it against an authorized target and report findings.
 compatibility: nuclei-templates, nuclei binary
 ---

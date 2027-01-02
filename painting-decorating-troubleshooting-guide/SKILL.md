@@ -1,8 +1,6 @@
 ---
 name: painting-decorating-troubleshooting-guide
-description: |
-  Diagnose and resolve common problems a painter and decorator meets in homes, offices and building sites.
-  TRIGGERS - Use when a painter and decorator needs a troubleshooting & problem solving for homeowners, landlords and commercial clients in homes, offices and building sites.
+description: Diagnose and resolve common problems a painter and decorator meets in homes, offices and building sites. TRIGGERS - Use when a painter and decorator needs a troubleshooting & problem solving for homeowners, landlords and commercial clients in homes, offices and building sites.
 category: Painting & Decorating
 license: MIT
 version: 1.0

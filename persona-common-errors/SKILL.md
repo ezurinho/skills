@@ -1,7 +1,6 @@
 ---
 name: persona-common-errors
-description: >-
-  Triage Persona authentication, JSON:API, inquiry, session, webhook, and throttle failures with redacted evidence. Use when an integration is failing. Trigger with: "debug Persona error", "Persona 401", "Persona inquiry failed".
+description: "Triage Persona authentication, JSON:API, inquiry, session, webhook, and throttle failures with redacted evidence. Use when an integration is failing. Trigger with: \"debug Persona error\", \"Persona 401\", \"Persona inquiry failed\"."
 allowed-tools: Read, Grep, Write, Edit
 version: 2.0.0
 argument-hint: '[request-id-or-inquiry-id]'

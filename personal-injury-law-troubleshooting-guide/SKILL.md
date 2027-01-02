@@ -1,8 +1,6 @@
 ---
 name: personal-injury-law-troubleshooting-guide
-description: |
-  Diagnose and resolve common problems a personal injury solicitor meets in a law firm.
-  TRIGGERS - Use when a personal injury solicitor needs a troubleshooting & problem solving for clients injured in accidents or through negligence in a law firm.
+description: Diagnose and resolve common problems a personal injury solicitor meets in a law firm. TRIGGERS - Use when a personal injury solicitor needs a troubleshooting & problem solving for clients injured in accidents or through negligence in a law firm.
 category: Personal Injury Law
 license: MIT
 version: 1.0

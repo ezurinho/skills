@@ -1,8 +1,6 @@
 ---
 name: power-grid-operations-quality-audit
-description: |
-  Audit the quality of grid control engineer work in control rooms and substations and drive measurable improvement.
-  TRIGGERS - Use when a grid control engineer needs a quality audit for energy suppliers, generators and consumers in control rooms and substations.
+description: Audit the quality of grid control engineer work in control rooms and substations and drive measurable improvement. TRIGGERS - Use when a grid control engineer needs a quality audit for energy suppliers, generators and consumers in control rooms and substations.
 category: Power Grid Operations
 license: MIT
 version: 1.0

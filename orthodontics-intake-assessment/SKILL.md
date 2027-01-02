@@ -1,8 +1,6 @@
 ---
 name: orthodontics-intake-assessment
-description: |
-  Run a structured intake and initial assessment for patients needing teeth alignment and bite correction in an orthodontic practice.
-  TRIGGERS - Use when a orthodontist needs a intake & initial assessment for patients needing teeth alignment and bite correction in an orthodontic practice.
+description: Run a structured intake and initial assessment for patients needing teeth alignment and bite correction in an orthodontic practice. TRIGGERS - Use when a orthodontist needs a intake & initial assessment for patients needing teeth alignment and bite correction in an orthodontic practice.
 category: Orthodontics
 license: MIT
 version: 1.0

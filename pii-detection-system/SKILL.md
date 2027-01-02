@@ -1,8 +1,6 @@
 ---
 name: pii-detection-system
-description: |
-  Build PII detection and masking systems.
-  TRIGGERS - Use when user needs help with pii-detection-system related tasks.
+description: Build PII detection and masking systems. TRIGGERS - Use when user needs help with pii-detection-system related tasks.
 category: Data & Analytics
 version: 1.0
 ---

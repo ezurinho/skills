@@ -1,8 +1,6 @@
 ---
 name: nonprofit-social-media
-description: |
-  Design nonprofit social media strategies.
-  TRIGGERS - Use when user needs help with nonprofit-social-media related tasks.
+description: Design nonprofit social media strategies. TRIGGERS - Use when user needs help with nonprofit-social-media related tasks.
 category: Nonprofit
 version: 1.0
 ---

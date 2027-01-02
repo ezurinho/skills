@@ -1,8 +1,6 @@
 ---
 name: payroll-services-risk-assessment
-description: |
-  Identify, score and control the risks in work for employers and their staff in a payroll bureau or finance department.
-  TRIGGERS - Use when a payroll specialist needs a risk assessment for employers and their staff in a payroll bureau or finance department.
+description: Identify, score and control the risks in work for employers and their staff in a payroll bureau or finance department. TRIGGERS - Use when a payroll specialist needs a risk assessment for employers and their staff in a payroll bureau or finance department.
 category: Payroll Services
 license: MIT
 version: 1.0

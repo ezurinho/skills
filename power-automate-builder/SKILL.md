@@ -1,8 +1,6 @@
 ---
 name: power-automate-builder
-description: |
-  Design Power Automate flows for Microsoft ecosystem.
-  TRIGGERS - Use when user needs help with power-automate-builder related tasks.
+description: Design Power Automate flows for Microsoft ecosystem. TRIGGERS - Use when user needs help with power-automate-builder related tasks.
 category: AI & Automation
 version: 1.0
 ---

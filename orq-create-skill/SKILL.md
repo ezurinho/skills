@@ -1,11 +1,6 @@
 ---
 name: orq-create-skill
-description: >
-  Build or update an agent skill from an API, CLI, or MCP surface. Use when
-  the user wants to document a new capability surface as a skill, or when an
-  existing skill's contract is stale and needs re-verification. Do NOT use
-  when editing an existing skill without re-probing the surface, or when
-  documenting internal code conventions (that belongs in CLAUDE.md).
+description: Build or update an agent skill from an API, CLI, or MCP surface. Use when the user wants to document a new capability surface as a skill, or when an existing skill's contract is stale and needs re-verification. Do NOT use when editing an existing skill without re-probing the surface, or when documenting internal code conventions (that belongs in CLAUDE.md).
 allowed-tools: Read, Write, Edit, Grep, Glob, Bash(ls:*), Bash(mkdir:*), Bash(node tests/scripts/validate-skills.mjs:*), AskUserQuestion, WebFetch, WebSearch, ToolSearch
 ---
 

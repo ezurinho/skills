@@ -1,8 +1,6 @@
 ---
 name: pastry-baking-feedback-complaints
-description: |
-  Collect feedback from cafe and restaurant customers, retailers and handle complaints fairly and visibly.
-  TRIGGERS - Use when a pastry chef and baker needs a feedback & complaints handling for cafe and restaurant customers, retailers in bakeries and patisserie kitchens.
+description: Collect feedback from cafe and restaurant customers, retailers and handle complaints fairly and visibly. TRIGGERS - Use when a pastry chef and baker needs a feedback & complaints handling for cafe and restaurant customers, retailers in bakeries and patisserie kitchens.
 category: Pastry & Baking
 license: MIT
 version: 1.0

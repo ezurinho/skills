@@ -1,5 +1,5 @@
 ---
-name: Claude_PDF_Helper
+name: pdf-helper
 version: 1.0
 description: I can help you with PDFs and documents, forms: filling, merging and more.
 ---

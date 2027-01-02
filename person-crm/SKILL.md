@@ -1,5 +1,5 @@
 ---
-name: personal-crm
+name: person-crm
 description: Personal relationship manager powered by Feishu/Lark Bitable. Track contacts, interactions, birthdays (including Chinese lunar calendar), anniversaries, and get proactive reminders. Never forget a birthday again.
 metadata: {"openclaw": {"requires": {"config": ["feishu.enabled"]}, "emoji": "💝", "homepage": "https://clawhub.ai/AndreLYL/person-crm"}}
 ---

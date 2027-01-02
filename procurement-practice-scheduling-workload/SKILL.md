@@ -1,8 +1,6 @@
 ---
 name: procurement-practice-scheduling-workload
-description: |
-  Plan schedules, caseloads and turnaround times for a procurement officer in procurement departments.
-  TRIGGERS - Use when a procurement officer needs a scheduling & workload management for businesses and public bodies buying goods and services in procurement departments.
+description: Plan schedules, caseloads and turnaround times for a procurement officer in procurement departments. TRIGGERS - Use when a procurement officer needs a scheduling & workload management for businesses and public bodies buying goods and services in procurement departments.
 category: Procurement Practice
 license: MIT
 version: 1.0

@@ -1,8 +1,6 @@
 ---
 name: neurology-professional-development
-description: |
-  Plan and evidence continuing professional development for a practising neurologist.
-  TRIGGERS - Use when a neurologist needs a continuing professional development plan for patients with brain, spinal cord and nerve disorders in a neurology department and outpatient clinic.
+description: Plan and evidence continuing professional development for a practising neurologist. TRIGGERS - Use when a neurologist needs a continuing professional development plan for patients with brain, spinal cord and nerve disorders in a neurology department and outpatient clinic.
 category: Neurology
 license: MIT
 version: 1.0

@@ -1,8 +1,6 @@
 ---
 name: oncology-handover-briefing
-description: |
-  Hand over patients diagnosed with cancer and their families or active work to another professional without losing critical detail.
-  TRIGGERS - Use when a oncologist needs a handover briefing for patients diagnosed with cancer and their families in a cancer centre and oncology day unit.
+description: Hand over patients diagnosed with cancer and their families or active work to another professional without losing critical detail. TRIGGERS - Use when a oncologist needs a handover briefing for patients diagnosed with cancer and their families in a cancer centre and oncology day unit.
 category: Oncology
 license: MIT
 version: 1.0

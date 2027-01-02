@@ -1,9 +1,6 @@
 ---
 name: oraclecloud-data-handling
-description: "Manage OCI Object Storage \u2014 buckets, uploads, PARs, and lifecycle\
-  \ policies.\nUse when uploading objects, creating pre-authenticated requests, or\
-  \ configuring lifecycle rules.\nTrigger with \"oci object storage\", \"oci bucket\"\
-  , \"par url\", \"multipart upload\", \"oci lifecycle\".\n"
+description: "\"Manage OCI Object Storage \\u2014 buckets, uploads, PARs, and lifecycle\\ \\ policies.\\nUse when uploading objects, creating pre-authenticated requests, or\\ \\ configuring lifecycle rules.\\nTrigger with \\\"oci object storage\\\", \\\"oci bucket\\\"\\ , \\\"par url\\\", \\\"multipart upload\\\", \\\"oci lifecycle\\\".\\n\""
 allowed-tools: Read, Write, Edit, Bash(pip:*), Grep
 version: 1.9.0
 license: MIT

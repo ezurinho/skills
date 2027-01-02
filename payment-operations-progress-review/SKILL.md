@@ -1,8 +1,6 @@
 ---
 name: payment-operations-progress-review
-description: |
-  Review progress for banks, fintechs and their customers against their plan and adjust it with evidence.
-  TRIGGERS - Use when a payments operations specialist needs a progress review & adjustment for banks, fintechs and their customers in payment operations centres.
+description: Review progress for banks, fintechs and their customers against their plan and adjust it with evidence. TRIGGERS - Use when a payments operations specialist needs a progress review & adjustment for banks, fintechs and their customers in payment operations centres.
 category: Payment Operations
 license: MIT
 version: 1.0

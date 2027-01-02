@@ -1,11 +1,6 @@
 ---
 name: pm2
-description: >-
-  Process management with PM2 — start, stop, restart, monitor long-running
-  processes. Use when: keeping services alive, auto-restart on crash, managing
-  daemon processes, ecosystem configs, log management, startup scripts, process
-  monitoring. Triggers: pm2, process manager, keep alive, daemon, auto-restart,
-  ecosystem config, process monitoring.
+description: "Process management with PM2 — start, stop, restart, monitor long-running processes. Use when: keeping services alive, auto-restart on crash, managing daemon processes, ecosystem configs, log management, startup scripts, process monitoring. Triggers: pm2, process manager, keep alive, daemon, auto-restart, ecosystem config, process monitoring."
 ---
 
 # PM2 — Process Manager

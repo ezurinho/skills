@@ -1,5 +1,5 @@
 ---
-name: WEB-061-payment-gateway-integrator
+name: payment-gateway-integrator
 description: "Generated Generative skill for Web Development. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

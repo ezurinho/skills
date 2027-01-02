@@ -1,5 +1,5 @@
 ---
-name: gworkspace-persona-project-manager
+name: persona-project-manager
 description: "Coordinate projects — track tasks, schedule meetings, and share docs."
 metadata:
   version: 0.22.5

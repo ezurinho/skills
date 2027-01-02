@@ -1,13 +1,6 @@
 ---
 name: pg-schlep-blindness
-description: >
-  A planning principle for coding agents, from Paul Graham's "Schlep Blindness."
-  The valuable, correct work is often the tedious work everyone instinctively
-  avoids — error handling, edge cases, input validation, migrations, tests,
-  wiring, and the unglamorous last 20%. Plan it explicitly and finish it; don't
-  stop at the happy path or leave the boring parts as TODOs. USE WHEN planning or
-  implementing a feature, writing code that can fail, or scoping the work to
-  "done." Applies to the agent's own plan even when not explicitly asked.
+description: A planning principle for coding agents, from Paul Graham's "Schlep Blindness." The valuable, correct work is often the tedious work everyone instinctively avoids — error handling, edge cases, input validation, migrations, tests, wiring, and the unglamorous last 20%. Plan it explicitly and finish it; don't stop at the happy path or leave the boring parts as TODOs. USE WHEN planning or implementing a feature, writing code that can fail, or scoping the work to "done." Applies to the agent's own plan even when not explicitly asked.
 ---
 
 # PG: Schlep Blindness (for builders)

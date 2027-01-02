@@ -1,8 +1,6 @@
 ---
 name: people-analytics-dashboard
-description: |
-  Design people analytics dashboards.
-  TRIGGERS - Use when user needs help with people-analytics-dashboard related tasks.
+description: Design people analytics dashboards. TRIGGERS - Use when user needs help with people-analytics-dashboard related tasks.
 category: HR & People
 version: 1.0
 ---

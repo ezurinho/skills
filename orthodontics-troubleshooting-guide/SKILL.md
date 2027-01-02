@@ -1,8 +1,6 @@
 ---
 name: orthodontics-troubleshooting-guide
-description: |
-  Diagnose and resolve common problems a orthodontist meets in an orthodontic practice.
-  TRIGGERS - Use when a orthodontist needs a troubleshooting & problem solving for patients needing teeth alignment and bite correction in an orthodontic practice.
+description: Diagnose and resolve common problems a orthodontist meets in an orthodontic practice. TRIGGERS - Use when a orthodontist needs a troubleshooting & problem solving for patients needing teeth alignment and bite correction in an orthodontic practice.
 category: Orthodontics
 license: MIT
 version: 1.0

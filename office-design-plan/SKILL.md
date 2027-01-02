@@ -1,8 +1,6 @@
 ---
 name: office-design-plan
-description: |
-  Design office interiors with productivity focus.
-  TRIGGERS - Use when user needs help with office-design-plan related tasks.
+description: Design office interiors with productivity focus. TRIGGERS - Use when user needs help with office-design-plan related tasks.
 category: Interior Design
 version: 1.0
 ---

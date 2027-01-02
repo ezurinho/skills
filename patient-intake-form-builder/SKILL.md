@@ -1,5 +1,5 @@
 ---
-name: HEA-001-patient-intake-form-builder
+name: patient-intake-form-builder
 description: "Generated Generative skill for Healthcare. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

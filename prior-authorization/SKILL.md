@@ -1,8 +1,6 @@
 ---
 name: prior-authorization
-description: |
-  Write prior authorization requests with clinical support.
-  TRIGGERS - Use when user needs help with prior-authorization related tasks.
+description: Write prior authorization requests with clinical support. TRIGGERS - Use when user needs help with prior-authorization related tasks.
 category: Healthcare
 version: 1.0
 ---

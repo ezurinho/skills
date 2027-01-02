@@ -1,8 +1,6 @@
 ---
 name: primary-education-referral-coordination
-description: |
-  Refer primary-aged pupils and their parents onward and coordinate with other professionals and services.
-  TRIGGERS - Use when a primary school teacher needs a referral & coordination for primary-aged pupils and their parents in a primary school classroom.
+description: Refer primary-aged pupils and their parents onward and coordinate with other professionals and services. TRIGGERS - Use when a primary school teacher needs a referral & coordination for primary-aged pupils and their parents in a primary school classroom.
 category: Primary Education
 license: MIT
 version: 1.0

@@ -1,7 +1,6 @@
 ---
 name: pablo-pr-review
-description: >-
-  Reviews someone else's PR, or a colleague's branch/commit range, in one pass and writes one report the way Pablo posts comments: bugs (qa-adversary), quality (code-review-checklist), refactors (refactor-identification) and tests (pablo-test-review). Looks at changed lines only. Use to review a PR URL, "review this PR", a colleague's branch range, or "harvest PR <url>". [DO NOT] use to summarize a PR or check its status, for the user's own branch before a PR exists (use pablo-code-review), a single-lens request, or a whole-repo review.
+description: "Reviews someone else's PR, or a colleague's branch/commit range, in one pass and writes one report the way Pablo posts comments: bugs (qa-adversary), quality (code-review-checklist), refactors (refactor-identification) and tests (pablo-test-review). Looks at changed lines only. Use to review a PR URL, \"review this PR\", a colleague's branch range, or \"harvest PR <url>\". [DO NOT] use to summarize a PR or check its status, for the user's own branch before a PR exists (use pablo-code-review), a single-lens request, or a whole-repo review."
 ---
 
 # pablo-pr-review

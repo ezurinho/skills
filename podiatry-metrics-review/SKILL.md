@@ -1,8 +1,6 @@
 ---
 name: podiatry-metrics-review
-description: |
-  Track, interpret and act on the outcome metrics that matter for a podiatrist.
-  TRIGGERS - Use when a podiatrist needs a metrics & outcomes review for patients with foot and lower limb conditions in a podiatry clinic and community settings.
+description: Track, interpret and act on the outcome metrics that matter for a podiatrist. TRIGGERS - Use when a podiatrist needs a metrics & outcomes review for patients with foot and lower limb conditions in a podiatry clinic and community settings.
 category: Podiatry
 license: MIT
 version: 1.0

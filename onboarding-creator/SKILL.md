@@ -1,8 +1,6 @@
 ---
 name: onboarding-creator
-description: |
-  Build employee or client onboarding workflows with checklists and timelines.
-  TRIGGERS - Use when user wants to create onboarding flows, welcome sequences, or new hire/client programs.
+description: Build employee or client onboarding workflows with checklists and timelines. TRIGGERS - Use when user wants to create onboarding flows, welcome sequences, or new hire/client programs.
 ---
 
 # Onboarding Creator

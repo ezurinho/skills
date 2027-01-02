@@ -1,8 +1,6 @@
 ---
 name: original-research-plan
-description: |
-  Plan original research content with methodology.
-  TRIGGERS - Use when user needs help with original-research-plan related tasks.
+description: Plan original research content with methodology. TRIGGERS - Use when user needs help with original-research-plan related tasks.
 category: Content Creation
 version: 1.0
 ---

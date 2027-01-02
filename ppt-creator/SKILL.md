@@ -1,10 +1,7 @@
 ---
 name: ppt-creator
 disable-model-invocation: true
-description: >-
-  Deprecated presentation entry retained as a compatibility notice. Use to check
-  the retirement status of ppt-creator or identify a legacy installation.
-  This package does not generate PPTX files.
+description: Deprecated presentation entry retained as a compatibility notice. Use to check the retirement status of ppt-creator or identify a legacy installation. This package does not generate PPTX files.
 ---
 
 # PPT Creator — Compatibility Notice

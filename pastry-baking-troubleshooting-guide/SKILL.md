@@ -1,8 +1,6 @@
 ---
 name: pastry-baking-troubleshooting-guide
-description: |
-  Diagnose and resolve common problems a pastry chef and baker meets in bakeries and patisserie kitchens.
-  TRIGGERS - Use when a pastry chef and baker needs a troubleshooting & problem solving for cafe and restaurant customers, retailers in bakeries and patisserie kitchens.
+description: Diagnose and resolve common problems a pastry chef and baker meets in bakeries and patisserie kitchens. TRIGGERS - Use when a pastry chef and baker needs a troubleshooting & problem solving for cafe and restaurant customers, retailers in bakeries and patisserie kitchens.
 category: Pastry & Baking
 license: MIT
 version: 1.0

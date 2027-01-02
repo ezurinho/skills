@@ -1,9 +1,6 @@
 ---
 name: oraclecloud-reference-architecture
-description: >-
-  Create the network for a 3-tier OCI design with Python or Terraform (public and private subnets,
-  gateways, routes) and review its routing. Use when planning an OCI deployment or mapping AWS and
-  Azure concepts. Trigger with "oci architecture", "oci 3 tier", "oci vcn design".
+description: Create the network for a 3-tier OCI design with Python or Terraform (public and private subnets, gateways, routes) and review its routing. Use when planning an OCI deployment or mapping AWS and Azure concepts. Trigger with "oci architecture", "oci 3 tier", "oci vcn design".
 allowed-tools: Read, Write, Edit, Bash(oci:*), Bash(python3:*), Bash(terraform:*),
   Grep
 version: 1.9.0

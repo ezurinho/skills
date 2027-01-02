@@ -1,8 +1,6 @@
 ---
 name: podcast-format
-description: |
-  Design podcast formats with segments and structure.
-  TRIGGERS - Use when user needs help with podcast-format related tasks.
+description: Design podcast formats with segments and structure. TRIGGERS - Use when user needs help with podcast-format related tasks.
 category: Media
 version: 1.0
 ---

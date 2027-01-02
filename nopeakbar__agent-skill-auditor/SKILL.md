@@ -1,5 +1,5 @@
 ---
-name: skill-auditor
+name: nopeakbar__agent-skill-auditor
 description: Use when auditing an untrusted AI agent skill, SKILL.md package, skills.sh listing, or GitHub repository before installing or running it, especially when checking for malware, infostealers, LeaderboardCoup or ClawHavoc indicators, hidden Unicode, or multilingual prompt injection.
 ---
 

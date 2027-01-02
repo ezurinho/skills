@@ -1,8 +1,6 @@
 ---
 name: product-roadmap
-description: |
-  Build product roadmaps with features and release planning.
-  TRIGGERS - Use when user needs help with product-roadmap related tasks.
+description: Build product roadmaps with features and release planning. TRIGGERS - Use when user needs help with product-roadmap related tasks.
 category: Operations
 version: 1.0
 ---

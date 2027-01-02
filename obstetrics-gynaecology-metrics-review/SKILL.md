@@ -1,8 +1,6 @@
 ---
 name: obstetrics-gynaecology-metrics-review
-description: |
-  Track, interpret and act on the outcome metrics that matter for a obstetrician-gynaecologist.
-  TRIGGERS - Use when a obstetrician-gynaecologist needs a metrics & outcomes review for pregnant women and patients with reproductive health conditions in a maternity unit and gynaecology clinic.
+description: Track, interpret and act on the outcome metrics that matter for a obstetrician-gynaecologist. TRIGGERS - Use when a obstetrician-gynaecologist needs a metrics & outcomes review for pregnant women and patients with reproductive health conditions in a maternity unit and gynaecology clinic.
 category: Obstetrics & Gynaecology
 license: MIT
 version: 1.0

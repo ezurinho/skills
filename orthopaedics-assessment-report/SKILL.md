@@ -1,8 +1,6 @@
 ---
 name: orthopaedics-assessment-report
-description: |
-  Assess patients with bone, joint and muscle injuries or conditions and write a defensible findings report as a orthopaedic surgeon.
-  TRIGGERS - Use when a orthopaedic surgeon needs a assessment & findings report for patients with bone, joint and muscle injuries or conditions in an orthopaedic theatre and fracture clinic.
+description: Assess patients with bone, joint and muscle injuries or conditions and write a defensible findings report as a orthopaedic surgeon. TRIGGERS - Use when a orthopaedic surgeon needs a assessment & findings report for patients with bone, joint and muscle injuries or conditions in an orthopaedic theatre and fracture clinic.
 category: Orthopaedics
 license: MIT
 version: 1.0

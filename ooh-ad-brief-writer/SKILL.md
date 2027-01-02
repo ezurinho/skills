@@ -1,5 +1,5 @@
 ---
-name: MAR-085-ooh-ad-brief-writer
+name: ooh-ad-brief-writer
 description: "Generated Transformative skill for Marketing. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

@@ -1,8 +1,6 @@
 ---
 name: pharmacy-technician-practice-stakeholder-presentation
-description: |
-  Present pharmacy technician findings and proposals to decision-makers and stakeholders.
-  TRIGGERS - Use when a pharmacy technician needs a stakeholder presentation for patients and customers collecting medicines and advice in a community pharmacy.
+description: Present pharmacy technician findings and proposals to decision-makers and stakeholders. TRIGGERS - Use when a pharmacy technician needs a stakeholder presentation for patients and customers collecting medicines and advice in a community pharmacy.
 category: Pharmacy Practice
 license: MIT
 version: 1.0

@@ -1,8 +1,6 @@
 ---
 name: obstetrics-gynaecology-service-plan
-description: |
-  Design a realistic, measurable service plan for pregnant women and patients with reproductive health conditions as a obstetrician-gynaecologist.
-  TRIGGERS - Use when a obstetrician-gynaecologist needs a service plan design for pregnant women and patients with reproductive health conditions in a maternity unit and gynaecology clinic.
+description: Design a realistic, measurable service plan for pregnant women and patients with reproductive health conditions as a obstetrician-gynaecologist. TRIGGERS - Use when a obstetrician-gynaecologist needs a service plan design for pregnant women and patients with reproductive health conditions in a maternity unit and gynaecology clinic.
 category: Obstetrics & Gynaecology
 license: MIT
 version: 1.0

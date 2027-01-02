@@ -1,8 +1,6 @@
 ---
 name: obstetrics-gynaecology-client-explanation
-description: |
-  Explain complex obstetrician-gynaecologist matters to pregnant women and patients with reproductive health conditions in plain, honest language.
-  TRIGGERS - Use when a obstetrician-gynaecologist needs a client explanation & communication guide for pregnant women and patients with reproductive health conditions in a maternity unit and gynaecology clinic.
+description: Explain complex obstetrician-gynaecologist matters to pregnant women and patients with reproductive health conditions in plain, honest language. TRIGGERS - Use when a obstetrician-gynaecologist needs a client explanation & communication guide for pregnant women and patients with reproductive health conditions in a maternity unit and gynaecology clinic.
 category: Obstetrics & Gynaecology
 license: MIT
 version: 1.0

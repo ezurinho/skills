@@ -1,8 +1,6 @@
 ---
 name: product-ingredient-guide
-description: |
-  Create ingredient guides for beauty product education.
-  TRIGGERS - Use when user needs help with product-ingredient-guide related tasks.
+description: Create ingredient guides for beauty product education. TRIGGERS - Use when user needs help with product-ingredient-guide related tasks.
 category: Beauty & Wellness
 version: 1.0
 ---

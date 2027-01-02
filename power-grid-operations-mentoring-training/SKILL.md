@@ -1,8 +1,6 @@
 ---
 name: power-grid-operations-mentoring-training
-description: |
-  Train and mentor junior colleagues toward competent, safe grid control engineer practice.
-  TRIGGERS - Use when a grid control engineer needs a mentoring & training junior staff for energy suppliers, generators and consumers in control rooms and substations.
+description: Train and mentor junior colleagues toward competent, safe grid control engineer practice. TRIGGERS - Use when a grid control engineer needs a mentoring & training junior staff for energy suppliers, generators and consumers in control rooms and substations.
 category: Power Grid Operations
 license: MIT
 version: 1.0

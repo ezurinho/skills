@@ -1,5 +1,5 @@
 ---
-name: ec-visual
+name: oldred-byte__ec-visual-skill
 description: "Use when the user uploads product images and visual references to create or improve marketplace head images and product detail pages. Includes consumer-angle mapping, fixed-screen detail-page expression planning, visual proof selection, brand/product-adapted color, prompts, and optional final image generation."
 ---
 

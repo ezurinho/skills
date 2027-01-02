@@ -1,8 +1,6 @@
 ---
 name: ophthalmology-feedback-complaints
-description: |
-  Collect feedback from patients with eye conditions and vision problems and handle complaints fairly and visibly.
-  TRIGGERS - Use when a ophthalmologist needs a feedback & complaints handling for patients with eye conditions and vision problems in an eye hospital clinic and theatre.
+description: Collect feedback from patients with eye conditions and vision problems and handle complaints fairly and visibly. TRIGGERS - Use when a ophthalmologist needs a feedback & complaints handling for patients with eye conditions and vision problems in an eye hospital clinic and theatre.
 category: Ophthalmology
 license: MIT
 version: 1.0

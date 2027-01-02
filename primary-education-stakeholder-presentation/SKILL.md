@@ -1,8 +1,6 @@
 ---
 name: primary-education-stakeholder-presentation
-description: |
-  Present primary school teacher findings and proposals to decision-makers and stakeholders.
-  TRIGGERS - Use when a primary school teacher needs a stakeholder presentation for primary-aged pupils and their parents in a primary school classroom.
+description: Present primary school teacher findings and proposals to decision-makers and stakeholders. TRIGGERS - Use when a primary school teacher needs a stakeholder presentation for primary-aged pupils and their parents in a primary school classroom.
 category: Primary Education
 license: MIT
 version: 1.0

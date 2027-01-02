@@ -1,8 +1,6 @@
 ---
 name: ota-management-strategy
-description: |
-  Design OTA management strategies.
-  TRIGGERS - Use when user needs help with ota-management-strategy related tasks.
+description: Design OTA management strategies. TRIGGERS - Use when user needs help with ota-management-strategy related tasks.
 category: Hospitality
 version: 1.0
 ---

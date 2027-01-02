@@ -1,8 +1,6 @@
 ---
 name: podcast-pitch-writer
-description: |
-  Write podcast guest pitches with topics, credentials, and audience value.
-  TRIGGERS - Use when user needs help with podcast-pitch-writer related tasks.
+description: Write podcast guest pitches with topics, credentials, and audience value. TRIGGERS - Use when user needs help with podcast-pitch-writer related tasks.
 category: Content Creation
 version: 1.0
 ---

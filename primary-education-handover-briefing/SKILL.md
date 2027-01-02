@@ -1,8 +1,6 @@
 ---
 name: primary-education-handover-briefing
-description: |
-  Hand over primary-aged pupils and their parents or active work to another professional without losing critical detail.
-  TRIGGERS - Use when a primary school teacher needs a handover briefing for primary-aged pupils and their parents in a primary school classroom.
+description: Hand over primary-aged pupils and their parents or active work to another professional without losing critical detail. TRIGGERS - Use when a primary school teacher needs a handover briefing for primary-aged pupils and their parents in a primary school classroom.
 category: Primary Education
 license: MIT
 version: 1.0

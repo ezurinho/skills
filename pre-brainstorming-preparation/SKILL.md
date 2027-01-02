@@ -1,5 +1,5 @@
 ---
-name: 个人事前头脑风暴准备
+name: pre-brainstorming-preparation
 description: 当希望提高团队头脑风暴效率、具备项目框架认知且团队会议前有空余时间时使用。通过个人事前头脑风暴和假设筛选提升会议实效。
 ---
 

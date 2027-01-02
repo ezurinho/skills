@@ -1,8 +1,6 @@
 ---
 name: pet-daycare-operations
-description: |
-  Design pet daycare operations with safety.
-  TRIGGERS - Use when user needs help with pet-daycare-operations related tasks.
+description: Design pet daycare operations with safety. TRIGGERS - Use when user needs help with pet-daycare-operations related tasks.
 category: Pet Industry
 version: 1.0
 ---

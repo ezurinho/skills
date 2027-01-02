@@ -1,8 +1,6 @@
 ---
 name: physiotherapy-quality-audit
-description: |
-  Audit the quality of physiotherapist work in a physiotherapy department, gym and patients' homes and drive measurable improvement.
-  TRIGGERS - Use when a physiotherapist needs a quality audit for patients recovering movement, strength and function in a physiotherapy department, gym and patients' homes.
+description: Audit the quality of physiotherapist work in a physiotherapy department, gym and patients' homes and drive measurable improvement. TRIGGERS - Use when a physiotherapist needs a quality audit for patients recovering movement, strength and function in a physiotherapy department, gym and patients' homes.
 category: Physiotherapy
 license: MIT
 version: 1.0

@@ -1,8 +1,6 @@
 ---
 name: photography-pricing-guide
-description: |
-  Design photography pricing with packages.
-  TRIGGERS - Use when user needs help with photography-pricing-guide related tasks.
+description: Design photography pricing with packages. TRIGGERS - Use when user needs help with photography-pricing-guide related tasks.
 category: Photography
 version: 1.0
 ---

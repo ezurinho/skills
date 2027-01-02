@@ -1,8 +1,6 @@
 ---
 name: port-operations-quality-audit
-description: |
-  Audit the quality of port operations manager work in ports and container terminals and drive measurable improvement.
-  TRIGGERS - Use when a port operations manager needs a quality audit for shipping lines, hauliers and cargo owners in ports and container terminals.
+description: Audit the quality of port operations manager work in ports and container terminals and drive measurable improvement. TRIGGERS - Use when a port operations manager needs a quality audit for shipping lines, hauliers and cargo owners in ports and container terminals.
 category: Port Operations
 license: MIT
 version: 1.0

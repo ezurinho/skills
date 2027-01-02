@@ -1,8 +1,6 @@
 ---
 name: newsroom-diversity-plan
-description: |
-  Design newsroom diversity plans.
-  TRIGGERS - Use when user needs help with newsroom-diversity-plan related tasks.
+description: Design newsroom diversity plans. TRIGGERS - Use when user needs help with newsroom-diversity-plan related tasks.
 category: Journalism
 version: 1.0
 ---

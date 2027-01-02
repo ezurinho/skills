@@ -1,14 +1,6 @@
 ---
 name: plz-setup-issues
-description: |
-  Set up a reusable GitHub issue-management baseline for a new repository: work types,
-  triage labels, priorities, bug and feature forms, and a short operating guide.
-  Adapt to existing labels, organization Issue Types, and project fields without
-  overwriting established conventions. Use for initial issue setup or a requested
-  refresh of that setup, not for filing individual issues or bulk reclassifying a backlog.
-  Triggers: "set up issue management", "initialize issue labels and templates",
-  "이슈 관리 초기 세팅", "이슈 라벨이랑 템플릿 설정해줘",
-  "Issue 管理を初期設定して", "初始化仓库的问题分类和模板".
+description: "Set up a reusable GitHub issue-management baseline for a new repository: work types, triage labels, priorities, bug and feature forms, and a short operating guide. Adapt to existing labels, organization Issue Types, and project fields without overwriting established conventions. Use for initial issue setup or a requested refresh of that setup, not for filing individual issues or bulk reclassifying a backlog. Triggers: \"set up issue management\", \"initialize issue labels and templates\", \"이슈 관리 초기 세팅\", \"이슈 라벨이랑 템플릿 설정해줘\", \"Issue 管理を初期設定して\", \"初始化仓库的问题分类和模板\"."
 ---
 
 # Set up repository issues

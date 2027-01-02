@@ -1,8 +1,6 @@
 ---
 name: patent-portfolio-strategy
-description: |
-  Design patent portfolio strategies.
-  TRIGGERS - Use when user needs help with patent-portfolio-strategy related tasks.
+description: Design patent portfolio strategies. TRIGGERS - Use when user needs help with patent-portfolio-strategy related tasks.
 category: Legal
 version: 1.0
 ---

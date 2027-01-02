@@ -1,5 +1,5 @@
 ---
-name: liquidity-planner
+name: pcs-lp-planner
 slug: pcs-lp-planner
 description: Plan liquidity provision on PancakeSwap. Use when user says "add liquidity on pancakeswap", "provide liquidity", "LP on pancakeswap", "farm pancakeswap", or describes wanting to deposit tokens into liquidity pools without writing code.
 homepage: https://github.com/pancakeswap/pancakeswap-ai

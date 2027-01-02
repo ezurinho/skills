@@ -1,8 +1,6 @@
 ---
 name: primary-education-emergency-procedure
-description: |
-  Respond to emergencies in a primary school classroom calmly, in role and in the right order.
-  TRIGGERS - Use when a primary school teacher needs a emergency response procedure for primary-aged pupils and their parents in a primary school classroom.
+description: Respond to emergencies in a primary school classroom calmly, in role and in the right order. TRIGGERS - Use when a primary school teacher needs a emergency response procedure for primary-aged pupils and their parents in a primary school classroom.
 category: Primary Education
 license: MIT
 version: 1.0

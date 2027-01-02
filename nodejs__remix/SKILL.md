@@ -1,5 +1,5 @@
 ---
-name: "remix"
+name: nodejs__remix
 description: "Remix full-stack React: file-based routing, loaders, actions, progressive enhancement, session management, resource routes, error boundaries, and production deployment patterns"
 ---
 

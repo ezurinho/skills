@@ -1,8 +1,6 @@
 ---
 name: product-brief-writer
-description: |
-  Write product briefs for teams.
-  TRIGGERS - Use when user needs help with product-brief-writer related tasks.
+description: Write product briefs for teams. TRIGGERS - Use when user needs help with product-brief-writer related tasks.
 category: Product Management
 version: 1.0
 ---

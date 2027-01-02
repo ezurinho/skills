@@ -1,8 +1,6 @@
 ---
 name: orthopaedics-records-documentation
-description: |
-  Create and maintain accurate, auditable records for work with patients with bone, joint and muscle injuries or conditions.
-  TRIGGERS - Use when a orthopaedic surgeon needs a records & documentation for patients with bone, joint and muscle injuries or conditions in an orthopaedic theatre and fracture clinic.
+description: Create and maintain accurate, auditable records for work with patients with bone, joint and muscle injuries or conditions. TRIGGERS - Use when a orthopaedic surgeon needs a records & documentation for patients with bone, joint and muscle injuries or conditions in an orthopaedic theatre and fracture clinic.
 category: Orthopaedics
 license: MIT
 version: 1.0

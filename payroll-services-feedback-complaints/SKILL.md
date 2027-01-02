@@ -1,8 +1,6 @@
 ---
 name: payroll-services-feedback-complaints
-description: |
-  Collect feedback from employers and their staff and handle complaints fairly and visibly.
-  TRIGGERS - Use when a payroll specialist needs a feedback & complaints handling for employers and their staff in a payroll bureau or finance department.
+description: Collect feedback from employers and their staff and handle complaints fairly and visibly. TRIGGERS - Use when a payroll specialist needs a feedback & complaints handling for employers and their staff in a payroll bureau or finance department.
 category: Payroll Services
 license: MIT
 version: 1.0

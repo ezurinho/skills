@@ -1,8 +1,6 @@
 ---
 name: oil-gas-operations-case-conference-notes
-description: |
-  Prepare for, contribute to and record case conferences and multi-professional meetings.
-  TRIGGERS - Use when a petroleum operations engineer needs a case conference & meeting notes for energy companies and regulators in offshore platforms and onshore terminals.
+description: Prepare for, contribute to and record case conferences and multi-professional meetings. TRIGGERS - Use when a petroleum operations engineer needs a case conference & meeting notes for energy companies and regulators in offshore platforms and onshore terminals.
 category: Oil & Gas Operations
 license: MIT
 version: 1.0

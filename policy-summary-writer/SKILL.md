@@ -1,8 +1,6 @@
 ---
 name: policy-summary-writer
-description: |
-  Write policy summary documents for client understanding.
-  TRIGGERS - Use when user needs help with policy-summary-writer related tasks.
+description: Write policy summary documents for client understanding. TRIGGERS - Use when user needs help with policy-summary-writer related tasks.
 category: Insurance
 version: 1.0
 ---

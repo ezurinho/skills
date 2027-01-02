@@ -1,5 +1,5 @@
 ---
-name: "pacer-ecf"
+name: pacer-cmecf-guide-elijah-stone
 description: "Explains PACER and CM/ECF, the federal courts' records and e-filing systems: account types, fees and caps, multifactor authentication, case-number formats, docket reports, filing redaction rules, court lookup data and the PACER API. Use for any question about federal e-filing, PACER fees or accounts, or finding a federal court's CM/ECF site. Does not cover state e-filing systems such as eFileTexas."
 license: "cc-by-4.0"
 metadata:

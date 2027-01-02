@@ -1,16 +1,11 @@
 ---
 name: obsidian-deploy-integration
-description: 'Publish Obsidian plugins to the community plugin directory.
+description: "'Publish Obsidian plugins to the community plugin directory. Use when releasing your first plugin, updating existing plugins, or managing the community plugin submission process. Trigger with phrases like \"publish obsidian plugin\", \"obsidian community plugins\", \"submit obsidian plugin\", \"obsidian plugin directory\". '"
 
-  Use when releasing your first plugin, updating existing plugins,
 
-  or managing the community plugin submission process.
 
-  Trigger with phrases like "publish obsidian plugin", "obsidian community plugins",
 
-  "submit obsidian plugin", "obsidian plugin directory".
 
-  '
 allowed-tools: Read, Write, Edit, Bash(git:*), Bash(gh:*)
 version: 1.17.0
 license: MIT

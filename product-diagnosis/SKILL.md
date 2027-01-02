@@ -1,12 +1,6 @@
 ---
 name: product-diagnosis
-description: >
-  Diagnoses product health by cross-referencing Amplitude analytics (dashboards, charts,
-  funnels, feedback, AI agent analytics), optionally Datadog (errors, latency, stack traces),
-  and optionally Slack (qualitative feedback, bug reports, feature requests).
-  Identifies what's broken, what's working, and what to do about it — with root causes, not just symptoms.
-  Use when asked to "diagnose my product", "what's going on", "product health check",
-  "what's broken", "where are users struggling", "give me a product diagnosis", or "what should I focus on".
+description: Diagnoses product health by cross-referencing Amplitude analytics (dashboards, charts, funnels, feedback, AI agent analytics), optionally Datadog (errors, latency, stack traces), and optionally Slack (qualitative feedback, bug reports, feature requests). Identifies what's broken, what's working, and what to do about it — with root causes, not just symptoms. Use when asked to "diagnose my product", "what's going on", "product health check", "what's broken", "where are users struggling", "give me a product diagnosis", or "what should I focus on".
 ---
 
 # Product Diagnosis

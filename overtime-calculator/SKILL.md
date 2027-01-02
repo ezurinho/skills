@@ -1,5 +1,5 @@
 ---
-name: HR-050-overtime-calculator
+name: overtime-calculator
 description: "Generated Transformative skill for Human Resources. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

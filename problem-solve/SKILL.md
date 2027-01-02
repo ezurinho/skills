@@ -1,13 +1,6 @@
 ---
-name: problem-solver
-description: >
-  Use this skill whenever the user presents a complex problem, challenge, or decision that
-  needs structured thinking. Trigger on: "help me solve", "I have a problem", "how do I fix",
-  "I'm stuck on", "figure this out", "think through this with me", "what should I do about",
-  "break this down", "analyze this situation", "help me decide", "complex issue", "root cause",
-  "what's going wrong", or any situation where jumping straight to an answer would skip
-  important reasoning. Works for technical, business, strategic, personal, and creative problems.
-  Always follow all 7 steps — never skip steps, even if the answer seems obvious.
+name: problem-solve
+description: "Use this skill whenever the user presents a complex problem, challenge, or decision that needs structured thinking. Trigger on: \"help me solve\", \"I have a problem\", \"how do I fix\", \"I'm stuck on\", \"figure this out\", \"think through this with me\", \"what should I do about\", \"break this down\", \"analyze this situation\", \"help me decide\", \"complex issue\", \"root cause\", \"what's going wrong\", or any situation where jumping straight to an answer would skip important reasoning. Works for technical, business, strategic, personal, and creative problems. Always follow all 7 steps — never skip steps, even if the answer seems obvious."
 ---
 
 # Problem Solver — 7-Step Structured Framework

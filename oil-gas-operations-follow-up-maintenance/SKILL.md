@@ -1,8 +1,6 @@
 ---
 name: oil-gas-operations-follow-up-maintenance
-description: |
-  Plan follow-up and maintenance so gains for energy companies and regulators are checked and sustained.
-  TRIGGERS - Use when a petroleum operations engineer needs a follow-up & maintenance schedule for energy companies and regulators in offshore platforms and onshore terminals.
+description: Plan follow-up and maintenance so gains for energy companies and regulators are checked and sustained. TRIGGERS - Use when a petroleum operations engineer needs a follow-up & maintenance schedule for energy companies and regulators in offshore platforms and onshore terminals.
 category: Oil & Gas Operations
 license: MIT
 version: 1.0

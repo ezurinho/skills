@@ -1,8 +1,6 @@
 ---
 name: patent-application-guide
-description: |
-  Guide patent application preparation for biotech.
-  TRIGGERS - Use when user needs help with patent-application-guide related tasks.
+description: Guide patent application preparation for biotech. TRIGGERS - Use when user needs help with patent-application-guide related tasks.
 category: Biotech
 version: 1.0
 ---

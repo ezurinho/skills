@@ -1,8 +1,6 @@
 ---
 name: port-operations-new-client-onboarding
-description: |
-  Onboard shipping lines, hauliers and cargo owners smoothly into a port operations manager's service in ports and container terminals.
-  TRIGGERS - Use when a port operations manager needs a new client onboarding pack for shipping lines, hauliers and cargo owners in ports and container terminals.
+description: Onboard shipping lines, hauliers and cargo owners smoothly into a port operations manager's service in ports and container terminals. TRIGGERS - Use when a port operations manager needs a new client onboarding pack for shipping lines, hauliers and cargo owners in ports and container terminals.
 category: Port Operations
 license: MIT
 version: 1.0

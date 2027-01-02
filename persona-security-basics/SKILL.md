@@ -1,7 +1,6 @@
 ---
 name: persona-security-basics
-description: >-
-  Harden Persona API keys, identity data, inquiry sessions, webhook verification, and destructive redaction. Use when conducting a security review. Trigger with: "secure Persona integration", "Persona PII controls", "audit Persona webhook security".
+description: "Harden Persona API keys, identity data, inquiry sessions, webhook verification, and destructive redaction. Use when conducting a security review. Trigger with: \"secure Persona integration\", \"Persona PII controls\", \"audit Persona webhook security\"."
 allowed-tools: Read, Grep, Write, Edit
 version: 2.0.0
 argument-hint: '[service-and-environment]'

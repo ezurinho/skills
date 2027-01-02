@@ -1,8 +1,6 @@
 ---
 name: pet-food-formulation
-description: |
-  Guide pet food formulation with regulations.
-  TRIGGERS - Use when user needs help with pet-food-formulation related tasks.
+description: Guide pet food formulation with regulations. TRIGGERS - Use when user needs help with pet-food-formulation related tasks.
 category: Pet Industry
 version: 1.0
 ---

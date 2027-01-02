@@ -1,8 +1,6 @@
 ---
 name: payroll-services-service-plan
-description: |
-  Design a realistic, measurable service plan for employers and their staff as a payroll specialist.
-  TRIGGERS - Use when a payroll specialist needs a service plan design for employers and their staff in a payroll bureau or finance department.
+description: Design a realistic, measurable service plan for employers and their staff as a payroll specialist. TRIGGERS - Use when a payroll specialist needs a service plan design for employers and their staff in a payroll bureau or finance department.
 category: Payroll Services
 license: MIT
 version: 1.0

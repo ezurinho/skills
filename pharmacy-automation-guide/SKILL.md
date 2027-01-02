@@ -1,8 +1,6 @@
 ---
 name: pharmacy-automation-guide
-description: |
-  Guide pharmacy automation implementation.
-  TRIGGERS - Use when user needs help with pharmacy-automation-guide related tasks.
+description: Guide pharmacy automation implementation. TRIGGERS - Use when user needs help with pharmacy-automation-guide related tasks.
 category: Pharmacy
 version: 1.0
 ---

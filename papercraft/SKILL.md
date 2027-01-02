@@ -1,13 +1,6 @@
 ---
 name: papercraft
-description: >-
-  Builds games, interactive scenes, web pages, animations and videos (any format: 16:9, a vertical 9:16 Reel, square,
-  4K) in a handcrafted pop-up book papercraft style, for any subject (a Mars base, a reef city, a village): printed
-  cardstock pieces with thin cut edges that fold up on hinges from a printed ground, soft layered shadows coloured by
-  the world, a tilt-shift macro lens, calm hinge motion and soft paper sounds, built in the browser with three.js or
-  Canvas/SVG/CSS and no image generation needed. Use when something should look, move or sound like paper or card
-  (pop-up, papercraft, paper diorama, cut-out, made of paper, handmade, storybook). Not for real folding instructions,
-  printable craft patterns, or paper as in documents.
+description: "Builds games, interactive scenes, web pages, animations and videos (any format: 16:9, a vertical 9:16 Reel, square, 4K) in a handcrafted pop-up book papercraft style, for any subject (a Mars base, a reef city, a village): printed cardstock pieces with thin cut edges that fold up on hinges from a printed ground, soft layered shadows coloured by the world, a tilt-shift macro lens, calm hinge motion and soft paper sounds, built in the browser with three.js or Canvas/SVG/CSS and no image generation needed. Use when something should look, move or sound like paper or card (pop-up, papercraft, paper diorama, cut-out, made of paper, handmade, storybook). Not for real folding instructions, printable craft patterns, or paper as in documents."
 license: MIT
 compatibility: Templates and kit run in any modern browser (three.js r187 via CDN). Scripts need Python 3 with numpy and Pillow; capture.py also needs Playwright with Chrome, and ffmpeg for video. Image generation is optional, used only when the user asks.
 metadata:

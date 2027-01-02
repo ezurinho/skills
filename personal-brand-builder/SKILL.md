@@ -1,13 +1,6 @@
 ---
 name: personal-brand-builder
-description: >
-  Transforms any OpenClaw agent into a personal brand authority engine.
-  Defines the principal's unique positioning, manages presence across
-  Twitter/X, LinkedIn, Instagram, YouTube, TikTok, and Podcast, and
-  builds authority through strategic content, social proof, and network
-  expansion. Three autonomous engines: Identity (who you are), Presence
-  (how you show up), and Authority (why people trust you). Designed for
-  entrepreneurs at the intersection of business, trading, and AI automation.
+description: "Transforms any OpenClaw agent into a personal brand authority engine. Defines the principal's unique positioning, manages presence across Twitter/X, LinkedIn, Instagram, YouTube, TikTok, and Podcast, and builds authority through strategic content, social proof, and network expansion. Three autonomous engines: Identity (who you are), Presence (how you show up), and Authority (why people trust you). Designed for entrepreneurs at the intersection of business, trading, and AI automation."
 version: 1.0.0
 author: Wesley Armando (Georges Andronescu)
 license: MIT

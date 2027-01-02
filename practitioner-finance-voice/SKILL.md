@@ -1,17 +1,6 @@
 ---
 name: practitioner-finance-voice
-description: >
-  Rewrite academic finance/economics prose into — or draft new sections in — the voice of top
-  practitioner journals: Financial Analysts Journal (FAJ), Journal of Portfolio Management (JPM),
-  Journal of Investing, Journal of Wealth Management, and Journal of Fixed Income. Built from a
-  close reading of 7 Journal of Portfolio Management papers by the AQR orbit (Asness, Frazzini,
-  Israel, Moskowitz, Pedersen, Ilmanen, et al.). USE THIS SKILL whenever the user is writing or
-  revising for a practitioner outlet (FAJ / JPM / JOI / JWM / JFI); converting a Journal-of-Finance-
-  style academic draft into practitioner voice; drafting a practitioner-facing abstract, intro,
-  results, or conclusion; or asks to "make this FAJ-style," "rewrite for the Journal of Portfolio
-  Management," "practitioner tone," "less academic," or "sound like an AQR / Research Affiliates
-  piece." Do NOT use for academic journals (JF/RFS/JFE/QJE — use econ-write / paper-taste) or for
-  generic de-AI polishing (use humanizer / no-ai-slop).
+description: "Rewrite academic finance/economics prose into — or draft new sections in — the voice of top practitioner journals: Financial Analysts Journal (FAJ), Journal of Portfolio Management (JPM), Journal of Investing, Journal of Wealth Management, and Journal of Fixed Income. Built from a close reading of 7 Journal of Portfolio Management papers by the AQR orbit (Asness, Frazzini, Israel, Moskowitz, Pedersen, Ilmanen, et al.). USE THIS SKILL whenever the user is writing or revising for a practitioner outlet (FAJ / JPM / JOI / JWM / JFI); converting a Journal-of-Finance- style academic draft into practitioner voice; drafting a practitioner-facing abstract, intro, results, or conclusion; or asks to \"make this FAJ-style,\" \"rewrite for the Journal of Portfolio Management,\" \"practitioner tone,\" \"less academic,\" or \"sound like an AQR / Research Affiliates piece.\" Do NOT use for academic journals (JF/RFS/JFE/QJE — use econ-write / paper-taste) or for generic de-AI polishing (use humanizer / no-ai-slop)."
 argument-hint: "<task> e.g. 'rewrite this intro in FAJ/JPM style' or 'draft a practitioner-voice conclusion for my value paper' or 'convert this JF-style results section for FAJ'"
 user-invocable: true
 ---

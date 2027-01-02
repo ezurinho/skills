@@ -1,8 +1,6 @@
 ---
 name: paediatrics-intake-assessment
-description: |
-  Run a structured intake and initial assessment for infants, children and adolescents and their parents in a children's hospital ward and paediatric clinic.
-  TRIGGERS - Use when a paediatrician needs a intake & initial assessment for infants, children and adolescents and their parents in a children's hospital ward and paediatric clinic.
+description: Run a structured intake and initial assessment for infants, children and adolescents and their parents in a children's hospital ward and paediatric clinic. TRIGGERS - Use when a paediatrician needs a intake & initial assessment for infants, children and adolescents and their parents in a children's hospital ward and paediatric clinic.
 category: Paediatrics
 license: MIT
 version: 1.0

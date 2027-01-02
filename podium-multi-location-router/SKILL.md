@@ -1,14 +1,6 @@
 ---
 name: podium-multi-location-router
-description: Route Podium API calls across multiple physical locations with strict
-  per-location credential isolation, pre-flight location-ID verification, an
-  immutable audit trail of every write, idempotent bulk onboarding, and
-  per-location rate-limit budgets that cannot starve each other. Use when running
-  Podium for more than one physical store (an agency operator managing 50+
-  accounts, a multi-store SMB with 2+ locations, or a compliance team that needs
-  to prove which location received which write). Trigger with "podium
-  multi-location", "podium location router", "podium per-location", "podium
-  location audit", "podium bulk onboarding", "podium location_uid verification".
+description: Route Podium API calls across multiple physical locations with strict per-location credential isolation, pre-flight location-ID verification, an immutable audit trail of every write, idempotent bulk onboarding, and per-location rate-limit budgets that cannot starve each other. Use when running Podium for more than one physical store (an agency operator managing 50+ accounts, a multi-store SMB with 2+ locations, or a compliance team that needs to prove which location received which write). Trigger with "podium multi-location", "podium location router", "podium per-location", "podium location audit", "podium bulk onboarding", "podium location_uid verification".
 allowed-tools: Read, Write, Edit, Bash(curl:*), Bash(jq:*), Bash(python3:*), Bash(sqlite3:*), Grep
 version: 2.12.0
 license: MIT

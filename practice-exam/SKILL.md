@@ -1,12 +1,6 @@
 ---
 name: practice-exam
-description: >
-  Generate a practice exam for a subject as a typeset PDF (LaTeX), with questions drawn
-  from a personal wiki and, optionally, the format of one or more example exam PDFs the
-  user supplies. Produces a question paper and an answer-key PDF. Use when the user
-  wants to "make a practice exam", "generate a mock exam", "create exam questions as a
-  PDF", "build a sample exam from the wiki", or "produce a LaTeX exam with an answer
-  key".
+description: Generate a practice exam for a subject as a typeset PDF (LaTeX), with questions drawn from a personal wiki and, optionally, the format of one or more example exam PDFs the user supplies. Produces a question paper and an answer-key PDF. Use when the user wants to "make a practice exam", "generate a mock exam", "create exam questions as a PDF", "build a sample exam from the wiki", or "produce a LaTeX exam with an answer key".
 ---
 
 # Practice Exam Generator

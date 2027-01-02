@@ -1,7 +1,6 @@
 ---
 name: parallel-debug-orchestrator
-description: |
-  Orchestrate parallel debugging agents with root-cause tracing for multi-failure scenarios
+description: Orchestrate parallel debugging agents with root-cause tracing for multi-failure scenarios
 version: "1.0.0"
 category: Debugging
 tags:

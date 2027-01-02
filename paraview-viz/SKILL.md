@@ -1,10 +1,6 @@
 ---
-name: paraview
-description: >
-  ParaView scientific visualization for volume data and meshes. Use this skill when Claude needs to:
-  (1) Visualize 3D volume data (CT, MRI, scientific simulations), (2) Create isosurfaces, slices, volume renderings,
-  (3) Visualize vector fields with streamlines/glyphs, (4) Generate publication-quality screenshots,
-  (5) Work with VTK, EXODUS, RAW, or other scientific data formats
+name: paraview-viz
+description: "ParaView scientific visualization for volume data and meshes. Use this skill when Claude needs to: (1) Visualize 3D volume data (CT, MRI, scientific simulations), (2) Create isosurfaces, slices, volume renderings, (3) Visualize vector fields with streamlines/glyphs, (4) Generate publication-quality screenshots, (5) Work with VTK, EXODUS, RAW, or other scientific data formats"
 ---
 
 # ParaView Scientific Visualization

@@ -1,5 +1,5 @@
 ---
-name: HEA-048-patient-safety-analyzer
+name: patient-safety-analyzer
 description: "Generated Agentic skill for Healthcare. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

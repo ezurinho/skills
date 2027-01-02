@@ -1,8 +1,6 @@
 ---
 name: pharmacy-technician-practice-troubleshooting-guide
-description: |
-  Diagnose and resolve common problems a pharmacy technician meets in a community pharmacy.
-  TRIGGERS - Use when a pharmacy technician needs a troubleshooting & problem solving for patients and customers collecting medicines and advice in a community pharmacy.
+description: Diagnose and resolve common problems a pharmacy technician meets in a community pharmacy. TRIGGERS - Use when a pharmacy technician needs a troubleshooting & problem solving for patients and customers collecting medicines and advice in a community pharmacy.
 category: Pharmacy Practice
 license: MIT
 version: 1.0

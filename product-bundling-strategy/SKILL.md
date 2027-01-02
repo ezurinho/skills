@@ -1,8 +1,6 @@
 ---
 name: product-bundling-strategy
-description: |
-  Design product bundling strategies.
-  TRIGGERS - Use when user needs help with product-bundling-strategy related tasks.
+description: Design product bundling strategies. TRIGGERS - Use when user needs help with product-bundling-strategy related tasks.
 category: Ecommerce
 version: 1.0
 ---

@@ -1,8 +1,6 @@
 ---
 name: pet-content-strategy
-description: |
-  Create pet content strategies for social media.
-  TRIGGERS - Use when user needs help with pet-content-strategy related tasks.
+description: Create pet content strategies for social media. TRIGGERS - Use when user needs help with pet-content-strategy related tasks.
 category: Pet Industry
 version: 1.0
 ---

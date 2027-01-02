@@ -1,11 +1,6 @@
 ---
 name: procedural-sfx
-description: >
-  Pure-code procedural game sound effect (SFX) synthesis engine and .sfx DSL
-  for Ebitengine. Compiles 4-byte aligned 16-bit 44.1 kHz stereo PCM cues in
-  memory with PolyBLEP anti-aliasing, 18 archetype presets, duty and SVF filter
-  sweeps, Galois LFSR chiptune noise, 2-operator FM, soft-clipping, boundary
-  micro-fades, and acoustic QA validation.
+description: Pure-code procedural game sound effect (SFX) synthesis engine and .sfx DSL for Ebitengine. Compiles 4-byte aligned 16-bit 44.1 kHz stereo PCM cues in memory with PolyBLEP anti-aliasing, 18 archetype presets, duty and SVF filter sweeps, Galois LFSR chiptune noise, 2-operator FM, soft-clipping, boundary micro-fades, and acoustic QA validation.
 license: Apache-2.0
 metadata:
   category: game-dev

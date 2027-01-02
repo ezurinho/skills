@@ -1,8 +1,6 @@
 ---
 name: port-operations-session-delivery
-description: |
-  Prepare for and deliver a professional session or appointment for shipping lines, hauliers and cargo owners in ports and container terminals.
-  TRIGGERS - Use when a port operations manager needs a session delivery guide for shipping lines, hauliers and cargo owners in ports and container terminals.
+description: Prepare for and deliver a professional session or appointment for shipping lines, hauliers and cargo owners in ports and container terminals. TRIGGERS - Use when a port operations manager needs a session delivery guide for shipping lines, hauliers and cargo owners in ports and container terminals.
 category: Port Operations
 license: MIT
 version: 1.0

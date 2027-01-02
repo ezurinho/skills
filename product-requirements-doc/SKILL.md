@@ -1,8 +1,6 @@
 ---
 name: product-requirements-doc
-description: |
-  Write product requirements documents.
-  TRIGGERS - Use when user needs help with product-requirements-doc related tasks.
+description: Write product requirements documents. TRIGGERS - Use when user needs help with product-requirements-doc related tasks.
 category: Content Creation
 version: 1.0
 ---

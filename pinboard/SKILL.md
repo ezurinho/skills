@@ -1,14 +1,6 @@
 ---
 name: pinboard
-description: >
-  Digital pinboard for quick project notes, reminders, and ideas. Use this
-  skill when the user wants to jot down a note, reminder, to-do, paper to
-  read, idea, or data issue — including phrases like "pin this", "note to
-  self", "remind me to", "add to pinboard", "I need to remember to",
-  "check out this paper", "look into this later", "jot this down",
-  "don't let me forget", or any quick note the user wants saved for later.
-  Also use when the user says "show my pinboard", "what's on my pinboard",
-  "mark X as done", or "clear my pinboard."
+description: Digital pinboard for quick project notes, reminders, and ideas. Use this skill when the user wants to jot down a note, reminder, to-do, paper to read, idea, or data issue — including phrases like "pin this", "note to self", "remind me to", "add to pinboard", "I need to remember to", "check out this paper", "look into this later", "jot this down", "don't let me forget", or any quick note the user wants saved for later. Also use when the user says "show my pinboard", "what's on my pinboard", "mark X as done", or "clear my pinboard."
 ---
 
 # Pinboard: Quick Project Notes

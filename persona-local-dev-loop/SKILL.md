@@ -1,7 +1,6 @@
 ---
 name: persona-local-dev-loop
-description: >-
-  Run a deterministic local Persona sandbox loop with synthetic inquiries, raw webhook fixtures, and replay checks. Use when developing without production PII. Trigger with: "develop Persona locally", "test Persona webhook", "mock Persona flow".
+description: "Run a deterministic local Persona sandbox loop with synthetic inquiries, raw webhook fixtures, and replay checks. Use when developing without production PII. Trigger with: \"develop Persona locally\", \"test Persona webhook\", \"mock Persona flow\"."
 allowed-tools: Read, Grep, Write, Edit
 version: 2.0.0
 argument-hint: '[fixture-scenario]'

@@ -1,8 +1,6 @@
 ---
 name: port-operations-metrics-review
-description: |
-  Track, interpret and act on the outcome metrics that matter for a port operations manager.
-  TRIGGERS - Use when a port operations manager needs a metrics & outcomes review for shipping lines, hauliers and cargo owners in ports and container terminals.
+description: Track, interpret and act on the outcome metrics that matter for a port operations manager. TRIGGERS - Use when a port operations manager needs a metrics & outcomes review for shipping lines, hauliers and cargo owners in ports and container terminals.
 category: Port Operations
 license: MIT
 version: 1.0

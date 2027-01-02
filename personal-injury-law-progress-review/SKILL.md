@@ -1,8 +1,6 @@
 ---
 name: personal-injury-law-progress-review
-description: |
-  Review progress for clients injured in accidents or through negligence against their plan and adjust it with evidence.
-  TRIGGERS - Use when a personal injury solicitor needs a progress review & adjustment for clients injured in accidents or through negligence in a law firm.
+description: Review progress for clients injured in accidents or through negligence against their plan and adjust it with evidence. TRIGGERS - Use when a personal injury solicitor needs a progress review & adjustment for clients injured in accidents or through negligence in a law firm.
 category: Personal Injury Law
 license: MIT
 version: 1.0

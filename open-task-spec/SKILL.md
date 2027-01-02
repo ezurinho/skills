@@ -1,14 +1,6 @@
 ---
 name: open-task-spec
-description: >
-  Interview the user and write a specification for one coding task — a GitHub or
-  GitLab issue URL or number, or a described change — so exact that the agent who
-  builds it has nothing left to guess. Use when the user wants a task specced,
-  scoped, clarified, or "interviewed" before anyone implements it, or asks for a
-  spec, SPEC.md, requirements, or acceptance criteria for a change. Reads the code
-  first, asks only questions whose answers change observable behaviour, tags every
-  line with who decided it, has a fresh reader hunt for remaining guesses, and stops
-  at an approved spec file. Writes no code.
+description: Interview the user and write a specification for one coding task — a GitHub or GitLab issue URL or number, or a described change — so exact that the agent who builds it has nothing left to guess. Use when the user wants a task specced, scoped, clarified, or "interviewed" before anyone implements it, or asks for a spec, SPEC.md, requirements, or acceptance criteria for a change. Reads the code first, asks only questions whose answers change observable behaviour, tags every line with who decided it, has a fresh reader hunt for remaining guesses, and stops at an approved spec file. Writes no code.
 license: Apache-2.0
 compatibility: >
   Requires git and a code repository. gh or glab only to read an issue; free text

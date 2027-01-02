@@ -1,9 +1,6 @@
 ---
 name: oraclecloud-local-dev-loop
-description: >-
-  Build a local Oracle Cloud workflow with CLI profiles, shell aliases and a Python helper to manage
-  instances and buckets and check access. Use when replacing slow OCI Console work with commands.
-  Trigger with "oci cli setup", "oci shell aliases", "avoid oci console".
+description: Build a local Oracle Cloud workflow with CLI profiles, shell aliases and a Python helper to manage instances and buckets and check access. Use when replacing slow OCI Console work with commands. Trigger with "oci cli setup", "oci shell aliases", "avoid oci console".
 allowed-tools: Read, Write, Edit, Bash(pip:*), Bash(oci:*), Grep
 version: 1.9.0
 license: MIT

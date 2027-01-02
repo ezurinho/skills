@@ -1,8 +1,6 @@
 ---
 name: ophthalmology-risk-assessment
-description: |
-  Identify, score and control the risks in work for patients with eye conditions and vision problems in an eye hospital clinic and theatre.
-  TRIGGERS - Use when a ophthalmologist needs a risk assessment for patients with eye conditions and vision problems in an eye hospital clinic and theatre.
+description: Identify, score and control the risks in work for patients with eye conditions and vision problems in an eye hospital clinic and theatre. TRIGGERS - Use when a ophthalmologist needs a risk assessment for patients with eye conditions and vision problems in an eye hospital clinic and theatre.
 category: Ophthalmology
 license: MIT
 version: 1.0

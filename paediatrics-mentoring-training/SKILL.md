@@ -1,8 +1,6 @@
 ---
 name: paediatrics-mentoring-training
-description: |
-  Train and mentor junior colleagues toward competent, safe paediatrician practice.
-  TRIGGERS - Use when a paediatrician needs a mentoring & training junior staff for infants, children and adolescents and their parents in a children's hospital ward and paediatric clinic.
+description: Train and mentor junior colleagues toward competent, safe paediatrician practice. TRIGGERS - Use when a paediatrician needs a mentoring & training junior staff for infants, children and adolescents and their parents in a children's hospital ward and paediatric clinic.
 category: Paediatrics
 license: MIT
 version: 1.0

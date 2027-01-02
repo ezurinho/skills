@@ -1,8 +1,6 @@
 ---
 name: payroll-services-ethics-standards
-description: |
-  Apply the ethical codes and professional standards that govern a payroll specialist.
-  TRIGGERS - Use when a payroll specialist needs a ethics & professional standards for employers and their staff in a payroll bureau or finance department.
+description: Apply the ethical codes and professional standards that govern a payroll specialist. TRIGGERS - Use when a payroll specialist needs a ethics & professional standards for employers and their staff in a payroll bureau or finance department.
 category: Payroll Services
 license: MIT
 version: 1.0

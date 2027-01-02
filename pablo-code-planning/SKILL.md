@@ -1,7 +1,6 @@
 ---
 name: pablo-code-planning
-description: >-
-  Plans a code change before it is written: reuse, abstractions, decisions, public API, test plan and verifiable steps. Use for "plan this change", "design the API" or "before we code". Takes the goal from the dispatch task (or a goal.md path it names); if vague, plans on a stated assumption and flags the plan provisional. [NEVER] edit code. [DO NOT] use for simplification (pablo-code-simplify), test-only plans (pablo-tdd) or non-code plans.
+description: "Plans a code change before it is written: reuse, abstractions, decisions, public API, test plan and verifiable steps. Use for \"plan this change\", \"design the API\" or \"before we code\". Takes the goal from the dispatch task (or a goal.md path it names); if vague, plans on a stated assumption and flags the plan provisional. [NEVER] edit code. [DO NOT] use for simplification (pablo-code-simplify), test-only plans (pablo-tdd) or non-code plans."
 ---
 
 # Code Planning

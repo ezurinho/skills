@@ -1,8 +1,6 @@
 ---
 name: paediatrics-cost-estimate-quotes
-description: |
-  Build transparent, defensible cost estimates and quotes as a paediatrician.
-  TRIGGERS - Use when a paediatrician needs a cost estimates & quotes for infants, children and adolescents and their parents in a children's hospital ward and paediatric clinic.
+description: Build transparent, defensible cost estimates and quotes as a paediatrician. TRIGGERS - Use when a paediatrician needs a cost estimates & quotes for infants, children and adolescents and their parents in a children's hospital ward and paediatric clinic.
 category: Paediatrics
 license: MIT
 version: 1.0

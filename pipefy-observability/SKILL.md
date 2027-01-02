@@ -1,9 +1,6 @@
 ---
 name: pipefy-observability
-description: >
-  Use this skill when the user wants to check AI agent logs, automation
-  execution logs, org-level usage stats, AI credit consumption, or export
-  automation job history.
+description: Use this skill when the user wants to check AI agent logs, automation execution logs, org-level usage stats, AI credit consumption, or export automation job history.
 tags: [pipefy, observability, logs, usage, credits, exports]
 ---
 

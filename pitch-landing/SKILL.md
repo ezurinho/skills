@@ -1,9 +1,6 @@
 ---
 name: pitch-landing
-description: |
-  Use when asked to structure a landing page for positioning, plan a
-  conversion-optimized page layout, or design a launch page. Examples: "landing
-  page for product launch", "conversion-optimized layout for SaaS"
+description: "Use when asked to structure a landing page for positioning, plan a conversion-optimized page layout, or design a launch page. Examples: \"landing page for product launch\", \"conversion-optimized layout for SaaS\""
 allowed-tools: Read, Bash, Glob, Grep
 version: 0.6.6
 author: tonone-ai <hello@tonone.ai>

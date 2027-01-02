@@ -1,7 +1,6 @@
 ---
 name: pablo-code-philosophy
-description: >-
-  Pablo's rules for writing code: YAGNI, then KISS, then DRY, then SOLID, plus FP, GoF and small surgical changes. Use when writing, editing or refactoring code, or when another skill loads or cites it as its principle source (pablo-code-planning, pablo-code-simplify, code reviews). [DO NOT] trigger on its own for prose, docs, planning (pablo-code-planning), test design (pablo-tdd), "simplify this" or "clean this up" requests that ask for a plan rather than the edit (pablo-code-simplify), or vague requests (pablo-goal-discovery).
+description: "Pablo's rules for writing code: YAGNI, then KISS, then DRY, then SOLID, plus FP, GoF and small surgical changes. Use when writing, editing or refactoring code, or when another skill loads or cites it as its principle source (pablo-code-planning, pablo-code-simplify, code reviews). [DO NOT] trigger on its own for prose, docs, planning (pablo-code-planning), test design (pablo-tdd), \"simplify this\" or \"clean this up\" requests that ask for a plan rather than the edit (pablo-code-simplify), or vague requests (pablo-goal-discovery)."
 ---
 
 # Code Philosophy

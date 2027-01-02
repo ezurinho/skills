@@ -1,8 +1,6 @@
 ---
 name: partner-track-design
-description: |
-  Design partner track paths.
-  TRIGGERS - Use when user needs help with partner-track-design related tasks.
+description: Design partner track paths. TRIGGERS - Use when user needs help with partner-track-design related tasks.
 category: Professional Services
 version: 1.0
 ---

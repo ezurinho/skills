@@ -1,8 +1,6 @@
 ---
 name: pastry-baking-intake-assessment
-description: |
-  Run a structured intake and initial assessment for cafe and restaurant customers, retailers in bakeries and patisserie kitchens.
-  TRIGGERS - Use when a pastry chef and baker needs a intake & initial assessment for cafe and restaurant customers, retailers in bakeries and patisserie kitchens.
+description: Run a structured intake and initial assessment for cafe and restaurant customers, retailers in bakeries and patisserie kitchens. TRIGGERS - Use when a pastry chef and baker needs a intake & initial assessment for cafe and restaurant customers, retailers in bakeries and patisserie kitchens.
 category: Pastry & Baking
 license: MIT
 version: 1.0

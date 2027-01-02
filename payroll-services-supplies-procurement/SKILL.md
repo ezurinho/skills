@@ -1,8 +1,6 @@
 ---
 name: payroll-services-supplies-procurement
-description: |
-  Specify, source and manage the supplies and materials used in a payroll bureau or finance department.
-  TRIGGERS - Use when a payroll specialist needs a supplies & procurement for employers and their staff in a payroll bureau or finance department.
+description: Specify, source and manage the supplies and materials used in a payroll bureau or finance department. TRIGGERS - Use when a payroll specialist needs a supplies & procurement for employers and their staff in a payroll bureau or finance department.
 category: Payroll Services
 license: MIT
 version: 1.0

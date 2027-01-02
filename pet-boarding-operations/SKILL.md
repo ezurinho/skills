@@ -1,8 +1,6 @@
 ---
 name: pet-boarding-operations
-description: |
-  Design pet boarding facility operations.
-  TRIGGERS - Use when user needs help with pet-boarding-operations related tasks.
+description: Design pet boarding facility operations. TRIGGERS - Use when user needs help with pet-boarding-operations related tasks.
 category: Pet Industry
 version: 1.0
 ---

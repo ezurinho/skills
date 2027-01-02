@@ -1,8 +1,6 @@
 ---
 name: painting-decorating-metrics-review
-description: |
-  Track, interpret and act on the outcome metrics that matter for a painter and decorator.
-  TRIGGERS - Use when a painter and decorator needs a metrics & outcomes review for homeowners, landlords and commercial clients in homes, offices and building sites.
+description: Track, interpret and act on the outcome metrics that matter for a painter and decorator. TRIGGERS - Use when a painter and decorator needs a metrics & outcomes review for homeowners, landlords and commercial clients in homes, offices and building sites.
 category: Painting & Decorating
 license: MIT
 version: 1.0

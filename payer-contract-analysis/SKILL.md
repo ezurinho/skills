@@ -1,8 +1,6 @@
 ---
 name: payer-contract-analysis
-description: |
-  Analyze payer contracts with optimization.
-  TRIGGERS - Use when user needs help with payer-contract-analysis related tasks.
+description: Analyze payer contracts with optimization. TRIGGERS - Use when user needs help with payer-contract-analysis related tasks.
 category: Healthcare
 version: 1.0
 ---

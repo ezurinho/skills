@@ -1,8 +1,6 @@
 ---
 name: palliative-care-troubleshooting-guide
-description: |
-  Diagnose and resolve common problems a palliative care nurse and doctor meets in hospices, hospitals and homes.
-  TRIGGERS - Use when a palliative care nurse and doctor needs a troubleshooting & problem solving for people with life-limiting illness and their families in hospices, hospitals and homes.
+description: Diagnose and resolve common problems a palliative care nurse and doctor meets in hospices, hospitals and homes. TRIGGERS - Use when a palliative care nurse and doctor needs a troubleshooting & problem solving for people with life-limiting illness and their families in hospices, hospitals and homes.
 category: Palliative Care
 license: MIT
 version: 1.0

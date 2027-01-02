@@ -1,16 +1,11 @@
 ---
 name: obsidian-data-handling
-description: 'Implement vault data backup, sync, and recovery strategies.
+description: "'Implement vault data backup, sync, and recovery strategies. Use when building backup features, implementing data export, or handling vault synchronization in your plugin. Trigger with phrases like \"obsidian backup\", \"obsidian sync\", \"obsidian data export\", \"vault backup strategy\". '"
 
-  Use when building backup features, implementing data export,
 
-  or handling vault synchronization in your plugin.
 
-  Trigger with phrases like "obsidian backup", "obsidian sync",
 
-  "obsidian data export", "vault backup strategy".
 
-  '
 allowed-tools: Read, Write, Edit
 version: 1.17.0
 license: MIT

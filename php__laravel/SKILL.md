@@ -1,5 +1,5 @@
 ---
-name: "laravel"
+name: php__laravel
 description: "- Building or maintaining a Laravel 11 application"
 ---
 

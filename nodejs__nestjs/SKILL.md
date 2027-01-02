@@ -1,5 +1,5 @@
 ---
-name: "nestjs"
+name: nodejs__nestjs
 description: "NestJS modules, controllers, services, guards, interceptors, TypeORM, CQRS, microservices, Jest testing"
 ---
 

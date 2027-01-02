@@ -1,8 +1,6 @@
 ---
 name: package-update-plan
-description: |
-  Plan package updates with compatibility and testing.
-  TRIGGERS - Use when user needs help with package-update-plan related tasks.
+description: Plan package updates with compatibility and testing. TRIGGERS - Use when user needs help with package-update-plan related tasks.
 category: Development
 version: 1.0
 ---

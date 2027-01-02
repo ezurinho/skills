@@ -1,8 +1,6 @@
 ---
 name: payment-operations-handover-briefing
-description: |
-  Hand over banks, fintechs and their customers or active work to another professional without losing critical detail.
-  TRIGGERS - Use when a payments operations specialist needs a handover briefing for banks, fintechs and their customers in payment operations centres.
+description: Hand over banks, fintechs and their customers or active work to another professional without losing critical detail. TRIGGERS - Use when a payments operations specialist needs a handover briefing for banks, fintechs and their customers in payment operations centres.
 category: Payment Operations
 license: MIT
 version: 1.0

@@ -1,13 +1,6 @@
 ---
 name: pickup
-description: >
-  Use when the user wants to pick up / resume the most recent handoff in an isolated worktree —
-  finds the newest handoff doc, RESUMES the worktree/branch it documents if one exists (re-adding
-  it if parked), otherwise creates a fresh branch + worktree, then loads the handoff's context so
-  work continues where it left off. Triggers on `/pickup`, "pick up the handoff", "resume the
-  latest handoff in a worktree", "branch and continue". Distinct from `session-resume` (loads a
-  handoff in-place, never branches) and `branch` (makes a worktree, loads no handoff) — `/pickup`
-  does both, reusing an existing worktree when one is documented.
+description: Use when the user wants to pick up / resume the most recent handoff in an isolated worktree — finds the newest handoff doc, RESUMES the worktree/branch it documents if one exists (re-adding it if parked), otherwise creates a fresh branch + worktree, then loads the handoff's context so work continues where it left off. Triggers on `/pickup`, "pick up the handoff", "resume the latest handoff in a worktree", "branch and continue". Distinct from `session-resume` (loads a handoff in-place, never branches) and `branch` (makes a worktree, loads no handoff) — `/pickup` does both, reusing an existing worktree when one is documented.
 user_invocable: true
 args: "[branch-slug | date/topic filter | handoff path]"
 ---

@@ -1,5 +1,5 @@
 ---
-name: HEA-012-phi-de-identifier
+name: phi-de-identifier
 description: "Generated Analytical skill for Healthcare. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

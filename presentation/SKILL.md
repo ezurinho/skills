@@ -1,8 +1,7 @@
 ---
 id: presentation_skills_index
-name: Presentation Skills Index
-description: |
-  Skills for creating presentations, slides, and visual documentation.
+name: presentation
+description: Skills for creating presentations, slides, and visual documentation.
 tags: [presentation, slides, marp, mermaid]
 ---
 

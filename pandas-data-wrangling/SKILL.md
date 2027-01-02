@@ -1,12 +1,6 @@
 ---
 name: pandas-data-wrangling
-description: >-
-  Use when cleaning, typing, filtering, deduplicating, joining, aggregating,
-  reshaping, or time-aligning tabular data with pandas, or debugging row loss,
-  join fan-out, null handling, index alignment, schema drift, and wrangling
-  memory use. Produces explicit data contracts, reproducible transformations,
-  reject accounting, and invariant checks. Data wrangling only, not exploratory
-  analysis, modelling, feature engineering, visualisation, or orchestration.
+description: Use when cleaning, typing, filtering, deduplicating, joining, aggregating, reshaping, or time-aligning tabular data with pandas, or debugging row loss, join fan-out, null handling, index alignment, schema drift, and wrangling memory use. Produces explicit data contracts, reproducible transformations, reject accounting, and invariant checks. Data wrangling only, not exploratory analysis, modelling, feature engineering, visualisation, or orchestration.
 metadata:
   skill-author: 'Marie-Lynne Block'
   version: '1.0.0'

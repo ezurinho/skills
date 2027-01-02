@@ -1,8 +1,6 @@
 ---
 name: power-grid-operations-tools-equipment-checklist
-description: |
-  Select, check and maintain the tools and equipment a grid control engineer relies on.
-  TRIGGERS - Use when a grid control engineer needs a tools & equipment checklist for energy suppliers, generators and consumers in control rooms and substations.
+description: Select, check and maintain the tools and equipment a grid control engineer relies on. TRIGGERS - Use when a grid control engineer needs a tools & equipment checklist for energy suppliers, generators and consumers in control rooms and substations.
 category: Power Grid Operations
 license: MIT
 version: 1.0

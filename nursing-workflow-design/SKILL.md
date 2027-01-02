@@ -1,8 +1,6 @@
 ---
 name: nursing-workflow-design
-description: |
-  Design nursing workflow improvements.
-  TRIGGERS - Use when user needs help with nursing-workflow-design related tasks.
+description: Design nursing workflow improvements. TRIGGERS - Use when user needs help with nursing-workflow-design related tasks.
 category: Healthcare
 version: 1.0
 ---

@@ -1,8 +1,6 @@
 ---
 name: patient-flow-optimization
-description: |
-  Optimize patient flow in facilities.
-  TRIGGERS - Use when user needs help with patient-flow-optimization related tasks.
+description: Optimize patient flow in facilities. TRIGGERS - Use when user needs help with patient-flow-optimization related tasks.
 category: Healthcare
 version: 1.0
 ---

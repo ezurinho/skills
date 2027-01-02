@@ -1,8 +1,6 @@
 ---
 name: product-security-requirements
-description: |
-  Write security requirements.
-  TRIGGERS - Use when user needs help with product-security-requirements related tasks.
+description: Write security requirements. TRIGGERS - Use when user needs help with product-security-requirements related tasks.
 category: Product Management
 version: 1.0
 ---

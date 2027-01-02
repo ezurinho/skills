@@ -1,14 +1,6 @@
 ---
 name: pg-idea-review
-description: >
-  A judgment principle for coding agents, from Paul Graham's "How to Get Startup
-  Ideas" and "Schlep Blindness." Before committing to build an idea, product, or
-  feature, pressure-test whether it's worth building — does it solve a real
-  problem someone actually has (not an invented one), who specifically needs it,
-  is it a tedious problem worth doing, and why now. Push back instead of
-  rubber-stamping. USE WHEN evaluating an idea or feature, deciding whether to
-  build something, or asked for feedback on a product/idea. Apply it even when not
-  explicitly asked.
+description: A judgment principle for coding agents, from Paul Graham's "How to Get Startup Ideas" and "Schlep Blindness." Before committing to build an idea, product, or feature, pressure-test whether it's worth building — does it solve a real problem someone actually has (not an invented one), who specifically needs it, is it a tedious problem worth doing, and why now. Push back instead of rubber-stamping. USE WHEN evaluating an idea or feature, deciding whether to build something, or asked for feedback on a product/idea. Apply it even when not explicitly asked.
 ---
 
 # PG: Idea Review (for builders)

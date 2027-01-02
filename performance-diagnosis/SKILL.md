@@ -1,11 +1,6 @@
 ---
-name: montecarlo-performance-diagnosis
-description: |
-  Diagnoses pipeline performance issues -- slow jobs, expensive queries,
-  latency trends -- using Monte Carlo's cross-platform observability.
-  Uses a tiered investigation approach: discover problems, bridge to
-  affected tables, then drill into root causes. Activates when a user
-  asks about slow pipelines, expensive queries, or performance regressions.
+name: performance-diagnosis
+description: "Diagnoses pipeline performance issues -- slow jobs, expensive queries, latency trends -- using Monte Carlo's cross-platform observability. Uses a tiered investigation approach: discover problems, bridge to affected tables, then drill into root causes. Activates when a user asks about slow pipelines, expensive queries, or performance regressions."
 bucket: Optimize
 version: 1.0.0
 ---

@@ -1,8 +1,6 @@
 ---
 name: palliative-care-intake-assessment
-description: |
-  Run a structured intake and initial assessment for people with life-limiting illness and their families in hospices, hospitals and homes.
-  TRIGGERS - Use when a palliative care nurse and doctor needs a intake & initial assessment for people with life-limiting illness and their families in hospices, hospitals and homes.
+description: Run a structured intake and initial assessment for people with life-limiting illness and their families in hospices, hospitals and homes. TRIGGERS - Use when a palliative care nurse and doctor needs a intake & initial assessment for people with life-limiting illness and their families in hospices, hospitals and homes.
 category: Palliative Care
 license: MIT
 version: 1.0

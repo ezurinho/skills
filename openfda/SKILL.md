@@ -1,10 +1,6 @@
 ---
-name: openfda-human-drug
-description: >
-  Query FDA drug labeling data via openFDA. Use whenever the user asks about
-  drug prescribing information — indications, warnings, dosage, adverse reactions,
-  contraindications, or administration routes. Supports single or batch lookup
-  by brand/generic name or by indication/condition.
+name: openfda
+description: Query FDA drug labeling data via openFDA. Use whenever the user asks about drug prescribing information — indications, warnings, dosage, adverse reactions, contraindications, or administration routes. Supports single or batch lookup by brand/generic name or by indication/condition.
 ---
 
 # openFDA Human Drug Skill

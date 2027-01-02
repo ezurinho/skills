@@ -1,19 +1,6 @@
 ---
-name: sveltekit-project-structure
-description: >-
-  Design, review, and evolve the folder/project structure of production
-  SvelteKit applications like a senior software architect. Use this skill
-  whenever the user is starting a new SvelteKit app, asks how to organize
-  routes, lib, components, stores, services, or server code, wants a review
-  or "audit" of an existing SvelteKit project's structure, mentions their
-  SvelteKit project is getting messy, hard to scale, or hard to maintain, asks
-  about feature-based vs layer-based architecture, "$lib" organization,
-  monorepos, multi-tenant layout, aliases, or environment-variable placement,
-  or asks for a migration/refactor plan for an existing SvelteKit codebase.
-  Trigger even when the user does not say the word "structure". Questions
-  like "where should this file go?", "how do I split this up?", or "is this a
-  good way to organize my SvelteKit app?" all apply. Framework-specific to
-  SvelteKit, not generic frontend advice.
+name: poolcamacho__sveltekit-project-structure
+description: Design, review, and evolve the folder/project structure of production SvelteKit applications like a senior software architect. Use this skill whenever the user is starting a new SvelteKit app, asks how to organize routes, lib, components, stores, services, or server code, wants a review or "audit" of an existing SvelteKit project's structure, mentions their SvelteKit project is getting messy, hard to scale, or hard to maintain, asks about feature-based vs layer-based architecture, "$lib" organization, monorepos, multi-tenant layout, aliases, or environment-variable placement, or asks for a migration/refactor plan for an existing SvelteKit codebase. Trigger even when the user does not say the word "structure". Questions like "where should this file go?", "how do I split this up?", or "is this a good way to organize my SvelteKit app?" all apply. Framework-specific to SvelteKit, not generic frontend advice.
 ---
 
 # SvelteKit Project Structure

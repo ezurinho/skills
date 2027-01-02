@@ -1,8 +1,6 @@
 ---
 name: paediatrics-safety-protocol
-description: |
-  Work safely in a children's hospital ward and paediatric clinic: a practical safety protocol for a paediatrician and infants, children and adolescents and their parents.
-  TRIGGERS - Use when a paediatrician needs a safety protocol for infants, children and adolescents and their parents in a children's hospital ward and paediatric clinic.
+description: "Work safely in a children's hospital ward and paediatric clinic: a practical safety protocol for a paediatrician and infants, children and adolescents and their parents. TRIGGERS - Use when a paediatrician needs a safety protocol for infants, children and adolescents and their parents in a children's hospital ward and paediatric clinic."
 category: Paediatrics
 license: MIT
 version: 1.0

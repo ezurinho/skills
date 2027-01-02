@@ -1,8 +1,6 @@
 ---
 name: personal-training-mentoring-training
-description: |
-  Train and mentor junior colleagues toward competent, safe personal trainer practice.
-  TRIGGERS - Use when a personal trainer needs a mentoring & training junior staff for fitness clients of all levels in gyms, studios, parks and online.
+description: Train and mentor junior colleagues toward competent, safe personal trainer practice. TRIGGERS - Use when a personal trainer needs a mentoring & training junior staff for fitness clients of all levels in gyms, studios, parks and online.
 category: Personal Training
 license: MIT
 version: 1.0

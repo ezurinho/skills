@@ -1,8 +1,6 @@
 ---
 name: physical-education-follow-up-maintenance
-description: |
-  Plan follow-up and maintenance so gains for school pupils and sports teams are checked and sustained.
-  TRIGGERS - Use when a PE teacher needs a follow-up & maintenance schedule for school pupils and sports teams in school sports facilities and playing fields.
+description: Plan follow-up and maintenance so gains for school pupils and sports teams are checked and sustained. TRIGGERS - Use when a PE teacher needs a follow-up & maintenance schedule for school pupils and sports teams in school sports facilities and playing fields.
 category: Physical Education
 license: MIT
 version: 1.0

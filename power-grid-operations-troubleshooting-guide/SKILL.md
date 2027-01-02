@@ -1,8 +1,6 @@
 ---
 name: power-grid-operations-troubleshooting-guide
-description: |
-  Diagnose and resolve common problems a grid control engineer meets in control rooms and substations.
-  TRIGGERS - Use when a grid control engineer needs a troubleshooting & problem solving for energy suppliers, generators and consumers in control rooms and substations.
+description: Diagnose and resolve common problems a grid control engineer meets in control rooms and substations. TRIGGERS - Use when a grid control engineer needs a troubleshooting & problem solving for energy suppliers, generators and consumers in control rooms and substations.
 category: Power Grid Operations
 license: MIT
 version: 1.0

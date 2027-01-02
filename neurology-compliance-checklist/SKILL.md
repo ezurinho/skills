@@ -1,8 +1,6 @@
 ---
 name: neurology-compliance-checklist
-description: |
-  Check work in a neurology department and outpatient clinic against the laws, standards and codes that govern a neurologist.
-  TRIGGERS - Use when a neurologist needs a compliance & standards checklist for patients with brain, spinal cord and nerve disorders in a neurology department and outpatient clinic.
+description: Check work in a neurology department and outpatient clinic against the laws, standards and codes that govern a neurologist. TRIGGERS - Use when a neurologist needs a compliance & standards checklist for patients with brain, spinal cord and nerve disorders in a neurology department and outpatient clinic.
 category: Neurology
 license: MIT
 version: 1.0

@@ -1,8 +1,6 @@
 ---
 name: port-operations-handover-briefing
-description: |
-  Hand over shipping lines, hauliers and cargo owners or active work to another professional without losing critical detail.
-  TRIGGERS - Use when a port operations manager needs a handover briefing for shipping lines, hauliers and cargo owners in ports and container terminals.
+description: Hand over shipping lines, hauliers and cargo owners or active work to another professional without losing critical detail. TRIGGERS - Use when a port operations manager needs a handover briefing for shipping lines, hauliers and cargo owners in ports and container terminals.
 category: Port Operations
 license: MIT
 version: 1.0

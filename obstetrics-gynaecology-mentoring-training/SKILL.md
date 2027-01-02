@@ -1,8 +1,6 @@
 ---
 name: obstetrics-gynaecology-mentoring-training
-description: |
-  Train and mentor junior colleagues toward competent, safe obstetrician-gynaecologist practice.
-  TRIGGERS - Use when a obstetrician-gynaecologist needs a mentoring & training junior staff for pregnant women and patients with reproductive health conditions in a maternity unit and gynaecology clinic.
+description: Train and mentor junior colleagues toward competent, safe obstetrician-gynaecologist practice. TRIGGERS - Use when a obstetrician-gynaecologist needs a mentoring & training junior staff for pregnant women and patients with reproductive health conditions in a maternity unit and gynaecology clinic.
 category: Obstetrics & Gynaecology
 license: MIT
 version: 1.0

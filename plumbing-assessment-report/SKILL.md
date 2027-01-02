@@ -1,8 +1,6 @@
 ---
 name: plumbing-assessment-report
-description: |
-  Assess homeowners, landlords and commercial clients and write a defensible findings report as a plumber.
-  TRIGGERS - Use when a plumber needs a assessment & findings report for homeowners, landlords and commercial clients in homes, building sites and commercial premises.
+description: Assess homeowners, landlords and commercial clients and write a defensible findings report as a plumber. TRIGGERS - Use when a plumber needs a assessment & findings report for homeowners, landlords and commercial clients in homes, building sites and commercial premises.
 category: Plumbing
 license: MIT
 version: 1.0

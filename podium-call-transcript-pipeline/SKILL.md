@@ -1,14 +1,6 @@
 ---
 name: podium-call-transcript-pipeline
-description: Durable, idempotent ingest pipeline for Podium call transcripts — the layer between
-  Podium's transcript webhook and a downstream RAG/LLM queue. Survives minutes-to-hours transcript
-  latency, partial-then-final overwrites, non-English callers, PII leakage to downstream
-  consumers, queue-write failures, and speaker-diarization loss. Use when wiring Podium phone-call
-  transcripts into an AI-assist queue, hardening an existing ingest against transcript drift,
-  redacting PII before transcripts reach an LLM, or building the durable ack/replay layer that
-  feeds podium-rag-context-bridge. Trigger with "podium call transcripts", "podium transcript
-  webhook", "podium transcript ingest", "podium transcript pii redact", "podium transcript
-  chunking", "podium transcript queue".
+description: Durable, idempotent ingest pipeline for Podium call transcripts — the layer between Podium's transcript webhook and a downstream RAG/LLM queue. Survives minutes-to-hours transcript latency, partial-then-final overwrites, non-English callers, PII leakage to downstream consumers, queue-write failures, and speaker-diarization loss. Use when wiring Podium phone-call transcripts into an AI-assist queue, hardening an existing ingest against transcript drift, redacting PII before transcripts reach an LLM, or building the durable ack/replay layer that feeds podium-rag-context-bridge. Trigger with "podium call transcripts", "podium transcript webhook", "podium transcript ingest", "podium transcript pii redact", "podium transcript chunking", "podium transcript queue".
 allowed-tools: Read, Write, Edit, Bash(curl:*), Bash(jq:*), Bash(python3:*), Bash(redis-cli:*), Grep
 version: 2.12.0
 license: MIT

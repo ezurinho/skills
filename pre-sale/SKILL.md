@@ -1,13 +1,6 @@
 ---
 name: pre-sale
-description: >-
-  Pre-Sale. Gets customers to pay up front, and uses what they ask for to build the exact product. Sets
-  honest terms (it isn't finished, the date it ships, how they get their money back), checks them, prepares
-  a Stripe Payment Link in your own account for one buyer, logs real payments, and tells you when enough
-  companies have paid to call it validated. Then it holds you to the date: it flags every promise coming due
-  and writes the delay notice with the refund offer. Use when the user says "pre-sell", "pre-sale", "get them
-  to pay up front", "take a deposit", "charge before I build", "send a payment link", "validate with money",
-  "who has paid", "am I validated", or "they said yes".
+description: "Pre-Sale. Gets customers to pay up front, and uses what they ask for to build the exact product. Sets honest terms (it isn't finished, the date it ships, how they get their money back), checks them, prepares a Stripe Payment Link in your own account for one buyer, logs real payments, and tells you when enough companies have paid to call it validated. Then it holds you to the date: it flags every promise coming due and writes the delay notice with the refund offer. Use when the user says \"pre-sell\", \"pre-sale\", \"get them to pay up front\", \"take a deposit\", \"charge before I build\", \"send a payment link\", \"validate with money\", \"who has paid\", \"am I validated\", or \"they said yes\"."
 argument-hint: "[terms | link <deal> | record <deal> | validated | due]"
 ---
 

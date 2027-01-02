@@ -1,7 +1,6 @@
 ---
 name: nutrigx
-description: Personalised nutrition report from consumer genetic data (23andMe, AncestryDNA, VCF) — interrogates nutritionally-relevant
-  SNPs and generates actionable dietary guidance, all computed locally.
+description: Personalised nutrition report from consumer genetic data (23andMe, AncestryDNA, VCF) — interrogates nutritionally-relevant SNPs and generates actionable dietary guidance, all computed locally.
 license: MIT
 metadata:
   version: 0.2.0

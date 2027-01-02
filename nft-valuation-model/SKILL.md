@@ -1,5 +1,5 @@
 ---
-name: FIN-079-nft-valuation-model
+name: nft-valuation-model
 description: "Generated Conversational skill for Finance. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

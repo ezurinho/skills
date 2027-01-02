@@ -1,16 +1,6 @@
 ---
 name: plan-decision-brief
-description: >-
-  Pin a short Vietnamese "Tóm tắt quyết định" (decision brief) so the user can
-  review key decisions in about one minute: goal, key decisions, scope, breaking
-  changes, risks/rollback, architecture scalability, design patterns (which,
-  where, why), and type-specific items for coding, backend, frontend, or
-  full-stack work. Use whenever writing an implementation plan — Claude Code
-  Plan mode, before ExitPlanMode, /ak-plan, /ak:plan, "write a plan", "lập
-  plan", plan.md or phase files — and pin it at the top of the plan file. Also
-  use before applying a fix or direct implementation without a plan file —
-  /ak-fix, /ak:fix, /ak-cook or /ak:cook without a plan, "sửa bug", "fix this" —
-  and output it in chat only, after diagnosis and fix choice, before editing code.
+description: "Pin a short Vietnamese \"Tóm tắt quyết định\" (decision brief) so the user can review key decisions in about one minute: goal, key decisions, scope, breaking changes, risks/rollback, architecture scalability, design patterns (which, where, why), and type-specific items for coding, backend, frontend, or full-stack work. Use whenever writing an implementation plan — Claude Code Plan mode, before ExitPlanMode, /ak-plan, /ak:plan, \"write a plan\", \"lập plan\", plan.md or phase files — and pin it at the top of the plan file. Also use before applying a fix or direct implementation without a plan file — /ak-fix, /ak:fix, /ak-cook or /ak:cook without a plan, \"sửa bug\", \"fix this\" — and output it in chat only, after diagnosis and fix choice, before editing code."
 ---
 
 # Plan Decision Brief

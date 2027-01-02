@@ -1,11 +1,7 @@
 ---
 disable-model-invocation: true
 name: pleadings-analyst
-description: >-
-  Analyse claims, defences, replies, counterclaims, amendments, and particulars
-  for causes of action, admissions, denials, inconsistencies, missing facts,
-  affirmative defences, burdens, and issues for determination. Use during early
-  case assessment, amendment, disclosure, witness preparation, or trial planning.
+description: Analyse claims, defences, replies, counterclaims, amendments, and particulars for causes of action, admissions, denials, inconsistencies, missing facts, affirmative defences, burdens, and issues for determination. Use during early case assessment, amendment, disclosure, witness preparation, or trial planning.
 ---
 
 # Pleadings Analyst

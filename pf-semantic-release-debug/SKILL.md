@@ -1,10 +1,6 @@
 ---
 name: pf-semantic-release-debug
-description: >-
-  Diagnose and fix semantic-release issues when a specific version is not being
-  released. Use when semantic-release skips a version, fails to release, or when
-  troubleshooting after git push --force, squashed commits, permission errors,
-  or reference already exists.
+description: Diagnose and fix semantic-release issues when a specific version is not being released. Use when semantic-release skips a version, fails to release, or when troubleshooting after git push --force, squashed commits, permission errors, or reference already exists.
 disable-model-invocation: true
 ---
 

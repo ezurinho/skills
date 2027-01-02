@@ -2,7 +2,7 @@
 name: product-content-enrichment
 description: "Use AI to auto-generate product descriptions, extract attributes, and tag images to enrich your catalog at scale using platform tools and AI writing apps"
 category: catalog-inventory
-risk: safe
+risk: low
 source: curated
 date_added: "2026-03-12"
 tags: [ai, product-descriptions, content, attributes, image-tagging, llm, enrichment, pim]

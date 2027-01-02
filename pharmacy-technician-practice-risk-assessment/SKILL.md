@@ -1,8 +1,6 @@
 ---
 name: pharmacy-technician-practice-risk-assessment
-description: |
-  Identify, score and control the risks in work for patients and customers collecting medicines and advice in a community pharmacy.
-  TRIGGERS - Use when a pharmacy technician needs a risk assessment for patients and customers collecting medicines and advice in a community pharmacy.
+description: Identify, score and control the risks in work for patients and customers collecting medicines and advice in a community pharmacy. TRIGGERS - Use when a pharmacy technician needs a risk assessment for patients and customers collecting medicines and advice in a community pharmacy.
 category: Pharmacy Practice
 license: MIT
 version: 1.0

@@ -1,8 +1,6 @@
 ---
 name: packaging-design-brief
-description: |
-  Write packaging design briefs with requirements.
-  TRIGGERS - Use when user needs help with packaging-design-brief related tasks.
+description: Write packaging design briefs with requirements. TRIGGERS - Use when user needs help with packaging-design-brief related tasks.
 category: Ecommerce
 version: 1.0
 ---

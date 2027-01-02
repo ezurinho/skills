@@ -1,8 +1,6 @@
 ---
 name: obstetrics-gynaecology-records-documentation
-description: |
-  Create and maintain accurate, auditable records for work with pregnant women and patients with reproductive health conditions.
-  TRIGGERS - Use when a obstetrician-gynaecologist needs a records & documentation for pregnant women and patients with reproductive health conditions in a maternity unit and gynaecology clinic.
+description: Create and maintain accurate, auditable records for work with pregnant women and patients with reproductive health conditions. TRIGGERS - Use when a obstetrician-gynaecologist needs a records & documentation for pregnant women and patients with reproductive health conditions in a maternity unit and gynaecology clinic.
 category: Obstetrics & Gynaecology
 license: MIT
 version: 1.0

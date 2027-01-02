@@ -1,8 +1,6 @@
 ---
 name: power-grid-operations-compliance-checklist
-description: |
-  Check work in control rooms and substations against the laws, standards and codes that govern a grid control engineer.
-  TRIGGERS - Use when a grid control engineer needs a compliance & standards checklist for energy suppliers, generators and consumers in control rooms and substations.
+description: Check work in control rooms and substations against the laws, standards and codes that govern a grid control engineer. TRIGGERS - Use when a grid control engineer needs a compliance & standards checklist for energy suppliers, generators and consumers in control rooms and substations.
 category: Power Grid Operations
 license: MIT
 version: 1.0

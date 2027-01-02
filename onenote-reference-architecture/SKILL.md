@@ -1,7 +1,6 @@
 ---
 name: onenote-reference-architecture
-description: >-
-  Define a production OneNote architecture for delegated access, multiple content locations, bounded workers, reconciliation, and evidence. Use when standardizing several OneNote workloads. Trigger with "design OneNote architecture", "standardize OneNote services", or "review OneNote topology".
+description: Define a production OneNote architecture for delegated access, multiple content locations, bounded workers, reconciliation, and evidence. Use when standardizing several OneNote workloads. Trigger with "design OneNote architecture", "standardize OneNote services", or "review OneNote topology".
 allowed-tools: Read,Glob,Grep,Write,Edit
 argument-hint: "<workloads> <locations> <recovery-objectives>"
 version: 1.7.0

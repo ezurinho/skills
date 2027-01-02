@@ -1,11 +1,6 @@
 ---
 name: presentation-reviewer
-description: >-
-  Use this skill when you need to review presentation materials from an audience
-  perspective to improve their quality and effectiveness. Evaluates content clarity,
-  visual design, logical flow, engagement factors, and Marp technical compatibility.
-  Triggers include "review my presentation", "check my slides", "presentation feedback",
-  or when a user has completed a draft presentation and wants comprehensive quality review.
+description: Use this skill when you need to review presentation materials from an audience perspective to improve their quality and effectiveness. Evaluates content clarity, visual design, logical flow, engagement factors, and Marp technical compatibility. Triggers include "review my presentation", "check my slides", "presentation feedback", or when a user has completed a draft presentation and wants comprehensive quality review.
 ---
 
 # Presentation Reviewer

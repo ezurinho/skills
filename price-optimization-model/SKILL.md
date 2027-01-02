@@ -1,8 +1,6 @@
 ---
 name: price-optimization-model
-description: |
-  Build price optimization models.
-  TRIGGERS - Use when user needs help with price-optimization-model related tasks.
+description: Build price optimization models. TRIGGERS - Use when user needs help with price-optimization-model related tasks.
 category: Data & Analytics
 version: 1.0
 ---

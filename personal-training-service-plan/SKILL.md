@@ -1,8 +1,6 @@
 ---
 name: personal-training-service-plan
-description: |
-  Design a realistic, measurable service plan for fitness clients of all levels as a personal trainer.
-  TRIGGERS - Use when a personal trainer needs a service plan design for fitness clients of all levels in gyms, studios, parks and online.
+description: Design a realistic, measurable service plan for fitness clients of all levels as a personal trainer. TRIGGERS - Use when a personal trainer needs a service plan design for fitness clients of all levels in gyms, studios, parks and online.
 category: Personal Training
 license: MIT
 version: 1.0

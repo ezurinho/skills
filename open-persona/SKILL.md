@@ -1,12 +1,7 @@
 ---
 name: open-persona  
 version: "0.19.1"  
-description: >  
-  Meta-skill for building and managing agent persona skill packs (instruction-only;  
-  no bundled installer or auto-downloaded binaries). Credentials are never written  
-  into generated packs by the framework; publish/ACN/register require explicit user CLI.  
-  Use when the user wants to create a new agent persona, install/manage  
-  existing personas, or publish persona skill packs to OpenPersona.  
+description: Meta-skill for building and managing agent persona skill packs (instruction-only; no bundled installer or auto-downloaded binaries). Credentials are never written into generated packs by the framework; publish/ACN/register require explicit user CLI. Use when the user wants to create a new agent persona, install/manage existing personas, or publish persona skill packs to OpenPersona.
 license: MIT  
 compatibility: Generated skill packs work with any SKILL.md-compatible agent. CLI management (install/switch) defaults to OpenClaw.  
 allowed-tools: Bash(npx openpersona:*) Bash(npx clawhub@latest:*) Bash(openclaw:*) Bash(gh:*) Read Write WebFetch

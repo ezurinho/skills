@@ -1,11 +1,6 @@
 ---
 name: openspec-archive-change
-description: >-
-  Archives a completed OpenSpec change into openspec/changes/archive/, after
-  confirming artifact and task completion and offering to sync any delta
-  specs into the main specs first. Use for "archive this change", "finalize
-  <change>", or "this is done, wrap it up". Warns but does not block on
-  incomplete artifacts or tasks — the user decides whether to proceed anyway.
+description: Archives a completed OpenSpec change into openspec/changes/archive/, after confirming artifact and task completion and offering to sync any delta specs into the main specs first. Use for "archive this change", "finalize <change>", or "this is done, wrap it up". Warns but does not block on incomplete artifacts or tasks — the user decides whether to proceed anyway.
 compatibility: "Requires the openspec CLI on PATH."
 ---
 

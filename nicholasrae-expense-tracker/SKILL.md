@@ -1,5 +1,5 @@
 ---
-name: expense-tracker
+name: nicholasrae-expense-tracker
 description: "Just say what you spent — your AI logs it, categorizes it, and tracks it against your budget. No apps, no forms, no friction. Supports natural language like 'spent $45 at Costco' or 'split a $90 dinner with Jake'. 16 auto-categories, monthly budget alerts, weekly and monthly reports. Runs entirely local — your spending data stays on your machine."
 version: "1.0.2"
 category: finance

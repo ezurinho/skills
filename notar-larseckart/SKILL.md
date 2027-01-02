@@ -1,9 +1,8 @@
 ---
 name: notar-larseckart
 title: Notar
-description: 'Estonian notarial workflow assistant for succession, wills, gifts, real estate
+description: "'Estonian notarial workflow assistant for succession, wills, gifts, real estate transaction preparation and notary appointment checklists.'"
 
-  transaction preparation and notary appointment checklists.'
 author: LarsEckart
 author_url: https://github.com/LarsEckart/asjaajaja/tree/main/notar
 license: MIT

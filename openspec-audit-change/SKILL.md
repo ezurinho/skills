@@ -1,12 +1,6 @@
 ---
 name: openspec-audit-change
-description: >-
-  Adversarially audits an OpenSpec change's artifacts against each other —
-  and lightly against the codebase and repository conventions — for
-  cross-artifact consistency before implementation. Use for "audit this
-  change" or "run the audit". This is pre-implementation artifact
-  coherence; for post-implementation code-vs-artifact verification, use
-  openspec-verify-change instead.
+description: Adversarially audits an OpenSpec change's artifacts against each other — and lightly against the codebase and repository conventions — for cross-artifact consistency before implementation. Use for "audit this change" or "run the audit". This is pre-implementation artifact coherence; for post-implementation code-vs-artifact verification, use openspec-verify-change instead.
 compatibility: "openspec CLI preferred; filesystem fallback supported under openspec/changes/<name>/ when the CLI is unavailable."
 ---
 

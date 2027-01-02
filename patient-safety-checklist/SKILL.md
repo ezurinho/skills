@@ -1,8 +1,6 @@
 ---
 name: patient-safety-checklist
-description: |
-  Create patient safety checklists for procedures.
-  TRIGGERS - Use when user needs help with patient-safety-checklist related tasks.
+description: Create patient safety checklists for procedures. TRIGGERS - Use when user needs help with patient-safety-checklist related tasks.
 category: Healthcare
 version: 1.0
 ---

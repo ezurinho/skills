@@ -1,8 +1,6 @@
 ---
 name: podiatry-ethics-standards
-description: |
-  Apply the ethical codes and professional standards that govern a podiatrist.
-  TRIGGERS - Use when a podiatrist needs a ethics & professional standards for patients with foot and lower limb conditions in a podiatry clinic and community settings.
+description: Apply the ethical codes and professional standards that govern a podiatrist. TRIGGERS - Use when a podiatrist needs a ethics & professional standards for patients with foot and lower limb conditions in a podiatry clinic and community settings.
 category: Podiatry
 license: MIT
 version: 1.0

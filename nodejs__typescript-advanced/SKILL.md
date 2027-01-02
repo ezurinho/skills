@@ -1,5 +1,5 @@
 ---
-name: "typescript-advanced"
+name: nodejs__typescript-advanced
 description: "Advanced TypeScript: generics, conditional types, mapped types, template literals, utility types, type guards, discriminated unions at scale"
 ---
 

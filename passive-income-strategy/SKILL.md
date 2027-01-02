@@ -1,8 +1,6 @@
 ---
 name: passive-income-strategy
-description: |
-  Design passive income strategies for freelancers.
-  TRIGGERS - Use when user needs help with passive-income-strategy related tasks.
+description: Design passive income strategies for freelancers. TRIGGERS - Use when user needs help with passive-income-strategy related tasks.
 category: Freelance
 version: 1.0
 ---

@@ -1,9 +1,6 @@
 ---
 name: prior-authorization-review
-description: >
-  Official Anthropic skill for insurance prior authorization review
-  workflows. Cross-references coverage requirements, clinical guidelines, and
-  patient records.
+description: Official Anthropic skill for insurance prior authorization review workflows. Cross-references coverage requirements, clinical guidelines, and patient records.
 ---
 
 # Prior Authorization Review Assistant

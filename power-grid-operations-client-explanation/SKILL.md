@@ -1,8 +1,6 @@
 ---
 name: power-grid-operations-client-explanation
-description: |
-  Explain complex grid control engineer matters to energy suppliers, generators and consumers in plain, honest language.
-  TRIGGERS - Use when a grid control engineer needs a client explanation & communication guide for energy suppliers, generators and consumers in control rooms and substations.
+description: Explain complex grid control engineer matters to energy suppliers, generators and consumers in plain, honest language. TRIGGERS - Use when a grid control engineer needs a client explanation & communication guide for energy suppliers, generators and consumers in control rooms and substations.
 category: Power Grid Operations
 license: MIT
 version: 1.0

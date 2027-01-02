@@ -1,12 +1,6 @@
 ---
 name: noisy-but-valid-robust
-description: >
-  Statistically certify LLM safety/quality using imperfect LLM judges with guaranteed Type-I error control.
-  Implements the "Noisy but Valid" hypothesis testing framework: calibrate a judge's TPR/FPR on a small
-  human-labeled set, then run a variance-corrected test on a large judge-labeled dataset.
-  Use when: "certify my model's failure rate", "validate LLM safety with an LLM judge",
-  "statistical test with noisy labels", "is my model below the safety threshold",
-  "evaluate LLM with imperfect judge", "calibrate judge accuracy and run hypothesis test".
+description: "Statistically certify LLM safety/quality using imperfect LLM judges with guaranteed Type-I error control. Implements the \"Noisy but Valid\" hypothesis testing framework: calibrate a judge's TPR/FPR on a small human-labeled set, then run a variance-corrected test on a large judge-labeled dataset. Use when: \"certify my model's failure rate\", \"validate LLM safety with an LLM judge\", \"statistical test with noisy labels\", \"is my model below the safety threshold\", \"evaluate LLM with imperfect judge\", \"calibrate judge accuracy and run hypothesis test\"."
 ---
 
 # Noisy but Valid: Robust Statistical Evaluation of LLMs with Imperfect Judges

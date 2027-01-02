@@ -1,8 +1,6 @@
 ---
 name: patient-satisfaction-program
-description: |
-  Design patient satisfaction improvement.
-  TRIGGERS - Use when user needs help with patient-satisfaction-program related tasks.
+description: Design patient satisfaction improvement. TRIGGERS - Use when user needs help with patient-satisfaction-program related tasks.
 category: Healthcare
 version: 1.0
 ---

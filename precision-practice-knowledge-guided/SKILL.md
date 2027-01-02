@@ -1,17 +1,6 @@
 ---
 name: "precision-practice-knowledge-guided"
-description: >
-  Generate industrial-grade code summaries using the ExpSum knowledge-guided approach:
-  function metadata extraction, domain term retrieval, function categorization, and
-  constraint-driven prompting. Produces documentation that meets real developer expectations
-  rather than generic semantic descriptions.
-  Trigger phrases:
-  - "Summarize this function/method/class"
-  - "Generate code documentation"
-  - "Write doc comments for this code"
-  - "Document this API"
-  - "Generate Javadoc/JSDoc/docstring"
-  - "Improve these code summaries"
+description: "Generate industrial-grade code summaries using the ExpSum knowledge-guided approach: function metadata extraction, domain term retrieval, function categorization, and constraint-driven prompting. Produces documentation that meets real developer expectations rather than generic semantic descriptions. Trigger phrases: - \"Summarize this function/method/class\" - \"Generate code documentation\" - \"Write doc comments for this code\" - \"Document this API\" - \"Generate Javadoc/JSDoc/docstring\" - \"Improve these code summaries\""
 ---
 
 # Precision-Practice Knowledge-Guided Code Summarization

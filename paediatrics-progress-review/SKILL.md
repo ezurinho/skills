@@ -1,8 +1,6 @@
 ---
 name: paediatrics-progress-review
-description: |
-  Review progress for infants, children and adolescents and their parents against their plan and adjust it with evidence.
-  TRIGGERS - Use when a paediatrician needs a progress review & adjustment for infants, children and adolescents and their parents in a children's hospital ward and paediatric clinic.
+description: Review progress for infants, children and adolescents and their parents against their plan and adjust it with evidence. TRIGGERS - Use when a paediatrician needs a progress review & adjustment for infants, children and adolescents and their parents in a children's hospital ward and paediatric clinic.
 category: Paediatrics
 license: MIT
 version: 1.0

@@ -1,8 +1,6 @@
 ---
 name: power-grid-operations-supplies-procurement
-description: |
-  Specify, source and manage the supplies and materials used in control rooms and substations.
-  TRIGGERS - Use when a grid control engineer needs a supplies & procurement for energy suppliers, generators and consumers in control rooms and substations.
+description: Specify, source and manage the supplies and materials used in control rooms and substations. TRIGGERS - Use when a grid control engineer needs a supplies & procurement for energy suppliers, generators and consumers in control rooms and substations.
 category: Power Grid Operations
 license: MIT
 version: 1.0

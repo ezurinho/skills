@@ -1,8 +1,6 @@
 ---
 name: neurology-metrics-review
-description: |
-  Track, interpret and act on the outcome metrics that matter for a neurologist.
-  TRIGGERS - Use when a neurologist needs a metrics & outcomes review for patients with brain, spinal cord and nerve disorders in a neurology department and outpatient clinic.
+description: Track, interpret and act on the outcome metrics that matter for a neurologist. TRIGGERS - Use when a neurologist needs a metrics & outcomes review for patients with brain, spinal cord and nerve disorders in a neurology department and outpatient clinic.
 category: Neurology
 license: MIT
 version: 1.0

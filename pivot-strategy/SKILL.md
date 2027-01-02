@@ -1,8 +1,6 @@
 ---
 name: pivot-strategy
-description: |
-  Design pivot strategies.
-  TRIGGERS - Use when user needs help with pivot-strategy related tasks.
+description: Design pivot strategies. TRIGGERS - Use when user needs help with pivot-strategy related tasks.
 category: Startup
 version: 1.0
 ---

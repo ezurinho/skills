@@ -1,18 +1,6 @@
 ---
 name: plan-work-unit
-description: >-
-  Plan a tracker issue as a planning-only work unit. Use when the user
-  explicitly asks to plan or replan an issue, such as "Plan #N" or "complete
-  the issue contract and file an implementation plan." Treat the request as
-  authorization for the planning-only writes, produce the authoritative work
-  contract and one code-grounded implementation-plan comment, then stop; when a
-  project restriction forbids those writes or the forge cannot perform them,
-  report that as an error. Do not use for "Handle #N, implementation plan in
-  comments," where the plan is implementation input; for a request to both
-  plan and implement an issue, such as "plan and handle #N", which
-  plan-and-handle runs (its planner brief, which opens with "Plan #N", still
-  uses this skill); or for read-only assessment, overlap, and in-chat proposal
-  requests that do not explicitly authorize planning mutations.
+description: "Plan a tracker issue as a planning-only work unit. Use when the user explicitly asks to plan or replan an issue, such as \"Plan #N\" or \"complete the issue contract and file an implementation plan.\" Treat the request as authorization for the planning-only writes, produce the authoritative work contract and one code-grounded implementation-plan comment, then stop; when a project restriction forbids those writes or the forge cannot perform them, report that as an error. Do not use for \"Handle #N, implementation plan in comments,\" where the plan is implementation input; for a request to both plan and implement an issue, such as \"plan and handle #N\", which plan-and-handle runs (its planner brief, which opens with \"Plan #N\", still uses this skill); or for read-only assessment, overlap, and in-chat proposal requests that do not explicitly authorize planning mutations."
 ---
 
 # Plan Work Unit

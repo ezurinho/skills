@@ -1,8 +1,6 @@
 ---
 name: past-performance-narrative
-description: |
-  Write past performance narratives for proposals.
-  TRIGGERS - Use when user needs help with past-performance-narrative related tasks.
+description: Write past performance narratives for proposals. TRIGGERS - Use when user needs help with past-performance-narrative related tasks.
 category: Government
 version: 1.0
 ---

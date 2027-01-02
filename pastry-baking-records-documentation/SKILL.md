@@ -1,8 +1,6 @@
 ---
 name: pastry-baking-records-documentation
-description: |
-  Create and maintain accurate, auditable records for work with cafe and restaurant customers, retailers.
-  TRIGGERS - Use when a pastry chef and baker needs a records & documentation for cafe and restaurant customers, retailers in bakeries and patisserie kitchens.
+description: Create and maintain accurate, auditable records for work with cafe and restaurant customers, retailers. TRIGGERS - Use when a pastry chef and baker needs a records & documentation for cafe and restaurant customers, retailers in bakeries and patisserie kitchens.
 category: Pastry & Baking
 license: MIT
 version: 1.0

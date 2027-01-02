@@ -1,11 +1,7 @@
 ---
 name: openrouter-pricing-basics
-description: 'Understand OpenRouter pricing, calculate costs, and optimize spend.
-  Use when budgeting, comparing model costs, or tracking spend. Triggers: ''openrouter
-  pricing'', ''openrouter cost'', ''model pricing'', ''openrouter budget'', ''how
-  much does openrouter cost''.
+description: "'Understand OpenRouter pricing, calculate costs, and optimize spend. Use when budgeting, comparing model costs, or tracking spend. Triggers: ''openrouter pricing'', ''openrouter cost'', ''model pricing'', ''openrouter budget'', ''how much does openrouter cost''. '"
 
-  '
 allowed-tools: Read, Write, Edit, Grep, Bash(python3:*), Bash(curl:*), Bash(jq:*)
 version: 1.20.0
 license: MIT

@@ -1,11 +1,6 @@
 ---
 name: open-code-review
-description: >
-  Exhaustive line-level review of Git changes using only git: workspace changes,
-  a branch or PR range, or one commit. Use when the user asks to review code, a
-  PR, a branch, staged or unstaged changes, or a commit, to compare branches, or
-  to audit or hunt for bugs in a change, or to re-review after fixes. Reports every
-  evidenced finding with a verdict and a coverage grid; fixes only on request.
+description: "Exhaustive line-level review of Git changes using only git: workspace changes, a branch or PR range, or one commit. Use when the user asks to review code, a PR, a branch, staged or unstaged changes, or a commit, to compare branches, or to audit or hunt for bugs in a change, or to re-review after fixes. Reports every evidenced finding with a verdict and a coverage grid; fixes only on request."
 license: Apache-2.0
 compatibility: >
   Requires git. Written for Claude Code; where the host has subagents, one fresh

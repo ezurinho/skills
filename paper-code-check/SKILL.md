@@ -1,16 +1,6 @@
 ---
 name: paper-code-check
-description: >
-  Claim-by-claim check that a research project's code does what the paper
-  says it does: sample rules, variable definitions, parameters, estimation,
-  clustering and inference, figure and table construction. Static: reads the
-  paper and the code, never runs code or needs data. Use when the user says
-  "check the code against the paper", "does my code match the paper",
-  "paper-code check", "code-paper consistency", "does the paper describe
-  what the code does", "pre-submission code check", or is refereeing or
-  replicating a paper with a replication package, even if they don't name
-  this skill. Not for file and registry drift (code-sweep) or code quality
-  on its own terms (code-audit).
+description: "Claim-by-claim check that a research project's code does what the paper says it does: sample rules, variable definitions, parameters, estimation, clustering and inference, figure and table construction. Static: reads the paper and the code, never runs code or needs data. Use when the user says \"check the code against the paper\", \"does my code match the paper\", \"paper-code check\", \"code-paper consistency\", \"does the paper describe what the code does\", \"pre-submission code check\", or is refereeing or replicating a paper with a replication package, even if they don't name this skill. Not for file and registry drift (code-sweep) or code quality on its own terms (code-audit)."
 ---
 
 # Paper-Code Check

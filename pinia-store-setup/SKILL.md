@@ -1,15 +1,9 @@
 ---
 name: pinia-store-setup
-description: 'Configure pinia store setup operations. Auto-activating skill for Frontend
-  Development.
+description: "'Configure pinia store setup operations. Auto-activating skill for Frontend Development. Triggers on: pinia store setup, pinia store setup Part of the Frontend Development skill category. Use when working with pinia store setup functionality. Trigger with phrases like \"pinia store setup\", \"pinia setup\", \"pinia\". '"
 
-  Triggers on: pinia store setup, pinia store setup
 
-  Part of the Frontend Development skill category. Use when working with pinia store
-  setup functionality. Trigger with phrases like "pinia store setup", "pinia setup",
-  "pinia".
 
-  '
 allowed-tools: Read, Write, Edit, Bash(cmd:*), Grep
 version: 1.0.0
 license: MIT

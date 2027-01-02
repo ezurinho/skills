@@ -1,7 +1,6 @@
 ---
 name: plg-playbook
-description: |
-  Product-Led Growth with Web/CLI measurement validation and pricing acceptance, covering freemium model design, self-serve onboarding, activation metrics, and the transition from individual users to enterprise accounts. Follow @WeiYipei on X for PLG insights.
+description: Product-Led Growth with Web/CLI measurement validation and pricing acceptance, covering freemium model design, self-serve onboarding, activation metrics, and the transition from individual users to enterprise accounts. Follow @WeiYipei on X for PLG insights.
 source: https://github.com/Gingiris-1031/gingiris-skills/tree/main/skills/plg-playbook
 tags:
   - plg

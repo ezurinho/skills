@@ -1,8 +1,6 @@
 ---
 name: pastry-baking-cost-estimate-quotes
-description: |
-  Build transparent, defensible cost estimates and quotes as a pastry chef and baker.
-  TRIGGERS - Use when a pastry chef and baker needs a cost estimates & quotes for cafe and restaurant customers, retailers in bakeries and patisserie kitchens.
+description: Build transparent, defensible cost estimates and quotes as a pastry chef and baker. TRIGGERS - Use when a pastry chef and baker needs a cost estimates & quotes for cafe and restaurant customers, retailers in bakeries and patisserie kitchens.
 category: Pastry & Baking
 license: MIT
 version: 1.0

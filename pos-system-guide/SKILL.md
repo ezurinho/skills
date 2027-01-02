@@ -1,8 +1,6 @@
 ---
 name: pos-system-guide
-description: |
-  Guide POS system selection for restaurants.
-  TRIGGERS - Use when user needs help with pos-system-guide related tasks.
+description: Guide POS system selection for restaurants. TRIGGERS - Use when user needs help with pos-system-guide related tasks.
 category: Food & Beverage
 version: 1.0
 ---

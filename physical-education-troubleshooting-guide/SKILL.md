@@ -1,8 +1,6 @@
 ---
 name: physical-education-troubleshooting-guide
-description: |
-  Diagnose and resolve common problems a PE teacher meets in school sports facilities and playing fields.
-  TRIGGERS - Use when a PE teacher needs a troubleshooting & problem solving for school pupils and sports teams in school sports facilities and playing fields.
+description: Diagnose and resolve common problems a PE teacher meets in school sports facilities and playing fields. TRIGGERS - Use when a PE teacher needs a troubleshooting & problem solving for school pupils and sports teams in school sports facilities and playing fields.
 category: Physical Education
 license: MIT
 version: 1.0

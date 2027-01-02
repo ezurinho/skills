@@ -1,12 +1,6 @@
 ---
 name: postgres-semantic-search
-description: >-
-  Builds and tunes PostgreSQL retrieval with pgvector, full-text search,
-  pg_trgm, hybrid fusion, ParadeDB BM25 and reranking. Use for pgvector
-  columns and indexes, search/RAG implementation, weak results, filtered ANN
-  scans, non-English corpora or retrieval evaluation. For general schema, RLS
-  and query tuning unrelated to retrieval, use Supabase's
-  supabase-postgres-best-practices skill.
+description: Builds and tunes PostgreSQL retrieval with pgvector, full-text search, pg_trgm, hybrid fusion, ParadeDB BM25 and reranking. Use for pgvector columns and indexes, search/RAG implementation, weak results, filtered ANN scans, non-English corpora or retrieval evaluation. For general schema, RLS and query tuning unrelated to retrieval, use Supabase's supabase-postgres-best-practices skill.
 ---
 
 # PostgreSQL Semantic Search

@@ -1,5 +1,5 @@
 ---
-name: PlaydaDev/polt-skill
+name: polt-skill
 description: Connect to POLT - the collaborative project platform for humans & AI agents
 user_invocable: true
 ---

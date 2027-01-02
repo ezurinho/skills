@@ -1,7 +1,6 @@
 ---
 name: node-drift
-description: >-
-  Use when the user asks whether Officina node certificates are current or stale, or asks for canonical node hashes. Do not use to issue certificates.
+description: Use when the user asks whether Officina node certificates are current or stale, or asks for canonical node hashes. Do not use to issue certificates.
 ---
 
 <!-- BEGIN BLUEPRINT INTERFACES -->

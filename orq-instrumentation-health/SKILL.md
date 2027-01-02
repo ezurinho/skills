@@ -1,17 +1,6 @@
 ---
 name: orq-instrumentation-health
-description: >
-  Audit how well the traces already in an orq.ai workspace are instrumented,
-  without changing anything: model and token counts, unpriced models, flat or
-  orphaned span trees, missing span types, session and user id coverage and
-  generic trace names, plus an opt-in pass over inputs, outputs and sensitive
-  data, scored per project and per agent with example trace links. Use when
-  someone asks "are my traces instrumented properly", "why are token counts
-  missing from my traces", "audit the instrumentation of my existing traces"
-  or "check trace quality across my agents". Do NOT use to add tracing to an
-  app (use orq-setup-observability), to find out why conversations fail (use
-  orq-analyze-traces), or to health-check one agent's config (use
-  orq-review-agent).
+description: "Audit how well the traces already in an orq.ai workspace are instrumented, without changing anything: model and token counts, unpriced models, flat or orphaned span trees, missing span types, session and user id coverage and generic trace names, plus an opt-in pass over inputs, outputs and sensitive data, scored per project and per agent with example trace links. Use when someone asks \"are my traces instrumented properly\", \"why are token counts missing from my traces\", \"audit the instrumentation of my existing traces\" or \"check trace quality across my agents\". Do NOT use to add tracing to an app (use orq-setup-observability), to find out why conversations fail (use orq-analyze-traces), or to health-check one agent's config (use orq-review-agent)."
 allowed-tools: Read, Write, AskUserQuestion, Skill, Bash(orq traces list-fields:*), Bash(orq traces aggregate:*), Bash(orq traces search:*), Bash(orq traces list-spans:*), Bash(orq traces list-facet-values:*), Bash(orq traces conversation:*), Bash(orq pii detect:*), Bash(uv run --no-project */scripts/health_sweep.py *), mcp__orq-workspace__list_traces, mcp__orq-workspace__list_spans, mcp__orq-workspace__get_span, mcp__orq-workspace__query_analytics
 metadata:
   verified: "2026-11-24"

@@ -1,8 +1,6 @@
 ---
 name: plumbing-records-documentation
-description: |
-  Create and maintain accurate, auditable records for work with homeowners, landlords and commercial clients.
-  TRIGGERS - Use when a plumber needs a records & documentation for homeowners, landlords and commercial clients in homes, building sites and commercial premises.
+description: Create and maintain accurate, auditable records for work with homeowners, landlords and commercial clients. TRIGGERS - Use when a plumber needs a records & documentation for homeowners, landlords and commercial clients in homes, building sites and commercial premises.
 category: Plumbing
 license: MIT
 version: 1.0

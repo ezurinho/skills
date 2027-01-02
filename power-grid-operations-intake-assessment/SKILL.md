@@ -1,8 +1,6 @@
 ---
 name: power-grid-operations-intake-assessment
-description: |
-  Run a structured intake and initial assessment for energy suppliers, generators and consumers in control rooms and substations.
-  TRIGGERS - Use when a grid control engineer needs a intake & initial assessment for energy suppliers, generators and consumers in control rooms and substations.
+description: Run a structured intake and initial assessment for energy suppliers, generators and consumers in control rooms and substations. TRIGGERS - Use when a grid control engineer needs a intake & initial assessment for energy suppliers, generators and consumers in control rooms and substations.
 category: Power Grid Operations
 license: MIT
 version: 1.0

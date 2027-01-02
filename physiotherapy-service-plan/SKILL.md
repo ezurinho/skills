@@ -1,8 +1,6 @@
 ---
 name: physiotherapy-service-plan
-description: |
-  Design a realistic, measurable service plan for patients recovering movement, strength and function as a physiotherapist.
-  TRIGGERS - Use when a physiotherapist needs a service plan design for patients recovering movement, strength and function in a physiotherapy department, gym and patients' homes.
+description: Design a realistic, measurable service plan for patients recovering movement, strength and function as a physiotherapist. TRIGGERS - Use when a physiotherapist needs a service plan design for patients recovering movement, strength and function in a physiotherapy department, gym and patients' homes.
 category: Physiotherapy
 license: MIT
 version: 1.0

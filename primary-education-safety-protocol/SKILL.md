@@ -1,8 +1,6 @@
 ---
 name: primary-education-safety-protocol
-description: |
-  Work safely in a primary school classroom: a practical safety protocol for a primary school teacher and primary-aged pupils and their parents.
-  TRIGGERS - Use when a primary school teacher needs a safety protocol for primary-aged pupils and their parents in a primary school classroom.
+description: "Work safely in a primary school classroom: a practical safety protocol for a primary school teacher and primary-aged pupils and their parents. TRIGGERS - Use when a primary school teacher needs a safety protocol for primary-aged pupils and their parents in a primary school classroom."
 category: Primary Education
 license: MIT
 version: 1.0

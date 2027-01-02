@@ -1,8 +1,6 @@
 ---
 name: nuclear-safety-plan
-description: |
-  Design nuclear safety management programs.
-  TRIGGERS - Use when user needs help with nuclear-safety-plan related tasks.
+description: Design nuclear safety management programs. TRIGGERS - Use when user needs help with nuclear-safety-plan related tasks.
 category: Energy
 version: 1.0
 ---

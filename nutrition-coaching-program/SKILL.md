@@ -1,8 +1,6 @@
 ---
 name: nutrition-coaching-program
-description: |
-  Design nutrition coaching programs with protocols.
-  TRIGGERS - Use when user needs help with nutrition-coaching-program related tasks.
+description: Design nutrition coaching programs with protocols. TRIGGERS - Use when user needs help with nutrition-coaching-program related tasks.
 category: Beauty & Wellness
 version: 1.0
 ---

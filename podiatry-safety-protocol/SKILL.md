@@ -1,8 +1,6 @@
 ---
 name: podiatry-safety-protocol
-description: |
-  Work safely in a podiatry clinic and community settings: a practical safety protocol for a podiatrist and patients with foot and lower limb conditions.
-  TRIGGERS - Use when a podiatrist needs a safety protocol for patients with foot and lower limb conditions in a podiatry clinic and community settings.
+description: "Work safely in a podiatry clinic and community settings: a practical safety protocol for a podiatrist and patients with foot and lower limb conditions. TRIGGERS - Use when a podiatrist needs a safety protocol for patients with foot and lower limb conditions in a podiatry clinic and community settings."
 category: Podiatry
 license: MIT
 version: 1.0

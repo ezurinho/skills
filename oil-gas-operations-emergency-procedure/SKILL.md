@@ -1,8 +1,6 @@
 ---
 name: oil-gas-operations-emergency-procedure
-description: |
-  Respond to emergencies in offshore platforms and onshore terminals calmly, in role and in the right order.
-  TRIGGERS - Use when a petroleum operations engineer needs a emergency response procedure for energy companies and regulators in offshore platforms and onshore terminals.
+description: Respond to emergencies in offshore platforms and onshore terminals calmly, in role and in the right order. TRIGGERS - Use when a petroleum operations engineer needs a emergency response procedure for energy companies and regulators in offshore platforms and onshore terminals.
 category: Oil & Gas Operations
 license: MIT
 version: 1.0

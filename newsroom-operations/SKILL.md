@@ -1,8 +1,6 @@
 ---
 name: newsroom-operations
-description: |
-  Design newsroom operations with workflows.
-  TRIGGERS - Use when user needs help with newsroom-operations related tasks.
+description: Design newsroom operations with workflows. TRIGGERS - Use when user needs help with newsroom-operations related tasks.
 category: Journalism
 version: 1.0
 ---

@@ -1,5 +1,5 @@
 ---
-name: tyc-pf-compliance
+name: pf-compliance
 description: 私募基金管理人合规核查（TYC 独有），登记备案/会员资格/诚信记录/法律意见书一站式核验
 category: industry
 version: 1.0

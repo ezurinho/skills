@@ -1,8 +1,6 @@
 ---
 name: problem-management
-description: |
-  Design problem management processes.
-  TRIGGERS - Use when user needs help with problem-management related tasks.
+description: Design problem management processes. TRIGGERS - Use when user needs help with problem-management related tasks.
 category: Operations
 version: 1.0
 ---

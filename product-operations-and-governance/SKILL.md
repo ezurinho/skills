@@ -1,19 +1,6 @@
 ---
 name: product-operations-and-governance
-description: >-
-  Define and run product governance — recurring decision rights, intake,
-  portfolio cadences, evidence standards, and cross-functional operating
-  contracts. Covers six review cadences (intake, portfolio, roadmap,
-  experiment, launch, lifecycle) with named accountable owners, minimum
-  evidence standards per decision type, and escalation paths. Supports
-  lightweight and high-assurance operating modes with configurable governance
-  patterns. Use when designing a product governance model, resolving contested
-  decisions, establishing evidence standards, recording exceptions and
-  escalations, or building cross-functional operating contracts. Do NOT use
-  for executive governance (capital allocation, org structure — route to
-  chief-of-staff-methodology or strategy-frameworks), for technical delivery
-  gates (CI/CD, release approval — route to release-engineering or
-  spec-driven-development), or to impose a universal org chart.
+description: Define and run product governance — recurring decision rights, intake, portfolio cadences, evidence standards, and cross-functional operating contracts. Covers six review cadences (intake, portfolio, roadmap, experiment, launch, lifecycle) with named accountable owners, minimum evidence standards per decision type, and escalation paths. Supports lightweight and high-assurance operating modes with configurable governance patterns. Use when designing a product governance model, resolving contested decisions, establishing evidence standards, recording exceptions and escalations, or building cross-functional operating contracts. Do NOT use for executive governance (capital allocation, org structure — route to chief-of-staff-methodology or strategy-frameworks), for technical delivery gates (CI/CD, release approval — route to release-engineering or spec-driven-development), or to impose a universal org chart.
 license: MIT
 compatibility: Agent-agnostic — works with any agent framework supporting the Agent Skills format. No external services, proprietary tools, or runtime dependencies required.
 metadata:

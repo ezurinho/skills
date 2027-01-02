@@ -1,10 +1,6 @@
 ---
 name: packets
-description: >-
-  Compile an authorized objective into an approved, independently verifiable
-  packet manifest. Use when the user asks for a packet plan, parallelizable
-  implementation breakdown, execution-ready manifest, or drift review. This
-  skill designs intent but never creates goals or executes implementation.
+description: Compile an authorized objective into an approved, independently verifiable packet manifest. Use when the user asks for a packet plan, parallelizable implementation breakdown, execution-ready manifest, or drift review. This skill designs intent but never creates goals or executes implementation.
 ---
 
 # Packets

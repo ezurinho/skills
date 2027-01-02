@@ -1,11 +1,7 @@
 ---
 name: openrouter-data-privacy
-description: 'Implement data privacy controls for OpenRouter API usage. Use when handling
-  PII, meeting GDPR/CCPA requirements, or protecting sensitive data in prompts. Triggers:
-  ''openrouter privacy'', ''openrouter pii'', ''openrouter gdpr'', ''openrouter data
-  handling''.
+description: "'Implement data privacy controls for OpenRouter API usage. Use when handling PII, meeting GDPR/CCPA requirements, or protecting sensitive data in prompts. Triggers: ''openrouter privacy'', ''openrouter pii'', ''openrouter gdpr'', ''openrouter data handling''. '"
 
-  '
 allowed-tools: Read, Write, Edit, Grep, Bash(python3:*)
 version: 1.20.0
 license: MIT

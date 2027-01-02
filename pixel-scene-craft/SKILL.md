@@ -1,13 +1,6 @@
 ---
 name: pixel-scene-craft
-description: >
-  Create, layer, animate, and package playable multi-floor 2.5D true-pixel RPG scenes
-  (2:1 Isometric and 3/4 Top-Down architectural cutaways and full-bleed outdoor maps) with
-  lossless master-RGB depth extraction, mouse-draggable props, multi-floor BFS pathfinding,
-  24-frame zero-twitch physical motion, and V7.3 Strict Static-vs-GIF Separation (every moving
-  element exported as a standalone transparent looping GIF, while only 100% immovable terrain
-  and props remain in pure static PNGs). Use when authoring or upgrading playable 2.5D pixel-art
-  game scenes, architectural cutaways, outdoor maps, or modular scene asset packs.
+description: Create, layer, animate, and package playable multi-floor 2.5D true-pixel RPG scenes (2:1 Isometric and 3/4 Top-Down architectural cutaways and full-bleed outdoor maps) with lossless master-RGB depth extraction, mouse-draggable props, multi-floor BFS pathfinding, 24-frame zero-twitch physical motion, and V7.3 Strict Static-vs-GIF Separation (every moving element exported as a standalone transparent looping GIF, while only 100% immovable terrain and props remain in pure static PNGs). Use when authoring or upgrading playable 2.5D pixel-art game scenes, architectural cutaways, outdoor maps, or modular scene asset packs.
 license: MIT
 ---
 

@@ -1,8 +1,6 @@
 ---
 name: paramedic-services-intake-assessment
-description: |
-  Run a structured intake and initial assessment for patients with emergency and urgent care needs in the community in ambulances and community settings.
-  TRIGGERS - Use when a paramedic needs a intake & initial assessment for patients with emergency and urgent care needs in the community in ambulances and community settings.
+description: Run a structured intake and initial assessment for patients with emergency and urgent care needs in the community in ambulances and community settings. TRIGGERS - Use when a paramedic needs a intake & initial assessment for patients with emergency and urgent care needs in the community in ambulances and community settings.
 category: Paramedic Services
 license: MIT
 version: 1.0

@@ -1,8 +1,6 @@
 ---
 name: payroll-services-formal-report-writing
-description: |
-  Write formal reports as a payroll specialist that stand up to scrutiny from any reader.
-  TRIGGERS - Use when a payroll specialist needs a formal report writing for employers and their staff in a payroll bureau or finance department.
+description: Write formal reports as a payroll specialist that stand up to scrutiny from any reader. TRIGGERS - Use when a payroll specialist needs a formal report writing for employers and their staff in a payroll bureau or finance department.
 category: Payroll Services
 license: MIT
 version: 1.0

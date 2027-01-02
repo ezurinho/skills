@@ -1,8 +1,6 @@
 ---
 name: problem-solving-framework
-description: |
-  Design problem-solving frameworks.
-  TRIGGERS - Use when user needs help with problem-solving-framework related tasks.
+description: Design problem-solving frameworks. TRIGGERS - Use when user needs help with problem-solving-framework related tasks.
 category: Personal Development
 version: 1.0
 ---

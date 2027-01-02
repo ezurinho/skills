@@ -1,5 +1,5 @@
 ---
-name: HEA-079-outbreak-detection-engine
+name: outbreak-detection-engine
 description: "Generated Conversational skill for Healthcare. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

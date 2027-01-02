@@ -1,8 +1,6 @@
 ---
 name: pharmacy-technician-practice-ethics-standards
-description: |
-  Apply the ethical codes and professional standards that govern a pharmacy technician.
-  TRIGGERS - Use when a pharmacy technician needs a ethics & professional standards for patients and customers collecting medicines and advice in a community pharmacy.
+description: Apply the ethical codes and professional standards that govern a pharmacy technician. TRIGGERS - Use when a pharmacy technician needs a ethics & professional standards for patients and customers collecting medicines and advice in a community pharmacy.
 category: Pharmacy Practice
 license: MIT
 version: 1.0

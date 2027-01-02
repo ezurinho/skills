@@ -1,20 +1,6 @@
 ---
 name: new-feature
-description: >-
-  Investigative Q&A workflow that turns a fuzzy feature request into a
-  fully-specified design before any code is written. Research the relevant code
-  + current (as-of-today) best practices first, then surface every ambiguous
-  design decision as categorized questions with [REC]-marked default options,
-  locking decisions as the user confirms. Leave zero ambiguous areas before
-  transitioning to planning. Use this skill whenever the user proposes a new
-  feature, capability, significant refactor, or any non-trivial change — even if
-  they don't explicitly ask for design questions. Trigger phrases include "new
-  feature", "design / scope / plan a feature", "add capability", "analyze
-  options", "think hard about", "investigate", "before we implement", "what do
-  you think about adding X", or any request where the user wants to reason
-  through a design before coding. Do NOT trigger for tiny, obvious one-line
-  changes (a rename, a trivial fix) with no real design surface. Invoke
-  aggressively for substantive requests.
+description: Investigative Q&A workflow that turns a fuzzy feature request into a fully-specified design before any code is written. Research the relevant code + current (as-of-today) best practices first, then surface every ambiguous design decision as categorized questions with [REC]-marked default options, locking decisions as the user confirms. Leave zero ambiguous areas before transitioning to planning. Use this skill whenever the user proposes a new feature, capability, significant refactor, or any non-trivial change — even if they don't explicitly ask for design questions. Trigger phrases include "new feature", "design / scope / plan a feature", "add capability", "analyze options", "think hard about", "investigate", "before we implement", "what do you think about adding X", or any request where the user wants to reason through a design before coding. Do NOT trigger for tiny, obvious one-line changes (a rename, a trivial fix) with no real design surface. Invoke aggressively for substantive requests.
 disallowed-tools: Edit, Write, NotebookEdit
 ---
 

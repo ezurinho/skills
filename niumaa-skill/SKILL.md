@@ -1,5 +1,5 @@
 ---
-name: create-niumaa
+name: niumaa-skill
 description: "Distill a corporate slave into an AI Skill. Import work chats/screenshots/rants, generate Survival Guide + Persona, with continuous evolution. | 把一个打工牛马蒸馏成 AI Skill，导入工作群聊天/截图/吐槽素材，生成牛马生存指南 + Persona，支持持续进化。"
 argument-hint: "[niumaa-name-or-slug]"
 version: "1.0.0"

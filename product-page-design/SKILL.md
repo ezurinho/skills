@@ -2,7 +2,7 @@
 name: product-page-design
 description: "Design high-converting product detail pages with image galleries, variant selectors, social proof, and clear calls-to-action that drive add-to-cart"
 category: storefront-ui
-risk: safe
+risk: low
 source: curated
 date_added: "2026-03-12"
 tags: [product-page, ui, gallery, variants, social-proof, conversion, responsive]

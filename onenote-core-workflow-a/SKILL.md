@@ -1,7 +1,6 @@
 ---
 name: onenote-core-workflow-a
-description: >-
-  Enumerate approved OneNote notebooks, sections, section groups, and page metadata with complete pagination evidence. Use when building an inventory or selecting a stable content target. Trigger with "inventory OneNote", "list OneNote pages", or "map OneNote hierarchy".
+description: Enumerate approved OneNote notebooks, sections, section groups, and page metadata with complete pagination evidence. Use when building an inventory or selecting a stable content target. Trigger with "inventory OneNote", "list OneNote pages", or "map OneNote hierarchy".
 allowed-tools: Read,Glob,Grep,Write,Edit
 argument-hint: "<user-group-or-site> <content-scope> <output-fields>"
 version: 1.7.0

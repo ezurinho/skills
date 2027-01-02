@@ -1,16 +1,6 @@
 ---
 name: orq-quickstart
-description: >
-  Onboarding for orq.ai in any coding agent: install the orq CLI and run
-  orq connect to add the orq.ai MCP server with no API key, have the user
-  restart and sign in to the MCP server in the browser, prove the connection
-  with a real workspace read, show a workspace snapshot, list the installed orq
-  skills, and route the user to a first task. Falls back to an API key for CI
-  and for agents orq connect does not support. Use when the user is new to
-  orq.ai, asks to set up or verify orq.ai, says "get started", "quickstart" or
-  "onboard me", or another orq skill fails because the MCP server is missing or
-  the credentials are rejected. Do NOT use to drive the orq CLI (use orq-cli)
-  or to instrument an application with tracing (use orq-setup-observability).
+description: "Onboarding for orq.ai in any coding agent: install the orq CLI and run orq connect to add the orq.ai MCP server with no API key, have the user restart and sign in to the MCP server in the browser, prove the connection with a real workspace read, show a workspace snapshot, list the installed orq skills, and route the user to a first task. Falls back to an API key for CI and for agents orq connect does not support. Use when the user is new to orq.ai, asks to set up or verify orq.ai, says \"get started\", \"quickstart\" or \"onboard me\", or another orq skill fails because the MCP server is missing or the credentials are rejected. Do NOT use to drive the orq CLI (use orq-cli) or to instrument an application with tracing (use orq-setup-observability)."
 allowed-tools: Read, AskUserQuestion, mcp__orq-workspace__search_entities, Bash(orq version:*), Bash(orq connect --status:*), Bash(claude mcp list:*), Bash(codex mcp list:*)
 ---
 

@@ -1,5 +1,5 @@
 ---
-name: mojoauth-oidc-hosted-page-angular
+name: oidc-hosted-page-angular
 description: Implement passwordless authentication in Angular SPA applications using MojoAuth OIDC Hosted Login Page with PKCE.
 ---
 

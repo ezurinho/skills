@@ -1,5 +1,5 @@
 ---
-name: WEB-017-oauth-flow-designer
+name: oauth-flow-designer
 description: "Generated Analytical skill for Web Development. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

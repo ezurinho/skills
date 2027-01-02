@@ -1,8 +1,6 @@
 ---
 name: orthodontics-client-explanation
-description: |
-  Explain complex orthodontist matters to patients needing teeth alignment and bite correction in plain, honest language.
-  TRIGGERS - Use when a orthodontist needs a client explanation & communication guide for patients needing teeth alignment and bite correction in an orthodontic practice.
+description: Explain complex orthodontist matters to patients needing teeth alignment and bite correction in plain, honest language. TRIGGERS - Use when a orthodontist needs a client explanation & communication guide for patients needing teeth alignment and bite correction in an orthodontic practice.
 category: Orthodontics
 license: MIT
 version: 1.0

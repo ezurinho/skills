@@ -1,8 +1,6 @@
 ---
 name: paramedic-services-professional-development
-description: |
-  Plan and evidence continuing professional development for a practising paramedic.
-  TRIGGERS - Use when a paramedic needs a continuing professional development plan for patients with emergency and urgent care needs in the community in ambulances and community settings.
+description: Plan and evidence continuing professional development for a practising paramedic. TRIGGERS - Use when a paramedic needs a continuing professional development plan for patients with emergency and urgent care needs in the community in ambulances and community settings.
 category: Paramedic Services
 license: MIT
 version: 1.0

@@ -1,16 +1,6 @@
 ---
 name: ori-ducklake
-description: >
-  Use this skill when the user asks to query, explore, or analyse open research information
-  in the SURF ORI DuckLake catalog — including OpenAlex (works, authors, institutions,
-  funders, topics), OpenAIRE (publications, organizations, projects, datasets,
-  software), CRIS (institutional repository publications), or OpenAPC (article
-  processing charges). Trigger on phrases like "query the lake", "list tables
-  in DuckLake", "how many Dutch universities", "find publications by ORCID",
-  "show me the APC costs", "resolve a DOI in the lake", or any question about
-  research information stored on SURF Object Store. Also load when the user asks
-  about connecting to DuckLake, unnesting nested STRUCT or LIST columns, or
-  writing DuckDB SQL against the catalog.
+description: Use this skill when the user asks to query, explore, or analyse open research information in the SURF ORI DuckLake catalog — including OpenAlex (works, authors, institutions, funders, topics), OpenAIRE (publications, organizations, projects, datasets, software), CRIS (institutional repository publications), or OpenAPC (article processing charges). Trigger on phrases like "query the lake", "list tables in DuckLake", "how many Dutch universities", "find publications by ORCID", "show me the APC costs", "resolve a DOI in the lake", or any question about research information stored on SURF Object Store. Also load when the user asks about connecting to DuckLake, unnesting nested STRUCT or LIST columns, or writing DuckDB SQL against the catalog.
 ---
 
 # DuckLake skill — SURF ORI

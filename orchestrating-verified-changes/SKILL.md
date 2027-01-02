@@ -1,14 +1,6 @@
 ---
 name: orchestrating-verified-changes
-description: >
-  Coordinates subagents for a change that crosses layers (data model,
-  API, UI) or touches contracts/auth, on an existing project.
-  Dispatches only the subagents relevant to the affected layers,
-  hands off scope through a written Change Plan rather than full
-  conversation context, and runs a capped Reflexion loop between
-  verification and implementation. Use only after
-  triaging-change-scope routes here — do not invoke directly for
-  small changes.
+description: Coordinates subagents for a change that crosses layers (data model, API, UI) or touches contracts/auth, on an existing project. Dispatches only the subagents relevant to the affected layers, hands off scope through a written Change Plan rather than full conversation context, and runs a capped Reflexion loop between verification and implementation. Use only after triaging-change-scope routes here — do not invoke directly for small changes.
 ---
 
 # Orchestrating Verified Changes

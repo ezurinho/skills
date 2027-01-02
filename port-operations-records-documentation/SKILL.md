@@ -1,8 +1,6 @@
 ---
 name: port-operations-records-documentation
-description: |
-  Create and maintain accurate, auditable records for work with shipping lines, hauliers and cargo owners.
-  TRIGGERS - Use when a port operations manager needs a records & documentation for shipping lines, hauliers and cargo owners in ports and container terminals.
+description: Create and maintain accurate, auditable records for work with shipping lines, hauliers and cargo owners. TRIGGERS - Use when a port operations manager needs a records & documentation for shipping lines, hauliers and cargo owners in ports and container terminals.
 category: Port Operations
 license: MIT
 version: 1.0

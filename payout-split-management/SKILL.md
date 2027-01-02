@@ -2,7 +2,7 @@
 name: payout-split-management
 description: "Manage complex payout splits for marketplaces and platforms with seller disbursements, commission calculation, tax withholding, and 1099 reporting"
 category: payments-checkout
-risk: safe
+risk: low
 source: curated
 date_added: "2026-03-12"
 tags: [payouts, marketplace, disbursements, commissions]

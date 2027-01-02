@@ -1,8 +1,6 @@
 ---
 name: port-operations-progress-review
-description: |
-  Review progress for shipping lines, hauliers and cargo owners against their plan and adjust it with evidence.
-  TRIGGERS - Use when a port operations manager needs a progress review & adjustment for shipping lines, hauliers and cargo owners in ports and container terminals.
+description: Review progress for shipping lines, hauliers and cargo owners against their plan and adjust it with evidence. TRIGGERS - Use when a port operations manager needs a progress review & adjustment for shipping lines, hauliers and cargo owners in ports and container terminals.
 category: Port Operations
 license: MIT
 version: 1.0

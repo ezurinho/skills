@@ -1,8 +1,6 @@
 ---
 name: primary-education-quality-audit
-description: |
-  Audit the quality of primary school teacher work in a primary school classroom and drive measurable improvement.
-  TRIGGERS - Use when a primary school teacher needs a quality audit for primary-aged pupils and their parents in a primary school classroom.
+description: Audit the quality of primary school teacher work in a primary school classroom and drive measurable improvement. TRIGGERS - Use when a primary school teacher needs a quality audit for primary-aged pupils and their parents in a primary school classroom.
 category: Primary Education
 license: MIT
 version: 1.0

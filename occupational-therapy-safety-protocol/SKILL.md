@@ -1,8 +1,6 @@
 ---
 name: occupational-therapy-safety-protocol
-description: |
-  Work safely in hospital wards, rehabilitation units and homes: a practical safety protocol for a occupational therapist and people whose illness or disability affects daily activities.
-  TRIGGERS - Use when a occupational therapist needs a safety protocol for people whose illness or disability affects daily activities in hospital wards, rehabilitation units and homes.
+description: "Work safely in hospital wards, rehabilitation units and homes: a practical safety protocol for a occupational therapist and people whose illness or disability affects daily activities. TRIGGERS - Use when a occupational therapist needs a safety protocol for people whose illness or disability affects daily activities in hospital wards, rehabilitation units and homes."
 category: Occupational Therapy
 license: MIT
 version: 1.0

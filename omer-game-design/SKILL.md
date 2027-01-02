@@ -1,5 +1,5 @@
 ---
-name: game-design
+name: omer-game-design
 description: Building interactive experiences that engage, challenge, and delight playersUse when "game, gamedev, game development, phaser, unity, unreal, godot, gameplay, game loop, sprites, collision, physics, player, level, tilemap, games, gamedev, interactive, gameplay, physics, engines, performance, player-experience" mentioned. 
 category: game-development
 author: SDF-01

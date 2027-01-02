@@ -1,8 +1,6 @@
 ---
 name: procurement-finance
-description: |
-  Design procurement financial processes.
-  TRIGGERS - Use when user needs help with procurement-finance related tasks.
+description: Design procurement financial processes. TRIGGERS - Use when user needs help with procurement-finance related tasks.
 category: Finance
 version: 1.0
 ---

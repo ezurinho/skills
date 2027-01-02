@@ -1,8 +1,6 @@
 ---
 name: power-grid-operations-records-documentation
-description: |
-  Create and maintain accurate, auditable records for work with energy suppliers, generators and consumers.
-  TRIGGERS - Use when a grid control engineer needs a records & documentation for energy suppliers, generators and consumers in control rooms and substations.
+description: Create and maintain accurate, auditable records for work with energy suppliers, generators and consumers. TRIGGERS - Use when a grid control engineer needs a records & documentation for energy suppliers, generators and consumers in control rooms and substations.
 category: Power Grid Operations
 license: MIT
 version: 1.0

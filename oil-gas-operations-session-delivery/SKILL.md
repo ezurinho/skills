@@ -1,8 +1,6 @@
 ---
 name: oil-gas-operations-session-delivery
-description: |
-  Prepare for and deliver a professional session or appointment for energy companies and regulators in offshore platforms and onshore terminals.
-  TRIGGERS - Use when a petroleum operations engineer needs a session delivery guide for energy companies and regulators in offshore platforms and onshore terminals.
+description: Prepare for and deliver a professional session or appointment for energy companies and regulators in offshore platforms and onshore terminals. TRIGGERS - Use when a petroleum operations engineer needs a session delivery guide for energy companies and regulators in offshore platforms and onshore terminals.
 category: Oil & Gas Operations
 license: MIT
 version: 1.0

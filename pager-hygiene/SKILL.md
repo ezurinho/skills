@@ -1,7 +1,6 @@
 ---
 name: pager-hygiene
-description: >-
-  Establish pager hygiene standards: what deserves a page, runbook links, ownership, severity, and handoff quality. Use as a lightweight companion to alert-noise-reduction and on-call-excellence.
+description: "Establish pager hygiene standards: what deserves a page, runbook links, ownership, severity, and handoff quality. Use as a lightweight companion to alert-noise-reduction and on-call-excellence."
 ---
 
 # Pager Hygiene

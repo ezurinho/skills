@@ -1,8 +1,6 @@
 ---
 name: physical-education-handover-briefing
-description: |
-  Hand over school pupils and sports teams or active work to another professional without losing critical detail.
-  TRIGGERS - Use when a PE teacher needs a handover briefing for school pupils and sports teams in school sports facilities and playing fields.
+description: Hand over school pupils and sports teams or active work to another professional without losing critical detail. TRIGGERS - Use when a PE teacher needs a handover briefing for school pupils and sports teams in school sports facilities and playing fields.
 category: Physical Education
 license: MIT
 version: 1.0

@@ -1,11 +1,6 @@
 ---
 name: prime-rl
-description: >
-  Post-train LLMs with PrimeIntellect's prime-rl (async RL, SFT, distillation, evals). Use this
-  skill whenever the user mentions prime-rl, wants to write an rl.toml or sft.toml, run
-  `uv run rl` / `uv run sft` / `uv run eval` / `uv run inference`, pick GRPO, MaxRL, OPD or
-  ECHO, tune IPO loss, or monitor and resume a run. Also trigger for verifiers environments,
-  Prime Intellect post-training, reverse-text, and pydantic-config TOML overrides.
+description: Post-train LLMs with PrimeIntellect's prime-rl (async RL, SFT, distillation, evals). Use this skill whenever the user mentions prime-rl, wants to write an rl.toml or sft.toml, run `uv run rl` / `uv run sft` / `uv run eval` / `uv run inference`, pick GRPO, MaxRL, OPD or ECHO, tune IPO loss, or monitor and resume a run. Also trigger for verifiers environments, Prime Intellect post-training, reverse-text, and pydantic-config TOML overrides.
 ---
 
 # prime-rl Post-Training

@@ -1,7 +1,6 @@
 ---
 name: plan-harder
-description: >
-  Use when user specfically says 'plan harder'. 
+description: Use when user specfically says 'plan harder'.
 ---
 
 # Planner Agent

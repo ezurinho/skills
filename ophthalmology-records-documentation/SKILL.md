@@ -1,8 +1,6 @@
 ---
 name: ophthalmology-records-documentation
-description: |
-  Create and maintain accurate, auditable records for work with patients with eye conditions and vision problems.
-  TRIGGERS - Use when a ophthalmologist needs a records & documentation for patients with eye conditions and vision problems in an eye hospital clinic and theatre.
+description: Create and maintain accurate, auditable records for work with patients with eye conditions and vision problems. TRIGGERS - Use when a ophthalmologist needs a records & documentation for patients with eye conditions and vision problems in an eye hospital clinic and theatre.
 category: Ophthalmology
 license: MIT
 version: 1.0

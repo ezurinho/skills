@@ -2,7 +2,7 @@
 name: product-bundles-kits
 description: "Sell grouped products as bundles or kits with automatic inventory deduction, bundle pricing, and display logic using platform apps"
 category: catalog-inventory
-risk: safe
+risk: low
 source: curated
 date_added: "2026-03-12"
 tags: [bundles, kits, product-sets, dynamic-pricing, upsell, inventory, cross-sell]

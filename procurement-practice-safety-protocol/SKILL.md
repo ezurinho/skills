@@ -1,8 +1,6 @@
 ---
 name: procurement-practice-safety-protocol
-description: |
-  Work safely in procurement departments: a practical safety protocol for a procurement officer and businesses and public bodies buying goods and services.
-  TRIGGERS - Use when a procurement officer needs a safety protocol for businesses and public bodies buying goods and services in procurement departments.
+description: "Work safely in procurement departments: a practical safety protocol for a procurement officer and businesses and public bodies buying goods and services. TRIGGERS - Use when a procurement officer needs a safety protocol for businesses and public bodies buying goods and services in procurement departments."
 category: Procurement Practice
 license: MIT
 version: 1.0

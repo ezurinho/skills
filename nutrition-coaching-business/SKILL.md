@@ -1,8 +1,6 @@
 ---
 name: nutrition-coaching-business
-description: |
-  Plan nutrition coaching businesses.
-  TRIGGERS - Use when user needs help with nutrition-coaching-business related tasks.
+description: Plan nutrition coaching businesses. TRIGGERS - Use when user needs help with nutrition-coaching-business related tasks.
 category: Wellness
 version: 1.0
 ---

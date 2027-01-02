@@ -1,8 +1,6 @@
 ---
 name: personal-injury-law-scheduling-workload
-description: |
-  Plan schedules, caseloads and turnaround times for a personal injury solicitor in a law firm.
-  TRIGGERS - Use when a personal injury solicitor needs a scheduling & workload management for clients injured in accidents or through negligence in a law firm.
+description: Plan schedules, caseloads and turnaround times for a personal injury solicitor in a law firm. TRIGGERS - Use when a personal injury solicitor needs a scheduling & workload management for clients injured in accidents or through negligence in a law firm.
 category: Personal Injury Law
 license: MIT
 version: 1.0

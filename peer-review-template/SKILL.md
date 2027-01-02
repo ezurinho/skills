@@ -1,5 +1,5 @@
 ---
-name: HR-027-peer-review-template
+name: peer-review-template
 description: "Generated Analytical skill for Human Resources. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

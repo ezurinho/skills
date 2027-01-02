@@ -1,8 +1,6 @@
 ---
 name: product-photography-guide
-description: |
-  Create product photography guides with setup and tips.
-  TRIGGERS - Use when user needs help with product-photography-guide related tasks.
+description: Create product photography guides with setup and tips. TRIGGERS - Use when user needs help with product-photography-guide related tasks.
 category: Ecommerce
 version: 1.0
 ---

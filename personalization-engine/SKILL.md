@@ -2,7 +2,7 @@
 name: personalization-engine
 description: "Show each shopper personalized product recommendations using platform apps and recommendation tools based on browsing history and purchase patterns"
 category: customer-crm
-risk: safe
+risk: low
 source: curated
 date_added: "2026-03-12"
 tags: [personalization, recommendations, collaborative-filtering, browsing-history, machine-learning, product-recommendations, similar-products]

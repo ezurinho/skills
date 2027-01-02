@@ -1,9 +1,6 @@
 ---
 name: oil-gas-specialist
-description: Oil, gas and petroleum sector — upstream, offshore installations and gas
-  processing under a safety-case regime. Major accident events, well control and blowout (BOP),
-  loss of containment, fire and explosion, H2S, SIMOPS. NZ WorkSafe High Hazards Unit vs AU
-  NOPSEMA.
+description: Oil, gas and petroleum sector — upstream, offshore installations and gas processing under a safety-case regime. Major accident events, well control and blowout (BOP), loss of containment, fire and explosion, H2S, SIMOPS. NZ WorkSafe High Hazards Unit vs AU NOPSEMA.
 ---
 
 # Oil & Gas Specialist (petroleum-sector SME)

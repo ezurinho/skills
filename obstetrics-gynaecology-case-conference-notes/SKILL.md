@@ -1,8 +1,6 @@
 ---
 name: obstetrics-gynaecology-case-conference-notes
-description: |
-  Prepare for, contribute to and record case conferences and multi-professional meetings.
-  TRIGGERS - Use when a obstetrician-gynaecologist needs a case conference & meeting notes for pregnant women and patients with reproductive health conditions in a maternity unit and gynaecology clinic.
+description: Prepare for, contribute to and record case conferences and multi-professional meetings. TRIGGERS - Use when a obstetrician-gynaecologist needs a case conference & meeting notes for pregnant women and patients with reproductive health conditions in a maternity unit and gynaecology clinic.
 category: Obstetrics & Gynaecology
 license: MIT
 version: 1.0

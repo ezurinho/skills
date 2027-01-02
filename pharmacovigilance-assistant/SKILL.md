@@ -1,5 +1,5 @@
 ---
-name: HEA-039-pharmacovigilance-assistant
+name: pharmacovigilance-assistant
 description: "Generated Conversational skill for Healthcare. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

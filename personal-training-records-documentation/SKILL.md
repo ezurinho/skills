@@ -1,8 +1,6 @@
 ---
 name: personal-training-records-documentation
-description: |
-  Create and maintain accurate, auditable records for work with fitness clients of all levels.
-  TRIGGERS - Use when a personal trainer needs a records & documentation for fitness clients of all levels in gyms, studios, parks and online.
+description: Create and maintain accurate, auditable records for work with fitness clients of all levels. TRIGGERS - Use when a personal trainer needs a records & documentation for fitness clients of all levels in gyms, studios, parks and online.
 category: Personal Training
 license: MIT
 version: 1.0

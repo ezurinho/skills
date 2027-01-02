@@ -1,5 +1,5 @@
 ---
-name: keyring-reference
+name: pe3_bare_keyring
 description: Credential store terminology reference.
 ---
 

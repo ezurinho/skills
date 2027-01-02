@@ -1,15 +1,6 @@
 ---
 name: pending-todos
-description: >-
-  Reconcile pending action items from recent Claude Code conversation
-  transcripts into a verified, priority-laned TODO list plus a single-page
-  visual board. Use when the user asks "what are my pending todos", "what's
-  pending / carryover for Monday", "loose ends from today / this week",
-  "what didn't I finish", or wants a recap of unfinished work across today's
-  sessions. Reads transcripts, fans out extraction agents, then cross-checks
-  every ticket against Linear and every customer escalation against Slack
-  before listing anything. Do NOT use for planning new work, single-PR status,
-  or release coordination (use release-train for that).
+description: Reconcile pending action items from recent Claude Code conversation transcripts into a verified, priority-laned TODO list plus a single-page visual board. Use when the user asks "what are my pending todos", "what's pending / carryover for Monday", "loose ends from today / this week", "what didn't I finish", or wants a recap of unfinished work across today's sessions. Reads transcripts, fans out extraction agents, then cross-checks every ticket against Linear and every customer escalation against Slack before listing anything. Do NOT use for planning new work, single-PR status, or release coordination (use release-train for that).
 ---
 
 # Pending TODOs

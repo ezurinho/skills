@@ -1,8 +1,6 @@
 ---
 name: prenatal-fitness-plan
-description: |
-  Design prenatal fitness.
-  TRIGGERS - Use when user needs help with prenatal-fitness-plan related tasks.
+description: Design prenatal fitness. TRIGGERS - Use when user needs help with prenatal-fitness-plan related tasks.
 category: Fitness & Nutrition
 version: 1.0
 ---

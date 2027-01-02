@@ -1,8 +1,6 @@
 ---
 name: payment-operations-client-explanation
-description: |
-  Explain complex payments operations specialist matters to banks, fintechs and their customers in plain, honest language.
-  TRIGGERS - Use when a payments operations specialist needs a client explanation & communication guide for banks, fintechs and their customers in payment operations centres.
+description: Explain complex payments operations specialist matters to banks, fintechs and their customers in plain, honest language. TRIGGERS - Use when a payments operations specialist needs a client explanation & communication guide for banks, fintechs and their customers in payment operations centres.
 category: Payment Operations
 license: MIT
 version: 1.0

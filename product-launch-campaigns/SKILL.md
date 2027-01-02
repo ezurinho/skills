@@ -2,7 +2,7 @@
 name: product-launch-campaigns
 description: "Plan and execute multi-channel product launches with pre-launch waitlists, early access for VIPs, launch day orchestration, and post-launch momentum"
 category: marketing-growth
-risk: safe
+risk: low
 source: curated
 date_added: "2026-03-12"
 tags: [product-launch, campaigns, go-to-market]

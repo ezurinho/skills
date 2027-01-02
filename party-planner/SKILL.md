@@ -1,8 +1,6 @@
 ---
 name: party-planner
-description: |
-  Plan parties with themes, activities, and logistics.
-  TRIGGERS - Use when user needs help with party-planner related tasks.
+description: Plan parties with themes, activities, and logistics. TRIGGERS - Use when user needs help with party-planner related tasks.
 category: Hospitality
 version: 1.0
 ---

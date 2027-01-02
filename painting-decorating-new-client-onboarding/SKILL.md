@@ -1,8 +1,6 @@
 ---
 name: painting-decorating-new-client-onboarding
-description: |
-  Onboard homeowners, landlords and commercial clients smoothly into a painter and decorator's service in homes, offices and building sites.
-  TRIGGERS - Use when a painter and decorator needs a new client onboarding pack for homeowners, landlords and commercial clients in homes, offices and building sites.
+description: Onboard homeowners, landlords and commercial clients smoothly into a painter and decorator's service in homes, offices and building sites. TRIGGERS - Use when a painter and decorator needs a new client onboarding pack for homeowners, landlords and commercial clients in homes, offices and building sites.
 category: Painting & Decorating
 license: MIT
 version: 1.0

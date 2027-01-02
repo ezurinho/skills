@@ -1,14 +1,6 @@
 ---
 name: phosphorons
-description: >-
-  Met l'utilisateur sur le grill jusqu'à ce que la définition de son produit
-  soit cohérent, puis rédige une spécification fonctionnelle en HTML, prête
-  pour la maquette et le développement. Convient aux produits destinés à un
-  marché comme aux outils internes ou personnels. À utiliser quand
-  l'utilisateur veut phosphorer sur une idée de produit ou d'outil, la
-  challenger ou la mettre à l'épreuve, définir un produit ou un MVP, rédiger
-  une spec fonctionnelle, un PRD ou un cahier des charges, ou préparer une
-  fonctionnalité avant de la maquetter ou de la coder.
+description: Met l'utilisateur sur le grill jusqu'à ce que la définition de son produit soit cohérent, puis rédige une spécification fonctionnelle en HTML, prête pour la maquette et le développement. Convient aux produits destinés à un marché comme aux outils internes ou personnels. À utiliser quand l'utilisateur veut phosphorer sur une idée de produit ou d'outil, la challenger ou la mettre à l'épreuve, définir un produit ou un MVP, rédiger une spec fonctionnelle, un PRD ou un cahier des charges, ou préparer une fonctionnalité avant de la maquetter ou de la coder.
 ---
 
 # Phosphorons : définir un produit qui tient la route

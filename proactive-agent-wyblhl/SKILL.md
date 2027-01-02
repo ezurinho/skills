@@ -1,5 +1,5 @@
 ---
-name: proactive-agent
+name: proactive-agent-wyblhl
 version: 3.1.0
 description: "Transform AI agents from task-followers into proactive partners. Implements WAL Protocol, Working Buffer, Compaction Recovery, Unified Search, Security Hardening, and Relentless Resourcefulness. Use when: building proactive behaviors, implementing memory systems, setting up heartbeats, creating self-improving agents, or deploying the complete Hal Stack agent architecture. Part of the Hal Stack 🦞"
 author: halthelobster

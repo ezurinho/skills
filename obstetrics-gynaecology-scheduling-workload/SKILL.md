@@ -1,8 +1,6 @@
 ---
 name: obstetrics-gynaecology-scheduling-workload
-description: |
-  Plan schedules, caseloads and turnaround times for a obstetrician-gynaecologist in a maternity unit and gynaecology clinic.
-  TRIGGERS - Use when a obstetrician-gynaecologist needs a scheduling & workload management for pregnant women and patients with reproductive health conditions in a maternity unit and gynaecology clinic.
+description: Plan schedules, caseloads and turnaround times for a obstetrician-gynaecologist in a maternity unit and gynaecology clinic. TRIGGERS - Use when a obstetrician-gynaecologist needs a scheduling & workload management for pregnant women and patients with reproductive health conditions in a maternity unit and gynaecology clinic.
 category: Obstetrics & Gynaecology
 license: MIT
 version: 1.0

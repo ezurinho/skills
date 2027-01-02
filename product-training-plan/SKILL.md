@@ -1,8 +1,6 @@
 ---
 name: product-training-plan
-description: |
-  Plan product training for teams.
-  TRIGGERS - Use when user needs help with product-training-plan related tasks.
+description: Plan product training for teams. TRIGGERS - Use when user needs help with product-training-plan related tasks.
 category: Product Management
 version: 1.0
 ---

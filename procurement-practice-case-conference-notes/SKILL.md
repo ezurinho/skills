@@ -1,8 +1,6 @@
 ---
 name: procurement-practice-case-conference-notes
-description: |
-  Prepare for, contribute to and record case conferences and multi-professional meetings.
-  TRIGGERS - Use when a procurement officer needs a case conference & meeting notes for businesses and public bodies buying goods and services in procurement departments.
+description: Prepare for, contribute to and record case conferences and multi-professional meetings. TRIGGERS - Use when a procurement officer needs a case conference & meeting notes for businesses and public bodies buying goods and services in procurement departments.
 category: Procurement Practice
 license: MIT
 version: 1.0

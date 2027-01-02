@@ -2,16 +2,7 @@
 # SPDX-FileCopyrightText: Copyright (c) 2026 NVIDIA CORPORATION & AFFILIATES. All rights reserved.
 # SPDX-License-Identifier: Apache-2.0
 name: ovannotators-dataset-quickstart
-description: >
-  Produce a small labeled synthetic dataset with ovannotators in minutes, on
-  CPU by default, then hand off to ovannotators-dataset-capture for the user's
-  own scene, data, format, or storage. Use when the user is new to
-  ovannotators or asks to "generate a synthetic dataset", "get images with
-  labels", "make a COCO dataset from synthetic data", "try ovannotators",
-  "synthetic data generation (SDG) quickstart", or "render a USD scene into an
-  annotated dataset" and has not yet produced output. Not for adding a format
-  or a storage destination; for those, see the new-writer and new-backend
-  skills in the ovannotators repository.
+description: Produce a small labeled synthetic dataset with ovannotators in minutes, on CPU by default, then hand off to ovannotators-dataset-capture for the user's own scene, data, format, or storage. Use when the user is new to ovannotators or asks to "generate a synthetic dataset", "get images with labels", "make a COCO dataset from synthetic data", "try ovannotators", "synthetic data generation (SDG) quickstart", or "render a USD scene into an annotated dataset" and has not yet produced output. Not for adding a format or a storage destination; for those, see the new-writer and new-backend skills in the ovannotators repository.
 license: Apache-2.0
 compatibility: >
   Python 3.11 or newer and network access to PyPI. The GPU lane also needs

@@ -1,20 +1,6 @@
 ---
 name: product-change-monitor
-description: >
-  Monitors how one or a few products changed over a period — by default week
-  over week — on JoomPulse: Mercado Livre (Brasil) or Shopee Brasil. Use when a
-  seller tracks a named product over time, given a marketplace or JoomPulse
-  link, or a listing, item or catalog identifier. Returns a change table: per
-  product the current value plus the difference versus about a week ago for
-  price, rating and review count, plus current estimated sales and revenue, time
-  on air and the marketplace's own seller and logistics attributes. Triggers:
-  "monitor this product", "track price changes", "what changed this week", "did
-  the price drop"; pt-BR "monitorar este produto", "o preço caiu", "variação de
-  avaliações", "monitorar este produto na Shopee", "acompanhar este item da
-  Shopee". Ask which marketplace when unclear; never mix the two. Sales and
-  revenue are JoomPulse estimates, not real transactions; price, rating and
-  reviews are real. For a point-in-time product and competitor read, use the
-  single-product analysis skill.
+description: "Monitors how one or a few products changed over a period — by default week over week — on JoomPulse: Mercado Livre (Brasil) or Shopee Brasil. Use when a seller tracks a named product over time, given a marketplace or JoomPulse link, or a listing, item or catalog identifier. Returns a change table: per product the current value plus the difference versus about a week ago for price, rating and review count, plus current estimated sales and revenue, time on air and the marketplace's own seller and logistics attributes. Triggers: \"monitor this product\", \"track price changes\", \"what changed this week\", \"did the price drop\"; pt-BR \"monitorar este produto\", \"o preço caiu\", \"variação de avaliações\", \"monitorar este produto na Shopee\", \"acompanhar este item da Shopee\". Ask which marketplace when unclear; never mix the two. Sales and revenue are JoomPulse estimates, not real transactions; price, rating and reviews are real. For a point-in-time product and competitor read, use the single-product analysis skill."
 ---
 
 # Product Change Monitor

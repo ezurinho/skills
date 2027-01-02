@@ -1,8 +1,6 @@
 ---
 name: obstetrics-gynaecology-cost-estimate-quotes
-description: |
-  Build transparent, defensible cost estimates and quotes as a obstetrician-gynaecologist.
-  TRIGGERS - Use when a obstetrician-gynaecologist needs a cost estimates & quotes for pregnant women and patients with reproductive health conditions in a maternity unit and gynaecology clinic.
+description: Build transparent, defensible cost estimates and quotes as a obstetrician-gynaecologist. TRIGGERS - Use when a obstetrician-gynaecologist needs a cost estimates & quotes for pregnant women and patients with reproductive health conditions in a maternity unit and gynaecology clinic.
 category: Obstetrics & Gynaecology
 license: MIT
 version: 1.0

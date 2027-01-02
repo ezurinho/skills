@@ -1,5 +1,5 @@
 ---
-name: openocr-skills
+name: openocr-skill
 description: Extract text from images, documents and scanned PDFs using OpenOCR 
   - a lightweight and efficient OCR system with document parsing model requiring
   only 0.1B parameters, capable of running recognition on personal PCs. Supports
@@ -7,8 +7,16 @@ description: Extract text from images, documents and scanned PDFs using OpenOCR
   with layout analysis
 author: openocr
 version: 0.1.4
-tags: [ocr, text-detection, text-recognition, document-parsing, vlm, unirec, 
-      layout-analysis, formula, table]
+tags:
+- "[ocr"
+- text-detection
+- text-recognition
+- document-parsing
+- vlm
+- unirec
+- layout-analysis
+- formula
+- table]
 tools: [computer, code_execution, file_operations]
 library:
   name: OpenOCR

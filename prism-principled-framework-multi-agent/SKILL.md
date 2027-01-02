@@ -1,11 +1,6 @@
 ---
 name: "prism-principled-framework-multi-agent"
-description: >
-  Apply the PRISM (Propose-Review-Integrate Synthesis) multi-agent reasoning framework
-  to decompose hard problems into parallel proposals with diverse roles, execution-grounded
-  review, and iterative synthesis. Use when asked to: "solve this with multiple approaches",
-  "use PRISM to solve", "compare different solution strategies", "multi-agent reasoning on this problem",
-  "propose-review-integrate this task", "find the best solution by exploring alternatives".
+description: "Apply the PRISM (Propose-Review-Integrate Synthesis) multi-agent reasoning framework to decompose hard problems into parallel proposals with diverse roles, execution-grounded review, and iterative synthesis. Use when asked to: \"solve this with multiple approaches\", \"use PRISM to solve\", \"compare different solution strategies\", \"multi-agent reasoning on this problem\", \"propose-review-integrate this task\", \"find the best solution by exploring alternatives\"."
 ---
 
 # PRISM: Principled Multi-Agent Reasoning via Gain Decomposition

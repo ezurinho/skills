@@ -1,8 +1,6 @@
 ---
 name: personal-injury-law-session-delivery
-description: |
-  Prepare for and deliver a professional session or appointment for clients injured in accidents or through negligence in a law firm.
-  TRIGGERS - Use when a personal injury solicitor needs a session delivery guide for clients injured in accidents or through negligence in a law firm.
+description: Prepare for and deliver a professional session or appointment for clients injured in accidents or through negligence in a law firm. TRIGGERS - Use when a personal injury solicitor needs a session delivery guide for clients injured in accidents or through negligence in a law firm.
 category: Personal Injury Law
 license: MIT
 version: 1.0

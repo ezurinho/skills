@@ -1,14 +1,9 @@
 ---
 name: oraclecloud-observability
-description: 'Set up programmatic monitoring, logging, and alarms for OCI resources.
+description: "'Set up programmatic monitoring, logging, and alarms for OCI resources. Use when configuring OCI Monitoring metrics, creating alarm rules, publishing custom metrics, or searching logs via the Logging service. Trigger with \"oraclecloud observability\", \"oci monitoring\", \"oci alarms\", \"oci logging\", \"oracle cloud observability\". '"
 
-  Use when configuring OCI Monitoring metrics, creating alarm rules, publishing custom
-  metrics, or searching logs via the Logging service.
 
-  Trigger with "oraclecloud observability", "oci monitoring", "oci alarms", "oci logging",
-  "oracle cloud observability".
 
-  '
 allowed-tools: Read, Write, Edit, Bash(pip:*), Grep
 version: 1.9.0
 license: MIT

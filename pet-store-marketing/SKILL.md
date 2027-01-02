@@ -1,8 +1,6 @@
 ---
 name: pet-store-marketing
-description: |
-  Create marketing plans for pet stores.
-  TRIGGERS - Use when user needs help with pet-store-marketing related tasks.
+description: Create marketing plans for pet stores. TRIGGERS - Use when user needs help with pet-store-marketing related tasks.
 category: Pet & Veterinary
 version: 1.0
 ---

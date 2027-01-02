@@ -1,8 +1,6 @@
 ---
 name: physical-education-metrics-review
-description: |
-  Track, interpret and act on the outcome metrics that matter for a PE teacher.
-  TRIGGERS - Use when a PE teacher needs a metrics & outcomes review for school pupils and sports teams in school sports facilities and playing fields.
+description: Track, interpret and act on the outcome metrics that matter for a PE teacher. TRIGGERS - Use when a PE teacher needs a metrics & outcomes review for school pupils and sports teams in school sports facilities and playing fields.
 category: Physical Education
 license: MIT
 version: 1.0

@@ -1,8 +1,6 @@
 ---
 name: nutrition-protocol
-description: |
-  Create sports nutrition protocols with macros and timing.
-  TRIGGERS - Use when user needs help with nutrition-protocol related tasks.
+description: Create sports nutrition protocols with macros and timing. TRIGGERS - Use when user needs help with nutrition-protocol related tasks.
 category: Sports & Fitness
 version: 1.0
 ---

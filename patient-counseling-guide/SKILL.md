@@ -1,8 +1,6 @@
 ---
 name: patient-counseling-guide
-description: |
-  Design patient counseling procedures.
-  TRIGGERS - Use when user needs help with patient-counseling-guide related tasks.
+description: Design patient counseling procedures. TRIGGERS - Use when user needs help with patient-counseling-guide related tasks.
 category: Pharmacy
 version: 1.0
 ---

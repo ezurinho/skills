@@ -1,8 +1,6 @@
 ---
 name: painting-decorating-client-explanation
-description: |
-  Explain complex painter and decorator matters to homeowners, landlords and commercial clients in plain, honest language.
-  TRIGGERS - Use when a painter and decorator needs a client explanation & communication guide for homeowners, landlords and commercial clients in homes, offices and building sites.
+description: Explain complex painter and decorator matters to homeowners, landlords and commercial clients in plain, honest language. TRIGGERS - Use when a painter and decorator needs a client explanation & communication guide for homeowners, landlords and commercial clients in homes, offices and building sites.
 category: Painting & Decorating
 license: MIT
 version: 1.0

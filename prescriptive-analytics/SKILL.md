@@ -1,8 +1,6 @@
 ---
 name: prescriptive-analytics
-description: |
-  Build prescriptive analytics systems.
-  TRIGGERS - Use when user needs help with prescriptive-analytics related tasks.
+description: Build prescriptive analytics systems. TRIGGERS - Use when user needs help with prescriptive-analytics related tasks.
 category: Data & Analytics
 version: 1.0
 ---

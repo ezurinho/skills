@@ -1,10 +1,7 @@
 ---
 name: pdf-creator
 disable-model-invocation: true
-description: >-
-  Converts Markdown to print-ready PDF with proper Chinese typography, themes and a visual
-  self-check. Use for Markdown → PDF, including documents formatted for printing or mobile reading.
-  Not for Word/WPS files or Word output (use docx-creator).
+description: Converts Markdown to print-ready PDF with proper Chinese typography, themes and a visual self-check. Use for Markdown → PDF, including documents formatted for printing or mobile reading. Not for Word/WPS files or Word output (use docx-creator).
 ---
 
 # PDF Creator

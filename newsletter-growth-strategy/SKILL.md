@@ -1,8 +1,6 @@
 ---
 name: newsletter-growth-strategy
-description: |
-  Design newsletter growth strategies.
-  TRIGGERS - Use when user needs help with newsletter-growth-strategy related tasks.
+description: Design newsletter growth strategies. TRIGGERS - Use when user needs help with newsletter-growth-strategy related tasks.
 category: Sales & Marketing
 version: 1.0
 ---

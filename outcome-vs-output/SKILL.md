@@ -1,11 +1,6 @@
 ---
 name: outcome-vs-output
-description: >
-  Audit a roadmap or backlog to distinguish outcomes from outputs. Use when the user says
-  "outcome vs output", "escaping the build trap", "are we building the right things",
-  "roadmap review", "feature factory", "output-driven team", "we keep shipping but nothing changes",
-  or wants to shift focus from shipping features to delivering value
-  - even if they don't explicitly say "outcome vs output".
+description: Audit a roadmap or backlog to distinguish outcomes from outputs. Use when the user says "outcome vs output", "escaping the build trap", "are we building the right things", "roadmap review", "feature factory", "output-driven team", "we keep shipping but nothing changes", or wants to shift focus from shipping features to delivering value - even if they don't explicitly say "outcome vs output".
 ---
 
 ## Overview

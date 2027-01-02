@@ -1,8 +1,6 @@
 ---
 name: physiotherapy-metrics-review
-description: |
-  Track, interpret and act on the outcome metrics that matter for a physiotherapist.
-  TRIGGERS - Use when a physiotherapist needs a metrics & outcomes review for patients recovering movement, strength and function in a physiotherapy department, gym and patients' homes.
+description: Track, interpret and act on the outcome metrics that matter for a physiotherapist. TRIGGERS - Use when a physiotherapist needs a metrics & outcomes review for patients recovering movement, strength and function in a physiotherapy department, gym and patients' homes.
 category: Physiotherapy
 license: MIT
 version: 1.0

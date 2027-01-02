@@ -1,8 +1,6 @@
 ---
 name: occupational-therapy-handover-briefing
-description: |
-  Hand over people whose illness or disability affects daily activities or active work to another professional without losing critical detail.
-  TRIGGERS - Use when a occupational therapist needs a handover briefing for people whose illness or disability affects daily activities in hospital wards, rehabilitation units and homes.
+description: Hand over people whose illness or disability affects daily activities or active work to another professional without losing critical detail. TRIGGERS - Use when a occupational therapist needs a handover briefing for people whose illness or disability affects daily activities in hospital wards, rehabilitation units and homes.
 category: Occupational Therapy
 license: MIT
 version: 1.0

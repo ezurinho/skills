@@ -1,8 +1,6 @@
 ---
 name: pre-owned-certification
-description: |
-  Design pre-owned certification programs.
-  TRIGGERS - Use when user needs help with pre-owned-certification related tasks.
+description: Design pre-owned certification programs. TRIGGERS - Use when user needs help with pre-owned-certification related tasks.
 category: Automotive
 version: 1.0
 ---

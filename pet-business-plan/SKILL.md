@@ -1,8 +1,6 @@
 ---
 name: pet-business-plan
-description: |
-  Create pet business plans with market analysis.
-  TRIGGERS - Use when user needs help with pet-business-plan related tasks.
+description: Create pet business plans with market analysis. TRIGGERS - Use when user needs help with pet-business-plan related tasks.
 category: Pet Industry
 version: 1.0
 ---

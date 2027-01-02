@@ -1,8 +1,6 @@
 ---
 name: orthodontics-new-client-onboarding
-description: |
-  Onboard patients needing teeth alignment and bite correction smoothly into a orthodontist's service in an orthodontic practice.
-  TRIGGERS - Use when a orthodontist needs a new client onboarding pack for patients needing teeth alignment and bite correction in an orthodontic practice.
+description: Onboard patients needing teeth alignment and bite correction smoothly into a orthodontist's service in an orthodontic practice. TRIGGERS - Use when a orthodontist needs a new client onboarding pack for patients needing teeth alignment and bite correction in an orthodontic practice.
 category: Orthodontics
 license: MIT
 version: 1.0

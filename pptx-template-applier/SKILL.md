@@ -1,14 +1,6 @@
 ---
 name: pptx-template-applier
-description: |
-  Rebuilds an existing PowerPoint deck on a brand template (.pptx or .potx) so it uses the template's
-  slide masters, layouts, theme colors and fonts, while keeping every title, bullet level, table, chart,
-  image, speaker note and the slide order. Maps each slide to the best layout, shows the plan for
-  approval, fits text, then runs a rendered visual check. Use when the user asks to "apply our template
-  to this deck", "move these slides onto the new brand template", "rebrand this presentation", "convert
-  my deck to the company template" or "restyle these slides with our brand colors". Do NOT use for a new
-  deck from scratch (use pptx), for editing slide content or wording (use pptx), or for Word, Excel or
-  PDF files.
+description: Rebuilds an existing PowerPoint deck on a brand template (.pptx or .potx) so it uses the template's slide masters, layouts, theme colors and fonts, while keeping every title, bullet level, table, chart, image, speaker note and the slide order. Maps each slide to the best layout, shows the plan for approval, fits text, then runs a rendered visual check. Use when the user asks to "apply our template to this deck", "move these slides onto the new brand template", "rebrand this presentation", "convert my deck to the company template" or "restyle these slides with our brand colors". Do NOT use for a new deck from scratch (use pptx), for editing slide content or wording (use pptx), or for Word, Excel or PDF files.
 license: MIT
 compatibility: |
   Python 3 with python-pptx, lxml and Pillow. LibreOffice (soffice) and pdftoppm for the rendered visual

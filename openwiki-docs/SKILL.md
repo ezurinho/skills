@@ -1,17 +1,7 @@
 ---
 name: openwiki-docs
-description: |
-  Generate and maintain an OpenWiki-compatible agent documentation layer under
-  openwiki/, then wire AGENTS.md / CLAUDE.md so IDE agents read the wiki first.
-  Covers init, incremental update from git diffs, and AGENTS block upsert.
-  Does not require a separate OpenWiki CLI or API key — runs inside Cursor /
-  Claude Code / Codex using the IDE model.
+description: Generate and maintain an OpenWiki-compatible agent documentation layer under openwiki/, then wire AGENTS.md / CLAUDE.md so IDE agents read the wiki first. Covers init, incremental update from git diffs, and AGENTS block upsert. Does not require a separate OpenWiki CLI or API key — runs inside Cursor / Claude Code / Codex using the IDE model. 触发场景： - "openwiki"、"openwiki-docs"、"初始化 openwiki"、"更新 openwiki" - "给仓库生成 agent wiki / 代码知识库" - "把文档挂到 AGENTS.md" - "按 git diff 刷新文档"
 
-  触发场景：
-  - "openwiki"、"openwiki-docs"、"初始化 openwiki"、"更新 openwiki"
-  - "给仓库生成 agent wiki / 代码知识库"
-  - "把文档挂到 AGENTS.md"
-  - "按 git diff 刷新文档"
 version: 1.0.0
 author: tunsuy
 metadata:

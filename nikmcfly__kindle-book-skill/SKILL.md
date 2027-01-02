@@ -1,14 +1,6 @@
 ---
-name: kindle-book
-description: >
-  Convert markdown (.md) or plain text (.txt) files into Amazon KDP-ready book files:
-  EPUB3 for Kindle digital publishing and a print-ready PDF for KDP paperback (6×9",
-  5×8", or custom trim). Use this skill whenever the user wants to: publish a book on
-  Amazon Kindle, create an ebook from markdown, generate a KDP-ready EPUB or print PDF,
-  self-publish a book, convert a manuscript to Kindle format, or make digital + print
-  book files. Trigger even for partial phrases like "make it a Kindle book", "publish
-  this as an ebook", "KDP files", "format my book for Amazon", or "I want to sell this
-  on Kindle".
+name: nikmcfly__kindle-book-skill
+description: "Convert markdown (.md) or plain text (.txt) files into Amazon KDP-ready book files: EPUB3 for Kindle digital publishing and a print-ready PDF for KDP paperback (6×9\", 5×8\", or custom trim). Use this skill whenever the user wants to: publish a book on Amazon Kindle, create an ebook from markdown, generate a KDP-ready EPUB or print PDF, self-publish a book, convert a manuscript to Kindle format, or make digital + print book files. Trigger even for partial phrases like \"make it a Kindle book\", \"publish this as an ebook\", \"KDP files\", \"format my book for Amazon\", or \"I want to sell this on Kindle\"."
 ---
 
 # Kindle Book Skill

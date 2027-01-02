@@ -1,8 +1,6 @@
 ---
 name: owasp-llm
-description: >
-  OWASP LLM Top 10 security controls for AI/LLM applications.
-  Trigger: When implementing LangChain flows, agent tools, or LLM outputs.
+description: "OWASP LLM Top 10 security controls for AI/LLM applications. Trigger: When implementing LangChain flows, agent tools, or LLM outputs."
 metadata:
   version: 1.0.0
   author: SkullRender (Antigravity)

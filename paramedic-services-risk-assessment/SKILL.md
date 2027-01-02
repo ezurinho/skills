@@ -1,8 +1,6 @@
 ---
 name: paramedic-services-risk-assessment
-description: |
-  Identify, score and control the risks in work for patients with emergency and urgent care needs in the community in ambulances and community settings.
-  TRIGGERS - Use when a paramedic needs a risk assessment for patients with emergency and urgent care needs in the community in ambulances and community settings.
+description: Identify, score and control the risks in work for patients with emergency and urgent care needs in the community in ambulances and community settings. TRIGGERS - Use when a paramedic needs a risk assessment for patients with emergency and urgent care needs in the community in ambulances and community settings.
 category: Paramedic Services
 license: MIT
 version: 1.0

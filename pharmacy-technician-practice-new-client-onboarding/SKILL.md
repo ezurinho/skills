@@ -1,8 +1,6 @@
 ---
 name: pharmacy-technician-practice-new-client-onboarding
-description: |
-  Onboard patients and customers collecting medicines and advice smoothly into a pharmacy technician's service in a community pharmacy.
-  TRIGGERS - Use when a pharmacy technician needs a new client onboarding pack for patients and customers collecting medicines and advice in a community pharmacy.
+description: Onboard patients and customers collecting medicines and advice smoothly into a pharmacy technician's service in a community pharmacy. TRIGGERS - Use when a pharmacy technician needs a new client onboarding pack for patients and customers collecting medicines and advice in a community pharmacy.
 category: Pharmacy Practice
 license: MIT
 version: 1.0

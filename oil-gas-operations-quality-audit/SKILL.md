@@ -1,8 +1,6 @@
 ---
 name: oil-gas-operations-quality-audit
-description: |
-  Audit the quality of petroleum operations engineer work in offshore platforms and onshore terminals and drive measurable improvement.
-  TRIGGERS - Use when a petroleum operations engineer needs a quality audit for energy companies and regulators in offshore platforms and onshore terminals.
+description: Audit the quality of petroleum operations engineer work in offshore platforms and onshore terminals and drive measurable improvement. TRIGGERS - Use when a petroleum operations engineer needs a quality audit for energy companies and regulators in offshore platforms and onshore terminals.
 category: Oil & Gas Operations
 license: MIT
 version: 1.0

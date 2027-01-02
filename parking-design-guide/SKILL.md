@@ -1,8 +1,6 @@
 ---
 name: parking-design-guide
-description: |
-  Design parking structures.
-  TRIGGERS - Use when user needs help with parking-design-guide related tasks.
+description: Design parking structures. TRIGGERS - Use when user needs help with parking-design-guide related tasks.
 category: Architecture
 version: 1.0
 ---

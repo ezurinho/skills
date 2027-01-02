@@ -1,8 +1,6 @@
 ---
 name: physical-education-client-explanation
-description: |
-  Explain complex PE teacher matters to school pupils and sports teams in plain, honest language.
-  TRIGGERS - Use when a PE teacher needs a client explanation & communication guide for school pupils and sports teams in school sports facilities and playing fields.
+description: Explain complex PE teacher matters to school pupils and sports teams in plain, honest language. TRIGGERS - Use when a PE teacher needs a client explanation & communication guide for school pupils and sports teams in school sports facilities and playing fields.
 category: Physical Education
 license: MIT
 version: 1.0

@@ -1,8 +1,6 @@
 ---
 name: neurology-incident-report
-description: |
-  Respond to, record and learn from incidents involving patients with brain, spinal cord and nerve disorders in a neurology department and outpatient clinic.
-  TRIGGERS - Use when a neurologist needs a incident reporting & response for patients with brain, spinal cord and nerve disorders in a neurology department and outpatient clinic.
+description: Respond to, record and learn from incidents involving patients with brain, spinal cord and nerve disorders in a neurology department and outpatient clinic. TRIGGERS - Use when a neurologist needs a incident reporting & response for patients with brain, spinal cord and nerve disorders in a neurology department and outpatient clinic.
 category: Neurology
 license: MIT
 version: 1.0

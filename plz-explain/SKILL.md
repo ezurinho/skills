@@ -1,18 +1,6 @@
 ---
 name: plz-explain
-description: |
-  Builds a single-file HTML study page that teaches a technical concept, mechanism, or system structure
-  with step-by-step animations: a 2D diagram or a 3D block model, chosen per chapter. Scrolling the text
-  switches the stage chapter by chapter, and a button plays out cause and effect with numbered captions
-  (rows moving through operators, actors racing on a timeline, code changing a call stack, sliders
-  driving a chart, layers and boundaries in 3D). The page is written in the user's language; screen text
-  is built in for en, ko, ja, zh-CN. Use when someone wants to learn a concept visually or wants
-  interactive study material. Not for static diagrams (archify), data charts, Blender modeling, or
-  landing pages and app UI.
-  Triggers: "explain X visually", "interactive explainer", "animated explainer", "explain X in 3D",
-  "3D explainer", "step-by-step animation of X"; "그림으로 움직이며 설명해줘", "단계별 애니메이션으로 보여줘",
-  "3D로 공부하게 만들어줘", "원리를 모형으로 보여줘"; "仕組みをアニメーションで解説して", "3Dで解説して";
-  "用动画讲解这个原理", "用3D讲解这个概念", "做成交互式讲解页面".
+description: "Builds a single-file HTML study page that teaches a technical concept, mechanism, or system structure with step-by-step animations: a 2D diagram or a 3D block model, chosen per chapter. Scrolling the text switches the stage chapter by chapter, and a button plays out cause and effect with numbered captions (rows moving through operators, actors racing on a timeline, code changing a call stack, sliders driving a chart, layers and boundaries in 3D). The page is written in the user's language; screen text is built in for en, ko, ja, zh-CN. Use when someone wants to learn a concept visually or wants interactive study material. Not for static diagrams (archify), data charts, Blender modeling, or landing pages and app UI. Triggers: \"explain X visually\", \"interactive explainer\", \"animated explainer\", \"explain X in 3D\", \"3D explainer\", \"step-by-step animation of X\"; \"그림으로 움직이며 설명해줘\", \"단계별 애니메이션으로 보여줘\", \"3D로 공부하게 만들어줘\", \"원리를 모형으로 보여줘\"; \"仕組みをアニメーションで解説して\", \"3Dで解説して\"; \"用动画讲解这个原理\", \"用3D讲解这个概念\", \"做成交互式讲解页面\"."
 ---
 
 # Animated Concept Explainer Page

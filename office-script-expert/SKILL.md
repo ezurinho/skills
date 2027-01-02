@@ -1,11 +1,6 @@
 ---
 name: office-script-expert
-description: >
-  Office Scripts (Excel Online / Microsoft 365) development expert skill.
-  Covers platform limitations, ExcelScript API patterns, testing strategy (lib + Vitest),
-  and 13 real-world bug patterns discovered during production development.
-  Trigger words: Office Scripts, ExcelScript, Excel Online, Office Script development,
-  TypeScript Excel, Excel automation, CalculateRequirements, ImportCsvData
+description: "Office Scripts (Excel Online / Microsoft 365) development expert skill. Covers platform limitations, ExcelScript API patterns, testing strategy (lib + Vitest), and 13 real-world bug patterns discovered during production development. Trigger words: Office Scripts, ExcelScript, Excel Online, Office Script development, TypeScript Excel, Excel automation, CalculateRequirements, ImportCsvData"
 ---
 
 # Office Scripts Expert Skill

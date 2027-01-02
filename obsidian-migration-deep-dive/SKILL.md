@@ -1,9 +1,6 @@
 ---
 name: obsidian-migration-deep-dive
-description: >-
-  Generate Obsidian notes from Notion, Evernote, Roam, Bear or Apple Notes exports, converting
-  links, tags and attachments, then check for broken links. Use when moving notes into an Obsidian
-  vault. Trigger with "migrate to obsidian", "notion to obsidian", "import evernote to obsidian".
+description: Generate Obsidian notes from Notion, Evernote, Roam, Bear or Apple Notes exports, converting links, tags and attachments, then check for broken links. Use when moving notes into an Obsidian vault. Trigger with "migrate to obsidian", "notion to obsidian", "import evernote to obsidian".
 allowed-tools: Read, Write, Edit, Bash(npm:*), Bash(node:*)
 version: 1.17.0
 license: MIT

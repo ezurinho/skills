@@ -1,7 +1,6 @@
 ---
 name: online-calendar
-description: >-
-  Use when the user asks to view or change their Google Calendar. Do not use for daily planning.
+description: Use when the user asks to view or change their Google Calendar. Do not use for daily planning.
 ---
 
 <!-- BEGIN BLUEPRINT INTERFACES -->

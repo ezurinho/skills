@@ -1,8 +1,6 @@
 ---
 name: peer-to-peer-fundraising
-description: |
-  Design peer-to-peer fundraising campaigns.
-  TRIGGERS - Use when user needs help with peer-to-peer-fundraising related tasks.
+description: Design peer-to-peer fundraising campaigns. TRIGGERS - Use when user needs help with peer-to-peer-fundraising related tasks.
 category: Nonprofit
 version: 1.0
 ---

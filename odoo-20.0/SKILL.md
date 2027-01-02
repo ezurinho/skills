@@ -1,27 +1,6 @@
 ---
-name: odoo-20
-description: >-
-  Odoo 20 development knowledge base with 18 specialized guides covering
-  Actions (ir.actions.*, cron jobs, server actions), Controllers (odoo.http
-  package, routes, json2/jsonrpc, bearer auth), Data files (XML/CSV records,
-  type="bytes", noupdate), API Decorators (@api.depends, @api.constrains,
-  @api.ondelete, @api.private), Model constraints and indexes
-  (models.Constraint, models.Index), Module development, Field types
-  (BinaryValue, compute_sql, aggregator), Manifest configuration, Mixins
-  (mail.thread, mail.track.mixin, mail.activity.mixin, mail.alias.mixin,
-  utm.mixin, portal.mixin), ORM methods (search, CRUD, Domain, _read_group,
-  ormcache and CachedModel, typed ir.config_parameter getters), Migration
-  from Odoo 19 (odoo-bin upgrade_code scripts), OWL 3 frontend components
-  (useProps, proxy, signals, plugins, hoot tests), Performance, QWeb
-  Reports (t-call attribute parameters, PDF engine addons), Security
-  (ir.access permissions and restrictions replacing ir.model.access and
-  ir.rule, groups and privileges), Testing (post_install default,
-  mock_datetime_and_now, tours), Transactions, Translations, XML Views
-  (list/form/search/kanban, Material Symbols icons, card templates, xpath
-  inheritance). Use when writing, reviewing, or debugging any Odoo 20
-  Python, XML or JavaScript code, creating or modifying modules, porting an
-  addon from Odoo 19, or looking up Odoo 20 API patterns. Includes CSS/SCSS
-  asset authoring and review for Odoo addons.
+name: odoo-20.0
+description: Odoo 20 development knowledge base with 18 specialized guides covering Actions (ir.actions.*, cron jobs, server actions), Controllers (odoo.http package, routes, json2/jsonrpc, bearer auth), Data files (XML/CSV records, type="bytes", noupdate), API Decorators (@api.depends, @api.constrains, @api.ondelete, @api.private), Model constraints and indexes (models.Constraint, models.Index), Module development, Field types (BinaryValue, compute_sql, aggregator), Manifest configuration, Mixins (mail.thread, mail.track.mixin, mail.activity.mixin, mail.alias.mixin, utm.mixin, portal.mixin), ORM methods (search, CRUD, Domain, _read_group, ormcache and CachedModel, typed ir.config_parameter getters), Migration from Odoo 19 (odoo-bin upgrade_code scripts), OWL 3 frontend components (useProps, proxy, signals, plugins, hoot tests), Performance, QWeb Reports (t-call attribute parameters, PDF engine addons), Security (ir.access permissions and restrictions replacing ir.model.access and ir.rule, groups and privileges), Testing (post_install default, mock_datetime_and_now, tours), Transactions, Translations, XML Views (list/form/search/kanban, Material Symbols icons, card templates, xpath inheritance). Use when writing, reviewing, or debugging any Odoo 20 Python, XML or JavaScript code, creating or modifying modules, porting an addon from Odoo 19, or looking up Odoo 20 API patterns. Includes CSS/SCSS asset authoring and review for Odoo addons.
 globs: "**/*.{py,xml,csv,js,ts,css,scss}"
 ---
 

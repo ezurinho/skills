@@ -1,8 +1,6 @@
 ---
 name: physician-recruitment-plan
-description: |
-  Plan physician recruitment.
-  TRIGGERS - Use when user needs help with physician-recruitment-plan related tasks.
+description: Plan physician recruitment. TRIGGERS - Use when user needs help with physician-recruitment-plan related tasks.
 category: Healthcare
 version: 1.0
 ---

@@ -1,8 +1,6 @@
 ---
 name: orthodontics-case-conference-notes
-description: |
-  Prepare for, contribute to and record case conferences and multi-professional meetings.
-  TRIGGERS - Use when a orthodontist needs a case conference & meeting notes for patients needing teeth alignment and bite correction in an orthodontic practice.
+description: Prepare for, contribute to and record case conferences and multi-professional meetings. TRIGGERS - Use when a orthodontist needs a case conference & meeting notes for patients needing teeth alignment and bite correction in an orthodontic practice.
 category: Orthodontics
 license: MIT
 version: 1.0

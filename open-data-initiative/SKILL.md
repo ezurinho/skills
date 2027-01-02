@@ -1,8 +1,6 @@
 ---
 name: open-data-initiative
-description: |
-  Design open data initiatives with governance.
-  TRIGGERS - Use when user needs help with open-data-initiative related tasks.
+description: Design open data initiatives with governance. TRIGGERS - Use when user needs help with open-data-initiative related tasks.
 category: Government
 version: 1.0
 ---

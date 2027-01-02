@@ -1,15 +1,6 @@
 ---
 name: nmt-update
-description: >-
-  Update an installed Next Move Theory setup to the latest published canon +
-  skills by re-running the official one-command installer straight from the
-  public GitHub repo (zamesin/Next-Move-Theory-Canon-and-Skills, branch main).
-  It refreshes the canon, the nmt-* skills (both Claude and Codex), the marked
-  rules block in CLAUDE.md / AGENTS.md, and the README — all in place.
-  Idempotent and safe: it never touches your own files and never deletes
-  unrelated skills. Use when the user says "update NMT", "update the skills",
-  "get the latest canon", runs /nmt-update, or when another skill reports that a
-  newer version is available. Defaults to English.
+description: "Update an installed Next Move Theory setup to the latest published canon + skills by re-running the official one-command installer straight from the public GitHub repo (zamesin/Next-Move-Theory-Canon-and-Skills, branch main). It refreshes the canon, the nmt-* skills (both Claude and Codex), the marked rules block in CLAUDE.md / AGENTS.md, and the README — all in place. Idempotent and safe: it never touches your own files and never deletes unrelated skills. Use when the user says \"update NMT\", \"update the skills\", \"get the latest canon\", runs /nmt-update, or when another skill reports that a newer version is available. Defaults to English."
 user-invocable: true
 ---
 

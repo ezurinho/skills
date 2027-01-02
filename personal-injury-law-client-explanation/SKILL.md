@@ -1,8 +1,6 @@
 ---
 name: personal-injury-law-client-explanation
-description: |
-  Explain complex personal injury solicitor matters to clients injured in accidents or through negligence in plain, honest language.
-  TRIGGERS - Use when a personal injury solicitor needs a client explanation & communication guide for clients injured in accidents or through negligence in a law firm.
+description: Explain complex personal injury solicitor matters to clients injured in accidents or through negligence in plain, honest language. TRIGGERS - Use when a personal injury solicitor needs a client explanation & communication guide for clients injured in accidents or through negligence in a law firm.
 category: Personal Injury Law
 license: MIT
 version: 1.0

@@ -1,8 +1,6 @@
 ---
 name: product-launch-marketing
-description: |
-  Create product launch marketing plans.
-  TRIGGERS - Use when user needs help with product-launch-marketing related tasks.
+description: Create product launch marketing plans. TRIGGERS - Use when user needs help with product-launch-marketing related tasks.
 category: Sales & Marketing
 version: 1.0
 ---

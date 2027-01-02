@@ -1,17 +1,6 @@
 ---
 name: pitch-research
-description: |
-  Researches a UK company you want to pitch to and drafts a credible cold
-  outreach email with a specific, verifiable opening hook. Combines
-  Companies House data (profile, officers, PSC, insolvency, VAT, land
-  registry) with a web sweep for recent press, hires, launches, and public
-  statements. Produces two outputs: a scannable research brief and a first
-  draft email under 150 words. Use when the user says "help me pitch X",
-  "draft a cold email to X", "research X for outreach", "I want to
-  approach X about Y", "prep me to pitch X", "write an outreach email
-  to X", or similar outbound prospecting requests. Requires the UK Due
-  Diligence MCP server. UK companies only (non-UK targets get web-only
-  research with a caveat).
+description: "Researches a UK company you want to pitch to and drafts a credible cold outreach email with a specific, verifiable opening hook. Combines Companies House data (profile, officers, PSC, insolvency, VAT, land registry) with a web sweep for recent press, hires, launches, and public statements. Produces two outputs: a scannable research brief and a first draft email under 150 words. Use when the user says \"help me pitch X\", \"draft a cold email to X\", \"research X for outreach\", \"I want to approach X about Y\", \"prep me to pitch X\", \"write an outreach email to X\", or similar outbound prospecting requests. Requires the UK Due Diligence MCP server. UK companies only (non-UK targets get web-only research with a caveat)."
 license: Apache-2.0
 compatibility: Requires the UK Due Diligence MCP server and WebSearch/WebFetch access.
 metadata:

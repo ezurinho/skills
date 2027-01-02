@@ -1,15 +1,9 @@
 ---
 name: percentile-analyzer
-description: 'Analyze percentile analyzer operations. Auto-activating skill for Performance
-  Testing.
+description: "'Analyze percentile analyzer operations. Auto-activating skill for Performance Testing. Triggers on: percentile analyzer, percentile analyzer Part of the Performance Testing skill category. Use when analyzing or auditing percentile analyzer. Trigger with phrases like \"percentile analyzer\", \"percentile analyzer\", \"analyze percentile r\". '"
 
-  Triggers on: percentile analyzer, percentile analyzer
 
-  Part of the Performance Testing skill category. Use when analyzing or auditing percentile
-  analyzer. Trigger with phrases like "percentile analyzer", "percentile analyzer",
-  "analyze percentile r".
 
-  '
 allowed-tools: Read, Write, Edit, Bash(cmd:*)
 version: 1.0.0
 license: MIT

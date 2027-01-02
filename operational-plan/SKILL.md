@@ -1,8 +1,6 @@
 ---
 name: operational-plan
-description: |
-  Create operational plans with processes and resources.
-  TRIGGERS - Use when user needs help with operational-plan related tasks.
+description: Create operational plans with processes and resources. TRIGGERS - Use when user needs help with operational-plan related tasks.
 category: Operations
 version: 1.0
 ---

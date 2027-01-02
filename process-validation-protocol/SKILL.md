@@ -1,8 +1,6 @@
 ---
 name: process-validation-protocol
-description: |
-  Write process validation protocols.
-  TRIGGERS - Use when user needs help with process-validation-protocol related tasks.
+description: Write process validation protocols. TRIGGERS - Use when user needs help with process-validation-protocol related tasks.
 category: Biotech
 version: 1.0
 ---

@@ -1,5 +1,5 @@
 ---
-name: prompt-engineer
+name: okuninushi-yamaguchi__prompt-skills
 description: 提示词工程专家 skill。当用户想要【写新提示词】、【优化/重构已有提示词】、【审查提示词并获得改进建议】时，必须使用此 skill。触发关键词包括：提示词、prompt、写个提示词、帮我优化这个提示词、这个 prompt 哪里有问题、帮我写一个能让 AI 做 X 的指令、提示词模板等。即使用户没有明确说"提示词"，只要他们想让 AI 稳定完成某个任务并需要指令设计，也应触发此 skill。
 ---
 

@@ -1,8 +1,6 @@
 ---
 name: plumbing-follow-up-maintenance
-description: |
-  Plan follow-up and maintenance so gains for homeowners, landlords and commercial clients are checked and sustained.
-  TRIGGERS - Use when a plumber needs a follow-up & maintenance schedule for homeowners, landlords and commercial clients in homes, building sites and commercial premises.
+description: Plan follow-up and maintenance so gains for homeowners, landlords and commercial clients are checked and sustained. TRIGGERS - Use when a plumber needs a follow-up & maintenance schedule for homeowners, landlords and commercial clients in homes, building sites and commercial premises.
 category: Plumbing
 license: MIT
 version: 1.0

@@ -1,8 +1,6 @@
 ---
 name: oil-gas-operations-client-explanation
-description: |
-  Explain complex petroleum operations engineer matters to energy companies and regulators in plain, honest language.
-  TRIGGERS - Use when a petroleum operations engineer needs a client explanation & communication guide for energy companies and regulators in offshore platforms and onshore terminals.
+description: Explain complex petroleum operations engineer matters to energy companies and regulators in plain, honest language. TRIGGERS - Use when a petroleum operations engineer needs a client explanation & communication guide for energy companies and regulators in offshore platforms and onshore terminals.
 category: Oil & Gas Operations
 license: MIT
 version: 1.0

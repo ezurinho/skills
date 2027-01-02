@@ -1,14 +1,6 @@
 ---
 name: payroll-gl-reconciliation
-description: >
-  Reconcile payroll processor reports (Gusto, ADP, Paychex, Rippling) to general ledger journal entries
-  in QuickBooks Online, Xero, or other accounting software. Automates journal entry creation from payroll
-  summaries, validates wage/tax/benefit allocations to correct GL accounts, detects variances, and flags
-  discrepancies before month-end close. Produces audit-ready reconciliation workpapers.
-  Use when: reconciling payroll registers to GL, mapping payroll processor exports to chart of accounts,
-  creating payroll journal entries, validating employee benefit deductions, or preparing payroll workpapers.
-  NOT for: payroll processing or running payroll (use your payroll platform), tax filing (W-2, 941),
-  on-chain payroll (use on-chain-payroll), HR onboarding, or benefits enrollment.
+description: "Reconcile payroll processor reports (Gusto, ADP, Paychex, Rippling) to general ledger journal entries in QuickBooks Online, Xero, or other accounting software. Automates journal entry creation from payroll summaries, validates wage/tax/benefit allocations to correct GL accounts, detects variances, and flags discrepancies before month-end close. Produces audit-ready reconciliation workpapers. Use when: reconciling payroll registers to GL, mapping payroll processor exports to chart of accounts, creating payroll journal entries, validating employee benefit deductions, or preparing payroll workpapers. NOT for: payroll processing or running payroll (use your payroll platform), tax filing (W-2, 941), on-chain payroll (use on-chain-payroll), HR onboarding, or benefits enrollment."
 version: 1.0.0
 author: PrecisionLedger
 tags:

@@ -1,5 +1,5 @@
 ---
-name: 性能优先原则
+name: performance-first-principle
 description: "在性能关键路径上，以性能为首要考量进行设计和优化，同时避免过早优化。"
 license: MIT
 ---

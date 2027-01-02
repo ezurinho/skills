@@ -1,12 +1,6 @@
 ---
 name: open-feature-dev
-description: >
-  Ship one task — a GitHub or GitLab issue URL or number, or a described change —
-  as a pull or merge request, using git and gh/glab. Use when the user says
-  implement, fix, build, or ship an issue, ticket, feature, or bug, or wants a
-  task turned into a PR/MR. Explores, interviews you into an approved spec first
-  (via open-task-spec), plans with a reviewed plan, builds with per-task review,
-  and pushes after one confirmation.
+description: Ship one task — a GitHub or GitLab issue URL or number, or a described change — as a pull or merge request, using git and gh/glab. Use when the user says implement, fix, build, or ship an issue, ticket, feature, or bug, or wants a task turned into a PR/MR. Explores, interviews you into an approved spec first (via open-task-spec), plans with a reviewed plan, builds with per-task review, and pushes after one confirmation.
 license: Apache-2.0
 compatibility: >
   Claude Code only: it starts subagents and finds its own files through the

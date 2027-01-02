@@ -1,5 +1,5 @@
 ---
-name: "resend"
+name: nodejs__resend
 description: "Resend email API: transactional emails, React Email templates, email verification, password reset, notification emails, and webhook handling"
 ---
 

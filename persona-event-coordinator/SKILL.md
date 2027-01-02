@@ -1,5 +1,5 @@
 ---
-name: gworkspace-persona-event-coordinator
+name: persona-event-coordinator
 description: "Plan and manage events — scheduling, invitations, and logistics."
 metadata:
   version: 0.22.5

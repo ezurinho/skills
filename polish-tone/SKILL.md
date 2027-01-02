@@ -1,7 +1,6 @@
 ---
 name: polish-tone
-description: >-
-  Polish Chinese technical documents and HTML reports into a natural, plain, restrained style: preserve natural 的/地/得, eliminate numeral+noun shorthands, stiff engineering abbreviations, corporate jargon, top-down phrasing, and personification, and keep HTML and Markdown sources synchronized.
+description: "Polish Chinese technical documents and HTML reports into a natural, plain, restrained style: preserve natural 的/地/得, eliminate numeral+noun shorthands, stiff engineering abbreviations, corporate jargon, top-down phrasing, and personification, and keep HTML and Markdown sources synchronized."
 ---
 
 # 整理文风与语气

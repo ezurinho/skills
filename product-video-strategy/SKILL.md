@@ -1,8 +1,6 @@
 ---
 name: product-video-strategy
-description: |
-  Design product video strategies.
-  TRIGGERS - Use when user needs help with product-video-strategy related tasks.
+description: Design product video strategies. TRIGGERS - Use when user needs help with product-video-strategy related tasks.
 category: Ecommerce
 version: 1.0
 ---

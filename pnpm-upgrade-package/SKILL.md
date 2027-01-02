@@ -1,8 +1,6 @@
 ---
 name: pnpm-upgrade-package
-description: >-
-  Upgrade Langfuse workspace dependencies or pnpm itself. Use for release-age
-  and trust checks, dependency ranges, scoped overrides, and package manager pins.
+description: Upgrade Langfuse workspace dependencies or pnpm itself. Use for release-age and trust checks, dependency ranges, scoped overrides, and package manager pins.
 ---
 
 # Upgrade a pnpm package

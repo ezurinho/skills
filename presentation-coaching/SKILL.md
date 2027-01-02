@@ -1,8 +1,6 @@
 ---
 name: presentation-coaching
-description: |
-  Design presentation coaching.
-  TRIGGERS - Use when user needs help with presentation-coaching related tasks.
+description: Design presentation coaching. TRIGGERS - Use when user needs help with presentation-coaching related tasks.
 category: Coaching
 version: 1.0
 ---

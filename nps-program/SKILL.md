@@ -1,8 +1,6 @@
 ---
 name: nps-program
-description: |
-  Design NPS programs with measurement and action.
-  TRIGGERS - Use when user needs help with nps-program related tasks.
+description: Design NPS programs with measurement and action. TRIGGERS - Use when user needs help with nps-program related tasks.
 category: Sales & Marketing
 version: 1.0
 ---

@@ -1,8 +1,6 @@
 ---
 name: product-catalog-writer
-description: |
-  Write compelling product catalog descriptions with features, benefits, and specifications.
-  TRIGGERS - Use when user needs help with product-catalog-writer related tasks.
+description: Write compelling product catalog descriptions with features, benefits, and specifications. TRIGGERS - Use when user needs help with product-catalog-writer related tasks.
 category: Sales & Marketing
 version: 1.0
 ---

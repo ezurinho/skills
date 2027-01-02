@@ -1,5 +1,5 @@
 ---
-name: Parser Generator
+name: parser-generator
 description: Expert skill for parser generation and implementation using LL, LR, LALR, PEG, and Pratt parsing techniques
 category: Compiler Frontend
 allowed-tools:

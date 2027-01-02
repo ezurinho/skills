@@ -1,8 +1,6 @@
 ---
 name: product-feedback-system
-description: |
-  Design product feedback systems.
-  TRIGGERS - Use when user needs help with product-feedback-system related tasks.
+description: Design product feedback systems. TRIGGERS - Use when user needs help with product-feedback-system related tasks.
 category: Product Management
 version: 1.0
 ---

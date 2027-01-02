@@ -1,8 +1,6 @@
 ---
 name: primary-education-scheduling-workload
-description: |
-  Plan schedules, caseloads and turnaround times for a primary school teacher in a primary school classroom.
-  TRIGGERS - Use when a primary school teacher needs a scheduling & workload management for primary-aged pupils and their parents in a primary school classroom.
+description: Plan schedules, caseloads and turnaround times for a primary school teacher in a primary school classroom. TRIGGERS - Use when a primary school teacher needs a scheduling & workload management for primary-aged pupils and their parents in a primary school classroom.
 category: Primary Education
 license: MIT
 version: 1.0

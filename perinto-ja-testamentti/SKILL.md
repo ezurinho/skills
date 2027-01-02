@@ -1,15 +1,6 @@
 ---
 name: perinto-ja-testamentti
-description: >
-  Perimys, testamentti ja jäämistön käsittely Suomessa (perintökaari
-  40/1965). Käytä tätä skilliä, kun selvitetään perimysjärjestystä,
-  laaditaan tai tulkitaan testamenttia, arvioidaan rintaperillisen
-  lakiosaa, jäsennetään perunkirjoitusta tai perinnönjakoa, selvitetään
-  lesken asemaa, tai arvioidaan testamentin tai jaon moitetta.
-  Triggeröi sanoista: perintö, perillinen, rintaperillinen, perimys,
-  testamentti, lakiosa, perinnönjako, perunkirjoitus, perukirja,
-  pesänselvitys, pesänjakaja, leski, hallintaoikeus, jäämistö,
-  testamentin moite, rintaperillisen asema, parenteeli.
+description: "Perimys, testamentti ja jäämistön käsittely Suomessa (perintökaari 40/1965). Käytä tätä skilliä, kun selvitetään perimysjärjestystä, laaditaan tai tulkitaan testamenttia, arvioidaan rintaperillisen lakiosaa, jäsennetään perunkirjoitusta tai perinnönjakoa, selvitetään lesken asemaa, tai arvioidaan testamentin tai jaon moitetta. Triggeröi sanoista: perintö, perillinen, rintaperillinen, perimys, testamentti, lakiosa, perinnönjako, perunkirjoitus, perukirja, pesänselvitys, pesänjakaja, leski, hallintaoikeus, jäämistö, testamentin moite, rintaperillisen asema, parenteeli."
 ---
 
 # Perintö ja testamentti — perimys, lakiosa ja jäämistön käsittely

@@ -2,13 +2,7 @@
 name: panchanga-api
 version: 4.2.0
 tagline: "Vedic astrology API for AI agents. Panchanga, birth charts, KP system, Pancha Pakshi, Aspects/Drishti, Upagrahas, predictions, compatibility, timing, remedies, webhooks."
-description: >
-  Vedic astrology (Jyotish) REST API powered by Swiss Ephemeris.
-  26 endpoints: Panchanga, Kundali (300+ Yogas, Ashtakavarga, Shodhya Pinda, Doshas), KP system (249 sub-lords + ruling planets),
-  Aspects (Graha Drishti + Rashi Drishti), 11 Upagrahas per BPHS,
-  Dasha, Muhurta, Choghadiya, Compatibility, Transits, Vrata calendar, Remedies, Pancha Pakshi Shastra,
-  Webhook subscriptions, Panchanga Search, and more.
-  All calculations use Lahiri ayanamsha and sidereal zodiac.
+description: "Vedic astrology (Jyotish) REST API powered by Swiss Ephemeris. 26 endpoints: Panchanga, Kundali (300+ Yogas, Ashtakavarga, Shodhya Pinda, Doshas), KP system (249 sub-lords + ruling planets), Aspects (Graha Drishti + Rashi Drishti), 11 Upagrahas per BPHS, Dasha, Muhurta, Choghadiya, Compatibility, Transits, Vrata calendar, Remedies, Pancha Pakshi Shastra, Webhook subscriptions, Panchanga Search, and more. All calculations use Lahiri ayanamsha and sidereal zodiac."
 homepage: "https://api.moon-bot.cc"
 author: moon-bot
 privacy: "https://api.moon-bot.cc/terms"

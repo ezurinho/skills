@@ -2,7 +2,7 @@
 name: product-reviews-ratings
 description: "Collect, moderate, and display customer reviews with star ratings, aggregate scores, and structured data markup for Google rich results"
 category: customer-crm
-risk: safe
+risk: low
 source: curated
 date_added: "2026-03-12"
 tags: [reviews, ratings, ugc, moderation, schema-org, social-proof, star-rating, review-widget]

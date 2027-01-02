@@ -1,8 +1,6 @@
 ---
 name: pastry-baking-formal-report-writing
-description: |
-  Write formal reports as a pastry chef and baker that stand up to scrutiny from any reader.
-  TRIGGERS - Use when a pastry chef and baker needs a formal report writing for cafe and restaurant customers, retailers in bakeries and patisserie kitchens.
+description: Write formal reports as a pastry chef and baker that stand up to scrutiny from any reader. TRIGGERS - Use when a pastry chef and baker needs a formal report writing for cafe and restaurant customers, retailers in bakeries and patisserie kitchens.
 category: Pastry & Baking
 license: MIT
 version: 1.0

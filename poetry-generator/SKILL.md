@@ -1,8 +1,6 @@
 ---
 name: poetry-generator
-description: |
-  Write poetry in various forms and styles with imagery and rhythm.
-  TRIGGERS - Use when user needs help with poetry-generator related tasks.
+description: Write poetry in various forms and styles with imagery and rhythm. TRIGGERS - Use when user needs help with poetry-generator related tasks.
 category: Content Creation
 version: 1.0
 ---

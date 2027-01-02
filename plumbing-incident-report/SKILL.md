@@ -1,8 +1,6 @@
 ---
 name: plumbing-incident-report
-description: |
-  Respond to, record and learn from incidents involving homeowners, landlords and commercial clients in homes, building sites and commercial premises.
-  TRIGGERS - Use when a plumber needs a incident reporting & response for homeowners, landlords and commercial clients in homes, building sites and commercial premises.
+description: Respond to, record and learn from incidents involving homeowners, landlords and commercial clients in homes, building sites and commercial premises. TRIGGERS - Use when a plumber needs a incident reporting & response for homeowners, landlords and commercial clients in homes, building sites and commercial premises.
 category: Plumbing
 license: MIT
 version: 1.0

@@ -1,8 +1,6 @@
 ---
 name: podcast-repurposing-plan
-description: |
-  Plan podcast content repurposing.
-  TRIGGERS - Use when user needs help with podcast-repurposing-plan related tasks.
+description: Plan podcast content repurposing. TRIGGERS - Use when user needs help with podcast-repurposing-plan related tasks.
 category: Podcast
 version: 1.0
 ---

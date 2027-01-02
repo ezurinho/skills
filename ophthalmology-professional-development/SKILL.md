@@ -1,8 +1,6 @@
 ---
 name: ophthalmology-professional-development
-description: |
-  Plan and evidence continuing professional development for a practising ophthalmologist.
-  TRIGGERS - Use when a ophthalmologist needs a continuing professional development plan for patients with eye conditions and vision problems in an eye hospital clinic and theatre.
+description: Plan and evidence continuing professional development for a practising ophthalmologist. TRIGGERS - Use when a ophthalmologist needs a continuing professional development plan for patients with eye conditions and vision problems in an eye hospital clinic and theatre.
 category: Ophthalmology
 license: MIT
 version: 1.0

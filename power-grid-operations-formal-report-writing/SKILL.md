@@ -1,8 +1,6 @@
 ---
 name: power-grid-operations-formal-report-writing
-description: |
-  Write formal reports as a grid control engineer that stand up to scrutiny from any reader.
-  TRIGGERS - Use when a grid control engineer needs a formal report writing for energy suppliers, generators and consumers in control rooms and substations.
+description: Write formal reports as a grid control engineer that stand up to scrutiny from any reader. TRIGGERS - Use when a grid control engineer needs a formal report writing for energy suppliers, generators and consumers in control rooms and substations.
 category: Power Grid Operations
 license: MIT
 version: 1.0

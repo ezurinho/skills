@@ -1,5 +1,5 @@
 ---
-name: SEC-067-nist-800-53-control-mapper
+name: nist-800-53-control-mapper
 description: "Generated Analytical skill for Cybersecurity. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

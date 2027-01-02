@@ -1,8 +1,6 @@
 ---
 name: nurture-email-sequence
-description: |
-  Write lead nurture email sequences.
-  TRIGGERS - Use when user needs help with nurture-email-sequence related tasks.
+description: Write lead nurture email sequences. TRIGGERS - Use when user needs help with nurture-email-sequence related tasks.
 category: Content Creation
 version: 1.0
 ---

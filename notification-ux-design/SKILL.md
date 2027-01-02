@@ -1,8 +1,6 @@
 ---
 name: notification-ux-design
-description: |
-  Design notification UX patterns.
-  TRIGGERS - Use when user needs help with notification-ux-design related tasks.
+description: Design notification UX patterns. TRIGGERS - Use when user needs help with notification-ux-design related tasks.
 category: UX Design
 version: 1.0
 ---

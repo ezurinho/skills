@@ -1,8 +1,6 @@
 ---
 name: obstetrics-gynaecology-stakeholder-presentation
-description: |
-  Present obstetrician-gynaecologist findings and proposals to decision-makers and stakeholders.
-  TRIGGERS - Use when a obstetrician-gynaecologist needs a stakeholder presentation for pregnant women and patients with reproductive health conditions in a maternity unit and gynaecology clinic.
+description: Present obstetrician-gynaecologist findings and proposals to decision-makers and stakeholders. TRIGGERS - Use when a obstetrician-gynaecologist needs a stakeholder presentation for pregnant women and patients with reproductive health conditions in a maternity unit and gynaecology clinic.
 category: Obstetrics & Gynaecology
 license: MIT
 version: 1.0

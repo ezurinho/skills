@@ -1,8 +1,6 @@
 ---
 name: procurement-practice-service-plan
-description: |
-  Design a realistic, measurable service plan for businesses and public bodies buying goods and services as a procurement officer.
-  TRIGGERS - Use when a procurement officer needs a service plan design for businesses and public bodies buying goods and services in procurement departments.
+description: Design a realistic, measurable service plan for businesses and public bodies buying goods and services as a procurement officer. TRIGGERS - Use when a procurement officer needs a service plan design for businesses and public bodies buying goods and services in procurement departments.
 category: Procurement Practice
 license: MIT
 version: 1.0

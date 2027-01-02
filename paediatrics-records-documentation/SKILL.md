@@ -1,8 +1,6 @@
 ---
 name: paediatrics-records-documentation
-description: |
-  Create and maintain accurate, auditable records for work with infants, children and adolescents and their parents.
-  TRIGGERS - Use when a paediatrician needs a records & documentation for infants, children and adolescents and their parents in a children's hospital ward and paediatric clinic.
+description: Create and maintain accurate, auditable records for work with infants, children and adolescents and their parents. TRIGGERS - Use when a paediatrician needs a records & documentation for infants, children and adolescents and their parents in a children's hospital ward and paediatric clinic.
 category: Paediatrics
 license: MIT
 version: 1.0

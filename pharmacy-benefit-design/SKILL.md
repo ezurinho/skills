@@ -1,8 +1,6 @@
 ---
 name: pharmacy-benefit-design
-description: |
-  Design pharmacy benefit programs.
-  TRIGGERS - Use when user needs help with pharmacy-benefit-design related tasks.
+description: Design pharmacy benefit programs. TRIGGERS - Use when user needs help with pharmacy-benefit-design related tasks.
 category: Pharmacy
 version: 1.0
 ---

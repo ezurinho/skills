@@ -1,13 +1,6 @@
 ---
 name: opensearch-launchpad
-description: >
-  Build search applications with OpenSearch from scratch. Use this skill when
-  the user mentions search app, index setup, search architecture, semantic
-  search, vector search, hybrid search, BM25, dense vector, sparse vector,
-  agentic search, RAG, embeddings, KNN, PDF ingestion, document processing,
-  or any related search topic. Activate even if the user says search quality,
-  evaluation, nDCG, precision, relevance tuning, or search builder without
-  mentioning OpenSearch.
+description: Build search applications with OpenSearch from scratch. Use this skill when the user mentions search app, index setup, search architecture, semantic search, vector search, hybrid search, BM25, dense vector, sparse vector, agentic search, RAG, embeddings, KNN, PDF ingestion, document processing, or any related search topic. Activate even if the user says search quality, evaluation, nDCG, precision, relevance tuning, or search builder without mentioning OpenSearch.
 compatibility: Requires uv. Target local requires Docker. Target aws requires AWS credentials (no Docker).
 metadata:
   author: opensearch-project

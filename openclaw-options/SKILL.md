@@ -1,17 +1,6 @@
 ---
 name: openclaw-options
-description: >
-  OpenClaw Wheel Sell Put Options Strategy Knowledge Base (Portfolio Margin Edition).
-  Covers 20-ticker opening parameters, PM account risk control rules, Pre-screen Gate logic, signal formats, trade verification workflow.
-  Trigger keywords: Wheel strategy, Sell Put, options signals, OpenClaw, IVR, Delta matrix,
-  Pre-screen Gate, VIX position matrix, Bull Put Spread, Covered Call, Greeks,
-  Portfolio Margin, TIMS, Excess Liquidity, maintenance requirement,
-  position adjustment recommendations, holdings analysis, trade plan verification, scan opportunities, or any options trading mentioning tickers on the watchlist.
-  **Key triggers**: When user uploads `LLM_YYYYMMDD_HHMM.txt` or says "select tickers to sell puts" / "analyze scan data",
-  first read `references/schema.md` to parse fields (compatible v4.1 / v3.1.X / v2.X);
-  for ticker-level decisions, read `references/tickers.md` (routing index), then load by `m.scope`:
-  `tickers-20pool.md` or `tickers-preferred.md`, and apply `tickers-playbook.md` when outputting signals;
-  for Pre-screen Gate / data sources / fallback strategies, read `references/data-system.md`.
+description: "OpenClaw Wheel Sell Put Options Strategy Knowledge Base (Portfolio Margin Edition). Covers 20-ticker opening parameters, PM account risk control rules, Pre-screen Gate logic, signal formats, trade verification workflow. Trigger keywords: Wheel strategy, Sell Put, options signals, OpenClaw, IVR, Delta matrix, Pre-screen Gate, VIX position matrix, Bull Put Spread, Covered Call, Greeks, Portfolio Margin, TIMS, Excess Liquidity, maintenance requirement, position adjustment recommendations, holdings analysis, trade plan verification, scan opportunities, or any options trading mentioning tickers on the watchlist. **Key triggers**: When user uploads `LLM_YYYYMMDD_HHMM.txt` or says \"select tickers to sell puts\" / \"analyze scan data\", first read `references/schema.md` to parse fields (compatible v4.1 / v3.1.X / v2.X); for ticker-level decisions, read `references/tickers.md` (routing index), then load by `m.scope`: `tickers-20pool.md` or `tickers-preferred.md`, and apply `tickers-playbook.md` when outputting signals; for Pre-screen Gate / data sources / fallback strategies, read `references/data-system.md`."
 ---
 
 # OpenClaw Wheel Sell Put Options Strategy (Portfolio Margin Edition)

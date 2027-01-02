@@ -1,8 +1,6 @@
 ---
 name: operating-room-utilization
-description: |
-  Optimize operating room utilization.
-  TRIGGERS - Use when user needs help with operating-room-utilization related tasks.
+description: Optimize operating room utilization. TRIGGERS - Use when user needs help with operating-room-utilization related tasks.
 category: Healthcare
 version: 1.0
 ---

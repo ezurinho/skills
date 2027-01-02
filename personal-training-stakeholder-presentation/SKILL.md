@@ -1,8 +1,6 @@
 ---
 name: personal-training-stakeholder-presentation
-description: |
-  Present personal trainer findings and proposals to decision-makers and stakeholders.
-  TRIGGERS - Use when a personal trainer needs a stakeholder presentation for fitness clients of all levels in gyms, studios, parks and online.
+description: Present personal trainer findings and proposals to decision-makers and stakeholders. TRIGGERS - Use when a personal trainer needs a stakeholder presentation for fitness clients of all levels in gyms, studios, parks and online.
 category: Personal Training
 license: MIT
 version: 1.0

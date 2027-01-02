@@ -1,5 +1,5 @@
 ---
-name: HEA-089-patient-satisfaction-analyzer
+name: patient-satisfaction-analyzer
 description: "Generated Conversational skill for Healthcare. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

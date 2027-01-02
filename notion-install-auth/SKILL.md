@@ -1,7 +1,6 @@
 ---
 name: notion-install-auth
-description: >-
-  Establish a least-privilege Notion connection and tested API contract without leaking credentials. Use when onboarding an internal connection, public OAuth connection, or personal access token. Trigger with "set up Notion auth", "create Notion connection", or "review Notion credentials".
+description: Establish a least-privilege Notion connection and tested API contract without leaking credentials. Use when onboarding an internal connection, public OAuth connection, or personal access token. Trigger with "set up Notion auth", "create Notion connection", or "review Notion credentials".
 allowed-tools: Read,Glob,Grep,Write,Edit
 argument-hint: "<connection-type> <workspace> <environment>"
 version: 1.41.0

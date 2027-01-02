@@ -1,12 +1,6 @@
 ---
 name: orq-red-team
-description: >
-  Invoke the evaluatorq red teaming CLI to run adversarial attacks against deployed
-  agents or static datasets. Use when asked to "run a red team", "red team this
-  deployment", "test my agent for vulnerabilities", "OWASP red team", or "check
-  how my agent handles adversarial inputs". Do NOT use when you only need to build
-  evaluators (use orq-build-evaluator) or analyze existing trace failures (use
-  orq-analyze-traces).
+description: Invoke the evaluatorq red teaming CLI to run adversarial attacks against deployed agents or static datasets. Use when asked to "run a red team", "red team this deployment", "test my agent for vulnerabilities", "OWASP red team", or "check how my agent handles adversarial inputs". Do NOT use when you only need to build evaluators (use orq-build-evaluator) or analyze existing trace failures (use orq-analyze-traces).
 allowed-tools: Bash(eq redteam *), Bash(eq dashboard *), Bash(eq --help*), Bash(uv run --package evaluatorq eq *), Bash(uv venv*), Bash(uv pip install 'evaluatorq[redteam]'*), Bash(uv tool install 'evaluatorq[redteam]'*), Bash(uv pip install 'evaluatorq[redteam,dashboard]'*), Bash(uv tool install 'evaluatorq[redteam,dashboard]'*), Bash(jq '{asr:*), Bash(jq -r '.results[]*), Bash(jq '.results | map*), Read, Write, Edit, Grep, Glob, mcp__orq-workspace__search_entities, mcp__orq-workspace__get_agent
 ---
 

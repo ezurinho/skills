@@ -1,5 +1,5 @@
 ---
-name: tyc-new-supplier
+name: new-supplier
 description: 招投标评审阶段的候选供应商快速筛查工具，3 分钟批量出具筛查结论
 category: supply
 version: 1.0

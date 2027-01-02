@@ -1,8 +1,6 @@
 ---
 name: physiotherapy-referral-coordination
-description: |
-  Refer patients recovering movement, strength and function onward and coordinate with other professionals and services.
-  TRIGGERS - Use when a physiotherapist needs a referral & coordination for patients recovering movement, strength and function in a physiotherapy department, gym and patients' homes.
+description: Refer patients recovering movement, strength and function onward and coordinate with other professionals and services. TRIGGERS - Use when a physiotherapist needs a referral & coordination for patients recovering movement, strength and function in a physiotherapy department, gym and patients' homes.
 category: Physiotherapy
 license: MIT
 version: 1.0

@@ -1,5 +1,5 @@
 ---
-name: DAT-062-object-detector
+name: object-detector
 description: "Generated Analytical skill for Data Science. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

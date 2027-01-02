@@ -1,14 +1,9 @@
 ---
 name: oraclecloud-ci-integration
-description: 'Configure CI/CD pipelines for OCI with Terraform and GitHub Actions.
+description: "'Configure CI/CD pipelines for OCI with Terraform and GitHub Actions. Use when setting up automated infrastructure deployments, running Terraform plans in CI, or configuring OCI authentication for GitHub Actions. Trigger with \"oraclecloud ci\", \"oci terraform ci\", \"oci github actions\", \"oracle cloud ci integration\". '"
 
-  Use when setting up automated infrastructure deployments, running Terraform plans
-  in CI, or configuring OCI authentication for GitHub Actions.
 
-  Trigger with "oraclecloud ci", "oci terraform ci", "oci github actions", "oracle
-  cloud ci integration".
 
-  '
 allowed-tools: Read, Write, Edit, Bash(pip:*), Bash(terraform:*), Grep
 version: 1.9.0
 license: MIT

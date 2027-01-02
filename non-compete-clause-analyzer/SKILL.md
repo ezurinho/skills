@@ -1,5 +1,5 @@
 ---
-name: LEG-008-non-compete-clause-analyzer
+name: non-compete-clause-analyzer
 description: "Generated Agentic skill for Legal. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

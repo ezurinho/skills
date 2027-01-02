@@ -1,8 +1,6 @@
 ---
 name: payroll-services-referral-coordination
-description: |
-  Refer employers and their staff onward and coordinate with other professionals and services.
-  TRIGGERS - Use when a payroll specialist needs a referral & coordination for employers and their staff in a payroll bureau or finance department.
+description: Refer employers and their staff onward and coordinate with other professionals and services. TRIGGERS - Use when a payroll specialist needs a referral & coordination for employers and their staff in a payroll bureau or finance department.
 category: Payroll Services
 license: MIT
 version: 1.0

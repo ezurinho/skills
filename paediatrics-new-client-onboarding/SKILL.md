@@ -1,8 +1,6 @@
 ---
 name: paediatrics-new-client-onboarding
-description: |
-  Onboard infants, children and adolescents and their parents smoothly into a paediatrician's service in a children's hospital ward and paediatric clinic.
-  TRIGGERS - Use when a paediatrician needs a new client onboarding pack for infants, children and adolescents and their parents in a children's hospital ward and paediatric clinic.
+description: Onboard infants, children and adolescents and their parents smoothly into a paediatrician's service in a children's hospital ward and paediatric clinic. TRIGGERS - Use when a paediatrician needs a new client onboarding pack for infants, children and adolescents and their parents in a children's hospital ward and paediatric clinic.
 category: Paediatrics
 license: MIT
 version: 1.0

@@ -1,5 +1,5 @@
 ---
-name: DEV-061-opa-rule-writer
+name: opa-rule-writer
 description: "Generated Generative skill for DevOps. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

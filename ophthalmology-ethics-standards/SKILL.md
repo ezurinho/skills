@@ -1,8 +1,6 @@
 ---
 name: ophthalmology-ethics-standards
-description: |
-  Apply the ethical codes and professional standards that govern a ophthalmologist.
-  TRIGGERS - Use when a ophthalmologist needs a ethics & professional standards for patients with eye conditions and vision problems in an eye hospital clinic and theatre.
+description: Apply the ethical codes and professional standards that govern a ophthalmologist. TRIGGERS - Use when a ophthalmologist needs a ethics & professional standards for patients with eye conditions and vision problems in an eye hospital clinic and theatre.
 category: Ophthalmology
 license: MIT
 version: 1.0

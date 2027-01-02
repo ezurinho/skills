@@ -2,7 +2,7 @@
 name: product-data-modeling
 description: "Structure your product catalog using your platform's native data model for variants, attributes, metafields, and product relationships"
 category: catalog-inventory
-risk: safe
+risk: low
 source: curated
 date_added: "2026-03-12"
 tags: [product, catalog, schema, variants, attributes, database, modeling]

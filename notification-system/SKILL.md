@@ -1,8 +1,6 @@
 ---
 name: notification-system
-description: |
-  Design notification systems with channels and preferences.
-  TRIGGERS - Use when user needs help with notification-system related tasks.
+description: Design notification systems with channels and preferences. TRIGGERS - Use when user needs help with notification-system related tasks.
 category: Development
 version: 1.0
 ---

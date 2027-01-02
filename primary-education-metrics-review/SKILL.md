@@ -1,8 +1,6 @@
 ---
 name: primary-education-metrics-review
-description: |
-  Track, interpret and act on the outcome metrics that matter for a primary school teacher.
-  TRIGGERS - Use when a primary school teacher needs a metrics & outcomes review for primary-aged pupils and their parents in a primary school classroom.
+description: Track, interpret and act on the outcome metrics that matter for a primary school teacher. TRIGGERS - Use when a primary school teacher needs a metrics & outcomes review for primary-aged pupils and their parents in a primary school classroom.
 category: Primary Education
 license: MIT
 version: 1.0

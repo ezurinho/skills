@@ -1,8 +1,6 @@
 ---
 name: personal-injury-law-follow-up-maintenance
-description: |
-  Plan follow-up and maintenance so gains for clients injured in accidents or through negligence are checked and sustained.
-  TRIGGERS - Use when a personal injury solicitor needs a follow-up & maintenance schedule for clients injured in accidents or through negligence in a law firm.
+description: Plan follow-up and maintenance so gains for clients injured in accidents or through negligence are checked and sustained. TRIGGERS - Use when a personal injury solicitor needs a follow-up & maintenance schedule for clients injured in accidents or through negligence in a law firm.
 category: Personal Injury Law
 license: MIT
 version: 1.0

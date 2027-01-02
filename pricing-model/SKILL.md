@@ -1,8 +1,6 @@
 ---
 name: pricing-model
-description: |
-  Build pricing models with cost-plus, value, and competitive analysis.
-  TRIGGERS - Use when user needs help with pricing-model related tasks.
+description: Build pricing models with cost-plus, value, and competitive analysis. TRIGGERS - Use when user needs help with pricing-model related tasks.
 category: Finance
 version: 1.0
 ---

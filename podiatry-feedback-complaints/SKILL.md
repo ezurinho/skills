@@ -1,8 +1,6 @@
 ---
 name: podiatry-feedback-complaints
-description: |
-  Collect feedback from patients with foot and lower limb conditions and handle complaints fairly and visibly.
-  TRIGGERS - Use when a podiatrist needs a feedback & complaints handling for patients with foot and lower limb conditions in a podiatry clinic and community settings.
+description: Collect feedback from patients with foot and lower limb conditions and handle complaints fairly and visibly. TRIGGERS - Use when a podiatrist needs a feedback & complaints handling for patients with foot and lower limb conditions in a podiatry clinic and community settings.
 category: Podiatry
 license: MIT
 version: 1.0

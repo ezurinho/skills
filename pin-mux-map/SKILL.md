@@ -1,8 +1,6 @@
 ---
 name: pin-mux-map
-description: >-
-  Maps requested functions onto pins from a pinout the user pastes. Use when the
-  user asks whether a peripheral set fits the available pins.
+description: Maps requested functions onto pins from a pinout the user pastes. Use when the user asks whether a peripheral set fits the available pins.
 license: Apache-2.0
 metadata:
   category: hardware-iot

@@ -1,8 +1,6 @@
 ---
 name: painting-decorating-follow-up-maintenance
-description: |
-  Plan follow-up and maintenance so gains for homeowners, landlords and commercial clients are checked and sustained.
-  TRIGGERS - Use when a painter and decorator needs a follow-up & maintenance schedule for homeowners, landlords and commercial clients in homes, offices and building sites.
+description: Plan follow-up and maintenance so gains for homeowners, landlords and commercial clients are checked and sustained. TRIGGERS - Use when a painter and decorator needs a follow-up & maintenance schedule for homeowners, landlords and commercial clients in homes, offices and building sites.
 category: Painting & Decorating
 license: MIT
 version: 1.0

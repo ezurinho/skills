@@ -1,15 +1,9 @@
 ---
 name: oraclecloud-rate-limits
-description: 'Handle OCI API rate limits with defensive retry patterns and known limits
-  by service.
+description: "'Handle OCI API rate limits with defensive retry patterns and known limits by service. Use when automating bulk OCI operations, hitting 429 TooManyRequests errors, or building resilient API clients. Trigger with \"oraclecloud rate limits\", \"oci 429 error\", \"oci throttling\", \"oci backoff\". '"
 
-  Use when automating bulk OCI operations, hitting 429 TooManyRequests errors, or
-  building resilient API clients.
 
-  Trigger with "oraclecloud rate limits", "oci 429 error", "oci throttling", "oci
-  backoff".
 
-  '
 allowed-tools: Read, Write, Edit, Bash(pip:*), Bash(oci:*), Grep
 version: 1.9.0
 license: MIT

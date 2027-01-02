@@ -1,8 +1,6 @@
 ---
 name: pet-sitting-guide
-description: |
-  Design pet sitting service guides.
-  TRIGGERS - Use when user needs help with pet-sitting-guide related tasks.
+description: Design pet sitting service guides. TRIGGERS - Use when user needs help with pet-sitting-guide related tasks.
 category: Pet & Veterinary
 version: 1.0
 ---

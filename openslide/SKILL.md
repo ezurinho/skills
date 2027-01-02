@@ -1,14 +1,6 @@
 ---
 name: openslide
-description: >
-  Mandatory entry point for creating, editing, and maintaining slide decks with the open-slide framework.
-  Acts as the composite skill router containing 5 specialized subskills in subskills/<name>:
-  slide-authoring (1920x1080 canvas, typography, layout, budget math, transitions, morph, speaker notes),
-  create-slide (deck creation workflow, scoping questionnaire, structure planning),
-  apply-comments (processing in-browser inspector @slide-comment markers),
-  current-slide (resolving deictic references to current slide/element via current.json),
-  create-theme (authoring reusable theme bundles under themes/).
-  Directs agents to read subskills/<name>/SKILL.md on demand without cluttering the global skill namespace.
+description: "Mandatory entry point for creating, editing, and maintaining slide decks with the open-slide framework. Acts as the composite skill router containing 5 specialized subskills in subskills/<name>: slide-authoring (1920x1080 canvas, typography, layout, budget math, transitions, morph, speaker notes), create-slide (deck creation workflow, scoping questionnaire, structure planning), apply-comments (processing in-browser inspector @slide-comment markers), current-slide (resolving deictic references to current slide/element via current.json), create-theme (authoring reusable theme bundles under themes/). Directs agents to read subskills/<name>/SKILL.md on demand without cluttering the global skill namespace."
 license: MIT
 author: https://github.com/1weiho/open-slide
 depends_on_skill: []

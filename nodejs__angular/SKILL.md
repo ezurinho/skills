@@ -1,5 +1,5 @@
 ---
-name: "angular"
+name: nodejs__angular
 description: "Build Angular applications with TypeScript, RxJS, and NgRx state management"
 ---
 

@@ -1,16 +1,11 @@
 ---
 name: obsidian-upgrade-migration
-description: 'Migrate Obsidian plugins between API versions and handle breaking changes.
+description: "'Migrate Obsidian plugins between API versions and handle breaking changes. Use when upgrading to new Obsidian versions, handling API deprecations, or migrating plugin code to new patterns. Trigger with phrases like \"obsidian upgrade\", \"obsidian migration\", \"obsidian API changes\", \"update obsidian plugin\". '"
 
-  Use when upgrading to new Obsidian versions, handling API deprecations,
 
-  or migrating plugin code to new patterns.
 
-  Trigger with phrases like "obsidian upgrade", "obsidian migration",
 
-  "obsidian API changes", "update obsidian plugin".
 
-  '
 allowed-tools: Read, Write, Edit, Bash(npm:*), Grep
 version: 1.17.0
 license: MIT

@@ -1,8 +1,6 @@
 ---
 name: product-led-onboarding
-description: |
-  Design product-led onboarding.
-  TRIGGERS - Use when user needs help with product-led-onboarding related tasks.
+description: Design product-led onboarding. TRIGGERS - Use when user needs help with product-led-onboarding related tasks.
 category: Product Management
 version: 1.0
 ---

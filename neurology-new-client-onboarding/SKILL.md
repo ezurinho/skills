@@ -1,8 +1,6 @@
 ---
 name: neurology-new-client-onboarding
-description: |
-  Onboard patients with brain, spinal cord and nerve disorders smoothly into a neurologist's service in a neurology department and outpatient clinic.
-  TRIGGERS - Use when a neurologist needs a new client onboarding pack for patients with brain, spinal cord and nerve disorders in a neurology department and outpatient clinic.
+description: Onboard patients with brain, spinal cord and nerve disorders smoothly into a neurologist's service in a neurology department and outpatient clinic. TRIGGERS - Use when a neurologist needs a new client onboarding pack for patients with brain, spinal cord and nerve disorders in a neurology department and outpatient clinic.
 category: Neurology
 license: MIT
 version: 1.0

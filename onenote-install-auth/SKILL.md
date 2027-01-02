@@ -1,7 +1,6 @@
 ---
 name: onenote-install-auth
-description: >-
-  Establish a least-privilege delegated Microsoft Graph connection for OneNote with tested consent and lifecycle controls. Use when registering or repairing OneNote authentication. Trigger with "set up OneNote auth", "register OneNote app", or "review Notes permissions".
+description: Establish a least-privilege delegated Microsoft Graph connection for OneNote with tested consent and lifecycle controls. Use when registering or repairing OneNote authentication. Trigger with "set up OneNote auth", "register OneNote app", or "review Notes permissions".
 allowed-tools: Read,Glob,Grep,Write,Edit
 argument-hint: "<account-type> <tenant> <environment>"
 version: 1.7.0

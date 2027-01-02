@@ -1,9 +1,6 @@
 ---
 name: position-risk-sizer
-description: >-
-  Computes position size from account equity, a risk percent, and stop distance.
-  Use when the user asks how large a position should be or for a lot or unit
-  size from a fixed risk.
+description: Computes position size from account equity, a risk percent, and stop distance. Use when the user asks how large a position should be or for a lot or unit size from a fixed risk.
 license: Apache-2.0
 compatibility: >-
   Python 3.10 or newer for scripts/size_position.py. No broker connection and no

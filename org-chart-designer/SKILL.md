@@ -1,8 +1,6 @@
 ---
 name: org-chart-designer
-description: |
-  Design organizational charts with reporting structures.
-  TRIGGERS - Use when user needs help with org-chart-designer related tasks.
+description: Design organizational charts with reporting structures. TRIGGERS - Use when user needs help with org-chart-designer related tasks.
 category: HR & People
 version: 1.0
 ---

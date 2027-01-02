@@ -1,10 +1,6 @@
 ---
-name: pharmgkb-clinpgx
-description: >
-  Query ClinPGx (PharmGKB) and CPIC for pharmacogenomics data. Use whenever
-  the user asks about gene-drug interactions, pharmacogenomics clinical
-  annotations, drug-metabolizing enzymes, CPIC guidelines, or variant-level
-  PGx evidence for any gene symbol, drug name, rsID, or ClinPGx accession.
+name: pharmgkb
+description: Query ClinPGx (PharmGKB) and CPIC for pharmacogenomics data. Use whenever the user asks about gene-drug interactions, pharmacogenomics clinical annotations, drug-metabolizing enzymes, CPIC guidelines, or variant-level PGx evidence for any gene symbol, drug name, rsID, or ClinPGx accession.
 ---
 
 # PharmGKB / ClinPGx Query Skill

@@ -1,8 +1,6 @@
 ---
 name: personal-injury-law-referral-coordination
-description: |
-  Refer clients injured in accidents or through negligence onward and coordinate with other professionals and services.
-  TRIGGERS - Use when a personal injury solicitor needs a referral & coordination for clients injured in accidents or through negligence in a law firm.
+description: Refer clients injured in accidents or through negligence onward and coordinate with other professionals and services. TRIGGERS - Use when a personal injury solicitor needs a referral & coordination for clients injured in accidents or through negligence in a law firm.
 category: Personal Injury Law
 license: MIT
 version: 1.0

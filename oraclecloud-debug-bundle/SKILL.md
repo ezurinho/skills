@@ -1,10 +1,6 @@
 ---
 name: oraclecloud-debug-bundle
-description: "Collect OCI instance diagnostics \u2014 serial console, cloud-init logs,\
-  \ metadata, and VCN flow logs \u2014 into a single debug bundle.\nUse when an OCI\
-  \ instance is unresponsive, stuck in provisioning, or showing infrastructure errors.\n\
-  Trigger with \"oraclecloud debug bundle\", \"oci diagnostics\", \"oci serial console\"\
-  , \"oci instance debug\".\n"
+description: "\"Collect OCI instance diagnostics \\u2014 serial console, cloud-init logs,\\ \\ metadata, and VCN flow logs \\u2014 into a single debug bundle.\\nUse when an OCI\\ \\ instance is unresponsive, stuck in provisioning, or showing infrastructure errors.\\n\\ Trigger with \\\"oraclecloud debug bundle\\\", \\\"oci diagnostics\\\", \\\"oci serial console\\\"\\ , \\\"oci instance debug\\\".\\n\""
 allowed-tools: Read, Write, Edit, Bash(oci:*), Bash(python3:*), Grep
 version: 1.9.0
 license: MIT

@@ -1,8 +1,6 @@
 ---
 name: pastry-baking-stakeholder-presentation
-description: |
-  Present pastry chef and baker findings and proposals to decision-makers and stakeholders.
-  TRIGGERS - Use when a pastry chef and baker needs a stakeholder presentation for cafe and restaurant customers, retailers in bakeries and patisserie kitchens.
+description: Present pastry chef and baker findings and proposals to decision-makers and stakeholders. TRIGGERS - Use when a pastry chef and baker needs a stakeholder presentation for cafe and restaurant customers, retailers in bakeries and patisserie kitchens.
 category: Pastry & Baking
 license: MIT
 version: 1.0

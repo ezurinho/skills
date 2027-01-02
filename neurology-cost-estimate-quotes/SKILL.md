@@ -1,8 +1,6 @@
 ---
 name: neurology-cost-estimate-quotes
-description: |
-  Build transparent, defensible cost estimates and quotes as a neurologist.
-  TRIGGERS - Use when a neurologist needs a cost estimates & quotes for patients with brain, spinal cord and nerve disorders in a neurology department and outpatient clinic.
+description: Build transparent, defensible cost estimates and quotes as a neurologist. TRIGGERS - Use when a neurologist needs a cost estimates & quotes for patients with brain, spinal cord and nerve disorders in a neurology department and outpatient clinic.
 category: Neurology
 license: MIT
 version: 1.0

@@ -1,15 +1,6 @@
 ---
 name: policy-monitoring
-description: >
-  How a code policy watches its own execution and how an agent watches a rollout: a measured
-  check at the end of every step, verifying results by looking again with the camera, bounded
-  recovery (retry from a fresh measurement, never blind), stopping instead of continuing on a
-  false "done", and reading a run step by step from its records and live page. Use this skill
-  whenever a robot program should detect and handle its own failures or when reviewing a
-  rollout: "did the place succeed", "retry if the grasp fails", "the policy thinks it is done
-  but the block fell", silent failures, success detection, runtime verifiers, VLM success
-  checks, recovery behaviours, stepping through a run in rah live, or deciding what feedback
-  from a run to read.
+description: "How a code policy watches its own execution and how an agent watches a rollout: a measured check at the end of every step, verifying results by looking again with the camera, bounded recovery (retry from a fresh measurement, never blind), stopping instead of continuing on a false \"done\", and reading a run step by step from its records and live page. Use this skill whenever a robot program should detect and handle its own failures or when reviewing a rollout: \"did the place succeed\", \"retry if the grasp fails\", \"the policy thinks it is done but the block fell\", silent failures, success detection, runtime verifiers, VLM success checks, recovery behaviours, stepping through a run in rah live, or deciding what feedback from a run to read."
 ---
 
 # Policy Monitoring

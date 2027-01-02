@@ -1,8 +1,6 @@
 ---
 name: personal-crm
-description: |
-  Design personal CRM systems for networking.
-  TRIGGERS - Use when user needs help with personal-crm related tasks.
+description: Design personal CRM systems for networking. TRIGGERS - Use when user needs help with personal-crm related tasks.
 category: Freelance
 version: 1.0
 ---

@@ -1,8 +1,6 @@
 ---
 name: personal-injury-law-incident-report
-description: |
-  Respond to, record and learn from incidents involving clients injured in accidents or through negligence in a law firm.
-  TRIGGERS - Use when a personal injury solicitor needs a incident reporting & response for clients injured in accidents or through negligence in a law firm.
+description: Respond to, record and learn from incidents involving clients injured in accidents or through negligence in a law firm. TRIGGERS - Use when a personal injury solicitor needs a incident reporting & response for clients injured in accidents or through negligence in a law firm.
 category: Personal Injury Law
 license: MIT
 version: 1.0

@@ -1,8 +1,6 @@
 ---
 name: plumbing-stakeholder-presentation
-description: |
-  Present plumber findings and proposals to decision-makers and stakeholders.
-  TRIGGERS - Use when a plumber needs a stakeholder presentation for homeowners, landlords and commercial clients in homes, building sites and commercial premises.
+description: Present plumber findings and proposals to decision-makers and stakeholders. TRIGGERS - Use when a plumber needs a stakeholder presentation for homeowners, landlords and commercial clients in homes, building sites and commercial premises.
 category: Plumbing
 license: MIT
 version: 1.0

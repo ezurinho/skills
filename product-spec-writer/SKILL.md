@@ -1,8 +1,6 @@
 ---
 name: product-spec-writer
-description: |
-  Write product specifications.
-  TRIGGERS - Use when user needs help with product-spec-writer related tasks.
+description: Write product specifications. TRIGGERS - Use when user needs help with product-spec-writer related tasks.
 category: Product Management
 version: 1.0
 ---

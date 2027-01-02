@@ -1,8 +1,6 @@
 ---
 name: occupational-therapy-session-delivery
-description: |
-  Prepare for and deliver a professional session or appointment for people whose illness or disability affects daily activities in hospital wards, rehabilitation units and homes.
-  TRIGGERS - Use when a occupational therapist needs a session delivery guide for people whose illness or disability affects daily activities in hospital wards, rehabilitation units and homes.
+description: Prepare for and deliver a professional session or appointment for people whose illness or disability affects daily activities in hospital wards, rehabilitation units and homes. TRIGGERS - Use when a occupational therapist needs a session delivery guide for people whose illness or disability affects daily activities in hospital wards, rehabilitation units and homes.
 category: Occupational Therapy
 license: MIT
 version: 1.0

@@ -1,8 +1,6 @@
 ---
 name: player-retention-strategy
-description: |
-  Design player retention strategies for games.
-  TRIGGERS - Use when user needs help with player-retention-strategy related tasks.
+description: Design player retention strategies for games. TRIGGERS - Use when user needs help with player-retention-strategy related tasks.
 category: Gaming
 version: 1.0
 ---

@@ -1,5 +1,5 @@
 ---
-name: DEV-073-observability-stack-planner
+name: observability-stack-planner
 description: "Generated Agentic skill for DevOps. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

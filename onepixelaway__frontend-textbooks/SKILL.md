@@ -1,5 +1,5 @@
 ---
-name: frontend-textbooks
+name: onepixelaway__frontend-textbooks
 description: Create designed US Letter HTML textbooks, manuals, field guides, business books, and coffee-table books from supplied manuscripts, then verify and export matching PDFs. Use for new manuscript-to-book work, existing HTML book enhancement, print/mobile layout repair, manuscript-preserving diagrams or editorial imagery, and final book production.
 ---
 

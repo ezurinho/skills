@@ -1,8 +1,6 @@
 ---
 name: painting-decorating-tools-equipment-checklist
-description: |
-  Select, check and maintain the tools and equipment a painter and decorator relies on.
-  TRIGGERS - Use when a painter and decorator needs a tools & equipment checklist for homeowners, landlords and commercial clients in homes, offices and building sites.
+description: Select, check and maintain the tools and equipment a painter and decorator relies on. TRIGGERS - Use when a painter and decorator needs a tools & equipment checklist for homeowners, landlords and commercial clients in homes, offices and building sites.
 category: Painting & Decorating
 license: MIT
 version: 1.0

@@ -1,10 +1,6 @@
 ---
 name: pdf-parse
-description: >-
-  Extract text, tables, and structure from PDF files into Markdown or JSON.
-  Uses xberg as the primary Rust extraction engine (including built-in OCR),
-  falling back to docling or marker-pdf for complex multi-column academic
-  layouts, heavy LaTeX math, or degraded scans. Invoke before reading PDFs.
+description: Extract text, tables, and structure from PDF files into Markdown or JSON. Uses xberg as the primary Rust extraction engine (including built-in OCR), falling back to docling or marker-pdf for complex multi-column academic layouts, heavy LaTeX math, or degraded scans. Invoke before reading PDFs.
 metadata:
   version: "0.3.0"
 ---

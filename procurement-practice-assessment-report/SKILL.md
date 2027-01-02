@@ -1,8 +1,6 @@
 ---
 name: procurement-practice-assessment-report
-description: |
-  Assess businesses and public bodies buying goods and services and write a defensible findings report as a procurement officer.
-  TRIGGERS - Use when a procurement officer needs a assessment & findings report for businesses and public bodies buying goods and services in procurement departments.
+description: Assess businesses and public bodies buying goods and services and write a defensible findings report as a procurement officer. TRIGGERS - Use when a procurement officer needs a assessment & findings report for businesses and public bodies buying goods and services in procurement departments.
 category: Procurement Practice
 license: MIT
 version: 1.0

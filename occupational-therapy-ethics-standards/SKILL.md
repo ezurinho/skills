@@ -1,8 +1,6 @@
 ---
 name: occupational-therapy-ethics-standards
-description: |
-  Apply the ethical codes and professional standards that govern a occupational therapist.
-  TRIGGERS - Use when a occupational therapist needs a ethics & professional standards for people whose illness or disability affects daily activities in hospital wards, rehabilitation units and homes.
+description: Apply the ethical codes and professional standards that govern a occupational therapist. TRIGGERS - Use when a occupational therapist needs a ethics & professional standards for people whose illness or disability affects daily activities in hospital wards, rehabilitation units and homes.
 category: Occupational Therapy
 license: MIT
 version: 1.0

@@ -1,14 +1,9 @@
 ---
 name: oauth-client-setup
-description: 'Configure oauth client setup operations. Auto-activating skill for API
-  Integration.
+description: "'Configure oauth client setup operations. Auto-activating skill for API Integration. Triggers on: oauth client setup, oauth client setup Part of the API Integration skill category. Use when working with oauth client setup functionality. Trigger with phrases like \"oauth client setup\", \"oauth setup\", \"oauth\". '"
 
-  Triggers on: oauth client setup, oauth client setup
 
-  Part of the API Integration skill category. Use when working with oauth client setup
-  functionality. Trigger with phrases like "oauth client setup", "oauth setup", "oauth".
 
-  '
 allowed-tools: Read, Write, Edit, Bash(cmd:*), Grep
 version: 1.0.0
 license: MIT

@@ -1,5 +1,5 @@
 ---
-name: privacy-policy-malik-taiar
+name: privacy-policy-generator-malik-taiar
 description: Guide for drafting privacy policies compliant with GDPR. Includes CNIL 2020 recommendations, a reference template, and best practices. Use when drafting or revising a privacy policy for a website or application.
 metadata:
   author: Malik Taiar

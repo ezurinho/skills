@@ -1,13 +1,6 @@
 ---
 name: pg-product-review
-description: >
-  Review a product the way Paul Graham would — judge it on whether people
-  actually want it (usage, retention, payment — not opinions), the "very
-  disappointed" test, a core of users who love it vs many who merely like it,
-  whether the team talks to users and does unscalable things to delight them,
-  and ruthless simplicity. USE WHEN asked to review, critique, or give feedback
-  on a product, app, feature, or MVP, or asked whether a product is any good or
-  has product-market fit. Applies even when PG is not mentioned by name.
+description: Review a product the way Paul Graham would — judge it on whether people actually want it (usage, retention, payment — not opinions), the "very disappointed" test, a core of users who love it vs many who merely like it, whether the team talks to users and does unscalable things to delight them, and ruthless simplicity. USE WHEN asked to review, critique, or give feedback on a product, app, feature, or MVP, or asked whether a product is any good or has product-market fit. Applies even when PG is not mentioned by name.
 ---
 
 # PG: Product Review

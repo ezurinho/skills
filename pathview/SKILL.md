@@ -1,5 +1,5 @@
 ---
-name: bioconductor-pathview
+name: pathview
 description: Pathview is a stand-alone software package for pathway based data integration and visualization.
 when_to_use: "Use when: Integrating gene expression data with metabolic pathway visualization; Multi-omics visualization combining gene and compound data on same pathway; Pathway-based interpretation of differential expression or association studies; Metagenomic data analysis using KEGG ortholog mapping; Preserving KEGG pathway metadata including spatial, temporal, tissue/cell type information; Generating both KEGG nativ. Not for: Pathway discovery or inference from data (tool requires pre-existing KEGG pathways); Organisms with limited KEGG pathway coverage; Data with gene IDs not mappable to KEGG database; Users requiring custom pathway topology not available in KEGG; Real-t"
 user-invocable: false

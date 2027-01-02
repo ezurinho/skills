@@ -1,8 +1,6 @@
 ---
 name: product-analytics-brief
-description: |
-  Write product analytics briefs.
-  TRIGGERS - Use when user needs help with product-analytics-brief related tasks.
+description: Write product analytics briefs. TRIGGERS - Use when user needs help with product-analytics-brief related tasks.
 category: Product Management
 version: 1.0
 ---

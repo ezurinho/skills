@@ -1,8 +1,6 @@
 ---
 name: procurement-practice-follow-up-maintenance
-description: |
-  Plan follow-up and maintenance so gains for businesses and public bodies buying goods and services are checked and sustained.
-  TRIGGERS - Use when a procurement officer needs a follow-up & maintenance schedule for businesses and public bodies buying goods and services in procurement departments.
+description: Plan follow-up and maintenance so gains for businesses and public bodies buying goods and services are checked and sustained. TRIGGERS - Use when a procurement officer needs a follow-up & maintenance schedule for businesses and public bodies buying goods and services in procurement departments.
 category: Procurement Practice
 license: MIT
 version: 1.0

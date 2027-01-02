@@ -1,5 +1,5 @@
 ---
-name: SEC-031-privileged-access-review
+name: privileged-access-review
 description: "Generated Generative skill for Cybersecurity. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

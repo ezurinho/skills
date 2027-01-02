@@ -1,5 +1,5 @@
 ---
-name: mojoauth-oidc-hosted-page-react
+name: oidc-hosted-page-react
 description: Implement passwordless authentication in React SPA applications using MojoAuth OIDC Hosted Login Page with PKCE.
 ---
 

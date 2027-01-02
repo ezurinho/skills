@@ -1,8 +1,6 @@
 ---
 name: power-grid-operations-follow-up-maintenance
-description: |
-  Plan follow-up and maintenance so gains for energy suppliers, generators and consumers are checked and sustained.
-  TRIGGERS - Use when a grid control engineer needs a follow-up & maintenance schedule for energy suppliers, generators and consumers in control rooms and substations.
+description: Plan follow-up and maintenance so gains for energy suppliers, generators and consumers are checked and sustained. TRIGGERS - Use when a grid control engineer needs a follow-up & maintenance schedule for energy suppliers, generators and consumers in control rooms and substations.
 category: Power Grid Operations
 license: MIT
 version: 1.0

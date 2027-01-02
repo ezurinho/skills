@@ -1,8 +1,6 @@
 ---
 name: pinterest-strategy
-description: |
-  Design Pinterest content strategies.
-  TRIGGERS - Use when user needs help with pinterest-strategy related tasks.
+description: Design Pinterest content strategies. TRIGGERS - Use when user needs help with pinterest-strategy related tasks.
 category: Content Creation
 version: 1.0
 ---

@@ -1,8 +1,6 @@
 ---
 name: plumbing-service-plan
-description: |
-  Design a realistic, measurable service plan for homeowners, landlords and commercial clients as a plumber.
-  TRIGGERS - Use when a plumber needs a service plan design for homeowners, landlords and commercial clients in homes, building sites and commercial premises.
+description: Design a realistic, measurable service plan for homeowners, landlords and commercial clients as a plumber. TRIGGERS - Use when a plumber needs a service plan design for homeowners, landlords and commercial clients in homes, building sites and commercial premises.
 category: Plumbing
 license: MIT
 version: 1.0

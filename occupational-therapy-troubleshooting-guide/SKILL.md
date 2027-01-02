@@ -1,8 +1,6 @@
 ---
 name: occupational-therapy-troubleshooting-guide
-description: |
-  Diagnose and resolve common problems a occupational therapist meets in hospital wards, rehabilitation units and homes.
-  TRIGGERS - Use when a occupational therapist needs a troubleshooting & problem solving for people whose illness or disability affects daily activities in hospital wards, rehabilitation units and homes.
+description: Diagnose and resolve common problems a occupational therapist meets in hospital wards, rehabilitation units and homes. TRIGGERS - Use when a occupational therapist needs a troubleshooting & problem solving for people whose illness or disability affects daily activities in hospital wards, rehabilitation units and homes.
 category: Occupational Therapy
 license: MIT
 version: 1.0

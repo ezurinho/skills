@@ -1,10 +1,6 @@
 ---
 name: nexllm-models
-description: >
-  Discover and compare NexLLM models by capability or price. Use for
-  "what models do I have", "list models on NexLLM", "cheapest chat model",
-  "image models available", "video models available", "price this model",
-  or "model_pricing".
+description: Discover and compare NexLLM models by capability or price. Use for "what models do I have", "list models on NexLLM", "cheapest chat model", "image models available", "video models available", "price this model", or "model_pricing".
 ---
 
 # NexLLM models

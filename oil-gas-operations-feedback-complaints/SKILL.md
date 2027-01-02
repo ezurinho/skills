@@ -1,8 +1,6 @@
 ---
 name: oil-gas-operations-feedback-complaints
-description: |
-  Collect feedback from energy companies and regulators and handle complaints fairly and visibly.
-  TRIGGERS - Use when a petroleum operations engineer needs a feedback & complaints handling for energy companies and regulators in offshore platforms and onshore terminals.
+description: Collect feedback from energy companies and regulators and handle complaints fairly and visibly. TRIGGERS - Use when a petroleum operations engineer needs a feedback & complaints handling for energy companies and regulators in offshore platforms and onshore terminals.
 category: Oil & Gas Operations
 license: MIT
 version: 1.0

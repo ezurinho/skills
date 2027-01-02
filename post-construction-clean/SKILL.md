@@ -1,8 +1,6 @@
 ---
 name: post-construction-clean
-description: |
-  Create post-construction cleaning checklists.
-  TRIGGERS - Use when user needs help with post-construction-clean related tasks.
+description: Create post-construction cleaning checklists. TRIGGERS - Use when user needs help with post-construction-clean related tasks.
 category: Cleaning
 version: 1.0
 ---

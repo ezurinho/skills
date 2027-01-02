@@ -1,8 +1,6 @@
 ---
 name: primary-education-records-documentation
-description: |
-  Create and maintain accurate, auditable records for work with primary-aged pupils and their parents.
-  TRIGGERS - Use when a primary school teacher needs a records & documentation for primary-aged pupils and their parents in a primary school classroom.
+description: Create and maintain accurate, auditable records for work with primary-aged pupils and their parents. TRIGGERS - Use when a primary school teacher needs a records & documentation for primary-aged pupils and their parents in a primary school classroom.
 category: Primary Education
 license: MIT
 version: 1.0

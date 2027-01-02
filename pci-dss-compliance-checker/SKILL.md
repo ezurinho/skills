@@ -1,5 +1,5 @@
 ---
-name: SEC-070-pci-dss-compliance-checker
+name: pci-dss-compliance-checker
 description: "Generated Transformative skill for Cybersecurity. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

@@ -1,9 +1,6 @@
 ---
 name: new-course
-description: >-
-  Build a whole course on disk: domain survey, placement decision, multi-agent research, taxonomy,
-  books and chapters. Triggers: «دوره بساز», «برنامه درسی», "build me a course on X", curriculum,
-  syllabus or roadmap asks. Then new-book per book.
+description: "Build a whole course on disk: domain survey, placement decision, multi-agent research, taxonomy, books and chapters. Triggers: «دوره بساز», «برنامه درسی», \"build me a course on X\", curriculum, syllabus or roadmap asks. Then new-book per book."
 ---
 
 # new-course: from "I want to learn X" to a course on disk

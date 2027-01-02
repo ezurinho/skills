@@ -1,7 +1,6 @@
 ---
 name: pkulaw-mcp-case-retrieval
-description: >
-  成本感知地检索司法案例与裁判文书资料。Use when：用户要找类案、裁判样本或裁判线索。默认先用约 25 积分的 `case-keyword`；只有两轮合理关键词仍找不到事实相似样本时才升级约 125 积分的 `case-semantic`。NOT for：法规检索或未检索就概括裁判倾向。禁止编造案号、法院、日期或裁判要旨。
+description: 成本感知地检索司法案例与裁判文书资料。Use when：用户要找类案、裁判样本或裁判线索。默认先用约 25 积分的 `case-keyword`；只有两轮合理关键词仍找不到事实相似样本时才升级约 125 积分的 `case-semantic`。NOT for：法规检索或未检索就概括裁判倾向。禁止编造案号、法院、日期或裁判要旨。
 license: MIT
 metadata:
   version: "1.2.0"

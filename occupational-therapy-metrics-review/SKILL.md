@@ -1,8 +1,6 @@
 ---
 name: occupational-therapy-metrics-review
-description: |
-  Track, interpret and act on the outcome metrics that matter for a occupational therapist.
-  TRIGGERS - Use when a occupational therapist needs a metrics & outcomes review for people whose illness or disability affects daily activities in hospital wards, rehabilitation units and homes.
+description: Track, interpret and act on the outcome metrics that matter for a occupational therapist. TRIGGERS - Use when a occupational therapist needs a metrics & outcomes review for people whose illness or disability affects daily activities in hospital wards, rehabilitation units and homes.
 category: Occupational Therapy
 license: MIT
 version: 1.0

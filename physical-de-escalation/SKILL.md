@@ -1,7 +1,6 @@
 ---
 name: physical-de-escalation
-description: >-
-  De-escalation techniques for in-person confrontations and tense physical situations. Use when someone faces angry customers, aggressive strangers, workplace confrontations, or needs to calm a heated situation in a physical space.
+description: De-escalation techniques for in-person confrontations and tense physical situations. Use when someone faces angry customers, aggressive strangers, workplace confrontations, or needs to calm a heated situation in a physical space.
 metadata:
   category: skills
   tagline: >-

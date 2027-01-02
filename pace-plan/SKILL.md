@@ -1,12 +1,6 @@
 ---
 name: pace-plan
-description: >-
-  Build, coordinate, operate, troubleshoot, exercise, and improve an authorized
-  Primary, Alternate, Contingency, and Emergency communications plan. Use for
-  resilient emergency-communications paths and their ownership, triggers,
-  check-ins, tests, and corrective actions. Do not use for generic incident
-  status messaging, frequency or channel planning, radio programming, or
-  unauthorized transmission and activation.
+description: Build, coordinate, operate, troubleshoot, exercise, and improve an authorized Primary, Alternate, Contingency, and Emergency communications plan. Use for resilient emergency-communications paths and their ownership, triggers, check-ins, tests, and corrective actions. Do not use for generic incident status messaging, frequency or channel planning, radio programming, or unauthorized transmission and activation.
 license: MIT
 compatibility: No runtime dependency. Local procedures, authorities, regulations, and communication details must be supplied by the user.
 ---

@@ -1,8 +1,6 @@
 ---
 name: newsletter-journalism-plan
-description: |
-  Plan journalism newsletters.
-  TRIGGERS - Use when user needs help with newsletter-journalism-plan related tasks.
+description: Plan journalism newsletters. TRIGGERS - Use when user needs help with newsletter-journalism-plan related tasks.
 category: Journalism
 version: 1.0
 ---

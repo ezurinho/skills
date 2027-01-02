@@ -1,7 +1,6 @@
 ---
 name: onenote-hello-world
-description: >-
-  Prove delegated OneNote access and the selected content boundary with one minimal read-only request. Use when onboarding or diagnosing initial connectivity. Trigger with "test OneNote connection", "OneNote hello world", or "verify OneNote access".
+description: Prove delegated OneNote access and the selected content boundary with one minimal read-only request. Use when onboarding or diagnosing initial connectivity. Trigger with "test OneNote connection", "OneNote hello world", or "verify OneNote access".
 allowed-tools: Read,Glob,Grep,Write,Edit
 argument-hint: "<user-alias> <location> <fixture-id>"
 version: 1.7.0

@@ -1,13 +1,6 @@
 ---
 name: paper-banana-orchestration
-description: >
-  Generate publication-quality academic illustrations (diagrams and statistical plots) for
-  research papers using the PaperBanana multi-agent pipeline. Supports: (1) Diagrams -
-  scientific method/architecture illustrations via Gemini image API, (2) Plots - statistical
-  visualizations via matplotlib code generation. Use when user wants to create academic figures,
-  conference paper illustrations, method diagrams, architecture diagrams, pipeline diagrams,
-  statistical plots, bar charts, line charts, heatmaps, or NeurIPS/ICML-style academic visualizations.
-  Also supports polishing existing figures and reading .tex/.md files to auto-generate paper illustrations.
+description: "Generate publication-quality academic illustrations (diagrams and statistical plots) for research papers using the PaperBanana multi-agent pipeline. Supports: (1) Diagrams - scientific method/architecture illustrations via Gemini image API, (2) Plots - statistical visualizations via matplotlib code generation. Use when user wants to create academic figures, conference paper illustrations, method diagrams, architecture diagrams, pipeline diagrams, statistical plots, bar charts, line charts, heatmaps, or NeurIPS/ICML-style academic visualizations. Also supports polishing existing figures and reading .tex/.md files to auto-generate paper illustrations."
 ---
 
 # PaperBanana Orchestration Skill

@@ -1,7 +1,6 @@
 ---
 name: persona-performance-tuning
-description: >-
-  Improve Persona integration latency and throughput with event-driven processing, bounded reconciliation, and evidence-based measurement. Use when reducing polling or queue lag. Trigger with: "speed up Persona", "reduce inquiry polling", "tune Persona webhooks".
+description: "Improve Persona integration latency and throughput with event-driven processing, bounded reconciliation, and evidence-based measurement. Use when reducing polling or queue lag. Trigger with: \"speed up Persona\", \"reduce inquiry polling\", \"tune Persona webhooks\"."
 allowed-tools: Read, Grep, Write, Edit
 version: 2.0.0
 argument-hint: '[latency-slo-and-volume]'

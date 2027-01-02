@@ -1,11 +1,6 @@
 ---
 name: page-transition-render-budget
-description: >-
-  Cross-stack page transition jank: cut first-paint work during route/stack
-  animation on RN Expo apps, WeChat miniprogram, CMS/Site/Platform React web.
-  Log → analyze render budget (list cap, setState coalesce, state isolation,
-  nesting, memo) → fix → remove logs. Builds on list-to-detail-smooth-transition
-  data path; use when slide/push animation stutters despite prefetch/peek.
+description: "Cross-stack page transition jank: cut first-paint work during route/stack animation on RN Expo apps, WeChat miniprogram, CMS/Site/Platform React web. Log → analyze render budget (list cap, setState coalesce, state isolation, nesting, memo) → fix → remove logs. Builds on list-to-detail-smooth-transition data path; use when slide/push animation stutters despite prefetch/peek."
 ---
 
 # 页面过场动画改进（渲染预算）

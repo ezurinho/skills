@@ -1,9 +1,7 @@
 ---
 id: omics_skills_index
-name: Omics Analysis Skills Index
-description: |
-  Skills for single-cell and spatial omics data analysis.
-  Best practices, code snippets, and workflows for the scverse ecosystem.
+name: omics
+description: Skills for single-cell and spatial omics data analysis. Best practices, code snippets, and workflows for the scverse ecosystem.
 ---
 
 # Agent Skills for Omics Data Analysis

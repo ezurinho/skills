@@ -1,8 +1,6 @@
 ---
 name: payroll-services-incident-report
-description: |
-  Respond to, record and learn from incidents involving employers and their staff in a payroll bureau or finance department.
-  TRIGGERS - Use when a payroll specialist needs a incident reporting & response for employers and their staff in a payroll bureau or finance department.
+description: Respond to, record and learn from incidents involving employers and their staff in a payroll bureau or finance department. TRIGGERS - Use when a payroll specialist needs a incident reporting & response for employers and their staff in a payroll bureau or finance department.
 category: Payroll Services
 license: MIT
 version: 1.0

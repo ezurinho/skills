@@ -1,8 +1,6 @@
 ---
 name: occupational-therapy-tools-equipment-checklist
-description: |
-  Select, check and maintain the tools and equipment a occupational therapist relies on.
-  TRIGGERS - Use when a occupational therapist needs a tools & equipment checklist for people whose illness or disability affects daily activities in hospital wards, rehabilitation units and homes.
+description: Select, check and maintain the tools and equipment a occupational therapist relies on. TRIGGERS - Use when a occupational therapist needs a tools & equipment checklist for people whose illness or disability affects daily activities in hospital wards, rehabilitation units and homes.
 category: Occupational Therapy
 license: MIT
 version: 1.0

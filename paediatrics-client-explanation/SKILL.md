@@ -1,8 +1,6 @@
 ---
 name: paediatrics-client-explanation
-description: |
-  Explain complex paediatrician matters to infants, children and adolescents and their parents in plain, honest language.
-  TRIGGERS - Use when a paediatrician needs a client explanation & communication guide for infants, children and adolescents and their parents in a children's hospital ward and paediatric clinic.
+description: Explain complex paediatrician matters to infants, children and adolescents and their parents in plain, honest language. TRIGGERS - Use when a paediatrician needs a client explanation & communication guide for infants, children and adolescents and their parents in a children's hospital ward and paediatric clinic.
 category: Paediatrics
 license: MIT
 version: 1.0

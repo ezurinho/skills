@@ -1,8 +1,6 @@
 ---
 name: power-grid-operations-session-delivery
-description: |
-  Prepare for and deliver a professional session or appointment for energy suppliers, generators and consumers in control rooms and substations.
-  TRIGGERS - Use when a grid control engineer needs a session delivery guide for energy suppliers, generators and consumers in control rooms and substations.
+description: Prepare for and deliver a professional session or appointment for energy suppliers, generators and consumers in control rooms and substations. TRIGGERS - Use when a grid control engineer needs a session delivery guide for energy suppliers, generators and consumers in control rooms and substations.
 category: Power Grid Operations
 license: MIT
 version: 1.0

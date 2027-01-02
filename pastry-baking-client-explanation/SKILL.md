@@ -1,8 +1,6 @@
 ---
 name: pastry-baking-client-explanation
-description: |
-  Explain complex pastry chef and baker matters to cafe and restaurant customers, retailers in plain, honest language.
-  TRIGGERS - Use when a pastry chef and baker needs a client explanation & communication guide for cafe and restaurant customers, retailers in bakeries and patisserie kitchens.
+description: Explain complex pastry chef and baker matters to cafe and restaurant customers, retailers in plain, honest language. TRIGGERS - Use when a pastry chef and baker needs a client explanation & communication guide for cafe and restaurant customers, retailers in bakeries and patisserie kitchens.
 category: Pastry & Baking
 license: MIT
 version: 1.0

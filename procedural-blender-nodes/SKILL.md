@@ -1,14 +1,6 @@
 ---
 name: procedural-blender-nodes
-description: >-
-  Builds, debugs, and art-directs procedural Blender node systems from Python: Geometry Nodes generators and
-  modifiers, Shader Node materials, simulation and repeat zones, analytic animation, and compositor looks, as
-  readable node groups with artist controls that work on new input geometry. Ships nodekit (a graph builder and
-  inspector), a tested NK node-group library (curve placement, shapes, scatter, motion, materials, post), templates,
-  and a checker. Use when the user wants a Geometry Nodes setup, a procedural asset or generator in Blender, a
-  bpy script that creates node trees, node-based materials or effects, or wants such a script fixed, ported to
-  Blender 5.x, organised, or explained; also for recreating a reference (image, clip or description) as an
-  editable node system. Not for Unity/Unreal/Houdini graphs, three.js, or plain mesh modelling without nodes.
+description: "Builds, debugs, and art-directs procedural Blender node systems from Python: Geometry Nodes generators and modifiers, Shader Node materials, simulation and repeat zones, analytic animation, and compositor looks, as readable node groups with artist controls that work on new input geometry. Ships nodekit (a graph builder and inspector), a tested NK node-group library (curve placement, shapes, scatter, motion, materials, post), templates, and a checker. Use when the user wants a Geometry Nodes setup, a procedural asset or generator in Blender, a bpy script that creates node trees, node-based materials or effects, or wants such a script fixed, ported to Blender 5.x, organised, or explained; also for recreating a reference (image, clip or description) as an editable node system. Not for Unity/Unreal/Houdini graphs, three.js, or plain mesh modelling without nodes."
 license: MIT
 metadata:
   hermes:

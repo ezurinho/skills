@@ -1,8 +1,6 @@
 ---
 name: personal-training-formal-report-writing
-description: |
-  Write formal reports as a personal trainer that stand up to scrutiny from any reader.
-  TRIGGERS - Use when a personal trainer needs a formal report writing for fitness clients of all levels in gyms, studios, parks and online.
+description: Write formal reports as a personal trainer that stand up to scrutiny from any reader. TRIGGERS - Use when a personal trainer needs a formal report writing for fitness clients of all levels in gyms, studios, parks and online.
 category: Personal Training
 license: MIT
 version: 1.0

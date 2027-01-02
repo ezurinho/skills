@@ -1,9 +1,6 @@
 ---
 name: orcaflex-installation-analysis
-description: Create and analyze OrcaFlex models for offshore installation sequences
-  including subsea structure lowering, pipeline installation, and crane operations.
-  Generate models at multiple water depths and orientations for installation feasibility
-  studies.
+description: Create and analyze OrcaFlex models for offshore installation sequences including subsea structure lowering, pipeline installation, and crane operations. Generate models at multiple water depths and orientations for installation feasibility studies.
 version: 1.0.0
 updated: 2026-01-17
 category: offshore-engineering

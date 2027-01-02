@@ -1,8 +1,6 @@
 ---
 name: payroll-services-tools-equipment-checklist
-description: |
-  Select, check and maintain the tools and equipment a payroll specialist relies on.
-  TRIGGERS - Use when a payroll specialist needs a tools & equipment checklist for employers and their staff in a payroll bureau or finance department.
+description: Select, check and maintain the tools and equipment a payroll specialist relies on. TRIGGERS - Use when a payroll specialist needs a tools & equipment checklist for employers and their staff in a payroll bureau or finance department.
 category: Payroll Services
 license: MIT
 version: 1.0

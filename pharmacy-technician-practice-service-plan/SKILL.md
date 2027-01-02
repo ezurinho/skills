@@ -1,8 +1,6 @@
 ---
 name: pharmacy-technician-practice-service-plan
-description: |
-  Design a realistic, measurable service plan for patients and customers collecting medicines and advice as a pharmacy technician.
-  TRIGGERS - Use when a pharmacy technician needs a service plan design for patients and customers collecting medicines and advice in a community pharmacy.
+description: Design a realistic, measurable service plan for patients and customers collecting medicines and advice as a pharmacy technician. TRIGGERS - Use when a pharmacy technician needs a service plan design for patients and customers collecting medicines and advice in a community pharmacy.
 category: Pharmacy Practice
 license: MIT
 version: 1.0

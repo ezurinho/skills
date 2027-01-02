@@ -1,8 +1,6 @@
 ---
 name: primary-education-formal-report-writing
-description: |
-  Write formal reports as a primary school teacher that stand up to scrutiny from any reader.
-  TRIGGERS - Use when a primary school teacher needs a formal report writing for primary-aged pupils and their parents in a primary school classroom.
+description: Write formal reports as a primary school teacher that stand up to scrutiny from any reader. TRIGGERS - Use when a primary school teacher needs a formal report writing for primary-aged pupils and their parents in a primary school classroom.
 category: Primary Education
 license: MIT
 version: 1.0

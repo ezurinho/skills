@@ -1,8 +1,6 @@
 ---
 name: physiotherapy-cost-estimate-quotes
-description: |
-  Build transparent, defensible cost estimates and quotes as a physiotherapist.
-  TRIGGERS - Use when a physiotherapist needs a cost estimates & quotes for patients recovering movement, strength and function in a physiotherapy department, gym and patients' homes.
+description: Build transparent, defensible cost estimates and quotes as a physiotherapist. TRIGGERS - Use when a physiotherapist needs a cost estimates & quotes for patients recovering movement, strength and function in a physiotherapy department, gym and patients' homes.
 category: Physiotherapy
 license: MIT
 version: 1.0

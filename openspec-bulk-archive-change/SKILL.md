@@ -1,12 +1,6 @@
 ---
 name: openspec-bulk-archive-change
-description: >-
-  Archives several completed OpenSpec changes in one batch, detecting and
-  agentically resolving spec conflicts by checking the codebase for what is
-  actually implemented. Use for "archive these changes", "clean up finished
-  changes", or "archive everything that's done" when more than one change
-  needs archiving at once. For a single change, use openspec-archive-change
-  instead.
+description: Archives several completed OpenSpec changes in one batch, detecting and agentically resolving spec conflicts by checking the codebase for what is actually implemented. Use for "archive these changes", "clean up finished changes", or "archive everything that's done" when more than one change needs archiving at once. For a single change, use openspec-archive-change instead.
 compatibility: "Requires the openspec CLI on PATH."
 ---
 

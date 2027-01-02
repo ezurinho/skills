@@ -1,5 +1,5 @@
 ---
-name: Podcast Automation
+name: podcast-automation
 description: Automate podcast production workflows including recording, editing, publishing, and distribution
 version: 1.0.0
 author: Claude Office Skills

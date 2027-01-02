@@ -1,12 +1,6 @@
 ---
 name: obsidian-add-task-sb
-description: >
-  Add a task to the user's Second Brain Obsidian daily note. Use this skill ANY time Claude needs to add, capture,
-  log, or suggest a task or follow-up for the user — whether from a conversation, a briefing, an email
-  review, or any other context. Always places the task in today's "Hopefully (~)" section and always
-  appends [Claude] so the user knows it came from Claude. Never add tasks to Priority or Maybe sections
-  unless the user explicitly asks. Trigger on any intent to "add a task", "remind me to", "don't forget to",
-  "log this", "capture this", "add to my list", or whenever Claude proactively wants to suggest a follow-up action.
+description: Add a task to the user's Second Brain Obsidian daily note. Use this skill ANY time Claude needs to add, capture, log, or suggest a task or follow-up for the user — whether from a conversation, a briefing, an email review, or any other context. Always places the task in today's "Hopefully (~)" section and always appends [Claude] so the user knows it came from Claude. Never add tasks to Priority or Maybe sections unless the user explicitly asks. Trigger on any intent to "add a task", "remind me to", "don't forget to", "log this", "capture this", "add to my list", or whenever Claude proactively wants to suggest a follow-up action.
 ---
 
 # Obsidian Add Task — Second Brain

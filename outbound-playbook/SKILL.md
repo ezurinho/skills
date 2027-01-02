@@ -1,8 +1,6 @@
 ---
 name: outbound-playbook
-description: |
-  Create outbound sales playbooks with sequences.
-  TRIGGERS - Use when user needs help with outbound-playbook related tasks.
+description: Create outbound sales playbooks with sequences. TRIGGERS - Use when user needs help with outbound-playbook related tasks.
 category: Sales & Marketing
 version: 1.0
 ---

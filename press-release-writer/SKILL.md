@@ -1,8 +1,6 @@
 ---
 name: press-release-writer
-description: |
-  Write professional press releases for announcements, launches, and news.
-  TRIGGERS - Use when user wants a press release, media announcement, or PR content.
+description: Write professional press releases for announcements, launches, and news. TRIGGERS - Use when user wants a press release, media announcement, or PR content.
 ---
 
 # Press Release Writer

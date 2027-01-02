@@ -1,8 +1,6 @@
 ---
 name: primary-education-client-explanation
-description: |
-  Explain complex primary school teacher matters to primary-aged pupils and their parents in plain, honest language.
-  TRIGGERS - Use when a primary school teacher needs a client explanation & communication guide for primary-aged pupils and their parents in a primary school classroom.
+description: Explain complex primary school teacher matters to primary-aged pupils and their parents in plain, honest language. TRIGGERS - Use when a primary school teacher needs a client explanation & communication guide for primary-aged pupils and their parents in a primary school classroom.
 category: Primary Education
 license: MIT
 version: 1.0

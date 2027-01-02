@@ -1,8 +1,6 @@
 ---
 name: packaging-insert-strategy
-description: |
-  Design packaging insert strategies.
-  TRIGGERS - Use when user needs help with packaging-insert-strategy related tasks.
+description: Design packaging insert strategies. TRIGGERS - Use when user needs help with packaging-insert-strategy related tasks.
 category: Ecommerce
 version: 1.0
 ---

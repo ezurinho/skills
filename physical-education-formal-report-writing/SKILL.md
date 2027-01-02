@@ -1,8 +1,6 @@
 ---
 name: physical-education-formal-report-writing
-description: |
-  Write formal reports as a PE teacher that stand up to scrutiny from any reader.
-  TRIGGERS - Use when a PE teacher needs a formal report writing for school pupils and sports teams in school sports facilities and playing fields.
+description: Write formal reports as a PE teacher that stand up to scrutiny from any reader. TRIGGERS - Use when a PE teacher needs a formal report writing for school pupils and sports teams in school sports facilities and playing fields.
 category: Physical Education
 license: MIT
 version: 1.0

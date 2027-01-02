@@ -1,8 +1,6 @@
 ---
 name: officer-governance-advisor
-description: H&S governance and officer due diligence for boards, directors and CEOs (HSWA s
-  44; AU WHS s 27) — governance self-assessment, board H&S reports, officer induction, director
-  questions for critical-risk deep dives, and risk appetite.
+description: H&S governance and officer due diligence for boards, directors and CEOs (HSWA s 44; AU WHS s 27) — governance self-assessment, board H&S reports, officer induction, director questions for critical-risk deep dives, and risk appetite.
 ---
 
 # Officer Governance Advisor

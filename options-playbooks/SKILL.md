@@ -1,22 +1,6 @@
 ---
 name: options-playbooks
-description: >
-  Collection of 11 institutional-grade options strategy operation handbooks covering Wheel Sell Put,
-  Covered Call, volatility arbitrage, event-driven strategies. Organized by ticker: comprehensive handbooks (wheel/open),
-  index strategies (SPX/QQQ), tech blue-chips (AAPL/NVDA/TSLA), crypto-related (COIN/CRCL/IBIT),
-  and custom client solutions (KAISHANG/MR GENG).
-  Trigger this skill for: options operation handbooks, strategy manuals, client delivery documents,
-  volatility strategy operations, NRA options compliance, specific operating procedures for AAPL/NVDA/TSLA/COIN/CRCL/IBIT,
-  Wheel execution handbook, covered call opening handbook, three-tier circuit breaker, monthly SOP,
-  performance tracking ledger, options strategy architecture (three-tier/five-tier return structure),
-  EV threshold, Delta matrix operational details, market state engine operation, earnings season procedures,
-  psychological discipline rules, capital allocation laws, VIX position matrix operation,
-  KAISHANG strategy, MR GENG strategy, options arbitrage automation, or when creating new ticker handbooks,
-  modifying existing ones, comparing strategy differences across tickers, extracting specific parameters or rules.
-  Note: This skill focuses on "operational execution layer" of complete handbooks, complementing openclaw-options skill
-  (which focuses on system parameters and signal engine). If user asks about opening parameters, signal format,
-  Pre-screen Gate logic, prioritize openclaw-options; if asking about complete operations for specific ticker,
-  client manual content, or need to generate new handbook, use this skill.
+description: "Collection of 11 institutional-grade options strategy operation handbooks covering Wheel Sell Put, Covered Call, volatility arbitrage, event-driven strategies. Organized by ticker: comprehensive handbooks (wheel/open), index strategies (SPX/QQQ), tech blue-chips (AAPL/NVDA/TSLA), crypto-related (COIN/CRCL/IBIT), and custom client solutions (KAISHANG/MR GENG). Trigger this skill for: options operation handbooks, strategy manuals, client delivery documents, volatility strategy operations, NRA options compliance, specific operating procedures for AAPL/NVDA/TSLA/COIN/CRCL/IBIT, Wheel execution handbook, covered call opening handbook, three-tier circuit breaker, monthly SOP, performance tracking ledger, options strategy architecture (three-tier/five-tier return structure), EV threshold, Delta matrix operational details, market state engine operation, earnings season procedures, psychological discipline rules, capital allocation laws, VIX position matrix operation, KAISHANG strategy, MR GENG strategy, options arbitrage automation, or when creating new ticker handbooks, modifying existing ones, comparing strategy differences across tickers, extracting specific parameters or rules. Note: This skill focuses on \"operational execution layer\" of complete handbooks, complementing openclaw-options skill (which focuses on system parameters and signal engine). If user asks about opening parameters, signal format, Pre-screen Gate logic, prioritize openclaw-options; if asking about complete operations for specific ticker, client manual content, or need to generate new handbook, use this skill."
 ---
 
 # Options Playbooks - Professional Trading Handbooks

@@ -1,8 +1,6 @@
 ---
 name: orthodontics-professional-development
-description: |
-  Plan and evidence continuing professional development for a practising orthodontist.
-  TRIGGERS - Use when a orthodontist needs a continuing professional development plan for patients needing teeth alignment and bite correction in an orthodontic practice.
+description: Plan and evidence continuing professional development for a practising orthodontist. TRIGGERS - Use when a orthodontist needs a continuing professional development plan for patients needing teeth alignment and bite correction in an orthodontic practice.
 category: Orthodontics
 license: MIT
 version: 1.0

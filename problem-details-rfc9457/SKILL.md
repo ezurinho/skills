@@ -1,8 +1,6 @@
 ---
 name: problem-details-rfc9457
-description: >
-  Use when implementing exception mapping or RFC 9457 error responses in Spring Boot 3.
-  Preserve an existing legacy error contract unless migration is requested.
+description: Use when implementing exception mapping or RFC 9457 error responses in Spring Boot 3. Preserve an existing legacy error contract unless migration is requested.
 ---
 
 # Problem Details - RFC 9457

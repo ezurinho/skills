@@ -1,8 +1,6 @@
 ---
 name: personal-injury-law-feedback-complaints
-description: |
-  Collect feedback from clients injured in accidents or through negligence and handle complaints fairly and visibly.
-  TRIGGERS - Use when a personal injury solicitor needs a feedback & complaints handling for clients injured in accidents or through negligence in a law firm.
+description: Collect feedback from clients injured in accidents or through negligence and handle complaints fairly and visibly. TRIGGERS - Use when a personal injury solicitor needs a feedback & complaints handling for clients injured in accidents or through negligence in a law firm.
 category: Personal Injury Law
 license: MIT
 version: 1.0

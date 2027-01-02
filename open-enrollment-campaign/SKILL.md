@@ -1,8 +1,6 @@
 ---
 name: open-enrollment-campaign
-description: |
-  Plan open enrollment campaigns with communications and deadlines.
-  TRIGGERS - Use when user needs help with open-enrollment-campaign related tasks.
+description: Plan open enrollment campaigns with communications and deadlines. TRIGGERS - Use when user needs help with open-enrollment-campaign related tasks.
 category: Insurance
 version: 1.0
 ---

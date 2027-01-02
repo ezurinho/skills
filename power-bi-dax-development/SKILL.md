@@ -1,14 +1,6 @@
 ---
 name: power-bi-dax-development
-description: >
-  Develop, optimize, and validate DAX measures, calculation groups, visual
-  calculations, field parameters, dynamic format strings, time intelligence,
-  semi-additive logic, virtual relationships with TREATAS, DAX window
-  functions, and user-defined functions for Power BI semantic models. Use for
-  requests to write or optimize DAX, create measures, explain CALCULATE or
-  evaluation context, build YTD/YoY/WTD logic, use RUNNINGSUM or MOVINGAVERAGE,
-  rank with RANK/ROWNUMBER/OFFSET/INDEX/WINDOW, or apply advanced DAX patterns.
-  Research Microsoft Learn MCP before recommending patterns.
+description: Develop, optimize, and validate DAX measures, calculation groups, visual calculations, field parameters, dynamic format strings, time intelligence, semi-additive logic, virtual relationships with TREATAS, DAX window functions, and user-defined functions for Power BI semantic models. Use for requests to write or optimize DAX, create measures, explain CALCULATE or evaluation context, build YTD/YoY/WTD logic, use RUNNINGSUM or MOVINGAVERAGE, rank with RANK/ROWNUMBER/OFFSET/INDEX/WINDOW, or apply advanced DAX patterns. Research Microsoft Learn MCP before recommending patterns.
 ---
 
 # Power BI DAX Development

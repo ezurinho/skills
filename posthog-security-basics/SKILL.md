@@ -1,7 +1,6 @@
 ---
 name: posthog-security-basics
-description: |
-  Secure PostHog tokens, hosts, proxy routes, captured properties, and private-API scopes across browser and server boundaries. Use when reviewing secrets or hardening an integration. Trigger with "PostHog security", "PostHog secret scan", or "PostHog API key review".
+description: Secure PostHog tokens, hosts, proxy routes, captured properties, and private-API scopes across browser and server boundaries. Use when reviewing secrets or hardening an integration. Trigger with "PostHog security", "PostHog secret scan", or "PostHog API key review".
 argument-hint: "[project-path] [security-scope]"
 allowed-tools: Read, Write, Grep
 version: 1.14.0

@@ -1,8 +1,6 @@
 ---
 name: personal-training-risk-assessment
-description: |
-  Identify, score and control the risks in work for fitness clients of all levels in gyms, studios, parks and online.
-  TRIGGERS - Use when a personal trainer needs a risk assessment for fitness clients of all levels in gyms, studios, parks and online.
+description: Identify, score and control the risks in work for fitness clients of all levels in gyms, studios, parks and online. TRIGGERS - Use when a personal trainer needs a risk assessment for fitness clients of all levels in gyms, studios, parks and online.
 category: Personal Training
 license: MIT
 version: 1.0

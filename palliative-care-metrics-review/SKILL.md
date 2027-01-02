@@ -1,8 +1,6 @@
 ---
 name: palliative-care-metrics-review
-description: |
-  Track, interpret and act on the outcome metrics that matter for a palliative care nurse and doctor.
-  TRIGGERS - Use when a palliative care nurse and doctor needs a metrics & outcomes review for people with life-limiting illness and their families in hospices, hospitals and homes.
+description: Track, interpret and act on the outcome metrics that matter for a palliative care nurse and doctor. TRIGGERS - Use when a palliative care nurse and doctor needs a metrics & outcomes review for people with life-limiting illness and their families in hospices, hospitals and homes.
 category: Palliative Care
 license: MIT
 version: 1.0

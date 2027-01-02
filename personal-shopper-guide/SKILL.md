@@ -1,8 +1,6 @@
 ---
 name: personal-shopper-guide
-description: |
-  Create personal shopping service guides.
-  TRIGGERS - Use when user needs help with personal-shopper-guide related tasks.
+description: Create personal shopping service guides. TRIGGERS - Use when user needs help with personal-shopper-guide related tasks.
 category: Fashion & Retail
 version: 1.0
 ---

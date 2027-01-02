@@ -1,5 +1,5 @@
 ---
-name: MAR-027-newsletter-builder
+name: newsletter-builder
 description: "Generated Analytical skill for Marketing. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

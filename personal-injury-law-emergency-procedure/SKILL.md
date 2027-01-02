@@ -1,8 +1,6 @@
 ---
 name: personal-injury-law-emergency-procedure
-description: |
-  Respond to emergencies in a law firm calmly, in role and in the right order.
-  TRIGGERS - Use when a personal injury solicitor needs a emergency response procedure for clients injured in accidents or through negligence in a law firm.
+description: Respond to emergencies in a law firm calmly, in role and in the right order. TRIGGERS - Use when a personal injury solicitor needs a emergency response procedure for clients injured in accidents or through negligence in a law firm.
 category: Personal Injury Law
 license: MIT
 version: 1.0

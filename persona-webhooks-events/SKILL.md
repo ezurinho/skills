@@ -1,7 +1,6 @@
 ---
 name: persona-webhooks-events
-description: >-
-  Verify, persist, deduplicate, order, and reconcile Persona webhook events from exact raw bytes. Use when implementing webhook consumers. Trigger with: "handle Persona webhook", "verify Persona-Signature", "dedupe Persona events".
+description: "Verify, persist, deduplicate, order, and reconcile Persona webhook events from exact raw bytes. Use when implementing webhook consumers. Trigger with: \"handle Persona webhook\", \"verify Persona-Signature\", \"dedupe Persona events\"."
 allowed-tools: Read, Grep, Write, Edit
 version: 2.0.0
 argument-hint: '[endpoint-and-event-policy]'

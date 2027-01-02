@@ -1,11 +1,6 @@
 ---
 name: pipefy-html-interfaces
-description: >
-  Use when the user wants to create, read, or rewrite a Pipefy HTML interface:
-  a standalone page whose content is one HTML document, optionally showing live
-  data from pipes and tables. Covers choosing data sources, creating the page,
-  and rewriting it. Needs HTML interfaces enabled on the organization. For the
-  main portal, its grid-layout pages, and sub-portals, use `pipefy-portal-setup`.
+description: "Use when the user wants to create, read, or rewrite a Pipefy HTML interface: a standalone page whose content is one HTML document, optionally showing live data from pipes and tables. Covers choosing data sources, creating the page, and rewriting it. Needs HTML interfaces enabled on the organization. For the main portal, its grid-layout pages, and sub-portals, use `pipefy-portal-setup`."
 tags: [pipefy, interfaces, html, pages, data-sources]
 metadata:
   surfaces: "mcp cli"

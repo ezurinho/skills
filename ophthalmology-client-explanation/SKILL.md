@@ -1,8 +1,6 @@
 ---
 name: ophthalmology-client-explanation
-description: |
-  Explain complex ophthalmologist matters to patients with eye conditions and vision problems in plain, honest language.
-  TRIGGERS - Use when a ophthalmologist needs a client explanation & communication guide for patients with eye conditions and vision problems in an eye hospital clinic and theatre.
+description: Explain complex ophthalmologist matters to patients with eye conditions and vision problems in plain, honest language. TRIGGERS - Use when a ophthalmologist needs a client explanation & communication guide for patients with eye conditions and vision problems in an eye hospital clinic and theatre.
 category: Ophthalmology
 license: MIT
 version: 1.0

@@ -1,8 +1,6 @@
 ---
 name: physiotherapy-mentoring-training
-description: |
-  Train and mentor junior colleagues toward competent, safe physiotherapist practice.
-  TRIGGERS - Use when a physiotherapist needs a mentoring & training junior staff for patients recovering movement, strength and function in a physiotherapy department, gym and patients' homes.
+description: Train and mentor junior colleagues toward competent, safe physiotherapist practice. TRIGGERS - Use when a physiotherapist needs a mentoring & training junior staff for patients recovering movement, strength and function in a physiotherapy department, gym and patients' homes.
 category: Physiotherapy
 license: MIT
 version: 1.0

@@ -1,8 +1,6 @@
 ---
 name: oncology-compliance-checklist
-description: |
-  Check work in a cancer centre and oncology day unit against the laws, standards and codes that govern a oncologist.
-  TRIGGERS - Use when a oncologist needs a compliance & standards checklist for patients diagnosed with cancer and their families in a cancer centre and oncology day unit.
+description: Check work in a cancer centre and oncology day unit against the laws, standards and codes that govern a oncologist. TRIGGERS - Use when a oncologist needs a compliance & standards checklist for patients diagnosed with cancer and their families in a cancer centre and oncology day unit.
 category: Oncology
 license: MIT
 version: 1.0

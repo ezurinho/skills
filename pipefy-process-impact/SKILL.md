@@ -1,13 +1,6 @@
 ---
 name: pipefy-process-impact
-description: >
-  Use this skill when the user asks whether an automation or AI agent would
-  pay off, where to start automating a process, how much time a change gives
-  back, or for a short internal justification. Answers from the conversation
-  first; when the user names a pipe, reads what already runs there before
-  pointing at a step. Not for diagnosing a whole pipe
-  (pipefy-process-intelligence), designing one (pipefy-process-design),
-  building (pipefy-building), or what a change breaks elsewhere.
+description: Use this skill when the user asks whether an automation or AI agent would pay off, where to start automating a process, how much time a change gives back, or for a short internal justification. Answers from the conversation first; when the user names a pipe, reads what already runs there before pointing at a step. Not for diagnosing a whole pipe (pipefy-process-intelligence), designing one (pipefy-process-design), building (pipefy-building), or what a change breaks elsewhere.
 tags: [pipefy, process-impact, impact, automation]
 ---
 

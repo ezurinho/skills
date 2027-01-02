@@ -1,5 +1,5 @@
 ---
-name: "deno"
+name: other__deno
 description: "Deno 2 runtime: built-in TypeScript, permission model, deno.json config, npm compatibility, standard library, Deno KV, Deno Deploy edge runtime, Fresh framework islands architecture, and testing with Deno.test"
 ---
 

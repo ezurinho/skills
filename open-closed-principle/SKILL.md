@@ -1,5 +1,5 @@
 ---
-name: 开闭原则
+name: open-closed-principle
 description: "软件应该对扩展开放，对修改关闭。通过抽象和多态，支持通过添加新代码而非修改现有代码来扩展功能。"
 license: MIT
 ---

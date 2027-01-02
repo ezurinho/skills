@@ -1,5 +1,5 @@
 ---
-name: "trpc"
+name: nodejs__trpc
 description: "tRPC end-to-end type-safe APIs: T3 Stack setup, routers, procedures, Zod validation, React Query integration, middleware, subscriptions"
 ---
 

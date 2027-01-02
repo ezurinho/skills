@@ -1,7 +1,6 @@
 ---
 name: pointer-probe-after-subagent
-description: Eval-only skill that points to four skills with "FOLLOW `/X` if available" in a step that comes after subagent,
-  so the evals can check whether a pointer still loads late in the work. Never shipped.
+description: Eval-only skill that points to four skills with "FOLLOW `/X` if available" in a step that comes after subagent, so the evals can check whether a pointer still loads late in the work. Never shipped.
 argument-hint: '[REQUEST]'
 metadata:
   kind: procedural

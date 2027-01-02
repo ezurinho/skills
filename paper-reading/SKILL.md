@@ -1,18 +1,6 @@
 ---
 name: paper-reading
-description: >-
-  Deep, critical paper-reading workflow that produces a structured reading
-  note. Use when the user wants to read, understand, summarize, break down,
-  or take notes on a single research paper. English triggers: "read this
-  paper", "read the paper", "paper reading", "paper notes", "deeply read",
-  "critically read", "summarize this paper", "break down the paper",
-  "explain this paper", "walk me through this paper", "help me understand
-  this paper". Chinese triggers: "读论文", "精读论文", "理解论文", "拆解
-  论文", "整理论文笔记", "帮我看这篇论文", "分析这篇论文". Also triggers
-  when the user hands over a .pdf, an arXiv URL or ID, or a paper title and
-  asks for deep understanding. NOT for quick one-paragraph overviews (use
-  alphaxiv), broad literature surveys (use research-lit), or simulated
-  peer review (use mock-review).
+description: "Deep, critical paper-reading workflow that produces a structured reading note. Use when the user wants to read, understand, summarize, break down, or take notes on a single research paper. English triggers: \"read this paper\", \"read the paper\", \"paper reading\", \"paper notes\", \"deeply read\", \"critically read\", \"summarize this paper\", \"break down the paper\", \"explain this paper\", \"walk me through this paper\", \"help me understand this paper\". Chinese triggers: \"读论文\", \"精读论文\", \"理解论文\", \"拆解 论文\", \"整理论文笔记\", \"帮我看这篇论文\", \"分析这篇论文\". Also triggers when the user hands over a .pdf, an arXiv URL or ID, or a paper title and asks for deep understanding. NOT for quick one-paragraph overviews (use alphaxiv), broad literature surveys (use research-lit), or simulated peer review (use mock-review)."
 ---
 
 # Paper Reading

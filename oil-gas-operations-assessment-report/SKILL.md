@@ -1,8 +1,6 @@
 ---
 name: oil-gas-operations-assessment-report
-description: |
-  Assess energy companies and regulators and write a defensible findings report as a petroleum operations engineer.
-  TRIGGERS - Use when a petroleum operations engineer needs a assessment & findings report for energy companies and regulators in offshore platforms and onshore terminals.
+description: Assess energy companies and regulators and write a defensible findings report as a petroleum operations engineer. TRIGGERS - Use when a petroleum operations engineer needs a assessment & findings report for energy companies and regulators in offshore platforms and onshore terminals.
 category: Oil & Gas Operations
 license: MIT
 version: 1.0

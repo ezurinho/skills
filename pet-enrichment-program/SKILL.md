@@ -1,8 +1,6 @@
 ---
 name: pet-enrichment-program
-description: |
-  Design pet enrichment programs.
-  TRIGGERS - Use when user needs help with pet-enrichment-program related tasks.
+description: Design pet enrichment programs. TRIGGERS - Use when user needs help with pet-enrichment-program related tasks.
 category: Pet Care
 version: 1.0
 ---

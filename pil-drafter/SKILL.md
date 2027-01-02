@@ -1,11 +1,7 @@
 ---
 disable-model-invocation: true
 name: pil-drafter
-description: >-
-  Assess and draft public interest litigation in India under Article 32 or
-  Article 226, establishing genuine public injury, standing, maintainability,
-  respondents, evidence, disclosures, and workable relief. Use for proposed PILs,
-  pre-filing merits checks, writ petitions, and PIL defect or filing checklists.
+description: Assess and draft public interest litigation in India under Article 32 or Article 226, establishing genuine public injury, standing, maintainability, respondents, evidence, disclosures, and workable relief. Use for proposed PILs, pre-filing merits checks, writ petitions, and PIL defect or filing checklists.
 ---
 
 # India PIL Drafter

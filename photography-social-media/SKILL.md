@@ -1,8 +1,6 @@
 ---
 name: photography-social-media
-description: |
-  Create social media strategies for photographers.
-  TRIGGERS - Use when user needs help with photography-social-media related tasks.
+description: Create social media strategies for photographers. TRIGGERS - Use when user needs help with photography-social-media related tasks.
 category: Photography
 version: 1.0
 ---

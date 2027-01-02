@@ -1,5 +1,5 @@
 ---
-name: DEV-060-policy-as-code-writer
+name: policy-as-code-writer
 description: "Generated Transformative skill for DevOps. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

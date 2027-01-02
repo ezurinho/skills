@@ -1,8 +1,6 @@
 ---
 name: oncology-mentoring-training
-description: |
-  Train and mentor junior colleagues toward competent, safe oncologist practice.
-  TRIGGERS - Use when a oncologist needs a mentoring & training junior staff for patients diagnosed with cancer and their families in a cancer centre and oncology day unit.
+description: Train and mentor junior colleagues toward competent, safe oncologist practice. TRIGGERS - Use when a oncologist needs a mentoring & training junior staff for patients diagnosed with cancer and their families in a cancer centre and oncology day unit.
 category: Oncology
 license: MIT
 version: 1.0

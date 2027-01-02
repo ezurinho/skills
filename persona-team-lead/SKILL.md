@@ -1,5 +1,5 @@
 ---
-name: gworkspace-persona-team-lead
+name: persona-team-lead
 description: "Lead a team — run standups, coordinate tasks, and communicate."
 metadata:
   version: 0.22.5

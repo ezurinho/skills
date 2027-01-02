@@ -1,11 +1,6 @@
 ---
 name: owasp-web-test-designer
-description: >-
-  Designs web application security test cases mapped to the OWASP Top 10, each with an
-  expected secure behavior. Use when a QA engineer says "design security tests for this
-  app", "map our tests to the OWASP Top 10", "what should we test for access control", or
-  pastes a feature spec or route list. Produces a categorized test matrix for authorized
-  testing of your own application, a draft the team reviews and runs in staging.
+description: Designs web application security test cases mapped to the OWASP Top 10, each with an expected secure behavior. Use when a QA engineer says "design security tests for this app", "map our tests to the OWASP Top 10", "what should we test for access control", or pastes a feature spec or route list. Produces a categorized test matrix for authorized testing of your own application, a draft the team reviews and runs in staging.
 license: MIT
 metadata:
   author: TheTestingAcademy

@@ -1,5 +1,5 @@
 ---
-name: mojoauth-oidc-hosted-page-android
+name: oidc-hosted-page-android
 description: Implement passwordless authentication in native Android/Kotlin applications using MojoAuth OIDC with AppAuth.
 ---
 

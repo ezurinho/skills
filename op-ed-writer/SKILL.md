@@ -1,8 +1,6 @@
 ---
 name: op-ed-writer
-description: |
-  Write op-ed pieces with arguments.
-  TRIGGERS - Use when user needs help with op-ed-writer related tasks.
+description: Write op-ed pieces with arguments. TRIGGERS - Use when user needs help with op-ed-writer related tasks.
 category: Content Creation
 version: 1.0
 ---

@@ -1,9 +1,7 @@
 ---
 id: nfcore_skills_index
-name: nf-core Pipelines Skills Index
-description: |
-  Skills for using nf-core community pipelines to process omics data,
-  from installation and configuration to running specific analysis pipelines.
+name: nfcore
+description: Skills for using nf-core community pipelines to process omics data, from installation and configuration to running specific analysis pipelines.
 ---
 
 # nf-core Pipelines Skills

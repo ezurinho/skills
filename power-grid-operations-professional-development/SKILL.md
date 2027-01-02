@@ -1,8 +1,6 @@
 ---
 name: power-grid-operations-professional-development
-description: |
-  Plan and evidence continuing professional development for a practising grid control engineer.
-  TRIGGERS - Use when a grid control engineer needs a continuing professional development plan for energy suppliers, generators and consumers in control rooms and substations.
+description: Plan and evidence continuing professional development for a practising grid control engineer. TRIGGERS - Use when a grid control engineer needs a continuing professional development plan for energy suppliers, generators and consumers in control rooms and substations.
 category: Power Grid Operations
 license: MIT
 version: 1.0

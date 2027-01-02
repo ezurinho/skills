@@ -1,8 +1,6 @@
 ---
 name: product-backlog-grooming
-description: |
-  Guide backlog grooming sessions.
-  TRIGGERS - Use when user needs help with product-backlog-grooming related tasks.
+description: Guide backlog grooming sessions. TRIGGERS - Use when user needs help with product-backlog-grooming related tasks.
 category: Product Management
 version: 1.0
 ---

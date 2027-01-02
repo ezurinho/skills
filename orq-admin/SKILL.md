@@ -1,14 +1,6 @@
 ---
 name: orq-admin
-description: >
-  Use for orq.ai workspace administration from the CLI: invite or remove
-  workspace members and change their role, mint scoped API keys (one project,
-  read-only, restricted, expiring), rotate, disable or delete API keys, and
-  manage management keys. Triggers on "invite alice@example.com to my orq
-  workspace", "create a read-only key for project X", "rotate our production
-  API key", "remove Bob from the workspace". Do NOT use to log in to the CLI
-  or switch profiles (use orq-cli), or to connect model provider keys (use
-  orq-provider-credentials).
+description: "Use for orq.ai workspace administration from the CLI: invite or remove workspace members and change their role, mint scoped API keys (one project, read-only, restricted, expiring), rotate, disable or delete API keys, and manage management keys. Triggers on \"invite alice@example.com to my orq workspace\", \"create a read-only key for project X\", \"rotate our production API key\", \"remove Bob from the workspace\". Do NOT use to log in to the CLI or switch profiles (use orq-cli), or to connect model provider keys (use orq-provider-credentials)."
 allowed-tools: Read, Write, AskUserQuestion, Skill, Bash(orq auth whoami:*), Bash(env -u ORQ_API_KEY orq auth whoami:*), Bash(orq auth profile add:*), Bash(orq auth profile list:*), Bash(orq auth profile clear:*), Bash(orq users list:*), Bash(orq users get:*), Bash(orq users create:*), Bash(orq api-keys list:*), Bash(orq api-keys get:*), Bash(orq api-keys create:*), Bash(orq api-keys list-capabilities:*), Bash(orq management-keys list:*), Bash(orq management-keys get:*), Bash(orq management-keys create:*), Bash(orq management-keys list-capabilities:*), Bash(env -u ORQ_API_KEY orq users list:*), Bash(env -u ORQ_API_KEY orq users get:*), Bash(env -u ORQ_API_KEY orq api-keys list:*), Bash(env -u ORQ_API_KEY orq api-keys get:*), Bash(env -u ORQ_API_KEY orq management-keys list:*), Bash(env -u ORQ_API_KEY orq management-keys get:*)
 metadata:
   verified: "2026-11-24"

@@ -1,8 +1,6 @@
 ---
 name: occupational-therapy-client-explanation
-description: |
-  Explain complex occupational therapist matters to people whose illness or disability affects daily activities in plain, honest language.
-  TRIGGERS - Use when a occupational therapist needs a client explanation & communication guide for people whose illness or disability affects daily activities in hospital wards, rehabilitation units and homes.
+description: Explain complex occupational therapist matters to people whose illness or disability affects daily activities in plain, honest language. TRIGGERS - Use when a occupational therapist needs a client explanation & communication guide for people whose illness or disability affects daily activities in hospital wards, rehabilitation units and homes.
 category: Occupational Therapy
 license: MIT
 version: 1.0

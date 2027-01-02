@@ -1,8 +1,6 @@
 ---
 name: pain-management-protocol
-description: |
-  Design pain management protocols.
-  TRIGGERS - Use when user needs help with pain-management-protocol related tasks.
+description: Design pain management protocols. TRIGGERS - Use when user needs help with pain-management-protocol related tasks.
 category: Healthcare
 version: 1.0
 ---

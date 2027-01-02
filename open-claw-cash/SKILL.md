@@ -1,5 +1,5 @@
 ---
-name: agentwalletapi
+name: open-claw-cash
 description: OpenclawCash crypto wallet API for AI agents (also called openclawcash). Use when an agent needs to send native or token transfers, check balances, list wallets, or interact with EVM and Solana wallets programmatically via OpenclawCash.
 license: Proprietary
 compatibility: Requires network access to https://openclawcash.com

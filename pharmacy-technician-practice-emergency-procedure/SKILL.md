@@ -1,8 +1,6 @@
 ---
 name: pharmacy-technician-practice-emergency-procedure
-description: |
-  Respond to emergencies in a community pharmacy calmly, in role and in the right order.
-  TRIGGERS - Use when a pharmacy technician needs a emergency response procedure for patients and customers collecting medicines and advice in a community pharmacy.
+description: Respond to emergencies in a community pharmacy calmly, in role and in the right order. TRIGGERS - Use when a pharmacy technician needs a emergency response procedure for patients and customers collecting medicines and advice in a community pharmacy.
 category: Pharmacy Practice
 license: MIT
 version: 1.0

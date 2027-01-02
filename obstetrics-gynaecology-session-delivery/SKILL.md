@@ -1,8 +1,6 @@
 ---
 name: obstetrics-gynaecology-session-delivery
-description: |
-  Prepare for and deliver a professional session or appointment for pregnant women and patients with reproductive health conditions in a maternity unit and gynaecology clinic.
-  TRIGGERS - Use when a obstetrician-gynaecologist needs a session delivery guide for pregnant women and patients with reproductive health conditions in a maternity unit and gynaecology clinic.
+description: Prepare for and deliver a professional session or appointment for pregnant women and patients with reproductive health conditions in a maternity unit and gynaecology clinic. TRIGGERS - Use when a obstetrician-gynaecologist needs a session delivery guide for pregnant women and patients with reproductive health conditions in a maternity unit and gynaecology clinic.
 category: Obstetrics & Gynaecology
 license: MIT
 version: 1.0

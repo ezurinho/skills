@@ -1,7 +1,6 @@
 ---
 name: persona-cost-tuning
-description: >-
-  Review Persona cost drivers through template policy, duplicate prevention, sandbox use, and measured product quotas. Use when reducing spend without weakening controls. Trigger with: "optimize Persona cost", "Persona usage review", "reduce duplicate inquiries".
+description: "Review Persona cost drivers through template policy, duplicate prevention, sandbox use, and measured product quotas. Use when reducing spend without weakening controls. Trigger with: \"optimize Persona cost\", \"Persona usage review\", \"reduce duplicate inquiries\"."
 allowed-tools: Read, Grep, Write, Edit
 version: 2.0.0
 argument-hint: '[workflow-and-period]'

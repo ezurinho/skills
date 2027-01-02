@@ -1,9 +1,6 @@
 ---
 name: pipefy-automations
-description: >
-  Use this skill when the user wants to create, read, update, or delete
-  traditional automations (if/then rules) or AI automations (prompt-driven).
-  For AI agents (conversational), see `pipefy-ai-agents`.
+description: Use this skill when the user wants to create, read, update, or delete traditional automations (if/then rules) or AI automations (prompt-driven). For AI agents (conversational), see `pipefy-ai-agents`.
 tags: [pipefy, automations, ai-automations, rules]
 ---
 

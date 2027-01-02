@@ -1,15 +1,7 @@
 ---
-name: perfect-storm-options-trader
+name: perfect-storm-options-trader-v2
 version: 2.0.0
-description: >
-  Autonomous but risk-bounded options trading agent spec for the "Perfect Storm"
-  strategy (paper trading only). Use when configuring, operating, or evaluating
-  an OpenClaw-based discretionary options trader that scans an approved universe,
-  grades PS+/PS- setups, selects liquid long call/put contracts, sizes
-  conservatively, enforces strict daily risk controls, and journals every
-  decision. Relevant when integrating OpenClaw with Alpaca (paper) via API/MCP,
-  when writing/validating risk_config.yaml constraints, and when producing
-  auditable trade decision objects (ENTER / HOLD / EXIT / SKIP).
+description: Autonomous but risk-bounded options trading agent spec for the "Perfect Storm" strategy (paper trading only). Use when configuring, operating, or evaluating an OpenClaw-based discretionary options trader that scans an approved universe, grades PS+/PS- setups, selects liquid long call/put contracts, sizes conservatively, enforces strict daily risk controls, and journals every decision. Relevant when integrating OpenClaw with Alpaca (paper) via API/MCP, when writing/validating risk_config.yaml constraints, and when producing auditable trade decision objects (ENTER / HOLD / EXIT / SKIP).
 tags:
   - trading
   - options

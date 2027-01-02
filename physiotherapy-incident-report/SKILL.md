@@ -1,8 +1,6 @@
 ---
 name: physiotherapy-incident-report
-description: |
-  Respond to, record and learn from incidents involving patients recovering movement, strength and function in a physiotherapy department, gym and patients' homes.
-  TRIGGERS - Use when a physiotherapist needs a incident reporting & response for patients recovering movement, strength and function in a physiotherapy department, gym and patients' homes.
+description: Respond to, record and learn from incidents involving patients recovering movement, strength and function in a physiotherapy department, gym and patients' homes. TRIGGERS - Use when a physiotherapist needs a incident reporting & response for patients recovering movement, strength and function in a physiotherapy department, gym and patients' homes.
 category: Physiotherapy
 license: MIT
 version: 1.0

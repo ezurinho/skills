@@ -1,8 +1,6 @@
 ---
 name: orthodontics-cost-estimate-quotes
-description: |
-  Build transparent, defensible cost estimates and quotes as a orthodontist.
-  TRIGGERS - Use when a orthodontist needs a cost estimates & quotes for patients needing teeth alignment and bite correction in an orthodontic practice.
+description: Build transparent, defensible cost estimates and quotes as a orthodontist. TRIGGERS - Use when a orthodontist needs a cost estimates & quotes for patients needing teeth alignment and bite correction in an orthodontic practice.
 category: Orthodontics
 license: MIT
 version: 1.0

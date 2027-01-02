@@ -1,10 +1,6 @@
 ---
 name: parabricks
-description: >-
-  Prepare Parabricks pbrun DNA/RNA commands, including offline RNA-seq Docker
-  templates, STAR option translation and runtime checks. Use for individual
-  tools and planning-only requests; whole-workflow audits use
-  genomics-workflow-acceleration.
+description: Prepare Parabricks pbrun DNA/RNA commands, including offline RNA-seq Docker templates, STAR option translation and runtime checks. Use for individual tools and planning-only requests; whole-workflow audits use genomics-workflow-acceleration.
 license: CC-BY-4.0 AND Apache-2.0
 metadata:
   author: "Angel Pizarro <apizarro@nvidia.com>"

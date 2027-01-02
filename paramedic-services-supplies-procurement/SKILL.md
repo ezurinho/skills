@@ -1,8 +1,6 @@
 ---
 name: paramedic-services-supplies-procurement
-description: |
-  Specify, source and manage the supplies and materials used in ambulances and community settings.
-  TRIGGERS - Use when a paramedic needs a supplies & procurement for patients with emergency and urgent care needs in the community in ambulances and community settings.
+description: Specify, source and manage the supplies and materials used in ambulances and community settings. TRIGGERS - Use when a paramedic needs a supplies & procurement for patients with emergency and urgent care needs in the community in ambulances and community settings.
 category: Paramedic Services
 license: MIT
 version: 1.0

@@ -1,8 +1,6 @@
 ---
 name: painting-decorating-assessment-report
-description: |
-  Assess homeowners, landlords and commercial clients and write a defensible findings report as a painter and decorator.
-  TRIGGERS - Use when a painter and decorator needs a assessment & findings report for homeowners, landlords and commercial clients in homes, offices and building sites.
+description: Assess homeowners, landlords and commercial clients and write a defensible findings report as a painter and decorator. TRIGGERS - Use when a painter and decorator needs a assessment & findings report for homeowners, landlords and commercial clients in homes, offices and building sites.
 category: Painting & Decorating
 license: MIT
 version: 1.0

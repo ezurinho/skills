@@ -1,8 +1,6 @@
 ---
 name: patient-satisfaction-survey
-description: |
-  Create patient satisfaction surveys with analysis.
-  TRIGGERS - Use when user needs help with patient-satisfaction-survey related tasks.
+description: Create patient satisfaction surveys with analysis. TRIGGERS - Use when user needs help with patient-satisfaction-survey related tasks.
 category: Healthcare
 version: 1.0
 ---

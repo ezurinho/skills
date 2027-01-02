@@ -1,8 +1,6 @@
 ---
 name: physical-education-records-documentation
-description: |
-  Create and maintain accurate, auditable records for work with school pupils and sports teams.
-  TRIGGERS - Use when a PE teacher needs a records & documentation for school pupils and sports teams in school sports facilities and playing fields.
+description: Create and maintain accurate, auditable records for work with school pupils and sports teams. TRIGGERS - Use when a PE teacher needs a records & documentation for school pupils and sports teams in school sports facilities and playing fields.
 category: Physical Education
 license: MIT
 version: 1.0

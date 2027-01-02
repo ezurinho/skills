@@ -1,7 +1,6 @@
 ---
 name: posthog-ci-integration
-description: |
-  Build repository-specific PostHog CI gates for SDK initialization, typed capture tests, release annotations, and secret boundaries. Use when adding or reviewing PostHog checks in continuous integration. Trigger with "posthog CI", "PostHog GitHub Actions", or "test PostHog integration".
+description: Build repository-specific PostHog CI gates for SDK initialization, typed capture tests, release annotations, and secret boundaries. Use when adding or reviewing PostHog checks in continuous integration. Trigger with "posthog CI", "PostHog GitHub Actions", or "test PostHog integration".
 argument-hint: "[project-path] [ci-provider]"
 allowed-tools: Read, Write, Edit, Bash(gh:*)
 version: 1.14.0

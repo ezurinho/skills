@@ -1,10 +1,6 @@
 ---
 name: pretensia-draft
-description: >
-  Draft досудебной претензии по российскому праву (АПК ст.4 обязательный
-  претензионный порядок; ГК ст.452 порядок изменения/расторжения). Использует
-  intake output как input. Применяет pre-send gate: privilege, admissions tonе,
-  достоверность фактов.
+description: "Draft досудебной претензии по российскому праву (АПК ст.4 обязательный претензионный порядок; ГК ст.452 порядок изменения/расторжения). Использует intake output как input. Применяет pre-send gate: privilege, admissions tonе, достоверность фактов."
 argument-hint: "<pretensia-id из intake>"
 user_invocable: true
 ported_from: litigation-legal/demand-draft

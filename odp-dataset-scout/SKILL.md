@@ -1,4 +1,5 @@
 ---
+name: odp-dataset-scout
 description: Scout Ocean Data Platform (ODP) datasets for a study — find candidate datasets for a place, period, and set of themes (e.g. species observations, protected areas, fishing effort), verify their metadata, and return a compact comparison table with IDs, links, licences, coverage, fields, provenance, and limitations, plus a proposed common study area and period. Discovery and metadata only — never downloads in bulk, modifies, or ingests. Trigger when the user asks which ODP datasets exist for a region or topic, wants a data inventory or feasibility check before an analysis or map, or asks about provenance, lineage, or coverage of ODP datasets.
 ---
 

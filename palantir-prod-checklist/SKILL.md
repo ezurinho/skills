@@ -1,7 +1,6 @@
 ---
 name: palantir-prod-checklist
-description: >-
-  Run a fail-closed production-readiness review for a Foundry pipeline, OSDK application, DevOps product, or Compute Module. Use when preparing a first release or high-risk promotion. Trigger with "Palantir production checklist".
+description: Run a fail-closed production-readiness review for a Foundry pipeline, OSDK application, DevOps product, or Compute Module. Use when preparing a first release or high-risk promotion. Trigger with "Palantir production checklist".
 allowed-tools: Read,Glob,Grep,Write,Edit
 version: 2.0.0
 argument-hint: "[product-application-pipeline-or-module]"

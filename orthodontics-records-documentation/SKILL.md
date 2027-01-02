@@ -1,8 +1,6 @@
 ---
 name: orthodontics-records-documentation
-description: |
-  Create and maintain accurate, auditable records for work with patients needing teeth alignment and bite correction.
-  TRIGGERS - Use when a orthodontist needs a records & documentation for patients needing teeth alignment and bite correction in an orthodontic practice.
+description: Create and maintain accurate, auditable records for work with patients needing teeth alignment and bite correction. TRIGGERS - Use when a orthodontist needs a records & documentation for patients needing teeth alignment and bite correction in an orthodontic practice.
 category: Orthodontics
 license: MIT
 version: 1.0

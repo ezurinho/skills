@@ -1,7 +1,6 @@
 ---
 name: newsletter-composer
-description: >
-  Trigger when the user wants to write, draft, or structure an email newsletter. Also trigger for writing subject lines, preview text, newsletter body copy, CTAs, welcome emails, announcement emails, or any request to "write an email to my list."
+description: Trigger when the user wants to write, draft, or structure an email newsletter. Also trigger for writing subject lines, preview text, newsletter body copy, CTAs, welcome emails, announcement emails, or any request to "write an email to my list."
 source:
   repository: armaneker/claude-code-skills
   original_path: content-machine-kit/skills/newsletter-composer

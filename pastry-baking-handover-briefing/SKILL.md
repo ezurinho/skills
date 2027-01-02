@@ -1,8 +1,6 @@
 ---
 name: pastry-baking-handover-briefing
-description: |
-  Hand over cafe and restaurant customers, retailers or active work to another professional without losing critical detail.
-  TRIGGERS - Use when a pastry chef and baker needs a handover briefing for cafe and restaurant customers, retailers in bakeries and patisserie kitchens.
+description: Hand over cafe and restaurant customers, retailers or active work to another professional without losing critical detail. TRIGGERS - Use when a pastry chef and baker needs a handover briefing for cafe and restaurant customers, retailers in bakeries and patisserie kitchens.
 category: Pastry & Baking
 license: MIT
 version: 1.0

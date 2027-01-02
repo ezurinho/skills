@@ -1,8 +1,6 @@
 ---
 name: orcawave-aqwa-benchmark
-description: Cross-validation specialist for comparing OrcaWave and AQWA diffraction
-  analysis results. Provides statistical comparison, peak value validation, and automated
-  benchmark reporting for hydrodynamic coefficient verification.
+description: Cross-validation specialist for comparing OrcaWave and AQWA diffraction analysis results. Provides statistical comparison, peak value validation, and automated benchmark reporting for hydrodynamic coefficient verification.
 version: 1.0.0
 updated: 2026-01-17
 category: offshore-engineering

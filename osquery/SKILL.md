@@ -1,14 +1,6 @@
 ---
 name: osquery
-description: |
-  System diagnostics using osquery. Use when asked about CPU usage, memory
-  consumption, network connections, running processes, disk I/O, fan speeds,
-  temperatures, or system security. Triggers: "why is my computer slow",
-  "what's using memory", "what's using CPU", "network connections",
-  "suspicious processes", "system health", "fan running", "overheating",
-  "disk activity", "what processes are running", "file changes", "browser
-  extensions", "Docker containers", "startup programs", "file hash",
-  "installed apps", "what runs at boot".
+description: "System diagnostics using osquery. Use when asked about CPU usage, memory consumption, network connections, running processes, disk I/O, fan speeds, temperatures, or system security. Triggers: \"why is my computer slow\", \"what's using memory\", \"what's using CPU\", \"network connections\", \"suspicious processes\", \"system health\", \"fan running\", \"overheating\", \"disk activity\", \"what processes are running\", \"file changes\", \"browser extensions\", \"Docker containers\", \"startup programs\", \"file hash\", \"installed apps\", \"what runs at boot\"."
 allowed-tools: Bash
 ---
 

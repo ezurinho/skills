@@ -1,11 +1,7 @@
 ---
 name: openrouter-hello-world
-description: 'Send your first OpenRouter API request and understand the response.
-  Use when learning OpenRouter, testing setup, or verifying connectivity. Triggers:
-  ''openrouter hello world'', ''openrouter first request'', ''test openrouter'', ''openrouter
-  quickstart''.
+description: "'Send your first OpenRouter API request and understand the response. Use when learning OpenRouter, testing setup, or verifying connectivity. Triggers: ''openrouter hello world'', ''openrouter first request'', ''test openrouter'', ''openrouter quickstart''. '"
 
-  '
 allowed-tools: Read, Write, Edit, Grep, Bash(curl:*), Bash(python3:*), Bash(node:*), Bash(jq:*)
 version: 1.20.0
 license: MIT

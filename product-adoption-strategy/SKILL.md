@@ -1,8 +1,6 @@
 ---
 name: product-adoption-strategy
-description: |
-  Design product adoption strategies with milestones.
-  TRIGGERS - Use when user needs help with product-adoption-strategy related tasks.
+description: Design product adoption strategies with milestones. TRIGGERS - Use when user needs help with product-adoption-strategy related tasks.
 category: Sales & Marketing
 version: 1.0
 ---

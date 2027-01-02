@@ -1,8 +1,6 @@
 ---
 name: payment-operations-stakeholder-presentation
-description: |
-  Present payments operations specialist findings and proposals to decision-makers and stakeholders.
-  TRIGGERS - Use when a payments operations specialist needs a stakeholder presentation for banks, fintechs and their customers in payment operations centres.
+description: Present payments operations specialist findings and proposals to decision-makers and stakeholders. TRIGGERS - Use when a payments operations specialist needs a stakeholder presentation for banks, fintechs and their customers in payment operations centres.
 category: Payment Operations
 license: MIT
 version: 1.0

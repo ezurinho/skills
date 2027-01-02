@@ -1,8 +1,6 @@
 ---
 name: pet-photography-guide
-description: |
-  Create pet photography guides with techniques.
-  TRIGGERS - Use when user needs help with pet-photography-guide related tasks.
+description: Create pet photography guides with techniques. TRIGGERS - Use when user needs help with pet-photography-guide related tasks.
 category: Pet Industry
 version: 1.0
 ---

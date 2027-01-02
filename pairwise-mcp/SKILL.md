@@ -1,15 +1,6 @@
 ---
 name: pairwise-mcp
-description: >-
-  Work with Pairwise hiring data through the Pairwise MCP server: service
-  requests (jobs), pipelines, candidates, applications and evaluations
-  (interviews). Covers Pairwise vocabulary and when to use services or
-  internal hiring wording, the order to look things up in, how to link every
-  service request, candidate and evaluation back to its Pairwise page, how to
-  import candidates the user already has, and what to do when the connection
-  fails. Use for any task that mentions Pairwise, a service request or job, a
-  pipeline, or an evaluation or interview, and before the other pairwise-*
-  skills.
+description: "Work with Pairwise hiring data through the Pairwise MCP server: service requests (jobs), pipelines, candidates, applications and evaluations (interviews). Covers Pairwise vocabulary and when to use services or internal hiring wording, the order to look things up in, how to link every service request, candidate and evaluation back to its Pairwise page, how to import candidates the user already has, and what to do when the connection fails. Use for any task that mentions Pairwise, a service request or job, a pipeline, or an evaluation or interview, and before the other pairwise-* skills."
 ---
 
 # pairwise-mcp

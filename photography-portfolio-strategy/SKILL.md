@@ -1,8 +1,6 @@
 ---
 name: photography-portfolio-strategy
-description: |
-  Design photography portfolio strategies for clients.
-  TRIGGERS - Use when user needs help with photography-portfolio-strategy related tasks.
+description: Design photography portfolio strategies for clients. TRIGGERS - Use when user needs help with photography-portfolio-strategy related tasks.
 category: Photography
 version: 1.0
 ---

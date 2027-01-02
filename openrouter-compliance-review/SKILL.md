@@ -1,11 +1,7 @@
 ---
 name: openrouter-compliance-review
-description: 'Review OpenRouter integration for regulatory compliance (SOC2, GDPR,
-  HIPAA). Use when preparing for audits, evaluating data handling, or documenting
-  compliance posture. Triggers: ''openrouter compliance'', ''openrouter gdpr'', ''openrouter
-  soc2'', ''openrouter data residency''.
+description: "'Review OpenRouter integration for regulatory compliance (SOC2, GDPR, HIPAA). Use when preparing for audits, evaluating data handling, or documenting compliance posture. Triggers: ''openrouter compliance'', ''openrouter gdpr'', ''openrouter soc2'', ''openrouter data residency''. '"
 
-  '
 allowed-tools: Read, Write, Edit, Grep, Bash(python3:*), Bash(curl:*), Bash(jq:*)
 version: 1.20.0
 license: MIT

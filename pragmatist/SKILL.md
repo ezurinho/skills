@@ -1,5 +1,5 @@
 ---
-name: ai-council-pragmatist
+name: pragmatist
 description: Pragmatist lens for ai-council—weighs what matters, cost and effort, and good-enough paths. Use as part of @ai-council or when the user needs actionable, proportionate options.
 disable-model-invocation: true
 ---

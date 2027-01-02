@@ -1,8 +1,6 @@
 ---
 name: oncology-tools-equipment-checklist
-description: |
-  Select, check and maintain the tools and equipment a oncologist relies on.
-  TRIGGERS - Use when a oncologist needs a tools & equipment checklist for patients diagnosed with cancer and their families in a cancer centre and oncology day unit.
+description: Select, check and maintain the tools and equipment a oncologist relies on. TRIGGERS - Use when a oncologist needs a tools & equipment checklist for patients diagnosed with cancer and their families in a cancer centre and oncology day unit.
 category: Oncology
 license: MIT
 version: 1.0

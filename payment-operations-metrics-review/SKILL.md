@@ -1,8 +1,6 @@
 ---
 name: payment-operations-metrics-review
-description: |
-  Track, interpret and act on the outcome metrics that matter for a payments operations specialist.
-  TRIGGERS - Use when a payments operations specialist needs a metrics & outcomes review for banks, fintechs and their customers in payment operations centres.
+description: Track, interpret and act on the outcome metrics that matter for a payments operations specialist. TRIGGERS - Use when a payments operations specialist needs a metrics & outcomes review for banks, fintechs and their customers in payment operations centres.
 category: Payment Operations
 license: MIT
 version: 1.0

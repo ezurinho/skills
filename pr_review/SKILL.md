@@ -1,5 +1,5 @@
 ---
-name: PR Review
+name: pr_review
 description: Guidelines and tools for reviewing pull requests in the Angular repository.
 ---
 

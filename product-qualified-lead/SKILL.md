@@ -1,8 +1,6 @@
 ---
 name: product-qualified-lead
-description: |
-  Define PQL criteria and conversion strategies.
-  TRIGGERS - Use when user needs help with product-qualified-lead related tasks.
+description: Define PQL criteria and conversion strategies. TRIGGERS - Use when user needs help with product-qualified-lead related tasks.
 category: Sales & Marketing
 version: 1.0
 ---

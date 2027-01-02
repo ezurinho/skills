@@ -1,8 +1,6 @@
 ---
 name: paediatrics-formal-report-writing
-description: |
-  Write formal reports as a paediatrician that stand up to scrutiny from any reader.
-  TRIGGERS - Use when a paediatrician needs a formal report writing for infants, children and adolescents and their parents in a children's hospital ward and paediatric clinic.
+description: Write formal reports as a paediatrician that stand up to scrutiny from any reader. TRIGGERS - Use when a paediatrician needs a formal report writing for infants, children and adolescents and their parents in a children's hospital ward and paediatric clinic.
 category: Paediatrics
 license: MIT
 version: 1.0

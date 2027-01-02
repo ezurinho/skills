@@ -1,17 +1,6 @@
 ---
 name: poc-to-production
-description: >
-  Takes an AI demo, prototype, or pilot and produces the hardening plan that
-  gets it into real production — evals and quality gates, failure-mode and
-  guardrail design, cost and latency modeling at real volume, monitoring,
-  human-in-the-loop workflow, and a staged rollout with kill criteria. This
-  is the valley where most AI projects die. Trigger when the user says "our
-  AI POC/demo/pilot works, now what," "how do we productionize this,"
-  "getting our chatbot/copilot/agent to production," "the prototype works in
-  testing but," "make this AI feature production-ready," or presents a working
-  AI prototype and asks about shipping, scaling, or reliability. Do NOT
-  trigger for building the initial prototype itself or for non-AI deployment
-  work.
+description: Takes an AI demo, prototype, or pilot and produces the hardening plan that gets it into real production — evals and quality gates, failure-mode and guardrail design, cost and latency modeling at real volume, monitoring, human-in-the-loop workflow, and a staged rollout with kill criteria. This is the valley where most AI projects die. Trigger when the user says "our AI POC/demo/pilot works, now what," "how do we productionize this," "getting our chatbot/copilot/agent to production," "the prototype works in testing but," "make this AI feature production-ready," or presents a working AI prototype and asks about shipping, scaling, or reliability. Do NOT trigger for building the initial prototype itself or for non-AI deployment work.
 ---
 
 # POC → Production

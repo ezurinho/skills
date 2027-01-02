@@ -1,8 +1,6 @@
 ---
 name: postmortem-framework
-description: |
-  Design postmortem frameworks for learning.
-  TRIGGERS - Use when user needs help with postmortem-framework related tasks.
+description: Design postmortem frameworks for learning. TRIGGERS - Use when user needs help with postmortem-framework related tasks.
 category: Development
 version: 1.0
 ---

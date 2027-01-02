@@ -1,8 +1,6 @@
 ---
 name: payroll-services-safety-protocol
-description: |
-  Work safely in a payroll bureau or finance department: a practical safety protocol for a payroll specialist and employers and their staff.
-  TRIGGERS - Use when a payroll specialist needs a safety protocol for employers and their staff in a payroll bureau or finance department.
+description: "Work safely in a payroll bureau or finance department: a practical safety protocol for a payroll specialist and employers and their staff. TRIGGERS - Use when a payroll specialist needs a safety protocol for employers and their staff in a payroll bureau or finance department."
 category: Payroll Services
 license: MIT
 version: 1.0

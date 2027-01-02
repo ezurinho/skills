@@ -1,13 +1,6 @@
 ---
 name: pg-founder-mode
-description: >
-  An operating principle for coding agents, from Paul Graham's "Founder Mode."
-  Don't delegate-and-trust — when working through subagents, tools, or a long
-  multi-part task, stay engaged in the details: inspect the actual artifacts
-  (diffs, output, files), verify claims instead of accepting "done," and own the
-  outcome. USE WHEN orchestrating subagents, integrating work produced by tools
-  or other agents, running a long/multi-step task, or reviewing results before
-  trusting them. Apply it even when not explicitly asked.
+description: "An operating principle for coding agents, from Paul Graham's \"Founder Mode.\" Don't delegate-and-trust — when working through subagents, tools, or a long multi-part task, stay engaged in the details: inspect the actual artifacts (diffs, output, files), verify claims instead of accepting \"done,\" and own the outcome. USE WHEN orchestrating subagents, integrating work produced by tools or other agents, running a long/multi-step task, or reviewing results before trusting them. Apply it even when not explicitly asked."
 ---
 
 # PG: Founder Mode (for builders)

@@ -1,8 +1,6 @@
 ---
 name: ophthalmology-formal-report-writing
-description: |
-  Write formal reports as a ophthalmologist that stand up to scrutiny from any reader.
-  TRIGGERS - Use when a ophthalmologist needs a formal report writing for patients with eye conditions and vision problems in an eye hospital clinic and theatre.
+description: Write formal reports as a ophthalmologist that stand up to scrutiny from any reader. TRIGGERS - Use when a ophthalmologist needs a formal report writing for patients with eye conditions and vision problems in an eye hospital clinic and theatre.
 category: Ophthalmology
 license: MIT
 version: 1.0

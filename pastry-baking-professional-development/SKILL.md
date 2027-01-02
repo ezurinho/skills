@@ -1,8 +1,6 @@
 ---
 name: pastry-baking-professional-development
-description: |
-  Plan and evidence continuing professional development for a practising pastry chef and baker.
-  TRIGGERS - Use when a pastry chef and baker needs a continuing professional development plan for cafe and restaurant customers, retailers in bakeries and patisserie kitchens.
+description: Plan and evidence continuing professional development for a practising pastry chef and baker. TRIGGERS - Use when a pastry chef and baker needs a continuing professional development plan for cafe and restaurant customers, retailers in bakeries and patisserie kitchens.
 category: Pastry & Baking
 license: MIT
 version: 1.0

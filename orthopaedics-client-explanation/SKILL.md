@@ -1,8 +1,6 @@
 ---
 name: orthopaedics-client-explanation
-description: |
-  Explain complex orthopaedic surgeon matters to patients with bone, joint and muscle injuries or conditions in plain, honest language.
-  TRIGGERS - Use when a orthopaedic surgeon needs a client explanation & communication guide for patients with bone, joint and muscle injuries or conditions in an orthopaedic theatre and fracture clinic.
+description: Explain complex orthopaedic surgeon matters to patients with bone, joint and muscle injuries or conditions in plain, honest language. TRIGGERS - Use when a orthopaedic surgeon needs a client explanation & communication guide for patients with bone, joint and muscle injuries or conditions in an orthopaedic theatre and fracture clinic.
 category: Orthopaedics
 license: MIT
 version: 1.0

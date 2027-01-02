@@ -1,8 +1,6 @@
 ---
 name: port-operations-incident-report
-description: |
-  Respond to, record and learn from incidents involving shipping lines, hauliers and cargo owners in ports and container terminals.
-  TRIGGERS - Use when a port operations manager needs a incident reporting & response for shipping lines, hauliers and cargo owners in ports and container terminals.
+description: Respond to, record and learn from incidents involving shipping lines, hauliers and cargo owners in ports and container terminals. TRIGGERS - Use when a port operations manager needs a incident reporting & response for shipping lines, hauliers and cargo owners in ports and container terminals.
 category: Port Operations
 license: MIT
 version: 1.0

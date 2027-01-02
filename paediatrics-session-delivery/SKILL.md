@@ -1,8 +1,6 @@
 ---
 name: paediatrics-session-delivery
-description: |
-  Prepare for and deliver a professional session or appointment for infants, children and adolescents and their parents in a children's hospital ward and paediatric clinic.
-  TRIGGERS - Use when a paediatrician needs a session delivery guide for infants, children and adolescents and their parents in a children's hospital ward and paediatric clinic.
+description: Prepare for and deliver a professional session or appointment for infants, children and adolescents and their parents in a children's hospital ward and paediatric clinic. TRIGGERS - Use when a paediatrician needs a session delivery guide for infants, children and adolescents and their parents in a children's hospital ward and paediatric clinic.
 category: Paediatrics
 license: MIT
 version: 1.0

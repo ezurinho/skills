@@ -1,8 +1,6 @@
 ---
 name: painting-decorating-scheduling-workload
-description: |
-  Plan schedules, caseloads and turnaround times for a painter and decorator in homes, offices and building sites.
-  TRIGGERS - Use when a painter and decorator needs a scheduling & workload management for homeowners, landlords and commercial clients in homes, offices and building sites.
+description: Plan schedules, caseloads and turnaround times for a painter and decorator in homes, offices and building sites. TRIGGERS - Use when a painter and decorator needs a scheduling & workload management for homeowners, landlords and commercial clients in homes, offices and building sites.
 category: Painting & Decorating
 license: MIT
 version: 1.0

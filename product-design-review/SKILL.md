@@ -1,8 +1,6 @@
 ---
 name: product-design-review
-description: |
-  Conduct product design reviews.
-  TRIGGERS - Use when user needs help with product-design-review related tasks.
+description: Conduct product design reviews. TRIGGERS - Use when user needs help with product-design-review related tasks.
 category: Product Management
 version: 1.0
 ---

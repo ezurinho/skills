@@ -1,8 +1,6 @@
 ---
 name: pharmacy-patient-outreach
-description: |
-  Design patient outreach programs for pharmacies.
-  TRIGGERS - Use when user needs help with pharmacy-patient-outreach related tasks.
+description: Design patient outreach programs for pharmacies. TRIGGERS - Use when user needs help with pharmacy-patient-outreach related tasks.
 category: Pharmacy
 version: 1.0
 ---

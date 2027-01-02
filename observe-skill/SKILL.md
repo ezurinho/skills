@@ -1,12 +1,6 @@
 ---
 name: observe-skill
-description: >
-  Logs the outcome of a skill execution to observations/<skill-name>/runs.md. Trigger on:
-  "log this run", "skill worked", "skill failed", "this didn't work", "log the outcome",
-  "record this", "note that", or after any skill completes with a clear success, partial,
-  or failure outcome. Creates the observations file if it does not exist, then appends
-  an entry with date, task description, skill used, outcome, what worked, what failed,
-  and any error messages observed.
+description: "Logs the outcome of a skill execution to observations/<skill-name>/runs.md. Trigger on: \"log this run\", \"skill worked\", \"skill failed\", \"this didn't work\", \"log the outcome\", \"record this\", \"note that\", or after any skill completes with a clear success, partial, or failure outcome. Creates the observations file if it does not exist, then appends an entry with date, task description, skill used, outcome, what worked, what failed, and any error messages observed."
 license: MIT
 compatibility: Designed for Claude Code. No external tools required.
 metadata:

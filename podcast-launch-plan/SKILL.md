@@ -1,8 +1,6 @@
 ---
 name: podcast-launch-plan
-description: |
-  Plan podcast launches with marketing and distribution.
-  TRIGGERS - Use when user needs help with podcast-launch-plan related tasks.
+description: Plan podcast launches with marketing and distribution. TRIGGERS - Use when user needs help with podcast-launch-plan related tasks.
 category: Media
 version: 1.0
 ---

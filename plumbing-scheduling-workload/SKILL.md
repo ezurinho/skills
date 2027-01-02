@@ -1,8 +1,6 @@
 ---
 name: plumbing-scheduling-workload
-description: |
-  Plan schedules, caseloads and turnaround times for a plumber in homes, building sites and commercial premises.
-  TRIGGERS - Use when a plumber needs a scheduling & workload management for homeowners, landlords and commercial clients in homes, building sites and commercial premises.
+description: Plan schedules, caseloads and turnaround times for a plumber in homes, building sites and commercial premises. TRIGGERS - Use when a plumber needs a scheduling & workload management for homeowners, landlords and commercial clients in homes, building sites and commercial premises.
 category: Plumbing
 license: MIT
 version: 1.0

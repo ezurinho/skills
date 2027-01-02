@@ -1,7 +1,6 @@
 ---
 name: openevidence-rate-limits
-description: >-
-  Triage OpenEvidence access, latency, or capacity symptoms without asserting undocumented quotas or retry contracts. Use when working with OpenEvidence in a healthcare organization. Trigger with "openevidence rate limits", "OpenEvidence capacity", or a matching workflow request.
+description: Triage OpenEvidence access, latency, or capacity symptoms without asserting undocumented quotas or retry contracts. Use when working with OpenEvidence in a healthcare organization. Trigger with "openevidence rate limits", "OpenEvidence capacity", or a matching workflow request.
 argument-hint: "[symptom] [time-window]"
 allowed-tools: Read, Glob, Grep, WebFetch, Write, Edit
 version: 1.14.0

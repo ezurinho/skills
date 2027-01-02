@@ -1,13 +1,6 @@
 ---
 name: pg-taste-for-makers
-description: >
-  A design principle for coding agents, from Paul Graham's "Taste for Makers"
-  and "Succinctness is Power." Choose the simplest design that fully solves the
-  problem — fewer moving parts, less code, plainer constructs, fewer
-  dependencies. Prefer deleting code to adding it, and the obvious version to the
-  clever one. USE WHEN designing an architecture, choosing an approach, planning
-  an implementation, refactoring, or deciding between a simple and a flexible
-  solution. Applies to the agent's own design even when not explicitly requested.
+description: A design principle for coding agents, from Paul Graham's "Taste for Makers" and "Succinctness is Power." Choose the simplest design that fully solves the problem — fewer moving parts, less code, plainer constructs, fewer dependencies. Prefer deleting code to adding it, and the obvious version to the clever one. USE WHEN designing an architecture, choosing an approach, planning an implementation, refactoring, or deciding between a simple and a flexible solution. Applies to the agent's own design even when not explicitly requested.
 ---
 
 # PG: Taste for Makers (for builders)

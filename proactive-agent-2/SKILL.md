@@ -1,5 +1,5 @@
 ---
-name: proactive-agent
+name: proactive-agent-2
 version: 3.0.0
 description: "Transform AI agents from task-followers into proactive partners that anticipate needs and continuously improve. Now with WAL Protocol, Working Buffer for context survival, Compaction Recovery, and battle-tested security patterns. Part of the Hal Stack 🦞"
 author: halthelobster

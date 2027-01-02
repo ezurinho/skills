@@ -1,8 +1,6 @@
 ---
 name: podiatry-supplies-procurement
-description: |
-  Specify, source and manage the supplies and materials used in a podiatry clinic and community settings.
-  TRIGGERS - Use when a podiatrist needs a supplies & procurement for patients with foot and lower limb conditions in a podiatry clinic and community settings.
+description: Specify, source and manage the supplies and materials used in a podiatry clinic and community settings. TRIGGERS - Use when a podiatrist needs a supplies & procurement for patients with foot and lower limb conditions in a podiatry clinic and community settings.
 category: Podiatry
 license: MIT
 version: 1.0

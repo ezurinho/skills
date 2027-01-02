@@ -1,15 +1,6 @@
 ---
 name: plume-infographic
-description: |
-  Plume AI Infographic Generation Service. Triggered when users want to convert topics, long-form text, or reference images into infographics.
-  Supports: topic infographics, long-form text to infographic, reference image infographics (sketch/style transfer/product embed/content rewrite), batch infographics, retry.
-  Activate when user mentions: infographic, knowledge poster, visualize article,
-  diagram, summary chart, timeline, turn this article into a graphic, create a visual about XX,
-  use this infographic's style as reference, use this product image for infographic, replace the content of this infographic,
-  create a series of infographics, split long text into multi-page infographics,
-  信息图, 知识图谱海报, 把文章可视化, 图解, 总结图, 时间线图, 把这篇文章转成图,
-  围绕XX主题做一张图解, 参照这张信息图的风格, 用这张产品图做信息图,
-  把这张信息图的内容换成, 做一组系列信息图, 把长文拆成多页信息图.
+description: "Plume AI Infographic Generation Service. Triggered when users want to convert topics, long-form text, or reference images into infographics. Supports: topic infographics, long-form text to infographic, reference image infographics (sketch/style transfer/product embed/content rewrite), batch infographics, retry. Activate when user mentions: infographic, knowledge poster, visualize article, diagram, summary chart, timeline, turn this article into a graphic, create a visual about XX, use this infographic's style as reference, use this product image for infographic, replace the content of this infographic, create a series of infographics, split long text into multi-page infographics, 信息图, 知识图谱海报, 把文章可视化, 图解, 总结图, 时间线图, 把这篇文章转成图, 围绕XX主题做一张图解, 参照这张信息图的风格, 用这张产品图做信息图, 把这张信息图的内容换成, 做一组系列信息图, 把长文拆成多页信息图."
 allowed-tools: Bash(python3 ${CLAUDE_SKILL_DIR}/scripts/*), Bash(cat ~/.openclaw/media/plume/*), Bash(zip *)
 metadata: {"openclaw": {"requires": {"env": ["PLUME_API_KEY"]}, "primaryEnv": "PLUME_API_KEY"}}
 ---

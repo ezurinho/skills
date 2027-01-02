@@ -1,11 +1,6 @@
 ---
 name: object-injection-deserialization
-description: >
-  Use when code calls unserialize, maybe_unserialize, or stores serialized PHP in
-  options, meta, or transients from untrusted input. Avoids unserialize on
-  attacker-controlled data, prefers json_encode / json_decode, and when
-  unserialize is unavoidable passes ['allowed_classes' => false]. Prevents PHP
-  object injection and POP-chain remote code execution.
+description: Use when code calls unserialize, maybe_unserialize, or stores serialized PHP in options, meta, or transients from untrusted input. Avoids unserialize on attacker-controlled data, prefers json_encode / json_decode, and when unserialize is unavoidable passes ['allowed_classes' => false]. Prevents PHP object injection and POP-chain remote code execution.
 compatibility: "Examples generally use PHP 7.4 syntax; check each API against target WordPress/PHP versions. Use maintained WordPress and supported PHP in production. Shell examples require their named tools."
 license: MIT
 metadata:

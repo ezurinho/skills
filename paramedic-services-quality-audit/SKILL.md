@@ -1,8 +1,6 @@
 ---
 name: paramedic-services-quality-audit
-description: |
-  Audit the quality of paramedic work in ambulances and community settings and drive measurable improvement.
-  TRIGGERS - Use when a paramedic needs a quality audit for patients with emergency and urgent care needs in the community in ambulances and community settings.
+description: Audit the quality of paramedic work in ambulances and community settings and drive measurable improvement. TRIGGERS - Use when a paramedic needs a quality audit for patients with emergency and urgent care needs in the community in ambulances and community settings.
 category: Paramedic Services
 license: MIT
 version: 1.0

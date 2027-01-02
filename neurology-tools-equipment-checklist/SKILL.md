@@ -1,8 +1,6 @@
 ---
 name: neurology-tools-equipment-checklist
-description: |
-  Select, check and maintain the tools and equipment a neurologist relies on.
-  TRIGGERS - Use when a neurologist needs a tools & equipment checklist for patients with brain, spinal cord and nerve disorders in a neurology department and outpatient clinic.
+description: Select, check and maintain the tools and equipment a neurologist relies on. TRIGGERS - Use when a neurologist needs a tools & equipment checklist for patients with brain, spinal cord and nerve disorders in a neurology department and outpatient clinic.
 category: Neurology
 license: MIT
 version: 1.0

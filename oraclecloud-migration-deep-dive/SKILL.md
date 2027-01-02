@@ -1,10 +1,6 @@
 ---
 name: oraclecloud-migration-deep-dive
-description: "Migrate workloads from AWS or Azure to OCI \u2014 IAM translation, networking\
-  \ mapping, compute image import, and data migration.\nUse when planning an AWS-to-OCI\
-  \ or Azure-to-OCI migration, translating cloud concepts, or importing custom images.\n\
-  Trigger with \"oraclecloud migration\", \"aws to oci\", \"azure to oci\", \"oci\
-  \ migration deep dive\".\n"
+description: "\"Migrate workloads from AWS or Azure to OCI \\u2014 IAM translation, networking\\ \\ mapping, compute image import, and data migration.\\nUse when planning an AWS-to-OCI\\ \\ or Azure-to-OCI migration, translating cloud concepts, or importing custom images.\\n\\ Trigger with \\\"oraclecloud migration\\\", \\\"aws to oci\\\", \\\"azure to oci\\\", \\\"oci\\ \\ migration deep dive\\\".\\n\""
 allowed-tools: Read, Write, Edit, Bash(oci:*), Bash(python3:*), Bash(terraform:*),
   Grep
 version: 1.9.0

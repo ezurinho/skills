@@ -1,8 +1,6 @@
 ---
 name: partnership-agreement
-description: |
-  Draft partnership agreement outlines with terms.
-  TRIGGERS - Use when user needs help with partnership-agreement related tasks.
+description: Draft partnership agreement outlines with terms. TRIGGERS - Use when user needs help with partnership-agreement related tasks.
 category: Legal
 version: 1.0
 ---

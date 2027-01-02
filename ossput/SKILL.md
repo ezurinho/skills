@@ -1,10 +1,6 @@
 ---
 name: ossput
-description: >-
-  Manages Aliyun OSS files during development via ossput MCP: upload, list,
-  directory prefixes, multi-account profiles. Use when the user works in Cursor/Claude
-  and mentions OSS, 阿里云, uploading images/files for docs or dev, 图床, object storage,
-  or ossput — especially to put local files on a bucket and get a public URL.
+description: "Manages Aliyun OSS files during development via ossput MCP: upload, list, directory prefixes, multi-account profiles. Use when the user works in Cursor/Claude and mentions OSS, 阿里云, uploading images/files for docs or dev, 图床, object storage, or ossput — especially to put local files on a bucket and get a public URL."
 ---
 
 # ossput — 开发中用 AI 管理阿里云 OSS

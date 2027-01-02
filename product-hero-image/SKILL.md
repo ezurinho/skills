@@ -1,9 +1,6 @@
 ---
 name: product-hero-image
-description: >
-  Create a product hero or packshot-style still image via NexLLM MCP.
-  Use for "product photo", "hero image", "packshot", "marketing still",
-  "white background product shot", or "generate an image on NexLLM".
+description: Create a product hero or packshot-style still image via NexLLM MCP. Use for "product photo", "hero image", "packshot", "marketing still", "white background product shot", or "generate an image on NexLLM".
 ---
 
 # Product hero image

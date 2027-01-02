@@ -1,8 +1,6 @@
 ---
 name: pastry-baking-ethics-standards
-description: |
-  Apply the ethical codes and professional standards that govern a pastry chef and baker.
-  TRIGGERS - Use when a pastry chef and baker needs a ethics & professional standards for cafe and restaurant customers, retailers in bakeries and patisserie kitchens.
+description: Apply the ethical codes and professional standards that govern a pastry chef and baker. TRIGGERS - Use when a pastry chef and baker needs a ethics & professional standards for cafe and restaurant customers, retailers in bakeries and patisserie kitchens.
 category: Pastry & Baking
 license: MIT
 version: 1.0

@@ -1,5 +1,5 @@
 ---
-name: seo-27-organization
+name: organization
 description: Organization (SEO). Use when the request involves: organization schema. Not for topics owned by sibling SEO skills or other categories; routed by seo-master.
 ---
 

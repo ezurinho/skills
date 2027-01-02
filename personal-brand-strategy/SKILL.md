@@ -1,8 +1,6 @@
 ---
 name: personal-brand-strategy
-description: |
-  Design personal brand strategies.
-  TRIGGERS - Use when user needs help with personal-brand-strategy related tasks.
+description: Design personal brand strategies. TRIGGERS - Use when user needs help with personal-brand-strategy related tasks.
 category: Personal Development
 version: 1.0
 ---

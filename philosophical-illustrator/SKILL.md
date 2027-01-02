@@ -1,4 +1,5 @@
 ---
+name: philosophical-illustrator
 description: "Generate modern, colorful SVG illustrations for technical blog posts. Combines concrete tech icons with abstract elements, using vibrant backgrounds and theme-relevant metaphors."
 tags: [illustration, svg, design, blog, technical, modern]
 allowed_tools: [Read, Write, Edit, Grep]

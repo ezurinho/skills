@@ -1,5 +1,5 @@
 ---
-name: FIN-007-p-l-statement-builder
+name: p-l-statement-builder
 description: "Generated Analytical skill for Finance. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

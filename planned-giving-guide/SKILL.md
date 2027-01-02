@@ -1,8 +1,6 @@
 ---
 name: planned-giving-guide
-description: |
-  Create planned giving guides for donors.
-  TRIGGERS - Use when user needs help with planned-giving-guide related tasks.
+description: Create planned giving guides for donors. TRIGGERS - Use when user needs help with planned-giving-guide related tasks.
 category: Nonprofit
 version: 1.0
 ---

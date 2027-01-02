@@ -1,7 +1,6 @@
 ---
 name: pkulaw-mcp-law-retrieval
-description: >
-  北大法宝原生 MCP 的成本感知法规检索 Skill。Use when：用户要找法规、规范性文件、司法解释或精准法条。默认先用约 25 积分的 `law-keyword`/`fatiao`；只有两轮合理关键词仍不足时才升级约 125 积分的 `law-semantic`。NOT for：案例检索或网页登录操作。禁止无检索依据编造法规名称、文号、条号或效力状态。
+description: 北大法宝原生 MCP 的成本感知法规检索 Skill。Use when：用户要找法规、规范性文件、司法解释或精准法条。默认先用约 25 积分的 `law-keyword`/`fatiao`；只有两轮合理关键词仍不足时才升级约 125 积分的 `law-semantic`。NOT for：案例检索或网页登录操作。禁止无检索依据编造法规名称、文号、条号或效力状态。
 license: MIT
 metadata:
   version: "1.2.0"

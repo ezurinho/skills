@@ -1,8 +1,6 @@
 ---
 name: pet-community-builder
-description: |
-  Build pet communities.
-  TRIGGERS - Use when user needs help with pet-community-builder related tasks.
+description: Build pet communities. TRIGGERS - Use when user needs help with pet-community-builder related tasks.
 category: Pet Care
 version: 1.0
 ---

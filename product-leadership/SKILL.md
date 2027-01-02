@@ -3,7 +3,12 @@ name: product-leadership
 description: Operate as a Director or CPO leading product organizations. Use when managing product portfolios, aligning with executives, communicating to boards, designing team structures, or establishing operating rhythms. Part of the Modern Product Operating Model collection.
 author: YannickMaurice
 version: 1.0.0
-tags: product-management, leadership, portfolio, executive, cpo
+tags:
+- product-management
+- leadership
+- portfolio
+- executive
+- cpo
 ---
 
 # Product Leadership

@@ -1,5 +1,5 @@
 ---
-name: security-lake-skill
+name: niroz89__security-lake-skill
 description: Generate, validate, and refine Amazon Security Lake Athena SQL for AWS source version 2 tables (OCSF 1.1.0). Use when asked to do Security Lake threat hunting, IOC pivoting, source-specific investigations (CloudTrail, VPC Flow, Route53, Security Hub, EKS audit, WAF), query troubleshooting, or AWS-to-OCSF field interpretation for query design.
 ---
 

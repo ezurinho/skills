@@ -1,8 +1,6 @@
 ---
 name: power-grid-operations-handover-briefing
-description: |
-  Hand over energy suppliers, generators and consumers or active work to another professional without losing critical detail.
-  TRIGGERS - Use when a grid control engineer needs a handover briefing for energy suppliers, generators and consumers in control rooms and substations.
+description: Hand over energy suppliers, generators and consumers or active work to another professional without losing critical detail. TRIGGERS - Use when a grid control engineer needs a handover briefing for energy suppliers, generators and consumers in control rooms and substations.
 category: Power Grid Operations
 license: MIT
 version: 1.0

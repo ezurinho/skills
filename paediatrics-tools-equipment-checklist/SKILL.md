@@ -1,8 +1,6 @@
 ---
 name: paediatrics-tools-equipment-checklist
-description: |
-  Select, check and maintain the tools and equipment a paediatrician relies on.
-  TRIGGERS - Use when a paediatrician needs a tools & equipment checklist for infants, children and adolescents and their parents in a children's hospital ward and paediatric clinic.
+description: Select, check and maintain the tools and equipment a paediatrician relies on. TRIGGERS - Use when a paediatrician needs a tools & equipment checklist for infants, children and adolescents and their parents in a children's hospital ward and paediatric clinic.
 category: Paediatrics
 license: MIT
 version: 1.0

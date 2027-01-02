@@ -1,10 +1,6 @@
 ---
-name: pharmkg-query
-description: >
-  Query the PharmKG knowledge graph (180k entities, 39 relation types, >1M triples).
-  Use whenever the user asks about biomedical relationships among genes, drugs/chemicals,
-  and diseases — e.g. drug–gene interactions, drug–disease associations, gene–disease
-  links, or drug–drug relationships derived from literature and curated databases.
+name: pharmkg
+description: Query the PharmKG knowledge graph (180k entities, 39 relation types, >1M triples). Use whenever the user asks about biomedical relationships among genes, drugs/chemicals, and diseases — e.g. drug–gene interactions, drug–disease associations, gene–disease links, or drug–drug relationships derived from literature and curated databases.
 ---
 
 # PharmKG Query Skill

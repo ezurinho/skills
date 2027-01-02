@@ -1,8 +1,6 @@
 ---
 name: pitch-deck-creator
-description: |
-  Generate presentation-ready pitch decks with structured slides and speaker notes.
-  TRIGGERS - Use when user wants to create a pitch deck, presentation, startup deck, or investor slides.
+description: Generate presentation-ready pitch decks with structured slides and speaker notes. TRIGGERS - Use when user wants to create a pitch deck, presentation, startup deck, or investor slides.
 ---
 
 # Pitch Deck Creator

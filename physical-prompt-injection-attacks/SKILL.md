@@ -1,12 +1,6 @@
 ---
 name: "physical-prompt-injection-attacks"
-description: >
-  Defend against and red-team physical prompt injection attacks on Large Vision-Language Models (LVLMs).
-  Build input sanitization pipelines, attention-aware OCR filters, and robustness test harnesses that
-  detect typographic instructions embedded in images before they reach the model.
-  Trigger phrases: "harden my vision model against prompt injection", "detect text injection in images",
-  "red team my LVLM pipeline", "build an image input sanitizer for VLMs", "test physical prompt attacks",
-  "PPIA defense pipeline"
+description: "Defend against and red-team physical prompt injection attacks on Large Vision-Language Models (LVLMs). Build input sanitization pipelines, attention-aware OCR filters, and robustness test harnesses that detect typographic instructions embedded in images before they reach the model. Trigger phrases: \"harden my vision model against prompt injection\", \"detect text injection in images\", \"red team my LVLM pipeline\", \"build an image input sanitizer for VLMs\", \"test physical prompt attacks\", \"PPIA defense pipeline\""
 ---
 
 # Physical Prompt Injection Attack Defense and Red-Teaming

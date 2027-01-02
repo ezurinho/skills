@@ -1,8 +1,6 @@
 ---
 name: privacy-policy-generator
-description: |
-  Generate privacy policies with compliance.
-  TRIGGERS - Use when user needs help with privacy-policy-generator related tasks.
+description: Generate privacy policies with compliance. TRIGGERS - Use when user needs help with privacy-policy-generator related tasks.
 category: Legal
 version: 1.0
 ---

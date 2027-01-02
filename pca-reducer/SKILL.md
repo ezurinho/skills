@@ -1,5 +1,5 @@
 ---
-name: DAT-007-pca-reducer
+name: pca-reducer
 description: "Generated Analytical skill for Data Science. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

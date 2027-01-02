@@ -1,8 +1,6 @@
 ---
 name: painting-decorating-safety-protocol
-description: |
-  Work safely in homes, offices and building sites: a practical safety protocol for a painter and decorator and homeowners, landlords and commercial clients.
-  TRIGGERS - Use when a painter and decorator needs a safety protocol for homeowners, landlords and commercial clients in homes, offices and building sites.
+description: "Work safely in homes, offices and building sites: a practical safety protocol for a painter and decorator and homeowners, landlords and commercial clients. TRIGGERS - Use when a painter and decorator needs a safety protocol for homeowners, landlords and commercial clients in homes, offices and building sites."
 category: Painting & Decorating
 license: MIT
 version: 1.0

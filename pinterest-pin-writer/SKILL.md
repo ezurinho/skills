@@ -1,8 +1,6 @@
 ---
 name: pinterest-pin-writer
-description: |
-  Write Pinterest pin titles, descriptions, and board strategies for traffic.
-  TRIGGERS - Use when user needs help with pinterest-pin-writer related tasks.
+description: Write Pinterest pin titles, descriptions, and board strategies for traffic. TRIGGERS - Use when user needs help with pinterest-pin-writer related tasks.
 category: Content Creation
 version: 1.0
 ---

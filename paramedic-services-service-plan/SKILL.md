@@ -1,8 +1,6 @@
 ---
 name: paramedic-services-service-plan
-description: |
-  Design a realistic, measurable service plan for patients with emergency and urgent care needs in the community as a paramedic.
-  TRIGGERS - Use when a paramedic needs a service plan design for patients with emergency and urgent care needs in the community in ambulances and community settings.
+description: Design a realistic, measurable service plan for patients with emergency and urgent care needs in the community as a paramedic. TRIGGERS - Use when a paramedic needs a service plan design for patients with emergency and urgent care needs in the community in ambulances and community settings.
 category: Paramedic Services
 license: MIT
 version: 1.0

@@ -1,8 +1,6 @@
 ---
 name: primary-education-progress-review
-description: |
-  Review progress for primary-aged pupils and their parents against their plan and adjust it with evidence.
-  TRIGGERS - Use when a primary school teacher needs a progress review & adjustment for primary-aged pupils and their parents in a primary school classroom.
+description: Review progress for primary-aged pupils and their parents against their plan and adjust it with evidence. TRIGGERS - Use when a primary school teacher needs a progress review & adjustment for primary-aged pupils and their parents in a primary school classroom.
 category: Primary Education
 license: MIT
 version: 1.0

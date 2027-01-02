@@ -1,8 +1,6 @@
 ---
 name: port-operations-intake-assessment
-description: |
-  Run a structured intake and initial assessment for shipping lines, hauliers and cargo owners in ports and container terminals.
-  TRIGGERS - Use when a port operations manager needs a intake & initial assessment for shipping lines, hauliers and cargo owners in ports and container terminals.
+description: Run a structured intake and initial assessment for shipping lines, hauliers and cargo owners in ports and container terminals. TRIGGERS - Use when a port operations manager needs a intake & initial assessment for shipping lines, hauliers and cargo owners in ports and container terminals.
 category: Port Operations
 license: MIT
 version: 1.0

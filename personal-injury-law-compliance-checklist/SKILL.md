@@ -1,8 +1,6 @@
 ---
 name: personal-injury-law-compliance-checklist
-description: |
-  Check work in a law firm against the laws, standards and codes that govern a personal injury solicitor.
-  TRIGGERS - Use when a personal injury solicitor needs a compliance & standards checklist for clients injured in accidents or through negligence in a law firm.
+description: Check work in a law firm against the laws, standards and codes that govern a personal injury solicitor. TRIGGERS - Use when a personal injury solicitor needs a compliance & standards checklist for clients injured in accidents or through negligence in a law firm.
 category: Personal Injury Law
 license: MIT
 version: 1.0

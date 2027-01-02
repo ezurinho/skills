@@ -1,8 +1,6 @@
 ---
 name: post-purchase-upsell
-description: |
-  Design post-purchase upsell strategies.
-  TRIGGERS - Use when user needs help with post-purchase-upsell related tasks.
+description: Design post-purchase upsell strategies. TRIGGERS - Use when user needs help with post-purchase-upsell related tasks.
 category: Ecommerce
 version: 1.0
 ---

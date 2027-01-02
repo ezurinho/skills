@@ -1,8 +1,6 @@
 ---
 name: oil-gas-operations-supplies-procurement
-description: |
-  Specify, source and manage the supplies and materials used in offshore platforms and onshore terminals.
-  TRIGGERS - Use when a petroleum operations engineer needs a supplies & procurement for energy companies and regulators in offshore platforms and onshore terminals.
+description: Specify, source and manage the supplies and materials used in offshore platforms and onshore terminals. TRIGGERS - Use when a petroleum operations engineer needs a supplies & procurement for energy companies and regulators in offshore platforms and onshore terminals.
 category: Oil & Gas Operations
 license: MIT
 version: 1.0

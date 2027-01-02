@@ -1,8 +1,6 @@
 ---
 name: power-grid-operations-risk-assessment
-description: |
-  Identify, score and control the risks in work for energy suppliers, generators and consumers in control rooms and substations.
-  TRIGGERS - Use when a grid control engineer needs a risk assessment for energy suppliers, generators and consumers in control rooms and substations.
+description: Identify, score and control the risks in work for energy suppliers, generators and consumers in control rooms and substations. TRIGGERS - Use when a grid control engineer needs a risk assessment for energy suppliers, generators and consumers in control rooms and substations.
 category: Power Grid Operations
 license: MIT
 version: 1.0

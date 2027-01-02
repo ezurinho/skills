@@ -1,5 +1,5 @@
 ---
-name: LEG-012-patent-claim-writer
+name: patent-claim-writer
 description: "Generated Analytical skill for Legal. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

@@ -1,16 +1,6 @@
 ---
 name: pr-handoff
-description: >-
-  Builds the PR around annotated browser screenshots, with a short GIF when the changed behaviour
-  unfolds over time, then writes the shortest text that makes those visuals legible: a scannable,
-  ADHD-shaped description of captions and one-line bullets instead of a wall of prose. Reviews the
-  branch diff against the default branch, captures every affected user-facing surface with the
-  agent-browser CLI, marks the changed elements in red, stitches a collage with ImageMagick, hosts
-  it through a configured uploader (or leaves it local for drag-and-drop), embeds it in the PR body,
-  and adds data-model notes when the schema changes. Use whenever the user wants to write a PR
-  description, document branch changes for a reviewer, prepare a handoff, or says things like
-  "write PR description", "prep the PR", "PR handoff", "document my changes", "screenshot my PR",
-  or "generate PR notes". Also trigger when the user just says "PR" while finishing or shipping.
+description: "Builds the PR around annotated browser screenshots, with a short GIF when the changed behaviour unfolds over time, then writes the shortest text that makes those visuals legible: a scannable, ADHD-shaped description of captions and one-line bullets instead of a wall of prose. Reviews the branch diff against the default branch, captures every affected user-facing surface with the agent-browser CLI, marks the changed elements in red, stitches a collage with ImageMagick, hosts it through a configured uploader (or leaves it local for drag-and-drop), embeds it in the PR body, and adds data-model notes when the schema changes. Use whenever the user wants to write a PR description, document branch changes for a reviewer, prepare a handoff, or says things like \"write PR description\", \"prep the PR\", \"PR handoff\", \"document my changes\", \"screenshot my PR\", or \"generate PR notes\". Also trigger when the user just says \"PR\" while finishing or shipping."
 ---
 
 # PR Handoff

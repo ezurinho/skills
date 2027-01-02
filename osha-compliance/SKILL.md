@@ -1,8 +1,6 @@
 ---
 name: osha-compliance
-description: |
-  Create OSHA compliance checklists and procedures.
-  TRIGGERS - Use when user needs help with osha-compliance related tasks.
+description: Create OSHA compliance checklists and procedures. TRIGGERS - Use when user needs help with osha-compliance related tasks.
 category: Manufacturing
 version: 1.0
 ---

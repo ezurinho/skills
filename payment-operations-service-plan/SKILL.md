@@ -1,8 +1,6 @@
 ---
 name: payment-operations-service-plan
-description: |
-  Design a realistic, measurable service plan for banks, fintechs and their customers as a payments operations specialist.
-  TRIGGERS - Use when a payments operations specialist needs a service plan design for banks, fintechs and their customers in payment operations centres.
+description: Design a realistic, measurable service plan for banks, fintechs and their customers as a payments operations specialist. TRIGGERS - Use when a payments operations specialist needs a service plan design for banks, fintechs and their customers in payment operations centres.
 category: Payment Operations
 license: MIT
 version: 1.0

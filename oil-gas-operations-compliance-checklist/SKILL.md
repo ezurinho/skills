@@ -1,8 +1,6 @@
 ---
 name: oil-gas-operations-compliance-checklist
-description: |
-  Check work in offshore platforms and onshore terminals against the laws, standards and codes that govern a petroleum operations engineer.
-  TRIGGERS - Use when a petroleum operations engineer needs a compliance & standards checklist for energy companies and regulators in offshore platforms and onshore terminals.
+description: Check work in offshore platforms and onshore terminals against the laws, standards and codes that govern a petroleum operations engineer. TRIGGERS - Use when a petroleum operations engineer needs a compliance & standards checklist for energy companies and regulators in offshore platforms and onshore terminals.
 category: Oil & Gas Operations
 license: MIT
 version: 1.0

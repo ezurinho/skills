@@ -1,5 +1,5 @@
 ---
-name: linkedin-post-rewriter
+name: ozmustafa__linkedin-post-rewriter
 description: Rewrites a LinkedIn post draft into Mustafa's personal, casual voice — shorter sentences, first-person opinions, concrete specifics instead of corporate buzzwords. Use this whenever Mustafa shares a LinkedIn post (his own draft, or one written on his behalf, e.g. by a company/recruiting team) and asks to make it sound more personal, less corporate, simpler, punchier, or "more like him." Also trigger if he pastes a post and just says something like "can you fix this up" or "make this sound less stiff" without spelling out every detail — that's this skill's job. Works on posts about work updates, certifications, hiring/recruiting, project wins, industry takes, and similar professional-but-personal topics.
 ---
 

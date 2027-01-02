@@ -1,8 +1,6 @@
 ---
 name: orthopaedics-quality-audit
-description: |
-  Audit the quality of orthopaedic surgeon work in an orthopaedic theatre and fracture clinic and drive measurable improvement.
-  TRIGGERS - Use when a orthopaedic surgeon needs a quality audit for patients with bone, joint and muscle injuries or conditions in an orthopaedic theatre and fracture clinic.
+description: Audit the quality of orthopaedic surgeon work in an orthopaedic theatre and fracture clinic and drive measurable improvement. TRIGGERS - Use when a orthopaedic surgeon needs a quality audit for patients with bone, joint and muscle injuries or conditions in an orthopaedic theatre and fracture clinic.
 category: Orthopaedics
 license: MIT
 version: 1.0

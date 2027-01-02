@@ -1,18 +1,6 @@
 ---
 name: pitch-deck-advisor
-description: >-
-  Build, review, and improve investor pitch decks for startups, with deep
-  specialization in high-tech / deep-tech projects. Use this skill whenever the
-  user wants to create a pitch deck, investor presentation, or fundraising
-  materials; asks to review, critique, or "red-flag check" an existing deck;
-  needs help writing or restructuring individual slides (problem, market,
-  traction, team, ask); or asks how to pitch VCs, angels, or accelerators —
-  even if they never say the words "pitch deck" (e.g. "help me raise a seed
-  round", "prepare for demo day", "investor one-pager", "презентация для
-  инвесторов", "питч-дек", "инвестдек", "собрать дек для раунда",
-  "проверь мой дек", "дек для акселератора"). Based on Y Combinator,
-  Sequoia Capital, a16z guidance and DocSend research on 200,000+ investor
-  interactions.
+description: Build, review, and improve investor pitch decks for startups, with deep specialization in high-tech / deep-tech projects. Use this skill whenever the user wants to create a pitch deck, investor presentation, or fundraising materials; asks to review, critique, or "red-flag check" an existing deck; needs help writing or restructuring individual slides (problem, market, traction, team, ask); or asks how to pitch VCs, angels, or accelerators — even if they never say the words "pitch deck" (e.g. "help me raise a seed round", "prepare for demo day", "investor one-pager", "презентация для инвесторов", "питч-дек", "инвестдек", "собрать дек для раунда", "проверь мой дек", "дек для акселератора"). Based on Y Combinator, Sequoia Capital, a16z guidance and DocSend research on 200,000+ investor interactions.
 ---
 
 # Pitch Deck Advisor

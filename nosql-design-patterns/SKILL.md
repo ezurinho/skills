@@ -1,8 +1,6 @@
 ---
 name: nosql-design-patterns
-description: |
-  Design NoSQL database patterns.
-  TRIGGERS - Use when user needs help with nosql-design-patterns related tasks.
+description: Design NoSQL database patterns. TRIGGERS - Use when user needs help with nosql-design-patterns related tasks.
 category: Development
 version: 1.0
 ---

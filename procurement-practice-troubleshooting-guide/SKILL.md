@@ -1,8 +1,6 @@
 ---
 name: procurement-practice-troubleshooting-guide
-description: |
-  Diagnose and resolve common problems a procurement officer meets in procurement departments.
-  TRIGGERS - Use when a procurement officer needs a troubleshooting & problem solving for businesses and public bodies buying goods and services in procurement departments.
+description: Diagnose and resolve common problems a procurement officer meets in procurement departments. TRIGGERS - Use when a procurement officer needs a troubleshooting & problem solving for businesses and public bodies buying goods and services in procurement departments.
 category: Procurement Practice
 license: MIT
 version: 1.0

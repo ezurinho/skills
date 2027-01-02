@@ -1,9 +1,6 @@
 ---
-name: nsides-query
-description: >
-  Query the nSIDES drug side effect databases (OnSIDES, OffSIDES, KidSIDES).
-  Use whenever the user asks about drug adverse reactions, side effects,
-  off-label safety signals, or pediatric drug safety for a given drug name.
+name: nsides
+description: Query the nSIDES drug side effect databases (OnSIDES, OffSIDES, KidSIDES). Use whenever the user asks about drug adverse reactions, side effects, off-label safety signals, or pediatric drug safety for a given drug name.
 ---
 
 # nSIDES Query Skill

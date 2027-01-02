@@ -1,5 +1,5 @@
 ---
-name: pf-prompt-engineer
+name: panditfloki__pf-prompt-engineer
 description: Use when the user wants to write, improve, audit, convert, or debug a prompt for another AI or tool. Do not use when they want the underlying task performed (unless they say EXECUTE).
 ---
 

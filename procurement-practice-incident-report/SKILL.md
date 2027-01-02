@@ -1,8 +1,6 @@
 ---
 name: procurement-practice-incident-report
-description: |
-  Respond to, record and learn from incidents involving businesses and public bodies buying goods and services in procurement departments.
-  TRIGGERS - Use when a procurement officer needs a incident reporting & response for businesses and public bodies buying goods and services in procurement departments.
+description: Respond to, record and learn from incidents involving businesses and public bodies buying goods and services in procurement departments. TRIGGERS - Use when a procurement officer needs a incident reporting & response for businesses and public bodies buying goods and services in procurement departments.
 category: Procurement Practice
 license: MIT
 version: 1.0

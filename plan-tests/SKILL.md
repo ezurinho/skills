@@ -2,10 +2,7 @@
 name: plan-tests
 type: atomic
 license: MIT
-description: >
-  Use when choosing the first failing spec for a Rails change.
-  One minimal example opens the gate. Trigger words: first failing test,
-  what test first, TDD, spec selection.
+description: "Use when choosing the first failing spec for a Rails change. One minimal example opens the gate. Trigger words: first failing test, what test first, TDD, spec selection."
 metadata:
   version: 1.0.0
   user-invocable: "true"

@@ -1,8 +1,6 @@
 ---
 name: pharmacy-technician-practice-professional-development
-description: |
-  Plan and evidence continuing professional development for a practising pharmacy technician.
-  TRIGGERS - Use when a pharmacy technician needs a continuing professional development plan for patients and customers collecting medicines and advice in a community pharmacy.
+description: Plan and evidence continuing professional development for a practising pharmacy technician. TRIGGERS - Use when a pharmacy technician needs a continuing professional development plan for patients and customers collecting medicines and advice in a community pharmacy.
 category: Pharmacy Practice
 license: MIT
 version: 1.0

@@ -2,13 +2,7 @@
 name: openclaw-optimizer
 slug: openclaw-optimizer
 version: 2026.3.11.1
-description: |
-  Use when: you want to optimize an OpenClaw setup (v2026.2.23+) — cost reduction, model routing,
-  provider configuration, context management, cron automation, sub-agent architecture, skills,
-  or agent personality/identity optimization (SOUL.md, IDENTITY.md, AGENTS.md, USER.md audit).
-  Also use when troubleshooting any OpenClaw error, startup failure, channel issue, or provider problem.
-  CLI-first. Advisory by default — audit first, propose exact changes, apply only on approval.
-  Output: prioritized plan + exact CLI commands + config patches + rollback.
+description: "Use when: you want to optimize an OpenClaw setup (v2026.2.23+) — cost reduction, model routing, provider configuration, context management, cron automation, sub-agent architecture, skills, or agent personality/identity optimization (SOUL.md, IDENTITY.md, AGENTS.md, USER.md audit). Also use when troubleshooting any OpenClaw error, startup failure, channel issue, or provider problem. CLI-first. Advisory by default — audit first, propose exact changes, apply only on approval. Output: prioritized plan + exact CLI commands + config patches + rollback."
 triggers:
   - optimize agent
   - optimizing agent

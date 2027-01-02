@@ -1,8 +1,6 @@
 ---
 name: product-review-template
-description: |
-  Create product review templates for beauty content.
-  TRIGGERS - Use when user needs help with product-review-template related tasks.
+description: Create product review templates for beauty content. TRIGGERS - Use when user needs help with product-review-template related tasks.
 category: Beauty & Wellness
 version: 1.0
 ---

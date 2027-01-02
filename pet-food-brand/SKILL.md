@@ -1,8 +1,6 @@
 ---
 name: pet-food-brand
-description: |
-  Plan pet food brands.
-  TRIGGERS - Use when user needs help with pet-food-brand related tasks.
+description: Plan pet food brands. TRIGGERS - Use when user needs help with pet-food-brand related tasks.
 category: Pet Business
 version: 1.0
 ---

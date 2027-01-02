@@ -1,7 +1,6 @@
 ---
 name: onenote-rate-limits
-description: >-
-  Implement bounded OneNote throttling, concurrency, retry, and queue backpressure from current service limits and observed responses. Use when handling 429s or scaling a delegated workload. Trigger with "handle OneNote throttling", "fix OneNote 429", or "limit OneNote concurrency".
+description: Implement bounded OneNote throttling, concurrency, retry, and queue backpressure from current service limits and observed responses. Use when handling 429s or scaling a delegated workload. Trigger with "handle OneNote throttling", "fix OneNote 429", or "limit OneNote concurrency".
 allowed-tools: Read,Glob,Grep,Write,Edit
 argument-hint: "<workload> <user-partition> <recovery-objective>"
 version: 1.7.0

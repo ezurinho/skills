@@ -1,6 +1,6 @@
 ---
 version: "2.0.0"
-name: Polymarket Screener
+name: polymarket-screener
 description: "Filter Polymarket prediction markets and track probabilities. Use when screening bets, drafting analyses, outlining trends, tracking price movements."
 author: BytesAgain
 homepage: https://bytesagain.com

@@ -1,8 +1,6 @@
 ---
 name: organizational-design
-description: |
-  Design organizational structures for efficiency.
-  TRIGGERS - Use when user needs help with organizational-design related tasks.
+description: Design organizational structures for efficiency. TRIGGERS - Use when user needs help with organizational-design related tasks.
 category: Consulting
 version: 1.0
 ---

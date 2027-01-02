@@ -1,5 +1,5 @@
 ---
-name: WEB-102-notification-permission-handler
+name: notification-permission-handler
 description: "Generated Analytical skill for Web Development. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

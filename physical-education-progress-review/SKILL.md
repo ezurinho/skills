@@ -1,8 +1,6 @@
 ---
 name: physical-education-progress-review
-description: |
-  Review progress for school pupils and sports teams against their plan and adjust it with evidence.
-  TRIGGERS - Use when a PE teacher needs a progress review & adjustment for school pupils and sports teams in school sports facilities and playing fields.
+description: Review progress for school pupils and sports teams against their plan and adjust it with evidence. TRIGGERS - Use when a PE teacher needs a progress review & adjustment for school pupils and sports teams in school sports facilities and playing fields.
 category: Physical Education
 license: MIT
 version: 1.0

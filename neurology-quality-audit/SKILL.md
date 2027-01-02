@@ -1,8 +1,6 @@
 ---
 name: neurology-quality-audit
-description: |
-  Audit the quality of neurologist work in a neurology department and outpatient clinic and drive measurable improvement.
-  TRIGGERS - Use when a neurologist needs a quality audit for patients with brain, spinal cord and nerve disorders in a neurology department and outpatient clinic.
+description: Audit the quality of neurologist work in a neurology department and outpatient clinic and drive measurable improvement. TRIGGERS - Use when a neurologist needs a quality audit for patients with brain, spinal cord and nerve disorders in a neurology department and outpatient clinic.
 category: Neurology
 license: MIT
 version: 1.0

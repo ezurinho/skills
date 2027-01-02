@@ -1,8 +1,6 @@
 ---
 name: neurology-mentoring-training
-description: |
-  Train and mentor junior colleagues toward competent, safe neurologist practice.
-  TRIGGERS - Use when a neurologist needs a mentoring & training junior staff for patients with brain, spinal cord and nerve disorders in a neurology department and outpatient clinic.
+description: Train and mentor junior colleagues toward competent, safe neurologist practice. TRIGGERS - Use when a neurologist needs a mentoring & training junior staff for patients with brain, spinal cord and nerve disorders in a neurology department and outpatient clinic.
 category: Neurology
 license: MIT
 version: 1.0

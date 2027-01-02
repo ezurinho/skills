@@ -1,11 +1,6 @@
 ---
 name: pairwise-daily-briefing
-description: >-
-  Give a Pairwise user a short briefing on what needs their attention: open
-  service requests and their progress, and recent feedback, offers and
-  team changes from their notifications. Use when the user asks "what's new
-  in Pairwise?", "what needs my attention today?", or wants a morning or
-  weekly hiring summary. Follows the pairwise-mcp skill for words and links.
+description: "Give a Pairwise user a short briefing on what needs their attention: open service requests and their progress, and recent feedback, offers and team changes from their notifications. Use when the user asks \"what's new in Pairwise?\", \"what needs my attention today?\", or wants a morning or weekly hiring summary. Follows the pairwise-mcp skill for words and links."
 ---
 
 # pairwise-daily-briefing

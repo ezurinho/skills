@@ -1,8 +1,6 @@
 ---
 name: press-kit-creator
-description: |
-  Create comprehensive press kits with bios, logos, facts, and media assets.
-  TRIGGERS - Use when user needs help with press-kit-creator related tasks.
+description: Create comprehensive press kits with bios, logos, facts, and media assets. TRIGGERS - Use when user needs help with press-kit-creator related tasks.
 category: Content Creation
 version: 1.0
 ---

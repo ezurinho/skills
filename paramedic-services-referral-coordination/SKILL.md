@@ -1,8 +1,6 @@
 ---
 name: paramedic-services-referral-coordination
-description: |
-  Refer patients with emergency and urgent care needs in the community onward and coordinate with other professionals and services.
-  TRIGGERS - Use when a paramedic needs a referral & coordination for patients with emergency and urgent care needs in the community in ambulances and community settings.
+description: Refer patients with emergency and urgent care needs in the community onward and coordinate with other professionals and services. TRIGGERS - Use when a paramedic needs a referral & coordination for patients with emergency and urgent care needs in the community in ambulances and community settings.
 category: Paramedic Services
 license: MIT
 version: 1.0

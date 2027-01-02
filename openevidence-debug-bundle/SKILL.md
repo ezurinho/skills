@@ -1,7 +1,6 @@
 ---
 name: openevidence-debug-bundle
-description: >-
-  Assemble a reproducible, privacy-safe OpenEvidence support packet for product failures without exposing credentials or patient data. Use when working with OpenEvidence in a healthcare organization. Trigger with "openevidence debug bundle", "OpenEvidence support", or a matching workflow request.
+description: Assemble a reproducible, privacy-safe OpenEvidence support packet for product failures without exposing credentials or patient data. Use when working with OpenEvidence in a healthcare organization. Trigger with "openevidence debug bundle", "OpenEvidence support", or a matching workflow request.
 argument-hint: "[symptom] [evidence-directory]"
 allowed-tools: Read, Glob, Grep, WebFetch, Write, Edit
 version: 1.14.0

@@ -1,12 +1,6 @@
 ---
 name: openspec-new-change
-description: >-
-  Scaffolds a new OpenSpec change directory and shows the first artifact's
-  template without writing it. Use for "start a new change", "scaffold a
-  change", "set up a change for X", or "what's the first artifact I need" —
-  when the user wants the folder and the first template, not a drafted
-  proposal. Creates the change directory and stops — it does not draft or
-  write any artifact content, and it does not implement code.
+description: Scaffolds a new OpenSpec change directory and shows the first artifact's template without writing it. Use for "start a new change", "scaffold a change", "set up a change for X", or "what's the first artifact I need" — when the user wants the folder and the first template, not a drafted proposal. Creates the change directory and stops — it does not draft or write any artifact content, and it does not implement code.
 compatibility: "Requires the openspec CLI on PATH."
 ---
 

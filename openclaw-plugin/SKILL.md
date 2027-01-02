@@ -1,5 +1,5 @@
 ---
-name: kevros
+name: openclaw-plugin
 description: "Precision decisioning, agentic trust, and verifiable identity for autonomous agents"
 version: 0.3.8
 metadata:

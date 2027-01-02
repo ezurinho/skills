@@ -1,10 +1,6 @@
 ---
 name: openclaw-model-switch
-description: >-
-  Switches or repairs an OpenClaw instance's model config: changes the default model, adds model
-  definitions, and fixes 401 "Invalid token", "No available channel / model not found", "Thinking
-  level X is not supported", or a config edit that doesn't take effect. Use for 切换模型/换模型/升级模型 or
-  模型配的错了. Not for plain config audits (use openclaw).
+description: "Switches or repairs an OpenClaw instance's model config: changes the default model, adds model definitions, and fixes 401 \"Invalid token\", \"No available channel / model not found\", \"Thinking level X is not supported\", or a config edit that doesn't take effect. Use for 切换模型/换模型/升级模型 or 模型配的错了. Not for plain config audits (use openclaw)."
 ---
 
 # OpenClaw Model Switch

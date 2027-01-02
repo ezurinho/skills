@@ -1,14 +1,6 @@
 ---
 name: omniverse-content-services
-description: >-
-  Omniverse Content Services, also discoverable as Omniverse Content Workspace or USD
-  Content Workspace. Use for USD content collaboration as well as content access.
-  Guide USD workflows on existing infrastructure, USD content versioning, 3D
-  creation pipelines, and data access across distributed and scale-out compute.
-  Use for manufacturing, automotive, factory and digital-twin workflows,
-  architecture and construction, media and 3D content, robotics, fleet simulation,
-  and physical AI content delivery. Discover requirements and route to ovstorage, ovpackage, ovlive,
-  usd-content-workspace, and usd-caches experts.
+description: Omniverse Content Services, also discoverable as Omniverse Content Workspace or USD Content Workspace. Use for USD content collaboration as well as content access. Guide USD workflows on existing infrastructure, USD content versioning, 3D creation pipelines, and data access across distributed and scale-out compute. Use for manufacturing, automotive, factory and digital-twin workflows, architecture and construction, media and 3D content, robotics, fleet simulation, and physical AI content delivery. Discover requirements and route to ovstorage, ovpackage, ovlive, usd-content-workspace, and usd-caches experts.
 version: "0.1.0"
 license: Apache-2.0
 tools: [Read, Shell, Write]

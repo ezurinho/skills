@@ -1,7 +1,6 @@
 ---
 name: persona-reference-architecture
-description: >-
-  Design an account-linked KYC control plane around Persona with explicit trust, data, event, and decision boundaries. Use when conducting an architecture review. Trigger with: "architect Persona integration", "Persona KYC design", "design identity workflow".
+description: "Design an account-linked KYC control plane around Persona with explicit trust, data, event, and decision boundaries. Use when conducting an architecture review. Trigger with: \"architect Persona integration\", \"Persona KYC design\", \"design identity workflow\"."
 allowed-tools: Read, Grep, Write, Edit
 version: 2.0.0
 argument-hint: '[system-context-and-risk-tier]'

@@ -1,8 +1,6 @@
 ---
 name: pastry-baking-assessment-report
-description: |
-  Assess cafe and restaurant customers, retailers and write a defensible findings report as a pastry chef and baker.
-  TRIGGERS - Use when a pastry chef and baker needs a assessment & findings report for cafe and restaurant customers, retailers in bakeries and patisserie kitchens.
+description: Assess cafe and restaurant customers, retailers and write a defensible findings report as a pastry chef and baker. TRIGGERS - Use when a pastry chef and baker needs a assessment & findings report for cafe and restaurant customers, retailers in bakeries and patisserie kitchens.
 category: Pastry & Baking
 license: MIT
 version: 1.0

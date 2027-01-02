@@ -1,8 +1,6 @@
 ---
-name: vibe
-description: >
-  Delegate a coding task to Mistral Vibe and supervise the result via git diff.
-  Trigger: /vibe <instruction>. Claude orchestrates, Vibe codes.
+name: pcx-wave__vibe-skill
+description: "Delegate a coding task to Mistral Vibe and supervise the result via git diff. Trigger: /vibe <instruction>. Claude orchestrates, Vibe codes."
 license: MIT
 user-invocable: true
 allowed-tools:

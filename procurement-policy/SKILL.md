@@ -1,8 +1,6 @@
 ---
 name: procurement-policy
-description: |
-  Create procurement policies with thresholds.
-  TRIGGERS - Use when user needs help with procurement-policy related tasks.
+description: Create procurement policies with thresholds. TRIGGERS - Use when user needs help with procurement-policy related tasks.
 category: Finance
 version: 1.0
 ---

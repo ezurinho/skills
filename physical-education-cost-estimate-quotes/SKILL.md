@@ -1,8 +1,6 @@
 ---
 name: physical-education-cost-estimate-quotes
-description: |
-  Build transparent, defensible cost estimates and quotes as a PE teacher.
-  TRIGGERS - Use when a PE teacher needs a cost estimates & quotes for school pupils and sports teams in school sports facilities and playing fields.
+description: Build transparent, defensible cost estimates and quotes as a PE teacher. TRIGGERS - Use when a PE teacher needs a cost estimates & quotes for school pupils and sports teams in school sports facilities and playing fields.
 category: Physical Education
 license: MIT
 version: 1.0

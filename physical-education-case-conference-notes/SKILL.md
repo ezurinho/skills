@@ -1,8 +1,6 @@
 ---
 name: physical-education-case-conference-notes
-description: |
-  Prepare for, contribute to and record case conferences and multi-professional meetings.
-  TRIGGERS - Use when a PE teacher needs a case conference & meeting notes for school pupils and sports teams in school sports facilities and playing fields.
+description: Prepare for, contribute to and record case conferences and multi-professional meetings. TRIGGERS - Use when a PE teacher needs a case conference & meeting notes for school pupils and sports teams in school sports facilities and playing fields.
 category: Physical Education
 license: MIT
 version: 1.0

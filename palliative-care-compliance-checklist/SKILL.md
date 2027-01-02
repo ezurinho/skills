@@ -1,8 +1,6 @@
 ---
 name: palliative-care-compliance-checklist
-description: |
-  Check work in hospices, hospitals and homes against the laws, standards and codes that govern a palliative care nurse and doctor.
-  TRIGGERS - Use when a palliative care nurse and doctor needs a compliance & standards checklist for people with life-limiting illness and their families in hospices, hospitals and homes.
+description: Check work in hospices, hospitals and homes against the laws, standards and codes that govern a palliative care nurse and doctor. TRIGGERS - Use when a palliative care nurse and doctor needs a compliance & standards checklist for people with life-limiting illness and their families in hospices, hospitals and homes.
 category: Palliative Care
 license: MIT
 version: 1.0

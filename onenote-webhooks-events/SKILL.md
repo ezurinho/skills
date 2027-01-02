@@ -1,7 +1,6 @@
 ---
 name: onenote-webhooks-events
-description: >-
-  Design bounded OneNote change detection without claiming unsupported webhooks or delta queries. Use when a workflow must discover page changes on a documented polling schedule. Trigger with "monitor OneNote changes", "poll OneNote safely", or "reconcile OneNote pages".
+description: Design bounded OneNote change detection without claiming unsupported webhooks or delta queries. Use when a workflow must discover page changes on a documented polling schedule. Trigger with "monitor OneNote changes", "poll OneNote safely", or "reconcile OneNote pages".
 allowed-tools: Read,Glob,Grep,Write,Edit
 argument-hint: "<approved-sections> <freshness-objective> <checkpoint-store>"
 version: 1.7.0

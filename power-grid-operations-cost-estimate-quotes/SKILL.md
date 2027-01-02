@@ -1,8 +1,6 @@
 ---
 name: power-grid-operations-cost-estimate-quotes
-description: |
-  Build transparent, defensible cost estimates and quotes as a grid control engineer.
-  TRIGGERS - Use when a grid control engineer needs a cost estimates & quotes for energy suppliers, generators and consumers in control rooms and substations.
+description: Build transparent, defensible cost estimates and quotes as a grid control engineer. TRIGGERS - Use when a grid control engineer needs a cost estimates & quotes for energy suppliers, generators and consumers in control rooms and substations.
 category: Power Grid Operations
 license: MIT
 version: 1.0

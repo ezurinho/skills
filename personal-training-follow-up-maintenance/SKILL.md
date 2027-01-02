@@ -1,8 +1,6 @@
 ---
 name: personal-training-follow-up-maintenance
-description: |
-  Plan follow-up and maintenance so gains for fitness clients of all levels are checked and sustained.
-  TRIGGERS - Use when a personal trainer needs a follow-up & maintenance schedule for fitness clients of all levels in gyms, studios, parks and online.
+description: Plan follow-up and maintenance so gains for fitness clients of all levels are checked and sustained. TRIGGERS - Use when a personal trainer needs a follow-up & maintenance schedule for fitness clients of all levels in gyms, studios, parks and online.
 category: Personal Training
 license: MIT
 version: 1.0

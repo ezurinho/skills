@@ -1,14 +1,6 @@
 ---
 name: premium-web-design
-description: >
-  Create premium, Awwwards-quality website designs as React (.jsx) components that look like they were built by a top-tier
-  agency charging $50k+ per project. Use this skill whenever the user asks for a website, landing page, portfolio,
-  or web component that should look expensive, premium, luxury, editorial, high-end, or agency-quality. Also trigger
-  when the user mentions Awwwards, FWA, award-winning design, or references brands like Apple, Aesop, Bottega Veneta,
-  Stripe, or any luxury/fashion/design-forward brand. Trigger when the user says things like "make it look professional",
-  "make it look expensive", "I want it to look really good", "high quality design", "not generic", or expresses
-  dissatisfaction with typical AI-generated website aesthetics. Do NOT trigger for dashboards, admin panels, internal
-  tools, or functional UI where aesthetics are secondary to utility — the standard frontend-design skill handles those.
+description: Create premium, Awwwards-quality website designs as React (.jsx) components that look like they were built by a top-tier agency charging $50k+ per project. Use this skill whenever the user asks for a website, landing page, portfolio, or web component that should look expensive, premium, luxury, editorial, high-end, or agency-quality. Also trigger when the user mentions Awwwards, FWA, award-winning design, or references brands like Apple, Aesop, Bottega Veneta, Stripe, or any luxury/fashion/design-forward brand. Trigger when the user says things like "make it look professional", "make it look expensive", "I want it to look really good", "high quality design", "not generic", or expresses dissatisfaction with typical AI-generated website aesthetics. Do NOT trigger for dashboards, admin panels, internal tools, or functional UI where aesthetics are secondary to utility — the standard frontend-design skill handles those.
 category: workflow
 author: SDF-01
 license: MIT

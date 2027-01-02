@@ -1,5 +1,5 @@
 ---
-name: DAT-052-precision-recall-analyzer
+name: precision-recall-analyzer
 description: "Generated Analytical skill for Data Science. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

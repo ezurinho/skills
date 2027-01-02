@@ -1,15 +1,6 @@
 ---
 name: pr-review-html
-description: >-
-  Generate an interactive, self-contained code-review HTML for a branch/PR from its git diff —
-  real diff rendering with +/- gutters and per-language syntax highlighting, TL;DR + Before/After,
-  risk map, Mermaid architecture diagrams with click-to-zoom, numbered flow walkthrough, review
-  hotspots, a left takeaway panel, and a text-selection comment system that persists to a sidecar
-  JSON. Use whenever the user wants a human-friendly review surface for a branch, PR, or diff —
-  phrases like "make a PR review html", "explain this branch's changes for review", "做一份
-  code review 的 HTML", "解釋這個 branch 的 code change 方便 PR review", "diff 的解釋頁面".
-  Prefer this over hand-writing HTML whenever the input is a git diff / branch / PR; for
-  converting a markdown doc to HTML use htmlify instead.
+description: Generate an interactive, self-contained code-review HTML for a branch/PR from its git diff — real diff rendering with +/- gutters and per-language syntax highlighting, TL;DR + Before/After, risk map, Mermaid architecture diagrams with click-to-zoom, numbered flow walkthrough, review hotspots, a left takeaway panel, and a text-selection comment system that persists to a sidecar JSON. Use whenever the user wants a human-friendly review surface for a branch, PR, or diff — phrases like "make a PR review html", "explain this branch's changes for review", "做一份 code review 的 HTML", "解釋這個 branch 的 code change 方便 PR review", "diff 的解釋頁面". Prefer this over hand-writing HTML whenever the input is a git diff / branch / PR; for converting a markdown doc to HTML use htmlify instead.
 ---
 
 # pr-review-html

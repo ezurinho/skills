@@ -1,8 +1,6 @@
 ---
 name: port-operations-safety-protocol
-description: |
-  Work safely in ports and container terminals: a practical safety protocol for a port operations manager and shipping lines, hauliers and cargo owners.
-  TRIGGERS - Use when a port operations manager needs a safety protocol for shipping lines, hauliers and cargo owners in ports and container terminals.
+description: "Work safely in ports and container terminals: a practical safety protocol for a port operations manager and shipping lines, hauliers and cargo owners. TRIGGERS - Use when a port operations manager needs a safety protocol for shipping lines, hauliers and cargo owners in ports and container terminals."
 category: Port Operations
 license: MIT
 version: 1.0

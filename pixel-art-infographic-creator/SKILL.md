@@ -1,7 +1,6 @@
 ---
 name: pixel-art-infographic-creator
-description: Generate pixel art diagrams and infographics in retro 16-bit SNES aesthetic — recovery education visuals, flowcharts, data visualizations, process diagrams with dithering and limited palettes.
-  NOT for photo-realistic images, vector graphics, or high-resolution illustration.
+description: Generate pixel art diagrams and infographics in retro 16-bit SNES aesthetic — recovery education visuals, flowcharts, data visualizations, process diagrams with dithering and limited palettes. NOT for photo-realistic images, vector graphics, or high-resolution illustration.
 allowed-tools: Read,Write,Edit,Bash(python:*,npm:*),WebFetch
 metadata:
   category: Design & Creative

@@ -1,5 +1,5 @@
 ---
-name: HR-085-new-manager-program-designer
+name: new-manager-program-designer
 description: "Generated Transformative skill for Human Resources. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

@@ -1,17 +1,6 @@
 ---
 name: outsider-validation
-description: >
-  Evaluates messaging, pitches, websites, decks, product descriptions, or
-  strategy documents through the eyes of an intelligent stranger with ZERO
-  industry context — catching the "curse of knowledge": jargon, unexplained
-  acronyms, assumed context, and value propositions that only make sense to
-  insiders. Trigger when the user asks "does this make sense to a layperson /
-  outsider / normal person," "is this clear," "would my mom understand this,"
-  wants a fresh-eyes or cold read on copy or messaging, asks whether their
-  pitch/landing page/one-liner is understandable, or is about to put insider-
-  written material in front of a general or unfamiliar audience. Do NOT
-  trigger for expert-to-expert documents where jargon is appropriate, or
-  for grammar/style-only editing requests.
+description: "Evaluates messaging, pitches, websites, decks, product descriptions, or strategy documents through the eyes of an intelligent stranger with ZERO industry context — catching the \"curse of knowledge\": jargon, unexplained acronyms, assumed context, and value propositions that only make sense to insiders. Trigger when the user asks \"does this make sense to a layperson / outsider / normal person,\" \"is this clear,\" \"would my mom understand this,\" wants a fresh-eyes or cold read on copy or messaging, asks whether their pitch/landing page/one-liner is understandable, or is about to put insider- written material in front of a general or unfamiliar audience. Do NOT trigger for expert-to-expert documents where jargon is appropriate, or for grammar/style-only editing requests."
 ---
 
 # Outsider Validation

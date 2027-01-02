@@ -1,8 +1,6 @@
 ---
 name: permit-application-guide
-description: |
-  Guide permit application processes with documentation.
-  TRIGGERS - Use when user needs help with permit-application-guide related tasks.
+description: Guide permit application processes with documentation. TRIGGERS - Use when user needs help with permit-application-guide related tasks.
 category: Architecture
 version: 1.0
 ---

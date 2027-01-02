@@ -1,8 +1,6 @@
 ---
 name: null-safety
-description: >
-  Use when annotating nullability in Spring Boot 3 / Spring Framework 6 code, integrating Kotlin,
-  or adding static nullability checks without assuming Spring Framework 7 JSpecify defaults.
+description: Use when annotating nullability in Spring Boot 3 / Spring Framework 6 code, integrating Kotlin, or adding static nullability checks without assuming Spring Framework 7 JSpecify defaults.
 ---
 
 # Null Safety (Boot 3 / Framework 6)

@@ -1,8 +1,6 @@
 ---
 name: physical-education-tools-equipment-checklist
-description: |
-  Select, check and maintain the tools and equipment a PE teacher relies on.
-  TRIGGERS - Use when a PE teacher needs a tools & equipment checklist for school pupils and sports teams in school sports facilities and playing fields.
+description: Select, check and maintain the tools and equipment a PE teacher relies on. TRIGGERS - Use when a PE teacher needs a tools & equipment checklist for school pupils and sports teams in school sports facilities and playing fields.
 category: Physical Education
 license: MIT
 version: 1.0

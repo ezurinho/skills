@@ -1,16 +1,6 @@
 ---
 name: product-lifecycle
-description: >-
-  Route a product through its full lifecycle — discovery, strategy, portfolio choice,
-  roadmap, UX and requirements, experimentation, delivery handoff, adoption, success,
-  and lifecycle review — by composing existing specialist product skills with
-  phase-entry evidence, handoff artifacts, and escalation rules. Use when evaluating
-  a new product idea, managing a product through its lifecycle, or connecting product
-  phases that currently operate in isolation. Do not use for a single product task
-  that is already owned by a specialist skill (load that skill directly); do not use
-  for software delivery lifecycle work (route to neckbeard); do not use to duplicate
-  product discovery, strategy, UX, experimentation, analytics, release, or delivery
-  methods.
+description: Route a product through its full lifecycle — discovery, strategy, portfolio choice, roadmap, UX and requirements, experimentation, delivery handoff, adoption, success, and lifecycle review — by composing existing specialist product skills with phase-entry evidence, handoff artifacts, and escalation rules. Use when evaluating a new product idea, managing a product through its lifecycle, or connecting product phases that currently operate in isolation. Do not use for a single product task that is already owned by a specialist skill (load that skill directly); do not use for software delivery lifecycle work (route to neckbeard); do not use to duplicate product discovery, strategy, UX, experimentation, analytics, release, or delivery methods.
 license: MIT
 compatibility: Agent harness with file read/write, terminal, and skill loading. No network or runtime dependency required by the bundle itself.
 metadata:

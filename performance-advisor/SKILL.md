@@ -1,10 +1,6 @@
 ---
 name: performance-advisor
-description: >
-  Reference guide for MongoDB performance patterns: index strategies (ESR rule,
-  compound, partial, TTL), explain plan interpretation, and performance checklists.
-  Use as background knowledge when advising on indexing or performance. For
-  hands-on optimization of a specific slow query, trigger the query-advisor agent instead.
+description: "Reference guide for MongoDB performance patterns: index strategies (ESR rule, compound, partial, TTL), explain plan interpretation, and performance checklists. Use as background knowledge when advising on indexing or performance. For hands-on optimization of a specific slow query, trigger the query-advisor agent instead."
 ---
 
 # MongoDB Performance Advisor

@@ -1,8 +1,6 @@
 ---
 name: plumbing-supplies-procurement
-description: |
-  Specify, source and manage the supplies and materials used in homes, building sites and commercial premises.
-  TRIGGERS - Use when a plumber needs a supplies & procurement for homeowners, landlords and commercial clients in homes, building sites and commercial premises.
+description: Specify, source and manage the supplies and materials used in homes, building sites and commercial premises. TRIGGERS - Use when a plumber needs a supplies & procurement for homeowners, landlords and commercial clients in homes, building sites and commercial premises.
 category: Plumbing
 license: MIT
 version: 1.0

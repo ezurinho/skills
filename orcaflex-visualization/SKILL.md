@@ -1,8 +1,6 @@
 ---
 name: orcaflex-visualization
-description: Generate visualizations from OrcaFlex simulations including model views,
-  time series plots, range graphs, and interactive HTML reports using Plotly for
-  comprehensive analysis presentation.
+description: Generate visualizations from OrcaFlex simulations including model views, time series plots, range graphs, and interactive HTML reports using Plotly for comprehensive analysis presentation.
 version: 1.0.0
 updated: 2026-01-17
 category: offshore-engineering

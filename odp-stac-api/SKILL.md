@@ -1,4 +1,5 @@
 ---
+name: odp-stac-api
 description: Search for ocean data, marine datasets, and geospatial collections from Hub Ocean / Ocean Data Platform (ODP) using the STAC API
 ---
 

@@ -1,8 +1,6 @@
 ---
 name: orthopaedics-follow-up-maintenance
-description: |
-  Plan follow-up and maintenance so gains for patients with bone, joint and muscle injuries or conditions are checked and sustained.
-  TRIGGERS - Use when a orthopaedic surgeon needs a follow-up & maintenance schedule for patients with bone, joint and muscle injuries or conditions in an orthopaedic theatre and fracture clinic.
+description: Plan follow-up and maintenance so gains for patients with bone, joint and muscle injuries or conditions are checked and sustained. TRIGGERS - Use when a orthopaedic surgeon needs a follow-up & maintenance schedule for patients with bone, joint and muscle injuries or conditions in an orthopaedic theatre and fracture clinic.
 category: Orthopaedics
 license: MIT
 version: 1.0

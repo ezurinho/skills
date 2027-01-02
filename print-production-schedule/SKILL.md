@@ -1,8 +1,6 @@
 ---
 name: print-production-schedule
-description: |
-  Create print production schedules with deadlines.
-  TRIGGERS - Use when user needs help with print-production-schedule related tasks.
+description: Create print production schedules with deadlines. TRIGGERS - Use when user needs help with print-production-schedule related tasks.
 category: Journalism
 version: 1.0
 ---

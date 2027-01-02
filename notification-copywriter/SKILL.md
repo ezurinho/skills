@@ -1,8 +1,6 @@
 ---
 name: notification-copywriter
-description: |
-  Write notification copy for apps and emails.
-  TRIGGERS - Use when user needs help with notification-copywriter related tasks.
+description: Write notification copy for apps and emails. TRIGGERS - Use when user needs help with notification-copywriter related tasks.
 category: Content Creation
 version: 1.0
 ---

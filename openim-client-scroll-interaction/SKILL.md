@@ -1,11 +1,6 @@
 ---
 name: openim-client-scroll-interaction
-description: >-
-  OpenIM chat room inverted scroll (rotateX), enter/leave position restore,
-  history pagination guards, cache snapshot design, and merchant-staff chat
-  entry (merchantId in navigate URL). Use when changing WeChat packageIm chat
-  room, merchant panel chat navigation, OpenIM client scroll/history UX, or
-  porting the same patterns to CMS, Site, or Platform chat UIs.
+description: OpenIM chat room inverted scroll (rotateX), enter/leave position restore, history pagination guards, cache snapshot design, and merchant-staff chat entry (merchantId in navigate URL). Use when changing WeChat packageIm chat room, merchant panel chat navigation, OpenIM client scroll/history UX, or porting the same patterns to CMS, Site, or Platform chat UIs.
 ---
 
 # OpenIM Client Scroll Interaction

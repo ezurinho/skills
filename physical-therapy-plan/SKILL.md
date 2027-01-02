@@ -1,8 +1,6 @@
 ---
 name: physical-therapy-plan
-description: |
-  Create physical therapy plans with exercises and goals.
-  TRIGGERS - Use when user needs help with physical-therapy-plan related tasks.
+description: Create physical therapy plans with exercises and goals. TRIGGERS - Use when user needs help with physical-therapy-plan related tasks.
 category: Healthcare
 version: 1.0
 ---

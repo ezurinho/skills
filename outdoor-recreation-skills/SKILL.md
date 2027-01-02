@@ -1,7 +1,6 @@
 ---
 name: outdoor-recreation-skills
-description: >-
-  Practical skills for camping, hiking, and outdoor recreation. Use when someone wants to start camping, plan a hiking trip, learn outdoor cooking, or build confidence in nature without prior experience.
+description: Practical skills for camping, hiking, and outdoor recreation. Use when someone wants to start camping, plan a hiking trip, learn outdoor cooking, or build confidence in nature without prior experience.
 metadata:
   category: skills
   tagline: >-

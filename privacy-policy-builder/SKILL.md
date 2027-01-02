@@ -1,5 +1,5 @@
 ---
-name: LEG-004-privacy-policy-builder
+name: privacy-policy-builder
 description: "Generated Conversational skill for Legal. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

@@ -1,8 +1,6 @@
 ---
 name: orthodontics-metrics-review
-description: |
-  Track, interpret and act on the outcome metrics that matter for a orthodontist.
-  TRIGGERS - Use when a orthodontist needs a metrics & outcomes review for patients needing teeth alignment and bite correction in an orthodontic practice.
+description: Track, interpret and act on the outcome metrics that matter for a orthodontist. TRIGGERS - Use when a orthodontist needs a metrics & outcomes review for patients needing teeth alignment and bite correction in an orthodontic practice.
 category: Orthodontics
 license: MIT
 version: 1.0

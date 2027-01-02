@@ -1,7 +1,6 @@
 ---
 name: notion-core-workflow-b
-description: >-
-  Create or update Notion pages and blocks with an idempotency key, semantic diff, and read-back verification. Use when an integration must write approved content. Trigger with "create Notion record", "update Notion page", or "append Notion blocks".
+description: Create or update Notion pages and blocks with an idempotency key, semantic diff, and read-back verification. Use when an integration must write approved content. Trigger with "create Notion record", "update Notion page", or "append Notion blocks".
 allowed-tools: Read,Glob,Grep,Write,Edit
 argument-hint: "<parent-or-page-id> <write-intent> <idempotency-key>"
 version: 1.41.0

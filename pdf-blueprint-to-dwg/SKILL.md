@@ -1,13 +1,6 @@
 ---
 name: pdf-blueprint-to-dwg
-description: >-
-  Convert architectural and structural PDF blueprints (vector CAD PDFs or scanned
-  engineering drawings) into 1:1 mm native AutoCAD (.dwg) files with distinct GB/T
-  layer systems (A-* vs S-*), ISO lineweights (LWDISPLAY=1), Chinese TrueType fonts,
-  and native dimensions/text/arcs. Use when converting PDF/image floor plans,
-  structural framing plans, or legacy blueprints into DWG files, separating
-  architecture and structure disciplines, or applying CAD layer and lineweight
-  standards.
+description: Convert architectural and structural PDF blueprints (vector CAD PDFs or scanned engineering drawings) into 1:1 mm native AutoCAD (.dwg) files with distinct GB/T layer systems (A-* vs S-*), ISO lineweights (LWDISPLAY=1), Chinese TrueType fonts, and native dimensions/text/arcs. Use when converting PDF/image floor plans, structural framing plans, or legacy blueprints into DWG files, separating architecture and structure disciplines, or applying CAD layer and lineweight standards.
 ---
 
 # PDF Blueprint to Native AutoCAD DWG

@@ -1,8 +1,6 @@
 ---
 name: performance-review-system
-description: |
-  Design performance review systems.
-  TRIGGERS - Use when user needs help with performance-review-system related tasks.
+description: Design performance review systems. TRIGGERS - Use when user needs help with performance-review-system related tasks.
 category: HR & People
 version: 1.0
 ---

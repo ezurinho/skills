@@ -1,7 +1,6 @@
 ---
 name: post-pr-review
-description: >
-  Internal helper. Load only when explicitly named by another skill or agent. Publishes goal-aligned, deduplicated PR feedback with clear blocker outcomes and stable closure criteria so reviews converge without repeated comment rounds.
+description: Internal helper. Load only when explicitly named by another skill or agent. Publishes goal-aligned, deduplicated PR feedback with clear blocker outcomes and stable closure criteria so reviews converge without repeated comment rounds.
 user-invocable: true
 disable-model-invocation: false
 allowed-tools: Read, Bash, Skill, mcp__azure-devops__*

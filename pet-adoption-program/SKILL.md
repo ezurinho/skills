@@ -1,8 +1,6 @@
 ---
 name: pet-adoption-program
-description: |
-  Design pet adoption programs with processes.
-  TRIGGERS - Use when user needs help with pet-adoption-program related tasks.
+description: Design pet adoption programs with processes. TRIGGERS - Use when user needs help with pet-adoption-program related tasks.
 category: Pet Industry
 version: 1.0
 ---

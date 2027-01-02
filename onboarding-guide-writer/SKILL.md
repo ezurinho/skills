@@ -1,8 +1,6 @@
 ---
 name: onboarding-guide-writer
-description: |
-  Write onboarding guides for products and services with step-by-step flows.
-  TRIGGERS - Use when user needs help with onboarding-guide-writer related tasks.
+description: Write onboarding guides for products and services with step-by-step flows. TRIGGERS - Use when user needs help with onboarding-guide-writer related tasks.
 category: Content Creation
 version: 1.0
 ---

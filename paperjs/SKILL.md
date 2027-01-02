@@ -2,7 +2,7 @@
 name: paperjs
 description: "Vector graphics scripting, Bézier curve math, and SVG manipulation with Paper.js on HTML5 Canvas. Covers Scene Graph (Project, Layer, Item, Path, CompoundPath), Bézier handles and curve geometry, boolean path operations (unite, intersect, subtract, exclude), path smoothing and simplify, vector arithmetic, interactive tool event loops, SVG import/export, and raster pixel sampling."
 category: graphics-processing
-risk: safe
+risk: low
 source: community
 source_repo: "paperjs/paper.js"
 author: "paperjs"

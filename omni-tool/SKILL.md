@@ -1,6 +1,6 @@
 ---
 version: "1.0.0"
-name: Omni
+name: omni-tool
 description: "The all-in-one tool to boost your productivity ⌨️ omni-tool, javascript, bookmark, bookmarks, bookmarks-manager, chrome."
 ---
 

@@ -1,9 +1,6 @@
 ---
 name: outbound-sequence
-description: >-
-  Writes a three-touch outbound sequence that stays specific and does not invent
-  a personal fact. Use when the user asks for a cold email, a follow-up, or an
-  outbound sequence.
+description: Writes a three-touch outbound sequence that stays specific and does not invent a personal fact. Use when the user asks for a cold email, a follow-up, or an outbound sequence.
 license: Apache-2.0
 metadata:
   category: sales-gtm

@@ -1,8 +1,6 @@
 ---
 name: offer-letter-writer
-description: |
-  Write offer letters with compensation and terms.
-  TRIGGERS - Use when user needs help with offer-letter-writer related tasks.
+description: Write offer letters with compensation and terms. TRIGGERS - Use when user needs help with offer-letter-writer related tasks.
 category: HR & People
 version: 1.0
 ---

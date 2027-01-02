@@ -1,8 +1,6 @@
 ---
 name: palliative-care-tools-equipment-checklist
-description: |
-  Select, check and maintain the tools and equipment a palliative care nurse and doctor relies on.
-  TRIGGERS - Use when a palliative care nurse and doctor needs a tools & equipment checklist for people with life-limiting illness and their families in hospices, hospitals and homes.
+description: Select, check and maintain the tools and equipment a palliative care nurse and doctor relies on. TRIGGERS - Use when a palliative care nurse and doctor needs a tools & equipment checklist for people with life-limiting illness and their families in hospices, hospitals and homes.
 category: Palliative Care
 license: MIT
 version: 1.0

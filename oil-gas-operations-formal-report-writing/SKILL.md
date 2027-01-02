@@ -1,8 +1,6 @@
 ---
 name: oil-gas-operations-formal-report-writing
-description: |
-  Write formal reports as a petroleum operations engineer that stand up to scrutiny from any reader.
-  TRIGGERS - Use when a petroleum operations engineer needs a formal report writing for energy companies and regulators in offshore platforms and onshore terminals.
+description: Write formal reports as a petroleum operations engineer that stand up to scrutiny from any reader. TRIGGERS - Use when a petroleum operations engineer needs a formal report writing for energy companies and regulators in offshore platforms and onshore terminals.
 category: Oil & Gas Operations
 license: MIT
 version: 1.0

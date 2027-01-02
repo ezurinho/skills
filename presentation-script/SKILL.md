@@ -1,8 +1,6 @@
 ---
 name: presentation-script
-description: |
-  Write presentation scripts with transitions.
-  TRIGGERS - Use when user needs help with presentation-script related tasks.
+description: Write presentation scripts with transitions. TRIGGERS - Use when user needs help with presentation-script related tasks.
 category: Content Creation
 version: 1.0
 ---

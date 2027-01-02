@@ -1,5 +1,5 @@
 ---
-name: odoo
+name: openclaw-odoo-skill
 description: Build or use the Odoo ERP connector for OpenClaw (Sales, CRM, Purchase, Inventory, Projects, HR, Fleet, Manufacturing integration via XML-RPC).
 repository: https://github.com/NullNaveen/openclaw-odoo-skill
 ---

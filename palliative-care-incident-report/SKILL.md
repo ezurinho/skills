@@ -1,8 +1,6 @@
 ---
 name: palliative-care-incident-report
-description: |
-  Respond to, record and learn from incidents involving people with life-limiting illness and their families in hospices, hospitals and homes.
-  TRIGGERS - Use when a palliative care nurse and doctor needs a incident reporting & response for people with life-limiting illness and their families in hospices, hospitals and homes.
+description: Respond to, record and learn from incidents involving people with life-limiting illness and their families in hospices, hospitals and homes. TRIGGERS - Use when a palliative care nurse and doctor needs a incident reporting & response for people with life-limiting illness and their families in hospices, hospitals and homes.
 category: Palliative Care
 license: MIT
 version: 1.0

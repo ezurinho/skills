@@ -1,8 +1,6 @@
 ---
 name: nist-framework-implementation
-description: |
-  Implement NIST cybersecurity framework.
-  TRIGGERS - Use when user needs help with nist-framework-implementation related tasks.
+description: Implement NIST cybersecurity framework. TRIGGERS - Use when user needs help with nist-framework-implementation related tasks.
 category: Cybersecurity
 version: 1.0
 ---

@@ -1,5 +1,5 @@
 ---
-name: training-manager
+name: openclaw-training-manager
 description: Manage and optimize your OpenClaw training workspace -- scaffold files, generate skills, log training sessions, and validate workspace structure.
 user-invocable: true
 metadata: {"openclaw":{"requires":{"bins":["bash"]},"emoji":"\ud83e\udde0","os":["linux","darwin"]}}

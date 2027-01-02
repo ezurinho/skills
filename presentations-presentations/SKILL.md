@@ -1,5 +1,5 @@
 ---
-name: Presentations
+name: presentations-presentations
 description: Create or edit PowerPoint or Google Slides decks
 ---
 

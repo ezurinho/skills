@@ -1,8 +1,6 @@
 ---
 name: procurement-practice-risk-assessment
-description: |
-  Identify, score and control the risks in work for businesses and public bodies buying goods and services in procurement departments.
-  TRIGGERS - Use when a procurement officer needs a risk assessment for businesses and public bodies buying goods and services in procurement departments.
+description: Identify, score and control the risks in work for businesses and public bodies buying goods and services in procurement departments. TRIGGERS - Use when a procurement officer needs a risk assessment for businesses and public bodies buying goods and services in procurement departments.
 category: Procurement Practice
 license: MIT
 version: 1.0

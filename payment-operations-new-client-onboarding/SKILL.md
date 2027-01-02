@@ -1,8 +1,6 @@
 ---
 name: payment-operations-new-client-onboarding
-description: |
-  Onboard banks, fintechs and their customers smoothly into a payments operations specialist's service in payment operations centres.
-  TRIGGERS - Use when a payments operations specialist needs a new client onboarding pack for banks, fintechs and their customers in payment operations centres.
+description: Onboard banks, fintechs and their customers smoothly into a payments operations specialist's service in payment operations centres. TRIGGERS - Use when a payments operations specialist needs a new client onboarding pack for banks, fintechs and their customers in payment operations centres.
 category: Payment Operations
 license: MIT
 version: 1.0

@@ -1,5 +1,5 @@
 ---
-name: PDF_Reporter
+name: pdf_reporter
 description: Generates a branded PDF account report from CRM data. Use when: the user asks for a customer report, account summary, or QBR handout.
 argument-hint: "[account-id]"
 allowed-tools: Bash(python:*) Read Write

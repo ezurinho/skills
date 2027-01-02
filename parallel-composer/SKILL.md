@@ -1,9 +1,6 @@
 ---
 name: parallel-composer
-description: >-
-  Runs independent subtasks in parallel with visible Orca workers when Orca is available, or with
-  foreground subagents that finish inside the same turn otherwise. Use when the user asks to
-  parallelize, fan out, or speed up a multi-part task. Never leaves hidden background work.
+description: Runs independent subtasks in parallel with visible Orca workers when Orca is available, or with foreground subagents that finish inside the same turn otherwise. Use when the user asks to parallelize, fan out, or speed up a multi-part task. Never leaves hidden background work.
 disable-model-invocation: true
 ---
 

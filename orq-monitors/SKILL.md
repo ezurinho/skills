@@ -1,16 +1,6 @@
 ---
 name: orq-monitors
-description: >
-  Build and manage orq.ai monitors (custom observability dashboards), alerts and
-  notifiers, and know what the platform cannot do. Use when a user asks for a
-  dashboard, chart, widget, board, cost or latency view, per-team, per-user or
-  per-project breakdown, Claude Code usage dashboard, reading or comparing a
-  board's numbers for a past period, spend or error alert, a
-  Slack, email or webhook notification, or asks "can monitors do X". Gives the
-  fastest recipe per task, the exact JSON, and the impossible requests to
-  decline with an alternative. Do NOT use to analyze individual traces (use
-  orq-analyze-traces), to set up tracing (use orq-setup-observability), or for
-  AI Gateway spend limits (`orq budgets`).
+description: Build and manage orq.ai monitors (custom observability dashboards), alerts and notifiers, and know what the platform cannot do. Use when a user asks for a dashboard, chart, widget, board, cost or latency view, per-team, per-user or per-project breakdown, Claude Code usage dashboard, reading or comparing a board's numbers for a past period, spend or error alert, a Slack, email or webhook notification, or asks "can monitors do X". Gives the fastest recipe per task, the exact JSON, and the impossible requests to decline with an alternative. Do NOT use to analyze individual traces (use orq-analyze-traces), to set up tracing (use orq-setup-observability), or for AI Gateway spend limits (`orq budgets`).
 allowed-tools: Bash(orq monitors list:*), Bash(orq monitors get:*), Bash(orq monitors list-presets:*), Bash(orq alerts list:*), Bash(orq alerts get:*), Bash(orq alerts list-triggers:*), Bash(orq alerts list-trigger-events:*), Bash(orq notifiers list:*), Bash(orq notifiers get:*), Bash(orq telemetry query:*), Bash(orq telemetry list-facet-values:*), Bash(orq telemetry list-capabilities:*), Bash(orq projects list:*), Read, Write, Edit, Grep, Glob, mcp__orq-workspace__list_monitors, mcp__orq-workspace__get_monitor, mcp__orq-workspace__create_monitor, mcp__orq-workspace__update_monitor, mcp__orq-workspace__delete_monitor, mcp__orq-workspace__list_monitor_presets
 ---
 

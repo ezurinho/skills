@@ -1,8 +1,6 @@
 ---
 name: pet-tech-product
-description: |
-  Design pet technology products.
-  TRIGGERS - Use when user needs help with pet-tech-product related tasks.
+description: Design pet technology products. TRIGGERS - Use when user needs help with pet-tech-product related tasks.
 category: Pet Care
 version: 1.0
 ---

@@ -1,8 +1,6 @@
 ---
 name: paediatrics-troubleshooting-guide
-description: |
-  Diagnose and resolve common problems a paediatrician meets in a children's hospital ward and paediatric clinic.
-  TRIGGERS - Use when a paediatrician needs a troubleshooting & problem solving for infants, children and adolescents and their parents in a children's hospital ward and paediatric clinic.
+description: Diagnose and resolve common problems a paediatrician meets in a children's hospital ward and paediatric clinic. TRIGGERS - Use when a paediatrician needs a troubleshooting & problem solving for infants, children and adolescents and their parents in a children's hospital ward and paediatric clinic.
 category: Paediatrics
 license: MIT
 version: 1.0

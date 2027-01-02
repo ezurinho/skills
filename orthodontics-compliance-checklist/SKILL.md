@@ -1,8 +1,6 @@
 ---
 name: orthodontics-compliance-checklist
-description: |
-  Check work in an orthodontic practice against the laws, standards and codes that govern a orthodontist.
-  TRIGGERS - Use when a orthodontist needs a compliance & standards checklist for patients needing teeth alignment and bite correction in an orthodontic practice.
+description: Check work in an orthodontic practice against the laws, standards and codes that govern a orthodontist. TRIGGERS - Use when a orthodontist needs a compliance & standards checklist for patients needing teeth alignment and bite correction in an orthodontic practice.
 category: Orthodontics
 license: MIT
 version: 1.0

@@ -1,8 +1,6 @@
 ---
 name: ophthalmology-new-client-onboarding
-description: |
-  Onboard patients with eye conditions and vision problems smoothly into a ophthalmologist's service in an eye hospital clinic and theatre.
-  TRIGGERS - Use when a ophthalmologist needs a new client onboarding pack for patients with eye conditions and vision problems in an eye hospital clinic and theatre.
+description: Onboard patients with eye conditions and vision problems smoothly into a ophthalmologist's service in an eye hospital clinic and theatre. TRIGGERS - Use when a ophthalmologist needs a new client onboarding pack for patients with eye conditions and vision problems in an eye hospital clinic and theatre.
 category: Ophthalmology
 license: MIT
 version: 1.0

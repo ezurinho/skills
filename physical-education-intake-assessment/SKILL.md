@@ -1,8 +1,6 @@
 ---
 name: physical-education-intake-assessment
-description: |
-  Run a structured intake and initial assessment for school pupils and sports teams in school sports facilities and playing fields.
-  TRIGGERS - Use when a PE teacher needs a intake & initial assessment for school pupils and sports teams in school sports facilities and playing fields.
+description: Run a structured intake and initial assessment for school pupils and sports teams in school sports facilities and playing fields. TRIGGERS - Use when a PE teacher needs a intake & initial assessment for school pupils and sports teams in school sports facilities and playing fields.
 category: Physical Education
 license: MIT
 version: 1.0

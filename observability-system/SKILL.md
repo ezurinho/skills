@@ -1,8 +1,6 @@
 ---
 name: observability-system
-description: |
-  Design observability systems with metrics, logs, traces.
-  TRIGGERS - Use when user needs help with observability-system related tasks.
+description: Design observability systems with metrics, logs, traces. TRIGGERS - Use when user needs help with observability-system related tasks.
 category: Development
 version: 1.0
 ---

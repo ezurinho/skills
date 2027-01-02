@@ -1,7 +1,6 @@
 ---
 name: onenote-deploy-integration
-description: >-
-  Deploy a OneNote integration with delegated-user lifecycle, environment isolation, staged rollout, and rollback evidence. Use when promoting a service or client that calls Microsoft Graph OneNote. Trigger with "deploy OneNote integration", "promote OneNote worker", or "review OneNote release".
+description: Deploy a OneNote integration with delegated-user lifecycle, environment isolation, staged rollout, and rollback evidence. Use when promoting a service or client that calls Microsoft Graph OneNote. Trigger with "deploy OneNote integration", "promote OneNote worker", or "review OneNote release".
 allowed-tools: Read,Glob,Grep,Write,Edit
 argument-hint: "<artifact> <target-environment> <rollout-scope>"
 version: 1.7.0

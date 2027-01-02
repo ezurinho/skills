@@ -1,8 +1,6 @@
 ---
 name: primary-education-feedback-complaints
-description: |
-  Collect feedback from primary-aged pupils and their parents and handle complaints fairly and visibly.
-  TRIGGERS - Use when a primary school teacher needs a feedback & complaints handling for primary-aged pupils and their parents in a primary school classroom.
+description: Collect feedback from primary-aged pupils and their parents and handle complaints fairly and visibly. TRIGGERS - Use when a primary school teacher needs a feedback & complaints handling for primary-aged pupils and their parents in a primary school classroom.
 category: Primary Education
 license: MIT
 version: 1.0

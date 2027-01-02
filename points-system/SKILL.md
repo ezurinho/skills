@@ -1,8 +1,6 @@
 ---
 name: points-system
-description: |
-  Design points-based reward systems for engagement.
-  TRIGGERS - Use when user needs help with points-system related tasks.
+description: Design points-based reward systems for engagement. TRIGGERS - Use when user needs help with points-system related tasks.
 category: Ecommerce
 version: 1.0
 ---

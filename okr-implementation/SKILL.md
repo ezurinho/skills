@@ -1,8 +1,6 @@
 ---
 name: okr-implementation
-description: |
-  Implement OKR frameworks.
-  TRIGGERS - Use when user needs help with okr-implementation related tasks.
+description: Implement OKR frameworks. TRIGGERS - Use when user needs help with okr-implementation related tasks.
 category: Operations
 version: 1.0
 ---

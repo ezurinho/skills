@@ -1,14 +1,6 @@
 ---
 name: nice-scrollbar
-description: >-
-  Build or retrofit thin, quiet overlay custom scrollbars that follow the OS
-  setting (always with a mouse, while scrolling on a trackpad), thicken with a
-  track near the edge, darken while dragged, cap thumb length in menus, keep a
-  sticky horizontal bar for wide tables, and optionally mark search matches,
-  landmarks, or a position bubble on the track. Use for any custom, thin,
-  minimal, macOS-like or 'nice' scrollbar, heavy grey native scrollbars, or
-  scrollbars in sidebars, chat views, menus, popovers, dialogs, tables, or code
-  blocks.
+description: Build or retrofit thin, quiet overlay custom scrollbars that follow the OS setting (always with a mouse, while scrolling on a trackpad), thicken with a track near the edge, darken while dragged, cap thumb length in menus, keep a sticky horizontal bar for wide tables, and optionally mark search matches, landmarks, or a position bubble on the track. Use for any custom, thin, minimal, macOS-like or 'nice' scrollbar, heavy grey native scrollbars, or scrollbars in sidebars, chat views, menus, popovers, dialogs, tables, or code blocks.
 ---
 # Nice Scrollbar
 

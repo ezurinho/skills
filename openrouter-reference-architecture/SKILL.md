@@ -1,11 +1,7 @@
 ---
 name: openrouter-reference-architecture
-description: 'Design production architectures using OpenRouter as the LLM gateway.
-  Use when planning system design, reviewing architecture, or scaling AI applications.
-  Triggers: ''openrouter architecture'', ''openrouter system design'', ''openrouter
-  at scale'', ''llm gateway architecture''.
+description: "'Design production architectures using OpenRouter as the LLM gateway. Use when planning system design, reviewing architecture, or scaling AI applications. Triggers: ''openrouter architecture'', ''openrouter system design'', ''openrouter at scale'', ''llm gateway architecture''. '"
 
-  '
 allowed-tools: Read, Write, Edit, Grep, Bash(python3:*)
 version: 1.20.0
 license: MIT

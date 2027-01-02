@@ -1,8 +1,6 @@
 ---
 name: personal-training-metrics-review
-description: |
-  Track, interpret and act on the outcome metrics that matter for a personal trainer.
-  TRIGGERS - Use when a personal trainer needs a metrics & outcomes review for fitness clients of all levels in gyms, studios, parks and online.
+description: Track, interpret and act on the outcome metrics that matter for a personal trainer. TRIGGERS - Use when a personal trainer needs a metrics & outcomes review for fitness clients of all levels in gyms, studios, parks and online.
 category: Personal Training
 license: MIT
 version: 1.0

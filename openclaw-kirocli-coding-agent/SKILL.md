@@ -1,5 +1,5 @@
 ---
-name: coding-agent
+name: openclaw-kirocli-coding-agent
 description: Run Codex CLI, Claude Code, Kiro CLI, OpenCode, or Pi Coding Agent via background process for programmatic control.
 metadata:
   {

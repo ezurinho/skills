@@ -1,15 +1,6 @@
 ---
-name: codex-persistent-run-wfs-prompt
-description: |
-  "持续运行 WFS Prompt"模式定义：不改造 Codex 源码，复用已验证的 codex-persistent-run session 闭环，让 AI 在每轮末尾自己真实调用 shell 工具运行 scripts/wait-for-signal.ps1。
-  WFS Prompt session 只能写入 C:\Users\ZhuanZ\.codex\.codex-wfs-prompt-sessions\session-wfs-prompt-*.txt；禁止写到旧 .codex-sessions 或 native .codex-wfs-sessions。
-  每次新建或认领 session 后，必须通过 scripts\start-ui.ps1 检查并真实启动 E:\project\codexplus=20x？\codex-persistent-run-wfs-prompt\ui\app.py；该脚本默认使用 pythonw.exe，禁止弹出 python.exe 黑色控制台窗口。
-  加载本 skill 后必须先完整读取当前 SKILL.md 全文、同目录 template.txt 全文和 scripts/wait-for-signal.ps1 全文；禁止只读前几十行、前 100 行、摘要、截断输出、Select-Object -First 或 -TotalCount。
-  如果读取输出出现 "... +N lines"、truncated 或任何截断迹象，必须继续读取剩余内容直到完整。
-  用户说“持续运行 WFS Prompt”时执行任务、新任务进入时选择未认领 WFS Prompt session 或新建会话文件；加载后第一动作必须认领或新建控制文件，认领成功前禁止执行任务和等待脚本。
-  认领 session 后必须通过 scripts/start-ui.ps1 检查并启动本 skill 文件夹下的 ui/app.py；禁止打开旧 sleep skill 的 UI，禁止把 UI 启动写成聊天文本或可选计划，禁止直接用 python.exe 造成黑色控制台窗口。
-  每次 wait-for-signal.ps1 返回后必须完整读取自己认领的 session txt 全文，包括参数区、说明区、命令支持区、任务区和尾部；禁止只读任务区、只读前几行、只读摘要或读取其他 session 文件。
-  每轮最后必须通过 shell 工具真实执行 scripts/wait-for-signal.ps1，禁止把等待命令写成聊天文本、代码块、计划或说明。
+name: oooojsw__WFS
+description: "\"持续运行 WFS Prompt\"模式定义：不改造 Codex 源码，复用已验证的 codex-persistent-run session 闭环，让 AI 在每轮末尾自己真实调用 shell 工具运行 scripts/wait-for-signal.ps1。 WFS Prompt session 只能写入 C:\\Users\\ZhuanZ\\.codex\\.codex-wfs-prompt-sessions\\session-wfs-prompt-*.txt；禁止写到旧 .codex-sessions 或 native .codex-wfs-sessions。 每次新建或认领 session 后，必须通过 scripts\\start-ui.ps1 检查并真实启动 E:\\project\\codexplus=20x？\\codex-persistent-run-wfs-prompt\\ui\\app.py；该脚本默认使用 pythonw.exe，禁止弹出 python.exe 黑色控制台窗口。 加载本 skill 后必须先完整读取当前 SKILL.md 全文、同目录 template.txt 全文和 scripts/wait-for-signal.ps1 全文；禁止只读前几十行、前 100 行、摘要、截断输出、Select-Object -First 或 -TotalCount。 如果读取输出出现 \"... +N lines\"、truncated 或任何截断迹象，必须继续读取剩余内容直到完整。 用户说“持续运行 WFS Prompt”时执行任务、新任务进入时选择未认领 WFS Prompt session 或新建会话文件；加载后第一动作必须认领或新建控制文件，认领成功前禁止执行任务和等待脚本。 认领 session 后必须通过 scripts/start-ui.ps1 检查并启动本 skill 文件夹下的 ui/app.py；禁止打开旧 sleep skill 的 UI，禁止把 UI 启动写成聊天文本或可选计划，禁止直接用 python.exe 造成黑色控制台窗口。 每次 wait-for-signal.ps1 返回后必须完整读取自己认领的 session txt 全文，包括参数区、说明区、命令支持区、任务区和尾部；禁止只读任务区、只读前几行、只读摘要或读取其他 session 文件。 每轮最后必须通过 shell 工具真实执行 scripts/wait-for-signal.ps1，禁止把等待命令写成聊天文本、代码块、计划或说明。"
 ---
 
 # Codex 持续运行 WFS Prompt 机制

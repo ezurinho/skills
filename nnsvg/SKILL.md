@@ -1,5 +1,5 @@
 ---
-name: bioconductor-nnsvg
+name: nnsvg
 description: Method for scalable identification of spatially variable genes (SVGs) in spatially-resolved transcriptomics data. The method is based on nearest-neighbor Gaussian processes and uses the BRISC algorithm for model fitting and parameter estimation. Allows identification and ranking of SVGs with flexible length scales across a tissue slide or within spatial domains defined by covariates. Scales linearly with the number of spatial locations and can be applied to datasets containing thousands or more
 when_to_use: Use when: Method for scalable identification of spatially variable genes (SVGs) in spatially-resolved transcriptomics data; Single-cell RNA-seq analysis (nnSVG). Not for: Requires R ≥ 4.2 and Bioconductor ≥ 3.16
 user-invocable: false

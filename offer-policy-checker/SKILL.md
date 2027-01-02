@@ -1,13 +1,6 @@
 ---
 name: offer-policy-checker
-description: >-
-  Validates a proposed commission/offer/outbound action against policy: within the
-  tier's commission cap, all-in take-rate under the gate, product ACTIVATE, anti-spam
-  params present — returning pass / warn / block + fixes. Use when setting, changing,
-  or negotiating commission, deciding whether to accept a creator's counter-offer, or
-  running a pre-launch compliance check; also called by outreach-message-composer and
-  reply-triage. Affiliate (分销) context.
-  Chinese triggers: 设置佣金 / 接受反价 / 发起前合规检查.
+description: "Validates a proposed commission/offer/outbound action against policy: within the tier's commission cap, all-in take-rate under the gate, product ACTIVATE, anti-spam params present — returning pass / warn / block + fixes. Use when setting, changing, or negotiating commission, deciding whether to accept a creator's counter-offer, or running a pre-launch compliance check; also called by outreach-message-composer and reply-triage. Affiliate (分销) context. Chinese triggers: 设置佣金 / 接受反价 / 发起前合规检查."
 ---
 
 # Offer Policy Checker · 报价与合规校验

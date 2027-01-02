@@ -1,8 +1,6 @@
 ---
 name: paramedic-services-mentoring-training
-description: |
-  Train and mentor junior colleagues toward competent, safe paramedic practice.
-  TRIGGERS - Use when a paramedic needs a mentoring & training junior staff for patients with emergency and urgent care needs in the community in ambulances and community settings.
+description: Train and mentor junior colleagues toward competent, safe paramedic practice. TRIGGERS - Use when a paramedic needs a mentoring & training junior staff for patients with emergency and urgent care needs in the community in ambulances and community settings.
 category: Paramedic Services
 license: MIT
 version: 1.0

@@ -1,8 +1,6 @@
 ---
 name: personal-training-tools-equipment-checklist
-description: |
-  Select, check and maintain the tools and equipment a personal trainer relies on.
-  TRIGGERS - Use when a personal trainer needs a tools & equipment checklist for fitness clients of all levels in gyms, studios, parks and online.
+description: Select, check and maintain the tools and equipment a personal trainer relies on. TRIGGERS - Use when a personal trainer needs a tools & equipment checklist for fitness clients of all levels in gyms, studios, parks and online.
 category: Personal Training
 license: MIT
 version: 1.0

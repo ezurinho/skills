@@ -1,12 +1,6 @@
 ---
 name: preserve
-description: >
-  Single write point for the vault. Centralizes entity detection, textual matching,
-  entity creation/update, and bidirectional linking. Accepts structured input
-  (list of entities), free-form input (text, meeting notes, session context),
-  or graphify output (graph.json + obsidian markdown from /graphify pipeline).
-  Use when: "bedrock preserve", "bedrock-preserve", "save to vault", "record in vault", "/bedrock:preserve",
-  or when another skill (e.g., /bedrock:learn) needs to persist entities in the vault.
+description: "Single write point for the vault. Centralizes entity detection, textual matching, entity creation/update, and bidirectional linking. Accepts structured input (list of entities), free-form input (text, meeting notes, session context), or graphify output (graph.json + obsidian markdown from /graphify pipeline). Use when: \"bedrock preserve\", \"bedrock-preserve\", \"save to vault\", \"record in vault\", \"/bedrock:preserve\", or when another skill (e.g., /bedrock:learn) needs to persist entities in the vault."
 user_invocable: true
 allowed-tools: Bash, Read, Write, Edit, Glob, Grep, Agent, mcp__plugin_github_github__*, mcp__plugin_atlassian_atlassian__*
 ---

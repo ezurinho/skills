@@ -1,7 +1,6 @@
 ---
 name: posthog-rate-limits
-description: |
-  Design evidence-based PostHog private-API throttling with correct endpoint classes, team-wide budgets, backoff, and export alternatives. Use when a private API returns 429 or a polling job needs a request budget. Trigger with "PostHog rate limit", "PostHog 429", or "PostHog backoff".
+description: Design evidence-based PostHog private-API throttling with correct endpoint classes, team-wide budgets, backoff, and export alternatives. Use when a private API returns 429 or a polling job needs a request budget. Trigger with "PostHog rate limit", "PostHog 429", or "PostHog backoff".
 argument-hint: "[integration] [endpoint-class]"
 allowed-tools: Read, Write, Edit
 version: 1.14.0

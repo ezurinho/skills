@@ -1,5 +1,5 @@
 ---
-name: EDU-038-peer-learning-facilitator
+name: peer-learning-facilitator
 description: "Generated Agentic skill for Education. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

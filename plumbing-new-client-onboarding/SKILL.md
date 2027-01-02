@@ -1,8 +1,6 @@
 ---
 name: plumbing-new-client-onboarding
-description: |
-  Onboard homeowners, landlords and commercial clients smoothly into a plumber's service in homes, building sites and commercial premises.
-  TRIGGERS - Use when a plumber needs a new client onboarding pack for homeowners, landlords and commercial clients in homes, building sites and commercial premises.
+description: Onboard homeowners, landlords and commercial clients smoothly into a plumber's service in homes, building sites and commercial premises. TRIGGERS - Use when a plumber needs a new client onboarding pack for homeowners, landlords and commercial clients in homes, building sites and commercial premises.
 category: Plumbing
 license: MIT
 version: 1.0

@@ -1,8 +1,6 @@
 ---
 name: paramedic-services-case-conference-notes
-description: |
-  Prepare for, contribute to and record case conferences and multi-professional meetings.
-  TRIGGERS - Use when a paramedic needs a case conference & meeting notes for patients with emergency and urgent care needs in the community in ambulances and community settings.
+description: Prepare for, contribute to and record case conferences and multi-professional meetings. TRIGGERS - Use when a paramedic needs a case conference & meeting notes for patients with emergency and urgent care needs in the community in ambulances and community settings.
 category: Paramedic Services
 license: MIT
 version: 1.0

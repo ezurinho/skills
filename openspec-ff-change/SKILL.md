@@ -1,11 +1,6 @@
 ---
 name: openspec-ff-change
-description: >-
-  Fast-forwards an OpenSpec change by generating every remaining artifact
-  needed before implementation — proposal, specs, design, and tasks — in one
-  pass, for a brand-new or an existing change, with progress tracked via
-  TodoWrite. Use for "fast-forward this change", "generate all the artifacts
-  now", "create every remaining artifact", or "get this ready to implement".
+description: Fast-forwards an OpenSpec change by generating every remaining artifact needed before implementation — proposal, specs, design, and tasks — in one pass, for a brand-new or an existing change, with progress tracked via TodoWrite. Use for "fast-forward this change", "generate all the artifacts now", "create every remaining artifact", or "get this ready to implement".
 compatibility: "Requires the openspec CLI on PATH."
 ---
 

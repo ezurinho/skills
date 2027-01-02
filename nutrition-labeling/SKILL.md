@@ -1,8 +1,6 @@
 ---
 name: nutrition-labeling
-description: |
-  Guide nutrition labeling requirements for food products.
-  TRIGGERS - Use when user needs help with nutrition-labeling related tasks.
+description: Guide nutrition labeling requirements for food products. TRIGGERS - Use when user needs help with nutrition-labeling related tasks.
 category: Food & Beverage
 version: 1.0
 ---

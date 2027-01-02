@@ -1,12 +1,6 @@
 ---
 name: pride-fetch
-description: >-
-  Query metadata and download data from the PRIDE Archive, EMBL-EBI's
-  proteomics identifications database, via the PRIDE Archive REST API v3. Works
-  with PRIDE/ProteomeXchange accessions (PXD, PRD) to fetch project metadata,
-  list and download files (RAW, mzIdentML, mzML, mzTab, MGF, SDRF), search
-  projects, emit a standardised metadata.tsv, write a quantms-ready minimal
-  SDRF sample sheet, and generate a bash + SLURM download script.
+description: Query metadata and download data from the PRIDE Archive, EMBL-EBI's proteomics identifications database, via the PRIDE Archive REST API v3. Works with PRIDE/ProteomeXchange accessions (PXD, PRD) to fetch project metadata, list and download files (RAW, mzIdentML, mzML, mzTab, MGF, SDRF), search projects, emit a standardised metadata.tsv, write a quantms-ready minimal SDRF sample sheet, and generate a bash + SLURM download script.
 license: MIT
 compatibility: "Needs network access to www.ebi.ac.uk, ftp.pride.ebi.ac.uk"
 metadata:

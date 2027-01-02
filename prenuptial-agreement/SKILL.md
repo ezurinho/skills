@@ -1,8 +1,6 @@
 ---
 name: prenuptial-agreement
-description: |
-  Draft prenuptial agreement outlines with terms.
-  TRIGGERS - Use when user needs help with prenuptial-agreement related tasks.
+description: Draft prenuptial agreement outlines with terms. TRIGGERS - Use when user needs help with prenuptial-agreement related tasks.
 category: Legal
 version: 1.0
 ---

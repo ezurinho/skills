@@ -1,8 +1,6 @@
 ---
 name: pricing-strategy-consulting
-description: |
-  Design pricing strategies with analysis.
-  TRIGGERS - Use when user needs help with pricing-strategy-consulting related tasks.
+description: Design pricing strategies with analysis. TRIGGERS - Use when user needs help with pricing-strategy-consulting related tasks.
 category: Consulting
 version: 1.0
 ---

@@ -1,14 +1,6 @@
 ---
 name: phd-intro-drafter
-description: >-
-  Drafts a 6-paragraph Introduction outline for a technical paper from a
-  structured Flowchart: background and running example, existing
-  limitations, problem essence and goal, key challenges, solution
-  overview, contributions. Positions the paper as Technique or New
-  Problem/Setting and aligns contributions with challenges. Use when
-  the user asks to 'draft the Introduction', 'outline the
-  Introduction', 'intro logic needs clarifying', 'help structure the
-  paper story', or before writing any Introduction prose.
+description: "Drafts a 6-paragraph Introduction outline for a technical paper from a structured Flowchart: background and running example, existing limitations, problem essence and goal, key challenges, solution overview, contributions. Positions the paper as Technique or New Problem/Setting and aligns contributions with challenges. Use when the user asks to 'draft the Introduction', 'outline the Introduction', 'intro logic needs clarifying', 'help structure the paper story', or before writing any Introduction prose."
 ---
 
 # Introduction Drafter

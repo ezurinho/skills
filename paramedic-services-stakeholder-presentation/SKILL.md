@@ -1,8 +1,6 @@
 ---
 name: paramedic-services-stakeholder-presentation
-description: |
-  Present paramedic findings and proposals to decision-makers and stakeholders.
-  TRIGGERS - Use when a paramedic needs a stakeholder presentation for patients with emergency and urgent care needs in the community in ambulances and community settings.
+description: Present paramedic findings and proposals to decision-makers and stakeholders. TRIGGERS - Use when a paramedic needs a stakeholder presentation for patients with emergency and urgent care needs in the community in ambulances and community settings.
 category: Paramedic Services
 license: MIT
 version: 1.0

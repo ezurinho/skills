@@ -1,8 +1,6 @@
 ---
 name: pet-boarding-plan
-description: |
-  Design pet boarding facility operations.
-  TRIGGERS - Use when user needs help with pet-boarding-plan related tasks.
+description: Design pet boarding facility operations. TRIGGERS - Use when user needs help with pet-boarding-plan related tasks.
 category: Pet & Veterinary
 version: 1.0
 ---

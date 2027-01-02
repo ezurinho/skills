@@ -1,9 +1,6 @@
 ---
 name: officeqa-playbook
-description: "USE FOR EVERY OfficeQA / Treasury-Bulletin question. The grounded numeric-reasoning\
-  \ playbook that won highest-accuracy in Sentient Arena Cohort 0 \xE2\u20AC\u201D\
-  \ stdlib-only computation, corrected statistical formulas, scorer-format discipline,\
-  \ and retrieval/unit/fiscal-year traps. EvoSkill improves on top of this."
+description: "\"USE FOR EVERY OfficeQA / Treasury-Bulletin question. The grounded numeric-reasoning\\ \\ playbook that won highest-accuracy in Sentient Arena Cohort 0 \\xE2\\u20AC\\u201D\\ \\ stdlib-only computation, corrected statistical formulas, scorer-format discipline,\\ \\ and retrieval/unit/fiscal-year traps. EvoSkill improves on top of this.\""
 compatibility: goose
 ---
 

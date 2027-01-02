@@ -1,8 +1,6 @@
 ---
 name: port-operations
-description: |
-  Design port operations with vessel scheduling.
-  TRIGGERS - Use when user needs help with port-operations related tasks.
+description: Design port operations with vessel scheduling. TRIGGERS - Use when user needs help with port-operations related tasks.
 category: Transportation
 version: 1.0
 ---

@@ -1,10 +1,6 @@
 ---
 name: openclaw-local-setup
-description: >
-  Configura OpenClaw en una máquina nueva con Ollama local: detectar hardware (VRAM/RAM),
-  elegir modelo y política de herramientas, validar JSON, Telegram pairing y checklist rápido.
-  Usar cuando el usuario pida instalar OpenClaw, migrar a Ollama, optimizar modelo según GPU,
-  o dejar un equipo listo para chatear por web/Telegram sin errores típicos.
+description: "Configura OpenClaw en una máquina nueva con Ollama local: detectar hardware (VRAM/RAM), elegir modelo y política de herramientas, validar JSON, Telegram pairing y checklist rápido. Usar cuando el usuario pida instalar OpenClaw, migrar a Ollama, optimizar modelo según GPU, o dejar un equipo listo para chatear por web/Telegram sin errores típicos."
 license: Apache-2.0
 metadata:
   author: skullrender

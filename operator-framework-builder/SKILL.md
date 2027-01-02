@@ -1,5 +1,5 @@
 ---
-name: DEV-070-operator-framework-builder
+name: operator-framework-builder
 description: "Generated Transformative skill for DevOps. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

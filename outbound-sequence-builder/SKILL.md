@@ -1,8 +1,6 @@
 ---
 name: outbound-sequence-builder
-description: |
-  Build outbound sales sequences with multichannel.
-  TRIGGERS - Use when user needs help with outbound-sequence-builder related tasks.
+description: Build outbound sales sequences with multichannel. TRIGGERS - Use when user needs help with outbound-sequence-builder related tasks.
 category: Sales & Marketing
 version: 1.0
 ---

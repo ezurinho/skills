@@ -1,8 +1,6 @@
 ---
 name: oil-gas-operations-records-documentation
-description: |
-  Create and maintain accurate, auditable records for work with energy companies and regulators.
-  TRIGGERS - Use when a petroleum operations engineer needs a records & documentation for energy companies and regulators in offshore platforms and onshore terminals.
+description: Create and maintain accurate, auditable records for work with energy companies and regulators. TRIGGERS - Use when a petroleum operations engineer needs a records & documentation for energy companies and regulators in offshore platforms and onshore terminals.
 category: Oil & Gas Operations
 license: MIT
 version: 1.0

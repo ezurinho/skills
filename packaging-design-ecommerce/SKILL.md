@@ -1,8 +1,6 @@
 ---
 name: packaging-design-ecommerce
-description: |
-  Design ecommerce packaging experiences.
-  TRIGGERS - Use when user needs help with packaging-design-ecommerce related tasks.
+description: Design ecommerce packaging experiences. TRIGGERS - Use when user needs help with packaging-design-ecommerce related tasks.
 category: Ecommerce
 version: 1.0
 ---

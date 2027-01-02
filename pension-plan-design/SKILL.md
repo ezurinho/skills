@@ -1,8 +1,6 @@
 ---
 name: pension-plan-design
-description: |
-  Design pension plans with benefits and compliance.
-  TRIGGERS - Use when user needs help with pension-plan-design related tasks.
+description: Design pension plans with benefits and compliance. TRIGGERS - Use when user needs help with pension-plan-design related tasks.
 category: Banking
 version: 1.0
 ---

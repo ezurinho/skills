@@ -1,13 +1,6 @@
 ---
 name: product-tracking-design-tracking-plan
-description: >
-  Design an opinionated target tracking plan and produce an explicit delta from current
-  state to target. Combines the product model, current-state audit, and telemetry best
-  practices to decide what events, properties, entities, and group hierarchies should
-  exist. Outputs .telemetry/tracking-plan.yaml and .telemetry/delta.md. Use when the
-  user wants to create or redesign a tracking plan, decide what to track, plan
-  analytics instrumentation, 'design tracking,' 'what should we track,' 'create
-  tracking plan,' or 'plan analytics events.'
+description: Design an opinionated target tracking plan and produce an explicit delta from current state to target. Combines the product model, current-state audit, and telemetry best practices to decide what events, properties, entities, and group hierarchies should exist. Outputs .telemetry/tracking-plan.yaml and .telemetry/delta.md. Use when the user wants to create or redesign a tracking plan, decide what to track, plan analytics instrumentation, 'design tracking,' 'what should we track,' 'create tracking plan,' or 'plan analytics events.'
 metadata:
   author: accoil
   version: "0.5"

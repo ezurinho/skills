@@ -1,8 +1,6 @@
 ---
 name: occupational-therapy-supplies-procurement
-description: |
-  Specify, source and manage the supplies and materials used in hospital wards, rehabilitation units and homes.
-  TRIGGERS - Use when a occupational therapist needs a supplies & procurement for people whose illness or disability affects daily activities in hospital wards, rehabilitation units and homes.
+description: Specify, source and manage the supplies and materials used in hospital wards, rehabilitation units and homes. TRIGGERS - Use when a occupational therapist needs a supplies & procurement for people whose illness or disability affects daily activities in hospital wards, rehabilitation units and homes.
 category: Occupational Therapy
 license: MIT
 version: 1.0

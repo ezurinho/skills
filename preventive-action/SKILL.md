@@ -1,8 +1,6 @@
 ---
 name: preventive-action
-description: |
-  Design preventive action plans to avoid defects.
-  TRIGGERS - Use when user needs help with preventive-action related tasks.
+description: Design preventive action plans to avoid defects. TRIGGERS - Use when user needs help with preventive-action related tasks.
 category: Manufacturing
 version: 1.0
 ---

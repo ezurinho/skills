@@ -1,9 +1,6 @@
 ---
 name: obsidian-reference-architecture
-description: >-
-  Review or build an Obsidian plugin layout with a thin main file, command registry, views, vault
-  service, settings, scoped CSS and shared state. Use when a plugin outgrows one file. Trigger with
-  "obsidian plugin architecture", "organize obsidian plugin", "obsidian project structure".
+description: Review or build an Obsidian plugin layout with a thin main file, command registry, views, vault service, settings, scoped CSS and shared state. Use when a plugin outgrows one file. Trigger with "obsidian plugin architecture", "organize obsidian plugin", "obsidian project structure".
 allowed-tools: Read, Grep
 version: 1.17.0
 license: MIT

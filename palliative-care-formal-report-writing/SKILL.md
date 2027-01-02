@@ -1,8 +1,6 @@
 ---
 name: palliative-care-formal-report-writing
-description: |
-  Write formal reports as a palliative care nurse and doctor that stand up to scrutiny from any reader.
-  TRIGGERS - Use when a palliative care nurse and doctor needs a formal report writing for people with life-limiting illness and their families in hospices, hospitals and homes.
+description: Write formal reports as a palliative care nurse and doctor that stand up to scrutiny from any reader. TRIGGERS - Use when a palliative care nurse and doctor needs a formal report writing for people with life-limiting illness and their families in hospices, hospitals and homes.
 category: Palliative Care
 license: MIT
 version: 1.0

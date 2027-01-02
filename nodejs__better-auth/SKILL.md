@@ -1,5 +1,5 @@
 ---
-name: "better-auth"
+name: nodejs__better-auth
 description: "Better Auth: the open-source auth framework for Next.js/TypeScript — session management, OAuth, 2FA, RBAC, Drizzle/Prisma adapters, no vendor lock-in"
 ---
 

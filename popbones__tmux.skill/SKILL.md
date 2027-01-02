@@ -1,5 +1,5 @@
 ---
-name: tmux
+name: popbones__tmux.skill
 description: Use tmux to run long-lived, interactive, parallel, or shared shell commands from Codex. Use when Codex needs to create named tmux sessions, run commands that should survive tool timeouts, monitor logs or dev servers, coordinate shared project sessions across threads, or create dedicated sessions for individual agent/thread ownership.
 ---
 

@@ -1,15 +1,9 @@
 ---
 name: oraclecloud-enterprise-rbac
-description: 'Design OCI compartment hierarchies, dynamic groups, and cross-tenancy
-  access patterns.
+description: "'Design OCI compartment hierarchies, dynamic groups, and cross-tenancy access patterns. Use when planning enterprise RBAC, setting up Instance Principal auth, or debugging policy inheritance. Trigger with \"oraclecloud enterprise rbac\", \"oci compartments\", \"oci dynamic groups\", \"oci policy inheritance\". '"
 
-  Use when planning enterprise RBAC, setting up Instance Principal auth, or debugging
-  policy inheritance.
 
-  Trigger with "oraclecloud enterprise rbac", "oci compartments", "oci dynamic groups",
-  "oci policy inheritance".
 
-  '
 allowed-tools: Read, Write, Edit, Bash(pip:*), Bash(oci:*), Grep
 version: 1.9.0
 license: MIT

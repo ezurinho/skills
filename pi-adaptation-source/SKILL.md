@@ -1,5 +1,5 @@
 ---
-name: claude-workflow
+name: pi-adaptation-source
 description: Use this workflow when the user asks for a Claude-specific transformation.
 allowed-tools: Read, Write, Edit, AskUserQuestion
 ---

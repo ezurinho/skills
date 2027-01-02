@@ -1,8 +1,6 @@
 ---
 name: personal-injury-law-mentoring-training
-description: |
-  Train and mentor junior colleagues toward competent, safe personal injury solicitor practice.
-  TRIGGERS - Use when a personal injury solicitor needs a mentoring & training junior staff for clients injured in accidents or through negligence in a law firm.
+description: Train and mentor junior colleagues toward competent, safe personal injury solicitor practice. TRIGGERS - Use when a personal injury solicitor needs a mentoring & training junior staff for clients injured in accidents or through negligence in a law firm.
 category: Personal Injury Law
 license: MIT
 version: 1.0

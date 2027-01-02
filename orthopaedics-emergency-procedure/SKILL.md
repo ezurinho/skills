@@ -1,8 +1,6 @@
 ---
 name: orthopaedics-emergency-procedure
-description: |
-  Respond to emergencies in an orthopaedic theatre and fracture clinic calmly, in role and in the right order.
-  TRIGGERS - Use when a orthopaedic surgeon needs a emergency response procedure for patients with bone, joint and muscle injuries or conditions in an orthopaedic theatre and fracture clinic.
+description: Respond to emergencies in an orthopaedic theatre and fracture clinic calmly, in role and in the right order. TRIGGERS - Use when a orthopaedic surgeon needs a emergency response procedure for patients with bone, joint and muscle injuries or conditions in an orthopaedic theatre and fracture clinic.
 category: Orthopaedics
 license: MIT
 version: 1.0

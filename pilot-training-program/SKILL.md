@@ -1,8 +1,6 @@
 ---
 name: pilot-training-program
-description: |
-  Design pilot training programs with curriculum.
-  TRIGGERS - Use when user needs help with pilot-training-program related tasks.
+description: Design pilot training programs with curriculum. TRIGGERS - Use when user needs help with pilot-training-program related tasks.
 category: Aviation
 version: 1.0
 ---

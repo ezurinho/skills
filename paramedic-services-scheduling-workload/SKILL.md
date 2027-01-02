@@ -1,8 +1,6 @@
 ---
 name: paramedic-services-scheduling-workload
-description: |
-  Plan schedules, caseloads and turnaround times for a paramedic in ambulances and community settings.
-  TRIGGERS - Use when a paramedic needs a scheduling & workload management for patients with emergency and urgent care needs in the community in ambulances and community settings.
+description: Plan schedules, caseloads and turnaround times for a paramedic in ambulances and community settings. TRIGGERS - Use when a paramedic needs a scheduling & workload management for patients with emergency and urgent care needs in the community in ambulances and community settings.
 category: Paramedic Services
 license: MIT
 version: 1.0

@@ -1,14 +1,6 @@
 ---
 name: power-bi-project-builder
-description: >
-  Builds a complete, ready-to-open Power BI Project (.pbip) from an Excel data source — zero manual steps.
-  Invoke this skill whenever the user wants to create, generate, or build a Power BI report or dashboard
-  from an Excel file (.xlsx), CSV, or any tabular data file. Triggers include: "build a Power BI report",
-  "create a pbip project", "make a dashboard from my Excel", "turn this data into a Power BI file",
-  "generate a Power BI project", "I have an xlsx and want a Power BI report", "build me a CFO dashboard",
-  or any request that involves generating a .pbip from scratch from data. Also use this skill when the
-  user wants a Power BI dashboard — even if they
-  don't mention Power BI explicitly but you can tell they need one.
+description: "Builds a complete, ready-to-open Power BI Project (.pbip) from an Excel data source — zero manual steps. Invoke this skill whenever the user wants to create, generate, or build a Power BI report or dashboard from an Excel file (.xlsx), CSV, or any tabular data file. Triggers include: \"build a Power BI report\", \"create a pbip project\", \"make a dashboard from my Excel\", \"turn this data into a Power BI file\", \"generate a Power BI project\", \"I have an xlsx and want a Power BI report\", \"build me a CFO dashboard\", or any request that involves generating a .pbip from scratch from data. Also use this skill when the user wants a Power BI dashboard — even if they don't mention Power BI explicitly but you can tell they need one."
 ---
 
 # Power BI Project Builder

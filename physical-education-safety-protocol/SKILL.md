@@ -1,8 +1,6 @@
 ---
 name: physical-education-safety-protocol
-description: |
-  Work safely in school sports facilities and playing fields: a practical safety protocol for a PE teacher and school pupils and sports teams.
-  TRIGGERS - Use when a PE teacher needs a safety protocol for school pupils and sports teams in school sports facilities and playing fields.
+description: "Work safely in school sports facilities and playing fields: a practical safety protocol for a PE teacher and school pupils and sports teams. TRIGGERS - Use when a PE teacher needs a safety protocol for school pupils and sports teams in school sports facilities and playing fields."
 category: Physical Education
 license: MIT
 version: 1.0

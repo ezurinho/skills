@@ -1,9 +1,6 @@
 ---
 name: product-methodology
-description: >-
-  Translate validated product evidence into tactical backlog decisions, prioritization,
-  specifications, reverse mapping of prescribed solutions, and stakeholder communications. Do not use this skill for CPO-level
-  vision, positioning, or market strategy; use `product-strategy` for strategic direction.
+description: Translate validated product evidence into tactical backlog decisions, prioritization, specifications, reverse mapping of prescribed solutions, and stakeholder communications. Do not use this skill for CPO-level vision, positioning, or market strategy; use `product-strategy` for strategic direction.
 license: MIT
 metadata:
   source_repo: https://github.com/magnus919/hermes-profiles

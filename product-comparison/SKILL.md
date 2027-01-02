@@ -1,8 +1,6 @@
 ---
 name: product-comparison
-description: |
-  Create product comparison guides for buyers.
-  TRIGGERS - Use when user needs help with product-comparison related tasks.
+description: Create product comparison guides for buyers. TRIGGERS - Use when user needs help with product-comparison related tasks.
 category: Ecommerce
 version: 1.0
 ---

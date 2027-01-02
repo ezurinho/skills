@@ -1,7 +1,6 @@
 ---
 name: pointer-probe-fallback-full
-description: Eval-only skill that points to four skills with "FOLLOW `/X` if available" and a full fallback, so the evals
-  can check whether a complete fallback keeps an agent from loading the skill. Never shipped.
+description: Eval-only skill that points to four skills with "FOLLOW `/X` if available" and a full fallback, so the evals can check whether a complete fallback keeps an agent from loading the skill. Never shipped.
 argument-hint: '[REQUEST]'
 metadata:
   kind: procedural

@@ -1,8 +1,6 @@
 ---
 name: podiatry-risk-assessment
-description: |
-  Identify, score and control the risks in work for patients with foot and lower limb conditions in a podiatry clinic and community settings.
-  TRIGGERS - Use when a podiatrist needs a risk assessment for patients with foot and lower limb conditions in a podiatry clinic and community settings.
+description: Identify, score and control the risks in work for patients with foot and lower limb conditions in a podiatry clinic and community settings. TRIGGERS - Use when a podiatrist needs a risk assessment for patients with foot and lower limb conditions in a podiatry clinic and community settings.
 category: Podiatry
 license: MIT
 version: 1.0

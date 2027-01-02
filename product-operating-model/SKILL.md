@@ -3,7 +3,10 @@ name: product-operating-model
 description: Index of the Modern Product Operating Model — a collection of composable product skills. Use when user wants an overview of all product skills, doesn't know which specific skill they need, or wants to understand how the product systems connect.
 author: YannickMaurice
 version: 1.0.0
-tags: product-management, framework, index
+tags:
+- product-management
+- framework
+- index
 ---
 
 # Modern Product Operating Model

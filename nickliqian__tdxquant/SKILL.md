@@ -1,13 +1,6 @@
 ---
-name: tdxquant
-description: >
-  TdxQuant（通达信量化）全能开发助手。基于 tqcenter Python API 帮助用户完成量化策略开发全流程：
-  数据获取、选股策略、回测验证、实时监控、条件预警、公式调用、板块管理、交易下单。
-  触发场景：用户提到"量化策略"、"选股"、"回测"、"TdxQuant"、"通达信量化"、"tqcenter"、
-  "K线"、"因子"、"板块"、"金叉死叉"、"实时监控"、"行情订阅"、"预警"、"subscribe"、
-  "盯盘"、"涨停"、"tq.get_"、"tq.send_"、"tq.formula_"、"FN字段"、"GP字段"、
-  "price_df"、"get_full_tick"、"下单"、"买入"、"卖出"、"撤单"、"委托"、"持仓"、
-  "order_stock"、"stock_account"、"自动交易"、"实盘交易"等关键词时使用。
+name: nickliqian__tdxquant
+description: TdxQuant（通达信量化）全能开发助手。基于 tqcenter Python API 帮助用户完成量化策略开发全流程： 数据获取、选股策略、回测验证、实时监控、条件预警、公式调用、板块管理、交易下单。 触发场景：用户提到"量化策略"、"选股"、"回测"、"TdxQuant"、"通达信量化"、"tqcenter"、 "K线"、"因子"、"板块"、"金叉死叉"、"实时监控"、"行情订阅"、"预警"、"subscribe"、 "盯盘"、"涨停"、"tq.get_"、"tq.send_"、"tq.formula_"、"FN字段"、"GP字段"、 "price_df"、"get_full_tick"、"下单"、"买入"、"卖出"、"撤单"、"委托"、"持仓"、 "order_stock"、"stock_account"、"自动交易"、"实盘交易"等关键词时使用。
 ---
 
 # TdxQuant 全能开发助手

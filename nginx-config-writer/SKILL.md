@@ -1,5 +1,5 @@
 ---
-name: WEB-027-nginx-config-writer
+name: nginx-config-writer
 description: "Generated Analytical skill for Web Development. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

@@ -1,9 +1,6 @@
 ---
 name: positioning-strategy
-description: >-
-  Writes a market position from the buyer, the alternatives, and the difference
-  the user can point to. Use when the user asks to reposition a product or test
-  a claim.
+description: Writes a market position from the buyer, the alternatives, and the difference the user can point to. Use when the user asks to reposition a product or test a claim.
 license: MIT
 metadata:
   category: sales-gtm

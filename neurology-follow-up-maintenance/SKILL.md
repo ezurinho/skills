@@ -1,8 +1,6 @@
 ---
 name: neurology-follow-up-maintenance
-description: |
-  Plan follow-up and maintenance so gains for patients with brain, spinal cord and nerve disorders are checked and sustained.
-  TRIGGERS - Use when a neurologist needs a follow-up & maintenance schedule for patients with brain, spinal cord and nerve disorders in a neurology department and outpatient clinic.
+description: Plan follow-up and maintenance so gains for patients with brain, spinal cord and nerve disorders are checked and sustained. TRIGGERS - Use when a neurologist needs a follow-up & maintenance schedule for patients with brain, spinal cord and nerve disorders in a neurology department and outpatient clinic.
 category: Neurology
 license: MIT
 version: 1.0

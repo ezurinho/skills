@@ -1,8 +1,6 @@
 ---
 name: port-operations-referral-coordination
-description: |
-  Refer shipping lines, hauliers and cargo owners onward and coordinate with other professionals and services.
-  TRIGGERS - Use when a port operations manager needs a referral & coordination for shipping lines, hauliers and cargo owners in ports and container terminals.
+description: Refer shipping lines, hauliers and cargo owners onward and coordinate with other professionals and services. TRIGGERS - Use when a port operations manager needs a referral & coordination for shipping lines, hauliers and cargo owners in ports and container terminals.
 category: Port Operations
 license: MIT
 version: 1.0

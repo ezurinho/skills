@@ -2,7 +2,7 @@
 name: pixijs
 description: "High-performance 2D WebGL/WebGPU graphics rendering with PixiJS (v8+). Covers Application setup, Scene Graph (Container, Sprite, Graphics, Text, Mesh), Assets loading, Ticker animation loops, custom GLSL filters/shaders, particle systems, sprite sheets/atlases, blend modes, batching, draw call minimization, and interactive pointer events for web, games, and creative coding."
 category: graphics-processing
-risk: safe
+risk: low
 source: community
 source_repo: "pixijs/pixijs"
 author: "pixijs"

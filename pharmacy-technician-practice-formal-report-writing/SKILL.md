@@ -1,8 +1,6 @@
 ---
 name: pharmacy-technician-practice-formal-report-writing
-description: |
-  Write formal reports as a pharmacy technician that stand up to scrutiny from any reader.
-  TRIGGERS - Use when a pharmacy technician needs a formal report writing for patients and customers collecting medicines and advice in a community pharmacy.
+description: Write formal reports as a pharmacy technician that stand up to scrutiny from any reader. TRIGGERS - Use when a pharmacy technician needs a formal report writing for patients and customers collecting medicines and advice in a community pharmacy.
 category: Pharmacy Practice
 license: MIT
 version: 1.0

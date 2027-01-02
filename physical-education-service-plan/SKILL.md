@@ -1,8 +1,6 @@
 ---
 name: physical-education-service-plan
-description: |
-  Design a realistic, measurable service plan for school pupils and sports teams as a PE teacher.
-  TRIGGERS - Use when a PE teacher needs a service plan design for school pupils and sports teams in school sports facilities and playing fields.
+description: Design a realistic, measurable service plan for school pupils and sports teams as a PE teacher. TRIGGERS - Use when a PE teacher needs a service plan design for school pupils and sports teams in school sports facilities and playing fields.
 category: Physical Education
 license: MIT
 version: 1.0

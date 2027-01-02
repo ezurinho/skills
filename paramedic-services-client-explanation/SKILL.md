@@ -1,8 +1,6 @@
 ---
 name: paramedic-services-client-explanation
-description: |
-  Explain complex paramedic matters to patients with emergency and urgent care needs in the community in plain, honest language.
-  TRIGGERS - Use when a paramedic needs a client explanation & communication guide for patients with emergency and urgent care needs in the community in ambulances and community settings.
+description: Explain complex paramedic matters to patients with emergency and urgent care needs in the community in plain, honest language. TRIGGERS - Use when a paramedic needs a client explanation & communication guide for patients with emergency and urgent care needs in the community in ambulances and community settings.
 category: Paramedic Services
 license: MIT
 version: 1.0

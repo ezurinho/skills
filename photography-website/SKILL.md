@@ -1,8 +1,6 @@
 ---
 name: photography-website
-description: |
-  Guide photography website design and content.
-  TRIGGERS - Use when user needs help with photography-website related tasks.
+description: Guide photography website design and content. TRIGGERS - Use when user needs help with photography-website related tasks.
 category: Photography
 version: 1.0
 ---

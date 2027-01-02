@@ -2,7 +2,7 @@
 name: payment-reconciliation-automation
 description: "Automate payment reconciliation across Stripe, PayPal, and bank accounts with exception handling, automated matching rules, and discrepancy alerting"
 category: payments-checkout
-risk: safe
+risk: low
 source: curated
 date_added: "2026-03-12"
 tags: [reconciliation, payments, accounting]

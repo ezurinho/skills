@@ -1,10 +1,7 @@
 ---
 name: openrouter-upgrade-migration
-description: 'Migrate to OpenRouter from direct provider APIs or upgrade between SDK/model
-  versions. Triggers: ''openrouter migrate'', ''openrouter upgrade'', ''switch to
-  openrouter'', ''migrate from openai to openrouter''.
+description: "'Migrate to OpenRouter from direct provider APIs or upgrade between SDK/model versions. Triggers: ''openrouter migrate'', ''openrouter upgrade'', ''switch to openrouter'', ''migrate from openai to openrouter''. '"
 
-  '
 allowed-tools: Read, Write, Edit, Grep, Bash(python3:*), Bash(node:*), Bash(npm:*), Bash(pip:*)
 version: 1.20.0
 license: MIT

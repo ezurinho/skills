@@ -1,8 +1,6 @@
 ---
 name: product-one-pager
-description: |
-  Write product one-pagers for alignment.
-  TRIGGERS - Use when user needs help with product-one-pager related tasks.
+description: Write product one-pagers for alignment. TRIGGERS - Use when user needs help with product-one-pager related tasks.
 category: Product Management
 version: 1.0
 ---

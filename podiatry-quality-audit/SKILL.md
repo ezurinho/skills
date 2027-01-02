@@ -1,8 +1,6 @@
 ---
 name: podiatry-quality-audit
-description: |
-  Audit the quality of podiatrist work in a podiatry clinic and community settings and drive measurable improvement.
-  TRIGGERS - Use when a podiatrist needs a quality audit for patients with foot and lower limb conditions in a podiatry clinic and community settings.
+description: Audit the quality of podiatrist work in a podiatry clinic and community settings and drive measurable improvement. TRIGGERS - Use when a podiatrist needs a quality audit for patients with foot and lower limb conditions in a podiatry clinic and community settings.
 category: Podiatry
 license: MIT
 version: 1.0

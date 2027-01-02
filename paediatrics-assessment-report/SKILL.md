@@ -1,8 +1,6 @@
 ---
 name: paediatrics-assessment-report
-description: |
-  Assess infants, children and adolescents and their parents and write a defensible findings report as a paediatrician.
-  TRIGGERS - Use when a paediatrician needs a assessment & findings report for infants, children and adolescents and their parents in a children's hospital ward and paediatric clinic.
+description: Assess infants, children and adolescents and their parents and write a defensible findings report as a paediatrician. TRIGGERS - Use when a paediatrician needs a assessment & findings report for infants, children and adolescents and their parents in a children's hospital ward and paediatric clinic.
 category: Paediatrics
 license: MIT
 version: 1.0

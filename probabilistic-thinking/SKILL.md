@@ -1,8 +1,6 @@
 ---
 name: probabilistic-thinking
-description: |
-  Apply probabilistic thinking.
-  TRIGGERS - Use when user needs help with probabilistic-thinking related tasks.
+description: Apply probabilistic thinking. TRIGGERS - Use when user needs help with probabilistic-thinking related tasks.
 category: Mental Models
 version: 1.0
 ---

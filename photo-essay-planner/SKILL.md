@@ -1,8 +1,6 @@
 ---
 name: photo-essay-planner
-description: |
-  Plan photo essays with narrative arc, shot lists, and captions.
-  TRIGGERS - Use when user needs help with photo-essay-planner related tasks.
+description: Plan photo essays with narrative arc, shot lists, and captions. TRIGGERS - Use when user needs help with photo-essay-planner related tasks.
 category: Content Creation
 version: 1.0
 ---

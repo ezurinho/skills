@@ -1,8 +1,6 @@
 ---
 name: orthopaedics-incident-report
-description: |
-  Respond to, record and learn from incidents involving patients with bone, joint and muscle injuries or conditions in an orthopaedic theatre and fracture clinic.
-  TRIGGERS - Use when a orthopaedic surgeon needs a incident reporting & response for patients with bone, joint and muscle injuries or conditions in an orthopaedic theatre and fracture clinic.
+description: Respond to, record and learn from incidents involving patients with bone, joint and muscle injuries or conditions in an orthopaedic theatre and fracture clinic. TRIGGERS - Use when a orthopaedic surgeon needs a incident reporting & response for patients with bone, joint and muscle injuries or conditions in an orthopaedic theatre and fracture clinic.
 category: Orthopaedics
 license: MIT
 version: 1.0

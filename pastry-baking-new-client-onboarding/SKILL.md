@@ -1,8 +1,6 @@
 ---
 name: pastry-baking-new-client-onboarding
-description: |
-  Onboard cafe and restaurant customers, retailers smoothly into a pastry chef and baker's service in bakeries and patisserie kitchens.
-  TRIGGERS - Use when a pastry chef and baker needs a new client onboarding pack for cafe and restaurant customers, retailers in bakeries and patisserie kitchens.
+description: Onboard cafe and restaurant customers, retailers smoothly into a pastry chef and baker's service in bakeries and patisserie kitchens. TRIGGERS - Use when a pastry chef and baker needs a new client onboarding pack for cafe and restaurant customers, retailers in bakeries and patisserie kitchens.
 category: Pastry & Baking
 license: MIT
 version: 1.0

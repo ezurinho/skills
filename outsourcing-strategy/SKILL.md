@@ -1,8 +1,6 @@
 ---
 name: outsourcing-strategy
-description: |
-  Design outsourcing strategies.
-  TRIGGERS - Use when user needs help with outsourcing-strategy related tasks.
+description: Design outsourcing strategies. TRIGGERS - Use when user needs help with outsourcing-strategy related tasks.
 category: Operations
 version: 1.0
 ---

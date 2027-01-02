@@ -1,8 +1,6 @@
 ---
 name: open-graph-tags
-description: |
-  Implement Open Graph tags for social sharing.
-  TRIGGERS - Use when user needs help with open-graph-tags related tasks.
+description: Implement Open Graph tags for social sharing. TRIGGERS - Use when user needs help with open-graph-tags related tasks.
 category: Development
 version: 1.0
 ---

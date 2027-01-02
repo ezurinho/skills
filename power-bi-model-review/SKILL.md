@@ -1,11 +1,6 @@
 ---
 name: power-bi-model-review
-description: >-
-  Use this skill whenever the user shares a Power BI or Analysis Services
-  semantic model (a TMDL export, a BIM/JSON model definition, or a pasted
-  list of tables, relationships, and measures) and asks for a model review,
-  a performance check, or help fixing DAX, before writing or correcting any
-  DAX measure for that model.
+description: Use this skill whenever the user shares a Power BI or Analysis Services semantic model (a TMDL export, a BIM/JSON model definition, or a pasted list of tables, relationships, and measures) and asks for a model review, a performance check, or help fixing DAX, before writing or correcting any DAX measure for that model.
 ---
 
 Review the semantic model structure and DAX, report findings by category, and

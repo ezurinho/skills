@@ -1,8 +1,6 @@
 ---
 name: port-operations-assessment-report
-description: |
-  Assess shipping lines, hauliers and cargo owners and write a defensible findings report as a port operations manager.
-  TRIGGERS - Use when a port operations manager needs a assessment & findings report for shipping lines, hauliers and cargo owners in ports and container terminals.
+description: Assess shipping lines, hauliers and cargo owners and write a defensible findings report as a port operations manager. TRIGGERS - Use when a port operations manager needs a assessment & findings report for shipping lines, hauliers and cargo owners in ports and container terminals.
 category: Port Operations
 license: MIT
 version: 1.0

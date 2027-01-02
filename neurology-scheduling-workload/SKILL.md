@@ -1,8 +1,6 @@
 ---
 name: neurology-scheduling-workload
-description: |
-  Plan schedules, caseloads and turnaround times for a neurologist in a neurology department and outpatient clinic.
-  TRIGGERS - Use when a neurologist needs a scheduling & workload management for patients with brain, spinal cord and nerve disorders in a neurology department and outpatient clinic.
+description: Plan schedules, caseloads and turnaround times for a neurologist in a neurology department and outpatient clinic. TRIGGERS - Use when a neurologist needs a scheduling & workload management for patients with brain, spinal cord and nerve disorders in a neurology department and outpatient clinic.
 category: Neurology
 license: MIT
 version: 1.0

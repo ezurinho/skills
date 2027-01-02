@@ -1,15 +1,6 @@
 ---
 name: product-tracking-generate-implementation-guide
-description: >
-  Translate a tracking plan into an SDK-specific instrumentation guide. Shows how to
-  make identify, group, and track calls using the target analytics SDK with real
-  template code, architecture guidance, and constraint documentation. Outputs
-  .telemetry/instrument.md. Covers 25 analytics destinations across product analytics,
-  CDPs, product adoption, web analytics, error monitoring, feature flags, and session tools. Use when
-  the user has a tracking plan and needs to know how to implement it with a specific
-  SDK like Segment, Amplitude, Mixpanel, PostHog, Accoil, Google Analytics, Sentry,
-  LaunchDarkly, or via generic HTTP POST. Also use when user asks 'create instrumentation
-  guide,' 'how to implement tracking,' 'SDK guide,' or 'generate implementation guide.'
+description: Translate a tracking plan into an SDK-specific instrumentation guide. Shows how to make identify, group, and track calls using the target analytics SDK with real template code, architecture guidance, and constraint documentation. Outputs .telemetry/instrument.md. Covers 25 analytics destinations across product analytics, CDPs, product adoption, web analytics, error monitoring, feature flags, and session tools. Use when the user has a tracking plan and needs to know how to implement it with a specific SDK like Segment, Amplitude, Mixpanel, PostHog, Accoil, Google Analytics, Sentry, LaunchDarkly, or via generic HTTP POST. Also use when user asks 'create instrumentation guide,' 'how to implement tracking,' 'SDK guide,' or 'generate implementation guide.'
 metadata:
   author: accoil
   version: "0.6"

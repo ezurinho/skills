@@ -1,8 +1,6 @@
 ---
 name: open-source-project-setup
-description: |
-  Set up open source projects with governance.
-  TRIGGERS - Use when user needs help with open-source-project-setup related tasks.
+description: Set up open source projects with governance. TRIGGERS - Use when user needs help with open-source-project-setup related tasks.
 category: Development
 version: 1.0
 ---

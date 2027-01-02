@@ -1,8 +1,6 @@
 ---
 name: pet-daycare-plan
-description: |
-  Create pet daycare business plans.
-  TRIGGERS - Use when user needs help with pet-daycare-plan related tasks.
+description: Create pet daycare business plans. TRIGGERS - Use when user needs help with pet-daycare-plan related tasks.
 category: Pet & Veterinary
 version: 1.0
 ---

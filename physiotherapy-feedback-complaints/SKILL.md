@@ -1,8 +1,6 @@
 ---
 name: physiotherapy-feedback-complaints
-description: |
-  Collect feedback from patients recovering movement, strength and function and handle complaints fairly and visibly.
-  TRIGGERS - Use when a physiotherapist needs a feedback & complaints handling for patients recovering movement, strength and function in a physiotherapy department, gym and patients' homes.
+description: Collect feedback from patients recovering movement, strength and function and handle complaints fairly and visibly. TRIGGERS - Use when a physiotherapist needs a feedback & complaints handling for patients recovering movement, strength and function in a physiotherapy department, gym and patients' homes.
 category: Physiotherapy
 license: MIT
 version: 1.0

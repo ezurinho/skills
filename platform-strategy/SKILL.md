@@ -1,8 +1,6 @@
 ---
 name: platform-strategy
-description: |
-  Design platform strategies.
-  TRIGGERS - Use when user needs help with platform-strategy related tasks.
+description: Design platform strategies. TRIGGERS - Use when user needs help with platform-strategy related tasks.
 category: Product Management
 version: 1.0
 ---

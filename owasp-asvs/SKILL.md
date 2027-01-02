@@ -1,8 +1,6 @@
 ---
 name: owasp-asvs
-description: >
-  OWASP ASVS Level 1 security controls for MVP applications.
-  Trigger: When auditing authentication, sessions, validation, cryptography, or logging.
+description: "OWASP ASVS Level 1 security controls for MVP applications. Trigger: When auditing authentication, sessions, validation, cryptography, or logging."
 metadata:
   version: 1.0.0
   author: SkullRender (Antigravity)

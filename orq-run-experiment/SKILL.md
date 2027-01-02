@@ -1,15 +1,6 @@
 ---
 name: orq-run-experiment
-description: >
-  Create and run orq.ai experiments: compare prompts, models or agents against
-  a dataset using evaluators. Use when evaluating an LLM agent, deployment,
-  conversation, or RAG pipeline end-to-end, comparing prompt or model
-  configurations, or when asked "which agent is better", "compare these
-  agents", "A/B test" or "benchmark these agents", for orq.ai agents or agents
-  built in other frameworks (LangGraph, CrewAI, OpenAI Agents SDK, Vercel AI
-  SDK). Do NOT use to write a standalone evaluatorq script for one system (use
-  evaluatorq) or to build a benchmark from the team's own work (use
-  orq-build-benchmark).
+description: "Create and run orq.ai experiments: compare prompts, models or agents against a dataset using evaluators. Use when evaluating an LLM agent, deployment, conversation, or RAG pipeline end-to-end, comparing prompt or model configurations, or when asked \"which agent is better\", \"compare these agents\", \"A/B test\" or \"benchmark these agents\", for orq.ai agents or agents built in other frameworks (LangGraph, CrewAI, OpenAI Agents SDK, Vercel AI SDK). Do NOT use to write a standalone evaluatorq script for one system (use evaluatorq) or to build a benchmark from the team's own work (use orq-build-benchmark)."
 allowed-tools: Read, Write, Edit, Grep, Glob, Bash(orq experiments list:*), Bash(orq experiments get:*), Bash(orq experiments get-run:*), Bash(orq experiments get-run-metrics:*), Bash(orq experiments list-runs:*), Bash(orq experiments list-tasks:*), Bash(orq experiments list-evals:*), Bash(orq experiments query-run:*), Bash(orq experiments export-run:*), Task, AskUserQuestion, mcp__orq-workspace__list_experiment_runs, mcp__orq-workspace__get_experiment_run, mcp__orq-workspace__search_entities, mcp__orq-workspace__list_datapoints, mcp__orq-workspace__search_docs
 ---
 

@@ -1,15 +1,6 @@
 ---
 name: pairing
-description: >
-  Build work collaboratively in reviewable pieces, handing each piece back for review before starting the next, so the
-  person stays in the lead and steers while the work happens instead of reviewing a finished result. Use when someone
-  says to pair with them on something, asks to collaborate rather than direct, wants to review as it goes, or wants to
-  guide the work piece by piece — on code, on a design decision, or on writing. For a test-first build it runs tdd, for
-  restructuring it runs refactor, for an interface contract it runs design-an-api, and for plan work it runs
-  iterative-plan-review or plan-implementation, each collaboratively; invoke any of those directly instead to run it
-  straight through without pausing. Does not pace someone through code that already exists and builds nothing — use
-  code-walkthrough. Does not explain, summarize, or research something instead of producing it — use code-overview or
-  research.
+description: Build work collaboratively in reviewable pieces, handing each piece back for review before starting the next, so the person stays in the lead and steers while the work happens instead of reviewing a finished result. Use when someone says to pair with them on something, asks to collaborate rather than direct, wants to review as it goes, or wants to guide the work piece by piece — on code, on a design decision, or on writing. For a test-first build it runs tdd, for restructuring it runs refactor, for an interface contract it runs design-an-api, and for plan work it runs iterative-plan-review or plan-implementation, each collaboratively; invoke any of those directly instead to run it straight through without pausing. Does not pace someone through code that already exists and builds nothing — use code-walkthrough. Does not explain, summarize, or research something instead of producing it — use code-overview or research.
 allowed-tools:
   Read, Write, Edit, Glob, Grep, Skill, Bash(find *),
   Bash(bash "${CLAUDE_PLUGIN_ROOT}/scripts/han-config-dir.sh")

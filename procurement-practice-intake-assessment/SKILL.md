@@ -1,8 +1,6 @@
 ---
 name: procurement-practice-intake-assessment
-description: |
-  Run a structured intake and initial assessment for businesses and public bodies buying goods and services in procurement departments.
-  TRIGGERS - Use when a procurement officer needs a intake & initial assessment for businesses and public bodies buying goods and services in procurement departments.
+description: Run a structured intake and initial assessment for businesses and public bodies buying goods and services in procurement departments. TRIGGERS - Use when a procurement officer needs a intake & initial assessment for businesses and public bodies buying goods and services in procurement departments.
 category: Procurement Practice
 license: MIT
 version: 1.0

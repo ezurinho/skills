@@ -1,8 +1,6 @@
 ---
 name: pharmacy-technician-practice-assessment-report
-description: |
-  Assess patients and customers collecting medicines and advice and write a defensible findings report as a pharmacy technician.
-  TRIGGERS - Use when a pharmacy technician needs a assessment & findings report for patients and customers collecting medicines and advice in a community pharmacy.
+description: Assess patients and customers collecting medicines and advice and write a defensible findings report as a pharmacy technician. TRIGGERS - Use when a pharmacy technician needs a assessment & findings report for patients and customers collecting medicines and advice in a community pharmacy.
 category: Pharmacy Practice
 license: MIT
 version: 1.0

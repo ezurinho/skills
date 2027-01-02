@@ -1,8 +1,6 @@
 ---
 name: non-compete-agreement
-description: |
-  Draft non-compete agreement outlines with reasonable terms.
-  TRIGGERS - Use when user needs help with non-compete-agreement related tasks.
+description: Draft non-compete agreement outlines with reasonable terms. TRIGGERS - Use when user needs help with non-compete-agreement related tasks.
 category: HR & People
 version: 1.0
 ---

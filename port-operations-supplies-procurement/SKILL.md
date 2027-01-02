@@ -1,8 +1,6 @@
 ---
 name: port-operations-supplies-procurement
-description: |
-  Specify, source and manage the supplies and materials used in ports and container terminals.
-  TRIGGERS - Use when a port operations manager needs a supplies & procurement for shipping lines, hauliers and cargo owners in ports and container terminals.
+description: Specify, source and manage the supplies and materials used in ports and container terminals. TRIGGERS - Use when a port operations manager needs a supplies & procurement for shipping lines, hauliers and cargo owners in ports and container terminals.
 category: Port Operations
 license: MIT
 version: 1.0

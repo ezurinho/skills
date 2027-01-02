@@ -1,15 +1,9 @@
 ---
 name: nginx-ingress-manager
-description: 'Manage nginx ingress manager operations. Auto-activating skill for DevOps
-  Advanced.
+description: "'Manage nginx ingress manager operations. Auto-activating skill for DevOps Advanced. Triggers on: nginx ingress manager, nginx ingress manager Part of the DevOps Advanced skill category. Use when working with nginx ingress manager functionality. Trigger with phrases like \"nginx ingress manager\", \"nginx manager\", \"nginx\". '"
 
-  Triggers on: nginx ingress manager, nginx ingress manager
 
-  Part of the DevOps Advanced skill category. Use when working with nginx ingress
-  manager functionality. Trigger with phrases like "nginx ingress manager", "nginx
-  manager", "nginx".
 
-  '
 allowed-tools: Read, Write, Edit, Bash(cmd:*), Grep
 version: 1.0.0
 license: MIT

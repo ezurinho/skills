@@ -1,7 +1,6 @@
 ---
 name: onenote-debug-bundle
-description: >-
-  Assemble a reproducible, content-safe OneNote diagnostic bundle for engineering or Microsoft support. Use when an incident needs portable evidence. Trigger with "collect OneNote debug bundle", "redact OneNote diagnostics", or "prepare OneNote support case".
+description: Assemble a reproducible, content-safe OneNote diagnostic bundle for engineering or Microsoft support. Use when an incident needs portable evidence. Trigger with "collect OneNote debug bundle", "redact OneNote diagnostics", or "prepare OneNote support case".
 allowed-tools: Read,Glob,Grep,Write,Edit
 argument-hint: "<environment> <incident-window> <operation>"
 version: 1.7.0

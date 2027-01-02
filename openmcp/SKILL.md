@@ -1,5 +1,5 @@
 ---
-name: OpenMCP
+name: openmcp
 description: 通过 HTTP 接口自动化控制 Unity Editor（创建物体、组件、场景管理等）。采用【源码驱动】策略，通过读取项目中的 OpenMCP 源码动态发现 API 和参数，而非依赖预定义列表。
 ---
 

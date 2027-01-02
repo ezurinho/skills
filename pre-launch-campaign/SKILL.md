@@ -1,8 +1,6 @@
 ---
 name: pre-launch-campaign
-description: |
-  Design pre-launch marketing campaigns.
-  TRIGGERS - Use when user needs help with pre-launch-campaign related tasks.
+description: Design pre-launch marketing campaigns. TRIGGERS - Use when user needs help with pre-launch-campaign related tasks.
 category: Sales & Marketing
 version: 1.0
 ---

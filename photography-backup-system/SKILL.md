@@ -1,8 +1,6 @@
 ---
 name: photography-backup-system
-description: |
-  Design photo backup and archive systems.
-  TRIGGERS - Use when user needs help with photography-backup-system related tasks.
+description: Design photo backup and archive systems. TRIGGERS - Use when user needs help with photography-backup-system related tasks.
 category: Photography
 version: 1.0
 ---

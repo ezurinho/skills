@@ -1,8 +1,6 @@
 ---
 name: oil-gas-operations-safety-protocol
-description: |
-  Work safely in offshore platforms and onshore terminals: a practical safety protocol for a petroleum operations engineer and energy companies and regulators.
-  TRIGGERS - Use when a petroleum operations engineer needs a safety protocol for energy companies and regulators in offshore platforms and onshore terminals.
+description: "Work safely in offshore platforms and onshore terminals: a practical safety protocol for a petroleum operations engineer and energy companies and regulators. TRIGGERS - Use when a petroleum operations engineer needs a safety protocol for energy companies and regulators in offshore platforms and onshore terminals."
 category: Oil & Gas Operations
 license: MIT
 version: 1.0

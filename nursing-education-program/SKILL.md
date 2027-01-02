@@ -1,8 +1,6 @@
 ---
 name: nursing-education-program
-description: |
-  Design nursing education programs.
-  TRIGGERS - Use when user needs help with nursing-education-program related tasks.
+description: Design nursing education programs. TRIGGERS - Use when user needs help with nursing-education-program related tasks.
 category: Healthcare
 version: 1.0
 ---

@@ -1,8 +1,6 @@
 ---
 name: player-evaluation
-description: |
-  Evaluate player performance with metrics and potential.
-  TRIGGERS - Use when user needs help with player-evaluation related tasks.
+description: Evaluate player performance with metrics and potential. TRIGGERS - Use when user needs help with player-evaluation related tasks.
 category: Sports & Fitness
 version: 1.0
 ---

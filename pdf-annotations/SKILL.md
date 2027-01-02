@@ -1,14 +1,6 @@
 ---
 name: pdf-annotations
-description: >
-  Use when reading, adding, updating, or removing PDF annotations (highlight,
-  free-text, stamp) or page objects (path/text/image) with Android's platform
-  PDF APIs, or when saving those edits back to disk — the editing surface added
-  in API 36.1 (PdfRenderer.Page) and SDK extension 18 (PdfRendererPreV.Page on
-  API 31+), android.graphics.pdf.component. Covers the version gate, the
-  open-edit-write workflow, and the id/render-flag/save contracts. Not for
-  display-only PdfViewerFragment work, PdfDocument creation-from-scratch, form
-  filling, or third-party PDF SDKs (iText, PDFBox, PSPDFKit).
+description: Use when reading, adding, updating, or removing PDF annotations (highlight, free-text, stamp) or page objects (path/text/image) with Android's platform PDF APIs, or when saving those edits back to disk — the editing surface added in API 36.1 (PdfRenderer.Page) and SDK extension 18 (PdfRendererPreV.Page on API 31+), android.graphics.pdf.component. Covers the version gate, the open-edit-write workflow, and the id/render-flag/save contracts. Not for display-only PdfViewerFragment work, PdfDocument creation-from-scratch, form filling, or third-party PDF SDKs (iText, PDFBox, PSPDFKit).
 ---
 
 # Platform PDF annotation & page-object editing

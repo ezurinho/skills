@@ -1,5 +1,5 @@
 ---
-name: make-short
+name: nocodehack__make-short
 description: Make an animated YouTube Short end to end (9:16, bean characters in a painted Blender world) from one idea. Claude measures a reference clip, writes a paradox story, records or generates the voice, builds the shot list and acting, checks stills by numbers AND by eye, renders natively, mixes sound, then an independent critic scores it and one director fixes each flagged beat. Supports a target length (for example a 15 s quick run). Never uploads without the user's explicit go. Use for "/make-short <idea>", "make an animated short about ...", "turn this into a Short".
 ---
 

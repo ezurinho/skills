@@ -1,8 +1,6 @@
 ---
 name: product-market-fit-plan
-description: |
-  Plan product-market fit validation.
-  TRIGGERS - Use when user needs help with product-market-fit-plan related tasks.
+description: Plan product-market fit validation. TRIGGERS - Use when user needs help with product-market-fit-plan related tasks.
 category: Startup
 version: 1.0
 ---

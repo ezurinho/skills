@@ -1,15 +1,6 @@
 ---
 name: openspec-journal
-description: >-
-  Owns the append-only interaction journal for an OpenSpec change —
-  `openspec/changes/<change>/journal.jsonl` — and the fixed event vocabulary
-  written to it (change.created, artifact.added/revised, mode.chosen,
-  task.start/complete/blocked, verifier.result, decision, handoff, archive,
-  skill.invoked, agent.spawned, context.compacted, turn.start/end). Invoked by
-  name from the openspec-* skills whenever one of those events happens; not a
-  user-facing entry point on its own. Use for "log this to the journal",
-  "emit a journal event", "what fields does task.complete need", or "why did
-  the journal helper reject my write".
+description: Owns the append-only interaction journal for an OpenSpec change — `openspec/changes/<change>/journal.jsonl` — and the fixed event vocabulary written to it (change.created, artifact.added/revised, mode.chosen, task.start/complete/blocked, verifier.result, decision, handoff, archive, skill.invoked, agent.spawned, context.compacted, turn.start/end). Invoked by name from the openspec-* skills whenever one of those events happens; not a user-facing entry point on its own. Use for "log this to the journal", "emit a journal event", "what fields does task.complete need", or "why did the journal helper reject my write".
 compatibility: "Python 3.9+ on PATH. No network access. Self-contained; discovers the OpenSpec workspace root by walking up for an openspec/changes/ directory."
 ---
 

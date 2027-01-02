@@ -1,14 +1,6 @@
 ---
 name: pablo-goal-discovery
-description: >
-  Use when a vague or under-specified ask must become a confirmed goal before
-  code work begins. Runs the mattpocock grilling interview: rounds of numbered
-  decisions with recommendations and scout fact lookups. After an empty
-  frontier and explicit user confirmation, writes goal.md and the first
-  decisions.md entry. Invocable as `/skill:pablo-goal-discovery`. [DO NOT]
-  trigger when a confirmed goal.md already exists for this work, or when the
-  task does not need goal discovery (the ask is already clear and scoped, or
-  is pure implementation/planning work).
+description: "Use when a vague or under-specified ask must become a confirmed goal before code work begins. Runs the mattpocock grilling interview: rounds of numbered decisions with recommendations and scout fact lookups. After an empty frontier and explicit user confirmation, writes goal.md and the first decisions.md entry. Invocable as `/skill:pablo-goal-discovery`. [DO NOT] trigger when a confirmed goal.md already exists for this work, or when the task does not need goal discovery (the ask is already clear and scoped, or is pure implementation/planning work)."
 ---
 
 # pablo-goal-discovery

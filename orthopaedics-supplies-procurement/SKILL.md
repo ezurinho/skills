@@ -1,8 +1,6 @@
 ---
 name: orthopaedics-supplies-procurement
-description: |
-  Specify, source and manage the supplies and materials used in an orthopaedic theatre and fracture clinic.
-  TRIGGERS - Use when a orthopaedic surgeon needs a supplies & procurement for patients with bone, joint and muscle injuries or conditions in an orthopaedic theatre and fracture clinic.
+description: Specify, source and manage the supplies and materials used in an orthopaedic theatre and fracture clinic. TRIGGERS - Use when a orthopaedic surgeon needs a supplies & procurement for patients with bone, joint and muscle injuries or conditions in an orthopaedic theatre and fracture clinic.
 category: Orthopaedics
 license: MIT
 version: 1.0

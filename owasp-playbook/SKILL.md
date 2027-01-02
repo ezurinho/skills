@@ -1,17 +1,6 @@
 ---
 name: owasp-playbook
-description: >
-  Revisao de seguranca por procedimento do OWASP Secure Agent Playbook. Uso
-  direto em uma frase, sem conhecer seguranca: "revise a seguranca das minhas
-  alteracoes", "tem senha exposta", "auditoria completa", "vou implementar X,
-  o que preciso cuidar". Tambem e chamada por outra skill com os plays
-  nomeados. Escolhe os plays pelos sinais presentes no escopo, infere o
-  escopo, roda os auditores que o projeto registrou na ponte, traduz cada
-  achado pela ponte do projeto e entrega resumo em linguagem simples antes da
-  tabela tecnica. Cobre codigo, API, dependencia, segredo, infraestrutura como
-  codigo, mobile, configuracao de agente de IA, servidor MCP, aplicacao LLM e
-  requisito ASVS para codigo novo. Agnostica de linguagem e de projeto. Nao
-  usar por roteamento automatico.
+description: "Revisao de seguranca por procedimento do OWASP Secure Agent Playbook. Uso direto em uma frase, sem conhecer seguranca: \"revise a seguranca das minhas alteracoes\", \"tem senha exposta\", \"auditoria completa\", \"vou implementar X, o que preciso cuidar\". Tambem e chamada por outra skill com os plays nomeados. Escolhe os plays pelos sinais presentes no escopo, infere o escopo, roda os auditores que o projeto registrou na ponte, traduz cada achado pela ponte do projeto e entrega resumo em linguagem simples antes da tabela tecnica. Cobre codigo, API, dependencia, segredo, infraestrutura como codigo, mobile, configuracao de agente de IA, servidor MCP, aplicacao LLM e requisito ASVS para codigo novo. Agnostica de linguagem e de projeto. Nao usar por roteamento automatico."
 disable-model-invocation: false
 license: CC-BY-4.0 no playbook e CC-BY-SA-4.0 nos dados OWASP. Ver upstream/LICENSE.md e upstream/THIRD_PARTY_NOTICES.md
 ---

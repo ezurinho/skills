@@ -1,8 +1,6 @@
 ---
 name: podcast-growth-strategy
-description: |
-  Design podcast growth strategies with promotion.
-  TRIGGERS - Use when user needs help with podcast-growth-strategy related tasks.
+description: Design podcast growth strategies with promotion. TRIGGERS - Use when user needs help with podcast-growth-strategy related tasks.
 category: Media
 version: 1.0
 ---

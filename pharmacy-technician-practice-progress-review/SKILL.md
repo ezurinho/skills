@@ -1,8 +1,6 @@
 ---
 name: pharmacy-technician-practice-progress-review
-description: |
-  Review progress for patients and customers collecting medicines and advice against their plan and adjust it with evidence.
-  TRIGGERS - Use when a pharmacy technician needs a progress review & adjustment for patients and customers collecting medicines and advice in a community pharmacy.
+description: Review progress for patients and customers collecting medicines and advice against their plan and adjust it with evidence. TRIGGERS - Use when a pharmacy technician needs a progress review & adjustment for patients and customers collecting medicines and advice in a community pharmacy.
 category: Pharmacy Practice
 license: MIT
 version: 1.0

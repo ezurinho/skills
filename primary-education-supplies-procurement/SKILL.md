@@ -1,8 +1,6 @@
 ---
 name: primary-education-supplies-procurement
-description: |
-  Specify, source and manage the supplies and materials used in a primary school classroom.
-  TRIGGERS - Use when a primary school teacher needs a supplies & procurement for primary-aged pupils and their parents in a primary school classroom.
+description: Specify, source and manage the supplies and materials used in a primary school classroom. TRIGGERS - Use when a primary school teacher needs a supplies & procurement for primary-aged pupils and their parents in a primary school classroom.
 category: Primary Education
 license: MIT
 version: 1.0

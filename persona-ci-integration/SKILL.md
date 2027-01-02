@@ -1,7 +1,6 @@
 ---
 name: persona-ci-integration
-description: >-
-  Build Persona CI around offline contract fixtures and bounded sandbox smoke tests without production identity data. Use when adding integration gates. Trigger with: "test Persona in CI", "Persona contract tests", "Persona GitHub Actions".
+description: "Build Persona CI around offline contract fixtures and bounded sandbox smoke tests without production identity data. Use when adding integration gates. Trigger with: \"test Persona in CI\", \"Persona contract tests\", \"Persona GitHub Actions\"."
 allowed-tools: Read, Grep, Write, Edit
 version: 2.0.0
 argument-hint: '[repository-and-test-command]'

@@ -1,8 +1,6 @@
 ---
 name: parent-self-care-plan
-description: |
-  Design parent self-care plans.
-  TRIGGERS - Use when user needs help with parent-self-care-plan related tasks.
+description: Design parent self-care plans. TRIGGERS - Use when user needs help with parent-self-care-plan related tasks.
 category: Parenting
 version: 1.0
 ---

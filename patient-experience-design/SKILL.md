@@ -1,8 +1,6 @@
 ---
 name: patient-experience-design
-description: |
-  Design patient experience improvement programs.
-  TRIGGERS - Use when user needs help with patient-experience-design related tasks.
+description: Design patient experience improvement programs. TRIGGERS - Use when user needs help with patient-experience-design related tasks.
 category: Healthcare
 version: 1.0
 ---

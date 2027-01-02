@@ -1,8 +1,6 @@
 ---
 name: oil-gas-operations-incident-report
-description: |
-  Respond to, record and learn from incidents involving energy companies and regulators in offshore platforms and onshore terminals.
-  TRIGGERS - Use when a petroleum operations engineer needs a incident reporting & response for energy companies and regulators in offshore platforms and onshore terminals.
+description: Respond to, record and learn from incidents involving energy companies and regulators in offshore platforms and onshore terminals. TRIGGERS - Use when a petroleum operations engineer needs a incident reporting & response for energy companies and regulators in offshore platforms and onshore terminals.
 category: Oil & Gas Operations
 license: MIT
 version: 1.0

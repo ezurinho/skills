@@ -1,8 +1,6 @@
 ---
 name: oncology-incident-report
-description: |
-  Respond to, record and learn from incidents involving patients diagnosed with cancer and their families in a cancer centre and oncology day unit.
-  TRIGGERS - Use when a oncologist needs a incident reporting & response for patients diagnosed with cancer and their families in a cancer centre and oncology day unit.
+description: Respond to, record and learn from incidents involving patients diagnosed with cancer and their families in a cancer centre and oncology day unit. TRIGGERS - Use when a oncologist needs a incident reporting & response for patients diagnosed with cancer and their families in a cancer centre and oncology day unit.
 category: Oncology
 license: MIT
 version: 1.0

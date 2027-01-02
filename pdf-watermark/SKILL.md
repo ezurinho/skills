@@ -4,7 +4,7 @@
 # ═══════════════════════════════════════════════════════════════════════════════
 
 # Basic Information
-name: PDF Watermark
+name: pdf-watermark
 description: "Add watermarks, page numbers, headers, and footers to PDFs"
 version: "1.0"
 author: claude-office-skills

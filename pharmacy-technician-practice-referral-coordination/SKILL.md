@@ -1,8 +1,6 @@
 ---
 name: pharmacy-technician-practice-referral-coordination
-description: |
-  Refer patients and customers collecting medicines and advice onward and coordinate with other professionals and services.
-  TRIGGERS - Use when a pharmacy technician needs a referral & coordination for patients and customers collecting medicines and advice in a community pharmacy.
+description: Refer patients and customers collecting medicines and advice onward and coordinate with other professionals and services. TRIGGERS - Use when a pharmacy technician needs a referral & coordination for patients and customers collecting medicines and advice in a community pharmacy.
 category: Pharmacy Practice
 license: MIT
 version: 1.0

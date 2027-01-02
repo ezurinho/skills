@@ -1,7 +1,6 @@
 ---
 name: organizational-change
-description: >-
-  Drive organizational change for SRE adoption: stakeholders, incremental change, and resistance handling from the SRE Workbook. Use for transformations and reliability programs.
+description: "Drive organizational change for SRE adoption: stakeholders, incremental change, and resistance handling from the SRE Workbook. Use for transformations and reliability programs."
 ---
 
 # Organizational Change

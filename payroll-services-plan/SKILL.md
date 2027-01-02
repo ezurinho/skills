@@ -1,8 +1,6 @@
 ---
 name: payroll-services-plan
-description: |
-  Plan payroll services offerings.
-  TRIGGERS - Use when user needs help with payroll-services-plan related tasks.
+description: Plan payroll services offerings. TRIGGERS - Use when user needs help with payroll-services-plan related tasks.
 category: Accounting
 version: 1.0
 ---

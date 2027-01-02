@@ -1,11 +1,6 @@
 ---
 name: pangolinfo-amazon-scraper
-description: >
-  Scrape Amazon product data using Pangolin APIs. Use this skill when the user
-  wants to: look up Amazon products by ASIN, search Amazon by keyword, check
-  bestsellers/new releases, get product reviews or pricing, compare products
-  across Amazon regions, browse categories, or research sellers.
-  Requires PANGOLIN_EMAIL + PANGOLIN_PASSWORD env vars (or PANGOLIN_API_KEY).
+description: "Scrape Amazon product data using Pangolin APIs. Use this skill when the user wants to: look up Amazon products by ASIN, search Amazon by keyword, check bestsellers/new releases, get product reviews or pricing, compare products across Amazon regions, browse categories, or research sellers. Requires PANGOLIN_EMAIL + PANGOLIN_PASSWORD env vars (or PANGOLIN_API_KEY)."
 ---
 
 # Pangolinfo Amazon Scraper

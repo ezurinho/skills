@@ -1,8 +1,6 @@
 ---
 name: product-market-fit-test
-description: |
-  Design product-market fit tests with validation.
-  TRIGGERS - Use when user needs help with product-market-fit-test related tasks.
+description: Design product-market fit tests with validation. TRIGGERS - Use when user needs help with product-market-fit-test related tasks.
 category: Sales & Marketing
 version: 1.0
 ---

@@ -1,8 +1,6 @@
 ---
 name: port-operations-client-explanation
-description: |
-  Explain complex port operations manager matters to shipping lines, hauliers and cargo owners in plain, honest language.
-  TRIGGERS - Use when a port operations manager needs a client explanation & communication guide for shipping lines, hauliers and cargo owners in ports and container terminals.
+description: Explain complex port operations manager matters to shipping lines, hauliers and cargo owners in plain, honest language. TRIGGERS - Use when a port operations manager needs a client explanation & communication guide for shipping lines, hauliers and cargo owners in ports and container terminals.
 category: Port Operations
 license: MIT
 version: 1.0

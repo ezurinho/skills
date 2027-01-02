@@ -1,8 +1,6 @@
 ---
 name: personal-training-business
-description: |
-  Plan personal training businesses.
-  TRIGGERS - Use when user needs help with personal-training-business related tasks.
+description: Plan personal training businesses. TRIGGERS - Use when user needs help with personal-training-business related tasks.
 category: Sports & Fitness
 version: 1.0
 ---

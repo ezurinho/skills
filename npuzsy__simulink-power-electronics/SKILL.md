@@ -1,5 +1,5 @@
 ---
-name: simulink-power-electronics
+name: npuzsy__simulink-power-electronics
 description: Use when working on Simulink or Simscape Electrical power-electronics models, including inverter, DC-DC converter, rectifier, motor-drive, battery/BMS, renewable-grid, HVDC/FACTS, converter layout, gate-routing, solver, waveform, control-algorithm, or simulation validation tasks.
 ---
 

@@ -3,7 +3,12 @@ name: product-delivery
 description: Ship, measure, and learn effectively. Use when planning staged rollouts, setting up metrics hierarchies, running bet retrospectives, or executing GTM launches. Part of the Modern Product Operating Model collection.
 author: YannickMaurice
 version: 1.0.0
-tags: product-management, delivery, metrics, gtm, launch
+tags:
+- product-management
+- delivery
+- metrics
+- gtm
+- launch
 ---
 
 # Product Delivery System

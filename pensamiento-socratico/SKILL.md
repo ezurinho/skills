@@ -1,9 +1,6 @@
 ---
 name: pensamiento-socratico
-description: >
-  Explora ideas y problemas creativos usando el método socrático de preguntas guiadas.
-  Incluye flujo Lich para reglas/arquitectura: contexto, Diferir (no complacencia), lectura, contraste, cierre.
-  Trigger: Cuando quieras profundizar en una decisión, analizar un proyecto, validar ideas, definir/refinar reglas o arquitectura.
+description: "Explora ideas y problemas creativos usando el método socrático de preguntas guiadas. Incluye flujo Lich para reglas/arquitectura: contexto, Diferir (no complacencia), lectura, contraste, cierre. Trigger: Cuando quieras profundizar en una decisión, analizar un proyecto, validar ideas, definir/refinar reglas o arquitectura."
 license: Apache-2.0
 metadata:
   author: gentleman-programming

@@ -1,5 +1,5 @@
 ---
-name: HR-011-org-chart-builder
+name: org-chart-builder
 description: "Generated Generative skill for Human Resources. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

@@ -1,8 +1,6 @@
 ---
 name: nine-box-assessment
-description: |
-  Implement nine-box assessments for talent management.
-  TRIGGERS - Use when user needs help with nine-box-assessment related tasks.
+description: Implement nine-box assessments for talent management. TRIGGERS - Use when user needs help with nine-box-assessment related tasks.
 category: HR & People
 version: 1.0
 ---

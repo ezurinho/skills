@@ -1,8 +1,6 @@
 ---
 name: photography-shot-list
-description: |
-  Create real estate photography shot lists.
-  TRIGGERS - Use when user needs help with photography-shot-list related tasks.
+description: Create real estate photography shot lists. TRIGGERS - Use when user needs help with photography-shot-list related tasks.
 category: Real Estate
 version: 1.0
 ---

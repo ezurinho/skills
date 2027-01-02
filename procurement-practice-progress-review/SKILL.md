@@ -1,8 +1,6 @@
 ---
 name: procurement-practice-progress-review
-description: |
-  Review progress for businesses and public bodies buying goods and services against their plan and adjust it with evidence.
-  TRIGGERS - Use when a procurement officer needs a progress review & adjustment for businesses and public bodies buying goods and services in procurement departments.
+description: Review progress for businesses and public bodies buying goods and services against their plan and adjust it with evidence. TRIGGERS - Use when a procurement officer needs a progress review & adjustment for businesses and public bodies buying goods and services in procurement departments.
 category: Procurement Practice
 license: MIT
 version: 1.0

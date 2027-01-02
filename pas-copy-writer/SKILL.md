@@ -1,8 +1,6 @@
 ---
 name: pas-copy-writer
-description: |
-  Write copy using the PAS framework: Problem, Agitate, Solution.
-  TRIGGERS - Use when user needs help with pas-copy-writer related tasks.
+description: "Write copy using the PAS framework: Problem, Agitate, Solution. TRIGGERS - Use when user needs help with pas-copy-writer related tasks."
 category: Content Creation
 version: 1.0
 ---

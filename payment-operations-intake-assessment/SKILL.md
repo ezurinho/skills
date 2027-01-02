@@ -1,8 +1,6 @@
 ---
 name: payment-operations-intake-assessment
-description: |
-  Run a structured intake and initial assessment for banks, fintechs and their customers in payment operations centres.
-  TRIGGERS - Use when a payments operations specialist needs a intake & initial assessment for banks, fintechs and their customers in payment operations centres.
+description: Run a structured intake and initial assessment for banks, fintechs and their customers in payment operations centres. TRIGGERS - Use when a payments operations specialist needs a intake & initial assessment for banks, fintechs and their customers in payment operations centres.
 category: Payment Operations
 license: MIT
 version: 1.0

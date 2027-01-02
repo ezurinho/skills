@@ -1,8 +1,6 @@
 ---
 name: operating-agreement-llc
-description: |
-  Create LLC operating agreement templates.
-  TRIGGERS - Use when user needs help with operating-agreement-llc related tasks.
+description: Create LLC operating agreement templates. TRIGGERS - Use when user needs help with operating-agreement-llc related tasks.
 category: Legal
 version: 1.0
 ---

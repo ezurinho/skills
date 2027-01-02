@@ -1,8 +1,6 @@
 ---
 name: physiotherapy-scheduling-workload
-description: |
-  Plan schedules, caseloads and turnaround times for a physiotherapist in a physiotherapy department, gym and patients' homes.
-  TRIGGERS - Use when a physiotherapist needs a scheduling & workload management for patients recovering movement, strength and function in a physiotherapy department, gym and patients' homes.
+description: Plan schedules, caseloads and turnaround times for a physiotherapist in a physiotherapy department, gym and patients' homes. TRIGGERS - Use when a physiotherapist needs a scheduling & workload management for patients recovering movement, strength and function in a physiotherapy department, gym and patients' homes.
 category: Physiotherapy
 license: MIT
 version: 1.0

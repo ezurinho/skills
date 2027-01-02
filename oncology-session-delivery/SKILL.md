@@ -1,8 +1,6 @@
 ---
 name: oncology-session-delivery
-description: |
-  Prepare for and deliver a professional session or appointment for patients diagnosed with cancer and their families in a cancer centre and oncology day unit.
-  TRIGGERS - Use when a oncologist needs a session delivery guide for patients diagnosed with cancer and their families in a cancer centre and oncology day unit.
+description: Prepare for and deliver a professional session or appointment for patients diagnosed with cancer and their families in a cancer centre and oncology day unit. TRIGGERS - Use when a oncologist needs a session delivery guide for patients diagnosed with cancer and their families in a cancer centre and oncology day unit.
 category: Oncology
 license: MIT
 version: 1.0

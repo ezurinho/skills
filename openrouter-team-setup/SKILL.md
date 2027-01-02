@@ -1,10 +1,7 @@
 ---
 name: openrouter-team-setup
-description: 'Configure OpenRouter for multi-user teams with per-user keys, budget
-  controls, and usage attribution. Triggers: ''openrouter team'', ''openrouter multi-user'',
-  ''openrouter organization'', ''team api keys openrouter''.
+description: "'Configure OpenRouter for multi-user teams with per-user keys, budget controls, and usage attribution. Triggers: ''openrouter team'', ''openrouter multi-user'', ''openrouter organization'', ''team api keys openrouter''. '"
 
-  '
 allowed-tools: Read, Write, Edit, Grep, Bash(python3:*), Bash(curl:*), Bash(jq:*)
 version: 1.20.0
 license: MIT

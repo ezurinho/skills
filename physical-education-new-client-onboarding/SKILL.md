@@ -1,8 +1,6 @@
 ---
 name: physical-education-new-client-onboarding
-description: |
-  Onboard school pupils and sports teams smoothly into a PE teacher's service in school sports facilities and playing fields.
-  TRIGGERS - Use when a PE teacher needs a new client onboarding pack for school pupils and sports teams in school sports facilities and playing fields.
+description: Onboard school pupils and sports teams smoothly into a PE teacher's service in school sports facilities and playing fields. TRIGGERS - Use when a PE teacher needs a new client onboarding pack for school pupils and sports teams in school sports facilities and playing fields.
 category: Physical Education
 license: MIT
 version: 1.0

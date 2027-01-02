@@ -1,11 +1,7 @@
 ---
 name: pinterest-ads
 displayName: "AdKit for Pinterest Ads: Campaigns, Ad Groups, Ads and Reporting"
-description: >
-  Read and change Pinterest ads from an AI agent through the AdKit MCP connector: campaigns,
-  ad groups, ads, and reporting through the official Pinterest API v5. Every change is saved
-  as a draft that the user approves before it goes live. Use when the user wants to run,
-  change, or check Pinterest ads. Not for Pinterest ad strategy or creative advice.
+description: "Read and change Pinterest ads from an AI agent through the AdKit MCP connector: campaigns, ad groups, ads, and reporting through the official Pinterest API v5. Every change is saved as a draft that the user approves before it goes live. Use when the user wants to run, change, or check Pinterest ads. Not for Pinterest ad strategy or creative advice."
 version: 0.1.0
 metadata:
   openclaw:

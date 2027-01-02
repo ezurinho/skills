@@ -1,14 +1,6 @@
 ---
 name: plz-quiz
-description: |
-  Create and run quizzes grounded in documents, notes, pasted text, or other supplied
-  study material. Use for learning through questions, checking understanding after
-  studying, and revisiting mistakes with explanations tied to the source. Supports
-  guided practice and a check mode that withholds feedback until submission.
-  Not for a summary alone or administering a certified examination.
-  Triggers: "quiz me on this document", "check my understanding of these notes",
-  "이 문서로 퀴즈 만들어줘", "공부한 내용 확인해줘", "틀린 개념 다시 문제 내줘",
-  "この資料でクイズを出して", "用这份资料出题考考我".
+description: "Create and run quizzes grounded in documents, notes, pasted text, or other supplied study material. Use for learning through questions, checking understanding after studying, and revisiting mistakes with explanations tied to the source. Supports guided practice and a check mode that withholds feedback until submission. Not for a summary alone or administering a certified examination. Triggers: \"quiz me on this document\", \"check my understanding of these notes\", \"이 문서로 퀴즈 만들어줘\", \"공부한 내용 확인해줘\", \"틀린 개념 다시 문제 내줘\", \"この資料でクイズを出して\", \"用这份资料出题考考我\"."
 ---
 
 # Learn and check understanding through quizzes

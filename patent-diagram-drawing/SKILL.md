@@ -1,13 +1,6 @@
 ---
 name: patent-diagram-drawing
-description: >
-  This skill should be used when the user asks to "生成专利附图PNG", "画专利插图",
-  "generate patent diagram images", "专利附图绘制", "draw patent figures",
-  "patent illustration", "专利示意图", "附图生成",
-  or when the /patent-writer:write-patent command reaches its diagram generation step.
-  Generates CNIPA-compliant black-and-white engineering-style patent diagrams (PNG),
-  including method flowcharts, apparatus block diagrams, system architecture diagrams,
-  and hardware cross-section diagrams.
+description: This skill should be used when the user asks to "生成专利附图PNG", "画专利插图", "generate patent diagram images", "专利附图绘制", "draw patent figures", "patent illustration", "专利示意图", "附图生成", or when the /patent-writer:write-patent command reaches its diagram generation step. Generates CNIPA-compliant black-and-white engineering-style patent diagrams (PNG), including method flowcharts, apparatus block diagrams, system architecture diagrams, and hardware cross-section diagrams.
 version: 1.0.0
 ---
 

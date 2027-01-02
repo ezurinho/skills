@@ -1,9 +1,6 @@
 ---
 name: prism-stack
-description: |
-  Use when asked for framework-specific best practices, implementation guidelines
-  for React/Vue/Svelte/Next.js, or stack-specific patterns. Examples: "React best
-  practices", "Vue component patterns", "Next.js performance"
+description: "Use when asked for framework-specific best practices, implementation guidelines for React/Vue/Svelte/Next.js, or stack-specific patterns. Examples: \"React best practices\", \"Vue component patterns\", \"Next.js performance\""
 allowed-tools: Read, Bash, Glob, Grep
 version: 0.6.6
 author: tonone-ai <hello@tonone.ai>

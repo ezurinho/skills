@@ -1,8 +1,6 @@
 ---
 name: port-management-plan
-description: |
-  Plan port management.
-  TRIGGERS - Use when user needs help with port-management-plan related tasks.
+description: Plan port management. TRIGGERS - Use when user needs help with port-management-plan related tasks.
 category: Marine
 version: 1.0
 ---

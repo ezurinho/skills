@@ -1,8 +1,6 @@
 ---
 name: orthopaedics-ethics-standards
-description: |
-  Apply the ethical codes and professional standards that govern a orthopaedic surgeon.
-  TRIGGERS - Use when a orthopaedic surgeon needs a ethics & professional standards for patients with bone, joint and muscle injuries or conditions in an orthopaedic theatre and fracture clinic.
+description: Apply the ethical codes and professional standards that govern a orthopaedic surgeon. TRIGGERS - Use when a orthopaedic surgeon needs a ethics & professional standards for patients with bone, joint and muscle injuries or conditions in an orthopaedic theatre and fracture clinic.
 category: Orthopaedics
 license: MIT
 version: 1.0

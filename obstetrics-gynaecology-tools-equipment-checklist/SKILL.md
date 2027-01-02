@@ -1,8 +1,6 @@
 ---
 name: obstetrics-gynaecology-tools-equipment-checklist
-description: |
-  Select, check and maintain the tools and equipment a obstetrician-gynaecologist relies on.
-  TRIGGERS - Use when a obstetrician-gynaecologist needs a tools & equipment checklist for pregnant women and patients with reproductive health conditions in a maternity unit and gynaecology clinic.
+description: Select, check and maintain the tools and equipment a obstetrician-gynaecologist relies on. TRIGGERS - Use when a obstetrician-gynaecologist needs a tools & equipment checklist for pregnant women and patients with reproductive health conditions in a maternity unit and gynaecology clinic.
 category: Obstetrics & Gynaecology
 license: MIT
 version: 1.0

@@ -1,5 +1,5 @@
 ---
-name: "react"
+name: nodejs__react
 description: "React patterns: hooks, context, performance optimisation, component composition, state management, common anti-patterns"
 ---
 

@@ -1,12 +1,6 @@
 ---
 name: pm-coach
-description: |
-  Coaches product managers on skill development, career growth, and PM craft.
-  Use when: discussing PM career development, improving product sense, giving/receiving
-  feedback, understanding PM competencies, developing high agency, or improving
-  product review skills. Includes: PM Competencies, Product Sense, Three Levels
-  of Work, High Agency, Design Feedback, Product Reviews frameworks.
-  Sources: Ravi Mehta, Julie Zhuo, Shreyas Doshi, Ami Vora.
+description: "Coaches product managers on skill development, career growth, and PM craft. Use when: discussing PM career development, improving product sense, giving/receiving feedback, understanding PM competencies, developing high agency, or improving product review skills. Includes: PM Competencies, Product Sense, Three Levels of Work, High Agency, Design Feedback, Product Reviews frameworks. Sources: Ravi Mehta, Julie Zhuo, Shreyas Doshi, Ami Vora."
 ---
 
 # PM Coach Skill

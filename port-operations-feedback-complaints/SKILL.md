@@ -1,8 +1,6 @@
 ---
 name: port-operations-feedback-complaints
-description: |
-  Collect feedback from shipping lines, hauliers and cargo owners and handle complaints fairly and visibly.
-  TRIGGERS - Use when a port operations manager needs a feedback & complaints handling for shipping lines, hauliers and cargo owners in ports and container terminals.
+description: Collect feedback from shipping lines, hauliers and cargo owners and handle complaints fairly and visibly. TRIGGERS - Use when a port operations manager needs a feedback & complaints handling for shipping lines, hauliers and cargo owners in ports and container terminals.
 category: Port Operations
 license: MIT
 version: 1.0

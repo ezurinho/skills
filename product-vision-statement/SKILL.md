@@ -1,8 +1,6 @@
 ---
 name: product-vision-statement
-description: |
-  Write product vision statements.
-  TRIGGERS - Use when user needs help with product-vision-statement related tasks.
+description: Write product vision statements. TRIGGERS - Use when user needs help with product-vision-statement related tasks.
 category: Product Management
 version: 1.0
 ---

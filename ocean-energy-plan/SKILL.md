@@ -1,8 +1,6 @@
 ---
 name: ocean-energy-plan
-description: |
-  Plan ocean energy projects.
-  TRIGGERS - Use when user needs help with ocean-energy-plan related tasks.
+description: Plan ocean energy projects. TRIGGERS - Use when user needs help with ocean-energy-plan related tasks.
 category: Marine
 version: 1.0
 ---

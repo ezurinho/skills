@@ -1,7 +1,6 @@
 ---
 name: onenote-security-basics
-description: >-
-  Establish a security baseline for delegated identity, consent, token caches, notebook content, logs, writes, and tenant isolation. Use when designing or hardening a OneNote integration. Trigger with "secure OneNote integration", "audit OneNote permissions", or "review OneNote token handling".
+description: Establish a security baseline for delegated identity, consent, token caches, notebook content, logs, writes, and tenant isolation. Use when designing or hardening a OneNote integration. Trigger with "secure OneNote integration", "audit OneNote permissions", or "review OneNote token handling".
 allowed-tools: Read,Glob,Grep,Write,Edit
 argument-hint: "<application> <tenant> <data-classification>"
 version: 1.7.0

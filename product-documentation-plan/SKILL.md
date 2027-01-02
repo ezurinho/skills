@@ -1,8 +1,6 @@
 ---
 name: product-documentation-plan
-description: |
-  Plan product documentation.
-  TRIGGERS - Use when user needs help with product-documentation-plan related tasks.
+description: Plan product documentation. TRIGGERS - Use when user needs help with product-documentation-plan related tasks.
 category: Product Management
 version: 1.0
 ---

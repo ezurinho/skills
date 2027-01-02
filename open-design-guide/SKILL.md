@@ -1,9 +1,6 @@
 ---
 name: open-design-guide
-description: >-
-  Local Open Design library: real tokens for 151 design systems, 71 design skills, 114 render
-  templates. Use only on an explicit ask: "open design", "od", "DESIGN.md", "brand contract", or
-  naming a bundled system.
+description: "Local Open Design library: real tokens for 151 design systems, 71 design skills, 114 render templates. Use only on an explicit ask: \"open design\", \"od\", \"DESIGN.md\", \"brand contract\", or naming a bundled system."
 ---
 
 # Open Design guide

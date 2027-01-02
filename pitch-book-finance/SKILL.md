@@ -1,8 +1,6 @@
 ---
 name: pitch-book-finance
-description: |
-  Create investment banking pitch books.
-  TRIGGERS - Use when user needs help with pitch-book-finance related tasks.
+description: Create investment banking pitch books. TRIGGERS - Use when user needs help with pitch-book-finance related tasks.
 category: Finance
 version: 1.0
 ---

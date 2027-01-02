@@ -1,8 +1,6 @@
 ---
 name: payroll-services-records-documentation
-description: |
-  Create and maintain accurate, auditable records for work with employers and their staff.
-  TRIGGERS - Use when a payroll specialist needs a records & documentation for employers and their staff in a payroll bureau or finance department.
+description: Create and maintain accurate, auditable records for work with employers and their staff. TRIGGERS - Use when a payroll specialist needs a records & documentation for employers and their staff in a payroll bureau or finance department.
 category: Payroll Services
 license: MIT
 version: 1.0

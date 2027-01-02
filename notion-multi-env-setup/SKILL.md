@@ -1,7 +1,6 @@
 ---
 name: notion-multi-env-setup
-description: >-
-  Define isolated development, staging, and production Notion connections, secrets, content roots, and promotion rules. Use when an integration spans multiple environments. Trigger with "separate Notion environments", "configure Notion staging", or "audit Notion env isolation".
+description: Define isolated development, staging, and production Notion connections, secrets, content roots, and promotion rules. Use when an integration spans multiple environments. Trigger with "separate Notion environments", "configure Notion staging", or "audit Notion env isolation".
 allowed-tools: Read,Glob,Grep,Write,Edit
 argument-hint: "<environments> <connection-model> <promotion-policy>"
 version: 1.41.0

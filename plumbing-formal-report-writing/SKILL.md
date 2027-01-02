@@ -1,8 +1,6 @@
 ---
 name: plumbing-formal-report-writing
-description: |
-  Write formal reports as a plumber that stand up to scrutiny from any reader.
-  TRIGGERS - Use when a plumber needs a formal report writing for homeowners, landlords and commercial clients in homes, building sites and commercial premises.
+description: Write formal reports as a plumber that stand up to scrutiny from any reader. TRIGGERS - Use when a plumber needs a formal report writing for homeowners, landlords and commercial clients in homes, building sites and commercial premises.
 category: Plumbing
 license: MIT
 version: 1.0

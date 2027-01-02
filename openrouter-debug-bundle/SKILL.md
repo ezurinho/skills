@@ -1,11 +1,7 @@
 ---
 name: openrouter-debug-bundle
-description: 'Create debug bundles for troubleshooting OpenRouter API issues. Use
-  when diagnosing failures, unexpected responses, or latency problems. Triggers: ''openrouter
-  debug'', ''openrouter troubleshoot'', ''debug openrouter request'', ''openrouter
-  issue''.
+description: "'Create debug bundles for troubleshooting OpenRouter API issues. Use when diagnosing failures, unexpected responses, or latency problems. Triggers: ''openrouter debug'', ''openrouter troubleshoot'', ''debug openrouter request'', ''openrouter issue''. '"
 
-  '
 allowed-tools: Read, Write, Edit, Grep, Bash(curl:*), Bash(jq:*), Bash(python3:*), Bash(node:*)
 version: 1.20.0
 license: MIT

@@ -1,8 +1,6 @@
 ---
 name: physical-education-mentoring-training
-description: |
-  Train and mentor junior colleagues toward competent, safe PE teacher practice.
-  TRIGGERS - Use when a PE teacher needs a mentoring & training junior staff for school pupils and sports teams in school sports facilities and playing fields.
+description: Train and mentor junior colleagues toward competent, safe PE teacher practice. TRIGGERS - Use when a PE teacher needs a mentoring & training junior staff for school pupils and sports teams in school sports facilities and playing fields.
 category: Physical Education
 license: MIT
 version: 1.0

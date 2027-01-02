@@ -1,13 +1,6 @@
 ---
 name: openlibrary
-description: >-
-  Query the Open Library catalog from the terminal: search books and authors,
-  look up works, editions, and ISBNs, enumerate every edition of a work, read
-  community ratings, and resolve cover-image URLs. Fully keyless public API.
-  Includes the OL…M/W/A key-graph reference, ISBN 302-redirect resolution,
-  search query syntax, covers-host rules, and worked pipelines. Do not use for
-  library-IT administration (Koha/MARC/ILS migration), commercial book-data
-  feeds, or managing your reading account on Open Library itself.
+description: "Query the Open Library catalog from the terminal: search books and authors, look up works, editions, and ISBNs, enumerate every edition of a work, read community ratings, and resolve cover-image URLs. Fully keyless public API. Includes the OL…M/W/A key-graph reference, ISBN 302-redirect resolution, search query syntax, covers-host rules, and worked pipelines. Do not use for library-IT administration (Koha/MARC/ILS migration), commercial book-data feeds, or managing your reading account on Open Library itself."
 license: MIT
 compatibility: Python 3.8+ and the `requests` library. No API key or registration
   required — reads are fully public. Optional OL_EMAIL env var adds a contact to

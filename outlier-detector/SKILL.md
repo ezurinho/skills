@@ -1,5 +1,5 @@
 ---
-name: DAT-003-outlier-detector
+name: outlier-detector
 description: "Generated Agentic skill for Data Science. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

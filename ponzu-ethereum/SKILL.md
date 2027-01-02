@@ -1,5 +1,5 @@
 ---
-name: ponzu-launchpad
+name: ponzu-ethereum
 description: Deploy and interact with Ponzu token launchpad — presales, DEX swaps, and LP farming on Ethereum
 version: 1.0.1
 metadata:

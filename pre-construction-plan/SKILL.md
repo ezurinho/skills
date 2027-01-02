@@ -1,8 +1,6 @@
 ---
 name: pre-construction-plan
-description: |
-  Design pre-construction plans.
-  TRIGGERS - Use when user needs help with pre-construction-plan related tasks.
+description: Design pre-construction plans. TRIGGERS - Use when user needs help with pre-construction-plan related tasks.
 category: Construction
 version: 1.0
 ---

@@ -1,5 +1,5 @@
 ---
-name: private-equity-investment-dd
+name: noahnan-max__private-equity-investment-dd-skill
 description: "把 BP/CIM、访谈纪要、数据室和财务法律材料转成证据驱动的私募股权尽调与 IC 决策包。Use for PE/VC, growth equity, buyout, M&A, strategic investment, Pre-IPO, or non-listed-company diligence, including evidence matrices, red flags, QoE, valuation/return cases, terms, management interviews, data requests, IC memos, and post-investment value creation."
 ---
 

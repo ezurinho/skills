@@ -1,8 +1,6 @@
 ---
 name: physiotherapy-emergency-procedure
-description: |
-  Respond to emergencies in a physiotherapy department, gym and patients' homes calmly, in role and in the right order.
-  TRIGGERS - Use when a physiotherapist needs a emergency response procedure for patients recovering movement, strength and function in a physiotherapy department, gym and patients' homes.
+description: Respond to emergencies in a physiotherapy department, gym and patients' homes calmly, in role and in the right order. TRIGGERS - Use when a physiotherapist needs a emergency response procedure for patients recovering movement, strength and function in a physiotherapy department, gym and patients' homes.
 category: Physiotherapy
 license: MIT
 version: 1.0

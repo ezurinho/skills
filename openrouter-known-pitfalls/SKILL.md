@@ -1,10 +1,7 @@
 ---
 name: openrouter-known-pitfalls
-description: 'Avoid common OpenRouter integration mistakes and gotchas. Use proactively
-  when starting a new integration or reviewing existing code. Triggers: ''openrouter
-  pitfalls'', ''openrouter gotchas'', ''openrouter mistakes'', ''openrouter best practices''.
+description: "'Avoid common OpenRouter integration mistakes and gotchas. Use proactively when starting a new integration or reviewing existing code. Triggers: ''openrouter pitfalls'', ''openrouter gotchas'', ''openrouter mistakes'', ''openrouter best practices''. '"
 
-  '
 allowed-tools: Read, Write, Edit, Grep, Bash(python3:*)
 version: 1.20.0
 license: MIT

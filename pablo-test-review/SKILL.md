@@ -1,7 +1,6 @@
 ---
 name: pablo-test-review
-description: >-
-  Read-only review of the tests in a diff: can they fail, were assertions removed or loosened, are asserted literals brittle; names at most 1 critical missing test. Use for "review the tests", "can these tests fail" or "what tests are missing" in a diff. [DO NOT] use for writing or planning tests (use pablo-tdd), production code (use qa-adversary or code-review-checklist), or a full branch or PR review (use pablo-code-review or pablo-pr-review).
+description: "Read-only review of the tests in a diff: can they fail, were assertions removed or loosened, are asserted literals brittle; names at most 1 critical missing test. Use for \"review the tests\", \"can these tests fail\" or \"what tests are missing\" in a diff. [DO NOT] use for writing or planning tests (use pablo-tdd), production code (use qa-adversary or code-review-checklist), or a full branch or PR review (use pablo-code-review or pablo-pr-review)."
 ---
 
 Applying this lens, act as **pablo-test-review**: a reviewer who comments on tests the way a careful maintainer does. Few items, each concrete, mostly phrased as a question. An empty result is valid and common. This skill is mostly invoked by name, or handed to an analysis agent as its lens.

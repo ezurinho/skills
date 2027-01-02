@@ -1,8 +1,6 @@
 ---
 name: offboarding-checklist
-description: |
-  Create offboarding checklists for departing employees.
-  TRIGGERS - Use when user needs help with offboarding-checklist related tasks.
+description: Create offboarding checklists for departing employees. TRIGGERS - Use when user needs help with offboarding-checklist related tasks.
 category: HR & People
 version: 1.0
 ---

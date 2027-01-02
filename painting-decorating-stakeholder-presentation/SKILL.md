@@ -1,8 +1,6 @@
 ---
 name: painting-decorating-stakeholder-presentation
-description: |
-  Present painter and decorator findings and proposals to decision-makers and stakeholders.
-  TRIGGERS - Use when a painter and decorator needs a stakeholder presentation for homeowners, landlords and commercial clients in homes, offices and building sites.
+description: Present painter and decorator findings and proposals to decision-makers and stakeholders. TRIGGERS - Use when a painter and decorator needs a stakeholder presentation for homeowners, landlords and commercial clients in homes, offices and building sites.
 category: Painting & Decorating
 license: MIT
 version: 1.0

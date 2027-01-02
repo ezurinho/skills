@@ -1,11 +1,6 @@
 ---
 name: ponyflash
-description: >-
-  Generate images, videos, speech audio, and music using the PonyFlash Python SDK.
-  Also handle local media editing with FFmpeg, including clip, concat, transcode,
-  extract audio, frame capture, subtitle capability checks, and ASS subtitle prep.
-  Use when the user asks to create, generate, produce, edit, trim, merge, concatenate,
-  transcode, subtitle, or render AI-generated media content.
+description: Generate images, videos, speech audio, and music using the PonyFlash Python SDK. Also handle local media editing with FFmpeg, including clip, concat, transcode, extract audio, frame capture, subtitle capability checks, and ASS subtitle prep. Use when the user asks to create, generate, produce, edit, trim, merge, concatenate, transcode, subtitle, or render AI-generated media content.
 license: MIT
 metadata:
   author: ponyflash

@@ -1,8 +1,6 @@
 ---
 name: paramedic-services-incident-report
-description: |
-  Respond to, record and learn from incidents involving patients with emergency and urgent care needs in the community in ambulances and community settings.
-  TRIGGERS - Use when a paramedic needs a incident reporting & response for patients with emergency and urgent care needs in the community in ambulances and community settings.
+description: Respond to, record and learn from incidents involving patients with emergency and urgent care needs in the community in ambulances and community settings. TRIGGERS - Use when a paramedic needs a incident reporting & response for patients with emergency and urgent care needs in the community in ambulances and community settings.
 category: Paramedic Services
 license: MIT
 version: 1.0

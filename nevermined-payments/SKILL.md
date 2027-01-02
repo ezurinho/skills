@@ -1,10 +1,6 @@
 ---
 name: nevermined-payments
-description: >
-  Integrates Nevermined payment infrastructure into AI agents, MCP servers,
-  Google A2A agents, and REST APIs. Handles x402 protocol, credit billing,
-  payment plans, and SDK integration for TypeScript (@nevermined-io/payments)
-  and Python (payments-py).
+description: Integrates Nevermined payment infrastructure into AI agents, MCP servers, Google A2A agents, and REST APIs. Handles x402 protocol, credit billing, payment plans, and SDK integration for TypeScript (@nevermined-io/payments) and Python (payments-py).
 ---
 
 # Nevermined Payments Integration

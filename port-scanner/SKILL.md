@@ -1,5 +1,5 @@
 ---
-name: 端口扫描器
+name: port-scanner
 description: "当扫描网络端口、检测服务状态、进行安全审计、网络发现或漏洞评估时，提供全面的端口扫描和网络安全检测解决方案。"
 license: MIT
 ---

@@ -1,8 +1,6 @@
 ---
 name: personal-injury-law-supplies-procurement
-description: |
-  Specify, source and manage the supplies and materials used in a law firm.
-  TRIGGERS - Use when a personal injury solicitor needs a supplies & procurement for clients injured in accidents or through negligence in a law firm.
+description: Specify, source and manage the supplies and materials used in a law firm. TRIGGERS - Use when a personal injury solicitor needs a supplies & procurement for clients injured in accidents or through negligence in a law firm.
 category: Personal Injury Law
 license: MIT
 version: 1.0

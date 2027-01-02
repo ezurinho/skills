@@ -1,11 +1,6 @@
 ---
 name: pitch-narrative
-description: >
-  Use when the user says "write my pitch", "help me tell my startup story",
-  "craft my investor narrative", "why now slide", "what's our secret", "how do I
-  explain what we do", "make my pitch compelling", "pitch deck story", "elevator
-  pitch", "why will we win", "contrarian insight", or wants to build a persuasive,
-  coherent narrative around their startup for investors, press, or recruiting.
+description: Use when the user says "write my pitch", "help me tell my startup story", "craft my investor narrative", "why now slide", "what's our secret", "how do I explain what we do", "make my pitch compelling", "pitch deck story", "elevator pitch", "why will we win", "contrarian insight", or wants to build a persuasive, coherent narrative around their startup for investors, press, or recruiting.
 ---
 
 ## Overview

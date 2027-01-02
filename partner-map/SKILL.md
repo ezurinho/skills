@@ -1,17 +1,6 @@
 ---
 name: partner-map
-description: >
-  Partner Map «مين عنده عميلي بالفعل؟» — finds who already reaches your customer and turns
-  them into a distribution channel. From your product, ICP, market and resources it returns
-  three partner types, why each already reaches the customer, the mutual benefit, an offer
-  that fits, a first message in Arabic and English, and the smallest pilot that tests the
-  channel with a written decision rule. Covers referral partners, co-marketing, bundles,
-  white-label and resellers, communities, institutions and marketplaces, for MENA and global
-  markets. No invented conversion rates: partner results stay hypotheses until a pilot shows them.
-  Triggers: partners, partnerships, who already has my customer, white-label, reseller,
-  affiliate, co-marketing, distribution partner, partner outreach, partner pilot, مين عنده
-  عميلي بالفعل, شراكات, شريك توزيع, وايت ليبل, موزع, أفلييت, تسويق مشترك, رسالة لشريك,
-  أجرّب شراكة
+description: "Partner Map «مين عنده عميلي بالفعل؟» — finds who already reaches your customer and turns them into a distribution channel. From your product, ICP, market and resources it returns three partner types, why each already reaches the customer, the mutual benefit, an offer that fits, a first message in Arabic and English, and the smallest pilot that tests the channel with a written decision rule. Covers referral partners, co-marketing, bundles, white-label and resellers, communities, institutions and marketplaces, for MENA and global markets. No invented conversion rates: partner results stay hypotheses until a pilot shows them. Triggers: partners, partnerships, who already has my customer, white-label, reseller, affiliate, co-marketing, distribution partner, partner outreach, partner pilot, مين عنده عميلي بالفعل, شراكات, شريك توزيع, وايت ليبل, موزع, أفلييت, تسويق مشترك, رسالة لشريك, أجرّب شراكة"
 license: MIT
 metadata:
   author: "Mahmoud Omar — https://mahmoudomar.com"

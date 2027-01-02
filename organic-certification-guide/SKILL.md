@@ -1,8 +1,6 @@
 ---
 name: organic-certification-guide
-description: |
-  Guide organic certification processes and compliance.
-  TRIGGERS - Use when user needs help with organic-certification-guide related tasks.
+description: Guide organic certification processes and compliance. TRIGGERS - Use when user needs help with organic-certification-guide related tasks.
 category: Agriculture
 version: 1.0
 ---

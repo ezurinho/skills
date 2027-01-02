@@ -1,8 +1,6 @@
 ---
 name: practice-area-expansion
-description: |
-  Plan practice area expansion.
-  TRIGGERS - Use when user needs help with practice-area-expansion related tasks.
+description: Plan practice area expansion. TRIGGERS - Use when user needs help with practice-area-expansion related tasks.
 category: Professional Services
 version: 1.0
 ---

@@ -1,5 +1,5 @@
 ---
-name: SEC-087-pen-test-report-generator
+name: pen-test-report-generator
 description: "Generated Analytical skill for Cybersecurity. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

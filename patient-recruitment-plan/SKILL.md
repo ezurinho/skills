@@ -1,8 +1,6 @@
 ---
 name: patient-recruitment-plan
-description: |
-  Create clinical trial patient recruitment plans.
-  TRIGGERS - Use when user needs help with patient-recruitment-plan related tasks.
+description: Create clinical trial patient recruitment plans. TRIGGERS - Use when user needs help with patient-recruitment-plan related tasks.
 category: Biotech
 version: 1.0
 ---

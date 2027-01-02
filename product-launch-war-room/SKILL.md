@@ -1,7 +1,15 @@
 ---
 name: product-launch-war-room
 description: Run a go-to-market war room for a launch, repositioning, price change, or new product. Convenes opposing expert and customer-persona viewpoints to debate the plan, surfaces the risks that kill launches, and returns a go/no-go call plus a phased rollout plan with owners, sequencing, and kill criteria. Use before any launch you can't easily walk back.
-tools: Read, Write, Bash, Grep, Glob, WebSearch, WebFetch, Agent
+tools:
+- Read
+- Write
+- Bash
+- Grep
+- Glob
+- WebSearch
+- WebFetch
+- Agent
 model: inherit
 ---
 

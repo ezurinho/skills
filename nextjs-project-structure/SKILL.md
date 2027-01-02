@@ -1,11 +1,6 @@
 ---
 name: nextjs-project-structure
-description:
-  Use this skill when scaffolding a new Next.js application from scratch or structuring/
-  reorganizing an existing one with the App Router. Covers the file-system conventions,
-  special files, folder organization, and colocation patterns from the official Next.js
-  docs (https://nextjs.org/docs/app/getting-started/project-structure). Use it for layout,
-  routing, and where-does-this-file-go decisions.
+description: Use this skill when scaffolding a new Next.js application from scratch or structuring/ reorganizing an existing one with the App Router. Covers the file-system conventions, special files, folder organization, and colocation patterns from the official Next.js docs (https://nextjs.org/docs/app/getting-started/project-structure). Use it for layout, routing, and where-does-this-file-go decisions.
 ---
 
 # Next.js Project Structure

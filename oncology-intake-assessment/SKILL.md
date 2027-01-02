@@ -1,8 +1,6 @@
 ---
 name: oncology-intake-assessment
-description: |
-  Run a structured intake and initial assessment for patients diagnosed with cancer and their families in a cancer centre and oncology day unit.
-  TRIGGERS - Use when a oncologist needs a intake & initial assessment for patients diagnosed with cancer and their families in a cancer centre and oncology day unit.
+description: Run a structured intake and initial assessment for patients diagnosed with cancer and their families in a cancer centre and oncology day unit. TRIGGERS - Use when a oncologist needs a intake & initial assessment for patients diagnosed with cancer and their families in a cancer centre and oncology day unit.
 category: Oncology
 license: MIT
 version: 1.0

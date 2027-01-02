@@ -1,7 +1,6 @@
 ---
 name: persona-upgrade-migration
-description: >-
-  Migrate between dated Persona API versions using inventory, contract fixtures, dual-read evidence, and rollback. Use when changing Persona-Version. Trigger with: "upgrade Persona API", "migrate Persona version", "update Persona-Version".
+description: "Migrate between dated Persona API versions using inventory, contract fixtures, dual-read evidence, and rollback. Use when changing Persona-Version. Trigger with: \"upgrade Persona API\", \"migrate Persona version\", \"update Persona-Version\"."
 allowed-tools: Read, Grep, Write, Edit
 version: 2.0.0
 argument-hint: '[from-version-to-version]'

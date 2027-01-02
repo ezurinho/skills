@@ -1,8 +1,6 @@
 ---
 name: port-operations-service-plan
-description: |
-  Design a realistic, measurable service plan for shipping lines, hauliers and cargo owners as a port operations manager.
-  TRIGGERS - Use when a port operations manager needs a service plan design for shipping lines, hauliers and cargo owners in ports and container terminals.
+description: Design a realistic, measurable service plan for shipping lines, hauliers and cargo owners as a port operations manager. TRIGGERS - Use when a port operations manager needs a service plan design for shipping lines, hauliers and cargo owners in ports and container terminals.
 category: Port Operations
 license: MIT
 version: 1.0

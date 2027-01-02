@@ -1,5 +1,5 @@
 ---
-name: DAT-012-nlp-preprocessor
+name: nlp-preprocessor
 description: "Generated Analytical skill for Data Science. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

@@ -1,8 +1,6 @@
 ---
 name: painting-business-plan
-description: |
-  Plan painting businesses.
-  TRIGGERS - Use when user needs help with painting-business-plan related tasks.
+description: Plan painting businesses. TRIGGERS - Use when user needs help with painting-business-plan related tasks.
 category: Skilled Trades
 version: 1.0
 ---

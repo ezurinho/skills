@@ -1,19 +1,6 @@
 ---
 name: pipefy-process-design
-description: >
-  Designs a Pipefy process with the user before anyone builds it. Finds the
-  start, the end states, the steps and owners, the decision rules with exact
-  boundary values, the exceptions and the data. Compares a native rule, an AI
-  automation, an AI agent, an integration and human work for each step.
-  Returns a process specification that a builder can use. Use it when the user
-  wants to think a process through ("help me design", "how should this flow
-  work", "I do not know who approves"). Use it also when a request to build a
-  whole process still has an open business decision. Use it when the user
-  wants advice and no change, or brings a specification to check. Not for one
-  part such as a field, a phase or one automation (pipefy-building). Not for
-  building a process that is already specified (pipefy-building). Not for
-  diagnosing an existing pipe (pipefy-process-intelligence) or sizing the
-  return of a change (pipefy-process-impact).
+description: Designs a Pipefy process with the user before anyone builds it. Finds the start, the end states, the steps and owners, the decision rules with exact boundary values, the exceptions and the data. Compares a native rule, an AI automation, an AI agent, an integration and human work for each step. Returns a process specification that a builder can use. Use it when the user wants to think a process through ("help me design", "how should this flow work", "I do not know who approves"). Use it also when a request to build a whole process still has an open business decision. Use it when the user wants advice and no change, or brings a specification to check. Not for one part such as a field, a phase or one automation (pipefy-building). Not for building a process that is already specified (pipefy-building). Not for diagnosing an existing pipe (pipefy-process-intelligence) or sizing the return of a change (pipefy-process-impact).
 tags: [pipefy, process-design, specification, consulting]
 ---
 

@@ -1,8 +1,6 @@
 ---
 name: painting-decorating-risk-assessment
-description: |
-  Identify, score and control the risks in work for homeowners, landlords and commercial clients in homes, offices and building sites.
-  TRIGGERS - Use when a painter and decorator needs a risk assessment for homeowners, landlords and commercial clients in homes, offices and building sites.
+description: Identify, score and control the risks in work for homeowners, landlords and commercial clients in homes, offices and building sites. TRIGGERS - Use when a painter and decorator needs a risk assessment for homeowners, landlords and commercial clients in homes, offices and building sites.
 category: Painting & Decorating
 license: MIT
 version: 1.0

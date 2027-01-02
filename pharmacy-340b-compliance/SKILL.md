@@ -1,8 +1,6 @@
 ---
 name: pharmacy-340b-compliance
-description: |
-  Guide 340B program compliance.
-  TRIGGERS - Use when user needs help with pharmacy-340b-compliance related tasks.
+description: Guide 340B program compliance. TRIGGERS - Use when user needs help with pharmacy-340b-compliance related tasks.
 category: Pharmacy
 version: 1.0
 ---

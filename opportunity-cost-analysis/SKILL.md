@@ -1,8 +1,6 @@
 ---
 name: opportunity-cost-analysis
-description: |
-  Analyze opportunity costs.
-  TRIGGERS - Use when user needs help with opportunity-cost-analysis related tasks.
+description: Analyze opportunity costs. TRIGGERS - Use when user needs help with opportunity-cost-analysis related tasks.
 category: Mental Models
 version: 1.0
 ---

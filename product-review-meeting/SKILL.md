@@ -1,8 +1,6 @@
 ---
 name: product-review-meeting
-description: |
-  Design product review meetings.
-  TRIGGERS - Use when user needs help with product-review-meeting related tasks.
+description: Design product review meetings. TRIGGERS - Use when user needs help with product-review-meeting related tasks.
 category: Product Management
 version: 1.0
 ---

@@ -1,8 +1,6 @@
 ---
 name: pastry-baking-emergency-procedure
-description: |
-  Respond to emergencies in bakeries and patisserie kitchens calmly, in role and in the right order.
-  TRIGGERS - Use when a pastry chef and baker needs a emergency response procedure for cafe and restaurant customers, retailers in bakeries and patisserie kitchens.
+description: Respond to emergencies in bakeries and patisserie kitchens calmly, in role and in the right order. TRIGGERS - Use when a pastry chef and baker needs a emergency response procedure for cafe and restaurant customers, retailers in bakeries and patisserie kitchens.
 category: Pastry & Baking
 license: MIT
 version: 1.0

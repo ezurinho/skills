@@ -1,8 +1,6 @@
 ---
 name: oncology-quality-audit
-description: |
-  Audit the quality of oncologist work in a cancer centre and oncology day unit and drive measurable improvement.
-  TRIGGERS - Use when a oncologist needs a quality audit for patients diagnosed with cancer and their families in a cancer centre and oncology day unit.
+description: Audit the quality of oncologist work in a cancer centre and oncology day unit and drive measurable improvement. TRIGGERS - Use when a oncologist needs a quality audit for patients diagnosed with cancer and their families in a cancer centre and oncology day unit.
 category: Oncology
 license: MIT
 version: 1.0

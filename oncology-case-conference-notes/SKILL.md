@@ -1,8 +1,6 @@
 ---
 name: oncology-case-conference-notes
-description: |
-  Prepare for, contribute to and record case conferences and multi-professional meetings.
-  TRIGGERS - Use when a oncologist needs a case conference & meeting notes for patients diagnosed with cancer and their families in a cancer centre and oncology day unit.
+description: Prepare for, contribute to and record case conferences and multi-professional meetings. TRIGGERS - Use when a oncologist needs a case conference & meeting notes for patients diagnosed with cancer and their families in a cancer centre and oncology day unit.
 category: Oncology
 license: MIT
 version: 1.0

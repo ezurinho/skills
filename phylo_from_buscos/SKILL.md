@@ -1,5 +1,5 @@
 ---
-name: busco-phylogeny
+name: phylo_from_buscos
 description: Generate phylogenies from genome assemblies using BUSCO/compleasm-based single-copy orthologs with scheduler-aware workflow generation
 ---
 

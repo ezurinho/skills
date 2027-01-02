@@ -1,8 +1,6 @@
 ---
 name: personal-trainer-plan
-description: |
-  Create personal training business plans.
-  TRIGGERS - Use when user needs help with personal-trainer-plan related tasks.
+description: Create personal training business plans. TRIGGERS - Use when user needs help with personal-trainer-plan related tasks.
 category: Beauty & Wellness
 version: 1.0
 ---

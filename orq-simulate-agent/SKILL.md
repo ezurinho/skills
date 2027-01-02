@@ -1,15 +1,6 @@
 ---
 name: orq-simulate-agent
-description: >
-  Run multi-turn agent simulations using evaluatorq's first-class simulation
-  primitives (`simulate()`, `generate_and_simulate()`, `wrap_simulation_agent()`).
-  Drive an agent under test with a simulated user LLM, scored by a built-in
-  JudgeAgent that decides per turn whether the goal was achieved or rules
-  broken. Use when generating realistic multi-turn data for experiments,
-  stress-testing conversational agents, or producing seed transcripts for
-  dataset curation. Do NOT use when you have enough real production
-  conversations (use `orq-analyze-traces`). Do NOT use for adversarial
-  red-teaming sweeps (use `orq-red-team`).
+description: Run multi-turn agent simulations using evaluatorq's first-class simulation primitives (`simulate()`, `generate_and_simulate()`, `wrap_simulation_agent()`). Drive an agent under test with a simulated user LLM, scored by a built-in JudgeAgent that decides per turn whether the goal was achieved or rules broken. Use when generating realistic multi-turn data for experiments, stress-testing conversational agents, or producing seed transcripts for dataset curation. Do NOT use when you have enough real production conversations (use `orq-analyze-traces`). Do NOT use for adversarial red-teaming sweeps (use `orq-red-team`).
 allowed-tools: Read, Write, Edit, Grep, Glob, WebFetch, Task, AskUserQuestion, mcp__orq-workspace__search_entities
 ---
 

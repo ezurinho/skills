@@ -1,8 +1,6 @@
 ---
 name: obstetrics-gynaecology-intake-assessment
-description: |
-  Run a structured intake and initial assessment for pregnant women and patients with reproductive health conditions in a maternity unit and gynaecology clinic.
-  TRIGGERS - Use when a obstetrician-gynaecologist needs a intake & initial assessment for pregnant women and patients with reproductive health conditions in a maternity unit and gynaecology clinic.
+description: Run a structured intake and initial assessment for pregnant women and patients with reproductive health conditions in a maternity unit and gynaecology clinic. TRIGGERS - Use when a obstetrician-gynaecologist needs a intake & initial assessment for pregnant women and patients with reproductive health conditions in a maternity unit and gynaecology clinic.
 category: Obstetrics & Gynaecology
 license: MIT
 version: 1.0

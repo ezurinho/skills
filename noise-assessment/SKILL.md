@@ -1,8 +1,6 @@
 ---
 name: noise-assessment
-description: |
-  Conduct noise assessments and mitigation.
-  TRIGGERS - Use when user needs help with noise-assessment related tasks.
+description: Conduct noise assessments and mitigation. TRIGGERS - Use when user needs help with noise-assessment related tasks.
 category: Environmental
 version: 1.0
 ---

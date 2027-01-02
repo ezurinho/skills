@@ -1,8 +1,6 @@
 ---
 name: okr-tracking-system
-description: |
-  Design OKR tracking systems with analytics.
-  TRIGGERS - Use when user needs help with okr-tracking-system related tasks.
+description: Design OKR tracking systems with analytics. TRIGGERS - Use when user needs help with okr-tracking-system related tasks.
 category: Data & Analytics
 version: 1.0
 ---

@@ -1,12 +1,6 @@
 ---
 name: objection-handler
-description: >-
-  Objection Handler. Answers every objection, and knows a no when it hears one. Matches what they said
-  ("it isn't built yet", "what if you never ship it", "why pay up front", "too expensive", "I need to ask my
-  CFO") to an honest answer filled in from your own terms, and shows why it works. A real no gets no answer
-  at all: it stops the deal for good. Every answer is a draft for your yes. Use when the user says "they
-  said", "how do I answer this", "what do I say to", "they pushed back", "objection", "they think it's too
-  expensive", or pastes a reply they don't know how to answer.
+description: "Objection Handler. Answers every objection, and knows a no when it hears one. Matches what they said (\"it isn't built yet\", \"what if you never ship it\", \"why pay up front\", \"too expensive\", \"I need to ask my CFO\") to an honest answer filled in from your own terms, and shows why it works. A real no gets no answer at all: it stops the deal for good. Every answer is a draft for your yes. Use when the user says \"they said\", \"how do I answer this\", \"what do I say to\", \"they pushed back\", \"objection\", \"they think it's too expensive\", or pastes a reply they don't know how to answer."
 argument-hint: "<what they said>"
 ---
 

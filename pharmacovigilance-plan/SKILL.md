@@ -1,8 +1,6 @@
 ---
 name: pharmacovigilance-plan
-description: |
-  Design pharmacovigilance plans for drug safety.
-  TRIGGERS - Use when user needs help with pharmacovigilance-plan related tasks.
+description: Design pharmacovigilance plans for drug safety. TRIGGERS - Use when user needs help with pharmacovigilance-plan related tasks.
 category: Biotech
 version: 1.0
 ---

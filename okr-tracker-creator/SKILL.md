@@ -1,15 +1,9 @@
 ---
 name: okr-tracker-creator
-description: 'Create okr tracker creator operations. Auto-activating skill for Enterprise
-  Workflows.
+description: "'Create okr tracker creator operations. Auto-activating skill for Enterprise Workflows. Triggers on: okr tracker creator, okr tracker creator Part of the Enterprise Workflows skill category. Use when working with okr tracker creator functionality. Trigger with phrases like \"okr tracker creator\", \"okr creator\", \"okr\". '"
 
-  Triggers on: okr tracker creator, okr tracker creator
 
-  Part of the Enterprise Workflows skill category. Use when working with okr tracker
-  creator functionality. Trigger with phrases like "okr tracker creator", "okr creator",
-  "okr".
 
-  '
 allowed-tools: Read, Write, Edit, Bash(cmd:*)
 version: 1.0.0
 license: MIT

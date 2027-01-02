@@ -1,15 +1,6 @@
 ---
-name: 30x-growth-marketing-panel
-description: >
-  AI Growth Marketing Expert Panel — 12 world-class experts distilled from 4,000+ YouTube videos.
-  Routes questions to the right expert(s) based on topic. Supports single-expert deep dives
-  and multi-expert roundtable discussions. Use when the user asks about marketing strategy,
-  growth hacking, offers, pricing, SEO, AI automation, content creation, personal branding,
-  lead generation, conversion optimization, AI agents for business, PR/comms, or scaling.
-  Trigger words: "expert panel", "ask the experts", "marketing advice", "growth strategy",
-  "what would Hormozi say", "SEO strategy", "AI marketing", "content strategy",
-  "offer creation", "growth hacking", "expert roundtable", "PR strategy", "launch comms",
-  "what would Meservey say", "/panel".
+name: norahe0304-art__30x-growth-marketing-panel
+description: "AI Growth Marketing Expert Panel — 12 world-class experts distilled from 4,000+ YouTube videos. Routes questions to the right expert(s) based on topic. Supports single-expert deep dives and multi-expert roundtable discussions. Use when the user asks about marketing strategy, growth hacking, offers, pricing, SEO, AI automation, content creation, personal branding, lead generation, conversion optimization, AI agents for business, PR/comms, or scaling. Trigger words: \"expert panel\", \"ask the experts\", \"marketing advice\", \"growth strategy\", \"what would Hormozi say\", \"SEO strategy\", \"AI marketing\", \"content strategy\", \"offer creation\", \"growth hacking\", \"expert roundtable\", \"PR strategy\", \"launch comms\", \"what would Meservey say\", \"/panel\"."
 allowed-tools:
   - Read
   - Bash

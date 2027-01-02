@@ -1,8 +1,6 @@
 ---
 name: plumbing-case-conference-notes
-description: |
-  Prepare for, contribute to and record case conferences and multi-professional meetings.
-  TRIGGERS - Use when a plumber needs a case conference & meeting notes for homeowners, landlords and commercial clients in homes, building sites and commercial premises.
+description: Prepare for, contribute to and record case conferences and multi-professional meetings. TRIGGERS - Use when a plumber needs a case conference & meeting notes for homeowners, landlords and commercial clients in homes, building sites and commercial premises.
 category: Plumbing
 license: MIT
 version: 1.0

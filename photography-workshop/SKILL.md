@@ -1,8 +1,6 @@
 ---
 name: photography-workshop
-description: |
-  Design photography workshops and classes.
-  TRIGGERS - Use when user needs help with photography-workshop related tasks.
+description: Design photography workshops and classes. TRIGGERS - Use when user needs help with photography-workshop related tasks.
 category: Photography
 version: 1.0
 ---

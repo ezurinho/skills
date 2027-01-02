@@ -2,7 +2,7 @@
 name: obs-studio
 description: "OBS Studio automation, programmatic screen capture, and recording pipelines via OBS WebSocket v5 and CLI. Covers obs-websocket-js API client, automated scene switching, source configuration (window capture, display capture, browser source, audio input/output), recording lifecycle (start/stop/pause recording, replay buffer), virtual camera streaming, headless video capture, and automated software walkthrough demos for AI coding agents."
 category: media
-risk: safe
+risk: low
 source: community
 source_repo: "obsproject/obs-studio"
 author: "obsproject"

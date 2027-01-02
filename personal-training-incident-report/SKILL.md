@@ -1,8 +1,6 @@
 ---
 name: personal-training-incident-report
-description: |
-  Respond to, record and learn from incidents involving fitness clients of all levels in gyms, studios, parks and online.
-  TRIGGERS - Use when a personal trainer needs a incident reporting & response for fitness clients of all levels in gyms, studios, parks and online.
+description: Respond to, record and learn from incidents involving fitness clients of all levels in gyms, studios, parks and online. TRIGGERS - Use when a personal trainer needs a incident reporting & response for fitness clients of all levels in gyms, studios, parks and online.
 category: Personal Training
 license: MIT
 version: 1.0

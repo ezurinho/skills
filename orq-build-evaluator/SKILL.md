@@ -1,13 +1,6 @@
 ---
 name: orq-build-evaluator
-description: >
-  Create validated LLM-as-a-Judge evaluators following best practices — binary
-  Pass/Fail judges by default, plus numeric and categorical, all validated
-  against human labels for measuring specific failure modes.
-  Use when you need to automate quality checks, build guardrails, or measure
-  a specific failure mode identified during trace analysis. Do NOT use when
-  failures are fixable with prompt changes (use orq-improve-agent) or when failure
-  modes are unknown (use orq-analyze-traces first).
+description: Create validated LLM-as-a-Judge evaluators following best practices — binary Pass/Fail judges by default, plus numeric and categorical, all validated against human labels for measuring specific failure modes. Use when you need to automate quality checks, build guardrails, or measure a specific failure mode identified during trace analysis. Do NOT use when failures are fixable with prompt changes (use orq-improve-agent) or when failure modes are unknown (use orq-analyze-traces first).
 allowed-tools: Read, Write, Edit, Grep, Glob, WebFetch, Task, AskUserQuestion, mcp__orq-workspace__get_llm_eval, mcp__orq-workspace__get_python_eval, mcp__orq-workspace__search_entities, mcp__orq-workspace__search_docs
 ---
 

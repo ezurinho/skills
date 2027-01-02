@@ -1,10 +1,6 @@
 ---
 name: obsidian-observability
-description: >-
-  Implement leveled logging, counters, timers and deduplicated error tracking in an Obsidian plugin,
-  with a sidebar debug panel and a copyable report. Use when diagnosing plugin errors or slow
-  commands. Trigger with "obsidian plugin logging", "obsidian debug panel", "track plugin
-  performance".
+description: Implement leveled logging, counters, timers and deduplicated error tracking in an Obsidian plugin, with a sidebar debug panel and a copyable report. Use when diagnosing plugin errors or slow commands. Trigger with "obsidian plugin logging", "obsidian debug panel", "track plugin performance".
 allowed-tools: Read, Write, Edit, Bash(npm:*)
 version: 1.17.0
 license: MIT

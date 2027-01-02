@@ -1,12 +1,6 @@
 ---
 name: opinf-llm-parametric-pde-solving
-description: >
-  Solve parametric PDEs using operator inference with reduced-order models. Builds POD-based
-  reduced dynamics from a small set of simulation snapshots, then predicts solutions at unseen
-  parameters and boundary conditions via polynomial regression on learned operators.
-  Trigger phrases: "solve this PDE for different parameters", "build a reduced-order model",
-  "operator inference for PDE", "parametric PDE solver", "predict PDE solution at new viscosity",
-  "ROM for heat/Burgers/Navier-Stokes equation"
+description: "Solve parametric PDEs using operator inference with reduced-order models. Builds POD-based reduced dynamics from a small set of simulation snapshots, then predicts solutions at unseen parameters and boundary conditions via polynomial regression on learned operators. Trigger phrases: \"solve this PDE for different parameters\", \"build a reduced-order model\", \"operator inference for PDE\", \"parametric PDE solver\", \"predict PDE solution at new viscosity\", \"ROM for heat/Burgers/Navier-Stokes equation\""
 ---
 
 # OpInf-LLM: Parametric PDE Solving via Operator Inference

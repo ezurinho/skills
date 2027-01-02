@@ -1,8 +1,6 @@
 ---
 name: paediatrics-scheduling-workload
-description: |
-  Plan schedules, caseloads and turnaround times for a paediatrician in a children's hospital ward and paediatric clinic.
-  TRIGGERS - Use when a paediatrician needs a scheduling & workload management for infants, children and adolescents and their parents in a children's hospital ward and paediatric clinic.
+description: Plan schedules, caseloads and turnaround times for a paediatrician in a children's hospital ward and paediatric clinic. TRIGGERS - Use when a paediatrician needs a scheduling & workload management for infants, children and adolescents and their parents in a children's hospital ward and paediatric clinic.
 category: Paediatrics
 license: MIT
 version: 1.0

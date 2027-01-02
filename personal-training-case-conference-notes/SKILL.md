@@ -1,8 +1,6 @@
 ---
 name: personal-training-case-conference-notes
-description: |
-  Prepare for, contribute to and record case conferences and multi-professional meetings.
-  TRIGGERS - Use when a personal trainer needs a case conference & meeting notes for fitness clients of all levels in gyms, studios, parks and online.
+description: Prepare for, contribute to and record case conferences and multi-professional meetings. TRIGGERS - Use when a personal trainer needs a case conference & meeting notes for fitness clients of all levels in gyms, studios, parks and online.
 category: Personal Training
 license: MIT
 version: 1.0

@@ -1,8 +1,6 @@
 ---
 name: podcast-editing-workflow
-description: |
-  Design editing workflows.
-  TRIGGERS - Use when user needs help with podcast-editing-workflow related tasks.
+description: Design editing workflows. TRIGGERS - Use when user needs help with podcast-editing-workflow related tasks.
 category: Podcast
 version: 1.0
 ---

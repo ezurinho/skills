@@ -1,5 +1,5 @@
 ---
-name: bioconductor-organismdbi
+name: organismdbi
 description: The package enables a simple unified interface to several annotation packages each of which has its own schema by taking advantage of the fact that each of these packages implements a select methods.
 when_to_use: "Use when: Unified Annotation Queries: Querying multiple annotation resources (e.g., TxDb and OrgDb) simultaneously through a single unified interface using select.; Custom Meta-Package Building: Building custom OrganismDbi meta-packages (like Homo.sapiens) that link genome-centric and gene-centric databases using makeOrganismPackage.; Feature Extraction: Extracting genomic features (transcripts, exons, cds). Not for: Non-Model Organisms: When working with non-model organisms that do not have pre-built OrgDb or TxDb packages available to link together.; Cyclic Graph Relationships: When the relationships between your annotation packages present more than one pathwa"
 user-invocable: false

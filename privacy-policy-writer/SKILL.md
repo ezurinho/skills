@@ -1,8 +1,6 @@
 ---
 name: privacy-policy-writer
-description: |
-  Create privacy policy drafts for websites and applications.
-  TRIGGERS - Use when user wants a privacy policy, data policy, or GDPR compliance document.
+description: Create privacy policy drafts for websites and applications. TRIGGERS - Use when user wants a privacy policy, data policy, or GDPR compliance document.
 ---
 
 # Privacy Policy Writer

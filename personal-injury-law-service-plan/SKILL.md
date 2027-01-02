@@ -1,8 +1,6 @@
 ---
 name: personal-injury-law-service-plan
-description: |
-  Design a realistic, measurable service plan for clients injured in accidents or through negligence as a personal injury solicitor.
-  TRIGGERS - Use when a personal injury solicitor needs a service plan design for clients injured in accidents or through negligence in a law firm.
+description: Design a realistic, measurable service plan for clients injured in accidents or through negligence as a personal injury solicitor. TRIGGERS - Use when a personal injury solicitor needs a service plan design for clients injured in accidents or through negligence in a law firm.
 category: Personal Injury Law
 license: MIT
 version: 1.0

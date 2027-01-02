@@ -1,8 +1,6 @@
 ---
 name: ophthalmology-compliance-checklist
-description: |
-  Check work in an eye hospital clinic and theatre against the laws, standards and codes that govern a ophthalmologist.
-  TRIGGERS - Use when a ophthalmologist needs a compliance & standards checklist for patients with eye conditions and vision problems in an eye hospital clinic and theatre.
+description: Check work in an eye hospital clinic and theatre against the laws, standards and codes that govern a ophthalmologist. TRIGGERS - Use when a ophthalmologist needs a compliance & standards checklist for patients with eye conditions and vision problems in an eye hospital clinic and theatre.
 category: Ophthalmology
 license: MIT
 version: 1.0

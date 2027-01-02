@@ -1,5 +1,5 @@
 ---
-name: seo-31-platform-migration
+name: platform-migration
 description: Platform migration (SEO). Use when the request involves: replatform, wordpress to shopify. Not for topics owned by sibling SEO skills or other categories; routed by seo-master.
 ---
 

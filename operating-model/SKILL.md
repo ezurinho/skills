@@ -1,8 +1,6 @@
 ---
 name: operating-model
-description: |
-  Design operating models with processes and governance.
-  TRIGGERS - Use when user needs help with operating-model related tasks.
+description: Design operating models with processes and governance. TRIGGERS - Use when user needs help with operating-model related tasks.
 category: Consulting
 version: 1.0
 ---

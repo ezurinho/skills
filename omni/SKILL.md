@@ -1,14 +1,6 @@
 ---
-name: add-litert-omni-model
-description: >-
-  Guides end-to-end bring-up of a new LiteRT Omni multimodal model (Any-to-Any,
-  ASR, TTS, or Text-to-Image) under models/ in google-ai-edge/litert-samples
-  without modifying upstream LiteRT-LM or litert-torch packages. Use when adding
-  a new Omni C++ runtime pipeline, custom protobuf metadata schema, standalone
-  runner binary, out-of-tree Hugging Face PyTorch exporter extension, or
-  hermetic cross-language tests under models/. Don't use for LiteRT Tensor API
-  LLM bring-up (see google-ai-edge/LiteRT tensor/README.md), upstreaming
-  stabilized models into LiteRT-LM, or general model inference debugging.
+name: omni
+description: Guides end-to-end bring-up of a new LiteRT Omni multimodal model (Any-to-Any, ASR, TTS, or Text-to-Image) under models/ in google-ai-edge/litert-samples without modifying upstream LiteRT-LM or litert-torch packages. Use when adding a new Omni C++ runtime pipeline, custom protobuf metadata schema, standalone runner binary, out-of-tree Hugging Face PyTorch exporter extension, or hermetic cross-language tests under models/. Don't use for LiteRT Tensor API LLM bring-up (see google-ai-edge/LiteRT tensor/README.md), upstreaming stabilized models into LiteRT-LM, or general model inference debugging.
 ---
 
 # Add a New LiteRT Omni Model

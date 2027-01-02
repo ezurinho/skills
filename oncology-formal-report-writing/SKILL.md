@@ -1,8 +1,6 @@
 ---
 name: oncology-formal-report-writing
-description: |
-  Write formal reports as a oncologist that stand up to scrutiny from any reader.
-  TRIGGERS - Use when a oncologist needs a formal report writing for patients diagnosed with cancer and their families in a cancer centre and oncology day unit.
+description: Write formal reports as a oncologist that stand up to scrutiny from any reader. TRIGGERS - Use when a oncologist needs a formal report writing for patients diagnosed with cancer and their families in a cancer centre and oncology day unit.
 category: Oncology
 license: MIT
 version: 1.0

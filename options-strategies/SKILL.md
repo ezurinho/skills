@@ -1,15 +1,7 @@
 ---
 name: options-strategies
-description: |
-  Choosing, sizing and managing option strategies on NIFTY, BANKNIFTY, SENSEX and stock options in
-  India: a view × volatility selection matrix, defined-risk structures (spreads, iron condors,
-  butterflies, calendars), covered calls and protective puts, expiry-day (Tuesday/Thursday) behaviour,
-  adjustments, margin benefits of hedging, and event playbooks (Budget, RBI, results). options.py
-  payoff computes max profit/loss, breakevens, probability of profit and position Greeks.
+description: "Choosing, sizing and managing option strategies on NIFTY, BANKNIFTY, SENSEX and stock options in India: a view × volatility selection matrix, defined-risk structures (spreads, iron condors, butterflies, calendars), covered calls and protective puts, expiry-day (Tuesday/Thursday) behaviour, adjustments, margin benefits of hedging, and event playbooks (Budget, RBI, results). options.py payoff computes max profit/loss, breakevens, probability of profit and position Greeks. Use when the user asks: \"which option strategy\", \"sell a straddle/strangle\", \"iron condor for this week\", \"bull call spread on X\", \"hedge my portfolio with puts\", \"covered call on my holdings\", \"adjust my position\", or wants a payoff/breakeven for a multi-leg trade."
 
-  Use when the user asks: "which option strategy", "sell a straddle/strangle", "iron condor for this
-  week", "bull call spread on X", "hedge my portfolio with puts", "covered call on my holdings",
-  "adjust my position", or wants a payoff/breakeven for a multi-leg trade.
 ---
 
 # Options Strategies (India)

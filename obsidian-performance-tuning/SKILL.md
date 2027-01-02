@@ -1,16 +1,11 @@
 ---
 name: obsidian-performance-tuning
-description: 'Optimize Obsidian plugin performance for smooth operation in large vaults.
+description: "'Optimize Obsidian plugin performance for smooth operation in large vaults. Use when experiencing lag, memory issues, slow startup, or optimizing plugin code for vaults with thousands of files. Trigger with phrases like \"obsidian performance\", \"obsidian slow\", \"optimize obsidian plugin\", \"obsidian memory usage\", \"obsidian lag\". '"
 
-  Use when experiencing lag, memory issues, slow startup, or optimizing
 
-  plugin code for vaults with thousands of files.
 
-  Trigger with phrases like "obsidian performance", "obsidian slow",
 
-  "optimize obsidian plugin", "obsidian memory usage", "obsidian lag".
 
-  '
 allowed-tools: Read, Write, Edit, Bash(npm:*), Grep
 version: 1.17.0
 license: MIT

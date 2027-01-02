@@ -1,8 +1,6 @@
 ---
 name: port-operations-cost-estimate-quotes
-description: |
-  Build transparent, defensible cost estimates and quotes as a port operations manager.
-  TRIGGERS - Use when a port operations manager needs a cost estimates & quotes for shipping lines, hauliers and cargo owners in ports and container terminals.
+description: Build transparent, defensible cost estimates and quotes as a port operations manager. TRIGGERS - Use when a port operations manager needs a cost estimates & quotes for shipping lines, hauliers and cargo owners in ports and container terminals.
 category: Port Operations
 license: MIT
 version: 1.0

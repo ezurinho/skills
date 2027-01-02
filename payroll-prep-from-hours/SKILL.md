@@ -1,8 +1,6 @@
 ---
 name: payroll-prep-from-hours
-description: >-
-  Prepares a payroll worksheet from hours and rates the user supplies. Use when
-  the user asks to compute gross pay before payroll runs.
+description: Prepares a payroll worksheet from hours and rates the user supplies. Use when the user asks to compute gross pay before payroll runs.
 license: Apache-2.0
 metadata:
   category: accounting

@@ -1,11 +1,7 @@
 ---
 name: obsidian-cost-tuning
-description: 'Work out which Obsidian Sync plan a vault needs, why Sync storage is full, and which plugins may call paid APIs.
-  Use when choosing between Sync Standard and Plus, when Sync stops because storage is full, or when checking Obsidian costs.
-  Trigger with phrases like "obsidian costs", "obsidian sync storage", "sync storage full", "reduce obsidian costs",
-  "obsidian publish costs".
+description: "'Work out which Obsidian Sync plan a vault needs, why Sync storage is full, and which plugins may call paid APIs. Use when choosing between Sync Standard and Plus, when Sync stops because storage is full, or when checking Obsidian costs. Trigger with phrases like \"obsidian costs\", \"obsidian sync storage\", \"sync storage full\", \"reduce obsidian costs\", \"obsidian publish costs\". '"
 
-  '
 allowed-tools: Read, Bash(du:*), Bash(find:*), Bash(sort:*), Bash(head:*), Grep
 argument-hint: '[path to the vault]'
 version: 1.17.0

@@ -1,8 +1,6 @@
 ---
 name: personal-injury-law-metrics-review
-description: |
-  Track, interpret and act on the outcome metrics that matter for a personal injury solicitor.
-  TRIGGERS - Use when a personal injury solicitor needs a metrics & outcomes review for clients injured in accidents or through negligence in a law firm.
+description: Track, interpret and act on the outcome metrics that matter for a personal injury solicitor. TRIGGERS - Use when a personal injury solicitor needs a metrics & outcomes review for clients injured in accidents or through negligence in a law firm.
 category: Personal Injury Law
 license: MIT
 version: 1.0

@@ -1,8 +1,6 @@
 ---
 name: policy-change-request
-description: |
-  Process policy change requests with documentation.
-  TRIGGERS - Use when user needs help with policy-change-request related tasks.
+description: Process policy change requests with documentation. TRIGGERS - Use when user needs help with policy-change-request related tasks.
 category: Insurance
 version: 1.0
 ---

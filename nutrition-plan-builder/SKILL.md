@@ -1,5 +1,5 @@
 ---
-name: HEA-067-nutrition-plan-builder
+name: nutrition-plan-builder
 description: "Generated Analytical skill for Healthcare. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

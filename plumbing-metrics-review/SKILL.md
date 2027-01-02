@@ -1,8 +1,6 @@
 ---
 name: plumbing-metrics-review
-description: |
-  Track, interpret and act on the outcome metrics that matter for a plumber.
-  TRIGGERS - Use when a plumber needs a metrics & outcomes review for homeowners, landlords and commercial clients in homes, building sites and commercial premises.
+description: Track, interpret and act on the outcome metrics that matter for a plumber. TRIGGERS - Use when a plumber needs a metrics & outcomes review for homeowners, landlords and commercial clients in homes, building sites and commercial premises.
 category: Plumbing
 license: MIT
 version: 1.0

@@ -1,8 +1,6 @@
 ---
 name: podcast-monetization-plan
-description: |
-  Design podcast monetization.
-  TRIGGERS - Use when user needs help with podcast-monetization-plan related tasks.
+description: Design podcast monetization. TRIGGERS - Use when user needs help with podcast-monetization-plan related tasks.
 category: Podcast
 version: 1.0
 ---

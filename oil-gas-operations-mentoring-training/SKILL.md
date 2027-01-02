@@ -1,8 +1,6 @@
 ---
 name: oil-gas-operations-mentoring-training
-description: |
-  Train and mentor junior colleagues toward competent, safe petroleum operations engineer practice.
-  TRIGGERS - Use when a petroleum operations engineer needs a mentoring & training junior staff for energy companies and regulators in offshore platforms and onshore terminals.
+description: Train and mentor junior colleagues toward competent, safe petroleum operations engineer practice. TRIGGERS - Use when a petroleum operations engineer needs a mentoring & training junior staff for energy companies and regulators in offshore platforms and onshore terminals.
 category: Oil & Gas Operations
 license: MIT
 version: 1.0

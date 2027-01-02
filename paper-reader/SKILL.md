@@ -1,13 +1,6 @@
 ---
 name: paper-reader
-description: |
-  Read academic papers from a bare arXiv abs/pdf/html URL, a PDF, a paper title,
-  or Zotero. Use for "read this paper", "analyze this paper", "读一下 XXX",
-  "读一下这篇", "帮我读", "看一下这篇论文", "论文笔记", quick summaries,
-  critiques, and Zotero collection reading. A standalone arXiv link or ordinary
-  reading request defaults to full reading and automatic note saving in the
-  configured Obsidian/Markdown library. Honor explicit depth, destination, and
-  no-save requests; a citation used for another task does not trigger reading.
+description: Read academic papers from a bare arXiv abs/pdf/html URL, a PDF, a paper title, or Zotero. Use for "read this paper", "analyze this paper", "读一下 XXX", "读一下这篇", "帮我读", "看一下这篇论文", "论文笔记", quick summaries, critiques, and Zotero collection reading. A standalone arXiv link or ordinary reading request defaults to full reading and automatic note saving in the configured Obsidian/Markdown library. Honor explicit depth, destination, and no-save requests; a citation used for another task does not trigger reading.
 ---
 
 ## Language / 语言

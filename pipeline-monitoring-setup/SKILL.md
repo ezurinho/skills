@@ -1,14 +1,9 @@
 ---
 name: pipeline-monitoring-setup
-description: 'Configure pipeline monitoring setup operations. Auto-activating skill
-  for Data Pipelines.
+description: "'Configure pipeline monitoring setup operations. Auto-activating skill for Data Pipelines. Triggers on: pipeline monitoring setup, pipeline monitoring setup Part of the Data Pipelines skill category. Use when monitoring systems or services. Trigger with phrases like \"pipeline monitoring setup\", \"pipeline setup\", \"pipeline\". '"
 
-  Triggers on: pipeline monitoring setup, pipeline monitoring setup
 
-  Part of the Data Pipelines skill category. Use when monitoring systems or services.
-  Trigger with phrases like "pipeline monitoring setup", "pipeline setup", "pipeline".
 
-  '
 allowed-tools: Read, Write, Edit, Bash(cmd:*), Grep
 version: 1.0.0
 license: MIT

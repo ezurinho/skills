@@ -1,8 +1,6 @@
 ---
 name: payroll-services-new-client-onboarding
-description: |
-  Onboard employers and their staff smoothly into a payroll specialist's service in a payroll bureau or finance department.
-  TRIGGERS - Use when a payroll specialist needs a new client onboarding pack for employers and their staff in a payroll bureau or finance department.
+description: Onboard employers and their staff smoothly into a payroll specialist's service in a payroll bureau or finance department. TRIGGERS - Use when a payroll specialist needs a new client onboarding pack for employers and their staff in a payroll bureau or finance department.
 category: Payroll Services
 license: MIT
 version: 1.0

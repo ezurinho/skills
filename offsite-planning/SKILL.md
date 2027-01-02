@@ -1,8 +1,6 @@
 ---
 name: offsite-planning
-description: |
-  Plan team offsites with activities.
-  TRIGGERS - Use when user needs help with offsite-planning related tasks.
+description: Plan team offsites with activities. TRIGGERS - Use when user needs help with offsite-planning related tasks.
 category: Operations
 version: 1.0
 ---

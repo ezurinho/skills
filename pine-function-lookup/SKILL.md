@@ -1,10 +1,6 @@
 ---
 name: pine-function-lookup
-description: |
-  Look up a Pine Script v6 function and get its signature, parameters, and a
-  usage example. Use when someone asks "how do I use [function] in Pine Script?"
-  or "what are the parameters for [function]?". Requires the PineScript MCP
-  server to be connected.
+description: Look up a Pine Script v6 function and get its signature, parameters, and a usage example. Use when someone asks "how do I use [function] in Pine Script?" or "what are the parameters for [function]?". Requires the PineScript MCP server to be connected.
 ---
 
 # Pine Script Function Lookup

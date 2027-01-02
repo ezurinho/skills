@@ -1,8 +1,6 @@
 ---
 name: port-operations-risk-assessment
-description: |
-  Identify, score and control the risks in work for shipping lines, hauliers and cargo owners in ports and container terminals.
-  TRIGGERS - Use when a port operations manager needs a risk assessment for shipping lines, hauliers and cargo owners in ports and container terminals.
+description: Identify, score and control the risks in work for shipping lines, hauliers and cargo owners in ports and container terminals. TRIGGERS - Use when a port operations manager needs a risk assessment for shipping lines, hauliers and cargo owners in ports and container terminals.
 category: Port Operations
 license: MIT
 version: 1.0

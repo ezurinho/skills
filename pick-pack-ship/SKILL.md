@@ -1,8 +1,6 @@
 ---
 name: pick-pack-ship
-description: |
-  Design pick, pack, and ship processes for fulfillment.
-  TRIGGERS - Use when user needs help with pick-pack-ship related tasks.
+description: Design pick, pack, and ship processes for fulfillment. TRIGGERS - Use when user needs help with pick-pack-ship related tasks.
 category: Manufacturing
 version: 1.0
 ---

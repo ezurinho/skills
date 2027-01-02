@@ -1,8 +1,6 @@
 ---
 name: personal-training-supplies-procurement
-description: |
-  Specify, source and manage the supplies and materials used in gyms, studios, parks and online.
-  TRIGGERS - Use when a personal trainer needs a supplies & procurement for fitness clients of all levels in gyms, studios, parks and online.
+description: Specify, source and manage the supplies and materials used in gyms, studios, parks and online. TRIGGERS - Use when a personal trainer needs a supplies & procurement for fitness clients of all levels in gyms, studios, parks and online.
 category: Personal Training
 license: MIT
 version: 1.0

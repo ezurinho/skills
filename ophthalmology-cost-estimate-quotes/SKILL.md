@@ -1,8 +1,6 @@
 ---
 name: ophthalmology-cost-estimate-quotes
-description: |
-  Build transparent, defensible cost estimates and quotes as a ophthalmologist.
-  TRIGGERS - Use when a ophthalmologist needs a cost estimates & quotes for patients with eye conditions and vision problems in an eye hospital clinic and theatre.
+description: Build transparent, defensible cost estimates and quotes as a ophthalmologist. TRIGGERS - Use when a ophthalmologist needs a cost estimates & quotes for patients with eye conditions and vision problems in an eye hospital clinic and theatre.
 category: Ophthalmology
 license: MIT
 version: 1.0

@@ -1,12 +1,6 @@
 ---
 name: playwright-selectors
-description: >
-  This skill should be used when working with the /user-facing-selectors command or when
-  the user asks about Playwright locator strategy, selector priority, user-facing locators,
-  getByRole vs getByTestId, disambiguation strategies, "flaky selectors", "brittle tests",
-  "data-testid", "accessible selectors", "test locators", "page.locator best practices",
-  or needs guidance on refactoring Playwright tests to use accessible, user-facing selectors.
-  Also useful when writing new Playwright tests — not only when refactoring existing ones.
+description: This skill should be used when working with the /user-facing-selectors command or when the user asks about Playwright locator strategy, selector priority, user-facing locators, getByRole vs getByTestId, disambiguation strategies, "flaky selectors", "brittle tests", "data-testid", "accessible selectors", "test locators", "page.locator best practices", or needs guidance on refactoring Playwright tests to use accessible, user-facing selectors. Also useful when writing new Playwright tests — not only when refactoring existing ones.
 ---
 
 ## Locator Priority Ladder

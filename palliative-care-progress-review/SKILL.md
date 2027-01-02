@@ -1,8 +1,6 @@
 ---
 name: palliative-care-progress-review
-description: |
-  Review progress for people with life-limiting illness and their families against their plan and adjust it with evidence.
-  TRIGGERS - Use when a palliative care nurse and doctor needs a progress review & adjustment for people with life-limiting illness and their families in hospices, hospitals and homes.
+description: Review progress for people with life-limiting illness and their families against their plan and adjust it with evidence. TRIGGERS - Use when a palliative care nurse and doctor needs a progress review & adjustment for people with life-limiting illness and their families in hospices, hospitals and homes.
 category: Palliative Care
 license: MIT
 version: 1.0

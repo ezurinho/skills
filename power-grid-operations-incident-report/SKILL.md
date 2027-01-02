@@ -1,8 +1,6 @@
 ---
 name: power-grid-operations-incident-report
-description: |
-  Respond to, record and learn from incidents involving energy suppliers, generators and consumers in control rooms and substations.
-  TRIGGERS - Use when a grid control engineer needs a incident reporting & response for energy suppliers, generators and consumers in control rooms and substations.
+description: Respond to, record and learn from incidents involving energy suppliers, generators and consumers in control rooms and substations. TRIGGERS - Use when a grid control engineer needs a incident reporting & response for energy suppliers, generators and consumers in control rooms and substations.
 category: Power Grid Operations
 license: MIT
 version: 1.0

@@ -1,10 +1,7 @@
 ---
 name: pinescript
 class: language
-description: >-
-  Pine Script v6: syntax traps, platform limits, compile errors. Use when
-  writing or debugging `.pine` files or TradingView Pine
-  indicators/strategies.
+description: "Pine Script v6: syntax traps, platform limits, compile errors. Use when writing or debugging `.pine` files or TradingView Pine indicators/strategies."
 paths: "**/*.pine"
 ---
 

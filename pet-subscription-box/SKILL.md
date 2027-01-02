@@ -1,8 +1,6 @@
 ---
 name: pet-subscription-box
-description: |
-  Plan pet subscription boxes.
-  TRIGGERS - Use when user needs help with pet-subscription-box related tasks.
+description: Plan pet subscription boxes. TRIGGERS - Use when user needs help with pet-subscription-box related tasks.
 category: Pet Business
 version: 1.0
 ---

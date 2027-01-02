@@ -1,11 +1,6 @@
 ---
 name: pre-pr-review
-description: >
-  Use when the user invokes /pre-pr-review, wants a pre-flight review without
-  creating a PR, or wants create-pr Step 4's config-driven reviewers run in
-  isolation (no repo build/lint/test, coverage, push, or gh pr create). Orchestrates
-  skills/.config/create-pr-reviewers.yaml as parallel subagents. Distinct from
-  /review-gate (sequential, different output, includes dirty tree).
+description: Use when the user invokes /pre-pr-review, wants a pre-flight review without creating a PR, or wants create-pr Step 4's config-driven reviewers run in isolation (no repo build/lint/test, coverage, push, or gh pr create). Orchestrates skills/.config/create-pr-reviewers.yaml as parallel subagents. Distinct from /review-gate (sequential, different output, includes dirty tree).
 metadata:
   version: "0.1.0"
 ---

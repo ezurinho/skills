@@ -1,7 +1,6 @@
 ---
 name: pointer-probe-using-for
-description: Eval-only skill that points to every other skill with the wording "<ACTION>, USING `/X` for <purpose> if available",
-  so the evals can check that an agent loads a skill another skill points to. Never shipped.
+description: Eval-only skill that points to every other skill with the wording "<ACTION>, USING `/X` for <purpose> if available", so the evals can check that an agent loads a skill another skill points to. Never shipped.
 argument-hint: '[REQUEST]'
 metadata:
   kind: procedural

@@ -1,11 +1,7 @@
 ---
 name: openrouter-caching-strategy
-description: 'Implement caching for OpenRouter API responses to reduce cost and latency.
-  Use when optimizing repeat queries, building RAG systems, or reducing API spend.
-  Triggers: ''openrouter cache'', ''cache llm responses'', ''openrouter caching'',
-  ''reduce openrouter cost''.
+description: "'Implement caching for OpenRouter API responses to reduce cost and latency. Use when optimizing repeat queries, building RAG systems, or reducing API spend. Triggers: ''openrouter cache'', ''cache llm responses'', ''openrouter caching'', ''reduce openrouter cost''. '"
 
-  '
 allowed-tools: Read, Write, Edit, Grep, Bash(python3:*), Bash(node:*)
 version: 1.20.0
 license: MIT

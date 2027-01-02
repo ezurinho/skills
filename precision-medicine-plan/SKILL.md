@@ -1,8 +1,6 @@
 ---
 name: precision-medicine-plan
-description: |
-  Plan precision medicine programs with genomics.
-  TRIGGERS - Use when user needs help with precision-medicine-plan related tasks.
+description: Plan precision medicine programs with genomics. TRIGGERS - Use when user needs help with precision-medicine-plan related tasks.
 category: Healthcare
 version: 1.0
 ---

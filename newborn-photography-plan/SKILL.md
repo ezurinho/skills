@@ -1,8 +1,6 @@
 ---
 name: newborn-photography-plan
-description: |
-  Plan newborn photography sessions.
-  TRIGGERS - Use when user needs help with newborn-photography-plan related tasks.
+description: Plan newborn photography sessions. TRIGGERS - Use when user needs help with newborn-photography-plan related tasks.
 category: Photography
 version: 1.0
 ---

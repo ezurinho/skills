@@ -1,8 +1,6 @@
 ---
 name: philanthropy-strategy
-description: |
-  Design philanthropy strategies.
-  TRIGGERS - Use when user needs help with philanthropy-strategy related tasks.
+description: Design philanthropy strategies. TRIGGERS - Use when user needs help with philanthropy-strategy related tasks.
 category: Social Impact
 version: 1.0
 ---

@@ -1,11 +1,7 @@
 ---
 name: openrouter-streaming-setup
-description: 'Implement streaming responses with OpenRouter for real-time UIs. Use
-  when building chat interfaces, reducing time-to-first-token, or processing long
-  completions. Triggers: ''openrouter streaming'', ''openrouter sse'', ''stream response
-  openrouter'', ''real-time openrouter''.
+description: "'Implement streaming responses with OpenRouter for real-time UIs. Use when building chat interfaces, reducing time-to-first-token, or processing long completions. Triggers: ''openrouter streaming'', ''openrouter sse'', ''stream response openrouter'', ''real-time openrouter''. '"
 
-  '
 allowed-tools: Read, Write, Edit, Grep, Bash(python3:*), Bash(node:*)
 version: 1.20.0
 license: MIT

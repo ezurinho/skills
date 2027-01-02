@@ -1,8 +1,6 @@
 ---
 name: paramedic-services-progress-review
-description: |
-  Review progress for patients with emergency and urgent care needs in the community against their plan and adjust it with evidence.
-  TRIGGERS - Use when a paramedic needs a progress review & adjustment for patients with emergency and urgent care needs in the community in ambulances and community settings.
+description: Review progress for patients with emergency and urgent care needs in the community against their plan and adjust it with evidence. TRIGGERS - Use when a paramedic needs a progress review & adjustment for patients with emergency and urgent care needs in the community in ambulances and community settings.
 category: Paramedic Services
 license: MIT
 version: 1.0

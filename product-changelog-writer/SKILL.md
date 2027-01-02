@@ -1,8 +1,6 @@
 ---
 name: product-changelog-writer
-description: |
-  Write product changelogs.
-  TRIGGERS - Use when user needs help with product-changelog-writer related tasks.
+description: Write product changelogs. TRIGGERS - Use when user needs help with product-changelog-writer related tasks.
 category: Product Management
 version: 1.0
 ---

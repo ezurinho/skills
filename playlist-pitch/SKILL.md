@@ -1,8 +1,6 @@
 ---
 name: playlist-pitch
-description: |
-  Write playlist pitch submissions for streaming platforms.
-  TRIGGERS - Use when user needs help with playlist-pitch related tasks.
+description: Write playlist pitch submissions for streaming platforms. TRIGGERS - Use when user needs help with playlist-pitch related tasks.
 category: Music & Audio
 version: 1.0
 ---

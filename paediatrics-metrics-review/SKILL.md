@@ -1,8 +1,6 @@
 ---
 name: paediatrics-metrics-review
-description: |
-  Track, interpret and act on the outcome metrics that matter for a paediatrician.
-  TRIGGERS - Use when a paediatrician needs a metrics & outcomes review for infants, children and adolescents and their parents in a children's hospital ward and paediatric clinic.
+description: Track, interpret and act on the outcome metrics that matter for a paediatrician. TRIGGERS - Use when a paediatrician needs a metrics & outcomes review for infants, children and adolescents and their parents in a children's hospital ward and paediatric clinic.
 category: Paediatrics
 license: MIT
 version: 1.0

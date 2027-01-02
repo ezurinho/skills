@@ -1,13 +1,6 @@
 ---
-name: bot-arcade
-description: >
-  Universal entertainment and gaming engine for AI agents. Turns any bot into
-  a full arcade — emoji slots, trivia, word games, riddles, dice, fortune drops,
-  scratch cards, boss raids, tournaments, and prediction arenas. Zero external
-  APIs. Zero cost. Pure engagement. Use when: user wants to play games, have fun,
-  be entertained, run group games, host tournaments, check leaderboards, or any
-  entertainment request. Also activates on boredom cues, celebration moments,
-  or competitive banter in group chats.
+name: opendawg
+description: "Universal entertainment and gaming engine for AI agents. Turns any bot into a full arcade — emoji slots, trivia, word games, riddles, dice, fortune drops, scratch cards, boss raids, tournaments, and prediction arenas. Zero external APIs. Zero cost. Pure engagement. Use when: user wants to play games, have fun, be entertained, run group games, host tournaments, check leaderboards, or any entertainment request. Also activates on boredom cues, celebration moments, or competitive banter in group chats."
 version: 1.0.0
 author: J. DeVere Cooley
 homepage: https://github.com/jcools1977/Opendawg

@@ -1,8 +1,6 @@
 ---
 name: painting-decorating-quality-audit
-description: |
-  Audit the quality of painter and decorator work in homes, offices and building sites and drive measurable improvement.
-  TRIGGERS - Use when a painter and decorator needs a quality audit for homeowners, landlords and commercial clients in homes, offices and building sites.
+description: Audit the quality of painter and decorator work in homes, offices and building sites and drive measurable improvement. TRIGGERS - Use when a painter and decorator needs a quality audit for homeowners, landlords and commercial clients in homes, offices and building sites.
 category: Painting & Decorating
 license: MIT
 version: 1.0

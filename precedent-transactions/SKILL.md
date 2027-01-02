@@ -1,8 +1,6 @@
 ---
 name: precedent-transactions
-description: |
-  Build precedent transaction analysis.
-  TRIGGERS - Use when user needs help with precedent-transactions related tasks.
+description: Build precedent transaction analysis. TRIGGERS - Use when user needs help with precedent-transactions related tasks.
 category: Finance
 version: 1.0
 ---

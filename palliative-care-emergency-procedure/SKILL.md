@@ -1,8 +1,6 @@
 ---
 name: palliative-care-emergency-procedure
-description: |
-  Respond to emergencies in hospices, hospitals and homes calmly, in role and in the right order.
-  TRIGGERS - Use when a palliative care nurse and doctor needs a emergency response procedure for people with life-limiting illness and their families in hospices, hospitals and homes.
+description: Respond to emergencies in hospices, hospitals and homes calmly, in role and in the right order. TRIGGERS - Use when a palliative care nurse and doctor needs a emergency response procedure for people with life-limiting illness and their families in hospices, hospitals and homes.
 category: Palliative Care
 license: MIT
 version: 1.0

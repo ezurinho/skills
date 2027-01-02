@@ -1,5 +1,5 @@
 ---
-name: paged-audit-continuation
+name: paged
 description: A test fixture that composes cve-audit with the packages it calls.
 ---
 

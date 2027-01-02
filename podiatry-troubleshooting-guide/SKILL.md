@@ -1,8 +1,6 @@
 ---
 name: podiatry-troubleshooting-guide
-description: |
-  Diagnose and resolve common problems a podiatrist meets in a podiatry clinic and community settings.
-  TRIGGERS - Use when a podiatrist needs a troubleshooting & problem solving for patients with foot and lower limb conditions in a podiatry clinic and community settings.
+description: Diagnose and resolve common problems a podiatrist meets in a podiatry clinic and community settings. TRIGGERS - Use when a podiatrist needs a troubleshooting & problem solving for patients with foot and lower limb conditions in a podiatry clinic and community settings.
 category: Podiatry
 license: MIT
 version: 1.0

@@ -1,5 +1,5 @@
 ---
-name: "Password Gen — Secure Auditor & Vault Generator"
+name: password-gen
 description: "Generate high-entropy passwords and audit existing credentials for security. 支持安全密码生成、强度评估及加密规范检查。Use when creating new accounts or auditing system security."
 version: "2.0.0"
 author: "BytesAgain"

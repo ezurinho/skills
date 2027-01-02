@@ -1,8 +1,6 @@
 ---
 name: noise-mitigation-plan
-description: |
-  Create noise mitigation plans for construction projects.
-  TRIGGERS - Use when user needs help with noise-mitigation-plan related tasks.
+description: Create noise mitigation plans for construction projects. TRIGGERS - Use when user needs help with noise-mitigation-plan related tasks.
 category: Construction
 version: 1.0
 ---

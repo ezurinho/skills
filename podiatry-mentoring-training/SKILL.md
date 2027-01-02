@@ -1,8 +1,6 @@
 ---
 name: podiatry-mentoring-training
-description: |
-  Train and mentor junior colleagues toward competent, safe podiatrist practice.
-  TRIGGERS - Use when a podiatrist needs a mentoring & training junior staff for patients with foot and lower limb conditions in a podiatry clinic and community settings.
+description: Train and mentor junior colleagues toward competent, safe podiatrist practice. TRIGGERS - Use when a podiatrist needs a mentoring & training junior staff for patients with foot and lower limb conditions in a podiatry clinic and community settings.
 category: Podiatry
 license: MIT
 version: 1.0

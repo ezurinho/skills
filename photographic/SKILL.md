@@ -1,5 +1,5 @@
 ---
-name: taste-style-photographic
+name: photographic
 description: Frame photos or film for Taste Skill on phones and desktops.
 ---
 

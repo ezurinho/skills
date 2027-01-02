@@ -1,16 +1,6 @@
 ---
 name: power-bi-business-analysis
-description: >-
-  Analyze business requirements and define BI strategy for Power BI projects: KPIs, audience,
-  insights, dashboard structure, and requirements gathering before building a report or model.
-  Also owns the official guided new-report flow (planning mode: requirements → locked
-  `_brief/report-spec.md` → explicit approval before any build).
-  Triggers: "analyze business requirements", "what KPIs should we track", "what insights can we get",
-  "business domain analysis", "requirements gathering", "what should we measure", "propose a dashboard",
-  "BI strategy", "define metrics", "create a report", "build a dashboard", "create a report from a
-  semantic model", "plan then implement".
-  Do NOT use for model building (power-bi-semantic-model), DAX (power-bi-dax-development),
-  or report generation (power-bi-report-authoring).
+description: "Analyze business requirements and define BI strategy for Power BI projects: KPIs, audience, insights, dashboard structure, and requirements gathering before building a report or model. Also owns the official guided new-report flow (planning mode: requirements → locked `_brief/report-spec.md` → explicit approval before any build). Triggers: \"analyze business requirements\", \"what KPIs should we track\", \"what insights can we get\", \"business domain analysis\", \"requirements gathering\", \"what should we measure\", \"propose a dashboard\", \"BI strategy\", \"define metrics\", \"create a report\", \"build a dashboard\", \"create a report from a semantic model\", \"plan then implement\". Do NOT use for model building (power-bi-semantic-model), DAX (power-bi-dax-development), or report generation (power-bi-report-authoring)."
 ---
 
 # Power BI Business Analysis

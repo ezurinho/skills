@@ -1,5 +1,5 @@
 ---
-name: macos-launchdaemon
+name: openclaw-macos-always-on
 description: Run OpenClaw as a system-level LaunchDaemon on macOS for 24/7 operation, surviving screen lock, logout, and user switching. Uses caffeinate to prevent sleep. Verified working for long-term locked screen scenarios.
 ---
 

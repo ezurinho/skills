@@ -1,7 +1,6 @@
 ---
 name: posthog-prod-checklist
-description: |
-  Run a fail-safe production-readiness review for PostHog instrumentation, flags, secrets, privacy, delivery, and rollback. Use when enabling a new production integration or major SDK change. Trigger with "PostHog production checklist", "PostHog go-live", or "review PostHog launch".
+description: Run a fail-safe production-readiness review for PostHog instrumentation, flags, secrets, privacy, delivery, and rollback. Use when enabling a new production integration or major SDK change. Trigger with "PostHog production checklist", "PostHog go-live", or "review PostHog launch".
 argument-hint: "[project-path] [release-ref]"
 allowed-tools: Read, Bash(kubectl:*), Bash(curl:*), Grep
 version: 1.14.0

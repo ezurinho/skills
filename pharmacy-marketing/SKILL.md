@@ -1,8 +1,6 @@
 ---
 name: pharmacy-marketing
-description: |
-  Create marketing plans for pharmacies.
-  TRIGGERS - Use when user needs help with pharmacy-marketing related tasks.
+description: Create marketing plans for pharmacies. TRIGGERS - Use when user needs help with pharmacy-marketing related tasks.
 category: Pharmacy
 version: 1.0
 ---

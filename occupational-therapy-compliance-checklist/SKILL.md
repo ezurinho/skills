@@ -1,8 +1,6 @@
 ---
 name: occupational-therapy-compliance-checklist
-description: |
-  Check work in hospital wards, rehabilitation units and homes against the laws, standards and codes that govern a occupational therapist.
-  TRIGGERS - Use when a occupational therapist needs a compliance & standards checklist for people whose illness or disability affects daily activities in hospital wards, rehabilitation units and homes.
+description: Check work in hospital wards, rehabilitation units and homes against the laws, standards and codes that govern a occupational therapist. TRIGGERS - Use when a occupational therapist needs a compliance & standards checklist for people whose illness or disability affects daily activities in hospital wards, rehabilitation units and homes.
 category: Occupational Therapy
 license: MIT
 version: 1.0

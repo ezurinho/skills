@@ -1,5 +1,5 @@
 ---
-name: anwalt-de
+name: patrickstigler__claude-skill-it-recht-dsgvo
 description: "Deutsches IT-Recht & DSGVO: Ersteinschätzungen zu Datenschutz, Verträgen, AGB, Impressum, Cookies, NIS2, EU AI Act. Keine Rechtsberatung. Nutzen bei DSGVO- und IT-Rechtsfragen (DE/EU)."
 ---
 

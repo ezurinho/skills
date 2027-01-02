@@ -1,8 +1,6 @@
 ---
 name: parent-engagement-program
-description: |
-  Design parent engagement programs.
-  TRIGGERS - Use when user needs help with parent-engagement-program related tasks.
+description: Design parent engagement programs. TRIGGERS - Use when user needs help with parent-engagement-program related tasks.
 category: Education
 version: 1.0
 ---

@@ -1,8 +1,6 @@
 ---
 name: open-government-plan
-description: |
-  Design open government plans.
-  TRIGGERS - Use when user needs help with open-government-plan related tasks.
+description: Design open government plans. TRIGGERS - Use when user needs help with open-government-plan related tasks.
 category: Government
 version: 1.0
 ---

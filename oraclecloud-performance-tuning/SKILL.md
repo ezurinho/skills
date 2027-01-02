@@ -1,14 +1,9 @@
 ---
 name: oraclecloud-performance-tuning
-description: 'Optimize OCI compute shapes, block volume tiers, and network throughput.
+description: "'Optimize OCI compute shapes, block volume tiers, and network throughput. Use when choosing instance shapes, configuring block volume performance, or benchmarking OCI infrastructure. Trigger with \"oraclecloud performance\", \"oci shape comparison\", \"oci block volume iops\", \"oracle cloud performance tuning\". '"
 
-  Use when choosing instance shapes, configuring block volume performance, or benchmarking
-  OCI infrastructure.
 
-  Trigger with "oraclecloud performance", "oci shape comparison", "oci block volume
-  iops", "oracle cloud performance tuning".
 
-  '
 allowed-tools: Read, Write, Edit, Bash(pip:*), Grep
 version: 1.9.0
 license: MIT

@@ -1,11 +1,6 @@
 ---
 name: performance-test-strategist
-description: >-
-  Defines a performance test strategy grounded in production data and agreed SLOs.
-  Use when a QA lead or performance engineer says "write a performance test strategy",
-  "what load should we test with", "plan load and soak testing for this release", or
-  shares production traffic numbers and a launch date. Produces a workload model, SLOs,
-  test types, environment needs, and entry/exit criteria, a draft for stakeholder sign-off.
+description: Defines a performance test strategy grounded in production data and agreed SLOs. Use when a QA lead or performance engineer says "write a performance test strategy", "what load should we test with", "plan load and soak testing for this release", or shares production traffic numbers and a launch date. Produces a workload model, SLOs, test types, environment needs, and entry/exit criteria, a draft for stakeholder sign-off.
 license: MIT
 metadata:
   author: TheTestingAcademy

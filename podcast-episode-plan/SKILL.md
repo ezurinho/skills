@@ -1,8 +1,6 @@
 ---
 name: podcast-episode-plan
-description: |
-  Plan podcast episodes with topics, guests, and questions.
-  TRIGGERS - Use when user needs help with podcast-episode-plan related tasks.
+description: Plan podcast episodes with topics, guests, and questions. TRIGGERS - Use when user needs help with podcast-episode-plan related tasks.
 category: Media
 version: 1.0
 ---

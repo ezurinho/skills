@@ -1,8 +1,6 @@
 ---
 name: podiatry-intake-assessment
-description: |
-  Run a structured intake and initial assessment for patients with foot and lower limb conditions in a podiatry clinic and community settings.
-  TRIGGERS - Use when a podiatrist needs a intake & initial assessment for patients with foot and lower limb conditions in a podiatry clinic and community settings.
+description: Run a structured intake and initial assessment for patients with foot and lower limb conditions in a podiatry clinic and community settings. TRIGGERS - Use when a podiatrist needs a intake & initial assessment for patients with foot and lower limb conditions in a podiatry clinic and community settings.
 category: Podiatry
 license: MIT
 version: 1.0

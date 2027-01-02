@@ -1,8 +1,6 @@
 ---
 name: orthodontics-incident-report
-description: |
-  Respond to, record and learn from incidents involving patients needing teeth alignment and bite correction in an orthodontic practice.
-  TRIGGERS - Use when a orthodontist needs a incident reporting & response for patients needing teeth alignment and bite correction in an orthodontic practice.
+description: Respond to, record and learn from incidents involving patients needing teeth alignment and bite correction in an orthodontic practice. TRIGGERS - Use when a orthodontist needs a incident reporting & response for patients needing teeth alignment and bite correction in an orthodontic practice.
 category: Orthodontics
 license: MIT
 version: 1.0

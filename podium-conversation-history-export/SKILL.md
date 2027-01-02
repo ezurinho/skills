@@ -1,11 +1,6 @@
 ---
 name: podium-conversation-history-export
-description: Bulk-export Podium conversation, review, and contact history into a vector-store-ready
-  corpus with cursor-paginated full crawls, CDC via updated_at watermarks, attachment URL refresh
-  on expiry, windowed semantic chunking, and PII redaction before embedding. Use when standing up
-  a RAG pipeline on a Podium org, building nightly incremental syncs, or hardening export jobs
-  against attachment expiry. Trigger with "podium history export", "podium rag corpus", "podium
-  cdc sync", "podium incremental export", "podium chunk for embedding".
+description: Bulk-export Podium conversation, review, and contact history into a vector-store-ready corpus with cursor-paginated full crawls, CDC via updated_at watermarks, attachment URL refresh on expiry, windowed semantic chunking, and PII redaction before embedding. Use when standing up a RAG pipeline on a Podium org, building nightly incremental syncs, or hardening export jobs against attachment expiry. Trigger with "podium history export", "podium rag corpus", "podium cdc sync", "podium incremental export", "podium chunk for embedding".
 allowed-tools: Read, Write, Edit, Bash(curl:*), Bash(jq:*), Bash(python3:*), Bash(sqlite3:*), Bash(gzip:*), Grep
 version: 2.12.0
 license: MIT

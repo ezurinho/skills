@@ -1,8 +1,6 @@
 ---
 name: product-launch-brief
-description: |
-  Write product launch briefs.
-  TRIGGERS - Use when user needs help with product-launch-brief related tasks.
+description: Write product launch briefs. TRIGGERS - Use when user needs help with product-launch-brief related tasks.
 category: Product Management
 version: 1.0
 ---

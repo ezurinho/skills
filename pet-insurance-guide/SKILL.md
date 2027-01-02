@@ -1,8 +1,6 @@
 ---
 name: pet-insurance-guide
-description: |
-  Guide pet insurance selection.
-  TRIGGERS - Use when user needs help with pet-insurance-guide related tasks.
+description: Guide pet insurance selection. TRIGGERS - Use when user needs help with pet-insurance-guide related tasks.
 category: Pet Care
 version: 1.0
 ---

@@ -1,8 +1,6 @@
 ---
 name: ophthalmology-quality-audit
-description: |
-  Audit the quality of ophthalmologist work in an eye hospital clinic and theatre and drive measurable improvement.
-  TRIGGERS - Use when a ophthalmologist needs a quality audit for patients with eye conditions and vision problems in an eye hospital clinic and theatre.
+description: Audit the quality of ophthalmologist work in an eye hospital clinic and theatre and drive measurable improvement. TRIGGERS - Use when a ophthalmologist needs a quality audit for patients with eye conditions and vision problems in an eye hospital clinic and theatre.
 category: Ophthalmology
 license: MIT
 version: 1.0

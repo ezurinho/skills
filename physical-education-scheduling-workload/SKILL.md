@@ -1,8 +1,6 @@
 ---
 name: physical-education-scheduling-workload
-description: |
-  Plan schedules, caseloads and turnaround times for a PE teacher in school sports facilities and playing fields.
-  TRIGGERS - Use when a PE teacher needs a scheduling & workload management for school pupils and sports teams in school sports facilities and playing fields.
+description: Plan schedules, caseloads and turnaround times for a PE teacher in school sports facilities and playing fields. TRIGGERS - Use when a PE teacher needs a scheduling & workload management for school pupils and sports teams in school sports facilities and playing fields.
 category: Physical Education
 license: MIT
 version: 1.0

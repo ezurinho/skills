@@ -1,8 +1,6 @@
 ---
 name: paediatrics-risk-assessment
-description: |
-  Identify, score and control the risks in work for infants, children and adolescents and their parents in a children's hospital ward and paediatric clinic.
-  TRIGGERS - Use when a paediatrician needs a risk assessment for infants, children and adolescents and their parents in a children's hospital ward and paediatric clinic.
+description: Identify, score and control the risks in work for infants, children and adolescents and their parents in a children's hospital ward and paediatric clinic. TRIGGERS - Use when a paediatrician needs a risk assessment for infants, children and adolescents and their parents in a children's hospital ward and paediatric clinic.
 category: Paediatrics
 license: MIT
 version: 1.0

@@ -1,5 +1,5 @@
 ---
-name: video-wrapper
+name: op7418__Video-Wrapper-Skills
 description: 为访谈视频添加综艺特效（花字、卡片、人物条、章节标题等）。支持 4 种视觉主题，先分析字幕内容生成建议供用户审批，再渲染视频。
 argument-hint: <video-file> <subtitle-file> [config.json] [output.mp4]
 user-invocable: true

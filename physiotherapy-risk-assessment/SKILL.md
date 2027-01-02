@@ -1,8 +1,6 @@
 ---
 name: physiotherapy-risk-assessment
-description: |
-  Identify, score and control the risks in work for patients recovering movement, strength and function in a physiotherapy department, gym and patients' homes.
-  TRIGGERS - Use when a physiotherapist needs a risk assessment for patients recovering movement, strength and function in a physiotherapy department, gym and patients' homes.
+description: Identify, score and control the risks in work for patients recovering movement, strength and function in a physiotherapy department, gym and patients' homes. TRIGGERS - Use when a physiotherapist needs a risk assessment for patients recovering movement, strength and function in a physiotherapy department, gym and patients' homes.
 category: Physiotherapy
 license: MIT
 version: 1.0

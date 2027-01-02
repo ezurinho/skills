@@ -1,5 +1,5 @@
 ---
-name: OpenCode-CLI-Controller
+name: opencode-api-control-skill
 description: A powerful skill to control Open Code CLI via a local web server API. Allows executing commands, managing sessions, and automating code generation remotely in the local network.
 version: 1.1.0
 emoji: 🎛️

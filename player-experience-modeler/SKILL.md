@@ -1,14 +1,6 @@
 ---
 name: player-experience-modeler
-description: >
-  Map the intended emotional journey and psychological engagement model for a game.
-  Defines what the player should feel at each stage of play and what motivates
-  continued engagement. Use this skill when: (1) translating a vision and pillars into
-  concrete emotional targets, (2) designing the pacing of a play session or campaign,
-  (3) evaluating whether a game delivers the intended experience, (4) diagnosing why a
-  game "feels off" despite sound mechanics, (5) choosing between design options based
-  on which better serves the intended experience, (6) mapping flow state targets and
-  challenge curves. Medium-agnostic — works for digital, tabletop, and hybrid games.
+description: "Map the intended emotional journey and psychological engagement model for a game. Defines what the player should feel at each stage of play and what motivates continued engagement. Use this skill when: (1) translating a vision and pillars into concrete emotional targets, (2) designing the pacing of a play session or campaign, (3) evaluating whether a game delivers the intended experience, (4) diagnosing why a game \"feels off\" despite sound mechanics, (5) choosing between design options based on which better serves the intended experience, (6) mapping flow state targets and challenge curves. Medium-agnostic — works for digital, tabletop, and hybrid games."
 category: game-development
 author: SDF-01
 license: MIT

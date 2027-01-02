@@ -1,7 +1,6 @@
 ---
 name: pablo-code-simplify
-description: >-
-  Plans a behavior-preserving simplification of a diff, branch, PR, file, function or pasted code as ordered steps, each pinned by a test; structural analysis covers Java, Scala, JS and TS. [NEVER] edits code. Use for "simplify this code", "clean up this function" or "clean up this code". [DO NOT] use for refactor candidates (refactor-identification), bug hunting (qa-adversary), branch or PR review (pablo-code-review, pablo-pr-review), applying the changes, or non-code text.
+description: Plans a behavior-preserving simplification of a diff, branch, PR, file, function or pasted code as ordered steps, each pinned by a test; structural analysis covers Java, Scala, JS and TS. [NEVER] edits code. Use for "simplify this code", "clean up this function" or "clean up this code". [DO NOT] use for refactor candidates (refactor-identification), bug hunting (qa-adversary), branch or PR review (pablo-code-review, pablo-pr-review), applying the changes, or non-code text.
 ---
 
 # pablo-code-simplify

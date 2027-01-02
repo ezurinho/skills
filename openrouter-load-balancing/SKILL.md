@@ -1,11 +1,7 @@
 ---
 name: openrouter-load-balancing
-description: 'Distribute OpenRouter requests across multiple keys and models for high
-  throughput. Use when scaling beyond single-key rate limits or building high-availability
-  systems. Triggers: ''openrouter load balance'', ''openrouter scaling'', ''distribute
-  openrouter requests'', ''multiple api keys''.
+description: "'Distribute OpenRouter requests across multiple keys and models for high throughput. Use when scaling beyond single-key rate limits or building high-availability systems. Triggers: ''openrouter load balance'', ''openrouter scaling'', ''distribute openrouter requests'', ''multiple api keys''. '"
 
-  '
 allowed-tools: Read, Write, Edit, Grep, Bash(python3:*)
 version: 1.20.0
 license: MIT

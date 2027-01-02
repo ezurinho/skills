@@ -1,8 +1,6 @@
 ---
 name: orthodontics-service-plan
-description: |
-  Design a realistic, measurable service plan for patients needing teeth alignment and bite correction as a orthodontist.
-  TRIGGERS - Use when a orthodontist needs a service plan design for patients needing teeth alignment and bite correction in an orthodontic practice.
+description: Design a realistic, measurable service plan for patients needing teeth alignment and bite correction as a orthodontist. TRIGGERS - Use when a orthodontist needs a service plan design for patients needing teeth alignment and bite correction in an orthodontic practice.
 category: Orthodontics
 license: MIT
 version: 1.0

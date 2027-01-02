@@ -1,5 +1,5 @@
 ---
-name: HEA-062-phq-9-gad-7-analyzer
+name: phq-9-gad-7-analyzer
 description: "Generated Analytical skill for Healthcare. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

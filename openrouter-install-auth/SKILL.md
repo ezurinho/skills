@@ -1,11 +1,7 @@
 ---
 name: openrouter-install-auth
-description: 'Set up OpenRouter API authentication and configure API keys. Use when
-  starting a new OpenRouter integration, rotating keys, or troubleshooting auth issues.
-  Triggers: ''openrouter setup'', ''openrouter api key'', ''configure openrouter auth'',
-  ''sk-or key''.
+description: "'Set up OpenRouter API authentication and configure API keys. Use when starting a new OpenRouter integration, rotating keys, or troubleshooting auth issues. Triggers: ''openrouter setup'', ''openrouter api key'', ''configure openrouter auth'', ''sk-or key''. '"
 
-  '
 allowed-tools: Read, Write, Edit, Grep, Bash(python3:*), Bash(node:*), Bash(pip:*), Bash(npm:*)
 version: 1.20.0
 license: MIT

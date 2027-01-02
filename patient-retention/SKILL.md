@@ -1,8 +1,6 @@
 ---
 name: patient-retention
-description: |
-  Design patient retention programs with engagement.
-  TRIGGERS - Use when user needs help with patient-retention related tasks.
+description: Design patient retention programs with engagement. TRIGGERS - Use when user needs help with patient-retention related tasks.
 category: Healthcare
 version: 1.0
 ---

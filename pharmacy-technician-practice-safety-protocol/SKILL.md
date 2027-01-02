@@ -1,8 +1,6 @@
 ---
 name: pharmacy-technician-practice-safety-protocol
-description: |
-  Work safely in a community pharmacy: a practical safety protocol for a pharmacy technician and patients and customers collecting medicines and advice.
-  TRIGGERS - Use when a pharmacy technician needs a safety protocol for patients and customers collecting medicines and advice in a community pharmacy.
+description: "Work safely in a community pharmacy: a practical safety protocol for a pharmacy technician and patients and customers collecting medicines and advice. TRIGGERS - Use when a pharmacy technician needs a safety protocol for patients and customers collecting medicines and advice in a community pharmacy."
 category: Pharmacy Practice
 license: MIT
 version: 1.0

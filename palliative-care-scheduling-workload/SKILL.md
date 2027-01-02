@@ -1,8 +1,6 @@
 ---
 name: palliative-care-scheduling-workload
-description: |
-  Plan schedules, caseloads and turnaround times for a palliative care nurse and doctor in hospices, hospitals and homes.
-  TRIGGERS - Use when a palliative care nurse and doctor needs a scheduling & workload management for people with life-limiting illness and their families in hospices, hospitals and homes.
+description: Plan schedules, caseloads and turnaround times for a palliative care nurse and doctor in hospices, hospitals and homes. TRIGGERS - Use when a palliative care nurse and doctor needs a scheduling & workload management for people with life-limiting illness and their families in hospices, hospitals and homes.
 category: Palliative Care
 license: MIT
 version: 1.0

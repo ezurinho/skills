@@ -1,22 +1,6 @@
 ---
 name: plz-model-sheet
-description: |
-  Create a realistic modeling reference sheet (orthographic views, turnaround, model
-  sheet) for a game character, animal, NPC, or prop before it is modeled in 3D.
-  Researches measured dimensions and real photos with verified licenses, uses Codex
-  image generation to make side, front, back, top, and extra-pose views of the same
-  individual, then lays them out on one sheet with a real-size cm grid, height guides,
-  the game collider (if any), a colour key, and a cross-check against the measurements
-  (default output docs/art/<id>/). Works in any project. Use it when someone wants a
-  modeling sheet, orthographic reference, or turnaround, or is deciding the look and
-  proportions of a new character, NPC, or animal; also use it to fix or regenerate an
-  existing sheet.
-  Triggers: "make a modeling sheet for a cat", "turnaround / orthographic reference for
-  Blender or Unity", "model sheet, turnaround, orthographic reference",
-  "○○ 모델링 시트/3면도/도안/턴어라운드 만들어줘", "고양이·사람 모델 기준 그림",
-  "Blender/Unity 모델링 레퍼런스", "사실적인 ○○ 레퍼런스 이미지",
-  "モデリング用の設定画・三面図を作って", "3Dモデリング用のリファレンスシートを作って",
-  "做一张建模参考图/三视图", "做角色或动物的转面图作为建模参考".
+description: "Create a realistic modeling reference sheet (orthographic views, turnaround, model sheet) for a game character, animal, NPC, or prop before it is modeled in 3D. Researches measured dimensions and real photos with verified licenses, uses Codex image generation to make side, front, back, top, and extra-pose views of the same individual, then lays them out on one sheet with a real-size cm grid, height guides, the game collider (if any), a colour key, and a cross-check against the measurements (default output docs/art/<id>/). Works in any project. Use it when someone wants a modeling sheet, orthographic reference, or turnaround, or is deciding the look and proportions of a new character, NPC, or animal; also use it to fix or regenerate an existing sheet. Triggers: \"make a modeling sheet for a cat\", \"turnaround / orthographic reference for Blender or Unity\", \"model sheet, turnaround, orthographic reference\", \"○○ 모델링 시트/3면도/도안/턴어라운드 만들어줘\", \"고양이·사람 모델 기준 그림\", \"Blender/Unity 모델링 레퍼런스\", \"사실적인 ○○ 레퍼런스 이미지\", \"モデリング用の設定画・三面図を作って\", \"3Dモデリング用のリファレンスシートを作って\", \"做一张建模参考图/三视图\", \"做角色或动物的转面图作为建模参考\"."
 ---
 
 # Modeling reference sheet

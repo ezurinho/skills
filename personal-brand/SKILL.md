@@ -1,8 +1,6 @@
 ---
 name: personal-brand
-description: |
-  Build personal brands with positioning and content.
-  TRIGGERS - Use when user needs help with personal-brand related tasks.
+description: Build personal brands with positioning and content. TRIGGERS - Use when user needs help with personal-brand related tasks.
 category: Personal Development
 version: 1.0
 ---

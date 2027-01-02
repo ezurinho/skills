@@ -1,8 +1,6 @@
 ---
 name: price-elasticity-model
-description: |
-  Build price elasticity models.
-  TRIGGERS - Use when user needs help with price-elasticity-model related tasks.
+description: Build price elasticity models. TRIGGERS - Use when user needs help with price-elasticity-model related tasks.
 category: Data & Analytics
 version: 1.0
 ---

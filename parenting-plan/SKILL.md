@@ -1,8 +1,6 @@
 ---
 name: parenting-plan
-description: |
-  Design co-parenting plans.
-  TRIGGERS - Use when user needs help with parenting-plan related tasks.
+description: Design co-parenting plans. TRIGGERS - Use when user needs help with parenting-plan related tasks.
 category: Parenting
 version: 1.0
 ---

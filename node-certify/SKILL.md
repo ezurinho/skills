@@ -1,7 +1,6 @@
 ---
 name: node-certify
-description: >-
-  Use when fresh certificates are requested for one or more Officina nodes. Do not use merely to check certificate currentness or canonical node hashes.
+description: Use when fresh certificates are requested for one or more Officina nodes. Do not use merely to check certificate currentness or canonical node hashes.
 ---
 
 <!-- BEGIN BLUEPRINT INTERFACES -->

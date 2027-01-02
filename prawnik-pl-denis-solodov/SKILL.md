@@ -1,5 +1,5 @@
 ---
-name: prawnik-pl
+name: prawnik-pl-denis-solodov
 description: "Polish law research and legal drafting skill for AI agents. Prawo polskie i administracja: weryfikacja aktualnych przepisów i orzecznictwa w źródłach urzędowych, obliczanie terminów, opłat i odsetek, analiza umów oraz projekty pism. Use for Polish legal questions, administrative appeals, consumer complaints, tenancy deposits, employment, family, civil, criminal, tax, business and migration matters. Respond in the user's language, including English, and verify decisive rules for the relevant date. Nie zastępuje adwokata ani radcy prawnego."
 license: MIT
 ---

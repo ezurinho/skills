@@ -1,8 +1,6 @@
 ---
 name: orthopaedics-professional-development
-description: |
-  Plan and evidence continuing professional development for a practising orthopaedic surgeon.
-  TRIGGERS - Use when a orthopaedic surgeon needs a continuing professional development plan for patients with bone, joint and muscle injuries or conditions in an orthopaedic theatre and fracture clinic.
+description: Plan and evidence continuing professional development for a practising orthopaedic surgeon. TRIGGERS - Use when a orthopaedic surgeon needs a continuing professional development plan for patients with bone, joint and muscle injuries or conditions in an orthopaedic theatre and fracture clinic.
 category: Orthopaedics
 license: MIT
 version: 1.0

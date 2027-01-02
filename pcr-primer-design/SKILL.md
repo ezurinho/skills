@@ -1,6 +1,6 @@
 ---
 id: pcr-primer-design
-name: PCR Primer Design
+name: pcr-primer-design
 category: molecular_design
 short-description: Design and validate primers for PCR, qPCR, TaqMan, and sequencing applications.
 detailed-description: >

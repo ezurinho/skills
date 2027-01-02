@@ -1,10 +1,6 @@
 ---
 name: plain-english
-description: >
-  Explain supplied contract clauses in clear language while preserving conditions,
-  exceptions and source locators. Use when a non-lawyer wants to understand an
-  agreement. Trigger with "explain this contract", "plain-english" or "translate
-  this contract to plain English".
+description: Explain supplied contract clauses in clear language while preserving conditions, exceptions and source locators. Use when a non-lawyer wants to understand an agreement. Trigger with "explain this contract", "plain-english" or "translate this contract to plain English".
 allowed-tools: Read, Glob, Grep, Write
 version: 1.2.0
 author: Intent Solutions <jeremy@intentsolutions.io>

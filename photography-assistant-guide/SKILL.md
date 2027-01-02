@@ -1,8 +1,6 @@
 ---
 name: photography-assistant-guide
-description: |
-  Create guides for photography assistants.
-  TRIGGERS - Use when user needs help with photography-assistant-guide related tasks.
+description: Create guides for photography assistants. TRIGGERS - Use when user needs help with photography-assistant-guide related tasks.
 category: Photography
 version: 1.0
 ---

@@ -1,8 +1,6 @@
 ---
 name: plumbing-professional-development
-description: |
-  Plan and evidence continuing professional development for a practising plumber.
-  TRIGGERS - Use when a plumber needs a continuing professional development plan for homeowners, landlords and commercial clients in homes, building sites and commercial premises.
+description: Plan and evidence continuing professional development for a practising plumber. TRIGGERS - Use when a plumber needs a continuing professional development plan for homeowners, landlords and commercial clients in homes, building sites and commercial premises.
 category: Plumbing
 license: MIT
 version: 1.0

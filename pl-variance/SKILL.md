@@ -1,7 +1,6 @@
 ---
 name: pl-variance
-description: >
-  Hotel P&L variance analysis and financial reporting. Use when the user asks about 'P&L variance', 'budget variance', 'flash report', 'CPOR analysis', 'flow-through', 'departmental P&L', 'labor cost analysis', or any hotel financial performance reporting.
+description: Hotel P&L variance analysis and financial reporting. Use when the user asks about 'P&L variance', 'budget variance', 'flash report', 'CPOR analysis', 'flow-through', 'departmental P&L', 'labor cost analysis', or any hotel financial performance reporting.
 metadata:
   version: "1.0.0"
   author: "HospitalityOS"

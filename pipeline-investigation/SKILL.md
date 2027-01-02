@@ -1,15 +1,6 @@
 ---
 name: pipeline-investigation
-description: >
-  Investigate AzDO pipeline failures beyond Helix — build errors, infra tooling
-  crashes, validation test flakiness, artifact cascade failures.
-  USE FOR: "why did the unified-build fail", "what's breaking the pipeline",
-  "how often does this failure occur", "drill into build task logs",
-  "1ES scan failures", "SourcelinkTests flaky", "NetAnalyzers build error",
-  analyzing AzDO build timelines and task logs, failure frequency/trend analysis.
-  DO NOT USE FOR: Helix test failures (use helix-investigation), CI status
-  overview (use ci-analysis), codeflow PRs (use flow-analysis).
-  INVOKES: AzDO, Helix, and binlog MCP tools, az CLI for internal auth, gh CLI.
+description: "Investigate AzDO pipeline failures beyond Helix — build errors, infra tooling crashes, validation test flakiness, artifact cascade failures. USE FOR: \"why did the unified-build fail\", \"what's breaking the pipeline\", \"how often does this failure occur\", \"drill into build task logs\", \"1ES scan failures\", \"SourcelinkTests flaky\", \"NetAnalyzers build error\", analyzing AzDO build timelines and task logs, failure frequency/trend analysis. DO NOT USE FOR: Helix test failures (use helix-investigation), CI status overview (use ci-analysis), codeflow PRs (use flow-analysis). INVOKES: AzDO, Helix, and binlog MCP tools, az CLI for internal auth, gh CLI."
 ---
 
 # Pipeline Investigation

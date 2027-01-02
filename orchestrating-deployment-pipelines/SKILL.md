@@ -1,15 +1,10 @@
 ---
 name: orchestrating-deployment-pipelines
-description: 'Deploy use when you need to work with deployment and CI/CD.
+description: "'Deploy use when you need to work with deployment and CI/CD. This skill provides deployment automation and orchestration with comprehensive guidance and automation. Trigger with phrases like \"deploy application\", \"create pipeline\", or \"automate deployment\". '"
 
-  This skill provides deployment automation and orchestration with comprehensive guidance
-  and automation.
 
-  Trigger with phrases like "deploy application", "create pipeline",
 
-  or "automate deployment".
 
-  '
 allowed-tools: Read, Write, Edit, Grep, Glob, Bash(git:*), Bash(docker:*), Bash(kubectl:*)
 version: 1.28.0
 author: Jeremy Longshore <jeremy@intentsolutions.io>

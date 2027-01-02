@@ -1,8 +1,6 @@
 ---
 name: primary-education-mentoring-training
-description: |
-  Train and mentor junior colleagues toward competent, safe primary school teacher practice.
-  TRIGGERS - Use when a primary school teacher needs a mentoring & training junior staff for primary-aged pupils and their parents in a primary school classroom.
+description: Train and mentor junior colleagues toward competent, safe primary school teacher practice. TRIGGERS - Use when a primary school teacher needs a mentoring & training junior staff for primary-aged pupils and their parents in a primary school classroom.
 category: Primary Education
 license: MIT
 version: 1.0

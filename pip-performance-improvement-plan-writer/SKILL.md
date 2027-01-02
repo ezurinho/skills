@@ -1,5 +1,5 @@
 ---
-name: HR-029-pip-performance-improvement-plan-writer
+name: pip-performance-improvement-plan-writer
 description: "Generated Conversational skill for Human Resources. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

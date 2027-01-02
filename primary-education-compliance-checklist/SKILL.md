@@ -1,8 +1,6 @@
 ---
 name: primary-education-compliance-checklist
-description: |
-  Check work in a primary school classroom against the laws, standards and codes that govern a primary school teacher.
-  TRIGGERS - Use when a primary school teacher needs a compliance & standards checklist for primary-aged pupils and their parents in a primary school classroom.
+description: Check work in a primary school classroom against the laws, standards and codes that govern a primary school teacher. TRIGGERS - Use when a primary school teacher needs a compliance & standards checklist for primary-aged pupils and their parents in a primary school classroom.
 category: Primary Education
 license: MIT
 version: 1.0

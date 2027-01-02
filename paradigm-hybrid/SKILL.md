@@ -1,5 +1,5 @@
 ---
-name: 范式混合
+name: paradigm-hybrid
 description: "在同一项目中结合多种编程范式的优势，根据场景选择最合适的范式。"
 license: MIT
 ---

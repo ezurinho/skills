@@ -1,11 +1,6 @@
 ---
 name: pia-generation
-description: >
-  Generate a Privacy Impact Assessment in house format for a new feature, product,
-  or processing activity, using the structure learned from your seed PIA. Use when
-  the user says "write a PIA", "privacy impact assessment for", "do we need a PIA
-  for this", "privacy review this feature", or describes a new data processing
-  activity.
+description: Generate a Privacy Impact Assessment in house format for a new feature, product, or processing activity, using the structure learned from your seed PIA. Use when the user says "write a PIA", "privacy impact assessment for", "do we need a PIA for this", "privacy review this feature", or describes a new data processing activity.
 argument-hint: "[feature name or description]"
 ---
 

@@ -1,8 +1,6 @@
 ---
 name: pet-ecommerce-strategy
-description: |
-  Create pet ecommerce strategies with merchandising.
-  TRIGGERS - Use when user needs help with pet-ecommerce-strategy related tasks.
+description: Create pet ecommerce strategies with merchandising. TRIGGERS - Use when user needs help with pet-ecommerce-strategy related tasks.
 category: Pet Industry
 version: 1.0
 ---

@@ -1,15 +1,9 @@
 ---
 name: plotly-chart-generator
-description: 'Generate plotly chart generator operations. Auto-activating skill for
-  Visual Content.
+description: "'Generate plotly chart generator operations. Auto-activating skill for Visual Content. Triggers on: plotly chart generator, plotly chart generator Part of the Visual Content skill category. Use when working with plotly chart generator functionality. Trigger with phrases like \"plotly chart generator\", \"plotly generator\", \"plotly\". '"
 
-  Triggers on: plotly chart generator, plotly chart generator
 
-  Part of the Visual Content skill category. Use when working with plotly chart generator
-  functionality. Trigger with phrases like "plotly chart generator", "plotly generator",
-  "plotly".
 
-  '
 allowed-tools: Read, Write, Edit, Bash(cmd:*), Grep
 version: 1.0.0
 license: MIT

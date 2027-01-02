@@ -1,8 +1,6 @@
 ---
 name: prescription-workflow
-description: |
-  Design prescription processing workflows.
-  TRIGGERS - Use when user needs help with prescription-workflow related tasks.
+description: Design prescription processing workflows. TRIGGERS - Use when user needs help with prescription-workflow related tasks.
 category: Pharmacy
 version: 1.0
 ---

@@ -1,8 +1,6 @@
 ---
 name: niche-marketing-accounting
-description: |
-  Design niche marketing for accounting specialties.
-  TRIGGERS - Use when user needs help with niche-marketing-accounting related tasks.
+description: Design niche marketing for accounting specialties. TRIGGERS - Use when user needs help with niche-marketing-accounting related tasks.
 category: Accounting
 version: 1.0
 ---

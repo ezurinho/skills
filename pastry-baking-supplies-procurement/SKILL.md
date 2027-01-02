@@ -1,8 +1,6 @@
 ---
 name: pastry-baking-supplies-procurement
-description: |
-  Specify, source and manage the supplies and materials used in bakeries and patisserie kitchens.
-  TRIGGERS - Use when a pastry chef and baker needs a supplies & procurement for cafe and restaurant customers, retailers in bakeries and patisserie kitchens.
+description: Specify, source and manage the supplies and materials used in bakeries and patisserie kitchens. TRIGGERS - Use when a pastry chef and baker needs a supplies & procurement for cafe and restaurant customers, retailers in bakeries and patisserie kitchens.
 category: Pastry & Baking
 license: MIT
 version: 1.0

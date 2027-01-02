@@ -1,19 +1,6 @@
 ---
 name: popular-international-products
-description: >
-  Finds fast-growing international (imported) products inside ONE chosen category
-  on JoomPulse — Mercado Livre (Brasil) or Shopee Brasil — and returns them as a
-  product table with price, estimated sales and revenue, rating, reviews, time on
-  air and the seller's standing. On Mercado Livre each row links to its JoomPulse
-  page and points to JoomPro for sourcing; on Shopee each row links to the item
-  and sourcing data is not available. Use when a seller wants the trending
-  imported items in one category. Triggers: "popular international products in
-  this category", "fast-growing imported products", "cross-border products on
-  Shopee"; pt-BR "produtos internacionais em alta nessa categoria", "produtos
-  importados que mais crescem", "produtos internacionais na Shopee", "produtos
-  que vêm de fora na Shopee". Ask which marketplace when unclear; never mix the
-  two. Sales and revenue are JoomPulse estimates, not real transactions. For the
-  same search across all categories, use the all-categories international skill.
+description: "Finds fast-growing international (imported) products inside ONE chosen category on JoomPulse — Mercado Livre (Brasil) or Shopee Brasil — and returns them as a product table with price, estimated sales and revenue, rating, reviews, time on air and the seller's standing. On Mercado Livre each row links to its JoomPulse page and points to JoomPro for sourcing; on Shopee each row links to the item and sourcing data is not available. Use when a seller wants the trending imported items in one category. Triggers: \"popular international products in this category\", \"fast-growing imported products\", \"cross-border products on Shopee\"; pt-BR \"produtos internacionais em alta nessa categoria\", \"produtos importados que mais crescem\", \"produtos internacionais na Shopee\", \"produtos que vêm de fora na Shopee\". Ask which marketplace when unclear; never mix the two. Sales and revenue are JoomPulse estimates, not real transactions. For the same search across all categories, use the all-categories international skill."
 ---
 
 # Popular International Products

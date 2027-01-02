@@ -1,10 +1,6 @@
 ---
 name: phonopy
-description: >
-  General phonon-workflow skill built around phonopy, independent of force backend.
-  USE WHEN you need to prepare finite-displacement phonon calculations, build force constants,
-  and analyze phonon properties (band structure, DOS, thermal quantities) while obtaining
-  forces from different engines such as VASP, Quantum ESPRESSO, or ML force fields.
+description: General phonon-workflow skill built around phonopy, independent of force backend. USE WHEN you need to prepare finite-displacement phonon calculations, build force constants, and analyze phonon properties (band structure, DOS, thermal quantities) while obtaining forces from different engines such as VASP, Quantum ESPRESSO, or ML force fields.
 compatibility: Requires phonopy and a force provider workflow (e.g., VASP/QE/MLFF) that can return forces for displaced supercells.
 license: LGPL-3.0-or-later
 metadata:

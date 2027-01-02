@@ -1,8 +1,6 @@
 ---
 name: product-marketing-plan
-description: |
-  Design product marketing plans.
-  TRIGGERS - Use when user needs help with product-marketing-plan related tasks.
+description: Design product marketing plans. TRIGGERS - Use when user needs help with product-marketing-plan related tasks.
 category: Sales & Marketing
 version: 1.0
 ---

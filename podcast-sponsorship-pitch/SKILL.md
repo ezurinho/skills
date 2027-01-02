@@ -1,8 +1,6 @@
 ---
 name: podcast-sponsorship-pitch
-description: |
-  Write sponsorship pitches.
-  TRIGGERS - Use when user needs help with podcast-sponsorship-pitch related tasks.
+description: Write sponsorship pitches. TRIGGERS - Use when user needs help with podcast-sponsorship-pitch related tasks.
 category: Podcast
 version: 1.0
 ---

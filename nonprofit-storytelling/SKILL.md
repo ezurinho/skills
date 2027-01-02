@@ -1,8 +1,6 @@
 ---
 name: nonprofit-storytelling
-description: |
-  Design nonprofit storytelling frameworks.
-  TRIGGERS - Use when user needs help with nonprofit-storytelling related tasks.
+description: Design nonprofit storytelling frameworks. TRIGGERS - Use when user needs help with nonprofit-storytelling related tasks.
 category: Nonprofit
 version: 1.0
 ---

@@ -1,8 +1,6 @@
 ---
 name: new-parent-guide
-description: |
-  Guide new parents.
-  TRIGGERS - Use when user needs help with new-parent-guide related tasks.
+description: Guide new parents. TRIGGERS - Use when user needs help with new-parent-guide related tasks.
 category: Parenting
 version: 1.0
 ---

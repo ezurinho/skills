@@ -1,8 +1,6 @@
 ---
 name: paramedic-services-session-delivery
-description: |
-  Prepare for and deliver a professional session or appointment for patients with emergency and urgent care needs in the community in ambulances and community settings.
-  TRIGGERS - Use when a paramedic needs a session delivery guide for patients with emergency and urgent care needs in the community in ambulances and community settings.
+description: Prepare for and deliver a professional session or appointment for patients with emergency and urgent care needs in the community in ambulances and community settings. TRIGGERS - Use when a paramedic needs a session delivery guide for patients with emergency and urgent care needs in the community in ambulances and community settings.
 category: Paramedic Services
 license: MIT
 version: 1.0

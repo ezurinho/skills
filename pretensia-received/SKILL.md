@@ -1,9 +1,6 @@
 ---
 name: pretensia-received
-description: >
-  Triage входящей претензии — extract поля, portfolio cross-check, merit
-  assessment, 4 опции response (substantive / holding / settlement / ignore +
-  preserve). Используй когда получили претензию от counterparty.
+description: Triage входящей претензии — extract поля, portfolio cross-check, merit assessment, 4 опции response (substantive / holding / settlement / ignore + preserve). Используй когда получили претензию от counterparty.
 argument-hint: "[paste претензию или путь к docs]"
 user_invocable: true
 ported_from: litigation-legal/demand-received

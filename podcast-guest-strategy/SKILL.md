@@ -1,8 +1,6 @@
 ---
 name: podcast-guest-strategy
-description: |
-  Design guest booking strategies.
-  TRIGGERS - Use when user needs help with podcast-guest-strategy related tasks.
+description: Design guest booking strategies. TRIGGERS - Use when user needs help with podcast-guest-strategy related tasks.
 category: Podcast
 version: 1.0
 ---

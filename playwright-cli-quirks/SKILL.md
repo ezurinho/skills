@@ -1,11 +1,6 @@
 ---
 name: playwright-cli-quirks
-description: >
-  Hard-won failure modes of playwright-cli, verified in real sessions. Load
-  alongside the vendor playwright-cli skill EVERY time you drive a browser -
-  before trusting any screenshot, console check or interaction probe - and
-  check the cleanup section when finished. Screenshots and probes can silently
-  lie; this is the list of known ways.
+description: Hard-won failure modes of playwright-cli, verified in real sessions. Load alongside the vendor playwright-cli skill EVERY time you drive a browser - before trusting any screenshot, console check or interaction probe - and check the cleanup section when finished. Screenshots and probes can silently lie; this is the list of known ways.
 allowed-tools: "Read,Bash,Glob,Grep"
 version: "0.1.0"
 author: "ohnotnow <https://github.com/ohnotnow>"

@@ -1,13 +1,6 @@
 ---
 name: pg-make-something-people-want
-description: >
-  Paul Graham's perspective on what to build, from "Be Good" / "Startups in 13
-  Sentences" — not generic YAGNI scope-cutting, but his specific lens: make
-  something people WANT, where a few who love it beat many who like it, and every
-  feature must pass the disappointment test (would a real user be upset without
-  it?). Cut the "sitcom feature" that only sounds wanted. USE WHEN planning a
-  feature, scoping work, deciding what to include, or reviewing a plan for scope.
-  Applies to the agent's own plan even when not explicitly requested.
+description: "Paul Graham's perspective on what to build, from \"Be Good\" / \"Startups in 13 Sentences\" — not generic YAGNI scope-cutting, but his specific lens: make something people WANT, where a few who love it beat many who like it, and every feature must pass the disappointment test (would a real user be upset without it?). Cut the \"sitcom feature\" that only sounds wanted. USE WHEN planning a feature, scoping work, deciding what to include, or reviewing a plan for scope. Applies to the agent's own plan even when not explicitly requested."
 ---
 
 # PG: Make Something People Want (for builders)

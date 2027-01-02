@@ -1,13 +1,6 @@
 ---
 name: "perfguard-performance-aware-agent-visual"
-description: >
-  Performance-aware multi-tool orchestration for visual content generation pipelines.
-  Implements PerfGuard's three mechanisms (PASM, APU, CAPO) to select, score, and
-  schedule AI image/video tools based on measured capability boundaries instead of
-  generic descriptions. Use when: "build a visual generation pipeline", "orchestrate
-  multiple image tools", "select the best AI model for this image task",
-  "score and rank generation tools", "adaptive tool selection for AIGC",
-  "performance-aware tool routing".
+description: "Performance-aware multi-tool orchestration for visual content generation pipelines. Implements PerfGuard's three mechanisms (PASM, APU, CAPO) to select, score, and schedule AI image/video tools based on measured capability boundaries instead of generic descriptions. Use when: \"build a visual generation pipeline\", \"orchestrate multiple image tools\", \"select the best AI model for this image task\", \"score and rank generation tools\", \"adaptive tool selection for AIGC\", \"performance-aware tool routing\"."
 ---
 
 # PerfGuard: Performance-Aware Agent for Visual Content Generation

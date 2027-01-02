@@ -1,13 +1,6 @@
 ---
 name: one-on-one
-description: >
-  Structure and run effective 1:1 meetings with direct reports using Camille
-  Fournier's Manager's Path and Andy Grove's High Output Management frameworks.
-  Use when a manager says "help me structure my 1:1s", "my 1:1s feel like status
-  updates", "I don't know what to talk about in 1:1s", "my reports don't open up",
-  "how do I make 1:1s useful", "what questions should I ask in 1:1s", or "I need
-  a 1:1 template". Also trigger when someone mentions their 1:1s feel transactional,
-  that they keep canceling them, or that they're not sure if their report is happy.
+description: Structure and run effective 1:1 meetings with direct reports using Camille Fournier's Manager's Path and Andy Grove's High Output Management frameworks. Use when a manager says "help me structure my 1:1s", "my 1:1s feel like status updates", "I don't know what to talk about in 1:1s", "my reports don't open up", "how do I make 1:1s useful", "what questions should I ask in 1:1s", or "I need a 1:1 template". Also trigger when someone mentions their 1:1s feel transactional, that they keep canceling them, or that they're not sure if their report is happy.
 ---
 
 ## Overview

@@ -1,4 +1,5 @@
 ---
+name: pest-multi-auth
 description: Write Pest tests for multi auth guard covering login, logout, middleware, routes, Filament panels, and Sanctum API with separate user tables.
 ---
 

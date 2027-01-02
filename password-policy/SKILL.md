@@ -1,8 +1,6 @@
 ---
 name: password-policy
-description: |
-  Create password policies and authentication standards.
-  TRIGGERS - Use when user needs help with password-policy related tasks.
+description: Create password policies and authentication standards. TRIGGERS - Use when user needs help with password-policy related tasks.
 category: Cybersecurity
 version: 1.0
 ---

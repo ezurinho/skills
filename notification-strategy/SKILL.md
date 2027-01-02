@@ -1,8 +1,6 @@
 ---
 name: notification-strategy
-description: |
-  Create notification strategies that inform without overwhelming.
-  TRIGGERS - Use when user needs help with notification-strategy related tasks.
+description: Create notification strategies that inform without overwhelming. TRIGGERS - Use when user needs help with notification-strategy related tasks.
 category: AI & Automation
 version: 1.0
 ---

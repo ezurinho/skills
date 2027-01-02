@@ -1,12 +1,6 @@
 ---
 name: peertube
-description: Browse PeerTube federated video from the terminal — instance stats, latest
-  videos, video detail, comment threads, channels, accounts, instance-local search, and
-  OAuth2 login with per-instance token persistence. Set PEERTUBE_SERVER to any instance;
-  point it at sepiasearch.org for fediverse-wide search. Use when the user mentions
-  PeerTube, federated video, SepiaSearch, or browsing a specific PeerTube instance.
-  Do not use this skill for YouTube/Vimeo uploads, video editing, or installing and
-  administering a PeerTube server.
+description: Browse PeerTube federated video from the terminal — instance stats, latest videos, video detail, comment threads, channels, accounts, instance-local search, and OAuth2 login with per-instance token persistence. Set PEERTUBE_SERVER to any instance; point it at sepiasearch.org for fediverse-wide search. Use when the user mentions PeerTube, federated video, SepiaSearch, or browsing a specific PeerTube instance. Do not use this skill for YouTube/Vimeo uploads, video editing, or installing and administering a PeerTube server.
 license: MIT
 compatibility: Requires Python 3.8+ and `requests`. Reads are anonymous; authenticated
   commands (`me`, `my-videos`) need a token from `scripts/peertube login`. Tokens persist

@@ -1,11 +1,6 @@
 ---
-name: create-agent
-description: >
-  创建新的 OpenClaw Agent 及其 workspace。包含四个阶段：信息收集、
-  workspace 构造、系统注册、重启验证。
-  适用场景：新员工飞书配对后创建对应 Agent、新增功能型专业 Agent。
-  触发词：创建 agent、新建 agent、添加 agent、新员工配对后创建、
-         新增专业 agent。
+name: openclaw-create-agent
+description: 创建新的 OpenClaw Agent 及其 workspace。包含四个阶段：信息收集、 workspace 构造、系统注册、重启验证。 适用场景：新员工飞书配对后创建对应 Agent、新增功能型专业 Agent。 触发词：创建 agent、新建 agent、添加 agent、新员工配对后创建、 新增专业 agent。
 metadata:
   openclaw:
     requires:

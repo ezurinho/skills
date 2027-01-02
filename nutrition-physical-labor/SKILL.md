@@ -1,7 +1,6 @@
 ---
 name: nutrition-physical-labor
-description: >-
-  Nutrition and hydration guidance for physically demanding occupations. Use when someone works in construction, trades, agriculture, food service, warehousing, or any job requiring sustained physical effort and needs to fuel properly.
+description: Nutrition and hydration guidance for physically demanding occupations. Use when someone works in construction, trades, agriculture, food service, warehousing, or any job requiring sustained physical effort and needs to fuel properly.
 metadata:
   category: skills
   tagline: >-

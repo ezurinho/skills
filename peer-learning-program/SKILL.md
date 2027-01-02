@@ -1,8 +1,6 @@
 ---
 name: peer-learning-program
-description: |
-  Design peer learning programs.
-  TRIGGERS - Use when user needs help with peer-learning-program related tasks.
+description: Design peer learning programs. TRIGGERS - Use when user needs help with peer-learning-program related tasks.
 category: Education
 version: 1.0
 ---

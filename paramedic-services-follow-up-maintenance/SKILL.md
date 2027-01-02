@@ -1,8 +1,6 @@
 ---
 name: paramedic-services-follow-up-maintenance
-description: |
-  Plan follow-up and maintenance so gains for patients with emergency and urgent care needs in the community are checked and sustained.
-  TRIGGERS - Use when a paramedic needs a follow-up & maintenance schedule for patients with emergency and urgent care needs in the community in ambulances and community settings.
+description: Plan follow-up and maintenance so gains for patients with emergency and urgent care needs in the community are checked and sustained. TRIGGERS - Use when a paramedic needs a follow-up & maintenance schedule for patients with emergency and urgent care needs in the community in ambulances and community settings.
 category: Paramedic Services
 license: MIT
 version: 1.0

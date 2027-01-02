@@ -1,10 +1,6 @@
 ---
 name: physical-ai-video-data-augmentation
-description: >-
-  Use when running video data augmentation and auto-labeling workflows on OSMO:
-  flow selection, preflight, submit-time interpolation, monitoring, and output
-  retrieval. Trigger keywords: video data augmentation, data enrichment, auto
-  labeling, VDA demo, OSMO workflow, pseudo labeling.
+description: "Use when running video data augmentation and auto-labeling workflows on OSMO: flow selection, preflight, submit-time interpolation, monitoring, and output retrieval. Trigger keywords: video data augmentation, data enrichment, auto labeling, VDA demo, OSMO workflow, pseudo labeling."
 license: CC-BY-4.0 AND Apache-2.0
 metadata:
   owner: NVIDIA

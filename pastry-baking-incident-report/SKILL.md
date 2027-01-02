@@ -1,8 +1,6 @@
 ---
 name: pastry-baking-incident-report
-description: |
-  Respond to, record and learn from incidents involving cafe and restaurant customers, retailers in bakeries and patisserie kitchens.
-  TRIGGERS - Use when a pastry chef and baker needs a incident reporting & response for cafe and restaurant customers, retailers in bakeries and patisserie kitchens.
+description: Respond to, record and learn from incidents involving cafe and restaurant customers, retailers in bakeries and patisserie kitchens. TRIGGERS - Use when a pastry chef and baker needs a incident reporting & response for cafe and restaurant customers, retailers in bakeries and patisserie kitchens.
 category: Pastry & Baking
 license: MIT
 version: 1.0

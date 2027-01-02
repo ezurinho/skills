@@ -1,5 +1,5 @@
 ---
-name: HEA-072-pressure-injury-predictor
+name: pressure-injury-predictor
 description: "Generated Analytical skill for Healthcare. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

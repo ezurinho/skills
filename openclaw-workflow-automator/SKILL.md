@@ -1,11 +1,6 @@
 ---
-name: workflow-automator
-description: >
-  Automate repeatable workflows with WhatsApp/Telegram notifications, Excel/CSV
-  processing, browser automation, and flexible scheduling. Describe tasks in plain
-  English — the agent decomposes, executes, and schedules them. Use when the user
-  wants to automate multi-step tasks, schedule recurring workflows, extract data
-  from websites, process files, or send reports to messaging channels.
+name: openclaw-workflow-automator
+description: Automate repeatable workflows with WhatsApp/Telegram notifications, Excel/CSV processing, browser automation, and flexible scheduling. Describe tasks in plain English — the agent decomposes, executes, and schedules them. Use when the user wants to automate multi-step tasks, schedule recurring workflows, extract data from websites, process files, or send reports to messaging channels.
 version: 2.0.6
 metadata:
   openclaw:

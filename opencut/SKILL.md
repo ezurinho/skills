@@ -2,7 +2,7 @@
 name: opencut
 description: "Open-source programmatic video editing and timeline composition with OpenCut. Covers timeline data models (tracks, clips, transitions, keyframes, effects, audio waveforms), WebCodecs hardware-accelerated video decoding/encoding, non-destructive editing, timeline serialization (JSON EDL / OpenTimelineIO), project file parsing, asset management, and browser-based rendering pipelines."
 category: video
-risk: safe
+risk: low
 source: community
 source_repo: "OpenCut-app/OpenCut"
 author: "OpenCut-app"

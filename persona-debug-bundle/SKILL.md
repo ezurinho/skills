@@ -1,7 +1,6 @@
 ---
 name: persona-debug-bundle
-description: >-
-  Assemble a minimal, verifiable Persona diagnostic bundle without exporting secrets or identity payloads. Use when escalating an incident. Trigger with: "collect Persona debug bundle", "escalate Persona issue", "Persona support evidence".
+description: "Assemble a minimal, verifiable Persona diagnostic bundle without exporting secrets or identity payloads. Use when escalating an incident. Trigger with: \"collect Persona debug bundle\", \"escalate Persona issue\", \"Persona support evidence\"."
 allowed-tools: Read, Grep, Write, Edit
 version: 2.0.0
 argument-hint: '[incident-id-and-window]'

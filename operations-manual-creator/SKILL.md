@@ -1,13 +1,6 @@
 ---
 name: operations-manual-creator
-description: >
-  業務システムの操作手順書を構造化して作成するスキル。STEPフォーマット
-  （Specific/Target/Expected/Proceed）による手順記述、ANSI Z535準拠の
-  注意・警告分類、トラブルシューティングガイドを含む包括的な操作マニュアルを
-  生成する。Use when creating operations manuals, standard operating procedures (SOP),
-  user guides, or system operation guides. Triggers: "operations manual",
-  "操作マニュアル", "手順書作成", "SOP", "操作手順", "standard operating procedure",
-  "ユーザーガイド", "作業手順書", "運用マニュアル"
+description: "業務システムの操作手順書を構造化して作成するスキル。STEPフォーマット （Specific/Target/Expected/Proceed）による手順記述、ANSI Z535準拠の 注意・警告分類、トラブルシューティングガイドを含む包括的な操作マニュアルを 生成する。Use when creating operations manuals, standard operating procedures (SOP), user guides, or system operation guides. Triggers: \"operations manual\", \"操作マニュアル\", \"手順書作成\", \"SOP\", \"操作手順\", \"standard operating procedure\", \"ユーザーガイド\", \"作業手順書\", \"運用マニュアル\""
 ---
 
 # Operations Manual Creator（操作マニュアル作成）

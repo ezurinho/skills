@@ -1,8 +1,6 @@
 ---
 name: primary-education-case-conference-notes
-description: |
-  Prepare for, contribute to and record case conferences and multi-professional meetings.
-  TRIGGERS - Use when a primary school teacher needs a case conference & meeting notes for primary-aged pupils and their parents in a primary school classroom.
+description: Prepare for, contribute to and record case conferences and multi-professional meetings. TRIGGERS - Use when a primary school teacher needs a case conference & meeting notes for primary-aged pupils and their parents in a primary school classroom.
 category: Primary Education
 license: MIT
 version: 1.0

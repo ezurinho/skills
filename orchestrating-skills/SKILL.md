@@ -1,12 +1,6 @@
 ---
 name: orchestrating-skills
-description: >-
-  Skill-aware orchestration with context routing. Decomposes complex tasks into
-  skill-typed subtasks, extracts targeted context subsets, executes subagents in
-  parallel, and synthesizes results. Self-answers trivial lookups inline. No SDK
-  dependency — uses raw HTTP via httpx. Use when tasks require multiple analytical
-  perspectives, when context is large and subtasks only need portions, or when
-  orchestrating-chat-agents spawns too many redundant subagents.
+description: Skill-aware orchestration with context routing. Decomposes complex tasks into skill-typed subtasks, extracts targeted context subsets, executes subagents in parallel, and synthesizes results. Self-answers trivial lookups inline. No SDK dependency — uses raw HTTP via httpx. Use when tasks require multiple analytical perspectives, when context is large and subtasks only need portions, or when orchestrating-chat-agents spawns too many redundant subagents.
 metadata:
   version: 0.4.6
   depends_on: []

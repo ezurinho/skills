@@ -1,8 +1,6 @@
 ---
 name: paediatrics-follow-up-maintenance
-description: |
-  Plan follow-up and maintenance so gains for infants, children and adolescents and their parents are checked and sustained.
-  TRIGGERS - Use when a paediatrician needs a follow-up & maintenance schedule for infants, children and adolescents and their parents in a children's hospital ward and paediatric clinic.
+description: Plan follow-up and maintenance so gains for infants, children and adolescents and their parents are checked and sustained. TRIGGERS - Use when a paediatrician needs a follow-up & maintenance schedule for infants, children and adolescents and their parents in a children's hospital ward and paediatric clinic.
 category: Paediatrics
 license: MIT
 version: 1.0

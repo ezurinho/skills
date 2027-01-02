@@ -1,8 +1,6 @@
 ---
 name: product-page-optimization
-description: |
-  Optimize product pages for conversion.
-  TRIGGERS - Use when user needs help with product-page-optimization related tasks.
+description: Optimize product pages for conversion. TRIGGERS - Use when user needs help with product-page-optimization related tasks.
 category: Ecommerce
 version: 1.0
 ---

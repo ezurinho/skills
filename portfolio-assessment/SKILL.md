@@ -1,8 +1,6 @@
 ---
 name: portfolio-assessment
-description: |
-  Design portfolio assessment systems.
-  TRIGGERS - Use when user needs help with portfolio-assessment related tasks.
+description: Design portfolio assessment systems. TRIGGERS - Use when user needs help with portfolio-assessment related tasks.
 category: Education
 version: 1.0
 ---

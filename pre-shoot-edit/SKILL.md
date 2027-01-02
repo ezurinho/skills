@@ -1,15 +1,6 @@
 ---
 name: pre-shoot-edit
-description: >-
-  Build a split-screen talking-head edit BEFORE the footage exists, with a placeholder where the speaker's take goes,
-  so edit day is only "drop in the take": edit-ready B-roll clips, the top-panel motion graphics (post cards with view
-  counts, highlights and push-ins on the spoken words, page crops, montage walls, the comment end card), captions and
-  sound hits, all keyed to the script's words; stand-in timing at the speaker's pace over a placeholder camera layer;
-  a storyboard and stand-in previews (one per hook) on a review canvas. Use whenever the speaker is filming soon and
-  wants to "get ahead of the edit", "start pulling B-roll and the motion graphics", "build the edit before I record",
-  "prep it with a placeholder for my talking head", or there is an approved script or beats table and no footage yet.
-  Also use on edit day to drop the real take into a pre-built comp. Not for already-filmed footage with no prep
-  (video-edit-pipeline), writing the script, or one-off B-roll capture (broll-capture).
+description: "Build a split-screen talking-head edit BEFORE the footage exists, with a placeholder where the speaker's take goes, so edit day is only \"drop in the take\": edit-ready B-roll clips, the top-panel motion graphics (post cards with view counts, highlights and push-ins on the spoken words, page crops, montage walls, the comment end card), captions and sound hits, all keyed to the script's words; stand-in timing at the speaker's pace over a placeholder camera layer; a storyboard and stand-in previews (one per hook) on a review canvas. Use whenever the speaker is filming soon and wants to \"get ahead of the edit\", \"start pulling B-roll and the motion graphics\", \"build the edit before I record\", \"prep it with a placeholder for my talking head\", or there is an approved script or beats table and no footage yet. Also use on edit day to drop the real take into a pre-built comp. Not for already-filmed footage with no prep (video-edit-pipeline), writing the script, or one-off B-roll capture (broll-capture)."
 ---
 
 # Pre-shoot edit

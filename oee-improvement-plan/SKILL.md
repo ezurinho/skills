@@ -1,8 +1,6 @@
 ---
 name: oee-improvement-plan
-description: |
-  Improve OEE with analysis and actions.
-  TRIGGERS - Use when user needs help with oee-improvement-plan related tasks.
+description: Improve OEE with analysis and actions. TRIGGERS - Use when user needs help with oee-improvement-plan related tasks.
 category: Manufacturing
 version: 1.0
 ---

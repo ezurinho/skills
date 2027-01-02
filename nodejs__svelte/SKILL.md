@@ -1,5 +1,5 @@
 ---
-name: "svelte"
+name: nodejs__svelte
 description: "SvelteKit: file-based routing, server/client load functions, form actions, stores, Cloudflare Workers deployment, component patterns"
 ---
 

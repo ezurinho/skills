@@ -1,18 +1,6 @@
 ---
 name: omni-migration
-description: >-
-  Migrate Omni Analytics (omni.co) dashboards into Hex, as either a CLASSIC app
-  (native SQL, input, and EXPLORE/METRIC/pivot cells in an app layout) or a
-  GENERATIVE app, by delegating the build to Hex's in-product notebook agent. Use
-  when someone wants to convert, port, rebuild, or migrate Omni content (dashboards,
-  workbooks, tiles, topics, the Omni semantic model) into Hex. This coding agent pulls
-  each dashboard via the Omni API — tile queries, every model layer's YAML, and Omni's
-  own generated SQL and results per tile — compiles the semantic queries into the SQL
-  they mean, and writes a migration brief; Hex's notebook agent builds the chosen app
-  form over gated SQL cells; this agent verifies with a SQL-fidelity gate anchored on
-  result parity against Omni, a cell-spec diff (classic), and a visual-QA loop.
-  Triggers: "migrate Omni to Hex", "port my Omni dashboards", "convert an Omni
-  dashboard", "Omni → Hex", "Omni to Hex classic app / generative app".
+description: "Migrate Omni Analytics (omni.co) dashboards into Hex, as either a CLASSIC app (native SQL, input, and EXPLORE/METRIC/pivot cells in an app layout) or a GENERATIVE app, by delegating the build to Hex's in-product notebook agent. Use when someone wants to convert, port, rebuild, or migrate Omni content (dashboards, workbooks, tiles, topics, the Omni semantic model) into Hex. This coding agent pulls each dashboard via the Omni API — tile queries, every model layer's YAML, and Omni's own generated SQL and results per tile — compiles the semantic queries into the SQL they mean, and writes a migration brief; Hex's notebook agent builds the chosen app form over gated SQL cells; this agent verifies with a SQL-fidelity gate anchored on result parity against Omni, a cell-spec diff (classic), and a visual-QA loop. Triggers: \"migrate Omni to Hex\", \"port my Omni dashboards\", \"convert an Omni dashboard\", \"Omni → Hex\", \"Omni to Hex classic app / generative app\"."
 ---
 
 # Omni → Hex Migration (classic or generative app)

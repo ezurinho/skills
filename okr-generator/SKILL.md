@@ -1,7 +1,11 @@
 ---
 name: okr-generator
 description: Generates structured OKR plans (Objectives and Key Results) for teams and companies following Google/Intel methodology. Takes company goals, team function, quarter, and current metrics to produce a comprehensive okr-plan.md with objectives, key results, scoring criteria, alignment mapping, tracking cadence, and retrospective templates.
-tools: Read, Write, Glob, Grep
+tools:
+- Read
+- Write
+- Glob
+- Grep
 model: inherit
 ---
 

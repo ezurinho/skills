@@ -1,13 +1,6 @@
 ---
 name: podium-webchat-handler
-description: Ingest Podium webchat messages in production and survive the webchat-side failures —
-  invalid phone formats accepted at the widget, contact auto-creation races producing duplicate
-  records, session timeouts mid-conversation, attachment size overflows, cross-location chat
-  routing wrong, and opt-out propagation lag. Use when hardening a webchat → API integration,
-  building a multi-location chat widget, debugging duplicate contacts, or recovering from a
-  cross-location routing incident. Trigger with "podium webchat", "podium chat widget",
-  "podium phone validation", "podium contact dedup", "podium webchat session", "podium opt-out",
-  "podium location routing".
+description: Ingest Podium webchat messages in production and survive the webchat-side failures — invalid phone formats accepted at the widget, contact auto-creation races producing duplicate records, session timeouts mid-conversation, attachment size overflows, cross-location chat routing wrong, and opt-out propagation lag. Use when hardening a webchat → API integration, building a multi-location chat widget, debugging duplicate contacts, or recovering from a cross-location routing incident. Trigger with "podium webchat", "podium chat widget", "podium phone validation", "podium contact dedup", "podium webchat session", "podium opt-out", "podium location routing".
 allowed-tools: Read, Write, Edit, Bash(curl:*), Bash(jq:*), Bash(python3:*), Grep
 version: 2.12.0
 license: MIT

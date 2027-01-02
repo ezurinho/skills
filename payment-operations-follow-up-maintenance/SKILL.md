@@ -1,8 +1,6 @@
 ---
 name: payment-operations-follow-up-maintenance
-description: |
-  Plan follow-up and maintenance so gains for banks, fintechs and their customers are checked and sustained.
-  TRIGGERS - Use when a payments operations specialist needs a follow-up & maintenance schedule for banks, fintechs and their customers in payment operations centres.
+description: Plan follow-up and maintenance so gains for banks, fintechs and their customers are checked and sustained. TRIGGERS - Use when a payments operations specialist needs a follow-up & maintenance schedule for banks, fintechs and their customers in payment operations centres.
 category: Payment Operations
 license: MIT
 version: 1.0

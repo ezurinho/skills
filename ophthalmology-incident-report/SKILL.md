@@ -1,8 +1,6 @@
 ---
 name: ophthalmology-incident-report
-description: |
-  Respond to, record and learn from incidents involving patients with eye conditions and vision problems in an eye hospital clinic and theatre.
-  TRIGGERS - Use when a ophthalmologist needs a incident reporting & response for patients with eye conditions and vision problems in an eye hospital clinic and theatre.
+description: Respond to, record and learn from incidents involving patients with eye conditions and vision problems in an eye hospital clinic and theatre. TRIGGERS - Use when a ophthalmologist needs a incident reporting & response for patients with eye conditions and vision problems in an eye hospital clinic and theatre.
 category: Ophthalmology
 license: MIT
 version: 1.0

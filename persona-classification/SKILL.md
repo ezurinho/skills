@@ -1,10 +1,6 @@
 ---
 name: persona-classification
-description: >-
-  Classifies professional profiles into buyer, influencer, user,
-  decision-maker, founder, recruiter, or other personas. Use when the
-  user provides profiles and wants persona labels with evidence and
-  confidence. Must not infer sensitive personal attributes.
+description: Classifies professional profiles into buyer, influencer, user, decision-maker, founder, recruiter, or other personas. Use when the user provides profiles and wants persona labels with evidence and confidence. Must not infer sensitive personal attributes.
 license: MIT
 metadata:
   author: ProfileSpider

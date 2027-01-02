@@ -1,8 +1,6 @@
 ---
 name: podiatry-follow-up-maintenance
-description: |
-  Plan follow-up and maintenance so gains for patients with foot and lower limb conditions are checked and sustained.
-  TRIGGERS - Use when a podiatrist needs a follow-up & maintenance schedule for patients with foot and lower limb conditions in a podiatry clinic and community settings.
+description: Plan follow-up and maintenance so gains for patients with foot and lower limb conditions are checked and sustained. TRIGGERS - Use when a podiatrist needs a follow-up & maintenance schedule for patients with foot and lower limb conditions in a podiatry clinic and community settings.
 category: Podiatry
 license: MIT
 version: 1.0

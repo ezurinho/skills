@@ -1,14 +1,7 @@
 ---
 name: prd-review
-description: |
-  Review an OSAC PRD against template requirements, OSAC feature dimensions,
-  persona coverage, and testability standards. Use when reviewing a PRD PR,
-  preparing a PRD for submission, or self-reviewing before /prd:publish.
-  Produces structured findings with rubric scores and actionable suggestions.
+description: Review an OSAC PRD against template requirements, OSAC feature dimensions, persona coverage, and testability standards. Use when reviewing a PRD PR, preparing a PRD for submission, or self-reviewing before /prd:publish. Produces structured findings with rubric scores and actionable suggestions. Also trigger when user says "review this PRD", "check this PRD", "is this PRD ready", "review the requirements doc", or references a PRD file or PR.
 
-  Also trigger when user says "review this PRD", "check this PRD",
-  "is this PRD ready", "review the requirements doc", or references a PRD
-  file or PR.
 metadata:
   version: "0.6.0"
 ---

@@ -1,8 +1,6 @@
 ---
 name: preventive-maintenance
-description: |
-  Design preventive maintenance programs.
-  TRIGGERS - Use when user needs help with preventive-maintenance related tasks.
+description: Design preventive maintenance programs. TRIGGERS - Use when user needs help with preventive-maintenance related tasks.
 category: Manufacturing
 version: 1.0
 ---

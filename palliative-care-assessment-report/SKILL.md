@@ -1,8 +1,6 @@
 ---
 name: palliative-care-assessment-report
-description: |
-  Assess people with life-limiting illness and their families and write a defensible findings report as a palliative care nurse and doctor.
-  TRIGGERS - Use when a palliative care nurse and doctor needs a assessment & findings report for people with life-limiting illness and their families in hospices, hospitals and homes.
+description: Assess people with life-limiting illness and their families and write a defensible findings report as a palliative care nurse and doctor. TRIGGERS - Use when a palliative care nurse and doctor needs a assessment & findings report for people with life-limiting illness and their families in hospices, hospitals and homes.
 category: Palliative Care
 license: MIT
 version: 1.0

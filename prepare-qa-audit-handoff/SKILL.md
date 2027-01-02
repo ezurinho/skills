@@ -1,12 +1,6 @@
 ---
 name: prepare-qa-audit-handoff
-description: >-
-  Prepare an auditor-facing QA handoff by mapping a supplied audit request or control
-  list to approved test deliverables and evidence IDs, custodians, access instructions,
-  retention terms, and open gaps. Use for internal audit, customer assurance,
-  regulatory evidence requests, due diligence, or transfer to an audit liaison. Builds
-  the handoff index and chain-of-custody record without interpreting unstated controls,
-  asserting compliance, transmitting artifacts, or signing on behalf of an owner.
+description: Prepare an auditor-facing QA handoff by mapping a supplied audit request or control list to approved test deliverables and evidence IDs, custodians, access instructions, retention terms, and open gaps. Use for internal audit, customer assurance, regulatory evidence requests, due diligence, or transfer to an audit liaison. Builds the handoff index and chain-of-custody record without interpreting unstated controls, asserting compliance, transmitting artifacts, or signing on behalf of an owner.
 license: MIT
 metadata:
   author: TheTestingAcademy

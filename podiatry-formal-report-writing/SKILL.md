@@ -1,8 +1,6 @@
 ---
 name: podiatry-formal-report-writing
-description: |
-  Write formal reports as a podiatrist that stand up to scrutiny from any reader.
-  TRIGGERS - Use when a podiatrist needs a formal report writing for patients with foot and lower limb conditions in a podiatry clinic and community settings.
+description: Write formal reports as a podiatrist that stand up to scrutiny from any reader. TRIGGERS - Use when a podiatrist needs a formal report writing for patients with foot and lower limb conditions in a podiatry clinic and community settings.
 category: Podiatry
 license: MIT
 version: 1.0

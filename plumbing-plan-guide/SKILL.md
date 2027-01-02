@@ -1,8 +1,6 @@
 ---
 name: plumbing-plan-guide
-description: |
-  Guide plumbing system planning for construction.
-  TRIGGERS - Use when user needs help with plumbing-plan-guide related tasks.
+description: Guide plumbing system planning for construction. TRIGGERS - Use when user needs help with plumbing-plan-guide related tasks.
 category: Construction
 version: 1.0
 ---

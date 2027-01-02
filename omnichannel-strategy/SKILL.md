@@ -1,8 +1,6 @@
 ---
 name: omnichannel-strategy
-description: |
-  Design omnichannel retail strategies.
-  TRIGGERS - Use when user needs help with omnichannel-strategy related tasks.
+description: Design omnichannel retail strategies. TRIGGERS - Use when user needs help with omnichannel-strategy related tasks.
 category: Fashion & Retail
 version: 1.0
 ---

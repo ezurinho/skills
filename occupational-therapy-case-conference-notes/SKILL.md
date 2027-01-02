@@ -1,8 +1,6 @@
 ---
 name: occupational-therapy-case-conference-notes
-description: |
-  Prepare for, contribute to and record case conferences and multi-professional meetings.
-  TRIGGERS - Use when a occupational therapist needs a case conference & meeting notes for people whose illness or disability affects daily activities in hospital wards, rehabilitation units and homes.
+description: Prepare for, contribute to and record case conferences and multi-professional meetings. TRIGGERS - Use when a occupational therapist needs a case conference & meeting notes for people whose illness or disability affects daily activities in hospital wards, rehabilitation units and homes.
 category: Occupational Therapy
 license: MIT
 version: 1.0

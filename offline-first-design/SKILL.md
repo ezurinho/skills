@@ -1,8 +1,6 @@
 ---
 name: offline-first-design
-description: |
-  Design offline-first applications.
-  TRIGGERS - Use when user needs help with offline-first-design related tasks.
+description: Design offline-first applications. TRIGGERS - Use when user needs help with offline-first-design related tasks.
 category: Development
 version: 1.0
 ---

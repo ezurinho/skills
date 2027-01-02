@@ -1,8 +1,6 @@
 ---
 name: personal-injury-law-assessment-report
-description: |
-  Assess clients injured in accidents or through negligence and write a defensible findings report as a personal injury solicitor.
-  TRIGGERS - Use when a personal injury solicitor needs a assessment & findings report for clients injured in accidents or through negligence in a law firm.
+description: Assess clients injured in accidents or through negligence and write a defensible findings report as a personal injury solicitor. TRIGGERS - Use when a personal injury solicitor needs a assessment & findings report for clients injured in accidents or through negligence in a law firm.
 category: Personal Injury Law
 license: MIT
 version: 1.0

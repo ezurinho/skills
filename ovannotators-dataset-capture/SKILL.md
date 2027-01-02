@@ -2,17 +2,7 @@
 # SPDX-FileCopyrightText: Copyright (c) 2026 NVIDIA CORPORATION & AFFILIATES. All rights reserved.
 # SPDX-License-Identifier: Apache-2.0
 name: ovannotators-dataset-capture
-description: >
-  Plan and run an ovannotators capture that turns renderer output or the
-  user's own arrays into a training dataset: choose the writer and profile,
-  supply the render variables it needs, choose the storage destination, and
-  verify the written dataset. Use when the user asks to "capture a COCO, KITTI,
-  YOLO, BOP, LeRobot, or Cosmos dataset", "write ovrtx render outputs to a
-  dataset", "save labeled images from a USD scene", "export synthetic data to
-  S3", "package a dataset as WebDataset shards", or "which render vars does
-  writer X need". For a first dataset that names no format, source, or
-  destination, start with ovannotators-dataset-quickstart. Not for adding a format or a destination; for those, see the
-  new-writer and new-backend skills in the ovannotators repository.
+description: "Plan and run an ovannotators capture that turns renderer output or the user's own arrays into a training dataset: choose the writer and profile, supply the render variables it needs, choose the storage destination, and verify the written dataset. Use when the user asks to \"capture a COCO, KITTI, YOLO, BOP, LeRobot, or Cosmos dataset\", \"write ovrtx render outputs to a dataset\", \"save labeled images from a USD scene\", \"export synthetic data to S3\", \"package a dataset as WebDataset shards\", or \"which render vars does writer X need\". For a first dataset that names no format, source, or destination, start with ovannotators-dataset-quickstart. Not for adding a format or a destination; for those, see the new-writer and new-backend skills in the ovannotators repository."
 license: Apache-2.0
 compatibility: >
   Python 3.11 or newer and network access to PyPI. Renderer capture needs an

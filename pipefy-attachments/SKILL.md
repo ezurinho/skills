@@ -1,9 +1,6 @@
 ---
 name: pipefy-attachments
-description: >
-  Use this skill when the user wants to upload a file to a Pipefy card or
-  table-record attachment field. Covers local and downloaded file sources,
-  plus a presigned-URL handshake for uploading files directly.
+description: Use this skill when the user wants to upload a file to a Pipefy card or table-record attachment field. Covers local and downloaded file sources, plus a presigned-URL handshake for uploading files directly.
 tags: [pipefy, attachments, upload, card, table-record]
 metadata:
   surfaces: "mcp cli"

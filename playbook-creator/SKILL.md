@@ -1,8 +1,6 @@
 ---
 name: playbook-creator
-description: |
-  Create operational playbooks for recurring scenarios.
-  TRIGGERS - Use when user needs help with playbook-creator related tasks.
+description: Create operational playbooks for recurring scenarios. TRIGGERS - Use when user needs help with playbook-creator related tasks.
 category: AI & Automation
 version: 1.0
 ---

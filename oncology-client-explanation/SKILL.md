@@ -1,8 +1,6 @@
 ---
 name: oncology-client-explanation
-description: |
-  Explain complex oncologist matters to patients diagnosed with cancer and their families in plain, honest language.
-  TRIGGERS - Use when a oncologist needs a client explanation & communication guide for patients diagnosed with cancer and their families in a cancer centre and oncology day unit.
+description: Explain complex oncologist matters to patients diagnosed with cancer and their families in plain, honest language. TRIGGERS - Use when a oncologist needs a client explanation & communication guide for patients diagnosed with cancer and their families in a cancer centre and oncology day unit.
 category: Oncology
 license: MIT
 version: 1.0

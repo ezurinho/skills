@@ -1,13 +1,6 @@
 ---
 name: openchart
-description: >
-  Generates OpenChart (https://github.com/tryopendata/openchart) chart, table, graph, sankey,
-  tilemap, and geo map specs from data, and guides editorial design decisions. Use when creating
-  visualizations, building charts, rendering data tables, generating VizSpec JSON, creating network
-  graphs, building sankey/flow diagrams, building US state tile grid maps, building choropleth or
-  symbol maps from TopoJSON, answering questions about OpenChart types and encoding rules, or making
-  design decisions about chart type selection, color strategy, typography, annotations, and
-  editorial framing. Also covers custom D3.js infographics for cases beyond declarative specs.
+description: Generates OpenChart (https://github.com/tryopendata/openchart) chart, table, graph, sankey, tilemap, and geo map specs from data, and guides editorial design decisions. Use when creating visualizations, building charts, rendering data tables, generating VizSpec JSON, creating network graphs, building sankey/flow diagrams, building US state tile grid maps, building choropleth or symbol maps from TopoJSON, answering questions about OpenChart types and encoding rules, or making design decisions about chart type selection, color strategy, typography, annotations, and editorial framing. Also covers custom D3.js infographics for cases beyond declarative specs.
 ---
 
 # Data Visualization with OpenChart

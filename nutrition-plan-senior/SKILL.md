@@ -1,8 +1,6 @@
 ---
 name: nutrition-plan-senior
-description: |
-  Create nutrition plans for elderly care.
-  TRIGGERS - Use when user needs help with nutrition-plan-senior related tasks.
+description: Create nutrition plans for elderly care. TRIGGERS - Use when user needs help with nutrition-plan-senior related tasks.
 category: Senior Care
 version: 1.0
 ---

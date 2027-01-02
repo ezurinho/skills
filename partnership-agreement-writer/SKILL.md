@@ -1,8 +1,6 @@
 ---
 name: partnership-agreement-writer
-description: |
-  Write partnership agreements.
-  TRIGGERS - Use when user needs help with partnership-agreement-writer related tasks.
+description: Write partnership agreements. TRIGGERS - Use when user needs help with partnership-agreement-writer related tasks.
 category: Legal
 version: 1.0
 ---

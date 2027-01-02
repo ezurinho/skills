@@ -1,9 +1,6 @@
 ---
 name: oauth2-resource-server
-description: >
-  Use when configuring Spring Boot as an OAuth2 resource server, validating JWTs from
-  an external auth provider (Keycloak, Auth0, Okta, Cognito), extracting claims, or
-  implementing scope-based authorization.
+description: Use when configuring Spring Boot as an OAuth2 resource server, validating JWTs from an external auth provider (Keycloak, Auth0, Okta, Cognito), extracting claims, or implementing scope-based authorization.
 ---
 
 # OAuth2 Resource Server

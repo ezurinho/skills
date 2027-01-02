@@ -1,9 +1,6 @@
 ---
 name: partnerships-hiring
-description: >-
-  Drafts a partnerships hiring packet: the sub-discipline, a scorecard tied to
-  the reporting line, and an interview loop. Use when the user asks to hire a
-  partner manager. It does not post a job or quote a market salary.
+description: "Drafts a partnerships hiring packet: the sub-discipline, a scorecard tied to the reporting line, and an interview loop. Use when the user asks to hire a partner manager. It does not post a job or quote a market salary."
 license: MIT
 metadata:
   category: people

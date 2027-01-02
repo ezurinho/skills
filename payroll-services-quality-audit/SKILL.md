@@ -1,8 +1,6 @@
 ---
 name: payroll-services-quality-audit
-description: |
-  Audit the quality of payroll specialist work in a payroll bureau or finance department and drive measurable improvement.
-  TRIGGERS - Use when a payroll specialist needs a quality audit for employers and their staff in a payroll bureau or finance department.
+description: Audit the quality of payroll specialist work in a payroll bureau or finance department and drive measurable improvement. TRIGGERS - Use when a payroll specialist needs a quality audit for employers and their staff in a payroll bureau or finance department.
 category: Payroll Services
 license: MIT
 version: 1.0

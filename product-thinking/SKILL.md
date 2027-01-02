@@ -1,12 +1,6 @@
 ---
 name: product-thinking
-description: |
-  Run structured product thinking exercises before writing a spec. Use this skill when:
-  - You need to think through a feature idea before writing a PRD
-  - You want to run the 11-star experience exercise for a feature
-  - You need a positioning statement using Geoffrey Moore's framework
-  - You want to define product principles and success vision for a new feature
-  - You have a raw feature idea and need to turn it into a structured brief
+description: "Run structured product thinking exercises before writing a spec. Use this skill when: - You need to think through a feature idea before writing a PRD - You want to run the 11-star experience exercise for a feature - You need a positioning statement using Geoffrey Moore's framework - You want to define product principles and success vision for a new feature - You have a raw feature idea and need to turn it into a structured brief"
 ---
 
 # Product Thinking

@@ -1,14 +1,6 @@
 ---
 name: pixel-sidescroller-craft
-description: >
-  Create, stitch, layer, animate, and package playable 2D Side-Scroller RPG / Platformer
-  parallax pixel-art scene packs (strictly pitch=0° orthographic side-view, 1344×756 native
-  or 2304×756 3:1 super-wide seamless multi-panel panoramas, 6-layer horizontal/vertical
-  parallax, jumpable one-way platforms & ladders with 100% reachability validation, foreground
-  occluders with warm X-ray silhouettes, hero spectacle animations, and V2.1 Strict
-  Static-vs-GIF Separation where every moving object exports as a standalone transparent GIF).
-  Use when building 2D side-scroller worlds, parallax platformer levels, or modular pixel
-  background/prop packs.
+description: Create, stitch, layer, animate, and package playable 2D Side-Scroller RPG / Platformer parallax pixel-art scene packs (strictly pitch=0° orthographic side-view, 1344×756 native or 2304×756 3:1 super-wide seamless multi-panel panoramas, 6-layer horizontal/vertical parallax, jumpable one-way platforms & ladders with 100% reachability validation, foreground occluders with warm X-ray silhouettes, hero spectacle animations, and V2.1 Strict Static-vs-GIF Separation where every moving object exports as a standalone transparent GIF). Use when building 2D side-scroller worlds, parallax platformer levels, or modular pixel background/prop packs.
 license: MIT
 ---
 

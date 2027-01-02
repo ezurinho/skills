@@ -1,8 +1,6 @@
 ---
 name: paediatrics-handover-briefing
-description: |
-  Hand over infants, children and adolescents and their parents or active work to another professional without losing critical detail.
-  TRIGGERS - Use when a paediatrician needs a handover briefing for infants, children and adolescents and their parents in a children's hospital ward and paediatric clinic.
+description: Hand over infants, children and adolescents and their parents or active work to another professional without losing critical detail. TRIGGERS - Use when a paediatrician needs a handover briefing for infants, children and adolescents and their parents in a children's hospital ward and paediatric clinic.
 category: Paediatrics
 license: MIT
 version: 1.0

@@ -1,14 +1,6 @@
 ---
 name: orq-cli
-description: >
-  Drive the `orq` command-line interface — check the install, authenticate,
-  select a workspace, and run read and write commands against any orq.ai
-  resource (traces, agents, deployments, evals, prompts, datasets, projects,
-  skills). Use when a task needs shell access to orq.ai, when a script or CI job
-  must read workspace data as JSON, or when the active workspace key has to be
-  resolved. Do NOT use for writing application code that calls orq.ai (use
-  orq-invoke-deployment) or for guided evaluation workflows (use
-  orq-run-experiment).
+description: Drive the `orq` command-line interface — check the install, authenticate, select a workspace, and run read and write commands against any orq.ai resource (traces, agents, deployments, evals, prompts, datasets, projects, skills). Use when a task needs shell access to orq.ai, when a script or CI job must read workspace data as JSON, or when the active workspace key has to be resolved. Do NOT use for writing application code that calls orq.ai (use orq-invoke-deployment) or for guided evaluation workflows (use orq-run-experiment).
 allowed-tools: Bash(orq version:*), Bash(orq --help:*), Bash(orq auth whoami:*), Bash(orq auth profile list:*), Bash(orq workspace list:*), Bash(npm install -g @orq-ai/cli:*), Bash(npm i @orq-ai/cli@:*), Bash(curl -fsSL https://raw.githubusercontent.com/orq-ai/orq-cli/main/openapi.yaml:*), Read, Write, Edit, Grep, Glob, WebFetch, AskUserQuestion, mcp__orq-workspace__search_docs, mcp__orq-workspace__search_entities, Bash(orq search:*)
 ---
 

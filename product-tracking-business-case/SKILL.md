@@ -1,13 +1,6 @@
 ---
 name: product-tracking-business-case
-description: >
-  Write a business case for adding product telemetry and analytics to a product.
-  Produces a concise, stakeholder-ready document explaining what telemetry enables,
-  what you're currently blind to, what's involved in implementation, and the business
-  value. Sits outside the main telemetry lifecycle — use before committing to the
-  technical work. Use when the user asks to 'write a business case,' 'justify analytics,'
-  'make the case for tracking,' 'telemetry brief,' 'why add analytics,' 'convince
-  leadership about tracking,' or 'analytics ROI.'
+description: Write a business case for adding product telemetry and analytics to a product. Produces a concise, stakeholder-ready document explaining what telemetry enables, what you're currently blind to, what's involved in implementation, and the business value. Sits outside the main telemetry lifecycle — use before committing to the technical work. Use when the user asks to 'write a business case,' 'justify analytics,' 'make the case for tracking,' 'telemetry brief,' 'why add analytics,' 'convince leadership about tracking,' or 'analytics ROI.'
 metadata:
   author: accoil
   version: "0.5"

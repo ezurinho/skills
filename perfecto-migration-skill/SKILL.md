@@ -1,18 +1,6 @@
 ---
 name: perfecto-migration-skill
-description: >
-  Migrate test automation from Perfecto (Perforce) to TestMu AI (formerly
-  LambdaTest) in any language or framework. Covers Perfecto mobile and web
-  cloud, securityToken auth, perfecto:options, the Reportium reporting SDK
-  (PerfectoExecutionContext, ReportiumClient), the Quantum framework, Perfecto
-  Connect. Use this whenever someone wants to move, switch, port, migrate or
-  point tests from Perfecto to TestMu AI or LambdaTest, asks what the TestMu
-  or LT:Options equivalent is for a capability, config, CLI flag or API from
-  Perfecto, mentions perfectomobile.com, nexperience/perfectomobile/wd/hub,
-  securityToken, perfecto:options, ReportiumClient, PerfectoExecutionContext,
-  PRIVATE: app locators, perfectoconnect, or wants a migration plan, estimate,
-  PR or checklist for a repo currently on Perfecto, even without the word
-  migrate.
+description: "Migrate test automation from Perfecto (Perforce) to TestMu AI (formerly LambdaTest) in any language or framework. Covers Perfecto mobile and web cloud, securityToken auth, perfecto:options, the Reportium reporting SDK (PerfectoExecutionContext, ReportiumClient), the Quantum framework, Perfecto Connect. Use this whenever someone wants to move, switch, port, migrate or point tests from Perfecto to TestMu AI or LambdaTest, asks what the TestMu or LT:Options equivalent is for a capability, config, CLI flag or API from Perfecto, mentions perfectomobile.com, nexperience/perfectomobile/wd/hub, securityToken, perfecto:options, ReportiumClient, PerfectoExecutionContext, PRIVATE: app locators, perfectoconnect, or wants a migration plan, estimate, PR or checklist for a repo currently on Perfecto, even without the word migrate."
 license: MIT
 metadata:
   author: TestMu AI

@@ -1,5 +1,5 @@
 ---
-name: FIN-026-options-pricing-calculator
+name: options-pricing-calculator
 description: "Generated Generative skill for Finance. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

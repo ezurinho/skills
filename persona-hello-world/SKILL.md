@@ -1,7 +1,6 @@
 ---
 name: persona-hello-world
-description: >-
-  Create and inspect one replay-safe Persona sandbox inquiry without implying a completed verification. Use when proving a new integration path. Trigger with: "test Persona inquiry", "Persona hello world", "smoke test Persona sandbox".
+description: "Create and inspect one replay-safe Persona sandbox inquiry without implying a completed verification. Use when proving a new integration path. Trigger with: \"test Persona inquiry\", \"Persona hello world\", \"smoke test Persona sandbox\"."
 allowed-tools: Read, Grep, Write, Edit
 version: 2.0.0
 argument-hint: '[sandbox-template-id]'

@@ -1,10 +1,6 @@
 ---
 name: price-scout
-description: >-
-  Track and compare supplier prices across multiple vendors to reduce COGS.
-  Monitors price changes, identifies savings opportunities, calculates
-  total cost of ownership (including delivery fees and minimums), and
-  generates renegotiation briefs.
+description: Track and compare supplier prices across multiple vendors to reduce COGS. Monitors price changes, identifies savings opportunities, calculates total cost of ownership (including delivery fees and minimums), and generates renegotiation briefs.
 metadata:
   author: cosmicstack-labs
   version: 1.0.0

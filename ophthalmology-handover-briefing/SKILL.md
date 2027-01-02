@@ -1,8 +1,6 @@
 ---
 name: ophthalmology-handover-briefing
-description: |
-  Hand over patients with eye conditions and vision problems or active work to another professional without losing critical detail.
-  TRIGGERS - Use when a ophthalmologist needs a handover briefing for patients with eye conditions and vision problems in an eye hospital clinic and theatre.
+description: Hand over patients with eye conditions and vision problems or active work to another professional without losing critical detail. TRIGGERS - Use when a ophthalmologist needs a handover briefing for patients with eye conditions and vision problems in an eye hospital clinic and theatre.
 category: Ophthalmology
 license: MIT
 version: 1.0

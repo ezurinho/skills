@@ -1,5 +1,5 @@
 ---
-name: using-ovnewton
+name: ovnewton-usage
 description: Connect the Newton physics engine to an Omniverse simulation or ovstage with ovnewton. Use when importing a populated ovstage into Newton, stepping its physics, synchronizing stage edits, or publishing simulation state for Omniverse rendering.
 license: Apache-2.0
 metadata:

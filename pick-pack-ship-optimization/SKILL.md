@@ -1,8 +1,6 @@
 ---
 name: pick-pack-ship-optimization
-description: |
-  Optimize pick-pack-ship processes.
-  TRIGGERS - Use when user needs help with pick-pack-ship-optimization related tasks.
+description: Optimize pick-pack-ship processes. TRIGGERS - Use when user needs help with pick-pack-ship-optimization related tasks.
 category: Supply Chain
 version: 1.0
 ---

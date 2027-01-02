@@ -1,7 +1,6 @@
 ---
 name: persona-install-auth
-description: >-
-  Configure sandbox and production Persona API keys, dated API-version headers, and a least-privilege client boundary. Use when bootstrapping or rotating Persona credentials. Trigger with: "set up Persona auth", "rotate Persona API key", "configure Persona environment".
+description: "Configure sandbox and production Persona API keys, dated API-version headers, and a least-privilege client boundary. Use when bootstrapping or rotating Persona credentials. Trigger with: \"set up Persona auth\", \"rotate Persona API key\", \"configure Persona environment\"."
 allowed-tools: Read, Grep, Write, Edit
 version: 2.0.0
 argument-hint: '[environment-and-service]'

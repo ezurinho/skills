@@ -1,8 +1,6 @@
 ---
 name: petition-writer
-description: |
-  Write petitions with clear demands and support language.
-  TRIGGERS - Use when user needs help with petition-writer related tasks.
+description: Write petitions with clear demands and support language. TRIGGERS - Use when user needs help with petition-writer related tasks.
 category: Nonprofit
 version: 1.0
 ---

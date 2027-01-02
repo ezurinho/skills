@@ -1,8 +1,6 @@
 ---
 name: order-fulfillment-optimization
-description: |
-  Optimize order fulfillment processes.
-  TRIGGERS - Use when user needs help with order-fulfillment-optimization related tasks.
+description: Optimize order fulfillment processes. TRIGGERS - Use when user needs help with order-fulfillment-optimization related tasks.
 category: Logistics
 version: 1.0
 ---

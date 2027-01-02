@@ -1,8 +1,6 @@
 ---
 name: oil-gas-operations-cost-estimate-quotes
-description: |
-  Build transparent, defensible cost estimates and quotes as a petroleum operations engineer.
-  TRIGGERS - Use when a petroleum operations engineer needs a cost estimates & quotes for energy companies and regulators in offshore platforms and onshore terminals.
+description: Build transparent, defensible cost estimates and quotes as a petroleum operations engineer. TRIGGERS - Use when a petroleum operations engineer needs a cost estimates & quotes for energy companies and regulators in offshore platforms and onshore terminals.
 category: Oil & Gas Operations
 license: MIT
 version: 1.0

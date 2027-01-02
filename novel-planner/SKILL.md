@@ -1,8 +1,6 @@
 ---
 name: novel-planner
-description: |
-  Plan novels with plot structure, character arcs, and world-building.
-  TRIGGERS - Use when user needs help with novel-planner related tasks.
+description: Plan novels with plot structure, character arcs, and world-building. TRIGGERS - Use when user needs help with novel-planner related tasks.
 category: Content Creation
 version: 1.0
 ---

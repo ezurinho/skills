@@ -1,8 +1,6 @@
 ---
 name: open-source-compliance
-description: |
-  Design open source license compliance.
-  TRIGGERS - Use when user needs help with open-source-compliance related tasks.
+description: Design open source license compliance. TRIGGERS - Use when user needs help with open-source-compliance related tasks.
 category: Legal
 version: 1.0
 ---

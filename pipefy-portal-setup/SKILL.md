@@ -1,10 +1,6 @@
 ---
 name: pipefy-portal-setup
-description: >
-  Use this skill when the user wants to list, create, or configure Pipefy
-  portals (main hub, pages, page elements, sub-portals, publish/unpublish).
-  Uses Interfaces and internal_api. Not for pipes/cards, and not for HTML
-  interfaces (use `pipefy-html-interfaces`).
+description: Use this skill when the user wants to list, create, or configure Pipefy portals (main hub, pages, page elements, sub-portals, publish/unpublish). Uses Interfaces and internal_api. Not for pipes/cards, and not for HTML interfaces (use `pipefy-html-interfaces`).
 tags: [pipefy, portal, interfaces, sub-portal, pages, elements]
 ---
 

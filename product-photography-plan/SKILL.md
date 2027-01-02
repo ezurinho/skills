@@ -1,8 +1,6 @@
 ---
 name: product-photography-plan
-description: |
-  Plan product photography with setup and styling.
-  TRIGGERS - Use when user needs help with product-photography-plan related tasks.
+description: Plan product photography with setup and styling. TRIGGERS - Use when user needs help with product-photography-plan related tasks.
 category: Photography
 version: 1.0
 ---

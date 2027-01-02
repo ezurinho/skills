@@ -1,10 +1,6 @@
 ---
 name: privacy-generator
-description: >
-  Draft a service-specific privacy notice from confirmed processing facts,
-  source observations and scoped applicability review, with a separate evidence
-  and unresolved-questions record. Use when preparing or revising a privacy
-  policy. Trigger with "privacy-generator" or "create a privacy policy".
+description: Draft a service-specific privacy notice from confirmed processing facts, source observations and scoped applicability review, with a separate evidence and unresolved-questions record. Use when preparing or revising a privacy policy. Trigger with "privacy-generator" or "create a privacy policy".
 allowed-tools: Read, Write, Glob, Grep, WebFetch
 version: 1.2.0
 author: Intent Solutions <jeremy@intentsolutions.io>

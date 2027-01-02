@@ -1,10 +1,6 @@
 ---
 name: person-research
-description: >-
-  Creates structured professional research summaries from public
-  profile information. Use when the user provides public professional
-  profiles and wants a consistent role, background, and expertise
-  summary. Must avoid inferring sensitive personal attributes.
+description: Creates structured professional research summaries from public profile information. Use when the user provides public professional profiles and wants a consistent role, background, and expertise summary. Must avoid inferring sensitive personal attributes.
 license: MIT
 metadata:
   author: ProfileSpider

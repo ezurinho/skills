@@ -1,8 +1,6 @@
 ---
 name: procurement-practice-handover-briefing
-description: |
-  Hand over businesses and public bodies buying goods and services or active work to another professional without losing critical detail.
-  TRIGGERS - Use when a procurement officer needs a handover briefing for businesses and public bodies buying goods and services in procurement departments.
+description: Hand over businesses and public bodies buying goods and services or active work to another professional without losing critical detail. TRIGGERS - Use when a procurement officer needs a handover briefing for businesses and public bodies buying goods and services in procurement departments.
 category: Procurement Practice
 license: MIT
 version: 1.0

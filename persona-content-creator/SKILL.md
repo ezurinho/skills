@@ -1,5 +1,5 @@
 ---
-name: gworkspace-persona-content-creator
+name: persona-content-creator
 description: "Create, organize, and distribute content across Workspace."
 metadata:
   version: 0.22.5

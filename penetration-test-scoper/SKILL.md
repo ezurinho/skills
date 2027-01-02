@@ -1,5 +1,5 @@
 ---
-name: SEC-006-penetration-test-scoper
+name: penetration-test-scoper
 description: "Generated Generative skill for Cybersecurity. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

@@ -1,8 +1,6 @@
 ---
 name: physical-education-emergency-procedure
-description: |
-  Respond to emergencies in school sports facilities and playing fields calmly, in role and in the right order.
-  TRIGGERS - Use when a PE teacher needs a emergency response procedure for school pupils and sports teams in school sports facilities and playing fields.
+description: Respond to emergencies in school sports facilities and playing fields calmly, in role and in the right order. TRIGGERS - Use when a PE teacher needs a emergency response procedure for school pupils and sports teams in school sports facilities and playing fields.
 category: Physical Education
 license: MIT
 version: 1.0

@@ -2,7 +2,7 @@
 name: ogl
 description: "Minimal, lightweight WebGL library (~10KB gzipped) by oframe for high-performance custom GLSL shaders, fullscreen post-processing, particles, and low-level WebGL graphics. Covers Renderer, Camera, Transform, Program (GLSL uniform and attribute binding), Mesh, Geometry, Texture, RenderTarget, Post post-processing pipelines, instanced rendering, and zero-overhead GPU computing."
 category: graphics-processing
-risk: safe
+risk: low
 source: community
 source_repo: "oframe/ogl"
 author: "oframe"

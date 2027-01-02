@@ -1,8 +1,6 @@
 ---
 name: occupational-therapy-progress-review
-description: |
-  Review progress for people whose illness or disability affects daily activities against their plan and adjust it with evidence.
-  TRIGGERS - Use when a occupational therapist needs a progress review & adjustment for people whose illness or disability affects daily activities in hospital wards, rehabilitation units and homes.
+description: Review progress for people whose illness or disability affects daily activities against their plan and adjust it with evidence. TRIGGERS - Use when a occupational therapist needs a progress review & adjustment for people whose illness or disability affects daily activities in hospital wards, rehabilitation units and homes.
 category: Occupational Therapy
 license: MIT
 version: 1.0

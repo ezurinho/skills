@@ -1,15 +1,6 @@
 ---
 name: orq-provider-credentials
-description: >
-  Use when someone wants to connect their own model provider credentials to
-  an orq.ai workspace: an OpenAI, Anthropic or Google key, an Azure OpenAI or
-  Azure Foundry deployment, an AWS Bedrock inference profile, a Vertex AI
-  service account, or any OpenAI-compatible endpoint, and to check, rotate or
-  remove them. Triggers on "connect my Azure OpenAI deployment to orq", "add
-  my Anthropic key", "use my own Bedrock models", "rotate the key on my
-  custom model". Do NOT use to pick the cheapest or best model for a workload,
-  to call a model (use orq-invoke-deployment), or for orq API keys and
-  workspace members (use orq-admin).
+description: "Use when someone wants to connect their own model provider credentials to an orq.ai workspace: an OpenAI, Anthropic or Google key, an Azure OpenAI or Azure Foundry deployment, an AWS Bedrock inference profile, a Vertex AI service account, or any OpenAI-compatible endpoint, and to check, rotate or remove them. Triggers on \"connect my Azure OpenAI deployment to orq\", \"add my Anthropic key\", \"use my own Bedrock models\", \"rotate the key on my custom model\". Do NOT use to pick the cheapest or best model for a workload, to call a model (use orq-invoke-deployment), or for orq API keys and workspace members (use orq-admin)."
 allowed-tools: Read, Write, AskUserQuestion, Skill, Bash(orq auth profile add:*), Bash(orq auth profile clear:*), Bash(orq models list:*), Bash(orq models validate:*), Bash(orq models validate-aws-bedrock:*), Bash(orq models azure-foundry-deployments:*), Bash(orq models create:*), Bash(orq models create-openai-like:*), Bash(orq models create-vertex:*), Bash(orq models create-aws-bedrock:*), Bash(orq models delete:*), Bash(orq responses create:*)
 metadata:
   verified: "2026-11-24"

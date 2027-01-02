@@ -1,5 +1,5 @@
 ---
-name: "shadcn"
+name: nodejs__shadcn
 description: "shadcn/ui: install components, customise variants, theming with CSS variables, compose compound components, extend with custom primitives"
 ---
 

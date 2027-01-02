@@ -1,15 +1,6 @@
 ---
 name: policy-perception
-description: >
-  How a code policy turns camera data into object positions it can act on: choosing a view,
-  getting segments or detections, deciding which segment is which object, back-projecting depth
-  with calibration into the world frame, estimating a grasp point with a known error, and
-  handling "not found" and occlusion. Use this skill whenever a robot program has to find
-  objects from RGB, depth, masks or detections: "locate the block from the camera", "which
-  object is the red one", "get the pose from the depth image", wrong or jittery object
-  positions, grasps that miss by a constant offset, an arm blocking the camera, or wiring
-  Grounding DINO, SAM, depth and pose estimators into a manipulation policy. Covers simulated
-  RGB-D (rah camera rigs) and real perception stacks.
+description: "How a code policy turns camera data into object positions it can act on: choosing a view, getting segments or detections, deciding which segment is which object, back-projecting depth with calibration into the world frame, estimating a grasp point with a known error, and handling \"not found\" and occlusion. Use this skill whenever a robot program has to find objects from RGB, depth, masks or detections: \"locate the block from the camera\", \"which object is the red one\", \"get the pose from the depth image\", wrong or jittery object positions, grasps that miss by a constant offset, an arm blocking the camera, or wiring Grounding DINO, SAM, depth and pose estimators into a manipulation policy. Covers simulated RGB-D (rah camera rigs) and real perception stacks."
 ---
 
 # Policy Perception

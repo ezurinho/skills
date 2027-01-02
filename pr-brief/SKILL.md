@@ -1,9 +1,6 @@
 ---
 name: pr-brief
-description: >
-  Explain what a pull request changes and why in a short, read-only briefing.
-  Use for a quick PR walkthrough, customer impact, or a stakeholder summary.
-  Use guided-review for joint critique and decision-brief for commitments.
+description: Explain what a pull request changes and why in a short, read-only briefing. Use for a quick PR walkthrough, customer impact, or a stakeholder summary. Use guided-review for joint critique and decision-brief for commitments.
 argument-hint: "[PR URL, OWNER/REPO#N or #N] [--audience customer-support|leadership|engineer|other]"
 disable-model-invocation: false
 allowed-tools:

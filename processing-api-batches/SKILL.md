@@ -1,13 +1,9 @@
 ---
 name: processing-api-batches
-description: 'Optimize bulk API requests with batching, throttling, and parallel execution.
+description: "'Optimize bulk API requests with batching, throttling, and parallel execution. Use when processing bulk API operations efficiently. Trigger with phrases like \"process bulk requests\", \"batch API calls\", or \"handle batch operations\". '"
 
-  Use when processing bulk API operations efficiently.
 
-  Trigger with phrases like "process bulk requests", "batch API calls", or "handle
-  batch operations".
 
-  '
 allowed-tools: Read, Write, Edit, Grep, Glob, Bash(api:batch-*)
 version: 1.26.0
 author: Jeremy Longshore <jeremy@intentsolutions.io>

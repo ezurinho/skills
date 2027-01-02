@@ -1,8 +1,6 @@
 ---
 name: oil-gas-operations-tools-equipment-checklist
-description: |
-  Select, check and maintain the tools and equipment a petroleum operations engineer relies on.
-  TRIGGERS - Use when a petroleum operations engineer needs a tools & equipment checklist for energy companies and regulators in offshore platforms and onshore terminals.
+description: Select, check and maintain the tools and equipment a petroleum operations engineer relies on. TRIGGERS - Use when a petroleum operations engineer needs a tools & equipment checklist for energy companies and regulators in offshore platforms and onshore terminals.
 category: Oil & Gas Operations
 license: MIT
 version: 1.0

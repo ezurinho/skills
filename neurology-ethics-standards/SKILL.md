@@ -1,8 +1,6 @@
 ---
 name: neurology-ethics-standards
-description: |
-  Apply the ethical codes and professional standards that govern a neurologist.
-  TRIGGERS - Use when a neurologist needs a ethics & professional standards for patients with brain, spinal cord and nerve disorders in a neurology department and outpatient clinic.
+description: Apply the ethical codes and professional standards that govern a neurologist. TRIGGERS - Use when a neurologist needs a ethics & professional standards for patients with brain, spinal cord and nerve disorders in a neurology department and outpatient clinic.
 category: Neurology
 license: MIT
 version: 1.0

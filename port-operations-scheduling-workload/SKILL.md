@@ -1,8 +1,6 @@
 ---
 name: port-operations-scheduling-workload
-description: |
-  Plan schedules, caseloads and turnaround times for a port operations manager in ports and container terminals.
-  TRIGGERS - Use when a port operations manager needs a scheduling & workload management for shipping lines, hauliers and cargo owners in ports and container terminals.
+description: Plan schedules, caseloads and turnaround times for a port operations manager in ports and container terminals. TRIGGERS - Use when a port operations manager needs a scheduling & workload management for shipping lines, hauliers and cargo owners in ports and container terminals.
 category: Port Operations
 license: MIT
 version: 1.0

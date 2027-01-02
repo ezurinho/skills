@@ -1,8 +1,6 @@
 ---
 name: phishing-simulation
-description: |
-  Design phishing simulation campaigns for training.
-  TRIGGERS - Use when user needs help with phishing-simulation related tasks.
+description: Design phishing simulation campaigns for training. TRIGGERS - Use when user needs help with phishing-simulation related tasks.
 category: Cybersecurity
 version: 1.0
 ---

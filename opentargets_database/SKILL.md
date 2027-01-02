@@ -1,9 +1,6 @@
 ---
-name: opentargets-database
-description: >
-  Query Open Targets Platform for target-disease associations, drug target
-  discovery, tractability/safety data, genetics/omics evidence, known drugs,
-  for therapeutic target identification.
+name: opentargets_database
+description: Query Open Targets Platform for target-disease associations, drug target discovery, tractability/safety data, genetics/omics evidence, known drugs, for therapeutic target identification.
 ---
 
 # Open Targets Database Skill

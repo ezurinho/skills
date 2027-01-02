@@ -1,8 +1,6 @@
 ---
 name: okr-framework-hr
-description: |
-  Implement OKR frameworks for organizations.
-  TRIGGERS - Use when user needs help with okr-framework-hr related tasks.
+description: Implement OKR frameworks for organizations. TRIGGERS - Use when user needs help with okr-framework-hr related tasks.
 category: HR & People
 version: 1.0
 ---

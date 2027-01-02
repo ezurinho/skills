@@ -1,10 +1,6 @@
 ---
 name: owner-routing
-description: |
-    Exercise the triage server's five owner-lookup contracts and produce an
-    explicit uncertainty result when the current prototype returns no team.
-    Use when testing routing precedence or documenting missing ownership data.
-    Trigger with "route this bug cluster".
+description: Exercise the triage server's five owner-lookup contracts and produce an explicit uncertainty result when the current prototype returns no team. Use when testing routing precedence or documenting missing ownership data. Trigger with "route this bug cluster".
 allowed-tools: "Read, mcp__triage__lookup_service_owner, mcp__triage__lookup_oncall, mcp__triage__parse_codeowners, mcp__triage__lookup_recent_assignees, mcp__triage__lookup_recent_committers"
 version: 0.2.0
 author: Jeremy Longshore <jeremy@intentsolutions.io>

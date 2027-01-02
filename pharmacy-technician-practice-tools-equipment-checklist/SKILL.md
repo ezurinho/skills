@@ -1,8 +1,6 @@
 ---
 name: pharmacy-technician-practice-tools-equipment-checklist
-description: |
-  Select, check and maintain the tools and equipment a pharmacy technician relies on.
-  TRIGGERS - Use when a pharmacy technician needs a tools & equipment checklist for patients and customers collecting medicines and advice in a community pharmacy.
+description: Select, check and maintain the tools and equipment a pharmacy technician relies on. TRIGGERS - Use when a pharmacy technician needs a tools & equipment checklist for patients and customers collecting medicines and advice in a community pharmacy.
 category: Pharmacy Practice
 license: MIT
 version: 1.0

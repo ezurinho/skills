@@ -1,8 +1,6 @@
 ---
 name: pastry-baking-service-plan
-description: |
-  Design a realistic, measurable service plan for cafe and restaurant customers, retailers as a pastry chef and baker.
-  TRIGGERS - Use when a pastry chef and baker needs a service plan design for cafe and restaurant customers, retailers in bakeries and patisserie kitchens.
+description: Design a realistic, measurable service plan for cafe and restaurant customers, retailers as a pastry chef and baker. TRIGGERS - Use when a pastry chef and baker needs a service plan design for cafe and restaurant customers, retailers in bakeries and patisserie kitchens.
 category: Pastry & Baking
 license: MIT
 version: 1.0

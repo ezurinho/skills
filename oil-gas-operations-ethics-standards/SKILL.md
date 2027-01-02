@@ -1,8 +1,6 @@
 ---
 name: oil-gas-operations-ethics-standards
-description: |
-  Apply the ethical codes and professional standards that govern a petroleum operations engineer.
-  TRIGGERS - Use when a petroleum operations engineer needs a ethics & professional standards for energy companies and regulators in offshore platforms and onshore terminals.
+description: Apply the ethical codes and professional standards that govern a petroleum operations engineer. TRIGGERS - Use when a petroleum operations engineer needs a ethics & professional standards for energy companies and regulators in offshore platforms and onshore terminals.
 category: Oil & Gas Operations
 license: MIT
 version: 1.0

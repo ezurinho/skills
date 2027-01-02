@@ -1,14 +1,6 @@
 ---
 name: policy-motion
-description: >
-  How a code policy moves a robot arm through motion primitives: pose-target moves that report
-  whether they converged, grasping as a measured setting (close until contact, not "closed"),
-  compensating for where a part sits in the gripper, carrying a held object without hitting
-  what is already placed, releasing without disturbing the part, and noticing an unreachable
-  target. Use this skill whenever a robot program commands motion: pick, place, stack, insert,
-  carry, approach and retreat moves, "the arm did not reach", "the block slips", "it knocks
-  over the other block", IK residuals, choosing between joint moves, Cartesian moves, MoveIt or
-  cuRobo plans, and writing grasp and place routines for a manipulation policy.
+description: "How a code policy moves a robot arm through motion primitives: pose-target moves that report whether they converged, grasping as a measured setting (close until contact, not \"closed\"), compensating for where a part sits in the gripper, carrying a held object without hitting what is already placed, releasing without disturbing the part, and noticing an unreachable target. Use this skill whenever a robot program commands motion: pick, place, stack, insert, carry, approach and retreat moves, \"the arm did not reach\", \"the block slips\", \"it knocks over the other block\", IK residuals, choosing between joint moves, Cartesian moves, MoveIt or cuRobo plans, and writing grasp and place routines for a manipulation policy."
 ---
 
 # Policy Motion

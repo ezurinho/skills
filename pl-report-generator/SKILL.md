@@ -1,13 +1,6 @@
 ---
-name: report-generator
-description: >
-  Generate automated financial and business reports with PDF output, chart creation, and distribution.
-  Use when: (1) producing recurring financial reports (P&L, balance sheet, cash flow), (2) generating
-  client-ready performance summaries, (3) creating board/exec dashboards with charts, (4) automating
-  scheduled report distribution via email or messaging, (5) converting raw financial data into
-  formatted deliverables. NOT for: one-off ad hoc data queries (use direct analysis), real-time
-  dashboards requiring live data push (use dedicated BI tools), or compliance filings with regulatory
-  signatures required (those need human review and approval).
+name: pl-report-generator
+description: "Generate automated financial and business reports with PDF output, chart creation, and distribution. Use when: (1) producing recurring financial reports (P&L, balance sheet, cash flow), (2) generating client-ready performance summaries, (3) creating board/exec dashboards with charts, (4) automating scheduled report distribution via email or messaging, (5) converting raw financial data into formatted deliverables. NOT for: one-off ad hoc data queries (use direct analysis), real-time dashboards requiring live data push (use dedicated BI tools), or compliance filings with regulatory signatures required (those need human review and approval)."
 metadata:
   openclaw:
     requires:

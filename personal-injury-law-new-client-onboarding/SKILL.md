@@ -1,8 +1,6 @@
 ---
 name: personal-injury-law-new-client-onboarding
-description: |
-  Onboard clients injured in accidents or through negligence smoothly into a personal injury solicitor's service in a law firm.
-  TRIGGERS - Use when a personal injury solicitor needs a new client onboarding pack for clients injured in accidents or through negligence in a law firm.
+description: Onboard clients injured in accidents or through negligence smoothly into a personal injury solicitor's service in a law firm. TRIGGERS - Use when a personal injury solicitor needs a new client onboarding pack for clients injured in accidents or through negligence in a law firm.
 category: Personal Injury Law
 license: MIT
 version: 1.0

@@ -1,9 +1,6 @@
 ---
 name: obsidian-webhooks-events
-description: >-
-  Implement Obsidian plugin handlers for vault, workspace, metadata cache and DOM events, plus
-  timers and a custom event bus; fix listener leaks. Use when a plugin must react to file or pane
-  changes. Trigger with "obsidian file change event", "obsidian workspace events", "registerEvent".
+description: Implement Obsidian plugin handlers for vault, workspace, metadata cache and DOM events, plus timers and a custom event bus; fix listener leaks. Use when a plugin must react to file or pane changes. Trigger with "obsidian file change event", "obsidian workspace events", "registerEvent".
 allowed-tools: Read, Write, Edit
 version: 1.17.0
 license: MIT

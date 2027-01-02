@@ -1,13 +1,6 @@
 ---
 name: paper-taste
-description: >
-  Research taste and writing quality guide for empirical finance and economics papers.
-  Synthesizes advice from Nanda, Perez, Foerster, and Steinhardt, adapted for
-  empirical social science. Covers narrative construction, paper structure, evidence
-  rigor, writing style, figures/tables, and LaTeX conventions.
-  TRIGGER when: drafting or polishing an empirical finance/economics paper; reviewing
-  paper quality; evaluating claims, evidence, or narrative strength; preparing for
-  journal submission; writing or editing any section of an empirical research paper.
+description: "Research taste and writing quality guide for empirical finance and economics papers. Synthesizes advice from Nanda, Perez, Foerster, and Steinhardt, adapted for empirical social science. Covers narrative construction, paper structure, evidence rigor, writing style, figures/tables, and LaTeX conventions. TRIGGER when: drafting or polishing an empirical finance/economics paper; reviewing paper quality; evaluating claims, evidence, or narrative strength; preparing for journal submission; writing or editing any section of an empirical research paper."
 ---
 
 # Paper Taste: Empirical Finance Writing Guide

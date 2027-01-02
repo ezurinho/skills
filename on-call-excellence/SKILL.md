@@ -1,7 +1,6 @@
 ---
 name: on-call-excellence
-description: >-
-  Design healthy on-call: load targets, escalation, handoffs, compensation of cognitive load, and sustainable rotations per Google SRE. Use when creating schedules, fixing burnout, or reviewing on-call health.
+description: "Design healthy on-call: load targets, escalation, handoffs, compensation of cognitive load, and sustainable rotations per Google SRE. Use when creating schedules, fixing burnout, or reviewing on-call health."
 ---
 
 # On Call Excellence

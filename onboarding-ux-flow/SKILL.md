@@ -1,8 +1,6 @@
 ---
 name: onboarding-ux-flow
-description: |
-  Design onboarding UX flows.
-  TRIGGERS - Use when user needs help with onboarding-ux-flow related tasks.
+description: Design onboarding UX flows. TRIGGERS - Use when user needs help with onboarding-ux-flow related tasks.
 category: UX Design
 version: 1.0
 ---

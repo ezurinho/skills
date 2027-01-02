@@ -1,8 +1,6 @@
 ---
 name: procurement-practice-emergency-procedure
-description: |
-  Respond to emergencies in procurement departments calmly, in role and in the right order.
-  TRIGGERS - Use when a procurement officer needs a emergency response procedure for businesses and public bodies buying goods and services in procurement departments.
+description: Respond to emergencies in procurement departments calmly, in role and in the right order. TRIGGERS - Use when a procurement officer needs a emergency response procedure for businesses and public bodies buying goods and services in procurement departments.
 category: Procurement Practice
 license: MIT
 version: 1.0

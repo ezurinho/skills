@@ -1,7 +1,6 @@
 ---
 name: onenote-ci-integration
-description: >-
-  Build deterministic CI gates for a OneNote integration without exposing delegated credentials or mutating real notebooks. Use when testing client, HTML, pagination, or migration changes. Trigger with "test OneNote in CI", "gate OneNote contracts", or "add OneNote fixtures".
+description: Build deterministic CI gates for a OneNote integration without exposing delegated credentials or mutating real notebooks. Use when testing client, HTML, pagination, or migration changes. Trigger with "test OneNote in CI", "gate OneNote contracts", or "add OneNote fixtures".
 allowed-tools: Read,Glob,Grep,Write,Edit
 argument-hint: "<repository> <test-scope> <trusted-environment>"
 version: 1.7.0

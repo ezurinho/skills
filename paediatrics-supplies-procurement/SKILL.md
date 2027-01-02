@@ -1,8 +1,6 @@
 ---
 name: paediatrics-supplies-procurement
-description: |
-  Specify, source and manage the supplies and materials used in a children's hospital ward and paediatric clinic.
-  TRIGGERS - Use when a paediatrician needs a supplies & procurement for infants, children and adolescents and their parents in a children's hospital ward and paediatric clinic.
+description: Specify, source and manage the supplies and materials used in a children's hospital ward and paediatric clinic. TRIGGERS - Use when a paediatrician needs a supplies & procurement for infants, children and adolescents and their parents in a children's hospital ward and paediatric clinic.
 category: Paediatrics
 license: MIT
 version: 1.0

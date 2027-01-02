@@ -1,17 +1,6 @@
 ---
 name: portfolio-flow
-description: >
-  Generates a complete designer portfolio website with admin login, portfolio
-  CRUD management, AI-powered project description generation, theme customization
-  (5 presets or custom hex), and visit analytics. Deploys to EdgeOne Pages with
-  Edge Functions, KV Storage, JWT auth, and middleware. Use when a user wants to
-  build a personal portfolio site, designer's online showcase, individual brand
-  website, or multi-discipline design portfolio covering landscape, graphic,
-  interior, industrial, or UX/UI design. Triggers include: "做一个设计师作品集"
-  "做一个个人作品集网站" "建一个景观/平面/室内/工业/UX设计师作品集"
-  "PortfolioFlow 建站" "生成作品集" "make a designer portfolio"
-  "build a personal portfolio" "create a designer showcase site"
-  "用 PortfolioFlow 做一个作品集".
+description: "Generates a complete designer portfolio website with admin login, portfolio CRUD management, AI-powered project description generation, theme customization (5 presets or custom hex), and visit analytics. Deploys to EdgeOne Pages with Edge Functions, KV Storage, JWT auth, and middleware. Use when a user wants to build a personal portfolio site, designer's online showcase, individual brand website, or multi-discipline design portfolio covering landscape, graphic, interior, industrial, or UX/UI design. Triggers include: \"做一个设计师作品集\" \"做一个个人作品集网站\" \"建一个景观/平面/室内/工业/UX设计师作品集\" \"PortfolioFlow 建站\" \"生成作品集\" \"make a designer portfolio\" \"build a personal portfolio\" \"create a designer showcase site\" \"用 PortfolioFlow 做一个作品集\"."
 license: MIT
 ---
 

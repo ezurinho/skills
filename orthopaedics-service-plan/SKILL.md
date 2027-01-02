@@ -1,8 +1,6 @@
 ---
 name: orthopaedics-service-plan
-description: |
-  Design a realistic, measurable service plan for patients with bone, joint and muscle injuries or conditions as a orthopaedic surgeon.
-  TRIGGERS - Use when a orthopaedic surgeon needs a service plan design for patients with bone, joint and muscle injuries or conditions in an orthopaedic theatre and fracture clinic.
+description: Design a realistic, measurable service plan for patients with bone, joint and muscle injuries or conditions as a orthopaedic surgeon. TRIGGERS - Use when a orthopaedic surgeon needs a service plan design for patients with bone, joint and muscle injuries or conditions in an orthopaedic theatre and fracture clinic.
 category: Orthopaedics
 license: MIT
 version: 1.0

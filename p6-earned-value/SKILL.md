@@ -1,12 +1,6 @@
 ---
 name: p6-earned-value
-description: |
-  Produce an earned value management (EVM) report from a Primavera P6 XER file.
-  Calculates PV, EV, AC, CPI, SPI, and forecasts, with progress breakdown
-  by WBS and resource utilisation. Use when someone says "earned value report",
-  "EVM analysis", "is this project on budget", "CPI/SPI", or needs cost and
-  schedule performance metrics from a P6 file.
-  Requires the PyP6Xer MCP server (pyp6xer-mcp) to be connected.
+description: Produce an earned value management (EVM) report from a Primavera P6 XER file. Calculates PV, EV, AC, CPI, SPI, and forecasts, with progress breakdown by WBS and resource utilisation. Use when someone says "earned value report", "EVM analysis", "is this project on budget", "CPI/SPI", or needs cost and schedule performance metrics from a P6 file. Requires the PyP6Xer MCP server (pyp6xer-mcp) to be connected.
 ---
 
 # P6 Earned Value Report

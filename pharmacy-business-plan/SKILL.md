@@ -1,8 +1,6 @@
 ---
 name: pharmacy-business-plan
-description: |
-  Create pharmacy business plans.
-  TRIGGERS - Use when user needs help with pharmacy-business-plan related tasks.
+description: Create pharmacy business plans. TRIGGERS - Use when user needs help with pharmacy-business-plan related tasks.
 category: Pharmacy
 version: 1.0
 ---

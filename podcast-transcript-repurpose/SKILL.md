@@ -1,8 +1,6 @@
 ---
 name: podcast-transcript-repurpose
-description: |
-  Repurpose podcast transcripts into content.
-  TRIGGERS - Use when user needs help with podcast-transcript-repurpose related tasks.
+description: Repurpose podcast transcripts into content. TRIGGERS - Use when user needs help with podcast-transcript-repurpose related tasks.
 category: Content Creation
 version: 1.0
 ---

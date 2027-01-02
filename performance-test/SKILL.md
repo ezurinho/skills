@@ -1,8 +1,6 @@
 ---
 name: performance-test
-description: |
-  Design performance tests with baselines and benchmarks.
-  TRIGGERS - Use when user needs help with performance-test related tasks.
+description: Design performance tests with baselines and benchmarks. TRIGGERS - Use when user needs help with performance-test related tasks.
 category: Development
 version: 1.0
 ---

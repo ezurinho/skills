@@ -1,5 +1,5 @@
 ---
-name: "ontology-to-tools-compilation-executable-semantic-"
+name: ontology-to-tools-compilation-executable-semantic
 description: "Compile domain ontologies (OWL/RDFS/JSON-LD schemas) into executable tool interfaces with embedded semantic constraints, so LLM agents enforce domain rules during generation rather than post-hoc. Use when: 'compile my ontology into tools', 'enforce schema constraints in agent tools', 'generate MCP tools from OWL', 'build knowledge graph extraction pipeline', 'ontology-driven tool generation', 'semantic constraint enforcement for agents'."
 ---
 

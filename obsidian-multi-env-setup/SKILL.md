@@ -1,17 +1,11 @@
 ---
 name: obsidian-multi-env-setup
-description: 'Configure multiple Obsidian environments for development, testing, and
-  production.
+description: "'Configure multiple Obsidian environments for development, testing, and production. Use when managing separate vaults, testing plugin versions, or establishing a proper development workflow with isolated environments. Trigger with phrases like \"obsidian environments\", \"obsidian dev vault\", \"obsidian testing setup\", \"multiple obsidian vaults\". '"
 
-  Use when managing separate vaults, testing plugin versions,
 
-  or establishing a proper development workflow with isolated environments.
 
-  Trigger with phrases like "obsidian environments", "obsidian dev vault",
 
-  "obsidian testing setup", "multiple obsidian vaults".
 
-  '
 allowed-tools: Read, Write, Edit, Bash(mkdir:*), Bash(ln:*)
 version: 1.17.0
 license: MIT

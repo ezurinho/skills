@@ -1,7 +1,6 @@
 ---
 name: notion-reference-architecture
-description: >-
-  Define a production reference architecture for Notion access, operations, queues, reconciliation, and evidence. Use when standardizing multiple integration workloads. Trigger with "build Notion reference architecture", "standardize Notion services", or "review Notion platform design".
+description: Define a production reference architecture for Notion access, operations, queues, reconciliation, and evidence. Use when standardizing multiple integration workloads. Trigger with "build Notion reference architecture", "standardize Notion services", or "review Notion platform design".
 allowed-tools: Read,Glob,Grep,Write,Edit
 argument-hint: "<tenant-model> <workloads> <recovery-objectives>"
 version: 1.41.0

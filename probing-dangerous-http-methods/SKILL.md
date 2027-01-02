@@ -1,12 +1,6 @@
 ---
 name: probing-dangerous-http-methods
-description: |
-  Discover advertised HTTP methods with bounded OPTIONS requests, then
-  verify separately selected methods only under explicit scoped ROE permission.
-  Use when auditing post-deploy method policy or approved WebDAV/proxy experiments.
-  Requires disposable fixtures, conditional cleanup and private evidence for
-  writes; reports missing or ambiguous evidence as inconclusive.
-  Trigger with "audit http methods", "trace check", or "webdav probe".
+description: Discover advertised HTTP methods with bounded OPTIONS requests, then verify separately selected methods only under explicit scoped ROE permission. Use when auditing post-deploy method policy or approved WebDAV/proxy experiments. Requires disposable fixtures, conditional cleanup and private evidence for writes; reports missing or ambiguous evidence as inconclusive. Trigger with "audit http methods", "trace check", or "webdav probe".
 allowed-tools:
   - Read
   - Bash(python3:*)

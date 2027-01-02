@@ -1,8 +1,6 @@
 ---
 name: post-merger-integration
-description: |
-  Plan post-merger integration finances.
-  TRIGGERS - Use when user needs help with post-merger-integration related tasks.
+description: Plan post-merger integration finances. TRIGGERS - Use when user needs help with post-merger-integration related tasks.
 category: Finance
 version: 1.0
 ---

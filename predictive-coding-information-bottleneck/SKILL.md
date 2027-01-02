@@ -1,12 +1,6 @@
 ---
 name: "predictive-coding-information-bottleneck"
-description: >
-  Build lightweight hallucination detection pipelines using Predictive Coding surprise signals
-  and Information Bottleneck perturbation testing. Implements the PCIB framework: extract interpretable
-  signals (Uptake, Stress, Conflict, Falsifiability) from LLM outputs, train sub-1M-parameter classifiers,
-  and deploy real-time hallucination filters for RAG systems.
-  Trigger phrases: "detect hallucinations", "hallucination detection pipeline", "verify LLM output",
-  "build a hallucination filter", "RAG output quality scoring", "factual grounding check"
+description: "Build lightweight hallucination detection pipelines using Predictive Coding surprise signals and Information Bottleneck perturbation testing. Implements the PCIB framework: extract interpretable signals (Uptake, Stress, Conflict, Falsifiability) from LLM outputs, train sub-1M-parameter classifiers, and deploy real-time hallucination filters for RAG systems. Trigger phrases: \"detect hallucinations\", \"hallucination detection pipeline\", \"verify LLM output\", \"build a hallucination filter\", \"RAG output quality scoring\", \"factual grounding check\""
 ---
 
 # Predictive Coding & Information Bottleneck Hallucination Detection

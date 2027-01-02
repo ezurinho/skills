@@ -1,5 +1,5 @@
 ---
-name: academic-writing-skill
+name: pietrobarbiero__academic-writing-skill
 description: A comprehensive skill providing rules and structured guidelines for academic writing, manuscript preparation, peer review, rebuttals, grant applications, and recommendation letters.
 ---
 

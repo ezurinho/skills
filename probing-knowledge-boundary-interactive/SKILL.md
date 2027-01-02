@@ -1,11 +1,6 @@
 ---
 name: "probing-knowledge-boundary-interactive"
-description: >
-  Systematically extract deep knowledge from LLMs using an interactive agentic
-  framework with four adaptive exploration policies and a three-stage deduplication
-  pipeline. Use this skill when the user says: "extract everything the model knows
-  about X", "probe knowledge boundaries", "deep knowledge extraction", "exhaustive
-  topic mining", "knowledge audit of an LLM", or "map out what you know about X".
+description: "Systematically extract deep knowledge from LLMs using an interactive agentic framework with four adaptive exploration policies and a three-stage deduplication pipeline. Use this skill when the user says: \"extract everything the model knows about X\", \"probe knowledge boundaries\", \"deep knowledge extraction\", \"exhaustive topic mining\", \"knowledge audit of an LLM\", or \"map out what you know about X\"."
 ---
 
 This skill enables Claude to act as a systematic knowledge extraction engine. Rather than answering a question once and moving on, Claude deploys iterative exploration policies -- sequential probing, self-reflective refinement, recursive taxonomy decomposition, and multi-perspective parallel probing -- to exhaustively mine its own parametric knowledge on a topic. Extracted knowledge atoms are then deduplicated and validated through a three-stage pipeline (vector-based filtering, semantic adjudication, domain-relevance auditing) to produce a clean, comprehensive knowledge inventory. The technique is based on the interactive agentic framework from Yang et al. (2026).

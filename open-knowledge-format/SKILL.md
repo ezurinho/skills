@@ -1,11 +1,6 @@
 ---
 name: open-knowledge-format
-description: >-
-  Define knowledge bundles with Google's Open Knowledge Format (OKF) v0.1. Use when the
-  user mentions OKF, Open Knowledge Format, Google's knowledge format, LLM wiki bundles,
-  agent knowledge packs, creating OKF bundles, validating OKF documents, or converting
-  knowledge into the OKF standard. Do not use this skill for unrelated requests; route to
-  the nearest named specialist.
+description: Define knowledge bundles with Google's Open Knowledge Format (OKF) v0.1. Use when the user mentions OKF, Open Knowledge Format, Google's knowledge format, LLM wiki bundles, agent knowledge packs, creating OKF bundles, validating OKF documents, or converting knowledge into the OKF standard. Do not use this skill for unrelated requests; route to the nearest named specialist.
 license: MIT
 compatibility: Portable across any AgentSkills-compatible harness. The validation
   script requires Python 3.8+ with PyYAML (pip install PyYAML). All examples use standard

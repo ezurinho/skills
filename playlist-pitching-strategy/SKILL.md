@@ -1,8 +1,6 @@
 ---
 name: playlist-pitching-strategy
-description: |
-  Design playlist pitching strategies for streaming.
-  TRIGGERS - Use when user needs help with playlist-pitching-strategy related tasks.
+description: Design playlist pitching strategies for streaming. TRIGGERS - Use when user needs help with playlist-pitching-strategy related tasks.
 category: Music Industry
 version: 1.0
 ---

@@ -1,8 +1,6 @@
 ---
 name: payroll-services-stakeholder-presentation
-description: |
-  Present payroll specialist findings and proposals to decision-makers and stakeholders.
-  TRIGGERS - Use when a payroll specialist needs a stakeholder presentation for employers and their staff in a payroll bureau or finance department.
+description: Present payroll specialist findings and proposals to decision-makers and stakeholders. TRIGGERS - Use when a payroll specialist needs a stakeholder presentation for employers and their staff in a payroll bureau or finance department.
 category: Payroll Services
 license: MIT
 version: 1.0

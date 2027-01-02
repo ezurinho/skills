@@ -1,8 +1,6 @@
 ---
 name: neurology-intake-assessment
-description: |
-  Run a structured intake and initial assessment for patients with brain, spinal cord and nerve disorders in a neurology department and outpatient clinic.
-  TRIGGERS - Use when a neurologist needs a intake & initial assessment for patients with brain, spinal cord and nerve disorders in a neurology department and outpatient clinic.
+description: Run a structured intake and initial assessment for patients with brain, spinal cord and nerve disorders in a neurology department and outpatient clinic. TRIGGERS - Use when a neurologist needs a intake & initial assessment for patients with brain, spinal cord and nerve disorders in a neurology department and outpatient clinic.
 category: Neurology
 license: MIT
 version: 1.0

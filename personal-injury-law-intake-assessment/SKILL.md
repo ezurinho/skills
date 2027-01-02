@@ -1,8 +1,6 @@
 ---
 name: personal-injury-law-intake-assessment
-description: |
-  Run a structured intake and initial assessment for clients injured in accidents or through negligence in a law firm.
-  TRIGGERS - Use when a personal injury solicitor needs a intake & initial assessment for clients injured in accidents or through negligence in a law firm.
+description: Run a structured intake and initial assessment for clients injured in accidents or through negligence in a law firm. TRIGGERS - Use when a personal injury solicitor needs a intake & initial assessment for clients injured in accidents or through negligence in a law firm.
 category: Personal Injury Law
 license: MIT
 version: 1.0

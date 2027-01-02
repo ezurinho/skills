@@ -1,8 +1,6 @@
 ---
 name: port-operations-mentoring-training
-description: |
-  Train and mentor junior colleagues toward competent, safe port operations manager practice.
-  TRIGGERS - Use when a port operations manager needs a mentoring & training junior staff for shipping lines, hauliers and cargo owners in ports and container terminals.
+description: Train and mentor junior colleagues toward competent, safe port operations manager practice. TRIGGERS - Use when a port operations manager needs a mentoring & training junior staff for shipping lines, hauliers and cargo owners in ports and container terminals.
 category: Port Operations
 license: MIT
 version: 1.0

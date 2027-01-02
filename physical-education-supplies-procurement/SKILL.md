@@ -1,8 +1,6 @@
 ---
 name: physical-education-supplies-procurement
-description: |
-  Specify, source and manage the supplies and materials used in school sports facilities and playing fields.
-  TRIGGERS - Use when a PE teacher needs a supplies & procurement for school pupils and sports teams in school sports facilities and playing fields.
+description: Specify, source and manage the supplies and materials used in school sports facilities and playing fields. TRIGGERS - Use when a PE teacher needs a supplies & procurement for school pupils and sports teams in school sports facilities and playing fields.
 category: Physical Education
 license: MIT
 version: 1.0

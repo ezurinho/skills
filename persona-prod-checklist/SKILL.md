@@ -1,7 +1,6 @@
 ---
 name: persona-prod-checklist
-description: >-
-  Validate a Persona integration for production with evidence across identity flow, privacy, security, reliability, and rollback. Use when preparing a go-live. Trigger with: "launch Persona", "Persona production checklist", "approve Persona go-live".
+description: "Validate a Persona integration for production with evidence across identity flow, privacy, security, reliability, and rollback. Use when preparing a go-live. Trigger with: \"launch Persona\", \"Persona production checklist\", \"approve Persona go-live\"."
 allowed-tools: Read, Grep, Write, Edit
 version: 2.0.0
 argument-hint: '[release-sha-and-environment]'

@@ -1,8 +1,6 @@
 ---
 name: product-council-charter
-description: |
-  Write product council charters.
-  TRIGGERS - Use when user needs help with product-council-charter related tasks.
+description: Write product council charters. TRIGGERS - Use when user needs help with product-council-charter related tasks.
 category: Product Management
 version: 1.0
 ---

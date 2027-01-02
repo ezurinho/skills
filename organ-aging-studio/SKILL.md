@@ -1,8 +1,6 @@
 ---
 name: organ-aging-studio
-description: >-
-  Interactive Goeminne proteomic aging clock with organ filters and per-protein
-  contribution breakdown (protein NPX × coefficient). Agent- and demo-friendly.
+description: Interactive Goeminne proteomic aging clock with organ filters and per-protein contribution breakdown (protein NPX × coefficient). Agent- and demo-friendly.
 license: MIT
 metadata:
   version: 0.1.0

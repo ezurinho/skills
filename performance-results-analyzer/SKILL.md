@@ -1,11 +1,6 @@
 ---
 name: performance-results-analyzer
-description: >-
-  Analyzes load test results and writes findings with ranked bottleneck hypotheses.
-  Use when a performance tester says "analyze these load test results", "why did p95
-  spike", "did we pass our SLOs", or pastes k6, JMeter, Locust, or Gatling summaries
-  with server metrics. Produces an SLO verdict, percentile and throughput tables, a
-  saturation read, and evidence-backed hypotheses, a draft the engineer confirms.
+description: Analyzes load test results and writes findings with ranked bottleneck hypotheses. Use when a performance tester says "analyze these load test results", "why did p95 spike", "did we pass our SLOs", or pastes k6, JMeter, Locust, or Gatling summaries with server metrics. Produces an SLO verdict, percentile and throughput tables, a saturation read, and evidence-backed hypotheses, a draft the engineer confirms.
 license: MIT
 metadata:
   author: TheTestingAcademy

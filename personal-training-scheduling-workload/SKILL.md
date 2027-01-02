@@ -1,8 +1,6 @@
 ---
 name: personal-training-scheduling-workload
-description: |
-  Plan schedules, caseloads and turnaround times for a personal trainer in gyms, studios, parks and online.
-  TRIGGERS - Use when a personal trainer needs a scheduling & workload management for fitness clients of all levels in gyms, studios, parks and online.
+description: Plan schedules, caseloads and turnaround times for a personal trainer in gyms, studios, parks and online. TRIGGERS - Use when a personal trainer needs a scheduling & workload management for fitness clients of all levels in gyms, studios, parks and online.
 category: Personal Training
 license: MIT
 version: 1.0

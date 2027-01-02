@@ -1,8 +1,6 @@
 ---
 name: plumbing-quality-audit
-description: |
-  Audit the quality of plumber work in homes, building sites and commercial premises and drive measurable improvement.
-  TRIGGERS - Use when a plumber needs a quality audit for homeowners, landlords and commercial clients in homes, building sites and commercial premises.
+description: Audit the quality of plumber work in homes, building sites and commercial premises and drive measurable improvement. TRIGGERS - Use when a plumber needs a quality audit for homeowners, landlords and commercial clients in homes, building sites and commercial premises.
 category: Plumbing
 license: MIT
 version: 1.0

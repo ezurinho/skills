@@ -1,8 +1,6 @@
 ---
 name: packing-list-creator
-description: |
-  Create packing lists for different trip types.
-  TRIGGERS - Use when user needs help with packing-list-creator related tasks.
+description: Create packing lists for different trip types. TRIGGERS - Use when user needs help with packing-list-creator related tasks.
 category: Travel & Tourism
 version: 1.0
 ---

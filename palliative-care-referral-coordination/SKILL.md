@@ -1,8 +1,6 @@
 ---
 name: palliative-care-referral-coordination
-description: |
-  Refer people with life-limiting illness and their families onward and coordinate with other professionals and services.
-  TRIGGERS - Use when a palliative care nurse and doctor needs a referral & coordination for people with life-limiting illness and their families in hospices, hospitals and homes.
+description: Refer people with life-limiting illness and their families onward and coordinate with other professionals and services. TRIGGERS - Use when a palliative care nurse and doctor needs a referral & coordination for people with life-limiting illness and their families in hospices, hospitals and homes.
 category: Palliative Care
 license: MIT
 version: 1.0

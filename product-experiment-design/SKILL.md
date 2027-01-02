@@ -1,8 +1,6 @@
 ---
 name: product-experiment-design
-description: |
-  Design product experiments with metrics.
-  TRIGGERS - Use when user needs help with product-experiment-design related tasks.
+description: Design product experiments with metrics. TRIGGERS - Use when user needs help with product-experiment-design related tasks.
 category: Product Management
 version: 1.0
 ---

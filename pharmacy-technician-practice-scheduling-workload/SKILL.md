@@ -1,8 +1,6 @@
 ---
 name: pharmacy-technician-practice-scheduling-workload
-description: |
-  Plan schedules, caseloads and turnaround times for a pharmacy technician in a community pharmacy.
-  TRIGGERS - Use when a pharmacy technician needs a scheduling & workload management for patients and customers collecting medicines and advice in a community pharmacy.
+description: Plan schedules, caseloads and turnaround times for a pharmacy technician in a community pharmacy. TRIGGERS - Use when a pharmacy technician needs a scheduling & workload management for patients and customers collecting medicines and advice in a community pharmacy.
 category: Pharmacy Practice
 license: MIT
 version: 1.0

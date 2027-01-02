@@ -1,5 +1,5 @@
 ---
-name: SEC-065-nist-csf-gap-mapper
+name: nist-csf-gap-mapper
 description: "Generated Transformative skill for Cybersecurity. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

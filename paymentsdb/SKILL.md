@@ -1,5 +1,5 @@
 ---
-name: stripe
+name: paymentsdb
 description: Query Stripe customer and billing data from a synced PostgreSQL database. Use when the user asks about Stripe customers, subscriptions, invoices, charges, or any Stripe-related data.
 ---
 

@@ -1,8 +1,6 @@
 ---
 name: open-house-strategy
-description: |
-  Design open house strategies.
-  TRIGGERS - Use when user needs help with open-house-strategy related tasks.
+description: Design open house strategies. TRIGGERS - Use when user needs help with open-house-strategy related tasks.
 category: Real Estate
 version: 1.0
 ---

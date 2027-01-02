@@ -1,14 +1,6 @@
 ---
 name: podium-rag-context-bridge
-description: Bridge a live Podium call transcript or webchat turn to an LLM by fetching relevant
-  historical conversation context as a structured RAG bundle — vector search over embedded prior
-  conversations + reranking + live Podium contact lookup, merged under a hard latency budget that
-  keeps the call answerable in real time. Use when wiring a transcription-driven agent loop to an
-  LLM that needs cross-channel customer memory, building the substrate that turns "transcript
-  chunk" into "LLM-ready prompt with context", or hardening an existing RAG pipeline against
-  staleness, reranking noise, PII leakage, token-budget overflow, and missed-the-call latency.
-  Trigger with "podium rag", "podium llm context", "podium transcript to llm", "podium retrieval",
-  "podium vector search", "podium real-time context", "podium agent grounding".
+description: Bridge a live Podium call transcript or webchat turn to an LLM by fetching relevant historical conversation context as a structured RAG bundle — vector search over embedded prior conversations + reranking + live Podium contact lookup, merged under a hard latency budget that keeps the call answerable in real time. Use when wiring a transcription-driven agent loop to an LLM that needs cross-channel customer memory, building the substrate that turns "transcript chunk" into "LLM-ready prompt with context", or hardening an existing RAG pipeline against staleness, reranking noise, PII leakage, token-budget overflow, and missed-the-call latency. Trigger with "podium rag", "podium llm context", "podium transcript to llm", "podium retrieval", "podium vector search", "podium real-time context", "podium agent grounding".
 allowed-tools: Read, Write, Edit, Bash(curl:*), Bash(jq:*), Bash(python3:*), Bash(psql:*), Grep
 version: 2.12.0
 license: MIT

@@ -1,12 +1,6 @@
 ---
 name: podium-review-request-automation
-description: Trigger Podium review requests from Shopify order-shipped events and survive the
-  delivery-side failures — cooldown-window violations, ship-event races with refunds, failed-send
-  silent rejections, dropped review-response webhooks, multi-platform routing misconfig, and
-  opt-out compliance gaps. Use when wiring Shopify orders-fulfilled to Podium review campaigns,
-  building a cooldown gate, ingesting review-response webhooks, or auditing opt-out compliance
-  across flows. Trigger with "podium review request", "shopify review automation", "podium
-  cooldown", "review response webhook", "podium opt-out audit", "review platform routing".
+description: Trigger Podium review requests from Shopify order-shipped events and survive the delivery-side failures — cooldown-window violations, ship-event races with refunds, failed-send silent rejections, dropped review-response webhooks, multi-platform routing misconfig, and opt-out compliance gaps. Use when wiring Shopify orders-fulfilled to Podium review campaigns, building a cooldown gate, ingesting review-response webhooks, or auditing opt-out compliance across flows. Trigger with "podium review request", "shopify review automation", "podium cooldown", "review response webhook", "podium opt-out audit", "review platform routing".
 allowed-tools: Read, Write, Edit, Bash(curl:*), Bash(jq:*), Bash(python3:*), Bash(redis-cli:*), Grep
 version: 2.12.0
 license: MIT

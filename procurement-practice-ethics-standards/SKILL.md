@@ -1,8 +1,6 @@
 ---
 name: procurement-practice-ethics-standards
-description: |
-  Apply the ethical codes and professional standards that govern a procurement officer.
-  TRIGGERS - Use when a procurement officer needs a ethics & professional standards for businesses and public bodies buying goods and services in procurement departments.
+description: Apply the ethical codes and professional standards that govern a procurement officer. TRIGGERS - Use when a procurement officer needs a ethics & professional standards for businesses and public bodies buying goods and services in procurement departments.
 category: Procurement Practice
 license: MIT
 version: 1.0

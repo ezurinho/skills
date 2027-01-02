@@ -1,8 +1,6 @@
 ---
 name: podcast-interview-prep
-description: |
-  Prepare podcast interview outlines with questions, transitions, and hooks.
-  TRIGGERS - Use when user needs help with podcast-interview-prep related tasks.
+description: Prepare podcast interview outlines with questions, transitions, and hooks. TRIGGERS - Use when user needs help with podcast-interview-prep related tasks.
 category: Content Creation
 version: 1.0
 ---

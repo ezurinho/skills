@@ -1,8 +1,6 @@
 ---
 name: orthopaedics-referral-coordination
-description: |
-  Refer patients with bone, joint and muscle injuries or conditions onward and coordinate with other professionals and services.
-  TRIGGERS - Use when a orthopaedic surgeon needs a referral & coordination for patients with bone, joint and muscle injuries or conditions in an orthopaedic theatre and fracture clinic.
+description: Refer patients with bone, joint and muscle injuries or conditions onward and coordinate with other professionals and services. TRIGGERS - Use when a orthopaedic surgeon needs a referral & coordination for patients with bone, joint and muscle injuries or conditions in an orthopaedic theatre and fracture clinic.
 category: Orthopaedics
 license: MIT
 version: 1.0

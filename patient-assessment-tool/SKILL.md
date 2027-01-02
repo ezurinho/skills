@@ -1,9 +1,6 @@
 ---
 name: patient-assessment-tool
-description: >
-  Comprehensive nursing assessment tool for systematic patient evaluation.
-  Covers vital signs interpretation, pain assessment, fall risk screening,
-  and activities of daily living.
+description: Comprehensive nursing assessment tool for systematic patient evaluation. Covers vital signs interpretation, pain assessment, fall risk screening, and activities of daily living.
 ---
 
 # Nursing Patient Assessment Tool

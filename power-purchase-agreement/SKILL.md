@@ -1,8 +1,6 @@
 ---
 name: power-purchase-agreement
-description: |
-  Design power purchase agreement structures.
-  TRIGGERS - Use when user needs help with power-purchase-agreement related tasks.
+description: Design power purchase agreement structures. TRIGGERS - Use when user needs help with power-purchase-agreement related tasks.
 category: Energy
 version: 1.0
 ---

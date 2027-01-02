@@ -1,7 +1,6 @@
 ---
 name: notion-observability
-description: >-
-  Design content-safe metrics, logs, traces, alerts, and reconciliation signals for a Notion integration. Use when making operations diagnosable without leaking workspace data. Trigger with "instrument Notion integration", "monitor Notion sync", or "design Notion alerts".
+description: Design content-safe metrics, logs, traces, alerts, and reconciliation signals for a Notion integration. Use when making operations diagnosable without leaking workspace data. Trigger with "instrument Notion integration", "monitor Notion sync", or "design Notion alerts".
 allowed-tools: Read,Glob,Grep,Write,Edit
 argument-hint: "<workload> <service-objectives> <data-classification>"
 version: 1.41.0

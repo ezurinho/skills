@@ -1,8 +1,6 @@
 ---
 name: payment-operations-tools-equipment-checklist
-description: |
-  Select, check and maintain the tools and equipment a payments operations specialist relies on.
-  TRIGGERS - Use when a payments operations specialist needs a tools & equipment checklist for banks, fintechs and their customers in payment operations centres.
+description: Select, check and maintain the tools and equipment a payments operations specialist relies on. TRIGGERS - Use when a payments operations specialist needs a tools & equipment checklist for banks, fintechs and their customers in payment operations centres.
 category: Payment Operations
 license: MIT
 version: 1.0

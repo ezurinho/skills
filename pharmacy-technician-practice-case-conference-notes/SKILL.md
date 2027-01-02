@@ -1,8 +1,6 @@
 ---
 name: pharmacy-technician-practice-case-conference-notes
-description: |
-  Prepare for, contribute to and record case conferences and multi-professional meetings.
-  TRIGGERS - Use when a pharmacy technician needs a case conference & meeting notes for patients and customers collecting medicines and advice in a community pharmacy.
+description: Prepare for, contribute to and record case conferences and multi-professional meetings. TRIGGERS - Use when a pharmacy technician needs a case conference & meeting notes for patients and customers collecting medicines and advice in a community pharmacy.
 category: Pharmacy Practice
 license: MIT
 version: 1.0

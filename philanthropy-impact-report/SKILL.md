@@ -1,8 +1,6 @@
 ---
 name: philanthropy-impact-report
-description: |
-  Write philanthropy impact reports.
-  TRIGGERS - Use when user needs help with philanthropy-impact-report related tasks.
+description: Write philanthropy impact reports. TRIGGERS - Use when user needs help with philanthropy-impact-report related tasks.
 category: Philanthropy
 version: 1.0
 ---

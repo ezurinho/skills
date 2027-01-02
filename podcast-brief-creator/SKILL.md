@@ -1,5 +1,5 @@
 ---
-name: MAR-029-podcast-brief-creator
+name: podcast-brief-creator
 description: "Generated Conversational skill for Marketing. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

@@ -1,8 +1,6 @@
 ---
 name: physiotherapy-new-client-onboarding
-description: |
-  Onboard patients recovering movement, strength and function smoothly into a physiotherapist's service in a physiotherapy department, gym and patients' homes.
-  TRIGGERS - Use when a physiotherapist needs a new client onboarding pack for patients recovering movement, strength and function in a physiotherapy department, gym and patients' homes.
+description: Onboard patients recovering movement, strength and function smoothly into a physiotherapist's service in a physiotherapy department, gym and patients' homes. TRIGGERS - Use when a physiotherapist needs a new client onboarding pack for patients recovering movement, strength and function in a physiotherapy department, gym and patients' homes.
 category: Physiotherapy
 license: MIT
 version: 1.0

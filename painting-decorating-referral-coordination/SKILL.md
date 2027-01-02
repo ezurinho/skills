@@ -1,8 +1,6 @@
 ---
 name: painting-decorating-referral-coordination
-description: |
-  Refer homeowners, landlords and commercial clients onward and coordinate with other professionals and services.
-  TRIGGERS - Use when a painter and decorator needs a referral & coordination for homeowners, landlords and commercial clients in homes, offices and building sites.
+description: Refer homeowners, landlords and commercial clients onward and coordinate with other professionals and services. TRIGGERS - Use when a painter and decorator needs a referral & coordination for homeowners, landlords and commercial clients in homes, offices and building sites.
 category: Painting & Decorating
 license: MIT
 version: 1.0

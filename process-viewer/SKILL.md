@@ -1,6 +1,6 @@
 ---
 version: "1.0.0"
-name: Systeminformer
+name: process-viewer
 description: "A free, powerful, multi-purpose tool that helps you monitor system resources, debug software and det process-viewer, c, administrator, benchmarking."
 ---
 

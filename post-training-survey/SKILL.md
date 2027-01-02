@@ -1,8 +1,6 @@
 ---
 name: post-training-survey
-description: |
-  Create post-training surveys for effectiveness evaluation.
-  TRIGGERS - Use when user needs help with post-training-survey related tasks.
+description: Create post-training surveys for effectiveness evaluation. TRIGGERS - Use when user needs help with post-training-survey related tasks.
 category: Education
 version: 1.0
 ---

@@ -1,5 +1,5 @@
 ---
-name: nombre-de-tu-skill
+name: plantilla
 description: Qué hace la skill y cuándo debe usarla Claude. Máximo 200 caracteres.
 ---
 

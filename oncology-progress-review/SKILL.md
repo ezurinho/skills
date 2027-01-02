@@ -1,8 +1,6 @@
 ---
 name: oncology-progress-review
-description: |
-  Review progress for patients diagnosed with cancer and their families against their plan and adjust it with evidence.
-  TRIGGERS - Use when a oncologist needs a progress review & adjustment for patients diagnosed with cancer and their families in a cancer centre and oncology day unit.
+description: Review progress for patients diagnosed with cancer and their families against their plan and adjust it with evidence. TRIGGERS - Use when a oncologist needs a progress review & adjustment for patients diagnosed with cancer and their families in a cancer centre and oncology day unit.
 category: Oncology
 license: MIT
 version: 1.0

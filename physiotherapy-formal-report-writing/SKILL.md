@@ -1,8 +1,6 @@
 ---
 name: physiotherapy-formal-report-writing
-description: |
-  Write formal reports as a physiotherapist that stand up to scrutiny from any reader.
-  TRIGGERS - Use when a physiotherapist needs a formal report writing for patients recovering movement, strength and function in a physiotherapy department, gym and patients' homes.
+description: Write formal reports as a physiotherapist that stand up to scrutiny from any reader. TRIGGERS - Use when a physiotherapist needs a formal report writing for patients recovering movement, strength and function in a physiotherapy department, gym and patients' homes.
 category: Physiotherapy
 license: MIT
 version: 1.0

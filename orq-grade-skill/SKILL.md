@@ -1,16 +1,6 @@
 ---
 name: orq-grade-skill
-description: >
-  Produce a frozen baseline grading of one repository-tracked agent skill from
-  real sessions that loaded it, with raw scores, usage patterns and
-  evidence-backed filing decisions, without proposing edits. Sessions come from
-  Orq traces tagged with a metadata key (default), local Claude Code sessions, or
-  ATIF trajectory files; grader subagents score them in batches and a script
-  freezes the baseline and an HTML report. Use when the user asks how well a
-  skill works in practice, whether agents follow it, or which of its
-  instructions fail. Do NOT use to edit or rewrite a skill (use orq-create-skill),
-  to grade an orq agent's own outputs (use orq-analyze-traces), or to run an
-  experiment against a dataset (use orq-run-experiment).
+description: Produce a frozen baseline grading of one repository-tracked agent skill from real sessions that loaded it, with raw scores, usage patterns and evidence-backed filing decisions, without proposing edits. Sessions come from Orq traces tagged with a metadata key (default), local Claude Code sessions, or ATIF trajectory files; grader subagents score them in batches and a script freezes the baseline and an HTML report. Use when the user asks how well a skill works in practice, whether agents follow it, or which of its instructions fail. Do NOT use to edit or rewrite a skill (use orq-create-skill), to grade an orq agent's own outputs (use orq-analyze-traces), or to run an experiment against a dataset (use orq-run-experiment).
 allowed-tools: Read, Grep, Glob, Task, Bash(orq traces query-oql:*), Bash(orq traces get-conversation:*)
 ---
 

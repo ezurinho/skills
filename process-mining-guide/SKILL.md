@@ -1,8 +1,6 @@
 ---
 name: process-mining-guide
-description: |
-  Guide process mining to discover automation opportunities.
-  TRIGGERS - Use when user needs help with process-mining-guide related tasks.
+description: Guide process mining to discover automation opportunities. TRIGGERS - Use when user needs help with process-mining-guide related tasks.
 category: AI & Automation
 version: 1.0
 ---

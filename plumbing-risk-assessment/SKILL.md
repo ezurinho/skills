@@ -1,8 +1,6 @@
 ---
 name: plumbing-risk-assessment
-description: |
-  Identify, score and control the risks in work for homeowners, landlords and commercial clients in homes, building sites and commercial premises.
-  TRIGGERS - Use when a plumber needs a risk assessment for homeowners, landlords and commercial clients in homes, building sites and commercial premises.
+description: Identify, score and control the risks in work for homeowners, landlords and commercial clients in homes, building sites and commercial premises. TRIGGERS - Use when a plumber needs a risk assessment for homeowners, landlords and commercial clients in homes, building sites and commercial premises.
 category: Plumbing
 license: MIT
 version: 1.0

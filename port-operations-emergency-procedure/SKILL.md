@@ -1,8 +1,6 @@
 ---
 name: port-operations-emergency-procedure
-description: |
-  Respond to emergencies in ports and container terminals calmly, in role and in the right order.
-  TRIGGERS - Use when a port operations manager needs a emergency response procedure for shipping lines, hauliers and cargo owners in ports and container terminals.
+description: Respond to emergencies in ports and container terminals calmly, in role and in the right order. TRIGGERS - Use when a port operations manager needs a emergency response procedure for shipping lines, hauliers and cargo owners in ports and container terminals.
 category: Port Operations
 license: MIT
 version: 1.0

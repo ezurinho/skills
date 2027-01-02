@@ -1,8 +1,6 @@
 ---
 name: payment-operations-quality-audit
-description: |
-  Audit the quality of payments operations specialist work in payment operations centres and drive measurable improvement.
-  TRIGGERS - Use when a payments operations specialist needs a quality audit for banks, fintechs and their customers in payment operations centres.
+description: Audit the quality of payments operations specialist work in payment operations centres and drive measurable improvement. TRIGGERS - Use when a payments operations specialist needs a quality audit for banks, fintechs and their customers in payment operations centres.
 category: Payment Operations
 license: MIT
 version: 1.0

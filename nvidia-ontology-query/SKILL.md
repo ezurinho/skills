@@ -1,10 +1,6 @@
 ---
 name: nvidia-ontology-query
-description: >-
-  Query Auto Ontology and validate what it returns. Use for MCP or REST access,
-  readiness, auth, conversations, empty or unanswered ask_question results, and
-  checking generated SQL and rows for wrong measures, units, populations,
-  lineage, joins, source columns, or truncation.
+description: Query Auto Ontology and validate what it returns. Use for MCP or REST access, readiness, auth, conversations, empty or unanswered ask_question results, and checking generated SQL and rows for wrong measures, units, populations, lineage, joins, source columns, or truncation.
 license: Apache-2.0
 metadata:
   version: "0.2.2"

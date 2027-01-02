@@ -1,9 +1,6 @@
 ---
 name: nvidia-ontology-setup
-description: >-
-  Set up or troubleshoot the Auto Ontology runtime. Use for Helm (the official
-  install), Docker Compose, developer setup, and MCP connection to an existing
-  deployment.
+description: Set up or troubleshoot the Auto Ontology runtime. Use for Helm (the official install), Docker Compose, developer setup, and MCP connection to an existing deployment.
 license: Apache-2.0
 metadata:
   version: "0.3.2"

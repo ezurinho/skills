@@ -1,5 +1,5 @@
 ---
-name: mojoauth-oidc-hosted-page-java
+name: oidc-hosted-page-java
 description: Implement passwordless authentication in Java Spring Boot applications using MojoAuth OIDC with Spring Security.
 ---
 

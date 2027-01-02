@@ -1,7 +1,6 @@
 ---
 name: openevidence-performance-tuning
-description: >-
-  Improve OpenEvidence question quality and reviewer efficiency through controlled prompt refinement. Use when working with OpenEvidence in a healthcare organization. Trigger with "openevidence performance tuning", "OpenEvidence prompting", or a matching workflow request.
+description: Improve OpenEvidence question quality and reviewer efficiency through controlled prompt refinement. Use when working with OpenEvidence in a healthcare organization. Trigger with "openevidence performance tuning", "OpenEvidence prompting", or a matching workflow request.
 argument-hint: "[redacted-question] [desired-decision]"
 allowed-tools: Read, Glob, Grep, WebFetch, Write, Edit
 version: 1.14.0

@@ -1,12 +1,6 @@
 ---
 name: procedural-art
-description: >
-  Pure-code procedural graphics, sprite generation, and visual effects (VFX)
-  guide for 2D games. Generates sprites, tilesets, particle systems, and vector
-  shapes in memory without external image files, enforcing 2D matrix
-  transformation order, sub-frame animation easing, and pre-allocated particle
-  pools. Activate when creating procedural 2D sprites, building zero-asset
-  games, designing particle effects, or implementing 2D matrix transformations.
+description: Pure-code procedural graphics, sprite generation, and visual effects (VFX) guide for 2D games. Generates sprites, tilesets, particle systems, and vector shapes in memory without external image files, enforcing 2D matrix transformation order, sub-frame animation easing, and pre-allocated particle pools. Activate when creating procedural 2D sprites, building zero-asset games, designing particle effects, or implementing 2D matrix transformations.
 license: Apache-2.0
 metadata:
   category: game-dev

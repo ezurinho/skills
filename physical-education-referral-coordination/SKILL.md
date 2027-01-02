@@ -1,8 +1,6 @@
 ---
 name: physical-education-referral-coordination
-description: |
-  Refer school pupils and sports teams onward and coordinate with other professionals and services.
-  TRIGGERS - Use when a PE teacher needs a referral & coordination for school pupils and sports teams in school sports facilities and playing fields.
+description: Refer school pupils and sports teams onward and coordinate with other professionals and services. TRIGGERS - Use when a PE teacher needs a referral & coordination for school pupils and sports teams in school sports facilities and playing fields.
 category: Physical Education
 license: MIT
 version: 1.0

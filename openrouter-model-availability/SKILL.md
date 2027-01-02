@@ -1,10 +1,7 @@
 ---
 name: openrouter-model-availability
-description: 'Monitor OpenRouter model availability and implement health checks. Use
-  when building systems that depend on specific models being online. Triggers: ''openrouter
-  model status'', ''is model available'', ''openrouter health check'', ''model availability''.
+description: "'Monitor OpenRouter model availability and implement health checks. Use when building systems that depend on specific models being online. Triggers: ''openrouter model status'', ''is model available'', ''openrouter health check'', ''model availability''. '"
 
-  '
 allowed-tools: Read, Write, Edit, Grep, Bash(python3:*), Bash(curl:*), Bash(jq:*)
 version: 1.20.0
 license: MIT

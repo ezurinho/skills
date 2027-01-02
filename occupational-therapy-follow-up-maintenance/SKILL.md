@@ -1,8 +1,6 @@
 ---
 name: occupational-therapy-follow-up-maintenance
-description: |
-  Plan follow-up and maintenance so gains for people whose illness or disability affects daily activities are checked and sustained.
-  TRIGGERS - Use when a occupational therapist needs a follow-up & maintenance schedule for people whose illness or disability affects daily activities in hospital wards, rehabilitation units and homes.
+description: Plan follow-up and maintenance so gains for people whose illness or disability affects daily activities are checked and sustained. TRIGGERS - Use when a occupational therapist needs a follow-up & maintenance schedule for people whose illness or disability affects daily activities in hospital wards, rehabilitation units and homes.
 category: Occupational Therapy
 license: MIT
 version: 1.0

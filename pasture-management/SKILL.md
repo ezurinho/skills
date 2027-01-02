@@ -1,8 +1,6 @@
 ---
 name: pasture-management
-description: |
-  Plan pasture management with rotational grazing systems.
-  TRIGGERS - Use when user needs help with pasture-management related tasks.
+description: Plan pasture management with rotational grazing systems. TRIGGERS - Use when user needs help with pasture-management related tasks.
 category: Agriculture
 version: 1.0
 ---

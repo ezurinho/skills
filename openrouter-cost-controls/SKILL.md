@@ -1,10 +1,7 @@
 ---
 name: openrouter-cost-controls
-description: 'Implement cost controls for OpenRouter API usage. Use when setting budgets,
-  preventing overspend, or managing per-key limits. Triggers: ''openrouter budget'',
-  ''openrouter cost limit'', ''openrouter spending'', ''control openrouter cost''.
+description: "'Implement cost controls for OpenRouter API usage. Use when setting budgets, preventing overspend, or managing per-key limits. Triggers: ''openrouter budget'', ''openrouter cost limit'', ''openrouter spending'', ''control openrouter cost''. '"
 
-  '
 allowed-tools: Read, Write, Edit, Grep, Bash(python3:*), Bash(node:*), Bash(curl:*), Bash(jq:*), Bash(bc:*)
 version: 1.20.0
 license: MIT

@@ -1,8 +1,6 @@
 ---
 name: pharmacy-technician-practice-supplies-procurement
-description: |
-  Specify, source and manage the supplies and materials used in a community pharmacy.
-  TRIGGERS - Use when a pharmacy technician needs a supplies & procurement for patients and customers collecting medicines and advice in a community pharmacy.
+description: Specify, source and manage the supplies and materials used in a community pharmacy. TRIGGERS - Use when a pharmacy technician needs a supplies & procurement for patients and customers collecting medicines and advice in a community pharmacy.
 category: Pharmacy Practice
 license: MIT
 version: 1.0

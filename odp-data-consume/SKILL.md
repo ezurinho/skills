@@ -1,4 +1,5 @@
 ---
+name: odp-data-consume
 description: Consume, query, and download data from Ocean Data Platform (ODP) / HUB Ocean — covers the Python SDK, STAC API, tabular queries, file downloads, and spatial data reconstruction
 ---
 

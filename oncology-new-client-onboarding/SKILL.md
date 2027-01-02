@@ -1,8 +1,6 @@
 ---
 name: oncology-new-client-onboarding
-description: |
-  Onboard patients diagnosed with cancer and their families smoothly into a oncologist's service in a cancer centre and oncology day unit.
-  TRIGGERS - Use when a oncologist needs a new client onboarding pack for patients diagnosed with cancer and their families in a cancer centre and oncology day unit.
+description: Onboard patients diagnosed with cancer and their families smoothly into a oncologist's service in a cancer centre and oncology day unit. TRIGGERS - Use when a oncologist needs a new client onboarding pack for patients diagnosed with cancer and their families in a cancer centre and oncology day unit.
 category: Oncology
 license: MIT
 version: 1.0

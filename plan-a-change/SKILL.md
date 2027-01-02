@@ -1,13 +1,6 @@
 ---
 name: "plan-a-change"
-description: >
-  Plans an architecture-driven change to code that already exists: module boundaries, type responsibilities, layering,
-  coupling, and the public surface a revision moves. Produces a buildable change plan that names the types, modules, and
-  methods involved and records the surface delta each change makes. Use when the user wants to plan, scope, or sequence
-  a restructure, extraction, split, consolidation, responsibility shift, or API revision of existing code, including
-  "these responsibilities are wrong, plan the fix". Does not assess an area and stop at findings — use
-  architectural-analysis. Does not specify new behavior — use plan-a-feature. Does not diagnose a bug — use investigate.
-  Does not write the code — use refactor to restructure it or tdd to build it.
+description: "Plans an architecture-driven change to code that already exists: module boundaries, type responsibilities, layering, coupling, and the public surface a revision moves. Produces a buildable change plan that names the types, modules, and methods involved and records the surface delta each change makes. Use when the user wants to plan, scope, or sequence a restructure, extraction, split, consolidation, responsibility shift, or API revision of existing code, including \"these responsibilities are wrong, plan the fix\". Does not assess an area and stop at findings — use architectural-analysis. Does not specify new behavior — use plan-a-feature. Does not diagnose a bug — use investigate. Does not write the code — use refactor to restructure it or tdd to build it."
 arguments: size
 argument-hint: "[size: small | medium | large | dynamic] [what needs to change, optional: source findings path]"
 allowed-tools:

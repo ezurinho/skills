@@ -1,8 +1,6 @@
 ---
 name: oncology-ethics-standards
-description: |
-  Apply the ethical codes and professional standards that govern a oncologist.
-  TRIGGERS - Use when a oncologist needs a ethics & professional standards for patients diagnosed with cancer and their families in a cancer centre and oncology day unit.
+description: Apply the ethical codes and professional standards that govern a oncologist. TRIGGERS - Use when a oncologist needs a ethics & professional standards for patients diagnosed with cancer and their families in a cancer centre and oncology day unit.
 category: Oncology
 license: MIT
 version: 1.0

@@ -1,4 +1,5 @@
 ---
+name: openapi-for-agents
 description: "OpenAPI 3.1 description of a website's public, read-only agent API, generated from the same tool manifest: HTTP search with parameters and a full response schema (required fields, partial flag, score), 400 error schema, Markdown twins, search index, manifest, MCP endpoint and llms.txt as documented paths, operationIds agents can map to tools, examples, servers, and a test that schema and real responses agree. Use when writing or auditing openapi.json for agents, or when agents or reviewers say response schemas are missing or wrong."
 ---
 

@@ -1,8 +1,6 @@
 ---
 name: oncology-assessment-report
-description: |
-  Assess patients diagnosed with cancer and their families and write a defensible findings report as a oncologist.
-  TRIGGERS - Use when a oncologist needs a assessment & findings report for patients diagnosed with cancer and their families in a cancer centre and oncology day unit.
+description: Assess patients diagnosed with cancer and their families and write a defensible findings report as a oncologist. TRIGGERS - Use when a oncologist needs a assessment & findings report for patients diagnosed with cancer and their families in a cancer centre and oncology day unit.
 category: Oncology
 license: MIT
 version: 1.0

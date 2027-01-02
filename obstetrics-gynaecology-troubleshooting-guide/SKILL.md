@@ -1,8 +1,6 @@
 ---
 name: obstetrics-gynaecology-troubleshooting-guide
-description: |
-  Diagnose and resolve common problems a obstetrician-gynaecologist meets in a maternity unit and gynaecology clinic.
-  TRIGGERS - Use when a obstetrician-gynaecologist needs a troubleshooting & problem solving for pregnant women and patients with reproductive health conditions in a maternity unit and gynaecology clinic.
+description: Diagnose and resolve common problems a obstetrician-gynaecologist meets in a maternity unit and gynaecology clinic. TRIGGERS - Use when a obstetrician-gynaecologist needs a troubleshooting & problem solving for pregnant women and patients with reproductive health conditions in a maternity unit and gynaecology clinic.
 category: Obstetrics & Gynaecology
 license: MIT
 version: 1.0

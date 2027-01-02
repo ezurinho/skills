@@ -1,11 +1,6 @@
 ---
 name: patent-analyst
-description: |
-  特許分析・知的財産戦略支援スキル。先行技術調査、特許性評価、特許ポートフォリオ分析、
-  侵害リスク評価、ライセンス戦略策定を支援。特許出願戦略の立案から権利化まで包括的にサポート。
-  Use when conducting prior art searches, evaluating patentability, analyzing patent portfolios,
-  assessing infringement risks, or developing IP strategies.
-  Triggers: "patent search", "prior art", "特許調査", "patentability", "FTO", "特許ポートフォリオ", "IP strategy", "patent landscape".
+description: "特許分析・知的財産戦略支援スキル。先行技術調査、特許性評価、特許ポートフォリオ分析、 侵害リスク評価、ライセンス戦略策定を支援。特許出願戦略の立案から権利化まで包括的にサポート。 Use when conducting prior art searches, evaluating patentability, analyzing patent portfolios, assessing infringement risks, or developing IP strategies. Triggers: \"patent search\", \"prior art\", \"特許調査\", \"patentability\", \"FTO\", \"特許ポートフォリオ\", \"IP strategy\", \"patent landscape\"."
 ---
 
 # Patent Analyst（特許分析・知的財産戦略）

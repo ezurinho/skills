@@ -1,8 +1,6 @@
 ---
 name: podcast-show-notes-template
-description: |
-  Create show notes templates.
-  TRIGGERS - Use when user needs help with podcast-show-notes-template related tasks.
+description: Create show notes templates. TRIGGERS - Use when user needs help with podcast-show-notes-template related tasks.
 category: Podcast
 version: 1.0
 ---

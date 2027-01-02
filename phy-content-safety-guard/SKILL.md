@@ -1,5 +1,5 @@
 ---
-name: content-safety-guard
+name: phy-content-safety-guard
 description: Dual-layer AI content guardrail with red-team test methodology
 metadata: {"openclaw": {"emoji": "🛡️", "os": ["darwin", "linux"], "requires": {"env": ["GOOGLE_GENAI_API_KEY"]}}}
 ---

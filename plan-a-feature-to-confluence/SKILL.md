@@ -1,13 +1,6 @@
 ---
 name: plan-a-feature-to-confluence
-description: >
-  Builds a feature specification from scratch with plan-a-feature and publishes it to a user-specified Confluence
-  location, posting the spec as a parent page and each companion artifact (decision log, team findings, technical notes)
-  as a child page beneath it. Use when the user wants a new feature planned, designed, scoped, or specified AND posted
-  to a Confluence space or page. Requires a configured Atlassian MCP server. Does not plan to local files only — use
-  plan-a-feature. Does not publish an arbitrary existing markdown file — use markdown-to-confluence. Does not refine or
-  stress-test an existing plan — use iterative-plan-review. Does not document already-built features to Confluence — use
-  project-documentation-to-confluence.
+description: Builds a feature specification from scratch with plan-a-feature and publishes it to a user-specified Confluence location, posting the spec as a parent page and each companion artifact (decision log, team findings, technical notes) as a child page beneath it. Use when the user wants a new feature planned, designed, scoped, or specified AND posted to a Confluence space or page. Requires a configured Atlassian MCP server. Does not plan to local files only — use plan-a-feature. Does not publish an arbitrary existing markdown file — use markdown-to-confluence. Does not refine or stress-test an existing plan — use iterative-plan-review. Does not document already-built features to Confluence — use project-documentation-to-confluence.
 arguments: size
 argument-hint:
   "[size: small | medium | large] [feature description] [confluence location: page URL or space + parent] [--mode

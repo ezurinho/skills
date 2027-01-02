@@ -1,12 +1,6 @@
 ---
 name: pairwise-recruiting-pipeline-review
-description: >-
-  Review the pipeline of one Pairwise service request or job: how many
-  candidates are sourced, contacted, interested and in evaluation, where
-  evaluations or interviews stand, and what is waiting on someone. Use when
-  the user asks "how is the Data Engineer request (or job) going?", "who is in
-  evaluation?", "who is interviewing?", "what is stuck?", or pastes a
-  Pairwise pipeline link. Follows the pairwise-mcp skill for words and links.
+description: "Review the pipeline of one Pairwise service request or job: how many candidates are sourced, contacted, interested and in evaluation, where evaluations or interviews stand, and what is waiting on someone. Use when the user asks \"how is the Data Engineer request (or job) going?\", \"who is in evaluation?\", \"who is interviewing?\", \"what is stuck?\", or pastes a Pairwise pipeline link. Follows the pairwise-mcp skill for words and links."
 ---
 
 # pairwise-recruiting-pipeline-review

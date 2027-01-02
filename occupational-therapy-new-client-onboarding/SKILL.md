@@ -1,8 +1,6 @@
 ---
 name: occupational-therapy-new-client-onboarding
-description: |
-  Onboard people whose illness or disability affects daily activities smoothly into a occupational therapist's service in hospital wards, rehabilitation units and homes.
-  TRIGGERS - Use when a occupational therapist needs a new client onboarding pack for people whose illness or disability affects daily activities in hospital wards, rehabilitation units and homes.
+description: Onboard people whose illness or disability affects daily activities smoothly into a occupational therapist's service in hospital wards, rehabilitation units and homes. TRIGGERS - Use when a occupational therapist needs a new client onboarding pack for people whose illness or disability affects daily activities in hospital wards, rehabilitation units and homes.
 category: Occupational Therapy
 license: MIT
 version: 1.0

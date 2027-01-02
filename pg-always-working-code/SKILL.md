@@ -1,13 +1,6 @@
 ---
 name: pg-always-working-code
-description: >
-  Paul Graham's perspective on building software, from "Design and Research" —
-  not generic incrementalism, but his specific stance: "Worse is Better" (ship
-  the simpler working thing over the complete unbuilt one), morale is a design
-  input (a working trunk keeps the work good), a program is a pruned tree of
-  false starts, and you should pick tools you can refine the prototype INTO the
-  product. USE WHEN implementing anything, ordering the work, or choosing how to
-  approach a build. Applies even when not explicitly requested.
+description: "Paul Graham's perspective on building software, from \"Design and Research\" — not generic incrementalism, but his specific stance: \"Worse is Better\" (ship the simpler working thing over the complete unbuilt one), morale is a design input (a working trunk keeps the work good), a program is a pruned tree of false starts, and you should pick tools you can refine the prototype INTO the product. USE WHEN implementing anything, ordering the work, or choosing how to approach a build. Applies even when not explicitly requested."
 ---
 
 # PG: Always Have Working Code (for builders)

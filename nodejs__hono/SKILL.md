@@ -1,5 +1,5 @@
 ---
-name: "hono"
+name: nodejs__hono
 description: "Hono framework: build ultra-fast REST APIs and middleware for Cloudflare Workers, Bun, Deno, and Node.js — routing, validation with Zod, RPC client, and edge deployment patterns"
 ---
 

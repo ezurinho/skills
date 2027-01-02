@@ -1,4 +1,5 @@
 ---
+name: pest-test
 description: Write and run tests with Pest PHP testing framework. Includes Laravel, Livewire, and Filament testing patterns.
 ---
 

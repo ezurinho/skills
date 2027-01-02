@@ -1,8 +1,6 @@
 ---
 name: palliative-care-follow-up-maintenance
-description: |
-  Plan follow-up and maintenance so gains for people with life-limiting illness and their families are checked and sustained.
-  TRIGGERS - Use when a palliative care nurse and doctor needs a follow-up & maintenance schedule for people with life-limiting illness and their families in hospices, hospitals and homes.
+description: Plan follow-up and maintenance so gains for people with life-limiting illness and their families are checked and sustained. TRIGGERS - Use when a palliative care nurse and doctor needs a follow-up & maintenance schedule for people with life-limiting illness and their families in hospices, hospitals and homes.
 category: Palliative Care
 license: MIT
 version: 1.0

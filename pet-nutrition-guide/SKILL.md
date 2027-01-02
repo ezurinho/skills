@@ -1,8 +1,6 @@
 ---
 name: pet-nutrition-guide
-description: |
-  Create pet nutrition guides with feeding plans.
-  TRIGGERS - Use when user needs help with pet-nutrition-guide related tasks.
+description: Create pet nutrition guides with feeding plans. TRIGGERS - Use when user needs help with pet-nutrition-guide related tasks.
 category: Pet Industry
 version: 1.0
 ---

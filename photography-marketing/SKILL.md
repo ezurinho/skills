@@ -1,8 +1,6 @@
 ---
 name: photography-marketing
-description: |
-  Create marketing plans for photographers.
-  TRIGGERS - Use when user needs help with photography-marketing related tasks.
+description: Create marketing plans for photographers. TRIGGERS - Use when user needs help with photography-marketing related tasks.
 category: Photography
 version: 1.0
 ---

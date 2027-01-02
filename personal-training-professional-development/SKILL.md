@@ -1,8 +1,6 @@
 ---
 name: personal-training-professional-development
-description: |
-  Plan and evidence continuing professional development for a practising personal trainer.
-  TRIGGERS - Use when a personal trainer needs a continuing professional development plan for fitness clients of all levels in gyms, studios, parks and online.
+description: Plan and evidence continuing professional development for a practising personal trainer. TRIGGERS - Use when a personal trainer needs a continuing professional development plan for fitness clients of all levels in gyms, studios, parks and online.
 category: Personal Training
 license: MIT
 version: 1.0

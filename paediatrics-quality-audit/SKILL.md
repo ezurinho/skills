@@ -1,8 +1,6 @@
 ---
 name: paediatrics-quality-audit
-description: |
-  Audit the quality of paediatrician work in a children's hospital ward and paediatric clinic and drive measurable improvement.
-  TRIGGERS - Use when a paediatrician needs a quality audit for infants, children and adolescents and their parents in a children's hospital ward and paediatric clinic.
+description: Audit the quality of paediatrician work in a children's hospital ward and paediatric clinic and drive measurable improvement. TRIGGERS - Use when a paediatrician needs a quality audit for infants, children and adolescents and their parents in a children's hospital ward and paediatric clinic.
 category: Paediatrics
 license: MIT
 version: 1.0

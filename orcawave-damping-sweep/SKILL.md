@@ -1,8 +1,6 @@
 ---
 name: orcawave-damping-sweep
-description: Viscous damping analysis specialist for OrcaWave. Handles parametric
-  damping studies, roll damping optimization, critical damping calculations, and
-  comparison with model test data for vessel motion tuning.
+description: Viscous damping analysis specialist for OrcaWave. Handles parametric damping studies, roll damping optimization, critical damping calculations, and comparison with model test data for vessel motion tuning.
 version: 1.0.0
 updated: 2026-01-17
 category: offshore-engineering

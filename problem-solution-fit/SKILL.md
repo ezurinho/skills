@@ -1,8 +1,6 @@
 ---
 name: problem-solution-fit
-description: |
-  Validate problem-solution fit.
-  TRIGGERS - Use when user needs help with problem-solution-fit related tasks.
+description: Validate problem-solution fit. TRIGGERS - Use when user needs help with problem-solution-fit related tasks.
 category: Startup
 version: 1.0
 ---

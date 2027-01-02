@@ -1,11 +1,7 @@
 ---
 name: obfuscator
 version: 1.0.0
-description: >
-  Code obfuscation and protection reference. Covers javascript-
-  obfuscator with presets, Webpack plugin, PyArmor for Python,
-  Nuitka compilation, Cython C extensions, ProGuard and R8 for
-  Java/Android, obfuscation techniques, and limitations.
+description: Code obfuscation and protection reference. Covers javascript- obfuscator with presets, Webpack plugin, PyArmor for Python, Nuitka compilation, Cython C extensions, ProGuard and R8 for Java/Android, obfuscation techniques, and limitations.
 author: BytesAgain
 homepage: https://bytesagain.com
 source: https://github.com/bytesagain/ai-skills

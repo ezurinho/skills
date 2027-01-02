@@ -1,7 +1,6 @@
 ---
 name: operational-overload
-description: >-
-  Detect and recover from operational overload: interrupts, paging load, and embedding SRE to recover — from Google SRE. Use when a team is drowning.
+description: "Detect and recover from operational overload: interrupts, paging load, and embedding SRE to recover — from Google SRE. Use when a team is drowning."
 ---
 
 # Operational Overload

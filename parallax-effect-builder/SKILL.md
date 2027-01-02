@@ -1,5 +1,5 @@
 ---
-name: WEB-076-parallax-effect-builder
+name: parallax-effect-builder
 description: "Generated Generative skill for Web Development. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

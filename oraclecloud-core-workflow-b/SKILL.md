@@ -1,9 +1,6 @@
 ---
 name: oraclecloud-core-workflow-b
-description: "Build OCI networking from scratch \u2014 VCN, subnets, gateways, and\
-  \ security rules.\nUse when creating a new VCN, debugging connectivity issues, or\
-  \ setting up security lists and NSGs.\nTrigger with \"oci networking\", \"vcn setup\"\
-  , \"security list\", \"nsg rules\", \"oci subnet\".\n"
+description: "\"Build OCI networking from scratch \\u2014 VCN, subnets, gateways, and\\ \\ security rules.\\nUse when creating a new VCN, debugging connectivity issues, or\\ \\ setting up security lists and NSGs.\\nTrigger with \\\"oci networking\\\", \\\"vcn setup\\\"\\ , \\\"security list\\\", \\\"nsg rules\\\", \\\"oci subnet\\\".\\n\""
 allowed-tools: Read, Write, Edit, Bash(pip:*), Grep
 version: 1.9.0
 license: MIT

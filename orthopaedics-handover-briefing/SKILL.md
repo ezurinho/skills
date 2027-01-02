@@ -1,8 +1,6 @@
 ---
 name: orthopaedics-handover-briefing
-description: |
-  Hand over patients with bone, joint and muscle injuries or conditions or active work to another professional without losing critical detail.
-  TRIGGERS - Use when a orthopaedic surgeon needs a handover briefing for patients with bone, joint and muscle injuries or conditions in an orthopaedic theatre and fracture clinic.
+description: Hand over patients with bone, joint and muscle injuries or conditions or active work to another professional without losing critical detail. TRIGGERS - Use when a orthopaedic surgeon needs a handover briefing for patients with bone, joint and muscle injuries or conditions in an orthopaedic theatre and fracture clinic.
 category: Orthopaedics
 license: MIT
 version: 1.0

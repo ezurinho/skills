@@ -1,8 +1,6 @@
 ---
 name: photography-exhibition-plan
-description: |
-  Plan photography exhibitions.
-  TRIGGERS - Use when user needs help with photography-exhibition-plan related tasks.
+description: Plan photography exhibitions. TRIGGERS - Use when user needs help with photography-exhibition-plan related tasks.
 category: Photography
 version: 1.0
 ---

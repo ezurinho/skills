@@ -1,8 +1,6 @@
 ---
 name: primary-education-risk-assessment
-description: |
-  Identify, score and control the risks in work for primary-aged pupils and their parents in a primary school classroom.
-  TRIGGERS - Use when a primary school teacher needs a risk assessment for primary-aged pupils and their parents in a primary school classroom.
+description: Identify, score and control the risks in work for primary-aged pupils and their parents in a primary school classroom. TRIGGERS - Use when a primary school teacher needs a risk assessment for primary-aged pupils and their parents in a primary school classroom.
 category: Primary Education
 license: MIT
 version: 1.0

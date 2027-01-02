@@ -2,7 +2,7 @@
 name: pedalboard-audio-mastering
 description: "Apply studio-grade audio effects, compression, reverb, VST3/AU plugins, and O(1)-memory resampling in Python with Spotify Pedalboard (GPLv3). Pairs with Ultimate Vocal Remover (UVR6), Audacity, and FFmpeg for stem separation, cleanup, ducking, and loudness mastering."
 category: media-processing
-risk: safe
+risk: low
 source: local-original
 author: "Vie Agentic Skill contributors"
 license: MIT

@@ -1,5 +1,5 @@
 ---
-name: openocr-skills
+name: opencr-skill
 description: Extract text from images, documents and scanned PDFs using OpenOCR - supports text detection, recognition, universal VLM recognition, and document parsing with layout analysis
 author: openocr
 version: "0.1.4"

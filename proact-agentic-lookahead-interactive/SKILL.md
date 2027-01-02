@@ -1,13 +1,6 @@
 ---
 name: proact-agentic-lookahead-interactive
-description: >
-  Apply ProAct-style lookahead reasoning to multi-step coding and planning tasks.
-  Compresses search-tree exploration into concise causal reasoning chains so the
-  agent considers future consequences before committing to actions. Use when:
-  "plan ahead before refactoring", "think through consequences of this change",
-  "what happens if I restructure this module", "lookahead before migrating",
-  "simulate outcomes of this architecture decision", "evaluate trade-offs for
-  this design choice".
+description: "Apply ProAct-style lookahead reasoning to multi-step coding and planning tasks. Compresses search-tree exploration into concise causal reasoning chains so the agent considers future consequences before committing to actions. Use when: \"plan ahead before refactoring\", \"think through consequences of this change\", \"what happens if I restructure this module\", \"lookahead before migrating\", \"simulate outcomes of this architecture decision\", \"evaluate trade-offs for this design choice\"."
 ---
 
 # ProAct: Agentic Lookahead for Interactive Decision-Making

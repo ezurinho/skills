@@ -1,11 +1,7 @@
 ---
 name: openrouter-function-calling
-description: 'Implement function/tool calling with OpenRouter models. Use when building
-  agents, structured output, or tool-augmented LLM workflows. Triggers: ''openrouter
-  function calling'', ''openrouter tools'', ''openrouter agent tools'', ''tool use
-  openrouter''.
+description: "'Implement function/tool calling with OpenRouter models. Use when building agents, structured output, or tool-augmented LLM workflows. Triggers: ''openrouter function calling'', ''openrouter tools'', ''openrouter agent tools'', ''tool use openrouter''. '"
 
-  '
 allowed-tools: Read, Write, Edit, Grep, Bash(python3:*), Bash(node:*)
 version: 1.20.0
 license: MIT

@@ -1,5 +1,5 @@
 ---
-name: polymarket-trading
+name: polymarket-cli-trading
 description: Trade prediction markets on Polymarket using the official polymarket CLI. Use when the user wants to browse prediction markets, place bets, manage orders, check positions, view order books, or trade on market outcomes. Also use when they mention "prediction market," "bet," "polymarket," "YES/NO," "order book," "CLOB," "limit order," "market order," "hedge," "arbitrage," "liquidity rewards," or "conditional tokens."
 metadata:
   openclaw:

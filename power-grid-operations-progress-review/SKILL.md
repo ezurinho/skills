@@ -1,8 +1,6 @@
 ---
 name: power-grid-operations-progress-review
-description: |
-  Review progress for energy suppliers, generators and consumers against their plan and adjust it with evidence.
-  TRIGGERS - Use when a grid control engineer needs a progress review & adjustment for energy suppliers, generators and consumers in control rooms and substations.
+description: Review progress for energy suppliers, generators and consumers against their plan and adjust it with evidence. TRIGGERS - Use when a grid control engineer needs a progress review & adjustment for energy suppliers, generators and consumers in control rooms and substations.
 category: Power Grid Operations
 license: MIT
 version: 1.0

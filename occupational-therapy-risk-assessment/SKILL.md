@@ -1,8 +1,6 @@
 ---
 name: occupational-therapy-risk-assessment
-description: |
-  Identify, score and control the risks in work for people whose illness or disability affects daily activities in hospital wards, rehabilitation units and homes.
-  TRIGGERS - Use when a occupational therapist needs a risk assessment for people whose illness or disability affects daily activities in hospital wards, rehabilitation units and homes.
+description: Identify, score and control the risks in work for people whose illness or disability affects daily activities in hospital wards, rehabilitation units and homes. TRIGGERS - Use when a occupational therapist needs a risk assessment for people whose illness or disability affects daily activities in hospital wards, rehabilitation units and homes.
 category: Occupational Therapy
 license: MIT
 version: 1.0

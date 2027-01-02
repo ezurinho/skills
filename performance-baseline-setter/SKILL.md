@@ -1,5 +1,5 @@
 ---
-name: DEV-080-performance-baseline-setter
+name: performance-baseline-setter
 description: "Generated Transformative skill for DevOps. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

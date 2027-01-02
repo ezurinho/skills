@@ -1,7 +1,6 @@
 ---
 name: no-superpowers
-description: >-
-    When the user asks you not to use the super powers framework, don't use it
+description: When the user asks you not to use the super powers framework, don't use it
 ---
 
 # Motivation

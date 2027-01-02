@@ -1,13 +1,6 @@
 ---
 name: pm-weekly-update
-description: |
-  Generate weekly or monthly status updates from local PM data. Use this skill when:
-  - It's end of week and you need a status update for leadership or stakeholders
-  - You need a monthly executive summary
-  - You want to draft an email update using data from meetings, tracker tickets, and decisions
-  - The user says "weekly update", "status report", "what happened this week?", "weekly summary"
-  - The user says "Friday update", "send status email", "EOW update"
-  Pulls from work logs, meetings, ticket tracker, and decisions — no manual input needed.
+description: "Generate weekly or monthly status updates from local PM data. Use this skill when: - It's end of week and you need a status update for leadership or stakeholders - You need a monthly executive summary - You want to draft an email update using data from meetings, tracker tickets, and decisions - The user says \"weekly update\", \"status report\", \"what happened this week?\", \"weekly summary\" - The user says \"Friday update\", \"send status email\", \"EOW update\" Pulls from work logs, meetings, ticket tracker, and decisions — no manual input needed."
 ---
 
 # PM Weekly / Monthly Update Generator

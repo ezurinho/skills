@@ -1,11 +1,6 @@
 ---
 name: pipefy-pipes-and-cards
-description: >
-  Use this skill when the user wants to read, create, update, or delete
-  pipes, phases, phase fields, labels, cards, comments, or field conditions,
-  or to tag a pipe.
-  Use the
-  seed-pipe-across-phases workflow when populating empty phases for demos or QA.
+description: Use this skill when the user wants to read, create, update, or delete pipes, phases, phase fields, labels, cards, comments, or field conditions, or to tag a pipe. Use the seed-pipe-across-phases workflow when populating empty phases for demos or QA.
 tags: [pipefy, pipes, cards, phases, fields, labels, comments, field-conditions]
 ---
 

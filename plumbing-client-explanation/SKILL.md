@@ -1,8 +1,6 @@
 ---
 name: plumbing-client-explanation
-description: |
-  Explain complex plumber matters to homeowners, landlords and commercial clients in plain, honest language.
-  TRIGGERS - Use when a plumber needs a client explanation & communication guide for homeowners, landlords and commercial clients in homes, building sites and commercial premises.
+description: Explain complex plumber matters to homeowners, landlords and commercial clients in plain, honest language. TRIGGERS - Use when a plumber needs a client explanation & communication guide for homeowners, landlords and commercial clients in homes, building sites and commercial premises.
 category: Plumbing
 license: MIT
 version: 1.0

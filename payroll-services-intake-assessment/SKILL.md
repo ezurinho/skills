@@ -1,8 +1,6 @@
 ---
 name: payroll-services-intake-assessment
-description: |
-  Run a structured intake and initial assessment for employers and their staff in a payroll bureau or finance department.
-  TRIGGERS - Use when a payroll specialist needs a intake & initial assessment for employers and their staff in a payroll bureau or finance department.
+description: Run a structured intake and initial assessment for employers and their staff in a payroll bureau or finance department. TRIGGERS - Use when a payroll specialist needs a intake & initial assessment for employers and their staff in a payroll bureau or finance department.
 category: Payroll Services
 license: MIT
 version: 1.0

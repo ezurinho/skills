@@ -1,8 +1,6 @@
 ---
 name: pastry-baking-session-delivery
-description: |
-  Prepare for and deliver a professional session or appointment for cafe and restaurant customers, retailers in bakeries and patisserie kitchens.
-  TRIGGERS - Use when a pastry chef and baker needs a session delivery guide for cafe and restaurant customers, retailers in bakeries and patisserie kitchens.
+description: Prepare for and deliver a professional session or appointment for cafe and restaurant customers, retailers in bakeries and patisserie kitchens. TRIGGERS - Use when a pastry chef and baker needs a session delivery guide for cafe and restaurant customers, retailers in bakeries and patisserie kitchens.
 category: Pastry & Baking
 license: MIT
 version: 1.0

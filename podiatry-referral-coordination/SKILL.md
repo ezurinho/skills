@@ -1,8 +1,6 @@
 ---
 name: podiatry-referral-coordination
-description: |
-  Refer patients with foot and lower limb conditions onward and coordinate with other professionals and services.
-  TRIGGERS - Use when a podiatrist needs a referral & coordination for patients with foot and lower limb conditions in a podiatry clinic and community settings.
+description: Refer patients with foot and lower limb conditions onward and coordinate with other professionals and services. TRIGGERS - Use when a podiatrist needs a referral & coordination for patients with foot and lower limb conditions in a podiatry clinic and community settings.
 category: Podiatry
 license: MIT
 version: 1.0

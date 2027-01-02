@@ -1,8 +1,6 @@
 ---
 name: physiotherapy-stakeholder-presentation
-description: |
-  Present physiotherapist findings and proposals to decision-makers and stakeholders.
-  TRIGGERS - Use when a physiotherapist needs a stakeholder presentation for patients recovering movement, strength and function in a physiotherapy department, gym and patients' homes.
+description: Present physiotherapist findings and proposals to decision-makers and stakeholders. TRIGGERS - Use when a physiotherapist needs a stakeholder presentation for patients recovering movement, strength and function in a physiotherapy department, gym and patients' homes.
 category: Physiotherapy
 license: MIT
 version: 1.0

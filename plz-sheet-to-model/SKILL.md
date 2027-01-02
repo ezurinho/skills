@@ -1,23 +1,6 @@
 ---
 name: plz-sheet-to-model
-description: |
-  Build a real-size, textured 3D model (.blend and .glb) from an orthographic
-  reference sheet (side, top, front, and back view images plus px/cm, the output
-  of the plz-model-sheet skill), running Blender headlessly. Measures the
-  silhouettes to 1 mm and lofts cross sections, projects the view images onto
-  the surface by direction and bakes them into a UV texture, builds eyes, legs,
-  toes, and folded or spread wings as separate parts, and writes a landmarks.json
-  for rigging plus a dimension report. Supported body plans: bird, and quadruped
-  (mammals such as a cat: body, head, tail, and four legs merged into one closed
-  shell, with the ears separate). Works in any project. Rigging (bones, weights)
-  belongs to the plz-rig-model skill.
-  Triggers: "model this from the reference sheet", "make a 3D model from the
-  turnaround", "Blender model from reference images", "export a glb from the
-  sheet", "rebuild the model as v003", "orthographic views to mesh",
-  "시트 보고 모델링해줘", "3면도로 3D 모델 만들어줘", "레퍼런스 이미지로 Blender 모델",
-  "기준 시트로 glb 뽑아줘", "모델 다시 만들어줘/v003",
-  "基準シートから3Dモデルを作って", "三面図からBlenderモデルを作って",
-  "根据参考图纸建立3D模型", "用三视图生成glb模型".
+description: "Build a real-size, textured 3D model (.blend and .glb) from an orthographic reference sheet (side, top, front, and back view images plus px/cm, the output of the plz-model-sheet skill), running Blender headlessly. Measures the silhouettes to 1 mm and lofts cross sections, projects the view images onto the surface by direction and bakes them into a UV texture, builds eyes, legs, toes, and folded or spread wings as separate parts, and writes a landmarks.json for rigging plus a dimension report. Supported body plans: bird, and quadruped (mammals such as a cat: body, head, tail, and four legs merged into one closed shell, with the ears separate). Works in any project. Rigging (bones, weights) belongs to the plz-rig-model skill. Triggers: \"model this from the reference sheet\", \"make a 3D model from the turnaround\", \"Blender model from reference images\", \"export a glb from the sheet\", \"rebuild the model as v003\", \"orthographic views to mesh\", \"시트 보고 모델링해줘\", \"3면도로 3D 모델 만들어줘\", \"레퍼런스 이미지로 Blender 모델\", \"기준 시트로 glb 뽑아줘\", \"모델 다시 만들어줘/v003\", \"基準シートから3Dモデルを作って\", \"三面図からBlenderモデルを作って\", \"根据参考图纸建立3D模型\", \"用三视图生成glb模型\"."
 ---
 
 # Build a 3D model from a reference sheet

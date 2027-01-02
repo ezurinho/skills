@@ -1,12 +1,6 @@
 ---
 name: oai-pmh
-description: >
-  Use this skill when the user wants to harvest, inspect, or work with OAI-PMH
-  metadata from Dutch or OpenAIRE-compatible repositories. Trigger on phrases
-  like "harvest metadata", "OAI-PMH endpoint", "ListRecords", "ListSets",
-  "NARCIS", "DAREnet", "Datacite OAI", or "OpenAIRE aggregator". Also load
-  when writing Python scripts that use the Sickle library or the requests library
-  to call an OAI-PMH feed.
+description: Use this skill when the user wants to harvest, inspect, or work with OAI-PMH metadata from Dutch or OpenAIRE-compatible repositories. Trigger on phrases like "harvest metadata", "OAI-PMH endpoint", "ListRecords", "ListSets", "NARCIS", "DAREnet", "Datacite OAI", or "OpenAIRE aggregator". Also load when writing Python scripts that use the Sickle library or the requests library to call an OAI-PMH feed.
 ---
 
 # OAI-PMH harvesting skill — SURF ORI

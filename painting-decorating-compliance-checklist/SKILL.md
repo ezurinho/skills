@@ -1,8 +1,6 @@
 ---
 name: painting-decorating-compliance-checklist
-description: |
-  Check work in homes, offices and building sites against the laws, standards and codes that govern a painter and decorator.
-  TRIGGERS - Use when a painter and decorator needs a compliance & standards checklist for homeowners, landlords and commercial clients in homes, offices and building sites.
+description: Check work in homes, offices and building sites against the laws, standards and codes that govern a painter and decorator. TRIGGERS - Use when a painter and decorator needs a compliance & standards checklist for homeowners, landlords and commercial clients in homes, offices and building sites.
 category: Painting & Decorating
 license: MIT
 version: 1.0

@@ -1,5 +1,5 @@
 ---
-name: LEG-060-personal-guarantee-analyzer
+name: personal-guarantee-analyzer
 description: "Generated Transformative skill for Legal. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

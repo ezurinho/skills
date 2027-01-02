@@ -1,11 +1,6 @@
 ---
 name: nexllm-mcp
-description: >
-  Use NexLLM over MCP for model discovery, pricing, text generation,
-  image generation, and short video. Trigger when the user mentions
-  NexLLM, mcp.nexllm.ai, connect.nexllm.ai, wallet billing, list_models,
-  model_pricing, list_capabilities, generate_text, generate_image, or
-  generate_video.
+description: Use NexLLM over MCP for model discovery, pricing, text generation, image generation, and short video. Trigger when the user mentions NexLLM, mcp.nexllm.ai, connect.nexllm.ai, wallet billing, list_models, model_pricing, list_capabilities, generate_text, generate_image, or generate_video.
 ---
 
 # NexLLM MCP

@@ -1,11 +1,6 @@
 ---
 name: optimized-llm-dev
-description: >-
-  Optimize repositories, verification loops, worktree harnesses, and multi-agent
-  workflows for LLM coding agents. Use when auditing a codebase for agent
-  readiness, designing AGENTS.md or seam indexes, building fast honest
-  quick/full verification gates, setting up isolated worktrees with warm build
-  caches, or structuring parallel subagents and diff audits.
+description: Optimize repositories, verification loops, worktree harnesses, and multi-agent workflows for LLM coding agents. Use when auditing a codebase for agent readiness, designing AGENTS.md or seam indexes, building fast honest quick/full verification gates, setting up isolated worktrees with warm build caches, or structuring parallel subagents and diff audits.
 ---
 
 # Optimized LLM Development

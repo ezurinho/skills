@@ -1,8 +1,6 @@
 ---
 name: product-sourcing-guide
-description: |
-  Guide product sourcing with suppliers.
-  TRIGGERS - Use when user needs help with product-sourcing-guide related tasks.
+description: Guide product sourcing with suppliers. TRIGGERS - Use when user needs help with product-sourcing-guide related tasks.
 category: Ecommerce
 version: 1.0
 ---

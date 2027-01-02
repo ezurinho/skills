@@ -1,8 +1,6 @@
 ---
 name: product-pricing-analysis
-description: |
-  Analyze product pricing strategies.
-  TRIGGERS - Use when user needs help with product-pricing-analysis related tasks.
+description: Analyze product pricing strategies. TRIGGERS - Use when user needs help with product-pricing-analysis related tasks.
 category: Product Management
 version: 1.0
 ---

@@ -1,8 +1,6 @@
 ---
 name: new-city-guide
-description: |
-  Guide moving to new cities.
-  TRIGGERS - Use when user needs help with new-city-guide related tasks.
+description: Guide moving to new cities. TRIGGERS - Use when user needs help with new-city-guide related tasks.
 category: Life Transitions
 version: 1.0
 ---

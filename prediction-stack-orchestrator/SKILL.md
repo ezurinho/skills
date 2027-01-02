@@ -1,5 +1,5 @@
 ---
-name: Prediction Stack Orchestrator
+name: prediction-stack-orchestrator
 description: Three-agent pipeline orchestrator (Kalshalyst, Eval, Executor) for automated Kalshi prediction market trading with validation loops and retry logic
 color: "#2E86AB"
 emoji: 🎯

@@ -1,9 +1,6 @@
 ---
 name: polymarket-earnings
-description: |
-  Scrape the Polymarket earnings calendar and export to CSV.
-  Extracts earnings announcement date, timing (Pre/Post Market),
-  ticker symbol, EPS estimate, and beat probability.
+description: Scrape the Polymarket earnings calendar and export to CSV. Extracts earnings announcement date, timing (Pre/Post Market), ticker symbol, EPS estimate, and beat probability.
 ---
 
 # Polymarket Earnings Calendar Scraper

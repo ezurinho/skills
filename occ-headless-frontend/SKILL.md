@@ -1,14 +1,6 @@
 ---
 name: occ-headless-frontend
-description: >
-  Builds, reviews and debugs headless storefronts on SAP Commerce Cloud (Hybris) OCC REST APIs
-  without Spartacus, in Angular, React / Next.js or Vue / Nuxt. Use it whenever frontend code calls
-  or should call OCC (/occ/v2/{baseSiteId}/...): login against the 2211-jdk21 authorization server
-  (authorization code + PKCE, custom login page), tokens and sessions in a BFF, anonymous and customer
-  carts, cart merge, add to cart, checkout and guest checkout, product and search pages, CMS pages and
-  components, SmartEdit, Storyblok or Contentful next to OCC, B2B carts and account payment, CORS and
-  401 errors, and the SAP-specific OCC behaviour frontend developers do not expect. Not for Java OCC
-  extensions or Spartacus customization.
+description: "Builds, reviews and debugs headless storefronts on SAP Commerce Cloud (Hybris) OCC REST APIs without Spartacus, in Angular, React / Next.js or Vue / Nuxt. Use it whenever frontend code calls or should call OCC (/occ/v2/{baseSiteId}/...): login against the 2211-jdk21 authorization server (authorization code + PKCE, custom login page), tokens and sessions in a BFF, anonymous and customer carts, cart merge, add to cart, checkout and guest checkout, product and search pages, CMS pages and components, SmartEdit, Storyblok or Contentful next to OCC, B2B carts and account payment, CORS and 401 errors, and the SAP-specific OCC behaviour frontend developers do not expect. Not for Java OCC extensions or Spartacus customization."
 ---
 
 # Headless storefront on SAP Commerce OCC (no Spartacus)

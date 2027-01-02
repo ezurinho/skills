@@ -1,8 +1,6 @@
 ---
 name: payment-operations-feedback-complaints
-description: |
-  Collect feedback from banks, fintechs and their customers and handle complaints fairly and visibly.
-  TRIGGERS - Use when a payments operations specialist needs a feedback & complaints handling for banks, fintechs and their customers in payment operations centres.
+description: Collect feedback from banks, fintechs and their customers and handle complaints fairly and visibly. TRIGGERS - Use when a payments operations specialist needs a feedback & complaints handling for banks, fintechs and their customers in payment operations centres.
 category: Payment Operations
 license: MIT
 version: 1.0

@@ -1,8 +1,6 @@
 ---
 name: nonprofit-strategic-plan
-description: |
-  Create nonprofit strategic plans.
-  TRIGGERS - Use when user needs help with nonprofit-strategic-plan related tasks.
+description: Create nonprofit strategic plans. TRIGGERS - Use when user needs help with nonprofit-strategic-plan related tasks.
 category: Nonprofit
 version: 1.0
 ---

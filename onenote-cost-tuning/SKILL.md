@@ -1,7 +1,6 @@
 ---
 name: onenote-cost-tuning
-description: >-
-  Reduce OneNote integration waste across requests, workers, storage, and downstream processing without inventing API pricing. Use when a polling or synchronization workload is expensive or noisy. Trigger with "reduce OneNote cost", "audit OneNote request waste", or "tune OneNote polling".
+description: Reduce OneNote integration waste across requests, workers, storage, and downstream processing without inventing API pricing. Use when a polling or synchronization workload is expensive or noisy. Trigger with "reduce OneNote cost", "audit OneNote request waste", or "tune OneNote polling".
 allowed-tools: Read,Glob,Grep,Write,Edit
 argument-hint: "<workload> <measurement-window> <freshness-objective>"
 version: 1.7.0

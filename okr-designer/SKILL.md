@@ -1,5 +1,5 @@
 ---
-name: HR-023-okr-designer
+name: okr-designer
 description: "Generated Agentic skill for Human Resources. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

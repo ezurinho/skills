@@ -1,9 +1,6 @@
 ---
 name: pf-react-migration-scan
-description: >-
-  Scan code for @patternfly/react-* API breaking changes and produce a markdown
-  report. Use when upgrading PatternFly React versions, auditing component API
-  usage, or checking for removed props, renamed components, or import path changes.
+description: Scan code for @patternfly/react-* API breaking changes and produce a markdown report. Use when upgrading PatternFly React versions, auditing component API usage, or checking for removed props, renamed components, or import path changes.
 disable-model-invocation: true
 ---
 

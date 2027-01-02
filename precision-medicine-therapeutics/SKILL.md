@@ -1,9 +1,6 @@
 ---
 name: precision-medicine-therapeutics
-description: >
-  Generate personalized treatment plans based on pharmacogenomics, variant
-  interpretation, and patient-specific data. Integrates ClinPGx and ClinVar
-  databases for evidence-based precision therapeutics.
+description: Generate personalized treatment plans based on pharmacogenomics, variant interpretation, and patient-specific data. Integrates ClinPGx and ClinVar databases for evidence-based precision therapeutics.
 ---
 
 # Precision Medicine Treatment Planning

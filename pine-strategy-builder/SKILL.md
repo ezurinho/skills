@@ -1,12 +1,6 @@
 ---
 name: pine-strategy-builder
-description: |
-  Take a trading idea described in plain English and produce a working Pine Script v6
-  strategy. Looks up correct v6 syntax via the PineScript MCP server, validates
-  functions, lints the output, and explains every section. Use when someone says
-  "write a strategy for X", "build a Pine Script for Y", "code up this trading idea",
-  "how do I implement Z in Pine Script", or pastes a trading concept they want to test.
-  Requires the PineScript MCP server (pinescript-mcp) to be connected.
+description: Take a trading idea described in plain English and produce a working Pine Script v6 strategy. Looks up correct v6 syntax via the PineScript MCP server, validates functions, lints the output, and explains every section. Use when someone says "write a strategy for X", "build a Pine Script for Y", "code up this trading idea", "how do I implement Z in Pine Script", or pastes a trading concept they want to test. Requires the PineScript MCP server (pinescript-mcp) to be connected.
 ---
 
 # Pine Script Strategy Builder

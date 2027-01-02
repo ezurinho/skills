@@ -1,11 +1,6 @@
 ---
 name: outreach-brief-generator
-description: >-
-  Converts structured prospect research into concise outreach
-  preparation briefs. Use when the user provides prospect or account
-  research and wants a brief with context, angles, and claims to
-  verify. It generates a research brief and must not invent
-  personalization or send outreach.
+description: Converts structured prospect research into concise outreach preparation briefs. Use when the user provides prospect or account research and wants a brief with context, angles, and claims to verify. It generates a research brief and must not invent personalization or send outreach.
 license: MIT
 metadata:
   author: ProfileSpider

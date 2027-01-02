@@ -1,8 +1,6 @@
 ---
 name: neurology-supplies-procurement
-description: |
-  Specify, source and manage the supplies and materials used in a neurology department and outpatient clinic.
-  TRIGGERS - Use when a neurologist needs a supplies & procurement for patients with brain, spinal cord and nerve disorders in a neurology department and outpatient clinic.
+description: Specify, source and manage the supplies and materials used in a neurology department and outpatient clinic. TRIGGERS - Use when a neurologist needs a supplies & procurement for patients with brain, spinal cord and nerve disorders in a neurology department and outpatient clinic.
 category: Neurology
 license: MIT
 version: 1.0

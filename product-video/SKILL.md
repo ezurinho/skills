@@ -1,11 +1,6 @@
 ---
 name: product-video
-description: >
-  Turn product photos or a store URL into a polished product video with Pexo. Upload your product
-  images (or download from a link, then upload) and Pexo composes the shots, adds motion, music,
-  and transitions, and returns a publish-ready clip for your listing, ads, or socials. Use for
-  e-commerce/product clips: "product video", "video for my product", "ecommerce video", "video
-  from product photos". NOT for explainer or non-product content.
+description: "Turn product photos or a store URL into a polished product video with Pexo. Upload your product images (or download from a link, then upload) and Pexo composes the shots, adds motion, music, and transitions, and returns a publish-ready clip for your listing, ads, or socials. Use for e-commerce/product clips: \"product video\", \"video for my product\", \"ecommerce video\", \"video from product photos\". NOT for explainer or non-product content."
 homepage: https://pexo.ai
 repository: https://github.com/pexoai/pexo-skills
 version: "0.1.0"

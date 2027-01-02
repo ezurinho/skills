@@ -1,5 +1,5 @@
 ---
-name: "wasp"
+name: nodejs__wasp
 description: "Wasp framework: declarative full-stack config (React + Node.js + Prisma in one .wasp file), Open SaaS boilerplate, AI-legible architecture"
 ---
 

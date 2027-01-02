@@ -1,6 +1,6 @@
 ---
 version: "2.0.0"
-name: Nginx Config
+name: nginx-config
 description: "Generate Nginx configs for reverse proxy, SSL, caching, and security hardening. Use when setting up proxies, configuring SSL, optimizing Nginx performance."
 author: BytesAgain
 homepage: https://bytesagain.com

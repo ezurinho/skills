@@ -1,8 +1,6 @@
 ---
 name: ophthalmology-assessment-report
-description: |
-  Assess patients with eye conditions and vision problems and write a defensible findings report as a ophthalmologist.
-  TRIGGERS - Use when a ophthalmologist needs a assessment & findings report for patients with eye conditions and vision problems in an eye hospital clinic and theatre.
+description: Assess patients with eye conditions and vision problems and write a defensible findings report as a ophthalmologist. TRIGGERS - Use when a ophthalmologist needs a assessment & findings report for patients with eye conditions and vision problems in an eye hospital clinic and theatre.
 category: Ophthalmology
 license: MIT
 version: 1.0

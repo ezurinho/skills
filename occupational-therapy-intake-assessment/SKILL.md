@@ -1,8 +1,6 @@
 ---
 name: occupational-therapy-intake-assessment
-description: |
-  Run a structured intake and initial assessment for people whose illness or disability affects daily activities in hospital wards, rehabilitation units and homes.
-  TRIGGERS - Use when a occupational therapist needs a intake & initial assessment for people whose illness or disability affects daily activities in hospital wards, rehabilitation units and homes.
+description: Run a structured intake and initial assessment for people whose illness or disability affects daily activities in hospital wards, rehabilitation units and homes. TRIGGERS - Use when a occupational therapist needs a intake & initial assessment for people whose illness or disability affects daily activities in hospital wards, rehabilitation units and homes.
 category: Occupational Therapy
 license: MIT
 version: 1.0

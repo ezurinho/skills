@@ -1,8 +1,6 @@
 ---
 name: nonprofit-email-strategy
-description: |
-  Design nonprofit email strategies.
-  TRIGGERS - Use when user needs help with nonprofit-email-strategy related tasks.
+description: Design nonprofit email strategies. TRIGGERS - Use when user needs help with nonprofit-email-strategy related tasks.
 category: Nonprofit
 version: 1.0
 ---

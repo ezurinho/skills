@@ -1,8 +1,6 @@
 ---
 name: neurology-safety-protocol
-description: |
-  Work safely in a neurology department and outpatient clinic: a practical safety protocol for a neurologist and patients with brain, spinal cord and nerve disorders.
-  TRIGGERS - Use when a neurologist needs a safety protocol for patients with brain, spinal cord and nerve disorders in a neurology department and outpatient clinic.
+description: "Work safely in a neurology department and outpatient clinic: a practical safety protocol for a neurologist and patients with brain, spinal cord and nerve disorders. TRIGGERS - Use when a neurologist needs a safety protocol for patients with brain, spinal cord and nerve disorders in a neurology department and outpatient clinic."
 category: Neurology
 license: MIT
 version: 1.0

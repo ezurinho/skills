@@ -1,10 +1,7 @@
 ---
 name: openrouter-common-errors
-description: 'Diagnose and fix common OpenRouter API errors. Use when encountering
-  error codes, unexpected failures, or debugging API responses. Triggers: ''openrouter
-  error'', ''openrouter 401'', ''openrouter 429'', ''openrouter 402'', ''fix openrouter''.
+description: "'Diagnose and fix common OpenRouter API errors. Use when encountering error codes, unexpected failures, or debugging API responses. Triggers: ''openrouter error'', ''openrouter 401'', ''openrouter 429'', ''openrouter 402'', ''fix openrouter''. '"
 
-  '
 allowed-tools: Read, Write, Edit, Grep, Bash(python3:*), Bash(node:*), Bash(curl:*), Bash(jq:*)
 version: 1.20.0
 license: MIT

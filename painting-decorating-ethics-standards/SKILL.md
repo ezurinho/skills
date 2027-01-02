@@ -1,8 +1,6 @@
 ---
 name: painting-decorating-ethics-standards
-description: |
-  Apply the ethical codes and professional standards that govern a painter and decorator.
-  TRIGGERS - Use when a painter and decorator needs a ethics & professional standards for homeowners, landlords and commercial clients in homes, offices and building sites.
+description: Apply the ethical codes and professional standards that govern a painter and decorator. TRIGGERS - Use when a painter and decorator needs a ethics & professional standards for homeowners, landlords and commercial clients in homes, offices and building sites.
 category: Painting & Decorating
 license: MIT
 version: 1.0

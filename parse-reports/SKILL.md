@@ -1,5 +1,5 @@
 ---
-name: amazon-kdp-parse-reports
+name: parse-reports
 description: Parses KDP royalty Excel reports into JSON summaries — total royalties, units, KENP pages, top titles. Use after downloading PMR reports or analyzing sales performance.
 disable-model-invocation: true
 ---

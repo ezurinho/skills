@@ -1,8 +1,6 @@
 ---
 name: payment-operations-cost-estimate-quotes
-description: |
-  Build transparent, defensible cost estimates and quotes as a payments operations specialist.
-  TRIGGERS - Use when a payments operations specialist needs a cost estimates & quotes for banks, fintechs and their customers in payment operations centres.
+description: Build transparent, defensible cost estimates and quotes as a payments operations specialist. TRIGGERS - Use when a payments operations specialist needs a cost estimates & quotes for banks, fintechs and their customers in payment operations centres.
 category: Payment Operations
 license: MIT
 version: 1.0

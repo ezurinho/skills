@@ -1,5 +1,5 @@
 ---
-name: contract-review-anthropic
+name: playbook-reviewer-anthropic
 description: Review contracts against your organization's negotiation playbook, flagging deviations and generating redline suggestions. Use when reviewing vendor contracts, customer agreements, or any commercial agreement where you need clause-by-clause analysis against standard positions.
 metadata:
   author: Anthropic

@@ -1,8 +1,6 @@
 ---
 name: patreon-strategy
-description: |
-  Design Patreon strategies.
-  TRIGGERS - Use when user needs help with patreon-strategy related tasks.
+description: Design Patreon strategies. TRIGGERS - Use when user needs help with patreon-strategy related tasks.
 category: Creator Economy
 version: 1.0
 ---

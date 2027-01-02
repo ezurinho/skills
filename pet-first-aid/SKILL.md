@@ -1,7 +1,6 @@
 ---
 name: pet-first-aid
-description: >-
-  Emergency first aid and health assessment for dogs and cats. Use when someone's pet is injured, choking, may have eaten something toxic, is overheating, or when the owner needs to decide if it's an emergency vet visit or can wait.
+description: Emergency first aid and health assessment for dogs and cats. Use when someone's pet is injured, choking, may have eaten something toxic, is overheating, or when the owner needs to decide if it's an emergency vet visit or can wait.
 metadata:
   category: life
   tagline: >-

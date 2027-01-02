@@ -1,8 +1,6 @@
 ---
 name: paediatrics-stakeholder-presentation
-description: |
-  Present paediatrician findings and proposals to decision-makers and stakeholders.
-  TRIGGERS - Use when a paediatrician needs a stakeholder presentation for infants, children and adolescents and their parents in a children's hospital ward and paediatric clinic.
+description: Present paediatrician findings and proposals to decision-makers and stakeholders. TRIGGERS - Use when a paediatrician needs a stakeholder presentation for infants, children and adolescents and their parents in a children's hospital ward and paediatric clinic.
 category: Paediatrics
 license: MIT
 version: 1.0

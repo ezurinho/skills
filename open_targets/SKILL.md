@@ -1,12 +1,6 @@
 ---
-name: open-targets-platform
-description: >
-  Query the Open Targets Platform for drug-target-disease associations.
-  Use whenever the user asks about drug targets, gene-disease associations,
-  drug indications, clinical trial phases, or wants to look up any entity
-  (Ensembl gene ID, ChEMBL drug ID, or free-text gene/drug name) in Open
-  Targets. Also trigger when the user mentions Open Targets, ENSG IDs,
-  CHEMBL IDs, or asks about target prioritization for diseases.
+name: open_targets
+description: Query the Open Targets Platform for drug-target-disease associations. Use whenever the user asks about drug targets, gene-disease associations, drug indications, clinical trial phases, or wants to look up any entity (Ensembl gene ID, ChEMBL drug ID, or free-text gene/drug name) in Open Targets. Also trigger when the user mentions Open Targets, ENSG IDs, CHEMBL IDs, or asks about target prioritization for diseases.
 ---
 
 # Open Targets Platform Query Skill

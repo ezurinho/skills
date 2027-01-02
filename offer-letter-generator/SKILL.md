@@ -1,5 +1,5 @@
 ---
-name: HR-005-offer-letter-generator
+name: offer-letter-generator
 description: "Generated Transformative skill for Human Resources. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

@@ -1,8 +1,6 @@
 ---
 name: painting-decorating-formal-report-writing
-description: |
-  Write formal reports as a painter and decorator that stand up to scrutiny from any reader.
-  TRIGGERS - Use when a painter and decorator needs a formal report writing for homeowners, landlords and commercial clients in homes, offices and building sites.
+description: Write formal reports as a painter and decorator that stand up to scrutiny from any reader. TRIGGERS - Use when a painter and decorator needs a formal report writing for homeowners, landlords and commercial clients in homes, offices and building sites.
 category: Painting & Decorating
 license: MIT
 version: 1.0

@@ -1,8 +1,6 @@
 ---
 name: primary-education-intake-assessment
-description: |
-  Run a structured intake and initial assessment for primary-aged pupils and their parents in a primary school classroom.
-  TRIGGERS - Use when a primary school teacher needs a intake & initial assessment for primary-aged pupils and their parents in a primary school classroom.
+description: Run a structured intake and initial assessment for primary-aged pupils and their parents in a primary school classroom. TRIGGERS - Use when a primary school teacher needs a intake & initial assessment for primary-aged pupils and their parents in a primary school classroom.
 category: Primary Education
 license: MIT
 version: 1.0

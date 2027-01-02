@@ -1,8 +1,6 @@
 ---
 name: ophthalmology-progress-review
-description: |
-  Review progress for patients with eye conditions and vision problems against their plan and adjust it with evidence.
-  TRIGGERS - Use when a ophthalmologist needs a progress review & adjustment for patients with eye conditions and vision problems in an eye hospital clinic and theatre.
+description: Review progress for patients with eye conditions and vision problems against their plan and adjust it with evidence. TRIGGERS - Use when a ophthalmologist needs a progress review & adjustment for patients with eye conditions and vision problems in an eye hospital clinic and theatre.
 category: Ophthalmology
 license: MIT
 version: 1.0

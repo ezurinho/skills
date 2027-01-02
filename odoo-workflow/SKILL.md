@@ -1,15 +1,6 @@
 ---
 name: odoo-workflow
-description: >
-  Mandatory pre-code gate and definition-of-done for ANY Odoo change (add field, override method,
-  inherit view/xpath, OWL/JS patch, wizard, cron, controller, report, security, migration, bug fix,
-  refactor, "optimize", "clean code", "stick to base"), Odoo 16-20. Also when the user pastes an
-  Odoo traceback or install/upgrade error (ParseError "cannot be located in parent view", "Field
-  ... does not exist", missing xmlid) or asks where an Odoo model, field, method, view or xmlid is
-  defined. Run BEFORE brainstorming or planning: Odoo design questions are answered by tracing the
-  real source into a Context Brief (file:line), not by open-ended Q&A or memory. Resolves the Odoo
-  runtime and version, loads the matching odoo-<major> pack, and closes with install, test,
-  upgrade, i18n, security and hygiene checks before commit.
+description: "Mandatory pre-code gate and definition-of-done for ANY Odoo change (add field, override method, inherit view/xpath, OWL/JS patch, wizard, cron, controller, report, security, migration, bug fix, refactor, \"optimize\", \"clean code\", \"stick to base\"), Odoo 16-20. Also when the user pastes an Odoo traceback or install/upgrade error (ParseError \"cannot be located in parent view\", \"Field ... does not exist\", missing xmlid) or asks where an Odoo model, field, method, view or xmlid is defined. Run BEFORE brainstorming or planning: Odoo design questions are answered by tracing the real source into a Context Brief (file:line), not by open-ended Q&A or memory. Resolves the Odoo runtime and version, loads the matching odoo-<major> pack, and closes with install, test, upgrade, i18n, security and hygiene checks before commit."
 ---
 
 # Odoo Workflow - trace first, then code

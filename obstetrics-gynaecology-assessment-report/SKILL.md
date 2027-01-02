@@ -1,8 +1,6 @@
 ---
 name: obstetrics-gynaecology-assessment-report
-description: |
-  Assess pregnant women and patients with reproductive health conditions and write a defensible findings report as a obstetrician-gynaecologist.
-  TRIGGERS - Use when a obstetrician-gynaecologist needs a assessment & findings report for pregnant women and patients with reproductive health conditions in a maternity unit and gynaecology clinic.
+description: Assess pregnant women and patients with reproductive health conditions and write a defensible findings report as a obstetrician-gynaecologist. TRIGGERS - Use when a obstetrician-gynaecologist needs a assessment & findings report for pregnant women and patients with reproductive health conditions in a maternity unit and gynaecology clinic.
 category: Obstetrics & Gynaecology
 license: MIT
 version: 1.0

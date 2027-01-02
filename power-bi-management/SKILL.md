@@ -1,17 +1,6 @@
 ---
 name: power-bi-management
-description: >-
-  Manage and deploy Power BI report items in Microsoft Fabric workspaces via the
-  CLI stack (`az rest` + `powerbi-report-author pack/unpack`) and a tested Python
-  helper. Covers the `management` mode of Microsoft's `powerbi-report-cli` 1:1.
-  Use this skill for CLOUD TRANSPORT and lifecycle operations — NOT for authoring
-  local content. Triggers: publish/upload/push/deploy a report to Fabric,
-  download/get a report definition from Fabric, list workspace reports, get/update/
-  delete a report, rebind a report to a semantic model, publish a local `.pbip` to a
-  workspace. For editing local PBIR content (pages, visuals, filters, themes,
-  formatting) use `power-bi-report-authoring`. For building/deploying the semantic
-  model use `power-bi-semantic-model`. CLI-first: Fabric MCP tools are only a
-  fallback when no CLI path exists.
+description: "Manage and deploy Power BI report items in Microsoft Fabric workspaces via the CLI stack (`az rest` + `powerbi-report-author pack/unpack`) and a tested Python helper. Covers the `management` mode of Microsoft's `powerbi-report-cli` 1:1. Use this skill for CLOUD TRANSPORT and lifecycle operations — NOT for authoring local content. Triggers: publish/upload/push/deploy a report to Fabric, download/get a report definition from Fabric, list workspace reports, get/update/ delete a report, rebind a report to a semantic model, publish a local `.pbip` to a workspace. For editing local PBIR content (pages, visuals, filters, themes, formatting) use `power-bi-report-authoring`. For building/deploying the semantic model use `power-bi-semantic-model`. CLI-first: Fabric MCP tools are only a fallback when no CLI path exists."
 ---
 
 # Power BI Management

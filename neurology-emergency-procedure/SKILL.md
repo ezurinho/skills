@@ -1,8 +1,6 @@
 ---
 name: neurology-emergency-procedure
-description: |
-  Respond to emergencies in a neurology department and outpatient clinic calmly, in role and in the right order.
-  TRIGGERS - Use when a neurologist needs a emergency response procedure for patients with brain, spinal cord and nerve disorders in a neurology department and outpatient clinic.
+description: Respond to emergencies in a neurology department and outpatient clinic calmly, in role and in the right order. TRIGGERS - Use when a neurologist needs a emergency response procedure for patients with brain, spinal cord and nerve disorders in a neurology department and outpatient clinic.
 category: Neurology
 license: MIT
 version: 1.0

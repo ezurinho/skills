@@ -1,8 +1,6 @@
 ---
 name: pollution-prevention
-description: |
-  Design pollution prevention programs.
-  TRIGGERS - Use when user needs help with pollution-prevention related tasks.
+description: Design pollution prevention programs. TRIGGERS - Use when user needs help with pollution-prevention related tasks.
 category: Environmental
 version: 1.0
 ---

@@ -1,8 +1,6 @@
 ---
 name: podiatry-handover-briefing
-description: |
-  Hand over patients with foot and lower limb conditions or active work to another professional without losing critical detail.
-  TRIGGERS - Use when a podiatrist needs a handover briefing for patients with foot and lower limb conditions in a podiatry clinic and community settings.
+description: Hand over patients with foot and lower limb conditions or active work to another professional without losing critical detail. TRIGGERS - Use when a podiatrist needs a handover briefing for patients with foot and lower limb conditions in a podiatry clinic and community settings.
 category: Podiatry
 license: MIT
 version: 1.0

@@ -1,8 +1,6 @@
 ---
 name: price-elasticity
-description: |
-  Analyze price elasticity to optimize pricing for revenue maximization.
-  TRIGGERS - Use when user needs help with price-elasticity related tasks.
+description: Analyze price elasticity to optimize pricing for revenue maximization. TRIGGERS - Use when user needs help with price-elasticity related tasks.
 category: Data & Analytics
 version: 1.0
 ---

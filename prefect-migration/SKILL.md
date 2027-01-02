@@ -1,21 +1,6 @@
 ---
-name: prefect-to-zenml-migration
-description: >-
-  Migrate Prefect flows, tasks, and deployment patterns to idiomatic ZenML
-  pipelines. Handles concept mapping (`@flow`→`@pipeline`, `@task`→`@step`,
-  result persistence→artifacts), dynamic-execution analysis, code translation,
-  scheduling, retries, Blocks/secrets decomposition, and flags unsupported
-  patterns (`allow_failure()`, `return_state=True`, pause/suspend, global
-  concurrency, task-runner semantics) for human review. Use this skill whenever
-  the user mentions Prefect migration, converting Prefect flows, porting
-  workflows from Prefect, replacing Prefect with ZenML, or asks how a Prefect
-  concept maps to ZenML — even if they do not explicitly say "migrate". Also
-  use when they paste Prefect code and ask to make it work with ZenML, or when
-  they describe a workflow using Prefect terminology (`@flow`, `@task`,
-  `.submit()`, `.map()`, `State`, Blocks, Deployments, work pools, Automations)
-  in a ZenML context. If the user asks a quick conceptual question ("what is
-  the ZenML equivalent of a Prefect Block?"), answer it directly from the
-  concept map — no need to run the full migration workflow.
+name: prefect-migration
+description: Migrate Prefect flows, tasks, and deployment patterns to idiomatic ZenML pipelines. Handles concept mapping (`@flow`→`@pipeline`, `@task`→`@step`, result persistence→artifacts), dynamic-execution analysis, code translation, scheduling, retries, Blocks/secrets decomposition, and flags unsupported patterns (`allow_failure()`, `return_state=True`, pause/suspend, global concurrency, task-runner semantics) for human review. Use this skill whenever the user mentions Prefect migration, converting Prefect flows, porting workflows from Prefect, replacing Prefect with ZenML, or asks how a Prefect concept maps to ZenML — even if they do not explicitly say "migrate". Also use when they paste Prefect code and ask to make it work with ZenML, or when they describe a workflow using Prefect terminology (`@flow`, `@task`, `.submit()`, `.map()`, `State`, Blocks, Deployments, work pools, Automations) in a ZenML context. If the user asks a quick conceptual question ("what is the ZenML equivalent of a Prefect Block?"), answer it directly from the concept map — no need to run the full migration workflow.
 ---
 
 # Migrate Prefect to ZenML

@@ -1,15 +1,9 @@
 ---
 name: polling-mechanism-setup
-description: 'Configure polling mechanism setup operations. Auto-activating skill
-  for API Integration.
+description: "'Configure polling mechanism setup operations. Auto-activating skill for API Integration. Triggers on: polling mechanism setup, polling mechanism setup Part of the API Integration skill category. Use when working with polling mechanism setup functionality. Trigger with phrases like \"polling mechanism setup\", \"polling setup\", \"polling\". '"
 
-  Triggers on: polling mechanism setup, polling mechanism setup
 
-  Part of the API Integration skill category. Use when working with polling mechanism
-  setup functionality. Trigger with phrases like "polling mechanism setup", "polling
-  setup", "polling".
 
-  '
 allowed-tools: Read, Write, Edit, Bash(cmd:*), Grep
 version: 1.0.0
 license: MIT

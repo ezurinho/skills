@@ -1,8 +1,6 @@
 ---
 name: occupational-therapy-cost-estimate-quotes
-description: |
-  Build transparent, defensible cost estimates and quotes as a occupational therapist.
-  TRIGGERS - Use when a occupational therapist needs a cost estimates & quotes for people whose illness or disability affects daily activities in hospital wards, rehabilitation units and homes.
+description: Build transparent, defensible cost estimates and quotes as a occupational therapist. TRIGGERS - Use when a occupational therapist needs a cost estimates & quotes for people whose illness or disability affects daily activities in hospital wards, rehabilitation units and homes.
 category: Occupational Therapy
 license: MIT
 version: 1.0

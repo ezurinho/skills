@@ -1,8 +1,6 @@
 ---
 name: orthopaedics-formal-report-writing
-description: |
-  Write formal reports as a orthopaedic surgeon that stand up to scrutiny from any reader.
-  TRIGGERS - Use when a orthopaedic surgeon needs a formal report writing for patients with bone, joint and muscle injuries or conditions in an orthopaedic theatre and fracture clinic.
+description: Write formal reports as a orthopaedic surgeon that stand up to scrutiny from any reader. TRIGGERS - Use when a orthopaedic surgeon needs a formal report writing for patients with bone, joint and muscle injuries or conditions in an orthopaedic theatre and fracture clinic.
 category: Orthopaedics
 license: MIT
 version: 1.0

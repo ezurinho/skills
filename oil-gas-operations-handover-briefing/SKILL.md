@@ -1,8 +1,6 @@
 ---
 name: oil-gas-operations-handover-briefing
-description: |
-  Hand over energy companies and regulators or active work to another professional without losing critical detail.
-  TRIGGERS - Use when a petroleum operations engineer needs a handover briefing for energy companies and regulators in offshore platforms and onshore terminals.
+description: Hand over energy companies and regulators or active work to another professional without losing critical detail. TRIGGERS - Use when a petroleum operations engineer needs a handover briefing for energy companies and regulators in offshore platforms and onshore terminals.
 category: Oil & Gas Operations
 license: MIT
 version: 1.0

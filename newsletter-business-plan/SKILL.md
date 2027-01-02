@@ -1,8 +1,6 @@
 ---
 name: newsletter-business-plan
-description: |
-  Create newsletter business plans with growth.
-  TRIGGERS - Use when user needs help with newsletter-business-plan related tasks.
+description: Create newsletter business plans with growth. TRIGGERS - Use when user needs help with newsletter-business-plan related tasks.
 category: Journalism
 version: 1.0
 ---

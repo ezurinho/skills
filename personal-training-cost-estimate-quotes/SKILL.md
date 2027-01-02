@@ -1,8 +1,6 @@
 ---
 name: personal-training-cost-estimate-quotes
-description: |
-  Build transparent, defensible cost estimates and quotes as a personal trainer.
-  TRIGGERS - Use when a personal trainer needs a cost estimates & quotes for fitness clients of all levels in gyms, studios, parks and online.
+description: Build transparent, defensible cost estimates and quotes as a personal trainer. TRIGGERS - Use when a personal trainer needs a cost estimates & quotes for fitness clients of all levels in gyms, studios, parks and online.
 category: Personal Training
 license: MIT
 version: 1.0

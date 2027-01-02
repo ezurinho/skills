@@ -1,8 +1,6 @@
 ---
 name: nft-collection-plan
-description: |
-  Plan NFT collection launches with art and marketing.
-  TRIGGERS - Use when user needs help with nft-collection-plan related tasks.
+description: Plan NFT collection launches with art and marketing. TRIGGERS - Use when user needs help with nft-collection-plan related tasks.
 category: Crypto & Blockchain
 version: 1.0
 ---

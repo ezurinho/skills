@@ -1,10 +1,6 @@
 ---
 name: p6-health-check
-description: |
-  Audit a Primavera P6 XER schedule file. Produces a health score, critical
-  path analysis, float distribution, logic quality assessment, and prioritised
-  recommendations. Use when someone uploads an XER or asks to check, audit,
-  or review a schedule. Requires the PyP6Xer MCP server.
+description: Audit a Primavera P6 XER schedule file. Produces a health score, critical path analysis, float distribution, logic quality assessment, and prioritised recommendations. Use when someone uploads an XER or asks to check, audit, or review a schedule. Requires the PyP6Xer MCP server.
 ---
 
 # P6 Schedule Health Check

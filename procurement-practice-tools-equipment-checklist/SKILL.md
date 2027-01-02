@@ -1,8 +1,6 @@
 ---
 name: procurement-practice-tools-equipment-checklist
-description: |
-  Select, check and maintain the tools and equipment a procurement officer relies on.
-  TRIGGERS - Use when a procurement officer needs a tools & equipment checklist for businesses and public bodies buying goods and services in procurement departments.
+description: Select, check and maintain the tools and equipment a procurement officer relies on. TRIGGERS - Use when a procurement officer needs a tools & equipment checklist for businesses and public bodies buying goods and services in procurement departments.
 category: Procurement Practice
 license: MIT
 version: 1.0

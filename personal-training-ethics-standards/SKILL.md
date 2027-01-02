@@ -1,8 +1,6 @@
 ---
 name: personal-training-ethics-standards
-description: |
-  Apply the ethical codes and professional standards that govern a personal trainer.
-  TRIGGERS - Use when a personal trainer needs a ethics & professional standards for fitness clients of all levels in gyms, studios, parks and online.
+description: Apply the ethical codes and professional standards that govern a personal trainer. TRIGGERS - Use when a personal trainer needs a ethics & professional standards for fitness clients of all levels in gyms, studios, parks and online.
 category: Personal Training
 license: MIT
 version: 1.0

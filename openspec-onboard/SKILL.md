@@ -1,13 +1,6 @@
 ---
 name: openspec-onboard
-description: >-
-  Guided, narrated walkthrough of one complete OpenSpec cycle — explore,
-  create a change, build proposal then sibling specs/design then tasks,
-  implement, archive — using a real small task in the user's own codebase.
-  Use for "walk me through OpenSpec", "teach me the OpenSpec workflow",
-  "onboard me to OpenSpec", or a first-time user asking what OpenSpec even
-  is. Does real work, not a simulation; teaches by doing rather than
-  lecturing.
+description: Guided, narrated walkthrough of one complete OpenSpec cycle — explore, create a change, build proposal then sibling specs/design then tasks, implement, archive — using a real small task in the user's own codebase. Use for "walk me through OpenSpec", "teach me the OpenSpec workflow", "onboard me to OpenSpec", or a first-time user asking what OpenSpec even is. Does real work, not a simulation; teaches by doing rather than lecturing.
 compatibility: "Requires the openspec CLI on PATH; stops early with a clear message if it is not installed. The external grilling skill is optional — used only if a genuine design uncertainty comes up."
 ---
 

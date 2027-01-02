@@ -1,8 +1,6 @@
 ---
 name: orthodontics-quality-audit
-description: |
-  Audit the quality of orthodontist work in an orthodontic practice and drive measurable improvement.
-  TRIGGERS - Use when a orthodontist needs a quality audit for patients needing teeth alignment and bite correction in an orthodontic practice.
+description: Audit the quality of orthodontist work in an orthodontic practice and drive measurable improvement. TRIGGERS - Use when a orthodontist needs a quality audit for patients needing teeth alignment and bite correction in an orthodontic practice.
 category: Orthodontics
 license: MIT
 version: 1.0

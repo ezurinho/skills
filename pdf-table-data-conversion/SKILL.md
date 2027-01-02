@@ -1,16 +1,6 @@
 ---
 name: pdf-table-data-conversion
-description: >-
-  Use this skill whenever the user wants tabular data from a PDF document AS A
-  FILE — to extract, pull out, export, convert, or "put into a
-  spreadsheet/Excel/CSV" (e.g. "pull out the rebates from the Contoso contract",
-  "extract this pricing table", "get this into a spreadsheet"). This INCLUDES
-  follow-up requests after you have already answered or summarized the data in
-  chat — e.g. "now give me that as a file/spreadsheet", "export what you just
-  showed me", "download that as Excel". In those follow-ups you MUST still invoke
-  this skill and extract from the source document; never hand-build a spreadsheet
-  from the chat summary. Do NOT use this skill for answer-in-line questions such
-  as "what are the rebates in the Contoso contract?" — those are grounded Q&A.
+description: Use this skill whenever the user wants tabular data from a PDF document AS A FILE — to extract, pull out, export, convert, or "put into a spreadsheet/Excel/CSV" (e.g. "pull out the rebates from the Contoso contract", "extract this pricing table", "get this into a spreadsheet"). This INCLUDES follow-up requests after you have already answered or summarized the data in chat — e.g. "now give me that as a file/spreadsheet", "export what you just showed me", "download that as Excel". In those follow-ups you MUST still invoke this skill and extract from the source document; never hand-build a spreadsheet from the chat summary. Do NOT use this skill for answer-in-line questions such as "what are the rebates in the Contoso contract?" — those are grounded Q&A.
 ---
 
 Turn tables locked inside a PDF into a clean, nicely formatted spreadsheet the

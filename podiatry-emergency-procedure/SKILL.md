@@ -1,8 +1,6 @@
 ---
 name: podiatry-emergency-procedure
-description: |
-  Respond to emergencies in a podiatry clinic and community settings calmly, in role and in the right order.
-  TRIGGERS - Use when a podiatrist needs a emergency response procedure for patients with foot and lower limb conditions in a podiatry clinic and community settings.
+description: Respond to emergencies in a podiatry clinic and community settings calmly, in role and in the right order. TRIGGERS - Use when a podiatrist needs a emergency response procedure for patients with foot and lower limb conditions in a podiatry clinic and community settings.
 category: Podiatry
 license: MIT
 version: 1.0

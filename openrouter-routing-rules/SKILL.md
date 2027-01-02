@@ -1,10 +1,7 @@
 ---
 name: openrouter-routing-rules
-description: 'Define custom routing rules for OpenRouter requests based on user tier,
-  task type, cost budget, and availability. Triggers: ''openrouter rules'', ''routing
-  rules'', ''custom routing openrouter'', ''conditional model selection''.
+description: "'Define custom routing rules for OpenRouter requests based on user tier, task type, cost budget, and availability. Triggers: ''openrouter rules'', ''routing rules'', ''custom routing openrouter'', ''conditional model selection''. '"
 
-  '
 allowed-tools: Read, Write, Edit, Grep, Bash(python3:*)
 version: 1.20.0
 license: MIT

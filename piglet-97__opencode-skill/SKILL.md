@@ -1,5 +1,5 @@
 ---
-name: opencode
+name: piglet-97__opencode-skill
 description: Run OpenCode AI coding agent for programmatic code generation, review, and editing tasks.
 metadata: {"clawdbot":{"emoji":"🤖","requires":{"bins":["opencode"]}}}
 ---

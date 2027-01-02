@@ -1,11 +1,6 @@
 ---
 name: paired-experiments
-description: >
-  Design, run, and analyse a paired before/after experiment with binary outcomes (old vs new version of a prompt, agent,
-  model, tool, or pipeline on the same tasks): pre-registration, alternating runs, exact McNemar, unit-level sign-flip,
-  Fisher, Wilson intervals, Holm correction, and honest reporting of null results. Use when asked to prove a change helps,
-  compare two LLM/agent versions, evaluate A/B on a fixed task set, or report significance. Kata kunci: eksperimen
-  berpasangan, uji signifikansi, McNemar, lama vs baru.
+description: "Design, run, and analyse a paired before/after experiment with binary outcomes (old vs new version of a prompt, agent, model, tool, or pipeline on the same tasks): pre-registration, alternating runs, exact McNemar, unit-level sign-flip, Fisher, Wilson intervals, Holm correction, and honest reporting of null results. Use when asked to prove a change helps, compare two LLM/agent versions, evaluate A/B on a fixed task set, or report significance. Kata kunci: eksperimen berpasangan, uji signifikansi, McNemar, lama vs baru."
 license: GPL-3.0
 ---
 

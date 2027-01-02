@@ -1,10 +1,6 @@
 ---
 name: policy-drafting
-description: >
-  Draft an employment policy with state supplements where law differs across
-  the jurisdictional footprint. Use when the user says "draft a [topic]
-  policy", "we need a policy on", "update our [topic] policy", or names a
-  policy gap.
+description: Draft an employment policy with state supplements where law differs across the jurisdictional footprint. Use when the user says "draft a [topic] policy", "we need a policy on", "update our [topic] policy", or names a policy gap.
 argument-hint: "[policy topic — e.g., 'remote work', 'parental leave', 'PTO']"
 ---
 

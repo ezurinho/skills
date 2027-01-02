@@ -1,8 +1,6 @@
 ---
 name: orthopaedics-stakeholder-presentation
-description: |
-  Present orthopaedic surgeon findings and proposals to decision-makers and stakeholders.
-  TRIGGERS - Use when a orthopaedic surgeon needs a stakeholder presentation for patients with bone, joint and muscle injuries or conditions in an orthopaedic theatre and fracture clinic.
+description: Present orthopaedic surgeon findings and proposals to decision-makers and stakeholders. TRIGGERS - Use when a orthopaedic surgeon needs a stakeholder presentation for patients with bone, joint and muscle injuries or conditions in an orthopaedic theatre and fracture clinic.
 category: Orthopaedics
 license: MIT
 version: 1.0

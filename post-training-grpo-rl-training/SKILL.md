@@ -1,5 +1,5 @@
 ---
-name: grpo-rl-training
+name: post-training-grpo-rl-training
 description: Expert guidance for GRPO/RL fine-tuning with TRL for reasoning and task-specific model training
 version: 1.0.0
 author: Orchestra Research

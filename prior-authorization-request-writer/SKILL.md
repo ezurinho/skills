@@ -1,5 +1,5 @@
 ---
-name: HEA-006-prior-authorization-request-writer
+name: prior-authorization-request-writer
 description: "Generated Generative skill for Healthcare. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

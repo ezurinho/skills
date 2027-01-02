@@ -1,8 +1,6 @@
 ---
 name: persona-builder-ux
-description: |
-  Build user personas for design.
-  TRIGGERS - Use when user needs help with persona-builder-ux related tasks.
+description: Build user personas for design. TRIGGERS - Use when user needs help with persona-builder-ux related tasks.
 category: UX Design
 version: 1.0
 ---

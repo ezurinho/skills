@@ -1,9 +1,6 @@
 ---
 name: objection-map
-description: >-
-  Lists real objections and a response grounded in the product, including when
-  the objection should end the deal. Use when the user asks how to handle sales
-  objections or to prep a call.
+description: Lists real objections and a response grounded in the product, including when the objection should end the deal. Use when the user asks how to handle sales objections or to prep a call.
 license: Apache-2.0
 metadata:
   category: sales-gtm

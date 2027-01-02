@@ -1,10 +1,6 @@
 ---
 name: patch-commits
-description: >-
-  Fold a fix into an earlier commit on the current branch with git commit
-  --fixup and rebase --autosquash, or squash a sequential run at the tip
-  with git reset --soft. Use during ongoing work when a change belongs in
-  an earlier unmerged commit.
+description: Fold a fix into an earlier commit on the current branch with git commit --fixup and rebase --autosquash, or squash a sequential run at the tip with git reset --soft. Use during ongoing work when a change belongs in an earlier unmerged commit.
 ---
 
 # Patch commits

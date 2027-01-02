@@ -1,8 +1,6 @@
 ---
 name: news-article-template
-description: |
-  Write news articles with inverted pyramid structure.
-  TRIGGERS - Use when user needs help with news-article-template related tasks.
+description: Write news articles with inverted pyramid structure. TRIGGERS - Use when user needs help with news-article-template related tasks.
 category: Journalism
 version: 1.0
 ---

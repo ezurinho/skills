@@ -1,5 +1,5 @@
 ---
-name: EDU-073-online-course-structure
+name: online-course-structure
 description: "Generated Agentic skill for Education. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

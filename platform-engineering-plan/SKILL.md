@@ -1,8 +1,6 @@
 ---
 name: platform-engineering-plan
-description: |
-  Design platform engineering strategies.
-  TRIGGERS - Use when user needs help with platform-engineering-plan related tasks.
+description: Design platform engineering strategies. TRIGGERS - Use when user needs help with platform-engineering-plan related tasks.
 category: DevOps
 version: 1.0
 ---

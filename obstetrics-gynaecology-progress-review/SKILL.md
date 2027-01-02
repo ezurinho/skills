@@ -1,8 +1,6 @@
 ---
 name: obstetrics-gynaecology-progress-review
-description: |
-  Review progress for pregnant women and patients with reproductive health conditions against their plan and adjust it with evidence.
-  TRIGGERS - Use when a obstetrician-gynaecologist needs a progress review & adjustment for pregnant women and patients with reproductive health conditions in a maternity unit and gynaecology clinic.
+description: Review progress for pregnant women and patients with reproductive health conditions against their plan and adjust it with evidence. TRIGGERS - Use when a obstetrician-gynaecologist needs a progress review & adjustment for pregnant women and patients with reproductive health conditions in a maternity unit and gynaecology clinic.
 category: Obstetrics & Gynaecology
 license: MIT
 version: 1.0

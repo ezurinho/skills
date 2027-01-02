@@ -1,8 +1,6 @@
 ---
 name: poultry-management
-description: |
-  Design poultry farm management with housing and production.
-  TRIGGERS - Use when user needs help with poultry-management related tasks.
+description: Design poultry farm management with housing and production. TRIGGERS - Use when user needs help with poultry-management related tasks.
 category: Agriculture
 version: 1.0
 ---

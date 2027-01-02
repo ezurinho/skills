@@ -1,8 +1,6 @@
 ---
 name: obstetrics-gynaecology-safety-protocol
-description: |
-  Work safely in a maternity unit and gynaecology clinic: a practical safety protocol for a obstetrician-gynaecologist and pregnant women and patients with reproductive health conditions.
-  TRIGGERS - Use when a obstetrician-gynaecologist needs a safety protocol for pregnant women and patients with reproductive health conditions in a maternity unit and gynaecology clinic.
+description: "Work safely in a maternity unit and gynaecology clinic: a practical safety protocol for a obstetrician-gynaecologist and pregnant women and patients with reproductive health conditions. TRIGGERS - Use when a obstetrician-gynaecologist needs a safety protocol for pregnant women and patients with reproductive health conditions in a maternity unit and gynaecology clinic."
 category: Obstetrics & Gynaecology
 license: MIT
 version: 1.0

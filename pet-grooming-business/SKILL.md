@@ -1,8 +1,6 @@
 ---
 name: pet-grooming-business
-description: |
-  Plan pet grooming businesses.
-  TRIGGERS - Use when user needs help with pet-grooming-business related tasks.
+description: Plan pet grooming businesses. TRIGGERS - Use when user needs help with pet-grooming-business related tasks.
 category: Pet Business
 version: 1.0
 ---

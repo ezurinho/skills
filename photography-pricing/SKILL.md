@@ -1,8 +1,6 @@
 ---
 name: photography-pricing
-description: |
-  Design photography pricing strategies.
-  TRIGGERS - Use when user needs help with photography-pricing related tasks.
+description: Design photography pricing strategies. TRIGGERS - Use when user needs help with photography-pricing related tasks.
 category: Photography
 version: 1.0
 ---

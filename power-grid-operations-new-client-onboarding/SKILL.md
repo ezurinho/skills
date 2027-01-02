@@ -1,8 +1,6 @@
 ---
 name: power-grid-operations-new-client-onboarding
-description: |
-  Onboard energy suppliers, generators and consumers smoothly into a grid control engineer's service in control rooms and substations.
-  TRIGGERS - Use when a grid control engineer needs a new client onboarding pack for energy suppliers, generators and consumers in control rooms and substations.
+description: Onboard energy suppliers, generators and consumers smoothly into a grid control engineer's service in control rooms and substations. TRIGGERS - Use when a grid control engineer needs a new client onboarding pack for energy suppliers, generators and consumers in control rooms and substations.
 category: Power Grid Operations
 license: MIT
 version: 1.0

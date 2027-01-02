@@ -1,8 +1,6 @@
 ---
 name: performance-audit-government
-description: |
-  Design government performance audit programs.
-  TRIGGERS - Use when user needs help with performance-audit-government related tasks.
+description: Design government performance audit programs. TRIGGERS - Use when user needs help with performance-audit-government related tasks.
 category: Government
 version: 1.0
 ---

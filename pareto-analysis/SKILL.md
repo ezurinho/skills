@@ -1,8 +1,6 @@
 ---
 name: pareto-analysis
-description: |
-  Apply Pareto analysis to focus on vital few issues.
-  TRIGGERS - Use when user needs help with pareto-analysis related tasks.
+description: Apply Pareto analysis to focus on vital few issues. TRIGGERS - Use when user needs help with pareto-analysis related tasks.
 category: Operations
 version: 1.0
 ---

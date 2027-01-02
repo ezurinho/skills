@@ -1,8 +1,6 @@
 ---
 name: pharmacy-residency-guide
-description: |
-  Guide pharmacy residency programs.
-  TRIGGERS - Use when user needs help with pharmacy-residency-guide related tasks.
+description: Guide pharmacy residency programs. TRIGGERS - Use when user needs help with pharmacy-residency-guide related tasks.
 category: Pharmacy
 version: 1.0
 ---

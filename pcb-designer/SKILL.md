@@ -1,9 +1,6 @@
 ---
 name: pcb-designer
-description: |
-  Guides PCB design workflow including KiCad schematic capture, board layout, design rules, fabrication preparation, and component selection
-  Use when the user asks about pcb designer, related techniques, best practices, or needs guidance in this domain.
-  Do NOT use when the request is outside the scope of pcb designer or requires a different specialized skill.
+description: Guides PCB design workflow including KiCad schematic capture, board layout, design rules, fabrication preparation, and component selection Use when the user asks about pcb designer, related techniques, best practices, or needs guidance in this domain. Do NOT use when the request is outside the scope of pcb designer or requires a different specialized skill.
 license: Apache-2.0
 metadata:
   author: foundry-skills

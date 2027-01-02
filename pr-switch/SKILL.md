@@ -1,9 +1,6 @@
 ---
 name: pr-switch
-description: >-
-  Switch to a GitHub PR locally. TRIGGER when: user provides a PR link, PR number,
-  or says "switch to PR", "check out PR", "review PR locally". Do NOT trigger for
-  creating PRs (use pr-create instead).
+description: "Switch to a GitHub PR locally. TRIGGER when: user provides a PR link, PR number, or says \"switch to PR\", \"check out PR\", \"review PR locally\". Do NOT trigger for creating PRs (use pr-create instead)."
 ---
 
 # pr-switch: Switch to a PR Locally

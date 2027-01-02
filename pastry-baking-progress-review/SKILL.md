@@ -1,8 +1,6 @@
 ---
 name: pastry-baking-progress-review
-description: |
-  Review progress for cafe and restaurant customers, retailers against their plan and adjust it with evidence.
-  TRIGGERS - Use when a pastry chef and baker needs a progress review & adjustment for cafe and restaurant customers, retailers in bakeries and patisserie kitchens.
+description: Review progress for cafe and restaurant customers, retailers against their plan and adjust it with evidence. TRIGGERS - Use when a pastry chef and baker needs a progress review & adjustment for cafe and restaurant customers, retailers in bakeries and patisserie kitchens.
 category: Pastry & Baking
 license: MIT
 version: 1.0

@@ -1,17 +1,6 @@
 ---
 name: offer-lab
-description: >
-  Offer Lab — compares offers by the money they leave per 100 visits, not by orders:
-  discounts (% or amount), free shipping (all orders or over a threshold), bundles,
-  prepaid incentives and price changes. COD-aware: delivery / RTO rate, shipping paid on
-  returned orders and payment or collection fees all change the margin. Gives the
-  break-even CVR (how much conversion must rise for the offer to pay for itself) and,
-  for threshold and bundle offers, the break-even AOV. Hands the chosen offer to
-  Experiment Coach as a ready A/B card with the exact sample-size command.
-  Triggers: offer, discount, free shipping, bundle, BOGO, pricing, price test, AOV,
-  break-even, margin, COD, RTO, prepaid discount, which offer is better, عرض, خصم,
-  شحن مجاني, باقة, Bundle, اشتري 2, تسعير, هامش الربح, نقطة التعادل, الدفع عند الاستلام,
-  المرتجع, خصم ولا شحن مجاني؟, أنهي عرض أكسب؟
+description: "Offer Lab — compares offers by the money they leave per 100 visits, not by orders: discounts (% or amount), free shipping (all orders or over a threshold), bundles, prepaid incentives and price changes. COD-aware: delivery / RTO rate, shipping paid on returned orders and payment or collection fees all change the margin. Gives the break-even CVR (how much conversion must rise for the offer to pay for itself) and, for threshold and bundle offers, the break-even AOV. Hands the chosen offer to Experiment Coach as a ready A/B card with the exact sample-size command. Triggers: offer, discount, free shipping, bundle, BOGO, pricing, price test, AOV, break-even, margin, COD, RTO, prepaid discount, which offer is better, عرض, خصم, شحن مجاني, باقة, Bundle, اشتري 2, تسعير, هامش الربح, نقطة التعادل, الدفع عند الاستلام, المرتجع, خصم ولا شحن مجاني؟, أنهي عرض أكسب؟"
 license: MIT
 metadata:
   author: "Mahmoud Omar — https://mahmoudomar.com"

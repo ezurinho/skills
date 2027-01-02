@@ -1,8 +1,6 @@
 ---
 name: primary-education-troubleshooting-guide
-description: |
-  Diagnose and resolve common problems a primary school teacher meets in a primary school classroom.
-  TRIGGERS - Use when a primary school teacher needs a troubleshooting & problem solving for primary-aged pupils and their parents in a primary school classroom.
+description: Diagnose and resolve common problems a primary school teacher meets in a primary school classroom. TRIGGERS - Use when a primary school teacher needs a troubleshooting & problem solving for primary-aged pupils and their parents in a primary school classroom.
 category: Primary Education
 license: MIT
 version: 1.0

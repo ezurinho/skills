@@ -1,8 +1,6 @@
 ---
 name: pet-grooming-studio
-description: |
-  Plan pet grooming studios.
-  TRIGGERS - Use when user needs help with pet-grooming-studio related tasks.
+description: Plan pet grooming studios. TRIGGERS - Use when user needs help with pet-grooming-studio related tasks.
 category: Pet Care
 version: 1.0
 ---

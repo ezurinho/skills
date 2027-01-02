@@ -1,8 +1,6 @@
 ---
 name: painting-decorating-cost-estimate-quotes
-description: |
-  Build transparent, defensible cost estimates and quotes as a painter and decorator.
-  TRIGGERS - Use when a painter and decorator needs a cost estimates & quotes for homeowners, landlords and commercial clients in homes, offices and building sites.
+description: Build transparent, defensible cost estimates and quotes as a painter and decorator. TRIGGERS - Use when a painter and decorator needs a cost estimates & quotes for homeowners, landlords and commercial clients in homes, offices and building sites.
 category: Painting & Decorating
 license: MIT
 version: 1.0

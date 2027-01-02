@@ -1,10 +1,6 @@
 ---
 name: option-vol-analysis
-description: >-
-  Compares implied volatility with realized volatility from a surface, option
-  prices, and a price history the user already has. Use when the user asks
-  whether an option looks expensive or wants a volatility briefing from those
-  figures. It does not place an order.
+description: Compares implied volatility with realized volatility from a surface, option prices, and a price history the user already has. Use when the user asks whether an option looks expensive or wants a volatility briefing from those figures. It does not place an order.
 license: Apache-2.0
 metadata:
   category: trading

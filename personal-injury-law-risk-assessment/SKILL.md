@@ -1,8 +1,6 @@
 ---
 name: personal-injury-law-risk-assessment
-description: |
-  Identify, score and control the risks in work for clients injured in accidents or through negligence in a law firm.
-  TRIGGERS - Use when a personal injury solicitor needs a risk assessment for clients injured in accidents or through negligence in a law firm.
+description: Identify, score and control the risks in work for clients injured in accidents or through negligence in a law firm. TRIGGERS - Use when a personal injury solicitor needs a risk assessment for clients injured in accidents or through negligence in a law firm.
 category: Personal Injury Law
 license: MIT
 version: 1.0

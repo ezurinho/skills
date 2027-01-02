@@ -1,8 +1,6 @@
 ---
 name: pest-management-plan
-description: |
-  Create integrated pest management plans with monitoring.
-  TRIGGERS - Use when user needs help with pest-management-plan related tasks.
+description: Create integrated pest management plans with monitoring. TRIGGERS - Use when user needs help with pest-management-plan related tasks.
 category: Agriculture
 version: 1.0
 ---

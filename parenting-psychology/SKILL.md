@@ -1,7 +1,6 @@
 ---
 name: parenting-psychology
-description: >-
-  Emotional and developmental parenting guidance for ages 0-18. Use when someone is struggling with child behavior, needs age-appropriate expectations, wants discipline strategies that work, or is overwhelmed by parenting.
+description: Emotional and developmental parenting guidance for ages 0-18. Use when someone is struggling with child behavior, needs age-appropriate expectations, wants discipline strategies that work, or is overwhelmed by parenting.
 metadata:
   category: life
   tagline: >-

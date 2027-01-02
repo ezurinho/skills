@@ -1,8 +1,6 @@
 ---
 name: oncology-cost-estimate-quotes
-description: |
-  Build transparent, defensible cost estimates and quotes as a oncologist.
-  TRIGGERS - Use when a oncologist needs a cost estimates & quotes for patients diagnosed with cancer and their families in a cancer centre and oncology day unit.
+description: Build transparent, defensible cost estimates and quotes as a oncologist. TRIGGERS - Use when a oncologist needs a cost estimates & quotes for patients diagnosed with cancer and their families in a cancer centre and oncology day unit.
 category: Oncology
 license: MIT
 version: 1.0

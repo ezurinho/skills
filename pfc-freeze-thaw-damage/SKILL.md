@@ -1,12 +1,6 @@
 ---
 name: pfc-freeze-thaw-damage
-description: >
-  Simulate stress-freeze-thaw coupling of porous rock in PFC with a two-particle system
-  (mineral grains + pore-water particles): drive pore-particle expansion from temperature via an
-  unfrozen-water-content equation, keep a constant axial stress with an end-wall servo, and
-  post-process frost-heave strains and crack statistics (radial density banding, dip-angle bins,
-  tensile/shear ratio). Use when the user mentions freeze-thaw cycles, frost heave or frost damage,
-  cold-region tunnels or slopes, or coupled stress and freeze-thaw loading.
+description: "Simulate stress-freeze-thaw coupling of porous rock in PFC with a two-particle system (mineral grains + pore-water particles): drive pore-particle expansion from temperature via an unfrozen-water-content equation, keep a constant axial stress with an end-wall servo, and post-process frost-heave strains and crack statistics (radial density banding, dip-angle bins, tensile/shear ratio). Use when the user mentions freeze-thaw cycles, frost heave or frost damage, cold-region tunnels or slopes, or coupled stress and freeze-thaw loading."
 version: 1.1.0
 related_skills:
   - pfc-workflow                  # bus: P2 modeling / P4 solve / P5 post-processing

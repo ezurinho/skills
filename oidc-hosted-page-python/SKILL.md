@@ -1,5 +1,5 @@
 ---
-name: mojoauth-oidc-hosted-page-python
+name: oidc-hosted-page-python
 description: Implement passwordless authentication in Python Flask applications using MojoAuth OIDC Hosted Login Page.
 ---
 

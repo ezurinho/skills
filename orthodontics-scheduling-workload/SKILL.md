@@ -1,8 +1,6 @@
 ---
 name: orthodontics-scheduling-workload
-description: |
-  Plan schedules, caseloads and turnaround times for a orthodontist in an orthodontic practice.
-  TRIGGERS - Use when a orthodontist needs a scheduling & workload management for patients needing teeth alignment and bite correction in an orthodontic practice.
+description: Plan schedules, caseloads and turnaround times for a orthodontist in an orthodontic practice. TRIGGERS - Use when a orthodontist needs a scheduling & workload management for patients needing teeth alignment and bite correction in an orthodontic practice.
 category: Orthodontics
 license: MIT
 version: 1.0

@@ -1,14 +1,9 @@
 ---
 name: oraclecloud-core-workflow-a
-description: 'Launch, manage, and scale OCI compute instances with capacity retry
-  logic.
+description: "'Launch, manage, and scale OCI compute instances with capacity retry logic. Use when provisioning VMs, selecting instance shapes, or handling \"out of capacity\" errors. Trigger with \"oci compute\", \"launch instance\", \"out of capacity\", \"instance shapes\". '"
 
-  Use when provisioning VMs, selecting instance shapes, or handling "out of capacity"
-  errors.
 
-  Trigger with "oci compute", "launch instance", "out of capacity", "instance shapes".
 
-  '
 allowed-tools: Read, Write, Edit, Bash(pip:*), Grep
 version: 1.9.0
 license: MIT

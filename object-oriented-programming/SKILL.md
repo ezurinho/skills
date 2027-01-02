@@ -1,5 +1,5 @@
 ---
-name: 面向对象编程
+name: object-oriented-programming
 description: "通过封装、继承、多态三大特性组织代码，将复杂问题分解为相互协作的对象。"
 license: MIT
 ---

@@ -1,8 +1,6 @@
 ---
 name: patient-portal-design
-description: |
-  Design patient portal experiences.
-  TRIGGERS - Use when user needs help with patient-portal-design related tasks.
+description: Design patient portal experiences. TRIGGERS - Use when user needs help with patient-portal-design related tasks.
 category: Healthcare
 version: 1.0
 ---

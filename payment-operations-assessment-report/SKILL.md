@@ -1,8 +1,6 @@
 ---
 name: payment-operations-assessment-report
-description: |
-  Assess banks, fintechs and their customers and write a defensible findings report as a payments operations specialist.
-  TRIGGERS - Use when a payments operations specialist needs a assessment & findings report for banks, fintechs and their customers in payment operations centres.
+description: Assess banks, fintechs and their customers and write a defensible findings report as a payments operations specialist. TRIGGERS - Use when a payments operations specialist needs a assessment & findings report for banks, fintechs and their customers in payment operations centres.
 category: Payment Operations
 license: MIT
 version: 1.0

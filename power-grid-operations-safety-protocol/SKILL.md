@@ -1,8 +1,6 @@
 ---
 name: power-grid-operations-safety-protocol
-description: |
-  Work safely in control rooms and substations: a practical safety protocol for a grid control engineer and energy suppliers, generators and consumers.
-  TRIGGERS - Use when a grid control engineer needs a safety protocol for energy suppliers, generators and consumers in control rooms and substations.
+description: "Work safely in control rooms and substations: a practical safety protocol for a grid control engineer and energy suppliers, generators and consumers. TRIGGERS - Use when a grid control engineer needs a safety protocol for energy suppliers, generators and consumers in control rooms and substations."
 category: Power Grid Operations
 license: MIT
 version: 1.0

@@ -1,8 +1,6 @@
 ---
 name: orthopaedics-feedback-complaints
-description: |
-  Collect feedback from patients with bone, joint and muscle injuries or conditions and handle complaints fairly and visibly.
-  TRIGGERS - Use when a orthopaedic surgeon needs a feedback & complaints handling for patients with bone, joint and muscle injuries or conditions in an orthopaedic theatre and fracture clinic.
+description: Collect feedback from patients with bone, joint and muscle injuries or conditions and handle complaints fairly and visibly. TRIGGERS - Use when a orthopaedic surgeon needs a feedback & complaints handling for patients with bone, joint and muscle injuries or conditions in an orthopaedic theatre and fracture clinic.
 category: Orthopaedics
 license: MIT
 version: 1.0

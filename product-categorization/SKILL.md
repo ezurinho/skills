@@ -2,7 +2,7 @@
 name: product-categorization
 description: "Build a clean product hierarchy with collections, categories, tags, and breadcrumb navigation using your platform's native tools"
 category: catalog-inventory
-risk: safe
+risk: low
 source: curated
 date_added: "2026-03-12"
 tags: [categories, taxonomy, breadcrumbs, seo, hierarchy, auto-categorization, navigation]

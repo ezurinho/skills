@@ -1,5 +1,5 @@
 ---
-name: autoprompt
+name: omp
 description: "Run explicitly requested Autoprompt v2 work through the private controller. Ordinary coding and review requests do not activate this skill."
 user-invocable: true
 disable-model-invocation: true

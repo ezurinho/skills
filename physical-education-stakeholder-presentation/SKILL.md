@@ -1,8 +1,6 @@
 ---
 name: physical-education-stakeholder-presentation
-description: |
-  Present PE teacher findings and proposals to decision-makers and stakeholders.
-  TRIGGERS - Use when a PE teacher needs a stakeholder presentation for school pupils and sports teams in school sports facilities and playing fields.
+description: Present PE teacher findings and proposals to decision-makers and stakeholders. TRIGGERS - Use when a PE teacher needs a stakeholder presentation for school pupils and sports teams in school sports facilities and playing fields.
 category: Physical Education
 license: MIT
 version: 1.0

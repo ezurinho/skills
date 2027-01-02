@@ -1,8 +1,6 @@
 ---
 name: occupational-therapy-referral-coordination
-description: |
-  Refer people whose illness or disability affects daily activities onward and coordinate with other professionals and services.
-  TRIGGERS - Use when a occupational therapist needs a referral & coordination for people whose illness or disability affects daily activities in hospital wards, rehabilitation units and homes.
+description: Refer people whose illness or disability affects daily activities onward and coordinate with other professionals and services. TRIGGERS - Use when a occupational therapist needs a referral & coordination for people whose illness or disability affects daily activities in hospital wards, rehabilitation units and homes.
 category: Occupational Therapy
 license: MIT
 version: 1.0

@@ -1,8 +1,6 @@
 ---
 name: product-analytics-dashboard
-description: |
-  Design product analytics dashboards.
-  TRIGGERS - Use when user needs help with product-analytics-dashboard related tasks.
+description: Design product analytics dashboards. TRIGGERS - Use when user needs help with product-analytics-dashboard related tasks.
 category: Data & Analytics
 version: 1.0
 ---

@@ -1,12 +1,6 @@
 ---
 name: "plan-a-phased-build"
-description: >
-  Splits a body of context into a sequence of vertical-slice build phases where each phase is independently demonstrable
-  to a real user and each builds on the previous. Use when the user wants to plan, sequence, phase, slice, break down,
-  or order the build of a feature, capability, system, or initiative, and produces a plain-language phased build
-  outline. Does not produce implementation detail — use plan-implementation. Does not specify behavior that has not been
-  decided — use plan-a-feature. Does not perform gap analysis between two artifacts — use gap-analysis. Does not break a
-  plan into independently-grabbable work items — use plan-work-items.
+description: Splits a body of context into a sequence of vertical-slice build phases where each phase is independently demonstrable to a real user and each builds on the previous. Use when the user wants to plan, sequence, phase, slice, break down, or order the build of a feature, capability, system, or initiative, and produces a plain-language phased build outline. Does not produce implementation detail — use plan-implementation. Does not specify behavior that has not been decided — use plan-a-feature. Does not perform gap analysis between two artifacts — use gap-analysis. Does not break a plan into independently-grabbable work items — use plan-work-items.
 argument-hint: "[source context path or description, optional: output folder path, optional: shaping context]"
 allowed-tools:
   Read, Write, Edit, Glob, Grep, Agent, Bash(find *), Bash(mkdir *), Bash(cp *),

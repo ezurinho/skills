@@ -1,17 +1,6 @@
 ---
 name: prepare-hill-climb
-description: >-
-  Prepare the check a climb will run on before hill-climb starts: choose the
-  metric and target, build or gather the instrument (a program, a reference,
-  or a council rubric), state the proving cost, prove the check separates
-  good from bad past noise, freeze it, map what it can't see, and leave a
-  draft goal file and a proof record that hill-climb can accept. Use when the
-  user says "set up scoring for X", "build a scored eval for X", "how do we
-  score X", "find comps for this design", or "set a performance target", or
-  asks to make a goal measurable before climbing it. Not for running the
-  climb itself ("hill-climb X", hill-climb), a one-off council scoring
-  request (council), a single eval run, writing ordinary unit tests, or
-  "Plan #N".
+description: "Prepare the check a climb will run on before hill-climb starts: choose the metric and target, build or gather the instrument (a program, a reference, or a council rubric), state the proving cost, prove the check separates good from bad past noise, freeze it, map what it can't see, and leave a draft goal file and a proof record that hill-climb can accept. Use when the user says \"set up scoring for X\", \"build a scored eval for X\", \"how do we score X\", \"find comps for this design\", or \"set a performance target\", or asks to make a goal measurable before climbing it. Not for running the climb itself (\"hill-climb X\", hill-climb), a one-off council scoring request (council), a single eval run, writing ordinary unit tests, or \"Plan #N\"."
 ---
 
 # Prepare Hill-Climb

@@ -1,5 +1,5 @@
 ---
-name: openclaw-sec
+name: openclaw-sec-plus
 description: AI Agent Security Suite - Real-time protection against prompt injection, command injection, SSRF, path traversal, secrets exposure, and content policy violations
 version: 1.0.2
 author: OpenClaw Security Team

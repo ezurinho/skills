@@ -1,11 +1,7 @@
 ---
 name: openrouter-openai-compat
-description: 'Migrate from OpenAI to OpenRouter with minimal code changes. Use when
-  switching to OpenRouter or maintaining dual compatibility. Triggers: ''openrouter
-  openai compatible'', ''openrouter drop-in'', ''openai to openrouter'', ''openrouter
-  migration''.
+description: "'Migrate from OpenAI to OpenRouter with minimal code changes. Use when switching to OpenRouter or maintaining dual compatibility. Triggers: ''openrouter openai compatible'', ''openrouter drop-in'', ''openai to openrouter'', ''openrouter migration''. '"
 
-  '
 allowed-tools: Read, Write, Edit, Grep, Bash(python3:*), Bash(node:*)
 version: 1.20.0
 license: MIT

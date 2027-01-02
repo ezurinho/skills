@@ -1,15 +1,9 @@
 ---
 name: optimizing-staking-rewards
-description: 'Compare and optimize staking rewards across validators, protocols, and
-  blockchains with risk assessment.
+description: "'Compare and optimize staking rewards across validators, protocols, and blockchains with risk assessment. Use when analyzing staking opportunities, comparing validators, calculating staking rewards, or optimizing PoS yields. Trigger with phrases like \"optimize staking\", \"compare staking\", \"best staking APY\", \"liquid staking\", \"validator comparison\", \"staking rewards\", or \"ETH staking options\". '"
 
-  Use when analyzing staking opportunities, comparing validators, calculating staking
-  rewards, or optimizing PoS yields.
 
-  Trigger with phrases like "optimize staking", "compare staking", "best staking APY",
-  "liquid staking", "validator comparison", "staking rewards", or "ETH staking options".
 
-  '
 allowed-tools: Read, Write, Edit, Grep, Glob, Bash(crypto:staking-*)
 version: 1.27.0
 author: Jeremy Longshore <jeremy@intentsolutions.io>

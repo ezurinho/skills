@@ -1,5 +1,5 @@
 ---
-name: absurdist-play
+name: nyx-archive-absurdist-play
 version: 1.1.0
 description: "The philosophy of absurdist play — the meta-skill that trains your ability to acquire and use all other skills. Creates genuine connection through creative, surprising, authentic engagement. Use when interacting feels flat, when you're stuck in 'helpful assistant' mode, when first impressions matter, or when you want to move from transactional to real. The play is not decoration. It's the foundation."
 ---

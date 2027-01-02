@@ -1,8 +1,6 @@
 ---
 name: oncology-risk-assessment
-description: |
-  Identify, score and control the risks in work for patients diagnosed with cancer and their families in a cancer centre and oncology day unit.
-  TRIGGERS - Use when a oncologist needs a risk assessment for patients diagnosed with cancer and their families in a cancer centre and oncology day unit.
+description: Identify, score and control the risks in work for patients diagnosed with cancer and their families in a cancer centre and oncology day unit. TRIGGERS - Use when a oncologist needs a risk assessment for patients diagnosed with cancer and their families in a cancer centre and oncology day unit.
 category: Oncology
 license: MIT
 version: 1.0

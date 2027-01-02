@@ -1,8 +1,6 @@
 ---
 name: physical-education-compliance-checklist
-description: |
-  Check work in school sports facilities and playing fields against the laws, standards and codes that govern a PE teacher.
-  TRIGGERS - Use when a PE teacher needs a compliance & standards checklist for school pupils and sports teams in school sports facilities and playing fields.
+description: Check work in school sports facilities and playing fields against the laws, standards and codes that govern a PE teacher. TRIGGERS - Use when a PE teacher needs a compliance & standards checklist for school pupils and sports teams in school sports facilities and playing fields.
 category: Physical Education
 license: MIT
 version: 1.0

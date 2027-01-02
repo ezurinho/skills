@@ -1,8 +1,6 @@
 ---
 name: product-photography-workflow
-description: |
-  Design product photography workflows with standards.
-  TRIGGERS - Use when user needs help with product-photography-workflow related tasks.
+description: Design product photography workflows with standards. TRIGGERS - Use when user needs help with product-photography-workflow related tasks.
 category: Photography
 version: 1.0
 ---

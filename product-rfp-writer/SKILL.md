@@ -1,8 +1,6 @@
 ---
 name: product-rfp-writer
-description: |
-  Write product RFPs for vendors.
-  TRIGGERS - Use when user needs help with product-rfp-writer related tasks.
+description: Write product RFPs for vendors. TRIGGERS - Use when user needs help with product-rfp-writer related tasks.
 category: Product Management
 version: 1.0
 ---

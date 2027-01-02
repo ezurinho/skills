@@ -1,8 +1,6 @@
 ---
 name: org-effectiveness-assessment
-description: |
-  Assess organizational effectiveness.
-  TRIGGERS - Use when user needs help with org-effectiveness-assessment related tasks.
+description: Assess organizational effectiveness. TRIGGERS - Use when user needs help with org-effectiveness-assessment related tasks.
 category: Consulting
 version: 1.0
 ---

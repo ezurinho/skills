@@ -1,8 +1,6 @@
 ---
 name: occupational-therapy-quality-audit
-description: |
-  Audit the quality of occupational therapist work in hospital wards, rehabilitation units and homes and drive measurable improvement.
-  TRIGGERS - Use when a occupational therapist needs a quality audit for people whose illness or disability affects daily activities in hospital wards, rehabilitation units and homes.
+description: Audit the quality of occupational therapist work in hospital wards, rehabilitation units and homes and drive measurable improvement. TRIGGERS - Use when a occupational therapist needs a quality audit for people whose illness or disability affects daily activities in hospital wards, rehabilitation units and homes.
 category: Occupational Therapy
 license: MIT
 version: 1.0

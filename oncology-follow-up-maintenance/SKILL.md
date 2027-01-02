@@ -1,8 +1,6 @@
 ---
 name: oncology-follow-up-maintenance
-description: |
-  Plan follow-up and maintenance so gains for patients diagnosed with cancer and their families are checked and sustained.
-  TRIGGERS - Use when a oncologist needs a follow-up & maintenance schedule for patients diagnosed with cancer and their families in a cancer centre and oncology day unit.
+description: Plan follow-up and maintenance so gains for patients diagnosed with cancer and their families are checked and sustained. TRIGGERS - Use when a oncologist needs a follow-up & maintenance schedule for patients diagnosed with cancer and their families in a cancer centre and oncology day unit.
 category: Oncology
 license: MIT
 version: 1.0

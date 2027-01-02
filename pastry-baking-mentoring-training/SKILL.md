@@ -1,8 +1,6 @@
 ---
 name: pastry-baking-mentoring-training
-description: |
-  Train and mentor junior colleagues toward competent, safe pastry chef and baker practice.
-  TRIGGERS - Use when a pastry chef and baker needs a mentoring & training junior staff for cafe and restaurant customers, retailers in bakeries and patisserie kitchens.
+description: Train and mentor junior colleagues toward competent, safe pastry chef and baker practice. TRIGGERS - Use when a pastry chef and baker needs a mentoring & training junior staff for cafe and restaurant customers, retailers in bakeries and patisserie kitchens.
 category: Pastry & Baking
 license: MIT
 version: 1.0

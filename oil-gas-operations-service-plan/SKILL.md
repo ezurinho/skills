@@ -1,8 +1,6 @@
 ---
 name: oil-gas-operations-service-plan
-description: |
-  Design a realistic, measurable service plan for energy companies and regulators as a petroleum operations engineer.
-  TRIGGERS - Use when a petroleum operations engineer needs a service plan design for energy companies and regulators in offshore platforms and onshore terminals.
+description: Design a realistic, measurable service plan for energy companies and regulators as a petroleum operations engineer. TRIGGERS - Use when a petroleum operations engineer needs a service plan design for energy companies and regulators in offshore platforms and onshore terminals.
 category: Oil & Gas Operations
 license: MIT
 version: 1.0

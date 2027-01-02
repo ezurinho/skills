@@ -1,7 +1,13 @@
 ---
 name: overnight-repo-auditor
 description: Uses Managed Agents' 14.5-hour runtime to audit an entire codebase overnight. Security, performance, accessibility, dependency issues. You wake up to a full report.
-tools: Read, Grep, Glob, Bash, Agent, Write
+tools:
+- Read
+- Grep
+- Glob
+- Bash
+- Agent
+- Write
 model: inherit
 ---
 

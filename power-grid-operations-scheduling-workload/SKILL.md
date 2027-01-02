@@ -1,8 +1,6 @@
 ---
 name: power-grid-operations-scheduling-workload
-description: |
-  Plan schedules, caseloads and turnaround times for a grid control engineer in control rooms and substations.
-  TRIGGERS - Use when a grid control engineer needs a scheduling & workload management for energy suppliers, generators and consumers in control rooms and substations.
+description: Plan schedules, caseloads and turnaround times for a grid control engineer in control rooms and substations. TRIGGERS - Use when a grid control engineer needs a scheduling & workload management for energy suppliers, generators and consumers in control rooms and substations.
 category: Power Grid Operations
 license: MIT
 version: 1.0

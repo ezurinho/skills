@@ -1,8 +1,6 @@
 ---
 name: ophthalmology-safety-protocol
-description: |
-  Work safely in an eye hospital clinic and theatre: a practical safety protocol for a ophthalmologist and patients with eye conditions and vision problems.
-  TRIGGERS - Use when a ophthalmologist needs a safety protocol for patients with eye conditions and vision problems in an eye hospital clinic and theatre.
+description: "Work safely in an eye hospital clinic and theatre: a practical safety protocol for a ophthalmologist and patients with eye conditions and vision problems. TRIGGERS - Use when a ophthalmologist needs a safety protocol for patients with eye conditions and vision problems in an eye hospital clinic and theatre."
 category: Ophthalmology
 license: MIT
 version: 1.0

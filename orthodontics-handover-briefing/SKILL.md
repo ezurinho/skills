@@ -1,8 +1,6 @@
 ---
 name: orthodontics-handover-briefing
-description: |
-  Hand over patients needing teeth alignment and bite correction or active work to another professional without losing critical detail.
-  TRIGGERS - Use when a orthodontist needs a handover briefing for patients needing teeth alignment and bite correction in an orthodontic practice.
+description: Hand over patients needing teeth alignment and bite correction or active work to another professional without losing critical detail. TRIGGERS - Use when a orthodontist needs a handover briefing for patients needing teeth alignment and bite correction in an orthodontic practice.
 category: Orthodontics
 license: MIT
 version: 1.0

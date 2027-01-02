@@ -1,5 +1,5 @@
 ---
-name: HEA-100-patient-portal-message-handler
+name: patient-portal-message-handler
 description: "Generated Transformative skill for Healthcare. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

@@ -1,8 +1,6 @@
 ---
 name: pricing-page-optimizer
-description: |
-  Optimize SaaS pricing pages for conversion.
-  TRIGGERS - Use when user needs help with pricing-page-optimizer related tasks.
+description: Optimize SaaS pricing pages for conversion. TRIGGERS - Use when user needs help with pricing-page-optimizer related tasks.
 category: Sales & Marketing
 version: 1.0
 ---

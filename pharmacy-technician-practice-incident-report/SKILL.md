@@ -1,8 +1,6 @@
 ---
 name: pharmacy-technician-practice-incident-report
-description: |
-  Respond to, record and learn from incidents involving patients and customers collecting medicines and advice in a community pharmacy.
-  TRIGGERS - Use when a pharmacy technician needs a incident reporting & response for patients and customers collecting medicines and advice in a community pharmacy.
+description: Respond to, record and learn from incidents involving patients and customers collecting medicines and advice in a community pharmacy. TRIGGERS - Use when a pharmacy technician needs a incident reporting & response for patients and customers collecting medicines and advice in a community pharmacy.
 category: Pharmacy Practice
 license: MIT
 version: 1.0

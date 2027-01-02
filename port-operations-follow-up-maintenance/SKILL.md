@@ -1,8 +1,6 @@
 ---
 name: port-operations-follow-up-maintenance
-description: |
-  Plan follow-up and maintenance so gains for shipping lines, hauliers and cargo owners are checked and sustained.
-  TRIGGERS - Use when a port operations manager needs a follow-up & maintenance schedule for shipping lines, hauliers and cargo owners in ports and container terminals.
+description: Plan follow-up and maintenance so gains for shipping lines, hauliers and cargo owners are checked and sustained. TRIGGERS - Use when a port operations manager needs a follow-up & maintenance schedule for shipping lines, hauliers and cargo owners in ports and container terminals.
 category: Port Operations
 license: MIT
 version: 1.0

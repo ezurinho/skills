@@ -1,8 +1,6 @@
 ---
 name: payment-operations-compliance-checklist
-description: |
-  Check work in payment operations centres against the laws, standards and codes that govern a payments operations specialist.
-  TRIGGERS - Use when a payments operations specialist needs a compliance & standards checklist for banks, fintechs and their customers in payment operations centres.
+description: Check work in payment operations centres against the laws, standards and codes that govern a payments operations specialist. TRIGGERS - Use when a payments operations specialist needs a compliance & standards checklist for banks, fintechs and their customers in payment operations centres.
 category: Payment Operations
 license: MIT
 version: 1.0

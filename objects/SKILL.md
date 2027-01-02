@@ -1,5 +1,5 @@
 ---
-name: taste-style-objects
+name: objects
 description: Use with object directions in Taste Skill for a product, material sample or still life.
 ---
 

@@ -1,8 +1,6 @@
 ---
 name: paediatrics-professional-development
-description: |
-  Plan and evidence continuing professional development for a practising paediatrician.
-  TRIGGERS - Use when a paediatrician needs a continuing professional development plan for infants, children and adolescents and their parents in a children's hospital ward and paediatric clinic.
+description: Plan and evidence continuing professional development for a practising paediatrician. TRIGGERS - Use when a paediatrician needs a continuing professional development plan for infants, children and adolescents and their parents in a children's hospital ward and paediatric clinic.
 category: Paediatrics
 license: MIT
 version: 1.0

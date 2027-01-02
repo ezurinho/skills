@@ -1,14 +1,6 @@
 ---
 name: persona-test
-description: |
-  Run persona-based subagent tests against a target app through an app-specific adapter.
-  Dispatches multiple parallel persona subagents — each role-playing a distinct user type
-  (budget-conscious, power user, frustrated first-timer, skeptic, accessibility-first, or
-  generated ones) — through the app, judges every resulting run record against a rubric,
-  aggregates the results, and always writes a local Markdown report, optionally posting to an
-  adapter-declared sink. Triggers on `/persona-test`, `/persona-test changes`, `/persona-test
-  issue <N>`, `/persona-test scenario <name>`, "run a persona test", "test this with
-  personas", "persona-test this change", "how would different users experience this".
+description: Run persona-based subagent tests against a target app through an app-specific adapter. Dispatches multiple parallel persona subagents — each role-playing a distinct user type (budget-conscious, power user, frustrated first-timer, skeptic, accessibility-first, or generated ones) — through the app, judges every resulting run record against a rubric, aggregates the results, and always writes a local Markdown report, optionally posting to an adapter-declared sink. Triggers on `/persona-test`, `/persona-test changes`, `/persona-test issue <N>`, `/persona-test scenario <name>`, "run a persona test", "test this with personas", "persona-test this change", "how would different users experience this".
 user_invocable: true
 args: "[changes|issue|scenario] [--issue N] [--name NAME] [--n K] [--target T] [--adapter A]"
 ---

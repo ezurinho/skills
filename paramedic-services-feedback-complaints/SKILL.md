@@ -1,8 +1,6 @@
 ---
 name: paramedic-services-feedback-complaints
-description: |
-  Collect feedback from patients with emergency and urgent care needs in the community and handle complaints fairly and visibly.
-  TRIGGERS - Use when a paramedic needs a feedback & complaints handling for patients with emergency and urgent care needs in the community in ambulances and community settings.
+description: Collect feedback from patients with emergency and urgent care needs in the community and handle complaints fairly and visibly. TRIGGERS - Use when a paramedic needs a feedback & complaints handling for patients with emergency and urgent care needs in the community in ambulances and community settings.
 category: Paramedic Services
 license: MIT
 version: 1.0

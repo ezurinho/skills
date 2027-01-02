@@ -1,8 +1,6 @@
 ---
 name: personal-injury-law-records-documentation
-description: |
-  Create and maintain accurate, auditable records for work with clients injured in accidents or through negligence.
-  TRIGGERS - Use when a personal injury solicitor needs a records & documentation for clients injured in accidents or through negligence in a law firm.
+description: Create and maintain accurate, auditable records for work with clients injured in accidents or through negligence. TRIGGERS - Use when a personal injury solicitor needs a records & documentation for clients injured in accidents or through negligence in a law firm.
 category: Personal Injury Law
 license: MIT
 version: 1.0

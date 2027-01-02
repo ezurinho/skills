@@ -1,7 +1,6 @@
 ---
 name: policy-change-pack-for-education
-description: |
-  Carries an approved education policy through local procedures, audience communications, owners, and deadlines, comparing policy versions to establish what changed and which audiences, procedures, and forms are affected, traced across Microsoft 365. Use when the user asks to "build a policy change pack", "roll out this policy update", "what changes with the new policy", "draft the policy communications", or "who needs to know about this policy change". Do NOT use for drafting the policy itself, for a generic announcement with no source policy (use stakeholder-comms), for reviewing AI tools and connectors (use governance-review-for-education), or for AI rollout training and cohort communications (use ai-rollout-education).
+description: Carries an approved education policy through local procedures, audience communications, owners, and deadlines, comparing policy versions to establish what changed and which audiences, procedures, and forms are affected, traced across Microsoft 365. Use when the user asks to "build a policy change pack", "roll out this policy update", "what changes with the new policy", "draft the policy communications", or "who needs to know about this policy change". Do NOT use for drafting the policy itself, for a generic announcement with no source policy (use stakeholder-comms), for reviewing AI tools and connectors (use governance-review-for-education), or for AI rollout training and cohort communications (use ai-rollout-education).
 metadata:
   category: communication
   icon: ClipboardTaskListLtr

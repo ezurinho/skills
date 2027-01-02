@@ -1,5 +1,5 @@
 ---
-name: taste-style-operations
+name: operations
 description: Use with Taste Skill operations directions for scheduling, reconciliation, allocation, monitoring or review.
 ---
 

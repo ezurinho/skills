@@ -1,5 +1,5 @@
 ---
-name: mojoauth-oidc-hosted-page-laravel
+name: oidc-hosted-page-laravel
 description: Implement passwordless authentication in Laravel applications using MojoAuth OIDC with Socialite.
 ---
 

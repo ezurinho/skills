@@ -1,8 +1,6 @@
 ---
 name: postnatal-fitness-plan
-description: |
-  Design postnatal fitness.
-  TRIGGERS - Use when user needs help with postnatal-fitness-plan related tasks.
+description: Design postnatal fitness. TRIGGERS - Use when user needs help with postnatal-fitness-plan related tasks.
 category: Fitness & Nutrition
 version: 1.0
 ---

@@ -1,5 +1,5 @@
 ---
-name: outside-counsel-billing-performance-reviewer
+name: outside-counsel-billing-and-performance-reviewer-carl-ditzler
 description: Reviews outside counsel invoices and related billing data for an in-house legal department, including LEDES or e-billing exports, OCGs, approved rates, discounts, budgets, AFAs, and staffing rules. Starts with internal comparisons before bringing in external data. Produces invoice review findings, MBR/QBR scorecards, dispute logs, and management reports. For demonstration purposes only and not professional advice.
 metadata:
   author: Carl Ditzler

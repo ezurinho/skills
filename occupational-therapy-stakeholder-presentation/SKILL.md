@@ -1,8 +1,6 @@
 ---
 name: occupational-therapy-stakeholder-presentation
-description: |
-  Present occupational therapist findings and proposals to decision-makers and stakeholders.
-  TRIGGERS - Use when a occupational therapist needs a stakeholder presentation for people whose illness or disability affects daily activities in hospital wards, rehabilitation units and homes.
+description: Present occupational therapist findings and proposals to decision-makers and stakeholders. TRIGGERS - Use when a occupational therapist needs a stakeholder presentation for people whose illness or disability affects daily activities in hospital wards, rehabilitation units and homes.
 category: Occupational Therapy
 license: MIT
 version: 1.0

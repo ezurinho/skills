@@ -1,8 +1,6 @@
 ---
 name: nonprofit-content-strategy
-description: |
-  Design nonprofit content strategies.
-  TRIGGERS - Use when user needs help with nonprofit-content-strategy related tasks.
+description: Design nonprofit content strategies. TRIGGERS - Use when user needs help with nonprofit-content-strategy related tasks.
 category: Nonprofit
 version: 1.0
 ---

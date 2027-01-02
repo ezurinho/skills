@@ -1,8 +1,6 @@
 ---
 name: podcast-production-guide
-description: |
-  Guide podcast production with equipment and workflow.
-  TRIGGERS - Use when user needs help with podcast-production-guide related tasks.
+description: Guide podcast production with equipment and workflow. TRIGGERS - Use when user needs help with podcast-production-guide related tasks.
 category: Music & Audio
 version: 1.0
 ---

@@ -1,8 +1,6 @@
 ---
 name: oncology-professional-development
-description: |
-  Plan and evidence continuing professional development for a practising oncologist.
-  TRIGGERS - Use when a oncologist needs a continuing professional development plan for patients diagnosed with cancer and their families in a cancer centre and oncology day unit.
+description: Plan and evidence continuing professional development for a practising oncologist. TRIGGERS - Use when a oncologist needs a continuing professional development plan for patients diagnosed with cancer and their families in a cancer centre and oncology day unit.
 category: Oncology
 license: MIT
 version: 1.0

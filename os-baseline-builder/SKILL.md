@@ -1,5 +1,5 @@
 ---
-name: SEC-064-os-baseline-builder
+name: os-baseline-builder
 description: "Generated Conversational skill for Cybersecurity. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

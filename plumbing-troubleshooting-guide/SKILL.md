@@ -1,8 +1,6 @@
 ---
 name: plumbing-troubleshooting-guide
-description: |
-  Diagnose and resolve common problems a plumber meets in homes, building sites and commercial premises.
-  TRIGGERS - Use when a plumber needs a troubleshooting & problem solving for homeowners, landlords and commercial clients in homes, building sites and commercial premises.
+description: Diagnose and resolve common problems a plumber meets in homes, building sites and commercial premises. TRIGGERS - Use when a plumber needs a troubleshooting & problem solving for homeowners, landlords and commercial clients in homes, building sites and commercial premises.
 category: Plumbing
 license: MIT
 version: 1.0

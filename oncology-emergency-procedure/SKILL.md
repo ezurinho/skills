@@ -1,8 +1,6 @@
 ---
 name: oncology-emergency-procedure
-description: |
-  Respond to emergencies in a cancer centre and oncology day unit calmly, in role and in the right order.
-  TRIGGERS - Use when a oncologist needs a emergency response procedure for patients diagnosed with cancer and their families in a cancer centre and oncology day unit.
+description: Respond to emergencies in a cancer centre and oncology day unit calmly, in role and in the right order. TRIGGERS - Use when a oncologist needs a emergency response procedure for patients diagnosed with cancer and their families in a cancer centre and oncology day unit.
 category: Oncology
 license: MIT
 version: 1.0

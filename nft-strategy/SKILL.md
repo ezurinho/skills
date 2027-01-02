@@ -1,8 +1,6 @@
 ---
 name: nft-strategy
-description: |
-  Design NFT strategies with creation and marketplace.
-  TRIGGERS - Use when user needs help with nft-strategy related tasks.
+description: Design NFT strategies with creation and marketplace. TRIGGERS - Use when user needs help with nft-strategy related tasks.
 category: Finance
 version: 1.0
 ---

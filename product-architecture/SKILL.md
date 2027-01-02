@@ -3,7 +3,12 @@ name: product-architecture
 description: Structure what you're building and why now. Use when organizing products into capability blocks, creating bet backlogs, building roadmaps, or writing solution briefs. Part of the Modern Product Operating Model collection.
 author: YannickMaurice
 version: 1.0.0
-tags: product-management, roadmap, backlog, solution-brief, product-architecture
+tags:
+- product-management
+- roadmap
+- backlog
+- solution-brief
+- product-architecture
 ---
 
 # Product Architecture System

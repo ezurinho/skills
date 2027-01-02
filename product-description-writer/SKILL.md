@@ -1,8 +1,6 @@
 ---
 name: product-description-writer
-description: |
-  Write compelling product descriptions for ecommerce with SEO and conversion focus.
-  TRIGGERS - Use when user needs help with product-description-writer related tasks.
+description: Write compelling product descriptions for ecommerce with SEO and conversion focus. TRIGGERS - Use when user needs help with product-description-writer related tasks.
 category: Sales & Marketing
 version: 1.0
 ---

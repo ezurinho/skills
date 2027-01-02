@@ -1,12 +1,6 @@
 ---
 name: post-deploy-ledger
-description: >-
-  Pre-deploy and post-deploy phased rollout for changes that could break production
-  (API/DB removals, multi-repo deploy order, WeChat review lag). Split into safe
-  incremental Phase 1 plus deferred cleanup; register in post-deploy-ledger;
-  track Gate and debt in registry.md. Use when designing features, migrations,
-  API breaking changes, backend-before-client deploys, removing compatibility shims,
-  or when the user says 检查 post-deploy / check post-deploy / post-deploy todo.
+description: Pre-deploy and post-deploy phased rollout for changes that could break production (API/DB removals, multi-repo deploy order, WeChat review lag). Split into safe incremental Phase 1 plus deferred cleanup; register in post-deploy-ledger; track Gate and debt in registry.md. Use when designing features, migrations, API breaking changes, backend-before-client deploys, removing compatibility shims, or when the user says 检查 post-deploy / check post-deploy / post-deploy todo.
 ---
 
 # Post-Deploy Ledger（分阶段部署与尾项追踪）

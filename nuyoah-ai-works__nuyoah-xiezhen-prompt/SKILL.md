@@ -1,5 +1,5 @@
 ---
-name: nuyoah-xiezhen-prompt
+name: nuyoah-ai-works__nuyoah-xiezhen-prompt
 description: 当需要生成、改写、扩展或反向拆解 AI 写真、人像摄影、editorial photography 中文提示词时使用；也用于用户提供一组写真参考图，希望换一位人物、按同一摄影企划重新拍摄新分镜，并在明确要求生图时完成 Codex Image 生成、检查与可选归档。普通提示词请求默认不主动生图。
 license: MIT
 metadata:

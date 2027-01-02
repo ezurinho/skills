@@ -1,5 +1,5 @@
 ---
-name: "react-native"
+name: nodejs__react-native
 description: "- Building React Native apps with Expo managed or bare workflow"
 ---
 

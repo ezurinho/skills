@@ -1,8 +1,6 @@
 ---
 name: patient-portal-guide
-description: |
-  Create patient portal guides and onboarding.
-  TRIGGERS - Use when user needs help with patient-portal-guide related tasks.
+description: Create patient portal guides and onboarding. TRIGGERS - Use when user needs help with patient-portal-guide related tasks.
 category: Healthcare
 version: 1.0
 ---

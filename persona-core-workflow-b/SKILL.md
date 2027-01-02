@@ -1,7 +1,6 @@
 ---
 name: persona-core-workflow-b
-description: >-
-  Interpret Persona verification resources without collapsing provider evidence into an automatic business decision. Use when mapping checks to review outcomes. Trigger with: "evaluate Persona verification", "map KYC result", "handle Persona checks".
+description: "Interpret Persona verification resources without collapsing provider evidence into an automatic business decision. Use when mapping checks to review outcomes. Trigger with: \"evaluate Persona verification\", \"map KYC result\", \"handle Persona checks\"."
 allowed-tools: Read, Grep, Write, Edit
 version: 2.0.0
 argument-hint: '[inquiry-id-and-policy]'

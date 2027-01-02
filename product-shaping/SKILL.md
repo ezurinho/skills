@@ -1,16 +1,6 @@
 ---
 name: product-shaping
-description: >-
-  Use Shape Up to shape product or engineering work. Set appetite, narrow a raw idea,
-  feature request or redesign grab-bag, sketch solutions, de-risk rabbit holes,
-  write pitches and bet with a circuit breaker. Review a Simple Lovable Complete
-  (SLC) release, decide if a product is simple enough to ship, cut scope when
-  the build budget is exhausted or maintain a finished product. Govern builds
-  with discovered scopes, scope hammering and hill charts. Use for human and AI
-  agent build budgets, kill criteria and non-converging loops. Do not use for
-  validating a problem (product-discovery), quarterly portfolio sequencing
-  (product-roadmapping-and-portfolio), formal specifications after a bet
-  (spec-driven-development) or RICE prioritization (product-methodology).
+description: Use Shape Up to shape product or engineering work. Set appetite, narrow a raw idea, feature request or redesign grab-bag, sketch solutions, de-risk rabbit holes, write pitches and bet with a circuit breaker. Review a Simple Lovable Complete (SLC) release, decide if a product is simple enough to ship, cut scope when the build budget is exhausted or maintain a finished product. Govern builds with discovered scopes, scope hammering and hill charts. Use for human and AI agent build budgets, kill criteria and non-converging loops. Do not use for validating a problem (product-discovery), quarterly portfolio sequencing (product-roadmapping-and-portfolio), formal specifications after a bet (spec-driven-development) or RICE prioritization (product-methodology).
 license: MIT
 metadata:
   tags: product-shaping, shape-up, appetite, pitch, betting, circuit-breaker, scope-hammering, hill-chart, bounded-delegation

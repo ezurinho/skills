@@ -1,8 +1,6 @@
 ---
 name: press-release-template
-description: |
-  Write press release templates with format.
-  TRIGGERS - Use when user needs help with press-release-template related tasks.
+description: Write press release templates with format. TRIGGERS - Use when user needs help with press-release-template related tasks.
 category: Content Creation
 version: 1.0
 ---

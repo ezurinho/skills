@@ -1,18 +1,6 @@
 ---
 name: pexo-agent
-description: >
-  AI video generation skill with auto model selection across Seedance 2,
-  Kling 3.0, HappyHorse, and 10+ models. Produces finished multi-shot videos
-  (5–120s) from text, documents, images, URLs, scripts, or audio — including AI music,
-  lip sync, and multi-shot sequencing. Calls Pexo's external API, manages
-  project status and billing confirmations, and transfers only user-approved
-  briefs and assets. Runs setup diagnostics, stores generated downloads locally,
-  and requires shell, outbound HTTPS, and local file access. Authenticated
-  requests use https://pexo.ai or the explicitly configured https://test2.pexo.ai. No prompts to write, no models to choose.
-  USE FOR: video production, AI video, make a video, product video,
-  brand video, promotional clip, explainer video, short video,
-  TikTok video, Instagram Reel, YouTube Short, product ad,
-  text-to-video, image-to-video, video generation, AI video agent.
+description: "AI video generation skill with auto model selection across Seedance 2, Kling 3.0, HappyHorse, and 10+ models. Produces finished multi-shot videos (5–120s) from text, documents, images, URLs, scripts, or audio — including AI music, lip sync, and multi-shot sequencing. Calls Pexo's external API, manages project status and billing confirmations, and transfers only user-approved briefs and assets. Runs setup diagnostics, stores generated downloads locally, and requires shell, outbound HTTPS, and local file access. Authenticated requests use https://pexo.ai or the explicitly configured https://test2.pexo.ai. No prompts to write, no models to choose. USE FOR: video production, AI video, make a video, product video, brand video, promotional clip, explainer video, short video, TikTok video, Instagram Reel, YouTube Short, product ad, text-to-video, image-to-video, video generation, AI video agent."
 license: MIT-0
 metadata:
   author: pexoai

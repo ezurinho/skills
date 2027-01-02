@@ -1,8 +1,6 @@
 ---
 name: pharmacy-technician-practice-cost-estimate-quotes
-description: |
-  Build transparent, defensible cost estimates and quotes as a pharmacy technician.
-  TRIGGERS - Use when a pharmacy technician needs a cost estimates & quotes for patients and customers collecting medicines and advice in a community pharmacy.
+description: Build transparent, defensible cost estimates and quotes as a pharmacy technician. TRIGGERS - Use when a pharmacy technician needs a cost estimates & quotes for patients and customers collecting medicines and advice in a community pharmacy.
 category: Pharmacy Practice
 license: MIT
 version: 1.0

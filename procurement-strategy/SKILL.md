@@ -1,8 +1,6 @@
 ---
 name: procurement-strategy
-description: |
-  Design procurement strategies for cost and quality.
-  TRIGGERS - Use when user needs help with procurement-strategy related tasks.
+description: Design procurement strategies for cost and quality. TRIGGERS - Use when user needs help with procurement-strategy related tasks.
 category: Consulting
 version: 1.0
 ---

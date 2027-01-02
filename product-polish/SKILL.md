@@ -1,7 +1,6 @@
 ---
-name: blender-product-polish
-description: >
-  Import a 3D model (GLB/GLTF) into Blender and apply a sleek, glossy product-shot finish with studio lighting. Trigger when asked to polish a 3D model, make a raw model look shiny, apply product lighting in Blender, or prepare a 3D asset for product shots.
+name: product-polish
+description: Import a 3D model (GLB/GLTF) into Blender and apply a sleek, glossy product-shot finish with studio lighting. Trigger when asked to polish a 3D model, make a raw model look shiny, apply product lighting in Blender, or prepare a 3D asset for product shots.
 license: MIT
 author: https://github.com/kevinbadi/blender-skills
 depends_on_skill:

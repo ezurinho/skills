@@ -1,8 +1,6 @@
 ---
 name: panel-discussion-prep
-description: |
-  Prepare panel discussion guides with talking points.
-  TRIGGERS - Use when user needs help with panel-discussion-prep related tasks.
+description: Prepare panel discussion guides with talking points. TRIGGERS - Use when user needs help with panel-discussion-prep related tasks.
 category: Content Creation
 version: 1.0
 ---

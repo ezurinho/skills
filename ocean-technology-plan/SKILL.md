@@ -1,8 +1,6 @@
 ---
 name: ocean-technology-plan
-description: |
-  Design ocean technology solutions.
-  TRIGGERS - Use when user needs help with ocean-technology-plan related tasks.
+description: Design ocean technology solutions. TRIGGERS - Use when user needs help with ocean-technology-plan related tasks.
 category: Climate Tech
 version: 1.0
 ---

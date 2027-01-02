@@ -1,4 +1,5 @@
 ---
+name: pint
 description: Run Laravel Pint code formatting on PHP projects. Configure presets, rules, and fix code style issues.
 ---
 

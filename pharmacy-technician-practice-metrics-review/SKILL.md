@@ -1,8 +1,6 @@
 ---
 name: pharmacy-technician-practice-metrics-review
-description: |
-  Track, interpret and act on the outcome metrics that matter for a pharmacy technician.
-  TRIGGERS - Use when a pharmacy technician needs a metrics & outcomes review for patients and customers collecting medicines and advice in a community pharmacy.
+description: Track, interpret and act on the outcome metrics that matter for a pharmacy technician. TRIGGERS - Use when a pharmacy technician needs a metrics & outcomes review for patients and customers collecting medicines and advice in a community pharmacy.
 category: Pharmacy Practice
 license: MIT
 version: 1.0

@@ -1,8 +1,6 @@
 ---
 name: private-label-strategy
-description: |
-  Develop private label fashion strategies.
-  TRIGGERS - Use when user needs help with private-label-strategy related tasks.
+description: Develop private label fashion strategies. TRIGGERS - Use when user needs help with private-label-strategy related tasks.
 category: Fashion
 version: 1.0
 ---

@@ -1,8 +1,6 @@
 ---
 name: product-update-writer
-description: |
-  Write product update communications for users with features and benefits.
-  TRIGGERS - Use when user needs help with product-update-writer related tasks.
+description: Write product update communications for users with features and benefits. TRIGGERS - Use when user needs help with product-update-writer related tasks.
 category: Content Creation
 version: 1.0
 ---

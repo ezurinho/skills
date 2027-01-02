@@ -1,5 +1,5 @@
 ---
-name: ontology-clawra
+name: ontology-clawra-backup-20260319-151919
 description: Palantir本体论实践版本 v3.5 - **强制执行版**。结构化知识图谱+规则引擎+科学推理方法论。**每次决策/分析前必须使用**。推理结果必须展示详细推理过程：包含用户需求、规则依据ID、规则内容、置信度标注。
 ---
 

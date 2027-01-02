@@ -1,8 +1,6 @@
 ---
 name: palliative-care-case-conference-notes
-description: |
-  Prepare for, contribute to and record case conferences and multi-professional meetings.
-  TRIGGERS - Use when a palliative care nurse and doctor needs a case conference & meeting notes for people with life-limiting illness and their families in hospices, hospitals and homes.
+description: Prepare for, contribute to and record case conferences and multi-professional meetings. TRIGGERS - Use when a palliative care nurse and doctor needs a case conference & meeting notes for people with life-limiting illness and their families in hospices, hospitals and homes.
 category: Palliative Care
 license: MIT
 version: 1.0

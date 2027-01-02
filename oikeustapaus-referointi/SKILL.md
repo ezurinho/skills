@@ -1,16 +1,6 @@
 ---
 name: oikeustapaus-referointi
-description: >
-  Tuomioistuinratkaisun jäsentäminen ja referointi: ennakkopäätöksen tai
-  muun ratkaisun olennaisen sisällön poiminta rakenteiseen muotoon
-  (tunnistetiedot, oikeuskysymys, faktat, lopputulos, perustelujen ydin
-  eli ratio, merkitys). Käytä tätä skilliä, kun KKO:n, KHO:n,
-  hovioikeuden, markkinaoikeuden tai muun tuomioistuimen ratkaisu pitää
-  tiivistää, kun arvioidaan ratkaisun soveltuvuutta omaan tapaukseen, tai
-  kun kootaan ratkaisukäytäntöä aiheesta. Triggeröi sanoista: referoi
-  ratkaisu, tiivistä tuomio, ennakkopäätös, KKO, KHO, ratio decidendi,
-  oikeusohje, ratkaisun merkitys, prejudikaatti, oikeustapaus,
-  ratkaisukäytäntö, mitä KKO linjasi.
+description: "Tuomioistuinratkaisun jäsentäminen ja referointi: ennakkopäätöksen tai muun ratkaisun olennaisen sisällön poiminta rakenteiseen muotoon (tunnistetiedot, oikeuskysymys, faktat, lopputulos, perustelujen ydin eli ratio, merkitys). Käytä tätä skilliä, kun KKO:n, KHO:n, hovioikeuden, markkinaoikeuden tai muun tuomioistuimen ratkaisu pitää tiivistää, kun arvioidaan ratkaisun soveltuvuutta omaan tapaukseen, tai kun kootaan ratkaisukäytäntöä aiheesta. Triggeröi sanoista: referoi ratkaisu, tiivistä tuomio, ennakkopäätös, KKO, KHO, ratio decidendi, oikeusohje, ratkaisun merkitys, prejudikaatti, oikeustapaus, ratkaisukäytäntö, mitä KKO linjasi."
 ---
 
 # Oikeustapauksen referointi — ratkaisun ydin rakenteiseen muotoon

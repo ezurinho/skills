@@ -1,8 +1,6 @@
 ---
 name: product-metrics-framework
-description: |
-  Design product metrics frameworks.
-  TRIGGERS - Use when user needs help with product-metrics-framework related tasks.
+description: Design product metrics frameworks. TRIGGERS - Use when user needs help with product-metrics-framework related tasks.
 category: Product Management
 version: 1.0
 ---

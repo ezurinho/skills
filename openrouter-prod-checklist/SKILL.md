@@ -1,10 +1,7 @@
 ---
 name: openrouter-prod-checklist
-description: 'Validate production readiness of your OpenRouter integration. Use before
-  launching to production or during operational reviews. Triggers: ''openrouter production'',
-  ''openrouter launch'', ''production checklist openrouter'', ''openrouter deploy''.
+description: "'Validate production readiness of your OpenRouter integration. Use before launching to production or during operational reviews. Triggers: ''openrouter production'', ''openrouter launch'', ''production checklist openrouter'', ''openrouter deploy''. '"
 
-  '
 allowed-tools: Read, Write, Edit, Grep, Bash(python3:*), Bash(curl:*), Bash(jq:*)
 version: 1.20.0
 license: MIT

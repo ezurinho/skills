@@ -1,8 +1,6 @@
 ---
 name: payroll-services-cost-estimate-quotes
-description: |
-  Build transparent, defensible cost estimates and quotes as a payroll specialist.
-  TRIGGERS - Use when a payroll specialist needs a cost estimates & quotes for employers and their staff in a payroll bureau or finance department.
+description: Build transparent, defensible cost estimates and quotes as a payroll specialist. TRIGGERS - Use when a payroll specialist needs a cost estimates & quotes for employers and their staff in a payroll bureau or finance department.
 category: Payroll Services
 license: MIT
 version: 1.0

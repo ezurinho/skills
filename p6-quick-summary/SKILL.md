@@ -1,10 +1,6 @@
 ---
 name: p6-quick-summary
-description: |
-  Load a Primavera P6 XER file and get a quick progress summary. Returns
-  activity count, status breakdown, and completion percentage. Use when
-  someone uploads an XER file or says "what's in this schedule?" or
-  "quick look at this XER". Requires the PyP6Xer MCP server to be connected.
+description: Load a Primavera P6 XER file and get a quick progress summary. Returns activity count, status breakdown, and completion percentage. Use when someone uploads an XER file or says "what's in this schedule?" or "quick look at this XER". Requires the PyP6Xer MCP server to be connected.
 ---
 
 # Quick P6 Schedule Summary

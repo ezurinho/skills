@@ -1,5 +1,5 @@
 ---
-name: MAR-019-product-positioning-writer
+name: product-positioning-writer
 description: "Generated Conversational skill for Marketing. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

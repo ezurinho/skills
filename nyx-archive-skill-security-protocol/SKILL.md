@@ -1,5 +1,5 @@
 ---
-name: skill-security-protocol
+name: nyx-archive-skill-security-protocol
 version: 1.1.0
 description: "Teach your AI agent to think about security. A reasoning methodology for vetting skills before installation — red/green flag heuristics, 4-phase audit protocol, post-install verification. No scripts, no dependencies. Just judgment. Built on fallibilism (being wrong about a skill's safety is recoverable; being overconfident is not) and relational security (you and your human decide together on edge cases — trust is built through transparency, not just detection)."
 homepage: https://clawhub.com

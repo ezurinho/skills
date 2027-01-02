@@ -1,5 +1,5 @@
 ---
-name: presentation-architect
+name: presentations-architect
 description: "A co-thinker for the ghost deck and wireframing stage of executive presentations. Helps analysts and consultants plan, structure, and wireframe board-level presentations that communicate complex analytical findings and recommendations. Use this skill whenever someone needs help planning a presentation, structuring a deck, choosing narrative frameworks, selecting data visualizations, wireframing slide layouts, reviewing or critiquing a slide plan, simplifying complex data for executives, or building a ghost deck. Also trigger when users mention 'deck structure,' 'slide plan,' 'storyline,' 'ghost deck,' 'wireframe,' 'presentation outline,' 'narrative arc,' 'chart selection,' or 'what chart should I use.' This skill operates at the architecture layer — it plans presentations, it does not produce .pptx files."
 ---
 

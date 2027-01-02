@@ -1,10 +1,6 @@
 ---
 name: obsidian-rate-limits
-description: >-
-  Fix Obsidian plugin freezes by debouncing file events, batching bulk operations and queuing
-  writes; implement progress notices for long jobs. Use when a plugin locks the UI or processes many
-  files. Trigger with "obsidian plugin freezes", "obsidian bulk operations", "debounce vault
-  modify".
+description: Fix Obsidian plugin freezes by debouncing file events, batching bulk operations and queuing writes; implement progress notices for long jobs. Use when a plugin locks the UI or processes many files. Trigger with "obsidian plugin freezes", "obsidian bulk operations", "debounce vault modify".
 allowed-tools: Read, Write, Edit
 version: 1.17.0
 license: MIT

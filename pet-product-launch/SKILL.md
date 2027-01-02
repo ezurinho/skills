@@ -1,8 +1,6 @@
 ---
 name: pet-product-launch
-description: |
-  Launch pet products with marketing and distribution.
-  TRIGGERS - Use when user needs help with pet-product-launch related tasks.
+description: Launch pet products with marketing and distribution. TRIGGERS - Use when user needs help with pet-product-launch related tasks.
 category: Pet Industry
 version: 1.0
 ---

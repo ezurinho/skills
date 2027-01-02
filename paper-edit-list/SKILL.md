@@ -1,9 +1,6 @@
 ---
 name: paper-edit-list
-description: >-
-  Selects transcript spans the user marked and keeps the total inside a runtime
-  they set. Use when the user asks for a paper edit or a cut list before an
-  episode is trimmed. It does not rewrite a quote.
+description: Selects transcript spans the user marked and keeps the total inside a runtime they set. Use when the user asks for a paper edit or a cut list before an episode is trimmed. It does not rewrite a quote.
 license: Apache-2.0
 compatibility: >-
   Python 3.10 or newer for scripts/paper_edit.py. No network and no extra

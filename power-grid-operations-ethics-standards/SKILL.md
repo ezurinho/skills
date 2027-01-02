@@ -1,8 +1,6 @@
 ---
 name: power-grid-operations-ethics-standards
-description: |
-  Apply the ethical codes and professional standards that govern a grid control engineer.
-  TRIGGERS - Use when a grid control engineer needs a ethics & professional standards for energy suppliers, generators and consumers in control rooms and substations.
+description: Apply the ethical codes and professional standards that govern a grid control engineer. TRIGGERS - Use when a grid control engineer needs a ethics & professional standards for energy suppliers, generators and consumers in control rooms and substations.
 category: Power Grid Operations
 license: MIT
 version: 1.0

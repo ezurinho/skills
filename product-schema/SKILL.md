@@ -1,5 +1,5 @@
 ---
-name: seo-08-product-schema
+name: product-schema
 description: Product schema (SEO). Use when the request involves: product schema, offer, review schema. Not for topics owned by sibling SEO skills or other categories; routed by seo-master.
 ---
 

@@ -1,7 +1,6 @@
 ---
 name: outreach-drafter
-description: >
-  Trigger when the user wants to write a cold email, outreach sequence, LinkedIn message, or any first-touch sales message. Also trigger for "help me write to [prospect]", "draft a cold email for [company]", or "create a follow-up sequence."
+description: Trigger when the user wants to write a cold email, outreach sequence, LinkedIn message, or any first-touch sales message. Also trigger for "help me write to [prospect]", "draft a cold email for [company]", or "create a follow-up sequence."
 source:
   repository: armaneker/claude-code-skills
   original_path: sales-intelligence-kit/skills/outreach-drafter

@@ -1,8 +1,6 @@
 ---
 name: physical-education-professional-development
-description: |
-  Plan and evidence continuing professional development for a practising PE teacher.
-  TRIGGERS - Use when a PE teacher needs a continuing professional development plan for school pupils and sports teams in school sports facilities and playing fields.
+description: Plan and evidence continuing professional development for a practising PE teacher. TRIGGERS - Use when a PE teacher needs a continuing professional development plan for school pupils and sports teams in school sports facilities and playing fields.
 category: Physical Education
 license: MIT
 version: 1.0

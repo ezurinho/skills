@@ -1,8 +1,6 @@
 ---
 name: palliative-care-supplies-procurement
-description: |
-  Specify, source and manage the supplies and materials used in hospices, hospitals and homes.
-  TRIGGERS - Use when a palliative care nurse and doctor needs a supplies & procurement for people with life-limiting illness and their families in hospices, hospitals and homes.
+description: Specify, source and manage the supplies and materials used in hospices, hospitals and homes. TRIGGERS - Use when a palliative care nurse and doctor needs a supplies & procurement for people with life-limiting illness and their families in hospices, hospitals and homes.
 category: Palliative Care
 license: MIT
 version: 1.0

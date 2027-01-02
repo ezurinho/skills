@@ -1,17 +1,6 @@
 ---
-name: persuasive-legal-writing
-description: >
-  Apply elite legal writing techniques drawn from Justice Kagan, Boies & Olson, and other top
-  advocates to any legal document — briefs, submissions, letters, opinions, memos, or persuasive
-  correspondence. This skill covers both prose craft (clarity, examples, parallel construction,
-  voice, quoting) and architectural strategy (argument sequencing, framing, openings, endings).
-  Use this skill whenever the user asks you to draft, edit, or improve legal writing and wants it
-  to be genuinely persuasive — not just correct. Also trigger when the user mentions 'make it
-  more persuasive', 'sharpen this', 'strengthen the argument', 'rewrite this section', 'punch
-  it up', 'legal writing', 'draft a brief', 'draft a submission', 'write like a top advocate',
-  or asks you to improve the rhetoric, flow, or force of any legal document. This skill
-  complements the larissa-legal-voice skill (which handles tone and personal voice) by adding
-  the persuasive technique layer on top.
+name: persuasive-legal-writing-larissa-meredith-flister
+description: Apply elite legal writing techniques drawn from Justice Kagan, Boies & Olson, and other top advocates to any legal document — briefs, submissions, letters, opinions, memos, or persuasive correspondence. This skill covers both prose craft (clarity, examples, parallel construction, voice, quoting) and architectural strategy (argument sequencing, framing, openings, endings). Use this skill whenever the user asks you to draft, edit, or improve legal writing and wants it to be genuinely persuasive — not just correct. Also trigger when the user mentions 'make it more persuasive', 'sharpen this', 'strengthen the argument', 'rewrite this section', 'punch it up', 'legal writing', 'draft a brief', 'draft a submission', 'write like a top advocate', or asks you to improve the rhetoric, flow, or force of any legal document. This skill complements the larissa-legal-voice skill (which handles tone and personal voice) by adding the persuasive technique layer on top.
 metadata:
   author: "Larissa Meredith-Flister"
   license: "agpl-3.0"

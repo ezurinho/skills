@@ -1,8 +1,6 @@
 ---
 name: port-operations-compliance-checklist
-description: |
-  Check work in ports and container terminals against the laws, standards and codes that govern a port operations manager.
-  TRIGGERS - Use when a port operations manager needs a compliance & standards checklist for shipping lines, hauliers and cargo owners in ports and container terminals.
+description: Check work in ports and container terminals against the laws, standards and codes that govern a port operations manager. TRIGGERS - Use when a port operations manager needs a compliance & standards checklist for shipping lines, hauliers and cargo owners in ports and container terminals.
 category: Port Operations
 license: MIT
 version: 1.0

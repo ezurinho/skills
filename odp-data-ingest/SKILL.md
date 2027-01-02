@@ -1,4 +1,5 @@
 ---
+name: odp-data-ingest
 description: Ingest data into Ocean Data Platform (ODP) / HUB Ocean using the ODP Python SDK — covers datasets, file uploads, tabular data, and spatial data
 ---
 

@@ -1,5 +1,5 @@
 ---
-name: "graphql-client"
+name: nodejs__graphql-client
 description: "- Setting up a GraphQL client in a React or Next.js project"
 ---
 

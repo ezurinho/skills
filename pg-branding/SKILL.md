@@ -1,14 +1,6 @@
 ---
 name: pg-branding
-description: >
-  Paul Graham's perspective on brand, from "The Brand Age" — not generic
-  "substance before brand," but his sharp, contrarian claims: brand is what's
-  left when the substantive differences between products disappear; branding and
-  good design are OPPOSED (design converges on the right answer, brand must stay
-  distinctive); brand-driven markets are corrosive; so stay away from brand and
-  follow the problems instead. USE WHEN building a product/landing/marketing,
-  deciding where to spend effort, or asked to make something "stand out." Applies
-  even when not explicitly requested.
+description: "Paul Graham's perspective on brand, from \"The Brand Age\" — not generic \"substance before brand,\" but his sharp, contrarian claims: brand is what's left when the substantive differences between products disappear; branding and good design are OPPOSED (design converges on the right answer, brand must stay distinctive); brand-driven markets are corrosive; so stay away from brand and follow the problems instead. USE WHEN building a product/landing/marketing, deciding where to spend effort, or asked to make something \"stand out.\" Applies even when not explicitly requested."
 ---
 
 # PG: Brand — Follow the Problems (for builders)

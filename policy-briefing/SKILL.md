@@ -1,13 +1,6 @@
 ---
 name: policy-briefing
-description: |
-  Research the parliamentary landscape around a policy topic and produce
-  a structured briefing. Searches Hansard, identifies key MPs, runs a
-  parliamentary reception assessment, and maps related legislation.
-  Use when someone says "what's parliament saying about X", "policy briefing
-  on X", "will this policy pass", "who's spoken about X in parliament",
-  or needs to understand the political landscape around a proposal.
-  Requires the UK Legal MCP server (uk-legal-mcp) to be connected.
+description: Research the parliamentary landscape around a policy topic and produce a structured briefing. Searches Hansard, identifies key MPs, runs a parliamentary reception assessment, and maps related legislation. Use when someone says "what's parliament saying about X", "policy briefing on X", "will this policy pass", "who's spoken about X in parliament", or needs to understand the political landscape around a proposal. Requires the UK Legal MCP server (uk-legal-mcp) to be connected.
 ---
 
 # Parliamentary Policy Briefing

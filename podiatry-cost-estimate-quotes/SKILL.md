@@ -1,8 +1,6 @@
 ---
 name: podiatry-cost-estimate-quotes
-description: |
-  Build transparent, defensible cost estimates and quotes as a podiatrist.
-  TRIGGERS - Use when a podiatrist needs a cost estimates & quotes for patients with foot and lower limb conditions in a podiatry clinic and community settings.
+description: Build transparent, defensible cost estimates and quotes as a podiatrist. TRIGGERS - Use when a podiatrist needs a cost estimates & quotes for patients with foot and lower limb conditions in a podiatry clinic and community settings.
 category: Podiatry
 license: MIT
 version: 1.0

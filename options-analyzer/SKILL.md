@@ -1,9 +1,6 @@
 ---
 name: options-analyzer
-description: >-
-  Analyze options chains, implied volatility, Greeks, and strategy payoffs
-  using EODHD Marketplace options data. Use when the user asks about options,
-  implied volatility, Greeks, or options strategies.
+description: Analyze options chains, implied volatility, Greeks, and strategy payoffs using EODHD Marketplace options data. Use when the user asks about options, implied volatility, Greeks, or options strategies.
 version: 0.4.0
 ---
 

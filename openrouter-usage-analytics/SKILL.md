@@ -1,11 +1,7 @@
 ---
 name: openrouter-usage-analytics
-description: 'Track and analyze OpenRouter API usage patterns, costs, and performance.
-  Use when building dashboards, optimizing spend, or reporting on AI usage. Triggers:
-  ''openrouter analytics'', ''openrouter usage'', ''openrouter metrics'', ''track
-  openrouter spend''.
+description: "'Track and analyze OpenRouter API usage patterns, costs, and performance. Use when building dashboards, optimizing spend, or reporting on AI usage. Triggers: ''openrouter analytics'', ''openrouter usage'', ''openrouter metrics'', ''track openrouter spend''. '"
 
-  '
 allowed-tools: Read, Write, Edit, Grep, Bash(python3:*), Bash(curl:*), Bash(jq:*)
 version: 1.20.0
 license: MIT

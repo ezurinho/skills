@@ -1,5 +1,5 @@
 ---
-name: sellerpilot-product-image-industrial
+name: ninemouth__sellerpilot-product-image-industrial
 description: Create, plan, review, revise, and audit industrial ecommerce product-image sets with source-identity preservation, platform-aware composition, localized copy, provider-safe generation, QA routing, tldraw review, and run-scoped delivery.
 ---
 

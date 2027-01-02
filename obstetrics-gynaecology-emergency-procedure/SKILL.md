@@ -1,8 +1,6 @@
 ---
 name: obstetrics-gynaecology-emergency-procedure
-description: |
-  Respond to emergencies in a maternity unit and gynaecology clinic calmly, in role and in the right order.
-  TRIGGERS - Use when a obstetrician-gynaecologist needs a emergency response procedure for pregnant women and patients with reproductive health conditions in a maternity unit and gynaecology clinic.
+description: Respond to emergencies in a maternity unit and gynaecology clinic calmly, in role and in the right order. TRIGGERS - Use when a obstetrician-gynaecologist needs a emergency response procedure for pregnant women and patients with reproductive health conditions in a maternity unit and gynaecology clinic.
 category: Obstetrics & Gynaecology
 license: MIT
 version: 1.0

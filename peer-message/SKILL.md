@@ -1,10 +1,6 @@
 ---
 name: peer-message
-description: >-
-  Deprecated compatibility alias for agent-message (replaces peer-message). Local Claude Code,
-  Codex, and Antigravity messaging and coordination now live in agent-message; scripts in this
-  package forward to agent-message when installed. The cross-machine network preview is retired
-  (use Agent Use: https://useagent.app).
+description: "Deprecated compatibility alias for agent-message (replaces peer-message). Local Claude Code, Codex, and Antigravity messaging and coordination now live in agent-message; scripts in this package forward to agent-message when installed. The cross-machine network preview is retired (use Agent Use: https://useagent.app)."
 ---
 
 # peer-message — Compatibility Alias for `agent-message`

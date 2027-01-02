@@ -1,8 +1,6 @@
 ---
 name: operational-excellence-plan
-description: |
-  Design operational excellence programs.
-  TRIGGERS - Use when user needs help with operational-excellence-plan related tasks.
+description: Design operational excellence programs. TRIGGERS - Use when user needs help with operational-excellence-plan related tasks.
 category: Operations
 version: 1.0
 ---

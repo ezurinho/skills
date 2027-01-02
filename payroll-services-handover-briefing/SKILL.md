@@ -1,8 +1,6 @@
 ---
 name: payroll-services-handover-briefing
-description: |
-  Hand over employers and their staff or active work to another professional without losing critical detail.
-  TRIGGERS - Use when a payroll specialist needs a handover briefing for employers and their staff in a payroll bureau or finance department.
+description: Hand over employers and their staff or active work to another professional without losing critical detail. TRIGGERS - Use when a payroll specialist needs a handover briefing for employers and their staff in a payroll bureau or finance department.
 category: Payroll Services
 license: MIT
 version: 1.0

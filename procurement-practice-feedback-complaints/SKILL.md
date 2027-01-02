@@ -1,8 +1,6 @@
 ---
 name: procurement-practice-feedback-complaints
-description: |
-  Collect feedback from businesses and public bodies buying goods and services and handle complaints fairly and visibly.
-  TRIGGERS - Use when a procurement officer needs a feedback & complaints handling for businesses and public bodies buying goods and services in procurement departments.
+description: Collect feedback from businesses and public bodies buying goods and services and handle complaints fairly and visibly. TRIGGERS - Use when a procurement officer needs a feedback & complaints handling for businesses and public bodies buying goods and services in procurement departments.
 category: Procurement Practice
 license: MIT
 version: 1.0

@@ -1,5 +1,5 @@
 ---
-name: Better Polymarket
+name: polymarket-all-in-one
 description: Query Polymarket prediction markets - check odds, trending markets, search events, track prices, list markets by volume.
 homepage: https://polymarket.com
 metadata: {"clawdbot":{"emoji":"📊"}}

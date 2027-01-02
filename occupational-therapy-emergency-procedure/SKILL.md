@@ -1,8 +1,6 @@
 ---
 name: occupational-therapy-emergency-procedure
-description: |
-  Respond to emergencies in hospital wards, rehabilitation units and homes calmly, in role and in the right order.
-  TRIGGERS - Use when a occupational therapist needs a emergency response procedure for people whose illness or disability affects daily activities in hospital wards, rehabilitation units and homes.
+description: Respond to emergencies in hospital wards, rehabilitation units and homes calmly, in role and in the right order. TRIGGERS - Use when a occupational therapist needs a emergency response procedure for people whose illness or disability affects daily activities in hospital wards, rehabilitation units and homes.
 category: Occupational Therapy
 license: MIT
 version: 1.0

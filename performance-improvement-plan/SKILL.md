@@ -1,8 +1,6 @@
 ---
 name: performance-improvement-plan
-description: |
-  Write performance improvement plans.
-  TRIGGERS - Use when user needs help with performance-improvement-plan related tasks.
+description: Write performance improvement plans. TRIGGERS - Use when user needs help with performance-improvement-plan related tasks.
 category: HR & People
 version: 1.0
 ---

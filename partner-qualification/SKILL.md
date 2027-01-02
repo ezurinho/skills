@@ -1,10 +1,6 @@
 ---
 name: partner-qualification
-description: >-
-  Evaluates potential channel, integration, affiliate, or strategic
-  partners. Use when the user provides partner profiles plus
-  partnership goals and wants fit scoring, partnership type, and
-  outreach priority.
+description: Evaluates potential channel, integration, affiliate, or strategic partners. Use when the user provides partner profiles plus partnership goals and wants fit scoring, partnership type, and outreach priority.
 license: MIT
 metadata:
   author: ProfileSpider

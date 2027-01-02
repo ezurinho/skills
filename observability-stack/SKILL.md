@@ -1,8 +1,6 @@
 ---
 name: observability-stack
-description: |
-  Design observability stacks with logging and tracing.
-  TRIGGERS - Use when user needs help with observability-stack related tasks.
+description: Design observability stacks with logging and tracing. TRIGGERS - Use when user needs help with observability-stack related tasks.
 category: Development
 version: 1.0
 ---

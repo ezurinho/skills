@@ -1,10 +1,6 @@
 ---
 name: orchestrating-subagents
-description: >-
-  Orchestrates specialized subagents in parallel to keep the main thread idle and maximize concurrency.
-  Use when a task can be decomposed into independent subtasks (such as concurrent code changes, parallel research, or separate validation steps),
-  when a task is long-running and the parent thread should remain idle while waiting, or when interactive input is needed to refine features.
-  Don't use for simple sequential tasks, single-file edits that cannot be parallelized, or when subagent support is not available in the workspace.
+description: Orchestrates specialized subagents in parallel to keep the main thread idle and maximize concurrency. Use when a task can be decomposed into independent subtasks (such as concurrent code changes, parallel research, or separate validation steps), when a task is long-running and the parent thread should remain idle while waiting, or when interactive input is needed to refine features. Don't use for simple sequential tasks, single-file edits that cannot be parallelized, or when subagent support is not available in the workspace.
 ---
 
 A skill to govern the orchestration of background subagents and user interaction. It ensures the main thread acts as a **Conductor**—coordinating work, gathering results, and maintaining an **idle state** while concurrent subtasks run in the **Mesh**.

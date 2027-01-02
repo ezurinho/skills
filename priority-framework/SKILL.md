@@ -1,8 +1,6 @@
 ---
 name: priority-framework
-description: |
-  Design priority frameworks for work.
-  TRIGGERS - Use when user needs help with priority-framework related tasks.
+description: Design priority frameworks for work. TRIGGERS - Use when user needs help with priority-framework related tasks.
 category: Operations
 version: 1.0
 ---

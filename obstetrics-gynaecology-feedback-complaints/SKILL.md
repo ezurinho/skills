@@ -1,8 +1,6 @@
 ---
 name: obstetrics-gynaecology-feedback-complaints
-description: |
-  Collect feedback from pregnant women and patients with reproductive health conditions and handle complaints fairly and visibly.
-  TRIGGERS - Use when a obstetrician-gynaecologist needs a feedback & complaints handling for pregnant women and patients with reproductive health conditions in a maternity unit and gynaecology clinic.
+description: Collect feedback from pregnant women and patients with reproductive health conditions and handle complaints fairly and visibly. TRIGGERS - Use when a obstetrician-gynaecologist needs a feedback & complaints handling for pregnant women and patients with reproductive health conditions in a maternity unit and gynaecology clinic.
 category: Obstetrics & Gynaecology
 license: MIT
 version: 1.0

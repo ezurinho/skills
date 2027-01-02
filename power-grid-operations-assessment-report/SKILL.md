@@ -1,8 +1,6 @@
 ---
 name: power-grid-operations-assessment-report
-description: |
-  Assess energy suppliers, generators and consumers and write a defensible findings report as a grid control engineer.
-  TRIGGERS - Use when a grid control engineer needs a assessment & findings report for energy suppliers, generators and consumers in control rooms and substations.
+description: Assess energy suppliers, generators and consumers and write a defensible findings report as a grid control engineer. TRIGGERS - Use when a grid control engineer needs a assessment & findings report for energy suppliers, generators and consumers in control rooms and substations.
 category: Power Grid Operations
 license: MIT
 version: 1.0

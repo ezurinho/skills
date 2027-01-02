@@ -1,8 +1,6 @@
 ---
 name: physical-education-ethics-standards
-description: |
-  Apply the ethical codes and professional standards that govern a PE teacher.
-  TRIGGERS - Use when a PE teacher needs a ethics & professional standards for school pupils and sports teams in school sports facilities and playing fields.
+description: Apply the ethical codes and professional standards that govern a PE teacher. TRIGGERS - Use when a PE teacher needs a ethics & professional standards for school pupils and sports teams in school sports facilities and playing fields.
 category: Physical Education
 license: MIT
 version: 1.0

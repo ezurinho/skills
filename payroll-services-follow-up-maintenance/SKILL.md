@@ -1,8 +1,6 @@
 ---
 name: payroll-services-follow-up-maintenance
-description: |
-  Plan follow-up and maintenance so gains for employers and their staff are checked and sustained.
-  TRIGGERS - Use when a payroll specialist needs a follow-up & maintenance schedule for employers and their staff in a payroll bureau or finance department.
+description: Plan follow-up and maintenance so gains for employers and their staff are checked and sustained. TRIGGERS - Use when a payroll specialist needs a follow-up & maintenance schedule for employers and their staff in a payroll bureau or finance department.
 category: Payroll Services
 license: MIT
 version: 1.0

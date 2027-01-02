@@ -1,8 +1,6 @@
 ---
 name: neurology-handover-briefing
-description: |
-  Hand over patients with brain, spinal cord and nerve disorders or active work to another professional without losing critical detail.
-  TRIGGERS - Use when a neurologist needs a handover briefing for patients with brain, spinal cord and nerve disorders in a neurology department and outpatient clinic.
+description: Hand over patients with brain, spinal cord and nerve disorders or active work to another professional without losing critical detail. TRIGGERS - Use when a neurologist needs a handover briefing for patients with brain, spinal cord and nerve disorders in a neurology department and outpatient clinic.
 category: Neurology
 license: MIT
 version: 1.0

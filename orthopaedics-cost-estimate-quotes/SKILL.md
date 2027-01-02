@@ -1,8 +1,6 @@
 ---
 name: orthopaedics-cost-estimate-quotes
-description: |
-  Build transparent, defensible cost estimates and quotes as a orthopaedic surgeon.
-  TRIGGERS - Use when a orthopaedic surgeon needs a cost estimates & quotes for patients with bone, joint and muscle injuries or conditions in an orthopaedic theatre and fracture clinic.
+description: Build transparent, defensible cost estimates and quotes as a orthopaedic surgeon. TRIGGERS - Use when a orthopaedic surgeon needs a cost estimates & quotes for patients with bone, joint and muscle injuries or conditions in an orthopaedic theatre and fracture clinic.
 category: Orthopaedics
 license: MIT
 version: 1.0

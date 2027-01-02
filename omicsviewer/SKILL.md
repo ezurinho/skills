@@ -1,5 +1,5 @@
 ---
-name: bioconductor-omicsviewer
+name: omicsviewer
 description: omicsViewer visualizes ExpressionSet (or SummarizedExperiment) in an interactive way. The omicsViewer has a separate back- and front-end. In the back-end, users need to prepare an ExpressionSet that contains all the necessary information for the downstream data interpretation. Some extra requirements on the headers of phenotype data or feature data are imposed so that the provided information can be clearly recognized by the front-end, at the same time, keep a minimum modification on the existin
 when_to_use: Use when: quickStart.html; Differential expression analysis (omicsViewer). Not for: Requires R ≥ 4.2 and Bioconductor ≥ 3.16
 user-invocable: false

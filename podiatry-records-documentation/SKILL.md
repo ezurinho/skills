@@ -1,8 +1,6 @@
 ---
 name: podiatry-records-documentation
-description: |
-  Create and maintain accurate, auditable records for work with patients with foot and lower limb conditions.
-  TRIGGERS - Use when a podiatrist needs a records & documentation for patients with foot and lower limb conditions in a podiatry clinic and community settings.
+description: Create and maintain accurate, auditable records for work with patients with foot and lower limb conditions. TRIGGERS - Use when a podiatrist needs a records & documentation for patients with foot and lower limb conditions in a podiatry clinic and community settings.
 category: Podiatry
 license: MIT
 version: 1.0

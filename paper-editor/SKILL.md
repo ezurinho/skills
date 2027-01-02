@@ -1,13 +1,6 @@
 ---
 name: paper-editor
-description: >
-  Seven-audit editorial review protocol for academic finance working papers.
-  Use this skill when the user asks to review, edit, audit, or critique a
-  working paper, manuscript, or draft — including "run The Editor", "review
-  my paper", "audit this draft", "check if this is ready for submission",
-  "what would Referee 2 say", or any request to evaluate a paper for
-  journal submission. Also use when the user mentions R&R, revise and
-  resubmit, or responding to referee reports.
+description: Seven-audit editorial review protocol for academic finance working papers. Use this skill when the user asks to review, edit, audit, or critique a working paper, manuscript, or draft — including "run The Editor", "review my paper", "audit this draft", "check if this is ready for submission", "what would Referee 2 say", or any request to evaluate a paper for journal submission. Also use when the user mentions R&R, revise and resubmit, or responding to referee reports.
 ---
 
 # The Editor: Content Audit & Revision Protocol for Academic Finance Papers

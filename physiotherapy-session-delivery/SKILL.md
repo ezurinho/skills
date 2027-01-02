@@ -1,8 +1,6 @@
 ---
 name: physiotherapy-session-delivery
-description: |
-  Prepare for and deliver a professional session or appointment for patients recovering movement, strength and function in a physiotherapy department, gym and patients' homes.
-  TRIGGERS - Use when a physiotherapist needs a session delivery guide for patients recovering movement, strength and function in a physiotherapy department, gym and patients' homes.
+description: Prepare for and deliver a professional session or appointment for patients recovering movement, strength and function in a physiotherapy department, gym and patients' homes. TRIGGERS - Use when a physiotherapist needs a session delivery guide for patients recovering movement, strength and function in a physiotherapy department, gym and patients' homes.
 category: Physiotherapy
 license: MIT
 version: 1.0

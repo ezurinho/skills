@@ -1,8 +1,6 @@
 ---
 name: painting-decorating-session-delivery
-description: |
-  Prepare for and deliver a professional session or appointment for homeowners, landlords and commercial clients in homes, offices and building sites.
-  TRIGGERS - Use when a painter and decorator needs a session delivery guide for homeowners, landlords and commercial clients in homes, offices and building sites.
+description: Prepare for and deliver a professional session or appointment for homeowners, landlords and commercial clients in homes, offices and building sites. TRIGGERS - Use when a painter and decorator needs a session delivery guide for homeowners, landlords and commercial clients in homes, offices and building sites.
 category: Painting & Decorating
 license: MIT
 version: 1.0

@@ -1,10 +1,6 @@
 ---
-name: OpenClaw Skill Creator
-description: >
-  Teach your OpenClaw agent new tricks by creating custom skills. Use when you want your agent to do something 
-  it can't do yet — like "read my Google Calendar", "send Slack messages", "analyze my CSV files", or 
-  "search my company docs". Even if you just say "I wish my agent could do X", this skill helps you build it.
-  No coding experience needed — just describe what you want in plain English.
+name: openclaw-skill-creator-pro
+description: Teach your OpenClaw agent new tricks by creating custom skills. Use when you want your agent to do something it can't do yet — like "read my Google Calendar", "send Slack messages", "analyze my CSV files", or "search my company docs". Even if you just say "I wish my agent could do X", this skill helps you build it. No coding experience needed — just describe what you want in plain English.
 ---
 
 # OpenClaw Skill Creator

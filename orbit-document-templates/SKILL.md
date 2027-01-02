@@ -1,16 +1,6 @@
 ---
 name: orbit-document-templates
-description: >-
-  Author, render, attach, and version Orbit document templates through the Orbit public REST
-  API — delivery notes (Lieferschein), loading lists (Rollkarte), shipment labels, CMR consignment
-  notes, and invoices generated as PDFs from Tour, Shipment, Order, and Carrier data. Templates are
-  HTML with Liquid syntax and barcode filters (Code 128 / QR / Data Matrix). Use whenever a user
-  wants to design or edit a document template, generate a PDF for a specific tour/shipment/order,
-  attach a generated document to an entity, list or download an entity's documents, or set up
-  automatic generation triggered by an Orbit webhook (for example via n8n). Trigger on mentions of
-  Orbit document templates, Lieferschein / CMR / Rollkarte / label generation, "render a document",
-  "generate a PDF from a template", or wiring document creation into a logistics workflow. Always
-  confirm whether the customer is on the staging or the production environment before any API call.
+description: Author, render, attach, and version Orbit document templates through the Orbit public REST API — delivery notes (Lieferschein), loading lists (Rollkarte), shipment labels, CMR consignment notes, and invoices generated as PDFs from Tour, Shipment, Order, and Carrier data. Templates are HTML with Liquid syntax and barcode filters (Code 128 / QR / Data Matrix). Use whenever a user wants to design or edit a document template, generate a PDF for a specific tour/shipment/order, attach a generated document to an entity, list or download an entity's documents, or set up automatic generation triggered by an Orbit webhook (for example via n8n). Trigger on mentions of Orbit document templates, Lieferschein / CMR / Rollkarte / label generation, "render a document", "generate a PDF from a template", or wiring document creation into a logistics workflow. Always confirm whether the customer is on the staging or the production environment before any API call.
 ---
 
 # Orbit Document Templates

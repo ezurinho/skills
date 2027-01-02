@@ -1,8 +1,6 @@
 ---
 name: obstetrics-gynaecology-formal-report-writing
-description: |
-  Write formal reports as a obstetrician-gynaecologist that stand up to scrutiny from any reader.
-  TRIGGERS - Use when a obstetrician-gynaecologist needs a formal report writing for pregnant women and patients with reproductive health conditions in a maternity unit and gynaecology clinic.
+description: Write formal reports as a obstetrician-gynaecologist that stand up to scrutiny from any reader. TRIGGERS - Use when a obstetrician-gynaecologist needs a formal report writing for pregnant women and patients with reproductive health conditions in a maternity unit and gynaecology clinic.
 category: Obstetrics & Gynaecology
 license: MIT
 version: 1.0

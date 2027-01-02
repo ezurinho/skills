@@ -1,8 +1,6 @@
 ---
 name: podcast-marketing-strategy
-description: |
-  Design podcast marketing strategies.
-  TRIGGERS - Use when user needs help with podcast-marketing-strategy related tasks.
+description: Design podcast marketing strategies. TRIGGERS - Use when user needs help with podcast-marketing-strategy related tasks.
 category: Sales & Marketing
 version: 1.0
 ---

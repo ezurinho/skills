@@ -1,8 +1,6 @@
 ---
 name: problem-based-learning
-description: |
-  Design problem-based learning experiences.
-  TRIGGERS - Use when user needs help with problem-based-learning related tasks.
+description: Design problem-based learning experiences. TRIGGERS - Use when user needs help with problem-based-learning related tasks.
 category: Education
 version: 1.0
 ---

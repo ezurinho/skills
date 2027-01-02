@@ -1,8 +1,6 @@
 ---
 name: orthopaedics-session-delivery
-description: |
-  Prepare for and deliver a professional session or appointment for patients with bone, joint and muscle injuries or conditions in an orthopaedic theatre and fracture clinic.
-  TRIGGERS - Use when a orthopaedic surgeon needs a session delivery guide for patients with bone, joint and muscle injuries or conditions in an orthopaedic theatre and fracture clinic.
+description: Prepare for and deliver a professional session or appointment for patients with bone, joint and muscle injuries or conditions in an orthopaedic theatre and fracture clinic. TRIGGERS - Use when a orthopaedic surgeon needs a session delivery guide for patients with bone, joint and muscle injuries or conditions in an orthopaedic theatre and fracture clinic.
 category: Orthopaedics
 license: MIT
 version: 1.0

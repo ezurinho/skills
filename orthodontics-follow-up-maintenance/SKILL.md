@@ -1,8 +1,6 @@
 ---
 name: orthodontics-follow-up-maintenance
-description: |
-  Plan follow-up and maintenance so gains for patients needing teeth alignment and bite correction are checked and sustained.
-  TRIGGERS - Use when a orthodontist needs a follow-up & maintenance schedule for patients needing teeth alignment and bite correction in an orthodontic practice.
+description: Plan follow-up and maintenance so gains for patients needing teeth alignment and bite correction are checked and sustained. TRIGGERS - Use when a orthodontist needs a follow-up & maintenance schedule for patients needing teeth alignment and bite correction in an orthodontic practice.
 category: Orthodontics
 license: MIT
 version: 1.0

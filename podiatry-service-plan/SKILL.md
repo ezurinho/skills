@@ -1,8 +1,6 @@
 ---
 name: podiatry-service-plan
-description: |
-  Design a realistic, measurable service plan for patients with foot and lower limb conditions as a podiatrist.
-  TRIGGERS - Use when a podiatrist needs a service plan design for patients with foot and lower limb conditions in a podiatry clinic and community settings.
+description: Design a realistic, measurable service plan for patients with foot and lower limb conditions as a podiatrist. TRIGGERS - Use when a podiatrist needs a service plan design for patients with foot and lower limb conditions in a podiatry clinic and community settings.
 category: Podiatry
 license: MIT
 version: 1.0

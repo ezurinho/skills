@@ -1,8 +1,6 @@
 ---
 name: pharmacy-technician-practice-client-explanation
-description: |
-  Explain complex pharmacy technician matters to patients and customers collecting medicines and advice in plain, honest language.
-  TRIGGERS - Use when a pharmacy technician needs a client explanation & communication guide for patients and customers collecting medicines and advice in a community pharmacy.
+description: Explain complex pharmacy technician matters to patients and customers collecting medicines and advice in plain, honest language. TRIGGERS - Use when a pharmacy technician needs a client explanation & communication guide for patients and customers collecting medicines and advice in a community pharmacy.
 category: Pharmacy Practice
 license: MIT
 version: 1.0

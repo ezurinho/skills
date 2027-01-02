@@ -1,8 +1,6 @@
 ---
 name: original-content-strategy
-description: |
-  Design original content strategies.
-  TRIGGERS - Use when user needs help with original-content-strategy related tasks.
+description: Design original content strategies. TRIGGERS - Use when user needs help with original-content-strategy related tasks.
 category: Media
 version: 1.0
 ---

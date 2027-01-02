@@ -1,12 +1,6 @@
 ---
 name: orq-manage-skills
-description: >
-  Manage orq.ai Skills (the platform entity, formerly called Snippets) end-to-end —
-  list, get, create, update, and delete Skills, plus authoring
-  guidance (display name, description, tags, project scoping, path placement),
-  and how Skills get consumed (the `{{skill.<display_name>}}` template placeholder
-  inside prompts and agent instructions). Use when the user wants to create,
-  audit, edit, retire, or hook up orq.ai Skills.
+description: Manage orq.ai Skills (the platform entity, formerly called Snippets) end-to-end — list, get, create, update, and delete Skills, plus authoring guidance (display name, description, tags, project scoping, path placement), and how Skills get consumed (the `{{skill.<display_name>}}` template placeholder inside prompts and agent instructions). Use when the user wants to create, audit, edit, retire, or hook up orq.ai Skills.
 allowed-tools: Read, Write, Edit, Grep, Glob, WebFetch, Task, AskUserQuestion, mcp__orq-workspace__list_skills, mcp__orq-workspace__get_skill, mcp__orq-workspace__search_entities, mcp__orq-workspace__get_deployment, mcp__orq-workspace__get_agent
 ---
 

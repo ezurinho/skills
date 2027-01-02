@@ -1,16 +1,11 @@
 ---
 name: obsidian-incident-runbook
-description: 'Troubleshoot Obsidian plugin failures with systematic incident response.
+description: "'Troubleshoot Obsidian plugin failures with systematic incident response. Use when plugins crash, data is corrupted, or users report critical issues with your Obsidian plugin. Trigger with phrases like \"obsidian crash\", \"obsidian plugin broken\", \"obsidian incident\", \"debug obsidian failure\", \"obsidian emergency\". '"
 
-  Use when plugins crash, data is corrupted, or users report critical issues
 
-  with your Obsidian plugin.
 
-  Trigger with phrases like "obsidian crash", "obsidian plugin broken",
 
-  "obsidian incident", "debug obsidian failure", "obsidian emergency".
 
-  '
 allowed-tools: Read, Grep, Bash(node:*)
 version: 1.17.0
 license: MIT

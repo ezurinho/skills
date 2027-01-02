@@ -1,8 +1,6 @@
 ---
 name: ophthalmology-service-plan
-description: |
-  Design a realistic, measurable service plan for patients with eye conditions and vision problems as a ophthalmologist.
-  TRIGGERS - Use when a ophthalmologist needs a service plan design for patients with eye conditions and vision problems in an eye hospital clinic and theatre.
+description: Design a realistic, measurable service plan for patients with eye conditions and vision problems as a ophthalmologist. TRIGGERS - Use when a ophthalmologist needs a service plan design for patients with eye conditions and vision problems in an eye hospital clinic and theatre.
 category: Ophthalmology
 license: MIT
 version: 1.0

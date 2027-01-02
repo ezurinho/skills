@@ -1,14 +1,9 @@
 ---
 name: org-chart-creator
-description: 'Create org chart creator operations. Auto-activating skill for Visual
-  Content.
+description: "'Create org chart creator operations. Auto-activating skill for Visual Content. Triggers on: org chart creator, org chart creator Part of the Visual Content skill category. Use when working with org chart creator functionality. Trigger with phrases like \"org chart creator\", \"org creator\", \"org\". '"
 
-  Triggers on: org chart creator, org chart creator
 
-  Part of the Visual Content skill category. Use when working with org chart creator
-  functionality. Trigger with phrases like "org chart creator", "org creator", "org".
 
-  '
 allowed-tools: Read, Write, Edit, Bash(cmd:*), Grep
 version: 1.0.0
 license: MIT

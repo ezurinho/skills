@@ -1,8 +1,6 @@
 ---
 name: personal-training-session-delivery
-description: |
-  Prepare for and deliver a professional session or appointment for fitness clients of all levels in gyms, studios, parks and online.
-  TRIGGERS - Use when a personal trainer needs a session delivery guide for fitness clients of all levels in gyms, studios, parks and online.
+description: Prepare for and deliver a professional session or appointment for fitness clients of all levels in gyms, studios, parks and online. TRIGGERS - Use when a personal trainer needs a session delivery guide for fitness clients of all levels in gyms, studios, parks and online.
 category: Personal Training
 license: MIT
 version: 1.0

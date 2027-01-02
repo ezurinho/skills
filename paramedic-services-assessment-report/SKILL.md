@@ -1,8 +1,6 @@
 ---
 name: paramedic-services-assessment-report
-description: |
-  Assess patients with emergency and urgent care needs in the community and write a defensible findings report as a paramedic.
-  TRIGGERS - Use when a paramedic needs a assessment & findings report for patients with emergency and urgent care needs in the community in ambulances and community settings.
+description: Assess patients with emergency and urgent care needs in the community and write a defensible findings report as a paramedic. TRIGGERS - Use when a paramedic needs a assessment & findings report for patients with emergency and urgent care needs in the community in ambulances and community settings.
 category: Paramedic Services
 license: MIT
 version: 1.0

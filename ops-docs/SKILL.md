@@ -1,14 +1,6 @@
 ---
 name: ops-docs
-description: >-
-  Generate deployment and operations documentation for DevOps and system
-  administrators: component inventory, runtime requirements, configuration
-  reference, message-broker topology, external integrations, deployment
-  (Docker/Kubernetes), health checks, and network requirements — everything
-  needed to redeploy the application in a new environment. Use whenever the
-  user asks for deployment/operations/technical docs, or mentions "ops docs",
-  "deployment documentation", "dokumentacja wdrożeniowa", "dokumentacja
-  techniczna", "dokumentacja operacyjna", "health checks", "wdrożenie".
+description: "Generate deployment and operations documentation for DevOps and system administrators: component inventory, runtime requirements, configuration reference, message-broker topology, external integrations, deployment (Docker/Kubernetes), health checks, and network requirements — everything needed to redeploy the application in a new environment. Use whenever the user asks for deployment/operations/technical docs, or mentions \"ops docs\", \"deployment documentation\", \"dokumentacja wdrożeniowa\", \"dokumentacja techniczna\", \"dokumentacja operacyjna\", \"health checks\", \"wdrożenie\"."
 ---
 
 # Operations Documentation Generator

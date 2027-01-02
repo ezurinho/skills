@@ -1,12 +1,6 @@
 ---
 name: observability-performance
-description: >-
-  Unified observability and performance suite: structured logs, metrics,
-  tracing, alerting, runbooks, and measure-first optimization across frontend,
-  backend, queries, and databases. Use when adding telemetry, investigating
-  production behavior, improving Core Web Vitals, fixing N+1 or slow queries,
-  or profiling and guarding against regressions. 中文：可观测性（日志/指标/追踪/
-  告警/runbook）与性能优化（Core Web Vitals、N+1、慢查询、profiling、回归防护）时使用。
+description: "Unified observability and performance suite: structured logs, metrics, tracing, alerting, runbooks, and measure-first optimization across frontend, backend, queries, and databases. Use when adding telemetry, investigating production behavior, improving Core Web Vitals, fixing N+1 or slow queries, or profiling and guarding against regressions. 中文：可观测性（日志/指标/追踪/ 告警/runbook）与性能优化（Core Web Vitals、N+1、慢查询、profiling、回归防护）时使用。"
 version: "2.0.0"
 metadata:
   domain: "observability-performance"

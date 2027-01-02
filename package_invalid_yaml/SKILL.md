@@ -1,5 +1,5 @@
 ---
-name: broken-yaml-skill
+name: package_invalid_yaml
 description: Broken YAML fixture for packager failure testing.
 ---
 

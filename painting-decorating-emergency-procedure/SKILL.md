@@ -1,8 +1,6 @@
 ---
 name: painting-decorating-emergency-procedure
-description: |
-  Respond to emergencies in homes, offices and building sites calmly, in role and in the right order.
-  TRIGGERS - Use when a painter and decorator needs a emergency response procedure for homeowners, landlords and commercial clients in homes, offices and building sites.
+description: Respond to emergencies in homes, offices and building sites calmly, in role and in the right order. TRIGGERS - Use when a painter and decorator needs a emergency response procedure for homeowners, landlords and commercial clients in homes, offices and building sites.
 category: Painting & Decorating
 license: MIT
 version: 1.0

@@ -1,8 +1,6 @@
 ---
 name: package-management-strategy
-description: |
-  Design package management strategies.
-  TRIGGERS - Use when user needs help with package-management-strategy related tasks.
+description: Design package management strategies. TRIGGERS - Use when user needs help with package-management-strategy related tasks.
 category: Development
 version: 1.0
 ---

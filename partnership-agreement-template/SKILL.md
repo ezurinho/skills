@@ -1,8 +1,6 @@
 ---
 name: partnership-agreement-template
-description: |
-  Create partnership agreement templates.
-  TRIGGERS - Use when user needs help with partnership-agreement-template related tasks.
+description: Create partnership agreement templates. TRIGGERS - Use when user needs help with partnership-agreement-template related tasks.
 category: Legal
 version: 1.0
 ---

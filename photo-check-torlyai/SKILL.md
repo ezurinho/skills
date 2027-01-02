@@ -1,15 +1,11 @@
 ---
 name: photo-check-torlyai
 title: /photo-check
-description: '启用视觉识别的护照照片合规性检查（法国申根签证）。当用户附上图片时，
+description: "'启用视觉识别的护照照片合规性检查（法国申根签证）。当用户附上图片时， 对照每一项申根照片要求（35×45mm、白色背景、不戴眼镜、中性表情、 6 个月内）分析。输出每项 ✅/❌/⚠️ 表格，含具体失败原因。 当用户说\"检查我的照片\"、\"这张照片可以吗\"、附图后说\"OK 吗\"、 或想了解照片要求时使用。(Schengen-master 技能)'"
 
-  对照每一项申根照片要求（35×45mm、白色背景、不戴眼镜、中性表情、
 
-  6 个月内）分析。输出每项 ✅/❌/⚠️ 表格，含具体失败原因。
 
-  当用户说"检查我的照片"、"这张照片可以吗"、附图后说"OK 吗"、
 
-  或想了解照片要求时使用。(Schengen-master 技能)'
 author: torlyai
 author_url: https://github.com/torlyai/Schengen-master/tree/main/skills/i18n/zh-CN/photo-check
 license: MIT

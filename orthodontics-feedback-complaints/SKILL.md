@@ -1,8 +1,6 @@
 ---
 name: orthodontics-feedback-complaints
-description: |
-  Collect feedback from patients needing teeth alignment and bite correction and handle complaints fairly and visibly.
-  TRIGGERS - Use when a orthodontist needs a feedback & complaints handling for patients needing teeth alignment and bite correction in an orthodontic practice.
+description: Collect feedback from patients needing teeth alignment and bite correction and handle complaints fairly and visibly. TRIGGERS - Use when a orthodontist needs a feedback & complaints handling for patients needing teeth alignment and bite correction in an orthodontic practice.
 category: Orthodontics
 license: MIT
 version: 1.0

@@ -1,12 +1,6 @@
 ---
 name: "plan-work-items"
-description: >
-  Break a trusted implementation plan (or other provided context) into independently-grabbable, atomic work items,
-  written to a single work-items.md file. Use when the user wants to convert a plan into work items, create
-  implementation tickets or tasks, divide a plan into work units, or break the plan down into grabbable pieces. Do not
-  use when there is no implementation plan yet or the plan is not yet trusted — use plan-implementation to produce the
-  plan or iterative-plan-review to harden it first. Does not sequence work into demoable delivery phases — use
-  plan-a-phased-build for that. Does not write code — use tdd to implement a work item.
+description: Break a trusted implementation plan (or other provided context) into independently-grabbable, atomic work items, written to a single work-items.md file. Use when the user wants to convert a plan into work items, create implementation tickets or tasks, divide a plan into work units, or break the plan down into grabbable pieces. Do not use when there is no implementation plan yet or the plan is not yet trusted — use plan-implementation to produce the plan or iterative-plan-review to harden it first. Does not sequence work into demoable delivery phases — use plan-a-phased-build for that. Does not write code — use tdd to implement a work item.
 argument-hint: "[implementation plan path or feature name, optional; output folder, optional]"
 allowed-tools:
   Read, Write, Edit, Glob, Grep, Agent, Bash(find *), Bash(mkdir *), Bash(cp *),

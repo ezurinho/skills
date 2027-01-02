@@ -1,8 +1,6 @@
 ---
 name: neurology-referral-coordination
-description: |
-  Refer patients with brain, spinal cord and nerve disorders onward and coordinate with other professionals and services.
-  TRIGGERS - Use when a neurologist needs a referral & coordination for patients with brain, spinal cord and nerve disorders in a neurology department and outpatient clinic.
+description: Refer patients with brain, spinal cord and nerve disorders onward and coordinate with other professionals and services. TRIGGERS - Use when a neurologist needs a referral & coordination for patients with brain, spinal cord and nerve disorders in a neurology department and outpatient clinic.
 category: Neurology
 license: MIT
 version: 1.0

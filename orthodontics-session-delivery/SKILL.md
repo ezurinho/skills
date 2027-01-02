@@ -1,8 +1,6 @@
 ---
 name: orthodontics-session-delivery
-description: |
-  Prepare for and deliver a professional session or appointment for patients needing teeth alignment and bite correction in an orthodontic practice.
-  TRIGGERS - Use when a orthodontist needs a session delivery guide for patients needing teeth alignment and bite correction in an orthodontic practice.
+description: Prepare for and deliver a professional session or appointment for patients needing teeth alignment and bite correction in an orthodontic practice. TRIGGERS - Use when a orthodontist needs a session delivery guide for patients needing teeth alignment and bite correction in an orthodontic practice.
 category: Orthodontics
 license: MIT
 version: 1.0

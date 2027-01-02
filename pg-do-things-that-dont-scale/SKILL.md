@@ -1,13 +1,6 @@
 ---
 name: pg-do-things-that-dont-scale
-description: >
-  A planning principle for coding agents, from Paul Graham's "Do Things that
-  Don't Scale." When scoping or implementing software, bias the plan toward the
-  simplest, most manual, most direct version that delivers real value now —
-  defer scale, abstraction, and infrastructure until a concrete current
-  requirement forces them. USE WHEN planning a feature, designing an MVP,
-  choosing an architecture, deciding what to build first, or scoping any
-  implementation task. Applies to the agent's own plan even when not explicitly requested.
+description: A planning principle for coding agents, from Paul Graham's "Do Things that Don't Scale." When scoping or implementing software, bias the plan toward the simplest, most manual, most direct version that delivers real value now — defer scale, abstraction, and infrastructure until a concrete current requirement forces them. USE WHEN planning a feature, designing an MVP, choosing an architecture, deciding what to build first, or scoping any implementation task. Applies to the agent's own plan even when not explicitly requested.
 ---
 
 # PG: Do Things That Don't Scale (for builders)

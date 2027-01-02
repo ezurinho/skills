@@ -1,7 +1,6 @@
 ---
 name: onenote-core-workflow-b
-description: >-
-  Create or update OneNote page content with an HTML preview, stable targets, read-back verification, and compensation. Use when an approved workflow must write a page. Trigger with "create OneNote page", "update OneNote content", or "append OneNote HTML".
+description: Create or update OneNote page content with an HTML preview, stable targets, read-back verification, and compensation. Use when an approved workflow must write a page. Trigger with "create OneNote page", "update OneNote content", or "append OneNote HTML".
 allowed-tools: Read,Glob,Grep,Write,Edit
 argument-hint: "<section-or-page-id> <change-intent> <idempotency-key>"
 version: 1.7.0

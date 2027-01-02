@@ -1,8 +1,6 @@
 ---
 name: plumbing-cost-estimate-quotes
-description: |
-  Build transparent, defensible cost estimates and quotes as a plumber.
-  TRIGGERS - Use when a plumber needs a cost estimates & quotes for homeowners, landlords and commercial clients in homes, building sites and commercial premises.
+description: Build transparent, defensible cost estimates and quotes as a plumber. TRIGGERS - Use when a plumber needs a cost estimates & quotes for homeowners, landlords and commercial clients in homes, building sites and commercial premises.
 category: Plumbing
 license: MIT
 version: 1.0

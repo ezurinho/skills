@@ -1,5 +1,5 @@
 ---
-name: mojoauth-oidc-hosted-page-go
+name: oidc-hosted-page-go
 description: Implement passwordless authentication in Go applications using MojoAuth OIDC Hosted Login Page.
 ---
 

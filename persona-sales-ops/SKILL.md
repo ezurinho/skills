@@ -1,5 +1,5 @@
 ---
-name: gworkspace-persona-sales-ops
+name: persona-sales-ops
 description: "Manage sales workflows — track deals, schedule calls, client comms."
 metadata:
   version: 0.22.5

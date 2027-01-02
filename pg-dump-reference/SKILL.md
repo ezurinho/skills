@@ -1,5 +1,5 @@
 ---
-name: pg_dump Reference
+name: pg-dump-reference
 description: Consult PostgreSQL's pg_dump implementation for guidance on system catalog queries and schema extraction when implementing pgschema features
 ---
 

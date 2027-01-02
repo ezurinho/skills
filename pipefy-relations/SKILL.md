@@ -1,9 +1,6 @@
 ---
 name: pipefy-relations
-description: >
-  Use this skill when the user wants to link pipes, tables, or cards across
-  workflows — creating or managing pipe relations, table relations, or card
-  relations.
+description: Use this skill when the user wants to link pipes, tables, or cards across workflows — creating or managing pipe relations, table relations, or card relations.
 tags: [pipefy, relations, connections, pipes, cards, tables]
 ---
 

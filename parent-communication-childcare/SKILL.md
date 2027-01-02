@@ -1,8 +1,6 @@
 ---
 name: parent-communication-childcare
-description: |
-  Design parent communication systems for childcare.
-  TRIGGERS - Use when user needs help with parent-communication-childcare related tasks.
+description: Design parent communication systems for childcare. TRIGGERS - Use when user needs help with parent-communication-childcare related tasks.
 category: Childcare
 version: 1.0
 ---

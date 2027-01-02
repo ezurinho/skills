@@ -1,10 +1,6 @@
 ---
-name: PR Bot
-description: >-
-  Autonomous gap detection and resolution. Detects gaps in both the user's
-  evaluation setup and the framework itself, implements fixes, and opens
-  pull requests without manual intervention. Activates automatically after
-  audits and analysis.
+name: pr-bot
+description: Autonomous gap detection and resolution. Detects gaps in both the user's evaluation setup and the framework itself, implements fixes, and opens pull requests without manual intervention. Activates automatically after audits and analysis.
 triggers:
   - "fix gaps"
   - "open a PR"

@@ -1,8 +1,6 @@
 ---
 name: paramedic-services-records-documentation
-description: |
-  Create and maintain accurate, auditable records for work with patients with emergency and urgent care needs in the community.
-  TRIGGERS - Use when a paramedic needs a records & documentation for patients with emergency and urgent care needs in the community in ambulances and community settings.
+description: Create and maintain accurate, auditable records for work with patients with emergency and urgent care needs in the community. TRIGGERS - Use when a paramedic needs a records & documentation for patients with emergency and urgent care needs in the community in ambulances and community settings.
 category: Paramedic Services
 license: MIT
 version: 1.0

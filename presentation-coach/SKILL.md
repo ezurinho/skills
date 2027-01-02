@@ -1,7 +1,6 @@
 ---
 name: presentation-coach
-description: |
-  A full-stack presentation design skill covering 6 proven frameworks. Use this skill whenever a user wants to prepare, design, structure, improve, or deliver any kind of presentation, talk, pitch, or speech — including but not limited to: academic lectures, board reports, TED-style talks, product launches, sales pitches, consulting proposals, training sessions, or job interviews. Also triggers when users mention "演讲", "PPT", "pitch", "幻灯片", "开场白", "说服", "汇报" or ask how to make their ideas memorable or how to structure an argument. When in doubt, use this skill — it covers all scenarios.
+description: "A full-stack presentation design skill covering 6 proven frameworks. Use this skill whenever a user wants to prepare, design, structure, improve, or deliver any kind of presentation, talk, pitch, or speech — including but not limited to: academic lectures, board reports, TED-style talks, product launches, sales pitches, consulting proposals, training sessions, or job interviews. Also triggers when users mention \"演讲\", \"PPT\", \"pitch\", \"幻灯片\", \"开场白\", \"说服\", \"汇报\" or ask how to make their ideas memorable or how to structure an argument. When in doubt, use this skill — it covers all scenarios."
 ---
 
 # Presentation Coach

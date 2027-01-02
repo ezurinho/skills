@@ -1,8 +1,6 @@
 ---
 name: pharmacy-staff-training
-description: |
-  Design training for pharmacy staff.
-  TRIGGERS - Use when user needs help with pharmacy-staff-training related tasks.
+description: Design training for pharmacy staff. TRIGGERS - Use when user needs help with pharmacy-staff-training related tasks.
 category: Pharmacy
 version: 1.0
 ---

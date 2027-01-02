@@ -1,5 +1,5 @@
 ---
-name: "payload-cms"
+name: nodejs__payload-cms
 description: "Payload CMS: TypeScript-first headless CMS, collection schemas, access control, hooks, REST+GraphQL APIs, Next.js App Router integration"
 ---
 

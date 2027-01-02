@@ -1,8 +1,6 @@
 ---
 name: personal-injury-law-quality-audit
-description: |
-  Audit the quality of personal injury solicitor work in a law firm and drive measurable improvement.
-  TRIGGERS - Use when a personal injury solicitor needs a quality audit for clients injured in accidents or through negligence in a law firm.
+description: Audit the quality of personal injury solicitor work in a law firm and drive measurable improvement. TRIGGERS - Use when a personal injury solicitor needs a quality audit for clients injured in accidents or through negligence in a law firm.
 category: Personal Injury Law
 license: MIT
 version: 1.0

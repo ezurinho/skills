@@ -1,8 +1,6 @@
 ---
 name: origin-story-writer
-description: |
-  Craft founder and company origin stories for marketing and PR.
-  TRIGGERS - Use when user needs help with origin-story-writer related tasks.
+description: Craft founder and company origin stories for marketing and PR. TRIGGERS - Use when user needs help with origin-story-writer related tasks.
 category: Content Creation
 version: 1.0
 ---

@@ -1,8 +1,6 @@
 ---
 name: occupational-therapy-scheduling-workload
-description: |
-  Plan schedules, caseloads and turnaround times for a occupational therapist in hospital wards, rehabilitation units and homes.
-  TRIGGERS - Use when a occupational therapist needs a scheduling & workload management for people whose illness or disability affects daily activities in hospital wards, rehabilitation units and homes.
+description: Plan schedules, caseloads and turnaround times for a occupational therapist in hospital wards, rehabilitation units and homes. TRIGGERS - Use when a occupational therapist needs a scheduling & workload management for people whose illness or disability affects daily activities in hospital wards, rehabilitation units and homes.
 category: Occupational Therapy
 license: MIT
 version: 1.0

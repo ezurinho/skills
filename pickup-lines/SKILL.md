@@ -1,6 +1,6 @@
 ---
 version: "2.0.0"
-name: Love Lines
+name: pickup-lines
 description: "Generate witty romantic lines for any occasion. Use when drafting confessions, writing humorous openers, composing anniversary notes, crafting farewells."
 author: BytesAgain
 homepage: https://bytesagain.com

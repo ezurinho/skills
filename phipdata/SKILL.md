@@ -1,5 +1,5 @@
 ---
-name: bioconductor-phipdata
+name: phipdata
 description: PhIPData defines an S4 class for phage-immunoprecipitation sequencing (PhIP-seq) experiments. Buliding upon the RangedSummarizedExperiment class, PhIPData enables users to coordinate metadata with experimental data in analyses. Additionally, PhIPData provides specialized methods to subset and identify beads-only samples, subset objects using virus aliases, and use existing peptide libraries to populate object parameters.
 when_to_use: Use when: PhIPData: A Container for PhIP-Seq Experiments. Not for: Requires R ≥ 4.1.0 and Bioconductor ≥ 3.16
 user-invocable: false

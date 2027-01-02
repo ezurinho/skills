@@ -1,8 +1,6 @@
 ---
 name: photography-blog
-description: |
-  Write photography blog content for engagement.
-  TRIGGERS - Use when user needs help with photography-blog related tasks.
+description: Write photography blog content for engagement. TRIGGERS - Use when user needs help with photography-blog related tasks.
 category: Photography
 version: 1.0
 ---

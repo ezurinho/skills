@@ -1,8 +1,6 @@
 ---
 name: paramedic-services-emergency-procedure
-description: |
-  Respond to emergencies in ambulances and community settings calmly, in role and in the right order.
-  TRIGGERS - Use when a paramedic needs a emergency response procedure for patients with emergency and urgent care needs in the community in ambulances and community settings.
+description: Respond to emergencies in ambulances and community settings calmly, in role and in the right order. TRIGGERS - Use when a paramedic needs a emergency response procedure for patients with emergency and urgent care needs in the community in ambulances and community settings.
 category: Paramedic Services
 license: MIT
 version: 1.0

@@ -1,7 +1,6 @@
 ---
 name: outage-tracking
-description: >-
-  Track outages for trends: taxonomy, budget impact, and planning inputs per Google SRE. Use for reliability reporting and quarterly planning.
+description: "Track outages for trends: taxonomy, budget impact, and planning inputs per Google SRE. Use for reliability reporting and quarterly planning."
 ---
 
 # Outage Tracking

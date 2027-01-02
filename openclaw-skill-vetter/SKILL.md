@@ -1,5 +1,5 @@
 ---
-name: skill-vetter
+name: openclaw-skill-vetter
 version: 1.0.0
 description: Security vetting protocol before installing any AI agent skill. Red flag detection for credential theft, obfuscated code, exfiltration. Risk classification LOW/MEDIUM/HIGH/EXTREME. Produces structured vetting reports. Never install untrusted skills without running this first.
 homepage: https://clawhub.com

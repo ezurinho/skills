@@ -1,12 +1,6 @@
 ---
-name: local-image-generation
-description: >
-  本地文生图、AI画图、生成图像、画一张图、帮我画、生成图片、创作图像、制作一幅图、
-  图像生成、文字生成图片、AI绘画、画个XX、我想要一张XX的图、本地生图、离线生图。
-  generate an image, create a picture, draw something, make an image of, text to image,
-  paint a picture, illustrate, visualize, local image generation, AI art, image synthesis.
-  使用 Z-Image-Turbo 模型在本机 Windows 离线运行，支持中英双语提示词，
-  自动优先 Intel iGPU 推理，无需联网，不调用任何云端 API。
+name: ov-local-image-gen
+description: 本地文生图、AI画图、生成图像、画一张图、帮我画、生成图片、创作图像、制作一幅图、 图像生成、文字生成图片、AI绘画、画个XX、我想要一张XX的图、本地生图、离线生图。 generate an image, create a picture, draw something, make an image of, text to image, paint a picture, illustrate, visualize, local image generation, AI art, image synthesis. 使用 Z-Image-Turbo 模型在本机 Windows 离线运行，支持中英双语提示词， 自动优先 Intel iGPU 推理，无需联网，不调用任何云端 API。
 user-invocable: true
 allowed-tools: Bash(python *), Bash(pip *), Bash(cd *), Bash(call *), Bash(git *), Bash(winget *), Read, Glob, Write, message
 ---

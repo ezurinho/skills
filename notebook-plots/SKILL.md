@@ -1,16 +1,6 @@
 ---
 name: notebook-plots
-description: >
-  Writes interactive Plotly visualization cells into a Jupyter notebook or Google Colab.
-  Use whenever the user wants to plot, visualize, chart, or map climate or geospatial data.
-  Trigger phrases: "plot", "visualize", "show me", "make a chart", "graph this", "map this",
-  "dashboard", "seasonal pattern", "monthly chart", "compare regions", "time series".
-  Also triggers automatically when the user has a CSV from summarize_by_admin (columns:
-  variable, time, value — optionally admin_unit) and wants to see the results, even if
-  they don't say "plot" explicitly. Handles: seasonal bar charts, multi-year time series,
-  admin-unit comparisons, spatial raster maps, and multi-variable dashboards.
-  IMPORTANT: invoke this skill any time the user wants to see data — even if their phrasing
-  is casual ("can you show me the rainfall?", "what does the temperature look like?").
+description: "Writes interactive Plotly visualization cells into a Jupyter notebook or Google Colab. Use whenever the user wants to plot, visualize, chart, or map climate or geospatial data. Trigger phrases: \"plot\", \"visualize\", \"show me\", \"make a chart\", \"graph this\", \"map this\", \"dashboard\", \"seasonal pattern\", \"monthly chart\", \"compare regions\", \"time series\". Also triggers automatically when the user has a CSV from summarize_by_admin (columns: variable, time, value — optionally admin_unit) and wants to see the results, even if they don't say \"plot\" explicitly. Handles: seasonal bar charts, multi-year time series, admin-unit comparisons, spatial raster maps, and multi-variable dashboards. IMPORTANT: invoke this skill any time the user wants to see data — even if their phrasing is casual (\"can you show me the rainfall?\", \"what does the temperature look like?\")."
 ---
 
 # Notebook Plots

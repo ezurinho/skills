@@ -1,8 +1,6 @@
 ---
 name: ophthalmology-emergency-procedure
-description: |
-  Respond to emergencies in an eye hospital clinic and theatre calmly, in role and in the right order.
-  TRIGGERS - Use when a ophthalmologist needs a emergency response procedure for patients with eye conditions and vision problems in an eye hospital clinic and theatre.
+description: Respond to emergencies in an eye hospital clinic and theatre calmly, in role and in the right order. TRIGGERS - Use when a ophthalmologist needs a emergency response procedure for patients with eye conditions and vision problems in an eye hospital clinic and theatre.
 category: Ophthalmology
 license: MIT
 version: 1.0

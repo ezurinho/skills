@@ -1,8 +1,6 @@
 ---
 name: penetration-test-plan
-description: |
-  Plan penetration tests with scope and methodology.
-  TRIGGERS - Use when user needs help with penetration-test-plan related tasks.
+description: Plan penetration tests with scope and methodology. TRIGGERS - Use when user needs help with penetration-test-plan related tasks.
 category: Development
 version: 1.0
 ---

@@ -1,11 +1,6 @@
 ---
 name: outcome-engineering
-description: >
-  Use when starting significant features, evaluating build-vs-buy decisions,
-  reframing failed approaches, or when the user mentions "outcome engineering",
-  "o16g", "outcome-first", "what's the outcome", or "frame this as an outcome".
-  Also use proactively when a task description focuses on implementation
-  ("build X", "add Y") without defining the desired outcome or verification criteria.
+description: Use when starting significant features, evaluating build-vs-buy decisions, reframing failed approaches, or when the user mentions "outcome engineering", "o16g", "outcome-first", "what's the outcome", or "frame this as an outcome". Also use proactively when a task description focuses on implementation ("build X", "add Y") without defining the desired outcome or verification criteria.
 ---
 
 # Outcome Engineering (o16g)

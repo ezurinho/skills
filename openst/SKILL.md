@@ -1,9 +1,7 @@
 ---
 id: openst_skills_index
-name: OpenST Skills Index
-description: |
-  Skills for Open-ST spatial transcriptomics data processing,
-  from raw BCL files to spatially-resolved single-cell h5ad objects.
+name: openst
+description: Skills for Open-ST spatial transcriptomics data processing, from raw BCL files to spatially-resolved single-cell h5ad objects.
 ---
 
 # OpenST Skills

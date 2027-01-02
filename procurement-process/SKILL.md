@@ -1,8 +1,6 @@
 ---
 name: procurement-process
-description: |
-  Design procurement processes.
-  TRIGGERS - Use when user needs help with procurement-process related tasks.
+description: Design procurement processes. TRIGGERS - Use when user needs help with procurement-process related tasks.
 category: Operations
 version: 1.0
 ---

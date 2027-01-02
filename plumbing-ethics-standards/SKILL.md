@@ -1,8 +1,6 @@
 ---
 name: plumbing-ethics-standards
-description: |
-  Apply the ethical codes and professional standards that govern a plumber.
-  TRIGGERS - Use when a plumber needs a ethics & professional standards for homeowners, landlords and commercial clients in homes, building sites and commercial premises.
+description: Apply the ethical codes and professional standards that govern a plumber. TRIGGERS - Use when a plumber needs a ethics & professional standards for homeowners, landlords and commercial clients in homes, building sites and commercial premises.
 category: Plumbing
 license: MIT
 version: 1.0

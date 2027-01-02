@@ -1,20 +1,6 @@
 ---
 name: plan-and-handle
-description: >-
-  Plan and implement one or more issues in one repository: start one
-  background planner per issue running plan-work-unit, then hand each
-  startable plan to its own implementation thread or subagent in an isolated
-  checkout, keep at most N implementations running at once, and end with one
-  status table. Use when one request asks to both plan and implement (handle)
-  one issue, several issues, a set already listed in the thread, or one
-  tracker issue's startable units, in any wording, such as "plan and handle
-  #512", "plan and handle #3268, #3171, and #3166, five at a time", "plan and
-  handle those, three at a time", or "plan and handle the startable units on
-  tracker #835". Requires background delegation. Not for a plan-only "Plan #N"
-  or an implement-only "Handle #N", even one quoting a request to plan and
-  handle, as this skill's own briefs do; a plan-only or implement-only batch;
-  choosing which issues to take (triage); ranking untracked issues to
-  pick what to do, which fixit runs; or merging and landing PRs.
+description: "Plan and implement one or more issues in one repository: start one background planner per issue running plan-work-unit, then hand each startable plan to its own implementation thread or subagent in an isolated checkout, keep at most N implementations running at once, and end with one status table. Use when one request asks to both plan and implement (handle) one issue, several issues, a set already listed in the thread, or one tracker issue's startable units, in any wording, such as \"plan and handle #512\", \"plan and handle #3268, #3171, and #3166, five at a time\", \"plan and handle those, three at a time\", or \"plan and handle the startable units on tracker #835\". Requires background delegation. Not for a plan-only \"Plan #N\" or an implement-only \"Handle #N\", even one quoting a request to plan and handle, as this skill's own briefs do; a plan-only or implement-only batch; choosing which issues to take (triage); ranking untracked issues to pick what to do, which fixit runs; or merging and landing PRs."
 ---
 
 # Plan and Handle

@@ -1,8 +1,6 @@
 ---
 name: personal-training-feedback-complaints
-description: |
-  Collect feedback from fitness clients of all levels and handle complaints fairly and visibly.
-  TRIGGERS - Use when a personal trainer needs a feedback & complaints handling for fitness clients of all levels in gyms, studios, parks and online.
+description: Collect feedback from fitness clients of all levels and handle complaints fairly and visibly. TRIGGERS - Use when a personal trainer needs a feedback & complaints handling for fitness clients of all levels in gyms, studios, parks and online.
 category: Personal Training
 license: MIT
 version: 1.0

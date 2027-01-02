@@ -1,8 +1,6 @@
 ---
 name: policy-brief
-description: |
-  Write policy briefs with analysis and recommendations.
-  TRIGGERS - Use when user needs help with policy-brief related tasks.
+description: Write policy briefs with analysis and recommendations. TRIGGERS - Use when user needs help with policy-brief related tasks.
 category: Nonprofit
 version: 1.0
 ---

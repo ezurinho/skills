@@ -1,7 +1,6 @@
 ---
 name: podcast-audio
-description: >
-  Produce Indonesian two-host podcasts and narration locally with open-source text-to-speech (VoxCPM2, Apache-2.0) and check them with local speech recognition (faster-whisper), so scripts and voices never leave the company. Covers writing the dialog script, designing two distinct host voices from text descriptions, rendering with the bundled render.py, and verifying the result with the bundled cek.py (word error rate and detected language). Use when the user wants a company podcast, voice-over, or narration on their own GPU instead of a cloud text-to-speech service. Kata kunci: podcast perusahaan, TTS lokal, suara, narasi, dialog dua host, voice-over, VoxCPM, Whisper.
+description: "Produce Indonesian two-host podcasts and narration locally with open-source text-to-speech (VoxCPM2, Apache-2.0) and check them with local speech recognition (faster-whisper), so scripts and voices never leave the company. Covers writing the dialog script, designing two distinct host voices from text descriptions, rendering with the bundled render.py, and verifying the result with the bundled cek.py (word error rate and detected language). Use when the user wants a company podcast, voice-over, or narration on their own GPU instead of a cloud text-to-speech service. Kata kunci: podcast perusahaan, TTS lokal, suara, narasi, dialog dua host, voice-over, VoxCPM, Whisper."
 license: GPL-3.0
 compatibility: >
   Butuh GPU NVIDIA (memori 8 GB atau lebih) dan Python >= 3.10, dengan venv berisi voxcpm, faster-whisper, soundfile,

@@ -1,12 +1,6 @@
 ---
 name: pfc-python
-description: >
-  Child skill of pfc-workflow for driving ITASCA PFC (PFC2D/PFC3D) from Python via the embedded
-  `itasca` module: issue PFC commands with itasca.command(), iterate ball/contact objects, register
-  Python callbacks inside the cycle loop (set_callback / remove_callback), and exchange bulk data
-  through ballarray / cfdarray. Use when the user wants to script PFC with Python, build models
-  procedurally, post-process with numpy/matplotlib, or couple PFC with external Python libraries
-  (e.g. FiPy finite-volume Darcy flow).
+description: "Child skill of pfc-workflow for driving ITASCA PFC (PFC2D/PFC3D) from Python via the embedded `itasca` module: issue PFC commands with itasca.command(), iterate ball/contact objects, register Python callbacks inside the cycle loop (set_callback / remove_callback), and exchange bulk data through ballarray / cfdarray. Use when the user wants to script PFC with Python, build models procedurally, post-process with numpy/matplotlib, or couple PFC with external Python libraries (e.g. FiPy finite-volume Darcy flow)."
 version: 1.0.0
 related_skills:
   - pfc-workflow

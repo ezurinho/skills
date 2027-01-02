@@ -1,11 +1,6 @@
 ---
 name: password-reset-flaws
-description: >
-  Exploit weak password reset and change flows via CSRF on reset forms, cross-user password
-  modification by swapping username parameters, token predictability in reset links, reset
-  displaying old password in plaintext (revealing weak storage), missing current-password
-  verification on change forms, and session hijacker lockout via passwordless change.
-  Test with Burp Suite, OWASP ZAP following OWASP Forgot Password Cheat Sheet.
+description: Exploit weak password reset and change flows via CSRF on reset forms, cross-user password modification by swapping username parameters, token predictability in reset links, reset displaying old password in plaintext (revealing weak storage), missing current-password verification on change forms, and session hijacker lockout via passwordless change. Test with Burp Suite, OWASP ZAP following OWASP Forgot Password Cheat Sheet.
 license: MIT
 compatibility: Designed for Claude Code. Requires Burp Suite or OWASP ZAP.
 metadata:

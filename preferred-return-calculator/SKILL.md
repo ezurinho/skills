@@ -1,5 +1,5 @@
 ---
-name: FIN-092-preferred-return-calculator
+name: preferred-return-calculator
 description: "Generated Analytical skill for Finance. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

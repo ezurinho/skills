@@ -1,8 +1,6 @@
 ---
 name: procurement-practice-cost-estimate-quotes
-description: |
-  Build transparent, defensible cost estimates and quotes as a procurement officer.
-  TRIGGERS - Use when a procurement officer needs a cost estimates & quotes for businesses and public bodies buying goods and services in procurement departments.
+description: Build transparent, defensible cost estimates and quotes as a procurement officer. TRIGGERS - Use when a procurement officer needs a cost estimates & quotes for businesses and public bodies buying goods and services in procurement departments.
 category: Procurement Practice
 license: MIT
 version: 1.0

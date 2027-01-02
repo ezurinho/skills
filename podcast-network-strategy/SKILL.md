@@ -1,8 +1,6 @@
 ---
 name: podcast-network-strategy
-description: |
-  Design podcast network strategies.
-  TRIGGERS - Use when user needs help with podcast-network-strategy related tasks.
+description: Design podcast network strategies. TRIGGERS - Use when user needs help with podcast-network-strategy related tasks.
 category: Media
 version: 1.0
 ---

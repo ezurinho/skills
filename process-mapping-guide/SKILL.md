@@ -1,8 +1,6 @@
 ---
 name: process-mapping-guide
-description: |
-  Map business processes with documentation.
-  TRIGGERS - Use when user needs help with process-mapping-guide related tasks.
+description: Map business processes with documentation. TRIGGERS - Use when user needs help with process-mapping-guide related tasks.
 category: Operations
 version: 1.0
 ---

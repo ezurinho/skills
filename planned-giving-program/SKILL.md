@@ -1,8 +1,6 @@
 ---
 name: planned-giving-program
-description: |
-  Design planned giving programs.
-  TRIGGERS - Use when user needs help with planned-giving-program related tasks.
+description: Design planned giving programs. TRIGGERS - Use when user needs help with planned-giving-program related tasks.
 category: Nonprofit
 version: 1.0
 ---

@@ -1,5 +1,5 @@
 ---
-name: 过程式编程
+name: procedural-programming
 description: "基于过程（函数）调用的编程范式，按照步骤顺序执行指令，是最直接的编程方式。"
 license: MIT
 ---

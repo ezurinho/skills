@@ -2,8 +2,7 @@
 name: pixvideo-ai-video-maker
 version: "1.0.4"
 displayName: "PixVideo AI Video Maker — Create & Edit Videos Instantly"
-description: >
-  pixvideo-ai-video-maker is a ClawHub AI skill that transforms raw footage and ideas into polished video content through natural language commands. Trim timelines, layer transitions, sync audio tracks, apply filters, and generate scene sequences without touching a traditional editor. Built for content creators, marketers, and educators who need fast turnaround on professional-looking video. Supports mp4, mov, avi, webm, and mkv formats.
+description: pixvideo-ai-video-maker is a ClawHub AI skill that transforms raw footage and ideas into polished video content through natural language commands. Trim timelines, layer transitions, sync audio tracks, apply filters, and generate scene sequences without touching a traditional editor. Built for content creators, marketers, and educators who need fast turnaround on professional-looking video. Supports mp4, mov, avi, webm, and mkv formats.
 metadata: {"openclaw": {"emoji": "🎬", "requires": {"env": [], "configPaths": ["~/.config/nemovideo/"]}, "primaryEnv": "NEMO_TOKEN"}}
 homepage: https://nemovideo.com
 repository: https://github.com/nemovideo/nemovideo_skills

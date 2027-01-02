@@ -1,8 +1,6 @@
 ---
 name: podcast-monetization
-description: |
-  Design podcast monetization strategies.
-  TRIGGERS - Use when user needs help with podcast-monetization related tasks.
+description: Design podcast monetization strategies. TRIGGERS - Use when user needs help with podcast-monetization related tasks.
 category: Journalism
 version: 1.0
 ---

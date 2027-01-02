@@ -1,18 +1,6 @@
 ---
 name: "pitch-deck-skeleton"
-description: >-
-  Builds a first-draft pitch, credentials, board, or update deck skeleton on
-  the firm's own template and prior decks: public-data pages populated and
-  cited, reusable credentials pages identified, and every judgment page left
-  as a labelled placeholder. Use when the user asks to "start a pitch for
-  Acme", "create a deck skeleton for this client", "build slides from our
-  template", "put together a credentials deck", or "draft a board
-  presentation". Do NOT use for reviewing a CIM or management presentation —
-  use cim-teardown instead; findings from deal documents — use
-  document-diligence instead; meeting prep — use coverage-meeting-prep-debrief
-  instead; peer multiples — use comps-analysis instead; the committee
-  recommendation — use ic-memo instead; or accretion analysis — use
-  merger-model instead.
+description: "Builds a first-draft pitch, credentials, board, or update deck skeleton on the firm's own template and prior decks: public-data pages populated and cited, reusable credentials pages identified, and every judgment page left as a labelled placeholder. Use when the user asks to \"start a pitch for Acme\", \"create a deck skeleton for this client\", \"build slides from our template\", \"put together a credentials deck\", or \"draft a board presentation\". Do NOT use for reviewing a CIM or management presentation — use cim-teardown instead; findings from deal documents — use document-diligence instead; meeting prep — use coverage-meeting-prep-debrief instead; peer multiples — use comps-analysis instead; the committee recommendation — use ic-memo instead; or accretion analysis — use merger-model instead."
 metadata:
   icon: SlideLayout
 license: MIT

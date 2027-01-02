@@ -1,8 +1,6 @@
 ---
 name: pet-travel-guide
-description: |
-  Create pet travel guides with logistics.
-  TRIGGERS - Use when user needs help with pet-travel-guide related tasks.
+description: Create pet travel guides with logistics. TRIGGERS - Use when user needs help with pet-travel-guide related tasks.
 category: Pet & Veterinary
 version: 1.0
 ---

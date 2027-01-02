@@ -1,8 +1,6 @@
 ---
 name: payment-operations-ethics-standards
-description: |
-  Apply the ethical codes and professional standards that govern a payments operations specialist.
-  TRIGGERS - Use when a payments operations specialist needs a ethics & professional standards for banks, fintechs and their customers in payment operations centres.
+description: Apply the ethical codes and professional standards that govern a payments operations specialist. TRIGGERS - Use when a payments operations specialist needs a ethics & professional standards for banks, fintechs and their customers in payment operations centres.
 category: Payment Operations
 license: MIT
 version: 1.0

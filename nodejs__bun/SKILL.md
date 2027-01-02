@@ -1,5 +1,5 @@
 ---
-name: "bun"
+name: nodejs__bun
 description: "Bun runtime: build fast Node.js-compatible APIs with Bun's built-in server, bundler, test runner, and package manager — Elysia framework, SQLite, and edge-optimised patterns"
 ---
 

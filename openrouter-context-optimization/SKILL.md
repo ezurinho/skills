@@ -1,11 +1,7 @@
 ---
 name: openrouter-context-optimization
-description: 'Optimize context window usage for OpenRouter models to reduce cost and
-  improve quality. Use when hitting context limits, managing long conversations, or
-  building RAG systems. Triggers: ''openrouter context'', ''context window'', ''openrouter
-  token limit'', ''reduce tokens openrouter''.
+description: "'Optimize context window usage for OpenRouter models to reduce cost and improve quality. Use when hitting context limits, managing long conversations, or building RAG systems. Triggers: ''openrouter context'', ''context window'', ''openrouter token limit'', ''reduce tokens openrouter''. '"
 
-  '
 allowed-tools: Read, Write, Edit, Grep, Bash(python3:*), Bash(node:*), Bash(curl:*), Bash(jq:*)
 version: 1.20.0
 license: MIT

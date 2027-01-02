@@ -1,8 +1,6 @@
 ---
 name: paediatrics-feedback-complaints
-description: |
-  Collect feedback from infants, children and adolescents and their parents and handle complaints fairly and visibly.
-  TRIGGERS - Use when a paediatrician needs a feedback & complaints handling for infants, children and adolescents and their parents in a children's hospital ward and paediatric clinic.
+description: Collect feedback from infants, children and adolescents and their parents and handle complaints fairly and visibly. TRIGGERS - Use when a paediatrician needs a feedback & complaints handling for infants, children and adolescents and their parents in a children's hospital ward and paediatric clinic.
 category: Paediatrics
 license: MIT
 version: 1.0

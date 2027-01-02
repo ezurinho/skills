@@ -1,8 +1,6 @@
 ---
 name: personal-training-handover-briefing
-description: |
-  Hand over fitness clients of all levels or active work to another professional without losing critical detail.
-  TRIGGERS - Use when a personal trainer needs a handover briefing for fitness clients of all levels in gyms, studios, parks and online.
+description: Hand over fitness clients of all levels or active work to another professional without losing critical detail. TRIGGERS - Use when a personal trainer needs a handover briefing for fitness clients of all levels in gyms, studios, parks and online.
 category: Personal Training
 license: MIT
 version: 1.0

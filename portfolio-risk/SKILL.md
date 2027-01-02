@@ -1,9 +1,6 @@
 ---
 name: portfolio-risk
-description: >-
-  Analyze portfolio risk — technical indicators, sentiment shifts, insider
-  alerts, ESG scores, and volatility metrics. Use when the user asks about
-  portfolio risk, wants to assess holdings, or needs risk/reward analysis.
+description: Analyze portfolio risk — technical indicators, sentiment shifts, insider alerts, ESG scores, and volatility metrics. Use when the user asks about portfolio risk, wants to assess holdings, or needs risk/reward analysis.
 version: 0.4.0
 ---
 

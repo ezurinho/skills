@@ -1,8 +1,6 @@
 ---
 name: onboarding-content-writer
-description: |
-  Write onboarding content for products.
-  TRIGGERS - Use when user needs help with onboarding-content-writer related tasks.
+description: Write onboarding content for products. TRIGGERS - Use when user needs help with onboarding-content-writer related tasks.
 category: Content Creation
 version: 1.0
 ---

@@ -1,5 +1,5 @@
 ---
-name: "PFC Vedo Postprocess"
+name: pfc-vedo-postprocess
 description: "Post-process and visualize ITASCA PFC/PFC2D/PFC3D DEM results with vedo. Use this skill whenever the user mentions PFC/DEM post-processing, particle rendering, force chains, crack visualization, displacement or velocity fields, shear-band slices, exported .npz/.vtp/.csv PFC data, or making publication-quality DEM figures and animations with vedo."
 globs:
   - "**/pfc_*.npz"

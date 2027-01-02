@@ -1,15 +1,9 @@
 ---
 name: oraclecloud-sdk-patterns
-description: 'Production-grade OCI SDK patterns for client lifecycle, retry logic,
-  and memory leak avoidance.
+description: "'Production-grade OCI SDK patterns for client lifecycle, retry logic, and memory leak avoidance. Use when building long-running OCI services, fixing memory leaks with Instance Principal auth, or implementing retry/backoff. Trigger with \"oci sdk patterns\", \"oci retry\", \"oci memory leak\", \"oraclecloud client lifecycle\". '"
 
-  Use when building long-running OCI services, fixing memory leaks with Instance Principal
-  auth, or implementing retry/backoff.
 
-  Trigger with "oci sdk patterns", "oci retry", "oci memory leak", "oraclecloud client
-  lifecycle".
 
-  '
 allowed-tools: Read, Write, Edit, Bash(pip:*), Grep
 version: 1.9.0
 license: MIT

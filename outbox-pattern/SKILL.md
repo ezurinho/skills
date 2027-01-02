@@ -1,7 +1,6 @@
 ---
 name: outbox-pattern
-description: >
-  Use when persisting business updates and durable outbound events together or operating a polling or CDC relay. Use event-driven-messaging for broker consumer configuration. Targets Spring Boot 3.
+description: Use when persisting business updates and durable outbound events together or operating a polling or CDC relay. Use event-driven-messaging for broker consumer configuration. Targets Spring Boot 3.
 ---
 
 # Transactional Outbox (Boot 3)

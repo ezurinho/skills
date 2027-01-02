@@ -1,9 +1,6 @@
 ---
 name: obsidian-sdk-patterns
-description: >-
-  Implement safer Obsidian plugin code: versioned settings migration, checked vault operations,
-  event cleanup, metadata cache queries and debounced handlers. Use when fixing leaks, lost settings
-  or null file crashes. Trigger with "obsidian plugin patterns", "obsidian settings migration".
+description: "Implement safer Obsidian plugin code: versioned settings migration, checked vault operations, event cleanup, metadata cache queries and debounced handlers. Use when fixing leaks, lost settings or null file crashes. Trigger with \"obsidian plugin patterns\", \"obsidian settings migration\"."
 allowed-tools: Read, Write, Edit, Grep
 version: 1.17.0
 license: MIT

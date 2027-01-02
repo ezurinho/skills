@@ -1,12 +1,6 @@
 ---
 name: pfc-sand-small-strain-fabric
-description: >
-  Child skill of pfc-workflow for PFC3D studies of sand small-strain shear
-  modulus (G0/Gmax). Build spherical and ellipsoidal clumps, prescribe
-  major-axis fabric, install Hertz-Mindlin contacts, run constant-volume
-  small-amplitude cyclic tests, and calculate G0, fabric tensors and
-  mechanical coordination. Uses a Build-Material-Test-Observe-Runner
-  architecture and the ssf_ naming namespace.
+description: Child skill of pfc-workflow for PFC3D studies of sand small-strain shear modulus (G0/Gmax). Build spherical and ellipsoidal clumps, prescribe major-axis fabric, install Hertz-Mindlin contacts, run constant-volume small-amplitude cyclic tests, and calculate G0, fabric tensors and mechanical coordination. Uses a Build-Material-Test-Observe-Runner architecture and the ssf_ naming namespace.
 version: 1.1.0
 requires: ["pfc-mcp"]
 related_skills:

@@ -1,8 +1,6 @@
 ---
 name: paediatrics-emergency-procedure
-description: |
-  Respond to emergencies in a children's hospital ward and paediatric clinic calmly, in role and in the right order.
-  TRIGGERS - Use when a paediatrician needs a emergency response procedure for infants, children and adolescents and their parents in a children's hospital ward and paediatric clinic.
+description: Respond to emergencies in a children's hospital ward and paediatric clinic calmly, in role and in the right order. TRIGGERS - Use when a paediatrician needs a emergency response procedure for infants, children and adolescents and their parents in a children's hospital ward and paediatric clinic.
 category: Paediatrics
 license: MIT
 version: 1.0

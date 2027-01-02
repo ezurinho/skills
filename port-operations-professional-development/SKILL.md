@@ -1,8 +1,6 @@
 ---
 name: port-operations-professional-development
-description: |
-  Plan and evidence continuing professional development for a practising port operations manager.
-  TRIGGERS - Use when a port operations manager needs a continuing professional development plan for shipping lines, hauliers and cargo owners in ports and container terminals.
+description: Plan and evidence continuing professional development for a practising port operations manager. TRIGGERS - Use when a port operations manager needs a continuing professional development plan for shipping lines, hauliers and cargo owners in ports and container terminals.
 category: Port Operations
 license: MIT
 version: 1.0

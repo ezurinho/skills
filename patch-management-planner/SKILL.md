@@ -1,5 +1,5 @@
 ---
-name: DEV-039-patch-management-planner
+name: patch-management-planner
 description: "Generated Conversational skill for DevOps. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

@@ -1,12 +1,6 @@
 ---
 name: orq-build-agent
-description: >
-  Design, create, and configure orq.ai Agents with tools, instructions,
-  knowledge bases, and memory stores. Use when building new agents, attaching
-  KBs or memory, writing system instructions, selecting models, or setting up
-  RAG pipelines. Do NOT use for debugging existing agents (use
-  orq-analyze-traces) or comparing agents head-to-head (use
-  orq-run-experiment).
+description: Design, create, and configure orq.ai Agents with tools, instructions, knowledge bases, and memory stores. Use when building new agents, attaching KBs or memory, writing system instructions, selecting models, or setting up RAG pipelines. Do NOT use for debugging existing agents (use orq-analyze-traces) or comparing agents head-to-head (use orq-run-experiment).
 allowed-tools: Read, Write, Edit, Grep, Glob, WebFetch, Task, AskUserQuestion, mcp__orq-workspace__get_agent, mcp__orq-workspace__list_models, mcp__orq-workspace__search_entities, mcp__orq-workspace__search_docs
 ---
 

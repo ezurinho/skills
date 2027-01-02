@@ -1,10 +1,6 @@
 ---
 name: pre-release
-description: >-
-  Pre-release review and changeset generation for npm packages using @changesets/cli.
-  Use when: preparing a release, generating changelogs, pre-release checklist, version bump,
-  writing release notes, reviewing README before publish. Triggers: "prepare release",
-  "pre-release", "generate changelog", "write changesets", "release checklist".
+description: "Pre-release review and changeset generation for npm packages using @changesets/cli. Use when: preparing a release, generating changelogs, pre-release checklist, version bump, writing release notes, reviewing README before publish. Triggers: \"prepare release\", \"pre-release\", \"generate changelog\", \"write changesets\", \"release checklist\"."
 ---
 
 # pre-release — Release Readiness & Changeset Generation

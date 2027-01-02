@@ -1,8 +1,6 @@
 ---
 name: plumbing-session-delivery
-description: |
-  Prepare for and deliver a professional session or appointment for homeowners, landlords and commercial clients in homes, building sites and commercial premises.
-  TRIGGERS - Use when a plumber needs a session delivery guide for homeowners, landlords and commercial clients in homes, building sites and commercial premises.
+description: Prepare for and deliver a professional session or appointment for homeowners, landlords and commercial clients in homes, building sites and commercial premises. TRIGGERS - Use when a plumber needs a session delivery guide for homeowners, landlords and commercial clients in homes, building sites and commercial premises.
 category: Plumbing
 license: MIT
 version: 1.0

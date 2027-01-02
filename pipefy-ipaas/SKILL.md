@@ -1,12 +1,6 @@
 ---
 name: pipefy-ipaas
-description: >
-  Use when the user wants to build, test, publish, or manage iPaaS
-  (Advanced Automations) flows: multi-step integrations with external apps
-  (Slack, Gmail, Google Sheets), incoming webhooks, schedules, routers, code
-  steps, or iPaaS data tables. Driven through a
-  per-pipe catalog discovered at runtime. For native if/then rules or
-  prompt-driven AI automations, use `pipefy-automations` instead.
+description: "Use when the user wants to build, test, publish, or manage iPaaS (Advanced Automations) flows: multi-step integrations with external apps (Slack, Gmail, Google Sheets), incoming webhooks, schedules, routers, code steps, or iPaaS data tables. Driven through a per-pipe catalog discovered at runtime. For native if/then rules or prompt-driven AI automations, use `pipefy-automations` instead."
 tags: [pipefy, ipaas, advanced-automations, flows, integrations]
 metadata:
   surfaces: "mcp"

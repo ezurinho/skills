@@ -1,8 +1,6 @@
 ---
 name: pastry-baking-safety-protocol
-description: |
-  Work safely in bakeries and patisserie kitchens: a practical safety protocol for a pastry chef and baker and cafe and restaurant customers, retailers.
-  TRIGGERS - Use when a pastry chef and baker needs a safety protocol for cafe and restaurant customers, retailers in bakeries and patisserie kitchens.
+description: "Work safely in bakeries and patisserie kitchens: a practical safety protocol for a pastry chef and baker and cafe and restaurant customers, retailers. TRIGGERS - Use when a pastry chef and baker needs a safety protocol for cafe and restaurant customers, retailers in bakeries and patisserie kitchens."
 category: Pastry & Baking
 license: MIT
 version: 1.0

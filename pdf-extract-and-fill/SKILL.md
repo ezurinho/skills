@@ -1,8 +1,6 @@
 ---
 name: pdf-extract-and-fill
-description: Extract structured fields from filled forms and documents, and fill form templates from structured
-  data, verifying every value against the source. Use for onboarding forms, applications and document
-  intake. Ships a sandboxed field-extraction script.
+description: Extract structured fields from filled forms and documents, and fill form templates from structured data, verifying every value against the source. Use for onboarding forms, applications and document intake. Ships a sandboxed field-extraction script.
 ---
 
 # pdf-extract-and-fill

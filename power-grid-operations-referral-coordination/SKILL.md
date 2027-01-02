@@ -1,8 +1,6 @@
 ---
 name: power-grid-operations-referral-coordination
-description: |
-  Refer energy suppliers, generators and consumers onward and coordinate with other professionals and services.
-  TRIGGERS - Use when a grid control engineer needs a referral & coordination for energy suppliers, generators and consumers in control rooms and substations.
+description: Refer energy suppliers, generators and consumers onward and coordinate with other professionals and services. TRIGGERS - Use when a grid control engineer needs a referral & coordination for energy suppliers, generators and consumers in control rooms and substations.
 category: Power Grid Operations
 license: MIT
 version: 1.0

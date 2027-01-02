@@ -1,13 +1,6 @@
 ---
-name: project-scaffold
-description: >
-  Scaffolds any new software project with full product-layer AND code-layer infrastructure in one pass.
-  Use this skill whenever the user says "scaffold a project", "new project", "start a project",
-  "set up a new app", "spin up a project", "create a new repo", or any variation of initiating a
-  fresh software build. Also trigger when the user mentions wanting a product brief, market research,
-  CI/CD setup, testing infrastructure, or prototyping system as part of starting something new.
-  This skill does NOT just create folder structures — it applies product-design-engineering practice
-  as a co-equal part of scaffolding. If the user is starting something from scratch, use this skill.
+name: new-project-scaffolding
+description: Scaffolds any new software project with full product-layer AND code-layer infrastructure in one pass. Use this skill whenever the user says "scaffold a project", "new project", "start a project", "set up a new app", "spin up a project", "create a new repo", or any variation of initiating a fresh software build. Also trigger when the user mentions wanting a product brief, market research, CI/CD setup, testing infrastructure, or prototyping system as part of starting something new. This skill does NOT just create folder structures — it applies product-design-engineering practice as a co-equal part of scaffolding. If the user is starting something from scratch, use this skill.
 ---
 
 # Project Scaffold System

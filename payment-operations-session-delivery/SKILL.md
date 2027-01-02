@@ -1,8 +1,6 @@
 ---
 name: payment-operations-session-delivery
-description: |
-  Prepare for and deliver a professional session or appointment for banks, fintechs and their customers in payment operations centres.
-  TRIGGERS - Use when a payments operations specialist needs a session delivery guide for banks, fintechs and their customers in payment operations centres.
+description: Prepare for and deliver a professional session or appointment for banks, fintechs and their customers in payment operations centres. TRIGGERS - Use when a payments operations specialist needs a session delivery guide for banks, fintechs and their customers in payment operations centres.
 category: Payment Operations
 license: MIT
 version: 1.0

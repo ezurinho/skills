@@ -1,8 +1,6 @@
 ---
 name: personal-lines-marketing
-description: |
-  Design personal lines marketing.
-  TRIGGERS - Use when user needs help with personal-lines-marketing related tasks.
+description: Design personal lines marketing. TRIGGERS - Use when user needs help with personal-lines-marketing related tasks.
 category: Insurance
 version: 1.0
 ---

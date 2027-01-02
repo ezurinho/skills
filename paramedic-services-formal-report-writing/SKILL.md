@@ -1,8 +1,6 @@
 ---
 name: paramedic-services-formal-report-writing
-description: |
-  Write formal reports as a paramedic that stand up to scrutiny from any reader.
-  TRIGGERS - Use when a paramedic needs a formal report writing for patients with emergency and urgent care needs in the community in ambulances and community settings.
+description: Write formal reports as a paramedic that stand up to scrutiny from any reader. TRIGGERS - Use when a paramedic needs a formal report writing for patients with emergency and urgent care needs in the community in ambulances and community settings.
 category: Paramedic Services
 license: MIT
 version: 1.0

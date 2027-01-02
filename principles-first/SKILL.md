@@ -1,9 +1,6 @@
 ---
 name: principles-first
-description: >-
-  First-principles and design thinking on product, architecture and communication decisions. Use
-  when framing a problem, weighing a tradeoff, adding scope, or hearing "should we…" and "that's
-  how it's always done". Explicit: "think first principles", "step back".
+description: "First-principles and design thinking on product, architecture and communication decisions. Use when framing a problem, weighing a tradeoff, adding scope, or hearing \"should we…\" and \"that's how it's always done\". Explicit: \"think first principles\", \"step back\"."
 ---
 
 This skill guides clearer thinking on the moves that compound: defining the right problem, designing rather than coding, communicating to change the listener, and catching the cognitive traps that derail good builders. A mindset, not a checklist — apply the moves fluidly, don't recite them.

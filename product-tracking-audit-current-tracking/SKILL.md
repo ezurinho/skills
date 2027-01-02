@@ -1,13 +1,6 @@
 ---
 name: product-tracking-audit-current-tracking
-description: >
-  Reverse-engineer the current state of analytics tracking from a codebase. Scans for
-  SDK calls, identity management, and instrumentation patterns to produce a factual
-  inventory — not recommendations. Outputs .telemetry/current-state.yaml and a
-  timestamped audit report. Use when the user wants to know what's currently tracked,
-  audit existing analytics, capture tracking reality before designing a new plan,
-  'what analytics do we have,' 'what events are tracked,' 'scan for tracking,' or
-  'tracking inventory.'
+description: Reverse-engineer the current state of analytics tracking from a codebase. Scans for SDK calls, identity management, and instrumentation patterns to produce a factual inventory — not recommendations. Outputs .telemetry/current-state.yaml and a timestamped audit report. Use when the user wants to know what's currently tracked, audit existing analytics, capture tracking reality before designing a new plan, 'what analytics do we have,' 'what events are tracked,' 'scan for tracking,' or 'tracking inventory.'
 metadata:
   author: accoil
   version: "0.5"

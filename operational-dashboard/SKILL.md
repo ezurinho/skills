@@ -1,8 +1,6 @@
 ---
 name: operational-dashboard
-description: |
-  Design operational dashboards with real-time data.
-  TRIGGERS - Use when user needs help with operational-dashboard related tasks.
+description: Design operational dashboards with real-time data. TRIGGERS - Use when user needs help with operational-dashboard related tasks.
 category: Data & Analytics
 version: 1.0
 ---

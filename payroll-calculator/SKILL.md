@@ -1,5 +1,5 @@
 ---
-name: FIN-019-payroll-calculator
+name: payroll-calculator
 description: "Generated Conversational skill for Finance. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

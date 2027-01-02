@@ -1,8 +1,6 @@
 ---
 name: nutritional-label-guide
-description: |
-  Guide nutritional labeling compliance.
-  TRIGGERS - Use when user needs help with nutritional-label-guide related tasks.
+description: Guide nutritional labeling compliance. TRIGGERS - Use when user needs help with nutritional-label-guide related tasks.
 category: Food & Beverage
 version: 1.0
 ---

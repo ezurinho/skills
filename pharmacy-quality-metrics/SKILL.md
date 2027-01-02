@@ -1,8 +1,6 @@
 ---
 name: pharmacy-quality-metrics
-description: |
-  Design pharmacy quality metrics tracking.
-  TRIGGERS - Use when user needs help with pharmacy-quality-metrics related tasks.
+description: Design pharmacy quality metrics tracking. TRIGGERS - Use when user needs help with pharmacy-quality-metrics related tasks.
 category: Pharmacy
 version: 1.0
 ---

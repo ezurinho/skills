@@ -1,7 +1,6 @@
 ---
 name: notion-debug-bundle
-description: >-
-  Assemble a reproducible, secret-free Notion integration diagnostic bundle for engineering or support. Use when an incident needs portable evidence. Trigger with "collect Notion debug bundle", "redact Notion diagnostics", or "prepare Notion support case".
+description: Assemble a reproducible, secret-free Notion integration diagnostic bundle for engineering or support. Use when an incident needs portable evidence. Trigger with "collect Notion debug bundle", "redact Notion diagnostics", or "prepare Notion support case".
 allowed-tools: Read,Glob,Grep,Write,Edit
 argument-hint: "<environment> <incident-window> <operation>"
 version: 1.41.0

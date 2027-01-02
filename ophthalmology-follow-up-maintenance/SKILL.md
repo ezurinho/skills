@@ -1,8 +1,6 @@
 ---
 name: ophthalmology-follow-up-maintenance
-description: |
-  Plan follow-up and maintenance so gains for patients with eye conditions and vision problems are checked and sustained.
-  TRIGGERS - Use when a ophthalmologist needs a follow-up & maintenance schedule for patients with eye conditions and vision problems in an eye hospital clinic and theatre.
+description: Plan follow-up and maintenance so gains for patients with eye conditions and vision problems are checked and sustained. TRIGGERS - Use when a ophthalmologist needs a follow-up & maintenance schedule for patients with eye conditions and vision problems in an eye hospital clinic and theatre.
 category: Ophthalmology
 license: MIT
 version: 1.0

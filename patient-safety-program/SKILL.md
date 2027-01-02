@@ -1,8 +1,6 @@
 ---
 name: patient-safety-program
-description: |
-  Design patient safety programs.
-  TRIGGERS - Use when user needs help with patient-safety-program related tasks.
+description: Design patient safety programs. TRIGGERS - Use when user needs help with patient-safety-program related tasks.
 category: Healthcare
 version: 1.0
 ---

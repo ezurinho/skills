@@ -1,8 +1,6 @@
 ---
 name: operating-model-design
-description: |
-  Design operating model architectures.
-  TRIGGERS - Use when user needs help with operating-model-design related tasks.
+description: Design operating model architectures. TRIGGERS - Use when user needs help with operating-model-design related tasks.
 category: Consulting
 version: 1.0
 ---

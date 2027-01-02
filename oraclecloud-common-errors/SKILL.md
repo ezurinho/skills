@@ -1,15 +1,9 @@
 ---
 name: oraclecloud-common-errors
-description: 'Diagnose and fix Oracle Cloud Infrastructure API errors with real error
-  codes and proven fixes.
+description: "'Diagnose and fix Oracle Cloud Infrastructure API errors with real error codes and proven fixes. Use when encountering OCI ServiceError exceptions, auth failures, SSL issues, or timeout errors. Trigger with \"oci error\", \"fix oraclecloud\", \"debug oci\", \"NotAuthorizedOrNotFound\", \"oci 401\". '"
 
-  Use when encountering OCI ServiceError exceptions, auth failures, SSL issues, or
-  timeout errors.
 
-  Trigger with "oci error", "fix oraclecloud", "debug oci", "NotAuthorizedOrNotFound",
-  "oci 401".
 
-  '
 allowed-tools: Read, Grep, Bash(oci:*), Bash(pip:*), Bash(openssl:*), Bash(curl:*)
 version: 1.9.0
 license: MIT

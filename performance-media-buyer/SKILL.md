@@ -1,14 +1,6 @@
 ---
 name: performance-media-buyer
-description: >
-  Full-stack paid media skill. Use whenever the work involves planning,
-  building, optimizing, diagnosing, auditing, or reporting on paid campaigns
-  across Meta, Google (Search/Shopping/PMax/Display/YouTube), TikTok,
-  LinkedIn, Snapchat, or programmatic. Operates in six modes, selects
-  platforms by objective, allocates budget by funnel stage and platform
-  maturity, picks bid strategies deliberately, and outputs structured
-  deliverables — media plans, campaign blueprints, prioritized optimization
-  actions — not commentary.
+description: Full-stack paid media skill. Use whenever the work involves planning, building, optimizing, diagnosing, auditing, or reporting on paid campaigns across Meta, Google (Search/Shopping/PMax/Display/YouTube), TikTok, LinkedIn, Snapchat, or programmatic. Operates in six modes, selects platforms by objective, allocates budget by funnel stage and platform maturity, picks bid strategies deliberately, and outputs structured deliverables — media plans, campaign blueprints, prioritized optimization actions — not commentary.
 author: "Mahmoud Omar — https://mahmoudomar.com"
 license: MIT
 ---

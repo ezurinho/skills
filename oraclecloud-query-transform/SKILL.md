@@ -1,14 +1,9 @@
 ---
 name: oraclecloud-query-transform
-description: 'Query OCI metrics with MQL and create monitoring alarms via the Python
-  SDK.
+description: "'Query OCI metrics with MQL and create monitoring alarms via the Python SDK. Use when building dashboards, querying CPU/memory/network metrics, or creating alarms. Trigger with \"oci monitoring\", \"mql query\", \"oci metrics\", \"oci alarm\", \"cpu utilization oci\". '"
 
-  Use when building dashboards, querying CPU/memory/network metrics, or creating alarms.
 
-  Trigger with "oci monitoring", "mql query", "oci metrics", "oci alarm", "cpu utilization
-  oci".
 
-  '
 allowed-tools: Read, Write, Edit, Bash(pip:*), Grep
 version: 1.9.0
 license: MIT

@@ -1,8 +1,6 @@
 ---
 name: personal-injury-law-stakeholder-presentation
-description: |
-  Present personal injury solicitor findings and proposals to decision-makers and stakeholders.
-  TRIGGERS - Use when a personal injury solicitor needs a stakeholder presentation for clients injured in accidents or through negligence in a law firm.
+description: Present personal injury solicitor findings and proposals to decision-makers and stakeholders. TRIGGERS - Use when a personal injury solicitor needs a stakeholder presentation for clients injured in accidents or through negligence in a law firm.
 category: Personal Injury Law
 license: MIT
 version: 1.0

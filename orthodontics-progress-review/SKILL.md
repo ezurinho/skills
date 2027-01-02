@@ -1,8 +1,6 @@
 ---
 name: orthodontics-progress-review
-description: |
-  Review progress for patients needing teeth alignment and bite correction against their plan and adjust it with evidence.
-  TRIGGERS - Use when a orthodontist needs a progress review & adjustment for patients needing teeth alignment and bite correction in an orthodontic practice.
+description: Review progress for patients needing teeth alignment and bite correction against their plan and adjust it with evidence. TRIGGERS - Use when a orthodontist needs a progress review & adjustment for patients needing teeth alignment and bite correction in an orthodontic practice.
 category: Orthodontics
 license: MIT
 version: 1.0

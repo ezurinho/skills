@@ -1,5 +1,5 @@
 ---
-name: grid-systems
+name: oskar-q__grid-systems
 description: Apply Müller-Brockmann grid-systems discipline to UI, typography, and layout decisions — column structures, modular grids, baseline grids, measure, proportional type scales, image integration, information design, and mathematical spacing. Use when designing or reviewing page layout, choosing a column / track structure, setting up vertical rhythm, picking type sizes and leading, aligning components across a surface, designing for a corporate identity system, laying out tables / data / diagrams, or when the user mentions grid systems, Müller-Brockmann, Swiss design, baseline grid, column widths, measure, vertical rhythm, typographic hierarchy, or feels the layout is "off" / "not settling" / "lacking order".
 ---
 

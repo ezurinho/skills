@@ -1,10 +1,7 @@
 ---
 name: openrouter-model-catalog
-description: 'Query, filter, and select from OpenRouter''s 400+ model catalog. Use
-  when choosing models, comparing pricing, or checking capabilities. Triggers: ''openrouter
-  models'', ''list models'', ''model catalog'', ''compare models'', ''available models''.
+description: "'Query, filter, and select from OpenRouter''s 400+ model catalog. Use when choosing models, comparing pricing, or checking capabilities. Triggers: ''openrouter models'', ''list models'', ''model catalog'', ''compare models'', ''available models''. '"
 
-  '
 allowed-tools: Read, Write, Edit, Grep, Bash(python3:*), Bash(curl:*), Bash(jq:*)
 version: 1.20.0
 license: MIT

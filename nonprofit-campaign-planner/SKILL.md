@@ -1,5 +1,5 @@
 ---
-name: MAR-056-nonprofit-campaign-planner
+name: nonprofit-campaign-planner
 description: "Generated Generative skill for Marketing. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

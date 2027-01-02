@@ -1,8 +1,6 @@
 ---
 name: pay-application
-description: |
-  Create pay applications for construction billing.
-  TRIGGERS - Use when user needs help with pay-application related tasks.
+description: Create pay applications for construction billing. TRIGGERS - Use when user needs help with pay-application related tasks.
 category: Construction
 version: 1.0
 ---

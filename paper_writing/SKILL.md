@@ -1,10 +1,7 @@
 ---
 id: paper_writing_skills_index
-name: Paper Writing Skills Index
-description: |
-  Skills for the Paper Write Team: report and academic templates for
-  HTML/PDF rendering. Each template file is self-contained (HTML + CSS
-  or LaTeX in a single markdown file).
+name: paper_writing
+description: "Skills for the Paper Write Team: report and academic templates for HTML/PDF rendering. Each template file is self-contained (HTML + CSS or LaTeX in a single markdown file)."
 ---
 
 # Paper Writing Skills

@@ -1,15 +1,6 @@
 ---
 name: oikeuskielen-kaantaminen
-description: >
-  Juridisen tekstin kääntäminen suomen ja ruotsin välillä (FI↔SV)
-  vakiintunutta oikeustermistöä ja virallisia lähteitä käyttäen. Käytä
-  tätä skilliä, kun käännetään tai tarkistetaan sopimusta, päätöstä,
-  kirjelmää tai säädösviittausta suomesta ruotsiin tai päinvastoin,
-  etsitään oikeustermin vakiintunutta vastinetta, varmistetaan säädöksen
-  virallinen ruotsinkielinen nimi tai laaditaan kaksikielistä asiakirjaa.
-  Triggeröi sanoista: käännä ruotsiksi, käännä suomeksi, ruotsinkielinen
-  termi, oikeustermi, vastine, juridinen käännös, kaksikielinen asiakirja,
-  svenska, översättning, säädöksen ruotsinkielinen nimi, termipankki.
+description: "Juridisen tekstin kääntäminen suomen ja ruotsin välillä (FI↔SV) vakiintunutta oikeustermistöä ja virallisia lähteitä käyttäen. Käytä tätä skilliä, kun käännetään tai tarkistetaan sopimusta, päätöstä, kirjelmää tai säädösviittausta suomesta ruotsiin tai päinvastoin, etsitään oikeustermin vakiintunutta vastinetta, varmistetaan säädöksen virallinen ruotsinkielinen nimi tai laaditaan kaksikielistä asiakirjaa. Triggeröi sanoista: käännä ruotsiksi, käännä suomeksi, ruotsinkielinen termi, oikeustermi, vastine, juridinen käännös, kaksikielinen asiakirja, svenska, översättning, säädöksen ruotsinkielinen nimi, termipankki."
 ---
 
 # Oikeuskielen kääntäminen — FI↔SV vakiintunein termein

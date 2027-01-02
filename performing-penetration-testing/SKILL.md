@@ -1,13 +1,6 @@
 ---
 name: performing-penetration-testing
-description: |
-  Route approved security work to the pack's 25 narrow operators, with
-  authorization/scope gates, retained evidence and compatible report inputs.
-  Use when starting a pentest, auditing dependencies or source code, checking
-  an approved URL, or preparing engagement deliverables. Familiar requests
-  route to the appropriate operator; retained legacy CLIs keep separate
-  completion and JSON contracts. Trigger with "pentest", "security scan",
-  "audit dependencies", "check headers", "find secrets", or "OWASP coverage".
+description: Route approved security work to the pack's 25 narrow operators, with authorization/scope gates, retained evidence and compatible report inputs. Use when starting a pentest, auditing dependencies or source code, checking an approved URL, or preparing engagement deliverables. Familiar requests route to the appropriate operator; retained legacy CLIs keep separate completion and JSON contracts. Trigger with "pentest", "security scan", "audit dependencies", "check headers", "find secrets", or "OWASP coverage".
 argument-hint: "[engagement-directory] [approved security job]"
 allowed-tools:
   - Read

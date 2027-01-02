@@ -1,8 +1,6 @@
 ---
 name: occupational-therapy-assessment-report
-description: |
-  Assess people whose illness or disability affects daily activities and write a defensible findings report as a occupational therapist.
-  TRIGGERS - Use when a occupational therapist needs a assessment & findings report for people whose illness or disability affects daily activities in hospital wards, rehabilitation units and homes.
+description: Assess people whose illness or disability affects daily activities and write a defensible findings report as a occupational therapist. TRIGGERS - Use when a occupational therapist needs a assessment & findings report for people whose illness or disability affects daily activities in hospital wards, rehabilitation units and homes.
 category: Occupational Therapy
 license: MIT
 version: 1.0

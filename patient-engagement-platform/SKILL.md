@@ -1,8 +1,6 @@
 ---
 name: patient-engagement-platform
-description: |
-  Design patient engagement platform strategies.
-  TRIGGERS - Use when user needs help with patient-engagement-platform related tasks.
+description: Design patient engagement platform strategies. TRIGGERS - Use when user needs help with patient-engagement-platform related tasks.
 category: Healthcare
 version: 1.0
 ---

@@ -1,8 +1,6 @@
 ---
 name: pharmacy-technician-practice-quality-audit
-description: |
-  Audit the quality of pharmacy technician work in a community pharmacy and drive measurable improvement.
-  TRIGGERS - Use when a pharmacy technician needs a quality audit for patients and customers collecting medicines and advice in a community pharmacy.
+description: Audit the quality of pharmacy technician work in a community pharmacy and drive measurable improvement. TRIGGERS - Use when a pharmacy technician needs a quality audit for patients and customers collecting medicines and advice in a community pharmacy.
 category: Pharmacy Practice
 license: MIT
 version: 1.0

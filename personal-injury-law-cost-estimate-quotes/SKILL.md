@@ -1,8 +1,6 @@
 ---
 name: personal-injury-law-cost-estimate-quotes
-description: |
-  Build transparent, defensible cost estimates and quotes as a personal injury solicitor.
-  TRIGGERS - Use when a personal injury solicitor needs a cost estimates & quotes for clients injured in accidents or through negligence in a law firm.
+description: Build transparent, defensible cost estimates and quotes as a personal injury solicitor. TRIGGERS - Use when a personal injury solicitor needs a cost estimates & quotes for clients injured in accidents or through negligence in a law firm.
 category: Personal Injury Law
 license: MIT
 version: 1.0

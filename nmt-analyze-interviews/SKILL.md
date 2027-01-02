@@ -1,20 +1,6 @@
 ---
 name: nmt-analyze-interviews
-description: >-
-  Take one or many customer-interview files and extract the AJTBD structure —
-  segments by Core Jobs and success criteria, personas, Consideration Set,
-  existing Solutions and Problems, value hypotheses — using Ivan Zamesin's AJTBD
-  / Next Move Theory methodology (distinct from generic Christensen JTBD).
-  Input: a folder or files — interview transcripts, notes, sales calls, support
-  logs, survey open-ends; AJTBD or not, one file or dozens (each read in its own
-  subagent, so context never overflows). Asks your business task and market
-  first, extracts Core Jobs with per-interview confidence, clusters into
-  segments, maps every source to its segment. Output — one report: data quality,
-  segments with confidence, per-interview feedback, gaps to interview next. Use
-  when the user says "analyze my interviews", "extract jobs from these
-  transcripts", "find the segments in these calls", "synthesize my interviews".
-  Modes: Quick (default) and Deep (subagents + web). Plain language; defaults to
-  English.
+description: "Take one or many customer-interview files and extract the AJTBD structure — segments by Core Jobs and success criteria, personas, Consideration Set, existing Solutions and Problems, value hypotheses — using Ivan Zamesin's AJTBD / Next Move Theory methodology (distinct from generic Christensen JTBD). Input: a folder or files — interview transcripts, notes, sales calls, support logs, survey open-ends; AJTBD or not, one file or dozens (each read in its own subagent, so context never overflows). Asks your business task and market first, extracts Core Jobs with per-interview confidence, clusters into segments, maps every source to its segment. Output — one report: data quality, segments with confidence, per-interview feedback, gaps to interview next. Use when the user says \"analyze my interviews\", \"extract jobs from these transcripts\", \"find the segments in these calls\", \"synthesize my interviews\". Modes: Quick (default) and Deep (subagents + web). Plain language; defaults to English."
 user-invocable: true
 ---
 

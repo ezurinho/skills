@@ -1,12 +1,6 @@
 ---
 name: portal-delivery
-description: >-
-  Deliver dhamma.org work (VIS, Portal V2, Legacy, DO-Resources, mobile)
-  through its exploratory and upstreaming stages, with the portal-vis plans
-  as the source of truth, GitHub issues as outcomes, a coordinator that
-  delegates to builder and independent reviewer subagents, and human review
-  of maintained-line PRs. Use for the dhamma.org repositories; mimukodik
-  repositories use berek-delivery.
+description: Deliver dhamma.org work (VIS, Portal V2, Legacy, DO-Resources, mobile) through its exploratory and upstreaming stages, with the portal-vis plans as the source of truth, GitHub issues as outcomes, a coordinator that delegates to builder and independent reviewer subagents, and human review of maintained-line PRs. Use for the dhamma.org repositories; mimukodik repositories use berek-delivery.
 ---
 
 # Portal delivery

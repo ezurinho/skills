@@ -1,8 +1,6 @@
 ---
 name: procurement-practice-referral-coordination
-description: |
-  Refer businesses and public bodies buying goods and services onward and coordinate with other professionals and services.
-  TRIGGERS - Use when a procurement officer needs a referral & coordination for businesses and public bodies buying goods and services in procurement departments.
+description: Refer businesses and public bodies buying goods and services onward and coordinate with other professionals and services. TRIGGERS - Use when a procurement officer needs a referral & coordination for businesses and public bodies buying goods and services in procurement departments.
 category: Procurement Practice
 license: MIT
 version: 1.0

@@ -1,8 +1,6 @@
 ---
 name: plumbing-progress-review
-description: |
-  Review progress for homeowners, landlords and commercial clients against their plan and adjust it with evidence.
-  TRIGGERS - Use when a plumber needs a progress review & adjustment for homeowners, landlords and commercial clients in homes, building sites and commercial premises.
+description: Review progress for homeowners, landlords and commercial clients against their plan and adjust it with evidence. TRIGGERS - Use when a plumber needs a progress review & adjustment for homeowners, landlords and commercial clients in homes, building sites and commercial premises.
 category: Plumbing
 license: MIT
 version: 1.0

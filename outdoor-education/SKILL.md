@@ -1,8 +1,6 @@
 ---
 name: outdoor-education
-description: |
-  Design outdoor education programs for children.
-  TRIGGERS - Use when user needs help with outdoor-education related tasks.
+description: Design outdoor education programs for children. TRIGGERS - Use when user needs help with outdoor-education related tasks.
 category: Childcare
 version: 1.0
 ---

@@ -1,10 +1,7 @@
 ---
 name: orchestrating-swarms
 class: workflow
-description: >-
-  Coordinate multi-agent swarms for parallel and pipeline workflows. Use when
-  coordinating multiple agents, running parallel reviews, building pipeline
-  workflows, or implementing divide-and-conquer patterns with subagents.
+description: Coordinate multi-agent swarms for parallel and pipeline workflows. Use when coordinating multiple agents, running parallel reviews, building pipeline workflows, or implementing divide-and-conquer patterns with subagents.
 ---
 
 # Swarm orchestration

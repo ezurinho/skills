@@ -1,8 +1,6 @@
 ---
 name: physiotherapy-records-documentation
-description: |
-  Create and maintain accurate, auditable records for work with patients recovering movement, strength and function.
-  TRIGGERS - Use when a physiotherapist needs a records & documentation for patients recovering movement, strength and function in a physiotherapy department, gym and patients' homes.
+description: Create and maintain accurate, auditable records for work with patients recovering movement, strength and function. TRIGGERS - Use when a physiotherapist needs a records & documentation for patients recovering movement, strength and function in a physiotherapy department, gym and patients' homes.
 category: Physiotherapy
 license: MIT
 version: 1.0

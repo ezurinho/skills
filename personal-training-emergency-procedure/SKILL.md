@@ -1,8 +1,6 @@
 ---
 name: personal-training-emergency-procedure
-description: |
-  Respond to emergencies in gyms, studios, parks and online calmly, in role and in the right order.
-  TRIGGERS - Use when a personal trainer needs a emergency response procedure for fitness clients of all levels in gyms, studios, parks and online.
+description: Respond to emergencies in gyms, studios, parks and online calmly, in role and in the right order. TRIGGERS - Use when a personal trainer needs a emergency response procedure for fitness clients of all levels in gyms, studios, parks and online.
 category: Personal Training
 license: MIT
 version: 1.0

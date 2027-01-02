@@ -1,8 +1,6 @@
 ---
 name: plumbing-safety-protocol
-description: |
-  Work safely in homes, building sites and commercial premises: a practical safety protocol for a plumber and homeowners, landlords and commercial clients.
-  TRIGGERS - Use when a plumber needs a safety protocol for homeowners, landlords and commercial clients in homes, building sites and commercial premises.
+description: "Work safely in homes, building sites and commercial premises: a practical safety protocol for a plumber and homeowners, landlords and commercial clients. TRIGGERS - Use when a plumber needs a safety protocol for homeowners, landlords and commercial clients in homes, building sites and commercial premises."
 category: Plumbing
 license: MIT
 version: 1.0

@@ -1,8 +1,6 @@
 ---
 name: orthopaedics-scheduling-workload
-description: |
-  Plan schedules, caseloads and turnaround times for a orthopaedic surgeon in an orthopaedic theatre and fracture clinic.
-  TRIGGERS - Use when a orthopaedic surgeon needs a scheduling & workload management for patients with bone, joint and muscle injuries or conditions in an orthopaedic theatre and fracture clinic.
+description: Plan schedules, caseloads and turnaround times for a orthopaedic surgeon in an orthopaedic theatre and fracture clinic. TRIGGERS - Use when a orthopaedic surgeon needs a scheduling & workload management for patients with bone, joint and muscle injuries or conditions in an orthopaedic theatre and fracture clinic.
 category: Orthopaedics
 license: MIT
 version: 1.0

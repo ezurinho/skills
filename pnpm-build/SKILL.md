@@ -1,4 +1,5 @@
 ---
+name: pnpm-build
 description: Manage Node.js dependencies and build assets with pnpm. Includes Vite, Tailwind CSS, and Laravel integration.
 ---
 

@@ -1,8 +1,6 @@
 ---
 name: physical-education-incident-report
-description: |
-  Respond to, record and learn from incidents involving school pupils and sports teams in school sports facilities and playing fields.
-  TRIGGERS - Use when a PE teacher needs a incident reporting & response for school pupils and sports teams in school sports facilities and playing fields.
+description: Respond to, record and learn from incidents involving school pupils and sports teams in school sports facilities and playing fields. TRIGGERS - Use when a PE teacher needs a incident reporting & response for school pupils and sports teams in school sports facilities and playing fields.
 category: Physical Education
 license: MIT
 version: 1.0

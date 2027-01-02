@@ -1,8 +1,6 @@
 ---
 name: port-operations-case-conference-notes
-description: |
-  Prepare for, contribute to and record case conferences and multi-professional meetings.
-  TRIGGERS - Use when a port operations manager needs a case conference & meeting notes for shipping lines, hauliers and cargo owners in ports and container terminals.
+description: Prepare for, contribute to and record case conferences and multi-professional meetings. TRIGGERS - Use when a port operations manager needs a case conference & meeting notes for shipping lines, hauliers and cargo owners in ports and container terminals.
 category: Port Operations
 license: MIT
 version: 1.0

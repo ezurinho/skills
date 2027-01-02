@@ -1,8 +1,6 @@
 ---
 name: ophthalmology-referral-coordination
-description: |
-  Refer patients with eye conditions and vision problems onward and coordinate with other professionals and services.
-  TRIGGERS - Use when a ophthalmologist needs a referral & coordination for patients with eye conditions and vision problems in an eye hospital clinic and theatre.
+description: Refer patients with eye conditions and vision problems onward and coordinate with other professionals and services. TRIGGERS - Use when a ophthalmologist needs a referral & coordination for patients with eye conditions and vision problems in an eye hospital clinic and theatre.
 category: Ophthalmology
 license: MIT
 version: 1.0

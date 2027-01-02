@@ -1,8 +1,6 @@
 ---
 name: pop-up-shop-plan
-description: |
-  Plan pop-up shop events with location and marketing.
-  TRIGGERS - Use when user needs help with pop-up-shop-plan related tasks.
+description: Plan pop-up shop events with location and marketing. TRIGGERS - Use when user needs help with pop-up-shop-plan related tasks.
 category: Fashion & Retail
 version: 1.0
 ---

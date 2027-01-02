@@ -1,8 +1,6 @@
 ---
 name: oncology-referral-coordination
-description: |
-  Refer patients diagnosed with cancer and their families onward and coordinate with other professionals and services.
-  TRIGGERS - Use when a oncologist needs a referral & coordination for patients diagnosed with cancer and their families in a cancer centre and oncology day unit.
+description: Refer patients diagnosed with cancer and their families onward and coordinate with other professionals and services. TRIGGERS - Use when a oncologist needs a referral & coordination for patients diagnosed with cancer and their families in a cancer centre and oncology day unit.
 category: Oncology
 license: MIT
 version: 1.0

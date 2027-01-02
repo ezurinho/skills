@@ -1,8 +1,6 @@
 ---
 name: payment-operations-mentoring-training
-description: |
-  Train and mentor junior colleagues toward competent, safe payments operations specialist practice.
-  TRIGGERS - Use when a payments operations specialist needs a mentoring & training junior staff for banks, fintechs and their customers in payment operations centres.
+description: Train and mentor junior colleagues toward competent, safe payments operations specialist practice. TRIGGERS - Use when a payments operations specialist needs a mentoring & training junior staff for banks, fintechs and their customers in payment operations centres.
 category: Payment Operations
 license: MIT
 version: 1.0

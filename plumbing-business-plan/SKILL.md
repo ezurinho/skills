@@ -1,8 +1,6 @@
 ---
 name: plumbing-business-plan
-description: |
-  Plan plumbing businesses.
-  TRIGGERS - Use when user needs help with plumbing-business-plan related tasks.
+description: Plan plumbing businesses. TRIGGERS - Use when user needs help with plumbing-business-plan related tasks.
 category: Skilled Trades
 version: 1.0
 ---

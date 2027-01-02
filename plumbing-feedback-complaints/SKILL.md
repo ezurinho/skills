@@ -1,8 +1,6 @@
 ---
 name: plumbing-feedback-complaints
-description: |
-  Collect feedback from homeowners, landlords and commercial clients and handle complaints fairly and visibly.
-  TRIGGERS - Use when a plumber needs a feedback & complaints handling for homeowners, landlords and commercial clients in homes, building sites and commercial premises.
+description: Collect feedback from homeowners, landlords and commercial clients and handle complaints fairly and visibly. TRIGGERS - Use when a plumber needs a feedback & complaints handling for homeowners, landlords and commercial clients in homes, building sites and commercial premises.
 category: Plumbing
 license: MIT
 version: 1.0

@@ -1,7 +1,6 @@
 ---
 name: persona-deploy-integration
-description: >-
-  Deploy a Persona integration with immutable configuration, event compatibility, canary evidence, and lossless rollback. Use when releasing service changes. Trigger with: "deploy Persona service", "release Persona integration", "rollback Persona change".
+description: "Deploy a Persona integration with immutable configuration, event compatibility, canary evidence, and lossless rollback. Use when releasing service changes. Trigger with: \"deploy Persona service\", \"release Persona integration\", \"rollback Persona change\"."
 allowed-tools: Read, Grep, Write, Edit
 version: 2.0.0
 argument-hint: '[release-sha-and-target]'

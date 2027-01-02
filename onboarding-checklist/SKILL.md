@@ -1,7 +1,11 @@
 ---
 name: onboarding-checklist
 description: Generates customized client onboarding checklists with phased tasks, ownership assignments, dependencies, acceptance criteria, and email templates. Adapts to consulting, SaaS, or agency engagement models.
-tools: Read, Write, Glob, Grep
+tools:
+- Read
+- Write
+- Glob
+- Grep
 model: inherit
 ---
 

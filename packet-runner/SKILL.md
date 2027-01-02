@@ -1,11 +1,6 @@
 ---
 name: packet-runner
-description: >-
-  Orchestrate an explicitly authorized implementation goal by using the
-  packets skill to plan parallel work, delegated agents to implement it, and
-  bounded audit-fix iterations to reach integrated proof. Use when the user
-  explicitly asks to start a goal and execute parallelizable work packets with
-  model-specific planner, implementer, repairer, and auditor roles.
+description: Orchestrate an explicitly authorized implementation goal by using the packets skill to plan parallel work, delegated agents to implement it, and bounded audit-fix iterations to reach integrated proof. Use when the user explicitly asks to start a goal and execute parallelizable work packets with model-specific planner, implementer, repairer, and auditor roles.
 ---
 
 # Packet Runner

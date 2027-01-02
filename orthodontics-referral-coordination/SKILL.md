@@ -1,8 +1,6 @@
 ---
 name: orthodontics-referral-coordination
-description: |
-  Refer patients needing teeth alignment and bite correction onward and coordinate with other professionals and services.
-  TRIGGERS - Use when a orthodontist needs a referral & coordination for patients needing teeth alignment and bite correction in an orthodontic practice.
+description: Refer patients needing teeth alignment and bite correction onward and coordinate with other professionals and services. TRIGGERS - Use when a orthodontist needs a referral & coordination for patients needing teeth alignment and bite correction in an orthodontic practice.
 category: Orthodontics
 license: MIT
 version: 1.0

@@ -1,8 +1,6 @@
 ---
 name: personal-injury-law-formal-report-writing
-description: |
-  Write formal reports as a personal injury solicitor that stand up to scrutiny from any reader.
-  TRIGGERS - Use when a personal injury solicitor needs a formal report writing for clients injured in accidents or through negligence in a law firm.
+description: Write formal reports as a personal injury solicitor that stand up to scrutiny from any reader. TRIGGERS - Use when a personal injury solicitor needs a formal report writing for clients injured in accidents or through negligence in a law firm.
 category: Personal Injury Law
 license: MIT
 version: 1.0

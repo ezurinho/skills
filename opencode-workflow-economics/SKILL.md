@@ -1,9 +1,6 @@
 ---
 name: opencode-workflow-economics
-description: >-
-  Diagnozuje historię sesji OpenCode: wykrywa powtarzalną kosztowną pracę agenta
-  głównego, ocenia ekonomię subagentów i fallbacków oraz duplikację pracy.
-  Użyj, gdy analizujesz koszty workflow OpenCode. Tylko diagnostyka.
+description: "Diagnozuje historię sesji OpenCode: wykrywa powtarzalną kosztowną pracę agenta głównego, ocenia ekonomię subagentów i fallbacków oraz duplikację pracy. Użyj, gdy analizujesz koszty workflow OpenCode. Tylko diagnostyka."
 shared_files:
   - _shared/references/runtime-core.md
   - _shared/references/skill-structure-contract.md

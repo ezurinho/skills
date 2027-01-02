@@ -1,8 +1,6 @@
 ---
 name: palliative-care-program
-description: |
-  Design palliative care programs.
-  TRIGGERS - Use when user needs help with palliative-care-program related tasks.
+description: Design palliative care programs. TRIGGERS - Use when user needs help with palliative-care-program related tasks.
 category: Healthcare
 version: 1.0
 ---

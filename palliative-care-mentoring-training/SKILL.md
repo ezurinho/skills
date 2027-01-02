@@ -1,8 +1,6 @@
 ---
 name: palliative-care-mentoring-training
-description: |
-  Train and mentor junior colleagues toward competent, safe palliative care nurse and doctor practice.
-  TRIGGERS - Use when a palliative care nurse and doctor needs a mentoring & training junior staff for people with life-limiting illness and their families in hospices, hospitals and homes.
+description: Train and mentor junior colleagues toward competent, safe palliative care nurse and doctor practice. TRIGGERS - Use when a palliative care nurse and doctor needs a mentoring & training junior staff for people with life-limiting illness and their families in hospices, hospitals and homes.
 category: Palliative Care
 license: MIT
 version: 1.0

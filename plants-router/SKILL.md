@@ -1,5 +1,5 @@
 ---
-name: plants
+name: plants-router
 version: 1.0.6
 display_name: PlantS
 display_name_en: PlantS

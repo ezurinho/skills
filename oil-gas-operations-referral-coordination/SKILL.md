@@ -1,8 +1,6 @@
 ---
 name: oil-gas-operations-referral-coordination
-description: |
-  Refer energy companies and regulators onward and coordinate with other professionals and services.
-  TRIGGERS - Use when a petroleum operations engineer needs a referral & coordination for energy companies and regulators in offshore platforms and onshore terminals.
+description: Refer energy companies and regulators onward and coordinate with other professionals and services. TRIGGERS - Use when a petroleum operations engineer needs a referral & coordination for energy companies and regulators in offshore platforms and onshore terminals.
 category: Oil & Gas Operations
 license: MIT
 version: 1.0

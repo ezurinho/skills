@@ -1,10 +1,6 @@
 ---
 name: poteto
-description: >
-  衍生自 pstack 的软件工程复合技能套件（已剥离 Cursor 专有绑定）。支持通过 `poteto <分类> <名称>`、`poteto <名称>`
-  或 `poteto mode <任务>` 显式调用，按需加载 `playbooks/<name>.md`（18 套执行剧本）与 `subskills/<name>/SKILL.md`
-  （50 个专项工具与原子工程原则），覆盖代码拆解溯源、架构设计与并发对抗评审、破坏面脚本验证、TLA+ 状态图检验、
-  注释与 AI 腔清理及过程决策留痕。选型引导见 `poteto-help`，完整清单见 `poteto-list`。
+description: 衍生自 pstack 的软件工程复合技能套件（已剥离 Cursor 专有绑定）。支持通过 `poteto <分类> <名称>`、`poteto <名称>` 或 `poteto mode <任务>` 显式调用，按需加载 `playbooks/<name>.md`（18 套执行剧本）与 `subskills/<name>/SKILL.md` （50 个专项工具与原子工程原则），覆盖代码拆解溯源、架构设计与并发对抗评审、破坏面脚本验证、TLA+ 状态图检验、 注释与 AI 腔清理及过程决策留痕。选型引导见 `poteto-help`，完整清单见 `poteto-list`。
 license: MIT
 author: https://github.com/cursor/plugins/tree/main/pstack
 depends_on_skill:

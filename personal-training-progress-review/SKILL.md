@@ -1,8 +1,6 @@
 ---
 name: personal-training-progress-review
-description: |
-  Review progress for fitness clients of all levels against their plan and adjust it with evidence.
-  TRIGGERS - Use when a personal trainer needs a progress review & adjustment for fitness clients of all levels in gyms, studios, parks and online.
+description: Review progress for fitness clients of all levels against their plan and adjust it with evidence. TRIGGERS - Use when a personal trainer needs a progress review & adjustment for fitness clients of all levels in gyms, studios, parks and online.
 category: Personal Training
 license: MIT
 version: 1.0

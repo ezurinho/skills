@@ -1,8 +1,6 @@
 ---
 name: physiotherapy-assessment-report
-description: |
-  Assess patients recovering movement, strength and function and write a defensible findings report as a physiotherapist.
-  TRIGGERS - Use when a physiotherapist needs a assessment & findings report for patients recovering movement, strength and function in a physiotherapy department, gym and patients' homes.
+description: Assess patients recovering movement, strength and function and write a defensible findings report as a physiotherapist. TRIGGERS - Use when a physiotherapist needs a assessment & findings report for patients recovering movement, strength and function in a physiotherapy department, gym and patients' homes.
 category: Physiotherapy
 license: MIT
 version: 1.0

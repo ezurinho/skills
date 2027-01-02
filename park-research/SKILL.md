@@ -1,5 +1,5 @@
 ---
-name: tyc-park-research
+name: park-research
 description: 园区企业研究（TYC 独有），园区画像/入园企业搜索/经纬度雷达/附近公司一站式
 category: industry
 version: 1.0

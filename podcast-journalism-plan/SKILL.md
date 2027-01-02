@@ -1,8 +1,6 @@
 ---
 name: podcast-journalism-plan
-description: |
-  Plan journalism podcasts.
-  TRIGGERS - Use when user needs help with podcast-journalism-plan related tasks.
+description: Plan journalism podcasts. TRIGGERS - Use when user needs help with podcast-journalism-plan related tasks.
 category: Journalism
 version: 1.0
 ---

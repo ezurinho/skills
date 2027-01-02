@@ -1,14 +1,6 @@
 ---
 name: "pearl-prototype-enhanced-alignment-label-efficient"
-description: |
-  Implements PEARL (Prototype-Enhanced Aligned Representation Learning) to improve embedding quality for nearest-neighbor retrieval, similarity search, and lightweight classifiers when labeled data is scarce. Reshapes embedding geometry by softly aligning vectors toward class prototypes without retraining the base encoder.
-  Trigger phrases:
-  - "improve my embedding quality for retrieval"
-  - "fix nearest neighbor search accuracy with few labels"
-  - "align embeddings toward class prototypes"
-  - "post-process embeddings for better similarity search"
-  - "label-efficient embedding refinement"
-  - "improve kNN classification with limited labels"
+description: "Implements PEARL (Prototype-Enhanced Aligned Representation Learning) to improve embedding quality for nearest-neighbor retrieval, similarity search, and lightweight classifiers when labeled data is scarce. Reshapes embedding geometry by softly aligning vectors toward class prototypes without retraining the base encoder. Trigger phrases: - \"improve my embedding quality for retrieval\" - \"fix nearest neighbor search accuracy with few labels\" - \"align embeddings toward class prototypes\" - \"post-process embeddings for better similarity search\" - \"label-efficient embedding refinement\" - \"improve kNN classification with limited labels\""
 ---
 
 # PEARL: Prototype-Enhanced Alignment for Label-Efficient Embedding Refinement

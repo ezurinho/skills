@@ -1,8 +1,6 @@
 ---
 name: offshore-wind-plan
-description: |
-  Plan offshore wind projects.
-  TRIGGERS - Use when user needs help with offshore-wind-plan related tasks.
+description: Plan offshore wind projects. TRIGGERS - Use when user needs help with offshore-wind-plan related tasks.
 category: Energy
 version: 1.0
 ---

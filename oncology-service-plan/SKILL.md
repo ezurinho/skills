@@ -1,8 +1,6 @@
 ---
 name: oncology-service-plan
-description: |
-  Design a realistic, measurable service plan for patients diagnosed with cancer and their families as a oncologist.
-  TRIGGERS - Use when a oncologist needs a service plan design for patients diagnosed with cancer and their families in a cancer centre and oncology day unit.
+description: Design a realistic, measurable service plan for patients diagnosed with cancer and their families as a oncologist. TRIGGERS - Use when a oncologist needs a service plan design for patients diagnosed with cancer and their families in a cancer centre and oncology day unit.
 category: Oncology
 license: MIT
 version: 1.0

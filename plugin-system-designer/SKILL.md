@@ -1,5 +1,5 @@
 ---
-name: WEB-088-plugin-system-designer
+name: plugin-system-designer
 description: "Generated Agentic skill for Web Development. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

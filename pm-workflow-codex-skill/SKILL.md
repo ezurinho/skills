@@ -1,5 +1,5 @@
 ---
-name: edu-pm-workflow
+name: pm-workflow-codex-skill
 description: "Product management workflow for producing PRDs, interactive HTML prototypes, flowcharts, acceptance checklists, demand analysis, and data reports. Use when the user describes a product requirement, asks for PRD/prototype/flowchart/checklist/data-analysis output, or wants to continue this PM workflow."
 ---
 

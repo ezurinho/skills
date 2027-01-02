@@ -1,8 +1,6 @@
 ---
 name: pharmacy-technician-practice-follow-up-maintenance
-description: |
-  Plan follow-up and maintenance so gains for patients and customers collecting medicines and advice are checked and sustained.
-  TRIGGERS - Use when a pharmacy technician needs a follow-up & maintenance schedule for patients and customers collecting medicines and advice in a community pharmacy.
+description: Plan follow-up and maintenance so gains for patients and customers collecting medicines and advice are checked and sustained. TRIGGERS - Use when a pharmacy technician needs a follow-up & maintenance schedule for patients and customers collecting medicines and advice in a community pharmacy.
 category: Pharmacy Practice
 license: MIT
 version: 1.0

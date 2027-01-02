@@ -1,15 +1,6 @@
 ---
 name: playtest-protocol-designer
-description: >
-  Structure playtests to generate actionable data, not just "it was fun" or
-  "it wasn't." Use this skill when: (1) planning a playtest session with clear
-  objectives, (2) designing observation checklists and post-play questionnaires,
-  (3) choosing between playtest types (blind, facilitated, A/B, stress test),
-  (4) building data collection plans (quantitative vs. qualitative), (5) creating
-  analysis frameworks to interpret results, (6) structuring feedback sessions
-  to extract useful information, (7) validating whether the intended experience
-  is landing with real players. Medium-agnostic — works for digital playtests,
-  tabletop playtests, and hybrid testing.
+description: "Structure playtests to generate actionable data, not just \"it was fun\" or \"it wasn't.\" Use this skill when: (1) planning a playtest session with clear objectives, (2) designing observation checklists and post-play questionnaires, (3) choosing between playtest types (blind, facilitated, A/B, stress test), (4) building data collection plans (quantitative vs. qualitative), (5) creating analysis frameworks to interpret results, (6) structuring feedback sessions to extract useful information, (7) validating whether the intended experience is landing with real players. Medium-agnostic — works for digital playtests, tabletop playtests, and hybrid testing."
 category: game-development
 author: SDF-01
 license: MIT

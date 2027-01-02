@@ -1,7 +1,6 @@
 ---
 name: notion-advanced-troubleshooting
-description: >-
-  Diagnose difficult Notion integration failures from redacted evidence without trial-and-error writes. Use when ordinary error handling has not isolated the fault. Trigger with "trace Notion failure", "analyze Notion request ID", or "debug Notion permissions".
+description: Diagnose difficult Notion integration failures from redacted evidence without trial-and-error writes. Use when ordinary error handling has not isolated the fault. Trigger with "trace Notion failure", "analyze Notion request ID", or "debug Notion permissions".
 allowed-tools: Read,Glob,Grep,Write,Edit
 argument-hint: "<environment> <symptom> <request-id-or-window>"
 version: 1.41.0

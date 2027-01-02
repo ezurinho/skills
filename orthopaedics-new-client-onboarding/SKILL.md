@@ -1,8 +1,6 @@
 ---
 name: orthopaedics-new-client-onboarding
-description: |
-  Onboard patients with bone, joint and muscle injuries or conditions smoothly into a orthopaedic surgeon's service in an orthopaedic theatre and fracture clinic.
-  TRIGGERS - Use when a orthopaedic surgeon needs a new client onboarding pack for patients with bone, joint and muscle injuries or conditions in an orthopaedic theatre and fracture clinic.
+description: Onboard patients with bone, joint and muscle injuries or conditions smoothly into a orthopaedic surgeon's service in an orthopaedic theatre and fracture clinic. TRIGGERS - Use when a orthopaedic surgeon needs a new client onboarding pack for patients with bone, joint and muscle injuries or conditions in an orthopaedic theatre and fracture clinic.
 category: Orthopaedics
 license: MIT
 version: 1.0

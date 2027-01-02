@@ -1,9 +1,6 @@
 ---
 name: photo-pass
-description: >-
-  End-to-end art-direction photo pass over a whole site: audit where photos earn their place, set
-  one visual language, source, integrate, verify both themes, record credits. Triggers: "photo
-  pass", "add photos to the site", «به سایت عکس بده». For one image use getpix.
+description: "End-to-end art-direction photo pass over a whole site: audit where photos earn their place, set one visual language, source, integrate, verify both themes, record credits. Triggers: \"photo pass\", \"add photos to the site\", «به سایت عکس بده». For one image use getpix."
 ---
 
 # Photo Pass: add photography only where it earns its place

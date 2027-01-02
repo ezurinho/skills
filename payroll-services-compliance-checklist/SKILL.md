@@ -1,8 +1,6 @@
 ---
 name: payroll-services-compliance-checklist
-description: |
-  Check work in a payroll bureau or finance department against the laws, standards and codes that govern a payroll specialist.
-  TRIGGERS - Use when a payroll specialist needs a compliance & standards checklist for employers and their staff in a payroll bureau or finance department.
+description: Check work in a payroll bureau or finance department against the laws, standards and codes that govern a payroll specialist. TRIGGERS - Use when a payroll specialist needs a compliance & standards checklist for employers and their staff in a payroll bureau or finance department.
 category: Payroll Services
 license: MIT
 version: 1.0

@@ -1,8 +1,6 @@
 ---
 name: payment-operations-emergency-procedure
-description: |
-  Respond to emergencies in payment operations centres calmly, in role and in the right order.
-  TRIGGERS - Use when a payments operations specialist needs a emergency response procedure for banks, fintechs and their customers in payment operations centres.
+description: Respond to emergencies in payment operations centres calmly, in role and in the right order. TRIGGERS - Use when a payments operations specialist needs a emergency response procedure for banks, fintechs and their customers in payment operations centres.
 category: Payment Operations
 license: MIT
 version: 1.0

@@ -1,8 +1,6 @@
 ---
 name: pricing-model-builder
-description: |
-  Build pricing models with scenarios.
-  TRIGGERS - Use when user needs help with pricing-model-builder related tasks.
+description: Build pricing models with scenarios. TRIGGERS - Use when user needs help with pricing-model-builder related tasks.
 category: Finance
 version: 1.0
 ---

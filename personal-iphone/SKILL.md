@@ -3,9 +3,7 @@ compatibility:
   Requires macOS, Xcode with Device Hub, a connected iPhone, and native computer use or approved Xcode MCP access.
 coordination: exempt
 name: personal-iphone
-description: >-
-  Use for everyday tasks on the user's personal iPhone, PRBPhone. Use Apple Device Hub (DeviceHub) to view the screen,
-  switch apps, tap, swipe, and type. Use the app development workflow for builds, simulator work, and UI verification.
+description: Use for everyday tasks on the user's personal iPhone, PRBPhone. Use Apple Device Hub (DeviceHub) to view the screen, switch apps, tap, swipe, and type. Use the app development workflow for builds, simulator work, and UI verification.
 ---
 
 # Personal iPhone

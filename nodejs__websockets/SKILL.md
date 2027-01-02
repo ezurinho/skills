@@ -1,5 +1,5 @@
 ---
-name: "websockets"
+name: nodejs__websockets
 description: "- Building real-time bidirectional features (chat, live dashboards, notifications, multiplayer)"
 ---
 

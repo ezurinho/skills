@@ -1,8 +1,6 @@
 ---
 name: payroll-services-case-conference-notes
-description: |
-  Prepare for, contribute to and record case conferences and multi-professional meetings.
-  TRIGGERS - Use when a payroll specialist needs a case conference & meeting notes for employers and their staff in a payroll bureau or finance department.
+description: Prepare for, contribute to and record case conferences and multi-professional meetings. TRIGGERS - Use when a payroll specialist needs a case conference & meeting notes for employers and their staff in a payroll bureau or finance department.
 category: Payroll Services
 license: MIT
 version: 1.0

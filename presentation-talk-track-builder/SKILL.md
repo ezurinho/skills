@@ -1,16 +1,6 @@
 ---
 name: presentation-talk-track-builder
-description: |
-  Writes natural, first-person spoken presenter scripts (talk tracks) for the
-  slides in a PowerPoint deck, from slide images, or from pasted slide text.
-  Treats existing speaker notes as AUTHORITATIVE when they contradict slide
-  text. Produces one spoken script per slide with delivery cues, calibrated to
-  a target duration and speaking pace, plus a timing table. Use when the user
-  says "write a script for these slides", "I'm presenting slides X-Y, what
-  should I say", "create a presenter script", "turn my speaker notes into a
-  talk track", or "make a 6-minute script for these slides". Do NOT use to
-  create or edit the visible content of slides, to summarize a recorded
-  meeting or transcript, or for general document writing.
+description: Writes natural, first-person spoken presenter scripts (talk tracks) for the slides in a PowerPoint deck, from slide images, or from pasted slide text. Treats existing speaker notes as AUTHORITATIVE when they contradict slide text. Produces one spoken script per slide with delivery cues, calibrated to a target duration and speaking pace, plus a timing table. Use when the user says "write a script for these slides", "I'm presenting slides X-Y, what should I say", "create a presenter script", "turn my speaker notes into a talk track", or "make a 6-minute script for these slides". Do NOT use to create or edit the visible content of slides, to summarize a recorded meeting or transcript, or for general document writing.
 ---
 
 ## Overview

@@ -1,10 +1,6 @@
 ---
 name: nix-project
-description: |
-  Add or complete a Nix flake for a software project. Use this skill when a
-  project lacks flake.nix, reproducible development tools, flake checks,
-  formatting, or pre-commit hooks. Also use it when changing build, test,
-  lint, container, or development-shell configuration in a flake.
+description: Add or complete a Nix flake for a software project. Use this skill when a project lacks flake.nix, reproducible development tools, flake checks, formatting, or pre-commit hooks. Also use it when changing build, test, lint, container, or development-shell configuration in a flake.
 license: MIT
 compatibility: claude-code codex gemini-cli opencode
 ---

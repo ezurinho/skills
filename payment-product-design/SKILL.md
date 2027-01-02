@@ -1,8 +1,6 @@
 ---
 name: payment-product-design
-description: |
-  Design payment products.
-  TRIGGERS - Use when user needs help with payment-product-design related tasks.
+description: Design payment products. TRIGGERS - Use when user needs help with payment-product-design related tasks.
 category: Banking
 version: 1.0
 ---

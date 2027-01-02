@@ -1,12 +1,6 @@
 ---
 name: playwright-cli-automation
-description: >
-  Automates browsers using playwright-cli, a token-efficient CLI wrapper around Playwright designed for agentic workflows.
-  Full command reference sourced from the cloned official Microsoft repo at playwright-cli/skills/playwright-cli/.
-  TRIGGER when: user wants to automate a browser, scrape a page, fill a form, test a UI, or take screenshots;
-  user mentions playwright-cli, browser automation, web scraping, or end-to-end testing;
-  agent needs to click, type, navigate, or extract data from a website programmatically.
-  SKIP when: exploratory/autonomous workflows where rich page introspection matters more than token cost — use Playwright MCP instead.
+description: "Automates browsers using playwright-cli, a token-efficient CLI wrapper around Playwright designed for agentic workflows. Full command reference sourced from the cloned official Microsoft repo at playwright-cli/skills/playwright-cli/. TRIGGER when: user wants to automate a browser, scrape a page, fill a form, test a UI, or take screenshots; user mentions playwright-cli, browser automation, web scraping, or end-to-end testing; agent needs to click, type, navigate, or extract data from a website programmatically. SKIP when: exploratory/autonomous workflows where rich page introspection matters more than token cost — use Playwright MCP instead."
 allowed-tools: Bash(playwright-cli:*) Bash(npx:*) Bash(npm:*)
 version: 1.0.0
 source: playwright-cli/skills/playwright-cli/SKILL.md (cloned from https://github.com/microsoft/playwright-cli)

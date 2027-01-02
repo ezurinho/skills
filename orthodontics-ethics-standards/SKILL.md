@@ -1,8 +1,6 @@
 ---
 name: orthodontics-ethics-standards
-description: |
-  Apply the ethical codes and professional standards that govern a orthodontist.
-  TRIGGERS - Use when a orthodontist needs a ethics & professional standards for patients needing teeth alignment and bite correction in an orthodontic practice.
+description: Apply the ethical codes and professional standards that govern a orthodontist. TRIGGERS - Use when a orthodontist needs a ethics & professional standards for patients needing teeth alignment and bite correction in an orthodontic practice.
 category: Orthodontics
 license: MIT
 version: 1.0

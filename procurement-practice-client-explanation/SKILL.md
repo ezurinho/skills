@@ -1,8 +1,6 @@
 ---
 name: procurement-practice-client-explanation
-description: |
-  Explain complex procurement officer matters to businesses and public bodies buying goods and services in plain, honest language.
-  TRIGGERS - Use when a procurement officer needs a client explanation & communication guide for businesses and public bodies buying goods and services in procurement departments.
+description: Explain complex procurement officer matters to businesses and public bodies buying goods and services in plain, honest language. TRIGGERS - Use when a procurement officer needs a client explanation & communication guide for businesses and public bodies buying goods and services in procurement departments.
 category: Procurement Practice
 license: MIT
 version: 1.0

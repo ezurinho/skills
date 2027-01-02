@@ -1,7 +1,6 @@
 ---
 name: onping-logtable-import
-description: >-
-  Upload a multiple-rows-header log-table XLSX to POST /logtable/#LJSerial/source/import/template/multiple-rows-header (multipart form; f1=file + f2=TableId UUID). MUTATES OnPing with --yes. Requires an existing log-table source. Accepts `source: <n>` (PID) and `source: <n> VPID`; rejects anything else (`source: TODO` placeholders included) locally to pre-empt the server's `Invalid PID or VPID format for` error. To create a source use onping-logtable-create; to edit one column use onping-logtable-column-add / -column-delete / -column-set. SKILL.md documents the 4-row `event`/`name:`/`tag:`/`source:` template shape and the `f1`/`f2` positional-field gotcha.
+description: "Upload a multiple-rows-header log-table XLSX to POST /logtable/#LJSerial/source/import/template/multiple-rows-header (multipart form; f1=file + f2=TableId UUID). MUTATES OnPing with --yes. Requires an existing log-table source. Accepts `source: <n>` (PID) and `source: <n> VPID`; rejects anything else (`source: TODO` placeholders included) locally to pre-empt the server's `Invalid PID or VPID format for` error. To create a source use onping-logtable-create; to edit one column use onping-logtable-column-add / -column-delete / -column-set. SKILL.md documents the 4-row `event`/`name:`/`tag:`/`source:` template shape and the `f1`/`f2` positional-field gotcha."
 allowed-tools: Bash(uv run *)
 ---
 

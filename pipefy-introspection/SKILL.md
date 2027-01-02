@@ -1,10 +1,6 @@
 ---
 name: pipefy-introspection
-description: >
-  Use this skill when you need to discover GraphQL type shapes, mutation
-  signatures, enum values, or execute arbitrary GraphQL as a fallback.
-  This is the first fallback tier (Tier 2) when dedicated operations fail
-  or don't exist for an operation.
+description: Use this skill when you need to discover GraphQL type shapes, mutation signatures, enum values, or execute arbitrary GraphQL as a fallback. This is the first fallback tier (Tier 2) when dedicated operations fail or don't exist for an operation.
 tags: [pipefy, introspection, graphql, schema, fallback]
 ---
 

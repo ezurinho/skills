@@ -1,5 +1,5 @@
 ---
-name: FIN-085-payback-period-estimator
+name: payback-period-estimator
 description: "Generated Transformative skill for Finance. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

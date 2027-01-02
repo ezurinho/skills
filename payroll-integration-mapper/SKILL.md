@@ -1,5 +1,5 @@
 ---
-name: HR-081-payroll-integration-mapper
+name: payroll-integration-mapper
 description: "Generated Generative skill for Human Resources. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

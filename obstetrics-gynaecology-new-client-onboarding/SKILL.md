@@ -1,8 +1,6 @@
 ---
 name: obstetrics-gynaecology-new-client-onboarding
-description: |
-  Onboard pregnant women and patients with reproductive health conditions smoothly into a obstetrician-gynaecologist's service in a maternity unit and gynaecology clinic.
-  TRIGGERS - Use when a obstetrician-gynaecologist needs a new client onboarding pack for pregnant women and patients with reproductive health conditions in a maternity unit and gynaecology clinic.
+description: Onboard pregnant women and patients with reproductive health conditions smoothly into a obstetrician-gynaecologist's service in a maternity unit and gynaecology clinic. TRIGGERS - Use when a obstetrician-gynaecologist needs a new client onboarding pack for pregnant women and patients with reproductive health conditions in a maternity unit and gynaecology clinic.
 category: Obstetrics & Gynaecology
 license: MIT
 version: 1.0

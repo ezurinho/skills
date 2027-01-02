@@ -1,8 +1,6 @@
 ---
 name: pastry-baking-quality-audit
-description: |
-  Audit the quality of pastry chef and baker work in bakeries and patisserie kitchens and drive measurable improvement.
-  TRIGGERS - Use when a pastry chef and baker needs a quality audit for cafe and restaurant customers, retailers in bakeries and patisserie kitchens.
+description: Audit the quality of pastry chef and baker work in bakeries and patisserie kitchens and drive measurable improvement. TRIGGERS - Use when a pastry chef and baker needs a quality audit for cafe and restaurant customers, retailers in bakeries and patisserie kitchens.
 category: Pastry & Baking
 license: MIT
 version: 1.0

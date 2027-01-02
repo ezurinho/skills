@@ -1,5 +1,5 @@
 ---
-name: FIN-087-npv-analyzer
+name: npv-analyzer
 description: "Generated Analytical skill for Finance. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

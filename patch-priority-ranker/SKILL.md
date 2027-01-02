@@ -1,5 +1,5 @@
 ---
-name: SEC-010-patch-priority-ranker
+name: patch-priority-ranker
 description: "Generated Transformative skill for Cybersecurity. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

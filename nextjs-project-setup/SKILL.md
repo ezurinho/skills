@@ -1,9 +1,6 @@
 ---
 name: nextjs-project-setup
-description: >-
-  Use when creating a new Next.js project, scaffolding a Next.js or React
-  front end that calls a separate backend (BFF), pinning Node and pnpm with
-  mise, or adding lint, typecheck, test, or git-hook tooling to a Next.js app.
+description: Use when creating a new Next.js project, scaffolding a Next.js or React front end that calls a separate backend (BFF), pinning Node and pnpm with mise, or adding lint, typecheck, test, or git-hook tooling to a Next.js app.
 ---
 
 # Next.js Project Setup

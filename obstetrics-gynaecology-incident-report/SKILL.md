@@ -1,8 +1,6 @@
 ---
 name: obstetrics-gynaecology-incident-report
-description: |
-  Respond to, record and learn from incidents involving pregnant women and patients with reproductive health conditions in a maternity unit and gynaecology clinic.
-  TRIGGERS - Use when a obstetrician-gynaecologist needs a incident reporting & response for pregnant women and patients with reproductive health conditions in a maternity unit and gynaecology clinic.
+description: Respond to, record and learn from incidents involving pregnant women and patients with reproductive health conditions in a maternity unit and gynaecology clinic. TRIGGERS - Use when a obstetrician-gynaecologist needs a incident reporting & response for pregnant women and patients with reproductive health conditions in a maternity unit and gynaecology clinic.
 category: Obstetrics & Gynaecology
 license: MIT
 version: 1.0

@@ -1,5 +1,5 @@
 ---
-name: DEV-091-pagerduty-rule-writer
+name: pagerduty-rule-writer
 description: "Generated Generative skill for DevOps. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

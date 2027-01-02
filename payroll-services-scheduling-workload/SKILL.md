@@ -1,8 +1,6 @@
 ---
 name: payroll-services-scheduling-workload
-description: |
-  Plan schedules, caseloads and turnaround times for a payroll specialist in a payroll bureau or finance department.
-  TRIGGERS - Use when a payroll specialist needs a scheduling & workload management for employers and their staff in a payroll bureau or finance department.
+description: Plan schedules, caseloads and turnaround times for a payroll specialist in a payroll bureau or finance department. TRIGGERS - Use when a payroll specialist needs a scheduling & workload management for employers and their staff in a payroll bureau or finance department.
 category: Payroll Services
 license: MIT
 version: 1.0

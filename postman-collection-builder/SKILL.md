@@ -1,12 +1,6 @@
 ---
 name: postman-collection-builder
-description: >-
-  Builds a Postman collection with environments, pre-request scripts, and pm.test
-  assertions that runs with Newman in CI. Use when a tester says "build a Postman
-  collection for this API", "add tests to my Postman requests", "run our collection in
-  CI with Newman", or pastes an OpenAPI spec, curl commands, or an existing collection.
-  Produces folders, environment files, scripts, and a Newman command, a draft the
-  engineer imports and runs.
+description: Builds a Postman collection with environments, pre-request scripts, and pm.test assertions that runs with Newman in CI. Use when a tester says "build a Postman collection for this API", "add tests to my Postman requests", "run our collection in CI with Newman", or pastes an OpenAPI spec, curl commands, or an existing collection. Produces folders, environment files, scripts, and a Newman command, a draft the engineer imports and runs.
 license: MIT
 metadata:
   author: TheTestingAcademy

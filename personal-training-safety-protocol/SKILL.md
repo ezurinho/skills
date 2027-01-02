@@ -1,8 +1,6 @@
 ---
 name: personal-training-safety-protocol
-description: |
-  Work safely in gyms, studios, parks and online: a practical safety protocol for a personal trainer and fitness clients of all levels.
-  TRIGGERS - Use when a personal trainer needs a safety protocol for fitness clients of all levels in gyms, studios, parks and online.
+description: "Work safely in gyms, studios, parks and online: a practical safety protocol for a personal trainer and fitness clients of all levels. TRIGGERS - Use when a personal trainer needs a safety protocol for fitness clients of all levels in gyms, studios, parks and online."
 category: Personal Training
 license: MIT
 version: 1.0

@@ -1,14 +1,9 @@
 ---
 name: oraclecloud-deploy-integration
-description: 'Deploy containers to OCI using OKE (Kubernetes) or Container Instances.
+description: "'Deploy containers to OCI using OKE (Kubernetes) or Container Instances. Use when deploying applications to Oracle Cloud, pushing images to OCIR, or configuring OKE clusters. Trigger with \"oraclecloud deploy\", \"oci kubernetes\", \"oke deploy\", \"oci container instances\", \"oracle cloud deploy integration\". '"
 
-  Use when deploying applications to Oracle Cloud, pushing images to OCIR, or configuring
-  OKE clusters.
 
-  Trigger with "oraclecloud deploy", "oci kubernetes", "oke deploy", "oci container
-  instances", "oracle cloud deploy integration".
 
-  '
 allowed-tools: Read, Write, Edit, Bash(pip:*), Bash(kubectl:*), Bash(docker:*), Grep
 version: 1.9.0
 license: MIT

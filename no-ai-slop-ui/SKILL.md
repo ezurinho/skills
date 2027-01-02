@@ -1,14 +1,6 @@
 ---
 name: no-ai-slop-ui
-description: >
-  Enforces human-crafted, distinctive UI design by detecting and eliminating
-  all patterns that make an interface look AI-generated. Use this skill
-  whenever building or reviewing ANY frontend interface — React components,
-  HTML pages, dashboards, landing pages, design systems, or any visual UI.
-  This skill MUST be consulted before writing a single line of UI code.
-  Trigger on: "build a UI", "create a component", "design a page", "make a
-  dashboard", "landing page", "web app", "frontend", "style this", "make it
-  look good", or any UI-adjacent request.
+description: "Enforces human-crafted, distinctive UI design by detecting and eliminating all patterns that make an interface look AI-generated. Use this skill whenever building or reviewing ANY frontend interface — React components, HTML pages, dashboards, landing pages, design systems, or any visual UI. This skill MUST be consulted before writing a single line of UI code. Trigger on: \"build a UI\", \"create a component\", \"design a page\", \"make a dashboard\", \"landing page\", \"web app\", \"frontend\", \"style this\", \"make it look good\", or any UI-adjacent request."
 ---
 
 # No AI Slop UI

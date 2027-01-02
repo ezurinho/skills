@@ -1,8 +1,6 @@
 ---
 name: oncology-feedback-complaints
-description: |
-  Collect feedback from patients diagnosed with cancer and their families and handle complaints fairly and visibly.
-  TRIGGERS - Use when a oncologist needs a feedback & complaints handling for patients diagnosed with cancer and their families in a cancer centre and oncology day unit.
+description: Collect feedback from patients diagnosed with cancer and their families and handle complaints fairly and visibly. TRIGGERS - Use when a oncologist needs a feedback & complaints handling for patients diagnosed with cancer and their families in a cancer centre and oncology day unit.
 category: Oncology
 license: MIT
 version: 1.0

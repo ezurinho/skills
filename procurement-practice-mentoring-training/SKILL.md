@@ -1,8 +1,6 @@
 ---
 name: procurement-practice-mentoring-training
-description: |
-  Train and mentor junior colleagues toward competent, safe procurement officer practice.
-  TRIGGERS - Use when a procurement officer needs a mentoring & training junior staff for businesses and public bodies buying goods and services in procurement departments.
+description: Train and mentor junior colleagues toward competent, safe procurement officer practice. TRIGGERS - Use when a procurement officer needs a mentoring & training junior staff for businesses and public bodies buying goods and services in procurement departments.
 category: Procurement Practice
 license: MIT
 version: 1.0

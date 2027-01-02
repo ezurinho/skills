@@ -1,8 +1,6 @@
 ---
 name: pf-release-candidate-update
-description: >-
-  Update @patternfly/* npm dependencies to the latest release candidate versions.
-  Use when testing the next PF release or bumping to RC packages.
+description: Update @patternfly/* npm dependencies to the latest release candidate versions. Use when testing the next PF release or bumping to RC packages.
 disable-model-invocation: true
 ---
 

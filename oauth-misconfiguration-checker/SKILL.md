@@ -1,5 +1,5 @@
 ---
-name: SEC-099-oauth-misconfiguration-checker
+name: oauth-misconfiguration-checker
 description: "Generated Conversational skill for Cybersecurity. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

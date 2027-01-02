@@ -1,8 +1,6 @@
 ---
 name: primary-education-new-client-onboarding
-description: |
-  Onboard primary-aged pupils and their parents smoothly into a primary school teacher's service in a primary school classroom.
-  TRIGGERS - Use when a primary school teacher needs a new client onboarding pack for primary-aged pupils and their parents in a primary school classroom.
+description: Onboard primary-aged pupils and their parents smoothly into a primary school teacher's service in a primary school classroom. TRIGGERS - Use when a primary school teacher needs a new client onboarding pack for primary-aged pupils and their parents in a primary school classroom.
 category: Primary Education
 license: MIT
 version: 1.0

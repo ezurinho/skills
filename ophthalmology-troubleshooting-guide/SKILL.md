@@ -1,8 +1,6 @@
 ---
 name: ophthalmology-troubleshooting-guide
-description: |
-  Diagnose and resolve common problems a ophthalmologist meets in an eye hospital clinic and theatre.
-  TRIGGERS - Use when a ophthalmologist needs a troubleshooting & problem solving for patients with eye conditions and vision problems in an eye hospital clinic and theatre.
+description: Diagnose and resolve common problems a ophthalmologist meets in an eye hospital clinic and theatre. TRIGGERS - Use when a ophthalmologist needs a troubleshooting & problem solving for patients with eye conditions and vision problems in an eye hospital clinic and theatre.
 category: Ophthalmology
 license: MIT
 version: 1.0

@@ -1,8 +1,6 @@
 ---
 name: procurement-practice-new-client-onboarding
-description: |
-  Onboard businesses and public bodies buying goods and services smoothly into a procurement officer's service in procurement departments.
-  TRIGGERS - Use when a procurement officer needs a new client onboarding pack for businesses and public bodies buying goods and services in procurement departments.
+description: Onboard businesses and public bodies buying goods and services smoothly into a procurement officer's service in procurement departments. TRIGGERS - Use when a procurement officer needs a new client onboarding pack for businesses and public bodies buying goods and services in procurement departments.
 category: Procurement Practice
 license: MIT
 version: 1.0

@@ -1,5 +1,5 @@
 ---
-name: DEV-014-postmortem-analyzer
+name: postmortem-analyzer
 description: "Generated Conversational skill for DevOps. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

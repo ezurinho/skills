@@ -1,5 +1,5 @@
 ---
-name: post-call-processor
+name: post-call
 description: Processes a call transcript or notes and produces: follow-up email draft, CRM update fields (stage, next step, decision maker, budget signal, timeline), and call quality score (1–10) with improvement notes. Run within 30 minutes of hanging up.
 allowed-tools: Read, Write
 effort: medium

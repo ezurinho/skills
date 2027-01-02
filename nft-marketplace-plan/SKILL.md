@@ -1,8 +1,6 @@
 ---
 name: nft-marketplace-plan
-description: |
-  Plan NFT marketplace development.
-  TRIGGERS - Use when user needs help with nft-marketplace-plan related tasks.
+description: Plan NFT marketplace development. TRIGGERS - Use when user needs help with nft-marketplace-plan related tasks.
 category: Crypto & Blockchain
 version: 1.0
 ---

@@ -1,8 +1,6 @@
 ---
 name: ophthalmology-tools-equipment-checklist
-description: |
-  Select, check and maintain the tools and equipment a ophthalmologist relies on.
-  TRIGGERS - Use when a ophthalmologist needs a tools & equipment checklist for patients with eye conditions and vision problems in an eye hospital clinic and theatre.
+description: Select, check and maintain the tools and equipment a ophthalmologist relies on. TRIGGERS - Use when a ophthalmologist needs a tools & equipment checklist for patients with eye conditions and vision problems in an eye hospital clinic and theatre.
 category: Ophthalmology
 license: MIT
 version: 1.0

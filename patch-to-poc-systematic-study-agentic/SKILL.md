@@ -1,12 +1,6 @@
 ---
 name: "patch-to-poc-systematic-study-agentic"
-description: >
-  Agentic kernel vulnerability reproduction from security patches. Implements the K-Repro methodology:
-  controlled code browsing, hypothesis-driven root cause analysis, iterative PoC generation,
-  VM-based testing, and GDB debugging for Linux kernel N-day reproduction.
-  Trigger phrases: "reproduce this kernel vulnerability", "generate a PoC from this patch",
-  "analyze this security patch for exploitability", "kernel bug reproduction from commit",
-  "patch-to-poc analysis", "N-day vulnerability reproduction"
+description: "Agentic kernel vulnerability reproduction from security patches. Implements the K-Repro methodology: controlled code browsing, hypothesis-driven root cause analysis, iterative PoC generation, VM-based testing, and GDB debugging for Linux kernel N-day reproduction. Trigger phrases: \"reproduce this kernel vulnerability\", \"generate a PoC from this patch\", \"analyze this security patch for exploitability\", \"kernel bug reproduction from commit\", \"patch-to-poc analysis\", \"N-day vulnerability reproduction\""
 ---
 
 # Patch-to-PoC: Agentic Kernel Vulnerability Reproduction from Security Patches

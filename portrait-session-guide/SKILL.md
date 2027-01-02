@@ -1,8 +1,6 @@
 ---
 name: portrait-session-guide
-description: |
-  Create portrait session guides with posing and lighting.
-  TRIGGERS - Use when user needs help with portrait-session-guide related tasks.
+description: Create portrait session guides with posing and lighting. TRIGGERS - Use when user needs help with portrait-session-guide related tasks.
 category: Photography
 version: 1.0
 ---

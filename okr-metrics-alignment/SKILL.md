@@ -1,8 +1,6 @@
 ---
 name: okr-metrics-alignment
-description: |
-  Align metrics with OKRs for tracking.
-  TRIGGERS - Use when user needs help with okr-metrics-alignment related tasks.
+description: Align metrics with OKRs for tracking. TRIGGERS - Use when user needs help with okr-metrics-alignment related tasks.
 category: Data & Analytics
 version: 1.0
 ---

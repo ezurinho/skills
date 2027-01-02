@@ -1,11 +1,7 @@
 ---
 name: openrouter-model-routing
-description: 'Implement intelligent model routing to optimize cost, quality, and latency
-  on OpenRouter. Use when building multi-model systems or optimizing spend across
-  task types. Triggers: ''openrouter routing'', ''model routing'', ''route to model'',
-  ''model selection openrouter''.
+description: "'Implement intelligent model routing to optimize cost, quality, and latency on OpenRouter. Use when building multi-model systems or optimizing spend across task types. Triggers: ''openrouter routing'', ''model routing'', ''route to model'', ''model selection openrouter''. '"
 
-  '
 allowed-tools: Read, Write, Edit, Grep, Bash(python3:*)
 version: 1.20.0
 license: MIT

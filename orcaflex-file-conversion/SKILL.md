@@ -1,8 +1,6 @@
 ---
 name: orcaflex-file-conversion
-description: Convert OrcaFlex files between formats (.dat, .yml, .sim) for digital
-  analysis and automation. Supports bidirectional conversion, batch processing, and
-  format standardization.
+description: Convert OrcaFlex files between formats (.dat, .yml, .sim) for digital analysis and automation. Supports bidirectional conversion, batch processing, and format standardization.
 version: 1.0.0
 updated: 2026-01-02
 category: offshore-engineering

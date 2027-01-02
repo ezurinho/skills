@@ -1,5 +1,5 @@
 ---
-name: HEA-074-palliative-care-planner
+name: palliative-care-planner
 description: "Generated Conversational skill for Healthcare. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

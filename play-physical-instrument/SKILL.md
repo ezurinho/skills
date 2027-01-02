@@ -1,7 +1,6 @@
 ---
 name: play-physical-instrument
-description: >-
-  Get-started-fast guides for accessible physical instruments. Use when someone wants to learn an instrument, needs a stress relief practice, wants to play music with others, or is looking for an embodied creative skill.
+description: Get-started-fast guides for accessible physical instruments. Use when someone wants to learn an instrument, needs a stress relief practice, wants to play music with others, or is looking for an embodied creative skill.
 metadata:
   category: life
   tagline: >-

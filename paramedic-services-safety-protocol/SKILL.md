@@ -1,8 +1,6 @@
 ---
 name: paramedic-services-safety-protocol
-description: |
-  Work safely in ambulances and community settings: a practical safety protocol for a paramedic and patients with emergency and urgent care needs in the community.
-  TRIGGERS - Use when a paramedic needs a safety protocol for patients with emergency and urgent care needs in the community in ambulances and community settings.
+description: "Work safely in ambulances and community settings: a practical safety protocol for a paramedic and patients with emergency and urgent care needs in the community. TRIGGERS - Use when a paramedic needs a safety protocol for patients with emergency and urgent care needs in the community in ambulances and community settings."
 category: Paramedic Services
 license: MIT
 version: 1.0

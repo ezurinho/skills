@@ -1,8 +1,6 @@
 ---
 name: procurement-checklist
-description: >-
-  Builds a procurement checklist from vendors and lead times the user states.
-  Use when the user asks what to verify before a buy.
+description: Builds a procurement checklist from vendors and lead times the user states. Use when the user asks what to verify before a buy.
 license: Apache-2.0
 metadata:
   category: manufacturing

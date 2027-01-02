@@ -1,8 +1,6 @@
 ---
 name: plumbing-compliance-checklist
-description: |
-  Check work in homes, building sites and commercial premises against the laws, standards and codes that govern a plumber.
-  TRIGGERS - Use when a plumber needs a compliance & standards checklist for homeowners, landlords and commercial clients in homes, building sites and commercial premises.
+description: Check work in homes, building sites and commercial premises against the laws, standards and codes that govern a plumber. TRIGGERS - Use when a plumber needs a compliance & standards checklist for homeowners, landlords and commercial clients in homes, building sites and commercial premises.
 category: Plumbing
 license: MIT
 version: 1.0

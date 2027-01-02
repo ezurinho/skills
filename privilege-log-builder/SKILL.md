@@ -1,12 +1,7 @@
 ---
 disable-model-invocation: true
 name: privilege-log-builder
-description: >-
-  Builds and audits privilege or withheld-document logs for litigation,
-  arbitration, investigations, and regulatory productions. Use when identifying
-  potentially privileged material, recording defensible claim elements, handling
-  document families and redactions, testing waiver or exceptions, reconciling a
-  log to a production, or responding to challenges to privilege claims.
+description: Builds and audits privilege or withheld-document logs for litigation, arbitration, investigations, and regulatory productions. Use when identifying potentially privileged material, recording defensible claim elements, handling document families and redactions, testing waiver or exceptions, reconciling a log to a production, or responding to challenges to privilege claims.
 ---
 
 # Privilege Log Builder

@@ -1,8 +1,6 @@
 ---
 name: pastry-baking-scheduling-workload
-description: |
-  Plan schedules, caseloads and turnaround times for a pastry chef and baker in bakeries and patisserie kitchens.
-  TRIGGERS - Use when a pastry chef and baker needs a scheduling & workload management for cafe and restaurant customers, retailers in bakeries and patisserie kitchens.
+description: Plan schedules, caseloads and turnaround times for a pastry chef and baker in bakeries and patisserie kitchens. TRIGGERS - Use when a pastry chef and baker needs a scheduling & workload management for cafe and restaurant customers, retailers in bakeries and patisserie kitchens.
 category: Pastry & Baking
 license: MIT
 version: 1.0

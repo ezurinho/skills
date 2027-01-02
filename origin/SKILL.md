@@ -1,10 +1,6 @@
 ---
 name: origin
-description: >-
-  Install, sign in, update, or repair the origin CLI for repos hosted on Cursor
-  (origin.cursor.com). Use when the CLI is missing or outdated, git push/pull
-  fails to authenticate against origin.cursor.com, or the user asks to set up,
-  clone, or configure Cursor-hosted repos.
+description: Install, sign in, update, or repair the origin CLI for repos hosted on Cursor (origin.cursor.com). Use when the CLI is missing or outdated, git push/pull fails to authenticate against origin.cursor.com, or the user asks to set up, clone, or configure Cursor-hosted repos.
 disabled-environments:
   - cloud
 ---

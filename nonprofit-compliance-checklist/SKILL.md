@@ -1,8 +1,6 @@
 ---
 name: nonprofit-compliance-checklist
-description: |
-  Create nonprofit compliance checklists.
-  TRIGGERS - Use when user needs help with nonprofit-compliance-checklist related tasks.
+description: Create nonprofit compliance checklists. TRIGGERS - Use when user needs help with nonprofit-compliance-checklist related tasks.
 category: Nonprofit
 version: 1.0
 ---

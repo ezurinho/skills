@@ -1,17 +1,7 @@
 ---
 name: product-architect
-description: |
-  Guide users through brainstorming, specifying, designing, and planning new product projects.
-  Boost the user's thinking using Socratic method, provocations, and enforced articulation.
+description: "Guide users through brainstorming, specifying, designing, and planning new product projects. Boost the user's thinking using Socratic method, provocations, and enforced articulation. Trigger phrases: - \"let's brainstorm\" - \"new project\" - \"product spec\" - \"design a product\" - \"plan a project\" - \"spec out\" - \"architect this\""
 
-  Trigger phrases:
-  - "let's brainstorm"
-  - "new project"
-  - "product spec"
-  - "design a product"
-  - "plan a project"
-  - "spec out"
-  - "architect this"
 allowed-tools: AskUserQuestion, Read, Write, Edit, Glob, Grep, Task
 ---
 

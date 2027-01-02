@@ -1,8 +1,6 @@
 ---
 name: primary-education-professional-development
-description: |
-  Plan and evidence continuing professional development for a practising primary school teacher.
-  TRIGGERS - Use when a primary school teacher needs a continuing professional development plan for primary-aged pupils and their parents in a primary school classroom.
+description: Plan and evidence continuing professional development for a practising primary school teacher. TRIGGERS - Use when a primary school teacher needs a continuing professional development plan for primary-aged pupils and their parents in a primary school classroom.
 category: Primary Education
 license: MIT
 version: 1.0

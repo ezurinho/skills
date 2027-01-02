@@ -1,8 +1,6 @@
 ---
 name: physiotherapy-follow-up-maintenance
-description: |
-  Plan follow-up and maintenance so gains for patients recovering movement, strength and function are checked and sustained.
-  TRIGGERS - Use when a physiotherapist needs a follow-up & maintenance schedule for patients recovering movement, strength and function in a physiotherapy department, gym and patients' homes.
+description: Plan follow-up and maintenance so gains for patients recovering movement, strength and function are checked and sustained. TRIGGERS - Use when a physiotherapist needs a follow-up & maintenance schedule for patients recovering movement, strength and function in a physiotherapy department, gym and patients' homes.
 category: Physiotherapy
 license: MIT
 version: 1.0

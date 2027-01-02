@@ -1,8 +1,6 @@
 ---
 name: physiotherapy-ethics-standards
-description: |
-  Apply the ethical codes and professional standards that govern a physiotherapist.
-  TRIGGERS - Use when a physiotherapist needs a ethics & professional standards for patients recovering movement, strength and function in a physiotherapy department, gym and patients' homes.
+description: Apply the ethical codes and professional standards that govern a physiotherapist. TRIGGERS - Use when a physiotherapist needs a ethics & professional standards for patients recovering movement, strength and function in a physiotherapy department, gym and patients' homes.
 category: Physiotherapy
 license: MIT
 version: 1.0

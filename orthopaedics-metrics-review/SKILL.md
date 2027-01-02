@@ -1,8 +1,6 @@
 ---
 name: orthopaedics-metrics-review
-description: |
-  Track, interpret and act on the outcome metrics that matter for a orthopaedic surgeon.
-  TRIGGERS - Use when a orthopaedic surgeon needs a metrics & outcomes review for patients with bone, joint and muscle injuries or conditions in an orthopaedic theatre and fracture clinic.
+description: Track, interpret and act on the outcome metrics that matter for a orthopaedic surgeon. TRIGGERS - Use when a orthopaedic surgeon needs a metrics & outcomes review for patients with bone, joint and muscle injuries or conditions in an orthopaedic theatre and fracture clinic.
 category: Orthopaedics
 license: MIT
 version: 1.0

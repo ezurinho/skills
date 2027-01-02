@@ -1,8 +1,6 @@
 ---
 name: palliative-care-professional-development
-description: |
-  Plan and evidence continuing professional development for a practising palliative care nurse and doctor.
-  TRIGGERS - Use when a palliative care nurse and doctor needs a continuing professional development plan for people with life-limiting illness and their families in hospices, hospitals and homes.
+description: Plan and evidence continuing professional development for a practising palliative care nurse and doctor. TRIGGERS - Use when a palliative care nurse and doctor needs a continuing professional development plan for people with life-limiting illness and their families in hospices, hospitals and homes.
 category: Palliative Care
 license: MIT
 version: 1.0

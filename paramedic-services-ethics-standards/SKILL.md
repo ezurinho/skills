@@ -1,8 +1,6 @@
 ---
 name: paramedic-services-ethics-standards
-description: |
-  Apply the ethical codes and professional standards that govern a paramedic.
-  TRIGGERS - Use when a paramedic needs a ethics & professional standards for patients with emergency and urgent care needs in the community in ambulances and community settings.
+description: Apply the ethical codes and professional standards that govern a paramedic. TRIGGERS - Use when a paramedic needs a ethics & professional standards for patients with emergency and urgent care needs in the community in ambulances and community settings.
 category: Paramedic Services
 license: MIT
 version: 1.0

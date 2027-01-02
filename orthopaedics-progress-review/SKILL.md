@@ -1,8 +1,6 @@
 ---
 name: orthopaedics-progress-review
-description: |
-  Review progress for patients with bone, joint and muscle injuries or conditions against their plan and adjust it with evidence.
-  TRIGGERS - Use when a orthopaedic surgeon needs a progress review & adjustment for patients with bone, joint and muscle injuries or conditions in an orthopaedic theatre and fracture clinic.
+description: Review progress for patients with bone, joint and muscle injuries or conditions against their plan and adjust it with evidence. TRIGGERS - Use when a orthopaedic surgeon needs a progress review & adjustment for patients with bone, joint and muscle injuries or conditions in an orthopaedic theatre and fracture clinic.
 category: Orthopaedics
 license: MIT
 version: 1.0

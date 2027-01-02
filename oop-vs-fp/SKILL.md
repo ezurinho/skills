@@ -1,5 +1,5 @@
 ---
-name: OOP vs FP
+name: oop-vs-fp
 description: "面向对象编程与函数式编程的深度对比，分析各自的优势、劣势和适用场景。"
 license: MIT
 ---

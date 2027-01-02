@@ -1,5 +1,5 @@
 ---
-name: bioconductor-orfhunter
+name: orfhunter
 description: The ORFhunteR package is a R and C++ library for an automatic determination and annotation of open reading frames (ORF) in a large set of RNA molecules. It efficiently implements the machine learning model based on vectorization of nucleotide sequences and the random forest classification algorithm. The ORFhunteR package consists of a set of functions written in the R language in conjunction with C++. The efficiency of the package was confirmed by the examples of the analysis of RNA molecules fr
 when_to_use: Use when: The ORFhunteR package is a R and C++ library for an automatic determination and annotation of open reading frames (ORF); The ORFhunteR package: User’s manual. Not for: Requires R ≥ 4.0.0 and Bioconductor ≥ 3.16
 user-invocable: false

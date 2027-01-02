@@ -1,8 +1,6 @@
 ---
 name: orthopaedics-case-conference-notes
-description: |
-  Prepare for, contribute to and record case conferences and multi-professional meetings.
-  TRIGGERS - Use when a orthopaedic surgeon needs a case conference & meeting notes for patients with bone, joint and muscle injuries or conditions in an orthopaedic theatre and fracture clinic.
+description: Prepare for, contribute to and record case conferences and multi-professional meetings. TRIGGERS - Use when a orthopaedic surgeon needs a case conference & meeting notes for patients with bone, joint and muscle injuries or conditions in an orthopaedic theatre and fracture clinic.
 category: Orthopaedics
 license: MIT
 version: 1.0

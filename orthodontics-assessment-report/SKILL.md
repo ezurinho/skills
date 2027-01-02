@@ -1,8 +1,6 @@
 ---
 name: orthodontics-assessment-report
-description: |
-  Assess patients needing teeth alignment and bite correction and write a defensible findings report as a orthodontist.
-  TRIGGERS - Use when a orthodontist needs a assessment & findings report for patients needing teeth alignment and bite correction in an orthodontic practice.
+description: Assess patients needing teeth alignment and bite correction and write a defensible findings report as a orthodontist. TRIGGERS - Use when a orthodontist needs a assessment & findings report for patients needing teeth alignment and bite correction in an orthodontic practice.
 category: Orthodontics
 license: MIT
 version: 1.0

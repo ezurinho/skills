@@ -1,8 +1,6 @@
 ---
 name: nonprofit-business-plan
-description: |
-  Create nonprofit business plans.
-  TRIGGERS - Use when user needs help with nonprofit-business-plan related tasks.
+description: Create nonprofit business plans. TRIGGERS - Use when user needs help with nonprofit-business-plan related tasks.
 category: Nonprofit
 version: 1.0
 ---

@@ -2,7 +2,7 @@
 name: product-information-management
 description: "Centralize product data in a PIM system like Akeneo or Salsify and syndicate enriched content to all your sales channels automatically"
 category: integrations-apis
-risk: safe
+risk: low
 source: curated
 date_added: "2026-03-12"
 tags: [pim, akeneo, salsify, product-data, syndication, catalog, data-enrichment, attributes]

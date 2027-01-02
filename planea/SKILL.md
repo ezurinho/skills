@@ -1,5 +1,5 @@
 ---
-name: planea-trabajo-por-etapas
+name: planea
 description: Usar cuando el usuario quiera planear sobre una característica o implementación. Dispara con "planea", "arma un plan", "haz un plan".
 ---
 

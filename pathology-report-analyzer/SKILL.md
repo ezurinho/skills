@@ -1,5 +1,5 @@
 ---
-name: HEA-027-pathology-report-analyzer
+name: pathology-report-analyzer
 description: "Generated Analytical skill for Healthcare. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

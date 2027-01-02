@@ -1,12 +1,6 @@
 ---
 name: otel-splunk-platform-troubleshooting-windows
-description: >-
-  Troubleshoot the Splunk Distribution of the OpenTelemetry Collector on
-  Windows when host logs or metrics are missing, delayed, rejected, duplicated,
-  malformed, or routed incorrectly to Splunk Enterprise or Splunk Cloud
-  Platform. Use for Windows Collector service, source, pipeline, HEC, and
-  destination diagnosis; do not use for unrelated HEC incidents, production
-  changes, or Splunk-side remediation.
+description: Troubleshoot the Splunk Distribution of the OpenTelemetry Collector on Windows when host logs or metrics are missing, delayed, rejected, duplicated, malformed, or routed incorrectly to Splunk Enterprise or Splunk Cloud Platform. Use for Windows Collector service, source, pipeline, HEC, and destination diagnosis; do not use for unrelated HEC incidents, production changes, or Splunk-side remediation.
 license: Apache-2.0
 allowed-tools:
   - web

@@ -1,5 +1,5 @@
 ---
-name: youmind
+name: p697__youmind-skill
 description: Use this skill when users need Youmind board operations via API (list/find/create boards, add links/files, chat, generate image/slides/docs, extract artifacts). Browser is only for auth bootstrap/refresh.
 ---
 

@@ -1,8 +1,6 @@
 ---
 name: pharmacy-technology
-description: |
-  Guide pharmacy technology selection.
-  TRIGGERS - Use when user needs help with pharmacy-technology related tasks.
+description: Guide pharmacy technology selection. TRIGGERS - Use when user needs help with pharmacy-technology related tasks.
 category: Pharmacy
 version: 1.0
 ---

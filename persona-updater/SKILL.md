@@ -1,11 +1,6 @@
 ---
 name: persona-updater
-description: |
-  Update user personas from new feedback, pilot data, or research. Use this skill when:
-  - New pilot data or feedback reveals changed user behaviors or pain points
-  - Annual persona review is due (1-2x per year)
-  - New user segments are discovered that need persona documentation
-  - Existing personas need validation against recent data
+description: "Update user personas from new feedback, pilot data, or research. Use this skill when: - New pilot data or feedback reveals changed user behaviors or pain points - Annual persona review is due (1-2x per year) - New user segments are discovered that need persona documentation - Existing personas need validation against recent data"
 ---
 
 # Persona Updater

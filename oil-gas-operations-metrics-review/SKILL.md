@@ -1,8 +1,6 @@
 ---
 name: oil-gas-operations-metrics-review
-description: |
-  Track, interpret and act on the outcome metrics that matter for a petroleum operations engineer.
-  TRIGGERS - Use when a petroleum operations engineer needs a metrics & outcomes review for energy companies and regulators in offshore platforms and onshore terminals.
+description: Track, interpret and act on the outcome metrics that matter for a petroleum operations engineer. TRIGGERS - Use when a petroleum operations engineer needs a metrics & outcomes review for energy companies and regulators in offshore platforms and onshore terminals.
 category: Oil & Gas Operations
 license: MIT
 version: 1.0

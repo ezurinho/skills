@@ -1,8 +1,6 @@
 ---
 name: occupational-therapy-incident-report
-description: |
-  Respond to, record and learn from incidents involving people whose illness or disability affects daily activities in hospital wards, rehabilitation units and homes.
-  TRIGGERS - Use when a occupational therapist needs a incident reporting & response for people whose illness or disability affects daily activities in hospital wards, rehabilitation units and homes.
+description: Respond to, record and learn from incidents involving people whose illness or disability affects daily activities in hospital wards, rehabilitation units and homes. TRIGGERS - Use when a occupational therapist needs a incident reporting & response for people whose illness or disability affects daily activities in hospital wards, rehabilitation units and homes.
 category: Occupational Therapy
 license: MIT
 version: 1.0

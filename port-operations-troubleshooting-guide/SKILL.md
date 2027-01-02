@@ -1,8 +1,6 @@
 ---
 name: port-operations-troubleshooting-guide
-description: |
-  Diagnose and resolve common problems a port operations manager meets in ports and container terminals.
-  TRIGGERS - Use when a port operations manager needs a troubleshooting & problem solving for shipping lines, hauliers and cargo owners in ports and container terminals.
+description: Diagnose and resolve common problems a port operations manager meets in ports and container terminals. TRIGGERS - Use when a port operations manager needs a troubleshooting & problem solving for shipping lines, hauliers and cargo owners in ports and container terminals.
 category: Port Operations
 license: MIT
 version: 1.0

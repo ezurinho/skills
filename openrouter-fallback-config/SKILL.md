@@ -1,11 +1,7 @@
 ---
 name: openrouter-fallback-config
-description: 'Configure automatic model fallbacks for high availability on OpenRouter.
-  Use when building resilient systems that need to survive provider outages. Triggers:
-  ''openrouter fallback'', ''model fallback'', ''openrouter failover'', ''openrouter
-  backup model''.
+description: "'Configure automatic model fallbacks for high availability on OpenRouter. Use when building resilient systems that need to survive provider outages. Triggers: ''openrouter fallback'', ''model fallback'', ''openrouter failover'', ''openrouter backup model''. '"
 
-  '
 allowed-tools: Read, Write, Edit, Grep, Bash(python3:*), Bash(curl:*), Bash(jq:*)
 version: 1.20.0
 license: MIT

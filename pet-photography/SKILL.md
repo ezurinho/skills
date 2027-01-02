@@ -1,8 +1,6 @@
 ---
 name: pet-photography
-description: |
-  Guide pet photography for businesses.
-  TRIGGERS - Use when user needs help with pet-photography related tasks.
+description: Guide pet photography for businesses. TRIGGERS - Use when user needs help with pet-photography related tasks.
 category: Pet & Veterinary
 version: 1.0
 ---

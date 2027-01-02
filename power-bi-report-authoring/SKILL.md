@@ -1,17 +1,6 @@
 ---
 name: power-bi-report-authoring
-description: >-
-  Create, edit, validate, preview, and screenshot Power BI reports in PBIR/PBIP format with the
-  official `powerbi-report-author` CLI (scaffold, catalog, formatting, expr, theme, validate,
-  preview, pack/unpack); generate visuals from a layout recipe with `build_report_from_layout.py`.
-  Covers the `authoring` mode of Microsoft's `powerbi-report-cli` skill. Use when the user wants to
-  implement an approved report spec or Design Brief, add or edit pages, visuals, filters, slicers,
-  bookmarks, buttons, themes, field parameters, conditional formatting, custom visuals or formatting,
-  or validate PBIR and verify rendering in Desktop or the Fabric service. For visual design use
-  `power-bi-report-design` first; for requirements/approval use `power-bi-business-analysis`;
-  for publishing use `power-bi-management`. Triggers: "edit PBIR", "create Power BI report page",
-  "add visual to PBIP", "format report visual", "validate Power BI report", "preview PBIP",
-  "screenshot report page", "scaffold a new report".
+description: "Create, edit, validate, preview, and screenshot Power BI reports in PBIR/PBIP format with the official `powerbi-report-author` CLI (scaffold, catalog, formatting, expr, theme, validate, preview, pack/unpack); generate visuals from a layout recipe with `build_report_from_layout.py`. Covers the `authoring` mode of Microsoft's `powerbi-report-cli` skill. Use when the user wants to implement an approved report spec or Design Brief, add or edit pages, visuals, filters, slicers, bookmarks, buttons, themes, field parameters, conditional formatting, custom visuals or formatting, or validate PBIR and verify rendering in Desktop or the Fabric service. For visual design use `power-bi-report-design` first; for requirements/approval use `power-bi-business-analysis`; for publishing use `power-bi-management`. Triggers: \"edit PBIR\", \"create Power BI report page\", \"add visual to PBIP\", \"format report visual\", \"validate Power BI report\", \"preview PBIP\", \"screenshot report page\", \"scaffold a new report\"."
 ---
 
 # Power BI PBIR/PBIP Report Authoring

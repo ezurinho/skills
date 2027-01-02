@@ -1,8 +1,6 @@
 ---
 name: physiotherapy-handover-briefing
-description: |
-  Hand over patients recovering movement, strength and function or active work to another professional without losing critical detail.
-  TRIGGERS - Use when a physiotherapist needs a handover briefing for patients recovering movement, strength and function in a physiotherapy department, gym and patients' homes.
+description: Hand over patients recovering movement, strength and function or active work to another professional without losing critical detail. TRIGGERS - Use when a physiotherapist needs a handover briefing for patients recovering movement, strength and function in a physiotherapy department, gym and patients' homes.
 category: Physiotherapy
 license: MIT
 version: 1.0

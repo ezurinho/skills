@@ -1,16 +1,6 @@
 ---
 name: orq-trace-format
-description: >
-  Load BEFORE writing any reply that names an orq.ai trace or span, even
-  when the trace data is already in the conversation and no tool is needed.
-  Answering about pasted `orq traces search` rows, a trace_id, span_id, a
-  failing run, the slowest run, a summary of traces, or a deployment
-  response's `x-orq-trace-id` / `telemetry.trace_id` all count: each trace
-  in the reply must be a clickable Studio link `[<8-char prefix>](<url>)`,
-  never a bare 32-hex id, and this skill has the URL shape, workspace key
-  and host. Also for PRs, tickets, evaluator runs and experiments that cite
-  traces. Do NOT use to query or analyze traces (use orq-analyze-traces or
-  orq-cli), or to set up tracing (use orq-setup-observability).
+description: "Load BEFORE writing any reply that names an orq.ai trace or span, even when the trace data is already in the conversation and no tool is needed. Answering about pasted `orq traces search` rows, a trace_id, span_id, a failing run, the slowest run, a summary of traces, or a deployment response's `x-orq-trace-id` / `telemetry.trace_id` all count: each trace in the reply must be a clickable Studio link `[<8-char prefix>](<url>)`, never a bare 32-hex id, and this skill has the URL shape, workspace key and host. Also for PRs, tickets, evaluator runs and experiments that cite traces. Do NOT use to query or analyze traces (use orq-analyze-traces or orq-cli), or to set up tracing (use orq-setup-observability)."
 allowed-tools: Bash(orq auth whoami:*), Read
 metadata:
   verified: "2026-10-13"

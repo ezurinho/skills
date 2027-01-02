@@ -1,8 +1,6 @@
 ---
 name: power-grid-operations-feedback-complaints
-description: |
-  Collect feedback from energy suppliers, generators and consumers and handle complaints fairly and visibly.
-  TRIGGERS - Use when a grid control engineer needs a feedback & complaints handling for energy suppliers, generators and consumers in control rooms and substations.
+description: Collect feedback from energy suppliers, generators and consumers and handle complaints fairly and visibly. TRIGGERS - Use when a grid control engineer needs a feedback & complaints handling for energy suppliers, generators and consumers in control rooms and substations.
 category: Power Grid Operations
 license: MIT
 version: 1.0

@@ -1,8 +1,6 @@
 ---
 name: oncology-stakeholder-presentation
-description: |
-  Present oncologist findings and proposals to decision-makers and stakeholders.
-  TRIGGERS - Use when a oncologist needs a stakeholder presentation for patients diagnosed with cancer and their families in a cancer centre and oncology day unit.
+description: Present oncologist findings and proposals to decision-makers and stakeholders. TRIGGERS - Use when a oncologist needs a stakeholder presentation for patients diagnosed with cancer and their families in a cancer centre and oncology day unit.
 category: Oncology
 license: MIT
 version: 1.0

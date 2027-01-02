@@ -1,11 +1,6 @@
 ---
 name: portfolio
-description: >
-  Track the IP portfolio — registrations, renewals, maintenance fees, and use
-  declarations. Use when checking what's renewing, adding or updating an
-  asset, recording a maintenance filing, or auditing the register for gaps,
-  lapses, and use-in-commerce questions. Receives handoffs from prosecution
-  and clearance work.
+description: Track the IP portfolio — registrations, renewals, maintenance fees, and use declarations. Use when checking what's renewing, adding or updating an asset, recording a maintenance filing, or auditing the register for gaps, lapses, and use-in-commerce questions. Receives handoffs from prosecution and clearance work.
 argument-hint: "[--report [--days N] | --add | --update | --audit]"
 ---
 

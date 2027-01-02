@@ -1,8 +1,6 @@
 ---
 name: payroll-services-client-explanation
-description: |
-  Explain complex payroll specialist matters to employers and their staff in plain, honest language.
-  TRIGGERS - Use when a payroll specialist needs a client explanation & communication guide for employers and their staff in a payroll bureau or finance department.
+description: Explain complex payroll specialist matters to employers and their staff in plain, honest language. TRIGGERS - Use when a payroll specialist needs a client explanation & communication guide for employers and their staff in a payroll bureau or finance department.
 category: Payroll Services
 license: MIT
 version: 1.0

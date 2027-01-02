@@ -1,5 +1,5 @@
 ---
-name: "astro"
+name: nodejs__astro
 description: "Astro framework: content-first sites, islands architecture, MDX collections, Cloudflare Workers/Pages deployment, View Transitions, SEO"
 ---
 

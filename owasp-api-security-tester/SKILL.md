@@ -1,11 +1,6 @@
 ---
 name: owasp-api-security-tester
-description: >-
-  Designs API security tests mapped to the OWASP API Security Top 10 (2023 edition).
-  Use when an SDET says "test our API for BOLA", "check the OWASP API Top 10", "is this
-  endpoint leaking data", "test mass assignment", or pastes an OpenAPI spec. Produces
-  BOLA, auth, property-level, rate-limit and function-level tests as pytest drafts for
-  authorized testing of your own API, which the engineer runs against staging.
+description: Designs API security tests mapped to the OWASP API Security Top 10 (2023 edition). Use when an SDET says "test our API for BOLA", "check the OWASP API Top 10", "is this endpoint leaking data", "test mass assignment", or pastes an OpenAPI spec. Produces BOLA, auth, property-level, rate-limit and function-level tests as pytest drafts for authorized testing of your own API, which the engineer runs against staging.
 license: MIT
 metadata:
   author: TheTestingAcademy

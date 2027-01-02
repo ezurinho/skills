@@ -1,22 +1,9 @@
 ---
 name: power-platform-team
-description: >
-  A team of 6 specialized AI agent skills for Power Platform development, with deep expertise
-  in Code Apps (React + TypeScript + Vite), Dataverse, Power Automate, PCF controls, ALM,
-  DevOps, and UAT coordination.
+description: "A team of 6 specialized AI agent skills for Power Platform development, with deep expertise in Code Apps (React + TypeScript + Vite), Dataverse, Power Automate, PCF controls, ALM, DevOps, and UAT coordination. Use this skill whenever the user is working on Microsoft Power Platform — including Code Apps, Canvas Apps, Model-Driven Apps, Dataverse schemas, Power Automate flows, PCF components, solution architecture, ALM/CI/CD pipelines, environment provisioning, or UAT coordination. Trigger when the user mentions: Power Platform, Power Apps, Code Apps, Dataverse, Power Automate, PCF, PAC CLI, model-driven app, canvas app, solution architecture, environment variables, connection references, managed solutions, pac code, React + Power Apps, Vite + Power Apps, WCAG compliance for Power Apps, or any Dataverse schema/security design work. Also trigger when the user asks to plan, design, build, review, or deploy anything related to Power Platform — even if they don't explicitly name the platform (e.g., \"build a contact management app using Dataverse\" or \"create a CI/CD pipeline for my solution\")."
 
-  Use this skill whenever the user is working on Microsoft Power Platform — including Code Apps,
-  Canvas Apps, Model-Driven Apps, Dataverse schemas, Power Automate flows, PCF components,
-  solution architecture, ALM/CI/CD pipelines, environment provisioning, or UAT coordination.
 
-  Trigger when the user mentions: Power Platform, Power Apps, Code Apps, Dataverse, Power Automate,
-  PCF, PAC CLI, model-driven app, canvas app, solution architecture, environment variables,
-  connection references, managed solutions, pac code, React + Power Apps, Vite + Power Apps,
-  WCAG compliance for Power Apps, or any Dataverse schema/security design work.
 
-  Also trigger when the user asks to plan, design, build, review, or deploy anything
-  related to Power Platform — even if they don't explicitly name the platform (e.g.,
-  "build a contact management app using Dataverse" or "create a CI/CD pipeline for my solution").
 ---
 
 # Power Platform Agent Team

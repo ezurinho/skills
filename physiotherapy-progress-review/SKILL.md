@@ -1,8 +1,6 @@
 ---
 name: physiotherapy-progress-review
-description: |
-  Review progress for patients recovering movement, strength and function against their plan and adjust it with evidence.
-  TRIGGERS - Use when a physiotherapist needs a progress review & adjustment for patients recovering movement, strength and function in a physiotherapy department, gym and patients' homes.
+description: Review progress for patients recovering movement, strength and function against their plan and adjust it with evidence. TRIGGERS - Use when a physiotherapist needs a progress review & adjustment for patients recovering movement, strength and function in a physiotherapy department, gym and patients' homes.
 category: Physiotherapy
 license: MIT
 version: 1.0

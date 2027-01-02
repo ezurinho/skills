@@ -1,8 +1,6 @@
 ---
 name: payroll-services-professional-development
-description: |
-  Plan and evidence continuing professional development for a practising payroll specialist.
-  TRIGGERS - Use when a payroll specialist needs a continuing professional development plan for employers and their staff in a payroll bureau or finance department.
+description: Plan and evidence continuing professional development for a practising payroll specialist. TRIGGERS - Use when a payroll specialist needs a continuing professional development plan for employers and their staff in a payroll bureau or finance department.
 category: Payroll Services
 license: MIT
 version: 1.0

@@ -1,7 +1,6 @@
 ---
 name: persona-core-workflow-a
-description: >-
-  Operate the account-linked Persona inquiry and session lifecycle from creation through safe resume. Use when implementing a customer verification journey. Trigger with: "create Persona inquiry", "resume Persona inquiry", "link Persona account".
+description: "Operate the account-linked Persona inquiry and session lifecycle from creation through safe resume. Use when implementing a customer verification journey. Trigger with: \"create Persona inquiry\", \"resume Persona inquiry\", \"link Persona account\"."
 allowed-tools: Read, Grep, Write, Edit
 version: 2.0.0
 argument-hint: '[account-reference-and-template]'

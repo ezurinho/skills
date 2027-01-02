@@ -1,8 +1,6 @@
 ---
 name: opioid-stewardship
-description: |
-  Design opioid stewardship programs.
-  TRIGGERS - Use when user needs help with opioid-stewardship related tasks.
+description: Design opioid stewardship programs. TRIGGERS - Use when user needs help with opioid-stewardship related tasks.
 category: Healthcare
 version: 1.0
 ---

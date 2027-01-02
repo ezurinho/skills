@@ -1,8 +1,6 @@
 ---
 name: ophthalmology-case-conference-notes
-description: |
-  Prepare for, contribute to and record case conferences and multi-professional meetings.
-  TRIGGERS - Use when a ophthalmologist needs a case conference & meeting notes for patients with eye conditions and vision problems in an eye hospital clinic and theatre.
+description: Prepare for, contribute to and record case conferences and multi-professional meetings. TRIGGERS - Use when a ophthalmologist needs a case conference & meeting notes for patients with eye conditions and vision problems in an eye hospital clinic and theatre.
 category: Ophthalmology
 license: MIT
 version: 1.0

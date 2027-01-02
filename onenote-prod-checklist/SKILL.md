@@ -1,7 +1,6 @@
 ---
 name: onenote-prod-checklist
-description: >-
-  Decide whether a OneNote integration is ready for production from evidence across delegated access, content safety, correctness, limits, operations, and rollback. Use when reviewing a launch or material change. Trigger with "review OneNote production readiness", "OneNote go-live checklist", or "approve OneNote launch".
+description: Decide whether a OneNote integration is ready for production from evidence across delegated access, content safety, correctness, limits, operations, and rollback. Use when reviewing a launch or material change. Trigger with "review OneNote production readiness", "OneNote go-live checklist", or "approve OneNote launch".
 allowed-tools: Read,Glob,Grep,Write,Edit
 argument-hint: "<release> <environment> <change-scope>"
 version: 1.7.0

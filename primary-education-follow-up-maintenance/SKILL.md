@@ -1,8 +1,6 @@
 ---
 name: primary-education-follow-up-maintenance
-description: |
-  Plan follow-up and maintenance so gains for primary-aged pupils and their parents are checked and sustained.
-  TRIGGERS - Use when a primary school teacher needs a follow-up & maintenance schedule for primary-aged pupils and their parents in a primary school classroom.
+description: Plan follow-up and maintenance so gains for primary-aged pupils and their parents are checked and sustained. TRIGGERS - Use when a primary school teacher needs a follow-up & maintenance schedule for primary-aged pupils and their parents in a primary school classroom.
 category: Primary Education
 license: MIT
 version: 1.0

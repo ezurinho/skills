@@ -1,8 +1,6 @@
 ---
 name: post-launch-review
-description: |
-  Design post-launch review frameworks.
-  TRIGGERS - Use when user needs help with post-launch-review related tasks.
+description: Design post-launch review frameworks. TRIGGERS - Use when user needs help with post-launch-review related tasks.
 category: Sales & Marketing
 version: 1.0
 ---

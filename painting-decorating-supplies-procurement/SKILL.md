@@ -1,8 +1,6 @@
 ---
 name: painting-decorating-supplies-procurement
-description: |
-  Specify, source and manage the supplies and materials used in homes, offices and building sites.
-  TRIGGERS - Use when a painter and decorator needs a supplies & procurement for homeowners, landlords and commercial clients in homes, offices and building sites.
+description: Specify, source and manage the supplies and materials used in homes, offices and building sites. TRIGGERS - Use when a painter and decorator needs a supplies & procurement for homeowners, landlords and commercial clients in homes, offices and building sites.
 category: Painting & Decorating
 license: MIT
 version: 1.0

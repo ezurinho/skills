@@ -1,9 +1,6 @@
 ---
 name: pipefy-database-tables
-description: >
-  Use this skill when the user wants to work with Pipefy Database Tables —
-  creating/reading/updating/deleting tables, records (rows), or table fields
-  (schema columns), or tagging a table.
+description: Use this skill when the user wants to work with Pipefy Database Tables — creating/reading/updating/deleting tables, records (rows), or table fields (schema columns), or tagging a table.
 tags: [pipefy, database, tables, records, fields]
 ---
 

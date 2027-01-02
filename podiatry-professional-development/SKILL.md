@@ -1,8 +1,6 @@
 ---
 name: podiatry-professional-development
-description: |
-  Plan and evidence continuing professional development for a practising podiatrist.
-  TRIGGERS - Use when a podiatrist needs a continuing professional development plan for patients with foot and lower limb conditions in a podiatry clinic and community settings.
+description: Plan and evidence continuing professional development for a practising podiatrist. TRIGGERS - Use when a podiatrist needs a continuing professional development plan for patients with foot and lower limb conditions in a podiatry clinic and community settings.
 category: Podiatry
 license: MIT
 version: 1.0

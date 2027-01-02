@@ -1,8 +1,6 @@
 ---
 name: payment-operations-case-conference-notes
-description: |
-  Prepare for, contribute to and record case conferences and multi-professional meetings.
-  TRIGGERS - Use when a payments operations specialist needs a case conference & meeting notes for banks, fintechs and their customers in payment operations centres.
+description: Prepare for, contribute to and record case conferences and multi-professional meetings. TRIGGERS - Use when a payments operations specialist needs a case conference & meeting notes for banks, fintechs and their customers in payment operations centres.
 category: Payment Operations
 license: MIT
 version: 1.0

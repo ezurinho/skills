@@ -1,18 +1,6 @@
 ---
 name: pipefy-building
-description: >
-  Routes a Pipefy build or configure request to the skill to read. Covers
-  three kinds of request. One part, such as a field, a phase, an automation,
-  an agent or a portal page, goes to its domain skill. A whole process goes to
-  pipefy-process-design while a business decision is open. Otherwise it goes
-  to a skill in the catalog that builds a whole process from a specification,
-  or to the domain skills in dependency order. A build method that the user
-  supplies decides how to build. Use it whenever the user wants to create,
-  build, configure, connect or integrate something in Pipefy and the right
-  skill is not open yet. Not a delivery playbook: it does not say how to build
-  a part. Not for design advice (pipefy-process-design), pipe diagnosis
-  (pipefy-process-intelligence) or the return of a change
-  (pipefy-process-impact), except to send the request there.
+description: "Routes a Pipefy build or configure request to the skill to read. Covers three kinds of request. One part, such as a field, a phase, an automation, an agent or a portal page, goes to its domain skill. A whole process goes to pipefy-process-design while a business decision is open. Otherwise it goes to a skill in the catalog that builds a whole process from a specification, or to the domain skills in dependency order. A build method that the user supplies decides how to build. Use it whenever the user wants to create, build, configure, connect or integrate something in Pipefy and the right skill is not open yet. Not a delivery playbook: it does not say how to build a part. Not for design advice (pipefy-process-design), pipe diagnosis (pipefy-process-intelligence) or the return of a change (pipefy-process-impact), except to send the request there."
 tags: [pipefy, building, routing, orchestration]
 ---
 

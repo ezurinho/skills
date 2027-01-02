@@ -1,8 +1,6 @@
 ---
 name: payer-contract-negotiation
-description: |
-  Guide payer contract negotiations.
-  TRIGGERS - Use when user needs help with payer-contract-negotiation related tasks.
+description: Guide payer contract negotiations. TRIGGERS - Use when user needs help with payer-contract-negotiation related tasks.
 category: Healthcare
 version: 1.0
 ---

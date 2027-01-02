@@ -1,8 +1,6 @@
 ---
 name: obstetrics-gynaecology-compliance-checklist
-description: |
-  Check work in a maternity unit and gynaecology clinic against the laws, standards and codes that govern a obstetrician-gynaecologist.
-  TRIGGERS - Use when a obstetrician-gynaecologist needs a compliance & standards checklist for pregnant women and patients with reproductive health conditions in a maternity unit and gynaecology clinic.
+description: Check work in a maternity unit and gynaecology clinic against the laws, standards and codes that govern a obstetrician-gynaecologist. TRIGGERS - Use when a obstetrician-gynaecologist needs a compliance & standards checklist for pregnant women and patients with reproductive health conditions in a maternity unit and gynaecology clinic.
 category: Obstetrics & Gynaecology
 license: MIT
 version: 1.0

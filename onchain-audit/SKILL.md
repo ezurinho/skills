@@ -1,9 +1,6 @@
 ---
 name: onchain-audit
-description: |
-  On-chain data and contract security analysis.
-  Includes Binance API and Bitget API for audit, token info, wallet,
-  and contract analysis. CLAWBOT decides which to use based on context.
+description: On-chain data and contract security analysis. Includes Binance API and Bitget API for audit, token info, wallet, and contract analysis. CLAWBOT decides which to use based on context.
 metadata:
   author: NotevenDe
   version: 1.3.0

@@ -1,8 +1,6 @@
 ---
 name: painting-decorating-feedback-complaints
-description: |
-  Collect feedback from homeowners, landlords and commercial clients and handle complaints fairly and visibly.
-  TRIGGERS - Use when a painter and decorator needs a feedback & complaints handling for homeowners, landlords and commercial clients in homes, offices and building sites.
+description: Collect feedback from homeowners, landlords and commercial clients and handle complaints fairly and visibly. TRIGGERS - Use when a painter and decorator needs a feedback & complaints handling for homeowners, landlords and commercial clients in homes, offices and building sites.
 category: Painting & Decorating
 license: MIT
 version: 1.0

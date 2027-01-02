@@ -1,8 +1,6 @@
 ---
 name: pip-template
-description: |
-  Create performance improvement plan templates.
-  TRIGGERS - Use when user needs help with pip-template related tasks.
+description: Create performance improvement plan templates. TRIGGERS - Use when user needs help with pip-template related tasks.
 category: HR & People
 version: 1.0
 ---

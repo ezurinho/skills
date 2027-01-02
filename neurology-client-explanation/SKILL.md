@@ -1,8 +1,6 @@
 ---
 name: neurology-client-explanation
-description: |
-  Explain complex neurologist matters to patients with brain, spinal cord and nerve disorders in plain, honest language.
-  TRIGGERS - Use when a neurologist needs a client explanation & communication guide for patients with brain, spinal cord and nerve disorders in a neurology department and outpatient clinic.
+description: Explain complex neurologist matters to patients with brain, spinal cord and nerve disorders in plain, honest language. TRIGGERS - Use when a neurologist needs a client explanation & communication guide for patients with brain, spinal cord and nerve disorders in a neurology department and outpatient clinic.
 category: Neurology
 license: MIT
 version: 1.0

@@ -1,5 +1,5 @@
 ---
-name: HR-056-osha-log-builder
+name: osha-log-builder
 description: "Generated Generative skill for Human Resources. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

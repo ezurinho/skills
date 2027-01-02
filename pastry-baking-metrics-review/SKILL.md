@@ -1,8 +1,6 @@
 ---
 name: pastry-baking-metrics-review
-description: |
-  Track, interpret and act on the outcome metrics that matter for a pastry chef and baker.
-  TRIGGERS - Use when a pastry chef and baker needs a metrics & outcomes review for cafe and restaurant customers, retailers in bakeries and patisserie kitchens.
+description: Track, interpret and act on the outcome metrics that matter for a pastry chef and baker. TRIGGERS - Use when a pastry chef and baker needs a metrics & outcomes review for cafe and restaurant customers, retailers in bakeries and patisserie kitchens.
 category: Pastry & Baking
 license: MIT
 version: 1.0

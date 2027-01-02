@@ -1,8 +1,6 @@
 ---
 name: painting-decorating-records-documentation
-description: |
-  Create and maintain accurate, auditable records for work with homeowners, landlords and commercial clients.
-  TRIGGERS - Use when a painter and decorator needs a records & documentation for homeowners, landlords and commercial clients in homes, offices and building sites.
+description: Create and maintain accurate, auditable records for work with homeowners, landlords and commercial clients. TRIGGERS - Use when a painter and decorator needs a records & documentation for homeowners, landlords and commercial clients in homes, offices and building sites.
 category: Painting & Decorating
 license: MIT
 version: 1.0

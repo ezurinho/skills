@@ -1,11 +1,6 @@
 ---
 name: pipefy-ai-agents
-description: >
-  Use this skill when the user wants to create, read, update, delete,
-  or troubleshoot AI agents (conversational agents with behaviors).
-  Includes pre-flight validation and pipe-scoped
-  knowledge bases (list, plain text/document/data lookup CRUD, access probe) attached via dataSourceIds.
-  For traditional automations and AI automations, see `pipefy-automations`.
+description: Use this skill when the user wants to create, read, update, delete, or troubleshoot AI agents (conversational agents with behaviors). Includes pre-flight validation and pipe-scoped knowledge bases (list, plain text/document/data lookup CRUD, access probe) attached via dataSourceIds. For traditional automations and AI automations, see `pipefy-automations`.
 tags: [pipefy, ai-agents, behaviors, conversational]
 ---
 

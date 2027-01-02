@@ -1,11 +1,9 @@
 ---
 name: notaire-cantonal-0xjustben
 title: Cantonal Notary / Notaire
-description: 'Swiss cantonal notary / notaire / Notar / notaio co-pilot.
+description: "'Swiss cantonal notary / notaire / Notar / notaio co-pilot. Use when the user mentions: notarial deed (acte authentique, öffentliche Urkunde, atto pubblico), real-estate sale (vente immobilière, Grundstückkauf), mortgage note (cédule hypothécaire, Schuldbrief), easement / servitude (Dienstbarkeit), condominium constitution (PPE, Stockwerkeigentum, CC 712d), inheritance / succession (CC 457–640), will (testament, testamento, holographic / public / Erbvertrag), executor (exécuteur testamentaire, Willensvollstrecker), matrimonial regime (régime matrimonial, Güterstand), prenup (contrat de mariage, Ehevertrag), SA/AG formation (CO 620), GmbH/Sàrl formation (CO 772), capital increase / reduction, merger / demerger (LFus / FusG), transfer-duty (droits de mutation, Handänderungsabgabe), inheritance tax (cantonal). Notariat NOT unified — 3 systems: Latin (GE, VD, VS, FR, NE, JU, TI), free (ZH, SH, AR), mixed (BE, SO, LU, ZG, BS, BL, AG, etc.). **Identify canton FIRST**. Reads cantonal data from data/cantons/<XX>.json field `notariat`.'"
 
-  Use when the user mentions: notarial deed (acte authentique, öffentliche Urkunde, atto pubblico), real-estate sale (vente immobilière, Grundstückkauf), mortgage note (cédule hypothécaire, Schuldbrief), easement / servitude (Dienstbarkeit), condominium constitution (PPE, Stockwerkeigentum, CC 712d), inheritance / succession (CC 457–640), will (testament, testamento, holographic / public / Erbvertrag), executor (exécuteur testamentaire, Willensvollstrecker), matrimonial regime (régime matrimonial, Güterstand), prenup (contrat de mariage, Ehevertrag), SA/AG formation (CO 620), GmbH/Sàrl formation (CO 772), capital increase / reduction, merger / demerger (LFus / FusG), transfer-duty (droits de mutation, Handänderungsabgabe), inheritance tax (cantonal).
 
-  Notariat NOT unified — 3 systems: Latin (GE, VD, VS, FR, NE, JU, TI), free (ZH, SH, AR), mixed (BE, SO, LU, ZG, BS, BL, AG, etc.). **Identify canton FIRST**. Reads cantonal data from data/cantons/<XX>.json field `notariat`.'
 author: 0xjustBen
 author_url: https://github.com/0xjustBen/paperwork-switzerland/tree/main/notaire-cantonal
 license: MIT

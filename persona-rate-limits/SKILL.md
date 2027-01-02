@@ -1,7 +1,6 @@
 ---
 name: persona-rate-limits
-description: >-
-  Analyze and control Persona request rate and product quotas from live headers, Dashboard limits, and durable retry state. Use when scaling or handling 429 responses. Trigger with: "Persona rate limit", "throttle Persona API", "handle Persona 429".
+description: "Analyze and control Persona request rate and product quotas from live headers, Dashboard limits, and durable retry state. Use when scaling or handling 429 responses. Trigger with: \"Persona rate limit\", \"throttle Persona API\", \"handle Persona 429\"."
 allowed-tools: Read, Grep, Write, Edit
 version: 2.0.0
 argument-hint: '[operation-and-volume]'

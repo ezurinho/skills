@@ -1,18 +1,6 @@
 ---
 name: prediction-powered-inference
-description: >
-  Valid statistical inference when most labels are model-imputed (Jordan school): the
-  PPI rectifier (small gold-standard set corrects an ML-imputed estimate; CIs cover the
-  population estimand regardless of model quality), PPI++ power-tuning (asymptotically
-  never worse than classical), cross-prediction when no pretrained model exists, and
-  active label allocation under a budget. Use whenever a CI, p-value, or regression is
-  about to be computed partly from model predictions — "we only have confirmed labels
-  for a fraction", "can we use the LLM's labels", "survey plus model imputation",
-  "attrition confirmed months later", "annotate a sample and extrapolate" — and as the
-  audit that blocks naive-imputation inference (treating predictions as data), which
-  silently undercovers. Owns INFERENCE-WITH-PREDICTED-LABELS only: NOT per-prediction
-  coverage (conformal-uq), NOT selection error control (selective-inference), NOT the
-  labeling model itself.
+description: "Valid statistical inference when most labels are model-imputed (Jordan school): the PPI rectifier (small gold-standard set corrects an ML-imputed estimate; CIs cover the population estimand regardless of model quality), PPI++ power-tuning (asymptotically never worse than classical), cross-prediction when no pretrained model exists, and active label allocation under a budget. Use whenever a CI, p-value, or regression is about to be computed partly from model predictions — \"we only have confirmed labels for a fraction\", \"can we use the LLM's labels\", \"survey plus model imputation\", \"attrition confirmed months later\", \"annotate a sample and extrapolate\" — and as the audit that blocks naive-imputation inference (treating predictions as data), which silently undercovers. Owns INFERENCE-WITH-PREDICTED-LABELS only: NOT per-prediction coverage (conformal-uq), NOT selection error control (selective-inference), NOT the labeling model itself."
 compatibility: "Bundled scripts/ppi.py (stdlib): mean-case PPI/PPI++ with coverage
   verification (naive imputation collapses to ~0 coverage; PPI nominal; lambda-tuning
   never-lose property). Production: ppi-py (Python) / ipd (R). Requires the labeled

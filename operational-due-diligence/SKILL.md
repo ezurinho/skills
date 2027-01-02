@@ -1,8 +1,6 @@
 ---
 name: operational-due-diligence
-description: |
-  Conduct operational due diligence.
-  TRIGGERS - Use when user needs help with operational-due-diligence related tasks.
+description: Conduct operational due diligence. TRIGGERS - Use when user needs help with operational-due-diligence related tasks.
 category: Finance
 version: 1.0
 ---

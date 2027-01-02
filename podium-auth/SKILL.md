@@ -1,12 +1,6 @@
 ---
 name: podium-auth
-description: Authenticate production Podium integrations and survive the auth-side failures —
-  OAuth2 access-token expiry storms, refresh-token decay after 90 days of non-use, scope drift
-  on re-grant, secret rotation without downtime, multi-tenant token routing, leakage in commits.
-  Use when hardening token caching, building a refresh-token decay monitor, rotating Podium
-  client credentials, or recovering from 401/403 auth cascades. Trigger with "podium auth",
-  "podium oauth", "podium token refresh", "podium scope drift", "podium credential rotation",
-  "podium multi-location auth".
+description: Authenticate production Podium integrations and survive the auth-side failures — OAuth2 access-token expiry storms, refresh-token decay after 90 days of non-use, scope drift on re-grant, secret rotation without downtime, multi-tenant token routing, leakage in commits. Use when hardening token caching, building a refresh-token decay monitor, rotating Podium client credentials, or recovering from 401/403 auth cascades. Trigger with "podium auth", "podium oauth", "podium token refresh", "podium scope drift", "podium credential rotation", "podium multi-location auth".
 allowed-tools: Read, Write, Edit, Bash(curl:*), Bash(jq:*), Bash(python3:*), Bash(openssl:*), Grep
 version: 2.12.0
 license: MIT

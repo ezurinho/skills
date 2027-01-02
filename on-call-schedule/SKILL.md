@@ -1,8 +1,6 @@
 ---
 name: on-call-schedule
-description: |
-  Design on-call rotations with coverage and handoff procedures.
-  TRIGGERS - Use when user needs help with on-call-schedule related tasks.
+description: Design on-call rotations with coverage and handoff procedures. TRIGGERS - Use when user needs help with on-call-schedule related tasks.
 category: AI & Automation
 version: 1.0
 ---

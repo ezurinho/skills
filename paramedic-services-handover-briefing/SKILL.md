@@ -1,8 +1,6 @@
 ---
 name: paramedic-services-handover-briefing
-description: |
-  Hand over patients with emergency and urgent care needs in the community or active work to another professional without losing critical detail.
-  TRIGGERS - Use when a paramedic needs a handover briefing for patients with emergency and urgent care needs in the community in ambulances and community settings.
+description: Hand over patients with emergency and urgent care needs in the community or active work to another professional without losing critical detail. TRIGGERS - Use when a paramedic needs a handover briefing for patients with emergency and urgent care needs in the community in ambulances and community settings.
 category: Paramedic Services
 license: MIT
 version: 1.0

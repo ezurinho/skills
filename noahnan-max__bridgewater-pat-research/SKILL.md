@@ -1,5 +1,5 @@
 ---
-name: bridgewater-pat-research
+name: noahnan-max__bridgewater-pat-research
 description: Compile an investment investigation into a permission-bound, typed DataFrame DAG; separate user-facing analysis from task-scoped Python/Pandas generation; validate execution deterministically; diagnose and repair failures; reuse unaffected work; deliver a research-only package; and convert feedback into review-only regression cases. Use for macro, market, company, event, historical-analogy, time-series, or mixed structured/unstructured investment investigations that need an auditable plan and result. Do not use for portfolio construction, orders, trading, or claims about Bridgewater's full investment process.
 ---
 

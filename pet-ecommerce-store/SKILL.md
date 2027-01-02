@@ -1,8 +1,6 @@
 ---
 name: pet-ecommerce-store
-description: |
-  Plan pet ecommerce stores.
-  TRIGGERS - Use when user needs help with pet-ecommerce-store related tasks.
+description: Plan pet ecommerce stores. TRIGGERS - Use when user needs help with pet-ecommerce-store related tasks.
 category: Pet Business
 version: 1.0
 ---

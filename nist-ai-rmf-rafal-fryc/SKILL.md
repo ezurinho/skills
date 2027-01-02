@@ -1,17 +1,6 @@
 ---
-name: nist-ai-rmf
-description: >
-  Apply the NIST AI Risk Management Framework (NIST AI 100-1 + the
-  NIST AI 600-1 Generative AI Profile) to a specific AI system,
-  governance question, or impact assessment. Three modes — consult,
-  governance plan, full assessment — all cite Subcategories
-  (`GOVERN 1.1`) and Profile Action IDs (`GV-1.2-001`) verbatim. Use
-  when the user mentions the AI RMF, NIST RMF, NIST AI 100-1, NIST
-  AI 600-1, GenAI Profile, the four functions (Govern / Map /
-  Measure / Manage), the trustworthy AI characteristics, the 12 GAI
-  risks (confabulation, harmful bias, information integrity, CBRN,
-  data privacy, etc.), or asks "what does NIST say about X" for an
-  AI system.
+name: nist-ai-rmf-rafal-fryc
+description: Apply the NIST AI Risk Management Framework (NIST AI 100-1 + the NIST AI 600-1 Generative AI Profile) to a specific AI system, governance question, or impact assessment. Three modes — consult, governance plan, full assessment — all cite Subcategories (`GOVERN 1.1`) and Profile Action IDs (`GV-1.2-001`) verbatim. Use when the user mentions the AI RMF, NIST RMF, NIST AI 100-1, NIST AI 600-1, GenAI Profile, the four functions (Govern / Map / Measure / Manage), the trustworthy AI characteristics, the 12 GAI risks (confabulation, harmful bias, information integrity, CBRN, data privacy, etc.), or asks "what does NIST say about X" for an AI system.
 version: 1.0.1
 audience: >
   AI governance leads, in-house counsel, privacy and compliance

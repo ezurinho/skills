@@ -1,4 +1,5 @@
 ---
+name: orchestration-frameworks
 description: Choosing and using LLM orchestration frameworks — when raw SDKs beat a framework, LangChain and LCEL, LangGraph for stateful durable agents with checkpointing and human-in-the-loop, and the adjacent options (PydanticAI, Instructor, LlamaIndex, Haystack). Covers adoption without losing the provider boundary, dependency and version risk, observability, testing framework-based code, and exit cost. Use when deciding whether a framework is needed or reviewing code built on one.
 ---
 

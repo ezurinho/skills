@@ -1,8 +1,6 @@
 ---
 name: personal-budget-system
-description: |
-  Design personal budget systems.
-  TRIGGERS - Use when user needs help with personal-budget-system related tasks.
+description: Design personal budget systems. TRIGGERS - Use when user needs help with personal-budget-system related tasks.
 category: Personal Finance
 version: 1.0
 ---

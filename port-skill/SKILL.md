@@ -1,10 +1,6 @@
 ---
 name: port-skill
-description: >-
-  Ports a personal agent skill from local skill directories into this public
-  skill collection repo. Sanitizes for public use and updates the README skill
-  list. Use when the user asks to port, publish, or move a personal skill into
-  the collection.
+description: Ports a personal agent skill from local skill directories into this public skill collection repo. Sanitizes for public use and updates the README skill list. Use when the user asks to port, publish, or move a personal skill into the collection.
 ---
 
 # Port skill into this collection

@@ -1,7 +1,6 @@
 ---
 name: pablo-code-review
-description: >-
-  Strict code-quality review of the user's own branch before a PR: diffs commits, staged and unstaged changes against the merge-base with origin's default branch, runs four lenses (qa-adversary, code-review-checklist, refactor-identification, pablo-test-review) and prints one tier-grouped report where any checklist violation tagged with a pablo-code-philosophy principle and introduced by the branch is Major. Use for "review my code", "review my branch", or "before I open the PR". [DO NOT] use for a PR URL or someone else's PR (use pablo-pr-review), a CodeIQ review (use codeiq), a single-lens request, or a whole-repo review.
+description: "Strict code-quality review of the user's own branch before a PR: diffs commits, staged and unstaged changes against the merge-base with origin's default branch, runs four lenses (qa-adversary, code-review-checklist, refactor-identification, pablo-test-review) and prints one tier-grouped report where any checklist violation tagged with a pablo-code-philosophy principle and introduced by the branch is Major. Use for \"review my code\", \"review my branch\", or \"before I open the PR\". [DO NOT] use for a PR URL or someone else's PR (use pablo-pr-review), a CodeIQ review (use codeiq), a single-lens request, or a whole-repo review."
 ---
 
 # pablo-code-review

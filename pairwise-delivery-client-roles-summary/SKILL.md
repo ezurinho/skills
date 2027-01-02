@@ -1,13 +1,6 @@
 ---
 name: pairwise-delivery-client-roles-summary
-description: >-
-  Summarize the open service requests a recruiting team is working on for its
-  clients: for each client, every role's priority, location, recent activity
-  and candidates in evaluation, with quiet roles flagged and an optional nudge
-  message for the recruiting team. Use when a delivery, account or recruiting
-  manager asks "how are we doing on Northwind's roles?", "which roles need
-  attention?", "which roles have gone quiet?", or wants a client roles report.
-  Follows the pairwise-mcp skill.
+description: "Summarize the open service requests a recruiting team is working on for its clients: for each client, every role's priority, location, recent activity and candidates in evaluation, with quiet roles flagged and an optional nudge message for the recruiting team. Use when a delivery, account or recruiting manager asks \"how are we doing on Northwind's roles?\", \"which roles need attention?\", \"which roles have gone quiet?\", or wants a client roles report. Follows the pairwise-mcp skill."
 ---
 
 # pairwise-delivery-client-roles-summary

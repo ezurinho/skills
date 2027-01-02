@@ -1,11 +1,6 @@
 ---
 name: okr-writer
-description: >
-  Write OKRs (Objectives and Key Results). Use when the user says "write OKRs",
-  "help me set goals", "create objectives and key results", "quarterly goals",
-  "team OKRs", "I need to define success for this quarter", "Doerr method",
-  or wants to translate a strategic direction into measurable targets
-  - even if they don't explicitly say "OKRs".
+description: Write OKRs (Objectives and Key Results). Use when the user says "write OKRs", "help me set goals", "create objectives and key results", "quarterly goals", "team OKRs", "I need to define success for this quarter", "Doerr method", or wants to translate a strategic direction into measurable targets - even if they don't explicitly say "OKRs".
 ---
 
 ## Overview

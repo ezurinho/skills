@@ -1,8 +1,6 @@
 ---
 name: photography-portfolio
-description: |
-  Design photography portfolio presentations.
-  TRIGGERS - Use when user needs help with photography-portfolio related tasks.
+description: Design photography portfolio presentations. TRIGGERS - Use when user needs help with photography-portfolio related tasks.
 category: Photography
 version: 1.0
 ---

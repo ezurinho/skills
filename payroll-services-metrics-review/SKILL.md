@@ -1,8 +1,6 @@
 ---
 name: payroll-services-metrics-review
-description: |
-  Track, interpret and act on the outcome metrics that matter for a payroll specialist.
-  TRIGGERS - Use when a payroll specialist needs a metrics & outcomes review for employers and their staff in a payroll bureau or finance department.
+description: Track, interpret and act on the outcome metrics that matter for a payroll specialist. TRIGGERS - Use when a payroll specialist needs a metrics & outcomes review for employers and their staff in a payroll bureau or finance department.
 category: Payroll Services
 license: MIT
 version: 1.0

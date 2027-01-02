@@ -1,8 +1,6 @@
 ---
 name: podiatry-session-delivery
-description: |
-  Prepare for and deliver a professional session or appointment for patients with foot and lower limb conditions in a podiatry clinic and community settings.
-  TRIGGERS - Use when a podiatrist needs a session delivery guide for patients with foot and lower limb conditions in a podiatry clinic and community settings.
+description: Prepare for and deliver a professional session or appointment for patients with foot and lower limb conditions in a podiatry clinic and community settings. TRIGGERS - Use when a podiatrist needs a session delivery guide for patients with foot and lower limb conditions in a podiatry clinic and community settings.
 category: Podiatry
 license: MIT
 version: 1.0

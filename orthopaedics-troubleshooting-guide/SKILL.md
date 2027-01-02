@@ -1,8 +1,6 @@
 ---
 name: orthopaedics-troubleshooting-guide
-description: |
-  Diagnose and resolve common problems a orthopaedic surgeon meets in an orthopaedic theatre and fracture clinic.
-  TRIGGERS - Use when a orthopaedic surgeon needs a troubleshooting & problem solving for patients with bone, joint and muscle injuries or conditions in an orthopaedic theatre and fracture clinic.
+description: Diagnose and resolve common problems a orthopaedic surgeon meets in an orthopaedic theatre and fracture clinic. TRIGGERS - Use when a orthopaedic surgeon needs a troubleshooting & problem solving for patients with bone, joint and muscle injuries or conditions in an orthopaedic theatre and fracture clinic.
 category: Orthopaedics
 license: MIT
 version: 1.0

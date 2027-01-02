@@ -2,11 +2,8 @@
 name: penpot
 category: design
 tags: [penpot, mcp, figma-alternative, open-source-design, design-tokens, ui-ux, design-to-code]
-risk: safe
-description: >-
-  Integrate Penpot (the open-source Figma alternative) with AI agents via the official
-  Penpot MCP server and Penpot AI Kit. Read design files, inspect layers, audit design
-  tokens and accessibility, build screens/decks, and convert designs to production code.
+risk: low
+description: Integrate Penpot (the open-source Figma alternative) with AI agents via the official Penpot MCP server and Penpot AI Kit. Read design files, inspect layers, audit design tokens and accessibility, build screens/decks, and convert designs to production code.
 ---
 
 # Penpot & Penpot MCP Skill (penpot)

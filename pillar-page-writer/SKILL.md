@@ -1,8 +1,6 @@
 ---
 name: pillar-page-writer
-description: |
-  Write pillar pages with comprehensive coverage.
-  TRIGGERS - Use when user needs help with pillar-page-writer related tasks.
+description: Write pillar pages with comprehensive coverage. TRIGGERS - Use when user needs help with pillar-page-writer related tasks.
 category: Content Creation
 version: 1.0
 ---

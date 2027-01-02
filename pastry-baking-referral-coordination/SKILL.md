@@ -1,8 +1,6 @@
 ---
 name: pastry-baking-referral-coordination
-description: |
-  Refer cafe and restaurant customers, retailers onward and coordinate with other professionals and services.
-  TRIGGERS - Use when a pastry chef and baker needs a referral & coordination for cafe and restaurant customers, retailers in bakeries and patisserie kitchens.
+description: Refer cafe and restaurant customers, retailers onward and coordinate with other professionals and services. TRIGGERS - Use when a pastry chef and baker needs a referral & coordination for cafe and restaurant customers, retailers in bakeries and patisserie kitchens.
 category: Pastry & Baking
 license: MIT
 version: 1.0

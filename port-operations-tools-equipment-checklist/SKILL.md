@@ -1,8 +1,6 @@
 ---
 name: port-operations-tools-equipment-checklist
-description: |
-  Select, check and maintain the tools and equipment a port operations manager relies on.
-  TRIGGERS - Use when a port operations manager needs a tools & equipment checklist for shipping lines, hauliers and cargo owners in ports and container terminals.
+description: Select, check and maintain the tools and equipment a port operations manager relies on. TRIGGERS - Use when a port operations manager needs a tools & equipment checklist for shipping lines, hauliers and cargo owners in ports and container terminals.
 category: Port Operations
 license: MIT
 version: 1.0

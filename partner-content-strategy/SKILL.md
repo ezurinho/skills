@@ -1,8 +1,6 @@
 ---
 name: partner-content-strategy
-description: |
-  Design partner content strategies with co-creation.
-  TRIGGERS - Use when user needs help with partner-content-strategy related tasks.
+description: Design partner content strategies with co-creation. TRIGGERS - Use when user needs help with partner-content-strategy related tasks.
 category: Content Creation
 version: 1.0
 ---

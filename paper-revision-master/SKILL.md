@@ -1,5 +1,5 @@
 ---
-name: paper-revision
+name: paper-revision-master
 description: 'Comprehensive workflow for handling journal Revise and Resubmit (R&R) decisions. Use when you receive referee reports and need to systematically track, classify, and respond to reviewer comments. Triggers include R&R decisions, referee comments, response to reviewers, revision letter drafting, and handling referee reports. Provides structured 10-step workflow, revision tracking spreadsheet, LaTeX response letter template, and automated comment extraction.'
 ---
 

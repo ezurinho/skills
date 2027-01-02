@@ -1,8 +1,6 @@
 ---
 name: physiotherapy-tools-equipment-checklist
-description: |
-  Select, check and maintain the tools and equipment a physiotherapist relies on.
-  TRIGGERS - Use when a physiotherapist needs a tools & equipment checklist for patients recovering movement, strength and function in a physiotherapy department, gym and patients' homes.
+description: Select, check and maintain the tools and equipment a physiotherapist relies on. TRIGGERS - Use when a physiotherapist needs a tools & equipment checklist for patients recovering movement, strength and function in a physiotherapy department, gym and patients' homes.
 category: Physiotherapy
 license: MIT
 version: 1.0

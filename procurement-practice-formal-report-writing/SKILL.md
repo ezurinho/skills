@@ -1,8 +1,6 @@
 ---
 name: procurement-practice-formal-report-writing
-description: |
-  Write formal reports as a procurement officer that stand up to scrutiny from any reader.
-  TRIGGERS - Use when a procurement officer needs a formal report writing for businesses and public bodies buying goods and services in procurement departments.
+description: Write formal reports as a procurement officer that stand up to scrutiny from any reader. TRIGGERS - Use when a procurement officer needs a formal report writing for businesses and public bodies buying goods and services in procurement departments.
 category: Procurement Practice
 license: MIT
 version: 1.0

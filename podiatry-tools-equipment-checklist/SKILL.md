@@ -1,8 +1,6 @@
 ---
 name: podiatry-tools-equipment-checklist
-description: |
-  Select, check and maintain the tools and equipment a podiatrist relies on.
-  TRIGGERS - Use when a podiatrist needs a tools & equipment checklist for patients with foot and lower limb conditions in a podiatry clinic and community settings.
+description: Select, check and maintain the tools and equipment a podiatrist relies on. TRIGGERS - Use when a podiatrist needs a tools & equipment checklist for patients with foot and lower limb conditions in a podiatry clinic and community settings.
 category: Podiatry
 license: MIT
 version: 1.0

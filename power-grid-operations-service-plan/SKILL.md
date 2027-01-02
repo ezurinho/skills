@@ -1,8 +1,6 @@
 ---
 name: power-grid-operations-service-plan
-description: |
-  Design a realistic, measurable service plan for energy suppliers, generators and consumers as a grid control engineer.
-  TRIGGERS - Use when a grid control engineer needs a service plan design for energy suppliers, generators and consumers in control rooms and substations.
+description: Design a realistic, measurable service plan for energy suppliers, generators and consumers as a grid control engineer. TRIGGERS - Use when a grid control engineer needs a service plan design for energy suppliers, generators and consumers in control rooms and substations.
 category: Power Grid Operations
 license: MIT
 version: 1.0

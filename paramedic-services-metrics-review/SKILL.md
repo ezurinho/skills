@@ -1,8 +1,6 @@
 ---
 name: paramedic-services-metrics-review
-description: |
-  Track, interpret and act on the outcome metrics that matter for a paramedic.
-  TRIGGERS - Use when a paramedic needs a metrics & outcomes review for patients with emergency and urgent care needs in the community in ambulances and community settings.
+description: Track, interpret and act on the outcome metrics that matter for a paramedic. TRIGGERS - Use when a paramedic needs a metrics & outcomes review for patients with emergency and urgent care needs in the community in ambulances and community settings.
 category: Paramedic Services
 license: MIT
 version: 1.0

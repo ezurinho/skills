@@ -1,8 +1,6 @@
 ---
 name: payment-operations-risk-assessment
-description: |
-  Identify, score and control the risks in work for banks, fintechs and their customers in payment operations centres.
-  TRIGGERS - Use when a payments operations specialist needs a risk assessment for banks, fintechs and their customers in payment operations centres.
+description: Identify, score and control the risks in work for banks, fintechs and their customers in payment operations centres. TRIGGERS - Use when a payments operations specialist needs a risk assessment for banks, fintechs and their customers in payment operations centres.
 category: Payment Operations
 license: MIT
 version: 1.0

@@ -1,8 +1,6 @@
 ---
 name: post-purchase-experience
-description: |
-  Design post-purchase experiences.
-  TRIGGERS - Use when user needs help with post-purchase-experience related tasks.
+description: Design post-purchase experiences. TRIGGERS - Use when user needs help with post-purchase-experience related tasks.
 category: Ecommerce
 version: 1.0
 ---

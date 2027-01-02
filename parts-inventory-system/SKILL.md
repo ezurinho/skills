@@ -1,8 +1,6 @@
 ---
 name: parts-inventory-system
-description: |
-  Design parts inventory management systems.
-  TRIGGERS - Use when user needs help with parts-inventory-system related tasks.
+description: Design parts inventory management systems. TRIGGERS - Use when user needs help with parts-inventory-system related tasks.
 category: Automotive
 version: 1.0
 ---

@@ -1,5 +1,5 @@
 ---
-name: HEA-056-nurse-to-patient-ratio-calculator
+name: nurse-to-patient-ratio-calculator
 description: "Generated Generative skill for Healthcare. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

@@ -1,16 +1,11 @@
 ---
 name: obsidian-common-errors
-description: 'Diagnose and fix common Obsidian plugin errors and exceptions.
+description: "'Diagnose and fix common Obsidian plugin errors and exceptions. Use when encountering plugin errors, debugging failed operations, or troubleshooting Obsidian plugin issues. Trigger with phrases like \"obsidian error\", \"fix obsidian plugin\", \"obsidian not working\", \"debug obsidian plugin\". '"
 
-  Use when encountering plugin errors, debugging failed operations,
 
-  or troubleshooting Obsidian plugin issues.
 
-  Trigger with phrases like "obsidian error", "fix obsidian plugin",
 
-  "obsidian not working", "debug obsidian plugin".
 
-  '
 allowed-tools: Read, Grep, Bash(node:*)
 version: 1.17.0
 license: MIT

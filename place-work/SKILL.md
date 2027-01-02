@@ -1,19 +1,6 @@
 ---
 name: place-work
-description: >-
-  Find and follow the user's machine-placing guide before sending, offloading,
-  moving, delegating, or handing off agent work to another machine, remote
-  host, or linked environment in any repository. Use when the user asks to
-  "send this work to another machine", "run this on another machine", "which
-  machine should run this", or "move this thread to another machine", or
-  before you choose another machine for agent work. Resolves the user's
-  machine-state command on PATH to its checkout's docs/placing-work.md and
-  follows it; without the command or guide, refuses to choose a machine and
-  works here or asks. Not for user requests for batch orchestration
-  (plan-and-handle, standup, sprint, or fixit; plan-and-handle loads
-  place-work itself when choosing machines), local subagents, trial-model,
-  council, write-plainly, agent-setup, or ordinary SSH, file-copy, or
-  deployment tasks.
+description: Find and follow the user's machine-placing guide before sending, offloading, moving, delegating, or handing off agent work to another machine, remote host, or linked environment in any repository. Use when the user asks to "send this work to another machine", "run this on another machine", "which machine should run this", or "move this thread to another machine", or before you choose another machine for agent work. Resolves the user's machine-state command on PATH to its checkout's docs/placing-work.md and follows it; without the command or guide, refuses to choose a machine and works here or asks. Not for user requests for batch orchestration (plan-and-handle, standup, sprint, or fixit; plan-and-handle loads place-work itself when choosing machines), local subagents, trial-model, council, write-plainly, agent-setup, or ordinary SSH, file-copy, or deployment tasks.
 ---
 
 # Place Work

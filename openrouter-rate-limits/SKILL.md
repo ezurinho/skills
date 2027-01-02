@@ -1,10 +1,7 @@
 ---
 name: openrouter-rate-limits
-description: 'Understand and handle OpenRouter rate limits. Use when hitting 429 errors,
-  building high-throughput systems, or implementing retry logic. Triggers: ''openrouter
-  rate limit'', ''openrouter 429'', ''openrouter throttle'', ''rate limiting openrouter''.
+description: "'Understand and handle OpenRouter rate limits. Use when hitting 429 errors, building high-throughput systems, or implementing retry logic. Triggers: ''openrouter rate limit'', ''openrouter 429'', ''openrouter throttle'', ''rate limiting openrouter''. '"
 
-  '
 allowed-tools: Read, Write, Edit, Grep, Bash(python3:*), Bash(curl:*), Bash(jq:*)
 version: 1.20.0
 license: MIT

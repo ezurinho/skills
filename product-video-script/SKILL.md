@@ -1,8 +1,6 @@
 ---
 name: product-video-script
-description: |
-  Write product video scripts with features and demos.
-  TRIGGERS - Use when user needs help with product-video-script related tasks.
+description: Write product video scripts with features and demos. TRIGGERS - Use when user needs help with product-video-script related tasks.
 category: Ecommerce
 version: 1.0
 ---

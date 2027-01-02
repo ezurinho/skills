@@ -1,10 +1,6 @@
 ---
-name: Node-RED
-description: >
-  Node-RED visual automation flows for Home Assistant. Covers visual automation, flow JSON,
-  trigger-state, api-call-service, function nodes, context storage, timer patterns,
-  error handling, and node-red-contrib-home-assistant-websocket nodes. Use when user mentions
-  "Node-RED", "flow", "visual automation", or "node-redflöde".
+name: node-red
+description: Node-RED visual automation flows for Home Assistant. Covers visual automation, flow JSON, trigger-state, api-call-service, function nodes, context storage, timer patterns, error handling, and node-red-contrib-home-assistant-websocket nodes. Use when user mentions "Node-RED", "flow", "visual automation", or "node-redflöde".
 source: https://github.com/tonylofgren/aurora-smart-home
 ---
 

@@ -1,10 +1,6 @@
 ---
 name: outreach-writer
-description: >-
-  Writes personalized candidate outreach for LinkedIn (connection request + InMail),
-  email, and X DMs. Generates A/B variants and follow-up sequences. Matches the
-  recruiter's voice from past examples. Use when the user asks to "write outreach",
-  "draft a message", "InMail", "email a candidate", or "follow up".
+description: Writes personalized candidate outreach for LinkedIn (connection request + InMail), email, and X DMs. Generates A/B variants and follow-up sequences. Matches the recruiter's voice from past examples. Use when the user asks to "write outreach", "draft a message", "InMail", "email a candidate", or "follow up".
 ---
 
 # Outreach Writer

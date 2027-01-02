@@ -1,8 +1,6 @@
 ---
 name: product-launch-event
-description: |
-  Plan product launch events.
-  TRIGGERS - Use when user needs help with product-launch-event related tasks.
+description: Plan product launch events. TRIGGERS - Use when user needs help with product-launch-event related tasks.
 category: Event Management
 version: 1.0
 ---

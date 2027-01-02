@@ -1,8 +1,6 @@
 ---
 name: podcast-distribution-plan
-description: |
-  Plan podcast distribution.
-  TRIGGERS - Use when user needs help with podcast-distribution-plan related tasks.
+description: Plan podcast distribution. TRIGGERS - Use when user needs help with podcast-distribution-plan related tasks.
 category: Podcast
 version: 1.0
 ---

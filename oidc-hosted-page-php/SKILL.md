@@ -1,5 +1,5 @@
 ---
-name: mojoauth-oidc-hosted-page-php
+name: oidc-hosted-page-php
 description: Implement passwordless authentication in vanilla PHP applications using MojoAuth OIDC.
 ---
 

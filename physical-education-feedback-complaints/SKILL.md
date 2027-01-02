@@ -1,8 +1,6 @@
 ---
 name: physical-education-feedback-complaints
-description: |
-  Collect feedback from school pupils and sports teams and handle complaints fairly and visibly.
-  TRIGGERS - Use when a PE teacher needs a feedback & complaints handling for school pupils and sports teams in school sports facilities and playing fields.
+description: Collect feedback from school pupils and sports teams and handle complaints fairly and visibly. TRIGGERS - Use when a PE teacher needs a feedback & complaints handling for school pupils and sports teams in school sports facilities and playing fields.
 category: Physical Education
 license: MIT
 version: 1.0

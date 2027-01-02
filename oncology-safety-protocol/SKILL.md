@@ -1,8 +1,6 @@
 ---
 name: oncology-safety-protocol
-description: |
-  Work safely in a cancer centre and oncology day unit: a practical safety protocol for a oncologist and patients diagnosed with cancer and their families.
-  TRIGGERS - Use when a oncologist needs a safety protocol for patients diagnosed with cancer and their families in a cancer centre and oncology day unit.
+description: "Work safely in a cancer centre and oncology day unit: a practical safety protocol for a oncologist and patients diagnosed with cancer and their families. TRIGGERS - Use when a oncologist needs a safety protocol for patients diagnosed with cancer and their families in a cancer centre and oncology day unit."
 category: Oncology
 license: MIT
 version: 1.0

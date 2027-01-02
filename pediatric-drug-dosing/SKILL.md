@@ -1,9 +1,6 @@
 ---
 name: pediatric-drug-dosing
-description: >
-  Weight-based and body-surface-area-based drug dosing calculator for
-  pediatric patients. Includes common pediatric medications with
-  age-appropriate dosing ranges.
+description: Weight-based and body-surface-area-based drug dosing calculator for pediatric patients. Includes common pediatric medications with age-appropriate dosing ranges.
 ---
 
 # Pediatric Drug Dosing Calculator

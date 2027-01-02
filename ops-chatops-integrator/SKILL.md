@@ -1,5 +1,5 @@
 ---
-name: DEV-089-ops-chatops-integrator
+name: ops-chatops-integrator
 description: "Generated Conversational skill for DevOps. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

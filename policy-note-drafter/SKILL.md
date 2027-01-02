@@ -1,11 +1,7 @@
 ---
 disable-model-invocation: true
 name: policy-note-drafter
-description: >-
-  Draft decision-ready policy notes, cabinet notes, executive briefs, and options
-  papers with authority, evidence, consultation, fiscal and regulatory impacts,
-  implementation, risk, approvals, and monitoring. Use when officials need a
-  neutral proposal for ministerial, cabinet, committee, or agency decision.
+description: Draft decision-ready policy notes, cabinet notes, executive briefs, and options papers with authority, evidence, consultation, fiscal and regulatory impacts, implementation, risk, approvals, and monitoring. Use when officials need a neutral proposal for ministerial, cabinet, committee, or agency decision.
 ---
 
 # Policy Note Drafter

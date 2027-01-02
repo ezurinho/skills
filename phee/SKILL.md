@@ -1,10 +1,6 @@
 ---
-name: phee-query
-description: >
-  Query the PHEE pharmacovigilance event extraction dataset. Use whenever the
-  user asks about annotated adverse drug events, pharmacovigilance case reports,
-  drug–effect associations from medical literature, or wants to find PHEE
-  examples mentioning a drug name, adverse effect, or condition.
+name: phee
+description: Query the PHEE pharmacovigilance event extraction dataset. Use whenever the user asks about annotated adverse drug events, pharmacovigilance case reports, drug–effect associations from medical literature, or wants to find PHEE examples mentioning a drug name, adverse effect, or condition.
 ---
 
 # PHEE Query Skill

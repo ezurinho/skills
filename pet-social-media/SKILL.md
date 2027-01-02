@@ -1,8 +1,6 @@
 ---
 name: pet-social-media
-description: |
-  Create social media strategies for pet businesses.
-  TRIGGERS - Use when user needs help with pet-social-media related tasks.
+description: Create social media strategies for pet businesses. TRIGGERS - Use when user needs help with pet-social-media related tasks.
 category: Pet & Veterinary
 version: 1.0
 ---

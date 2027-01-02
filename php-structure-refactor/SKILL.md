@@ -1,9 +1,6 @@
 ---
 name: php-structure-refactor
-description: >-
-  Wykonuje operacje strukturalne i refaktoryzacje kodu PHP z użyciem Phpactora,
-  Rectora i opcjonalnego php-cs-fixer. Użyj, gdy po zawężeniu zakresu potrzebujesz
-  move/copy/rename, transformacji klas lub AST.
+description: Wykonuje operacje strukturalne i refaktoryzacje kodu PHP z użyciem Phpactora, Rectora i opcjonalnego php-cs-fixer. Użyj, gdy po zawężeniu zakresu potrzebujesz move/copy/rename, transformacji klas lub AST.
 shared_files:
   - _shared/references/runtime-core.md
   - _shared/references/skill-structure-contract.md

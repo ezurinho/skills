@@ -1,8 +1,6 @@
 ---
 name: oil-gas-operations-risk-assessment
-description: |
-  Identify, score and control the risks in work for energy companies and regulators in offshore platforms and onshore terminals.
-  TRIGGERS - Use when a petroleum operations engineer needs a risk assessment for energy companies and regulators in offshore platforms and onshore terminals.
+description: Identify, score and control the risks in work for energy companies and regulators in offshore platforms and onshore terminals. TRIGGERS - Use when a petroleum operations engineer needs a risk assessment for energy companies and regulators in offshore platforms and onshore terminals.
 category: Oil & Gas Operations
 license: MIT
 version: 1.0

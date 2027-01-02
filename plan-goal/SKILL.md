@@ -1,18 +1,6 @@
 ---
 name: plan-goal
-description: >-
-  Turn one goal that takes several pull requests into a tracker: read the
-  code, propose the goal, its "done when" checks, the full task list, and the
-  dependency graph, then file the issues and the tracker once the owner
-  approves, and stop. Use when the user says "plan a goal", "plan-goal",
-  "break this into tasks and a tracker", "turn this into a tracker", or
-  describes an outcome too big for one pull request and asks for the plan or
-  the issues. Not for planning one issue, such as "Plan #N", which
-  plan-work-unit runs; planning and implementing issues, which plan-and-handle
-  runs; starting or reporting on a tracker's work, which sprint and standup
-  run; a numbered wave in a project with its own wave-planning skill; chasing a
-  score, which hill-climb runs; or a host's own goal command, which keeps one
-  session working until a condition holds.
+description: "Turn one goal that takes several pull requests into a tracker: read the code, propose the goal, its \"done when\" checks, the full task list, and the dependency graph, then file the issues and the tracker once the owner approves, and stop. Use when the user says \"plan a goal\", \"plan-goal\", \"break this into tasks and a tracker\", \"turn this into a tracker\", or describes an outcome too big for one pull request and asks for the plan or the issues. Not for planning one issue, such as \"Plan #N\", which plan-work-unit runs; planning and implementing issues, which plan-and-handle runs; starting or reporting on a tracker's work, which sprint and standup run; a numbered wave in a project with its own wave-planning skill; chasing a score, which hill-climb runs; or a host's own goal command, which keeps one session working until a condition holds."
 ---
 
 # Plan Goal

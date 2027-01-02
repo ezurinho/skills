@@ -1,5 +1,5 @@
 ---
-name: postnext-social-manager
+name: postnextio__postnext-social-manager
 description: Manage social media through PostNext - schedule, publish, and analyze posts across Twitter/X, Instagram, LinkedIn, Threads, TikTok, and Bluesky via the PostNext public API. Use when the user wants to compose, schedule, or publish social posts, upload media for posts, check what is queued, cancel a scheduled post or delete a post from PostNext, read social analytics (engagement, best time to post, audience growth) or refresh them with an analytics sync, and has a PostNext account and API key. Publishing, scheduling, cancelling, deleting, uploading and analytics sync always preview first and need the user's approval.
 allowed-tools: Bash(./postnext:*), Bash(jq:*), Read
 metadata:

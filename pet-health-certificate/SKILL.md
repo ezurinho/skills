@@ -1,8 +1,6 @@
 ---
 name: pet-health-certificate
-description: |
-  Process pet health certificates for travel.
-  TRIGGERS - Use when user needs help with pet-health-certificate related tasks.
+description: Process pet health certificates for travel. TRIGGERS - Use when user needs help with pet-health-certificate related tasks.
 category: Veterinary
 version: 1.0
 ---

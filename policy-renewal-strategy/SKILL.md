@@ -1,8 +1,6 @@
 ---
 name: policy-renewal-strategy
-description: |
-  Design insurance policy renewal strategies.
-  TRIGGERS - Use when user needs help with policy-renewal-strategy related tasks.
+description: Design insurance policy renewal strategies. TRIGGERS - Use when user needs help with policy-renewal-strategy related tasks.
 category: Banking
 version: 1.0
 ---

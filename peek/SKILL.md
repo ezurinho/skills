@@ -1,14 +1,6 @@
 ---
 name: peek
-description: >-
-  Use whenever you are an agent inside a multi-agent orchestration fleet (the conductor, a
-  project-orchestrator, or a worker/builder seat) and need to report your own status so the
-  level above you can see it, or need to check what your own children are doing right now.
-  Trigger on: starting a new task, getting blocked, finishing a task, being asked "what's your
-  fleet doing", wanting a live view of workers/orchestrators instead of capturing panes, or
-  onboarding a new agent into the `PEEK_ID`/`PEEK_ROLE`/`PEEK_PARENT`/`PEEK_WORKSPACE` env
-  contract. This is the fix for orchestrators losing track of fleet state in chat and having to
-  capture-pane every worker to know if it's alive.
+description: "Use whenever you are an agent inside a multi-agent orchestration fleet (the conductor, a project-orchestrator, or a worker/builder seat) and need to report your own status so the level above you can see it, or need to check what your own children are doing right now. Trigger on: starting a new task, getting blocked, finishing a task, being asked \"what's your fleet doing\", wanting a live view of workers/orchestrators instead of capturing panes, or onboarding a new agent into the `PEEK_ID`/`PEEK_ROLE`/`PEEK_PARENT`/`PEEK_WORKSPACE` env contract. This is the fix for orchestrators losing track of fleet state in chat and having to capture-pane every worker to know if it's alive."
 compatibility: Requires the `peek` CLI on PATH (build from ~/code/peek with `bun build --compile`,
   or a brew install once packaged) and the PEEK_* env vars set at spawn time.
 metadata:

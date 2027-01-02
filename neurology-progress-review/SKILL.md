@@ -1,8 +1,6 @@
 ---
 name: neurology-progress-review
-description: |
-  Review progress for patients with brain, spinal cord and nerve disorders against their plan and adjust it with evidence.
-  TRIGGERS - Use when a neurologist needs a progress review & adjustment for patients with brain, spinal cord and nerve disorders in a neurology department and outpatient clinic.
+description: Review progress for patients with brain, spinal cord and nerve disorders against their plan and adjust it with evidence. TRIGGERS - Use when a neurologist needs a progress review & adjustment for patients with brain, spinal cord and nerve disorders in a neurology department and outpatient clinic.
 category: Neurology
 license: MIT
 version: 1.0

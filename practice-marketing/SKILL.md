@@ -1,8 +1,6 @@
 ---
 name: practice-marketing
-description: |
-  Create healthcare practice marketing strategies.
-  TRIGGERS - Use when user needs help with practice-marketing related tasks.
+description: Create healthcare practice marketing strategies. TRIGGERS - Use when user needs help with practice-marketing related tasks.
 category: Healthcare
 version: 1.0
 ---

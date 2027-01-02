@@ -1,8 +1,6 @@
 ---
 name: personal-training-troubleshooting-guide
-description: |
-  Diagnose and resolve common problems a personal trainer meets in gyms, studios, parks and online.
-  TRIGGERS - Use when a personal trainer needs a troubleshooting & problem solving for fitness clients of all levels in gyms, studios, parks and online.
+description: Diagnose and resolve common problems a personal trainer meets in gyms, studios, parks and online. TRIGGERS - Use when a personal trainer needs a troubleshooting & problem solving for fitness clients of all levels in gyms, studios, parks and online.
 category: Personal Training
 license: MIT
 version: 1.0

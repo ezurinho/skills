@@ -1,8 +1,6 @@
 ---
 name: physiotherapy-compliance-checklist
-description: |
-  Check work in a physiotherapy department, gym and patients' homes against the laws, standards and codes that govern a physiotherapist.
-  TRIGGERS - Use when a physiotherapist needs a compliance & standards checklist for patients recovering movement, strength and function in a physiotherapy department, gym and patients' homes.
+description: Check work in a physiotherapy department, gym and patients' homes against the laws, standards and codes that govern a physiotherapist. TRIGGERS - Use when a physiotherapist needs a compliance & standards checklist for patients recovering movement, strength and function in a physiotherapy department, gym and patients' homes.
 category: Physiotherapy
 license: MIT
 version: 1.0

@@ -1,8 +1,6 @@
 ---
 name: procurement-practice-metrics-review
-description: |
-  Track, interpret and act on the outcome metrics that matter for a procurement officer.
-  TRIGGERS - Use when a procurement officer needs a metrics & outcomes review for businesses and public bodies buying goods and services in procurement departments.
+description: Track, interpret and act on the outcome metrics that matter for a procurement officer. TRIGGERS - Use when a procurement officer needs a metrics & outcomes review for businesses and public bodies buying goods and services in procurement departments.
 category: Procurement Practice
 license: MIT
 version: 1.0

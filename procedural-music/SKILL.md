@@ -1,11 +1,6 @@
 ---
 name: procedural-music
-description: >
-  Pure-code procedural music composition guide and .music DSL for polyphonic
-  BGM in Ebitengine. Compiles 4-byte aligned 16-bit 44.1 kHz stereo PCM
-  soundtracks via a pure-Go SEGA Mega Drive YM2612 4-op FM + PolyBLEP SN76489
-  PSG synth or macOS CoreAudio (-apple gs_instruments.dls), with music-theory
-  validation.
+description: Pure-code procedural music composition guide and .music DSL for polyphonic BGM in Ebitengine. Compiles 4-byte aligned 16-bit 44.1 kHz stereo PCM soundtracks via a pure-Go SEGA Mega Drive YM2612 4-op FM + PolyBLEP SN76489 PSG synth or macOS CoreAudio (-apple gs_instruments.dls), with music-theory validation.
 license: Apache-2.0
 metadata:
   category: game-dev

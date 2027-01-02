@@ -1,8 +1,6 @@
 ---
 name: power-grid-operations-case-conference-notes
-description: |
-  Prepare for, contribute to and record case conferences and multi-professional meetings.
-  TRIGGERS - Use when a grid control engineer needs a case conference & meeting notes for energy suppliers, generators and consumers in control rooms and substations.
+description: Prepare for, contribute to and record case conferences and multi-professional meetings. TRIGGERS - Use when a grid control engineer needs a case conference & meeting notes for energy suppliers, generators and consumers in control rooms and substations.
 category: Power Grid Operations
 license: MIT
 version: 1.0

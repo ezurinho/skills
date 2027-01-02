@@ -1,8 +1,6 @@
 ---
 name: orthopaedics-mentoring-training
-description: |
-  Train and mentor junior colleagues toward competent, safe orthopaedic surgeon practice.
-  TRIGGERS - Use when a orthopaedic surgeon needs a mentoring & training junior staff for patients with bone, joint and muscle injuries or conditions in an orthopaedic theatre and fracture clinic.
+description: Train and mentor junior colleagues toward competent, safe orthopaedic surgeon practice. TRIGGERS - Use when a orthopaedic surgeon needs a mentoring & training junior staff for patients with bone, joint and muscle injuries or conditions in an orthopaedic theatre and fracture clinic.
 category: Orthopaedics
 license: MIT
 version: 1.0

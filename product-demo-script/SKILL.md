@@ -1,8 +1,6 @@
 ---
 name: product-demo-script
-description: |
-  Write product demo scripts.
-  TRIGGERS - Use when user needs help with product-demo-script related tasks.
+description: Write product demo scripts. TRIGGERS - Use when user needs help with product-demo-script related tasks.
 category: Product Management
 version: 1.0
 ---

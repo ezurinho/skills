@@ -1,8 +1,6 @@
 ---
 name: oncology-scheduling-workload
-description: |
-  Plan schedules, caseloads and turnaround times for a oncologist in a cancer centre and oncology day unit.
-  TRIGGERS - Use when a oncologist needs a scheduling & workload management for patients diagnosed with cancer and their families in a cancer centre and oncology day unit.
+description: Plan schedules, caseloads and turnaround times for a oncologist in a cancer centre and oncology day unit. TRIGGERS - Use when a oncologist needs a scheduling & workload management for patients diagnosed with cancer and their families in a cancer centre and oncology day unit.
 category: Oncology
 license: MIT
 version: 1.0

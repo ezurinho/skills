@@ -1,8 +1,6 @@
 ---
 name: nonprofit-governance
-description: |
-  Design nonprofit governance structures.
-  TRIGGERS - Use when user needs help with nonprofit-governance related tasks.
+description: Design nonprofit governance structures. TRIGGERS - Use when user needs help with nonprofit-governance related tasks.
 category: Nonprofit
 version: 1.0
 ---

@@ -1,8 +1,6 @@
 ---
 name: ppap-documentation
-description: |
-  Prepare PPAP documentation packages.
-  TRIGGERS - Use when user needs help with ppap-documentation related tasks.
+description: Prepare PPAP documentation packages. TRIGGERS - Use when user needs help with ppap-documentation related tasks.
 category: Manufacturing
 version: 1.0
 ---

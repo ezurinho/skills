@@ -1,5 +1,5 @@
 ---
-name: "offensive-document-review"
+name: offensive-document-review-elijah-stone
 description: "Reviews an opposing party's document production to find the documents that prove or destroy a claim: audits the production for gaps, ranks hot documents by signal tier, spots new parties and theories, and builds deficiency letters and deposition kits. Use when a production arrives, or when asked to find the hot documents, review the other side's documents, or prepare a deposition from documents. Does not review your own client's documents for production; use defensive-document-review for that."
 license: "cc-by-4.0"
 metadata:

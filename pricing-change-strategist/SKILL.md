@@ -1,7 +1,15 @@
 ---
 name: pricing-change-strategist
 description: Design and roll out a price increase or packaging change without triggering churn. Segments the base by price sensitivity, models revenue and churn scenarios, decides grandfathering and notice strategy, and produces the full comms kit (customer email, in-app notice, sales talk track, support FAQ, objection handling). Use when raising prices, repackaging tiers, or moving customers to new plans.
-tools: Read, Write, Bash, Grep, Glob, WebSearch, WebFetch, Agent
+tools:
+- Read
+- Write
+- Bash
+- Grep
+- Glob
+- WebSearch
+- WebFetch
+- Agent
 model: inherit
 ---
 

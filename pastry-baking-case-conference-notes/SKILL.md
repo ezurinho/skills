@@ -1,8 +1,6 @@
 ---
 name: pastry-baking-case-conference-notes
-description: |
-  Prepare for, contribute to and record case conferences and multi-professional meetings.
-  TRIGGERS - Use when a pastry chef and baker needs a case conference & meeting notes for cafe and restaurant customers, retailers in bakeries and patisserie kitchens.
+description: Prepare for, contribute to and record case conferences and multi-professional meetings. TRIGGERS - Use when a pastry chef and baker needs a case conference & meeting notes for cafe and restaurant customers, retailers in bakeries and patisserie kitchens.
 category: Pastry & Baking
 license: MIT
 version: 1.0

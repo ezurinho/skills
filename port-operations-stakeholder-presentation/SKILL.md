@@ -1,8 +1,6 @@
 ---
 name: port-operations-stakeholder-presentation
-description: |
-  Present port operations manager findings and proposals to decision-makers and stakeholders.
-  TRIGGERS - Use when a port operations manager needs a stakeholder presentation for shipping lines, hauliers and cargo owners in ports and container terminals.
+description: Present port operations manager findings and proposals to decision-makers and stakeholders. TRIGGERS - Use when a port operations manager needs a stakeholder presentation for shipping lines, hauliers and cargo owners in ports and container terminals.
 category: Port Operations
 license: MIT
 version: 1.0

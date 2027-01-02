@@ -1,5 +1,5 @@
 ---
-name: nextcloud-aio-oc (NextCloud AIO OpenClaw)
+name: nextcloud-aio-oc
 description: Reliable Nextcloud integration for Notes, Tasks, Calendar, Files, and Contacts (CardDAV-safe vCard handling with robust contact create/update).
 license: MIT
 compatibility: Requires Node.js 20+. Needs network access to Nextcloud instance.

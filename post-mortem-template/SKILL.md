@@ -1,8 +1,6 @@
 ---
 name: post-mortem-template
-description: |
-  Create post-mortem templates for incidents.
-  TRIGGERS - Use when user needs help with post-mortem-template related tasks.
+description: Create post-mortem templates for incidents. TRIGGERS - Use when user needs help with post-mortem-template related tasks.
 category: Operations
 version: 1.0
 ---

@@ -1,7 +1,11 @@
 ---
 name: process-faq
 description: Process and transform FAQ documents (xlsx, word, pdf, txt) into RAG-optimized format. Use when working with FAQ files, knowledge base documents, or when the user needs to analyze and restructure FAQ content for RAG systems.
-tools: Read, Write, Bash, AskUserQuestion
+tools:
+- Read
+- Write
+- Bash
+- AskUserQuestion
 ---
 
 # Process FAQ - FAQ Knowledge Base Processor

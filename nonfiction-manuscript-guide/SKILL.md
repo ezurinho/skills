@@ -1,8 +1,6 @@
 ---
 name: nonfiction-manuscript-guide
-description: |
-  Guide nonfiction manuscripts.
-  TRIGGERS - Use when user needs help with nonfiction-manuscript-guide related tasks.
+description: Guide nonfiction manuscripts. TRIGGERS - Use when user needs help with nonfiction-manuscript-guide related tasks.
 category: Writing
 version: 1.0
 ---

@@ -1,8 +1,6 @@
 ---
 name: pet-adoption-guide
-description: |
-  Create pet adoption guides and processes.
-  TRIGGERS - Use when user needs help with pet-adoption-guide related tasks.
+description: Create pet adoption guides and processes. TRIGGERS - Use when user needs help with pet-adoption-guide related tasks.
 category: Pet & Veterinary
 version: 1.0
 ---

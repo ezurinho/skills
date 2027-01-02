@@ -1,8 +1,6 @@
 ---
 name: power-grid-operations-metrics-review
-description: |
-  Track, interpret and act on the outcome metrics that matter for a grid control engineer.
-  TRIGGERS - Use when a grid control engineer needs a metrics & outcomes review for energy suppliers, generators and consumers in control rooms and substations.
+description: Track, interpret and act on the outcome metrics that matter for a grid control engineer. TRIGGERS - Use when a grid control engineer needs a metrics & outcomes review for energy suppliers, generators and consumers in control rooms and substations.
 category: Power Grid Operations
 license: MIT
 version: 1.0

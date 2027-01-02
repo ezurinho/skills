@@ -1,5 +1,5 @@
 ---
-name: HEA-022-preventive-care-reminder
+name: preventive-care-reminder
 description: "Generated Analytical skill for Healthcare. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

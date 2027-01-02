@@ -1,10 +1,6 @@
 ---
 name: post-code-review-to-pr
-description: >
-  Run a full pull request review and post review comments directly to the current branch's GitHub PR. Requires the gh
-  CLI to be installed and a PR to already exist for the current branch. Use when you want review feedback posted to
-  GitHub as PR comments. For local code review without posting to GitHub, use code-review instead. Does not write or
-  update PR descriptions — use update-pr-description for that.
+description: Run a full pull request review and post review comments directly to the current branch's GitHub PR. Requires the gh CLI to be installed and a PR to already exist for the current branch. Use when you want review feedback posted to GitHub as PR comments. For local code review without posting to GitHub, use code-review instead. Does not write or update PR descriptions — use update-pr-description for that.
 argument-hint: "[optional context about the PR or areas to focus on]"
 allowed-tools:
   Bash(jq *), Bash(gh *), Bash(git *), Bash(make *), Bash(npm *), Read, Write, Grep, Glob, Skill, Agent,

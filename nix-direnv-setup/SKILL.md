@@ -1,10 +1,6 @@
 ---
 name: nix-direnv-setup
-description: >-
-  Prepares flake.nix and .envrc for a project's reproducible Nix dev shell on
-  this machine. Use when bootstrapping Nix/direnv on a new repo, adding or
-  updating a dev shell, pinning Node/pnpm/Python toolchains, or when the user
-  asks to set up nix + direnv like their other projects.
+description: Prepares flake.nix and .envrc for a project's reproducible Nix dev shell on this machine. Use when bootstrapping Nix/direnv on a new repo, adding or updating a dev shell, pinning Node/pnpm/Python toolchains, or when the user asks to set up nix + direnv like their other projects.
 ---
 
 # Nix + direnv project setup

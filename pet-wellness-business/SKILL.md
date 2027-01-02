@@ -1,8 +1,6 @@
 ---
 name: pet-wellness-business
-description: |
-  Plan pet wellness businesses.
-  TRIGGERS - Use when user needs help with pet-wellness-business related tasks.
+description: Plan pet wellness businesses. TRIGGERS - Use when user needs help with pet-wellness-business related tasks.
 category: Pet Business
 version: 1.0
 ---

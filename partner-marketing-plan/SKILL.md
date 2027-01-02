@@ -1,8 +1,6 @@
 ---
 name: partner-marketing-plan
-description: |
-  Create partner marketing plans with co-marketing.
-  TRIGGERS - Use when user needs help with partner-marketing-plan related tasks.
+description: Create partner marketing plans with co-marketing. TRIGGERS - Use when user needs help with partner-marketing-plan related tasks.
 category: Sales & Marketing
 version: 1.0
 ---

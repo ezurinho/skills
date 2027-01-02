@@ -1,7 +1,6 @@
 ---
 name: persona-sdk-patterns
-description: >-
-  Design a typed Persona REST adapter that preserves JSON:API envelopes, request evidence, and compatible additions. Use when building a reusable client. Trigger with: "wrap Persona API", "type Persona responses", "Persona SDK pattern".
+description: "Design a typed Persona REST adapter that preserves JSON:API envelopes, request evidence, and compatible additions. Use when building a reusable client. Trigger with: \"wrap Persona API\", \"type Persona responses\", \"Persona SDK pattern\"."
 allowed-tools: Read, Grep, Write, Edit
 version: 2.0.0
 argument-hint: '[language-and-endpoints]'

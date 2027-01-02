@@ -1,8 +1,6 @@
 ---
 name: payment-operations-incident-report
-description: |
-  Respond to, record and learn from incidents involving banks, fintechs and their customers in payment operations centres.
-  TRIGGERS - Use when a payments operations specialist needs a incident reporting & response for banks, fintechs and their customers in payment operations centres.
+description: Respond to, record and learn from incidents involving banks, fintechs and their customers in payment operations centres. TRIGGERS - Use when a payments operations specialist needs a incident reporting & response for banks, fintechs and their customers in payment operations centres.
 category: Payment Operations
 license: MIT
 version: 1.0

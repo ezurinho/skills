@@ -1,8 +1,6 @@
 ---
 name: oncology-records-documentation
-description: |
-  Create and maintain accurate, auditable records for work with patients diagnosed with cancer and their families.
-  TRIGGERS - Use when a oncologist needs a records & documentation for patients diagnosed with cancer and their families in a cancer centre and oncology day unit.
+description: Create and maintain accurate, auditable records for work with patients diagnosed with cancer and their families. TRIGGERS - Use when a oncologist needs a records & documentation for patients diagnosed with cancer and their families in a cancer centre and oncology day unit.
 category: Oncology
 license: MIT
 version: 1.0

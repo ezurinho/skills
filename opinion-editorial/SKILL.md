@@ -1,8 +1,6 @@
 ---
 name: opinion-editorial
-description: |
-  Write op-eds and opinion pieces with clear arguments and evidence.
-  TRIGGERS - Use when user needs help with opinion-editorial related tasks.
+description: Write op-eds and opinion pieces with clear arguments and evidence. TRIGGERS - Use when user needs help with opinion-editorial related tasks.
 category: Content Creation
 version: 1.0
 ---

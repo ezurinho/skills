@@ -1,8 +1,6 @@
 ---
 name: painting-decorating-handover-briefing
-description: |
-  Hand over homeowners, landlords and commercial clients or active work to another professional without losing critical detail.
-  TRIGGERS - Use when a painter and decorator needs a handover briefing for homeowners, landlords and commercial clients in homes, offices and building sites.
+description: Hand over homeowners, landlords and commercial clients or active work to another professional without losing critical detail. TRIGGERS - Use when a painter and decorator needs a handover briefing for homeowners, landlords and commercial clients in homes, offices and building sites.
 category: Painting & Decorating
 license: MIT
 version: 1.0

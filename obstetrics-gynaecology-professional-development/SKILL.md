@@ -1,8 +1,6 @@
 ---
 name: obstetrics-gynaecology-professional-development
-description: |
-  Plan and evidence continuing professional development for a practising obstetrician-gynaecologist.
-  TRIGGERS - Use when a obstetrician-gynaecologist needs a continuing professional development plan for pregnant women and patients with reproductive health conditions in a maternity unit and gynaecology clinic.
+description: Plan and evidence continuing professional development for a practising obstetrician-gynaecologist. TRIGGERS - Use when a obstetrician-gynaecologist needs a continuing professional development plan for pregnant women and patients with reproductive health conditions in a maternity unit and gynaecology clinic.
 category: Obstetrics & Gynaecology
 license: MIT
 version: 1.0

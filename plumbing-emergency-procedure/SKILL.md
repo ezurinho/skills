@@ -1,8 +1,6 @@
 ---
 name: plumbing-emergency-procedure
-description: |
-  Respond to emergencies in homes, building sites and commercial premises calmly, in role and in the right order.
-  TRIGGERS - Use when a plumber needs a emergency response procedure for homeowners, landlords and commercial clients in homes, building sites and commercial premises.
+description: Respond to emergencies in homes, building sites and commercial premises calmly, in role and in the right order. TRIGGERS - Use when a plumber needs a emergency response procedure for homeowners, landlords and commercial clients in homes, building sites and commercial premises.
 category: Plumbing
 license: MIT
 version: 1.0

@@ -1,8 +1,6 @@
 ---
 name: podiatry-incident-report
-description: |
-  Respond to, record and learn from incidents involving patients with foot and lower limb conditions in a podiatry clinic and community settings.
-  TRIGGERS - Use when a podiatrist needs a incident reporting & response for patients with foot and lower limb conditions in a podiatry clinic and community settings.
+description: Respond to, record and learn from incidents involving patients with foot and lower limb conditions in a podiatry clinic and community settings. TRIGGERS - Use when a podiatrist needs a incident reporting & response for patients with foot and lower limb conditions in a podiatry clinic and community settings.
 category: Podiatry
 license: MIT
 version: 1.0

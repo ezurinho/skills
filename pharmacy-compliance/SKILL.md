@@ -1,8 +1,6 @@
 ---
 name: pharmacy-compliance
-description: |
-  Guide pharmacy regulatory compliance.
-  TRIGGERS - Use when user needs help with pharmacy-compliance related tasks.
+description: Guide pharmacy regulatory compliance. TRIGGERS - Use when user needs help with pharmacy-compliance related tasks.
 category: Pharmacy
 version: 1.0
 ---

@@ -1,19 +1,6 @@
 ---
 name: new-growing-products-in-category
-description: >
-  Finds new, already-selling listings in one category on JoomPulse — Mercado
-  Livre (Brasil) or Shopee Brasil. Keeps listings that are recent (default: under
-  about 30 days on air), well rated (above 3) and have real traction (about 30+
-  estimated monthly sales); all thresholds overridable. Returns a product table.
-  Use when a seller wants fresh, promising entrants in a niche. Triggers: "new
-  products in category", "what's launching and already selling", "recent
-  best-sellers in my category", "new products on Shopee"; pt-BR "produtos novos
-  na categoria", "novos anúncios que já vendem", "lançamentos em alta na minha
-  categoria", "produtos novos na Shopee", "novidades na Shopee que já vendem".
-  Ask which marketplace when unclear; never mix the two. Sales and revenue are
-  JoomPulse estimates, not real transactions; price, rating and reviews are real.
-  For well-selling but weak-rated products, use the high-demand low-quality
-  skill; for one product over time, the change-monitor skill.
+description: "Finds new, already-selling listings in one category on JoomPulse — Mercado Livre (Brasil) or Shopee Brasil. Keeps listings that are recent (default: under about 30 days on air), well rated (above 3) and have real traction (about 30+ estimated monthly sales); all thresholds overridable. Returns a product table. Use when a seller wants fresh, promising entrants in a niche. Triggers: \"new products in category\", \"what's launching and already selling\", \"recent best-sellers in my category\", \"new products on Shopee\"; pt-BR \"produtos novos na categoria\", \"novos anúncios que já vendem\", \"lançamentos em alta na minha categoria\", \"produtos novos na Shopee\", \"novidades na Shopee que já vendem\". Ask which marketplace when unclear; never mix the two. Sales and revenue are JoomPulse estimates, not real transactions; price, rating and reviews are real. For well-selling but weak-rated products, use the high-demand low-quality skill; for one product over time, the change-monitor skill."
 ---
 
 # New & Growing Products in a Category

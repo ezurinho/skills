@@ -1,8 +1,6 @@
 ---
 name: pre-training-survey
-description: |
-  Create pre-training surveys for needs analysis.
-  TRIGGERS - Use when user needs help with pre-training-survey related tasks.
+description: Create pre-training surveys for needs analysis. TRIGGERS - Use when user needs help with pre-training-survey related tasks.
 category: Education
 version: 1.0
 ---

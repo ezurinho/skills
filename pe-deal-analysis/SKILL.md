@@ -1,8 +1,6 @@
 ---
 name: pe-deal-analysis
-description: |
-  Analyze private equity deal opportunities.
-  TRIGGERS - Use when user needs help with pe-deal-analysis related tasks.
+description: Analyze private equity deal opportunities. TRIGGERS - Use when user needs help with pe-deal-analysis related tasks.
 category: Finance
 version: 1.0
 ---

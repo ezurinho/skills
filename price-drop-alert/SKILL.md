@@ -1,8 +1,6 @@
 ---
 name: price-drop-alert
-description: |
-  Design price drop alert systems for engagement.
-  TRIGGERS - Use when user needs help with price-drop-alert related tasks.
+description: Design price drop alert systems for engagement. TRIGGERS - Use when user needs help with price-drop-alert related tasks.
 category: Ecommerce
 version: 1.0
 ---

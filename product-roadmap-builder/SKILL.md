@@ -1,8 +1,6 @@
 ---
 name: product-roadmap-builder
-description: |
-  Build product roadmaps with priorities.
-  TRIGGERS - Use when user needs help with product-roadmap-builder related tasks.
+description: Build product roadmaps with priorities. TRIGGERS - Use when user needs help with product-roadmap-builder related tasks.
 category: Product Management
 version: 1.0
 ---

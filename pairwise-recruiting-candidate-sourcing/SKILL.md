@@ -1,13 +1,6 @@
 ---
 name: pairwise-recruiting-candidate-sourcing
-description: >-
-  Search for new candidates for one Pairwise service request or job and import
-  them into its Sourcing stage. Turns the hiring team's own criteria into a
-  clear search description, confirms it and the most it can cost before any
-  credits are spent, then reports who was added. Use when the user asks to
-  "find", "source" or "search for" candidates for a role, wants more candidates
-  in a pipeline, or asks how to describe a candidate search. Follows the
-  pairwise-mcp skill for words and links.
+description: Search for new candidates for one Pairwise service request or job and import them into its Sourcing stage. Turns the hiring team's own criteria into a clear search description, confirms it and the most it can cost before any credits are spent, then reports who was added. Use when the user asks to "find", "source" or "search for" candidates for a role, wants more candidates in a pipeline, or asks how to describe a candidate search. Follows the pairwise-mcp skill for words and links.
 ---
 
 # pairwise-recruiting-candidate-sourcing

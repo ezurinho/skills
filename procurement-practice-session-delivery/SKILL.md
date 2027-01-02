@@ -1,8 +1,6 @@
 ---
 name: procurement-practice-session-delivery
-description: |
-  Prepare for and deliver a professional session or appointment for businesses and public bodies buying goods and services in procurement departments.
-  TRIGGERS - Use when a procurement officer needs a session delivery guide for businesses and public bodies buying goods and services in procurement departments.
+description: Prepare for and deliver a professional session or appointment for businesses and public bodies buying goods and services in procurement departments. TRIGGERS - Use when a procurement officer needs a session delivery guide for businesses and public bodies buying goods and services in procurement departments.
 category: Procurement Practice
 license: MIT
 version: 1.0

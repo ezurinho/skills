@@ -1,5 +1,5 @@
 ---
-name: linkedin-ads-optimization
+name: optimization
 description: Troubleshoot and optimize LinkedIn Ads campaigns for better performance. Use when the user asks about LinkedIn ads not working, low CTR, high CPL, creative fatigue, LinkedIn ads troubleshooting, campaign optimization, LinkedIn ads performance issues, or competitive research. Triggers on "LinkedIn ads not working", "low CTR", "high CPL", "creative fatigue", "optimize LinkedIn ads", "troubleshoot LinkedIn", "ads underperforming", "competitive research", "LinkedIn Ads Library". Do NOT use for initial campaign setup (use campaign-setup) or audience building (use audiences).
 ---
 

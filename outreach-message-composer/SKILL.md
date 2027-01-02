@@ -1,11 +1,6 @@
 ---
 name: outreach-message-composer
-description: >-
-  Drafts TikTok Shop creator outreach copy across three channels — DM / Target
-  Collaboration invite / email — tuning tone by tier, localizing to brand voice,
-  forcing a compliance scan, and attaching anti-spam params. Use when the user wants
-  to draft a DM, a Target Collaboration invite, an email, or a follow-up. Affiliate (分销) context.
-  Chinese triggers: 起草 DM / 写触达文案 / TC 邀请语 / 写邮件 / follow-up / 邀约文案.
+description: "Drafts TikTok Shop creator outreach copy across three channels — DM / Target Collaboration invite / email — tuning tone by tier, localizing to brand voice, forcing a compliance scan, and attaching anti-spam params. Use when the user wants to draft a DM, a Target Collaboration invite, an email, or a follow-up. Affiliate (分销) context. Chinese triggers: 起草 DM / 写触达文案 / TC 邀请语 / 写邮件 / follow-up / 邀约文案."
 ---
 
 # Outreach Message Composer · 多渠道触达文案

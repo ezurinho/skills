@@ -1,10 +1,6 @@
 ---
 name: pr-figure
-description: >
-  Create and upload a verified diagram for a GitHub PR. By default, post it as
-  a comment. Use for /pr-figure or an explicit request to share a diagram on
-  GitHub. For local exploration use interactive-review. For a private
-  explanation in chat use pr-brief.
+description: Create and upload a verified diagram for a GitHub PR. By default, post it as a comment. Use for /pr-figure or an explicit request to share a diagram on GitHub. For local exploration use interactive-review. For a private explanation in chat use pr-brief.
 argument-hint: "[PR URL|#N] [comment|body|url]"
 disable-model-invocation: false
 allowed-tools:

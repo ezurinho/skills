@@ -1,8 +1,6 @@
 ---
 name: palliative-care-quality-audit
-description: |
-  Audit the quality of palliative care nurse and doctor work in hospices, hospitals and homes and drive measurable improvement.
-  TRIGGERS - Use when a palliative care nurse and doctor needs a quality audit for people with life-limiting illness and their families in hospices, hospitals and homes.
+description: Audit the quality of palliative care nurse and doctor work in hospices, hospitals and homes and drive measurable improvement. TRIGGERS - Use when a palliative care nurse and doctor needs a quality audit for people with life-limiting illness and their families in hospices, hospitals and homes.
 category: Palliative Care
 license: MIT
 version: 1.0

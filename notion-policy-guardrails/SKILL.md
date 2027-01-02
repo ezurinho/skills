@@ -1,7 +1,6 @@
 ---
 name: notion-policy-guardrails
-description: >-
-  Turn Notion security, privacy, access, version, and mutation rules into enforceable repository and runtime gates. Use when defining policy-as-code for integrations. Trigger with "add Notion guardrails", "enforce Notion policy", or "review Notion controls".
+description: Turn Notion security, privacy, access, version, and mutation rules into enforceable repository and runtime gates. Use when defining policy-as-code for integrations. Trigger with "add Notion guardrails", "enforce Notion policy", or "review Notion controls".
 allowed-tools: Read,Glob,Grep,Write,Edit
 argument-hint: "<repository-or-service> <policy-scope> <environment>"
 version: 1.41.0

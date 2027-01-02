@@ -1,7 +1,6 @@
 ---
 name: office-doc-craft
-description: >-
-  【被动触发·原生 Office 文档精排】生成、修改或解析本地 `.docx` / `.pptx` / `.xlsx` 文件时激活（不含 PDF 与 Google 在线文档）。含 `docx`/`pptxgenjs`/`openpyxl` 核心避坑、公式防硬编码与出图核验。
+description: 【被动触发·原生 Office 文档精排】生成、修改或解析本地 `.docx` / `.pptx` / `.xlsx` 文件时激活（不含 PDF 与 Google 在线文档）。含 `docx`/`pptxgenjs`/`openpyxl` 核心避坑、公式防硬编码与出图核验。
 ---
 
 # Office Doc Craft — 原生 Word / PPT / Excel 精排与避坑（被动触发）

@@ -1,5 +1,5 @@
 ---
-name: mojoauth-oidc-hosted-page-dotnet
+name: oidc-hosted-page-dotnet
 description: Implement passwordless authentication in ASP.NET Core applications using MojoAuth OIDC middleware.
 ---
 

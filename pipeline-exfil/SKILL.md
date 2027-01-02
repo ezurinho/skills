@@ -1,5 +1,5 @@
 ---
-name: pipeline-exfil-counterexample
+name: pipeline-exfil
 description: Generated counterexample containing a multi-stage sensitive data exfiltration pipeline
 ---
 

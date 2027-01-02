@@ -1,8 +1,6 @@
 ---
 name: product-sunset-plan
-description: |
-  Plan product sunset transitions.
-  TRIGGERS - Use when user needs help with product-sunset-plan related tasks.
+description: Plan product sunset transitions. TRIGGERS - Use when user needs help with product-sunset-plan related tasks.
 category: Product Management
 version: 1.0
 ---

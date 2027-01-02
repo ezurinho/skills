@@ -1,15 +1,6 @@
 ---
 name: offer-setup
-description: >
-  Put a single app on sale on the MacPaw platform through the MacPaw MCP server. The
-  developer is signed in with MacPaw ID. The skill picks the organization and the
-  application, asks for the license type and the numbers of Macs (one plan for each), then
-  for the ways to buy and the prices, creates the needed grants itself and the product card
-  in the marketplace, and checks that the offerings are active. One confirmation covers
-  every write. Use when a developer wants to add grants,
-  products, plans, prices or offerings for a single app. Run it by name with /offer-setup,
-  or with /offer-setup status to only look at the grant and the product card (nothing is
-  written).
+description: Put a single app on sale on the MacPaw platform through the MacPaw MCP server. The developer is signed in with MacPaw ID. The skill picks the organization and the application, asks for the license type and the numbers of Macs (one plan for each), then for the ways to buy and the prices, creates the needed grants itself and the product card in the marketplace, and checks that the offerings are active. One confirmation covers every write. Use when a developer wants to add grants, products, plans, prices or offerings for a single app. Run it by name with /offer-setup, or with /offer-setup status to only look at the grant and the product card (nothing is written).
 argument-hint: "[status]"
 disable-model-invocation: true
 ---

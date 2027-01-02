@@ -1,14 +1,6 @@
 ---
 name: product-design-and-ux
-description: >-
-  Design product interactions and critique screens that feel off. Use for visual UX critique,
-  aesthetic judgment, visual hierarchy, information density, loading feedback,
-  information architecture, task flows, state and recovery models, interface contracts,
-  usability-study plans, interaction-pattern tradeoffs, AI recommendations and generated
-  outputs, uncertainty, human control, feedback, or engineering UX handoffs. Use
-  after product discovery and product decisions; route WCAG/ARIA conformance work to
-  web-accessibility and formal software specifications to spec-driven-development. Do not
-  use this skill for unrelated requests; route to the nearest named specialist.
+description: Design product interactions and critique screens that feel off. Use for visual UX critique, aesthetic judgment, visual hierarchy, information density, loading feedback, information architecture, task flows, state and recovery models, interface contracts, usability-study plans, interaction-pattern tradeoffs, AI recommendations and generated outputs, uncertainty, human control, feedback, or engineering UX handoffs. Use after product discovery and product decisions; route WCAG/ARIA conformance work to web-accessibility and formal software specifications to spec-driven-development. Do not use this skill for unrelated requests; route to the nearest named specialist.
 license: MIT
 compatibility: Works with any agent framework supporting the Agent Skills format; no design tool, frontend framework, or proprietary service required.
 ---

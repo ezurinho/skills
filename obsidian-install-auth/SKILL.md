@@ -1,9 +1,6 @@
 ---
 name: obsidian-install-auth
-description: >-
-  Create an Obsidian plugin project from the official sample, build it with TypeScript and esbuild,
-  and test it in a symlinked dev vault. Use when starting a plugin or when a plugin does not appear
-  in Obsidian. Trigger with "create obsidian plugin", "obsidian plugin setup".
+description: Create an Obsidian plugin project from the official sample, build it with TypeScript and esbuild, and test it in a symlinked dev vault. Use when starting a plugin or when a plugin does not appear in Obsidian. Trigger with "create obsidian plugin", "obsidian plugin setup".
 allowed-tools: Read, Write, Edit, Bash(npm:*), Bash(git:*), Bash(mkdir:*), Bash(ln:*),
   Grep
 version: 1.17.0

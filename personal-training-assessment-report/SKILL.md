@@ -1,8 +1,6 @@
 ---
 name: personal-training-assessment-report
-description: |
-  Assess fitness clients of all levels and write a defensible findings report as a personal trainer.
-  TRIGGERS - Use when a personal trainer needs a assessment & findings report for fitness clients of all levels in gyms, studios, parks and online.
+description: Assess fitness clients of all levels and write a defensible findings report as a personal trainer. TRIGGERS - Use when a personal trainer needs a assessment & findings report for fitness clients of all levels in gyms, studios, parks and online.
 category: Personal Training
 license: MIT
 version: 1.0

@@ -1,7 +1,6 @@
 ---
 name: opportunity-cost
-description: |
-  当用户纠结"要不要卖/换/止盈/止损"时激活。核心信号：用户用买入成本、浮盈浮亏、持仓时间作为卖出理由，或问"已经赚了X%该不该走"。也适用于纠结"持有A还是换B"的资产配置场景。不适用于：纯估值计算（交给 dcf-valuation）、判断公司好坏（交给 good-business）、情绪安抚（交给 equanimity-mindset）。本 skill 只解决一个问题——用机会成本统一买卖逻辑，消除"成本锚定"和"止盈止损"的伪决策。
+description: 当用户纠结"要不要卖/换/止盈/止损"时激活。核心信号：用户用买入成本、浮盈浮亏、持仓时间作为卖出理由，或问"已经赚了X%该不该走"。也适用于纠结"持有A还是换B"的资产配置场景。不适用于：纯估值计算（交给 dcf-valuation）、判断公司好坏（交给 good-business）、情绪安抚（交给 equanimity-mindset）。本 skill 只解决一个问题——用机会成本统一买卖逻辑，消除"成本锚定"和"止盈止损"的伪决策。
 source_book: 《段永平投资问答录-下》 段永平
 source_chapter: 第五章 估值逻辑（第5节 什么时候买卖股票、第6节 机会成本）
 tags: [investment, opportunity-cost, decision-framework, buy-sell-logic]

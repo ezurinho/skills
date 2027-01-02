@@ -1,5 +1,5 @@
 ---
-name: precog
+name: opencog
 description: "Trade on prediction markets. Create a local wallet, list markets, check prices, buy and sell outcome shares. Coming soon: create and fund markets directly from this skill."
 homepage: "https://github.com/openclaw/precog-skill"
 env:

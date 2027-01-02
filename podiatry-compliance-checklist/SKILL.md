@@ -1,8 +1,6 @@
 ---
 name: podiatry-compliance-checklist
-description: |
-  Check work in a podiatry clinic and community settings against the laws, standards and codes that govern a podiatrist.
-  TRIGGERS - Use when a podiatrist needs a compliance & standards checklist for patients with foot and lower limb conditions in a podiatry clinic and community settings.
+description: Check work in a podiatry clinic and community settings against the laws, standards and codes that govern a podiatrist. TRIGGERS - Use when a podiatrist needs a compliance & standards checklist for patients with foot and lower limb conditions in a podiatry clinic and community settings.
 category: Podiatry
 license: MIT
 version: 1.0

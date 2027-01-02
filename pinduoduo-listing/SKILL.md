@@ -1,6 +1,6 @@
 ---
 version: "2.0.0"
-name: Pinduoduo Listing
+name: pinduoduo-listing
 description: "Write Pinduoduo product listings with SEO titles. Use when drafting headlines, optimizing detail pages, writing SKU copy, planning flash sale text."
 author: BytesAgain
 homepage: https://bytesagain.com

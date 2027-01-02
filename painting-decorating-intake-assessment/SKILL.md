@@ -1,8 +1,6 @@
 ---
 name: painting-decorating-intake-assessment
-description: |
-  Run a structured intake and initial assessment for homeowners, landlords and commercial clients in homes, offices and building sites.
-  TRIGGERS - Use when a painter and decorator needs a intake & initial assessment for homeowners, landlords and commercial clients in homes, offices and building sites.
+description: Run a structured intake and initial assessment for homeowners, landlords and commercial clients in homes, offices and building sites. TRIGGERS - Use when a painter and decorator needs a intake & initial assessment for homeowners, landlords and commercial clients in homes, offices and building sites.
 category: Painting & Decorating
 license: MIT
 version: 1.0

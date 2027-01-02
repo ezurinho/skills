@@ -1,8 +1,6 @@
 ---
 name: neurology-stakeholder-presentation
-description: |
-  Present neurologist findings and proposals to decision-makers and stakeholders.
-  TRIGGERS - Use when a neurologist needs a stakeholder presentation for patients with brain, spinal cord and nerve disorders in a neurology department and outpatient clinic.
+description: Present neurologist findings and proposals to decision-makers and stakeholders. TRIGGERS - Use when a neurologist needs a stakeholder presentation for patients with brain, spinal cord and nerve disorders in a neurology department and outpatient clinic.
 category: Neurology
 license: MIT
 version: 1.0

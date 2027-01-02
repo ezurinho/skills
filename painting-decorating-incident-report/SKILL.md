@@ -1,8 +1,6 @@
 ---
 name: painting-decorating-incident-report
-description: |
-  Respond to, record and learn from incidents involving homeowners, landlords and commercial clients in homes, offices and building sites.
-  TRIGGERS - Use when a painter and decorator needs a incident reporting & response for homeowners, landlords and commercial clients in homes, offices and building sites.
+description: Respond to, record and learn from incidents involving homeowners, landlords and commercial clients in homes, offices and building sites. TRIGGERS - Use when a painter and decorator needs a incident reporting & response for homeowners, landlords and commercial clients in homes, offices and building sites.
 category: Painting & Decorating
 license: MIT
 version: 1.0

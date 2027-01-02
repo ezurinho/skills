@@ -1,8 +1,6 @@
 ---
 name: obstetrics-gynaecology-quality-audit
-description: |
-  Audit the quality of obstetrician-gynaecologist work in a maternity unit and gynaecology clinic and drive measurable improvement.
-  TRIGGERS - Use when a obstetrician-gynaecologist needs a quality audit for pregnant women and patients with reproductive health conditions in a maternity unit and gynaecology clinic.
+description: Audit the quality of obstetrician-gynaecologist work in a maternity unit and gynaecology clinic and drive measurable improvement. TRIGGERS - Use when a obstetrician-gynaecologist needs a quality audit for pregnant women and patients with reproductive health conditions in a maternity unit and gynaecology clinic.
 category: Obstetrics & Gynaecology
 license: MIT
 version: 1.0

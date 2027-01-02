@@ -1,8 +1,6 @@
 ---
 name: office-relocation-plan
-description: |
-  Plan office relocations.
-  TRIGGERS - Use when user needs help with office-relocation-plan related tasks.
+description: Plan office relocations. TRIGGERS - Use when user needs help with office-relocation-plan related tasks.
 category: Operations
 version: 1.0
 ---

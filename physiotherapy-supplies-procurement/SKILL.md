@@ -1,8 +1,6 @@
 ---
 name: physiotherapy-supplies-procurement
-description: |
-  Specify, source and manage the supplies and materials used in a physiotherapy department, gym and patients' homes.
-  TRIGGERS - Use when a physiotherapist needs a supplies & procurement for patients recovering movement, strength and function in a physiotherapy department, gym and patients' homes.
+description: Specify, source and manage the supplies and materials used in a physiotherapy department, gym and patients' homes. TRIGGERS - Use when a physiotherapist needs a supplies & procurement for patients recovering movement, strength and function in a physiotherapy department, gym and patients' homes.
 category: Physiotherapy
 license: MIT
 version: 1.0

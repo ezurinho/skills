@@ -1,8 +1,6 @@
 ---
 name: nutrition-plan
-description: |
-  Design nutrition plans with meal planning and tracking.
-  TRIGGERS - Use when user needs help with nutrition-plan related tasks.
+description: Design nutrition plans with meal planning and tracking. TRIGGERS - Use when user needs help with nutrition-plan related tasks.
 category: Healthcare
 version: 1.0
 ---
