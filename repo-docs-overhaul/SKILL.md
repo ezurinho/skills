@@ -1,0 +1,104 @@
+---
+name: repo-docs-overhaul
+description: Full documentation-system rebuild for a repo, or a lighter spruce-up (fix doc-health faults and build the decisions catalog) for a repo that already has a router — the "AI TASK SPEC Repository Documentation Maintenance" spec. Use for NEW applications, after BIG changes, or when the user says "do a full documentation overhaul", "make AGENTS.md the canonical operating guide", or pastes the AI TASK SPEC. For routine end-of-session updates use session-docs-update instead.
+disable-model-invocation: true
+---
+
+# repo-docs-overhaul
+
+The heavyweight documentation pass. Rebuilds the repo's whole doc system per
+Albert's canonical spec — as opposed to `session-docs-update`, which only
+records what one session learned.
+
+
+## Spruce-up mode (repo already has a router and doc health)
+
+Use this instead of the full procedure when the repo already has a thin
+`AGENTS.md` router, `.doc-health.json` and a generated index. Do only this:
+
+### Three-tier corpus layout
+
+- `authoritative`: `docs/business-rules/`, `docs/decisions/`, or a document
+  explicitly marked `kind: decision|policy|rule` with active status
+  `current|open|active|settled`.
+- `reference`: active guides and specifications.
+- `historical`: `HANDOFF.d/`, `docs/verification/`, `docs/archive/`,
+  `docs/investigations/`, `docs/_drafts/`, `docs/history/`, or any document
+  with status `done|stale|archived|retired|superseded|closed`. Exclude this
+  tier from default agent retrieval.
+
+1. Run `ai-doc-health --repo .` and record the starting faults. Fix faults
+   within the requested maintenance scope, following the repo's ownership
+   rules and `session-docs-update` closer 0. Doc health covers only the paths
+   allowed by the target repo's configuration. Maintain excluded files under
+   their own repo rules. In ai-devops, this means `skills/**` keeps its skill
+   front matter while `docs/decisions/` participates in the generated index.
+2. Consolidate settled rules: give each one canonical authoritative home in
+   `docs/decisions/<YYYY-MM-DD>-<slug>.md` or its owning guide. Replace duplicate
+   rule copies in sibling docs with links to that home; mark superseded documents
+   `status: stale` while preserving their history.
+3. Add one standing line to the router: before changing anything, search the
+   `decision` section of `docs/INDEX.md` for the topic and open only matching files.
+4. Run `ai-doc-health --repo . --fix-index` to regenerate the index after any
+   in-scope header changes. Verify that the final check reports no new faults
+   and that faults within the agreed scope are resolved. Report any remaining
+   fault by path and explain why it was deferred. Run
+   `ai-kb audit --repo . --summary` to confirm zero authoritative false
+   positives and identify duplicate sections. Treat exit 2 from doc-health
+   as a configuration error that prevents verification.
+5. Check each handoff's linked issue on GitHub separately. List handoffs
+   with closed issues by filename and owner for successor review. Report
+   any issue state you could not verify.
+
+After corpus reorganization, `ai-kb audit`, or `ai-doc-health --fix-index`, refresh with `ai-kb index --repo . --incremental`.
+
+## When THIS skill vs session-docs-update
+
+| Situation | Use |
+|---|---|
+| End of a normal coding session; "update the .md files" | `session-docs-update` |
+| Brand-new application getting its docs for the first time | **this skill** |
+| Big refactor/migration changed how the repo fundamentally works | **this skill** |
+| AGENTS.md is missing, stale, or was never made the router | **this skill** |
+| "do a full documentation overhaul" / the pasted AI TASK SPEC | **this skill** |
+
+## Procedure
+
+Follow [TASK-SPEC.md](TASK-SPEC.md) — Albert's spec verbatim (the shared-db
+variant; the shared-db section applies only when the repo touches the shared
+supabase.com backend). The spec's core requirements:
+
+- **AGENTS.md is the canonical operating guide and documentation router** —
+  readable by a new senior engineer in under 5 minutes, and it must prevent
+  future sessions from ingesting every .md file.
+- Required AGENTS.md sections (use the spec's exact formats): project summary,
+  multi-model AI note, documentation map, repository structure, prime
+  directive/custom-code boundary, core modification inventory, task-to-file
+  navigation, data model & external identifiers, container/service inventory,
+  what to ignore, intentional quirks, credentials & environment (no values),
+  deployment (the REAL path), critical incidents, pending work.
+- Fixed file roles: README (orientation), CLAUDE.md (Claude-only, short,
+  never duplicates AGENTS.md), docs/architecture|development|configuration|
+  deployment.md, folder READMEs only when genuinely useful, a static `HANDOFF.md`
+  pointer plus one write-once file per session under `HANDOFF.d/` while work is
+  unfinished.
+- Every non-exempt document carries the four-key header; `docs/INDEX.md` is
+  generated by `ai-doc-health --fix-index`; the repo ends with `.doc-health.json`,
+  `.doc-reachability.json`, the advisory `Documentation health` workflow, and
+  `ai-doc-health --repo .` exiting 0.
+- Derive everything from actual repo state; never invent; mark unknowns and
+  how to verify them; no secrets; delete/consolidate stale docs.
+- Run `ai-kb audit --repo . --summary` to verify authoritative classification
+  and identify duplicate sections. Follow spruce-up step 5 to check handoffs.
+- Maintain `.claudeignore` / `.cursorignore` (and `.copilotignore` if Copilot
+  is used) matching the "What to ignore" section.
+- Follow the spec's REQUIRED AI WORKFLOW order and VERIFICATION GATES; end
+  with its FINAL COMPLETION REPORT format.
+- Close with the handoff quality bar: each OPEN `HANDOFF.d/` file must let a brand
+  new developer pick up without skipping a beat. Write only your own new
+  `HANDOFF.d/<UTC>-<machine>-<agent>-<slug>.md`; never rewrite the root
+  `HANDOFF.md` (static pointer) or another session's file. Migrate a legacy
+  full-document `HANDOFF.md` into `HANDOFF.d/` verbatim — see `handoff-writer`.
+
+Already applied to ~12 repos (ansible session, t16). When running on a new
+repo, mirror the structure of a recently-overhauled repo for consistency.
