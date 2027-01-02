@@ -1,8 +1,6 @@
 ---
 name: hospital-at-home
-description: |
-  Design hospital at home programs.
-  TRIGGERS - Use when user needs help with hospital-at-home related tasks.
+description: Design hospital at home programs. TRIGGERS - Use when user needs help with hospital-at-home related tasks.
 category: Healthcare
 version: 1.0
 ---

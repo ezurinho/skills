@@ -1,8 +1,6 @@
 ---
 name: insolvency-practice-supplies-procurement
-description: |
-  Specify, source and manage the supplies and materials used in an insolvency firm and courts.
-  TRIGGERS - Use when a insolvency practitioner needs a supplies & procurement for creditors, directors and insolvent businesses in an insolvency firm and courts.
+description: Specify, source and manage the supplies and materials used in an insolvency firm and courts. TRIGGERS - Use when a insolvency practitioner needs a supplies & procurement for creditors, directors and insolvent businesses in an insolvency firm and courts.
 category: Insolvency Practice
 license: MIT
 version: 1.0

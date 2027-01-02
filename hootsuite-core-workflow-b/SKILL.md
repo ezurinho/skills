@@ -1,9 +1,6 @@
 ---
 name: hootsuite-core-workflow-b
-description: |
-  Create Ow.ly short links, list sent Hootsuite posts, and check message state and social profile details.
-  Use when shortening campaign links or reviewing what was sent.
-  Trigger with "shorten a link with Hootsuite", "list sent Hootsuite posts".
+description: Create Ow.ly short links, list sent Hootsuite posts, and check message state and social profile details. Use when shortening campaign links or reviewing what was sent. Trigger with "shorten a link with Hootsuite", "list sent Hootsuite posts".
 allowed-tools: Read, Write, Edit, Bash(npm:*), Bash(curl:*), Grep
 version: 1.8.0
 license: MIT

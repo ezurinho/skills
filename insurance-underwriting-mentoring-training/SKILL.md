@@ -1,8 +1,6 @@
 ---
 name: insurance-underwriting-mentoring-training
-description: |
-  Train and mentor junior colleagues toward competent, safe insurance underwriter practice.
-  TRIGGERS - Use when a insurance underwriter needs a mentoring & training junior staff for brokers, policyholders and insurers in insurance offices.
+description: Train and mentor junior colleagues toward competent, safe insurance underwriter practice. TRIGGERS - Use when a insurance underwriter needs a mentoring & training junior staff for brokers, policyholders and insurers in insurance offices.
 category: Insurance Underwriting
 license: MIT
 version: 1.0

@@ -1,5 +1,5 @@
 ---
-name: browseract-instagram-post-comments
+name: instagram-post-comments
 description: "Fetches comments from an Instagram post including comment text, username, timestamp, like count and reply count. Use when user mentions Instagram comments scraping, get comments from Instagram post, Instagram comment list, pull Instagram comments, read Instagram comments, Instagram post discussion, extract Instagram comments, comment data from Instagram, IG post replies, who commented on Instagram."
 ---
 

@@ -1,5 +1,5 @@
 ---
-name: encore-go-auth
+name: go-auth
 description: Implement authentication with Encore Go.
 ---
 

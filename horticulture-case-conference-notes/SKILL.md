@@ -1,8 +1,6 @@
 ---
 name: horticulture-case-conference-notes
-description: |
-  Prepare for, contribute to and record case conferences and multi-professional meetings.
-  TRIGGERS - Use when a horticulturist and grower needs a case conference & meeting notes for garden centres, landscapers and the public in nurseries, glasshouses and gardens.
+description: Prepare for, contribute to and record case conferences and multi-professional meetings. TRIGGERS - Use when a horticulturist and grower needs a case conference & meeting notes for garden centres, landscapers and the public in nurseries, glasshouses and gardens.
 category: Horticulture
 license: MIT
 version: 1.0

@@ -1,8 +1,6 @@
 ---
 name: intellectual-property-law-incident-report
-description: |
-  Respond to, record and learn from incidents involving creators, brands and technology companies in a law firm and intellectual property offices.
-  TRIGGERS - Use when a intellectual property solicitor needs a incident reporting & response for creators, brands and technology companies in a law firm and intellectual property offices.
+description: Respond to, record and learn from incidents involving creators, brands and technology companies in a law firm and intellectual property offices. TRIGGERS - Use when a intellectual property solicitor needs a incident reporting & response for creators, brands and technology companies in a law firm and intellectual property offices.
 category: Intellectual Property Law
 license: MIT
 version: 1.0

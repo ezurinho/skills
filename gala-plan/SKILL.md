@@ -1,8 +1,6 @@
 ---
 name: gala-plan
-description: |
-  Plan gala events with programming and fundraising.
-  TRIGGERS - Use when user needs help with gala-plan related tasks.
+description: Plan gala events with programming and fundraising. TRIGGERS - Use when user needs help with gala-plan related tasks.
 category: Hospitality
 version: 1.0
 ---

@@ -1,15 +1,6 @@
 ---
 name: ha-stats-export
-description: >
-  Export long-term statistics from Home Assistant to CSV using the WebSocket API
-  and a Python script. Use this skill whenever the user wants to pull, download,
-  extract, or export historical statistics or sensor data from Home Assistant —
-  especially when they mention entity IDs, date ranges, periods (hourly, daily,
-  etc.), energy data, temperature logs, or any time-series data stored in HA's
-  long-term statistics. Also trigger when the user wants a Python script that
-  connects to Home Assistant via WebSocket to retrieve or save statistics. Use
-  this skill even if the user just says "export my HA data" or "get stats from
-  Home Assistant" without specifying a format.
+description: Export long-term statistics from Home Assistant to CSV using the WebSocket API and a Python script. Use this skill whenever the user wants to pull, download, extract, or export historical statistics or sensor data from Home Assistant — especially when they mention entity IDs, date ranges, periods (hourly, daily, etc.), energy data, temperature logs, or any time-series data stored in HA's long-term statistics. Also trigger when the user wants a Python script that connects to Home Assistant via WebSocket to retrieve or save statistics. Use this skill even if the user just says "export my HA data" or "get stats from Home Assistant" without specifying a format.
 ---
 
 # Home Assistant Long-Term Statistics Exporter

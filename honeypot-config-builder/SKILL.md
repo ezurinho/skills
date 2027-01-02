@@ -1,5 +1,5 @@
 ---
-name: SEC-063-honeypot-config-builder
+name: honeypot-config-builder
 description: "Generated Agentic skill for Cybersecurity. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

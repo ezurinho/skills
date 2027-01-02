@@ -1,5 +1,5 @@
 ---
-name: DEV-095-jaeger-trace-analyzer
+name: jaeger-trace-analyzer
 description: "Generated Transformative skill for DevOps. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

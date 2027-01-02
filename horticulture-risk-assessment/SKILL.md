@@ -1,8 +1,6 @@
 ---
 name: horticulture-risk-assessment
-description: |
-  Identify, score and control the risks in work for garden centres, landscapers and the public in nurseries, glasshouses and gardens.
-  TRIGGERS - Use when a horticulturist and grower needs a risk assessment for garden centres, landscapers and the public in nurseries, glasshouses and gardens.
+description: Identify, score and control the risks in work for garden centres, landscapers and the public in nurseries, glasshouses and gardens. TRIGGERS - Use when a horticulturist and grower needs a risk assessment for garden centres, landscapers and the public in nurseries, glasshouses and gardens.
 category: Horticulture
 license: MIT
 version: 1.0

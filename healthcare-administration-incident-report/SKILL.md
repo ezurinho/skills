@@ -1,8 +1,6 @@
 ---
 name: healthcare-administration-incident-report
-description: |
-  Respond to, record and learn from incidents involving patients, clinical teams and service managers in hospital and clinic administration offices.
-  TRIGGERS - Use when a healthcare administrator needs a incident reporting & response for patients, clinical teams and service managers in hospital and clinic administration offices.
+description: Respond to, record and learn from incidents involving patients, clinical teams and service managers in hospital and clinic administration offices. TRIGGERS - Use when a healthcare administrator needs a incident reporting & response for patients, clinical teams and service managers in hospital and clinic administration offices.
 category: Healthcare Administration
 license: MIT
 version: 1.0

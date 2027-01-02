@@ -1,13 +1,6 @@
 ---
 name: go-grpc
-description: >
-  gRPC services in Go beyond the basics: proto design, status codes and
-  error details, interceptors, deadlines, streaming, health checks, and
-  graceful shutdown. Use when: "gRPC service", "proto design", "gRPC error
-  handling", "interceptor", "gRPC streaming", "gRPC deadline", "grpc health
-  check", "gRPC status codes".
-  Not for: REST handlers (go-api-design), protobuf-agnostic layering
-  (go-architecture-review), TLS hardening (go-security-audit).
+description: "gRPC services in Go beyond the basics: proto design, status codes and error details, interceptors, deadlines, streaming, health checks, and graceful shutdown. Use when: \"gRPC service\", \"proto design\", \"gRPC error handling\", \"interceptor\", \"gRPC streaming\", \"gRPC deadline\", \"grpc health check\", \"gRPC status codes\". Not for: REST handlers (go-api-design), protobuf-agnostic layering (go-architecture-review), TLS hardening (go-security-audit)."
 user-invocable: true
 license: MIT
 compatibility: Designed for Claude Code or similar AI coding agents working on Go projects. Requires the Go toolchain. Requires protoc or buf for code generation.

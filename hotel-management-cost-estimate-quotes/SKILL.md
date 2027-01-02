@@ -1,8 +1,6 @@
 ---
 name: hotel-management-cost-estimate-quotes
-description: |
-  Build transparent, defensible cost estimates and quotes as a hotel manager.
-  TRIGGERS - Use when a hotel manager needs a cost estimates & quotes for guests, hotel teams and owners in hotels and resorts.
+description: Build transparent, defensible cost estimates and quotes as a hotel manager. TRIGGERS - Use when a hotel manager needs a cost estimates & quotes for guests, hotel teams and owners in hotels and resorts.
 category: Hotel Management
 license: MIT
 version: 1.0

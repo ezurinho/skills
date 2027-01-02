@@ -1,8 +1,6 @@
 ---
 name: hospitality-training
-description: |
-  Design hospitality training programs for staff.
-  TRIGGERS - Use when user needs help with hospitality-training related tasks.
+description: Design hospitality training programs for staff. TRIGGERS - Use when user needs help with hospitality-training related tasks.
 category: Hospitality
 version: 1.0
 ---

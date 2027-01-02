@@ -1,8 +1,6 @@
 ---
 name: industrial-engineering-safety-protocol
-description: |
-  Work safely in factories, warehouses and service operations: a practical safety protocol for a industrial engineer and manufacturing and service organisations.
-  TRIGGERS - Use when a industrial engineer needs a safety protocol for manufacturing and service organisations in factories, warehouses and service operations.
+description: "Work safely in factories, warehouses and service operations: a practical safety protocol for a industrial engineer and manufacturing and service organisations. TRIGGERS - Use when a industrial engineer needs a safety protocol for manufacturing and service organisations in factories, warehouses and service operations."
 category: Industrial Engineering
 license: MIT
 version: 1.0

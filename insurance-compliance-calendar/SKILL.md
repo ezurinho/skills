@@ -1,8 +1,6 @@
 ---
 name: insurance-compliance-calendar
-description: |
-  Create compliance calendars.
-  TRIGGERS - Use when user needs help with insurance-compliance-calendar related tasks.
+description: Create compliance calendars. TRIGGERS - Use when user needs help with insurance-compliance-calendar related tasks.
 category: Insurance
 version: 1.0
 ---

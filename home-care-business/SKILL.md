@@ -1,8 +1,6 @@
 ---
 name: home-care-business
-description: |
-  Create home care business plans.
-  TRIGGERS - Use when user needs help with home-care-business related tasks.
+description: Create home care business plans. TRIGGERS - Use when user needs help with home-care-business related tasks.
 category: Senior Care
 version: 1.0
 ---

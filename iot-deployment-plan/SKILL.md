@@ -1,8 +1,6 @@
 ---
 name: iot-deployment-plan
-description: |
-  Plan IoT device deployment strategies.
-  TRIGGERS - Use when user needs help with iot-deployment-plan related tasks.
+description: Plan IoT device deployment strategies. TRIGGERS - Use when user needs help with iot-deployment-plan related tasks.
 category: Telecom
 version: 1.0
 ---

@@ -1,8 +1,6 @@
 ---
 name: insolvency-practice-handover-briefing
-description: |
-  Hand over creditors, directors and insolvent businesses or active work to another professional without losing critical detail.
-  TRIGGERS - Use when a insolvency practitioner needs a handover briefing for creditors, directors and insolvent businesses in an insolvency firm and courts.
+description: Hand over creditors, directors and insolvent businesses or active work to another professional without losing critical detail. TRIGGERS - Use when a insolvency practitioner needs a handover briefing for creditors, directors and insolvent businesses in an insolvency firm and courts.
 category: Insolvency Practice
 license: MIT
 version: 1.0

@@ -1,8 +1,6 @@
 ---
 name: game-sound-design-brief
-description: |
-  Write game sound design briefs with direction.
-  TRIGGERS - Use when user needs help with game-sound-design-brief related tasks.
+description: Write game sound design briefs with direction. TRIGGERS - Use when user needs help with game-sound-design-brief related tasks.
 category: Gaming
 version: 1.0
 ---

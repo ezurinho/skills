@@ -1,15 +1,9 @@
 ---
 name: gatling-scenario-creator
-description: 'Create gatling scenario creator operations. Auto-activating skill for
-  Performance Testing.
+description: "'Create gatling scenario creator operations. Auto-activating skill for Performance Testing. Triggers on: gatling scenario creator, gatling scenario creator Part of the Performance Testing skill category. Use when working with gatling scenario creator functionality. Trigger with phrases like \"gatling scenario creator\", \"gatling creator\", \"gatling\". '"
 
-  Triggers on: gatling scenario creator, gatling scenario creator
 
-  Part of the Performance Testing skill category. Use when working with gatling scenario
-  creator functionality. Trigger with phrases like "gatling scenario creator", "gatling
-  creator", "gatling".
 
-  '
 allowed-tools: Read, Write, Edit, Bash(cmd:*)
 version: 1.0.0
 license: MIT

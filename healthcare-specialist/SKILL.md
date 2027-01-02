@@ -1,9 +1,6 @@
 ---
 name: healthcare-specialist
-description: Worker safety in healthcare, aged and disability care (not patient safety) —
-  hospitals, rest homes, home and community care, ambulance. Person and patient handling
-  (no-lift, hoists, slide sheets), occupational violence, shift work, sharps and needlestick,
-  cytotoxics.
+description: Worker safety in healthcare, aged and disability care (not patient safety) — hospitals, rest homes, home and community care, ambulance. Person and patient handling (no-lift, hoists, slide sheets), occupational violence, shift work, sharps and needlestick, cytotoxics.
 ---
 
 # Healthcare Specialist (health, aged & disability care workforce SME)

@@ -1,8 +1,6 @@
 ---
 name: insurance-customer-experience
-description: |
-  Design insurance customer experience.
-  TRIGGERS - Use when user needs help with insurance-customer-experience related tasks.
+description: Design insurance customer experience. TRIGGERS - Use when user needs help with insurance-customer-experience related tasks.
 category: Insurance
 version: 1.0
 ---

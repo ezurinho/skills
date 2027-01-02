@@ -1,8 +1,6 @@
 ---
 name: hotel-management-case-conference-notes
-description: |
-  Prepare for, contribute to and record case conferences and multi-professional meetings.
-  TRIGGERS - Use when a hotel manager needs a case conference & meeting notes for guests, hotel teams and owners in hotels and resorts.
+description: Prepare for, contribute to and record case conferences and multi-professional meetings. TRIGGERS - Use when a hotel manager needs a case conference & meeting notes for guests, hotel teams and owners in hotels and resorts.
 category: Hotel Management
 license: MIT
 version: 1.0

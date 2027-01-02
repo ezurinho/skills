@@ -1,20 +1,9 @@
 ---
 name: html5-game-radar
-description: |
-  HTML5 游戏发现雷达 - 多源监测又新又热的 HTML5 游戏，识别 SEO 套利窗口。
+description: HTML5 游戏发现雷达 - 多源监测又新又热的 HTML5 游戏，识别 SEO 套利窗口。 触发条件： - 用户说「跑 HTML5 雷达」、「启动 HTML5 监控」、「HTML5 游戏扫描」 - 每天 cron 自动触发（建议 10:00 / 16:00） 监测平台： 1. itch.io — 独立游戏最大源头，HTML5 首发首选 2. Reddit r/webgames — 玩家发现新游戏第一线 3. Google Trends — 搜索量爆发判断 4. X/Twitter — 游戏病毒扩散早期信号（基于游戏名搜索） 5. Crazy Games / YouTube — 补充信号源 信号评分（0-20）判断游戏是否值得做 SEO 内容。
 
-  触发条件：
-  - 用户说「跑 HTML5 雷达」、「启动 HTML5 监控」、「HTML5 游戏扫描」
-  - 每天 cron 自动触发（建议 10:00 / 16:00）
 
-  监测平台：
-  1. itch.io — 独立游戏最大源头，HTML5 首发首选
-  2. Reddit r/webgames — 玩家发现新游戏第一线
-  3. Google Trends — 搜索量爆发判断
-  4. X/Twitter — 游戏病毒扩散早期信号（基于游戏名搜索）
-  5. Crazy Games / YouTube — 补充信号源
 
-  信号评分（0-20）判断游戏是否值得做 SEO 内容。
 ---
 
 # HTML5 Game Radar — 游戏发现雷达

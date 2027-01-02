@@ -1,8 +1,6 @@
 ---
 name: insurance-underwriting-emergency-procedure
-description: |
-  Respond to emergencies in insurance offices calmly, in role and in the right order.
-  TRIGGERS - Use when a insurance underwriter needs a emergency response procedure for brokers, policyholders and insurers in insurance offices.
+description: Respond to emergencies in insurance offices calmly, in role and in the right order. TRIGGERS - Use when a insurance underwriter needs a emergency response procedure for brokers, policyholders and insurers in insurance offices.
 category: Insurance Underwriting
 license: MIT
 version: 1.0

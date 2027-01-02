@@ -1,8 +1,6 @@
 ---
 name: housekeeping-management-supplies-procurement
-description: |
-  Specify, source and manage the supplies and materials used in hotels and serviced apartments.
-  TRIGGERS - Use when a housekeeping manager needs a supplies & procurement for hotel guests and housekeeping teams in hotels and serviced apartments.
+description: Specify, source and manage the supplies and materials used in hotels and serviced apartments. TRIGGERS - Use when a housekeeping manager needs a supplies & procurement for hotel guests and housekeeping teams in hotels and serviced apartments.
 category: Housekeeping Management
 license: MIT
 version: 1.0

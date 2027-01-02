@@ -1,8 +1,6 @@
 ---
 name: gym-marketing-plan
-description: |
-  Design gym marketing plans.
-  TRIGGERS - Use when user needs help with gym-marketing-plan related tasks.
+description: Design gym marketing plans. TRIGGERS - Use when user needs help with gym-marketing-plan related tasks.
 category: Sports & Fitness
 version: 1.0
 ---

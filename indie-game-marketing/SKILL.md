@@ -1,8 +1,6 @@
 ---
 name: indie-game-marketing
-description: |
-  Design marketing strategies for indie games.
-  TRIGGERS - Use when user needs help with indie-game-marketing related tasks.
+description: Design marketing strategies for indie games. TRIGGERS - Use when user needs help with indie-game-marketing related tasks.
 category: Gaming
 version: 1.0
 ---

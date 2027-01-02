@@ -1,8 +1,6 @@
 ---
 name: general-surgery-safety-protocol
-description: |
-  Work safely in a surgical ward, theatre and outpatient clinic: a practical safety protocol for a general surgeon and patients needing abdominal and general surgical care.
-  TRIGGERS - Use when a general surgeon needs a safety protocol for patients needing abdominal and general surgical care in a surgical ward, theatre and outpatient clinic.
+description: "Work safely in a surgical ward, theatre and outpatient clinic: a practical safety protocol for a general surgeon and patients needing abdominal and general surgical care. TRIGGERS - Use when a general surgeon needs a safety protocol for patients needing abdominal and general surgical care in a surgical ward, theatre and outpatient clinic."
 category: General Surgery
 license: MIT
 version: 1.0

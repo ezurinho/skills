@@ -1,8 +1,6 @@
 ---
 name: glossary-content
-description: |
-  Create glossary content with SEO value.
-  TRIGGERS - Use when user needs help with glossary-content related tasks.
+description: Create glossary content with SEO value. TRIGGERS - Use when user needs help with glossary-content related tasks.
 category: Content Creation
 version: 1.0
 ---

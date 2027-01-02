@@ -1,10 +1,6 @@
 ---
 name: job-letter
-description: >-
-  Writes a cover letter for one job in the user's own voice (voice.md),
-  under 250 words, naming something real from the company's own website.
-  Use for "write a cover letter", "cover letter for this job", "a letter
-  that sounds like me".
+description: Writes a cover letter for one job in the user's own voice (voice.md), under 250 words, naming something real from the company's own website. Use for "write a cover letter", "cover letter for this job", "a letter that sounds like me".
 ---
 
 # A cover letter that sounds like you

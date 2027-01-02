@@ -1,5 +1,5 @@
 ---
-name: seo-03-indexability
+name: indexability
 description: Indexability (SEO). Use when the request involves: noindex, index bloat, orphan page, duplicate url, thin page. Not for topics owned by sibling SEO skills or other categories; routed by seo-master.
 ---
 

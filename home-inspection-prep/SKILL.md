@@ -1,8 +1,6 @@
 ---
 name: home-inspection-prep
-description: |
-  Prepare for home inspections.
-  TRIGGERS - Use when user needs help with home-inspection-prep related tasks.
+description: Prepare for home inspections. TRIGGERS - Use when user needs help with home-inspection-prep related tasks.
 category: Home & DIY
 version: 1.0
 ---

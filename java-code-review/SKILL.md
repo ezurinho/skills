@@ -1,11 +1,6 @@
 ---
 name: java-code-review
-description: >
-  Review Java code for bugs, duplicate code, correctness risks, maintainability
-  improvements, and missing tests. By default review files modified in git;
-  when the user explicitly names files, classes, packages, or a diff, review
-  that scope instead. Generate a detailed review.md report with actionable
-  comments and fixes.
+description: Review Java code for bugs, duplicate code, correctness risks, maintainability improvements, and missing tests. By default review files modified in git; when the user explicitly names files, classes, packages, or a diff, review that scope instead. Generate a detailed review.md report with actionable comments and fixes.
 ---
 
 # Java Code Review

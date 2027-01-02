@@ -1,8 +1,6 @@
 ---
 name: housekeeping-management-quality-audit
-description: |
-  Audit the quality of housekeeping manager work in hotels and serviced apartments and drive measurable improvement.
-  TRIGGERS - Use when a housekeeping manager needs a quality audit for hotel guests and housekeeping teams in hotels and serviced apartments.
+description: Audit the quality of housekeeping manager work in hotels and serviced apartments and drive measurable improvement. TRIGGERS - Use when a housekeeping manager needs a quality audit for hotel guests and housekeeping teams in hotels and serviced apartments.
 category: Housekeeping Management
 license: MIT
 version: 1.0

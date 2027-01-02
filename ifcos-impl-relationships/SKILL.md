@@ -1,11 +1,6 @@
 ---
 name: ifcos-impl-relationships
-description: >
-  Use when managing IFC element relationships -- spatial containment, aggregation, type
-  assignment, property association, material association, or void relationships. Prevents
-  the common mistake of creating elements without establishing their spatial containment
-  (orphaned elements). Covers relationship differences between IFC2X3 and IFC4.
-  Keywords: relationship, containment, aggregation, type assignment, IfcRelContainedInSpatialStructure, IfcRelAggregates, IfcRelDefinesByType, void, nesting, assign to storey, connect elements, add opening.
+description: "Use when managing IFC element relationships -- spatial containment, aggregation, type assignment, property association, material association, or void relationships. Prevents the common mistake of creating elements without establishing their spatial containment (orphaned elements). Covers relationship differences between IFC2X3 and IFC4. Keywords: relationship, containment, aggregation, type assignment, IfcRelContainedInSpatialStructure, IfcRelAggregates, IfcRelDefinesByType, void, nesting, assign to storey, connect elements, add opening."
 license: MIT
 compatibility: "Designed for Claude Code. Requires IfcOpenShell Python library."
 metadata:

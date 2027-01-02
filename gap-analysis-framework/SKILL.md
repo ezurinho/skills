@@ -1,8 +1,6 @@
 ---
 name: gap-analysis-framework
-description: |
-  Design gap analysis frameworks.
-  TRIGGERS - Use when user needs help with gap-analysis-framework related tasks.
+description: Design gap analysis frameworks. TRIGGERS - Use when user needs help with gap-analysis-framework related tasks.
 category: Consulting
 version: 1.0
 ---

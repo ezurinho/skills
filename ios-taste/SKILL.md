@@ -1,15 +1,6 @@
 ---
 name: ios-taste
-description: >
-  Designs iOS 18+ SwiftUI experiences with real taste — starting from
-  user goals, not pixels. Use this skill whenever the user asks you to
-  build SwiftUI views, screens, or experiences. Trigger when the user
-  says "build a settings screen", "create a detail view", "design
-  this properly", "I want this to feel like a native app", or any
-  SwiftUI UI task. Also trigger when reviewing SwiftUI code for design
-  quality, or when the user says the output "looks like a demo" or
-  "feels generic." When building any user-facing SwiftUI view, lean
-  toward triggering this skill.
+description: Designs iOS 18+ SwiftUI experiences with real taste — starting from user goals, not pixels. Use this skill whenever the user asks you to build SwiftUI views, screens, or experiences. Trigger when the user says "build a settings screen", "create a detail view", "design this properly", "I want this to feel like a native app", or any SwiftUI UI task. Also trigger when reviewing SwiftUI code for design quality, or when the user says the output "looks like a demo" or "feels generic." When building any user-facing SwiftUI view, lean toward triggering this skill.
 ---
 
 # iOS Taste

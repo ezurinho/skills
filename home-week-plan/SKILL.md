@@ -1,9 +1,6 @@
 ---
 name: home-week-plan
-description: >-
-  Lays out a week of home admin and appointments from tasks and fixed times the
-  user lists. Use when the user asks to schedule errands, chores, or a household
-  calendar without dropping a commitment they already have.
+description: Lays out a week of home admin and appointments from tasks and fixed times the user lists. Use when the user asks to schedule errands, chores, or a household calendar without dropping a commitment they already have.
 license: Apache-2.0
 metadata:
   category: personal-life

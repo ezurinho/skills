@@ -1,17 +1,6 @@
 ---
 name: incident-rca-specialist
-description: >
-  インシデント発生後の振り返りと根本原因分析を体系的に実施するスキル。
-  ログファイル解析や技術デバッグが必要な場合は log-debugger を使用すること。
-  本スキルはインシデント管理プロセス（タイムライン構築、影響評価、
-  是正措置計画、再発防止策）に特化する。ログデータの分析ではなく、
-  組織的な振り返りプロセスと是正措置の策定が主目的である。
-  Use when conducting post-incident reviews without log analysis,
-  creating corrective action plans, or performing organizational root cause
-  analysis focused on process improvement. NOT for log file debugging.
-  Triggers: "post-incident review", "corrective action plan",
-  "incident report作成", "再発防止策", "RCAレポート",
-  "是正措置", "インシデント振り返り"
+description: "インシデント発生後の振り返りと根本原因分析を体系的に実施するスキル。 ログファイル解析や技術デバッグが必要な場合は log-debugger を使用すること。 本スキルはインシデント管理プロセス（タイムライン構築、影響評価、 是正措置計画、再発防止策）に特化する。ログデータの分析ではなく、 組織的な振り返りプロセスと是正措置の策定が主目的である。 Use when conducting post-incident reviews without log analysis, creating corrective action plans, or performing organizational root cause analysis focused on process improvement. NOT for log file debugging. Triggers: \"post-incident review\", \"corrective action plan\", \"incident report作成\", \"再発防止策\", \"RCAレポート\", \"是正措置\", \"インシデント振り返り\""
 ---
 
 # Incident RCA Specialist（インシデントRCA）

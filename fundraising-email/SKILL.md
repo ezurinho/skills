@@ -1,11 +1,6 @@
 ---
 name: fundraising-email
-description: >
-  Use when the user says "write a cold email to investors", "investor outreach email",
-  "how do I cold email a VC", "fundraising cold outreach", "email to angel investor",
-  "reach out to investors", "get a meeting with investors", "intro email for fundraising",
-  "follow up with investor", "warm intro email", or wants to draft any outbound
-  investor communication to generate a first meeting or advance a fundraising conversation.
+description: Use when the user says "write a cold email to investors", "investor outreach email", "how do I cold email a VC", "fundraising cold outreach", "email to angel investor", "reach out to investors", "get a meeting with investors", "intro email for fundraising", "follow up with investor", "warm intro email", or wants to draft any outbound investor communication to generate a first meeting or advance a fundraising conversation.
 ---
 
 ## Overview

@@ -1,5 +1,5 @@
 ---
-name: bioconductor-hicexperiment
+name: hicexperiment
 description: R generic interface to Hi-C contact matrices in `.(m)cool`, `.hic` or HiC-Pro derived formats, as well as other Hi-C processed file formats. Contact matrices can be partially parsed using a random access method, allowing a memory-efficient representation of Hi-C data in R. The `HiCExperiment` class stores the Hi-C contacts parsed from local contact matrix files. `HiCExperiment` instances can be further investigated in R using the `HiContacts` analysis package.
 when_to_use: Use when: R generic interface to Hi-C contact matrices in `.(m)cool`, `.hic` or HiC-Pro derived formats, as well as other Hi-C pro; opts using suppressPackageStartupMessages; load lib using showClass, contacts_yeast; graph using include_graphics; evaled import using HiContactsData, import; many imports using HiContactsData, CoolFile. Not for: Requires R ≥ 4.2 and Bioconductor ≥ 3.16
 user-invocable: false

@@ -1,5 +1,5 @@
 ---
-name: tyc-health-scan
+name: health-scan
 description: 企业经营状态的动态追踪工具，通过招聘/招投标/舆情综合判断目标当前的经营活跃度与增长势能
 category: invest
 version: 1.0

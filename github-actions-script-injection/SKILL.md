@@ -1,12 +1,6 @@
 ---
 name: github-actions-script-injection
-description: >
-  Use when auditing GitHub Actions workflows for script injection vulnerabilities via
-  unsanitized context expressions. Trigger on: "github actions injection", "workflow
-  injection", "head_ref injection", "github context injection", "pwn request",
-  "github.head_ref", "github.event.pull_request.title", "github.event.issue.body",
-  pull_request_target workflows, run: steps interpolating GitHub context variables,
-  CI/CD script injection, GitHub Actions security audit.
+description: "Use when auditing GitHub Actions workflows for script injection vulnerabilities via unsanitized context expressions. Trigger on: \"github actions injection\", \"workflow injection\", \"head_ref injection\", \"github context injection\", \"pwn request\", \"github.head_ref\", \"github.event.pull_request.title\", \"github.event.issue.body\", pull_request_target workflows, run: steps interpolating GitHub context variables, CI/CD script injection, GitHub Actions security audit."
 license: MIT
 compatibility: Designed for Claude Code. Requires access to target repository's .github/workflows/.
 metadata:

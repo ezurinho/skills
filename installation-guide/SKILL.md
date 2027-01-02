@@ -1,8 +1,6 @@
 ---
 name: installation-guide
-description: |
-  Write installation guides with prerequisites, steps, and verification.
-  TRIGGERS - Use when user needs help with installation-guide related tasks.
+description: Write installation guides with prerequisites, steps, and verification. TRIGGERS - Use when user needs help with installation-guide related tasks.
 category: Content Creation
 version: 1.0
 ---

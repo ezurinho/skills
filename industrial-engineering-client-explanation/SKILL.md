@@ -1,8 +1,6 @@
 ---
 name: industrial-engineering-client-explanation
-description: |
-  Explain complex industrial engineer matters to manufacturing and service organisations in plain, honest language.
-  TRIGGERS - Use when a industrial engineer needs a client explanation & communication guide for manufacturing and service organisations in factories, warehouses and service operations.
+description: Explain complex industrial engineer matters to manufacturing and service organisations in plain, honest language. TRIGGERS - Use when a industrial engineer needs a client explanation & communication guide for manufacturing and service organisations in factories, warehouses and service operations.
 category: Industrial Engineering
 license: MIT
 version: 1.0

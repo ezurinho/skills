@@ -1,8 +1,6 @@
 ---
 name: industrial-engineering-service-plan
-description: |
-  Design a realistic, measurable service plan for manufacturing and service organisations as a industrial engineer.
-  TRIGGERS - Use when a industrial engineer needs a service plan design for manufacturing and service organisations in factories, warehouses and service operations.
+description: Design a realistic, measurable service plan for manufacturing and service organisations as a industrial engineer. TRIGGERS - Use when a industrial engineer needs a service plan design for manufacturing and service organisations in factories, warehouses and service operations.
 category: Industrial Engineering
 license: MIT
 version: 1.0

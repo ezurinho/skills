@@ -1,10 +1,8 @@
 ---
 name: juicebox-upgrade-migration
-description: 'Plan Juicebox SDK upgrades.
+description: "'Plan Juicebox SDK upgrades. Trigger: \"upgrade juicebox\", \"juicebox migration\". '"
 
-  Trigger: "upgrade juicebox", "juicebox migration".
 
-  '
 allowed-tools: Read, Write, Edit, Bash(npm:*)
 version: 1.17.0
 license: MIT

@@ -1,8 +1,6 @@
 ---
 name: healthcare-accreditation-prep
-description: |
-  Prepare for healthcare accreditation.
-  TRIGGERS - Use when user needs help with healthcare-accreditation-prep related tasks.
+description: Prepare for healthcare accreditation. TRIGGERS - Use when user needs help with healthcare-accreditation-prep related tasks.
 category: Healthcare
 version: 1.0
 ---

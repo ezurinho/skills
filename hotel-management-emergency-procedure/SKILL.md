@@ -1,8 +1,6 @@
 ---
 name: hotel-management-emergency-procedure
-description: |
-  Respond to emergencies in hotels and resorts calmly, in role and in the right order.
-  TRIGGERS - Use when a hotel manager needs a emergency response procedure for guests, hotel teams and owners in hotels and resorts.
+description: Respond to emergencies in hotels and resorts calmly, in role and in the right order. TRIGGERS - Use when a hotel manager needs a emergency response procedure for guests, hotel teams and owners in hotels and resorts.
 category: Hotel Management
 license: MIT
 version: 1.0

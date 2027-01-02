@@ -1,7 +1,6 @@
 ---
 name: ink-brush-heading
-description: >-
-  Create authentic hand-painted dry-brush ink and calligraphy headings for websites, combining bespoke generated horsehair brush artwork optically extracted into zero-halo transparent WebP/PNG assets with accessible HTML markup and cohesive brush/editorial typography pairing. Use when the user asks for a painting-style heading, hand-brushed calligraphy title, custom ink typography, or sumi-e / watercolor display lettering over photography or 3D scenes.
+description: Create authentic hand-painted dry-brush ink and calligraphy headings for websites, combining bespoke generated horsehair brush artwork optically extracted into zero-halo transparent WebP/PNG assets with accessible HTML markup and cohesive brush/editorial typography pairing. Use when the user asks for a painting-style heading, hand-brushed calligraphy title, custom ink typography, or sumi-e / watercolor display lettering over photography or 3D scenes.
 ---
 
 # Ink Brush Heading

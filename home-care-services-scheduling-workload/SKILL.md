@@ -1,8 +1,6 @@
 ---
 name: home-care-services-scheduling-workload
-description: |
-  Plan schedules, caseloads and turnaround times for a home care manager and carer in clients' homes.
-  TRIGGERS - Use when a home care manager and carer needs a scheduling & workload management for people receiving care at home and their families in clients' homes.
+description: Plan schedules, caseloads and turnaround times for a home care manager and carer in clients' homes. TRIGGERS - Use when a home care manager and carer needs a scheduling & workload management for people receiving care at home and their families in clients' homes.
 category: Home Care Services
 license: MIT
 version: 1.0

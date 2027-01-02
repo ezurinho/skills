@@ -1,8 +1,6 @@
 ---
 name: health-assessment
-description: |
-  Design health assessment forms and screening tools.
-  TRIGGERS - Use when user needs help with health-assessment related tasks.
+description: Design health assessment forms and screening tools. TRIGGERS - Use when user needs help with health-assessment related tasks.
 category: Healthcare
 version: 1.0
 ---

@@ -1,8 +1,6 @@
 ---
 name: infection-prevention-plan
-description: |
-  Design infection prevention programs.
-  TRIGGERS - Use when user needs help with infection-prevention-plan related tasks.
+description: Design infection prevention programs. TRIGGERS - Use when user needs help with infection-prevention-plan related tasks.
 category: Healthcare
 version: 1.0
 ---

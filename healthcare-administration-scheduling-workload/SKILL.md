@@ -1,8 +1,6 @@
 ---
 name: healthcare-administration-scheduling-workload
-description: |
-  Plan schedules, caseloads and turnaround times for a healthcare administrator in hospital and clinic administration offices.
-  TRIGGERS - Use when a healthcare administrator needs a scheduling & workload management for patients, clinical teams and service managers in hospital and clinic administration offices.
+description: Plan schedules, caseloads and turnaround times for a healthcare administrator in hospital and clinic administration offices. TRIGGERS - Use when a healthcare administrator needs a scheduling & workload management for patients, clinical teams and service managers in hospital and clinic administration offices.
 category: Healthcare Administration
 license: MIT
 version: 1.0

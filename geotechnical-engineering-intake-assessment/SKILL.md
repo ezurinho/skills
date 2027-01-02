@@ -1,8 +1,6 @@
 ---
 name: geotechnical-engineering-intake-assessment
-description: |
-  Run a structured intake and initial assessment for developers, contractors and infrastructure owners in site investigation teams and design offices.
-  TRIGGERS - Use when a geotechnical engineer needs a intake & initial assessment for developers, contractors and infrastructure owners in site investigation teams and design offices.
+description: Run a structured intake and initial assessment for developers, contractors and infrastructure owners in site investigation teams and design offices. TRIGGERS - Use when a geotechnical engineer needs a intake & initial assessment for developers, contractors and infrastructure owners in site investigation teams and design offices.
 category: Geotechnical Engineering
 license: MIT
 version: 1.0

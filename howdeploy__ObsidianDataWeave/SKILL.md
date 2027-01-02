@@ -1,4 +1,5 @@
 ---
+name: howdeploy__ObsidianDataWeave
 description: "Claude Code adapter for ObsidianDataWeave workflows"
 trigger_phrases:
   - process note

@@ -1,9 +1,6 @@
 ---
 name: geothermal-specialist
-description: Geothermal energy sector (Taupō Volcanic Zone) — steamfields, wells, power
-  stations, direct use. H2S knockdown, high-temperature high-pressure steam and fluid, well
-  discharge and blowout, hydrothermal eruptions and hot ground, silica scaling. The rig goes to
-  drilling-specialist.
+description: Geothermal energy sector (Taupō Volcanic Zone) — steamfields, wells, power stations, direct use. H2S knockdown, high-temperature high-pressure steam and fluid, well discharge and blowout, hydrothermal eruptions and hot ground, silica scaling. The rig goes to drilling-specialist.
 ---
 
 # Geothermal Specialist (geothermal energy sector SME)

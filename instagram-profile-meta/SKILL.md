@@ -1,5 +1,5 @@
 ---
-name: browseract-instagram-profile-meta
+name: instagram-profile-meta
 description: "Fetches Instagram user profile metadata including bio, follower count, following count, post count, verification status and other profile details. Use when user mentions Instagram profile info, user stats, account details, follower count, bio scraping, Instagram user data, IG profile, check Instagram account, Instagram user info, how many followers does someone have on Instagram, get Instagram profile, Instagram account metadata."
 ---
 

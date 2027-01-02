@@ -1,8 +1,6 @@
 ---
 name: home-health-program
-description: |
-  Design home health programs.
-  TRIGGERS - Use when user needs help with home-health-program related tasks.
+description: Design home health programs. TRIGGERS - Use when user needs help with home-health-program related tasks.
 category: Healthcare
 version: 1.0
 ---

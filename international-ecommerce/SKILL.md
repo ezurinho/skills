@@ -1,8 +1,6 @@
 ---
 name: international-ecommerce
-description: |
-  Plan international ecommerce expansion strategies.
-  TRIGGERS - Use when user needs help with international-ecommerce related tasks.
+description: Plan international ecommerce expansion strategies. TRIGGERS - Use when user needs help with international-ecommerce related tasks.
 category: Ecommerce
 version: 1.0
 ---

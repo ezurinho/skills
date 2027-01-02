@@ -1,8 +1,6 @@
 ---
 name: gym-operations-manual
-description: |
-  Write gym operations manuals.
-  TRIGGERS - Use when user needs help with gym-operations-manual related tasks.
+description: Write gym operations manuals. TRIGGERS - Use when user needs help with gym-operations-manual related tasks.
 category: Sports & Fitness
 version: 1.0
 ---

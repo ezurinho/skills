@@ -1,22 +1,6 @@
 ---
 name: hex
-description: >
-  Router for all Hex operations from CoCo. Use for ANY request involving Hex: create Hex project,
-  build Hex app, deploy Hex app, publish Hex app, run Hex notebook, Hex Threads, migrate Tableau
-  to Hex, migrate Looker to Hex, Hex data connection, Hex setup, install Hex CLI, Hex authentication,
-  Hex cell, Hex agent, Hex context, Hex guide, Hex eval, business analytics question in Hex,
-  notebook authoring in Hex, build dashboard in Hex, create visualization in Hex,
-  Hex context engineering, endorse tables in Hex, Hex warehouse descriptions,
-  Hex semantic model, Hex agent gave the wrong answer, improve Hex agent accuracy.
-  Triggers: hex, hex app, hex project, hex notebook, hex thread, hex deploy, hex publish,
-  hex migrate, tableau to hex, looker to hex, hex connection, hex setup, hex auth, hex cell,
-  hex run, hex context, hex guide, hex eval, build in hex, create hex, hex dashboard,
-  hex visualization, hex analytics, hex question, answer in hex, BI rearchitecture,
-  reconcile conflicting reports in Hex, remodel reporting, consolidate metrics in Hex,
-  hex context preview, hex suggestion, context studio, endorsed mode, hex evals,
-  deliver context with a Hex app, publish Hex guides for an app, app context delivery,
-  Hex app data readiness, certified tables for a Hex app, Hex app query cost,
-  Hex app freshness check, Marketplace data to enrich a Hex app.
+description: "Router for all Hex operations from CoCo. Use for ANY request involving Hex: create Hex project, build Hex app, deploy Hex app, publish Hex app, run Hex notebook, Hex Threads, migrate Tableau to Hex, migrate Looker to Hex, Hex data connection, Hex setup, install Hex CLI, Hex authentication, Hex cell, Hex agent, Hex context, Hex guide, Hex eval, business analytics question in Hex, notebook authoring in Hex, build dashboard in Hex, create visualization in Hex, Hex context engineering, endorse tables in Hex, Hex warehouse descriptions, Hex semantic model, Hex agent gave the wrong answer, improve Hex agent accuracy. Triggers: hex, hex app, hex project, hex notebook, hex thread, hex deploy, hex publish, hex migrate, tableau to hex, looker to hex, hex connection, hex setup, hex auth, hex cell, hex run, hex context, hex guide, hex eval, build in hex, create hex, hex dashboard, hex visualization, hex analytics, hex question, answer in hex, BI rearchitecture, reconcile conflicting reports in Hex, remodel reporting, consolidate metrics in Hex, hex context preview, hex suggestion, context studio, endorsed mode, hex evals, deliver context with a Hex app, publish Hex guides for an app, app context delivery, Hex app data readiness, certified tables for a Hex app, Hex app query cost, Hex app freshness check, Marketplace data to enrich a Hex app."
 ---
 
 # Hex — CoCo Integration Router

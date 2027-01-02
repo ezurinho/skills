@@ -1,10 +1,8 @@
 ---
 name: juicebox-debug-bundle
-description: 'Collect Juicebox debug evidence.
+description: "'Collect Juicebox debug evidence. Trigger: \"juicebox debug\", \"juicebox support ticket\". '"
 
-  Trigger: "juicebox debug", "juicebox support ticket".
 
-  '
 allowed-tools: Read, Bash(curl:*), Grep
 version: 1.17.0
 license: MIT

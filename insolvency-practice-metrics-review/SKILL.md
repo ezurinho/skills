@@ -1,8 +1,6 @@
 ---
 name: insolvency-practice-metrics-review
-description: |
-  Track, interpret and act on the outcome metrics that matter for a insolvency practitioner.
-  TRIGGERS - Use when a insolvency practitioner needs a metrics & outcomes review for creditors, directors and insolvent businesses in an insolvency firm and courts.
+description: Track, interpret and act on the outcome metrics that matter for a insolvency practitioner. TRIGGERS - Use when a insolvency practitioner needs a metrics & outcomes review for creditors, directors and insolvent businesses in an insolvency firm and courts.
 category: Insolvency Practice
 license: MIT
 version: 1.0

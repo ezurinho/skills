@@ -1,8 +1,6 @@
 ---
 name: high-potential-program
-description: |
-  Design high-potential employee programs.
-  TRIGGERS - Use when user needs help with high-potential-program related tasks.
+description: Design high-potential employee programs. TRIGGERS - Use when user needs help with high-potential-program related tasks.
 category: HR & People
 version: 1.0
 ---

@@ -1,8 +1,6 @@
 ---
 name: interactive-content
-description: |
-  Create interactive content like quizzes and calculators.
-  TRIGGERS - Use when user needs help with interactive-content related tasks.
+description: Create interactive content like quizzes and calculators. TRIGGERS - Use when user needs help with interactive-content related tasks.
 category: Content Creation
 version: 1.0
 ---

@@ -1,8 +1,6 @@
 ---
 name: insolvency-practice-emergency-procedure
-description: |
-  Respond to emergencies in an insolvency firm and courts calmly, in role and in the right order.
-  TRIGGERS - Use when a insolvency practitioner needs a emergency response procedure for creditors, directors and insolvent businesses in an insolvency firm and courts.
+description: Respond to emergencies in an insolvency firm and courts calmly, in role and in the right order. TRIGGERS - Use when a insolvency practitioner needs a emergency response procedure for creditors, directors and insolvent businesses in an insolvency firm and courts.
 category: Insolvency Practice
 license: MIT
 version: 1.0

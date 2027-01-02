@@ -1,5 +1,5 @@
 ---
-name: DEV-007-infrastructure-cost-estimator
+name: infrastructure-cost-estimator
 description: "Generated Analytical skill for DevOps. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

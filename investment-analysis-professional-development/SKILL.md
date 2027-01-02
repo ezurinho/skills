@@ -1,8 +1,6 @@
 ---
 name: investment-analysis-professional-development
-description: |
-  Plan and evidence continuing professional development for a practising investment analyst.
-  TRIGGERS - Use when a investment analyst needs a continuing professional development plan for fund managers, investors and research subscribers in investment firms.
+description: Plan and evidence continuing professional development for a practising investment analyst. TRIGGERS - Use when a investment analyst needs a continuing professional development plan for fund managers, investors and research subscribers in investment firms.
 category: Investment Analysis
 license: MIT
 version: 1.0

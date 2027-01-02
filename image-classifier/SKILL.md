@@ -1,5 +1,5 @@
 ---
-name: DAT-061-image-classifier
+name: image-classifier
 description: "Generated Generative skill for Data Science. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

@@ -1,15 +1,6 @@
 ---
-name: presenterm
-description: >
-  Create terminal-based presentation slides using presenterm's markdown format.
-  presenterm renders markdown files as slides in the terminal with themes, code
-  highlighting, images, column layouts, speaker notes, and more. Use this skill
-  whenever the user wants to create a presenterm presentation, terminal slides,
-  markdown slides for presenterm, or mentions "presenterm" in any context. Also
-  trigger when the user asks for "terminal presentation", "markdown presentation",
-  "slide deck in markdown", or wants to convert content into presenterm format.
-  Even if the user just says "create a presentation" and they have used presenterm
-  before or the context suggests terminal-based slides, use this skill.
+name: gAmUssA__presenterm-skill
+description: Create terminal-based presentation slides using presenterm's markdown format. presenterm renders markdown files as slides in the terminal with themes, code highlighting, images, column layouts, speaker notes, and more. Use this skill whenever the user wants to create a presenterm presentation, terminal slides, markdown slides for presenterm, or mentions "presenterm" in any context. Also trigger when the user asks for "terminal presentation", "markdown presentation", "slide deck in markdown", or wants to convert content into presenterm format. Even if the user just says "create a presentation" and they have used presenterm before or the context suggests terminal-based slides, use this skill.
 ---
 
 # presenterm Slide Creator

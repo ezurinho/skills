@@ -1,8 +1,6 @@
 ---
 name: fundraising-campaign-plan
-description: |
-  Plan fundraising campaigns.
-  TRIGGERS - Use when user needs help with fundraising-campaign-plan related tasks.
+description: Plan fundraising campaigns. TRIGGERS - Use when user needs help with fundraising-campaign-plan related tasks.
 category: Nonprofit
 version: 1.0
 ---

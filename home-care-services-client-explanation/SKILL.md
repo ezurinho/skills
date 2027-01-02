@@ -1,8 +1,6 @@
 ---
 name: home-care-services-client-explanation
-description: |
-  Explain complex home care manager and carer matters to people receiving care at home and their families in plain, honest language.
-  TRIGGERS - Use when a home care manager and carer needs a client explanation & communication guide for people receiving care at home and their families in clients' homes.
+description: Explain complex home care manager and carer matters to people receiving care at home and their families in plain, honest language. TRIGGERS - Use when a home care manager and carer needs a client explanation & communication guide for people receiving care at home and their families in clients' homes.
 category: Home Care Services
 license: MIT
 version: 1.0

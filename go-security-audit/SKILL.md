@@ -1,14 +1,6 @@
 ---
 name: go-security-audit
-description: >
-  Security review for Go applications: input validation, SQL and command
-  injection, SSRF, path traversal, auth, secrets, cryptography, TLS, CSRF and
-  cookies, OWASP Top 10. Use when performing security reviews, checking for
-  vulnerabilities, hardening Go services, or reviewing auth implementations.
-  Trigger examples: "security review", "check vulnerabilities", "OWASP",
-  "SQL injection", "input validation", "secrets management", "auth review".
-  Not for: dependency CVEs (go-dependency-audit), concurrency safety
-  (go-concurrency-review).
+description: "Security review for Go applications: input validation, SQL and command injection, SSRF, path traversal, auth, secrets, cryptography, TLS, CSRF and cookies, OWASP Top 10. Use when performing security reviews, checking for vulnerabilities, hardening Go services, or reviewing auth implementations. Trigger examples: \"security review\", \"check vulnerabilities\", \"OWASP\", \"SQL injection\", \"input validation\", \"secrets management\", \"auth review\". Not for: dependency CVEs (go-dependency-audit), concurrency safety (go-concurrency-review)."
 user-invocable: true
 license: MIT
 compatibility: Designed for Claude Code or similar AI coding agents working on Go projects. Requires the Go toolchain. govulncheck, gosec and gitleaks are optional. Read-only: this skill reports findings, it does not edit code.

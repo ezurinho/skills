@@ -1,8 +1,6 @@
 ---
 name: hairdressing-intake-assessment
-description: |
-  Run a structured intake and initial assessment for salon clients in hair salons and barbershops.
-  TRIGGERS - Use when a hairdresser needs a intake & initial assessment for salon clients in hair salons and barbershops.
+description: Run a structured intake and initial assessment for salon clients in hair salons and barbershops. TRIGGERS - Use when a hairdresser needs a intake & initial assessment for salon clients in hair salons and barbershops.
 category: Hairdressing
 license: MIT
 version: 1.0

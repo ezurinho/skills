@@ -1,8 +1,6 @@
 ---
 name: integration-test
-description: |
-  Design integration tests for system interactions.
-  TRIGGERS - Use when user needs help with integration-test related tasks.
+description: Design integration tests for system interactions. TRIGGERS - Use when user needs help with integration-test related tasks.
 category: Development
 version: 1.0
 ---

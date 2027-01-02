@@ -1,8 +1,6 @@
 ---
 name: grant-budget
-description: |
-  Create grant budgets with line items and justifications.
-  TRIGGERS - Use when user needs help with grant-budget related tasks.
+description: Create grant budgets with line items and justifications. TRIGGERS - Use when user needs help with grant-budget related tasks.
 category: Nonprofit
 version: 1.0
 ---

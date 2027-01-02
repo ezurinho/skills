@@ -1,8 +1,6 @@
 ---
 name: immigration-law-assessment-report
-description: |
-  Assess individuals, families and employers navigating immigration rules and write a defensible findings report as a immigration solicitor.
-  TRIGGERS - Use when a immigration solicitor needs a assessment & findings report for individuals, families and employers navigating immigration rules in a law firm and immigration tribunals.
+description: Assess individuals, families and employers navigating immigration rules and write a defensible findings report as a immigration solicitor. TRIGGERS - Use when a immigration solicitor needs a assessment & findings report for individuals, families and employers navigating immigration rules in a law firm and immigration tribunals.
 category: Immigration Law
 license: MIT
 version: 1.0

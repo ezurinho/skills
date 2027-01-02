@@ -1,8 +1,6 @@
 ---
 name: gastroenterology-compliance-checklist
-description: |
-  Check work in an endoscopy unit and gastroenterology clinic against the laws, standards and codes that govern a gastroenterologist.
-  TRIGGERS - Use when a gastroenterologist needs a compliance & standards checklist for patients with digestive system conditions in an endoscopy unit and gastroenterology clinic.
+description: Check work in an endoscopy unit and gastroenterology clinic against the laws, standards and codes that govern a gastroenterologist. TRIGGERS - Use when a gastroenterologist needs a compliance & standards checklist for patients with digestive system conditions in an endoscopy unit and gastroenterology clinic.
 category: Gastroenterology
 license: MIT
 version: 1.0

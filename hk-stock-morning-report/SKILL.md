@@ -1,10 +1,7 @@
 ---
 name: hk-stock-morning-report
 version: 1.4.0
-description: >
-  Generate HK stock market morning report (股市晨報) for bank trading desks.
-  Triggers: "生成晨报","股市晨报","今日股市","港股晨報"
-  推送：微信個人 + 飛書群 | 數據：騰訊財經+stcn.com+格隆匯+實時搜索
+description: "Generate HK stock market morning report (股市晨報) for bank trading desks. Triggers: \"生成晨报\",\"股市晨报\",\"今日股市\",\"港股晨報\" 推送：微信個人 + 飛書群 | 數據：騰訊財經+stcn.com+格隆匯+實時搜索"
 ---
 
 # 股市晨報 Skill（v1.3.9）

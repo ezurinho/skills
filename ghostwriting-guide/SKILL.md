@@ -1,8 +1,6 @@
 ---
 name: ghostwriting-guide
-description: |
-  Guide ghostwriting with voice matching.
-  TRIGGERS - Use when user needs help with ghostwriting-guide related tasks.
+description: Guide ghostwriting with voice matching. TRIGGERS - Use when user needs help with ghostwriting-guide related tasks.
 category: Content Creation
 version: 1.0
 ---

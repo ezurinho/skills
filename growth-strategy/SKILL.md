@@ -1,17 +1,6 @@
 ---
 name: growth-strategy
-description: >
-  Growth Strategy & Distribution — finds the one constraint that limits growth, chooses
-  acquisition channels and computes their economics (CAC, payback, contribution LTV:CAC),
-  designs distribution (partnerships, white-label, marketplaces, referral loops), ranks an
-  experiment backlog by impact, evidence, cost and learning speed, and always ends with ONE
-  experiment that has an audience, hypothesis, owner, cost, decision threshold and next step,
-  handed to Experiment Coach. For MENA and global markets, in Arabic and English.
-  Triggers: growth strategy, bottleneck, constraint, which channel, channel economics, CAC,
-  payback, LTV:CAC, distribution, partnerships, white-label, referral loop, prioritize
-  experiments, backlog, what should we test next, استراتيجية نمو, عنق الزجاجة, أنهي قناة,
-  تكلفة اكتساب العميل, فترة الاسترداد, توزيع, شراكات, وايت ليبل, إحالة, أبدأ بأنهي تجربة,
-  رتّب الأفكار, نجرّب إيه الأسبوع ده
+description: "Growth Strategy & Distribution — finds the one constraint that limits growth, chooses acquisition channels and computes their economics (CAC, payback, contribution LTV:CAC), designs distribution (partnerships, white-label, marketplaces, referral loops), ranks an experiment backlog by impact, evidence, cost and learning speed, and always ends with ONE experiment that has an audience, hypothesis, owner, cost, decision threshold and next step, handed to Experiment Coach. For MENA and global markets, in Arabic and English. Triggers: growth strategy, bottleneck, constraint, which channel, channel economics, CAC, payback, LTV:CAC, distribution, partnerships, white-label, referral loop, prioritize experiments, backlog, what should we test next, استراتيجية نمو, عنق الزجاجة, أنهي قناة, تكلفة اكتساب العميل, فترة الاسترداد, توزيع, شراكات, وايت ليبل, إحالة, أبدأ بأنهي تجربة, رتّب الأفكار, نجرّب إيه الأسبوع ده"
 license: MIT
 metadata:
   author: "Mahmoud Omar — https://mahmoudomar.com"

@@ -1,5 +1,5 @@
 ---
-name: debugging-specialist-assistant
+name: hoon-debugging-specialist-assistant
 description: Hoon error diagnosis expert for systematic debugging, error interpretation, and root cause analysis. Use when encountering compilation errors, runtime failures, type mismatches, or cryptic Hoon error messages.
 user-invocable: true
 disable-model-invocation: false

@@ -1,5 +1,5 @@
 ---
-name: test-skill
+name: invalid-skill
 license: Complete terms in LICENSE.txt
 ---
 

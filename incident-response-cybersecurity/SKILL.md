@@ -1,8 +1,6 @@
 ---
 name: incident-response-cybersecurity
-description: |
-  Create cybersecurity incident response plans.
-  TRIGGERS - Use when user needs help with incident-response-cybersecurity related tasks.
+description: Create cybersecurity incident response plans. TRIGGERS - Use when user needs help with incident-response-cybersecurity related tasks.
 category: Cybersecurity
 version: 1.0
 ---

@@ -1,8 +1,6 @@
 ---
 name: housekeeping-management-handover-briefing
-description: |
-  Hand over hotel guests and housekeeping teams or active work to another professional without losing critical detail.
-  TRIGGERS - Use when a housekeeping manager needs a handover briefing for hotel guests and housekeeping teams in hotels and serviced apartments.
+description: Hand over hotel guests and housekeeping teams or active work to another professional without losing critical detail. TRIGGERS - Use when a housekeeping manager needs a handover briefing for hotel guests and housekeeping teams in hotels and serviced apartments.
 category: Housekeeping Management
 license: MIT
 version: 1.0

@@ -1,19 +1,11 @@
 ---
 name: intercom-data-handling
-description: 'Implement Intercom data handling for GDPR, contact export, data retention,
-  and PII.
+description: "'Implement Intercom data handling for GDPR, contact export, data retention, and PII. Use when handling sensitive Intercom contact data, fulfilling a data subject access or deletion request, redacting PII in logs, or setting retention policy for cached Intercom records. Trigger with phrases like \"intercom data\", \"intercom PII\", \"intercom GDPR\", \"intercom data retention\", \"intercom privacy\", \"intercom CCPA\", \"intercom data export\", \"intercom delete contact\". '"
 
-  Use when handling sensitive Intercom contact data, fulfilling a data subject
-  access or deletion request, redacting PII in logs, or setting retention policy
-  for cached Intercom records.
 
-  Trigger with phrases like "intercom data", "intercom PII",
 
-  "intercom GDPR", "intercom data retention", "intercom privacy", "intercom CCPA",
 
-  "intercom data export", "intercom delete contact".
 
-  '
 allowed-tools: Read, Write, Edit
 version: 1.6.0
 license: MIT

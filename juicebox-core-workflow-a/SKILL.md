@@ -1,9 +1,6 @@
 ---
 name: juicebox-core-workflow-a
-description: >-
-  Build a Juicebox candidate search with location, experience and skill filters, generate a ranked
-  shortlist by skill match, and export it to an ATS such as Greenhouse. Use when sourcing candidates
-  for a role. Trigger with "find candidates", "juicebox people search", "export to ats".
+description: Build a Juicebox candidate search with location, experience and skill filters, generate a ranked shortlist by skill match, and export it to an ATS such as Greenhouse. Use when sourcing candidates for a role. Trigger with "find candidates", "juicebox people search", "export to ats".
 allowed-tools: Read, Write, Edit, Bash(npm:*), Grep
 version: 1.17.0
 license: MIT

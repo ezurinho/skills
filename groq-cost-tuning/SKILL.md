@@ -1,17 +1,11 @@
 ---
 name: groq-cost-tuning
-description: 'Optimize Groq costs through model routing, token management, and usage
-  monitoring.
+description: "'Optimize Groq costs through model routing, token management, and usage monitoring. Use when analyzing Groq billing, reducing API costs, or implementing usage monitoring and budget alerts. Trigger with phrases like \"groq cost\", \"groq billing\", \"reduce groq costs\", \"groq pricing\", \"groq expensive\", \"groq budget\". '"
 
-  Use when analyzing Groq billing, reducing API costs,
 
-  or implementing usage monitoring and budget alerts.
 
-  Trigger with phrases like "groq cost", "groq billing",
 
-  "reduce groq costs", "groq pricing", "groq expensive", "groq budget".
 
-  '
 allowed-tools: Read, Grep
 version: 1.11.0
 license: MIT

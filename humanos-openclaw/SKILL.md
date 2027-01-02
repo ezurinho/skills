@@ -1,5 +1,5 @@
 ---
-name: humanos
+name: humanos-openclaw
 description: Require verifiable human approval before high-risk agent actions.
 version: 0.1.1
 homepage: https://github.com/Humanos-App/humanos-openclaw

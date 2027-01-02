@@ -1,7 +1,6 @@
 ---
 name: "graph-rag"
-description: >-
-  Use when needing global or relational understanding of codebases or knowledge corpora. Keywords: GraphRAG, knowledge graph, entity extraction, community summarization, graph traversal, Microsoft GraphRAG.
+description: "Use when needing global or relational understanding of codebases or knowledge corpora. Keywords: GraphRAG, knowledge graph, entity extraction, community summarization, graph traversal, Microsoft GraphRAG."
 ---
 
 # GraphRAG Skill

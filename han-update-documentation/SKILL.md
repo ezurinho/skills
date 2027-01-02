@@ -1,14 +1,6 @@
 ---
 name: han-update-documentation
-description: >
-  Update Han plugin documentation so every skill, agent, guidance doc, index, and cross-reference is current and
-  accurate. On a non-default branch, scopes the pass to entities the branch actually touched. On the default branch,
-  performs a full documentation sweep across the whole plugin. Use when updating, refreshing, syncing, auditing, or
-  verifying Han's docs after changing skills, agents, references, or top-level guidance — including "update the docs",
-  "doc sweep", "refresh documentation", "audit the docs", "make sure the docs are current". This is a
-  repository-maintenance skill for the Han repo itself, not a general documentation skill — use /project-documentation
-  to document features in arbitrary projects, /han-release to cut a release (and update CHANGELOG), and
-  /update-pr-description for PR bodies.
+description: Update Han plugin documentation so every skill, agent, guidance doc, index, and cross-reference is current and accurate. On a non-default branch, scopes the pass to entities the branch actually touched. On the default branch, performs a full documentation sweep across the whole plugin. Use when updating, refreshing, syncing, auditing, or verifying Han's docs after changing skills, agents, references, or top-level guidance — including "update the docs", "doc sweep", "refresh documentation", "audit the docs", "make sure the docs are current". This is a repository-maintenance skill for the Han repo itself, not a general documentation skill — use /project-documentation to document features in arbitrary projects, /han-release to cut a release (and update CHANGELOG), and /update-pr-description for PR bodies.
 argument-hint: "[optional context about what changed]"
 allowed-tools: Read, Write, Edit, Glob, Grep, Agent, Bash(git *), Bash(find *)
 ---

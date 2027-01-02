@@ -1,8 +1,6 @@
 ---
 name: insurance-broking-case-conference-notes
-description: |
-  Prepare for, contribute to and record case conferences and multi-professional meetings.
-  TRIGGERS - Use when a insurance broker needs a case conference & meeting notes for businesses and individuals buying insurance in brokerages and client premises.
+description: Prepare for, contribute to and record case conferences and multi-professional meetings. TRIGGERS - Use when a insurance broker needs a case conference & meeting notes for businesses and individuals buying insurance in brokerages and client premises.
 category: Insurance Broking
 license: MIT
 version: 1.0

@@ -1,13 +1,6 @@
 ---
 name: ida-decompile
-description: >
-  使用 IDA Pro MCP 工具逆向工程 libkrkr2.so（Android kirikiroid2）。
-  当用户要求检查 libkrkr2.so 如何实现某功能、将 Web 移植版的 C++ 代码与原始二进制对比、
-  查找函数地址、追踪调用链，或理解 NCB 类注册时使用此 skill。
-  在修复需要理解原始 Android 实现的 bug 时也应主动使用。
-  触发关键词：libkrkr2.so、IDA、反编译、逆向工程、原始实现、
-  Android kirikiroid2 二进制、"原版是怎么做的"、二进制中的 NCB 注册、
-  在 .so 文件中查找函数。
+description: 使用 IDA Pro MCP 工具逆向工程 libkrkr2.so（Android kirikiroid2）。 当用户要求检查 libkrkr2.so 如何实现某功能、将 Web 移植版的 C++ 代码与原始二进制对比、 查找函数地址、追踪调用链，或理解 NCB 类注册时使用此 skill。 在修复需要理解原始 Android 实现的 bug 时也应主动使用。 触发关键词：libkrkr2.so、IDA、反编译、逆向工程、原始实现、 Android kirikiroid2 二进制、"原版是怎么做的"、二进制中的 NCB 注册、 在 .so 文件中查找函数。
 compatibility: 需连接 IDA Pro MCP 及对应分析样本
 routing-category: Native代码分析
 routing-summary: 分析 Android kirikiroid2 的 libkrkr2.so 原始实现、NCB 注册或对照 C++ 移植代码时用；输入该库、函数或功能名。仅此项目专用，通用 IDA 分析选 IDA-Skill；需 IDA MCP。

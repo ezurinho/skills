@@ -1,5 +1,5 @@
 ---
-name: gtm-pipeline:setup
+name: gtm-setup
 description: Onboarding skill — walks a new user through installation, API key configuration, PhantomBuster agent IDs, first client setup (auto-research from domain + 5 refinement questions), and a skill tour. Run this first after cloning the repo. Also triggers on "set up gtm skills", "configure gtm", "gtm onboarding", "first time setup".
 ---
 

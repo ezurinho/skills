@@ -1,8 +1,6 @@
 ---
 name: genetic-counselling-feedback-complaints
-description: |
-  Collect feedback from individuals and families with or at risk of inherited conditions and handle complaints fairly and visibly.
-  TRIGGERS - Use when a genetic counsellor needs a feedback & complaints handling for individuals and families with or at risk of inherited conditions in a clinical genetics service.
+description: Collect feedback from individuals and families with or at risk of inherited conditions and handle complaints fairly and visibly. TRIGGERS - Use when a genetic counsellor needs a feedback & complaints handling for individuals and families with or at risk of inherited conditions in a clinical genetics service.
 category: Genetic Counselling
 license: MIT
 version: 1.0

@@ -1,8 +1,6 @@
 ---
 name: immigration-law-metrics-review
-description: |
-  Track, interpret and act on the outcome metrics that matter for a immigration solicitor.
-  TRIGGERS - Use when a immigration solicitor needs a metrics & outcomes review for individuals, families and employers navigating immigration rules in a law firm and immigration tribunals.
+description: Track, interpret and act on the outcome metrics that matter for a immigration solicitor. TRIGGERS - Use when a immigration solicitor needs a metrics & outcomes review for individuals, families and employers navigating immigration rules in a law firm and immigration tribunals.
 category: Immigration Law
 license: MIT
 version: 1.0

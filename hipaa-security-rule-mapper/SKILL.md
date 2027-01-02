@@ -1,5 +1,5 @@
 ---
-name: SEC-071-hipaa-security-rule-mapper
+name: hipaa-security-rule-mapper
 description: "Generated Generative skill for Cybersecurity. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

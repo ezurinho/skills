@@ -1,8 +1,6 @@
 ---
 name: handmade-business-plan
-description: |
-  Plan handmade businesses.
-  TRIGGERS - Use when user needs help with handmade-business-plan related tasks.
+description: Plan handmade businesses. TRIGGERS - Use when user needs help with handmade-business-plan related tasks.
 category: Arts & Crafts
 version: 1.0
 ---

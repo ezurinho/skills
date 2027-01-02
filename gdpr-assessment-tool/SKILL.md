@@ -1,5 +1,5 @@
 ---
-name: LEG-020-gdpr-assessment-tool
+name: gdpr-assessment-tool
 description: "Generated Transformative skill for Legal. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

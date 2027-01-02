@@ -1,8 +1,6 @@
 ---
 name: healthcare-interoperability
-description: |
-  Design healthcare data interoperability systems.
-  TRIGGERS - Use when user needs help with healthcare-interoperability related tasks.
+description: Design healthcare data interoperability systems. TRIGGERS - Use when user needs help with healthcare-interoperability related tasks.
 category: Healthcare
 version: 1.0
 ---

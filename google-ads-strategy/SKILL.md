@@ -1,8 +1,6 @@
 ---
 name: google-ads-strategy
-description: |
-  Design Google Ads strategies with structure.
-  TRIGGERS - Use when user needs help with google-ads-strategy related tasks.
+description: Design Google Ads strategies with structure. TRIGGERS - Use when user needs help with google-ads-strategy related tasks.
 category: Sales & Marketing
 version: 1.0
 ---

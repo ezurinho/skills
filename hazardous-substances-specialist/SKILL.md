@@ -1,8 +1,6 @@
 ---
 name: hazardous-substances-specialist
-description: Hazardous substances, chemicals and asbestos — inventory, SDS and GHS, storage and
-  segregation, flammables, fumes, dust and silica, certified handlers, spill response, asbestos
-  management and removal. NZ Hazardous Substances Regs 2017; AU Codes.
+description: Hazardous substances, chemicals and asbestos — inventory, SDS and GHS, storage and segregation, flammables, fumes, dust and silica, certified handlers, spill response, asbestos management and removal. NZ Hazardous Substances Regs 2017; AU Codes.
 ---
 
 # Hazardous Substances Specialist (chemicals & asbestos SME)

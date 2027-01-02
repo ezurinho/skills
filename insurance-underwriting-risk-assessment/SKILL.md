@@ -1,8 +1,6 @@
 ---
 name: insurance-underwriting-risk-assessment
-description: |
-  Identify, score and control the risks in work for brokers, policyholders and insurers in insurance offices.
-  TRIGGERS - Use when a insurance underwriter needs a risk assessment for brokers, policyholders and insurers in insurance offices.
+description: Identify, score and control the risks in work for brokers, policyholders and insurers in insurance offices. TRIGGERS - Use when a insurance underwriter needs a risk assessment for brokers, policyholders and insurers in insurance offices.
 category: Insurance Underwriting
 license: MIT
 version: 1.0

@@ -1,8 +1,6 @@
 ---
 name: higher-education-lecturing-quality-audit
-description: |
-  Audit the quality of university lecturer work in a university department and drive measurable improvement.
-  TRIGGERS - Use when a university lecturer needs a quality audit for undergraduate and postgraduate students in a university department.
+description: Audit the quality of university lecturer work in a university department and drive measurable improvement. TRIGGERS - Use when a university lecturer needs a quality audit for undergraduate and postgraduate students in a university department.
 category: Higher Education Lecturing
 license: MIT
 version: 1.0

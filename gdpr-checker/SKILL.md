@@ -1,6 +1,6 @@
 ---
 version: "2.0.0"
-name: GDPR Checker
+name: gdpr-checker
 description: "Check GDPR compliance with audits, consent reviews, and breach prep plans. Use when running audits, verifying consent, or preparing breach responses."
 author: BytesAgain
 homepage: https://bytesagain.com

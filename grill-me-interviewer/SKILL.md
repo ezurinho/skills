@@ -1,16 +1,6 @@
 ---
 name: grill-me-interviewer
-description: >
-  Interrogates the user about requirements, edge cases, constraints, and design
-  decisions BEFORE writing any significant code — refusing to generate code
-  prematurely until shared understanding is locked in. Trigger when the user
-  asks to "build," "implement," "create," or "write" any non-trivial feature,
-  app, service, script, or system (anything beyond a ~20-line snippet), when
-  they explicitly say "grill me," "interview me first," "ask me questions
-  before coding," or "don't code yet," or when a coding request is ambiguous
-  enough that two reasonable developers would build different things from it.
-  Do NOT trigger for tiny snippets, one-liners, bug fixes with a clear repro,
-  or requests where the user has already provided an exhaustive spec.
+description: Interrogates the user about requirements, edge cases, constraints, and design decisions BEFORE writing any significant code — refusing to generate code prematurely until shared understanding is locked in. Trigger when the user asks to "build," "implement," "create," or "write" any non-trivial feature, app, service, script, or system (anything beyond a ~20-line snippet), when they explicitly say "grill me," "interview me first," "ask me questions before coding," or "don't code yet," or when a coding request is ambiguous enough that two reasonable developers would build different things from it. Do NOT trigger for tiny snippets, one-liners, bug fixes with a clear repro, or requests where the user has already provided an exhaustive spec.
 ---
 
 # Grill Me: The Pre-Code Interviewer

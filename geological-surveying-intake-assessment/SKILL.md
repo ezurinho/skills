@@ -1,8 +1,6 @@
 ---
 name: geological-surveying-intake-assessment
-description: |
-  Run a structured intake and initial assessment for mining, construction and environmental clients in field sites and laboratories.
-  TRIGGERS - Use when a engineering geologist and surveyor needs a intake & initial assessment for mining, construction and environmental clients in field sites and laboratories.
+description: Run a structured intake and initial assessment for mining, construction and environmental clients in field sites and laboratories. TRIGGERS - Use when a engineering geologist and surveyor needs a intake & initial assessment for mining, construction and environmental clients in field sites and laboratories.
 category: Geological Surveying
 license: MIT
 version: 1.0

@@ -1,8 +1,6 @@
 ---
 name: insurance-underwriting-new-client-onboarding
-description: |
-  Onboard brokers, policyholders and insurers smoothly into a insurance underwriter's service in insurance offices.
-  TRIGGERS - Use when a insurance underwriter needs a new client onboarding pack for brokers, policyholders and insurers in insurance offices.
+description: Onboard brokers, policyholders and insurers smoothly into a insurance underwriter's service in insurance offices. TRIGGERS - Use when a insurance underwriter needs a new client onboarding pack for brokers, policyholders and insurers in insurance offices.
 category: Insurance Underwriting
 license: MIT
 version: 1.0

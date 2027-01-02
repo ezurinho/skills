@@ -1,13 +1,6 @@
 ---
 name: "internet-agentic-ai-incentive-compatible"
-description: >
-  Design and implement incentive-compatible multi-agent coalition systems where
-  heterogeneous AI agents dynamically form teams to execute workflows, using
-  capability coverage, network locality, and Shapley-value-based fair payment
-  allocation. Operates as a coordination layer above MCP or any tool-calling protocol.
-  Trigger phrases: "design a multi-agent coalition system", "incentive-compatible
-  agent teaming", "fair task allocation across agents", "decentralized agent
-  coordination", "Shapley value agent payments", "coalition formation for workflows".
+description: "Design and implement incentive-compatible multi-agent coalition systems where heterogeneous AI agents dynamically form teams to execute workflows, using capability coverage, network locality, and Shapley-value-based fair payment allocation. Operates as a coordination layer above MCP or any tool-calling protocol. Trigger phrases: \"design a multi-agent coalition system\", \"incentive-compatible agent teaming\", \"fair task allocation across agents\", \"decentralized agent coordination\", \"Shapley value agent payments\", \"coalition formation for workflows\"."
 ---
 
 # Internet of Agentic AI: Incentive-Compatible Distributed Teaming and Workflow

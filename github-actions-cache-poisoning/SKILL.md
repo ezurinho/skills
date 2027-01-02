@@ -1,14 +1,6 @@
 ---
 name: github-actions-cache-poisoning
-description: >
-  Use when hunting GitHub Actions cache poisoning vulnerabilities where an attacker
-  can inject malicious content into the CI/CD cache and have it restored by a privileged
-  downstream workflow. Trigger on: "cache poisoning", "actions/cache", "actions/setup-node",
-  "node_modules cache", "GitHub Actions cache", "pnpm cache", "LRU eviction", "10GB limit",
-  "Cacheract", "poisoned cache", "workflow cache attack", supply chain via CI cache,
-  "ng-renovate", "cache stuffing", scheduled workflow cache restore, shared cache key,
-  "hashFiles package.json", cross-workflow cache, PR workflow release workflow same key,
-  "npm install prefer-offline", Cacheract, Gato-X, supply chain npm token.
+description: "Use when hunting GitHub Actions cache poisoning vulnerabilities where an attacker can inject malicious content into the CI/CD cache and have it restored by a privileged downstream workflow. Trigger on: \"cache poisoning\", \"actions/cache\", \"actions/setup-node\", \"node_modules cache\", \"GitHub Actions cache\", \"pnpm cache\", \"LRU eviction\", \"10GB limit\", \"Cacheract\", \"poisoned cache\", \"workflow cache attack\", supply chain via CI cache, \"ng-renovate\", \"cache stuffing\", scheduled workflow cache restore, shared cache key, \"hashFiles package.json\", cross-workflow cache, PR workflow release workflow same key, \"npm install prefer-offline\", Cacheract, Gato-X, supply chain npm token."
 license: MIT
 compatibility: Designed for Claude Code. Requires read access to target repository's workflow files.
 metadata:

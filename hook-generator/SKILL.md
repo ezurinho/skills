@@ -1,8 +1,6 @@
 ---
 name: hook-generator
-description: |
-  Generate attention-grabbing hooks for content, ads, and presentations.
-  TRIGGERS - Use when user needs help with hook-generator related tasks.
+description: Generate attention-grabbing hooks for content, ads, and presentations. TRIGGERS - Use when user needs help with hook-generator related tasks.
 category: Content Creation
 version: 1.0
 ---

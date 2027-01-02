@@ -1,8 +1,6 @@
 ---
 name: geological-surveying-quality-audit
-description: |
-  Audit the quality of engineering geologist and surveyor work in field sites and laboratories and drive measurable improvement.
-  TRIGGERS - Use when a engineering geologist and surveyor needs a quality audit for mining, construction and environmental clients in field sites and laboratories.
+description: Audit the quality of engineering geologist and surveyor work in field sites and laboratories and drive measurable improvement. TRIGGERS - Use when a engineering geologist and surveyor needs a quality audit for mining, construction and environmental clients in field sites and laboratories.
 category: Geological Surveying
 license: MIT
 version: 1.0

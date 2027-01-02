@@ -1,18 +1,6 @@
 ---
 name: hilt
-description: >
-  Set up and use Hilt for dependency injection in an Android app. Use this skill
-  when the user works with Hilt or Dagger-based DI on Android — annotating the
-  Application with @HiltAndroidApp, injecting into activities/fragments/services
-  with @AndroidEntryPoint, writing @Module bindings with @Binds/@Provides,
-  qualifiers, component scopes, multi-module setups, injecting ViewModels
-  (@HiltViewModel) and using them from Compose or Navigation, WorkManager
-  injection, or testing Hilt code. Applies even when the user doesn't say
-  "Hilt" by name — e.g. "wire up dependency injection on Android," "@Inject /
-  @Module won't compile," "provide a Retrofit/OkHttp/Room instance to my
-  ViewModel," or "swap a fake binding in an instrumented test." Skip for
-  manual/constructor DI without a framework, plain Dagger on non-Android
-  platforms, or DI on other platforms entirely.
+description: Set up and use Hilt for dependency injection in an Android app. Use this skill when the user works with Hilt or Dagger-based DI on Android — annotating the Application with @HiltAndroidApp, injecting into activities/fragments/services with @AndroidEntryPoint, writing @Module bindings with @Binds/@Provides, qualifiers, component scopes, multi-module setups, injecting ViewModels (@HiltViewModel) and using them from Compose or Navigation, WorkManager injection, or testing Hilt code. Applies even when the user doesn't say "Hilt" by name — e.g. "wire up dependency injection on Android," "@Inject / @Module won't compile," "provide a Retrofit/OkHttp/Room instance to my ViewModel," or "swap a fake binding in an instrumented test." Skip for manual/constructor DI without a framework, plain Dagger on non-Android platforms, or DI on other platforms entirely.
 ---
 
 # Hilt

@@ -1,5 +1,5 @@
 ---
-name: MAR-040-funnel-conversion-optimizer
+name: funnel-conversion-optimizer
 description: "Generated Transformative skill for Marketing. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

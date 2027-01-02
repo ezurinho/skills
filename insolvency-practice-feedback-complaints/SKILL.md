@@ -1,8 +1,6 @@
 ---
 name: insolvency-practice-feedback-complaints
-description: |
-  Collect feedback from creditors, directors and insolvent businesses and handle complaints fairly and visibly.
-  TRIGGERS - Use when a insolvency practitioner needs a feedback & complaints handling for creditors, directors and insolvent businesses in an insolvency firm and courts.
+description: Collect feedback from creditors, directors and insolvent businesses and handle complaints fairly and visibly. TRIGGERS - Use when a insolvency practitioner needs a feedback & complaints handling for creditors, directors and insolvent businesses in an insolvency firm and courts.
 category: Insolvency Practice
 license: MIT
 version: 1.0

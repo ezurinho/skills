@@ -1,8 +1,6 @@
 ---
 name: insolvency-practice-ethics-standards
-description: |
-  Apply the ethical codes and professional standards that govern a insolvency practitioner.
-  TRIGGERS - Use when a insolvency practitioner needs a ethics & professional standards for creditors, directors and insolvent businesses in an insolvency firm and courts.
+description: Apply the ethical codes and professional standards that govern a insolvency practitioner. TRIGGERS - Use when a insolvency practitioner needs a ethics & professional standards for creditors, directors and insolvent businesses in an insolvency firm and courts.
 category: Insolvency Practice
 license: MIT
 version: 1.0

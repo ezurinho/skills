@@ -1,8 +1,6 @@
 ---
 name: ielts-diagnose
-description: |
-  雅思成绩诊断。分析模考/真考成绩，定位弱项，生成个性化备考计划。
-  触发方式：/ielts-diagnose、「分析成绩」「帮我做个计划」「诊断一下」
+description: 雅思成绩诊断。分析模考/真考成绩，定位弱项，生成个性化备考计划。 触发方式：/ielts-diagnose、「分析成绩」「帮我做个计划」「诊断一下」
 ---
 
 # IELTS Diagnose — 雅思成绩诊断

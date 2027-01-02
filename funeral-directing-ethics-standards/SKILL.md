@@ -1,8 +1,6 @@
 ---
 name: funeral-directing-ethics-standards
-description: |
-  Apply the ethical codes and professional standards that govern a funeral director.
-  TRIGGERS - Use when a funeral director needs a ethics & professional standards for bereaved families in funeral homes, crematoria and cemeteries.
+description: Apply the ethical codes and professional standards that govern a funeral director. TRIGGERS - Use when a funeral director needs a ethics & professional standards for bereaved families in funeral homes, crematoria and cemeteries.
 category: Funeral Directing
 license: MIT
 version: 1.0

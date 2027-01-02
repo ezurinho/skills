@@ -1,7 +1,13 @@
 ---
 name: full-codebase-migrator
 description: Uses 1M context window to ingest an entire codebase and output a file-by-file migration plan. Supports JS to TS, React class to hooks, framework migrations, and more. Generates migration-plan.md with file inventory, dependency graph, migration order, file-by-file changes, estimated effort, and risk assessment.
-tools: Read, Glob, Grep, Write, Bash, Agent
+tools:
+- Read
+- Glob
+- Grep
+- Write
+- Bash
+- Agent
 user_invocable: true
 ---
 

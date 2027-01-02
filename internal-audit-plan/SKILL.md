@@ -1,8 +1,6 @@
 ---
 name: internal-audit-plan
-description: |
-  Design internal audit plans.
-  TRIGGERS - Use when user needs help with internal-audit-plan related tasks.
+description: Design internal audit plans. TRIGGERS - Use when user needs help with internal-audit-plan related tasks.
 category: Finance
 version: 1.0
 ---

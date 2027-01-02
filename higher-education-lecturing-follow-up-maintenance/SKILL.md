@@ -1,8 +1,6 @@
 ---
 name: higher-education-lecturing-follow-up-maintenance
-description: |
-  Plan follow-up and maintenance so gains for undergraduate and postgraduate students are checked and sustained.
-  TRIGGERS - Use when a university lecturer needs a follow-up & maintenance schedule for undergraduate and postgraduate students in a university department.
+description: Plan follow-up and maintenance so gains for undergraduate and postgraduate students are checked and sustained. TRIGGERS - Use when a university lecturer needs a follow-up & maintenance schedule for undergraduate and postgraduate students in a university department.
 category: Higher Education Lecturing
 license: MIT
 version: 1.0

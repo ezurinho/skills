@@ -1,8 +1,6 @@
 ---
 name: funeral-directing-metrics-review
-description: |
-  Track, interpret and act on the outcome metrics that matter for a funeral director.
-  TRIGGERS - Use when a funeral director needs a metrics & outcomes review for bereaved families in funeral homes, crematoria and cemeteries.
+description: Track, interpret and act on the outcome metrics that matter for a funeral director. TRIGGERS - Use when a funeral director needs a metrics & outcomes review for bereaved families in funeral homes, crematoria and cemeteries.
 category: Funeral Directing
 license: MIT
 version: 1.0

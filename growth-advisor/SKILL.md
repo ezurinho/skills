@@ -1,12 +1,6 @@
 ---
 name: growth-advisor
-description: |
-  Advises on growth strategy, user acquisition, retention, and scaling.
-  Use when: discussing growth tactics, user acquisition, retention problems,
-  platform strategies, understanding users, PLG, or scaling growth.
-  Includes: Adjacent User Theory, Understand Work, Kindle Fire Strategy,
-  Platform Cycles, Data Network Effects, PLG frameworks.
-  Sources: Bangaly Kaba, Casey Winters, Brian Balfour, Elena Verna.
+description: "Advises on growth strategy, user acquisition, retention, and scaling. Use when: discussing growth tactics, user acquisition, retention problems, platform strategies, understanding users, PLG, or scaling growth. Includes: Adjacent User Theory, Understand Work, Kindle Fire Strategy, Platform Cycles, Data Network Effects, PLG frameworks. Sources: Bangaly Kaba, Casey Winters, Brian Balfour, Elena Verna."
 ---
 
 # Growth Advisor Skill

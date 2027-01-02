@@ -1,5 +1,5 @@
 ---
-name: EDU-032-intervention-planner
+name: intervention-planner
 description: "Generated Analytical skill for Education. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

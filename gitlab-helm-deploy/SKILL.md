@@ -1,9 +1,6 @@
 ---
 name: gitlab-helm-deploy
-description: >-
-  Generate a GitLab CI pipeline and Helm chart: kaniko build, push to the GitLab registry, deploy
-  to a Kubernetes namespace via a kubeconfig CI variable. Use when asked to set up CI/CD, write a
-  Helm chart, or wire push-to-deploy.
+description: "Generate a GitLab CI pipeline and Helm chart: kaniko build, push to the GitLab registry, deploy to a Kubernetes namespace via a kubeconfig CI variable. Use when asked to set up CI/CD, write a Helm chart, or wire push-to-deploy."
 ---
 
 # Generate GitLab CI/CD + Helm chart

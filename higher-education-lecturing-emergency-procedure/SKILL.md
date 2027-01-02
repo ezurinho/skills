@@ -1,8 +1,6 @@
 ---
 name: higher-education-lecturing-emergency-procedure
-description: |
-  Respond to emergencies in a university department calmly, in role and in the right order.
-  TRIGGERS - Use when a university lecturer needs a emergency response procedure for undergraduate and postgraduate students in a university department.
+description: Respond to emergencies in a university department calmly, in role and in the right order. TRIGGERS - Use when a university lecturer needs a emergency response procedure for undergraduate and postgraduate students in a university department.
 category: Higher Education Lecturing
 license: MIT
 version: 1.0

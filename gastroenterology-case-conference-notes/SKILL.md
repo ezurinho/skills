@@ -1,8 +1,6 @@
 ---
 name: gastroenterology-case-conference-notes
-description: |
-  Prepare for, contribute to and record case conferences and multi-professional meetings.
-  TRIGGERS - Use when a gastroenterologist needs a case conference & meeting notes for patients with digestive system conditions in an endoscopy unit and gastroenterology clinic.
+description: Prepare for, contribute to and record case conferences and multi-professional meetings. TRIGGERS - Use when a gastroenterologist needs a case conference & meeting notes for patients with digestive system conditions in an endoscopy unit and gastroenterology clinic.
 category: Gastroenterology
 license: MIT
 version: 1.0

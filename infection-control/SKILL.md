@@ -1,8 +1,6 @@
 ---
 name: infection-control
-description: |
-  Design infection control protocols and checklists.
-  TRIGGERS - Use when user needs help with infection-control related tasks.
+description: Design infection control protocols and checklists. TRIGGERS - Use when user needs help with infection-control related tasks.
 category: Healthcare
 version: 1.0
 ---

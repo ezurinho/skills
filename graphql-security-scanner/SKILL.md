@@ -1,5 +1,5 @@
 ---
-name: SEC-101-graphql-security-scanner
+name: graphql-security-scanner
 description: "Generated Generative skill for Cybersecurity. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

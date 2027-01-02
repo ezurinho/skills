@@ -1,20 +1,7 @@
 ---
 name: gcp-spark
 category: cloud
-description: |
-  Develops, optimizes and runs PySpark/Spark code on Managed Spark (Dataproc
-  clusters and Serverless) on Google Cloud.
-  Use when:
-  - Authoring or running Spark/PySpark notebooks (any kernel), incl. data
-    analysis, reports and visualizations.
-  - Writing Spark ETL pipelines or preparing workloads for production.
-  - Training or running inference with ML models on Spark.
-  - Optimizing PySpark or Spark SQL for performance, memory, or OOM risks.
-  - Managing Spark clusters, jobs, batches, and interactive sessions.
-  Don't use when:
-  - Writing generic Python that doesn't use Spark.
-  - Performing simple SQL queries that can be done directly in BigQuery.
-  - Troubleshooting failed Spark workloads (use @skill:gcp-spark-troubleshooting).
+description: "Develops, optimizes and runs PySpark/Spark code on Managed Spark (Dataproc clusters and Serverless) on Google Cloud. Use when: - Authoring or running Spark/PySpark notebooks (any kernel), incl. data analysis, reports and visualizations. - Writing Spark ETL pipelines or preparing workloads for production. - Training or running inference with ML models on Spark. - Optimizing PySpark or Spark SQL for performance, memory, or OOM risks. - Managing Spark clusters, jobs, batches, and interactive sessions. Don't use when: - Writing generic Python that doesn't use Spark. - Performing simple SQL queries that can be done directly in BigQuery. - Troubleshooting failed Spark workloads (use @skill:gcp-spark-troubleshooting)."
 license: Apache-2.0
 metadata:
   version: v24

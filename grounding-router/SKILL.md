@@ -1,10 +1,6 @@
 ---
 name: grounding-router
-description: |
-  Routes medical education grounding requests through atomic primitive composition.
-  Four primitives (Σ Source, Τ Textbook, Δ Dialectical, Ρ Response) combine via
-  operators (∘ ⊗ * |) for SAQ/VIVA/Academic response generation.
-  Integrates: limitless, research, pieces, pdf-search, pdf-brain CLIs.
+description: "Routes medical education grounding requests through atomic primitive composition. Four primitives (Σ Source, Τ Textbook, Δ Dialectical, Ρ Response) combine via operators (∘ ⊗ * |) for SAQ/VIVA/Academic response generation. Integrates: limitless, research, pieces, pdf-search, pdf-brain CLIs."
 ---
 
 # Grounding Router

@@ -1,8 +1,6 @@
 ---
 name: investment-analysis-stakeholder-presentation
-description: |
-  Present investment analyst findings and proposals to decision-makers and stakeholders.
-  TRIGGERS - Use when a investment analyst needs a stakeholder presentation for fund managers, investors and research subscribers in investment firms.
+description: Present investment analyst findings and proposals to decision-makers and stakeholders. TRIGGERS - Use when a investment analyst needs a stakeholder presentation for fund managers, investors and research subscribers in investment firms.
 category: Investment Analysis
 license: MIT
 version: 1.0

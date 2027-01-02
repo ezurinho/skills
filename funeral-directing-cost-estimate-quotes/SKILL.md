@@ -1,8 +1,6 @@
 ---
 name: funeral-directing-cost-estimate-quotes
-description: |
-  Build transparent, defensible cost estimates and quotes as a funeral director.
-  TRIGGERS - Use when a funeral director needs a cost estimates & quotes for bereaved families in funeral homes, crematoria and cemeteries.
+description: Build transparent, defensible cost estimates and quotes as a funeral director. TRIGGERS - Use when a funeral director needs a cost estimates & quotes for bereaved families in funeral homes, crematoria and cemeteries.
 category: Funeral Directing
 license: MIT
 version: 1.0

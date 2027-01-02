@@ -1,5 +1,5 @@
 ---
-name: itsm-incident-summarization
+name: incident-summarization
 version: 1.0.4
 description: Generate comprehensive incident summaries with timeline, impact assessment, actions taken, and resolution details
 author: Happy Technologies LLC

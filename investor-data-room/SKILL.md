@@ -1,8 +1,6 @@
 ---
 name: investor-data-room
-description: |
-  Set up investor data rooms with organization.
-  TRIGGERS - Use when user needs help with investor-data-room related tasks.
+description: Set up investor data rooms with organization. TRIGGERS - Use when user needs help with investor-data-room related tasks.
 category: Finance
 version: 1.0
 ---

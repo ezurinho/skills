@@ -1,8 +1,6 @@
 ---
 name: gastroenterology-scheduling-workload
-description: |
-  Plan schedules, caseloads and turnaround times for a gastroenterologist in an endoscopy unit and gastroenterology clinic.
-  TRIGGERS - Use when a gastroenterologist needs a scheduling & workload management for patients with digestive system conditions in an endoscopy unit and gastroenterology clinic.
+description: Plan schedules, caseloads and turnaround times for a gastroenterologist in an endoscopy unit and gastroenterology clinic. TRIGGERS - Use when a gastroenterologist needs a scheduling & workload management for patients with digestive system conditions in an endoscopy unit and gastroenterology clinic.
 category: Gastroenterology
 license: MIT
 version: 1.0

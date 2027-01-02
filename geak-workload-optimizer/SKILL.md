@@ -1,11 +1,6 @@
 ---
 name: geak-workload-optimizer
-description: >-
-  Optimize whole-model inference on AMD GPUs with GEAK e2e_workflow: profiling,
-  configuration tuning, kernel optimization, and measured end-to-end validation.
-  Use for vLLM, SGLang, ATOM, AgentX trace replay, or resuming an optimization run.
-  For standalone kernels, use geak-kernel-optimizer. Excludes ordinary serving
-  and benchmarks without optimization.
+description: "Optimize whole-model inference on AMD GPUs with GEAK e2e_workflow: profiling, configuration tuning, kernel optimization, and measured end-to-end validation. Use for vLLM, SGLang, ATOM, AgentX trace replay, or resuming an optimization run. For standalone kernels, use geak-kernel-optimizer. Excludes ordinary serving and benchmarks without optimization."
 ---
 
 # GEAK Workload Optimizer

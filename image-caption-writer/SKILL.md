@@ -1,8 +1,6 @@
 ---
 name: image-caption-writer
-description: |
-  Write engaging image captions for social media and articles.
-  TRIGGERS - Use when user needs help with image-caption-writer related tasks.
+description: Write engaging image captions for social media and articles. TRIGGERS - Use when user needs help with image-caption-writer related tasks.
 category: Content Creation
 version: 1.0
 ---

@@ -1,5 +1,5 @@
 ---
-name: encore-getting-started
+name: getting-started
 description: Get started with Encore.ts - create and run your first app.
 ---
 

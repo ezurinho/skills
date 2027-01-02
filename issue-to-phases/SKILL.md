@@ -1,14 +1,6 @@
 ---
 name: issue-to-phases
-description: >-
-  Decompose a planning document (plan.md, a spec, or a GitHub issue) into incremental,
-  independently-shippable "tracer bullet" phases, write them as phase specs under specs/, and
-  optionally generate a Ralph loop (ralph.sh + prompt.md) that implements them unattended. Use
-  this whenever the user hands you a plan and wants it broken into phases, mentions "tracer
-  bullets", "phase 0/1/2", "build this in phases", "thin end-to-end slice first", "ralph loop",
-  or wants phased specs in the specs/ folder — even if they never say the word "phase". Also use
-  it when the user asks to "implement / work on phase N" of an existing spec folder, so the
-  branch, the PR and the spec's status all move the way every earlier phase did.
+description: Decompose a planning document (plan.md, a spec, or a GitHub issue) into incremental, independently-shippable "tracer bullet" phases, write them as phase specs under specs/, and optionally generate a Ralph loop (ralph.sh + prompt.md) that implements them unattended. Use this whenever the user hands you a plan and wants it broken into phases, mentions "tracer bullets", "phase 0/1/2", "build this in phases", "thin end-to-end slice first", "ralph loop", or wants phased specs in the specs/ folder — even if they never say the word "phase". Also use it when the user asks to "implement / work on phase N" of an existing spec folder, so the branch, the PR and the spec's status all move the way every earlier phase did.
 ---
 
 # issue-to-phases

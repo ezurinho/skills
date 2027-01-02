@@ -1,5 +1,5 @@
 ---
-name: EDU-024-game-based-learning-designer
+name: game-based-learning-designer
 description: "Generated Conversational skill for Education. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

@@ -1,5 +1,5 @@
 ---
-name: HR-080-hris-data-cleaner
+name: hris-data-cleaner
 description: "Generated Transformative skill for Human Resources. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

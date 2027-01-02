@@ -1,8 +1,6 @@
 ---
 name: fundraising-tracker
-description: |
-  Track fundraising pipeline.
-  TRIGGERS - Use when user needs help with fundraising-tracker related tasks.
+description: Track fundraising pipeline. TRIGGERS - Use when user needs help with fundraising-tracker related tasks.
 category: Startup
 version: 1.0
 ---

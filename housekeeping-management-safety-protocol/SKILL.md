@@ -1,8 +1,6 @@
 ---
 name: housekeeping-management-safety-protocol
-description: |
-  Work safely in hotels and serviced apartments: a practical safety protocol for a housekeeping manager and hotel guests and housekeeping teams.
-  TRIGGERS - Use when a housekeeping manager needs a safety protocol for hotel guests and housekeeping teams in hotels and serviced apartments.
+description: "Work safely in hotels and serviced apartments: a practical safety protocol for a housekeeping manager and hotel guests and housekeeping teams. TRIGGERS - Use when a housekeeping manager needs a safety protocol for hotel guests and housekeeping teams in hotels and serviced apartments."
 category: Housekeeping Management
 license: MIT
 version: 1.0

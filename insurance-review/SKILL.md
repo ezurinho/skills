@@ -1,8 +1,6 @@
 ---
 name: insurance-review
-description: |
-  Review business insurance coverage for adequacy.
-  TRIGGERS - Use when user needs help with insurance-review related tasks.
+description: Review business insurance coverage for adequacy. TRIGGERS - Use when user needs help with insurance-review related tasks.
 category: Finance
 version: 1.0
 ---

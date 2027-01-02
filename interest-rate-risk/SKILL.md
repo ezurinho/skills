@@ -1,8 +1,6 @@
 ---
 name: interest-rate-risk
-description: |
-  Assess and manage interest rate risk exposure.
-  TRIGGERS - Use when user needs help with interest-rate-risk related tasks.
+description: Assess and manage interest rate risk exposure. TRIGGERS - Use when user needs help with interest-rate-risk related tasks.
 category: Banking
 version: 1.0
 ---

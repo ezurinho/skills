@@ -1,8 +1,6 @@
 ---
 name: healthcare-administration-professional-development
-description: |
-  Plan and evidence continuing professional development for a practising healthcare administrator.
-  TRIGGERS - Use when a healthcare administrator needs a continuing professional development plan for patients, clinical teams and service managers in hospital and clinic administration offices.
+description: Plan and evidence continuing professional development for a practising healthcare administrator. TRIGGERS - Use when a healthcare administrator needs a continuing professional development plan for patients, clinical teams and service managers in hospital and clinic administration offices.
 category: Healthcare Administration
 license: MIT
 version: 1.0

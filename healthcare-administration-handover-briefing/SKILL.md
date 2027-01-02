@@ -1,8 +1,6 @@
 ---
 name: healthcare-administration-handover-briefing
-description: |
-  Hand over patients, clinical teams and service managers or active work to another professional without losing critical detail.
-  TRIGGERS - Use when a healthcare administrator needs a handover briefing for patients, clinical teams and service managers in hospital and clinic administration offices.
+description: Hand over patients, clinical teams and service managers or active work to another professional without losing critical detail. TRIGGERS - Use when a healthcare administrator needs a handover briefing for patients, clinical teams and service managers in hospital and clinic administration offices.
 category: Healthcare Administration
 license: MIT
 version: 1.0

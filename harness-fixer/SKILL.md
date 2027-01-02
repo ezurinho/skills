@@ -1,14 +1,6 @@
 ---
-name: fixing-harness
-description: >-
-  Audits a project's agentic harness (CLAUDE.md, AGENTS.md, .claude/rules,
-  .claude/settings.json) and refactors it into a layered, path-scoped
-  configuration that loads only what is relevant. Rewrites CLAUDE.md and
-  AGENTS.md as a thin critical-rules layer, segments domain rules with `paths:`
-  frontmatter, and adds deny-first permission guardrails.
-  Use for: fixing the harness, auditing claude.md, refactoring agentic
-  configuration, improving agent rules, segmenting rules by path,
-  reviewing settings.json, harness review, or when claude.md is too long.
+name: harness-fixer
+description: "Audits a project's agentic harness (CLAUDE.md, AGENTS.md, .claude/rules, .claude/settings.json) and refactors it into a layered, path-scoped configuration that loads only what is relevant. Rewrites CLAUDE.md and AGENTS.md as a thin critical-rules layer, segments domain rules with `paths:` frontmatter, and adds deny-first permission guardrails. Use for: fixing the harness, auditing claude.md, refactoring agentic configuration, improving agent rules, segmenting rules by path, reviewing settings.json, harness review, or when claude.md is too long."
 disable-model-invocation: true
 ---
 

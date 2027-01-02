@@ -1,10 +1,6 @@
 ---
 name: glmv-prompt-gen
-description:
-  Analyze images/videos and generate professional prompts for text-to-image and
-  text-to-video AI tools (Midjourney, Stable Diffusion, DALL-E, Sora, Runway, Kling, Pika).
-  Use when the user wants to generate prompts from reference images/videos, create
-  AI art prompts, or get prompt engineering suggestions from visual content.
+description: Analyze images/videos and generate professional prompts for text-to-image and text-to-video AI tools (Midjourney, Stable Diffusion, DALL-E, Sora, Runway, Kling, Pika). Use when the user wants to generate prompts from reference images/videos, create AI art prompts, or get prompt engineering suggestions from visual content.
 metadata:
    openclaw:
       requires:

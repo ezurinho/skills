@@ -1,8 +1,6 @@
 ---
 name: general-surgery-follow-up-maintenance
-description: |
-  Plan follow-up and maintenance so gains for patients needing abdominal and general surgical care are checked and sustained.
-  TRIGGERS - Use when a general surgeon needs a follow-up & maintenance schedule for patients needing abdominal and general surgical care in a surgical ward, theatre and outpatient clinic.
+description: Plan follow-up and maintenance so gains for patients needing abdominal and general surgical care are checked and sustained. TRIGGERS - Use when a general surgeon needs a follow-up & maintenance schedule for patients needing abdominal and general surgical care in a surgical ward, theatre and outpatient clinic.
 category: General Surgery
 license: MIT
 version: 1.0

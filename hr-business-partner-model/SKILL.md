@@ -1,8 +1,6 @@
 ---
 name: hr-business-partner-model
-description: |
-  Design HRBP models.
-  TRIGGERS - Use when user needs help with hr-business-partner-model related tasks.
+description: Design HRBP models. TRIGGERS - Use when user needs help with hr-business-partner-model related tasks.
 category: HR & People
 version: 1.0
 ---

@@ -1,16 +1,7 @@
 ---
 name: indian-market-structure
-description: |
-  Reference for how Indian stock markets work: NSE/BSE sessions and timings (pre-open, closing VWAP,
-  post-close, block windows, Muhurat), T+1 settlement, optional T+0, product types (CNC, MIS, NRML,
-  MTF), order types (limit, SL, SL-M, GTT, AMO), circuit limits and market-wide circuit breakers,
-  surveillance frameworks (ASM, GSM, ESM, trade-for-trade), F&O ban and MWPL, margins and the 50%
-  cash rule, DDPI/eDIS, corporate actions, and the 2026 trading-holiday calendar.
+description: "Reference for how Indian stock markets work: NSE/BSE sessions and timings (pre-open, closing VWAP, post-close, block windows, Muhurat), T+1 settlement, optional T+0, product types (CNC, MIS, NRML, MTF), order types (limit, SL, SL-M, GTT, AMO), circuit limits and market-wide circuit breakers, surveillance frameworks (ASM, GSM, ESM, trade-for-trade), F&O ban and MWPL, margins and the 50% cash rule, DDPI/eDIS, corporate actions, and the 2026 trading-holiday calendar. Use when the user asks about market timings, holidays, why an order was rejected, circuits, T+1, BTST, auto square-off, GTT vs stop-loss orders, ASM/GSM stocks, F&O ban, margin rules, record and ex-dates, or any \"how does the Indian market work\" question. Other skills consult it for time-of-day and holiday checks."
 
-  Use when the user asks about market timings, holidays, why an order was rejected, circuits, T+1,
-  BTST, auto square-off, GTT vs stop-loss orders, ASM/GSM stocks, F&O ban, margin rules, record and
-  ex-dates, or any "how does the Indian market work" question. Other skills consult it for
-  time-of-day and holiday checks.
 ---
 
 # Indian Market Structure

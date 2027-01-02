@@ -1,8 +1,6 @@
 ---
 name: genetic-counselling-safety-protocol
-description: |
-  Work safely in a clinical genetics service: a practical safety protocol for a genetic counsellor and individuals and families with or at risk of inherited conditions.
-  TRIGGERS - Use when a genetic counsellor needs a safety protocol for individuals and families with or at risk of inherited conditions in a clinical genetics service.
+description: "Work safely in a clinical genetics service: a practical safety protocol for a genetic counsellor and individuals and families with or at risk of inherited conditions. TRIGGERS - Use when a genetic counsellor needs a safety protocol for individuals and families with or at risk of inherited conditions in a clinical genetics service."
 category: Genetic Counselling
 license: MIT
 version: 1.0

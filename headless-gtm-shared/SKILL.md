@@ -1,11 +1,6 @@
 ---
 name: headless-gtm-shared
-description: >
-  Reference module for the Headless GTM chain, not a skill to invoke. Holds the
-  record contract every chain skill reads and writes (CONVENTIONS.md) plus the
-  Python helpers they import (common.py, schema.py). Installed alongside the
-  chain so those imports and references resolve; read CONVENTIONS.md when you
-  need the JSONL record shape, the runs/ layout, or the cost-gate rules.
+description: Reference module for the Headless GTM chain, not a skill to invoke. Holds the record contract every chain skill reads and writes (CONVENTIONS.md) plus the Python helpers they import (common.py, schema.py). Installed alongside the chain so those imports and references resolve; read CONVENTIONS.md when you need the JSONL record shape, the runs/ layout, or the cost-gate rules.
 ---
 
 # `headless-gtm-shared` - the chain's record contract and helpers

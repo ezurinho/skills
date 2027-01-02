@@ -1,8 +1,6 @@
 ---
 name: industrial-engineering-case-conference-notes
-description: |
-  Prepare for, contribute to and record case conferences and multi-professional meetings.
-  TRIGGERS - Use when a industrial engineer needs a case conference & meeting notes for manufacturing and service organisations in factories, warehouses and service operations.
+description: Prepare for, contribute to and record case conferences and multi-professional meetings. TRIGGERS - Use when a industrial engineer needs a case conference & meeting notes for manufacturing and service organisations in factories, warehouses and service operations.
 category: Industrial Engineering
 license: MIT
 version: 1.0

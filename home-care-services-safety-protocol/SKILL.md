@@ -1,8 +1,6 @@
 ---
 name: home-care-services-safety-protocol
-description: |
-  Work safely in clients' homes: a practical safety protocol for a home care manager and carer and people receiving care at home and their families.
-  TRIGGERS - Use when a home care manager and carer needs a safety protocol for people receiving care at home and their families in clients' homes.
+description: "Work safely in clients' homes: a practical safety protocol for a home care manager and carer and people receiving care at home and their families. TRIGGERS - Use when a home care manager and carer needs a safety protocol for people receiving care at home and their families in clients' homes."
 category: Home Care Services
 license: MIT
 version: 1.0

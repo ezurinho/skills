@@ -1,13 +1,7 @@
 ---
 id: gene_panel_selection
-name: Gene Panel Selection Workflow
-description: |
-  End-to-end workflow for gene panel design in scRNA-seq and spatial transcriptomics, that should be **STRICTLY** followed:
-  dataset understanding + smart downsampling + train/test splits,
-  algorithmic selection (HVG/DE/RF/scGeneFit/SpaPROS),
-  optimal sub-panel discovery (ARI vs size),
-  biological completion with a stability gate (Completion Rule), consensus scoring and completion (only if there is still room),
-  and benchmarking on test splits (ARI/NMI/Silhouette + UMAP similarity).
+name: gene_panel_selection
+description: "End-to-end workflow for gene panel design in scRNA-seq and spatial transcriptomics, that should be **STRICTLY** followed: dataset understanding + smart downsampling + train/test splits, algorithmic selection (HVG/DE/RF/scGeneFit/SpaPROS), optimal sub-panel discovery (ARI vs size), biological completion with a stability gate (Completion Rule), consensus scoring and completion (only if there is still room), and benchmarking on test splits (ARI/NMI/Silhouette + UMAP similarity)."
 tags: [gene-panel, selection, scrna-seq, spatial, scanpy, scverse, benchmarking, spapros, scgenefit, random-forest]
 ---
 

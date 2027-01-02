@@ -1,8 +1,6 @@
 ---
 name: insolvency-practice-referral-coordination
-description: |
-  Refer creditors, directors and insolvent businesses onward and coordinate with other professionals and services.
-  TRIGGERS - Use when a insolvency practitioner needs a referral & coordination for creditors, directors and insolvent businesses in an insolvency firm and courts.
+description: Refer creditors, directors and insolvent businesses onward and coordinate with other professionals and services. TRIGGERS - Use when a insolvency practitioner needs a referral & coordination for creditors, directors and insolvent businesses in an insolvency firm and courts.
 category: Insolvency Practice
 license: MIT
 version: 1.0

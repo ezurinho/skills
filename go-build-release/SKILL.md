@@ -1,15 +1,6 @@
 ---
 name: go-build-release
-description: >
-  Build and release Go binaries that are reproducible and verifiable:
-  version stamping, -trimpath builds, cross-compilation, GoReleaser,
-  checksums, SBOMs, cosign signing, build provenance attestations, and
-  container images with ko or a multi-stage Dockerfile. Use when: "release
-  a Go binary", "set up GoReleaser", "cross-compile", "reproducible build",
-  "sign the release", "generate an SBOM", "build provenance", "publish a
-  container image", "version command shows (devel)".
-  Not for: test and lint pipelines (go-ci), shrinking the binary or image
-  (go-binary-size), auditing dependencies (go-dependency-audit).
+description: "Build and release Go binaries that are reproducible and verifiable: version stamping, -trimpath builds, cross-compilation, GoReleaser, checksums, SBOMs, cosign signing, build provenance attestations, and container images with ko or a multi-stage Dockerfile. Use when: \"release a Go binary\", \"set up GoReleaser\", \"cross-compile\", \"reproducible build\", \"sign the release\", \"generate an SBOM\", \"build provenance\", \"publish a container image\", \"version command shows (devel)\". Not for: test and lint pipelines (go-ci), shrinking the binary or image (go-binary-size), auditing dependencies (go-dependency-audit)."
 user-invocable: true
 license: MIT
 compatibility: Designed for Claude Code or similar AI coding agents working on Go projects. Requires the Go toolchain and git. GoReleaser, cosign, syft and ko are optional, used when the project adopts them.

@@ -1,5 +1,5 @@
 ---
-name: seo-18-international-architecture
+name: international-architecture
 description: International architecture (SEO). Use when the request involves: international site structure. Not for topics owned by sibling SEO skills or other categories; routed by seo-master.
 ---
 

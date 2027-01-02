@@ -1,22 +1,6 @@
 ---
 name: hud-local-pov
-description: >-
-  Run a local proof of value (POV) for Hud on the user's own service: run a test instance
-  with Hud and drive two minutes of the PR's own requests through it, so Hud shows the changed
-  code at runtime: the changed functions invoked, their callers and callees, and their durations. Works on a single-service repo or one service in a
-  monorepo, running on this machine only, with Hud already installed and the Hud MCP connected: usually reached from the
-  install-hud-sdk skill's closing suggestion after a local verification, with its services and local instance, and
-  sends the user to install-hud-sdk or install-hud-mcp first when either is missing. Asks no
-  questions: it settles every input from the repo and its defaults and says what it chose,
-  stopping only for something no default can supply (such as sign-in credentials it can't
-  find). It picks a recent PR itself (a feasibility check of the five best fits, in
-  parallel), scopes the
-  run to the endpoints it reaches, maps the outcomes on its changed paths, prepares a traffic plan, runs it with
-  a bundled driver, waits for Hud to ingest it, builds a one-page report, and publishes it
-  through the host's artifact feature when there is one. Use for "run
-  a POV", "local POV", "proof of value with hud", "try hud on our repo", "prove hud on our
-  repo", "show what hud does on our service", "exercise this service with hud", "generate
-  hud data", "make hud show value", "hud demo traffic", "populate hud".
+description: "Run a local proof of value (POV) for Hud on the user's own service: run a test instance with Hud and drive two minutes of the PR's own requests through it, so Hud shows the changed code at runtime: the changed functions invoked, their callers and callees, and their durations. Works on a single-service repo or one service in a monorepo, running on this machine only, with Hud already installed and the Hud MCP connected: usually reached from the install-hud-sdk skill's closing suggestion after a local verification, with its services and local instance, and sends the user to install-hud-sdk or install-hud-mcp first when either is missing. Asks no questions: it settles every input from the repo and its defaults and says what it chose, stopping only for something no default can supply (such as sign-in credentials it can't find). It picks a recent PR itself (a feasibility check of the five best fits, in parallel), scopes the run to the endpoints it reaches, maps the outcomes on its changed paths, prepares a traffic plan, runs it with a bundled driver, waits for Hud to ingest it, builds a one-page report, and publishes it through the host's artifact feature when there is one. Use for \"run a POV\", \"local POV\", \"proof of value with hud\", \"try hud on our repo\", \"prove hud on our repo\", \"show what hud does on our service\", \"exercise this service with hud\", \"generate hud data\", \"make hud show value\", \"hud demo traffic\", \"populate hud\"."
 ---
 
 # Run a local proof of value with Hud

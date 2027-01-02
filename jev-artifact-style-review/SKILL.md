@@ -1,7 +1,6 @@
 ---
 name: jev-artifact-style-review
-description: >-
-  Jevを使い、日本語中心・英語対応で文書、メール、メッセージ、提案書、技術資料、スライドの抽出テキストを多角的にレビューする。AIっぽさ、定型的な文体、冗長さ、直訳調、過剰敬語などを評価し、根拠引用と具体的な改善案を作成担当者へ返して改善ループを回すときに使う。Japanese-first bilingual editorial style review with Jev scores, source-grounded feedback and bounded revision loops; not an AI-authorship detector.
+description: Jevを使い、日本語中心・英語対応で文書、メール、メッセージ、提案書、技術資料、スライドの抽出テキストを多角的にレビューする。AIっぽさ、定型的な文体、冗長さ、直訳調、過剰敬語などを評価し、根拠引用と具体的な改善案を作成担当者へ返して改善ループを回すときに使う。Japanese-first bilingual editorial style review with Jev scores, source-grounded feedback and bounded revision loops; not an AI-authorship detector.
 compatibility: Python 3.10+, local file access, and authorized HTTPS access to TypeSafe for live scores. TYPESAFE_API_KEY is required for live API calls. Optional PDF/DOCX/PPTX readers; host generative agent supplies concrete rewrites.
 metadata:
   version: "1.0.0"

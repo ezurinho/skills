@@ -1,8 +1,6 @@
 ---
 name: gastroenterology-records-documentation
-description: |
-  Create and maintain accurate, auditable records for work with patients with digestive system conditions.
-  TRIGGERS - Use when a gastroenterologist needs a records & documentation for patients with digestive system conditions in an endoscopy unit and gastroenterology clinic.
+description: Create and maintain accurate, auditable records for work with patients with digestive system conditions. TRIGGERS - Use when a gastroenterologist needs a records & documentation for patients with digestive system conditions in an endoscopy unit and gastroenterology clinic.
 category: Gastroenterology
 license: MIT
 version: 1.0

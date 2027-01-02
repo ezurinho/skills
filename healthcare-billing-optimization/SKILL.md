@@ -1,8 +1,6 @@
 ---
 name: healthcare-billing-optimization
-description: |
-  Optimize healthcare billing.
-  TRIGGERS - Use when user needs help with healthcare-billing-optimization related tasks.
+description: Optimize healthcare billing. TRIGGERS - Use when user needs help with healthcare-billing-optimization related tasks.
 category: Healthcare
 version: 1.0
 ---

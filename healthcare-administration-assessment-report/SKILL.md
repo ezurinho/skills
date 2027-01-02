@@ -1,8 +1,6 @@
 ---
 name: healthcare-administration-assessment-report
-description: |
-  Assess patients, clinical teams and service managers and write a defensible findings report as a healthcare administrator.
-  TRIGGERS - Use when a healthcare administrator needs a assessment & findings report for patients, clinical teams and service managers in hospital and clinic administration offices.
+description: Assess patients, clinical teams and service managers and write a defensible findings report as a healthcare administrator. TRIGGERS - Use when a healthcare administrator needs a assessment & findings report for patients, clinical teams and service managers in hospital and clinic administration offices.
 category: Healthcare Administration
 license: MIT
 version: 1.0

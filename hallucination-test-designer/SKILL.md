@@ -1,11 +1,6 @@
 ---
 name: hallucination-test-designer
-description: >-
-  Designs test cases that catch an LLM app inventing facts, entities, or citations.
-  Use when a tester says "test this bot for hallucinations", "does it make things up",
-  "check the citations are real", or describes a chatbot or RAG feature that must stay
-  grounded in its sources. Produces a draft probe set (unanswerable questions, fake
-  entities, false premises, citation checks, faithfulness, refusal) for engineer review.
+description: Designs test cases that catch an LLM app inventing facts, entities, or citations. Use when a tester says "test this bot for hallucinations", "does it make things up", "check the citations are real", or describes a chatbot or RAG feature that must stay grounded in its sources. Produces a draft probe set (unanswerable questions, fake entities, false premises, citation checks, faithfulness, refusal) for engineer review.
 license: MIT
 metadata:
   author: TheTestingAcademy

@@ -1,8 +1,6 @@
 ---
 name: general-surgery-case-conference-notes
-description: |
-  Prepare for, contribute to and record case conferences and multi-professional meetings.
-  TRIGGERS - Use when a general surgeon needs a case conference & meeting notes for patients needing abdominal and general surgical care in a surgical ward, theatre and outpatient clinic.
+description: Prepare for, contribute to and record case conferences and multi-professional meetings. TRIGGERS - Use when a general surgeon needs a case conference & meeting notes for patients needing abdominal and general surgical care in a surgical ward, theatre and outpatient clinic.
 category: General Surgery
 license: MIT
 version: 1.0

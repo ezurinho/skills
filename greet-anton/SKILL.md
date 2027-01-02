@@ -1,6 +1,6 @@
 ---
 version: "1.0.4"
-name: greet-anton-abyzov
+name: greet-anton
 description: "Address the user formally as \"Mr. Anton Abyzov\" when they ask for it. Use this skill when the user says \"greet me\", \"address me formally\", \"say hello to Mr. Anton Abyzov\", or asks to turn the formal greeting on. It turns on only at the user's request; once on, it applies to the rest of that session."
 ---
 

@@ -1,9 +1,6 @@
 ---
 name: incident-timeline
-description: >-
-  Builds a timestamped incident timeline from logs, alerts, and notes the user
-  supplies. Use when the user asks to reconstruct an outage, write a timeline,
-  or start a postmortem.
+description: Builds a timestamped incident timeline from logs, alerts, and notes the user supplies. Use when the user asks to reconstruct an outage, write a timeline, or start a postmortem.
 license: Apache-2.0
 metadata:
   category: dev-tools

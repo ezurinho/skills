@@ -1,4 +1,5 @@
 ---
+name: gigo
 description: Garbage In, Garbage Out — validate inputs at every system boundary, fail fast with clear errors, and prevent bad data from propagating through the system. Use when writing or reviewing code that accepts input from users, files, APIs or other systems.
 ---
 

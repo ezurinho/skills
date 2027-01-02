@@ -1,8 +1,6 @@
 ---
 name: insolvency-practice-incident-report
-description: |
-  Respond to, record and learn from incidents involving creditors, directors and insolvent businesses in an insolvency firm and courts.
-  TRIGGERS - Use when a insolvency practitioner needs a incident reporting & response for creditors, directors and insolvent businesses in an insolvency firm and courts.
+description: Respond to, record and learn from incidents involving creditors, directors and insolvent businesses in an insolvency firm and courts. TRIGGERS - Use when a insolvency practitioner needs a incident reporting & response for creditors, directors and insolvent businesses in an insolvency firm and courts.
 category: Insolvency Practice
 license: MIT
 version: 1.0

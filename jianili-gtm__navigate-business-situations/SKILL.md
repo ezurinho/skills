@@ -1,5 +1,5 @@
 ---
-name: navigate-business-situations
+name: jianili-gtm__navigate-business-situations
 description: Analyze workplace situations at the intersection of business strategy, Marketing, GTM, product growth, organizational dynamics, and communication. Use when a user asks for help reading a situation involving a boss, colleague, report, stakeholder, or cross-functional team; making a business judgment; replying to or polishing a message; comparing relevant mentor frameworks; preparing for a difficult meeting; rehearsing likely questions; or reviewing what happened and choosing the next move. Support Chinese, English, and cross-cultural workplace contexts.
 ---
 

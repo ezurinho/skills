@@ -1,5 +1,5 @@
 ---
-name: sns-realistic-portrait-prompt
+name: junhao-ye__sns-realistic-portrait-prompt
 description: 將不同性別、年齡與人物組合的簡單人像構想轉化為自然、寫實、低 AI 塑料感且適合 SNS 發布的純英文 Midjourney、Stable Diffusion、Nano Banana 或 GPT Image 2 攝影提示詞，並可選擇人類可讀格式或嚴格 JSON。當使用者要求寫實人物肖像、男性／女性／兒童／長者／非二元人物或群像、真人感照片、手機隨手拍、Instagram／Threads／X 配圖、Nano Banana／Image 2 prompt、JSON prompt、去除 AI 感、修正人像破綻或優化既有人像 prompt 時使用。
 ---
 

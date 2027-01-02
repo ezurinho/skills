@@ -1,5 +1,5 @@
 ---
-name: bioconductor-genomicalignments
+name: genomicalignments
 description: Provides efficient containers for storing and manipulating short genomic alignments (typically obtained by aligning short reads to a reference genome). This includes read counting, computing the coverage, junction detection, and working wit
 when_to_use: "Use when: Counting aligned reads overlapping genomic features (e.g., exons, genes) for differential expression analysis using summarizeOverlaps.; Loading and manipulating paired-end alignments from BAM files using readGAlignmentPairs.; Analyzing splice junctions, insertions, and deletions in RNA-seq reads using the njunc, cigar, and cigarOpTable functions.; Filtering alignments based on mapping quality, dup. Not for: For ultra-fast, memory-efficient read counting on massive datasets, use Rsubread::featureCounts because it is written in C and optimized for speed.; For low-level BAM file indexing or header manipulation without loading alignments, use Rsamtools beca"
 user-invocable: false

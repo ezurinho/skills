@@ -1,5 +1,5 @@
 ---
-name: vr-ar
+name: game-development-vr-ar
 description: VR/AR development principles. Comfort, interaction, performance requirements. 
 category: Development & Code Tools
 source: antigravity

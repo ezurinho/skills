@@ -1,8 +1,6 @@
 ---
 name: investment-analysis-emergency-procedure
-description: |
-  Respond to emergencies in investment firms calmly, in role and in the right order.
-  TRIGGERS - Use when a investment analyst needs a emergency response procedure for fund managers, investors and research subscribers in investment firms.
+description: Respond to emergencies in investment firms calmly, in role and in the right order. TRIGGERS - Use when a investment analyst needs a emergency response procedure for fund managers, investors and research subscribers in investment firms.
 category: Investment Analysis
 license: MIT
 version: 1.0

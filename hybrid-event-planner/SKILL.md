@@ -1,8 +1,6 @@
 ---
 name: hybrid-event-planner
-description: |
-  Plan hybrid events.
-  TRIGGERS - Use when user needs help with hybrid-event-planner related tasks.
+description: Plan hybrid events. TRIGGERS - Use when user needs help with hybrid-event-planner related tasks.
 category: Event Management
 version: 1.0
 ---

@@ -1,8 +1,6 @@
 ---
 name: geological-surveying-handover-briefing
-description: |
-  Hand over mining, construction and environmental clients or active work to another professional without losing critical detail.
-  TRIGGERS - Use when a engineering geologist and surveyor needs a handover briefing for mining, construction and environmental clients in field sites and laboratories.
+description: Hand over mining, construction and environmental clients or active work to another professional without losing critical detail. TRIGGERS - Use when a engineering geologist and surveyor needs a handover briefing for mining, construction and environmental clients in field sites and laboratories.
 category: Geological Surveying
 license: MIT
 version: 1.0

@@ -1,14 +1,6 @@
 ---
 name: jev-python-batch
-description: >-
-  Use when classifying a large column of rows with Jev at scale: a
-  dataframe, a big CSV, or any batch job with thousands of records.
-  Covers packing many rows into token-budgeted requests, running an
-  async client behind a concurrency limit, checkpointing so an
-  interrupted run resumes without re-asking, and estimating the dollar
-  cost of a bulk run before it starts. Load this before writing a batch
-  classification job, before resuming a run that died partway through,
-  or before costing out a bulk Jev classification.
+description: "Use when classifying a large column of rows with Jev at scale: a dataframe, a big CSV, or any batch job with thousands of records. Covers packing many rows into token-budgeted requests, running an async client behind a concurrency limit, checkpointing so an interrupted run resumes without re-asking, and estimating the dollar cost of a bulk run before it starts. Load this before writing a batch classification job, before resuming a run that died partway through, or before costing out a bulk Jev classification."
 metadata:
   group: runtime
   wave: 1

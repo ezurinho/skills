@@ -1,13 +1,6 @@
 ---
 name: go-database
-description: >
-  Database patterns for Go services: database/sql, connection management,
-  transactions, migrations, query builders, and ORM usage (sqlc, GORM, ent).
-  Use when: "database access", "SQL query", "connection pool",
-  "transactions", "database migration", "sqlc", "GORM", "ent", "prepared
-  statement", "repository pattern".
-  Not for: in-memory structures (go-data-structures), SQL security
-  (go-security-audit), query profiling (go-performance-review).
+description: "Database patterns for Go services: database/sql, connection management, transactions, migrations, query builders, and ORM usage (sqlc, GORM, ent). Use when: \"database access\", \"SQL query\", \"connection pool\", \"transactions\", \"database migration\", \"sqlc\", \"GORM\", \"ent\", \"prepared statement\", \"repository pattern\". Not for: in-memory structures (go-data-structures), SQL security (go-security-audit), query profiling (go-performance-review)."
 user-invocable: true
 license: MIT
 compatibility: Designed for Claude Code or similar AI coding agents working on Go projects. Requires the Go toolchain. sqlc, golang-migrate and Docker are optional.

@@ -1,9 +1,6 @@
 ---
 name: job-pay
-description: >-
-  The pay range for a job, from the posting and public pay data, what to ask
-  for, and the email if the user counters an offer. Use for "what does this
-  job pay", "what should I ask for", "I got an offer", "help me negotiate".
+description: The pay range for a job, from the posting and public pay data, what to ask for, and the email if the user counters an offer. Use for "what does this job pay", "what should I ask for", "I got an offer", "help me negotiate".
 ---
 
 # What it pays, and what to ask for

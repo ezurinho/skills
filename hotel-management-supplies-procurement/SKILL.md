@@ -1,8 +1,6 @@
 ---
 name: hotel-management-supplies-procurement
-description: |
-  Specify, source and manage the supplies and materials used in hotels and resorts.
-  TRIGGERS - Use when a hotel manager needs a supplies & procurement for guests, hotel teams and owners in hotels and resorts.
+description: Specify, source and manage the supplies and materials used in hotels and resorts. TRIGGERS - Use when a hotel manager needs a supplies & procurement for guests, hotel teams and owners in hotels and resorts.
 category: Hotel Management
 license: MIT
 version: 1.0

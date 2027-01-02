@@ -1,8 +1,6 @@
 ---
 name: inventory-visibility
-description: |
-  Design inventory visibility systems.
-  TRIGGERS - Use when user needs help with inventory-visibility related tasks.
+description: Design inventory visibility systems. TRIGGERS - Use when user needs help with inventory-visibility related tasks.
 category: Logistics
 version: 1.0
 ---

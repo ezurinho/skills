@@ -1,8 +1,6 @@
 ---
 name: healthcare-supply-chain
-description: |
-  Optimize healthcare supply chain management.
-  TRIGGERS - Use when user needs help with healthcare-supply-chain related tasks.
+description: Optimize healthcare supply chain management. TRIGGERS - Use when user needs help with healthcare-supply-chain related tasks.
 category: Healthcare
 version: 1.0
 ---

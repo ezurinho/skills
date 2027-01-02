@@ -1,5 +1,5 @@
 ---
-name: encore-go-service
+name: go-service
 description: Structure services with Encore Go.
 ---
 

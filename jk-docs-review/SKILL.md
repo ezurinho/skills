@@ -1,4 +1,5 @@
 ---
+name: jk-docs-review
 description: Verify project documentation against reality and report findings for review
 version: 2
 ---

@@ -1,8 +1,6 @@
 ---
 name: investment-analysis-records-documentation
-description: |
-  Create and maintain accurate, auditable records for work with fund managers, investors and research subscribers.
-  TRIGGERS - Use when a investment analyst needs a records & documentation for fund managers, investors and research subscribers in investment firms.
+description: Create and maintain accurate, auditable records for work with fund managers, investors and research subscribers. TRIGGERS - Use when a investment analyst needs a records & documentation for fund managers, investors and research subscribers in investment firms.
 category: Investment Analysis
 license: MIT
 version: 1.0

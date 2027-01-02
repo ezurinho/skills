@@ -1,5 +1,5 @@
 ---
-name: "Gear Ratio & Mechanical Drive Calculator"
+name: gear
 description: "Use when calculating gear ratios, converting RPM between shafts, computing torque output, analyzing drivetrain configurations, or selecting motors for mechanical systems."
 version: "2.0.1"
 author: "BytesAgain"

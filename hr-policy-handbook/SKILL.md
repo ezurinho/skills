@@ -1,8 +1,6 @@
 ---
 name: hr-policy-handbook
-description: |
-  Write HR policy handbooks.
-  TRIGGERS - Use when user needs help with hr-policy-handbook related tasks.
+description: Write HR policy handbooks. TRIGGERS - Use when user needs help with hr-policy-handbook related tasks.
 category: HR & People
 version: 1.0
 ---

@@ -1,14 +1,6 @@
 ---
 name: invoice-sheet-updater
-description: >-
-  Read forwarded invoice emails from gianpa@gmail.com, extract invoice details
-  (date, number, amount, vendor, category), and automatically add entries to the
-  Google Sheets "Purchases 2026" tab. Use when Gian forwards invoice emails
-  (with subject like "Fwd: [Vendor] Invoice...") or asks to add an invoice to
-  the expense tracking sheet with proper categorization and VAT information.
-  Triggers on phrases like "add this invoice to the sheet", "update the
-  purchases sheet with this invoice", "process this forwarded invoice", or when
-  invoice emails are forwarded directly.
+description: "Read forwarded invoice emails from gianpa@gmail.com, extract invoice details (date, number, amount, vendor, category), and automatically add entries to the Google Sheets \"Purchases 2026\" tab. Use when Gian forwards invoice emails (with subject like \"Fwd: [Vendor] Invoice...\") or asks to add an invoice to the expense tracking sheet with proper categorization and VAT information. Triggers on phrases like \"add this invoice to the sheet\", \"update the purchases sheet with this invoice\", \"process this forwarded invoice\", or when invoice emails are forwarded directly."
 ---
 
 # Invoice Sheet Updater

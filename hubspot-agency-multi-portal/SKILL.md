@@ -1,9 +1,6 @@
 ---
 name: hubspot-agency-multi-portal
-description: >-
-  Manage many HubSpot client portals with per-client tokens, portal ID checks, audit logs, bulk
-  onboarding and token rotation. Use when an agency adds client portals or must audit API calls by
-  client. Trigger with "hubspot agency", "bulk onboard hubspot portals", "rotate hubspot tokens".
+description: Manage many HubSpot client portals with per-client tokens, portal ID checks, audit logs, bulk onboarding and token rotation. Use when an agency adds client portals or must audit API calls by client. Trigger with "hubspot agency", "bulk onboard hubspot portals", "rotate hubspot tokens".
 allowed-tools: Read, Write, Bash(curl:*), Bash(jq:*), Bash(python3:*)
 version: 2.10.0
 license: MIT

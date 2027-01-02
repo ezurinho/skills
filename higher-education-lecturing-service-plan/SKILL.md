@@ -1,8 +1,6 @@
 ---
 name: higher-education-lecturing-service-plan
-description: |
-  Design a realistic, measurable service plan for undergraduate and postgraduate students as a university lecturer.
-  TRIGGERS - Use when a university lecturer needs a service plan design for undergraduate and postgraduate students in a university department.
+description: Design a realistic, measurable service plan for undergraduate and postgraduate students as a university lecturer. TRIGGERS - Use when a university lecturer needs a service plan design for undergraduate and postgraduate students in a university department.
 category: Higher Education Lecturing
 license: MIT
 version: 1.0

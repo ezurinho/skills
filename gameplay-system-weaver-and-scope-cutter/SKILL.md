@@ -1,9 +1,6 @@
 ---
 name: gameplay-system-weaver-and-scope-cutter
-description: |
-  当 $gameplay-design-orchestrator 已锁定上游的循环、节奏和叙事层、
-  且本系统/范围阶段恰好是下一步时使用；或者用于修订已锁定的游戏玩法包的系统范围。
-  不要将其作为从系统出发设计游戏的入口。
+description: 当 $gameplay-design-orchestrator 已锁定上游的循环、节奏和叙事层、 且本系统/范围阶段恰好是下一步时使用；或者用于修订已锁定的游戏玩法包的系统范围。 不要将其作为从系统出发设计游戏的入口。
 ---
 
 # 游戏玩法系统编织与范围裁剪器

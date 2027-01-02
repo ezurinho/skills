@@ -1,9 +1,6 @@
 ---
 name: jetson-customize-pcie
-description: >-
-  Per-controller PCIe enable / disable / lanes / link-speed for a
-  Jetson Thor or Orin custom carrier via ODMDATA + kernel-DT overlay.
-  Do NOT use for UPHY lane allocation or endpoint-mode bring-up.
+description: Per-controller PCIe enable / disable / lanes / link-speed for a Jetson Thor or Orin custom carrier via ODMDATA + kernel-DT overlay. Do NOT use for UPHY lane allocation or endpoint-mode bring-up.
 version: 0.0.1
 license: "Apache-2.0"
 metadata:

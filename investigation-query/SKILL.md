@@ -1,10 +1,6 @@
 ---
 name: investigation-query
-description: >
-  Ask questions against an open investigation log — what witnesses said, where
-  accounts conflict, what gaps exist, what the strongest evidence is on each
-  issue. Use when the attorney needs to query the investigation record without
-  re-reading every entry.
+description: Ask questions against an open investigation log — what witnesses said, where accounts conflict, what gaps exist, what the strongest evidence is on each issue. Use when the attorney needs to query the investigation record without re-reading every entry.
 argument-hint: "[matter name] [question]"
 ---
 

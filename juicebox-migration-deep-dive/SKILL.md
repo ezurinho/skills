@@ -1,10 +1,8 @@
 ---
 name: juicebox-migration-deep-dive
-description: 'Migrate to Juicebox from other tools.
+description: "'Migrate to Juicebox from other tools. Trigger: \"switch to juicebox\", \"migrate to juicebox\". '"
 
-  Trigger: "switch to juicebox", "migrate to juicebox".
 
-  '
 allowed-tools: Read, Write, Edit, Grep
 version: 1.17.0
 license: MIT

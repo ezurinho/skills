@@ -1,5 +1,5 @@
 ---
-name: system-time
+name: hengheng-system-time
 version: 1.0.0
 description: Get accurate system time in various formats and timezones. Use when the user needs to know the current time, date, timestamp, or wants to convert between timezones. Supports ISO 8601, Unix timestamp, human-readable formats, and timezone conversions.
 ---

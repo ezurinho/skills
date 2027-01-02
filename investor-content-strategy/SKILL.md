@@ -1,8 +1,6 @@
 ---
 name: investor-content-strategy
-description: |
-  Design investor content strategy.
-  TRIGGERS - Use when user needs help with investor-content-strategy related tasks.
+description: Design investor content strategy. TRIGGERS - Use when user needs help with investor-content-strategy related tasks.
 category: Content Creation
 version: 1.0
 ---

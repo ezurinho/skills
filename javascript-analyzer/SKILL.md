@@ -1,5 +1,5 @@
 ---
-name: JavaScript分析器
+name: javascript-analyzer
 description: "当进行JavaScript代码审查、性能优化、浏览器兼容性检查或安全审计时，分析JavaScript代码质量和最佳实践。"
 license: MIT
 ---

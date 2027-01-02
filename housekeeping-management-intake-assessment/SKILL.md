@@ -1,8 +1,6 @@
 ---
 name: housekeeping-management-intake-assessment
-description: |
-  Run a structured intake and initial assessment for hotel guests and housekeeping teams in hotels and serviced apartments.
-  TRIGGERS - Use when a housekeeping manager needs a intake & initial assessment for hotel guests and housekeeping teams in hotels and serviced apartments.
+description: Run a structured intake and initial assessment for hotel guests and housekeeping teams in hotels and serviced apartments. TRIGGERS - Use when a housekeeping manager needs a intake & initial assessment for hotel guests and housekeeping teams in hotels and serviced apartments.
 category: Housekeeping Management
 license: MIT
 version: 1.0

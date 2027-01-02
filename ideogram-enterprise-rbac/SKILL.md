@@ -1,7 +1,6 @@
 ---
 name: ideogram-enterprise-rbac
-description: >-
-  Map Ideogram Owner, Admin, and Member roles to application-owned tenant, budget, key, media, publishing, and audit permissions. Use when designing or reviewing enterprise access control. Trigger with "design Ideogram RBAC", "audit Ideogram team roles", or "separate Ideogram duties".
+description: Map Ideogram Owner, Admin, and Member roles to application-owned tenant, budget, key, media, publishing, and audit permissions. Use when designing or reviewing enterprise access control. Trigger with "design Ideogram RBAC", "audit Ideogram team roles", or "separate Ideogram duties".
 allowed-tools: Read,Glob,Grep,Write,Edit
 argument-hint: "<team> <application-roles> <environment>"
 version: 1.11.0

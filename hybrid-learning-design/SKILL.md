@@ -1,8 +1,6 @@
 ---
 name: hybrid-learning-design
-description: |
-  Design hybrid learning experiences.
-  TRIGGERS - Use when user needs help with hybrid-learning-design related tasks.
+description: Design hybrid learning experiences. TRIGGERS - Use when user needs help with hybrid-learning-design related tasks.
 category: Education
 version: 1.0
 ---

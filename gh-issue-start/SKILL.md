@@ -1,9 +1,6 @@
 ---
 name: gh-issue-start
-description: >-
-  Rozpoczyna pracę nad issue: tworzy gałąź z domyślnej gałęzi repo, ustawia
-  status In progress i przypisuje assignee. Użyj, gdy zaczynasz implementację
-  issue.
+description: "Rozpoczyna pracę nad issue: tworzy gałąź z domyślnej gałęzi repo, ustawia status In progress i przypisuje assignee. Użyj, gdy zaczynasz implementację issue."
 shared_files:
   - _shared/references/runtime-core.md
   - _shared/references/skill-routing-policy.md

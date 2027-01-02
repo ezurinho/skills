@@ -1,8 +1,6 @@
 ---
 name: green-finance-guide
-description: |
-  Guide green finance instruments and frameworks.
-  TRIGGERS - Use when user needs help with green-finance-guide related tasks.
+description: Guide green finance instruments and frameworks. TRIGGERS - Use when user needs help with green-finance-guide related tasks.
 category: Sustainability
 version: 1.0
 ---

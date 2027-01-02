@@ -1,8 +1,6 @@
 ---
 name: industrial-engineering-progress-review
-description: |
-  Review progress for manufacturing and service organisations against their plan and adjust it with evidence.
-  TRIGGERS - Use when a industrial engineer needs a progress review & adjustment for manufacturing and service organisations in factories, warehouses and service operations.
+description: Review progress for manufacturing and service organisations against their plan and adjust it with evidence. TRIGGERS - Use when a industrial engineer needs a progress review & adjustment for manufacturing and service organisations in factories, warehouses and service operations.
 category: Industrial Engineering
 license: MIT
 version: 1.0

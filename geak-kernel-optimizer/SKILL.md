@@ -1,10 +1,6 @@
 ---
 name: geak-kernel-optimizer
-description: >-
-  Optimize or author standalone AMD GPU kernels and fused operators with GEAK
-  kernel_workflow, including latency tuning and backend bakeoffs. Use for
-  runnable kernel tasks and HIP/Triton/FlyDSL/CK comparisons. For whole-model
-  inference optimization, use geak-workload-optimizer.
+description: Optimize or author standalone AMD GPU kernels and fused operators with GEAK kernel_workflow, including latency tuning and backend bakeoffs. Use for runnable kernel tasks and HIP/Triton/FlyDSL/CK comparisons. For whole-model inference optimization, use geak-workload-optimizer.
 ---
 
 # GEAK Kernel Optimizer

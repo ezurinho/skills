@@ -1,8 +1,6 @@
 ---
 name: geotechnical-engineering-troubleshooting-guide
-description: |
-  Diagnose and resolve common problems a geotechnical engineer meets in site investigation teams and design offices.
-  TRIGGERS - Use when a geotechnical engineer needs a troubleshooting & problem solving for developers, contractors and infrastructure owners in site investigation teams and design offices.
+description: Diagnose and resolve common problems a geotechnical engineer meets in site investigation teams and design offices. TRIGGERS - Use when a geotechnical engineer needs a troubleshooting & problem solving for developers, contractors and infrastructure owners in site investigation teams and design offices.
 category: Geotechnical Engineering
 license: MIT
 version: 1.0

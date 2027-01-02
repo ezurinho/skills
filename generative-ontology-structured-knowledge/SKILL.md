@@ -1,12 +1,6 @@
 ---
 name: generative-ontology-structured-knowledge
-description: >
-  Constrain LLM generation with executable Pydantic schemas and multi-agent pipelines
-  to produce structurally valid, domain-rich artifacts. Uses ontology-as-grammar to
-  eliminate hallucinated structures while preserving creative output. Trigger phrases:
-  "generate a valid game design", "schema-constrained generation", "build a multi-agent
-  pipeline with Pydantic validation", "ontology-driven content generation",
-  "structured creative generation with DSPy", "generate artifacts that pass domain validation".
+description: "Constrain LLM generation with executable Pydantic schemas and multi-agent pipelines to produce structurally valid, domain-rich artifacts. Uses ontology-as-grammar to eliminate hallucinated structures while preserving creative output. Trigger phrases: \"generate a valid game design\", \"schema-constrained generation\", \"build a multi-agent pipeline with Pydantic validation\", \"ontology-driven content generation\", \"structured creative generation with DSPy\", \"generate artifacts that pass domain validation\"."
 ---
 
 # Generative Ontology: Schema-Constrained Multi-Agent Generation

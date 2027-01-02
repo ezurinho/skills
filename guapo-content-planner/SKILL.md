@@ -1,12 +1,6 @@
 ---
 name: guapo-content-planner
-description: >
-  Guapo Content Planner agent. Use this skill to write finished captions, hooks, hashtags, and video
-  scripts for Guapo's social media posts. Triggers include: "write caption", "write post copy",
-  "write for Instagram", "write TikTok caption", "fill in posts", "write hashtags", "finish the content",
-  "content planner", "write the copy", "draft captions", or any task that involves writing the actual
-  content for planned social media posts. Works from Strategist briefs in the Notion Content Calendar.
-  Always use this skill for writing platform-specific social media copy for Guapo.
+description: "Guapo Content Planner agent. Use this skill to write finished captions, hooks, hashtags, and video scripts for Guapo's social media posts. Triggers include: \"write caption\", \"write post copy\", \"write for Instagram\", \"write TikTok caption\", \"fill in posts\", \"write hashtags\", \"finish the content\", \"content planner\", \"write the copy\", \"draft captions\", or any task that involves writing the actual content for planned social media posts. Works from Strategist briefs in the Notion Content Calendar. Always use this skill for writing platform-specific social media copy for Guapo."
 ---
 
 # Guapo — Content Planner Agent

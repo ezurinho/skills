@@ -1,8 +1,6 @@
 ---
 name: immigration-law-risk-assessment
-description: |
-  Identify, score and control the risks in work for individuals, families and employers navigating immigration rules in a law firm and immigration tribunals.
-  TRIGGERS - Use when a immigration solicitor needs a risk assessment for individuals, families and employers navigating immigration rules in a law firm and immigration tribunals.
+description: Identify, score and control the risks in work for individuals, families and employers navigating immigration rules in a law firm and immigration tribunals. TRIGGERS - Use when a immigration solicitor needs a risk assessment for individuals, families and employers navigating immigration rules in a law firm and immigration tribunals.
 category: Immigration Law
 license: MIT
 version: 1.0

@@ -1,8 +1,6 @@
 ---
 name: insurance-underwriting-handover-briefing
-description: |
-  Hand over brokers, policyholders and insurers or active work to another professional without losing critical detail.
-  TRIGGERS - Use when a insurance underwriter needs a handover briefing for brokers, policyholders and insurers in insurance offices.
+description: Hand over brokers, policyholders and insurers or active work to another professional without losing critical detail. TRIGGERS - Use when a insurance underwriter needs a handover briefing for brokers, policyholders and insurers in insurance offices.
 category: Insurance Underwriting
 license: MIT
 version: 1.0

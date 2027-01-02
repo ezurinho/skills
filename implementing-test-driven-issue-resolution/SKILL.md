@@ -1,11 +1,6 @@
 ---
 name: implementing-test-driven-issue-resolution
-description: >-
-  Converts user assumptions, feature requests, or bug reports into verified, test-driven code changes. 
-  Searches GitHub for existing tickets, creates/updates them with user confirmation, and strictly applies 
-  the incremental Red-Green-Refactor (TDD) micro-loop. Use when starting any new feature, bugfix, 
-  or requirement resolution requiring issue tracking or high-integrity code implementation. 
-  Don't use for bulk issues creation without user interaction or non-testable codebase maintenance.
+description: Converts user assumptions, feature requests, or bug reports into verified, test-driven code changes. Searches GitHub for existing tickets, creates/updates them with user confirmation, and strictly applies the incremental Red-Green-Refactor (TDD) micro-loop. Use when starting any new feature, bugfix, or requirement resolution requiring issue tracking or high-integrity code implementation. Don't use for bulk issues creation without user interaction or non-testable codebase maintenance.
 ---
 
 # Implementing Test-Driven Issue Resolution

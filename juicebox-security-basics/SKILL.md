@@ -1,9 +1,6 @@
 ---
 name: juicebox-security-basics
-description: >-
-  Review a Juicebox integration for key handling, validate webhook signatures and search input, and
-  redact candidate contact data from logs. Use when securing candidate data or preparing a privacy
-  review. Trigger with "juicebox security", "juicebox api key security", "juicebox gdpr".
+description: Review a Juicebox integration for key handling, validate webhook signatures and search input, and redact candidate contact data from logs. Use when securing candidate data or preparing a privacy review. Trigger with "juicebox security", "juicebox api key security", "juicebox gdpr".
 allowed-tools: Read, Write, Grep
 version: 1.17.0
 license: MIT

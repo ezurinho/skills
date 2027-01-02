@@ -1,5 +1,5 @@
 ---
-name: bioconductor-graphite
+name: graphite
 description: Graph objects from pathway topology derived from KEGG, Panther, PathBank, PharmGKB, Reactome SMPDB and WikiPathways databases.
 when_to_use: "Use when: Retrieving pathway topologies as directed/undirected graph objects from major databases (KEGG, Reactome, WikiPathways, Panther, PathBank, PharmGKB) using the pathways function.; Converting pathway identifiers (e.g., from UNIPROT to SYMBOL or ENTREZID) to match experimental data using convertIdentifiers.; Preparing and running topology-aware pathway enrichment analyses like SPIA (prepareSPIA, runSP. Not for: For simple over-representation analysis (ORA) or gene set enrichment analysis (GSEA) that ignores pathway topology, use clusterProfiler or fgsea instead because they do not require graph construction.; For de novo gene co-expression network construct"
 user-invocable: false

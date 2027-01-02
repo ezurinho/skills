@@ -1,5 +1,5 @@
 ---
-name: job-hunter
+name: gvelasquez85__job-hunter
 description: Analyze a person's CV/resume and run an AI-powered remote job search, then rank matches and deliver an interactive tracker. Use this skill whenever the user uploads or points to a CV/resume and wants to find jobs, asks to "search for jobs", "find me a role", "match me to openings", "build a job tracker", or mentions looking for work (remote or otherwise), even if they don't explicitly say the word "skill". Also use it when the user wants to refine an existing job search, add openings to a tracker, or re-score opportunities against their profile.
 ---
 

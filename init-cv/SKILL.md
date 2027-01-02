@@ -1,8 +1,6 @@
 ---
 name: init-cv
-description: >
-  Onboard a new master CV from a PDF or YAML file. Use when the user wants to
-  set up or replace the master resume. Accepts a file path as the argument.
+description: Onboard a new master CV from a PDF or YAML file. Use when the user wants to set up or replace the master resume. Accepts a file path as the argument.
 disable-model-invocation: true
 ---
 

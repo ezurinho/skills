@@ -1,8 +1,6 @@
 ---
 name: insurance-broking-new-client-onboarding
-description: |
-  Onboard businesses and individuals buying insurance smoothly into a insurance broker's service in brokerages and client premises.
-  TRIGGERS - Use when a insurance broker needs a new client onboarding pack for businesses and individuals buying insurance in brokerages and client premises.
+description: Onboard businesses and individuals buying insurance smoothly into a insurance broker's service in brokerages and client premises. TRIGGERS - Use when a insurance broker needs a new client onboarding pack for businesses and individuals buying insurance in brokerages and client premises.
 category: Insurance Broking
 license: MIT
 version: 1.0

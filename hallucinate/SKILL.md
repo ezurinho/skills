@@ -1,7 +1,6 @@
 ---
 name: hallucinate
-description: >-
-  "Hallucinate", "hallucinate it", or $hallucinate. Make up a new mechanic or event for the thing we're building. Give me something fun to try.
+description: "\"Hallucinate\", \"hallucinate it\", or $hallucinate. Make up a new mechanic or event for the thing we're building. Give me something fun to try."
 ---
 
 # HALLUCINATE

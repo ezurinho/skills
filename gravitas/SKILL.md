@@ -1,12 +1,6 @@
 ---
 name: gravitas
-description: >
-  Use for software implementation, debugging, refactoring, review, migration,
-  and other repository-changing engineering work where correctness must be
-  verified. Enforces scoped reconnaissance, adaptive planning, evidence-backed
-  verification, requirement tracking, failure recovery, and budget-aware
-  delegation. Model-agnostic reliability runtime for coding agents --
-  measured, not claimed.
+description: Use for software implementation, debugging, refactoring, review, migration, and other repository-changing engineering work where correctness must be verified. Enforces scoped reconnaissance, adaptive planning, evidence-backed verification, requirement tracking, failure recovery, and budget-aware delegation. Model-agnostic reliability runtime for coding agents -- measured, not claimed.
 license: MIT
 ---
 

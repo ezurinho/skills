@@ -1,8 +1,6 @@
 ---
 name: insurance-broking-metrics-review
-description: |
-  Track, interpret and act on the outcome metrics that matter for a insurance broker.
-  TRIGGERS - Use when a insurance broker needs a metrics & outcomes review for businesses and individuals buying insurance in brokerages and client premises.
+description: Track, interpret and act on the outcome metrics that matter for a insurance broker. TRIGGERS - Use when a insurance broker needs a metrics & outcomes review for businesses and individuals buying insurance in brokerages and client premises.
 category: Insurance Broking
 license: MIT
 version: 1.0

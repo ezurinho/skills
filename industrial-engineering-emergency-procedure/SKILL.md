@@ -1,8 +1,6 @@
 ---
 name: industrial-engineering-emergency-procedure
-description: |
-  Respond to emergencies in factories, warehouses and service operations calmly, in role and in the right order.
-  TRIGGERS - Use when a industrial engineer needs a emergency response procedure for manufacturing and service organisations in factories, warehouses and service operations.
+description: Respond to emergencies in factories, warehouses and service operations calmly, in role and in the right order. TRIGGERS - Use when a industrial engineer needs a emergency response procedure for manufacturing and service organisations in factories, warehouses and service operations.
 category: Industrial Engineering
 license: MIT
 version: 1.0

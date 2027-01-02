@@ -1,8 +1,6 @@
 ---
 name: internal-developer-platform
-description: |
-  Build internal developer platforms.
-  TRIGGERS - Use when user needs help with internal-developer-platform related tasks.
+description: Build internal developer platforms. TRIGGERS - Use when user needs help with internal-developer-platform related tasks.
 category: DevOps
 version: 1.0
 ---

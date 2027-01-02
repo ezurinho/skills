@@ -1,10 +1,6 @@
 ---
 name: ga4-export-guardian
-description: |
-  Investigate GA4 BigQuery export gaps, daily/intraday overlap and query scan risk
-  from table-inventory and dry-run receipts. Use when exported days appear missing
-  or a GA4 query may scan too much. Trigger with "missing GA4 BigQuery tables",
-  "GA4 export delayed" or "check this GA4 query's scan budget".
+description: Investigate GA4 BigQuery export gaps, daily/intraday overlap and query scan risk from table-inventory and dry-run receipts. Use when exported days appear missing or a GA4 query may scan too much. Trigger with "missing GA4 BigQuery tables", "GA4 export delayed" or "check this GA4 query's scan budget".
 allowed-tools: Read, Bash(python3:*)
 version: 2.0.0
 author: Jeremy Longshore <jeremy@intentsolutions.io>

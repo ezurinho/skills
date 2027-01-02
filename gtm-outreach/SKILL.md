@@ -1,5 +1,5 @@
 ---
-name: gtm-pipeline:outreach
+name: gtm-outreach
 description: Execute LinkedIn outreach — send connection requests and personalized messages/InMails to a contact list via PhantomBuster, one profile at a time on a timed loop. Use after people-enrichment when contacts are ready for outreach. Also triggers on "linkedin outreach", "send connection requests", "connect with leads on linkedin", "send linkedin messages", "send inmails", "start outreach", "launch outreach campaign", "put contacts on outreach".
 ---
 

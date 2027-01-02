@@ -1,5 +1,5 @@
 ---
-name: fb-hotel-skill
+name: hotel-book
 description: 分贝通酒店预定助手，实时查询搜索酒店、展示酒店列表、查询酒店房型、展示房型产品和报价、预定酒店、查看订单、取消订单、查看酒店基础信息和酒店评论信息。
 version: 3.2.0
 metadata: {"openclaw": {"emoji": "🏨", "category": "travel", "tags": ["分贝通", "酒店", "房型", "预订", "退订", "报价"], "requires": {"bins": ["python3"]}, "required": true}}

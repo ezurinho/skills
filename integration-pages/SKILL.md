@@ -1,5 +1,5 @@
 ---
-name: seo-12-integration-pages
+name: integration-pages
 description: Integration pages (SEO). Use when the request involves: integration page, app marketplace. Not for topics owned by sibling SEO skills or other categories; routed by seo-master.
 ---
 

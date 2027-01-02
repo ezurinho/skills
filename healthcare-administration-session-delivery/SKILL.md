@@ -1,8 +1,6 @@
 ---
 name: healthcare-administration-session-delivery
-description: |
-  Prepare for and deliver a professional session or appointment for patients, clinical teams and service managers in hospital and clinic administration offices.
-  TRIGGERS - Use when a healthcare administrator needs a session delivery guide for patients, clinical teams and service managers in hospital and clinic administration offices.
+description: Prepare for and deliver a professional session or appointment for patients, clinical teams and service managers in hospital and clinic administration offices. TRIGGERS - Use when a healthcare administrator needs a session delivery guide for patients, clinical teams and service managers in hospital and clinic administration offices.
 category: Healthcare Administration
 license: MIT
 version: 1.0

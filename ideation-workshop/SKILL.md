@@ -1,8 +1,6 @@
 ---
 name: ideation-workshop
-description: |
-  Design ideation workshops for creative problem solving.
-  TRIGGERS - Use when user needs help with ideation-workshop related tasks.
+description: Design ideation workshops for creative problem solving. TRIGGERS - Use when user needs help with ideation-workshop related tasks.
 category: Consulting
 version: 1.0
 ---

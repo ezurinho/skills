@@ -1,10 +1,6 @@
 ---
-name: vrc-udonsharp
-description: >
-    UdonSharp (C# to Udon Assembly) のスクリプト作成・編集・レビュー・デバッグ時に発動。
-    VRChat ワールド開発で UdonSharpBehaviour を扱うすべての場面で使用する。
-    Triggers on: UdonSharp, Udon, VRChat world scripting, UdonSharpBehaviour,
-    UdonSynced, VRCPlayerApi, SendCustomEvent, Networking.LocalPlayer, C# to Udon.
+name: iwacchik__claude-skill-udonsharp
+description: "UdonSharp (C# to Udon Assembly) のスクリプト作成・編集・レビュー・デバッグ時に発動。 VRChat ワールド開発で UdonSharpBehaviour を扱うすべての場面で使用する。 Triggers on: UdonSharp, Udon, VRChat world scripting, UdonSharpBehaviour, UdonSynced, VRCPlayerApi, SendCustomEvent, Networking.LocalPlayer, C# to Udon."
 ---
 
 # vrc-udonsharp

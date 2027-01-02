@@ -1,5 +1,5 @@
 ---
-name: HR-076-investigation-procedure-writer
+name: investigation-procedure-writer
 description: "Generated Generative skill for Human Resources. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

@@ -1,5 +1,5 @@
 ---
-name: create-involution
+name: involution-skill
 description: "Distill involution culture into an AI Skill. Import work logs, chat records, generate Involution Profile + Survival Guide, with continuous evolution. | 把内卷文化蒸馏成 AI Skill，导入工作记录/聊天截图，生成内卷画像 + 反卷生存指南，支持持续进化。"
 argument-hint: "[scene-or-slug]"
 version: "1.0.0"

@@ -1,10 +1,6 @@
 ---
 name: harness-fix
-description: >-
-  Turn a bug, repeated PR review comment, or agent mistake into the smallest
-  permanent engineering guard (test, linter rule, DB constraint, script, skill
-  update, or AGENTS.md rule). Use after a painful fix or recurring mistake so
-  it cannot happen again.
+description: Turn a bug, repeated PR review comment, or agent mistake into the smallest permanent engineering guard (test, linter rule, DB constraint, script, skill update, or AGENTS.md rule). Use after a painful fix or recurring mistake so it cannot happen again.
 ---
 
 # Harness Fix (Compounding Memory)

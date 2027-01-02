@@ -1,8 +1,6 @@
 ---
 name: general-surgery-troubleshooting-guide
-description: |
-  Diagnose and resolve common problems a general surgeon meets in a surgical ward, theatre and outpatient clinic.
-  TRIGGERS - Use when a general surgeon needs a troubleshooting & problem solving for patients needing abdominal and general surgical care in a surgical ward, theatre and outpatient clinic.
+description: Diagnose and resolve common problems a general surgeon meets in a surgical ward, theatre and outpatient clinic. TRIGGERS - Use when a general surgeon needs a troubleshooting & problem solving for patients needing abdominal and general surgical care in a surgical ward, theatre and outpatient clinic.
 category: General Surgery
 license: MIT
 version: 1.0

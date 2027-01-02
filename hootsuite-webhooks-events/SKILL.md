@@ -1,9 +1,6 @@
 ---
 name: hootsuite-webhooks-events
-description: |
-  Build Hootsuite status tracking: poll messages to detect sent or failed posts, forward events to an internal webhook, and handle App Directory events.
-  Use when other systems must react to posts.
-  Trigger with "Hootsuite webhook", "track Hootsuite post status".
+description: "Build Hootsuite status tracking: poll messages to detect sent or failed posts, forward events to an internal webhook, and handle App Directory events. Use when other systems must react to posts. Trigger with \"Hootsuite webhook\", \"track Hootsuite post status\"."
 allowed-tools: Read, Write, Edit, Bash(curl:*)
 version: 1.8.0
 license: MIT

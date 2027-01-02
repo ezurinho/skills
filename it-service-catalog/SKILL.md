@@ -1,8 +1,6 @@
 ---
 name: it-service-catalog
-description: |
-  Design IT service catalogs.
-  TRIGGERS - Use when user needs help with it-service-catalog related tasks.
+description: Design IT service catalogs. TRIGGERS - Use when user needs help with it-service-catalog related tasks.
 category: Operations
 version: 1.0
 ---

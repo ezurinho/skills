@@ -1,8 +1,6 @@
 ---
 name: intellectual-property-law-ethics-standards
-description: |
-  Apply the ethical codes and professional standards that govern a intellectual property solicitor.
-  TRIGGERS - Use when a intellectual property solicitor needs a ethics & professional standards for creators, brands and technology companies in a law firm and intellectual property offices.
+description: Apply the ethical codes and professional standards that govern a intellectual property solicitor. TRIGGERS - Use when a intellectual property solicitor needs a ethics & professional standards for creators, brands and technology companies in a law firm and intellectual property offices.
 category: Intellectual Property Law
 license: MIT
 version: 1.0

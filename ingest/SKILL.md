@@ -1,5 +1,5 @@
 ---
-name: knowledge-ingest
+name: ingest
 description: "从对话或文档中提取并存储结构化知识。支持文件和文本输入，自动执行知识提取、冲突检测和入库。"
 ---
 

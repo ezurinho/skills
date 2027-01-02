@@ -1,8 +1,6 @@
 ---
 name: help-center-design
-description: |
-  Design help centers with categories.
-  TRIGGERS - Use when user needs help with help-center-design related tasks.
+description: Design help centers with categories. TRIGGERS - Use when user needs help with help-center-design related tasks.
 category: Content Creation
 version: 1.0
 ---

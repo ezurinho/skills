@@ -1,8 +1,6 @@
 ---
 name: general-surgery-session-delivery
-description: |
-  Prepare for and deliver a professional session or appointment for patients needing abdominal and general surgical care in a surgical ward, theatre and outpatient clinic.
-  TRIGGERS - Use when a general surgeon needs a session delivery guide for patients needing abdominal and general surgical care in a surgical ward, theatre and outpatient clinic.
+description: Prepare for and deliver a professional session or appointment for patients needing abdominal and general surgical care in a surgical ward, theatre and outpatient clinic. TRIGGERS - Use when a general surgeon needs a session delivery guide for patients needing abdominal and general surgical care in a surgical ward, theatre and outpatient clinic.
 category: General Surgery
 license: MIT
 version: 1.0

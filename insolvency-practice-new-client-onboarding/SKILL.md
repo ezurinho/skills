@@ -1,8 +1,6 @@
 ---
 name: insolvency-practice-new-client-onboarding
-description: |
-  Onboard creditors, directors and insolvent businesses smoothly into a insolvency practitioner's service in an insolvency firm and courts.
-  TRIGGERS - Use when a insolvency practitioner needs a new client onboarding pack for creditors, directors and insolvent businesses in an insolvency firm and courts.
+description: Onboard creditors, directors and insolvent businesses smoothly into a insolvency practitioner's service in an insolvency firm and courts. TRIGGERS - Use when a insolvency practitioner needs a new client onboarding pack for creditors, directors and insolvent businesses in an insolvency firm and courts.
 category: Insolvency Practice
 license: MIT
 version: 1.0

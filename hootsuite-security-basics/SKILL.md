@@ -1,16 +1,11 @@
 ---
 name: hootsuite-security-basics
-description: 'Apply Hootsuite security best practices for secrets and access control.
+description: "'Apply Hootsuite security best practices for secrets and access control. Use when securing API keys, implementing least privilege access, or auditing Hootsuite security configuration. Trigger with phrases like \"hootsuite security\", \"hootsuite secrets\", \"secure hootsuite\", \"hootsuite API key security\". '"
 
-  Use when securing API keys, implementing least privilege access,
 
-  or auditing Hootsuite security configuration.
 
-  Trigger with phrases like "hootsuite security", "hootsuite secrets",
 
-  "secure hootsuite", "hootsuite API key security".
 
-  '
 allowed-tools: Read, Write, Grep
 version: 1.8.0
 license: MIT

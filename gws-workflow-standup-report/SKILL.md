@@ -1,5 +1,5 @@
 ---
-name: gworkspace-gws-workflow-standup-report
+name: gws-workflow-standup-report
 description: "Google Workflow: Today's meetings + open tasks as a standup summary."
 metadata:
   version: 0.22.5

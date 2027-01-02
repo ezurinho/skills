@@ -1,8 +1,6 @@
 ---
 name: industrial-engineering-metrics-review
-description: |
-  Track, interpret and act on the outcome metrics that matter for a industrial engineer.
-  TRIGGERS - Use when a industrial engineer needs a metrics & outcomes review for manufacturing and service organisations in factories, warehouses and service operations.
+description: Track, interpret and act on the outcome metrics that matter for a industrial engineer. TRIGGERS - Use when a industrial engineer needs a metrics & outcomes review for manufacturing and service organisations in factories, warehouses and service operations.
 category: Industrial Engineering
 license: MIT
 version: 1.0

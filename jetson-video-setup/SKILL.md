@@ -1,12 +1,7 @@
 ---
 name: jetson-video-setup
 license: "Apache-2.0"
-description: >-
-  Use when installing, repairing, reusing, inspecting, or verifying readiness of
-  the native NVIDIA Video Codec SDK or PyNvVideoCodec on Jetson, including the
-  one-frame encode/decode smoke test with official samples, and when
-  interpreting what those readiness results, including CPU-buffer and
-  device-memory sample modes, do and do not establish.
+description: Use when installing, repairing, reusing, inspecting, or verifying readiness of the native NVIDIA Video Codec SDK or PyNvVideoCodec on Jetson, including the one-frame encode/decode smoke test with official samples, and when interpreting what those readiness results, including CPU-buffer and device-memory sample modes, do and do not establish.
 metadata:
   author: "Vinit Bansal <vinitkumarb@nvidia.com>"
   tags: [jetson, video-codec-sdk, pynvvideocodec, setup, nvenc, nvdec]

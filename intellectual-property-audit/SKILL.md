@@ -1,8 +1,6 @@
 ---
 name: intellectual-property-audit
-description: |
-  Conduct IP audits with inventory.
-  TRIGGERS - Use when user needs help with intellectual-property-audit related tasks.
+description: Conduct IP audits with inventory. TRIGGERS - Use when user needs help with intellectual-property-audit related tasks.
 category: Legal
 version: 1.0
 ---

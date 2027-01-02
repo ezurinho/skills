@@ -1,14 +1,6 @@
 ---
 name: hitl-design-patterns
-description: >-
-  Design human-in-the-loop (HITL) approval gates for AI agent workflows. Use when you need to
-  decide "where do I put a human approval gate", "should this agent action need confirmation",
-  "classify this action's reversibility", "design the confirmation UX", "set a timeout and
-  fallback policy", "define an escalation path", or "wire HITL into MCP / MAF / CopilotKit /
-  Copilot Studio". Covers maker-checker / four-eyes approval, confirmation dialogs, fail-closed
-  timeouts, and audit. Do not use for general security review, runtime policy enforcement
-  (use agent-governance-toolkit instead), or fully automated loops with no human decision point.
-  Pairs with owasp-agentic for the threat-model perspective (ASI09).
+description: Design human-in-the-loop (HITL) approval gates for AI agent workflows. Use when you need to decide "where do I put a human approval gate", "should this agent action need confirmation", "classify this action's reversibility", "design the confirmation UX", "set a timeout and fallback policy", "define an escalation path", or "wire HITL into MCP / MAF / CopilotKit / Copilot Studio". Covers maker-checker / four-eyes approval, confirmation dialogs, fail-closed timeouts, and audit. Do not use for general security review, runtime policy enforcement (use agent-governance-toolkit instead), or fully automated loops with no human decision point. Pairs with owasp-agentic for the threat-model perspective (ASI09).
 argument-hint: "<agent action | approval UX | timeout policy | reversibility classification | escalation path | framework>"
 
 cowork:

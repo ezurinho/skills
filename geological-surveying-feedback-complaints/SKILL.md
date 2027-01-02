@@ -1,8 +1,6 @@
 ---
 name: geological-surveying-feedback-complaints
-description: |
-  Collect feedback from mining, construction and environmental clients and handle complaints fairly and visibly.
-  TRIGGERS - Use when a engineering geologist and surveyor needs a feedback & complaints handling for mining, construction and environmental clients in field sites and laboratories.
+description: Collect feedback from mining, construction and environmental clients and handle complaints fairly and visibly. TRIGGERS - Use when a engineering geologist and surveyor needs a feedback & complaints handling for mining, construction and environmental clients in field sites and laboratories.
 category: Geological Surveying
 license: MIT
 version: 1.0

@@ -1,16 +1,6 @@
 ---
 name: github-issues-workflow
-description: >
-  Bootstrap an issue-driven development workflow for monorepo projects. Generates GitHub issue
-  templates (general, bug, feature), a PR template, a label setup script, and four Claude Code
-  slash commands that orchestrate the full lifecycle: create solution-agnostic issues, start work
-  (branch, design doc, task file, implement, PR), review PRs with tech-specific checklists, and
-  address feedback systematically. Issues track progress via .claude/issues/ folders with mandatory
-  self-contained design.md and task.md files, archived to .claude/history/ after merge.
-  Supports Rust, Python, Go, Java backends; React, Next.js, Svelte v5 frontends; iOS/Android
-  mobile; and tooling crates. Use when setting up a new project's GitHub workflow, creating issue
-  or PR templates, generating a label script, or bootstrapping Claude Code commands for
-  issue-driven development.
+description: "Bootstrap an issue-driven development workflow for monorepo projects. Generates GitHub issue templates (general, bug, feature), a PR template, a label setup script, and four Claude Code slash commands that orchestrate the full lifecycle: create solution-agnostic issues, start work (branch, design doc, task file, implement, PR), review PRs with tech-specific checklists, and address feedback systematically. Issues track progress via .claude/issues/ folders with mandatory self-contained design.md and task.md files, archived to .claude/history/ after merge. Supports Rust, Python, Go, Java backends; React, Next.js, Svelte v5 frontends; iOS/Android mobile; and tooling crates. Use when setting up a new project's GitHub workflow, creating issue or PR templates, generating a label script, or bootstrapping Claude Code commands for issue-driven development."
 ---
 
 # GitHub Issues Workflow

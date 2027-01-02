@@ -1,8 +1,6 @@
 ---
 name: geological-surveying-incident-report
-description: |
-  Respond to, record and learn from incidents involving mining, construction and environmental clients in field sites and laboratories.
-  TRIGGERS - Use when a engineering geologist and surveyor needs a incident reporting & response for mining, construction and environmental clients in field sites and laboratories.
+description: Respond to, record and learn from incidents involving mining, construction and environmental clients in field sites and laboratories. TRIGGERS - Use when a engineering geologist and surveyor needs a incident reporting & response for mining, construction and environmental clients in field sites and laboratories.
 category: Geological Surveying
 license: MIT
 version: 1.0

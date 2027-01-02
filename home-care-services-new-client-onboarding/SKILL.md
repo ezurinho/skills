@@ -1,8 +1,6 @@
 ---
 name: home-care-services-new-client-onboarding
-description: |
-  Onboard people receiving care at home and their families smoothly into a home care manager and carer's service in clients' homes.
-  TRIGGERS - Use when a home care manager and carer needs a new client onboarding pack for people receiving care at home and their families in clients' homes.
+description: Onboard people receiving care at home and their families smoothly into a home care manager and carer's service in clients' homes. TRIGGERS - Use when a home care manager and carer needs a new client onboarding pack for people receiving care at home and their families in clients' homes.
 category: Home Care Services
 license: MIT
 version: 1.0

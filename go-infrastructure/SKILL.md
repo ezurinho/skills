@@ -1,5 +1,5 @@
 ---
-name: encore-go-infrastructure
+name: go-infrastructure
 description: Declare infrastructure with Encore Go.
 ---
 

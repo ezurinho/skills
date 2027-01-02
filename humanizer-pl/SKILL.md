@@ -1,13 +1,7 @@
 ---
 name: humanizer-pl
 version: 2.1.1
-description: |
-  Usuwa ślady pisania AI z polskiego tekstu. Używaj przy edycji lub przeglądaniu
-  tekstu, aby brzmiał bardziej naturalnie i po ludzku. Oparte na przewodniku
-  Wikipedii „Signs of AI writing" oraz wzorcach specyficznych dla polszczyzny.
-  Wykrywa i naprawia: napuszanie znaczenia, język promocyjny, powierzchowne
-  analizy z imiesłowami, niejasne przypisania, nadużycie myślników, regułę
-  trzech, słownictwo AI, negatywne paralelizmy i nadmierne frazy łączące.
+description: "Usuwa ślady pisania AI z polskiego tekstu. Używaj przy edycji lub przeglądaniu tekstu, aby brzmiał bardziej naturalnie i po ludzku. Oparte na przewodniku Wikipedii „Signs of AI writing\" oraz wzorcach specyficznych dla polszczyzny. Wykrywa i naprawia: napuszanie znaczenia, język promocyjny, powierzchowne analizy z imiesłowami, niejasne przypisania, nadużycie myślników, regułę trzech, słownictwo AI, negatywne paralelizmy i nadmierne frazy łączące."
 allowed-tools:
   - Read
   - Write

@@ -1,14 +1,6 @@
 ---
 name: go-troubleshooting
-description: >
-  Diagnose runtime problems in Go programs: panics and stack traces,
-  deadlocks, goroutine leaks, memory leaks, OOM kills, race reports, and
-  debugging with delve and pprof. Use when: "debug this panic", "read this
-  stack trace", "deadlock", "memory leak", "goroutine count growing", "OOM",
-  "program hangs", "race detector output", "use delve".
-  Not for: optimizing code that works (go-performance-review), writing new
-  concurrent code (go-concurrency-review), failing test design
-  (go-test-quality).
+description: "Diagnose runtime problems in Go programs: panics and stack traces, deadlocks, goroutine leaks, memory leaks, OOM kills, race reports, and debugging with delve and pprof. Use when: \"debug this panic\", \"read this stack trace\", \"deadlock\", \"memory leak\", \"goroutine count growing\", \"OOM\", \"program hangs\", \"race detector output\", \"use delve\". Not for: optimizing code that works (go-performance-review), writing new concurrent code (go-concurrency-review), failing test design (go-test-quality)."
 user-invocable: true
 license: MIT
 compatibility: Designed for Claude Code or similar AI coding agents working on Go projects. Requires the Go toolchain. delve is optional, for interactive debugging.

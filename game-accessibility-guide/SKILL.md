@@ -1,8 +1,6 @@
 ---
 name: game-accessibility-guide
-description: |
-  Create game accessibility guidelines with standards.
-  TRIGGERS - Use when user needs help with game-accessibility-guide related tasks.
+description: Create game accessibility guidelines with standards. TRIGGERS - Use when user needs help with game-accessibility-guide related tasks.
 category: Gaming
 version: 1.0
 ---

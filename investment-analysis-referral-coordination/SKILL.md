@@ -1,8 +1,6 @@
 ---
 name: investment-analysis-referral-coordination
-description: |
-  Refer fund managers, investors and research subscribers onward and coordinate with other professionals and services.
-  TRIGGERS - Use when a investment analyst needs a referral & coordination for fund managers, investors and research subscribers in investment firms.
+description: Refer fund managers, investors and research subscribers onward and coordinate with other professionals and services. TRIGGERS - Use when a investment analyst needs a referral & coordination for fund managers, investors and research subscribers in investment firms.
 category: Investment Analysis
 license: MIT
 version: 1.0

@@ -1,13 +1,6 @@
 ---
 name: intercom-observability
-description: |
-  Use when you need production monitoring for an Intercom integration — instrumenting
-  API calls with metrics and traces, standing up dashboards, or wiring alerts for
-  error rate, latency, and rate-limit health.
-  Set up observability for Intercom integrations with Prometheus metrics,
-  OpenTelemetry traces, structured logging, and alert rules.
-  Trigger with phrases like "intercom monitoring", "intercom metrics",
-  "intercom observability", "monitor intercom", "intercom alerts", "intercom tracing".
+description: Use when you need production monitoring for an Intercom integration — instrumenting API calls with metrics and traces, standing up dashboards, or wiring alerts for error rate, latency, and rate-limit health. Set up observability for Intercom integrations with Prometheus metrics, OpenTelemetry traces, structured logging, and alert rules. Trigger with phrases like "intercom monitoring", "intercom metrics", "intercom observability", "monitor intercom", "intercom alerts", "intercom tracing".
 allowed-tools: Read, Write, Edit
 version: 1.6.0
 license: MIT

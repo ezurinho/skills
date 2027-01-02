@@ -1,8 +1,6 @@
 ---
 name: hospital-operations-plan
-description: |
-  Design hospital operations plans.
-  TRIGGERS - Use when user needs help with hospital-operations-plan related tasks.
+description: Design hospital operations plans. TRIGGERS - Use when user needs help with hospital-operations-plan related tasks.
 category: Healthcare
 version: 1.0
 ---

@@ -1,12 +1,6 @@
 ---
 name: genius-life
-description: >-
-  Guide a person in cultivating creativity in their own work and life: open
-  conversational sessions on creative blocks, habits, environment, motivation,
-  and resilience, or structured development of a concrete project or fledgling
-  idea through a five-phase practice. Do not use for therapy or clinical
-  support, general life coaching, product or stakeholder discovery, or as a
-  study guide for a book.
+description: "Guide a person in cultivating creativity in their own work and life: open conversational sessions on creative blocks, habits, environment, motivation, and resilience, or structured development of a concrete project or fledgling idea through a five-phase practice. Do not use for therapy or clinical support, general life coaching, product or stakeholder discovery, or as a study guide for a book."
 license: MIT
 ---
 

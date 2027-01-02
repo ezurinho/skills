@@ -1,8 +1,6 @@
 ---
 name: group-coaching-program
-description: |
-  Design group coaching programs.
-  TRIGGERS - Use when user needs help with group-coaching-program related tasks.
+description: Design group coaching programs. TRIGGERS - Use when user needs help with group-coaching-program related tasks.
 category: Coaching
 version: 1.0
 ---

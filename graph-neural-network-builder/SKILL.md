@@ -1,5 +1,5 @@
 ---
-name: DAT-067-graph-neural-network-builder
+name: graph-neural-network-builder
 description: "Generated Analytical skill for Data Science. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

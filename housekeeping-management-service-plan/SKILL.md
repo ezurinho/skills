@@ -1,8 +1,6 @@
 ---
 name: housekeeping-management-service-plan
-description: |
-  Design a realistic, measurable service plan for hotel guests and housekeeping teams as a housekeeping manager.
-  TRIGGERS - Use when a housekeeping manager needs a service plan design for hotel guests and housekeeping teams in hotels and serviced apartments.
+description: Design a realistic, measurable service plan for hotel guests and housekeeping teams as a housekeeping manager. TRIGGERS - Use when a housekeeping manager needs a service plan design for hotel guests and housekeeping teams in hotels and serviced apartments.
 category: Housekeeping Management
 license: MIT
 version: 1.0

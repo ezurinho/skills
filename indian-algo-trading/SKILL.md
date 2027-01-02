@@ -1,19 +1,7 @@
 ---
 name: indian-algo-trading
-description: >
-  Write production-quality Python automated trading strategies for the Indian stock market.
-  Covers the full lifecycle: backtesting, optimization, paper trading, and live deployment
-  across equity, F&O, currency derivatives, and MCX commodities. Bakes in best practices
-  for risk management, position sizing, order handling, and Indian market-specific rules.
-  Rupeezy/Vortex is the primary broker with a template for community broker adapters.
+description: "Write production-quality Python automated trading strategies for the Indian stock market. Covers the full lifecycle: backtesting, optimization, paper trading, and live deployment across equity, F&O, currency derivatives, and MCX commodities. Bakes in best practices for risk management, position sizing, order handling, and Indian market-specific rules. Rupeezy/Vortex is the primary broker with a template for community broker adapters. MANDATORY TRIGGERS: Use this skill whenever the user mentions algo trading, automated trading, trading bot, trading strategy, backtest, backtesting, strategy code, quant strategy, systematic trading, or any task involving writing Python code to trade on Indian stock exchanges (NSE, BSE, MCX). Also trigger when the user mentions Rupeezy, Vortex API, vortex-api, or asks about F&O strategy automation, options selling bot, intraday strategy, or positional strategy. Even if the user just says \"write a strategy\" or \"help me automate my trading\" — use this skill."
 
-  MANDATORY TRIGGERS: Use this skill whenever the user mentions algo trading, automated
-  trading, trading bot, trading strategy, backtest, backtesting, strategy code, quant
-  strategy, systematic trading, or any task involving writing Python code to trade on
-  Indian stock exchanges (NSE, BSE, MCX). Also trigger when the user mentions Rupeezy,
-  Vortex API, vortex-api, or asks about F&O strategy automation, options selling bot,
-  intraday strategy, or positional strategy. Even if the user just says "write a strategy"
-  or "help me automate my trading" — use this skill.
 version: 1.2.1
 ---
 

@@ -1,8 +1,6 @@
 ---
 name: hvac-services-service-plan
-description: |
-  Design a realistic, measurable service plan for building owners, facilities managers and homeowners as a HVAC technician.
-  TRIGGERS - Use when a HVAC technician needs a service plan design for building owners, facilities managers and homeowners in commercial buildings and homes.
+description: Design a realistic, measurable service plan for building owners, facilities managers and homeowners as a HVAC technician. TRIGGERS - Use when a HVAC technician needs a service plan design for building owners, facilities managers and homeowners in commercial buildings and homes.
 category: HVAC Services
 license: MIT
 version: 1.0

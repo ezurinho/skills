@@ -1,11 +1,6 @@
 ---
 name: humaniser
-description: |
-  Strip AI-generated writing patterns from business text to make it read
-  like a real person wrote it. Use when reviewing or editing any text that
-  sounds robotic, generic, or obviously AI-written. Covers em dash overuse,
-  AI vocabulary, rule of three, promotional inflation, soulless structure,
-  and British English conventions.
+description: Strip AI-generated writing patterns from business text to make it read like a real person wrote it. Use when reviewing or editing any text that sounds robotic, generic, or obviously AI-written. Covers em dash overuse, AI vocabulary, rule of three, promotional inflation, soulless structure, and British English conventions.
 license: Apache-2.0
 compatibility: "No MCP required — standalone editing skill."
 metadata:

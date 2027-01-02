@@ -1,8 +1,6 @@
 ---
 name: icp-definition
-description: |
-  Define ideal customer profiles with criteria.
-  TRIGGERS - Use when user needs help with icp-definition related tasks.
+description: Define ideal customer profiles with criteria. TRIGGERS - Use when user needs help with icp-definition related tasks.
 category: Sales & Marketing
 version: 1.0
 ---

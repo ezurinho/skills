@@ -1,5 +1,5 @@
 ---
-name: "jf-writing-style-guide"
+name: jf-skill-1.0.0
 description: "JF writing style reference for polishing academic prose and Chinese-to-English translation in Journal of Finance style. Triggers on: JF风格, JF润色, jf-skill, JF写作, JF polish, JF translate. v3.1 adds three-tier AI-fingerprint defense."
 metadata:
   version: "3.1.0"

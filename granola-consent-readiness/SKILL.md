@@ -1,13 +1,6 @@
 ---
 name: granola-consent-readiness
-description: |
-  Gather the facts a lawyer needs about recording meetings with Granola: which notice tools the
-  plan offers and whether they are on, which captured meetings and phone calls had external
-  participants with no recorded notice step, and which users have not opted out of training.
-  Produces a report headed "Evidence for your counsel" with no verdict and no jurisdiction ranking.
-  Use when preparing a Granola rollout, reviewing recording notice, or answering a consent question.
-  Trigger with "are we covered recording external calls", "before we roll Granola out to sales" or
-  "two-party consent states".
+description: "Gather the facts a lawyer needs about recording meetings with Granola: which notice tools the plan offers and whether they are on, which captured meetings and phone calls had external participants with no recorded notice step, and which users have not opted out of training. Produces a report headed \"Evidence for your counsel\" with no verdict and no jurisdiction ranking. Use when preparing a Granola rollout, reviewing recording notice, or answering a consent question. Trigger with \"are we covered recording external calls\", \"before we roll Granola out to sales\" or \"two-party consent states\"."
 allowed-tools: Read, Bash(python3:*)
 version: 2.0.0
 author: Jeremy Longshore <jeremy@intentsolutions.io>

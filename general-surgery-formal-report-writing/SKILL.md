@@ -1,8 +1,6 @@
 ---
 name: general-surgery-formal-report-writing
-description: |
-  Write formal reports as a general surgeon that stand up to scrutiny from any reader.
-  TRIGGERS - Use when a general surgeon needs a formal report writing for patients needing abdominal and general surgical care in a surgical ward, theatre and outpatient clinic.
+description: Write formal reports as a general surgeon that stand up to scrutiny from any reader. TRIGGERS - Use when a general surgeon needs a formal report writing for patients needing abdominal and general surgical care in a surgical ward, theatre and outpatient clinic.
 category: General Surgery
 license: MIT
 version: 1.0

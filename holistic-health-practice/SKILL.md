@@ -1,8 +1,6 @@
 ---
 name: holistic-health-practice
-description: |
-  Plan holistic health practices.
-  TRIGGERS - Use when user needs help with holistic-health-practice related tasks.
+description: Plan holistic health practices. TRIGGERS - Use when user needs help with holistic-health-practice related tasks.
 category: Wellness
 version: 1.0
 ---

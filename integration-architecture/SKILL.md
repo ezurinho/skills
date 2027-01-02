@@ -1,9 +1,6 @@
 ---
 name: integration-architecture
-description: |
-  Design API contracts, event schemas, and integration patterns for system communication.
-  Use when designing integration architecture, creating API contracts, planning event-driven
-  systems, designing message queues, REST/GraphQL/gRPC APIs, or implementing circuit breakers.
+description: Design API contracts, event schemas, and integration patterns for system communication. Use when designing integration architecture, creating API contracts, planning event-driven systems, designing message queues, REST/GraphQL/gRPC APIs, or implementing circuit breakers.
 ---
 
 # Integration Architecture

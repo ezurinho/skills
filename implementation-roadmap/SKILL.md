@@ -1,8 +1,6 @@
 ---
 name: implementation-roadmap
-description: |
-  Create implementation roadmaps with phases.
-  TRIGGERS - Use when user needs help with implementation-roadmap related tasks.
+description: Create implementation roadmaps with phases. TRIGGERS - Use when user needs help with implementation-roadmap related tasks.
 category: Consulting
 version: 1.0
 ---

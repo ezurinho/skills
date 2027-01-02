@@ -1,5 +1,5 @@
 ---
-name: HR-022-goal-setting-framework-builder
+name: goal-setting-framework-builder
 description: "Generated Analytical skill for Human Resources. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

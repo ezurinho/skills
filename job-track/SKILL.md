@@ -1,10 +1,6 @@
 ---
 name: job-track
-description: >-
-  The job search tracker, jobs.csv: every job, its link, score, the date
-  found, where it stands (found, ready, sent, interview, offer, no) and the
-  next step. Use for "where am I with my applications", "mark this one as
-  sent", "I got an interview at...", "what's next".
+description: "The job search tracker, jobs.csv: every job, its link, score, the date found, where it stands (found, ready, sent, interview, offer, no) and the next step. Use for \"where am I with my applications\", \"mark this one as sent\", \"I got an interview at...\", \"what's next\"."
 ---
 
 # Track every job

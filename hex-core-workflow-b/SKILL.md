@@ -1,9 +1,6 @@
 ---
 name: hex-core-workflow-b
-description: |
-  Create cron-triggered Hex project runs, review run history, and list workspace users, groups and data connections.
-  Use when scheduling Hex projects or checking a Hex workspace.
-  Trigger with "schedule a Hex project", "list Hex users".
+description: Create cron-triggered Hex project runs, review run history, and list workspace users, groups and data connections. Use when scheduling Hex projects or checking a Hex workspace. Trigger with "schedule a Hex project", "list Hex users".
 allowed-tools: Read, Write, Edit, Bash(npm:*), Bash(curl:*), Grep
 version: 1.7.0
 license: MIT

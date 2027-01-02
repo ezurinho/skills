@@ -1,9 +1,6 @@
 ---
 name: github-release-briefing-skill
-description: >-
-  Create a source-linked briefing for the latest published GitHub release of a
-  public repository. Use for engineering teams tracking a dependency release;
-  do not use it to publish releases or change repositories.
+description: Create a source-linked briefing for the latest published GitHub release of a public repository. Use for engineering teams tracking a dependency release; do not use it to publish releases or change repositories.
 license: MIT
 activation: /github-release-briefing-skill
 metadata:

@@ -1,8 +1,6 @@
 ---
 name: insurance-product-design
-description: |
-  Design insurance products with coverage and pricing.
-  TRIGGERS - Use when user needs help with insurance-product-design related tasks.
+description: Design insurance products with coverage and pricing. TRIGGERS - Use when user needs help with insurance-product-design related tasks.
 category: Banking
 version: 1.0
 ---

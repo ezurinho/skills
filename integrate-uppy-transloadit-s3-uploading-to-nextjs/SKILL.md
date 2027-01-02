@@ -1,5 +1,5 @@
 ---
-name: transloadit-integrate-uppy-transloadit-s3-uploading-to-nextjs
+name: integrate-uppy-transloadit-s3-uploading-to-nextjs
 description: Add Uppy Dashboard + Transloadit uploads to a Next.js (App Router) app, with server-side signature generation and optional /s3/store export.
 ---
 

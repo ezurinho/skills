@@ -1,9 +1,6 @@
 ---
 name: higgsfield-motion
-description: >
-  Use when the user wants to apply a named Higgsfield motion preset, asks about
-  VFX presets, transformation effects, elemental effects, or transition presets.
-  Contains the full named preset library with descriptions and prompt usage.
+description: Use when the user wants to apply a named Higgsfield motion preset, asks about VFX presets, transformation effects, elemental effects, or transition presets. Contains the full named preset library with descriptions and prompt usage.
 user-invocable: true
 metadata:
   tags: [higgsfield, motion, presets, VFX, transformation, transitions, effects]

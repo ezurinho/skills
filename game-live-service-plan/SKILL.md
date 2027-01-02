@@ -1,8 +1,6 @@
 ---
 name: game-live-service-plan
-description: |
-  Plan live service games.
-  TRIGGERS - Use when user needs help with game-live-service-plan related tasks.
+description: Plan live service games. TRIGGERS - Use when user needs help with game-live-service-plan related tasks.
 category: Gaming
 version: 1.0
 ---

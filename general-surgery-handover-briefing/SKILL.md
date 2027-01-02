@@ -1,8 +1,6 @@
 ---
 name: general-surgery-handover-briefing
-description: |
-  Hand over patients needing abdominal and general surgical care or active work to another professional without losing critical detail.
-  TRIGGERS - Use when a general surgeon needs a handover briefing for patients needing abdominal and general surgical care in a surgical ward, theatre and outpatient clinic.
+description: Hand over patients needing abdominal and general surgical care or active work to another professional without losing critical detail. TRIGGERS - Use when a general surgeon needs a handover briefing for patients needing abdominal and general surgical care in a surgical ward, theatre and outpatient clinic.
 category: General Surgery
 license: MIT
 version: 1.0

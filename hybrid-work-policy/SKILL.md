@@ -1,8 +1,6 @@
 ---
 name: hybrid-work-policy
-description: |
-  Design hybrid work policies with schedules and norms.
-  TRIGGERS - Use when user needs help with hybrid-work-policy related tasks.
+description: Design hybrid work policies with schedules and norms. TRIGGERS - Use when user needs help with hybrid-work-policy related tasks.
 category: HR & People
 version: 1.0
 ---

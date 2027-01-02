@@ -1,8 +1,6 @@
 ---
 name: hotel-management-follow-up-maintenance
-description: |
-  Plan follow-up and maintenance so gains for guests, hotel teams and owners are checked and sustained.
-  TRIGGERS - Use when a hotel manager needs a follow-up & maintenance schedule for guests, hotel teams and owners in hotels and resorts.
+description: Plan follow-up and maintenance so gains for guests, hotel teams and owners are checked and sustained. TRIGGERS - Use when a hotel manager needs a follow-up & maintenance schedule for guests, hotel teams and owners in hotels and resorts.
 category: Hotel Management
 license: MIT
 version: 1.0

@@ -1,10 +1,6 @@
 ---
 name: git-safety-net
-description: >-
-  Find and recover lost Git work, including unpushed or wrong-branch commits, dirty worktrees,
-  duplicate clones, stashes and dangling commits. Use to verify merge or safe branch/worktree/clone
-  removal, coordinate parallel work onto main, or leave one clean main (误删分支 / 还有没有丢的东西).
-  For GitHub PR operations, use github-ops.
+description: Find and recover lost Git work, including unpushed or wrong-branch commits, dirty worktrees, duplicate clones, stashes and dangling commits. Use to verify merge or safe branch/worktree/clone removal, coordinate parallel work onto main, or leave one clean main (误删分支 / 还有没有丢的东西). For GitHub PR operations, use github-ops.
 ---
 
 # Git Safety Net

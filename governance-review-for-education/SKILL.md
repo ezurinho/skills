@@ -1,7 +1,6 @@
 ---
 name: governance-review-for-education
-description: |
-  Runs the pre-deployment review and approval pipeline for agents, plugins, skills, connectors, and AI capabilities in education IT and governance teams: technical, policy, data, accessibility, ownership, and support evidence, with risks, exceptions, remediation, and revalidation dates. Prepares and records the approval; never issues it. Use when the user asks to "review this agent for deployment", "run a governance review", "is this tool approved for our tenant", "what's the risk review status", or "when is this due for revalidation". Do NOT use to make, sign, or grant the approval decision itself, for policy rollout after approval (use policy-change-pack-for-education), or for accreditation evidence (use evidence-package-for-education).
+description: "Runs the pre-deployment review and approval pipeline for agents, plugins, skills, connectors, and AI capabilities in education IT and governance teams: technical, policy, data, accessibility, ownership, and support evidence, with risks, exceptions, remediation, and revalidation dates. Prepares and records the approval; never issues it. Use when the user asks to \"review this agent for deployment\", \"run a governance review\", \"is this tool approved for our tenant\", \"what's the risk review status\", or \"when is this due for revalidation\". Do NOT use to make, sign, or grant the approval decision itself, for policy rollout after approval (use policy-change-pack-for-education), or for accreditation evidence (use evidence-package-for-education)."
 metadata:
   category: analysis
   icon: ShieldCheckmark

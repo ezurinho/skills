@@ -1,10 +1,6 @@
 ---
 name: job-seller
-description: >-
-  Helps recruiters identify what makes a role genuinely exciting and rewrite job posts
-  to attract top candidates. Uses "So what?" reframing and software engineer motivation
-  frameworks. Use when the user says "make this role appealing", "improve this job ad",
-  "sell this role", "pitch this vacancy", or wants to create outreach hooks.
+description: Helps recruiters identify what makes a role genuinely exciting and rewrite job posts to attract top candidates. Uses "So what?" reframing and software engineer motivation frameworks. Use when the user says "make this role appealing", "improve this job ad", "sell this role", "pitch this vacancy", or wants to create outreach hooks.
 ---
 
 # Job Seller

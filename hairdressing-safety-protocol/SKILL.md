@@ -1,8 +1,6 @@
 ---
 name: hairdressing-safety-protocol
-description: |
-  Work safely in hair salons and barbershops: a practical safety protocol for a hairdresser and salon clients.
-  TRIGGERS - Use when a hairdresser needs a safety protocol for salon clients in hair salons and barbershops.
+description: "Work safely in hair salons and barbershops: a practical safety protocol for a hairdresser and salon clients. TRIGGERS - Use when a hairdresser needs a safety protocol for salon clients in hair salons and barbershops."
 category: Hairdressing
 license: MIT
 version: 1.0

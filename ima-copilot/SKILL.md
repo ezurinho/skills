@@ -1,11 +1,6 @@
 ---
 name: ima-copilot
-description: >-
-  Installs, diagnoses, repairs, and personalizes the official Tencent IMA skill (a wrapper around
-  upstream ima-skill, not a replacement), including fan-out search across IMA knowledge bases with
-  priority boosting. Use when the user mentions IMA / 腾讯 IMA / ima-skill, needs IMA API key setup,
-  知识库搜索 / 笔记搜索, imports URLs into a KB to extract content, or hits "Skipped loading skill(s) due to invalid SKILL.md" (ima-skill's
-  missing-YAML-frontmatter bug).
+description: Installs, diagnoses, repairs, and personalizes the official Tencent IMA skill (a wrapper around upstream ima-skill, not a replacement), including fan-out search across IMA knowledge bases with priority boosting. Use when the user mentions IMA / 腾讯 IMA / ima-skill, needs IMA API key setup, 知识库搜索 / 笔记搜索, imports URLs into a KB to extract content, or hits "Skipped loading skill(s) due to invalid SKILL.md" (ima-skill's missing-YAML-frontmatter bug).
 ---
 
 # IMA Copilot

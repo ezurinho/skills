@@ -1,8 +1,6 @@
 ---
 name: hr-shared-services
-description: |
-  Design HR shared services.
-  TRIGGERS - Use when user needs help with hr-shared-services related tasks.
+description: Design HR shared services. TRIGGERS - Use when user needs help with hr-shared-services related tasks.
 category: HR & People
 version: 1.0
 ---

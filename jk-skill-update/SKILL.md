@@ -1,4 +1,5 @@
 ---
+name: jk-skill-update
 description: Pull the latest version of skills from Github
 version: 1
 ---

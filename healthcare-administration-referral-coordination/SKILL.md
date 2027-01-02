@@ -1,8 +1,6 @@
 ---
 name: healthcare-administration-referral-coordination
-description: |
-  Refer patients, clinical teams and service managers onward and coordinate with other professionals and services.
-  TRIGGERS - Use when a healthcare administrator needs a referral & coordination for patients, clinical teams and service managers in hospital and clinic administration offices.
+description: Refer patients, clinical teams and service managers onward and coordinate with other professionals and services. TRIGGERS - Use when a healthcare administrator needs a referral & coordination for patients, clinical teams and service managers in hospital and clinic administration offices.
 category: Healthcare Administration
 license: MIT
 version: 1.0

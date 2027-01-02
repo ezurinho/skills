@@ -1,11 +1,7 @@
 ---
 disable-model-invocation: true
 name: interim-application-drafter
-description: >-
-  Draft evidence-backed applications for interim injunctions, stays,
-  preservation, disclosure, security, attachment, receivership, interim payment,
-  or other temporary relief. Use when urgency, notice, candour, undertakings,
-  proportionality, and a workable draft order are central.
+description: Draft evidence-backed applications for interim injunctions, stays, preservation, disclosure, security, attachment, receivership, interim payment, or other temporary relief. Use when urgency, notice, candour, undertakings, proportionality, and a workable draft order are central.
 ---
 
 # Interim Application Drafter

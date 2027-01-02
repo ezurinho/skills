@@ -1,5 +1,5 @@
 ---
-name: SEC-082-gdpr-data-breach-reporter
+name: gdpr-data-breach-reporter
 description: "Generated Analytical skill for Cybersecurity. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

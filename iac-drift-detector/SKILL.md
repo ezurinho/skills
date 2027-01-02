@@ -1,5 +1,5 @@
 ---
-name: SEC-077-iac-drift-detector
+name: iac-drift-detector
 description: "Generated Analytical skill for Cybersecurity. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

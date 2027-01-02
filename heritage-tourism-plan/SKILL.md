@@ -1,8 +1,6 @@
 ---
 name: heritage-tourism-plan
-description: |
-  Design heritage tourism programs with conservation.
-  TRIGGERS - Use when user needs help with heritage-tourism-plan related tasks.
+description: Design heritage tourism programs with conservation. TRIGGERS - Use when user needs help with heritage-tourism-plan related tasks.
 category: Travel
 version: 1.0
 ---

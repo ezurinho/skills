@@ -1,8 +1,6 @@
 ---
 name: game-narrative-design
-description: |
-  Create game narrative designs with branching stories.
-  TRIGGERS - Use when user needs help with game-narrative-design related tasks.
+description: Create game narrative designs with branching stories. TRIGGERS - Use when user needs help with game-narrative-design related tasks.
 category: Gaming
 version: 1.0
 ---

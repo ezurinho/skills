@@ -1,5 +1,5 @@
 ---
-name: WEB-003-graphql-schema-architect
+name: graphql-schema-architect
 description: "Generated Agentic skill for Web Development. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

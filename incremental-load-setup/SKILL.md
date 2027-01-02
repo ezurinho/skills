@@ -1,15 +1,9 @@
 ---
 name: incremental-load-setup
-description: 'Configure incremental load setup operations. Auto-activating skill for
-  Data Pipelines.
+description: "'Configure incremental load setup operations. Auto-activating skill for Data Pipelines. Triggers on: incremental load setup, incremental load setup Part of the Data Pipelines skill category. Use when working with incremental load setup functionality. Trigger with phrases like \"incremental load setup\", \"incremental setup\", \"incremental\". '"
 
-  Triggers on: incremental load setup, incremental load setup
 
-  Part of the Data Pipelines skill category. Use when working with incremental load
-  setup functionality. Trigger with phrases like "incremental load setup", "incremental
-  setup", "incremental".
 
-  '
 allowed-tools: Read, Write, Edit, Bash(cmd:*), Grep
 version: 1.0.0
 license: MIT

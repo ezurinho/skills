@@ -1,8 +1,6 @@
 ---
 name: inventory-snapshot-note
-description: >-
-  Summarizes inventory from a stock export the user pastes. Use when the user
-  asks what is on hand versus reorder points.
+description: Summarizes inventory from a stock export the user pastes. Use when the user asks what is on hand versus reorder points.
 license: Apache-2.0
 metadata:
   category: manufacturing

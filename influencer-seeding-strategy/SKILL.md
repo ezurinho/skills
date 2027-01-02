@@ -1,8 +1,6 @@
 ---
 name: influencer-seeding-strategy
-description: |
-  Design influencer seeding strategies.
-  TRIGGERS - Use when user needs help with influencer-seeding-strategy related tasks.
+description: Design influencer seeding strategies. TRIGGERS - Use when user needs help with influencer-seeding-strategy related tasks.
 category: Ecommerce
 version: 1.0
 ---

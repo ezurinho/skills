@@ -1,9 +1,6 @@
 ---
 name: job-linkedin
-description: >-
-  Rewrites the user's LinkedIn headline and About section for the jobs they
-  want, as text to paste in themselves. Never signs in to LinkedIn. Use for
-  "fix my LinkedIn", "rewrite my headline", "LinkedIn About section".
+description: Rewrites the user's LinkedIn headline and About section for the jobs they want, as text to paste in themselves. Never signs in to LinkedIn. Use for "fix my LinkedIn", "rewrite my headline", "LinkedIn About section".
 ---
 
 # Your LinkedIn, for the jobs you want

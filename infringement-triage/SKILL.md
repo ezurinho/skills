@@ -1,11 +1,6 @@
 ---
 name: infringement-triage
-description: >
-  Infringement triage across trademark, copyright, patent, and trade secret —
-  a flag list with the factors cutting each way, not a finding. Use when
-  assessing whether someone is infringing your IP or whether you might be
-  infringing theirs, when a knockoff or copycat surfaces, or when deciding
-  whether a matter is worth pursuing and how.
+description: Infringement triage across trademark, copyright, patent, and trade secret — a flag list with the factors cutting each way, not a finding. Use when assessing whether someone is infringing your IP or whether you might be infringing theirs, when a knockoff or copycat surfaces, or when deciding whether a matter is worth pursuing and how.
 argument-hint: "[describe the facts and which right — or just the facts and I'll ask which right]"
 ---
 

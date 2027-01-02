@@ -1,8 +1,6 @@
 ---
 name: general-surgery-compliance-checklist
-description: |
-  Check work in a surgical ward, theatre and outpatient clinic against the laws, standards and codes that govern a general surgeon.
-  TRIGGERS - Use when a general surgeon needs a compliance & standards checklist for patients needing abdominal and general surgical care in a surgical ward, theatre and outpatient clinic.
+description: Check work in a surgical ward, theatre and outpatient clinic against the laws, standards and codes that govern a general surgeon. TRIGGERS - Use when a general surgeon needs a compliance & standards checklist for patients needing abdominal and general surgical care in a surgical ward, theatre and outpatient clinic.
 category: General Surgery
 license: MIT
 version: 1.0

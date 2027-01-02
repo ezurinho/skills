@@ -1,8 +1,6 @@
 ---
 name: gap-certification-guide
-description: |
-  Guide Good Agricultural Practices certification.
-  TRIGGERS - Use when user needs help with gap-certification-guide related tasks.
+description: Guide Good Agricultural Practices certification. TRIGGERS - Use when user needs help with gap-certification-guide related tasks.
 category: Agriculture
 version: 1.0
 ---

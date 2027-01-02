@@ -1,5 +1,5 @@
 ---
-name: HEA-007-insurance-eligibility-checker
+name: insurance-eligibility-checker
 description: "Generated Analytical skill for Healthcare. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

@@ -1,10 +1,6 @@
 ---
 name: jd-writer
-description: >-
-  Step 1 of the Hiring-Kit pipeline. Turn a role brief (role title + optional
-  company/stage, seniority, location) into a complete, structured Job Description
-  saved to job-description.md. Use when someone says "we need to hire X" or asks
-  for a JD. If the role title or seniority is unclear, ask for it first.
+description: Step 1 of the Hiring-Kit pipeline. Turn a role brief (role title + optional company/stage, seniority, location) into a complete, structured Job Description saved to job-description.md. Use when someone says "we need to hire X" or asks for a JD. If the role title or seniority is unclear, ask for it first.
 ---
 
 # JD Writer · Hiring Kit Step 1 of 3

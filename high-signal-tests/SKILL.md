@@ -1,9 +1,6 @@
 ---
 name: high-signal-tests
-description: >-
-  Write minimal, behavior-focused tests for Go, PHP, React/TS, and database
-  code without redundant assertions or mock-heavy fluff. Use when adding tests,
-  writing regression tests, or reviewing test quality.
+description: Write minimal, behavior-focused tests for Go, PHP, React/TS, and database code without redundant assertions or mock-heavy fluff. Use when adding tests, writing regression tests, or reviewing test quality.
 ---
 
 # High-Signal Tests

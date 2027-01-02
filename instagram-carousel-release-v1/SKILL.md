@@ -1,12 +1,6 @@
 ---
-name: instagram-carousel
-description: >
-  Generate professional Instagram carousels as self-contained HTML with export-ready 4:5 slides.
-  Use this skill whenever the user wants to create an Instagram carousel, social media carousel,
-  swipeable post, slide deck for Instagram, or any multi-slide visual content for social media.
-  Also trigger when the user mentions "carousel", "slides for Instagram", "IG post", "swipeable slides",
-  "Instagram content", or asks to design social media graphics with multiple slides.
-  Do NOT trigger for PowerPoint presentations, PDF slide decks, or non-Instagram content.
+name: instagram-carousel-release-v1
+description: Generate professional Instagram carousels as self-contained HTML with export-ready 4:5 slides. Use this skill whenever the user wants to create an Instagram carousel, social media carousel, swipeable post, slide deck for Instagram, or any multi-slide visual content for social media. Also trigger when the user mentions "carousel", "slides for Instagram", "IG post", "swipeable slides", "Instagram content", or asks to design social media graphics with multiple slides. Do NOT trigger for PowerPoint presentations, PDF slide decks, or non-Instagram content.
 ---
 
 # Instagram Carousel Generator

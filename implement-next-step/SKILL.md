@@ -1,13 +1,6 @@
 ---
 name: implement-next-step
-description: >-
-  Implement the next incomplete step in the repository root PLAN.md, then ask
-  the user to validate it. Use when the user asks to implement the next step,
-  continue a PLAN.md step, or mark a validated step complete. Also use when the
-  user says "tests only" or "tests-only": write that step's tests, leave
-  production code unchanged, do not commit, and do not mark the step complete.
-  Further changes stay on that step until the user says it is complete. Does
-  not commit or start the following step.
+description: "Implement the next incomplete step in the repository root PLAN.md, then ask the user to validate it. Use when the user asks to implement the next step, continue a PLAN.md step, or mark a validated step complete. Also use when the user says \"tests only\" or \"tests-only\": write that step's tests, leave production code unchanged, do not commit, and do not mark the step complete. Further changes stay on that step until the user says it is complete. Does not commit or start the following step."
 ---
 
 # Implement next step

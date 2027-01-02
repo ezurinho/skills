@@ -1,5 +1,5 @@
 ---
-name: beef-xhs-library
+name: glanderness__xhs-library
 description: Collect Xiaohongshu/RedNote note data through TikHub, save local artifacts, and optionally append it into a user-configured Feishu Base. Use when the user asks to采集/抓取/同步/入库小红书帖子 or videos, mentions beef-xhs-library or the previous xhs-library name, says“开始初始化” or asks to initialize/configure TikHub or Feishu, create the required Base schema, or update this workflow/skill.
 ---
 

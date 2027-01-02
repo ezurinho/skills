@@ -1,9 +1,6 @@
 ---
 name: icd10-code-lookup
-description: >
-  Search and validate ICD-10-CM diagnosis codes using NLM Clinical Tables
-  API. Supports partial matching and hierarchical browsing of code
-  categories.
+description: Search and validate ICD-10-CM diagnosis codes using NLM Clinical Tables API. Supports partial matching and hierarchical browsing of code categories.
 ---
 
 # ICD-10 Diagnosis Code Lookup

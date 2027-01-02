@@ -1,8 +1,6 @@
 ---
 name: fundraising-campaign-design
-description: |
-  Design fundraising campaigns.
-  TRIGGERS - Use when user needs help with fundraising-campaign-design related tasks.
+description: Design fundraising campaigns. TRIGGERS - Use when user needs help with fundraising-campaign-design related tasks.
 category: Nonprofit
 version: 1.0
 ---

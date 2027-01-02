@@ -1,8 +1,6 @@
 ---
 name: game-modding-support
-description: |
-  Design game modding support.
-  TRIGGERS - Use when user needs help with game-modding-support related tasks.
+description: Design game modding support. TRIGGERS - Use when user needs help with game-modding-support related tasks.
 category: Gaming
 version: 1.0
 ---

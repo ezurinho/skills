@@ -1,8 +1,6 @@
 ---
 name: higher-education-lecturing-client-explanation
-description: |
-  Explain complex university lecturer matters to undergraduate and postgraduate students in plain, honest language.
-  TRIGGERS - Use when a university lecturer needs a client explanation & communication guide for undergraduate and postgraduate students in a university department.
+description: Explain complex university lecturer matters to undergraduate and postgraduate students in plain, honest language. TRIGGERS - Use when a university lecturer needs a client explanation & communication guide for undergraduate and postgraduate students in a university department.
 category: Higher Education Lecturing
 license: MIT
 version: 1.0

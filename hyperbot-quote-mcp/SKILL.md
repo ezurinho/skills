@@ -1,5 +1,5 @@
 ---
-name: Hyperbot Trading Analytics  
+name: hyperbot-quote-mcp
 description: Provides cryptocurrency trading data analytics including smart money tracking, whale monitoring, market data queries, and trader statistics. Use this skill when users need to analyze trading data, track whale movements, evaluate trader performance, or get market insights from the Hyperbot platform.
 trigger: 
   - 分析聪明钱

@@ -1,8 +1,6 @@
 ---
 name: glassdoor-response
-description: |
-  Write professional Glassdoor review responses.
-  TRIGGERS - Use when user needs help with glassdoor-response related tasks.
+description: Write professional Glassdoor review responses. TRIGGERS - Use when user needs help with glassdoor-response related tasks.
 category: HR & People
 version: 1.0
 ---

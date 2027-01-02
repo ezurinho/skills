@@ -1,8 +1,6 @@
 ---
 name: gap-year-planning
-description: |
-  Plan gap years.
-  TRIGGERS - Use when user needs help with gap-year-planning related tasks.
+description: Plan gap years. TRIGGERS - Use when user needs help with gap-year-planning related tasks.
 category: Life Transitions
 version: 1.0
 ---

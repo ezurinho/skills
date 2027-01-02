@@ -1,10 +1,6 @@
 ---
 name: game-assets-2d
-description: >
-  Make 2D game-style sprites, stickers, and consistent asset-set stills via
-  NexLLM MCP generate_image. Use for "game sprite", "sticker sheet",
-  "2D game asset", "icon set for game", "pixel-ish character", or
-  "UI game art".
+description: Make 2D game-style sprites, stickers, and consistent asset-set stills via NexLLM MCP generate_image. Use for "game sprite", "sticker sheet", "2D game asset", "icon set for game", "pixel-ish character", or "UI game art".
 ---
 
 # Game assets 2D

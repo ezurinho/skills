@@ -1,8 +1,6 @@
 ---
 name: investment-analysis-scheduling-workload
-description: |
-  Plan schedules, caseloads and turnaround times for a investment analyst in investment firms.
-  TRIGGERS - Use when a investment analyst needs a scheduling & workload management for fund managers, investors and research subscribers in investment firms.
+description: Plan schedules, caseloads and turnaround times for a investment analyst in investment firms. TRIGGERS - Use when a investment analyst needs a scheduling & workload management for fund managers, investors and research subscribers in investment firms.
 category: Investment Analysis
 license: MIT
 version: 1.0

@@ -1,8 +1,6 @@
 ---
 name: insurance-broking-tools-equipment-checklist
-description: |
-  Select, check and maintain the tools and equipment a insurance broker relies on.
-  TRIGGERS - Use when a insurance broker needs a tools & equipment checklist for businesses and individuals buying insurance in brokerages and client premises.
+description: Select, check and maintain the tools and equipment a insurance broker relies on. TRIGGERS - Use when a insurance broker needs a tools & equipment checklist for businesses and individuals buying insurance in brokerages and client premises.
 category: Insurance Broking
 license: MIT
 version: 1.0

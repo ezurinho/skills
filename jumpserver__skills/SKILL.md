@@ -1,5 +1,5 @@
 ---
-name: jumpserver-skills
+name: jumpserver__skills
 description: JumpServer V4.10 查询、诊断与使用分析 skill。Use when users ask to query objects, permissions, effective access, page-style audit logs, reports or dashboards, or generate a daily usage HTML report for a specific day or time range such as 使用报告、日报、某天使用情况、某段时间使用分析、daily usage report, usage analysis, or JumpServer usage overview.
 ---
 

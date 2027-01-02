@@ -1,16 +1,6 @@
 ---
 name: hunter-followup
-description: >-
-  Follow-up Manager. Sends polite follow-ups so no thread goes cold, and stops
-  before anyone feels chased. Every morning it reads hunter/pipeline.json and
-  lists what is due today: follow-ups on unanswered outreach, replies waiting
-  on you, drafts waiting for your yes, applications with no news after 10 days,
-  thank-you notes after interviews and coffee chats, and anyone the stop rules
-  have closed (first "no", 2 follow-ups, 21 days of silence, a stop request
-  honoured forever). Drafts each message from a polite template; you approve,
-  it goes out from your account, and it is logged. Use when the user says
-  "follow up", "who do I need to follow up with", "nudge", "they haven't
-  replied", "check on my application", "thank-you note", or every morning.
+description: "Follow-up Manager. Sends polite follow-ups so no thread goes cold, and stops before anyone feels chased. Every morning it reads hunter/pipeline.json and lists what is due today: follow-ups on unanswered outreach, replies waiting on you, drafts waiting for your yes, applications with no news after 10 days, thank-you notes after interviews and coffee chats, and anyone the stop rules have closed (first \"no\", 2 follow-ups, 21 days of silence, a stop request honoured forever). Drafts each message from a polite template; you approve, it goes out from your account, and it is logged. Use when the user says \"follow up\", \"who do I need to follow up with\", \"nudge\", \"they haven't replied\", \"check on my application\", \"thank-you note\", or every morning."
 argument-hint: "[--today YYYY-MM-DD]"
 ---
 

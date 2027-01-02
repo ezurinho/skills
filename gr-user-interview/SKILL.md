@@ -1,9 +1,7 @@
 ---
 name: gr-user-interview
-description: '用户访谈与需求验收框架，覆盖原始证据、方案、优先级及回访交接。按行为和复测验证需求，不以访谈场数证明 PMF。覆盖访谈招募、问题设计、 访谈执行、数据合成、决策驱动。从 gingiris-user-interview
-  提炼。
+description: "'用户访谈与需求验收框架，覆盖原始证据、方案、优先级及回访交接。按行为和复测验证需求，不以访谈场数证明 PMF。覆盖访谈招募、问题设计、 访谈执行、数据合成、决策驱动。从 gingiris-user-interview 提炼。 '"
 
-  '
 metadata:
   author: Iris / Gingiris
   version: 0.3.1

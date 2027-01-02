@@ -1,8 +1,6 @@
 ---
 name: insolvency-practice-follow-up-maintenance
-description: |
-  Plan follow-up and maintenance so gains for creditors, directors and insolvent businesses are checked and sustained.
-  TRIGGERS - Use when a insolvency practitioner needs a follow-up & maintenance schedule for creditors, directors and insolvent businesses in an insolvency firm and courts.
+description: Plan follow-up and maintenance so gains for creditors, directors and insolvent businesses are checked and sustained. TRIGGERS - Use when a insolvency practitioner needs a follow-up & maintenance schedule for creditors, directors and insolvent businesses in an insolvency firm and courts.
 category: Insolvency Practice
 license: MIT
 version: 1.0

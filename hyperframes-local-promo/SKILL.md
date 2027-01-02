@@ -1,7 +1,15 @@
 ---
 name: hyperframes-local-promo
 description: Build promo videos for local businesses in HyperFrames -- the new-menu drop, the seasonal offer, the event announcement, the "we're hiring" post, the Google Business Profile clip. Restaurant, salon, gym, trades: 15-30 seconds, brand-clean, captioned, sized for Instagram, Facebook, and the profile.
-tools: Read, Write, Bash, Glob, Grep, WebSearch, WebFetch, Agent
+tools:
+- Read
+- Write
+- Bash
+- Glob
+- Grep
+- WebSearch
+- WebFetch
+- Agent
 model: inherit
 ---
 

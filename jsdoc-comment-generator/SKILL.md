@@ -1,15 +1,9 @@
 ---
 name: jsdoc-comment-generator
-description: 'Generate jsdoc comment generator operations. Auto-activating skill for
-  Technical Documentation.
+description: "'Generate jsdoc comment generator operations. Auto-activating skill for Technical Documentation. Triggers on: jsdoc comment generator, jsdoc comment generator Part of the Technical Documentation skill category. Use when working with jsdoc comment generator functionality. Trigger with phrases like \"jsdoc comment generator\", \"jsdoc generator\", \"jsdoc\". '"
 
-  Triggers on: jsdoc comment generator, jsdoc comment generator
 
-  Part of the Technical Documentation skill category. Use when working with jsdoc
-  comment generator functionality. Trigger with phrases like "jsdoc comment generator",
-  "jsdoc generator", "jsdoc".
 
-  '
 allowed-tools: Read, Write, Edit, Bash(cmd:*), Grep
 version: 1.0.0
 license: MIT

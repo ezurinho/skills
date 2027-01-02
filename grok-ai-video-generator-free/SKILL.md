@@ -2,8 +2,7 @@
 name: grok-ai-video-generator-free
 version: 1.0.3
 displayName: "Grok AI Video Generator Free — Create & Edit Videos Instantly"
-description: >
-  Unlock the power of grok-ai-video-generator-free on ClawHub to build, remix, and transform video content through plain conversational prompts — no timeline scrubbing or complex software required. Describe a scene, request a style change, trim a segment, or stitch clips together and watch the result render in moments. Ideal for indie creators, social media managers, educators, and marketers who need fast turnaround without steep learning curves. Supports mp4, mov, avi, webm, and mkv formats.
+description: Unlock the power of grok-ai-video-generator-free on ClawHub to build, remix, and transform video content through plain conversational prompts — no timeline scrubbing or complex software required. Describe a scene, request a style change, trim a segment, or stitch clips together and watch the result render in moments. Ideal for indie creators, social media managers, educators, and marketers who need fast turnaround without steep learning curves. Supports mp4, mov, avi, webm, and mkv formats.
 metadata: {"openclaw": {"emoji": "🎬", "requires": {"env": [], "configPaths": ["~/.config/nemovideo/"]}, "primaryEnv": "NEMO_TOKEN"}}
 homepage: https://nemovideo.com
 repository: https://github.com/nemovideo/nemovideo_skills

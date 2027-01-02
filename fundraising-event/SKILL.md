@@ -1,8 +1,6 @@
 ---
 name: fundraising-event
-description: |
-  Plan fundraising events with logistics and sponsorship.
-  TRIGGERS - Use when user needs help with fundraising-event related tasks.
+description: Plan fundraising events with logistics and sponsorship. TRIGGERS - Use when user needs help with fundraising-event related tasks.
 category: Nonprofit
 version: 1.0
 ---

@@ -1,9 +1,6 @@
 ---
 name: jetson-customize-pinmux
-description: >-
-  Per-pin SFIO / direction / initial-state configurator for a Jetson
-  Orin or Thor custom carrier from the pinmux XLSM. Do NOT use for
-  kernel-DT overlay or ODMDATA edits.
+description: Per-pin SFIO / direction / initial-state configurator for a Jetson Orin or Thor custom carrier from the pinmux XLSM. Do NOT use for kernel-DT overlay or ODMDATA edits.
 version: 0.0.1
 license: "Apache-2.0"
 metadata:

@@ -1,8 +1,6 @@
 ---
 name: genetic-counselling-records-documentation
-description: |
-  Create and maintain accurate, auditable records for work with individuals and families with or at risk of inherited conditions.
-  TRIGGERS - Use when a genetic counsellor needs a records & documentation for individuals and families with or at risk of inherited conditions in a clinical genetics service.
+description: Create and maintain accurate, auditable records for work with individuals and families with or at risk of inherited conditions. TRIGGERS - Use when a genetic counsellor needs a records & documentation for individuals and families with or at risk of inherited conditions in a clinical genetics service.
 category: Genetic Counselling
 license: MIT
 version: 1.0

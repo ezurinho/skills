@@ -1,8 +1,6 @@
 ---
 name: insolvency-practice-scheduling-workload
-description: |
-  Plan schedules, caseloads and turnaround times for a insolvency practitioner in an insolvency firm and courts.
-  TRIGGERS - Use when a insolvency practitioner needs a scheduling & workload management for creditors, directors and insolvent businesses in an insolvency firm and courts.
+description: Plan schedules, caseloads and turnaround times for a insolvency practitioner in an insolvency firm and courts. TRIGGERS - Use when a insolvency practitioner needs a scheduling & workload management for creditors, directors and insolvent businesses in an insolvency firm and courts.
 category: Insolvency Practice
 license: MIT
 version: 1.0

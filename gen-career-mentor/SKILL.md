@@ -1,9 +1,6 @@
 ---
 name: gen-career-mentor
-description: >-
-  Career mentor gap analysis and long-term growth plan from a wport resume and
-  target job. Use when the user asks what skills they lack, how to prepare for a
-  role, or wants a 1/3/5-year capability roadmap — 職涯導師.
+description: Career mentor gap analysis and long-term growth plan from a wport resume and target job. Use when the user asks what skills they lack, how to prepare for a role, or wants a 1/3/5-year capability roadmap — 職涯導師.
 ---
 
 # gen-career-mentor

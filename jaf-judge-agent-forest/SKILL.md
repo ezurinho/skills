@@ -1,14 +1,6 @@
 ---
 name: "jaf-judge-agent-forest"
-description: |
-  Implement the Judge Agent Forest (JAF) pattern: evaluate and refine AI-generated outputs by judging cohorts of related query-response pairs together rather than in isolation, using peer exemplars to surface cross-instance patterns and inconsistencies.
-  Use this skill when the user says:
-  - "Evaluate these outputs together to find inconsistencies"
-  - "Use a judge agent forest to refine these results"
-  - "Cross-check these responses against each other"
-  - "Set up cohort-based evaluation for my agent outputs"
-  - "Find patterns across these related classifications"
-  - "Build a judge that learns from peer examples"
+description: "Implement the Judge Agent Forest (JAF) pattern: evaluate and refine AI-generated outputs by judging cohorts of related query-response pairs together rather than in isolation, using peer exemplars to surface cross-instance patterns and inconsistencies. Use this skill when the user says: - \"Evaluate these outputs together to find inconsistencies\" - \"Use a judge agent forest to refine these results\" - \"Cross-check these responses against each other\" - \"Set up cohort-based evaluation for my agent outputs\" - \"Find patterns across these related classifications\" - \"Build a judge that learns from peer examples\""
 ---
 
 # JAF: Judge Agent Forest

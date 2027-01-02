@@ -1,14 +1,6 @@
 ---
 name: "how-well-open-sourced"
-description: |
-  Select and deploy AI-generated image detection models based on threat-landscape analysis using zero-shot benchmark data from 23 detectors across 291 generators.
-  Trigger phrases:
-  - "detect AI-generated images"
-  - "which deepfake detector should I use"
-  - "benchmark image forensics models"
-  - "deploy AI image detection pipeline"
-  - "evaluate fake image detectors"
-  - "set up content authenticity detection"
+description: "Select and deploy AI-generated image detection models based on threat-landscape analysis using zero-shot benchmark data from 23 detectors across 291 generators. Trigger phrases: - \"detect AI-generated images\" - \"which deepfake detector should I use\" - \"benchmark image forensics models\" - \"deploy AI image detection pipeline\" - \"evaluate fake image detectors\" - \"set up content authenticity detection\""
 ---
 
 # AI-Generated Image Detection: Threat-Aware Detector Selection and Deployment

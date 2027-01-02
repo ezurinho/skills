@@ -1,5 +1,5 @@
 ---
-name: Home Security AI Benchmark
+name: home-security-benchmark
 description: LLM & VLM evaluation suite for home security AI applications
 version: 2.1.0
 category: analysis

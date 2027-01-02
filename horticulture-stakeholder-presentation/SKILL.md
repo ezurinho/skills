@@ -1,8 +1,6 @@
 ---
 name: horticulture-stakeholder-presentation
-description: |
-  Present horticulturist and grower findings and proposals to decision-makers and stakeholders.
-  TRIGGERS - Use when a horticulturist and grower needs a stakeholder presentation for garden centres, landscapers and the public in nurseries, glasshouses and gardens.
+description: Present horticulturist and grower findings and proposals to decision-makers and stakeholders. TRIGGERS - Use when a horticulturist and grower needs a stakeholder presentation for garden centres, landscapers and the public in nurseries, glasshouses and gardens.
 category: Horticulture
 license: MIT
 version: 1.0

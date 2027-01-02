@@ -1,5 +1,5 @@
 ---
-name: SEC-051-iac-security-reviewer
+name: iac-security-reviewer
 description: "Generated Generative skill for Cybersecurity. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

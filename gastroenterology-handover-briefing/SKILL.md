@@ -1,8 +1,6 @@
 ---
 name: gastroenterology-handover-briefing
-description: |
-  Hand over patients with digestive system conditions or active work to another professional without losing critical detail.
-  TRIGGERS - Use when a gastroenterologist needs a handover briefing for patients with digestive system conditions in an endoscopy unit and gastroenterology clinic.
+description: Hand over patients with digestive system conditions or active work to another professional without losing critical detail. TRIGGERS - Use when a gastroenterologist needs a handover briefing for patients with digestive system conditions in an endoscopy unit and gastroenterology clinic.
 category: Gastroenterology
 license: MIT
 version: 1.0

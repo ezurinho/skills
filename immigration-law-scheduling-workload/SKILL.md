@@ -1,8 +1,6 @@
 ---
 name: immigration-law-scheduling-workload
-description: |
-  Plan schedules, caseloads and turnaround times for a immigration solicitor in a law firm and immigration tribunals.
-  TRIGGERS - Use when a immigration solicitor needs a scheduling & workload management for individuals, families and employers navigating immigration rules in a law firm and immigration tribunals.
+description: Plan schedules, caseloads and turnaround times for a immigration solicitor in a law firm and immigration tribunals. TRIGGERS - Use when a immigration solicitor needs a scheduling & workload management for individuals, families and employers navigating immigration rules in a law firm and immigration tribunals.
 category: Immigration Law
 license: MIT
 version: 1.0

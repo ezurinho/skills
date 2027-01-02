@@ -1,9 +1,6 @@
 ---
 name: infinite-canvas-output
-description: >
-  将设计产出以「无限画布」HTML 形式交付，三层架构：
-  第一层项目介绍、第二层设计系统、第三层设计稿。
-  输出设计/原型/布局/架构相关内容时，默认使用无限画布交付。
+description: 将设计产出以「无限画布」HTML 形式交付，三层架构： 第一层项目介绍、第二层设计系统、第三层设计稿。 输出设计/原型/布局/架构相关内容时，默认使用无限画布交付。
 ---
 
 # Infinite Canvas Output Skill

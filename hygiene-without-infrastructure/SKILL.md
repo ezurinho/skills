@@ -1,7 +1,6 @@
 ---
 name: hygiene-without-infrastructure
-description: >-
-  Maintaining hygiene and sanitation when normal infrastructure fails. Use when someone faces a water outage, sewer backup, extended power outage, camping without facilities, or any situation where normal plumbing and sanitation are unavailable.
+description: Maintaining hygiene and sanitation when normal infrastructure fails. Use when someone faces a water outage, sewer backup, extended power outage, camping without facilities, or any situation where normal plumbing and sanitation are unavailable.
 metadata:
   category: skills
   tagline: >-

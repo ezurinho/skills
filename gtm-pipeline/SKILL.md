@@ -1,5 +1,5 @@
 ---
-name: gtm-pipeline:pipeline
+name: gtm-pipeline
 description: Plan and execute a full GTM lead generation pipeline, from company discovery to enriched contacts. Use when a client needs end-to-end orchestration spanning multiple GTM skills: determines Company-First vs Signal-First workflow, assesses starting data, plans the skill sequence with cost estimates for user approval, then chains skill outputs. Not for demo requests (use gtm-demo) or single-step requests (invoke that skill directly). Also triggers on "run the pipeline", "start pipeline for [client]", "full pipeline", "Stripe payment trigger".
 ---
 

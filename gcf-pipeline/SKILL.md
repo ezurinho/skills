@@ -1,15 +1,6 @@
 ---
 name: gcf-pipeline
-description: >
-  Full end-to-end climate data pipeline orchestrator: download → spatial processing → visualization,
-  all in one workflow. Invoke this skill whenever the user wants to get AND see/visualize climate data
-  together — even if they don't use technical terms. Strong trigger phrases: "download and visualize",
-  "get and show", "I want to see [variable] for [country/year]", "full pipeline", "gcf-pipeline",
-  "accumulated [variable] in [country]", "map [variable] over [country]", "show me [variable] for [year]".
-  Also triggers for any prompt that clearly implies all three steps at once: fetching climate data,
-  processing it spatially (masking, aggregating), AND plotting the results. Do NOT invoke if the user
-  only wants to download (no visualization) or only wants to plot (data already loaded) — use the
-  individual climate-data-download or notebook-plots skills for those cases instead.
+description: "Full end-to-end climate data pipeline orchestrator: download → spatial processing → visualization, all in one workflow. Invoke this skill whenever the user wants to get AND see/visualize climate data together — even if they don't use technical terms. Strong trigger phrases: \"download and visualize\", \"get and show\", \"I want to see [variable] for [country/year]\", \"full pipeline\", \"gcf-pipeline\", \"accumulated [variable] in [country]\", \"map [variable] over [country]\", \"show me [variable] for [year]\". Also triggers for any prompt that clearly implies all three steps at once: fetching climate data, processing it spatially (masking, aggregating), AND plotting the results. Do NOT invoke if the user only wants to download (no visualization) or only wants to plot (data already loaded) — use the individual climate-data-download or notebook-plots skills for those cases instead."
 ---
 
 # gcf-pipeline — Get, Clip, Figure (Orchestrator)

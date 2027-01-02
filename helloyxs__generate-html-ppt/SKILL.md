@@ -1,5 +1,5 @@
 ---
-name: generate-html-ppt
+name: helloyxs__generate-html-ppt
 description: When the user asks to create an HTML PPT, presentation slides, or a deck, or convert an existing PowerPoint (.pptx) file, use this skill to generate a modern, responsive HTML presentation based on design system specifications (design.md). This includes Chinese requests such as 做PPT、幻灯片、演示文稿、网页版PPT、PPT转换.
 ---
 

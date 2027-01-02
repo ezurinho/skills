@@ -1,8 +1,6 @@
 ---
 name: insolvency-practice-troubleshooting-guide
-description: |
-  Diagnose and resolve common problems a insolvency practitioner meets in an insolvency firm and courts.
-  TRIGGERS - Use when a insolvency practitioner needs a troubleshooting & problem solving for creditors, directors and insolvent businesses in an insolvency firm and courts.
+description: Diagnose and resolve common problems a insolvency practitioner meets in an insolvency firm and courts. TRIGGERS - Use when a insolvency practitioner needs a troubleshooting & problem solving for creditors, directors and insolvent businesses in an insolvency firm and courts.
 category: Insolvency Practice
 license: MIT
 version: 1.0

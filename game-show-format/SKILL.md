@@ -1,8 +1,6 @@
 ---
 name: game-show-format
-description: |
-  Design game show formats with rules and rounds.
-  TRIGGERS - Use when user needs help with game-show-format related tasks.
+description: Design game show formats with rules and rounds. TRIGGERS - Use when user needs help with game-show-format related tasks.
 category: Media
 version: 1.0
 ---

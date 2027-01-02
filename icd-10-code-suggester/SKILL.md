@@ -1,5 +1,5 @@
 ---
-name: HEA-004-icd-10-code-suggester
+name: icd-10-code-suggester
 description: "Generated Conversational skill for Healthcare. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

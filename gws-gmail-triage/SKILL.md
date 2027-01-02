@@ -1,5 +1,5 @@
 ---
-name: gworkspace-gws-gmail-triage
+name: gws-gmail-triage
 description: "Gmail: Show unread inbox summary (sender, subject, date)."
 metadata:
   version: 0.22.5

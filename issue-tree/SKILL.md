@@ -1,14 +1,6 @@
 ---
 name: issue-tree
-description: >
-  Decompose a business problem MECE using an issue tree, generate hypotheses, and
-  prioritize branches for investigation. Use when a consultant says "help me structure
-  this problem", "I need to break down this issue", "build me an issue tree", "I don't
-  know where to start on this problem", "help me frame the problem", "what are the
-  hypotheses here", "we need to prioritize our analysis", or "the client problem is too
-  broad". Also trigger when describing a complex or ambiguous business problem that
-  needs systematic decomposition before analysis begins, or when an engagement is
-  starting and a workplan needs to be structured from a problem statement.
+description: Decompose a business problem MECE using an issue tree, generate hypotheses, and prioritize branches for investigation. Use when a consultant says "help me structure this problem", "I need to break down this issue", "build me an issue tree", "I don't know where to start on this problem", "help me frame the problem", "what are the hypotheses here", "we need to prioritize our analysis", or "the client problem is too broad". Also trigger when describing a complex or ambiguous business problem that needs systematic decomposition before analysis begins, or when an engagement is starting and a workplan needs to be structured from a problem statement.
 ---
 
 ## Overview

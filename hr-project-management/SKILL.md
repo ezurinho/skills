@@ -1,8 +1,6 @@
 ---
 name: hr-project-management
-description: |
-  Manage HR projects.
-  TRIGGERS - Use when user needs help with hr-project-management related tasks.
+description: Manage HR projects. TRIGGERS - Use when user needs help with hr-project-management related tasks.
 category: HR & People
 version: 1.0
 ---

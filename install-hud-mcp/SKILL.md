@@ -1,12 +1,6 @@
 ---
 name: install-hud-mcp
-description: >-
-  Connect the Hud MCP to the user's coding agent (Claude Code, Cursor, or another client),
-  on the Hud account their services report to, then confirm what it sees: the service is
-  visible and Hud mapped the app's own code. OAuth sign-in by default, an API key as the
-  fallback; the skill never reads or handles a key. Run by other skills, which pass in
-  their answers, or on its own for "connect the hud mcp", "add hud mcp", "set up hud mcp",
-  "hud mcp not working", "hud tools missing".
+description: "Connect the Hud MCP to the user's coding agent (Claude Code, Cursor, or another client), on the Hud account their services report to, then confirm what it sees: the service is visible and Hud mapped the app's own code. OAuth sign-in by default, an API key as the fallback; the skill never reads or handles a key. Run by other skills, which pass in their answers, or on its own for \"connect the hud mcp\", \"add hud mcp\", \"set up hud mcp\", \"hud mcp not working\", \"hud tools missing\"."
 ---
 
 # Connect the Hud MCP

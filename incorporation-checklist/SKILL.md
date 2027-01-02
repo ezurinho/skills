@@ -1,5 +1,5 @@
 ---
-name: LEG-044-incorporation-checklist
+name: incorporation-checklist
 description: "Generated Conversational skill for Legal. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

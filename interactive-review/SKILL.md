@@ -1,12 +1,6 @@
 ---
 name: interactive-review
-description: >
-  Opens a localhost interactive diagram of a pull request so a developer can
-  click components and ask follow-up questions answered by the same agent
-  session. Use when the user wants an interactive review, to explore a PR
-  visually, to drill into a /pr-figure-style overview, or says /interactive-review.
-  Not for posting GitHub figures (use /pr-figure) or producing review verdicts
-  (use /code-review).
+description: Opens a localhost interactive diagram of a pull request so a developer can click components and ask follow-up questions answered by the same agent session. Use when the user wants an interactive review, to explore a PR visually, to drill into a /pr-figure-style overview, or says /interactive-review. Not for posting GitHub figures (use /pr-figure) or producing review verdicts (use /code-review).
 argument-hint: "[PR URL|#N]"
 disable-model-invocation: false
 allowed-tools:

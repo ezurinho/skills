@@ -1,16 +1,11 @@
 ---
 name: hex-common-errors
-description: 'Diagnose and fix Hex common errors and exceptions.
+description: "'Diagnose and fix Hex common errors and exceptions. Use when encountering Hex errors, debugging failed requests, or troubleshooting integration issues. Trigger with phrases like \"hex error\", \"fix hex\", \"hex not working\", \"debug hex\". '"
 
-  Use when encountering Hex errors, debugging failed requests,
 
-  or troubleshooting integration issues.
 
-  Trigger with phrases like "hex error", "fix hex",
 
-  "hex not working", "debug hex".
 
-  '
 allowed-tools: Read, Grep, Bash(curl:*)
 version: 1.7.0
 license: MIT

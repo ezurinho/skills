@@ -1,8 +1,6 @@
 ---
 name: ipo-readiness-checklist
-description: |
-  Create IPO readiness checklists with preparation.
-  TRIGGERS - Use when user needs help with ipo-readiness-checklist related tasks.
+description: Create IPO readiness checklists with preparation. TRIGGERS - Use when user needs help with ipo-readiness-checklist related tasks.
 category: Finance
 version: 1.0
 ---

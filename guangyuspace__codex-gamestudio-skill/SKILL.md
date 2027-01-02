@@ -1,5 +1,5 @@
 ---
-name: gamestudio
+name: guangyuspace__codex-gamestudio-skill
 description: Use as the default end-to-end game-production workflow when Codex should design, plan, prototype, build, debug, balance, polish, test, optimize, release, or operate a game in one conversation when feasible. Trigger for Godot, Unity, Phaser, WebGL, mobile and desktop games; vertical slices; mechanics, combat, levels, quests, progression, economy, shops, rewards, live ops, analytics, accessibility, UI/HUD, audio, sprites, maps, saves, IAP, performance, CI/CD, store readiness, long-running handoff, and repeated bug investigation. Combines a veteran AAA-style cross-functional review bar with minimal implementation, evidence-based quality gates, engine-aware engineering, ethical F2P design, production safety, CODEX_HANDOFF.md continuity, and DEBUG_HANDOFF.md root-cause stop rules.
 ---
 

@@ -1,9 +1,6 @@
 ---
 name: jetson-validate-image
-description: >-
-  Use after jetson-flash-image to run static BSP checks, on-target
-  smoke/regression tests on a flashed DUT, or both. Not for build
-  or flash steps. Triggers: validate bsp, on-target validation.
+description: "Use after jetson-flash-image to run static BSP checks, on-target smoke/regression tests on a flashed DUT, or both. Not for build or flash steps. Triggers: validate bsp, on-target validation."
 version: 0.0.1
 license: "Apache-2.0"
 metadata:

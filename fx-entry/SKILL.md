@@ -1,15 +1,6 @@
 ---
 name: fx-entry
-description: >-
-  Forex Entry Timer. Watches a currency pair bar by bar and calls the moment
-  to get in: builds the London or New York session opening range (first 30
-  minutes by default) from 5-minute bars and triggers on the first completed
-  bar that CLOSES above the range high (long) or below the range low (short),
-  or through a level you give it. Says closed, forming, waiting (and how many
-  pips away), triggered or expired, and writes fx/entry.json for /fx-plan.
-  Never places an order. Use when the user says "avísame cuándo entrar",
-  "watch EURUSD", "did GBPUSD break the range", "entry signal", "time my
-  entry", "rompió el rango", or after /fx-scanner and /fx-news.
+description: "Forex Entry Timer. Watches a currency pair bar by bar and calls the moment to get in: builds the London or New York session opening range (first 30 minutes by default) from 5-minute bars and triggers on the first completed bar that CLOSES above the range high (long) or below the range low (short), or through a level you give it. Says closed, forming, waiting (and how many pips away), triggered or expired, and writes fx/entry.json for /fx-plan. Never places an order. Use when the user says \"avísame cuándo entrar\", \"watch EURUSD\", \"did GBPUSD break the range\", \"entry signal\", \"time my entry\", \"rompió el rango\", or after /fx-scanner and /fx-news."
 ---
 
 # fx-entry

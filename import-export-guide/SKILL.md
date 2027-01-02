@@ -1,8 +1,6 @@
 ---
 name: import-export-guide
-description: |
-  Guide import/export compliance with regulations.
-  TRIGGERS - Use when user needs help with import-export-guide related tasks.
+description: Guide import/export compliance with regulations. TRIGGERS - Use when user needs help with import-export-guide related tasks.
 category: Manufacturing
 version: 1.0
 ---

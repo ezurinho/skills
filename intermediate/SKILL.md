@@ -1,5 +1,5 @@
 ---
-name: Animation Principles - Intermediate
+name: intermediate
 description: Use when someone has working knowledge of animation principles and needs guidance on combining them effectively in more complex animations
 ---
 

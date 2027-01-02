@@ -1,5 +1,5 @@
 ---
-name: tyc-guarantor
+name: guarantor
 description: 贷款担保审批前的资信核查，评估担保方股权冻结/出质/动产抵押/土地抵押占用与实质偿付能力
 category: banking
 version: 1.0

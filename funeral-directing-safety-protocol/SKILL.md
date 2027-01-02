@@ -1,8 +1,6 @@
 ---
 name: funeral-directing-safety-protocol
-description: |
-  Work safely in funeral homes, crematoria and cemeteries: a practical safety protocol for a funeral director and bereaved families.
-  TRIGGERS - Use when a funeral director needs a safety protocol for bereaved families in funeral homes, crematoria and cemeteries.
+description: "Work safely in funeral homes, crematoria and cemeteries: a practical safety protocol for a funeral director and bereaved families. TRIGGERS - Use when a funeral director needs a safety protocol for bereaved families in funeral homes, crematoria and cemeteries."
 category: Funeral Directing
 license: MIT
 version: 1.0

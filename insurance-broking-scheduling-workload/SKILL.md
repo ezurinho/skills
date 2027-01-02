@@ -1,8 +1,6 @@
 ---
 name: insurance-broking-scheduling-workload
-description: |
-  Plan schedules, caseloads and turnaround times for a insurance broker in brokerages and client premises.
-  TRIGGERS - Use when a insurance broker needs a scheduling & workload management for businesses and individuals buying insurance in brokerages and client premises.
+description: Plan schedules, caseloads and turnaround times for a insurance broker in brokerages and client premises. TRIGGERS - Use when a insurance broker needs a scheduling & workload management for businesses and individuals buying insurance in brokerages and client premises.
 category: Insurance Broking
 license: MIT
 version: 1.0

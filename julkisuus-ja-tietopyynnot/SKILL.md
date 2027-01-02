@@ -1,12 +1,6 @@
 ---
 name: julkisuus-ja-tietopyynnot
-description: >
-  Asiakirjajulkisuus ja tietopyyntöihin vastaaminen julkisuuslain (laki viranomaisten
-  toiminnan julkisuudesta 621/1999) mukaan: julkisuusperiaate, salassapitoperusteet,
-  asiakirjapyyntöön vastaaminen, määräajat ja kielteinen päätös. Käytä tätä skilliä, kun
-  käyttäjä on saanut tai laatii asiakirjapyynnön viranomaiselle, arvioi onko asiakirja
-  julkinen vai salassa pidettävä, vastaa tietopyyntöön, tai mainitsee julkisuuslain,
-  asiakirjajulkisuuden, salassapidon tai tiedonsaantipyynnön.
+description: "Asiakirjajulkisuus ja tietopyyntöihin vastaaminen julkisuuslain (laki viranomaisten toiminnan julkisuudesta 621/1999) mukaan: julkisuusperiaate, salassapitoperusteet, asiakirjapyyntöön vastaaminen, määräajat ja kielteinen päätös. Käytä tätä skilliä, kun käyttäjä on saanut tai laatii asiakirjapyynnön viranomaiselle, arvioi onko asiakirja julkinen vai salassa pidettävä, vastaa tietopyyntöön, tai mainitsee julkisuuslain, asiakirjajulkisuuden, salassapidon tai tiedonsaantipyynnön."
 ---
 
 # Asiakirjajulkisuus ja tietopyynnöt (julkisuuslaki 621/1999)

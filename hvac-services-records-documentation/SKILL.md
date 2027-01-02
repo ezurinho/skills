@@ -1,8 +1,6 @@
 ---
 name: hvac-services-records-documentation
-description: |
-  Create and maintain accurate, auditable records for work with building owners, facilities managers and homeowners.
-  TRIGGERS - Use when a HVAC technician needs a records & documentation for building owners, facilities managers and homeowners in commercial buildings and homes.
+description: Create and maintain accurate, auditable records for work with building owners, facilities managers and homeowners. TRIGGERS - Use when a HVAC technician needs a records & documentation for building owners, facilities managers and homeowners in commercial buildings and homes.
 category: HVAC Services
 license: MIT
 version: 1.0

@@ -1,8 +1,6 @@
 ---
 name: harvest-plan
-description: |
-  Plan harvest operations with timing, labor, and storage.
-  TRIGGERS - Use when user needs help with harvest-plan related tasks.
+description: Plan harvest operations with timing, labor, and storage. TRIGGERS - Use when user needs help with harvest-plan related tasks.
 category: Agriculture
 version: 1.0
 ---

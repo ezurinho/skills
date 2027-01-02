@@ -1,10 +1,6 @@
 ---
 name: irac-practice
-description: >
-  Grade an IRAC essay for structure, issue-spotting, rule accuracy, analysis
-  depth, and organization. Does NOT rewrite the essay or show a model answer;
-  tracks patterns across sessions. Use when the user says "grade my IRAC",
-  "check my essay", or "I wrote this, give me feedback".
+description: Grade an IRAC essay for structure, issue-spotting, rule accuracy, analysis depth, and organization. Does NOT rewrite the essay or show a model answer; tracks patterns across sessions. Use when the user says "grade my IRAC", "check my essay", or "I wrote this, give me feedback".
 argument-hint: "[paste essay OR path to draft OR --generate-hypo]"
 ---
 

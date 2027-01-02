@@ -1,17 +1,6 @@
 ---
 name: growth-context
-description: >
-  Growth Context — creates, updates and validates growth-context.md, the one shared business-context
-  file every Growth Marketing OS skill reads first: product, market, country and dialect, ICP,
-  revenue model, offer, stage, goal, channels, team and budget, constraints, brand voice, data
-  sources, and metric definitions (what counts as a conversion, gross or net revenue, before or
-  after returns, currency, timezone, active customer, and for cash on delivery the difference
-  between placed, confirmed and delivered orders and which one each report uses). Runs a short
-  interview (max 5 questions at a time), flags missing fields per task and conflicting
-  definitions, and prints the minimum questions to ask.
-  Triggers: growth context, business context, set up my context, context file, metric
-  definitions, check my context, which numbers do we use, ملف السياق, سياق البيزنس,
-  عرّف أرقامي, تعريف المبيعات, مسجل ولا متسلم, جهّز ملف السياق, راجع ملف السياق
+description: "Growth Context — creates, updates and validates growth-context.md, the one shared business-context file every Growth Marketing OS skill reads first: product, market, country and dialect, ICP, revenue model, offer, stage, goal, channels, team and budget, constraints, brand voice, data sources, and metric definitions (what counts as a conversion, gross or net revenue, before or after returns, currency, timezone, active customer, and for cash on delivery the difference between placed, confirmed and delivered orders and which one each report uses). Runs a short interview (max 5 questions at a time), flags missing fields per task and conflicting definitions, and prints the minimum questions to ask. Triggers: growth context, business context, set up my context, context file, metric definitions, check my context, which numbers do we use, ملف السياق, سياق البيزنس, عرّف أرقامي, تعريف المبيعات, مسجل ولا متسلم, جهّز ملف السياق, راجع ملف السياق"
 license: MIT
 metadata:
   author: "Mahmoud Omar — https://mahmoudomar.com"

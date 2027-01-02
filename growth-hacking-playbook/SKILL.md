@@ -1,8 +1,6 @@
 ---
 name: growth-hacking-playbook
-description: |
-  Create growth hacking playbooks.
-  TRIGGERS - Use when user needs help with growth-hacking-playbook related tasks.
+description: Create growth hacking playbooks. TRIGGERS - Use when user needs help with growth-hacking-playbook related tasks.
 category: Startup
 version: 1.0
 ---

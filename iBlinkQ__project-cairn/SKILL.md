@@ -1,5 +1,5 @@
 ---
-name: project-cairn
+name: iBlinkQ__project-cairn
 description: Standardize how an AI-collaboration project turns work into reusable knowledge. Use when initializing or retrofitting Project Cairn, recording progress, distilling process documents into topic notes, maintaining AGENTS/CLAUDE/cairn docs, auditing project knowledge or a project experience knowledge base, pulling/citing external knowledge, or graduating validated experience (including one-shot graduation without init) into a knowledge base.
 ---
 

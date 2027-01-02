@@ -1,8 +1,6 @@
 ---
 name: hvac-business-plan
-description: |
-  Plan HVAC businesses.
-  TRIGGERS - Use when user needs help with hvac-business-plan related tasks.
+description: Plan HVAC businesses. TRIGGERS - Use when user needs help with hvac-business-plan related tasks.
 category: Skilled Trades
 version: 1.0
 ---

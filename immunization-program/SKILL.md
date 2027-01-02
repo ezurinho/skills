@@ -1,8 +1,6 @@
 ---
 name: immunization-program
-description: |
-  Design pharmacy immunization programs.
-  TRIGGERS - Use when user needs help with immunization-program related tasks.
+description: Design pharmacy immunization programs. TRIGGERS - Use when user needs help with immunization-program related tasks.
 category: Pharmacy
 version: 1.0
 ---

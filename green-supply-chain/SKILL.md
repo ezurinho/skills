@@ -1,8 +1,6 @@
 ---
 name: green-supply-chain
-description: |
-  Design green supply chain management strategies.
-  TRIGGERS - Use when user needs help with green-supply-chain related tasks.
+description: Design green supply chain management strategies. TRIGGERS - Use when user needs help with green-supply-chain related tasks.
 category: Energy & Utilities
 version: 1.0
 ---

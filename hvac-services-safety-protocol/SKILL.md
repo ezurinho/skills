@@ -1,8 +1,6 @@
 ---
 name: hvac-services-safety-protocol
-description: |
-  Work safely in commercial buildings and homes: a practical safety protocol for a HVAC technician and building owners, facilities managers and homeowners.
-  TRIGGERS - Use when a HVAC technician needs a safety protocol for building owners, facilities managers and homeowners in commercial buildings and homes.
+description: "Work safely in commercial buildings and homes: a practical safety protocol for a HVAC technician and building owners, facilities managers and homeowners. TRIGGERS - Use when a HVAC technician needs a safety protocol for building owners, facilities managers and homeowners in commercial buildings and homes."
 category: HVAC Services
 license: MIT
 version: 1.0

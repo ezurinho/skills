@@ -1,8 +1,6 @@
 ---
-name: human-protein-atlas-database
-description: >
-  Use when you want to retrieve semi-quantitative protein expression and
-  spatial localisation data from the Human Protein Atlas (HPA).
+name: human_protein_atlas_database
+description: Use when you want to retrieve semi-quantitative protein expression and spatial localisation data from the Human Protein Atlas (HPA).
 ---
 
 # Human Protein Atlas (HPA) Database Integration

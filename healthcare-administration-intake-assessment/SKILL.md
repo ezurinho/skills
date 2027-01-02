@@ -1,8 +1,6 @@
 ---
 name: healthcare-administration-intake-assessment
-description: |
-  Run a structured intake and initial assessment for patients, clinical teams and service managers in hospital and clinic administration offices.
-  TRIGGERS - Use when a healthcare administrator needs a intake & initial assessment for patients, clinical teams and service managers in hospital and clinic administration offices.
+description: Run a structured intake and initial assessment for patients, clinical teams and service managers in hospital and clinic administration offices. TRIGGERS - Use when a healthcare administrator needs a intake & initial assessment for patients, clinical teams and service managers in hospital and clinic administration offices.
 category: Healthcare Administration
 license: MIT
 version: 1.0

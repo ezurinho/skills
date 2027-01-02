@@ -1,5 +1,5 @@
 ---
-name: DEV-023-iam-policy-generator
+name: iam-policy-generator
 description: "Generated Agentic skill for DevOps. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

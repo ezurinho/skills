@@ -1,8 +1,6 @@
 ---
 name: geotechnical-engineering-client-explanation
-description: |
-  Explain complex geotechnical engineer matters to developers, contractors and infrastructure owners in plain, honest language.
-  TRIGGERS - Use when a geotechnical engineer needs a client explanation & communication guide for developers, contractors and infrastructure owners in site investigation teams and design offices.
+description: Explain complex geotechnical engineer matters to developers, contractors and infrastructure owners in plain, honest language. TRIGGERS - Use when a geotechnical engineer needs a client explanation & communication guide for developers, contractors and infrastructure owners in site investigation teams and design offices.
 category: Geotechnical Engineering
 license: MIT
 version: 1.0

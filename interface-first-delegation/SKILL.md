@@ -1,10 +1,6 @@
 ---
 name: interface-first-delegation
-description: >-
-  Requires plans to name which modules change and how interfaces evolve; humans
-  own strategic design, agents implement behind tests when risk allows. Use when
-  writing PRDs or plans, delegating implementation, or when the user mentions
-  interface-first design, gray-box modules, or specs-to-code entropy.
+description: Requires plans to name which modules change and how interfaces evolve; humans own strategic design, agents implement behind tests when risk allows. Use when writing PRDs or plans, delegating implementation, or when the user mentions interface-first design, gray-box modules, or specs-to-code entropy.
 ---
 
 # Interface-first delegation

@@ -1,8 +1,6 @@
 ---
 name: golden-path-template
-description: |
-  Create golden path templates.
-  TRIGGERS - Use when user needs help with golden-path-template related tasks.
+description: Create golden path templates. TRIGGERS - Use when user needs help with golden-path-template related tasks.
 category: DevOps
 version: 1.0
 ---

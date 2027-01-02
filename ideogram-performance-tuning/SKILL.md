@@ -1,7 +1,6 @@
 ---
 name: ideogram-performance-tuning
-description: >-
-  Optimize Ideogram latency and throughput through route choice, bounded media, concurrency, async handling, and immediate storage. Use when improving an established workload without weakening quality or safety. Trigger with "speed up Ideogram", "profile Ideogram latency", or "optimize Ideogram throughput".
+description: Optimize Ideogram latency and throughput through route choice, bounded media, concurrency, async handling, and immediate storage. Use when improving an established workload without weakening quality or safety. Trigger with "speed up Ideogram", "profile Ideogram latency", or "optimize Ideogram throughput".
 allowed-tools: Read,Glob,Grep,Write,Edit
 argument-hint: "<workload> <latency-slo> <quality-floor>"
 version: 1.11.0

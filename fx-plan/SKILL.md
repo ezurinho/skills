@@ -1,15 +1,6 @@
 ---
 name: fx-plan
-description: >-
-  Forex Exit Planner. Sets the stop-loss and take-profit before you enter,
-  long or short. Reads the entry from /fx-entry (or a price you give), puts
-  the stop at the opening-range midpoint by default (or the other side of the
-  range, an ATR multiple, N pips, or your price), rounds it away from the
-  entry, and sets the target at 2R (or any R, or a price). Refuses a stop on
-  the wrong side, a target on the wrong side, or a stop too tight to survive
-  the spread. Writes fx/plan.json. Use when the user says "dónde pongo el
-  stop", "stop loss y take profit", "plan the exit", "what's my R", "risk
-  reward", or right after /fx-entry triggers.
+description: Forex Exit Planner. Sets the stop-loss and take-profit before you enter, long or short. Reads the entry from /fx-entry (or a price you give), puts the stop at the opening-range midpoint by default (or the other side of the range, an ATR multiple, N pips, or your price), rounds it away from the entry, and sets the target at 2R (or any R, or a price). Refuses a stop on the wrong side, a target on the wrong side, or a stop too tight to survive the spread. Writes fx/plan.json. Use when the user says "dónde pongo el stop", "stop loss y take profit", "plan the exit", "what's my R", "risk reward", or right after /fx-entry triggers.
 ---
 
 # fx-plan

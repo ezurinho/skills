@@ -1,10 +1,6 @@
 ---
 name: job-profile
-description: >-
-  Starts the job search: reads the user's resume (PDF or Word), asks five
-  questions and saves profile.md, resume.md and voice.md, which every other
-  job-* skill reads. Use for "here's my resume", "set up my job search",
-  "update my profile", or when another job-* skill finds no profile.
+description: "Starts the job search: reads the user's resume (PDF or Word), asks five questions and saves profile.md, resume.md and voice.md, which every other job-* skill reads. Use for \"here's my resume\", \"set up my job search\", \"update my profile\", or when another job-* skill finds no profile."
 ---
 
 # Your profile

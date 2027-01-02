@@ -1,8 +1,6 @@
 ---
 name: ielts-reading
-description: |
-  雅思阅读精读教练。同义替换提取 + T/F/NG 逻辑拆解 + 段落结构分析 + 错题诊断。
-  触发方式：/ielts-reading、「分析阅读」「这道为什么错」「同义替换」「阅读训练」
+description: 雅思阅读精读教练。同义替换提取 + T/F/NG 逻辑拆解 + 段落结构分析 + 错题诊断。 触发方式：/ielts-reading、「分析阅读」「这道为什么错」「同义替换」「阅读训练」
 metadata:
   version: 1.0.0
 ---

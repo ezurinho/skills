@@ -1,8 +1,6 @@
 ---
 name: in-app-messaging
-description: |
-  Design in-app messaging strategies for engagement.
-  TRIGGERS - Use when user needs help with in-app-messaging related tasks.
+description: Design in-app messaging strategies for engagement. TRIGGERS - Use when user needs help with in-app-messaging related tasks.
 category: Sales & Marketing
 version: 1.0
 ---

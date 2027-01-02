@@ -1,7 +1,6 @@
 ---
 name: hosting-feeding-groups
-description: >-
-  Practical skills for cooking and hosting groups of 10-50 people. Use when someone needs to feed a crowd for events, community gatherings, family reunions, block parties, or regular group meals on a budget.
+description: Practical skills for cooking and hosting groups of 10-50 people. Use when someone needs to feed a crowd for events, community gatherings, family reunions, block parties, or regular group meals on a budget.
 metadata:
   category: skills
   tagline: >-

@@ -1,26 +1,6 @@
 ---
 name: higgsfield-generate
-description: |
-  Generate images/videos via Higgsfield AI. Default: GPT
-  Image 2 for images/design/text, Seedance 2.0 for video,
-  Nano Banana 2/Pro for character/reference image work,
-  Marketing Studio for ads with avatars/products/hooks,
-  settings, plus Soul V2/Cinema/Cast/Location and Kling
-  3.0. Use when: "generate an image", "make a video",
-  "animate this photo", "image-to-video",
-  "edit/stylize/remix this image", "produce a clip",
-  "create an ad", "make a UGC video", "product demo",
-  "unboxing", "brand video", "presenter video",
-  "import product from URL", "create avatar for ad",
-  or "analyze video virality". Supports image-to-image,
-  image-to-video, references, job/upload IDs, and
-  Marketing Studio. Chain with higgsfield-soul-id for
-  face/identity consistency. Virality Predictor
-  (`brain_activity`) analyzes video virality: hook strength,
-  attention, retention, distraction risk, and creative
-  score. NOT for: Soul Character training (use
-  higgsfield-soul-id), product photoshoots, marketplace
-  listing cards, text/chat/TTS tasks.
+description: "Generate images/videos via Higgsfield AI. Default: GPT Image 2 for images/design/text, Seedance 2.0 for video, Nano Banana 2/Pro for character/reference image work, Marketing Studio for ads with avatars/products/hooks, settings, plus Soul V2/Cinema/Cast/Location and Kling 3.0. Use when: \"generate an image\", \"make a video\", \"animate this photo\", \"image-to-video\", \"edit/stylize/remix this image\", \"produce a clip\", \"create an ad\", \"make a UGC video\", \"product demo\", \"unboxing\", \"brand video\", \"presenter video\", \"import product from URL\", \"create avatar for ad\", or \"analyze video virality\". Supports image-to-image, image-to-video, references, job/upload IDs, and Marketing Studio. Chain with higgsfield-soul-id for face/identity consistency. Virality Predictor (`brain_activity`) analyzes video virality: hook strength, attention, retention, distraction risk, and creative score. NOT for: Soul Character training (use higgsfield-soul-id), product photoshoots, marketplace listing cards, text/chat/TTS tasks."
 argument-hint: "[prompt-or-analysis-request] [--model <name>] [--image|--video <path-or-id>]"
 allowed-tools: Bash
 metadata:

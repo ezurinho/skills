@@ -1,9 +1,6 @@
 ---
 name: incident-post-mortem-generator
-description: >
-  Generate standardized SRE incident reports and Root Cause Analysis (RCA). 
-  Use when users provide incident logs, timelines, or outage descriptions and 
-  need a professional post-mortem document.
+description: Generate standardized SRE incident reports and Root Cause Analysis (RCA). Use when users provide incident logs, timelines, or outage descriptions and need a professional post-mortem document.
 version: "1.0"
 tags: [sre, devops, incident-response, rca, operations]
 context_priority: medium

@@ -1,8 +1,6 @@
 ---
 name: higher-education-lecturing-professional-development
-description: |
-  Plan and evidence continuing professional development for a practising university lecturer.
-  TRIGGERS - Use when a university lecturer needs a continuing professional development plan for undergraduate and postgraduate students in a university department.
+description: Plan and evidence continuing professional development for a practising university lecturer. TRIGGERS - Use when a university lecturer needs a continuing professional development plan for undergraduate and postgraduate students in a university department.
 category: Higher Education Lecturing
 license: MIT
 version: 1.0

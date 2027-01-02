@@ -1,17 +1,6 @@
 ---
 name: "gdcnet-generative-discrepancy-comparison"
-description: |
-  Detect sarcasm and semantic incongruity in multimodal (image+text) content using the GDCNet
-  three-channel discrepancy comparison approach. Generates objective image descriptions as semantic
-  anchors, then computes semantic, sentiment, and fidelity discrepancies against the original text
-  to surface contradictions that signal sarcasm, irony, or misleading content.
-  Trigger phrases:
-  - "detect sarcasm in this image and text"
-  - "check if this social media post is sarcastic"
-  - "find contradictions between the image and caption"
-  - "build a multimodal sarcasm detector"
-  - "analyze image-text incongruity"
-  - "implement discrepancy-based sarcasm detection"
+description: "Detect sarcasm and semantic incongruity in multimodal (image+text) content using the GDCNet three-channel discrepancy comparison approach. Generates objective image descriptions as semantic anchors, then computes semantic, sentiment, and fidelity discrepancies against the original text to surface contradictions that signal sarcasm, irony, or misleading content. Trigger phrases: - \"detect sarcasm in this image and text\" - \"check if this social media post is sarcastic\" - \"find contradictions between the image and caption\" - \"build a multimodal sarcasm detector\" - \"analyze image-text incongruity\" - \"implement discrepancy-based sarcasm detection\""
 ---
 
 # GDCNet: Generative Discrepancy Comparison for Multimodal Sarcasm Detection

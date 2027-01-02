@@ -1,8 +1,6 @@
 ---
 name: insolvency-practice-case-conference-notes
-description: |
-  Prepare for, contribute to and record case conferences and multi-professional meetings.
-  TRIGGERS - Use when a insolvency practitioner needs a case conference & meeting notes for creditors, directors and insolvent businesses in an insolvency firm and courts.
+description: Prepare for, contribute to and record case conferences and multi-professional meetings. TRIGGERS - Use when a insolvency practitioner needs a case conference & meeting notes for creditors, directors and insolvent businesses in an insolvency firm and courts.
 category: Insolvency Practice
 license: MIT
 version: 1.0

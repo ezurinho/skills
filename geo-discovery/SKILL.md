@@ -1,13 +1,10 @@
 ---
 name: geo-discovery
-description: >
-  Run an independent gap-discovery pass over a Geo space's daily content stream and
-  publish the gaps as Discovery entities. Surfaces coverage, depth, freshness,
-  structural, and trending gaps at both entity and theme altitude. Triggers on
-  "run discovery", "discover gaps", "what's missing in <space>", "discovery pass".
+description: Run an independent gap-discovery pass over a Geo space's daily content stream and publish the gaps as Discovery entities. Surfaces coverage, depth, freshness, structural, and trending gaps at both entity and theme altitude. Triggers on "run discovery", "discover gaps", "what's missing in <space>", "discovery pass".
 version: latest
 authors: CptMoh
-tools: Claude Code
+tools:
+- Claude Code
 ---
 
 # geo-discovery

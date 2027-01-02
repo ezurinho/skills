@@ -1,8 +1,6 @@
 ---
 name: government-performance-plan
-description: |
-  Design performance management.
-  TRIGGERS - Use when user needs help with government-performance-plan related tasks.
+description: Design performance management. TRIGGERS - Use when user needs help with government-performance-plan related tasks.
 category: Government
 version: 1.0
 ---

@@ -1,8 +1,6 @@
 ---
 name: game-economy-design
-description: |
-  Design in-game economies with balance and sinks.
-  TRIGGERS - Use when user needs help with game-economy-design related tasks.
+description: Design in-game economies with balance and sinks. TRIGGERS - Use when user needs help with game-economy-design related tasks.
 category: Gaming
 version: 1.0
 ---

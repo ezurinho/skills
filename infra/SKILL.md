@@ -1,5 +1,5 @@
 ---
-name: techstack-infra
+name: infra
 description: Infrastructure tech-stack identification — cloud providers, CDN/WAF, DNS services, TLS/CT, DevOps tooling, plus asset discovery (domains, subdomains, IPs).
 ---
 

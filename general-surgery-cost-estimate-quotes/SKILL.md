@@ -1,8 +1,6 @@
 ---
 name: general-surgery-cost-estimate-quotes
-description: |
-  Build transparent, defensible cost estimates and quotes as a general surgeon.
-  TRIGGERS - Use when a general surgeon needs a cost estimates & quotes for patients needing abdominal and general surgical care in a surgical ward, theatre and outpatient clinic.
+description: Build transparent, defensible cost estimates and quotes as a general surgeon. TRIGGERS - Use when a general surgeon needs a cost estimates & quotes for patients needing abdominal and general surgical care in a surgical ward, theatre and outpatient clinic.
 category: General Surgery
 license: MIT
 version: 1.0

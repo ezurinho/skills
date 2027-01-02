@@ -1,8 +1,6 @@
 ---
 name: geological-surveying-new-client-onboarding
-description: |
-  Onboard mining, construction and environmental clients smoothly into a engineering geologist and surveyor's service in field sites and laboratories.
-  TRIGGERS - Use when a engineering geologist and surveyor needs a new client onboarding pack for mining, construction and environmental clients in field sites and laboratories.
+description: Onboard mining, construction and environmental clients smoothly into a engineering geologist and surveyor's service in field sites and laboratories. TRIGGERS - Use when a engineering geologist and surveyor needs a new client onboarding pack for mining, construction and environmental clients in field sites and laboratories.
 category: Geological Surveying
 license: MIT
 version: 1.0

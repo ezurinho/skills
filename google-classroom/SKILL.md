@@ -1,10 +1,6 @@
 ---
 name: google-classroom
-description: |
-  Google Classroom API integration with managed OAuth. Manage courses, assignments, students, teachers, and announcements.
-  Use this skill when users want to create courses, manage coursework, track student submissions, or post announcements.
-  For other third party apps, use the api-gateway skill (https://clawhub.ai/byungkyu/api-gateway).
-  Requires network access and valid Maton API key.
+description: Google Classroom API integration with managed OAuth. Manage courses, assignments, students, teachers, and announcements. Use this skill when users want to create courses, manage coursework, track student submissions, or post announcements. For other third party apps, use the api-gateway skill (https://clawhub.ai/byungkyu/api-gateway). Requires network access and valid Maton API key.
 metadata:
   author: maton
   version: "1.0"

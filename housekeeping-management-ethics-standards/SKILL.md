@@ -1,8 +1,6 @@
 ---
 name: housekeeping-management-ethics-standards
-description: |
-  Apply the ethical codes and professional standards that govern a housekeeping manager.
-  TRIGGERS - Use when a housekeeping manager needs a ethics & professional standards for hotel guests and housekeeping teams in hotels and serviced apartments.
+description: Apply the ethical codes and professional standards that govern a housekeeping manager. TRIGGERS - Use when a housekeeping manager needs a ethics & professional standards for hotel guests and housekeeping teams in hotels and serviced apartments.
 category: Housekeeping Management
 license: MIT
 version: 1.0

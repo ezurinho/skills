@@ -1,5 +1,5 @@
 ---
-name: HONGKONG-PAYMENT-QFPAY
+name: hongkong-payment-qfpay
 description: QFPay API is a comprehensive payment solution that offers various payment methods to meet the needs of different businesses. This skill provides complete API integration guidelines including environment configuration, request formats, signature generation, payment types, supported currencies, and status codes.
 --- 
 

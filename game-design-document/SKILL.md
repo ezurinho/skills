@@ -1,8 +1,6 @@
 ---
 name: game-design-document
-description: |
-  Write game design documents with mechanics and systems.
-  TRIGGERS - Use when user needs help with game-design-document related tasks.
+description: Write game design documents with mechanics and systems. TRIGGERS - Use when user needs help with game-design-document related tasks.
 category: Gaming
 version: 1.0
 ---

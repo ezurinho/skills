@@ -1,11 +1,6 @@
 ---
 name: intercom-migration-deep-dive
-description: |
-  Use when migrating from Zendesk/Freshdesk/HelpScout to Intercom, bulk-importing
-  contacts, or re-platforming to Intercom with the contacts, conversations, and
-  articles APIs. Trigger with phrases like "migrate to intercom", "intercom
-  migration", "import contacts to intercom", "switch to intercom", "zendesk to
-  intercom", "intercom data import".
+description: Use when migrating from Zendesk/Freshdesk/HelpScout to Intercom, bulk-importing contacts, or re-platforming to Intercom with the contacts, conversations, and articles APIs. Trigger with phrases like "migrate to intercom", "intercom migration", "import contacts to intercom", "switch to intercom", "zendesk to intercom", "intercom data import".
 allowed-tools: Read, Write, Edit, Bash(npm:*), Bash(node:*)
 version: 1.6.0
 license: MIT

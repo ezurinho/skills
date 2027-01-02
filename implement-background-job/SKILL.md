@@ -2,10 +2,7 @@
 name: implement-background-job
 type: atomic
 license: MIT
-description: >
-  Use when adding or reviewing an Active Job / Sidekiq / Solid Queue worker.
-  Cover idempotency, retry_on, and discard_on. Trigger words: background job,
-  Active Job, Sidekiq, Solid Queue, worker.
+description: "Use when adding or reviewing an Active Job / Sidekiq / Solid Queue worker. Cover idempotency, retry_on, and discard_on. Trigger words: background job, Active Job, Sidekiq, Solid Queue, worker."
 metadata:
   version: 1.0.0
   user-invocable: "true"

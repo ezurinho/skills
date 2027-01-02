@@ -1,8 +1,6 @@
 ---
 name: hvac-services-case-conference-notes
-description: |
-  Prepare for, contribute to and record case conferences and multi-professional meetings.
-  TRIGGERS - Use when a HVAC technician needs a case conference & meeting notes for building owners, facilities managers and homeowners in commercial buildings and homes.
+description: Prepare for, contribute to and record case conferences and multi-professional meetings. TRIGGERS - Use when a HVAC technician needs a case conference & meeting notes for building owners, facilities managers and homeowners in commercial buildings and homes.
 category: HVAC Services
 license: MIT
 version: 1.0

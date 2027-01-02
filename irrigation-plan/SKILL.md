@@ -1,8 +1,6 @@
 ---
 name: irrigation-plan
-description: |
-  Design irrigation systems with water management and scheduling.
-  TRIGGERS - Use when user needs help with irrigation-plan related tasks.
+description: Design irrigation systems with water management and scheduling. TRIGGERS - Use when user needs help with irrigation-plan related tasks.
 category: Agriculture
 version: 1.0
 ---

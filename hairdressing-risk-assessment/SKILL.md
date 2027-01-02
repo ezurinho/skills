@@ -1,8 +1,6 @@
 ---
 name: hairdressing-risk-assessment
-description: |
-  Identify, score and control the risks in work for salon clients in hair salons and barbershops.
-  TRIGGERS - Use when a hairdresser needs a risk assessment for salon clients in hair salons and barbershops.
+description: Identify, score and control the risks in work for salon clients in hair salons and barbershops. TRIGGERS - Use when a hairdresser needs a risk assessment for salon clients in hair salons and barbershops.
 category: Hairdressing
 license: MIT
 version: 1.0

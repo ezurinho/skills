@@ -1,8 +1,6 @@
 ---
 name: insolvency-practice-service-plan
-description: |
-  Design a realistic, measurable service plan for creditors, directors and insolvent businesses as a insolvency practitioner.
-  TRIGGERS - Use when a insolvency practitioner needs a service plan design for creditors, directors and insolvent businesses in an insolvency firm and courts.
+description: Design a realistic, measurable service plan for creditors, directors and insolvent businesses as a insolvency practitioner. TRIGGERS - Use when a insolvency practitioner needs a service plan design for creditors, directors and insolvent businesses in an insolvency firm and courts.
 category: Insolvency Practice
 license: MIT
 version: 1.0

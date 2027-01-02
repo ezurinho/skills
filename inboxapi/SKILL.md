@@ -1,10 +1,6 @@
 ---
 name: inboxapi
-description: >-
-  Operate an InboxAPI mailbox from ZeroClaw through the official InboxAPI CLI.
-  Use when the user wants the agent to search mail, read messages or threads,
-  send new email, forward mail, inspect attachments, or reply in-thread while
-  preserving InboxAPI as the source of truth for email delivery and threading.
+description: Operate an InboxAPI mailbox from ZeroClaw through the official InboxAPI CLI. Use when the user wants the agent to search mail, read messages or threads, send new email, forward mail, inspect attachments, or reply in-thread while preserving InboxAPI as the source of truth for email delivery and threading.
 version: "0.1.0"
 author: vish-dini
 license: MIT

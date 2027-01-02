@@ -1,9 +1,6 @@
 ---
 name: gameplay-fantasy-loop-designer
-description: |
-  当 $gameplay-design-orchestrator 已完成规范化阶段、且本循环设计阶段
-  恰好是下一步时使用；或者用于修订已锁定的游戏玩法包的循环层。
-  不要将其作为自由入口的构思技能使用。
+description: 当 $gameplay-design-orchestrator 已完成规范化阶段、且本循环设计阶段 恰好是下一步时使用；或者用于修订已锁定的游戏玩法包的循环层。 不要将其作为自由入口的构思技能使用。
 ---
 
 # 游戏玩法核心循环设计师

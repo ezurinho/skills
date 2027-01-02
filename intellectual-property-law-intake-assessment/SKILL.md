@@ -1,8 +1,6 @@
 ---
 name: intellectual-property-law-intake-assessment
-description: |
-  Run a structured intake and initial assessment for creators, brands and technology companies in a law firm and intellectual property offices.
-  TRIGGERS - Use when a intellectual property solicitor needs a intake & initial assessment for creators, brands and technology companies in a law firm and intellectual property offices.
+description: Run a structured intake and initial assessment for creators, brands and technology companies in a law firm and intellectual property offices. TRIGGERS - Use when a intellectual property solicitor needs a intake & initial assessment for creators, brands and technology companies in a law firm and intellectual property offices.
 category: Intellectual Property Law
 license: MIT
 version: 1.0

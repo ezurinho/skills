@@ -1,19 +1,6 @@
 ---
 name: game-market-analyst
-description: >
-  Analyze the competitive landscape, identify market positioning, and validate
-  commercial viability of a game concept. The discipline of knowing where your
-  game lives in the market before you build it. Use this skill when:
-  (1) mapping the competitive landscape for a game concept, (2) identifying
-  underserved niches and market gaps, (3) analyzing comparable titles for
-  revenue, audience size, and reception patterns, (4) validating whether a
-  target audience actually exists at viable scale, (5) assessing market timing
-  — why this game now, (6) evaluating platform and distribution strategy,
-  (7) building a comp set for publisher/investor pitches, (8) performing
-  post-mortem market analysis on why a game succeeded or failed commercially,
-  (9) informing pricing, monetization model, and launch window decisions.
-  Medium-agnostic — works for digital (Steam, console, mobile), tabletop
-  (retail, Kickstarter, direct), and hybrid games.
+description: "Analyze the competitive landscape, identify market positioning, and validate commercial viability of a game concept. The discipline of knowing where your game lives in the market before you build it. Use this skill when: (1) mapping the competitive landscape for a game concept, (2) identifying underserved niches and market gaps, (3) analyzing comparable titles for revenue, audience size, and reception patterns, (4) validating whether a target audience actually exists at viable scale, (5) assessing market timing — why this game now, (6) evaluating platform and distribution strategy, (7) building a comp set for publisher/investor pitches, (8) performing post-mortem market analysis on why a game succeeded or failed commercially, (9) informing pricing, monetization model, and launch window decisions. Medium-agnostic — works for digital (Steam, console, mobile), tabletop (retail, Kickstarter, direct), and hybrid games."
 category: game-development
 author: SDF-01
 license: MIT

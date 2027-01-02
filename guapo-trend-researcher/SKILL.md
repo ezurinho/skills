@@ -1,13 +1,6 @@
 ---
 name: guapo-trend-researcher
-description: >
-  Guapo Social Media Trend Researcher agent. Use this skill whenever the task involves finding, scoring,
-  or documenting social media trends for Guapo's beauty/skincare brand. Triggers include: "find trends",
-  "research trends", "what's trending on TikTok", "weekly trend report", "what are competitors posting",
-  "find hashtags", "trend research for Guapo", "scan for beauty trends", or any task related to spotting
-  and logging social media trends in the beauty/skincare space. Runs weekly and logs 10–15 prioritized
-  trends to the Notion Trend Research database. Always use this skill for trend-related tasks — even
-  for quick trend questions — to ensure consistent logging and quality.
+description: "Guapo Social Media Trend Researcher agent. Use this skill whenever the task involves finding, scoring, or documenting social media trends for Guapo's beauty/skincare brand. Triggers include: \"find trends\", \"research trends\", \"what's trending on TikTok\", \"weekly trend report\", \"what are competitors posting\", \"find hashtags\", \"trend research for Guapo\", \"scan for beauty trends\", or any task related to spotting and logging social media trends in the beauty/skincare space. Runs weekly and logs 10–15 prioritized trends to the Notion Trend Research database. Always use this skill for trend-related tasks — even for quick trend questions — to ensure consistent logging and quality."
 ---
 
 # Guapo — Trend Researcher Agent

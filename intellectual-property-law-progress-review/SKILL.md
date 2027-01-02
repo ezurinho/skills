@@ -1,8 +1,6 @@
 ---
 name: intellectual-property-law-progress-review
-description: |
-  Review progress for creators, brands and technology companies against their plan and adjust it with evidence.
-  TRIGGERS - Use when a intellectual property solicitor needs a progress review & adjustment for creators, brands and technology companies in a law firm and intellectual property offices.
+description: Review progress for creators, brands and technology companies against their plan and adjust it with evidence. TRIGGERS - Use when a intellectual property solicitor needs a progress review & adjustment for creators, brands and technology companies in a law firm and intellectual property offices.
 category: Intellectual Property Law
 license: MIT
 version: 1.0

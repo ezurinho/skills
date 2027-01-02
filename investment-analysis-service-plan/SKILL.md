@@ -1,8 +1,6 @@
 ---
 name: investment-analysis-service-plan
-description: |
-  Design a realistic, measurable service plan for fund managers, investors and research subscribers as a investment analyst.
-  TRIGGERS - Use when a investment analyst needs a service plan design for fund managers, investors and research subscribers in investment firms.
+description: Design a realistic, measurable service plan for fund managers, investors and research subscribers as a investment analyst. TRIGGERS - Use when a investment analyst needs a service plan design for fund managers, investors and research subscribers in investment firms.
 category: Investment Analysis
 license: MIT
 version: 1.0

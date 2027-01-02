@@ -1,18 +1,6 @@
 ---
 name: implementation-review
-description: >-
-  Independent review of a branch against the approved design in
-  docs/design/<feature>/proposal-approved.md, by a model that did not write the
-  code. Walks the design section by section (conforms, deviates, missing), finds
-  undesigned additions and plain bugs, maps each acceptance criterion to a test,
-  and writes one file, implementation-review-<short-sha>.<model>.md, or prints to stdout
-  in CI, with a last line VERDICT with BLOCK, REVISE or ACCEPT. Fixes nothing.
-  Use when a feature with an approved design has code to check, such as
-  "/implementation-review bulk-price-import", "review the branch against the approved
-  design" or "check implementation conformance". Do NOT use when no
-  proposal-approved.md exists, to review a Bitbucket pull request and post a
-  comment (pr-review), to verify and fix one's own finished work
-  (verify-implementation), or to review a design (design-review).
+description: Independent review of a branch against the approved design in docs/design/<feature>/proposal-approved.md, by a model that did not write the code. Walks the design section by section (conforms, deviates, missing), finds undesigned additions and plain bugs, maps each acceptance criterion to a test, and writes one file, implementation-review-<short-sha>.<model>.md, or prints to stdout in CI, with a last line VERDICT with BLOCK, REVISE or ACCEPT. Fixes nothing. Use when a feature with an approved design has code to check, such as "/implementation-review bulk-price-import", "review the branch against the approved design" or "check implementation conformance". Do NOT use when no proposal-approved.md exists, to review a Bitbucket pull request and post a comment (pr-review), to verify and fix one's own finished work (verify-implementation), or to review a design (design-review).
 ---
 # Implementation review
 

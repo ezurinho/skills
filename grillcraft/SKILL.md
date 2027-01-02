@@ -1,13 +1,6 @@
 ---
 name: grillcraft
-description: >-
-  Compile a completed Grill Me session, transcript, or decision discussion into
-  a durable work item under `.agent/work/`: write `decision.md`, initialize
-  `meta.json`, create an ExecPlan, run configurable `execplan-improve` passes,
-  and invoke Goalcraft to activate a Codex `/goal` that executes the ExecPlan
-  lifecycle. Use after grilling, when the user says "GrillCraft", "turn this
-  grill into a goal", "create the ExecPlan and goal", "run Goalcraft after this
-  grill", or asks for N ExecPlan improvements.
+description: "Compile a completed Grill Me session, transcript, or decision discussion into a durable work item under `.agent/work/`: write `decision.md`, initialize `meta.json`, create an ExecPlan, run configurable `execplan-improve` passes, and invoke Goalcraft to activate a Codex `/goal` that executes the ExecPlan lifecycle. Use after grilling, when the user says \"GrillCraft\", \"turn this grill into a goal\", \"create the ExecPlan and goal\", \"run Goalcraft after this grill\", or asks for N ExecPlan improvements."
 ---
 
 # GrillCraft

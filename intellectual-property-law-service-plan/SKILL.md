@@ -1,8 +1,6 @@
 ---
 name: intellectual-property-law-service-plan
-description: |
-  Design a realistic, measurable service plan for creators, brands and technology companies as a intellectual property solicitor.
-  TRIGGERS - Use when a intellectual property solicitor needs a service plan design for creators, brands and technology companies in a law firm and intellectual property offices.
+description: Design a realistic, measurable service plan for creators, brands and technology companies as a intellectual property solicitor. TRIGGERS - Use when a intellectual property solicitor needs a service plan design for creators, brands and technology companies in a law firm and intellectual property offices.
 category: Intellectual Property Law
 license: MIT
 version: 1.0

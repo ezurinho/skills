@@ -1,15 +1,11 @@
 ---
 name: itinerary-builder-torlyai
 title: /itinerary-builder
-description: '将 /plan-trip 的骨架扩展为可附在 France-Visas 申请上的逐日行程 —
+description: "'将 /plan-trip 的骨架扩展为可附在 France-Visas 申请上的逐日行程 — 抵达、每日活动、住宿过渡、返程。交叉检查住宿订单覆盖每一晚、 城际交通切实可行、活动组合匹配申报的出行目的。当用户说\"帮我 写行程\"、\"做逐日计划\"、\"签证申请要行程\"或已有 /plan-trip 骨架时使用。 (Schengen-master 技能)'"
 
-  抵达、每日活动、住宿过渡、返程。交叉检查住宿订单覆盖每一晚、
 
-  城际交通切实可行、活动组合匹配申报的出行目的。当用户说"帮我
 
-  写行程"、"做逐日计划"、"签证申请要行程"或已有 /plan-trip 骨架时使用。
 
-  (Schengen-master 技能)'
 author: torlyai
 author_url: https://github.com/torlyai/Schengen-master/tree/main/skills/i18n/zh-CN/itinerary-builder
 license: MIT

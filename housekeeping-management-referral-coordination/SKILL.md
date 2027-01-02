@@ -1,8 +1,6 @@
 ---
 name: housekeeping-management-referral-coordination
-description: |
-  Refer hotel guests and housekeeping teams onward and coordinate with other professionals and services.
-  TRIGGERS - Use when a housekeeping manager needs a referral & coordination for hotel guests and housekeeping teams in hotels and serviced apartments.
+description: Refer hotel guests and housekeeping teams onward and coordinate with other professionals and services. TRIGGERS - Use when a housekeeping manager needs a referral & coordination for hotel guests and housekeeping teams in hotels and serviced apartments.
 category: Housekeeping Management
 license: MIT
 version: 1.0

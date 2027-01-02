@@ -1,8 +1,6 @@
 ---
 name: funeral-directing-session-delivery
-description: |
-  Prepare for and deliver a professional session or appointment for bereaved families in funeral homes, crematoria and cemeteries.
-  TRIGGERS - Use when a funeral director needs a session delivery guide for bereaved families in funeral homes, crematoria and cemeteries.
+description: Prepare for and deliver a professional session or appointment for bereaved families in funeral homes, crematoria and cemeteries. TRIGGERS - Use when a funeral director needs a session delivery guide for bereaved families in funeral homes, crematoria and cemeteries.
 category: Funeral Directing
 license: MIT
 version: 1.0

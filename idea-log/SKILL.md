@@ -1,10 +1,6 @@
 ---
 name: idea-log
-description: >
-  Use when user wants to park an idea for later — says "log this idea",
-  "add to idea log", "park that thought", "we should consider this someday",
-  or "capture that for later". NOT for decisions already made (use adr),
-  or active implementation planning.
+description: Use when user wants to park an idea for later — says "log this idea", "add to idea log", "park that thought", "we should consider this someday", or "capture that for later". NOT for decisions already made (use adr), or active implementation planning.
 ---
 
 # Idea Log

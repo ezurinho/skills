@@ -1,8 +1,6 @@
 ---
 name: garment-costing
-description: |
-  Calculate garment costs with materials and labor.
-  TRIGGERS - Use when user needs help with garment-costing related tasks.
+description: Calculate garment costs with materials and labor. TRIGGERS - Use when user needs help with garment-costing related tasks.
 category: Fashion
 version: 1.0
 ---

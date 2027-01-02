@@ -1,5 +1,5 @@
 ---
-name: gpui
+name: gpui-router
 description: "GPUI components: styling, actions/shortcuts, async, contexts, entities, events, focus, global state, testing, stories/docs, PR descriptions."
 ---
 

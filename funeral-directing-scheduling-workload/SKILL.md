@@ -1,8 +1,6 @@
 ---
 name: funeral-directing-scheduling-workload
-description: |
-  Plan schedules, caseloads and turnaround times for a funeral director in funeral homes, crematoria and cemeteries.
-  TRIGGERS - Use when a funeral director needs a scheduling & workload management for bereaved families in funeral homes, crematoria and cemeteries.
+description: Plan schedules, caseloads and turnaround times for a funeral director in funeral homes, crematoria and cemeteries. TRIGGERS - Use when a funeral director needs a scheduling & workload management for bereaved families in funeral homes, crematoria and cemeteries.
 category: Funeral Directing
 license: MIT
 version: 1.0

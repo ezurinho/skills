@@ -1,8 +1,6 @@
 ---
 name: geotechnical-engineering-risk-assessment
-description: |
-  Identify, score and control the risks in work for developers, contractors and infrastructure owners in site investigation teams and design offices.
-  TRIGGERS - Use when a geotechnical engineer needs a risk assessment for developers, contractors and infrastructure owners in site investigation teams and design offices.
+description: Identify, score and control the risks in work for developers, contractors and infrastructure owners in site investigation teams and design offices. TRIGGERS - Use when a geotechnical engineer needs a risk assessment for developers, contractors and infrastructure owners in site investigation teams and design offices.
 category: Geotechnical Engineering
 license: MIT
 version: 1.0

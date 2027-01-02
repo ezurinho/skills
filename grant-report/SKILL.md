@@ -1,8 +1,6 @@
 ---
 name: grant-report
-description: |
-  Write grant reports with progress, financials, and outcomes.
-  TRIGGERS - Use when user needs help with grant-report related tasks.
+description: Write grant reports with progress, financials, and outcomes. TRIGGERS - Use when user needs help with grant-report related tasks.
 category: Nonprofit
 version: 1.0
 ---

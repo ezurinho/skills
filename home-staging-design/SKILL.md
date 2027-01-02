@@ -1,8 +1,6 @@
 ---
 name: home-staging-design
-description: |
-  Design home staging for real estate sales.
-  TRIGGERS - Use when user needs help with home-staging-design related tasks.
+description: Design home staging for real estate sales. TRIGGERS - Use when user needs help with home-staging-design related tasks.
 category: Interior Design
 version: 1.0
 ---

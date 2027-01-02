@@ -1,8 +1,6 @@
 ---
 name: intellectual-property-agreement
-description: |
-  Draft IP assignment agreement outlines.
-  TRIGGERS - Use when user needs help with intellectual-property-agreement related tasks.
+description: Draft IP assignment agreement outlines. TRIGGERS - Use when user needs help with intellectual-property-agreement related tasks.
 category: HR & People
 version: 1.0
 ---

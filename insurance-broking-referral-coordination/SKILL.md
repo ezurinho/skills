@@ -1,8 +1,6 @@
 ---
 name: insurance-broking-referral-coordination
-description: |
-  Refer businesses and individuals buying insurance onward and coordinate with other professionals and services.
-  TRIGGERS - Use when a insurance broker needs a referral & coordination for businesses and individuals buying insurance in brokerages and client premises.
+description: Refer businesses and individuals buying insurance onward and coordinate with other professionals and services. TRIGGERS - Use when a insurance broker needs a referral & coordination for businesses and individuals buying insurance in brokerages and client premises.
 category: Insurance Broking
 license: MIT
 version: 1.0

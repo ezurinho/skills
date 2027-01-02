@@ -1,14 +1,6 @@
 ---
 name: go-modernize
-description: >
-  Modernize Go code to use current language features and standard library
-  additions, Go 1.21 through 1.27: generics and generic methods, log/slog,
-  errors.Join, slices/maps, iterators, encoding/json/v2, stdlib uuid. Use when:
-  "modernize", "update to modern Go", "use generics", "replace interface{}",
-  "upgrade Go version", "slog", "errors.Join", "range over func",
-  "iterators".
-  Not for: general style (go-coding-standards), error philosophy
-  (go-error-handling), logging architecture (go-observability).
+description: "Modernize Go code to use current language features and standard library additions, Go 1.21 through 1.27: generics and generic methods, log/slog, errors.Join, slices/maps, iterators, encoding/json/v2, stdlib uuid. Use when: \"modernize\", \"update to modern Go\", \"use generics\", \"replace interface{}\", \"upgrade Go version\", \"slog\", \"errors.Join\", \"range over func\", \"iterators\". Not for: general style (go-coding-standards), error philosophy (go-error-handling), logging architecture (go-observability)."
 user-invocable: true
 license: MIT
 compatibility: Designed for Claude Code or similar AI coding agents working on Go projects. Requires the Go toolchain. gopls is optional, for the modernize analyzer.

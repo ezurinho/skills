@@ -1,8 +1,6 @@
 ---
 name: health-equity-plan
-description: |
-  Design health equity plans.
-  TRIGGERS - Use when user needs help with health-equity-plan related tasks.
+description: Design health equity plans. TRIGGERS - Use when user needs help with health-equity-plan related tasks.
 category: Healthcare
 version: 1.0
 ---

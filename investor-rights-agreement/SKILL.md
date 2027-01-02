@@ -1,5 +1,5 @@
 ---
-name: LEG-052-investor-rights-agreement
+name: investor-rights-agreement
 description: "Generated Analytical skill for Legal. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

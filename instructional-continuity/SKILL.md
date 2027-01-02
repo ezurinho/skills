@@ -1,7 +1,6 @@
 ---
 name: instructional-continuity
-description: |
-  Keeps a K-12 handover pack ready so a substitute or covering colleague can run the day during a planned or unexpected absence: current plans, schedules, routines, materials, and operational guidance, checked for privacy and freshness and reported as a standing readiness state rather than only when a date is known. Use when the user asks to "prepare my sub plans", "get my handover pack ready", "what does a substitute need for tomorrow", "check my continuity pack is current", or "I'll be out next week". Do NOT use for the absence request or leave approval itself, and do NOT include student records or individual support-plan details (IEP, EHCP, or local equivalent).
+description: "Keeps a K-12 handover pack ready so a substitute or covering colleague can run the day during a planned or unexpected absence: current plans, schedules, routines, materials, and operational guidance, checked for privacy and freshness and reported as a standing readiness state rather than only when a date is known. Use when the user asks to \"prepare my sub plans\", \"get my handover pack ready\", \"what does a substitute need for tomorrow\", \"check my continuity pack is current\", or \"I'll be out next week\". Do NOT use for the absence request or leave approval itself, and do NOT include student records or individual support-plan details (IEP, EHCP, or local equivalent)."
 metadata:
   category: productivity
   icon: ClipboardTextLtr

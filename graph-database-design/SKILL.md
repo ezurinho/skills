@@ -1,8 +1,6 @@
 ---
 name: graph-database-design
-description: |
-  Design graph database schemas and queries.
-  TRIGGERS - Use when user needs help with graph-database-design related tasks.
+description: Design graph database schemas and queries. TRIGGERS - Use when user needs help with graph-database-design related tasks.
 category: Development
 version: 1.0
 ---

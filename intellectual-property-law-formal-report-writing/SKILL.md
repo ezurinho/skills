@@ -1,8 +1,6 @@
 ---
 name: intellectual-property-law-formal-report-writing
-description: |
-  Write formal reports as a intellectual property solicitor that stand up to scrutiny from any reader.
-  TRIGGERS - Use when a intellectual property solicitor needs a formal report writing for creators, brands and technology companies in a law firm and intellectual property offices.
+description: Write formal reports as a intellectual property solicitor that stand up to scrutiny from any reader. TRIGGERS - Use when a intellectual property solicitor needs a formal report writing for creators, brands and technology companies in a law firm and intellectual property offices.
 category: Intellectual Property Law
 license: MIT
 version: 1.0

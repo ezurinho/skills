@@ -1,8 +1,6 @@
 ---
 name: insurance-broking-incident-report
-description: |
-  Respond to, record and learn from incidents involving businesses and individuals buying insurance in brokerages and client premises.
-  TRIGGERS - Use when a insurance broker needs a incident reporting & response for businesses and individuals buying insurance in brokerages and client premises.
+description: Respond to, record and learn from incidents involving businesses and individuals buying insurance in brokerages and client premises. TRIGGERS - Use when a insurance broker needs a incident reporting & response for businesses and individuals buying insurance in brokerages and client premises.
 category: Insurance Broking
 license: MIT
 version: 1.0

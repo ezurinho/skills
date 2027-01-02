@@ -1,11 +1,6 @@
 ---
 name: image2-prompt-pack
-description: |
-  This skill should be used when the user asks to convert a PRD,
-  OpenSpec change, or product idea into a structured GPT Image 2 UI
-  prompt pack for generating high-fidelity flat UI reference images.
-  It produces prompt materials, UI type decisions, variants, negative
-  prompts, and reference selection checklists, not frontend code.
+description: This skill should be used when the user asks to convert a PRD, OpenSpec change, or product idea into a structured GPT Image 2 UI prompt pack for generating high-fidelity flat UI reference images. It produces prompt materials, UI type decisions, variants, negative prompts, and reference selection checklists, not frontend code.
 
 argument-hint: "[prd-file-or-change-name]"
 ---

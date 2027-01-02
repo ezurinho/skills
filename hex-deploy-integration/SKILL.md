@@ -1,9 +1,6 @@
 ---
 name: hex-deploy-integration
-description: |
-  Deploy a service that triggers Hex project runs, as a Vercel endpoint or a Cloud Run container, and check it with a canary project.
-  Use when hosting on-demand or scheduled Hex refreshes.
-  Trigger with "deploy Hex trigger to Vercel", "Hex on Cloud Run".
+description: Deploy a service that triggers Hex project runs, as a Vercel endpoint or a Cloud Run container, and check it with a canary project. Use when hosting on-demand or scheduled Hex refreshes. Trigger with "deploy Hex trigger to Vercel", "Hex on Cloud Run".
 allowed-tools: Read, Write, Edit, Bash(vercel:*), Bash(fly:*), Bash(gcloud:*)
 version: 1.7.0
 license: MIT

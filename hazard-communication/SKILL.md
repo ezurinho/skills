@@ -1,8 +1,6 @@
 ---
 name: hazard-communication
-description: |
-  Design hazard communication programs.
-  TRIGGERS - Use when user needs help with hazard-communication related tasks.
+description: Design hazard communication programs. TRIGGERS - Use when user needs help with hazard-communication related tasks.
 category: Manufacturing
 version: 1.0
 ---

@@ -1,5 +1,5 @@
 ---
-name: example-framework-skill
+name: good-self-contained-skill
 description: Example of a properly self-contained skill following all best practices
 user-invocable: false
 disable-model-invocation: true

@@ -1,11 +1,6 @@
 ---
 name: java-dev
-description: >
-  Use when writing new Java code, fixing bugs, refactoring, or adding tests in
-  Quarkus applications — user says "implement", "fix", "refactor", or "add
-  tests", or is editing .java files, pom.xml, or build.gradle. Does NOT apply
-  to reading/discussing code without changes. For code review use
-  code-review; for commits use git-commit.
+description: Use when writing new Java code, fixing bugs, refactoring, or adding tests in Quarkus applications — user says "implement", "fix", "refactor", or "add tests", or is editing .java files, pom.xml, or build.gradle. Does NOT apply to reading/discussing code without changes. For code review use code-review; for commits use git-commit.
 slash-command: false
 ---
 

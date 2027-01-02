@@ -1,8 +1,6 @@
 ---
 name: inventory-management
-description: |
-  Design inventory management systems and processes.
-  TRIGGERS - Use when user needs help with inventory-management related tasks.
+description: Design inventory management systems and processes. TRIGGERS - Use when user needs help with inventory-management related tasks.
 category: Ecommerce
 version: 1.0
 ---

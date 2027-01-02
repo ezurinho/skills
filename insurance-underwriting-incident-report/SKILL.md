@@ -1,8 +1,6 @@
 ---
 name: insurance-underwriting-incident-report
-description: |
-  Respond to, record and learn from incidents involving brokers, policyholders and insurers in insurance offices.
-  TRIGGERS - Use when a insurance underwriter needs a incident reporting & response for brokers, policyholders and insurers in insurance offices.
+description: Respond to, record and learn from incidents involving brokers, policyholders and insurers in insurance offices. TRIGGERS - Use when a insurance underwriter needs a incident reporting & response for brokers, policyholders and insurers in insurance offices.
 category: Insurance Underwriting
 license: MIT
 version: 1.0

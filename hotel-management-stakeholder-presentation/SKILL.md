@@ -1,8 +1,6 @@
 ---
 name: hotel-management-stakeholder-presentation
-description: |
-  Present hotel manager findings and proposals to decision-makers and stakeholders.
-  TRIGGERS - Use when a hotel manager needs a stakeholder presentation for guests, hotel teams and owners in hotels and resorts.
+description: Present hotel manager findings and proposals to decision-makers and stakeholders. TRIGGERS - Use when a hotel manager needs a stakeholder presentation for guests, hotel teams and owners in hotels and resorts.
 category: Hotel Management
 license: MIT
 version: 1.0

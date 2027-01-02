@@ -1,9 +1,6 @@
 ---
 name: gh-review-learn
-description: >-
-  Analizuje review zmergowanych PR-ów, sprawdza aktualność historycznych uwag
-  i proponuje uzupełnienia dokumentacji projektu. Użyj, gdy chcesz wyciągnąć
-  wnioski z historii review, wznowić analizę albo zastosować jej propozycje.
+description: Analizuje review zmergowanych PR-ów, sprawdza aktualność historycznych uwag i proponuje uzupełnienia dokumentacji projektu. Użyj, gdy chcesz wyciągnąć wnioski z historii review, wznowić analizę albo zastosować jej propozycje.
 shared_files:
   - _shared/references/runtime-core.md
   - _shared/references/skill-routing-policy.md

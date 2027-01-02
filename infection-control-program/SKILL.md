@@ -1,8 +1,6 @@
 ---
 name: infection-control-program
-description: |
-  Design infection control programs.
-  TRIGGERS - Use when user needs help with infection-control-program related tasks.
+description: Design infection control programs. TRIGGERS - Use when user needs help with infection-control-program related tasks.
 category: Healthcare
 version: 1.0
 ---

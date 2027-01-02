@@ -1,5 +1,5 @@
 ---
-name: "Icelandic Contract Review"
+name: icelandic-contract-review-magnus-smarason
 description: "Use this skill when asked to review, analyze, or draft a contract governed by Icelandic law. Triggers on requests involving Icelandic commercial agreements, consumer contracts, sales agreements, service contracts, or any contract where Icelandic mandatory rules may apply."
 metadata:
   author: "Magnus Smári Smárason"

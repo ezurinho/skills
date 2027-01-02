@@ -1,8 +1,6 @@
 ---
 name: intellectual-property-law-assessment-report
-description: |
-  Assess creators, brands and technology companies and write a defensible findings report as a intellectual property solicitor.
-  TRIGGERS - Use when a intellectual property solicitor needs a assessment & findings report for creators, brands and technology companies in a law firm and intellectual property offices.
+description: Assess creators, brands and technology companies and write a defensible findings report as a intellectual property solicitor. TRIGGERS - Use when a intellectual property solicitor needs a assessment & findings report for creators, brands and technology companies in a law firm and intellectual property offices.
 category: Intellectual Property Law
 license: MIT
 version: 1.0

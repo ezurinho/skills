@@ -1,8 +1,6 @@
 ---
 name: immigration-law-feedback-complaints
-description: |
-  Collect feedback from individuals, families and employers navigating immigration rules and handle complaints fairly and visibly.
-  TRIGGERS - Use when a immigration solicitor needs a feedback & complaints handling for individuals, families and employers navigating immigration rules in a law firm and immigration tribunals.
+description: Collect feedback from individuals, families and employers navigating immigration rules and handle complaints fairly and visibly. TRIGGERS - Use when a immigration solicitor needs a feedback & complaints handling for individuals, families and employers navigating immigration rules in a law firm and immigration tribunals.
 category: Immigration Law
 license: MIT
 version: 1.0

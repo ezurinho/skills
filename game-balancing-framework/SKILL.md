@@ -1,8 +1,6 @@
 ---
 name: game-balancing-framework
-description: |
-  Design game balancing frameworks with metrics.
-  TRIGGERS - Use when user needs help with game-balancing-framework related tasks.
+description: Design game balancing frameworks with metrics. TRIGGERS - Use when user needs help with game-balancing-framework related tasks.
 category: Gaming
 version: 1.0
 ---

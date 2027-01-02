@@ -1,8 +1,6 @@
 ---
 name: intellectual-property-law-records-documentation
-description: |
-  Create and maintain accurate, auditable records for work with creators, brands and technology companies.
-  TRIGGERS - Use when a intellectual property solicitor needs a records & documentation for creators, brands and technology companies in a law firm and intellectual property offices.
+description: Create and maintain accurate, auditable records for work with creators, brands and technology companies. TRIGGERS - Use when a intellectual property solicitor needs a records & documentation for creators, brands and technology companies in a law firm and intellectual property offices.
 category: Intellectual Property Law
 license: MIT
 version: 1.0

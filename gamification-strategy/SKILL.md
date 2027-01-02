@@ -1,8 +1,6 @@
 ---
 name: gamification-strategy
-description: |
-  Design gamification strategies for engagement.
-  TRIGGERS - Use when user needs help with gamification-strategy related tasks.
+description: Design gamification strategies for engagement. TRIGGERS - Use when user needs help with gamification-strategy related tasks.
 category: Education
 version: 1.0
 ---

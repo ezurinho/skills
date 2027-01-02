@@ -1,8 +1,6 @@
 ---
 name: insolvency-practice-session-delivery
-description: |
-  Prepare for and deliver a professional session or appointment for creditors, directors and insolvent businesses in an insolvency firm and courts.
-  TRIGGERS - Use when a insolvency practitioner needs a session delivery guide for creditors, directors and insolvent businesses in an insolvency firm and courts.
+description: Prepare for and deliver a professional session or appointment for creditors, directors and insolvent businesses in an insolvency firm and courts. TRIGGERS - Use when a insolvency practitioner needs a session delivery guide for creditors, directors and insolvent businesses in an insolvency firm and courts.
 category: Insolvency Practice
 license: MIT
 version: 1.0

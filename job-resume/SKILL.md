@@ -1,10 +1,6 @@
 ---
 name: job-resume
-description: >-
-  Rewrites the user's resume for one job: their real jobs, dates and results,
-  reordered and reworded in the posting's own words, one page, as Word and
-  PDF, with a before and after match score. Use for "rewrite my resume for
-  this job", "tailor my resume", "make resumes for the top ten".
+description: "Rewrites the user's resume for one job: their real jobs, dates and results, reordered and reworded in the posting's own words, one page, as Word and PDF, with a before and after match score. Use for \"rewrite my resume for this job\", \"tailor my resume\", \"make resumes for the top ten\"."
 ---
 
 # A resume for each job

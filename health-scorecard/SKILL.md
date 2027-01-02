@@ -1,12 +1,6 @@
 ---
 name: health-scorecard
-description: >
-  Build a customer health scorecard across usage, engagement, adoption, NPS, support load,
-  and financial risk. Use when user says "health score", "customer health", "build a scorecard",
-  "how healthy is this account", "customer scoring model", "green yellow red", "health dashboard",
-  or "account health framework" - even if they don't say "scorecard" explicitly.
-  Applies to CSMs building account health models or CS leaders standardizing health tracking
-  across the team.
+description: Build a customer health scorecard across usage, engagement, adoption, NPS, support load, and financial risk. Use when user says "health score", "customer health", "build a scorecard", "how healthy is this account", "customer scoring model", "green yellow red", "health dashboard", or "account health framework" - even if they don't say "scorecard" explicitly. Applies to CSMs building account health models or CS leaders standardizing health tracking across the team.
 ---
 
 ## Overview

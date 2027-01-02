@@ -1,10 +1,6 @@
 ---
 name: jev-core
-description: >-
-  Use when deciding whether Jev (TypeSafe's System One model) fits a decision,
-  choosing between the Choice, Score and Noul primitives, designing the state
-  payload, writing instructions and criteria, batching questions, or setting
-  confidence thresholds. Load this before any other jevicle skill.
+description: Use when deciding whether Jev (TypeSafe's System One model) fits a decision, choosing between the Choice, Score and Noul primitives, designing the state payload, writing instructions and criteria, batching questions, or setting confidence thresholds. Load this before any other jevicle skill.
 metadata:
   group: foundation
   wave: 1

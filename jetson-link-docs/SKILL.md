@@ -1,9 +1,6 @@
 ---
 name: jetson-link-docs
-description: >-
-  Bind pre-downloaded Jetson reference docs (developer guide, design
-  guide, pinmux, schematics) into the active profile documents
-  block. Use after staging docs on disk; not for downloading.
+description: Bind pre-downloaded Jetson reference docs (developer guide, design guide, pinmux, schematics) into the active profile documents block. Use after staging docs on disk; not for downloading.
 version: 0.0.1
 license: "Apache-2.0"
 metadata:

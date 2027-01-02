@@ -1,11 +1,7 @@
 ---
 name: google-drive-upload
 category: automation
-description: >
-  Upload files directly to Google Drive via a deployed Google Apps Script web app.
-  Trigger on: upload to Drive, save to Drive, send to Drive, put this in Drive.
-  Also Hebrew: "תעלה לדרייב", "שמור בדרייב", "העלה לגוגל דרייב".
-  Use proactively when a workflow produces a file the user might want in Drive.
+description: "Upload files directly to Google Drive via a deployed Google Apps Script web app. Trigger on: upload to Drive, save to Drive, send to Drive, put this in Drive. Also Hebrew: \"תעלה לדרייב\", \"שמור בדרייב\", \"העלה לגוגל דרייב\". Use proactively when a workflow produces a file the user might want in Drive."
 ---
 
 # Google Drive Upload

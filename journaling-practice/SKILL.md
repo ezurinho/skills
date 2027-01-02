@@ -1,8 +1,6 @@
 ---
 name: journaling-practice
-description: |
-  Design journaling practices with prompts.
-  TRIGGERS - Use when user needs help with journaling-practice related tasks.
+description: Design journaling practices with prompts. TRIGGERS - Use when user needs help with journaling-practice related tasks.
 category: Personal Development
 version: 1.0
 ---

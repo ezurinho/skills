@@ -1,5 +1,5 @@
 ---
-name: in-house-legal-intake
+name: in-house-legal-intake-lylian-meira
 description: Triage a request sent to an in-house legal team by someone in the business (an email, chat message or form). Classifies the request, rates urgency and risk, spots missing information, and recommends who should handle it, including whether it can be self-served or needs external counsel. Use when a legal team wants a consistent first look at incoming work.
 ---
 

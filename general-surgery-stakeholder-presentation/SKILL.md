@@ -1,8 +1,6 @@
 ---
 name: general-surgery-stakeholder-presentation
-description: |
-  Present general surgeon findings and proposals to decision-makers and stakeholders.
-  TRIGGERS - Use when a general surgeon needs a stakeholder presentation for patients needing abdominal and general surgical care in a surgical ward, theatre and outpatient clinic.
+description: Present general surgeon findings and proposals to decision-makers and stakeholders. TRIGGERS - Use when a general surgeon needs a stakeholder presentation for patients needing abdominal and general surgical care in a surgical ward, theatre and outpatient clinic.
 category: General Surgery
 license: MIT
 version: 1.0

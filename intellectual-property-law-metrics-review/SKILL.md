@@ -1,8 +1,6 @@
 ---
 name: intellectual-property-law-metrics-review
-description: |
-  Track, interpret and act on the outcome metrics that matter for a intellectual property solicitor.
-  TRIGGERS - Use when a intellectual property solicitor needs a metrics & outcomes review for creators, brands and technology companies in a law firm and intellectual property offices.
+description: Track, interpret and act on the outcome metrics that matter for a intellectual property solicitor. TRIGGERS - Use when a intellectual property solicitor needs a metrics & outcomes review for creators, brands and technology companies in a law firm and intellectual property offices.
 category: Intellectual Property Law
 license: MIT
 version: 1.0

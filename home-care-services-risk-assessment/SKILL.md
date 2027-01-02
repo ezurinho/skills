@@ -1,8 +1,6 @@
 ---
 name: home-care-services-risk-assessment
-description: |
-  Identify, score and control the risks in work for people receiving care at home and their families in clients' homes.
-  TRIGGERS - Use when a home care manager and carer needs a risk assessment for people receiving care at home and their families in clients' homes.
+description: Identify, score and control the risks in work for people receiving care at home and their families in clients' homes. TRIGGERS - Use when a home care manager and carer needs a risk assessment for people receiving care at home and their families in clients' homes.
 category: Home Care Services
 license: MIT
 version: 1.0

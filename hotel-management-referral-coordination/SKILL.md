@@ -1,8 +1,6 @@
 ---
 name: hotel-management-referral-coordination
-description: |
-  Refer guests, hotel teams and owners onward and coordinate with other professionals and services.
-  TRIGGERS - Use when a hotel manager needs a referral & coordination for guests, hotel teams and owners in hotels and resorts.
+description: Refer guests, hotel teams and owners onward and coordinate with other professionals and services. TRIGGERS - Use when a hotel manager needs a referral & coordination for guests, hotel teams and owners in hotels and resorts.
 category: Hotel Management
 license: MIT
 version: 1.0

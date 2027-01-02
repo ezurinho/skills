@@ -1,8 +1,6 @@
 ---
 name: joint-venture-agreement
-description: |
-  Draft joint venture agreement outlines.
-  TRIGGERS - Use when user needs help with joint-venture-agreement related tasks.
+description: Draft joint venture agreement outlines. TRIGGERS - Use when user needs help with joint-venture-agreement related tasks.
 category: Legal
 version: 1.0
 ---

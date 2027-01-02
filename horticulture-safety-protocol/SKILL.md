@@ -1,8 +1,6 @@
 ---
 name: horticulture-safety-protocol
-description: |
-  Work safely in nurseries, glasshouses and gardens: a practical safety protocol for a horticulturist and grower and garden centres, landscapers and the public.
-  TRIGGERS - Use when a horticulturist and grower needs a safety protocol for garden centres, landscapers and the public in nurseries, glasshouses and gardens.
+description: "Work safely in nurseries, glasshouses and gardens: a practical safety protocol for a horticulturist and grower and garden centres, landscapers and the public. TRIGGERS - Use when a horticulturist and grower needs a safety protocol for garden centres, landscapers and the public in nurseries, glasshouses and gardens."
 category: Horticulture
 license: MIT
 version: 1.0

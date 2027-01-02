@@ -1,8 +1,6 @@
 ---
 name: genetic-counselling-assessment-report
-description: |
-  Assess individuals and families with or at risk of inherited conditions and write a defensible findings report as a genetic counsellor.
-  TRIGGERS - Use when a genetic counsellor needs a assessment & findings report for individuals and families with or at risk of inherited conditions in a clinical genetics service.
+description: Assess individuals and families with or at risk of inherited conditions and write a defensible findings report as a genetic counsellor. TRIGGERS - Use when a genetic counsellor needs a assessment & findings report for individuals and families with or at risk of inherited conditions in a clinical genetics service.
 category: Genetic Counselling
 license: MIT
 version: 1.0

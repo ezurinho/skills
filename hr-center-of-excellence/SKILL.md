@@ -1,8 +1,6 @@
 ---
 name: hr-center-of-excellence
-description: |
-  Design HR centers of excellence.
-  TRIGGERS - Use when user needs help with hr-center-of-excellence related tasks.
+description: Design HR centers of excellence. TRIGGERS - Use when user needs help with hr-center-of-excellence related tasks.
 category: HR & People
 version: 1.0
 ---

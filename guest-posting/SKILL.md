@@ -1,5 +1,5 @@
 ---
-name: seo-05-guest-posting
+name: guest-posting
 description: Guest posting (SEO). Use when the request involves: guest post, contributor. Not for topics owned by sibling SEO skills or other categories; routed by seo-master.
 ---
 

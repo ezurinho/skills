@@ -1,8 +1,6 @@
 ---
 name: incident-timeline-from-log
-description: >-
-  Builds an incident timeline from events the user already logged. Use when the
-  user asks to order incident facts before a postmortem.
+description: Builds an incident timeline from events the user already logged. Use when the user asks to order incident facts before a postmortem.
 license: Apache-2.0
 metadata:
   category: security-ops

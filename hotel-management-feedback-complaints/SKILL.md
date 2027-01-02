@@ -1,8 +1,6 @@
 ---
 name: hotel-management-feedback-complaints
-description: |
-  Collect feedback from guests, hotel teams and owners and handle complaints fairly and visibly.
-  TRIGGERS - Use when a hotel manager needs a feedback & complaints handling for guests, hotel teams and owners in hotels and resorts.
+description: Collect feedback from guests, hotel teams and owners and handle complaints fairly and visibly. TRIGGERS - Use when a hotel manager needs a feedback & complaints handling for guests, hotel teams and owners in hotels and resorts.
 category: Hotel Management
 license: MIT
 version: 1.0

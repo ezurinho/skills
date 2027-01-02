@@ -1,5 +1,5 @@
 ---
-name: HEA-050-infection-control-auditor
+name: infection-control-auditor
 description: "Generated Transformative skill for Healthcare. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

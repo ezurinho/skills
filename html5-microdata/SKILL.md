@@ -1,4 +1,5 @@
 ---
+name: html5-microdata
 description: HTML5 Microdata for inline structured data — itemscope, itemtype, itemprop, itemid, itemref, value-extraction rules, Schema.org vocabulary, nested entities, type-by-type recipes (Article, Product, Organization, Person, BreadcrumbList, Recipe, Event, FAQPage, LocalBusiness), JSON-LD vs Microdata trade-offs, common conflicts and mismatches, validation tools, anti-patterns, and a complete validation checklist. Use when structured data must live inline in the HTML, or when auditing existing Microdata.
 ---
 

@@ -1,8 +1,6 @@
 ---
 name: hotel-management-handover-briefing
-description: |
-  Hand over guests, hotel teams and owners or active work to another professional without losing critical detail.
-  TRIGGERS - Use when a hotel manager needs a handover briefing for guests, hotel teams and owners in hotels and resorts.
+description: Hand over guests, hotel teams and owners or active work to another professional without losing critical detail. TRIGGERS - Use when a hotel manager needs a handover briefing for guests, hotel teams and owners in hotels and resorts.
 category: Hotel Management
 license: MIT
 version: 1.0

@@ -1,8 +1,6 @@
 ---
 name: healthcare-ai-implementation
-description: |
-  Implement AI in healthcare with compliance.
-  TRIGGERS - Use when user needs help with healthcare-ai-implementation related tasks.
+description: Implement AI in healthcare with compliance. TRIGGERS - Use when user needs help with healthcare-ai-implementation related tasks.
 category: Healthcare
 version: 1.0
 ---

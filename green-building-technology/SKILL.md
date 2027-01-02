@@ -1,8 +1,6 @@
 ---
 name: green-building-technology
-description: |
-  Design green building technology.
-  TRIGGERS - Use when user needs help with green-building-technology related tasks.
+description: Design green building technology. TRIGGERS - Use when user needs help with green-building-technology related tasks.
 category: Climate Tech
 version: 1.0
 ---

@@ -1,17 +1,6 @@
 ---
 name: heycounsel-practice-coach
-description: >
-  Acts as a business coach for a HeyCounsel member's law practice, grounded in
-  their own HeyCounsel data and the community's collective experience. Use this
-  WHENEVER a member asks for help growing or improving their practice — business
-  development, getting clients, pricing or billing, firm operations, tech stack,
-  hiring/leverage, or strategic direction — even with casual phrasings like
-  "how's my practice doing?", "how do I get more clients?", "should I change how
-  I bill?", "where am I leaving money on the table?", or "what should I focus on
-  next quarter?". It conducts deep, multi-tool research across the member's
-  profile, BOTH Pulse benchmark surveys, and the community Slack, then returns a
-  prioritized, evidence-cited set of recommendations with working links. Prefer
-  this skill over answering practice-strategy questions from general knowledge.
+description: Acts as a business coach for a HeyCounsel member's law practice, grounded in their own HeyCounsel data and the community's collective experience. Use this WHENEVER a member asks for help growing or improving their practice — business development, getting clients, pricing or billing, firm operations, tech stack, hiring/leverage, or strategic direction — even with casual phrasings like "how's my practice doing?", "how do I get more clients?", "should I change how I bill?", "where am I leaving money on the table?", or "what should I focus on next quarter?". It conducts deep, multi-tool research across the member's profile, BOTH Pulse benchmark surveys, and the community Slack, then returns a prioritized, evidence-cited set of recommendations with working links. Prefer this skill over answering practice-strategy questions from general knowledge.
 ---
 
 # HeyCounsel Practice Coach

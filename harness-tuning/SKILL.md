@@ -1,4 +1,5 @@
 ---
+name: harness-tuning
 description: 'Principles for evolving the agentic-coding loop itself: every agent, subagent, gate and artifact encodes an assumption about what the model cannot do alone, so components are removed one at a time when a new model lands and added when a task sits beyond what the model does reliably solo. Covers the per-model levers for Claude Opus 5.5 and Claude Fable 5.2 (effort, max_tokens, turn endings, constraint wording, progress notes, subagents, tool choice, history and compaction), how limits, fragile sequences and judgment are written differently, context resets with handoff artifacts versus compaction, when the evaluator is worth its cost, sprint-style decomposition, and how to run the removal experiment. Use when a new model is adopted, when the loop feels slow or expensive, or when adding a component.'
 ---
 

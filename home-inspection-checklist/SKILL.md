@@ -1,8 +1,6 @@
 ---
 name: home-inspection-checklist
-description: |
-  Create home inspection checklists.
-  TRIGGERS - Use when user needs help with home-inspection-checklist related tasks.
+description: Create home inspection checklists. TRIGGERS - Use when user needs help with home-inspection-checklist related tasks.
 category: Real Estate
 version: 1.0
 ---

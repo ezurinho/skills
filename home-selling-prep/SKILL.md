@@ -1,8 +1,6 @@
 ---
 name: home-selling-prep
-description: |
-  Prepare homes for selling.
-  TRIGGERS - Use when user needs help with home-selling-prep related tasks.
+description: Prepare homes for selling. TRIGGERS - Use when user needs help with home-selling-prep related tasks.
 category: Home & DIY
 version: 1.0
 ---

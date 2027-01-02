@@ -1,8 +1,6 @@
 ---
 name: game-art-style-guide
-description: |
-  Create game art style guides with references.
-  TRIGGERS - Use when user needs help with game-art-style-guide related tasks.
+description: Create game art style guides with references. TRIGGERS - Use when user needs help with game-art-style-guide related tasks.
 category: Gaming
 version: 1.0
 ---

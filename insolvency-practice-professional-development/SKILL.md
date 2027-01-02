@@ -1,8 +1,6 @@
 ---
 name: insolvency-practice-professional-development
-description: |
-  Plan and evidence continuing professional development for a practising insolvency practitioner.
-  TRIGGERS - Use when a insolvency practitioner needs a continuing professional development plan for creditors, directors and insolvent businesses in an insolvency firm and courts.
+description: Plan and evidence continuing professional development for a practising insolvency practitioner. TRIGGERS - Use when a insolvency practitioner needs a continuing professional development plan for creditors, directors and insolvent businesses in an insolvency firm and courts.
 category: Insolvency Practice
 license: MIT
 version: 1.0

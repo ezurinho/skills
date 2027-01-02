@@ -1,8 +1,6 @@
 ---
 name: incident-management-dev
-description: |
-  Design incident management processes.
-  TRIGGERS - Use when user needs help with incident-management-dev related tasks.
+description: Design incident management processes. TRIGGERS - Use when user needs help with incident-management-dev related tasks.
 category: Development
 version: 1.0
 ---

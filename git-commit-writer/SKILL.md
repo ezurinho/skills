@@ -1,9 +1,6 @@
 ---
 name: git-commit-writer
-description: >-
-  Drafts a Conventional Commits message from a diff and a one-line intent. Use
-  when the user asks for a commit message or to summarize a change before
-  committing.
+description: Drafts a Conventional Commits message from a diff and a one-line intent. Use when the user asks for a commit message or to summarize a change before committing.
 license: Apache-2.0
 compatibility: >-
   Python 3.10 or newer for scripts/validate_commit_draft.py. No network and no extra packages.

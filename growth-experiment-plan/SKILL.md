@@ -1,8 +1,6 @@
 ---
 name: growth-experiment-plan
-description: |
-  Design growth experiments with hypotheses.
-  TRIGGERS - Use when user needs help with growth-experiment-plan related tasks.
+description: Design growth experiments with hypotheses. TRIGGERS - Use when user needs help with growth-experiment-plan related tasks.
 category: Sales & Marketing
 version: 1.0
 ---

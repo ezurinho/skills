@@ -1,8 +1,6 @@
 ---
 name: healthcare-cybersecurity
-description: |
-  Design healthcare cybersecurity programs.
-  TRIGGERS - Use when user needs help with healthcare-cybersecurity related tasks.
+description: Design healthcare cybersecurity programs. TRIGGERS - Use when user needs help with healthcare-cybersecurity related tasks.
 category: Healthcare
 version: 1.0
 ---

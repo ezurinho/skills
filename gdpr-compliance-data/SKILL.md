@@ -1,8 +1,6 @@
 ---
 name: gdpr-compliance-data
-description: |
-  Implement GDPR compliance for data.
-  TRIGGERS - Use when user needs help with gdpr-compliance-data related tasks.
+description: Implement GDPR compliance for data. TRIGGERS - Use when user needs help with gdpr-compliance-data related tasks.
 category: Data & Analytics
 version: 1.0
 ---

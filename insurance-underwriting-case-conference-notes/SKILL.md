@@ -1,8 +1,6 @@
 ---
 name: insurance-underwriting-case-conference-notes
-description: |
-  Prepare for, contribute to and record case conferences and multi-professional meetings.
-  TRIGGERS - Use when a insurance underwriter needs a case conference & meeting notes for brokers, policyholders and insurers in insurance offices.
+description: Prepare for, contribute to and record case conferences and multi-professional meetings. TRIGGERS - Use when a insurance underwriter needs a case conference & meeting notes for brokers, policyholders and insurers in insurance offices.
 category: Insurance Underwriting
 license: MIT
 version: 1.0

@@ -1,7 +1,6 @@
 ---
 name: instructional-retrospective
-description: |
-  Maintains a private, evidence-backed teaching retrospective across course cycles for higher-education faculty: what was planned, what changed, what the evidence suggests, and which next-cycle actions were accepted, including counterevidence. Use when the user asks to "run my course retrospective", "did my course changes work", "review last term's teaching", "what should I change next cycle", or "compare this cycle to last". Do NOT use for evaluating other instructors, for any personnel or performance process, or for grading students.
+description: "Maintains a private, evidence-backed teaching retrospective across course cycles for higher-education faculty: what was planned, what changed, what the evidence suggests, and which next-cycle actions were accepted, including counterevidence. Use when the user asks to \"run my course retrospective\", \"did my course changes work\", \"review last term's teaching\", \"what should I change next cycle\", or \"compare this cycle to last\". Do NOT use for evaluating other instructors, for any personnel or performance process, or for grading students."
 metadata:
   category: analysis
   icon: ArrowSyncCircle

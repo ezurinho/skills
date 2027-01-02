@@ -1,10 +1,8 @@
 ---
 name: juicebox-data-handling
-description: 'Juicebox data privacy and GDPR.
+description: "'Juicebox data privacy and GDPR. Trigger: \"juicebox data privacy\", \"juicebox gdpr\". '"
 
-  Trigger: "juicebox data privacy", "juicebox gdpr".
 
-  '
 allowed-tools: Read, Write, Edit, Grep
 version: 1.17.0
 license: MIT

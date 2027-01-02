@@ -1,17 +1,6 @@
 ---
 name: hunter-connector
-description: >-
-  The Connector. Finds the hiring manager for a role (from the posting, the
-  team page and a LinkedIn search the user runs), researches them from public
-  professional information only, works out their likely work email with a
-  confidence, drafts a personalized email and a LinkedIn note, and keeps the
-  conversation going with polite, rule-bound follow-ups until a coffee chat
-  is booked on the user's calendar. Nothing goes out without the user's yes
-  for that exact message, every message is sent from the user's own
-  accounts, and the stop rules end a thread at the first no. Use when the
-  user says "find the hiring manager", "reach out to the team", "get me a
-  warm intro", "email the manager", "set up a coffee chat", "who is hiring
-  for this role", or "follow up with Maya".
+description: The Connector. Finds the hiring manager for a role (from the posting, the team page and a LinkedIn search the user runs), researches them from public professional information only, works out their likely work email with a confidence, drafts a personalized email and a LinkedIn note, and keeps the conversation going with polite, rule-bound follow-ups until a coffee chat is booked on the user's calendar. Nothing goes out without the user's yes for that exact message, every message is sent from the user's own accounts, and the stop rules end a thread at the first no. Use when the user says "find the hiring manager", "reach out to the team", "get me a warm intro", "email the manager", "set up a coffee chat", "who is hiring for this role", or "follow up with Maya".
 argument-hint: "[role id or company]"
 ---
 

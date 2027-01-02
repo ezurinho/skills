@@ -1,8 +1,6 @@
 ---
 name: health-equity-program
-description: |
-  Design health equity programs.
-  TRIGGERS - Use when user needs help with health-equity-program related tasks.
+description: Design health equity programs. TRIGGERS - Use when user needs help with health-equity-program related tasks.
 category: Healthcare
 version: 1.0
 ---

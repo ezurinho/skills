@@ -1,8 +1,6 @@
 ---
 name: health-system-strategy
-description: |
-  Design health system strategies.
-  TRIGGERS - Use when user needs help with health-system-strategy related tasks.
+description: Design health system strategies. TRIGGERS - Use when user needs help with health-system-strategy related tasks.
 category: Healthcare
 version: 1.0
 ---

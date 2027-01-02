@@ -1,9 +1,6 @@
 ---
 name: gravitas-typescript
-description: >
-  GRAVITAS extension for TypeScript projects. Adds TypeScript-specific recon,
-  strict mode patterns, Vitest/Jest integration, and common TS failure modes.
-  Load in addition to the base GRAVITAS skill.
+description: GRAVITAS extension for TypeScript projects. Adds TypeScript-specific recon, strict mode patterns, Vitest/Jest integration, and common TS failure modes. Load in addition to the base GRAVITAS skill.
 triggers:
   - "typescript"
   - "ts"

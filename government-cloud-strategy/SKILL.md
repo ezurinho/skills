@@ -1,8 +1,6 @@
 ---
 name: government-cloud-strategy
-description: |
-  Design government cloud strategies.
-  TRIGGERS - Use when user needs help with government-cloud-strategy related tasks.
+description: Design government cloud strategies. TRIGGERS - Use when user needs help with government-cloud-strategy related tasks.
 category: Government
 version: 1.0
 ---

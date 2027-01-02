@@ -1,5 +1,5 @@
 ---
-name: "Icelandic Legal Terminology"
+name: icelandic-legal-terminology-magnus-smarason
 description: "Use this skill when asked to translate, explain, or map Icelandic legal terms to English (or vice versa). Triggers on requests involving Icelandic legal vocabulary, legal translation, understanding Icelandic statutes or court decisions, or cross-referencing Icelandic and common law concepts."
 metadata:
   author: "Magnus Smári Smárason"

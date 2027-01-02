@@ -1,7 +1,6 @@
 ---
 name: grok-imagine-image
-description: |
-  使用 grok-imagine-image 模型，通过兼容 Grok2API / OpenAI 风格的接口（`/v1/images/generations`）生成图片。当用户要求用 Grok Imagine / grok-imagine-image 生成、绘制、创作图片时使用；或其他工作流需要本地脚本调用该生图模型时使用。当用户明确指定 Grok Imagine，或提供该 Grok2API 地址时，优先使用本技能，而不是通用生图工具。
+description: 使用 grok-imagine-image 模型，通过兼容 Grok2API / OpenAI 风格的接口（`/v1/images/generations`）生成图片。当用户要求用 Grok Imagine / grok-imagine-image 生成、绘制、创作图片时使用；或其他工作流需要本地脚本调用该生图模型时使用。当用户明确指定 Grok Imagine，或提供该 Grok2API 地址时，优先使用本技能，而不是通用生图工具。
 ---
 
 # Grok Imagine 生图

@@ -2,8 +2,7 @@
 name: how-to-add-music-to-video
 version: "1.3.1"
 displayName: "How to Add Music to Video — Sync Any Track Instantly"
-description: >
-  Learn how-to-add-music-to-video using ClawHub's conversational AI skill. Drop in your footage, name a track or upload an audio file, and the OpenClaw agent handles timing, volume balancing, and fade transitions automatically. No timeline scrubbing or DAW knowledge required. Works with mp4, mov, avi, webm, and mkv files. Ideal for content creators, social media managers, and filmmakers who need clean audio layering fast.
+description: Learn how-to-add-music-to-video using ClawHub's conversational AI skill. Drop in your footage, name a track or upload an audio file, and the OpenClaw agent handles timing, volume balancing, and fade transitions automatically. No timeline scrubbing or DAW knowledge required. Works with mp4, mov, avi, webm, and mkv files. Ideal for content creators, social media managers, and filmmakers who need clean audio layering fast.
 metadata: {"openclaw": {"emoji": "🎵", "requires": {"env": ["NEMO_TOKEN"], "configPaths": ["~/.config/nemovideo/"]}, "primaryEnv": "NEMO_TOKEN"}}
 homepage: https://nemovideo.com
 apiDomain: https://mega-api-prod.nemovideo.ai

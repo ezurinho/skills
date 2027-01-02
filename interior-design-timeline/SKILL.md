@@ -1,8 +1,6 @@
 ---
 name: interior-design-timeline
-description: |
-  Create interior design project timelines.
-  TRIGGERS - Use when user needs help with interior-design-timeline related tasks.
+description: Create interior design project timelines. TRIGGERS - Use when user needs help with interior-design-timeline related tasks.
 category: Interior Design
 version: 1.0
 ---

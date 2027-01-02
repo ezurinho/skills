@@ -1,14 +1,6 @@
 ---
 name: gen-resume
-description: >-
-  Create or edit a wport resume and deliver HTML that matches the wport website
-  preview. Acts as a resume consultant: when the user has little or no material,
-  ask 10 guided interview questions first; when they provide a CV, URL, or notes,
-  analyze and ask 10 tailored questions, then synthesize into resume.json,
-  resume.html, and Obsidian vault notes (ssot/個人/resume.md; public story also into
-  ssot/個人/我的資料/ for the personal website in templates/website/astro/). Use for building, updating,
-  or converting resumes for wport job matching or local preview identical to
-  wport online — not for rendering a personal website.
+description: "Create or edit a wport resume and deliver HTML that matches the wport website preview. Acts as a resume consultant: when the user has little or no material, ask 10 guided interview questions first; when they provide a CV, URL, or notes, analyze and ask 10 tailored questions, then synthesize into resume.json, resume.html, and Obsidian vault notes (ssot/個人/resume.md; public story also into ssot/個人/我的資料/ for the personal website in templates/website/astro/). Use for building, updating, or converting resumes for wport job matching or local preview identical to wport online — not for rendering a personal website."
 ---
 
 # gen-resume

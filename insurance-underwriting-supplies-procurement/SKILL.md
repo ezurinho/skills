@@ -1,8 +1,6 @@
 ---
 name: insurance-underwriting-supplies-procurement
-description: |
-  Specify, source and manage the supplies and materials used in insurance offices.
-  TRIGGERS - Use when a insurance underwriter needs a supplies & procurement for brokers, policyholders and insurers in insurance offices.
+description: Specify, source and manage the supplies and materials used in insurance offices. TRIGGERS - Use when a insurance underwriter needs a supplies & procurement for brokers, policyholders and insurers in insurance offices.
 category: Insurance Underwriting
 license: MIT
 version: 1.0

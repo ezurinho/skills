@@ -1,7 +1,6 @@
 ---
 name: ideogram-sdk-patterns
-description: >-
-  Design an owned Ideogram REST adapter for multipart uploads, typed responses, deadlines, and vendor isolation. Use when building or reviewing application client code without inventing an official SDK. Trigger with "wrap Ideogram API", "build an Ideogram client", or "review Ideogram adapter code".
+description: Design an owned Ideogram REST adapter for multipart uploads, typed responses, deadlines, and vendor isolation. Use when building or reviewing application client code without inventing an official SDK. Trigger with "wrap Ideogram API", "build an Ideogram client", or "review Ideogram adapter code".
 allowed-tools: Read,Glob,Grep,Write,Edit
 argument-hint: "<language> <adapter-path> <endpoint-family>"
 version: 1.11.0

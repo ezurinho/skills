@@ -1,8 +1,6 @@
 ---
 name: immigration-law-stakeholder-presentation
-description: |
-  Present immigration solicitor findings and proposals to decision-makers and stakeholders.
-  TRIGGERS - Use when a immigration solicitor needs a stakeholder presentation for individuals, families and employers navigating immigration rules in a law firm and immigration tribunals.
+description: Present immigration solicitor findings and proposals to decision-makers and stakeholders. TRIGGERS - Use when a immigration solicitor needs a stakeholder presentation for individuals, families and employers navigating immigration rules in a law firm and immigration tribunals.
 category: Immigration Law
 license: MIT
 version: 1.0

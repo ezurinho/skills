@@ -1,8 +1,6 @@
 ---
 name: game-day-operations
-description: |
-  Plan game day operations with logistics and safety.
-  TRIGGERS - Use when user needs help with game-day-operations related tasks.
+description: Plan game day operations with logistics and safety. TRIGGERS - Use when user needs help with game-day-operations related tasks.
 category: Sports & Fitness
 version: 1.0
 ---

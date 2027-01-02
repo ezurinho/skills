@@ -1,8 +1,6 @@
 ---
 name: hypothesis-driven-approach
-description: |
-  Apply hypothesis-driven problem solving.
-  TRIGGERS - Use when user needs help with hypothesis-driven-approach related tasks.
+description: Apply hypothesis-driven problem solving. TRIGGERS - Use when user needs help with hypothesis-driven-approach related tasks.
 category: Consulting
 version: 1.0
 ---

@@ -1,12 +1,6 @@
 ---
-name: geo-local-optimizer
-description: >
-  Local business-focused GEO optimization orchestrator for AI-powered local search. Use this skill
-  whenever the user mentions local shops, clinics, restaurants, service providers, offline stores,
-  franchise locations, or service areas and wants to rank better in AI answers or map-style results
-  for queries like "near me", city/area + service, or landmark-based searches. Always consider this
-  skill when the request combines GEO, local SEO, maps/listings, store pages, reviews, or service
-  areas, even if the user does not explicitly say "GEO" or "local SEO".
+name: geo-local-optimizer-2
+description: Local business-focused GEO optimization orchestrator for AI-powered local search. Use this skill whenever the user mentions local shops, clinics, restaurants, service providers, offline stores, franchise locations, or service areas and wants to rank better in AI answers or map-style results for queries like "near me", city/area + service, or landmark-based searches. Always consider this skill when the request combines GEO, local SEO, maps/listings, store pages, reviews, or service areas, even if the user does not explicitly say "GEO" or "local SEO".
 ---
 
 # GEO Local Optimizer

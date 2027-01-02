@@ -1,10 +1,6 @@
 ---
 name: inventory-lock-refund-restock
-description: >-
-  Order inventory lock, refund, and restock rules by order status, payment
-  status, and customer or merchant action. Use when changing order cancel,
-  delete, expire, refund, return lines, releaseOrderStock, confirmStockOnPayment,
-  or order_item_returns.
+description: Order inventory lock, refund, and restock rules by order status, payment status, and customer or merchant action. Use when changing order cancel, delete, expire, refund, return lines, releaseOrderStock, confirmStockOnPayment, or order_item_returns.
 ---
 
 # 库存锁、退款与回填

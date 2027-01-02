@@ -1,8 +1,6 @@
 ---
 name: higher-education-lecturing-feedback-complaints
-description: |
-  Collect feedback from undergraduate and postgraduate students and handle complaints fairly and visibly.
-  TRIGGERS - Use when a university lecturer needs a feedback & complaints handling for undergraduate and postgraduate students in a university department.
+description: Collect feedback from undergraduate and postgraduate students and handle complaints fairly and visibly. TRIGGERS - Use when a university lecturer needs a feedback & complaints handling for undergraduate and postgraduate students in a university department.
 category: Higher Education Lecturing
 license: MIT
 version: 1.0

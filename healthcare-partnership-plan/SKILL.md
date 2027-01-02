@@ -1,8 +1,6 @@
 ---
 name: healthcare-partnership-plan
-description: |
-  Design healthcare partnerships.
-  TRIGGERS - Use when user needs help with healthcare-partnership-plan related tasks.
+description: Design healthcare partnerships. TRIGGERS - Use when user needs help with healthcare-partnership-plan related tasks.
 category: Healthcare
 version: 1.0
 ---

@@ -1,8 +1,6 @@
 ---
 name: insolvency-practice-formal-report-writing
-description: |
-  Write formal reports as a insolvency practitioner that stand up to scrutiny from any reader.
-  TRIGGERS - Use when a insolvency practitioner needs a formal report writing for creditors, directors and insolvent businesses in an insolvency firm and courts.
+description: Write formal reports as a insolvency practitioner that stand up to scrutiny from any reader. TRIGGERS - Use when a insolvency practitioner needs a formal report writing for creditors, directors and insolvent businesses in an insolvency firm and courts.
 category: Insolvency Practice
 license: MIT
 version: 1.0

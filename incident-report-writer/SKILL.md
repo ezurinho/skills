@@ -1,5 +1,5 @@
 ---
-name: HEA-047-incident-report-writer
+name: incident-report-writer
 description: "Generated Analytical skill for Healthcare. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

@@ -1,8 +1,6 @@
 ---
 name: geotechnical-engineering-new-client-onboarding
-description: |
-  Onboard developers, contractors and infrastructure owners smoothly into a geotechnical engineer's service in site investigation teams and design offices.
-  TRIGGERS - Use when a geotechnical engineer needs a new client onboarding pack for developers, contractors and infrastructure owners in site investigation teams and design offices.
+description: Onboard developers, contractors and infrastructure owners smoothly into a geotechnical engineer's service in site investigation teams and design offices. TRIGGERS - Use when a geotechnical engineer needs a new client onboarding pack for developers, contractors and infrastructure owners in site investigation teams and design offices.
 category: Geotechnical Engineering
 license: MIT
 version: 1.0

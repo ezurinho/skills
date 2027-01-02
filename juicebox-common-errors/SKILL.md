@@ -1,10 +1,8 @@
 ---
 name: juicebox-common-errors
-description: 'Diagnose and fix Juicebox API errors.
+description: "'Diagnose and fix Juicebox API errors. Trigger: \"juicebox error\", \"fix juicebox\", \"debug juicebox\". '"
 
-  Trigger: "juicebox error", "fix juicebox", "debug juicebox".
 
-  '
 allowed-tools: Read, Grep, Bash(curl:*)
 version: 1.17.0
 license: MIT

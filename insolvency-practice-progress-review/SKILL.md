@@ -1,8 +1,6 @@
 ---
 name: insolvency-practice-progress-review
-description: |
-  Review progress for creditors, directors and insolvent businesses against their plan and adjust it with evidence.
-  TRIGGERS - Use when a insolvency practitioner needs a progress review & adjustment for creditors, directors and insolvent businesses in an insolvency firm and courts.
+description: Review progress for creditors, directors and insolvent businesses against their plan and adjust it with evidence. TRIGGERS - Use when a insolvency practitioner needs a progress review & adjustment for creditors, directors and insolvent businesses in an insolvency firm and courts.
 category: Insolvency Practice
 license: MIT
 version: 1.0

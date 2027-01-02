@@ -1,8 +1,6 @@
 ---
 name: intellectual-property-law-client-explanation
-description: |
-  Explain complex intellectual property solicitor matters to creators, brands and technology companies in plain, honest language.
-  TRIGGERS - Use when a intellectual property solicitor needs a client explanation & communication guide for creators, brands and technology companies in a law firm and intellectual property offices.
+description: Explain complex intellectual property solicitor matters to creators, brands and technology companies in plain, honest language. TRIGGERS - Use when a intellectual property solicitor needs a client explanation & communication guide for creators, brands and technology companies in a law firm and intellectual property offices.
 category: Intellectual Property Law
 license: MIT
 version: 1.0

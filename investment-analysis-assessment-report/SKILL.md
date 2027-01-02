@@ -1,8 +1,6 @@
 ---
 name: investment-analysis-assessment-report
-description: |
-  Assess fund managers, investors and research subscribers and write a defensible findings report as a investment analyst.
-  TRIGGERS - Use when a investment analyst needs a assessment & findings report for fund managers, investors and research subscribers in investment firms.
+description: Assess fund managers, investors and research subscribers and write a defensible findings report as a investment analyst. TRIGGERS - Use when a investment analyst needs a assessment & findings report for fund managers, investors and research subscribers in investment firms.
 category: Investment Analysis
 license: MIT
 version: 1.0

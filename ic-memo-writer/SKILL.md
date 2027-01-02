@@ -1,19 +1,6 @@
 ---
 name: ic-memo-writer
-description: >
-  Compiles a professional investment committee memorandum that synthesizes all
-  due diligence and underwriting outputs for a multifamily or mixed-use CRE
-  acquisition into a single document with a clear investment recommendation. The
-  memo covers executive summary, property overview, market analysis, tenant and
-  lease analysis, physical condition and CapEx, title and legal, financial
-  analysis, scenario and sensitivity results, risk assessment, investment thesis,
-  and a final recommendation with next steps. Use when you have completed due
-  diligence and underwriting and need to present findings to an investment
-  committee, a principal, a lender, or an internal approval body. Triggers
-  include any request to "write the IC memo," "prepare the investment memo,"
-  "draft the committee presentation," "summarize the deal for IC," or any
-  attachment of a completed DD and UW output set. Default to this skill for any
-  investment committee memorandum request even if the user does not name it.
+description: Compiles a professional investment committee memorandum that synthesizes all due diligence and underwriting outputs for a multifamily or mixed-use CRE acquisition into a single document with a clear investment recommendation. The memo covers executive summary, property overview, market analysis, tenant and lease analysis, physical condition and CapEx, title and legal, financial analysis, scenario and sensitivity results, risk assessment, investment thesis, and a final recommendation with next steps. Use when you have completed due diligence and underwriting and need to present findings to an investment committee, a principal, a lender, or an internal approval body. Triggers include any request to "write the IC memo," "prepare the investment memo," "draft the committee presentation," "summarize the deal for IC," or any attachment of a completed DD and UW output set. Default to this skill for any investment committee memorandum request even if the user does not name it.
 ---
 
 # IC memo writer

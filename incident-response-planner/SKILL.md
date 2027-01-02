@@ -1,15 +1,9 @@
 ---
 name: incident-response-planner
-description: 'Configure incident response planner operations. Auto-activating skill
-  for Security Advanced.
+description: "'Configure incident response planner operations. Auto-activating skill for Security Advanced. Triggers on: incident response planner, incident response planner Part of the Security Advanced skill category. Use when working with incident response planner functionality. Trigger with phrases like \"incident response planner\", \"incident planner\", \"incident\". '"
 
-  Triggers on: incident response planner, incident response planner
 
-  Part of the Security Advanced skill category. Use when working with incident response
-  planner functionality. Trigger with phrases like "incident response planner", "incident
-  planner", "incident".
 
-  '
 allowed-tools: Read, Write, Edit, Bash(cmd:*), Grep
 version: 1.0.0
 license: MIT

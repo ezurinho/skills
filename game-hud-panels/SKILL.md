@@ -1,10 +1,6 @@
 ---
 name: game-hud-panels
-description: >-
-  Design and implement game HUD panels, inventories, skill trees, dialog boxes,
-  pause menus, and layered UI. Use for game panels, HUD layout, safe areas,
-  modal stacks, and in-game chrome on web, Android, iOS, Unity UI Toolkit,
-  Godot Control, and Unreal UMG.
+description: Design and implement game HUD panels, inventories, skill trees, dialog boxes, pause menus, and layered UI. Use for game panels, HUD layout, safe areas, modal stacks, and in-game chrome on web, Android, iOS, Unity UI Toolkit, Godot Control, and Unreal UMG.
 category: game-development
 author: SDF-01
 license: MIT

@@ -1,8 +1,6 @@
 ---
 name: horticulture-client-explanation
-description: |
-  Explain complex horticulturist and grower matters to garden centres, landscapers and the public in plain, honest language.
-  TRIGGERS - Use when a horticulturist and grower needs a client explanation & communication guide for garden centres, landscapers and the public in nurseries, glasshouses and gardens.
+description: Explain complex horticulturist and grower matters to garden centres, landscapers and the public in plain, honest language. TRIGGERS - Use when a horticulturist and grower needs a client explanation & communication guide for garden centres, landscapers and the public in nurseries, glasshouses and gardens.
 category: Horticulture
 license: MIT
 version: 1.0

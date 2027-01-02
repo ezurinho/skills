@@ -1,9 +1,6 @@
 ---
 name: health-log-summary
-description: >-
-  Summarizes a health log the user kept, without interpreting a symptom. Use
-  when the user asks to turn health notes into a dated list. The summary is
-  informational only and is not medical advice.
+description: Summarizes a health log the user kept, without interpreting a symptom. Use when the user asks to turn health notes into a dated list. The summary is informational only and is not medical advice.
 license: Apache-2.0
 metadata:
   category: personal-life

@@ -1,8 +1,6 @@
 ---
 name: geotechnical-engineering-metrics-review
-description: |
-  Track, interpret and act on the outcome metrics that matter for a geotechnical engineer.
-  TRIGGERS - Use when a geotechnical engineer needs a metrics & outcomes review for developers, contractors and infrastructure owners in site investigation teams and design offices.
+description: Track, interpret and act on the outcome metrics that matter for a geotechnical engineer. TRIGGERS - Use when a geotechnical engineer needs a metrics & outcomes review for developers, contractors and infrastructure owners in site investigation teams and design offices.
 category: Geotechnical Engineering
 license: MIT
 version: 1.0

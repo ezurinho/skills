@@ -1,15 +1,6 @@
 ---
 name: gen-video-remake
-description: >-
-  Copies or remakes an existing short video with AI: breaks the reference down
-  second by second, then either edits a fragment of it (video-to-video clone,
-  motion kept frame by frame) or reshoots the same idea with your own person,
-  room and product. Includes a book of almost 300 staging rules for hands,
-  hair, fabric, fire, water, faces, camera, editing and QA, with ready English
-  prompt phrases and check questions. Use when the user says "copy this video",
-  "clone this reel", "remake this viral video", "same video with my product",
-  "image-to-video looks fake", "check this AI clip", "сделай копию ролика",
-  "клон видео", "ремейк ролика", or pastes a TikTok/Reels/Shorts link to repeat.
+description: "Copies or remakes an existing short video with AI: breaks the reference down second by second, then either edits a fragment of it (video-to-video clone, motion kept frame by frame) or reshoots the same idea with your own person, room and product. Includes a book of almost 300 staging rules for hands, hair, fabric, fire, water, faces, camera, editing and QA, with ready English prompt phrases and check questions. Use when the user says \"copy this video\", \"clone this reel\", \"remake this viral video\", \"same video with my product\", \"image-to-video looks fake\", \"check this AI clip\", \"сделай копию ролика\", \"клон видео\", \"ремейк ролика\", or pastes a TikTok/Reels/Shorts link to repeat."
 license: MIT
 metadata:
   discipline: ai-generation

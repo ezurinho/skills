@@ -1,8 +1,6 @@
 ---
 name: hiring-budget
-description: |
-  Create hiring budgets with compensation and recruitment costs.
-  TRIGGERS - Use when user needs help with hiring-budget related tasks.
+description: Create hiring budgets with compensation and recruitment costs. TRIGGERS - Use when user needs help with hiring-budget related tasks.
 category: Finance
 version: 1.0
 ---

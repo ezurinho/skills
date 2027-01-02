@@ -1,15 +1,9 @@
 ---
 name: github-project-setup
-description: 'Configure github project setup operations. Auto-activating skill for
-  Enterprise Workflows.
+description: "'Configure github project setup operations. Auto-activating skill for Enterprise Workflows. Triggers on: github project setup, github project setup Part of the Enterprise Workflows skill category. Use when working with github project setup functionality. Trigger with phrases like \"github project setup\", \"github setup\", \"github\". '"
 
-  Triggers on: github project setup, github project setup
 
-  Part of the Enterprise Workflows skill category. Use when working with github project
-  setup functionality. Trigger with phrases like "github project setup", "github setup",
-  "github".
 
-  '
 allowed-tools: Read, Write, Edit, Bash(cmd:*)
 version: 1.0.0
 license: MIT

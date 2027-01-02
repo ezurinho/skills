@@ -1,5 +1,5 @@
 ---
-name: bioconductor-hicdcplus
+name: hicdcplus
 description: Systematic 3D interaction calls and differential analysis for Hi-C and HiChIP. The HiC-DC+ (Hi-C/HiChIP direct caller plus) package enables principled statistical analysis of Hi-C and HiChIP data sets – including calling significant interactions within a single experiment and performing differential analysis between conditions given replicate experiments – to facilitate global integrative studies. HiC-DC+ estimates significant interactions in a Hi-C or HiChIP experiment directly from the raw con
 when_to_use: Use when: Analyzing Hi-C and HiChIP data with HiCDCPlus; Data normalization and preprocessing (HiCDCPlus). Not for: Requires biological replicates for statistical analysis; Requires R ≥ 4.0.0 and Bioconductor ≥ 3.16
 user-invocable: false

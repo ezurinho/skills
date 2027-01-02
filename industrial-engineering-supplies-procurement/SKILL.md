@@ -1,8 +1,6 @@
 ---
 name: industrial-engineering-supplies-procurement
-description: |
-  Specify, source and manage the supplies and materials used in factories, warehouses and service operations.
-  TRIGGERS - Use when a industrial engineer needs a supplies & procurement for manufacturing and service organisations in factories, warehouses and service operations.
+description: Specify, source and manage the supplies and materials used in factories, warehouses and service operations. TRIGGERS - Use when a industrial engineer needs a supplies & procurement for manufacturing and service organisations in factories, warehouses and service operations.
 category: Industrial Engineering
 license: MIT
 version: 1.0

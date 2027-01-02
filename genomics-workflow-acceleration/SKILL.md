@@ -1,10 +1,6 @@
 ---
 name: genomics-workflow-acceleration
-description: >-
-  Use whenever a user wants to audit or accelerate an existing genomics workflow
-  with Parabricks, including report-only CPU-to-GPU stage mapping and timing
-  bounds. Propose optional GPU branches and compare outputs, with acceleration
-  default off. Individual pbrun command templates use parabricks.
+description: Use whenever a user wants to audit or accelerate an existing genomics workflow with Parabricks, including report-only CPU-to-GPU stage mapping and timing bounds. Propose optional GPU branches and compare outputs, with acceleration default off. Individual pbrun command templates use parabricks.
 license: CC-BY-4.0 AND Apache-2.0
 metadata:
   tags: "genomics, parabricks, workflow-acceleration, gpu, nextflow, snakemake, wdl, python"

@@ -1,8 +1,6 @@
 ---
 name: influencer-media-kit
-description: |
-  Create media kits for influencers and creators.
-  TRIGGERS - Use when user needs help with influencer-media-kit related tasks.
+description: Create media kits for influencers and creators. TRIGGERS - Use when user needs help with influencer-media-kit related tasks.
 category: Media
 version: 1.0
 ---

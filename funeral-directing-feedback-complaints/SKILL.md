@@ -1,8 +1,6 @@
 ---
 name: funeral-directing-feedback-complaints
-description: |
-  Collect feedback from bereaved families and handle complaints fairly and visibly.
-  TRIGGERS - Use when a funeral director needs a feedback & complaints handling for bereaved families in funeral homes, crematoria and cemeteries.
+description: Collect feedback from bereaved families and handle complaints fairly and visibly. TRIGGERS - Use when a funeral director needs a feedback & complaints handling for bereaved families in funeral homes, crematoria and cemeteries.
 category: Funeral Directing
 license: MIT
 version: 1.0

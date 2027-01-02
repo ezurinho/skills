@@ -1,5 +1,5 @@
 ---
-name: SEC-059-iam-policy-least-privilege-checker
+name: iam-policy-least-privilege-checker
 description: "Generated Conversational skill for Cybersecurity. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

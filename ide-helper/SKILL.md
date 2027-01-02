@@ -1,4 +1,5 @@
 ---
+name: ide-helper
 description: Configure and run barryvdh/laravel-ide-helper to generate autocompletion files for Laravel projects.
 ---
 

@@ -1,8 +1,6 @@
 ---
 name: hotel-technology-plan
-description: |
-  Plan hotel technology implementations.
-  TRIGGERS - Use when user needs help with hotel-technology-plan related tasks.
+description: Plan hotel technology implementations. TRIGGERS - Use when user needs help with hotel-technology-plan related tasks.
 category: Hospitality
 version: 1.0
 ---

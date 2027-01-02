@@ -1,8 +1,6 @@
 ---
 name: geological-surveying-session-delivery
-description: |
-  Prepare for and deliver a professional session or appointment for mining, construction and environmental clients in field sites and laboratories.
-  TRIGGERS - Use when a engineering geologist and surveyor needs a session delivery guide for mining, construction and environmental clients in field sites and laboratories.
+description: Prepare for and deliver a professional session or appointment for mining, construction and environmental clients in field sites and laboratories. TRIGGERS - Use when a engineering geologist and surveyor needs a session delivery guide for mining, construction and environmental clients in field sites and laboratories.
 category: Geological Surveying
 license: MIT
 version: 1.0

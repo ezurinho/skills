@@ -1,8 +1,6 @@
 ---
 name: hairdressing-compliance-checklist
-description: |
-  Check work in hair salons and barbershops against the laws, standards and codes that govern a hairdresser.
-  TRIGGERS - Use when a hairdresser needs a compliance & standards checklist for salon clients in hair salons and barbershops.
+description: Check work in hair salons and barbershops against the laws, standards and codes that govern a hairdresser. TRIGGERS - Use when a hairdresser needs a compliance & standards checklist for salon clients in hair salons and barbershops.
 category: Hairdressing
 license: MIT
 version: 1.0

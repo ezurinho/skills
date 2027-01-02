@@ -1,8 +1,6 @@
 ---
 name: insolvency-practice-quality-audit
-description: |
-  Audit the quality of insolvency practitioner work in an insolvency firm and courts and drive measurable improvement.
-  TRIGGERS - Use when a insolvency practitioner needs a quality audit for creditors, directors and insolvent businesses in an insolvency firm and courts.
+description: Audit the quality of insolvency practitioner work in an insolvency firm and courts and drive measurable improvement. TRIGGERS - Use when a insolvency practitioner needs a quality audit for creditors, directors and insolvent businesses in an insolvency firm and courts.
 category: Insolvency Practice
 license: MIT
 version: 1.0

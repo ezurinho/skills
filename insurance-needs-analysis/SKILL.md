@@ -1,8 +1,6 @@
 ---
 name: insurance-needs-analysis
-description: |
-  Conduct insurance needs analysis with gap identification.
-  TRIGGERS - Use when user needs help with insurance-needs-analysis related tasks.
+description: Conduct insurance needs analysis with gap identification. TRIGGERS - Use when user needs help with insurance-needs-analysis related tasks.
 category: Banking
 version: 1.0
 ---

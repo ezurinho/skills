@@ -1,10 +1,6 @@
 ---
 name: gh-copilot
-description: |
-  GitHub Copilot CLIを使用して素早い実装、イディオム修正、
-  テスト生成、段階的なリファクタリングを行う。
-  トリガー: "copilot", "fix this", "add tests", "optimize function", "make idiomatic", "refactor this file"
-  使用場面: (1) コード修正、(2) テスト生成、(3) 小規模リファクタリング、(4) パフォーマンス微調整、(5) フレームワーク流儀への調整
+description: "GitHub Copilot CLIを使用して素早い実装、イディオム修正、 テスト生成、段階的なリファクタリングを行う。 トリガー: \"copilot\", \"fix this\", \"add tests\", \"optimize function\", \"make idiomatic\", \"refactor this file\" 使用場面: (1) コード修正、(2) テスト生成、(3) 小規模リファクタリング、(4) パフォーマンス微調整、(5) フレームワーク流儀への調整"
 ---
 
 # GH-Copilot

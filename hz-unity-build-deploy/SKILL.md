@@ -1,11 +1,7 @@
 ---
 name: hz-unity-build-deploy
 license: Apache-2.0
-description: >-
-  Builds, installs, and launches a Unity APK on Meta VR and Horizon OS devices
-  from Unity CLI or batchmode, outside the Editor UI, with a logcat loop. Use
-  when batchmode fails while the Editor has the project open, or for Unity build
-  or Editor.log errors.
+description: Builds, installs, and launches a Unity APK on Meta VR and Horizon OS devices from Unity CLI or batchmode, outside the Editor UI, with a logcat loop. Use when batchmode fails while the Editor has the project open, or for Unity build or Editor.log errors.
 allowed-tools: Bash(metavr:*), Bash(unity:*), Bash(grep:*)
 ---
 

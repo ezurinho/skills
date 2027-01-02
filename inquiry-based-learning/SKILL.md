@@ -1,8 +1,6 @@
 ---
 name: inquiry-based-learning
-description: |
-  Design inquiry-based learning.
-  TRIGGERS - Use when user needs help with inquiry-based-learning related tasks.
+description: Design inquiry-based learning. TRIGGERS - Use when user needs help with inquiry-based-learning related tasks.
 category: Education
 version: 1.0
 ---

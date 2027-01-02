@@ -1,11 +1,6 @@
 ---
 name: ifcos-impl-geometry
-description: >
-  Use when extracting 3D geometry from IFC files, creating geometric representations, or
-  processing IFC geometry for visualization. Prevents the performance mistake of calling
-  create_shape() per element instead of using the geometry iterator. Covers geometry settings,
-  create_shape(), geometry iterator, extrusion/CSG/BRep creation, and coordinate transforms.
-  Keywords: geometry, create_shape, geometry iterator, mesh extraction, extrusion, CSG, BRep, IfcShapeRepresentation, coordinates, 3D, visualization, get vertices from IFC, extract mesh, convert IFC to 3D.
+description: "Use when extracting 3D geometry from IFC files, creating geometric representations, or processing IFC geometry for visualization. Prevents the performance mistake of calling create_shape() per element instead of using the geometry iterator. Covers geometry settings, create_shape(), geometry iterator, extrusion/CSG/BRep creation, and coordinate transforms. Keywords: geometry, create_shape, geometry iterator, mesh extraction, extrusion, CSG, BRep, IfcShapeRepresentation, coordinates, 3D, visualization, get vertices from IFC, extract mesh, convert IFC to 3D."
 license: MIT
 compatibility: "Designed for Claude Code. Requires IfcOpenShell Python library."
 metadata:

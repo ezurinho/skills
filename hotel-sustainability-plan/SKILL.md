@@ -1,8 +1,6 @@
 ---
 name: hotel-sustainability-plan
-description: |
-  Design hotel sustainability programs.
-  TRIGGERS - Use when user needs help with hotel-sustainability-plan related tasks.
+description: Design hotel sustainability programs. TRIGGERS - Use when user needs help with hotel-sustainability-plan related tasks.
 category: Hospitality
 version: 1.0
 ---

@@ -1,10 +1,6 @@
 ---
 name: gcp-networking-audit
-description: >-
-  GCP VPC Network audit covering global VPC design, firewall rule priority
-  evaluation with hierarchical policies, Cloud NAT egress analysis, Cloud
-  Interconnect and Shared VPC connectivity, Cloud Router BGP validation,
-  and resource optimization using read-only gcloud CLI commands.
+description: GCP VPC Network audit covering global VPC design, firewall rule priority evaluation with hierarchical policies, Cloud NAT egress analysis, Cloud Interconnect and Shared VPC connectivity, Cloud Router BGP validation, and resource optimization using read-only gcloud CLI commands.
 license: Apache-2.0
 metadata:
   safety: read-only

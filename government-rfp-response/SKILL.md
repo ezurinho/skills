@@ -1,8 +1,6 @@
 ---
 name: government-rfp-response
-description: |
-  Write government RFP responses with compliance.
-  TRIGGERS - Use when user needs help with government-rfp-response related tasks.
+description: Write government RFP responses with compliance. TRIGGERS - Use when user needs help with government-rfp-response related tasks.
 category: Government
 version: 1.0
 ---

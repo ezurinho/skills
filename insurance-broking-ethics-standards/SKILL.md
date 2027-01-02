@@ -1,8 +1,6 @@
 ---
 name: insurance-broking-ethics-standards
-description: |
-  Apply the ethical codes and professional standards that govern a insurance broker.
-  TRIGGERS - Use when a insurance broker needs a ethics & professional standards for businesses and individuals buying insurance in brokerages and client premises.
+description: Apply the ethical codes and professional standards that govern a insurance broker. TRIGGERS - Use when a insurance broker needs a ethics & professional standards for businesses and individuals buying insurance in brokerages and client premises.
 category: Insurance Broking
 license: MIT
 version: 1.0

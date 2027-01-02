@@ -1,5 +1,5 @@
 ---
-name: doc-audit
+name: input-skill
 description: Audit a documentation folder for quality problems across multiple dimensions (broken links, stale code examples, missing sections, readability) and produce a prioritized report with suggested fixes. Use when asked to "audit the docs", "check documentation quality", or before a docs release.
 ---
 

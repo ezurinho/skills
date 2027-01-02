@@ -1,9 +1,6 @@
 ---
 name: gr-oss-marketing
-description: >
-  开源项目发布与场景主题营销，含 Web/CLI 数据采集验证。覆盖 GitHub star 增长、KOL 合作、Reddit / HN / Discord / Telegram 社群分发、
-  多语言落地（中英日韩）。从 gingiris-opensource 提炼。适用场景：要发布一个开源项目，
-  想在 6 个月内冲 10k star，或已发布但流量卡住要破局。
+description: 开源项目发布与场景主题营销，含 Web/CLI 数据采集验证。覆盖 GitHub star 增长、KOL 合作、Reddit / HN / Discord / Telegram 社群分发、 多语言落地（中英日韩）。从 gingiris-opensource 提炼。适用场景：要发布一个开源项目， 想在 6 个月内冲 10k star，或已发布但流量卡住要破局。
 when_to_use: |
   Use this skill when you need to: launch an open-source project for maximum GitHub star
   burst, distribute across Reddit / HN / Discord / Telegram, partner with developer KOLs,

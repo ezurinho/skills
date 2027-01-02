@@ -1,10 +1,6 @@
 ---
 name: ga4-measurement-verifier
-description: |
-  Check expected GA4 event names and counts against a realtime report receipt,
-  preserving row coverage, minute-window and deployment-timing limits. Use when
-  verifying tracking after a deployment or investigating missing events.
-  Trigger with "did GA4 receive sign_up?", "check GA4 tracking after deploy" or "missing GA4 events".
+description: Check expected GA4 event names and counts against a realtime report receipt, preserving row coverage, minute-window and deployment-timing limits. Use when verifying tracking after a deployment or investigating missing events. Trigger with "did GA4 receive sign_up?", "check GA4 tracking after deploy" or "missing GA4 events".
 allowed-tools: Read, Bash(python3:*)
 version: 2.0.0
 author: Jeremy Longshore <jeremy@intentsolutions.io>

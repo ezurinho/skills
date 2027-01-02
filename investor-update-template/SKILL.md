@@ -1,8 +1,6 @@
 ---
 name: investor-update-template
-description: |
-  Write investor update templates.
-  TRIGGERS - Use when user needs help with investor-update-template related tasks.
+description: Write investor update templates. TRIGGERS - Use when user needs help with investor-update-template related tasks.
 category: Finance
 version: 1.0
 ---

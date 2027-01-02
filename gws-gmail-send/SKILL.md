@@ -1,5 +1,5 @@
 ---
-name: gworkspace-gws-gmail-send
+name: gws-gmail-send
 description: "Gmail: Send an email."
 metadata:
   version: 0.22.5

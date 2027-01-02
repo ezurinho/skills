@@ -1,8 +1,6 @@
 ---
 name: help-desk-setup
-description: |
-  Set up help desk operations.
-  TRIGGERS - Use when user needs help with help-desk-setup related tasks.
+description: Set up help desk operations. TRIGGERS - Use when user needs help with help-desk-setup related tasks.
 category: Operations
 version: 1.0
 ---

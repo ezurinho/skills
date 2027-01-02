@@ -1,8 +1,6 @@
 ---
 name: hvac-services-intake-assessment
-description: |
-  Run a structured intake and initial assessment for building owners, facilities managers and homeowners in commercial buildings and homes.
-  TRIGGERS - Use when a HVAC technician needs a intake & initial assessment for building owners, facilities managers and homeowners in commercial buildings and homes.
+description: Run a structured intake and initial assessment for building owners, facilities managers and homeowners in commercial buildings and homes. TRIGGERS - Use when a HVAC technician needs a intake & initial assessment for building owners, facilities managers and homeowners in commercial buildings and homes.
 category: HVAC Services
 license: MIT
 version: 1.0

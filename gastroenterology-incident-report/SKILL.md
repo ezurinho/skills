@@ -1,8 +1,6 @@
 ---
 name: gastroenterology-incident-report
-description: |
-  Respond to, record and learn from incidents involving patients with digestive system conditions in an endoscopy unit and gastroenterology clinic.
-  TRIGGERS - Use when a gastroenterologist needs a incident reporting & response for patients with digestive system conditions in an endoscopy unit and gastroenterology clinic.
+description: Respond to, record and learn from incidents involving patients with digestive system conditions in an endoscopy unit and gastroenterology clinic. TRIGGERS - Use when a gastroenterologist needs a incident reporting & response for patients with digestive system conditions in an endoscopy unit and gastroenterology clinic.
 category: Gastroenterology
 license: MIT
 version: 1.0

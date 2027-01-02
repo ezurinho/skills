@@ -1,8 +1,6 @@
 ---
 name: genetic-counselling-handover-briefing
-description: |
-  Hand over individuals and families with or at risk of inherited conditions or active work to another professional without losing critical detail.
-  TRIGGERS - Use when a genetic counsellor needs a handover briefing for individuals and families with or at risk of inherited conditions in a clinical genetics service.
+description: Hand over individuals and families with or at risk of inherited conditions or active work to another professional without losing critical detail. TRIGGERS - Use when a genetic counsellor needs a handover briefing for individuals and families with or at risk of inherited conditions in a clinical genetics service.
 category: Genetic Counselling
 license: MIT
 version: 1.0

@@ -1,8 +1,6 @@
 ---
 name: green-building-guide
-description: |
-  Guide green building practices with certifications.
-  TRIGGERS - Use when user needs help with green-building-guide related tasks.
+description: Guide green building practices with certifications. TRIGGERS - Use when user needs help with green-building-guide related tasks.
 category: Architecture
 version: 1.0
 ---

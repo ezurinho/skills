@@ -1,8 +1,6 @@
 ---
 name: healthcare-administration-case-conference-notes
-description: |
-  Prepare for, contribute to and record case conferences and multi-professional meetings.
-  TRIGGERS - Use when a healthcare administrator needs a case conference & meeting notes for patients, clinical teams and service managers in hospital and clinic administration offices.
+description: Prepare for, contribute to and record case conferences and multi-professional meetings. TRIGGERS - Use when a healthcare administrator needs a case conference & meeting notes for patients, clinical teams and service managers in hospital and clinic administration offices.
 category: Healthcare Administration
 license: MIT
 version: 1.0

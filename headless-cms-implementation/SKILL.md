@@ -1,8 +1,6 @@
 ---
 name: headless-cms-implementation
-description: |
-  Implement headless CMS.
-  TRIGGERS - Use when user needs help with headless-cms-implementation related tasks.
+description: Implement headless CMS. TRIGGERS - Use when user needs help with headless-cms-implementation related tasks.
 category: Development
 version: 1.0
 ---

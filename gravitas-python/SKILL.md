@@ -1,10 +1,6 @@
 ---
 name: gravitas-python
-description: >
-  GRAVITAS extension for Python projects. Adds Python-specific recon,
-  type checking with mypy/pyright, ruff/flake8 lint, pytest patterns,
-  and common Python failure modes.
-  Load in addition to the base GRAVITAS skill.
+description: GRAVITAS extension for Python projects. Adds Python-specific recon, type checking with mypy/pyright, ruff/flake8 lint, pytest patterns, and common Python failure modes. Load in addition to the base GRAVITAS skill.
 triggers:
   - "python"
   - "py"

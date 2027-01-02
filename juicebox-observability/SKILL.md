@@ -1,10 +1,8 @@
 ---
 name: juicebox-observability
-description: 'Set up Juicebox monitoring.
+description: "'Set up Juicebox monitoring. Trigger: \"juicebox monitoring\", \"juicebox metrics\". '"
 
-  Trigger: "juicebox monitoring", "juicebox metrics".
 
-  '
 allowed-tools: Read, Write, Edit, Grep
 version: 1.17.0
 license: MIT

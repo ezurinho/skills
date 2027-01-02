@@ -1,8 +1,6 @@
 ---
 name: insurance-carrier-appointment
-description: |
-  Guide carrier appointments.
-  TRIGGERS - Use when user needs help with insurance-carrier-appointment related tasks.
+description: Guide carrier appointments. TRIGGERS - Use when user needs help with insurance-carrier-appointment related tasks.
 category: Insurance
 version: 1.0
 ---

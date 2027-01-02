@@ -1,8 +1,6 @@
 ---
 name: horticulture-referral-coordination
-description: |
-  Refer garden centres, landscapers and the public onward and coordinate with other professionals and services.
-  TRIGGERS - Use when a horticulturist and grower needs a referral & coordination for garden centres, landscapers and the public in nurseries, glasshouses and gardens.
+description: Refer garden centres, landscapers and the public onward and coordinate with other professionals and services. TRIGGERS - Use when a horticulturist and grower needs a referral & coordination for garden centres, landscapers and the public in nurseries, glasshouses and gardens.
 category: Horticulture
 license: MIT
 version: 1.0

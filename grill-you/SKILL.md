@@ -1,13 +1,6 @@
 ---
 name: grill-you
-description: >-
-  Use when the user wants to interview the AI with sequential questions while
-  locking code edits and keeping answers ultra-brief (e.g., "grill-you",
-  "grill you", "te entrevisto", "voy a hacerte preguntas, no edites codigo",
-  "solo responde mis preguntas"). Do not use when the AI should interview the
-  user (use grill-me), for general bare-minimum mode without a Q&A lock (use
-  cavedeep), for a standalone write lock (use strict-code), or for capturing
-  edit notes (use tan).
+description: Use when the user wants to interview the AI with sequential questions while locking code edits and keeping answers ultra-brief (e.g., "grill-you", "grill you", "te entrevisto", "voy a hacerte preguntas, no edites codigo", "solo responde mis preguntas"). Do not use when the AI should interview the user (use grill-me), for general bare-minimum mode without a Q&A lock (use cavedeep), for a standalone write lock (use strict-code), or for capturing edit notes (use tan).
 ---
 
 # Grill You

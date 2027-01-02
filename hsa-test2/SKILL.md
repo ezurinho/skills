@@ -1,10 +1,7 @@
 ---
-name: ezviz-audio-broadcast
-description: |
-  萤石语音广播技能。支持本地音频文件上传或文本转语音，实现语音内容下发到设备播放。
-  Use when: 需要向萤石设备发送语音通知、广播、提醒等音频内容。
+name: hsa-test2
+description: "萤石语音广播技能。支持本地音频文件上传或文本转语音，实现语音内容下发到设备播放。 Use when: 需要向萤石设备发送语音通知、广播、提醒等音频内容。 ⚠️ 安全要求：必须设置 EZVIZ_APP_KEY 和 EZVIZ_APP_SECRET 环境变量，使用最小权限凭证。"
   
-  ⚠️ 安全要求：必须设置 EZVIZ_APP_KEY 和 EZVIZ_APP_SECRET 环境变量，使用最小权限凭证。
 metadata:
   openclaw:
     emoji: "🔊"

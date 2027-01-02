@@ -1,11 +1,6 @@
 ---
 name: hex-cortex-integration
-description: >
-  Integrate Snowflake Cortex AI functions with Hex projects.
-  Use for hex cortex, AI functions in Hex SQL, AI_* in Hex cells,
-  and AI-enhanced Hex apps and dashboards.
-  Not for Hex context engineering (guides, hex.md, semantic models, endorsements,
-  warehouse descriptions, evals) — that is `hex-context-consultant/SKILL.md`.
+description: Integrate Snowflake Cortex AI functions with Hex projects. Use for hex cortex, AI functions in Hex SQL, AI_* in Hex cells, and AI-enhanced Hex apps and dashboards. Not for Hex context engineering (guides, hex.md, semantic models, endorsements, warehouse descriptions, evals) — that is `hex-context-consultant/SKILL.md`.
 ---
 
 # Hex Cortex Integration

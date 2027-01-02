@@ -1,8 +1,6 @@
 ---
 name: insurance-underwriting-ethics-standards
-description: |
-  Apply the ethical codes and professional standards that govern a insurance underwriter.
-  TRIGGERS - Use when a insurance underwriter needs a ethics & professional standards for brokers, policyholders and insurers in insurance offices.
+description: Apply the ethical codes and professional standards that govern a insurance underwriter. TRIGGERS - Use when a insurance underwriter needs a ethics & professional standards for brokers, policyholders and insurers in insurance offices.
 category: Insurance Underwriting
 license: MIT
 version: 1.0

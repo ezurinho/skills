@@ -1,9 +1,6 @@
 ---
 name: hex-core-workflow-a
-description: |
-  Build TypeScript orchestration that triggers Hex project runs with input parameters, polls and checks status, chains projects in order and cancels runs.
-  Use when a data pipeline must start Hex projects.
-  Trigger with "trigger a Hex project run", "chain Hex projects".
+description: Build TypeScript orchestration that triggers Hex project runs with input parameters, polls and checks status, chains projects in order and cancels runs. Use when a data pipeline must start Hex projects. Trigger with "trigger a Hex project run", "chain Hex projects".
 allowed-tools: Read, Write, Edit, Bash(npm:*), Grep
 version: 1.7.0
 license: MIT

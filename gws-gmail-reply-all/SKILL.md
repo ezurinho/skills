@@ -1,5 +1,5 @@
 ---
-name: gworkspace-gws-gmail-reply-all
+name: gws-gmail-reply-all
 description: "Gmail: Reply-all to a message (handles threading automatically)."
 metadata:
   version: 0.22.5

@@ -3,7 +3,7 @@ name: gsc-pap
 description: "Answer search questions from the user's own Search Console, GA4, Bing Webmaster and PageSpeed data through the hosted GSC PAP MCP server."
 category: seo
 technologies: [Google Search Console, Google Analytics, Bing Webmaster Tools]
-risk: safe
+risk: low
 source: "https://github.com/aliarifsoydas/gsc-pap-claude-plugin"
 source_repo: aliarifsoydas/gsc-pap-claude-plugin
 source_type: official

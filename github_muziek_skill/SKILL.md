@@ -1,5 +1,5 @@
 ---
-name: musiek-github-bywerker
+name: github_muziek_skill
 description: Werk Michiel se plaaslike musiek-GitHub-projekte veilig by, bou veranderde Rust/CMake-projekte, en rapporteer vordering in Afrikaans.
 ---
 # Musiek GitHub-bywerker

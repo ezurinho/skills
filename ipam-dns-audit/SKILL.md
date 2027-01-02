@@ -1,11 +1,6 @@
 ---
 name: ipam-dns-audit
-description: >-
-  IP Address Management and DNS record reconciliation audit covering subnet
-  utilization analysis, DNS forward/reverse consistency, IP conflict detection,
-  and DHCP scope health. Platform-agnostic with references to common IPAM
-  implementations. Uses the reconciliation procedure shape — IPAM source
-  extraction, live discovery, diff analysis, and remediation reporting.
+description: IP Address Management and DNS record reconciliation audit covering subnet utilization analysis, DNS forward/reverse consistency, IP conflict detection, and DHCP scope health. Platform-agnostic with references to common IPAM implementations. Uses the reconciliation procedure shape — IPAM source extraction, live discovery, diff analysis, and remediation reporting.
 license: Apache-2.0
 metadata:
   safety: read-only

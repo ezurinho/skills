@@ -1,8 +1,6 @@
 ---
 name: hybrid-work-framework
-description: |
-  Design hybrid work frameworks.
-  TRIGGERS - Use when user needs help with hybrid-work-framework related tasks.
+description: Design hybrid work frameworks. TRIGGERS - Use when user needs help with hybrid-work-framework related tasks.
 category: HR & People
 version: 1.0
 ---

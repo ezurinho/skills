@@ -1,8 +1,6 @@
 ---
 name: horticulture-new-client-onboarding
-description: |
-  Onboard garden centres, landscapers and the public smoothly into a horticulturist and grower's service in nurseries, glasshouses and gardens.
-  TRIGGERS - Use when a horticulturist and grower needs a new client onboarding pack for garden centres, landscapers and the public in nurseries, glasshouses and gardens.
+description: Onboard garden centres, landscapers and the public smoothly into a horticulturist and grower's service in nurseries, glasshouses and gardens. TRIGGERS - Use when a horticulturist and grower needs a new client onboarding pack for garden centres, landscapers and the public in nurseries, glasshouses and gardens.
 category: Horticulture
 license: MIT
 version: 1.0

@@ -1,8 +1,6 @@
 ---
 name: interview-debrief
-description: |
-  Create interview debrief templates for hiring decisions.
-  TRIGGERS - Use when user needs help with interview-debrief related tasks.
+description: Create interview debrief templates for hiring decisions. TRIGGERS - Use when user needs help with interview-debrief related tasks.
 category: HR & People
 version: 1.0
 ---

@@ -1,8 +1,6 @@
 ---
 name: internal-communications
-description: |
-  Design internal communications strategies.
-  TRIGGERS - Use when user needs help with internal-communications related tasks.
+description: Design internal communications strategies. TRIGGERS - Use when user needs help with internal-communications related tasks.
 category: Operations
 version: 1.0
 ---

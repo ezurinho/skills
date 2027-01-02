@@ -1,15 +1,9 @@
 ---
 name: gitlab-epic-creator
-description: 'Create gitlab epic creator operations. Auto-activating skill for Enterprise
-  Workflows.
+description: "'Create gitlab epic creator operations. Auto-activating skill for Enterprise Workflows. Triggers on: gitlab epic creator, gitlab epic creator Part of the Enterprise Workflows skill category. Use when working with gitlab epic creator functionality. Trigger with phrases like \"gitlab epic creator\", \"gitlab creator\", \"gitlab\". '"
 
-  Triggers on: gitlab epic creator, gitlab epic creator
 
-  Part of the Enterprise Workflows skill category. Use when working with gitlab epic
-  creator functionality. Trigger with phrases like "gitlab epic creator", "gitlab
-  creator", "gitlab".
 
-  '
 allowed-tools: Read, Write, Edit, Bash(cmd:*)
 version: 1.0.0
 license: MIT

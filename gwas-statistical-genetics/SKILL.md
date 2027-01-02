@@ -1,10 +1,6 @@
 ---
 name: gwas-statistical-genetics
-description: >
-  Use for genome-wide association studies and statistical genetics: sample and
-  variant QC, population stratification, mixed models, REGENIE, SAIGE, PLINK,
-  summary statistics, LD, clumping, fine-mapping, colocalization, heritability,
-  polygenic scores, and harmonizing alleles across datasets.
+description: "Use for genome-wide association studies and statistical genetics: sample and variant QC, population stratification, mixed models, REGENIE, SAIGE, PLINK, summary statistics, LD, clumping, fine-mapping, colocalization, heritability, polygenic scores, and harmonizing alleles across datasets."
 license: CC-BY-4.0
 ---
 

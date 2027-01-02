@@ -1,8 +1,6 @@
 ---
 name: incident-response-cyber
-description: |
-  Design cyber incident response plans with playbooks.
-  TRIGGERS - Use when user needs help with incident-response-cyber related tasks.
+description: Design cyber incident response plans with playbooks. TRIGGERS - Use when user needs help with incident-response-cyber related tasks.
 category: Cybersecurity
 version: 1.0
 ---

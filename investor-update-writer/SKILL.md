@@ -1,7 +1,12 @@
 ---
 name: investor-update-writer
 description: Generates monthly/quarterly investor updates. Takes KPIs, milestones, challenges, financials. Writes professional investor-update.md with highlights, metrics dashboard, product updates, team news, financial summary, upcoming milestones, asks. Multiple tones from seed-stage casual to Series B formal. Use when founders need to communicate progress to investors.
-tools: Read, Glob, Grep, Write, Edit
+tools:
+- Read
+- Glob
+- Grep
+- Write
+- Edit
 model: inherit
 ---
 

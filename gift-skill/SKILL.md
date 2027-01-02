@@ -1,5 +1,5 @@
 ---
-name: create-gift
+name: gift-skill
 description: "AI 送礼顾问 Skill。根据收礼人关系、性格、场景、预算，生成个性化礼物方案。支持导入聊天记录/社交媒体自动分析对方喜好。 | AI Gift Advisor Skill. Generate personalized gift plans based on recipient's relationship, personality, occasion, and budget."
 argument-hint: "[recipient-name-or-slug]"
 version: "1.0.0"

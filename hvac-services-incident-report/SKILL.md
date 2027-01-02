@@ -1,8 +1,6 @@
 ---
 name: hvac-services-incident-report
-description: |
-  Respond to, record and learn from incidents involving building owners, facilities managers and homeowners in commercial buildings and homes.
-  TRIGGERS - Use when a HVAC technician needs a incident reporting & response for building owners, facilities managers and homeowners in commercial buildings and homes.
+description: Respond to, record and learn from incidents involving building owners, facilities managers and homeowners in commercial buildings and homes. TRIGGERS - Use when a HVAC technician needs a incident reporting & response for building owners, facilities managers and homeowners in commercial buildings and homes.
 category: HVAC Services
 license: MIT
 version: 1.0

@@ -1,8 +1,6 @@
 ---
 name: healthcare-administration-new-client-onboarding
-description: |
-  Onboard patients, clinical teams and service managers smoothly into a healthcare administrator's service in hospital and clinic administration offices.
-  TRIGGERS - Use when a healthcare administrator needs a new client onboarding pack for patients, clinical teams and service managers in hospital and clinic administration offices.
+description: Onboard patients, clinical teams and service managers smoothly into a healthcare administrator's service in hospital and clinic administration offices. TRIGGERS - Use when a healthcare administrator needs a new client onboarding pack for patients, clinical teams and service managers in hospital and clinic administration offices.
 category: Healthcare Administration
 license: MIT
 version: 1.0

@@ -1,15 +1,6 @@
 ---
 name: gildata-finance-data
-description: >-
-  面向中文自然语言的 GilData（恒生聚源）金融数据研究技能，基于恒生聚源 10 个工具
-  （FinQuery、MacroIndustryData、FinancialResearchReport、AnnouncementData、
-  SmartStockSelection、SmartFundSelection、SmartFundManagerSelection、NewsDataQuery、
-  FinDataFallbackQuery、IcEnterpriseDataQuery）提供路由、消歧、组合调用与输出整合规则。
-  工具调用通过 agent-dr 代理接口（hsjy-proxy）转发至聚源后端，鉴权与计费由平台运行时自动完成。
-  当用户问到 A 股/港股/基金/基金经理的行情、财务、估值、资金流、公告、研报、宏观行业指标、资讯舆情等数据，
-  或要做股票/基金筛选、横向对比、研究简报、数据导出时，
-  都应该使用本 skill —— 即使用户没有明确提到 "GilData"、"聚源" 或具体工具名。
-  它会先判路由、再消歧、再调用、再统一口径、再输出。
+description: 面向中文自然语言的 GilData（恒生聚源）金融数据研究技能，基于恒生聚源 10 个工具 （FinQuery、MacroIndustryData、FinancialResearchReport、AnnouncementData、 SmartStockSelection、SmartFundSelection、SmartFundManagerSelection、NewsDataQuery、 FinDataFallbackQuery、IcEnterpriseDataQuery）提供路由、消歧、组合调用与输出整合规则。 工具调用通过 agent-dr 代理接口（hsjy-proxy）转发至聚源后端，鉴权与计费由平台运行时自动完成。 当用户问到 A 股/港股/基金/基金经理的行情、财务、估值、资金流、公告、研报、宏观行业指标、资讯舆情等数据， 或要做股票/基金筛选、横向对比、研究简报、数据导出时， 都应该使用本 skill —— 即使用户没有明确提到 "GilData"、"聚源" 或具体工具名。 它会先判路由、再消歧、再调用、再统一口径、再输出。
 version: "2.1.0"
 config:
   appId: "100003"

@@ -1,11 +1,6 @@
 ---
 name: generate-reliability-skill
-description: >-
-  Use before writing or changing AI agent code in a repository (Claude Agent SDK,
-  OpenAI Agents SDK, Google ADK, MCP, LangChain/LangGraph, CrewAI, Pydantic AI,
-  Vercel AI SDK, AutoGen), or when the user asks for Trustabl Forge or a
-  pre-coding reliability skill. Generates a SKILL.md from Trustabl's detection
-  rules for the agent SDKs the repository uses, so you apply them while you code.
+description: Use before writing or changing AI agent code in a repository (Claude Agent SDK, OpenAI Agents SDK, Google ADK, MCP, LangChain/LangGraph, CrewAI, Pydantic AI, Vercel AI SDK, AutoGen), or when the user asks for Trustabl Forge or a pre-coding reliability skill. Generates a SKILL.md from Trustabl's detection rules for the agent SDKs the repository uses, so you apply them while you code.
 ---
 
 # Generate a pre-coding reliability skill with Trustabl Forge

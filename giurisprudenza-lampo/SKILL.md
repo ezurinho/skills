@@ -1,14 +1,6 @@
 ---
 name: giurisprudenza-lampo
-description: >
-  Ricerca giurisprudenziale rapida per ottenere un quadro di orientamento
-  iniziale su un tema giuridico. Si attiva con "giurisprudenza-lampo [tema]",
-  "cerca giurisprudenza su [tema]", "sentenze su [tema]", "pronunce su [tema]",
-  "orientamento giurisprudenziale su [tema]", o qualsiasi variante che chieda
-  di cercare sentenze, pronunce, massime, orientamenti giurisprudenziali o
-  precedenti su un argomento giuridico. Usa questa skill anche quando l'utente
-  dice "cosa dice la giurisprudenza su", "ci sono sentenze su", "precedenti su",
-  "come si è espressa la Cassazione/il TAR/il Consiglio di Stato su".
+description: Ricerca giurisprudenziale rapida per ottenere un quadro di orientamento iniziale su un tema giuridico. Si attiva con "giurisprudenza-lampo [tema]", "cerca giurisprudenza su [tema]", "sentenze su [tema]", "pronunce su [tema]", "orientamento giurisprudenziale su [tema]", o qualsiasi variante che chieda di cercare sentenze, pronunce, massime, orientamenti giurisprudenziali o precedenti su un argomento giuridico. Usa questa skill anche quando l'utente dice "cosa dice la giurisprudenza su", "ci sono sentenze su", "precedenti su", "come si è espressa la Cassazione/il TAR/il Consiglio di Stato su".
 ---
 
 Stai eseguendo una ricerca giurisprudenziale rapida.

@@ -1,8 +1,6 @@
 ---
 name: gift-card-program
-description: |
-  Design gift card programs.
-  TRIGGERS - Use when user needs help with gift-card-program related tasks.
+description: Design gift card programs. TRIGGERS - Use when user needs help with gift-card-program related tasks.
 category: Ecommerce
 version: 1.0
 ---

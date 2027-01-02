@@ -1,9 +1,6 @@
 ---
 name: gameplay-input-normalizer
-description: |
-  当 $gameplay-design-orchestrator 已拥有一个游戏设计包的所有权、
-  且这是必需的首个下游阶段时使用；或者用于仅修订已锁定游戏玩法包的规范化层。
-  不要将其作为全新游戏构思的常规入口。
+description: 当 $gameplay-design-orchestrator 已拥有一个游戏设计包的所有权、 且这是必需的首个下游阶段时使用；或者用于仅修订已锁定游戏玩法包的规范化层。 不要将其作为全新游戏构思的常规入口。
 ---
 
 # 游戏玩法输入规范化器

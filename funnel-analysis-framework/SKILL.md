@@ -1,8 +1,6 @@
 ---
 name: funnel-analysis-framework
-description: |
-  Analyze marketing funnels with bottlenecks.
-  TRIGGERS - Use when user needs help with funnel-analysis-framework related tasks.
+description: Analyze marketing funnels with bottlenecks. TRIGGERS - Use when user needs help with funnel-analysis-framework related tasks.
 category: Sales & Marketing
 version: 1.0
 ---

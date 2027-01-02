@@ -1,8 +1,6 @@
 ---
 name: higher-education-lecturing-tools-equipment-checklist
-description: |
-  Select, check and maintain the tools and equipment a university lecturer relies on.
-  TRIGGERS - Use when a university lecturer needs a tools & equipment checklist for undergraduate and postgraduate students in a university department.
+description: Select, check and maintain the tools and equipment a university lecturer relies on. TRIGGERS - Use when a university lecturer needs a tools & equipment checklist for undergraduate and postgraduate students in a university department.
 category: Higher Education Lecturing
 license: MIT
 version: 1.0

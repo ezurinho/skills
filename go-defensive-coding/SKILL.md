@@ -1,17 +1,6 @@
 ---
 name: go-defensive-coding
-description: >
-  Prevent panics, silent corruption, and subtle runtime bugs in Go:
-  typed-nil interfaces, slice aliasing, integer overflow on conversion,
-  float comparison, defer in loops, defensive copying at API boundaries, and
-  zero-value design. Use when hardening code against crashes, reviewing for
-  nil-safety, converting between numeric types, or deciding what to copy at
-  a package boundary. Trigger examples: "nil pointer panic", "why is my
-  error not nil", "slice aliasing", "integer overflow", "compare floats",
-  "defer in a loop", "defensive copy", "make this crash-proof".
-  Not for: data races and goroutine lifecycle (go-concurrency-review),
-  injection and auth (go-security-audit), a panic that already happened
-  (go-troubleshooting).
+description: "Prevent panics, silent corruption, and subtle runtime bugs in Go: typed-nil interfaces, slice aliasing, integer overflow on conversion, float comparison, defer in loops, defensive copying at API boundaries, and zero-value design. Use when hardening code against crashes, reviewing for nil-safety, converting between numeric types, or deciding what to copy at a package boundary. Trigger examples: \"nil pointer panic\", \"why is my error not nil\", \"slice aliasing\", \"integer overflow\", \"compare floats\", \"defer in a loop\", \"defensive copy\", \"make this crash-proof\". Not for: data races and goroutine lifecycle (go-concurrency-review), injection and auth (go-security-audit), a panic that already happened (go-troubleshooting)."
 user-invocable: true
 license: MIT
 compatibility: Designed for Claude Code or similar AI coding agents working on Go projects. Requires the Go toolchain. golangci-lint and gosec are optional, for enforcing the rules below.

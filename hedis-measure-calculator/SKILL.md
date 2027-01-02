@@ -1,5 +1,5 @@
 ---
-name: HEA-085-hedis-measure-calculator
+name: hedis-measure-calculator
 description: "Generated Transformative skill for Healthcare. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

@@ -1,8 +1,6 @@
 ---
 name: general-surgery-records-documentation
-description: |
-  Create and maintain accurate, auditable records for work with patients needing abdominal and general surgical care.
-  TRIGGERS - Use when a general surgeon needs a records & documentation for patients needing abdominal and general surgical care in a surgical ward, theatre and outpatient clinic.
+description: Create and maintain accurate, auditable records for work with patients needing abdominal and general surgical care. TRIGGERS - Use when a general surgeon needs a records & documentation for patients needing abdominal and general surgical care in a surgical ward, theatre and outpatient clinic.
 category: General Surgery
 license: MIT
 version: 1.0

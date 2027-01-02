@@ -1,8 +1,6 @@
 ---
 name: genetic-counselling-scheduling-workload
-description: |
-  Plan schedules, caseloads and turnaround times for a genetic counsellor in a clinical genetics service.
-  TRIGGERS - Use when a genetic counsellor needs a scheduling & workload management for individuals and families with or at risk of inherited conditions in a clinical genetics service.
+description: Plan schedules, caseloads and turnaround times for a genetic counsellor in a clinical genetics service. TRIGGERS - Use when a genetic counsellor needs a scheduling & workload management for individuals and families with or at risk of inherited conditions in a clinical genetics service.
 category: Genetic Counselling
 license: MIT
 version: 1.0

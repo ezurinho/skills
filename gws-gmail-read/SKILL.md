@@ -1,5 +1,5 @@
 ---
-name: gworkspace-gws-gmail-read
+name: gws-gmail-read
 description: "Gmail: Read a message and extract its body or headers."
 metadata:
   version: 0.22.5

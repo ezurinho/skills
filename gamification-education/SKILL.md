@@ -1,8 +1,6 @@
 ---
 name: gamification-education
-description: |
-  Design gamification for educational contexts.
-  TRIGGERS - Use when user needs help with gamification-education related tasks.
+description: Design gamification for educational contexts. TRIGGERS - Use when user needs help with gamification-education related tasks.
 category: Education
 version: 1.0
 ---

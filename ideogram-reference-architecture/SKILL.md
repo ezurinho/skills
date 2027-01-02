@@ -1,7 +1,6 @@
 ---
 name: ideogram-reference-architecture
-description: >-
-  Design an Ideogram service boundary with policy gateway, queue, async state, verified webhooks, polling, moderation, storage, and audit. Use when creating or reviewing a production architecture. Trigger with "architect Ideogram", "design an Ideogram service", or "review an Ideogram system diagram".
+description: Design an Ideogram service boundary with policy gateway, queue, async state, verified webhooks, polling, moderation, storage, and audit. Use when creating or reviewing a production architecture. Trigger with "architect Ideogram", "design an Ideogram service", or "review an Ideogram system diagram".
 allowed-tools: Read,Glob,Grep,Write,Edit
 argument-hint: "<workload> <tenant-model> <slo>"
 version: 1.11.0

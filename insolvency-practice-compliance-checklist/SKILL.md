@@ -1,8 +1,6 @@
 ---
 name: insolvency-practice-compliance-checklist
-description: |
-  Check work in an insolvency firm and courts against the laws, standards and codes that govern a insolvency practitioner.
-  TRIGGERS - Use when a insolvency practitioner needs a compliance & standards checklist for creditors, directors and insolvent businesses in an insolvency firm and courts.
+description: Check work in an insolvency firm and courts against the laws, standards and codes that govern a insolvency practitioner. TRIGGERS - Use when a insolvency practitioner needs a compliance & standards checklist for creditors, directors and insolvent businesses in an insolvency firm and courts.
 category: Insolvency Practice
 license: MIT
 version: 1.0

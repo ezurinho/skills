@@ -1,14 +1,9 @@
 ---
 name: gcs-bucket-config
-description: 'Configure gcs bucket config operations. Auto-activating skill for GCP
-  Skills.
+description: "'Configure gcs bucket config operations. Auto-activating skill for GCP Skills. Triggers on: gcs bucket config, gcs bucket config Part of the GCP Skills skill category. Use when configuring systems or services. Trigger with phrases like \"gcs bucket config\", \"gcs config\", \"gcs\". '"
 
-  Triggers on: gcs bucket config, gcs bucket config
 
-  Part of the GCP Skills skill category. Use when configuring systems or services.
-  Trigger with phrases like "gcs bucket config", "gcs config", "gcs".
 
-  '
 allowed-tools: Read, Write, Edit, Bash(gcloud:*)
 version: 1.0.0
 license: MIT

@@ -1,5 +1,5 @@
 ---
-name: "spring-boot"
+name: java__spring-boot
 description: "Spring Boot REST API, JPA repositories, Spring Security JWT, @WebMvcTest, @SpringBootTest, Spring Cloud"
 ---
 

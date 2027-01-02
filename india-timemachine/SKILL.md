@@ -1,22 +1,6 @@
 ---
 name: india-timemachine
-description: >-
-  Time Machine for NSE and BSE. Replays every possible outcome of an intraday
-  trade before you risk a rupee: 10,000 simulated sessions plus every past
-  time the setup fired. Takes the plan from india-exit (entry, stop, target),
-  rebuilds the rest of the day 10,000 times from the stock's own 5-minute bars
-  over the last 60 sessions, and re-runs the same rule on every past session.
-  Knows NSE's closing auction: F&O ("CAS") stocks trade continuously only to
-  15:15 since 2026-08-03 and Zerodha squares their MIS off at 15:12. Prints the
-  odds of target first, stop first, or neither by your flat-by time (default
-  15:00 for CAS stocks, 15:10 for the rest),
-  where the price sits then, the average R gross and net of Indian charges
-  (brokerage, STT, exchange, SEBI, stamp duty, GST), the history, and one
-  honest verdict, then hands off to /india-budget. Use when the user says
-  "run the time machine", "replay this trade", "what are the odds", "simulate
-  this trade", "monte carlo", "backtest this setup", "how often does this hit
-  the target", "is this a coin flip", "are charges eating my edge", or after
-  /india-exit writes a plan, before /india-budget.
+description: "Time Machine for NSE and BSE. Replays every possible outcome of an intraday trade before you risk a rupee: 10,000 simulated sessions plus every past time the setup fired. Takes the plan from india-exit (entry, stop, target), rebuilds the rest of the day 10,000 times from the stock's own 5-minute bars over the last 60 sessions, and re-runs the same rule on every past session. Knows NSE's closing auction: F&O (\"CAS\") stocks trade continuously only to 15:15 since 2026-08-03 and Zerodha squares their MIS off at 15:12. Prints the odds of target first, stop first, or neither by your flat-by time (default 15:00 for CAS stocks, 15:10 for the rest), where the price sits then, the average R gross and net of Indian charges (brokerage, STT, exchange, SEBI, stamp duty, GST), the history, and one honest verdict, then hands off to /india-budget. Use when the user says \"run the time machine\", \"replay this trade\", \"what are the odds\", \"simulate this trade\", \"monte carlo\", \"backtest this setup\", \"how often does this hit the target\", \"is this a coin flip\", \"are charges eating my edge\", or after /india-exit writes a plan, before /india-budget."
 argument-hint: "[path to trader-in/plan.json, or SYMBOL]"
 ---
 

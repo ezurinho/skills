@@ -1,8 +1,6 @@
 ---
 name: home-care-services-cost-estimate-quotes
-description: |
-  Build transparent, defensible cost estimates and quotes as a home care manager and carer.
-  TRIGGERS - Use when a home care manager and carer needs a cost estimates & quotes for people receiving care at home and their families in clients' homes.
+description: Build transparent, defensible cost estimates and quotes as a home care manager and carer. TRIGGERS - Use when a home care manager and carer needs a cost estimates & quotes for people receiving care at home and their families in clients' homes.
 category: Home Care Services
 license: MIT
 version: 1.0

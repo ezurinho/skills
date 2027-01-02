@@ -1,11 +1,6 @@
 ---
 name: image-alt-text
-description: >
-  Load this skill whenever the project contains <img> elements, inline SVGs
-  used as content images, CSS background images that convey meaning, or icon
-  fonts. Provide a meaningful alt attribute for meaningful images and
-  alt="" for decorative images. Apply WCAG 2.2 SC 1.1.1: every non-text
-  element needs a text alternative or a documented exemption.
+description: "Load this skill whenever the project contains <img> elements, inline SVGs used as content images, CSS background images that convey meaning, or icon fonts. Provide a meaningful alt attribute for meaningful images and alt=\"\" for decorative images. Apply WCAG 2.2 SC 1.1.1: every non-text element needs a text alternative or a documented exemption."
 ---
 
 # Image Alt Text Accessibility Skill

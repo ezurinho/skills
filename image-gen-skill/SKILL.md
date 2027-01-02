@@ -1,9 +1,6 @@
 ---
-name: image-gen
-description: |
-  Invoke: /img, $img
-  Generate images from text descriptions using ZETATECHS API. Use whenever the user wants to create, generate, or make images, illustrations, hero images, blog covers, visual assets, or any visual content from a text description. Also triggers when user says "画", "生图", "配图", "生成图片", "make an image", "create a picture".
-  NOT for: image editing, image analysis, screenshots, diagrams (use Mermaid), or fetching existing images from the web.
+name: image-gen-skill
+description: "Invoke: /img, $img Generate images from text descriptions using ZETATECHS API. Use whenever the user wants to create, generate, or make images, illustrations, hero images, blog covers, visual assets, or any visual content from a text description. Also triggers when user says \"画\", \"生图\", \"配图\", \"生成图片\", \"make an image\", \"create a picture\". NOT for: image editing, image analysis, screenshots, diagrams (use Mermaid), or fetching existing images from the web."
 tools:
   - Bash
   - Read

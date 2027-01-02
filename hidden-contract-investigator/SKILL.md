@@ -1,15 +1,6 @@
 ---
 name: hidden-contract-investigator
-description: |
-  既存コード・既存関数・既存モジュールの暗黙契約を抽出するスキル。
-  戻り値型、副作用、例外、前提条件、境界条件、環境依存挙動を確認し、
-  reuse前のリスクを可視化する。名前やコメントではなく実際の挙動から
-  契約を読み取り、不一致を分類し、再利用可否を判定する。
-  Use when reusing legacy code, verifying actual behavior of existing
-  functions, or extracting implicit contracts before implementation.
-  Covers: hidden contract, implicit contract, reuse risk, legacy behavior, 暗黙契約, 既存資産調査.
-  Analyzes return types, side effects, exceptions, preconditions,
-  boundary conditions, and environment-dependent behavior.
+description: "既存コード・既存関数・既存モジュールの暗黙契約を抽出するスキル。 戻り値型、副作用、例外、前提条件、境界条件、環境依存挙動を確認し、 reuse前のリスクを可視化する。名前やコメントではなく実際の挙動から 契約を読み取り、不一致を分類し、再利用可否を判定する。 Use when reusing legacy code, verifying actual behavior of existing functions, or extracting implicit contracts before implementation. Covers: hidden contract, implicit contract, reuse risk, legacy behavior, 暗黙契約, 既存資産調査. Analyzes return types, side effects, exceptions, preconditions, boundary conditions, and environment-dependent behavior."
 ---
 
 # Hidden Contract Investigator

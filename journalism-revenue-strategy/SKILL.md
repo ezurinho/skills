@@ -1,8 +1,6 @@
 ---
 name: journalism-revenue-strategy
-description: |
-  Design journalism revenue strategies.
-  TRIGGERS - Use when user needs help with journalism-revenue-strategy related tasks.
+description: Design journalism revenue strategies. TRIGGERS - Use when user needs help with journalism-revenue-strategy related tasks.
 category: Journalism
 version: 1.0
 ---

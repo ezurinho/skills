@@ -1,12 +1,6 @@
 ---
 name: granola-crm-sync-auditor
-description: |
-  Detect gaps between Granola and the CRM: reconcile the notes in the CRM-synced folder(s) over a closed
-  window with a supplied HubSpot-style or Attio-style CSV export, and report which meetings are in
-  both, Granola only (with the likely reason), CRM only, or edited in the CRM after sync. Matches by external ID first, then title plus date
-  (flagged fuzzy), and writes nothing to Granola or the CRM. Use when someone asks which customer meetings
-  never reached the CRM. Trigger with "which customer meetings never made it into HubSpot", "is Attio
-  missing calls" or "reconcile Granola with the CRM".
+description: "Detect gaps between Granola and the CRM: reconcile the notes in the CRM-synced folder(s) over a closed window with a supplied HubSpot-style or Attio-style CSV export, and report which meetings are in both, Granola only (with the likely reason), CRM only, or edited in the CRM after sync. Matches by external ID first, then title plus date (flagged fuzzy), and writes nothing to Granola or the CRM. Use when someone asks which customer meetings never reached the CRM. Trigger with \"which customer meetings never made it into HubSpot\", \"is Attio missing calls\" or \"reconcile Granola with the CRM\"."
 allowed-tools: Read, Bash(python3:*)
 version: 2.0.0
 author: Jeremy Longshore <jeremy@intentsolutions.io>

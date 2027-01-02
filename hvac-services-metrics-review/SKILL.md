@@ -1,8 +1,6 @@
 ---
 name: hvac-services-metrics-review
-description: |
-  Track, interpret and act on the outcome metrics that matter for a HVAC technician.
-  TRIGGERS - Use when a HVAC technician needs a metrics & outcomes review for building owners, facilities managers and homeowners in commercial buildings and homes.
+description: Track, interpret and act on the outcome metrics that matter for a HVAC technician. TRIGGERS - Use when a HVAC technician needs a metrics & outcomes review for building owners, facilities managers and homeowners in commercial buildings and homes.
 category: HVAC Services
 license: MIT
 version: 1.0

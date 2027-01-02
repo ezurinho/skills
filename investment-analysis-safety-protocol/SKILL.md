@@ -1,8 +1,6 @@
 ---
 name: investment-analysis-safety-protocol
-description: |
-  Work safely in investment firms: a practical safety protocol for a investment analyst and fund managers, investors and research subscribers.
-  TRIGGERS - Use when a investment analyst needs a safety protocol for fund managers, investors and research subscribers in investment firms.
+description: "Work safely in investment firms: a practical safety protocol for a investment analyst and fund managers, investors and research subscribers. TRIGGERS - Use when a investment analyst needs a safety protocol for fund managers, investors and research subscribers in investment firms."
 category: Investment Analysis
 license: MIT
 version: 1.0

@@ -1,11 +1,6 @@
 ---
 name: healthcheck
-description: >
-  Read-only vault health diagnostic. Generates a report without modifying any files.
-  Checks: graphify-out integrity, setup verification, orphan entities, dangling content,
-  old content (>15 days). Safe to run at any frequency.
-  Use when: "bedrock healthcheck", "bedrock-healthcheck", "vault health", "check vault",
-  "vault status", "/bedrock:healthcheck".
+description: "Read-only vault health diagnostic. Generates a report without modifying any files. Checks: graphify-out integrity, setup verification, orphan entities, dangling content, old content (>15 days). Safe to run at any frequency. Use when: \"bedrock healthcheck\", \"bedrock-healthcheck\", \"vault health\", \"check vault\", \"vault status\", \"/bedrock:healthcheck\"."
 user_invocable: true
 allowed-tools: Bash, Read, Glob, Grep
 ---

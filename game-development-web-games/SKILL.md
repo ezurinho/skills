@@ -1,5 +1,5 @@
 ---
-name: web-games
+name: game-development-web-games
 description: Web browser game development. Framework selection (Phaser, PixiJS, Kaplay, Canvas/WebGL, Three.js, Babylon.js), hybrid DOM+canvas, WebGPU, optimization, PWA, audio unlock. Use when building HTML5/WebG
 category: Creative & Media
 source: antigravity

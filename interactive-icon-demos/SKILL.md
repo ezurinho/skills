@@ -1,5 +1,5 @@
 ---
-name: Interactive Icon Demos
+name: interactive-icon-demos
 description: Create animated icon-based demonstrations that respond to hover states
 ---
 

@@ -1,8 +1,6 @@
 ---
 name: geotechnical-engineering-compliance-checklist
-description: |
-  Check work in site investigation teams and design offices against the laws, standards and codes that govern a geotechnical engineer.
-  TRIGGERS - Use when a geotechnical engineer needs a compliance & standards checklist for developers, contractors and infrastructure owners in site investigation teams and design offices.
+description: Check work in site investigation teams and design offices against the laws, standards and codes that govern a geotechnical engineer. TRIGGERS - Use when a geotechnical engineer needs a compliance & standards checklist for developers, contractors and infrastructure owners in site investigation teams and design offices.
 category: Geotechnical Engineering
 license: MIT
 version: 1.0

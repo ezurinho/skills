@@ -1,8 +1,6 @@
 ---
 name: instagram-strategy
-description: |
-  Design Instagram content strategies.
-  TRIGGERS - Use when user needs help with instagram-strategy related tasks.
+description: Design Instagram content strategies. TRIGGERS - Use when user needs help with instagram-strategy related tasks.
 category: Content Creation
 version: 1.0
 ---

@@ -1,8 +1,6 @@
 ---
 name: geotechnical-engineering-follow-up-maintenance
-description: |
-  Plan follow-up and maintenance so gains for developers, contractors and infrastructure owners are checked and sustained.
-  TRIGGERS - Use when a geotechnical engineer needs a follow-up & maintenance schedule for developers, contractors and infrastructure owners in site investigation teams and design offices.
+description: Plan follow-up and maintenance so gains for developers, contractors and infrastructure owners are checked and sustained. TRIGGERS - Use when a geotechnical engineer needs a follow-up & maintenance schedule for developers, contractors and infrastructure owners in site investigation teams and design offices.
 category: Geotechnical Engineering
 license: MIT
 version: 1.0

@@ -1,6 +1,6 @@
 ---
 version: "1.0.0"
-name: Terragrunt
+name: infra-wrapper
 description: "Terragrunt is a flexible orchestration tool that allows Infrastructure as Code written in OpenTofu/T terraform-wrapper, go, aws, cli, developer-tools."
 ---
 

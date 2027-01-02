@@ -1,10 +1,6 @@
 ---
 name: gerar-pdf
-description: >-
-  Converts Markdown specs to A4 PDFs with the Poly navy layout (header/footer
-  bars, DejaVu, zebra tables, code blocks). Use when the user runs /gerar-pdf,
-  asks to gerar PDF, exportar markdown para PDF, or wants the same layout as the
-  Pac integration spec PDFs.
+description: Converts Markdown specs to A4 PDFs with the Poly navy layout (header/footer bars, DejaVu, zebra tables, code blocks). Use when the user runs /gerar-pdf, asks to gerar PDF, exportar markdown para PDF, or wants the same layout as the Pac integration spec PDFs.
 ---
 
 # gerar-pdf

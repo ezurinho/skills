@@ -1,4 +1,5 @@
 ---
+name: installed-test
 description: "Installed (read-only) test fixture for 0800 E2E. Tests Run-tab read-only behavior when origin is 'installed'. Keywords: installed, readonly, test."
 allowed-tools: Read, Write
 model: sonnet

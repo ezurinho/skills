@@ -1,8 +1,6 @@
 ---
 name: job-leveling-system
-description: |
-  Design job leveling systems with criteria.
-  TRIGGERS - Use when user needs help with job-leveling-system related tasks.
+description: Design job leveling systems with criteria. TRIGGERS - Use when user needs help with job-leveling-system related tasks.
 category: HR & People
 version: 1.0
 ---

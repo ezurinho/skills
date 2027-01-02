@@ -1,8 +1,6 @@
 ---
 name: home-staging-checklist
-description: |
-  Create home staging checklists for showings.
-  TRIGGERS - Use when user needs help with home-staging-checklist related tasks.
+description: Create home staging checklists for showings. TRIGGERS - Use when user needs help with home-staging-checklist related tasks.
 category: Real Estate
 version: 1.0
 ---

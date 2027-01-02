@@ -1,8 +1,6 @@
 ---
 name: healthcare-administration-metrics-review
-description: |
-  Track, interpret and act on the outcome metrics that matter for a healthcare administrator.
-  TRIGGERS - Use when a healthcare administrator needs a metrics & outcomes review for patients, clinical teams and service managers in hospital and clinic administration offices.
+description: Track, interpret and act on the outcome metrics that matter for a healthcare administrator. TRIGGERS - Use when a healthcare administrator needs a metrics & outcomes review for patients, clinical teams and service managers in hospital and clinic administration offices.
 category: Healthcare Administration
 license: MIT
 version: 1.0

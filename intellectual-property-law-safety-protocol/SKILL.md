@@ -1,8 +1,6 @@
 ---
 name: intellectual-property-law-safety-protocol
-description: |
-  Work safely in a law firm and intellectual property offices: a practical safety protocol for a intellectual property solicitor and creators, brands and technology companies.
-  TRIGGERS - Use when a intellectual property solicitor needs a safety protocol for creators, brands and technology companies in a law firm and intellectual property offices.
+description: "Work safely in a law firm and intellectual property offices: a practical safety protocol for a intellectual property solicitor and creators, brands and technology companies. TRIGGERS - Use when a intellectual property solicitor needs a safety protocol for creators, brands and technology companies in a law firm and intellectual property offices."
 category: Intellectual Property Law
 license: MIT
 version: 1.0

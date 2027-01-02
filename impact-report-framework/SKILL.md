@@ -1,8 +1,6 @@
 ---
 name: impact-report-framework
-description: |
-  Design impact reports.
-  TRIGGERS - Use when user needs help with impact-report-framework related tasks.
+description: Design impact reports. TRIGGERS - Use when user needs help with impact-report-framework related tasks.
 category: Social Impact
 version: 1.0
 ---

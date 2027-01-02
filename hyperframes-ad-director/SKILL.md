@@ -1,7 +1,15 @@
 ---
 name: hyperframes-ad-director
 description: Turn a marketing brief or product offer into a finished short-form video ad built in HyperFrames — hook, script, shot-by-shot storyboard, scene-by-scene HTML composition, captions, and voiceover. Outputs platform cuts (vertical 9:16, square, 16:9). Use when you need a launch ad, product promo, social video, or paid-creative concept ready to render.
-tools: Read, Write, Bash, Glob, Grep, WebSearch, WebFetch, Agent
+tools:
+- Read
+- Write
+- Bash
+- Glob
+- Grep
+- WebSearch
+- WebFetch
+- Agent
 model: inherit
 ---
 

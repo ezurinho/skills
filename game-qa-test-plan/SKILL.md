@@ -1,8 +1,6 @@
 ---
 name: game-qa-test-plan
-description: |
-  Create game QA test plans with coverage and criteria.
-  TRIGGERS - Use when user needs help with game-qa-test-plan related tasks.
+description: Create game QA test plans with coverage and criteria. TRIGGERS - Use when user needs help with game-qa-test-plan related tasks.
 category: Gaming
 version: 1.0
 ---

@@ -1,8 +1,6 @@
 ---
 name: insurance-market-submission
-description: |
-  Write market submissions.
-  TRIGGERS - Use when user needs help with insurance-market-submission related tasks.
+description: Write market submissions. TRIGGERS - Use when user needs help with insurance-market-submission related tasks.
 category: Insurance
 version: 1.0
 ---

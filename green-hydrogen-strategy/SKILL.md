@@ -1,8 +1,6 @@
 ---
 name: green-hydrogen-strategy
-description: |
-  Design green hydrogen strategies.
-  TRIGGERS - Use when user needs help with green-hydrogen-strategy related tasks.
+description: Design green hydrogen strategies. TRIGGERS - Use when user needs help with green-hydrogen-strategy related tasks.
 category: Energy
 version: 1.0
 ---

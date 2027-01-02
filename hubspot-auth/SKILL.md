@@ -1,12 +1,6 @@
 ---
 name: hubspot-auth
-description: Authenticate production HubSpot integrations and survive the auth-side
-  failures — 30-min token expiry storms, 500K daily rate-limit burnout, scope drift,
-  token leakage in commits, multi-portal credential routing, OAuth refresh-token decay.
-  Use when hardening token caching, rotating private app credentials, building a multi-portal
-  credential router, or recovering from 429/403 auth cascades. Trigger with "hubspot
-  auth", "hubspot token cache", "hubspot rate limit", "hubspot scope drift", "hubspot
-  multi-portal", "hubspot OAuth refresh".
+description: Authenticate production HubSpot integrations and survive the auth-side failures — 30-min token expiry storms, 500K daily rate-limit burnout, scope drift, token leakage in commits, multi-portal credential routing, OAuth refresh-token decay. Use when hardening token caching, rotating private app credentials, building a multi-portal credential router, or recovering from 429/403 auth cascades. Trigger with "hubspot auth", "hubspot token cache", "hubspot rate limit", "hubspot scope drift", "hubspot multi-portal", "hubspot OAuth refresh".
 allowed-tools: Read, Write, Edit, Bash(curl:*), Bash(jq:*), Bash(openssl:*), Grep
 version: 2.10.0
 license: MIT

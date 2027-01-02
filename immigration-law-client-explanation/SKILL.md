@@ -1,8 +1,6 @@
 ---
 name: immigration-law-client-explanation
-description: |
-  Explain complex immigration solicitor matters to individuals, families and employers navigating immigration rules in plain, honest language.
-  TRIGGERS - Use when a immigration solicitor needs a client explanation & communication guide for individuals, families and employers navigating immigration rules in a law firm and immigration tribunals.
+description: Explain complex immigration solicitor matters to individuals, families and employers navigating immigration rules in plain, honest language. TRIGGERS - Use when a immigration solicitor needs a client explanation & communication guide for individuals, families and employers navigating immigration rules in a law firm and immigration tribunals.
 category: Immigration Law
 license: MIT
 version: 1.0

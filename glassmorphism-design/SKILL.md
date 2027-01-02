@@ -1,5 +1,5 @@
 ---
-name: Glassmorphism Design
+name: glassmorphism-design
 description: Create frosted glass UI effects with blur, transparency, and subtle borders
 ---
 

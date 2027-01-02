@@ -1,8 +1,6 @@
 ---
 name: instrument-lesson-plan
-description: |
-  Create instrument lesson plans with progression.
-  TRIGGERS - Use when user needs help with instrument-lesson-plan related tasks.
+description: Create instrument lesson plans with progression. TRIGGERS - Use when user needs help with instrument-lesson-plan related tasks.
 category: Music & Audio
 version: 1.0
 ---

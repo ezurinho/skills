@@ -1,8 +1,6 @@
 ---
 name: immigration-law-tools-equipment-checklist
-description: |
-  Select, check and maintain the tools and equipment a immigration solicitor relies on.
-  TRIGGERS - Use when a immigration solicitor needs a tools & equipment checklist for individuals, families and employers navigating immigration rules in a law firm and immigration tribunals.
+description: Select, check and maintain the tools and equipment a immigration solicitor relies on. TRIGGERS - Use when a immigration solicitor needs a tools & equipment checklist for individuals, families and employers navigating immigration rules in a law firm and immigration tribunals.
 category: Immigration Law
 license: MIT
 version: 1.0

@@ -1,8 +1,6 @@
 ---
 name: funeral-directing-client-explanation
-description: |
-  Explain complex funeral director matters to bereaved families in plain, honest language.
-  TRIGGERS - Use when a funeral director needs a client explanation & communication guide for bereaved families in funeral homes, crematoria and cemeteries.
+description: Explain complex funeral director matters to bereaved families in plain, honest language. TRIGGERS - Use when a funeral director needs a client explanation & communication guide for bereaved families in funeral homes, crematoria and cemeteries.
 category: Funeral Directing
 license: MIT
 version: 1.0

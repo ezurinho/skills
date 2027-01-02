@@ -1,12 +1,6 @@
 ---
 name: hallintopaatos
-description: >
-  Hallintopäätöksen laatiminen ja tarkistus hallintolain (434/2003) mukaan: hyvän
-  hallinnon perusteet, asian käsittely, kuuleminen, esteellisyys, päätöksen perustelu
-  ja muutoksenhakuohjaus. Käytä tätä skilliä, kun käyttäjä laatii tai tarkistaa
-  viranomaisen päätöstä, hallintopäätöstä, viranhaltijapäätöstä tai muuta hallintoasian
-  ratkaisua, tai kysyy kuulemisesta, esteellisyydestä, perusteluvelvollisuudesta,
-  hyvästä hallinnosta tai päätöksen muotovaatimuksista.
+description: "Hallintopäätöksen laatiminen ja tarkistus hallintolain (434/2003) mukaan: hyvän hallinnon perusteet, asian käsittely, kuuleminen, esteellisyys, päätöksen perustelu ja muutoksenhakuohjaus. Käytä tätä skilliä, kun käyttäjä laatii tai tarkistaa viranomaisen päätöstä, hallintopäätöstä, viranhaltijapäätöstä tai muuta hallintoasian ratkaisua, tai kysyy kuulemisesta, esteellisyydestä, perusteluvelvollisuudesta, hyvästä hallinnosta tai päätöksen muotovaatimuksista."
 ---
 
 # Hallintopäätös — laatiminen ja tarkistus (hallintolaki 434/2003)

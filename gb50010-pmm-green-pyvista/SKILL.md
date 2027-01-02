@@ -1,16 +1,6 @@
 ---
 name: gb50010-pmm-green-pyvista
-description: >
-  End-to-end GB/T 50010-2010 (2024) 3D P-M-M (N-Mx-My) interaction surface generation,
-  verification, and 3D visualization skill for arbitrary reinforced concrete cross-sections
-  (正截面承载力 / 双向压弯 / 异形柱与剪力墙 3D PMM 相关曲面计算、D/C 超限比验算与三维可视化).
-  Proactively extracts concrete contours, openings, and longitudinal reinforcement from CAD
-  (DXF files, live AutoCAD COM, or CAD MCP), pulls member internal forces from y-gama-mcp / NSMcp,
-  SAP2000 OAPI, ETABS OAPI, or YJK/CSV/JSON exports, computes exact analytical 3D PMM
-  surfaces via Gmsh OCC meshing + Green's theorem integration (C15-C80 including non-integer n,
-  HPB300-HRB500E), checks D/C ratios via 3D ray-triangle intersection, and renders interactive 3D
-  models via live NSMcp NSView C# script cards (Preferred, smooth NURBS Breps + vertical meridians
-  + force spheres), HTML + Three.js (single or unified multi-section dashboard), and PyVista.
+description: End-to-end GB/T 50010-2010 (2024) 3D P-M-M (N-Mx-My) interaction surface generation, verification, and 3D visualization skill for arbitrary reinforced concrete cross-sections (正截面承载力 / 双向压弯 / 异形柱与剪力墙 3D PMM 相关曲面计算、D/C 超限比验算与三维可视化). Proactively extracts concrete contours, openings, and longitudinal reinforcement from CAD (DXF files, live AutoCAD COM, or CAD MCP), pulls member internal forces from y-gama-mcp / NSMcp, SAP2000 OAPI, ETABS OAPI, or YJK/CSV/JSON exports, computes exact analytical 3D PMM surfaces via Gmsh OCC meshing + Green's theorem integration (C15-C80 including non-integer n, HPB300-HRB500E), checks D/C ratios via 3D ray-triangle intersection, and renders interactive 3D models via live NSMcp NSView C# script cards (Preferred, smooth NURBS Breps + vertical meridians + force spheres), HTML + Three.js (single or unified multi-section dashboard), and PyVista.
 ---
 
 # GB/T 50010 任意截面 3D P-M-M 承载力计算与可视化技能（v3）

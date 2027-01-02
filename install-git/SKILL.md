@@ -1,10 +1,6 @@
 ---
 name: install-git
-description: >
-  Install and minimally configure git on Linux (apt, dnf, yum, pacman, zypper, apk), macOS (Xcode Command Line Tools or
-  Homebrew), and Windows (winget), detect when it is missing, and set identity and SSH keys for GitHub without touching
-  the user's existing settings. Use when a command fails with "git: command not found" / exit 127, when setting up a new
-  machine, or when the user asks to install git. Kata kunci: pasang git, instal git, git tidak ditemukan.
+description: "Install and minimally configure git on Linux (apt, dnf, yum, pacman, zypper, apk), macOS (Xcode Command Line Tools or Homebrew), and Windows (winget), detect when it is missing, and set identity and SSH keys for GitHub without touching the user's existing settings. Use when a command fails with \"git: command not found\" / exit 127, when setting up a new machine, or when the user asks to install git. Kata kunci: pasang git, instal git, git tidak ditemukan."
 license: GPL-3.0
 ---
 

@@ -1,14 +1,6 @@
 ---
 name: instrument-pr
-description: >
-  Instruments a pull request with Amplitude analytics that conform to the project's
-  existing taxonomy. Reads the tracking plan via the Amplitude MCP server (events,
-  properties, naming conventions), analyzes the PR diff to find the few user actions
-  genuinely worth tracking, detects the codebase's SDK and tracking patterns, and adds
-  instrumentation that matches both. Optionally (opt-in) stages new events and properties
-  on an Amplitude tracking-plan branch for data-governance review.
-  Use when asked to "instrument this PR", "add analytics to this change", "add tracking",
-  "add Amplitude events", "instrument this feature", or "what should I track here".
+description: Instruments a pull request with Amplitude analytics that conform to the project's existing taxonomy. Reads the tracking plan via the Amplitude MCP server (events, properties, naming conventions), analyzes the PR diff to find the few user actions genuinely worth tracking, detects the codebase's SDK and tracking patterns, and adds instrumentation that matches both. Optionally (opt-in) stages new events and properties on an Amplitude tracking-plan branch for data-governance review. Use when asked to "instrument this PR", "add analytics to this change", "add tracking", "add Amplitude events", "instrument this feature", or "what should I track here".
 ---
 
 # Instrument PR

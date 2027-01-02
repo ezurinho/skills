@@ -1,8 +1,6 @@
 ---
 name: iso27001-implementation
-description: |
-  Implement ISO 27001 security management.
-  TRIGGERS - Use when user needs help with iso27001-implementation related tasks.
+description: Implement ISO 27001 security management. TRIGGERS - Use when user needs help with iso27001-implementation related tasks.
 category: Cybersecurity
 version: 1.0
 ---

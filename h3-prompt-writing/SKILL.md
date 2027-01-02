@@ -1,8 +1,6 @@
 ---
 name: h3-prompt-writing
-description: |
-  MiniMax H3 分镜/视频提示词底座：将需求改写为 T2VA、I2VA、FL2VA、L2VA、Ref2VA 结构化终稿。
-  含字段规范、关键帧对齐、参考标签、两级时间轴与状态账本。写任意 H3 提示词、多参考连续分镜、精确物理交接时使用。
+description: MiniMax H3 分镜/视频提示词底座：将需求改写为 T2VA、I2VA、FL2VA、L2VA、Ref2VA 结构化终稿。 含字段规范、关键帧对齐、参考标签、两级时间轴与状态账本。写任意 H3 提示词、多参考连续分镜、精确物理交接时使用。
 compatibility: |
   可移植：任意能读本地文件的 Agent 均可使用；不依赖外部 API、MiniMax Hub 工具或专有运行时。
   agents/openai.yaml 仅为可选 ChatGPT/Codex UI 元数据，不限制只能用于 OpenAI Agent。

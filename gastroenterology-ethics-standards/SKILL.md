@@ -1,8 +1,6 @@
 ---
 name: gastroenterology-ethics-standards
-description: |
-  Apply the ethical codes and professional standards that govern a gastroenterologist.
-  TRIGGERS - Use when a gastroenterologist needs a ethics & professional standards for patients with digestive system conditions in an endoscopy unit and gastroenterology clinic.
+description: Apply the ethical codes and professional standards that govern a gastroenterologist. TRIGGERS - Use when a gastroenterologist needs a ethics & professional standards for patients with digestive system conditions in an endoscopy unit and gastroenterology clinic.
 category: Gastroenterology
 license: MIT
 version: 1.0

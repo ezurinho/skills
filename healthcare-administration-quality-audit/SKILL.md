@@ -1,8 +1,6 @@
 ---
 name: healthcare-administration-quality-audit
-description: |
-  Audit the quality of healthcare administrator work in hospital and clinic administration offices and drive measurable improvement.
-  TRIGGERS - Use when a healthcare administrator needs a quality audit for patients, clinical teams and service managers in hospital and clinic administration offices.
+description: Audit the quality of healthcare administrator work in hospital and clinic administration offices and drive measurable improvement. TRIGGERS - Use when a healthcare administrator needs a quality audit for patients, clinical teams and service managers in hospital and clinic administration offices.
 category: Healthcare Administration
 license: MIT
 version: 1.0

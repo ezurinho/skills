@@ -1,5 +1,5 @@
 ---
-name: java-springboot-app-guide
+name: java-spring-boot-app-guide
 description: Enterprise-grade Java Spring Boot implementation standards for production-ready backend architectures, layered application structures, REST APIs, security models, database standards, observability systems, testing strategies, and scalable application and practises.
 ---
 

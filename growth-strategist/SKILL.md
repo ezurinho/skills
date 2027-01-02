@@ -1,17 +1,6 @@
 ---
 name: growth-strategist
-description: >
-  Growth Strategist — the entry point of Growth Marketing OS. Takes any growth question in Arabic
-  or English ("sales dropped", "review my ad", "my numbers don't match", or several at once),
-  reads growth-context.md, classifies the problem, picks which skills run and in what order
-  (customer research, content, CRO and offers, paid ads, analytics, retention, growth strategy,
-  experiments), passes a handoff packet from each step to the next, and returns ONE combined
-  answer: evidence, what it means, confidence limits, and the one next step with a decision
-  rule. Works in Claude Code (runs installed skills), Claude.ai (uploaded skills) and, through
-  copy-paste prompts, in ChatGPT, Gemini and others.
-  Triggers: growth strategist, where do I start, what should I do, sales dropped, numbers don't
-  match, weekly growth meeting, growth plan, مبيعاتي نزلت, أبدأ منين, أعمل إيه, راجع إعلاني,
-  راجع اللاندنج, أرقامي مختلفة, ساعدني أختار تجربة نمو, اجتماع الجروث
+description: "Growth Strategist — the entry point of Growth Marketing OS. Takes any growth question in Arabic or English (\"sales dropped\", \"review my ad\", \"my numbers don't match\", or several at once), reads growth-context.md, classifies the problem, picks which skills run and in what order (customer research, content, CRO and offers, paid ads, analytics, retention, growth strategy, experiments), passes a handoff packet from each step to the next, and returns ONE combined answer: evidence, what it means, confidence limits, and the one next step with a decision rule. Works in Claude Code (runs installed skills), Claude.ai (uploaded skills) and, through copy-paste prompts, in ChatGPT, Gemini and others. Triggers: growth strategist, where do I start, what should I do, sales dropped, numbers don't match, weekly growth meeting, growth plan, مبيعاتي نزلت, أبدأ منين, أعمل إيه, راجع إعلاني, راجع اللاندنج, أرقامي مختلفة, ساعدني أختار تجربة نمو, اجتماع الجروث"
 license: MIT
 metadata:
   author: "Mahmoud Omar — https://mahmoudomar.com"

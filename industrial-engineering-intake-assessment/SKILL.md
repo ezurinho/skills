@@ -1,8 +1,6 @@
 ---
 name: industrial-engineering-intake-assessment
-description: |
-  Run a structured intake and initial assessment for manufacturing and service organisations in factories, warehouses and service operations.
-  TRIGGERS - Use when a industrial engineer needs a intake & initial assessment for manufacturing and service organisations in factories, warehouses and service operations.
+description: Run a structured intake and initial assessment for manufacturing and service organisations in factories, warehouses and service operations. TRIGGERS - Use when a industrial engineer needs a intake & initial assessment for manufacturing and service organisations in factories, warehouses and service operations.
 category: Industrial Engineering
 license: MIT
 version: 1.0

@@ -1,8 +1,6 @@
 ---
 name: investment-analysis-case-conference-notes
-description: |
-  Prepare for, contribute to and record case conferences and multi-professional meetings.
-  TRIGGERS - Use when a investment analyst needs a case conference & meeting notes for fund managers, investors and research subscribers in investment firms.
+description: Prepare for, contribute to and record case conferences and multi-professional meetings. TRIGGERS - Use when a investment analyst needs a case conference & meeting notes for fund managers, investors and research subscribers in investment firms.
 category: Investment Analysis
 license: MIT
 version: 1.0

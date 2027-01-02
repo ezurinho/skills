@@ -1,12 +1,6 @@
 ---
 name: job-interview-coaching
-description: >-
-  Use this skill to coach candidates and interviewers for job interviews: prepare truthful examples,
-  critique interview transcripts, run interactive mock interviews and targeted
-  practice, design structured questions and evidence-based scorecards, and improve
-  candidate experience. Adapt to profession, seniority, and interview format.
-  Do not use for journalism, user research, workflow discovery, general resume
-  writing, clinical interviewing, or autonomous hiring decisions.
+description: "Use this skill to coach candidates and interviewers for job interviews: prepare truthful examples, critique interview transcripts, run interactive mock interviews and targeted practice, design structured questions and evidence-based scorecards, and improve candidate experience. Adapt to profession, seniority, and interview format. Do not use for journalism, user research, workflow discovery, general resume writing, clinical interviewing, or autonomous hiring decisions."
 license: MIT
 ---
 

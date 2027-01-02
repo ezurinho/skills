@@ -1,15 +1,9 @@
 ---
 name: governance-checklist-generator
-description: 'Generate governance checklist generator operations. Auto-activating
-  skill for Enterprise Workflows.
+description: "'Generate governance checklist generator operations. Auto-activating skill for Enterprise Workflows. Triggers on: governance checklist generator, governance checklist generator Part of the Enterprise Workflows skill category. Use when working with governance checklist generator functionality. Trigger with phrases like \"governance checklist generator\", \"governance generator\", \"governance\". '"
 
-  Triggers on: governance checklist generator, governance checklist generator
 
-  Part of the Enterprise Workflows skill category. Use when working with governance
-  checklist generator functionality. Trigger with phrases like "governance checklist
-  generator", "governance generator", "governance".
 
-  '
 allowed-tools: Read, Write, Edit, Bash(cmd:*)
 version: 1.0.0
 license: MIT

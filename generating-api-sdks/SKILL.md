@@ -1,13 +1,9 @@
 ---
 name: generating-api-sdks
-description: 'Generate client SDKs in multiple languages from OpenAPI specifications.
+description: "'Generate client SDKs in multiple languages from OpenAPI specifications. Use when generating client libraries for API consumption. Trigger with phrases like \"generate SDK\", \"create client library\", or \"build API SDK\". '"
 
-  Use when generating client libraries for API consumption.
 
-  Trigger with phrases like "generate SDK", "create client library", or "build API
-  SDK".
 
-  '
 allowed-tools: Read, Write, Edit, Grep, Glob, Bash(api:sdk-*)
 version: 1.23.0
 author: Jeremy Longshore <jeremy@intentsolutions.io>

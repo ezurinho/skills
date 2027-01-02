@@ -1,8 +1,6 @@
 ---
 name: hotel-management-safety-protocol
-description: |
-  Work safely in hotels and resorts: a practical safety protocol for a hotel manager and guests, hotel teams and owners.
-  TRIGGERS - Use when a hotel manager needs a safety protocol for guests, hotel teams and owners in hotels and resorts.
+description: "Work safely in hotels and resorts: a practical safety protocol for a hotel manager and guests, hotel teams and owners. TRIGGERS - Use when a hotel manager needs a safety protocol for guests, hotel teams and owners in hotels and resorts."
 category: Hotel Management
 license: MIT
 version: 1.0

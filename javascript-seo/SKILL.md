@@ -1,5 +1,5 @@
 ---
-name: seo-03-javascript-seo
+name: javascript-seo
 description: JavaScript and rendering SEO (SEO). Use when the request involves: javascript seo, rendering, ssr, csr, hydration, spa. Not for topics owned by sibling SEO skills or other categories; routed by seo-master.
 ---
 

@@ -1,8 +1,6 @@
 ---
 name: impact-assessment
-description: |
-  Conduct business impact assessments.
-  TRIGGERS - Use when user needs help with impact-assessment related tasks.
+description: Conduct business impact assessments. TRIGGERS - Use when user needs help with impact-assessment related tasks.
 category: Consulting
 version: 1.0
 ---

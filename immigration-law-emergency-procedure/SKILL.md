@@ -1,8 +1,6 @@
 ---
 name: immigration-law-emergency-procedure
-description: |
-  Respond to emergencies in a law firm and immigration tribunals calmly, in role and in the right order.
-  TRIGGERS - Use when a immigration solicitor needs a emergency response procedure for individuals, families and employers navigating immigration rules in a law firm and immigration tribunals.
+description: Respond to emergencies in a law firm and immigration tribunals calmly, in role and in the right order. TRIGGERS - Use when a immigration solicitor needs a emergency response procedure for individuals, families and employers navigating immigration rules in a law firm and immigration tribunals.
 category: Immigration Law
 license: MIT
 version: 1.0

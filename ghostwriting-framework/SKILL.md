@@ -1,8 +1,6 @@
 ---
 name: ghostwriting-framework
-description: |
-  Design ghostwriting frameworks for executives.
-  TRIGGERS - Use when user needs help with ghostwriting-framework related tasks.
+description: Design ghostwriting frameworks for executives. TRIGGERS - Use when user needs help with ghostwriting-framework related tasks.
 category: Content Creation
 version: 1.0
 ---

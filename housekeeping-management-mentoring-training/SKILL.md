@@ -1,8 +1,6 @@
 ---
 name: housekeeping-management-mentoring-training
-description: |
-  Train and mentor junior colleagues toward competent, safe housekeeping manager practice.
-  TRIGGERS - Use when a housekeeping manager needs a mentoring & training junior staff for hotel guests and housekeeping teams in hotels and serviced apartments.
+description: Train and mentor junior colleagues toward competent, safe housekeeping manager practice. TRIGGERS - Use when a housekeeping manager needs a mentoring & training junior staff for hotel guests and housekeeping teams in hotels and serviced apartments.
 category: Housekeeping Management
 license: MIT
 version: 1.0

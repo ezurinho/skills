@@ -1,8 +1,6 @@
 ---
 name: intellectual-property-law-new-client-onboarding
-description: |
-  Onboard creators, brands and technology companies smoothly into a intellectual property solicitor's service in a law firm and intellectual property offices.
-  TRIGGERS - Use when a intellectual property solicitor needs a new client onboarding pack for creators, brands and technology companies in a law firm and intellectual property offices.
+description: Onboard creators, brands and technology companies smoothly into a intellectual property solicitor's service in a law firm and intellectual property offices. TRIGGERS - Use when a intellectual property solicitor needs a new client onboarding pack for creators, brands and technology companies in a law firm and intellectual property offices.
 category: Intellectual Property Law
 license: MIT
 version: 1.0

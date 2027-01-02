@@ -1,13 +1,6 @@
 ---
 name: identity-managed-identity
-description: >-
-  Azure service-to-service (workload) identity: managed identity, user-assigned identity, Azure
-  RBAC, passwordless Azure SDK connections, AKS workload identity, Azure DevOps Workload Identity
-  Federation, GitHub Actions OIDC to Azure, and federated credential troubleshooting. Use when the
-  user says "use managed identity", "passwordless Azure auth", "remove connection strings or keys",
-  "federated credential", "workload identity federation", "GitHub Actions OIDC to Azure", "AKS
-  workload identity", or "DefaultAzureCredential". Do NOT use for human sign-in, MFA, Conditional
-  Access, or B2C / External ID consumer login ; use a human-identity (Entra) skill instead.
+description: "Azure service-to-service (workload) identity: managed identity, user-assigned identity, Azure RBAC, passwordless Azure SDK connections, AKS workload identity, Azure DevOps Workload Identity Federation, GitHub Actions OIDC to Azure, and federated credential troubleshooting. Use when the user says \"use managed identity\", \"passwordless Azure auth\", \"remove connection strings or keys\", \"federated credential\", \"workload identity federation\", \"GitHub Actions OIDC to Azure\", \"AKS workload identity\", or \"DefaultAzureCredential\". Do NOT use for human sign-in, MFA, Conditional Access, or B2C / External ID consumer login ; use a human-identity (Entra) skill instead."
 compatibility: Azure CLI, Bicep or Terraform, Azure Identity SDK, Microsoft Entra workload identity federation
 cowork:
   category: automation

@@ -1,8 +1,6 @@
 ---
 name: industrial-engineering-feedback-complaints
-description: |
-  Collect feedback from manufacturing and service organisations and handle complaints fairly and visibly.
-  TRIGGERS - Use when a industrial engineer needs a feedback & complaints handling for manufacturing and service organisations in factories, warehouses and service operations.
+description: Collect feedback from manufacturing and service organisations and handle complaints fairly and visibly. TRIGGERS - Use when a industrial engineer needs a feedback & complaints handling for manufacturing and service organisations in factories, warehouses and service operations.
 category: Industrial Engineering
 license: MIT
 version: 1.0

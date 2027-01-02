@@ -1,8 +1,6 @@
 ---
 name: incident-management-ops
-description: |
-  Design incident management processes.
-  TRIGGERS - Use when user needs help with incident-management-ops related tasks.
+description: Design incident management processes. TRIGGERS - Use when user needs help with incident-management-ops related tasks.
 category: Operations
 version: 1.0
 ---

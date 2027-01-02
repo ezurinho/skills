@@ -1,8 +1,6 @@
 ---
 name: funeral-directing-formal-report-writing
-description: |
-  Write formal reports as a funeral director that stand up to scrutiny from any reader.
-  TRIGGERS - Use when a funeral director needs a formal report writing for bereaved families in funeral homes, crematoria and cemeteries.
+description: Write formal reports as a funeral director that stand up to scrutiny from any reader. TRIGGERS - Use when a funeral director needs a formal report writing for bereaved families in funeral homes, crematoria and cemeteries.
 category: Funeral Directing
 license: MIT
 version: 1.0

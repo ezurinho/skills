@@ -1,8 +1,6 @@
 ---
 name: investment-analysis
-description: |
-  Analyze real estate investments with financial metrics.
-  TRIGGERS - Use when user needs help with investment-analysis related tasks.
+description: Analyze real estate investments with financial metrics. TRIGGERS - Use when user needs help with investment-analysis related tasks.
 category: Real Estate
 version: 1.0
 ---

@@ -1,8 +1,6 @@
 ---
 name: higher-education-lecturing-ethics-standards
-description: |
-  Apply the ethical codes and professional standards that govern a university lecturer.
-  TRIGGERS - Use when a university lecturer needs a ethics & professional standards for undergraduate and postgraduate students in a university department.
+description: Apply the ethical codes and professional standards that govern a university lecturer. TRIGGERS - Use when a university lecturer needs a ethics & professional standards for undergraduate and postgraduate students in a university department.
 category: Higher Education Lecturing
 license: MIT
 version: 1.0

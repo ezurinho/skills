@@ -1,6 +1,6 @@
 ---
 version: "2.0.0"
-name: HTML Builder
+name: html-builder
 description: "Generate HTML pages, landing pages, email templates, and forms with ease. Use when building landing pages, creating emails, or prototyping portfolios."
 author: BytesAgain
 homepage: https://bytesagain.com

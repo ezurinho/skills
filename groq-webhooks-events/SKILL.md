@@ -1,17 +1,11 @@
 ---
 name: groq-webhooks-events
-description: 'Build event-driven architectures with Groq streaming, batch processing,
-  and async patterns.
+description: "'Build event-driven architectures with Groq streaming, batch processing, and async patterns. Use when setting up real-time SSE endpoints, batch processing pipelines, or event-driven LLM processing with Groq. Trigger with phrases like \"groq streaming\", \"groq events\", \"groq SSE\", \"groq batch\", \"groq async\", \"groq event-driven\". '"
 
-  Use when setting up real-time SSE endpoints, batch processing pipelines,
 
-  or event-driven LLM processing with Groq.
 
-  Trigger with phrases like "groq streaming", "groq events",
 
-  "groq SSE", "groq batch", "groq async", "groq event-driven".
 
-  '
 allowed-tools: Read, Write, Edit, Bash(curl:*)
 version: 1.11.0
 license: MIT

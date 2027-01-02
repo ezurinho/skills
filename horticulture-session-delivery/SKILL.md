@@ -1,8 +1,6 @@
 ---
 name: horticulture-session-delivery
-description: |
-  Prepare for and deliver a professional session or appointment for garden centres, landscapers and the public in nurseries, glasshouses and gardens.
-  TRIGGERS - Use when a horticulturist and grower needs a session delivery guide for garden centres, landscapers and the public in nurseries, glasshouses and gardens.
+description: Prepare for and deliver a professional session or appointment for garden centres, landscapers and the public in nurseries, glasshouses and gardens. TRIGGERS - Use when a horticulturist and grower needs a session delivery guide for garden centres, landscapers and the public in nurseries, glasshouses and gardens.
 category: Horticulture
 license: MIT
 version: 1.0

@@ -1,8 +1,6 @@
 ---
 name: hotel-management-intake-assessment
-description: |
-  Run a structured intake and initial assessment for guests, hotel teams and owners in hotels and resorts.
-  TRIGGERS - Use when a hotel manager needs a intake & initial assessment for guests, hotel teams and owners in hotels and resorts.
+description: Run a structured intake and initial assessment for guests, hotel teams and owners in hotels and resorts. TRIGGERS - Use when a hotel manager needs a intake & initial assessment for guests, hotel teams and owners in hotels and resorts.
 category: Hotel Management
 license: MIT
 version: 1.0

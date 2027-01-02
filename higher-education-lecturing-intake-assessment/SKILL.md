@@ -1,8 +1,6 @@
 ---
 name: higher-education-lecturing-intake-assessment
-description: |
-  Run a structured intake and initial assessment for undergraduate and postgraduate students in a university department.
-  TRIGGERS - Use when a university lecturer needs a intake & initial assessment for undergraduate and postgraduate students in a university department.
+description: Run a structured intake and initial assessment for undergraduate and postgraduate students in a university department. TRIGGERS - Use when a university lecturer needs a intake & initial assessment for undergraduate and postgraduate students in a university department.
 category: Higher Education Lecturing
 license: MIT
 version: 1.0

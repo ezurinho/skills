@@ -1,8 +1,6 @@
 ---
 name: intellectual-property-law-mentoring-training
-description: |
-  Train and mentor junior colleagues toward competent, safe intellectual property solicitor practice.
-  TRIGGERS - Use when a intellectual property solicitor needs a mentoring & training junior staff for creators, brands and technology companies in a law firm and intellectual property offices.
+description: Train and mentor junior colleagues toward competent, safe intellectual property solicitor practice. TRIGGERS - Use when a intellectual property solicitor needs a mentoring & training junior staff for creators, brands and technology companies in a law firm and intellectual property offices.
 category: Intellectual Property Law
 license: MIT
 version: 1.0

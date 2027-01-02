@@ -1,8 +1,6 @@
 ---
 name: industrial-engineering-follow-up-maintenance
-description: |
-  Plan follow-up and maintenance so gains for manufacturing and service organisations are checked and sustained.
-  TRIGGERS - Use when a industrial engineer needs a follow-up & maintenance schedule for manufacturing and service organisations in factories, warehouses and service operations.
+description: Plan follow-up and maintenance so gains for manufacturing and service organisations are checked and sustained. TRIGGERS - Use when a industrial engineer needs a follow-up & maintenance schedule for manufacturing and service organisations in factories, warehouses and service operations.
 category: Industrial Engineering
 license: MIT
 version: 1.0

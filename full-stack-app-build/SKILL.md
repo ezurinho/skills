@@ -1,15 +1,6 @@
 ---
 name: full-stack-app-build
-description: >-
-  Generate a complete, working full-stack application from a description:
-  capture requirements, choose a stack by constraints rather than taste, design
-  the data model first, build in vertical slices, add authentication, seed
-  realistic data, run it end to end, define a deploy path, and hand it over
-  with clear run instructions. Use when asked to "build an app", "make me a
-  web app that...", "create a SaaS / CRUD / internal tool / portal", or to
-  turn a spec or idea into a running product with a frontend, backend and
-  database. Not for throwaway idea tests (mvp-prototyping), static marketing
-  sites (website-and-landing-pages), or native mobile/desktop clients.
+description: "Generate a complete, working full-stack application from a description: capture requirements, choose a stack by constraints rather than taste, design the data model first, build in vertical slices, add authentication, seed realistic data, run it end to end, define a deploy path, and hand it over with clear run instructions. Use when asked to \"build an app\", \"make me a web app that...\", \"create a SaaS / CRUD / internal tool / portal\", or to turn a spec or idea into a running product with a frontend, backend and database. Not for throwaway idea tests (mvp-prototyping), static marketing sites (website-and-landing-pages), or native mobile/desktop clients."
 metadata:
   category: app-generation
   related: clarify-requirements, plan-and-decompose, project-scaffolding, software-architecture, database-design, api-design, frontend-development, backend-development, authentication-and-authorization, testing-strategy, end-to-end-testing, verify-before-done, ci-cd-pipelines, mvp-prototyping

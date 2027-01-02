@@ -1,8 +1,6 @@
 ---
 name: home-office-design
-description: |
-  Design home offices.
-  TRIGGERS - Use when user needs help with home-office-design related tasks.
+description: Design home offices. TRIGGERS - Use when user needs help with home-office-design related tasks.
 category: Home & DIY
 version: 1.0
 ---

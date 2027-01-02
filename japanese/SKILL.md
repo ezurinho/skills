@@ -1,5 +1,5 @@
 ---
-name: Japanese
+name: japanese
 description: Write Japanese that sounds human. Not formal, not robotic, not AI-generated.
 ---
 

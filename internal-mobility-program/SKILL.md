@@ -1,5 +1,5 @@
 ---
-name: HR-066-internal-mobility-program
+name: internal-mobility-program
 description: "Generated Generative skill for Human Resources. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

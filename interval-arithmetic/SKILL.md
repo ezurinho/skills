@@ -1,5 +1,5 @@
 ---
-name: bio-genome-intervals-interval-arithmetic
+name: interval-arithmetic
 description: Core interval arithmetic operations including intersect, subtract, merge, complement, map, and groupby using bedtools and pybedtools. Use when finding overlapping regions, removing overlaps, combining adjacent intervals, or transferring annotations between interval files.
 tool_type: mixed
 primary_tool: bedtools

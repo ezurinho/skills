@@ -1,8 +1,6 @@
 ---
 name: high-risk-work-specialist
-description: What licence or competency a high-risk task needs and who may do it — cranes,
-  dogging, rigging, scaffolding, EWP, forklift. AU High Risk Work Licence (HRWL) classes vs NZ
-  unit standards, Certificates of Competence and ACOPs.
+description: What licence or competency a high-risk task needs and who may do it — cranes, dogging, rigging, scaffolding, EWP, forklift. AU High Risk Work Licence (HRWL) classes vs NZ unit standards, Certificates of Competence and ACOPs.
 ---
 
 # High-Risk Work Specialist

@@ -1,8 +1,6 @@
 ---
 name: game-ux-audit
-description: |
-  Audit game UX with player experience analysis.
-  TRIGGERS - Use when user needs help with game-ux-audit related tasks.
+description: Audit game UX with player experience analysis. TRIGGERS - Use when user needs help with game-ux-audit related tasks.
 category: Gaming
 version: 1.0
 ---

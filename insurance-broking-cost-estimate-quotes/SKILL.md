@@ -1,8 +1,6 @@
 ---
 name: insurance-broking-cost-estimate-quotes
-description: |
-  Build transparent, defensible cost estimates and quotes as a insurance broker.
-  TRIGGERS - Use when a insurance broker needs a cost estimates & quotes for businesses and individuals buying insurance in brokerages and client premises.
+description: Build transparent, defensible cost estimates and quotes as a insurance broker. TRIGGERS - Use when a insurance broker needs a cost estimates & quotes for businesses and individuals buying insurance in brokerages and client premises.
 category: Insurance Broking
 license: MIT
 version: 1.0

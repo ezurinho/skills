@@ -1,8 +1,6 @@
 ---
 name: general-surgery-quality-audit
-description: |
-  Audit the quality of general surgeon work in a surgical ward, theatre and outpatient clinic and drive measurable improvement.
-  TRIGGERS - Use when a general surgeon needs a quality audit for patients needing abdominal and general surgical care in a surgical ward, theatre and outpatient clinic.
+description: Audit the quality of general surgeon work in a surgical ward, theatre and outpatient clinic and drive measurable improvement. TRIGGERS - Use when a general surgeon needs a quality audit for patients needing abdominal and general surgical care in a surgical ward, theatre and outpatient clinic.
 category: General Surgery
 license: MIT
 version: 1.0

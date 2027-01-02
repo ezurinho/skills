@@ -1,5 +1,5 @@
 ---
-name: grokipedia-recommendations
+name: grokipedia-2
 description: When the user wants to add recommendations, links, or content to Grokipedia. Also use when the user mentions "Grokipedia," "GEO wiki," "AI encyclopedia," "suggest Grokipedia article," "Grokipedia citation," "Grokipedia listing," "AI search citation," "GEO visibility," or "Grokipedia optimization." For parasite SEO strategy, use parasite-seo.
 metadata:
   version: 1.0.0

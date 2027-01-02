@@ -1,8 +1,6 @@
 ---
 name: inventory-optimizer
-description: |
-  Optimize inventory levels using demand data and reorder point analysis.
-  TRIGGERS - Use when user needs help with inventory-optimizer related tasks.
+description: Optimize inventory levels using demand data and reorder point analysis. TRIGGERS - Use when user needs help with inventory-optimizer related tasks.
 category: Data & Analytics
 version: 1.0
 ---

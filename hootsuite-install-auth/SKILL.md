@@ -1,16 +1,11 @@
 ---
 name: hootsuite-install-auth
-description: 'Install and configure Hootsuite SDK/CLI authentication.
+description: "'Install and configure Hootsuite SDK/CLI authentication. Use when setting up a new Hootsuite integration, configuring API keys, or initializing Hootsuite in your project. Trigger with phrases like \"install hootsuite\", \"setup hootsuite\", \"hootsuite auth\", \"configure hootsuite API key\". '"
 
-  Use when setting up a new Hootsuite integration, configuring API keys,
 
-  or initializing Hootsuite in your project.
 
-  Trigger with phrases like "install hootsuite", "setup hootsuite",
 
-  "hootsuite auth", "configure hootsuite API key".
 
-  '
 allowed-tools: Read, Write, Edit, Bash(npm:*), Bash(curl:*), Grep
 version: 1.8.0
 license: MIT

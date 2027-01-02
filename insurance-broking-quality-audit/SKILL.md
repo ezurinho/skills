@@ -1,8 +1,6 @@
 ---
 name: insurance-broking-quality-audit
-description: |
-  Audit the quality of insurance broker work in brokerages and client premises and drive measurable improvement.
-  TRIGGERS - Use when a insurance broker needs a quality audit for businesses and individuals buying insurance in brokerages and client premises.
+description: Audit the quality of insurance broker work in brokerages and client premises and drive measurable improvement. TRIGGERS - Use when a insurance broker needs a quality audit for businesses and individuals buying insurance in brokerages and client premises.
 category: Insurance Broking
 license: MIT
 version: 1.0

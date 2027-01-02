@@ -1,8 +1,6 @@
 ---
 name: game-community-management
-description: |
-  Design game community management strategies.
-  TRIGGERS - Use when user needs help with game-community-management related tasks.
+description: Design game community management strategies. TRIGGERS - Use when user needs help with game-community-management related tasks.
 category: Gaming
 version: 1.0
 ---

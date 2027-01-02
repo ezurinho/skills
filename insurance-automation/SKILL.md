@@ -1,8 +1,6 @@
 ---
 name: insurance-automation
-description: |
-  Design automation workflows for insurance processes.
-  TRIGGERS - Use when user needs help with insurance-automation related tasks.
+description: Design automation workflows for insurance processes. TRIGGERS - Use when user needs help with insurance-automation related tasks.
 category: Insurance
 version: 1.0
 ---

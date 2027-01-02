@@ -1,7 +1,6 @@
 ---
 name: instantly-core-workflow-b
-description: >-
-  Analyze sending-account readiness, then connect and qualify Instantly accounts with OAuth, health checks, and controlled campaign assignment. Use when onboarding mailboxes or deciding which healthy accounts may join a campaign. Trigger with "connect Instantly sending accounts", "check Instantly mailbox health", or "assign accounts to a campaign".
+description: Analyze sending-account readiness, then connect and qualify Instantly accounts with OAuth, health checks, and controlled campaign assignment. Use when onboarding mailboxes or deciding which healthy accounts may join a campaign. Trigger with "connect Instantly sending accounts", "check Instantly mailbox health", or "assign accounts to a campaign".
 argument-hint: "[provider] [account-list-path]"
 allowed-tools: Read, Glob, Grep, WebFetch, Write, Edit
 version: 1.13.0

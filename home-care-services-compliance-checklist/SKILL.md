@@ -1,8 +1,6 @@
 ---
 name: home-care-services-compliance-checklist
-description: |
-  Check work in clients' homes against the laws, standards and codes that govern a home care manager and carer.
-  TRIGGERS - Use when a home care manager and carer needs a compliance & standards checklist for people receiving care at home and their families in clients' homes.
+description: Check work in clients' homes against the laws, standards and codes that govern a home care manager and carer. TRIGGERS - Use when a home care manager and carer needs a compliance & standards checklist for people receiving care at home and their families in clients' homes.
 category: Home Care Services
 license: MIT
 version: 1.0

@@ -1,8 +1,6 @@
 ---
 name: intellectual-property-law-compliance-checklist
-description: |
-  Check work in a law firm and intellectual property offices against the laws, standards and codes that govern a intellectual property solicitor.
-  TRIGGERS - Use when a intellectual property solicitor needs a compliance & standards checklist for creators, brands and technology companies in a law firm and intellectual property offices.
+description: Check work in a law firm and intellectual property offices against the laws, standards and codes that govern a intellectual property solicitor. TRIGGERS - Use when a intellectual property solicitor needs a compliance & standards checklist for creators, brands and technology companies in a law firm and intellectual property offices.
 category: Intellectual Property Law
 license: MIT
 version: 1.0

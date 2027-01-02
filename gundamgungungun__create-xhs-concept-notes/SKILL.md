@@ -1,5 +1,5 @@
 ---
-name: create-xhs-concept-notes
+name: gundamgungungun__create-xhs-concept-notes
 description: Research, clarify, script, illustrate, typeset, and verify Chinese Xiaohongshu concept-explainer or knowledge-diagram notes. Use when Codex is asked to explain a scientific or technical concept as a unified series of at least four 3:4 portrait cards, especially requests involving a centered cover title, recurring character/IP, top-or-bottom copy, fixed corner marks, title alternatives, and a post body under 200 Chinese characters.
 ---
 

@@ -1,8 +1,6 @@
 ---
 name: investment-analysis-compliance-checklist
-description: |
-  Check work in investment firms against the laws, standards and codes that govern a investment analyst.
-  TRIGGERS - Use when a investment analyst needs a compliance & standards checklist for fund managers, investors and research subscribers in investment firms.
+description: Check work in investment firms against the laws, standards and codes that govern a investment analyst. TRIGGERS - Use when a investment analyst needs a compliance & standards checklist for fund managers, investors and research subscribers in investment firms.
 category: Investment Analysis
 license: MIT
 version: 1.0

@@ -1,8 +1,6 @@
 ---
 name: insurance-onboarding-client
-description: |
-  Design client onboarding for insurance.
-  TRIGGERS - Use when user needs help with insurance-onboarding-client related tasks.
+description: Design client onboarding for insurance. TRIGGERS - Use when user needs help with insurance-onboarding-client related tasks.
 category: Insurance
 version: 1.0
 ---

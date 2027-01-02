@@ -1,8 +1,6 @@
 ---
 name: geotechnical-engineering-progress-review
-description: |
-  Review progress for developers, contractors and infrastructure owners against their plan and adjust it with evidence.
-  TRIGGERS - Use when a geotechnical engineer needs a progress review & adjustment for developers, contractors and infrastructure owners in site investigation teams and design offices.
+description: Review progress for developers, contractors and infrastructure owners against their plan and adjust it with evidence. TRIGGERS - Use when a geotechnical engineer needs a progress review & adjustment for developers, contractors and infrastructure owners in site investigation teams and design offices.
 category: Geotechnical Engineering
 license: MIT
 version: 1.0

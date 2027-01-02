@@ -1,8 +1,6 @@
 ---
 name: industrial-engineering-ethics-standards
-description: |
-  Apply the ethical codes and professional standards that govern a industrial engineer.
-  TRIGGERS - Use when a industrial engineer needs a ethics & professional standards for manufacturing and service organisations in factories, warehouses and service operations.
+description: Apply the ethical codes and professional standards that govern a industrial engineer. TRIGGERS - Use when a industrial engineer needs a ethics & professional standards for manufacturing and service organisations in factories, warehouses and service operations.
 category: Industrial Engineering
 license: MIT
 version: 1.0

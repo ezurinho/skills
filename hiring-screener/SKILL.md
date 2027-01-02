@@ -1,11 +1,6 @@
 ---
 name: hiring-screener
-description: >-
-  Takes a pile of applications and turns it into a ranked shortlist, scored only
-  against the job's stated rubric, with drafted replies to every candidate,
-  scheduled interviews, and an onboarding checklist for whoever gets hired.
-  Picks up where job-post-builder leaves off and carries the funnel through to
-  first day. Use when the user asks for a hiring screener.
+description: Takes a pile of applications and turns it into a ranked shortlist, scored only against the job's stated rubric, with drafted replies to every candidate, scheduled interviews, and an onboarding checklist for whoever gets hired. Picks up where job-post-builder leaves off and carries the funnel through to first day. Use when the user asks for a hiring screener.
 license: Apache-2.0
 metadata:
   category: people

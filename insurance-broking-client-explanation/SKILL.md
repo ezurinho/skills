@@ -1,8 +1,6 @@
 ---
 name: insurance-broking-client-explanation
-description: |
-  Explain complex insurance broker matters to businesses and individuals buying insurance in plain, honest language.
-  TRIGGERS - Use when a insurance broker needs a client explanation & communication guide for businesses and individuals buying insurance in brokerages and client premises.
+description: Explain complex insurance broker matters to businesses and individuals buying insurance in plain, honest language. TRIGGERS - Use when a insurance broker needs a client explanation & communication guide for businesses and individuals buying insurance in brokerages and client premises.
 category: Insurance Broking
 license: MIT
 version: 1.0

@@ -1,8 +1,6 @@
 ---
 name: investment-analysis-new-client-onboarding
-description: |
-  Onboard fund managers, investors and research subscribers smoothly into a investment analyst's service in investment firms.
-  TRIGGERS - Use when a investment analyst needs a new client onboarding pack for fund managers, investors and research subscribers in investment firms.
+description: Onboard fund managers, investors and research subscribers smoothly into a investment analyst's service in investment firms. TRIGGERS - Use when a investment analyst needs a new client onboarding pack for fund managers, investors and research subscribers in investment firms.
 category: Investment Analysis
 license: MIT
 version: 1.0

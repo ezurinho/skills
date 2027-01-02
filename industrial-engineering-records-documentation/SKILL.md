@@ -1,8 +1,6 @@
 ---
 name: industrial-engineering-records-documentation
-description: |
-  Create and maintain accurate, auditable records for work with manufacturing and service organisations.
-  TRIGGERS - Use when a industrial engineer needs a records & documentation for manufacturing and service organisations in factories, warehouses and service operations.
+description: Create and maintain accurate, auditable records for work with manufacturing and service organisations. TRIGGERS - Use when a industrial engineer needs a records & documentation for manufacturing and service organisations in factories, warehouses and service operations.
 category: Industrial Engineering
 license: MIT
 version: 1.0

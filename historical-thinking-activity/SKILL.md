@@ -1,5 +1,5 @@
 ---
-name: EDU-087-historical-thinking-activity
+name: historical-thinking-activity
 description: "Generated Analytical skill for Education. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

@@ -1,8 +1,6 @@
 ---
 name: geotechnical-engineering-assessment-report
-description: |
-  Assess developers, contractors and infrastructure owners and write a defensible findings report as a geotechnical engineer.
-  TRIGGERS - Use when a geotechnical engineer needs a assessment & findings report for developers, contractors and infrastructure owners in site investigation teams and design offices.
+description: Assess developers, contractors and infrastructure owners and write a defensible findings report as a geotechnical engineer. TRIGGERS - Use when a geotechnical engineer needs a assessment & findings report for developers, contractors and infrastructure owners in site investigation teams and design offices.
 category: Geotechnical Engineering
 license: MIT
 version: 1.0

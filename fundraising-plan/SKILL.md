@@ -1,8 +1,6 @@
 ---
 name: fundraising-plan
-description: |
-  Create fundraising plans with goals, channels, and timelines.
-  TRIGGERS - Use when user needs help with fundraising-plan related tasks.
+description: Create fundraising plans with goals, channels, and timelines. TRIGGERS - Use when user needs help with fundraising-plan related tasks.
 category: Nonprofit
 version: 1.0
 ---

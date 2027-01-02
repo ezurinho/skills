@@ -1,10 +1,6 @@
 ---
 name: jellyfin
-description: Query your Jellyfin media server from the terminal — recently added media,
-  search, item details, series navigation, next-up episodes, library browsing, server
-  info, and user login. Use when the user asks about Jellyfin, media servers, movies, TV
-  shows, next episodes, or their media library. Do not use this skill for server
-  installation, library management, playback control, or Emby/Plex servers.
+description: Query your Jellyfin media server from the terminal — recently added media, search, item details, series navigation, next-up episodes, library browsing, server info, and user login. Use when the user asks about Jellyfin, media servers, movies, TV shows, next episodes, or their media library. Do not use this skill for server installation, library management, playback control, or Emby/Plex servers.
 license: MIT
 compatibility: Requires Python 3.8+ and `requests`. Authenticate with JELLYFIN_API_KEY
   (Dashboard → API Keys), a user access token from `login`, or Quick Connect; user-scoped

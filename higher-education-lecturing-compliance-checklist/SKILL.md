@@ -1,8 +1,6 @@
 ---
 name: higher-education-lecturing-compliance-checklist
-description: |
-  Check work in a university department against the laws, standards and codes that govern a university lecturer.
-  TRIGGERS - Use when a university lecturer needs a compliance & standards checklist for undergraduate and postgraduate students in a university department.
+description: Check work in a university department against the laws, standards and codes that govern a university lecturer. TRIGGERS - Use when a university lecturer needs a compliance & standards checklist for undergraduate and postgraduate students in a university department.
 category: Higher Education Lecturing
 license: MIT
 version: 1.0

@@ -1,5 +1,5 @@
 ---
-name: illumio-security-dashboard
+name: illumio-security-dashboard-skill
 description: "Generate an interactive React security assessment dashboard for an Illumio PCE environment. Use this skill whenever the user asks for an interactive, visual, or live security dashboard, security posture visualization, interactive network graph of their Illumio environment, or a React-based PCE assessment. Also trigger when the user says: interactive assessment, security dashboard, visual security report, network topology view, lateral movement visualization, or wants a browser-based view of their PCE security status. Produces a single-file React (.jsx) artifact with D3 force-directed network graph, tabbed navigation, compliance cards, enforcement charts, and filterable tables — all populated from live PCE data. Not for a Word assessment report (that is illumio-pce-assessment). Requires the illumio-mcp MCP server to be connected."
 ---
 

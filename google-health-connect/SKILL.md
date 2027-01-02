@@ -1,5 +1,5 @@
 ---
-name: "google_health_connect"
+name: google-health-connect
 title: "Health Connect"
 description: "The user's synced Google Health Connect data from their Android device: daily metrics (steps, distance, calories, heart rate, HRV, VO2max), sleep sessions (stages, quality, efficiency), and workouts."
 metadata: { "includeInPrompt": true }

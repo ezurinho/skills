@@ -1,8 +1,6 @@
 ---
 name: hvac-services-assessment-report
-description: |
-  Assess building owners, facilities managers and homeowners and write a defensible findings report as a HVAC technician.
-  TRIGGERS - Use when a HVAC technician needs a assessment & findings report for building owners, facilities managers and homeowners in commercial buildings and homes.
+description: Assess building owners, facilities managers and homeowners and write a defensible findings report as a HVAC technician. TRIGGERS - Use when a HVAC technician needs a assessment & findings report for building owners, facilities managers and homeowners in commercial buildings and homes.
 category: HVAC Services
 license: MIT
 version: 1.0

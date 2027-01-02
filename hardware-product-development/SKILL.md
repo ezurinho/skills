@@ -1,7 +1,6 @@
 ---
 name: hardware-product-development
-description: >-
-  Plan and review physical product development from a smart device idea or working prototype through design for manufacture (DFM), EVT, DVT, PVT, factory test, production ramp and field support. Use for deciding whether to cut tooling, build 500 units, accept a hardware revision or contain a field defect. Do not use for firmware debugging alone, supplier quote comparison alone or formal certification.
+description: Plan and review physical product development from a smart device idea or working prototype through design for manufacture (DFM), EVT, DVT, PVT, factory test, production ramp and field support. Use for deciding whether to cut tooling, build 500 units, accept a hardware revision or contain a field defect. Do not use for firmware debugging alone, supplier quote comparison alone or formal certification.
 license: MIT
 ---
 

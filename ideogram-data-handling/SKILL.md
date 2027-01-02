@@ -1,7 +1,6 @@
 ---
 name: ideogram-data-handling
-description: >-
-  Govern Ideogram prompts, uploads, structured descriptions, generated assets, temporary URLs, metadata, and training datasets through deletion. Use when designing privacy or retention controls. Trigger with "map Ideogram data", "set Ideogram retention", or "audit Ideogram image storage".
+description: Govern Ideogram prompts, uploads, structured descriptions, generated assets, temporary URLs, metadata, and training datasets through deletion. Use when designing privacy or retention controls. Trigger with "map Ideogram data", "set Ideogram retention", or "audit Ideogram image storage".
 allowed-tools: Read,Glob,Grep,Write,Edit
 argument-hint: "<data-class> <use-case> <retention-policy>"
 version: 1.11.0

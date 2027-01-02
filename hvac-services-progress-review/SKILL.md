@@ -1,8 +1,6 @@
 ---
 name: hvac-services-progress-review
-description: |
-  Review progress for building owners, facilities managers and homeowners against their plan and adjust it with evidence.
-  TRIGGERS - Use when a HVAC technician needs a progress review & adjustment for building owners, facilities managers and homeowners in commercial buildings and homes.
+description: Review progress for building owners, facilities managers and homeowners against their plan and adjust it with evidence. TRIGGERS - Use when a HVAC technician needs a progress review & adjustment for building owners, facilities managers and homeowners in commercial buildings and homes.
 category: HVAC Services
 license: MIT
 version: 1.0

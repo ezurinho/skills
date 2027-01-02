@@ -1,8 +1,6 @@
 ---
 name: influencer-tier-system
-description: |
-  Design influencer tier systems for campaigns.
-  TRIGGERS - Use when user needs help with influencer-tier-system related tasks.
+description: Design influencer tier systems for campaigns. TRIGGERS - Use when user needs help with influencer-tier-system related tasks.
 category: Sales & Marketing
 version: 1.0
 ---

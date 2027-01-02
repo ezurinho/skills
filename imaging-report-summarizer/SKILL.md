@@ -1,5 +1,5 @@
 ---
-name: HEA-026-imaging-report-summarizer
+name: imaging-report-summarizer
 description: "Generated Generative skill for Healthcare. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

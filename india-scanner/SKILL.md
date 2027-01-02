@@ -1,23 +1,6 @@
 ---
 name: india-scanner
-description: >-
-  Chart Scanner for Indian stocks. Scans thousands of NSE charts for setups:
-  opening-range breakouts, flags, oversold bounces. Builds the list of NSE
-  equities from NSE's EQUITY_L.csv (series EQ; trade-to-trade BE/BZ flagged as
-  not allowed intraday), optionally only the NIFTY 50 or NIFTY 500, with each
-  stock's price band from sec_list.csv and whether it is in NSE's closing
-  auction (CAS: F&O stocks end continuous trading at 15:15, Zerodha squares
-  off MIS at 15:12). Runs a pre-market scan of daily closes
-  (20-day closing-high breakout, bull flag, reclaimed the 20-day average,
-  oversold, oversold bounce) and an intraday opening-range breakout scan on
-  5-minute bars (9:15 to 9:30 IST range), marks stocks near their upper
-  circuit, then writes trader-in/watchlist.json for india-news and
-  india-entry. Free Yahoo data (.NS), bar by bar; the shortlist can be
-  confirmed with the connected broker's live price (get_ltp, e.g. Kite's) when one is connected. Use when the user says "scan
-  the market", "scan NSE", "find me setups", "what is breaking out", "opening
-  range breakouts", "ORB scan", "scan the Nifty 50", "scan for bull flags",
-  "oversold stocks", "pre-market scan", "build my watchlist", "what should I
-  look at today", or at the start of an Indian trading day before /india-news.
+description: "Chart Scanner for Indian stocks. Scans thousands of NSE charts for setups: opening-range breakouts, flags, oversold bounces. Builds the list of NSE equities from NSE's EQUITY_L.csv (series EQ; trade-to-trade BE/BZ flagged as not allowed intraday), optionally only the NIFTY 50 or NIFTY 500, with each stock's price band from sec_list.csv and whether it is in NSE's closing auction (CAS: F&O stocks end continuous trading at 15:15, Zerodha squares off MIS at 15:12). Runs a pre-market scan of daily closes (20-day closing-high breakout, bull flag, reclaimed the 20-day average, oversold, oversold bounce) and an intraday opening-range breakout scan on 5-minute bars (9:15 to 9:30 IST range), marks stocks near their upper circuit, then writes trader-in/watchlist.json for india-news and india-entry. Free Yahoo data (.NS), bar by bar; the shortlist can be confirmed with the connected broker's live price (get_ltp, e.g. Kite's) when one is connected. Use when the user says \"scan the market\", \"scan NSE\", \"find me setups\", \"what is breaking out\", \"opening range breakouts\", \"ORB scan\", \"scan the Nifty 50\", \"scan for bull flags\", \"oversold stocks\", \"pre-market scan\", \"build my watchlist\", \"what should I look at today\", or at the start of an Indian trading day before /india-news."
 argument-hint: "[universe | daily | orb] [--index nifty50|nifty500] [--at HH:MM]"
 ---
 

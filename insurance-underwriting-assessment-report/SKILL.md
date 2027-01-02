@@ -1,8 +1,6 @@
 ---
 name: insurance-underwriting-assessment-report
-description: |
-  Assess brokers, policyholders and insurers and write a defensible findings report as a insurance underwriter.
-  TRIGGERS - Use when a insurance underwriter needs a assessment & findings report for brokers, policyholders and insurers in insurance offices.
+description: Assess brokers, policyholders and insurers and write a defensible findings report as a insurance underwriter. TRIGGERS - Use when a insurance underwriter needs a assessment & findings report for brokers, policyholders and insurers in insurance offices.
 category: Insurance Underwriting
 license: MIT
 version: 1.0

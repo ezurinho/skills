@@ -1,8 +1,6 @@
 ---
 name: itinerary-builder
-description: |
-  Build travel itineraries with activities, logistics, and booking.
-  TRIGGERS - Use when user needs help with itinerary-builder related tasks.
+description: Build travel itineraries with activities, logistics, and booking. TRIGGERS - Use when user needs help with itinerary-builder related tasks.
 category: Travel & Tourism
 version: 1.0
 ---

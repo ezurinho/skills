@@ -1,8 +1,6 @@
 ---
 name: housekeeping-management-incident-report
-description: |
-  Respond to, record and learn from incidents involving hotel guests and housekeeping teams in hotels and serviced apartments.
-  TRIGGERS - Use when a housekeeping manager needs a incident reporting & response for hotel guests and housekeeping teams in hotels and serviced apartments.
+description: Respond to, record and learn from incidents involving hotel guests and housekeeping teams in hotels and serviced apartments. TRIGGERS - Use when a housekeeping manager needs a incident reporting & response for hotel guests and housekeeping teams in hotels and serviced apartments.
 category: Housekeeping Management
 license: MIT
 version: 1.0

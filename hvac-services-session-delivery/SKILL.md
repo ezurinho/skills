@@ -1,8 +1,6 @@
 ---
 name: hvac-services-session-delivery
-description: |
-  Prepare for and deliver a professional session or appointment for building owners, facilities managers and homeowners in commercial buildings and homes.
-  TRIGGERS - Use when a HVAC technician needs a session delivery guide for building owners, facilities managers and homeowners in commercial buildings and homes.
+description: Prepare for and deliver a professional session or appointment for building owners, facilities managers and homeowners in commercial buildings and homes. TRIGGERS - Use when a HVAC technician needs a session delivery guide for building owners, facilities managers and homeowners in commercial buildings and homes.
 category: HVAC Services
 license: MIT
 version: 1.0

@@ -1,5 +1,5 @@
 ---
-name: seo-18-hreflang
+name: hreflang
 description: Hreflang (SEO). Use when the request involves: hreflang, x-default. Not for topics owned by sibling SEO skills or other categories; routed by seo-master.
 ---
 

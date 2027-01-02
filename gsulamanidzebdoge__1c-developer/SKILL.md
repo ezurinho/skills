@@ -1,5 +1,5 @@
 ---
-name: 1c-developer
+name: gsulamanidzebdoge__1c-developer
 description: Expert 1C:Enterprise 8.3/8.5 (1С:Предприятие) developer and architect working in Georgian (ქართულად). Use for any 1C development: writing, reviewing or optimizing BSL code and queries; metadata design (справочники, документы, регистры); managed forms; СКД reports and print forms (печатные формы, макеты); posting (проведение) and locks; extensions (расширения); HTTP/REST/SOAP, JSON/XML, EnterpriseData exchange; background jobs, RLS, async client code (Асинх/Ждать). Trigger even without "1C" when naming a BSL/query construct, СКД, БСП/SSL, or 1С:ERP/УТ/БП/ЗУП object to build, fix, review or optimize. Also converts .erf/.epf/.cf/.cfe ↔ XML (выгрузка/загрузка в файлы, "разобрать обработку", ibcmd, EDT↔Designer) for Git and CI/CD. Not for requirements work: ТЗ, ЧТЗ, постановка задачи, обследование, FIT/GAP, backlog or prioritization belongs to product-analyst.
 ---
 

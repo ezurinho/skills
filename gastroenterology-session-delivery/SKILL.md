@@ -1,8 +1,6 @@
 ---
 name: gastroenterology-session-delivery
-description: |
-  Prepare for and deliver a professional session or appointment for patients with digestive system conditions in an endoscopy unit and gastroenterology clinic.
-  TRIGGERS - Use when a gastroenterologist needs a session delivery guide for patients with digestive system conditions in an endoscopy unit and gastroenterology clinic.
+description: Prepare for and deliver a professional session or appointment for patients with digestive system conditions in an endoscopy unit and gastroenterology clinic. TRIGGERS - Use when a gastroenterologist needs a session delivery guide for patients with digestive system conditions in an endoscopy unit and gastroenterology clinic.
 category: Gastroenterology
 license: MIT
 version: 1.0

@@ -1,8 +1,6 @@
 ---
 name: insurance-blog-writer
-description: |
-  Write insurance blog content for SEO and education.
-  TRIGGERS - Use when user needs help with insurance-blog-writer related tasks.
+description: Write insurance blog content for SEO and education. TRIGGERS - Use when user needs help with insurance-blog-writer related tasks.
 category: Insurance
 version: 1.0
 ---

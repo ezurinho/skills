@@ -1,10 +1,6 @@
 ---
 name: job-prep
-description: >-
-  Interview prep for one job: the ten questions this interviewer is most
-  likely to ask, from the posting, the company's site and the job's level,
-  each with an answer built from the user's real experience, plus three
-  questions to ask them. Use for "I have an interview", "help me prepare".
+description: "Interview prep for one job: the ten questions this interviewer is most likely to ask, from the posting, the company's site and the job's level, each with an answer built from the user's real experience, plus three questions to ask them. Use for \"I have an interview\", \"help me prepare\"."
 ---
 
 # Prepare for the interview

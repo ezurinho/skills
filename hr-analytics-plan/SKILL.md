@@ -1,8 +1,6 @@
 ---
 name: hr-analytics-plan
-description: |
-  Design HR analytics and people insights.
-  TRIGGERS - Use when user needs help with hr-analytics-plan related tasks.
+description: Design HR analytics and people insights. TRIGGERS - Use when user needs help with hr-analytics-plan related tasks.
 category: Data & Analytics
 version: 1.0
 ---

@@ -1,17 +1,6 @@
 ---
 name: hankinnan-suunnittelu
-description: >
-  Julkisen hankinnan suunnittelu ja menettelyn valinta hankintalain
-  (1397/2016) mukaan. Käytä tätä skilliä, kun hankintayksikkö suunnittelee
-  kilpailutusta: soveltuuko hankintalaki, mikä on ennakoitu arvo ja
-  ylittyykö kansallinen tai EU-kynnysarvo, mikä menettely valitaan (avoin,
-  rajoitettu, neuvottelumenettely, puitejärjestely, dynaaminen järjestelmä),
-  onko suorahankinnalle perustetta, miten markkinakartoitus ja
-  hankintailmoitus Hilmassa tehdään. Käytä myös kun tarjoaja arvioi, onko
-  hankinta kilpailutettu oikein. Triggeröi sanoista: kilpailutus,
-  hankintalaki, kynnysarvo, ennakoitu arvo, hankintamenettely,
-  suorahankinta, puitejärjestely, markkinakartoitus, Hilma,
-  hankintailmoitus, pienhankinta, pilkkominen.
+description: "Julkisen hankinnan suunnittelu ja menettelyn valinta hankintalain (1397/2016) mukaan. Käytä tätä skilliä, kun hankintayksikkö suunnittelee kilpailutusta: soveltuuko hankintalaki, mikä on ennakoitu arvo ja ylittyykö kansallinen tai EU-kynnysarvo, mikä menettely valitaan (avoin, rajoitettu, neuvottelumenettely, puitejärjestely, dynaaminen järjestelmä), onko suorahankinnalle perustetta, miten markkinakartoitus ja hankintailmoitus Hilmassa tehdään. Käytä myös kun tarjoaja arvioi, onko hankinta kilpailutettu oikein. Triggeröi sanoista: kilpailutus, hankintalaki, kynnysarvo, ennakoitu arvo, hankintamenettely, suorahankinta, puitejärjestely, markkinakartoitus, Hilma, hankintailmoitus, pienhankinta, pilkkominen."
 ---
 
 # Hankinnan suunnittelu — soveltamisala, arvo ja menettely

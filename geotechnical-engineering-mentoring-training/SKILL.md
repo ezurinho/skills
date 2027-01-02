@@ -1,8 +1,6 @@
 ---
 name: geotechnical-engineering-mentoring-training
-description: |
-  Train and mentor junior colleagues toward competent, safe geotechnical engineer practice.
-  TRIGGERS - Use when a geotechnical engineer needs a mentoring & training junior staff for developers, contractors and infrastructure owners in site investigation teams and design offices.
+description: Train and mentor junior colleagues toward competent, safe geotechnical engineer practice. TRIGGERS - Use when a geotechnical engineer needs a mentoring & training junior staff for developers, contractors and infrastructure owners in site investigation teams and design offices.
 category: Geotechnical Engineering
 license: MIT
 version: 1.0

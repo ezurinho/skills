@@ -1,7 +1,6 @@
 ---
 name: jtbd-analyzer
-description: >-
-  Analyze user research through the Jobs-to-Be-Done lens (Bob Moesta / Competing Against Luck). Use when someone wants JTBD insights from transcripts, interview notes or observations, or asks "what's the job to be done", "extract jobs from this transcript", "four forces", "push/pull analysis", "struggling moments" or "switching triggers". Also use when transcripts are shared to understand why users switched, the progress they want, or what drives adoption.
+description: Analyze user research through the Jobs-to-Be-Done lens (Bob Moesta / Competing Against Luck). Use when someone wants JTBD insights from transcripts, interview notes or observations, or asks "what's the job to be done", "extract jobs from this transcript", "four forces", "push/pull analysis", "struggling moments" or "switching triggers". Also use when transcripts are shared to understand why users switched, the progress they want, or what drives adoption.
 ---
 
 # JTBD Analyzer

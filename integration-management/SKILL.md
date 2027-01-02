@@ -1,13 +1,6 @@
 ---
 name: integration-management
-description: >
-  Post-closing M&A integration tracker — phased workplan, consent tracking,
-  contract assignment at scale, weekly status reports. Initializes from whatever
-  deal artifacts are available (purchase agreement, deal summary, closing
-  checklist) and connects to deal-context.md and closing-checklist.yaml from the
-  M&A cold-start. Use when user says "integration", "post-close", "post-closing",
-  "consents outstanding", "contract assignment", "integration status", or
-  "what's left on the deal".
+description: Post-closing M&A integration tracker — phased workplan, consent tracking, contract assignment at scale, weekly status reports. Initializes from whatever deal artifacts are available (purchase agreement, deal summary, closing checklist) and connects to deal-context.md and closing-checklist.yaml from the M&A cold-start. Use when user says "integration", "post-close", "post-closing", "consents outstanding", "contract assignment", "integration status", or "what's left on the deal".
 argument-hint: "[--init | --contracts | --report | --update | --export [--format csv|table] [--section all|consents|contracts|workplan]] [--deal [code]]"
 ---
 

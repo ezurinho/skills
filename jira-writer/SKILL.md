@@ -1,7 +1,6 @@
 ---
 name: jira-writer
-description: >-
-  Use when the user asks for a Jira task, bug, spike or acceptance criteria as a Russian draft, or to create, comment on or edit an issue through the `jira` CLI.
+description: Use when the user asks for a Jira task, bug, spike or acceptance criteria as a Russian draft, or to create, comment on or edit an issue through the `jira` CLI.
 ---
 
 # Jira Writer

@@ -1,17 +1,11 @@
 ---
 name: groq-rate-limits
-description: 'Implement Groq rate limit handling with backoff, queuing, and header
-  parsing.
+description: "'Implement Groq rate limit handling with backoff, queuing, and header parsing. Use when handling rate limit errors, implementing retry logic, or optimizing API request throughput for Groq. Trigger with phrases like \"groq rate limit\", \"groq throttling\", \"groq 429\", \"groq retry\", \"groq backoff\". '"
 
-  Use when handling rate limit errors, implementing retry logic,
 
-  or optimizing API request throughput for Groq.
 
-  Trigger with phrases like "groq rate limit", "groq throttling",
 
-  "groq 429", "groq retry", "groq backoff".
 
-  '
 allowed-tools: Read, Write, Edit
 version: 1.11.0
 license: MIT

@@ -1,8 +1,6 @@
 ---
 name: geological-surveying-referral-coordination
-description: |
-  Refer mining, construction and environmental clients onward and coordinate with other professionals and services.
-  TRIGGERS - Use when a engineering geologist and surveyor needs a referral & coordination for mining, construction and environmental clients in field sites and laboratories.
+description: Refer mining, construction and environmental clients onward and coordinate with other professionals and services. TRIGGERS - Use when a engineering geologist and surveyor needs a referral & coordination for mining, construction and environmental clients in field sites and laboratories.
 category: Geological Surveying
 license: MIT
 version: 1.0

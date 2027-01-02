@@ -1,8 +1,6 @@
 ---
 name: housekeeping-management-compliance-checklist
-description: |
-  Check work in hotels and serviced apartments against the laws, standards and codes that govern a housekeeping manager.
-  TRIGGERS - Use when a housekeeping manager needs a compliance & standards checklist for hotel guests and housekeeping teams in hotels and serviced apartments.
+description: Check work in hotels and serviced apartments against the laws, standards and codes that govern a housekeeping manager. TRIGGERS - Use when a housekeeping manager needs a compliance & standards checklist for hotel guests and housekeeping teams in hotels and serviced apartments.
 category: Housekeeping Management
 license: MIT
 version: 1.0

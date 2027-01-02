@@ -1,18 +1,11 @@
 ---
 name: hootsuite-cost-tuning
-description: 'Optimize Hootsuite costs through tier selection, sampling, and usage
-  monitoring.
+description: "'Optimize Hootsuite costs through tier selection, sampling, and usage monitoring. Use when analyzing Hootsuite billing, reducing API costs, or implementing usage monitoring and budget alerts. Trigger with phrases like \"hootsuite cost\", \"hootsuite billing\", \"reduce hootsuite costs\", \"hootsuite pricing\", \"hootsuite expensive\", \"hootsuite budget\". '"
 
-  Use when analyzing Hootsuite billing, reducing API costs,
 
-  or implementing usage monitoring and budget alerts.
 
-  Trigger with phrases like "hootsuite cost", "hootsuite billing",
 
-  "reduce hootsuite costs", "hootsuite pricing", "hootsuite expensive", "hootsuite
-  budget".
 
-  '
 allowed-tools: Read, Grep
 version: 1.8.0
 license: MIT

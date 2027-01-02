@@ -1,8 +1,6 @@
 ---
 name: ico-strategy
-description: |
-  Design ICO strategies.
-  TRIGGERS - Use when user needs help with ico-strategy related tasks.
+description: Design ICO strategies. TRIGGERS - Use when user needs help with ico-strategy related tasks.
 category: Crypto & Blockchain
 version: 1.0
 ---

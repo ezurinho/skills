@@ -1,10 +1,8 @@
 ---
 name: juicebox-reference-architecture
-description: 'Implement Juicebox reference architecture.
+description: "'Implement Juicebox reference architecture. Trigger: \"juicebox architecture\", \"recruiting platform design\". '"
 
-  Trigger: "juicebox architecture", "recruiting platform design".
 
-  '
 allowed-tools: Read, Write, Edit, Grep
 version: 1.17.0
 license: MIT

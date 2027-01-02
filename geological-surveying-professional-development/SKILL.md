@@ -1,8 +1,6 @@
 ---
 name: geological-surveying-professional-development
-description: |
-  Plan and evidence continuing professional development for a practising engineering geologist and surveyor.
-  TRIGGERS - Use when a engineering geologist and surveyor needs a continuing professional development plan for mining, construction and environmental clients in field sites and laboratories.
+description: Plan and evidence continuing professional development for a practising engineering geologist and surveyor. TRIGGERS - Use when a engineering geologist and surveyor needs a continuing professional development plan for mining, construction and environmental clients in field sites and laboratories.
 category: Geological Surveying
 license: MIT
 version: 1.0

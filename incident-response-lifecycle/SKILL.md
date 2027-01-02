@@ -1,12 +1,6 @@
 ---
 name: incident-response-lifecycle
-description: >-
-  Incident response process management following the NIST 800-61 lifecycle.
-  Covers severity classification, escalation matrices, role assignment,
-  communication management, phased recovery coordination, blameless
-  post-mortem facilitation, and 5-whys root cause analysis. Scoped to
-  the process and coordination layer — for network-level evidence
-  collection and forensic analysis, use incident-response-network instead.
+description: Incident response process management following the NIST 800-61 lifecycle. Covers severity classification, escalation matrices, role assignment, communication management, phased recovery coordination, blameless post-mortem facilitation, and 5-whys root cause analysis. Scoped to the process and coordination layer — for network-level evidence collection and forensic analysis, use incident-response-network instead.
 license: Apache-2.0
 metadata:
   safety: read-only

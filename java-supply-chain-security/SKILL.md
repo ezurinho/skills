@@ -1,9 +1,6 @@
 ---
 name: java-supply-chain-security
-description: >
-  Use when reviewing Maven or Gradle dependency risk, SBOM coverage, vulnerability findings,
-  or Java release provenance. Covers compatible remediation and CI trust boundaries;
-  container runtime configuration belongs to the deployment skill.
+description: Use when reviewing Maven or Gradle dependency risk, SBOM coverage, vulnerability findings, or Java release provenance. Covers compatible remediation and CI trust boundaries; container runtime configuration belongs to the deployment skill.
 ---
 
 # Java Supply Chain Security

@@ -1,8 +1,6 @@
 ---
 name: home-care-services-formal-report-writing
-description: |
-  Write formal reports as a home care manager and carer that stand up to scrutiny from any reader.
-  TRIGGERS - Use when a home care manager and carer needs a formal report writing for people receiving care at home and their families in clients' homes.
+description: Write formal reports as a home care manager and carer that stand up to scrutiny from any reader. TRIGGERS - Use when a home care manager and carer needs a formal report writing for people receiving care at home and their families in clients' homes.
 category: Home Care Services
 license: MIT
 version: 1.0

@@ -1,8 +1,6 @@
 ---
 name: geotechnical-engineering-formal-report-writing
-description: |
-  Write formal reports as a geotechnical engineer that stand up to scrutiny from any reader.
-  TRIGGERS - Use when a geotechnical engineer needs a formal report writing for developers, contractors and infrastructure owners in site investigation teams and design offices.
+description: Write formal reports as a geotechnical engineer that stand up to scrutiny from any reader. TRIGGERS - Use when a geotechnical engineer needs a formal report writing for developers, contractors and infrastructure owners in site investigation teams and design offices.
 category: Geotechnical Engineering
 license: MIT
 version: 1.0

@@ -1,7 +1,6 @@
 ---
 name: jtbd-interview-guide
-description: >-
-  Generate a complete JTBD (Jobs-to-Be-Done) interview moderation guide using Bob Moesta's timeline interview method. Use when a PM, designer or researcher is planning a JTBD or switch interview, or asks to "create an interview guide", "write JTBD interview questions", "moderation guide", "discussion guide" or "research script". Outputs a timeline walkthrough, probing questions and facilitation notes that are ready to run after 30 minutes of prep.
+description: Generate a complete JTBD (Jobs-to-Be-Done) interview moderation guide using Bob Moesta's timeline interview method. Use when a PM, designer or researcher is planning a JTBD or switch interview, or asks to "create an interview guide", "write JTBD interview questions", "moderation guide", "discussion guide" or "research script". Outputs a timeline walkthrough, probing questions and facilitation notes that are ready to run after 30 minutes of prep.
 ---
 
 # JTBD Interview Guide Generator

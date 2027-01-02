@@ -1,13 +1,6 @@
 ---
 name: hex-business-analytics
-description: >
-  Answer business analytics questions using Hex — search existing projects first, then start a
-  Hex Agent thread if needed. Use when: the user asks a data question and wants an answer from Hex,
-  wants to search Hex projects, wants to use Hex Agent/Threads for analytics, asks about existing
-  Hex dashboards or apps.
-  Triggers: answer in hex, ask hex, hex analytics, business question hex, search hex projects,
-  hex dashboard, hex agent question, what drove the drop, do we have a hex dashboard for,
-  hex thread, hex agent, analytics question hex, find hex project, search hex.
+description: "Answer business analytics questions using Hex — search existing projects first, then start a Hex Agent thread if needed. Use when: the user asks a data question and wants an answer from Hex, wants to search Hex projects, wants to use Hex Agent/Threads for analytics, asks about existing Hex dashboards or apps. Triggers: answer in hex, ask hex, hex analytics, business question hex, search hex projects, hex dashboard, hex agent question, what drove the drop, do we have a hex dashboard for, hex thread, hex agent, analytics question hex, find hex project, search hex."
 ---
 
 # Hex Business Analytics Question

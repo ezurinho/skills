@@ -1,8 +1,6 @@
 ---
 name: headshot-session-guide
-description: |
-  Guide professional headshot sessions.
-  TRIGGERS - Use when user needs help with headshot-session-guide related tasks.
+description: Guide professional headshot sessions. TRIGGERS - Use when user needs help with headshot-session-guide related tasks.
 category: Photography
 version: 1.0
 ---

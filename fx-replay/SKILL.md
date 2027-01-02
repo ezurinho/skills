@@ -1,14 +1,6 @@
 ---
 name: fx-replay
-description: >-
-  Forex Time Machine. Replays a trade before you risk a dollar: 10,000
-  simulated sessions built from the pair's own real 5-minute bars of the last
-  60 days (same session hours), from the entry to flat-by, counting target
-  first, stop first or neither; plus a backtest of the same opening-range rule
-  on every past session in the data. Prints the odds, the average R and a
-  plain verdict. Use when the user says "simula el trade", "what are the
-  odds", "backtest this", "monte carlo", "replay this trade", "vale la pena",
-  or after /fx-plan, before /fx-size.
+description: "Forex Time Machine. Replays a trade before you risk a dollar: 10,000 simulated sessions built from the pair's own real 5-minute bars of the last 60 days (same session hours), from the entry to flat-by, counting target first, stop first or neither; plus a backtest of the same opening-range rule on every past session in the data. Prints the odds, the average R and a plain verdict. Use when the user says \"simula el trade\", \"what are the odds\", \"backtest this\", \"monte carlo\", \"replay this trade\", \"vale la pena\", or after /fx-plan, before /fx-size."
 ---
 
 # fx-replay

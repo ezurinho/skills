@@ -1,12 +1,6 @@
 ---
 name: git-ops
-description: >
-  Expert Git & GitHub workflow skill. Handles commit, push, PR creation, and branch management
-  through natural language commands. Supports: committing staged code with a short description,
-  pushing to a branch, committing and pushing together, creating a PR with full description,
-  and doing all of the above end-to-end. Activates from plain English like "commit my changes",
-  "push to feature/login", "commit and push", "create a PR", "open a pull request", etc.
-  Includes vulnerability scan and AI code review gate before committing.
+description: "Expert Git & GitHub workflow skill. Handles commit, push, PR creation, and branch management through natural language commands. Supports: committing staged code with a short description, pushing to a branch, committing and pushing together, creating a PR with full description, and doing all of the above end-to-end. Activates from plain English like \"commit my changes\", \"push to feature/login\", \"commit and push\", \"create a PR\", \"open a pull request\", etc. Includes vulnerability scan and AI code review gate before committing."
 ---
 
 # git-ops — Expert Git Workflow Skill

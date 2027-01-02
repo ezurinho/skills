@@ -1,8 +1,6 @@
 ---
 name: insurance-broking-progress-review
-description: |
-  Review progress for businesses and individuals buying insurance against their plan and adjust it with evidence.
-  TRIGGERS - Use when a insurance broker needs a progress review & adjustment for businesses and individuals buying insurance in brokerages and client premises.
+description: Review progress for businesses and individuals buying insurance against their plan and adjust it with evidence. TRIGGERS - Use when a insurance broker needs a progress review & adjustment for businesses and individuals buying insurance in brokerages and client premises.
 category: Insurance Broking
 license: MIT
 version: 1.0

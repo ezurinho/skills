@@ -1,11 +1,6 @@
 ---
 name: grammarly-license-governor
-description: >-
-  Produce a review-only plan from a sanitized Grammarly License Management snapshot,
-  identifying non-admin users whose last activity is before an explicit cutoff. Use
-  when governing unused seats without exposing identity data or mutating Grammarly.
-  Trigger with "review Grammarly inactive licenses", "Grammarly seat audit", or
-  "analyze a sanitized Grammarly license snapshot".
+description: Produce a review-only plan from a sanitized Grammarly License Management snapshot, identifying non-admin users whose last activity is before an explicit cutoff. Use when governing unused seats without exposing identity data or mutating Grammarly. Trigger with "review Grammarly inactive licenses", "Grammarly seat audit", or "analyze a sanitized Grammarly license snapshot".
 allowed-tools: Bash(python3:*)
 version: 2.0.0
 author: Jeremy Longshore <jeremy@intentsolutions.io>

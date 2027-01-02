@@ -1,8 +1,6 @@
 ---
 name: insurance-broking-session-delivery
-description: |
-  Prepare for and deliver a professional session or appointment for businesses and individuals buying insurance in brokerages and client premises.
-  TRIGGERS - Use when a insurance broker needs a session delivery guide for businesses and individuals buying insurance in brokerages and client premises.
+description: Prepare for and deliver a professional session or appointment for businesses and individuals buying insurance in brokerages and client premises. TRIGGERS - Use when a insurance broker needs a session delivery guide for businesses and individuals buying insurance in brokerages and client premises.
 category: Insurance Broking
 license: MIT
 version: 1.0

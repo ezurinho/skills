@@ -1,8 +1,6 @@
 ---
 name: general-surgery-tools-equipment-checklist
-description: |
-  Select, check and maintain the tools and equipment a general surgeon relies on.
-  TRIGGERS - Use when a general surgeon needs a tools & equipment checklist for patients needing abdominal and general surgical care in a surgical ward, theatre and outpatient clinic.
+description: Select, check and maintain the tools and equipment a general surgeon relies on. TRIGGERS - Use when a general surgeon needs a tools & equipment checklist for patients needing abdominal and general surgical care in a surgical ward, theatre and outpatient clinic.
 category: General Surgery
 license: MIT
 version: 1.0

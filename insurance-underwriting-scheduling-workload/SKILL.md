@@ -1,8 +1,6 @@
 ---
 name: insurance-underwriting-scheduling-workload
-description: |
-  Plan schedules, caseloads and turnaround times for a insurance underwriter in insurance offices.
-  TRIGGERS - Use when a insurance underwriter needs a scheduling & workload management for brokers, policyholders and insurers in insurance offices.
+description: Plan schedules, caseloads and turnaround times for a insurance underwriter in insurance offices. TRIGGERS - Use when a insurance underwriter needs a scheduling & workload management for brokers, policyholders and insurers in insurance offices.
 category: Insurance Underwriting
 license: MIT
 version: 1.0

@@ -1,11 +1,6 @@
 ---
 name: full-lp-workflow
-description: >-
-  Full LP workflow from opportunity scanning to position entry. Autonomously
-  finds the best LP opportunity, designs a strategy, assesses risk, executes
-  any needed swaps, enters the position, and reports portfolio impact. Use when
-  user has capital and wants end-to-end LP management. Most complex multi-agent
-  orchestration in the system.
+description: Full LP workflow from opportunity scanning to position entry. Autonomously finds the best LP opportunity, designs a strategy, assesses risk, executes any needed swaps, enters the position, and reports portfolio impact. Use when user has capital and wants end-to-end LP management. Most complex multi-agent orchestration in the system.
 model: opus
 allowed-tools:
   - Task(subagent_type:opportunity-scanner)

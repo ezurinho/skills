@@ -1,8 +1,6 @@
 ---
 name: infrastructure-assessment
-description: |
-  Assess infrastructure conditions with priorities.
-  TRIGGERS - Use when user needs help with infrastructure-assessment related tasks.
+description: Assess infrastructure conditions with priorities. TRIGGERS - Use when user needs help with infrastructure-assessment related tasks.
 category: Government
 version: 1.0
 ---

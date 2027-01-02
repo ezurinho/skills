@@ -1,8 +1,6 @@
 ---
 name: instagram-bio-writer
-description: |
-  Write compelling Instagram bios with value prop, CTA, and formatting.
-  TRIGGERS - Use when user needs help with instagram-bio-writer related tasks.
+description: Write compelling Instagram bios with value prop, CTA, and formatting. TRIGGERS - Use when user needs help with instagram-bio-writer related tasks.
 category: Content Creation
 version: 1.0
 ---

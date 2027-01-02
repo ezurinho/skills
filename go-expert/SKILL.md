@@ -1,7 +1,6 @@
 ---
 name: go-expert
-description: >-
-  MANDATORY SKILL: You MUST activate this skill immediately whenever the user requests a task involving Go (Golang), modifies `.go` files, or works in a Go repository. Provides critical Go-specific best practices, formatting rules, project structure guidelines, and standard tooling instructions.
+description: "MANDATORY SKILL: You MUST activate this skill immediately whenever the user requests a task involving Go (Golang), modifies `.go` files, or works in a Go repository. Provides critical Go-specific best practices, formatting rules, project structure guidelines, and standard tooling instructions."
 ---
 
 # Go Expert

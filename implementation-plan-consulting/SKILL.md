@@ -1,8 +1,6 @@
 ---
 name: implementation-plan-consulting
-description: |
-  Create consulting implementation plans.
-  TRIGGERS - Use when user needs help with implementation-plan-consulting related tasks.
+description: Create consulting implementation plans. TRIGGERS - Use when user needs help with implementation-plan-consulting related tasks.
 category: Consulting
 version: 1.0
 ---

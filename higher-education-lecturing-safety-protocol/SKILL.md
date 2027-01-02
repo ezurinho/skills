@@ -1,8 +1,6 @@
 ---
 name: higher-education-lecturing-safety-protocol
-description: |
-  Work safely in a university department: a practical safety protocol for a university lecturer and undergraduate and postgraduate students.
-  TRIGGERS - Use when a university lecturer needs a safety protocol for undergraduate and postgraduate students in a university department.
+description: "Work safely in a university department: a practical safety protocol for a university lecturer and undergraduate and postgraduate students. TRIGGERS - Use when a university lecturer needs a safety protocol for undergraduate and postgraduate students in a university department."
 category: Higher Education Lecturing
 license: MIT
 version: 1.0

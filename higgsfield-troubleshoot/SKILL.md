@@ -1,8 +1,6 @@
 ---
 name: higgsfield-troubleshoot
-description: >
-  Use when a Higgsfield generation fails, produces poor quality, looks wrong,
-  doesn't match the prompt, or the user needs to fix or improve an output.
+description: Use when a Higgsfield generation fails, produces poor quality, looks wrong, doesn't match the prompt, or the user needs to fix or improve an output.
 user-invocable: true
 metadata:
   tags: [higgsfield, troubleshoot, fix, quality, failure, improve]

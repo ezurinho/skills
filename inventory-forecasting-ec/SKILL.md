@@ -1,8 +1,6 @@
 ---
 name: inventory-forecasting-ec
-description: |
-  Forecast inventory for ecommerce.
-  TRIGGERS - Use when user needs help with inventory-forecasting-ec related tasks.
+description: Forecast inventory for ecommerce. TRIGGERS - Use when user needs help with inventory-forecasting-ec related tasks.
 category: Ecommerce
 version: 1.0
 ---

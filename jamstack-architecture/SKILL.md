@@ -1,8 +1,6 @@
 ---
 name: jamstack-architecture
-description: |
-  Design JAMstack architectures.
-  TRIGGERS - Use when user needs help with jamstack-architecture related tasks.
+description: Design JAMstack architectures. TRIGGERS - Use when user needs help with jamstack-architecture related tasks.
 category: Development
 version: 1.0
 ---

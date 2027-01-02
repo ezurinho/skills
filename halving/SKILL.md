@@ -1,5 +1,5 @@
 ---
-name: "Bitcoin Halving Countdown & Impact Analyzer"
+name: halving
 description: "Use when checking next Bitcoin halving countdown, reviewing historical halving price impacts, analyzing mining economics, or studying BTC 4-year market cycles."
 version: "2.0.1"
 author: "BytesAgain"

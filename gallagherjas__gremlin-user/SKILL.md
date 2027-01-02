@@ -1,5 +1,5 @@
 ---
-name: gremlin-user
+name: gallagherjas__gremlin-user
 description: Test web application flows for defects caused by duplicate actions, interrupted requests, stale tabs, session expiry, odd input, and concurrent edits. Use for targeted misuse testing, reproducing these edge cases, or adding regression coverage for these failure modes.
 license: MIT
 ---

@@ -1,8 +1,6 @@
 ---
 name: hairdressing-new-client-onboarding
-description: |
-  Onboard salon clients smoothly into a hairdresser's service in hair salons and barbershops.
-  TRIGGERS - Use when a hairdresser needs a new client onboarding pack for salon clients in hair salons and barbershops.
+description: Onboard salon clients smoothly into a hairdresser's service in hair salons and barbershops. TRIGGERS - Use when a hairdresser needs a new client onboarding pack for salon clients in hair salons and barbershops.
 category: Hairdressing
 license: MIT
 version: 1.0

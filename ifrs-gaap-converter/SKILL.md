@@ -1,5 +1,5 @@
 ---
-name: FIN-058-ifrs-gaap-converter
+name: ifrs-gaap-converter
 description: "Generated Agentic skill for Finance. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

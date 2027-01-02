@@ -1,8 +1,6 @@
 ---
 name: housekeeping-management-records-documentation
-description: |
-  Create and maintain accurate, auditable records for work with hotel guests and housekeeping teams.
-  TRIGGERS - Use when a housekeeping manager needs a records & documentation for hotel guests and housekeeping teams in hotels and serviced apartments.
+description: Create and maintain accurate, auditable records for work with hotel guests and housekeeping teams. TRIGGERS - Use when a housekeeping manager needs a records & documentation for hotel guests and housekeeping teams in hotels and serviced apartments.
 category: Housekeeping Management
 license: MIT
 version: 1.0

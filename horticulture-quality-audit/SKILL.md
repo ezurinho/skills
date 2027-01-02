@@ -1,8 +1,6 @@
 ---
 name: horticulture-quality-audit
-description: |
-  Audit the quality of horticulturist and grower work in nurseries, glasshouses and gardens and drive measurable improvement.
-  TRIGGERS - Use when a horticulturist and grower needs a quality audit for garden centres, landscapers and the public in nurseries, glasshouses and gardens.
+description: Audit the quality of horticulturist and grower work in nurseries, glasshouses and gardens and drive measurable improvement. TRIGGERS - Use when a horticulturist and grower needs a quality audit for garden centres, landscapers and the public in nurseries, glasshouses and gardens.
 category: Horticulture
 license: MIT
 version: 1.0

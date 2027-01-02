@@ -1,15 +1,6 @@
 ---
 name: go-coding-standards
-description: >
-  Go coding standards and style conventions grounded in Effective Go, Go
-  Code Review Comments, and production-proven idioms. Use when writing or
-  reviewing Go code for import ordering, variable declarations, struct
-  initialization, nesting, receivers, struct tags, or formatting rules.
-  Trigger examples: "check Go style", "fix formatting", "Go conventions",
-  "struct initialization".
-  Not for: naming (go-naming), architecture (go-architecture-review),
-  concurrency (go-concurrency-review), performance tuning
-  (go-performance-review).
+description: "Go coding standards and style conventions grounded in Effective Go, Go Code Review Comments, and production-proven idioms. Use when writing or reviewing Go code for import ordering, variable declarations, struct initialization, nesting, receivers, struct tags, or formatting rules. Trigger examples: \"check Go style\", \"fix formatting\", \"Go conventions\", \"struct initialization\". Not for: naming (go-naming), architecture (go-architecture-review), concurrency (go-concurrency-review), performance tuning (go-performance-review)."
 user-invocable: true
 license: MIT
 compatibility: Designed for Claude Code or similar AI coding agents working on Go projects. Requires the Go toolchain. golangci-lint is optional.

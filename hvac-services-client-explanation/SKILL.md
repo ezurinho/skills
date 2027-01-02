@@ -1,8 +1,6 @@
 ---
 name: hvac-services-client-explanation
-description: |
-  Explain complex HVAC technician matters to building owners, facilities managers and homeowners in plain, honest language.
-  TRIGGERS - Use when a HVAC technician needs a client explanation & communication guide for building owners, facilities managers and homeowners in commercial buildings and homes.
+description: Explain complex HVAC technician matters to building owners, facilities managers and homeowners in plain, honest language. TRIGGERS - Use when a HVAC technician needs a client explanation & communication guide for building owners, facilities managers and homeowners in commercial buildings and homes.
 category: HVAC Services
 license: MIT
 version: 1.0

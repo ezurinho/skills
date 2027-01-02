@@ -1,5 +1,5 @@
 ---
-name: generate-podcast-audio
+name: generate-podcast-audio-aws-bedrock
 description: Use when generating podcast audio, converting scripts to speech, producing TTS audio, creating voice content from text, or running the VibeVoice audio pipeline. Triggers on "generate podcast audio", "convert script to audio", "text-to-speech", "TTS", "podcast MP3", "produce audio from script", or any request to turn a formatted podcast script into a playable audio file.
 ---
 

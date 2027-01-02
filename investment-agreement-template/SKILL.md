@@ -1,8 +1,6 @@
 ---
 name: investment-agreement-template
-description: |
-  Create investment agreement templates.
-  TRIGGERS - Use when user needs help with investment-agreement-template related tasks.
+description: Create investment agreement templates. TRIGGERS - Use when user needs help with investment-agreement-template related tasks.
 category: Legal
 version: 1.0
 ---

@@ -1,8 +1,6 @@
 ---
 name: insurance-underwriting-referral-coordination
-description: |
-  Refer brokers, policyholders and insurers onward and coordinate with other professionals and services.
-  TRIGGERS - Use when a insurance underwriter needs a referral & coordination for brokers, policyholders and insurers in insurance offices.
+description: Refer brokers, policyholders and insurers onward and coordinate with other professionals and services. TRIGGERS - Use when a insurance underwriter needs a referral & coordination for brokers, policyholders and insurers in insurance offices.
 category: Insurance Underwriting
 license: MIT
 version: 1.0

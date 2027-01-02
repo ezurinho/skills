@@ -1,8 +1,6 @@
 ---
 name: hairdressing-cost-estimate-quotes
-description: |
-  Build transparent, defensible cost estimates and quotes as a hairdresser.
-  TRIGGERS - Use when a hairdresser needs a cost estimates & quotes for salon clients in hair salons and barbershops.
+description: Build transparent, defensible cost estimates and quotes as a hairdresser. TRIGGERS - Use when a hairdresser needs a cost estimates & quotes for salon clients in hair salons and barbershops.
 category: Hairdressing
 license: MIT
 version: 1.0

@@ -1,8 +1,6 @@
 ---
 name: higher-education-lecturing-progress-review
-description: |
-  Review progress for undergraduate and postgraduate students against their plan and adjust it with evidence.
-  TRIGGERS - Use when a university lecturer needs a progress review & adjustment for undergraduate and postgraduate students in a university department.
+description: Review progress for undergraduate and postgraduate students against their plan and adjust it with evidence. TRIGGERS - Use when a university lecturer needs a progress review & adjustment for undergraduate and postgraduate students in a university department.
 category: Higher Education Lecturing
 license: MIT
 version: 1.0

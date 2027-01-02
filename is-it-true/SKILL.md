@@ -8,7 +8,7 @@ AIGC:
     ReservedCode1: 30440220540d3f58319068646b7214325de7a1afa68ed12a2eb91223e55452ba6d28b652022024fb2c261d27f9224890637aa90f255cc65293332b2620d4c4d4502098849fe9
     ReservedCode2: 30460221008d52cba1d41b13b2708c6333d89597deffd67670f7d4124f4913ca8f2725b556022100e58a2bd576c0a1ba00408a9dd98c611a9e4972674e7b1c4e3576710470d1c2f7
 description: Conduct critical analysis of viewpoints, factual statements, or web content using the critical thinking framework from "Asking the Right Questions". Use when users ask to verify information authenticity, examine viewpoint logic, analyze argument validity, distinguish facts from opinions, or need dialectical thinking based on the Socratic method.
-name: is-it-ture
+name: is-it-true
 ---
 
 # Critical Analysis Skill (Is-It-Ture)

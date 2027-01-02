@@ -1,13 +1,6 @@
 ---
 name: "hallucination-resistant-security-planning"
-description: >
-  Generate reliable incident response and security recovery plans using a
-  generate-check-refine loop with consistency-based abstention. Reduces
-  hallucinated security actions by validating LLM outputs against system
-  constraints and lookahead predictions before committing.
-  Trigger phrases: "plan incident response", "generate recovery plan",
-  "security response plan", "analyze security logs", "incident recovery",
-  "hallucination-resistant planning"
+description: "Generate reliable incident response and security recovery plans using a generate-check-refine loop with consistency-based abstention. Reduces hallucinated security actions by validating LLM outputs against system constraints and lookahead predictions before committing. Trigger phrases: \"plan incident response\", \"generate recovery plan\", \"security response plan\", \"analyze security logs\", \"incident recovery\", \"hallucination-resistant planning\""
 ---
 
 # Hallucination-Resistant Security Planning

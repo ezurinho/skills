@@ -1,5 +1,5 @@
 ---
-name: FIN-061-intercompany-elimination-tool
+name: intercompany-elimination-tool
 description: "Generated Generative skill for Finance. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

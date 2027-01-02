@@ -1,8 +1,6 @@
 ---
 name: government-procurement
-description: |
-  Guide government procurement processes.
-  TRIGGERS - Use when user needs help with government-procurement related tasks.
+description: Guide government procurement processes. TRIGGERS - Use when user needs help with government-procurement related tasks.
 category: Government
 version: 1.0
 ---

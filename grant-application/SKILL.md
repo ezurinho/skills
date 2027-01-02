@@ -1,8 +1,6 @@
 ---
 name: grant-application
-description: |
-  Write grant applications with project descriptions, budgets, and outcomes.
-  TRIGGERS - Use when user needs help with grant-application related tasks.
+description: Write grant applications with project descriptions, budgets, and outcomes. TRIGGERS - Use when user needs help with grant-application related tasks.
 category: Content Creation
 version: 1.0
 ---

@@ -1,8 +1,6 @@
 ---
 name: game-analytics-plan
-description: |
-  Design game analytics with player behavior tracking.
-  TRIGGERS - Use when user needs help with game-analytics-plan related tasks.
+description: Design game analytics with player behavior tracking. TRIGGERS - Use when user needs help with game-analytics-plan related tasks.
 category: Gaming
 version: 1.0
 ---

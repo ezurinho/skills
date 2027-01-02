@@ -1,8 +1,6 @@
 ---
 name: hotel-management-tools-equipment-checklist
-description: |
-  Select, check and maintain the tools and equipment a hotel manager relies on.
-  TRIGGERS - Use when a hotel manager needs a tools & equipment checklist for guests, hotel teams and owners in hotels and resorts.
+description: Select, check and maintain the tools and equipment a hotel manager relies on. TRIGGERS - Use when a hotel manager needs a tools & equipment checklist for guests, hotel teams and owners in hotels and resorts.
 category: Hotel Management
 license: MIT
 version: 1.0

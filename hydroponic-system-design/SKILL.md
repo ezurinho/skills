@@ -1,8 +1,6 @@
 ---
 name: hydroponic-system-design
-description: |
-  Design hydroponic systems.
-  TRIGGERS - Use when user needs help with hydroponic-system-design related tasks.
+description: Design hydroponic systems. TRIGGERS - Use when user needs help with hydroponic-system-design related tasks.
 category: Agriculture
 version: 1.0
 ---

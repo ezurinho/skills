@@ -1,12 +1,6 @@
 ---
 name: image-normalize-variant-policy
-description: >-
-  IMAGE_NORMALIZE per-kind variant policy (allowed `_w*` sizes + webp/png), display URL
-  APIs (getContentUrlImageForKind, siteImageProgressiveUtil), enqueue/backfill order, and
-  media vs SIH domain split. Use when building or reviewing image display URLs, progressive
-  loading, thumbnail sizes, expense receipts, product/news/offer/preorder/avatar/openim images,
-  IMAGE_NORMALIZE_VARIANT_POLICY, getContentUrlImage, wechatImageProgressiveUtil, or
-  changing which sizes a bind kind may use.
+description: IMAGE_NORMALIZE per-kind variant policy (allowed `_w*` sizes + webp/png), display URL APIs (getContentUrlImageForKind, siteImageProgressiveUtil), enqueue/backfill order, and media vs SIH domain split. Use when building or reviewing image display URLs, progressive loading, thumbnail sizes, expense receipts, product/news/offer/preorder/avatar/openim images, IMAGE_NORMALIZE_VARIANT_POLICY, getContentUrlImage, wechatImageProgressiveUtil, or changing which sizes a bind kind may use.
 ---
 
 # Image normalize variant policy & display URLs

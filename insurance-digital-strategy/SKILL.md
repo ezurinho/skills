@@ -1,8 +1,6 @@
 ---
 name: insurance-digital-strategy
-description: |
-  Design digital insurance strategies.
-  TRIGGERS - Use when user needs help with insurance-digital-strategy related tasks.
+description: Design digital insurance strategies. TRIGGERS - Use when user needs help with insurance-digital-strategy related tasks.
 category: Insurance
 version: 1.0
 ---

@@ -1,10 +1,6 @@
 ---
 name: issue-to-records
-description: >-
-  Prepare or refine an issue for delegation, or curate lasting knowledge
-  from it into Docmost Records. Use for issue review/refinement, requested record
-  migration, or a consequential durable finding; ordinary implementation
-  choices and PR reviews do not require Records edits or an ADR.
+description: Prepare or refine an issue for delegation, or curate lasting knowledge from it into Docmost Records. Use for issue review/refinement, requested record migration, or a consequential durable finding; ordinary implementation choices and PR reviews do not require Records edits or an ADR.
 ---
 
 # Issues and durable records

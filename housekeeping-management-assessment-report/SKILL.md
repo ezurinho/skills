@@ -1,8 +1,6 @@
 ---
 name: housekeeping-management-assessment-report
-description: |
-  Assess hotel guests and housekeeping teams and write a defensible findings report as a housekeeping manager.
-  TRIGGERS - Use when a housekeeping manager needs a assessment & findings report for hotel guests and housekeeping teams in hotels and serviced apartments.
+description: Assess hotel guests and housekeeping teams and write a defensible findings report as a housekeeping manager. TRIGGERS - Use when a housekeeping manager needs a assessment & findings report for hotel guests and housekeeping teams in hotels and serviced apartments.
 category: Housekeeping Management
 license: MIT
 version: 1.0

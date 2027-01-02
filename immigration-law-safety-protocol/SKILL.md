@@ -1,8 +1,6 @@
 ---
 name: immigration-law-safety-protocol
-description: |
-  Work safely in a law firm and immigration tribunals: a practical safety protocol for a immigration solicitor and individuals, families and employers navigating immigration rules.
-  TRIGGERS - Use when a immigration solicitor needs a safety protocol for individuals, families and employers navigating immigration rules in a law firm and immigration tribunals.
+description: "Work safely in a law firm and immigration tribunals: a practical safety protocol for a immigration solicitor and individuals, families and employers navigating immigration rules. TRIGGERS - Use when a immigration solicitor needs a safety protocol for individuals, families and employers navigating immigration rules in a law firm and immigration tribunals."
 category: Immigration Law
 license: MIT
 version: 1.0

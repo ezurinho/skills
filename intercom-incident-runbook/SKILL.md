@@ -1,13 +1,8 @@
 ---
 name: intercom-incident-runbook
-description: |
-  Execute Intercom incident response procedures with triage, mitigation, and postmortem.
+description: Execute Intercom incident response procedures with triage, mitigation, and postmortem. Use when responding to Intercom API outages, investigating integration errors, or running post-incident reviews for Intercom failures. Trigger with phrases like "intercom incident", "intercom outage", "intercom down", "intercom on-call", "intercom emergency", "intercom broken".
 
-  Use when responding to Intercom API outages, investigating integration errors,
-  or running post-incident reviews for Intercom failures.
 
-  Trigger with phrases like "intercom incident", "intercom outage",
-  "intercom down", "intercom on-call", "intercom emergency", "intercom broken".
 allowed-tools: Bash(curl:*), Bash(kubectl:*)
 version: 1.6.0
 license: MIT

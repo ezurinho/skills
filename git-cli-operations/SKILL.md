@@ -1,4 +1,5 @@
 ---
+name: git-cli-operations
 title: git-cli-operations
 description: Read this before working on anything git related. Complete operational reference for safely managing local and remote Git repositories hosted on github.com via git and gh CLI.
 

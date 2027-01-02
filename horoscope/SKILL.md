@@ -1,6 +1,6 @@
 ---
 version: "2.0.0"
-name: Horoscope
+name: horoscope
 description: "Read daily horoscopes, check zodiac compatibility, and explore sign traits. Use when checking fortunes, matching compatibility, or analyzing sign traits."
 author: BytesAgain
 homepage: https://bytesagain.com

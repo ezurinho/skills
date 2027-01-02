@@ -1,8 +1,6 @@
 ---
 name: full-text-search-setup
-description: |
-  Set up full-text search with Elasticsearch.
-  TRIGGERS - Use when user needs help with full-text-search-setup related tasks.
+description: Set up full-text search with Elasticsearch. TRIGGERS - Use when user needs help with full-text-search-setup related tasks.
 category: Development
 version: 1.0
 ---

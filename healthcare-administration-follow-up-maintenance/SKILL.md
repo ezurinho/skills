@@ -1,8 +1,6 @@
 ---
 name: healthcare-administration-follow-up-maintenance
-description: |
-  Plan follow-up and maintenance so gains for patients, clinical teams and service managers are checked and sustained.
-  TRIGGERS - Use when a healthcare administrator needs a follow-up & maintenance schedule for patients, clinical teams and service managers in hospital and clinic administration offices.
+description: Plan follow-up and maintenance so gains for patients, clinical teams and service managers are checked and sustained. TRIGGERS - Use when a healthcare administrator needs a follow-up & maintenance schedule for patients, clinical teams and service managers in hospital and clinic administration offices.
 category: Healthcare Administration
 license: MIT
 version: 1.0

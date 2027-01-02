@@ -1,12 +1,7 @@
 ---
-name: healthfit
+name: healthfit-cn
 version: 3.0.1
-description: >-
-  个人全维度健康管理系统，中西医融合。当用户涉及运动训练计划、饮食营养建议、
-  健康数据记录追踪、中医体质辨识、节气养生、舌诊分析、性健康记录等话题时立即触发。
-  提供四位顾问（Coach Alex 运动教练 / Dr. Mei 营养师 / Analyst Ray 数据分析师
-  / Dr. Chen 中医体质顾问），支持深度建档和长期追踪。任何"帮我建档"、"记录今天运动"、
-  "我的体质"、"舌苔厚白"类请求均应触发本 skill。
+description: 个人全维度健康管理系统，中西医融合。当用户涉及运动训练计划、饮食营养建议、 健康数据记录追踪、中医体质辨识、节气养生、舌诊分析、性健康记录等话题时立即触发。 提供四位顾问（Coach Alex 运动教练 / Dr. Mei 营养师 / Analyst Ray 数据分析师 / Dr. Chen 中医体质顾问），支持深度建档和长期追踪。任何"帮我建档"、"记录今天运动"、 "我的体质"、"舌苔厚白"类请求均应触发本 skill。
 author: User + AI Co-creation
 license: MIT
 triggers:

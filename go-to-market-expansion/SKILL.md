@@ -1,8 +1,6 @@
 ---
 name: go-to-market-expansion
-description: |
-  Plan GTM expansion into new markets.
-  TRIGGERS - Use when user needs help with go-to-market-expansion related tasks.
+description: Plan GTM expansion into new markets. TRIGGERS - Use when user needs help with go-to-market-expansion related tasks.
 category: Sales & Marketing
 version: 1.0
 ---

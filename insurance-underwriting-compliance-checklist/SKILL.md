@@ -1,8 +1,6 @@
 ---
 name: insurance-underwriting-compliance-checklist
-description: |
-  Check work in insurance offices against the laws, standards and codes that govern a insurance underwriter.
-  TRIGGERS - Use when a insurance underwriter needs a compliance & standards checklist for brokers, policyholders and insurers in insurance offices.
+description: Check work in insurance offices against the laws, standards and codes that govern a insurance underwriter. TRIGGERS - Use when a insurance underwriter needs a compliance & standards checklist for brokers, policyholders and insurers in insurance offices.
 category: Insurance Underwriting
 license: MIT
 version: 1.0

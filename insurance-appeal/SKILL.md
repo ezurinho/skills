@@ -1,8 +1,6 @@
 ---
 name: insurance-appeal
-description: |
-  Write insurance appeal letters with documentation.
-  TRIGGERS - Use when user needs help with insurance-appeal related tasks.
+description: Write insurance appeal letters with documentation. TRIGGERS - Use when user needs help with insurance-appeal related tasks.
 category: Healthcare
 version: 1.0
 ---

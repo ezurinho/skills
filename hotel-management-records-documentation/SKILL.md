@@ -1,8 +1,6 @@
 ---
 name: hotel-management-records-documentation
-description: |
-  Create and maintain accurate, auditable records for work with guests, hotel teams and owners.
-  TRIGGERS - Use when a hotel manager needs a records & documentation for guests, hotel teams and owners in hotels and resorts.
+description: Create and maintain accurate, auditable records for work with guests, hotel teams and owners. TRIGGERS - Use when a hotel manager needs a records & documentation for guests, hotel teams and owners in hotels and resorts.
 category: Hotel Management
 license: MIT
 version: 1.0

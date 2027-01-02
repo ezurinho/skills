@@ -1,8 +1,6 @@
 ---
 name: hairdressing-service-plan
-description: |
-  Design a realistic, measurable service plan for salon clients as a hairdresser.
-  TRIGGERS - Use when a hairdresser needs a service plan design for salon clients in hair salons and barbershops.
+description: Design a realistic, measurable service plan for salon clients as a hairdresser. TRIGGERS - Use when a hairdresser needs a service plan design for salon clients in hair salons and barbershops.
 category: Hairdressing
 license: MIT
 version: 1.0

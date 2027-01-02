@@ -1,9 +1,6 @@
 ---
 name: hubspot-webhook-handlers
-description: >-
-  Build and debug HubSpot v3 webhook handlers with signature verification, Redis deduplication, fast
-  200 replies, a dead-letter queue and ordering guards. Use when events arrive twice, out of order
-  or fail verification. Trigger with "hubspot webhook", "hubspot signature mismatch".
+description: Build and debug HubSpot v3 webhook handlers with signature verification, Redis deduplication, fast 200 replies, a dead-letter queue and ordering guards. Use when events arrive twice, out of order or fail verification. Trigger with "hubspot webhook", "hubspot signature mismatch".
 allowed-tools: Read, Write, Edit, Bash(curl:*), Bash(jq:*), Bash(python3:*), Grep
 version: 2.10.0
 license: MIT

@@ -1,8 +1,6 @@
 ---
 name: immigration-law-incident-report
-description: |
-  Respond to, record and learn from incidents involving individuals, families and employers navigating immigration rules in a law firm and immigration tribunals.
-  TRIGGERS - Use when a immigration solicitor needs a incident reporting & response for individuals, families and employers navigating immigration rules in a law firm and immigration tribunals.
+description: Respond to, record and learn from incidents involving individuals, families and employers navigating immigration rules in a law firm and immigration tribunals. TRIGGERS - Use when a immigration solicitor needs a incident reporting & response for individuals, families and employers navigating immigration rules in a law firm and immigration tribunals.
 category: Immigration Law
 license: MIT
 version: 1.0

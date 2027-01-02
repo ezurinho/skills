@@ -1,7 +1,6 @@
 ---
 name: gh-draft-work-item
-description: >
-  Internal helper. Load only when explicitly named by another skill or agent.
+description: Internal helper. Load only when explicitly named by another skill or agent.
 user-invocable: true
 disable-model-invocation: false
 ---

@@ -1,8 +1,6 @@
 ---
 name: hairdressing-professional-development
-description: |
-  Plan and evidence continuing professional development for a practising hairdresser.
-  TRIGGERS - Use when a hairdresser needs a continuing professional development plan for salon clients in hair salons and barbershops.
+description: Plan and evidence continuing professional development for a practising hairdresser. TRIGGERS - Use when a hairdresser needs a continuing professional development plan for salon clients in hair salons and barbershops.
 category: Hairdressing
 license: MIT
 version: 1.0

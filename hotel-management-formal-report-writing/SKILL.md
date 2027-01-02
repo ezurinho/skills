@@ -1,8 +1,6 @@
 ---
 name: hotel-management-formal-report-writing
-description: |
-  Write formal reports as a hotel manager that stand up to scrutiny from any reader.
-  TRIGGERS - Use when a hotel manager needs a formal report writing for guests, hotel teams and owners in hotels and resorts.
+description: Write formal reports as a hotel manager that stand up to scrutiny from any reader. TRIGGERS - Use when a hotel manager needs a formal report writing for guests, hotel teams and owners in hotels and resorts.
 category: Hotel Management
 license: MIT
 version: 1.0

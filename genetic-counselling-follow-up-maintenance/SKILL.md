@@ -1,8 +1,6 @@
 ---
 name: genetic-counselling-follow-up-maintenance
-description: |
-  Plan follow-up and maintenance so gains for individuals and families with or at risk of inherited conditions are checked and sustained.
-  TRIGGERS - Use when a genetic counsellor needs a follow-up & maintenance schedule for individuals and families with or at risk of inherited conditions in a clinical genetics service.
+description: Plan follow-up and maintenance so gains for individuals and families with or at risk of inherited conditions are checked and sustained. TRIGGERS - Use when a genetic counsellor needs a follow-up & maintenance schedule for individuals and families with or at risk of inherited conditions in a clinical genetics service.
 category: Genetic Counselling
 license: MIT
 version: 1.0

@@ -1,10 +1,6 @@
 ---
 name: ios-app-scaffold
-description: |
-  Scaffold iOS apps with Tuist and layered architecture (Domain, Infrastructure, App).
-  Use when: (1) Creating a new iOS app project, (2) Setting up Tuist project structure,
-  (3) User asks to "create an iOS app", "scaffold an app", or "set up a new Swift project",
-  (4) User wants layered/clean architecture for iOS, (5) User mentions Tuist setup.
+description: "Scaffold iOS apps with Tuist and layered architecture (Domain, Infrastructure, App). Use when: (1) Creating a new iOS app project, (2) Setting up Tuist project structure, (3) User asks to \"create an iOS app\", \"scaffold an app\", or \"set up a new Swift project\", (4) User wants layered/clean architecture for iOS, (5) User mentions Tuist setup."
 ---
 
 # iOS App Scaffold

@@ -1,9 +1,6 @@
 ---
 name: jetson-generate-kb
-description: >-
-  Build a per-target knowledge-base markdown next to the active
-  profile by walking the BSP root and source tree. Use after
-  init-image / init-source; not for editing profile fields.
+description: Build a per-target knowledge-base markdown next to the active profile by walking the BSP root and source tree. Use after init-image / init-source; not for editing profile fields.
 version: 0.0.1
 license: "Apache-2.0"
 metadata:

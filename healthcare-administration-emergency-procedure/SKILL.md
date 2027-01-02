@@ -1,8 +1,6 @@
 ---
 name: healthcare-administration-emergency-procedure
-description: |
-  Respond to emergencies in hospital and clinic administration offices calmly, in role and in the right order.
-  TRIGGERS - Use when a healthcare administrator needs a emergency response procedure for patients, clinical teams and service managers in hospital and clinic administration offices.
+description: Respond to emergencies in hospital and clinic administration offices calmly, in role and in the right order. TRIGGERS - Use when a healthcare administrator needs a emergency response procedure for patients, clinical teams and service managers in hospital and clinic administration offices.
 category: Healthcare Administration
 license: MIT
 version: 1.0

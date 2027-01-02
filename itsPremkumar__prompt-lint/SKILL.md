@@ -1,5 +1,5 @@
 ---
-name: prompt-lint
+name: itsPremkumar__prompt-lint
 version: 2.0.0
 description: Lint AI prompts: clarity, safety, injection risks, template validity
 tags: ["lint", "prompt", "ai", "cli", "safety", "quality", "python", "open-source", "agent", "automation", "MIT"]

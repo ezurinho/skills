@@ -1,8 +1,6 @@
 ---
 name: insurance-newsletter
-description: |
-  Write insurance agency newsletters with tips and updates.
-  TRIGGERS - Use when user needs help with insurance-newsletter related tasks.
+description: Write insurance agency newsletters with tips and updates. TRIGGERS - Use when user needs help with insurance-newsletter related tasks.
 category: Insurance
 version: 1.0
 ---

@@ -1,9 +1,6 @@
 ---
 name: getpix
-description: >-
-  Find and fetch free licensed stock photos (Pexels, Unsplash, Openverse, Wikimedia): add
-  optimized WebP to a site, or show a photo in chat. Triggers: "find an image of X", «عکس پیدا
-  کن», «عکس بذار». Not AI generation; for a whole site use photo-pass.
+description: "Find and fetch free licensed stock photos (Pexels, Unsplash, Openverse, Wikimedia): add optimized WebP to a site, or show a photo in chat. Triggers: \"find an image of X\", «عکس پیدا کن», «عکس بذار». Not AI generation; for a whole site use photo-pass."
 ---
 
 # getpix

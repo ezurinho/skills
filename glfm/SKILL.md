@@ -1,4 +1,5 @@
 ---
+name: glfm
 description: GitLab-Flavored Markdown (GLFM) syntax reference. Use when writing markdown that will be rendered by GitLab (issues, MRs, wikis, READMEs, documentation).
 user-invocable: true
 ---

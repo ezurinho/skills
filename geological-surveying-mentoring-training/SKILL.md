@@ -1,8 +1,6 @@
 ---
 name: geological-surveying-mentoring-training
-description: |
-  Train and mentor junior colleagues toward competent, safe engineering geologist and surveyor practice.
-  TRIGGERS - Use when a engineering geologist and surveyor needs a mentoring & training junior staff for mining, construction and environmental clients in field sites and laboratories.
+description: Train and mentor junior colleagues toward competent, safe engineering geologist and surveyor practice. TRIGGERS - Use when a engineering geologist and surveyor needs a mentoring & training junior staff for mining, construction and environmental clients in field sites and laboratories.
 category: Geological Surveying
 license: MIT
 version: 1.0

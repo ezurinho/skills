@@ -1,5 +1,5 @@
 ---
-name: sigint-rf-skill
+name: isaacbentley__sigint-rf-skill
 description: Triages, identifies, and decodes raw RF signals (IQ data, SigMF files) using SDR tools, Python DSP, and the Signal Identification Reference Matrix. Use this skill when a user needs help investigating radio interference, demodulating unknown wireless protocols, capturing data from SDRs (RTL-SDR, HackRF, USRP), or analyzing raw RF data.
 ---
 

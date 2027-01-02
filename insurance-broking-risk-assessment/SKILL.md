@@ -1,8 +1,6 @@
 ---
 name: insurance-broking-risk-assessment
-description: |
-  Identify, score and control the risks in work for businesses and individuals buying insurance in brokerages and client premises.
-  TRIGGERS - Use when a insurance broker needs a risk assessment for businesses and individuals buying insurance in brokerages and client premises.
+description: Identify, score and control the risks in work for businesses and individuals buying insurance in brokerages and client premises. TRIGGERS - Use when a insurance broker needs a risk assessment for businesses and individuals buying insurance in brokerages and client premises.
 category: Insurance Broking
 license: MIT
 version: 1.0

@@ -1,8 +1,6 @@
 ---
 name: healthcare-administration-service-plan
-description: |
-  Design a realistic, measurable service plan for patients, clinical teams and service managers as a healthcare administrator.
-  TRIGGERS - Use when a healthcare administrator needs a service plan design for patients, clinical teams and service managers in hospital and clinic administration offices.
+description: Design a realistic, measurable service plan for patients, clinical teams and service managers as a healthcare administrator. TRIGGERS - Use when a healthcare administrator needs a service plan design for patients, clinical teams and service managers in hospital and clinic administration offices.
 category: Healthcare Administration
 license: MIT
 version: 1.0

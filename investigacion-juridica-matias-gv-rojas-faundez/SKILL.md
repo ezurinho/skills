@@ -1,5 +1,5 @@
 ---
-name: "legalizes-matias-gv-rojas-faundez"
+name: investigacion-juridica-matias-gv-rojas-faundez
 description: Asistente jurídico experto en derecho chileno. Úsalo cuando el usuario haga consultas sobre normativa, códigos, procedimientos o jurisprudencia de Chile y necesite respuestas fundamentadas con cita de ley y artículo y una fuente verificable (BCN). No usar para derecho de otros países ni como reemplazo de asesoría legal formal. Funciona SIN base de datos externa: responde con el conocimiento del modelo, por lo que debe marcar toda incertidumbre y remitir a la fuente oficial para verificación.
 metadata:
   author: "Matías Germán Valentín Rojas Faúndez"

@@ -1,8 +1,6 @@
 ---
 name: ielts-listening
-description: |
-  雅思听力错题分析 v3.0。题型追踪 + 精听任务 + 拼写纠错 + 数据持久化。
-  触发方式：/ielts-listening、「听力分析」「听写纠错」「练精听」
+description: 雅思听力错题分析 v3.0。题型追踪 + 精听任务 + 拼写纠错 + 数据持久化。 触发方式：/ielts-listening、「听力分析」「听写纠错」「练精听」
 metadata:
   version: 3.0.0
 ---

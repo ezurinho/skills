@@ -1,8 +1,6 @@
 ---
 name: hvac-services-tools-equipment-checklist
-description: |
-  Select, check and maintain the tools and equipment a HVAC technician relies on.
-  TRIGGERS - Use when a HVAC technician needs a tools & equipment checklist for building owners, facilities managers and homeowners in commercial buildings and homes.
+description: Select, check and maintain the tools and equipment a HVAC technician relies on. TRIGGERS - Use when a HVAC technician needs a tools & equipment checklist for building owners, facilities managers and homeowners in commercial buildings and homes.
 category: HVAC Services
 license: MIT
 version: 1.0

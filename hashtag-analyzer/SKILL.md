@@ -1,8 +1,6 @@
 ---
 name: hashtag-analyzer
-description: |
-  Analyze hashtag performance and recommend strategies for reach.
-  TRIGGERS - Use when user needs help with hashtag-analyzer related tasks.
+description: Analyze hashtag performance and recommend strategies for reach. TRIGGERS - Use when user needs help with hashtag-analyzer related tasks.
 category: Data & Analytics
 version: 1.0
 ---

@@ -1,8 +1,6 @@
 ---
 name: git-workflow-design
-description: |
-  Design Git branching workflows.
-  TRIGGERS - Use when user needs help with git-workflow-design related tasks.
+description: Design Git branching workflows. TRIGGERS - Use when user needs help with git-workflow-design related tasks.
 category: Development
 version: 1.0
 ---

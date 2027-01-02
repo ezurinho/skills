@@ -3,14 +3,7 @@ name: icp-research
 version: "4.2"
 author: genesys-growth
 last_updated: 2026-03-15
-description: >
-  Scrapes case studies, testimonials, and solutions pages from a target
-  website to build structured ICP documentation. Produces TAM analysis,
-  firmographic segments, champion and economic buyer personas, use case
-  mapping, customer proof points, and voice-of-customer synthesis with
-  normalized attributes. Requires website URL as primary input.
-  Upstream: recommended company-context. Downstream: feeds positioning,
-  product-messaging, landing-page-copy, content-strategy, and outreach-emails.
+description: "Scrapes case studies, testimonials, and solutions pages from a target website to build structured ICP documentation. Produces TAM analysis, firmographic segments, champion and economic buyer personas, use case mapping, customer proof points, and voice-of-customer synthesis with normalized attributes. Requires website URL as primary input. Upstream: recommended company-context. Downstream: feeds positioning, product-messaging, landing-page-copy, content-strategy, and outreach-emails."
 ---
 
 <!--

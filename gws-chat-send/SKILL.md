@@ -1,5 +1,5 @@
 ---
-name: gworkspace-gws-chat-send
+name: gws-chat-send
 description: "Google Chat: Send a message to a space."
 metadata:
   version: 0.22.5

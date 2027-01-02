@@ -1,8 +1,6 @@
 ---
 name: higher-education-lecturing-metrics-review
-description: |
-  Track, interpret and act on the outcome metrics that matter for a university lecturer.
-  TRIGGERS - Use when a university lecturer needs a metrics & outcomes review for undergraduate and postgraduate students in a university department.
+description: Track, interpret and act on the outcome metrics that matter for a university lecturer. TRIGGERS - Use when a university lecturer needs a metrics & outcomes review for undergraduate and postgraduate students in a university department.
 category: Higher Education Lecturing
 license: MIT
 version: 1.0

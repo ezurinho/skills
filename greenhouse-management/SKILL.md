@@ -1,8 +1,6 @@
 ---
 name: greenhouse-management
-description: |
-  Design greenhouse management systems with climate control.
-  TRIGGERS - Use when user needs help with greenhouse-management related tasks.
+description: Design greenhouse management systems with climate control. TRIGGERS - Use when user needs help with greenhouse-management related tasks.
 category: Agriculture
 version: 1.0
 ---

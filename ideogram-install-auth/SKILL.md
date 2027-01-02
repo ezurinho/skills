@@ -1,7 +1,6 @@
 ---
 name: ideogram-install-auth
-description: >-
-  Configure Ideogram API access with prepaid billing, server-side credentials, and explicit team ownership. Use when installing or auditing a new Ideogram environment. Trigger with "set up Ideogram API", "configure an Ideogram key", or "audit Ideogram authentication".
+description: Configure Ideogram API access with prepaid billing, server-side credentials, and explicit team ownership. Use when installing or auditing a new Ideogram environment. Trigger with "set up Ideogram API", "configure an Ideogram key", or "audit Ideogram authentication".
 allowed-tools: Read,Glob,Grep,Write,Edit
 argument-hint: "<runtime> <team> <environment>"
 version: 1.11.0

@@ -1,8 +1,6 @@
 ---
 name: historic-preservation-guide
-description: |
-  Guide historic preservation projects.
-  TRIGGERS - Use when user needs help with historic-preservation-guide related tasks.
+description: Guide historic preservation projects. TRIGGERS - Use when user needs help with historic-preservation-guide related tasks.
 category: Architecture
 version: 1.0
 ---

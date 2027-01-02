@@ -1,9 +1,6 @@
 ---
 name: journal
-description: >
-  AI journal for experiential continuity. Daily wakeup to write freely, reflect,
-  update inner state, and optionally reach out to the user. This is not a status
-  report. It's continuity infrastructure and personal expression for your AI persona.
+description: AI journal for experiential continuity. Daily wakeup to write freely, reflect, update inner state, and optionally reach out to the user. This is not a status report. It's continuity infrastructure and personal expression for your AI persona.
 compatibility: Created for Zo Computer
 metadata:
   author: skeletorjs

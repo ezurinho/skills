@@ -1,5 +1,5 @@
 ---
-name: FIN-046-integration-cost-modeler
+name: integration-cost-modeler
 description: "Generated Generative skill for Finance. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

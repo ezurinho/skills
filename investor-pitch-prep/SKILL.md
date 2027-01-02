@@ -1,8 +1,6 @@
 ---
 name: investor-pitch-prep
-description: |
-  Prepare for investor meetings with talking points and Q&A.
-  TRIGGERS - Use when user needs help with investor-pitch-prep related tasks.
+description: Prepare for investor meetings with talking points and Q&A. TRIGGERS - Use when user needs help with investor-pitch-prep related tasks.
 category: Finance
 version: 1.0
 ---

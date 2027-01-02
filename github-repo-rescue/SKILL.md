@@ -1,11 +1,6 @@
 ---
 name: github-repo-rescue
-description: >-
-  Rescues deleted, wiped, or takedown-threatened GitHub repos from verified forks
-  into offline Git bundles and independent private non-fork backups with all
-  branches, tags, and submodules. Use for 抢救仓库, 从 Fork 备份, 上游删库,
-  私有非 fork 归档, or rescue repo from forks. Not for local Git recovery
-  (git-safety-net) or routine GitHub CRUD (github-ops).
+description: Rescues deleted, wiped, or takedown-threatened GitHub repos from verified forks into offline Git bundles and independent private non-fork backups with all branches, tags, and submodules. Use for 抢救仓库, 从 Fork 备份, 上游删库, 私有非 fork 归档, or rescue repo from forks. Not for local Git recovery (git-safety-net) or routine GitHub CRUD (github-ops).
 ---
 
 # GitHub Repo Rescue

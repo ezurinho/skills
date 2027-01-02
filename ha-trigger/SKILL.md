@@ -1,5 +1,5 @@
 ---
-name: ha-automation-trigger
+name: ha-trigger
 description: "Fire Aegis detection events in Home Assistant"
 version: 1.0.0
 

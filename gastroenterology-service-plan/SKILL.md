@@ -1,8 +1,6 @@
 ---
 name: gastroenterology-service-plan
-description: |
-  Design a realistic, measurable service plan for patients with digestive system conditions as a gastroenterologist.
-  TRIGGERS - Use when a gastroenterologist needs a service plan design for patients with digestive system conditions in an endoscopy unit and gastroenterology clinic.
+description: Design a realistic, measurable service plan for patients with digestive system conditions as a gastroenterologist. TRIGGERS - Use when a gastroenterologist needs a service plan design for patients with digestive system conditions in an endoscopy unit and gastroenterology clinic.
 category: Gastroenterology
 license: MIT
 version: 1.0

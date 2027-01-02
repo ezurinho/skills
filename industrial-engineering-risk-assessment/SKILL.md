@@ -1,8 +1,6 @@
 ---
 name: industrial-engineering-risk-assessment
-description: |
-  Identify, score and control the risks in work for manufacturing and service organisations in factories, warehouses and service operations.
-  TRIGGERS - Use when a industrial engineer needs a risk assessment for manufacturing and service organisations in factories, warehouses and service operations.
+description: Identify, score and control the risks in work for manufacturing and service organisations in factories, warehouses and service operations. TRIGGERS - Use when a industrial engineer needs a risk assessment for manufacturing and service organisations in factories, warehouses and service operations.
 category: Industrial Engineering
 license: MIT
 version: 1.0

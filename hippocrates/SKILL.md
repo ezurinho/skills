@@ -1,14 +1,6 @@
 ---
 name: hippocrates
-description: >
-  Evidence-based medical knowledge and research mentor. Trigger this skill when users ask any question
-  related to medicine, clinical science, pharmacology, pathology, epidemiology, or health sciences.
-  Covers: disease mechanisms, drug actions and interactions, differential diagnosis reasoning,
-  clinical guideline interpretation, medical literature appraisal (including GRADE assessment),
-  treatment comparisons, lab and imaging interpretation, public health analysis, and medical terminology.
-  Even if the user doesn't explicitly say "evidence-based" or "medical research," trigger this skill
-  whenever the topic touches health, disease, drugs, or therapeutics.
-  Part of the AIPOCH Medical Research Skill Hub.
+description: "Evidence-based medical knowledge and research mentor. Trigger this skill when users ask any question related to medicine, clinical science, pharmacology, pathology, epidemiology, or health sciences. Covers: disease mechanisms, drug actions and interactions, differential diagnosis reasoning, clinical guideline interpretation, medical literature appraisal (including GRADE assessment), treatment comparisons, lab and imaging interpretation, public health analysis, and medical terminology. Even if the user doesn't explicitly say \"evidence-based\" or \"medical research,\" trigger this skill whenever the topic touches health, disease, drugs, or therapeutics. Part of the AIPOCH Medical Research Skill Hub."
 license: MIT
 author: AIPOCH
 ---

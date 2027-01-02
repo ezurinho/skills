@@ -1,8 +1,6 @@
 ---
 name: immigration-law-handover-briefing
-description: |
-  Hand over individuals, families and employers navigating immigration rules or active work to another professional without losing critical detail.
-  TRIGGERS - Use when a immigration solicitor needs a handover briefing for individuals, families and employers navigating immigration rules in a law firm and immigration tribunals.
+description: Hand over individuals, families and employers navigating immigration rules or active work to another professional without losing critical detail. TRIGGERS - Use when a immigration solicitor needs a handover briefing for individuals, families and employers navigating immigration rules in a law firm and immigration tribunals.
 category: Immigration Law
 license: MIT
 version: 1.0

@@ -1,5 +1,5 @@
 ---
-name: gworkspace-gws-docs-write
+name: gws-docs-write
 description: "Google Docs: Append text to a document."
 metadata:
   version: 0.22.5

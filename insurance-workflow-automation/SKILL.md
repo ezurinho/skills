@@ -1,8 +1,6 @@
 ---
 name: insurance-workflow-automation
-description: |
-  Automate insurance workflows.
-  TRIGGERS - Use when user needs help with insurance-workflow-automation related tasks.
+description: Automate insurance workflows. TRIGGERS - Use when user needs help with insurance-workflow-automation related tasks.
 category: Insurance
 version: 1.0
 ---

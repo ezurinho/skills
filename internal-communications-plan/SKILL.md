@@ -1,8 +1,6 @@
 ---
 name: internal-communications-plan
-description: |
-  Design internal communications.
-  TRIGGERS - Use when user needs help with internal-communications-plan related tasks.
+description: Design internal communications. TRIGGERS - Use when user needs help with internal-communications-plan related tasks.
 category: Communications
 version: 1.0
 ---

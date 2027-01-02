@@ -1,8 +1,6 @@
 ---
 name: investment-analysis-mentoring-training
-description: |
-  Train and mentor junior colleagues toward competent, safe investment analyst practice.
-  TRIGGERS - Use when a investment analyst needs a mentoring & training junior staff for fund managers, investors and research subscribers in investment firms.
+description: Train and mentor junior colleagues toward competent, safe investment analyst practice. TRIGGERS - Use when a investment analyst needs a mentoring & training junior staff for fund managers, investors and research subscribers in investment firms.
 category: Investment Analysis
 license: MIT
 version: 1.0

@@ -1,7 +1,6 @@
 ---
 name: instantly-data-handling
-description: >-
-  Govern Instantly lead, email, suppression, export, and deletion data with explicit privacy controls. Use when mapping personal-data flows or reviewing an export, suppression, retention, or erasure request. Trigger with "map Instantly data flows", "export Instantly leads safely", or "handle an Instantly deletion request".
+description: Govern Instantly lead, email, suppression, export, and deletion data with explicit privacy controls. Use when mapping personal-data flows or reviewing an export, suppression, retention, or erasure request. Trigger with "map Instantly data flows", "export Instantly leads safely", or "handle an Instantly deletion request".
 argument-hint: "[data-flow-path] [workspace]"
 allowed-tools: Read, Glob, Grep, WebFetch, Write, Edit
 version: 1.13.0

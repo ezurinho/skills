@@ -1,8 +1,6 @@
 ---
 name: growth-stage-strategy
-description: |
-  Design growth stage strategies.
-  TRIGGERS - Use when user needs help with growth-stage-strategy related tasks.
+description: Design growth stage strategies. TRIGGERS - Use when user needs help with growth-stage-strategy related tasks.
 category: Startup
 version: 1.0
 ---

@@ -1,18 +1,6 @@
 ---
 name: implement-change
-description: >
-  End-to-end path from a change request to implemented, verified code: reads
-  the request from wherever it lives (a markdown file, a Jira ticket, a Notion
-  page, a GitHub issue, or the prompt itself), runs the implementation-planner
-  agent to draft an approach, runs it past the implementation-plan-reviewer
-  agent for unnecessary complexity and missed detail, develops it into an
-  agreed plan with the user, implements it, verifies it with the
-  implementation-reviewer agent (which owns running the tests and linters),
-  and offers both to open a pull request and to archive the plan and outcome
-  to a Notion database of implementation artifacts. Invoked as
-  /medley-tools:implement-change, or when the user asks to "implement this",
-  "build this feature", "work this ticket", "make this change", or "plan and
-  implement".
+description: "End-to-end path from a change request to implemented, verified code: reads the request from wherever it lives (a markdown file, a Jira ticket, a Notion page, a GitHub issue, or the prompt itself), runs the implementation-planner agent to draft an approach, runs it past the implementation-plan-reviewer agent for unnecessary complexity and missed detail, develops it into an agreed plan with the user, implements it, verifies it with the implementation-reviewer agent (which owns running the tests and linters), and offers both to open a pull request and to archive the plan and outcome to a Notion database of implementation artifacts. Invoked as /medley-tools:implement-change, or when the user asks to \"implement this\", \"build this feature\", \"work this ticket\", \"make this change\", or \"plan and implement\"."
 metadata:
   author: medley-tools
   version: 1.5.0

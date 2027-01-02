@@ -1,7 +1,6 @@
 ---
 name: ideogram-migration-deep-dive
-description: >-
-  Plan and execute a staged migration across Ideogram legacy, V3, V4, P-Image, and tool endpoints with semantic comparison and rollback. Use when modernizing a production image workflow. Trigger with "migrate Ideogram legacy API", "move Ideogram V3 to V4", or "redesign an Ideogram image pipeline".
+description: Plan and execute a staged migration across Ideogram legacy, V3, V4, P-Image, and tool endpoints with semantic comparison and rollback. Use when modernizing a production image workflow. Trigger with "migrate Ideogram legacy API", "move Ideogram V3 to V4", or "redesign an Ideogram image pipeline".
 allowed-tools: Read,Glob,Grep,Write,Edit
 argument-hint: "<source-surface> <target-surface> <migration-window>"
 version: 1.11.0

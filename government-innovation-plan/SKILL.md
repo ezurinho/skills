@@ -1,8 +1,6 @@
 ---
 name: government-innovation-plan
-description: |
-  Design government innovation programs.
-  TRIGGERS - Use when user needs help with government-innovation-plan related tasks.
+description: Design government innovation programs. TRIGGERS - Use when user needs help with government-innovation-plan related tasks.
 category: Government
 version: 1.0
 ---

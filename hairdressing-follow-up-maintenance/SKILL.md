@@ -1,8 +1,6 @@
 ---
 name: hairdressing-follow-up-maintenance
-description: |
-  Plan follow-up and maintenance so gains for salon clients are checked and sustained.
-  TRIGGERS - Use when a hairdresser needs a follow-up & maintenance schedule for salon clients in hair salons and barbershops.
+description: Plan follow-up and maintenance so gains for salon clients are checked and sustained. TRIGGERS - Use when a hairdresser needs a follow-up & maintenance schedule for salon clients in hair salons and barbershops.
 category: Hairdressing
 license: MIT
 version: 1.0

@@ -1,8 +1,6 @@
 ---
 name: horticulture-supplies-procurement
-description: |
-  Specify, source and manage the supplies and materials used in nurseries, glasshouses and gardens.
-  TRIGGERS - Use when a horticulturist and grower needs a supplies & procurement for garden centres, landscapers and the public in nurseries, glasshouses and gardens.
+description: Specify, source and manage the supplies and materials used in nurseries, glasshouses and gardens. TRIGGERS - Use when a horticulturist and grower needs a supplies & procurement for garden centres, landscapers and the public in nurseries, glasshouses and gardens.
 category: Horticulture
 license: MIT
 version: 1.0

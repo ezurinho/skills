@@ -1,8 +1,6 @@
 ---
 name: iso-9001-implementation
-description: |
-  Implement ISO 9001 quality systems.
-  TRIGGERS - Use when user needs help with iso-9001-implementation related tasks.
+description: Implement ISO 9001 quality systems. TRIGGERS - Use when user needs help with iso-9001-implementation related tasks.
 category: Operations
 version: 1.0
 ---

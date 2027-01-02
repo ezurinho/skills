@@ -1,8 +1,6 @@
 ---
 name: irb-application
-description: |
-  Write IRB applications for research approval.
-  TRIGGERS - Use when user needs help with irb-application related tasks.
+description: Write IRB applications for research approval. TRIGGERS - Use when user needs help with irb-application related tasks.
 category: Healthcare
 version: 1.0
 ---

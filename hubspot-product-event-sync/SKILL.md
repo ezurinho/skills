@@ -1,13 +1,6 @@
 ---
 name: hubspot-product-event-sync
-description: |
-  Sync backend product events into HubSpot contact and company custom properties using
-  idempotent batched updates — the Segment integration pattern without Segment. Use when
-  you need to push server-side behavioral signals (feature usage, session counts, last-seen
-  timestamps, trial milestones) into HubSpot CRM properties so sales and marketing can
-  act on product data without a CDP in the stack. Trigger with "hubspot product events",
-  "sync events to hubspot", "hubspot custom properties", "hubspot event pipeline",
-  "hubspot segment alternative", "push usage data to hubspot".
+description: Sync backend product events into HubSpot contact and company custom properties using idempotent batched updates — the Segment integration pattern without Segment. Use when you need to push server-side behavioral signals (feature usage, session counts, last-seen timestamps, trial milestones) into HubSpot CRM properties so sales and marketing can act on product data without a CDP in the stack. Trigger with "hubspot product events", "sync events to hubspot", "hubspot custom properties", "hubspot event pipeline", "hubspot segment alternative", "push usage data to hubspot".
 allowed-tools: Read, Write, Edit, Bash(curl:*), Bash(jq:*), Bash(python3:*), Grep
 version: 2.10.0
 license: MIT

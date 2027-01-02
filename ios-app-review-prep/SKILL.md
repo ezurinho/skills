@@ -1,8 +1,6 @@
 ---
 name: ios-app-review-prep
-description: |
-  Prepare iOS apps for App Store review.
-  TRIGGERS - Use when user needs help with ios-app-review-prep related tasks.
+description: Prepare iOS apps for App Store review. TRIGGERS - Use when user needs help with ios-app-review-prep related tasks.
 category: Development
 version: 1.0
 ---

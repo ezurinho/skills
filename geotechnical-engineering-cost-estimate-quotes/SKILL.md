@@ -1,8 +1,6 @@
 ---
 name: geotechnical-engineering-cost-estimate-quotes
-description: |
-  Build transparent, defensible cost estimates and quotes as a geotechnical engineer.
-  TRIGGERS - Use when a geotechnical engineer needs a cost estimates & quotes for developers, contractors and infrastructure owners in site investigation teams and design offices.
+description: Build transparent, defensible cost estimates and quotes as a geotechnical engineer. TRIGGERS - Use when a geotechnical engineer needs a cost estimates & quotes for developers, contractors and infrastructure owners in site investigation teams and design offices.
 category: Geotechnical Engineering
 license: MIT
 version: 1.0

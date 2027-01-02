@@ -1,8 +1,6 @@
 ---
 name: hotel-sop-writer
-description: |
-  Write hotel standard operating procedures.
-  TRIGGERS - Use when user needs help with hotel-sop-writer related tasks.
+description: Write hotel standard operating procedures. TRIGGERS - Use when user needs help with hotel-sop-writer related tasks.
 category: Hospitality
 version: 1.0
 ---

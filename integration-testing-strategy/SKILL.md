@@ -1,8 +1,6 @@
 ---
 name: integration-testing-strategy
-description: |
-  Design integration testing strategies.
-  TRIGGERS - Use when user needs help with integration-testing-strategy related tasks.
+description: Design integration testing strategies. TRIGGERS - Use when user needs help with integration-testing-strategy related tasks.
 category: Development
 version: 1.0
 ---

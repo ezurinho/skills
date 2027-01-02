@@ -1,8 +1,6 @@
 ---
 name: homeschool-curriculum
-description: |
-  Design homeschool curricula.
-  TRIGGERS - Use when user needs help with homeschool-curriculum related tasks.
+description: Design homeschool curricula. TRIGGERS - Use when user needs help with homeschool-curriculum related tasks.
 category: Parenting
 version: 1.0
 ---

@@ -1,5 +1,5 @@
 ---
-name: xiaohei-penguin-illustrations
+name: hayleyyc__little-penguin-illustrations
 description: 生成「小黑企鹅 IP」手绘风格的中文正文配图 / 小红书小绿书图文卡片 / 产品宣传封面。固定企鹅造型锚点（黑身白肚 + 橙喙橙脚 + 白点眼 + deadpan 表情），多张配图保持造型一致；配色克制（黑主体 + 橙箭头 + 红高亮 + 蓝次级）；纯白底大留白。适用于：产品功能宣传、价格说明、概念隐喻、流程图、对比图、场景列表卡片。
 version: 1.0.0
 agent_created: false

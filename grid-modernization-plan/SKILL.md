@@ -1,8 +1,6 @@
 ---
 name: grid-modernization-plan
-description: |
-  Plan grid modernization with smart grid technology.
-  TRIGGERS - Use when user needs help with grid-modernization-plan related tasks.
+description: Plan grid modernization with smart grid technology. TRIGGERS - Use when user needs help with grid-modernization-plan related tasks.
 category: Energy
 version: 1.0
 ---

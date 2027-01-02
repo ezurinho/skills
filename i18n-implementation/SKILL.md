@@ -1,8 +1,6 @@
 ---
 name: i18n-implementation
-description: |
-  Implement internationalization with localization.
-  TRIGGERS - Use when user needs help with i18n-implementation related tasks.
+description: Implement internationalization with localization. TRIGGERS - Use when user needs help with i18n-implementation related tasks.
 category: Development
 version: 1.0
 ---

@@ -1,5 +1,5 @@
 ---
-name: gworkspace-gws-drive-upload
+name: gws-drive-upload
 description: "Google Drive: Upload a file with automatic metadata."
 metadata:
   version: 0.22.5

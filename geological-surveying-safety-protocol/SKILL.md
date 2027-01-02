@@ -1,8 +1,6 @@
 ---
 name: geological-surveying-safety-protocol
-description: |
-  Work safely in field sites and laboratories: a practical safety protocol for a engineering geologist and surveyor and mining, construction and environmental clients.
-  TRIGGERS - Use when a engineering geologist and surveyor needs a safety protocol for mining, construction and environmental clients in field sites and laboratories.
+description: "Work safely in field sites and laboratories: a practical safety protocol for a engineering geologist and surveyor and mining, construction and environmental clients. TRIGGERS - Use when a engineering geologist and surveyor needs a safety protocol for mining, construction and environmental clients in field sites and laboratories."
 category: Geological Surveying
 license: MIT
 version: 1.0

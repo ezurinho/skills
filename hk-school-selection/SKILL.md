@@ -1,15 +1,6 @@
 ---
 name: hk-school-selection
-description: >-
-  Advise families on choosing schools in Hong Kong across kindergarten,
-  primary, and secondary levels. Use this skill whenever the user is comparing,
-  shortlisting, or asking for recommendations about Hong Kong schools — including
-  questions about school nets (校网), Banding (组别), Direct Subsidy Scheme (直资/DSS)
-  vs aided/government schools (官津), through-train schools (一条龙), POA/SSPA
-  admission mechanisms, application timelines, or which school suits a particular
-  family. Trigger this even when the user just mentions "选校", "幼稚园/小学/中学怎么选",
-  "叩门", "插班", "school net", or names a Hong Kong district and asks about schools,
-  even if they don't explicitly say "skill" or "framework".
+description: Advise families on choosing schools in Hong Kong across kindergarten, primary, and secondary levels. Use this skill whenever the user is comparing, shortlisting, or asking for recommendations about Hong Kong schools — including questions about school nets (校网), Banding (组别), Direct Subsidy Scheme (直资/DSS) vs aided/government schools (官津), through-train schools (一条龙), POA/SSPA admission mechanisms, application timelines, or which school suits a particular family. Trigger this even when the user just mentions "选校", "幼稚园/小学/中学怎么选", "叩门", "插班", "school net", or names a Hong Kong district and asks about schools, even if they don't explicitly say "skill" or "framework".
 ---
 
 # 香港选校顾问 (Hong Kong School Selection Advisor)

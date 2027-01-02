@@ -1,7 +1,6 @@
 ---
 name: ideogram-common-errors
-description: >-
-  Diagnose Ideogram authentication, validation, throttling, capacity, safety, and asset-expiry failures by evidence class. Use when a request fails or returns no usable image. Trigger with "debug Ideogram 422", "fix Ideogram 429", or "diagnose an empty Ideogram URL".
+description: Diagnose Ideogram authentication, validation, throttling, capacity, safety, and asset-expiry failures by evidence class. Use when a request fails or returns no usable image. Trigger with "debug Ideogram 422", "fix Ideogram 429", or "diagnose an empty Ideogram URL".
 allowed-tools: Read,Glob,Grep,Write,Edit
 argument-hint: "<status-or-symptom> <endpoint> <environment>"
 version: 1.11.0

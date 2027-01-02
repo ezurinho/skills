@@ -1,8 +1,6 @@
 ---
 name: gameplay-loop-doc
-description: >-
-  Writes a gameplay loop doc from verbs and rewards the user states. Use when
-  the user asks to document a core loop.
+description: Writes a gameplay loop doc from verbs and rewards the user states. Use when the user asks to document a core loop.
 license: Apache-2.0
 metadata:
   category: gaming

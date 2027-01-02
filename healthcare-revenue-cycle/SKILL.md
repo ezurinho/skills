@@ -1,8 +1,6 @@
 ---
 name: healthcare-revenue-cycle
-description: |
-  Design healthcare revenue cycle management.
-  TRIGGERS - Use when user needs help with healthcare-revenue-cycle related tasks.
+description: Design healthcare revenue cycle management. TRIGGERS - Use when user needs help with healthcare-revenue-cycle related tasks.
 category: Healthcare
 version: 1.0
 ---

@@ -1,8 +1,6 @@
 ---
 name: green-certification-guide
-description: |
-  Guide green building and energy certifications.
-  TRIGGERS - Use when user needs help with green-certification-guide related tasks.
+description: Guide green building and energy certifications. TRIGGERS - Use when user needs help with green-certification-guide related tasks.
 category: Energy & Utilities
 version: 1.0
 ---

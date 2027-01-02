@@ -1,5 +1,5 @@
 ---
-name: force-associations
+name: iandanforth__force-associations
 description: Generate surprising, non-obvious connections through randomness and forced association. Use when Codex needs to break out of familiar idea paths for brainstorming, creative writing, names, metaphors, concepts, characters, tropes, riddles, product ideas, or reframing; when a user asks to think outside the box; or when asked to create or fill a random association matrix.
 ---
 

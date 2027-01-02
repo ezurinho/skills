@@ -1,11 +1,6 @@
 ---
 name: issue-workflow
-description: >
-  Use when setting up GitHub issue tracking, planning implementation work
-  (creating epics and child issues from a plan), when a user request spans
-  multiple concerns that should be separate issues, or when staged changes span
-  multiple issues and should be split. Also invoked automatically throughout
-  the development lifecycle when Work Tracking is enabled in CLAUDE.md.
+description: Use when setting up GitHub issue tracking, planning implementation work (creating epics and child issues from a plan), when a user request spans multiple concerns that should be separate issues, or when staged changes span multiple issues and should be split. Also invoked automatically throughout the development lifecycle when Work Tracking is enabled in CLAUDE.md.
 slash-command: false
 ---
 

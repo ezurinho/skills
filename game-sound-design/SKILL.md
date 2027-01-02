@@ -1,8 +1,6 @@
 ---
 name: game-sound-design
-description: |
-  Plan game sound design with effects and music.
-  TRIGGERS - Use when user needs help with game-sound-design related tasks.
+description: Plan game sound design with effects and music. TRIGGERS - Use when user needs help with game-sound-design related tasks.
 category: Gaming
 version: 1.0
 ---

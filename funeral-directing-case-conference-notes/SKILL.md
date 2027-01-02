@@ -1,8 +1,6 @@
 ---
 name: funeral-directing-case-conference-notes
-description: |
-  Prepare for, contribute to and record case conferences and multi-professional meetings.
-  TRIGGERS - Use when a funeral director needs a case conference & meeting notes for bereaved families in funeral homes, crematoria and cemeteries.
+description: Prepare for, contribute to and record case conferences and multi-professional meetings. TRIGGERS - Use when a funeral director needs a case conference & meeting notes for bereaved families in funeral homes, crematoria and cemeteries.
 category: Funeral Directing
 license: MIT
 version: 1.0

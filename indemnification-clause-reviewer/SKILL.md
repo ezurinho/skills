@@ -1,5 +1,5 @@
 ---
-name: LEG-034-indemnification-clause-reviewer
+name: indemnification-clause-reviewer
 description: "Generated Conversational skill for Legal. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

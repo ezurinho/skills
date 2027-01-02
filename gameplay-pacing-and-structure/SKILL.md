@@ -1,9 +1,6 @@
 ---
 name: gameplay-pacing-and-structure
-description: |
-  当 $gameplay-design-orchestrator 已锁定循环阶段、且本节奏阶段恰好是下一步时使用；
-  或者用于修订已锁定的游戏玩法包的节奏层。不要在上游循环未定义的情况下
-  将其作为独立的快捷入口使用。
+description: 当 $gameplay-design-orchestrator 已锁定循环阶段、且本节奏阶段恰好是下一步时使用； 或者用于修订已锁定的游戏玩法包的节奏层。不要在上游循环未定义的情况下 将其作为独立的快捷入口使用。
 ---
 
 # 游戏玩法节奏与结构

@@ -1,5 +1,5 @@
 ---
-name: supplier-onboarding
+name: fusion-supplier-onboarding
 description: Oracle EBS to Oracle Fusion Supplier Onboarding transformation support. Use when Codex needs to generate or improve supplier onboarding operating models, approval flows, supplier master governance, bank/tax/site controls, integrations and conversion plans, supplier user provisioning, communications and adoption plans, KPI/reporting designs, testing, cutover, hypercare plans, RACI matrices, decision logs, control matrices, and related Oracle Fusion Supplier Management deliverables.
 ---
 

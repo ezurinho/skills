@@ -1,5 +1,5 @@
 ---
-name: WEB-107-intersection-observer-wrapper
+name: intersection-observer-wrapper
 description: "Generated Analytical skill for Web Development. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

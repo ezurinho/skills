@@ -1,5 +1,5 @@
 ---
-name: skill-porter
+name: jduncan-rva__skill-porter
 description: Converts Claude Code skills to Gemini CLI extensions and vice versa. Use when the user wants to make a skill cross-platform compatible, port a skill between platforms, or create a universal extension that works on both Claude Code and Gemini CLI.
 allowed-tools:
   - Read

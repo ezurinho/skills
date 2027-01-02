@@ -1,16 +1,6 @@
 ---
 name: hill-climb
-description: >-
-  Improve an artifact against a trustworthy score in a loop: agree a goal file
-  with the owner, prove and freeze the check, try one hypothesis per attempt,
-  keep only gains past noise with guards green, log every attempt, check in
-  when stalled, and deliver the kept changes as a PR. Use when the user says
-  "hill-climb X", "hillclimb", or "keep improving X until it scores Y", or asks
-  to push a measurable score toward a target over many attempts. Not for a
-  one-off council scoring request, an "improve X" edit with no score, a prompt
-  audit or edit with no score (prompt-crafter), a single eval run, building
-  or proving a check before a climb (prepare-hill-climb), a reflect request,
-  or "Plan #N".
+description: "Improve an artifact against a trustworthy score in a loop: agree a goal file with the owner, prove and freeze the check, try one hypothesis per attempt, keep only gains past noise with guards green, log every attempt, check in when stalled, and deliver the kept changes as a PR. Use when the user says \"hill-climb X\", \"hillclimb\", or \"keep improving X until it scores Y\", or asks to push a measurable score toward a target over many attempts. Not for a one-off council scoring request, an \"improve X\" edit with no score, a prompt audit or edit with no score (prompt-crafter), a single eval run, building or proving a check before a climb (prepare-hill-climb), a reflect request, or \"Plan #N\"."
 ---
 
 # Hill-Climb

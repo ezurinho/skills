@@ -1,8 +1,6 @@
 ---
 name: investment-analysis-client-explanation
-description: |
-  Explain complex investment analyst matters to fund managers, investors and research subscribers in plain, honest language.
-  TRIGGERS - Use when a investment analyst needs a client explanation & communication guide for fund managers, investors and research subscribers in investment firms.
+description: Explain complex investment analyst matters to fund managers, investors and research subscribers in plain, honest language. TRIGGERS - Use when a investment analyst needs a client explanation & communication guide for fund managers, investors and research subscribers in investment firms.
 category: Investment Analysis
 license: MIT
 version: 1.0

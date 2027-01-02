@@ -1,10 +1,6 @@
 ---
 name: growth-deploy
-description: >-
-  Build, push xingai-growth-monitor to git, and deploy Fly.io backend (xingai-growth-api).
-  Use when the user invokes /growth-deploy or asks to push/deploy Growth Monitor,
-  growth.xingai.app, or xingai-growth-api to Fly.io. Runs npm build, commit (if needed),
-  push, flyctl deploy from back-end/, and health checks end-to-end.
+description: Build, push xingai-growth-monitor to git, and deploy Fly.io backend (xingai-growth-api). Use when the user invokes /growth-deploy or asks to push/deploy Growth Monitor, growth.xingai.app, or xingai-growth-api to Fly.io. Runs npm build, commit (if needed), push, flyctl deploy from back-end/, and health checks end-to-end.
 ---
 
 # Growth Monitor — Build + Git Push + Fly Deploy

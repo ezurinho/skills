@@ -1,8 +1,6 @@
 ---
 name: interior-architecture-plan
-description: |
-  Plan interior architecture.
-  TRIGGERS - Use when user needs help with interior-architecture-plan related tasks.
+description: Plan interior architecture. TRIGGERS - Use when user needs help with interior-architecture-plan related tasks.
 category: Architecture
 version: 1.0
 ---

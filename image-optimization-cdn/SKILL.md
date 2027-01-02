@@ -2,7 +2,7 @@
 name: image-optimization-cdn
 description: "Speed up your store by automatically resizing and converting product images to WebP/AVIF, adding lazy loading, and serving via CDN"
 category: infrastructure-performance
-risk: safe
+risk: low
 source: curated
 date_added: "2026-03-12"
 tags: [images, cdn, webp, avif, lazy-loading, sharp, cloudinary, image-optimization, lcp, core-web-vitals]

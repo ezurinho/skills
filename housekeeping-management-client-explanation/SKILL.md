@@ -1,8 +1,6 @@
 ---
 name: housekeeping-management-client-explanation
-description: |
-  Explain complex housekeeping manager matters to hotel guests and housekeeping teams in plain, honest language.
-  TRIGGERS - Use when a housekeeping manager needs a client explanation & communication guide for hotel guests and housekeeping teams in hotels and serviced apartments.
+description: Explain complex housekeeping manager matters to hotel guests and housekeeping teams in plain, honest language. TRIGGERS - Use when a housekeeping manager needs a client explanation & communication guide for hotel guests and housekeeping teams in hotels and serviced apartments.
 category: Housekeeping Management
 license: MIT
 version: 1.0

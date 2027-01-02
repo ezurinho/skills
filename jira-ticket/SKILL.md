@@ -1,10 +1,7 @@
 ---
 name: jira-ticket
 version: 1.0.0
-description: >
-  Create a Jira issue via the Jira Cloud REST API. Requires JIRA_BASE_URL,
-  JIRA_EMAIL, and JIRA_API_TOKEN environment variables on the server. Trigger
-  on: create a Jira ticket, raise a Jira issue, log a bug in Jira, open a story.
+description: "Create a Jira issue via the Jira Cloud REST API. Requires JIRA_BASE_URL, JIRA_EMAIL, and JIRA_API_TOKEN environment variables on the server. Trigger on: create a Jira ticket, raise a Jira issue, log a bug in Jira, open a story."
 author: sarveshtalele
 license: MIT
 category: integrations

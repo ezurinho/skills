@@ -1,5 +1,5 @@
 ---
-name: bioconductor-ggmanh
+name: ggmanh
 description: Manhattan plot and QQ Plot are commonly used to visualize the end result of Genome Wide Association Study. The "ggmanh" package aims to keep the generation of these plots simple while maintaining customizability. Main functions include manhattan_plot, qqunif, and thinPoints.
 when_to_use: Use when: Manhattan plot and QQ Plot are commonly used to visualize the end result of Genome Wide Association Study; manh minimum using manhattan_plot; simdata w signif using rbind; manh badscale using manhattan_plot; manh goodscale using manhattan_plot; plot labelled data biglabel using manhattan_data_preprocess, manhattan_plot. Not for: Requires R ≥ 4.0.0 and Bioconductor ≥ 3.16
 user-invocable: false

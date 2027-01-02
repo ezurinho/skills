@@ -1,10 +1,8 @@
 ---
 name: juicebox-webhooks-events
-description: 'Handle Juicebox webhooks and events.
+description: "'Handle Juicebox webhooks and events. Trigger: \"juicebox webhooks\", \"juicebox events\". '"
 
-  Trigger: "juicebox webhooks", "juicebox events".
 
-  '
 allowed-tools: Read, Write, Edit, Grep
 version: 1.17.0
 license: MIT

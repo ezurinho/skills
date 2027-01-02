@@ -1,8 +1,6 @@
 ---
 name: hotel-guest-experience
-description: |
-  Design hotel guest experience programs.
-  TRIGGERS - Use when user needs help with hotel-guest-experience related tasks.
+description: Design hotel guest experience programs. TRIGGERS - Use when user needs help with hotel-guest-experience related tasks.
 category: Travel
 version: 1.0
 ---

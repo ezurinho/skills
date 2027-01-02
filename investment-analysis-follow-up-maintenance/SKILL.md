@@ -1,8 +1,6 @@
 ---
 name: investment-analysis-follow-up-maintenance
-description: |
-  Plan follow-up and maintenance so gains for fund managers, investors and research subscribers are checked and sustained.
-  TRIGGERS - Use when a investment analyst needs a follow-up & maintenance schedule for fund managers, investors and research subscribers in investment firms.
+description: Plan follow-up and maintenance so gains for fund managers, investors and research subscribers are checked and sustained. TRIGGERS - Use when a investment analyst needs a follow-up & maintenance schedule for fund managers, investors and research subscribers in investment firms.
 category: Investment Analysis
 license: MIT
 version: 1.0

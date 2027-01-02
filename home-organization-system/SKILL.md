@@ -1,8 +1,6 @@
 ---
 name: home-organization-system
-description: |
-  Design home organization systems.
-  TRIGGERS - Use when user needs help with home-organization-system related tasks.
+description: Design home organization systems. TRIGGERS - Use when user needs help with home-organization-system related tasks.
 category: Home & Garden
 version: 1.0
 ---

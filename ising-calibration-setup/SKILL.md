@@ -1,8 +1,6 @@
 ---
 name: ising-calibration-setup
-description: >-
-  Use when connecting to the NVIDIA Ising Calibration model via the hosted
-  API or a self-hosted NIM. Covers auth, keys and connectivity checks only.
+description: Use when connecting to the NVIDIA Ising Calibration model via the hosted API or a self-hosted NIM. Covers auth, keys and connectivity checks only.
 license: Apache-2.0
 version: "0.1.0"
 permissions: [env, network, shell]

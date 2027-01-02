@@ -1,10 +1,6 @@
 ---
 name: gen-resume-optimizer
-description: >-
-  Tailor a resume for a specific target job and deliver HTML matching wport
-  preview. Use when the user wants to customize or optimize their resume for a
-  wport job (enc_id) or role description — 履歷客製化. Agent updates
-  resume.json internally; user receives resume-optimized.html.
+description: Tailor a resume for a specific target job and deliver HTML matching wport preview. Use when the user wants to customize or optimize their resume for a wport job (enc_id) or role description — 履歷客製化. Agent updates resume.json internally; user receives resume-optimized.html.
 ---
 
 # gen-resume-optimizer

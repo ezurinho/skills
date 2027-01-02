@@ -1,8 +1,6 @@
 ---
 name: intent-data-strategy
-description: |
-  Leverage buyer intent data for sales targeting.
-  TRIGGERS - Use when user needs help with intent-data-strategy related tasks.
+description: Leverage buyer intent data for sales targeting. TRIGGERS - Use when user needs help with intent-data-strategy related tasks.
 category: Sales & Marketing
 version: 1.0
 ---

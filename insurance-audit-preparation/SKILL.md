@@ -1,8 +1,6 @@
 ---
 name: insurance-audit-preparation
-description: |
-  Prepare for insurance audits.
-  TRIGGERS - Use when user needs help with insurance-audit-preparation related tasks.
+description: Prepare for insurance audits. TRIGGERS - Use when user needs help with insurance-audit-preparation related tasks.
 category: Insurance
 version: 1.0
 ---

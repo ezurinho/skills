@@ -1,6 +1,6 @@
 ---
 version: "2.0.0"
-name: Idiom Dictionary
+name: idiom-dictionary
 description: "Look up Chinese idioms with origin stories and play idiom chain games. Use when searching meanings, reading stories, or playing word chain games."
 author: BytesAgain
 homepage: https://bytesagain.com

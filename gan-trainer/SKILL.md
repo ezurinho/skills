@@ -1,5 +1,5 @@
 ---
-name: DAT-064-gan-trainer
+name: gan-trainer
 description: "Generated Conversational skill for Data Science. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

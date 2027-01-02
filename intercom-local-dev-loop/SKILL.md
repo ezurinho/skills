@@ -1,11 +1,6 @@
 ---
 name: intercom-local-dev-loop
-description: |
-  Configure Intercom local development with testing, mocking, and hot reload.
-  Use when setting up a development environment, writing tests against the
-  Intercom API, or establishing a fast iteration cycle against a dev workspace.
-  Trigger with phrases like "intercom dev setup", "intercom local development",
-  "intercom dev environment", "develop with intercom", "test intercom locally".
+description: Configure Intercom local development with testing, mocking, and hot reload. Use when setting up a development environment, writing tests against the Intercom API, or establishing a fast iteration cycle against a dev workspace. Trigger with phrases like "intercom dev setup", "intercom local development", "intercom dev environment", "develop with intercom", "test intercom locally".
 allowed-tools: Read, Write, Edit, Bash(npm:*), Bash(npx:*)
 version: 1.6.0
 license: MIT

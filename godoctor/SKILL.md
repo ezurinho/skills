@@ -1,12 +1,6 @@
 ---
 name: godoctor
-description: >
-  Developer tooling and architectural safety rules for Go. Automatically
-  validates AST integrity, guards against regressions with compiler rollback
-  gates, eliminates blind spots via Selene mutation testing, and enables fast
-  test and coverage analytics with TestQuery SQLite queries. Activate when
-  writing or refactoring Go code, fixing compilation or test failures, auditing
-  test thoroughness with mutation testing, or enforcing idiomatic Go standards.
+description: Developer tooling and architectural safety rules for Go. Automatically validates AST integrity, guards against regressions with compiler rollback gates, eliminates blind spots via Selene mutation testing, and enables fast test and coverage analytics with TestQuery SQLite queries. Activate when writing or refactoring Go code, fixing compilation or test failures, auditing test thoroughness with mutation testing, or enforcing idiomatic Go standards.
 license: Apache-2.0
 metadata:
   category: coding

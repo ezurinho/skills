@@ -1,5 +1,5 @@
 ---
-name: git-analyzer
+name: git-context
 description: Analyzes git repositories and commit history
 version: 1.0.0
 ---

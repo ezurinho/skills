@@ -1,8 +1,6 @@
 ---
 name: insurance-underwriting-progress-review
-description: |
-  Review progress for brokers, policyholders and insurers against their plan and adjust it with evidence.
-  TRIGGERS - Use when a insurance underwriter needs a progress review & adjustment for brokers, policyholders and insurers in insurance offices.
+description: Review progress for brokers, policyholders and insurers against their plan and adjust it with evidence. TRIGGERS - Use when a insurance underwriter needs a progress review & adjustment for brokers, policyholders and insurers in insurance offices.
 category: Insurance Underwriting
 license: MIT
 version: 1.0

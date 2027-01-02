@@ -1,16 +1,7 @@
 ---
 name: indian-tax-for-traders
-description: |
-  Income-tax treatment of Indian stock-market income for resident individuals: STCG (20%) and LTCG
-  (12.5% above ₹1.25 lakh) on listed equity and equity funds, grandfathering for pre-2018 shares,
-  intraday as speculative business income, F&O as non-speculative business income, set-off and
-  carry-forward rules, F&O turnover and tax audit, ITR form choice, dividends, buybacks, the new
-  Income-tax Act 2025 section numbers, and tax-loss / LTCG-exemption harvesting. Includes an estimator
-  and tradebook FIFO script.
+description: "Income-tax treatment of Indian stock-market income for resident individuals: STCG (20%) and LTCG (12.5% above ₹1.25 lakh) on listed equity and equity funds, grandfathering for pre-2018 shares, intraday as speculative business income, F&O as non-speculative business income, set-off and carry-forward rules, F&O turnover and tax audit, ITR form choice, dividends, buybacks, the new Income-tax Act 2025 section numbers, and tax-loss / LTCG-exemption harvesting. Includes an estimator and tradebook FIFO script. Use when the user asks \"how much tax on my profit\", \"STCG or LTCG\", \"can F&O loss be set off\", \"which ITR\", \"F&O turnover / audit\", \"tax-loss harvesting\", \"should I wait a few days to sell\", \"tax on dividends or buyback\", or uploads a broker tax P&L/tradebook."
 
-  Use when the user asks "how much tax on my profit", "STCG or LTCG", "can F&O loss be set off",
-  "which ITR", "F&O turnover / audit", "tax-loss harvesting", "should I wait a few days to sell",
-  "tax on dividends or buyback", or uploads a broker tax P&L/tradebook.
 ---
 
 # Indian Tax for Traders and Investors

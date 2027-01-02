@@ -1,8 +1,6 @@
 ---
 name: horticulture-mentoring-training
-description: |
-  Train and mentor junior colleagues toward competent, safe horticulturist and grower practice.
-  TRIGGERS - Use when a horticulturist and grower needs a mentoring & training junior staff for garden centres, landscapers and the public in nurseries, glasshouses and gardens.
+description: Train and mentor junior colleagues toward competent, safe horticulturist and grower practice. TRIGGERS - Use when a horticulturist and grower needs a mentoring & training junior staff for garden centres, landscapers and the public in nurseries, glasshouses and gardens.
 category: Horticulture
 license: MIT
 version: 1.0

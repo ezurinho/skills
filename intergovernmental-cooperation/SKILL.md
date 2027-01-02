@@ -1,8 +1,6 @@
 ---
 name: intergovernmental-cooperation
-description: |
-  Design intergovernmental cooperation frameworks.
-  TRIGGERS - Use when user needs help with intergovernmental-cooperation related tasks.
+description: Design intergovernmental cooperation frameworks. TRIGGERS - Use when user needs help with intergovernmental-cooperation related tasks.
 category: Government
 version: 1.0
 ---

@@ -1,12 +1,6 @@
 ---
 name: gauntlet-loop
-description: >-
-  GAME skill. Run Matt Shumer's aim prompt to build a game against a named
-  reference (COD, Hades, Brotato, …) — fill three paragraphs, execute, fan-out
-  + harsh critic + blind A/B until the human stops you. Pure prompt; no harness.
-  Art: image gen for 2D/textures, Blender MCP for 3D meshes — both feed the game.
-  Claude (/gauntlet-loop, /loop) and Codex ($gauntlet-loop, /goal). Use for
-  Gauntlet Loop, aim prompt, one-prompt game build, COD-style loop.
+description: "GAME skill. Run Matt Shumer's aim prompt to build a game against a named reference (COD, Hades, Brotato, …) — fill three paragraphs, execute, fan-out + harsh critic + blind A/B until the human stops you. Pure prompt; no harness. Art: image gen for 2D/textures, Blender MCP for 3D meshes — both feed the game. Claude (/gauntlet-loop, /loop) and Codex ($gauntlet-loop, /goal). Use for Gauntlet Loop, aim prompt, one-prompt game build, COD-style loop."
 argument-hint: "[game to build] [optional: against REFERENCE] [optional: in STACK]"
 ---
 

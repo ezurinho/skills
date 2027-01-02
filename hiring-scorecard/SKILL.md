@@ -1,7 +1,11 @@
 ---
 name: hiring-scorecard
 description: Creates structured hiring scorecards for any role. Takes job title, requirements, and team context. Generates comprehensive scorecard with weighted scoring rubric, interview questions per competency, evaluation matrix, red/green flags, and reference check questions.
-tools: Read, Write, Glob, Grep
+tools:
+- Read
+- Write
+- Glob
+- Grep
 model: inherit
 ---
 

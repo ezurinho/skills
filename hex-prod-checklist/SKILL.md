@@ -1,16 +1,11 @@
 ---
 name: hex-prod-checklist
-description: 'Execute Hex production deployment checklist and rollback procedures.
+description: "'Execute Hex production deployment checklist and rollback procedures. Use when deploying Hex integrations to production, preparing for launch, or implementing go-live procedures. Trigger with phrases like \"hex production\", \"deploy hex\", \"hex go-live\", \"hex launch checklist\". '"
 
-  Use when deploying Hex integrations to production, preparing for launch,
 
-  or implementing go-live procedures.
 
-  Trigger with phrases like "hex production", "deploy hex",
 
-  "hex go-live", "hex launch checklist".
 
-  '
 allowed-tools: Read, Bash(curl:*), Grep
 version: 1.7.0
 license: MIT

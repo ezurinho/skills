@@ -1,5 +1,5 @@
 ---
-name: SEC-030-iam-audit-checker
+name: iam-audit-checker
 description: "Generated Transformative skill for Cybersecurity. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

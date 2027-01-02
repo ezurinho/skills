@@ -1,7 +1,6 @@
 ---
 name: ideogram-upgrade-migration
-description: >-
-  Upgrade an Ideogram adapter against current OpenAPI and endpoint contracts while preserving rollback. Use when moving versions, fields, or transport behavior without redesigning the product workflow. Trigger with "upgrade Ideogram API", "check Ideogram schema drift", or "migrate an Ideogram endpoint".
+description: Upgrade an Ideogram adapter against current OpenAPI and endpoint contracts while preserving rollback. Use when moving versions, fields, or transport behavior without redesigning the product workflow. Trigger with "upgrade Ideogram API", "check Ideogram schema drift", or "migrate an Ideogram endpoint".
 allowed-tools: Read,Glob,Grep,Write,Edit
 argument-hint: "<current-contract> <target-contract> <traffic-slice>"
 version: 1.11.0

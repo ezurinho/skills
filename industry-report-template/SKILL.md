@@ -1,8 +1,6 @@
 ---
 name: industry-report-template
-description: |
-  Create industry report templates with sections.
-  TRIGGERS - Use when user needs help with industry-report-template related tasks.
+description: Create industry report templates with sections. TRIGGERS - Use when user needs help with industry-report-template related tasks.
 category: Content Creation
 version: 1.0
 ---

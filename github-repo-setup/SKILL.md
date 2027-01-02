@@ -1,4 +1,5 @@
 ---
+name: github-repo-setup
 description: Update GitHub repo description, topics/tags, and setup .github/FUNDING.yml for sponsors.
 ---
 

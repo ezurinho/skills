@@ -1,10 +1,6 @@
 ---
 name: github-review-pr
-description: >-
-  Reviews PRs against the live base with immutable objects and three-way merges. Use for PR
-  review/merge readiness, main changed, closed-PR reconsideration, open-PR sweeps, review-led repair,
-  or explicitly requested independent review of your own contribution. Not for GitHub CRUD
-  (use github-ops), authoring/maintaining your PR (use github-contributor), or merging without fresh review.
+description: Reviews PRs against the live base with immutable objects and three-way merges. Use for PR review/merge readiness, main changed, closed-PR reconsideration, open-PR sweeps, review-led repair, or explicitly requested independent review of your own contribution. Not for GitHub CRUD (use github-ops), authoring/maintaining your PR (use github-contributor), or merging without fresh review.
 argument-hint: "[--personal-maintainer] [--all-open | PR URL or owner/repo#number]"
 ---
 

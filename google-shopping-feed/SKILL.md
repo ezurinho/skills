@@ -2,7 +2,7 @@
 name: google-shopping-feed
 description: "Generate and optimize a product feed for Google Merchant Center so your products appear in Google Shopping ads with correct attributes"
 category: marketing-growth
-risk: safe
+risk: low
 source: curated
 date_added: "2026-03-12"
 tags: [google-shopping, merchant-center, product-feed, pla, google-ads, feed-optimization]

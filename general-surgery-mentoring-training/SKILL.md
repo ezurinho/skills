@@ -1,8 +1,6 @@
 ---
 name: general-surgery-mentoring-training
-description: |
-  Train and mentor junior colleagues toward competent, safe general surgeon practice.
-  TRIGGERS - Use when a general surgeon needs a mentoring & training junior staff for patients needing abdominal and general surgical care in a surgical ward, theatre and outpatient clinic.
+description: Train and mentor junior colleagues toward competent, safe general surgeon practice. TRIGGERS - Use when a general surgeon needs a mentoring & training junior staff for patients needing abdominal and general surgical care in a surgical ward, theatre and outpatient clinic.
 category: General Surgery
 license: MIT
 version: 1.0

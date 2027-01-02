@@ -1,5 +1,5 @@
 ---
-name: tyc-group-analysis
+name: group-analysis
 description: 集团关联分析（TYC 独有），梳理集团成员/对外投资/投资方网络，识别关联交易与风险传导
 category: group
 version: 1.0

@@ -1,9 +1,6 @@
 ---
 name: http-interface-clients
-description: >
-  Use when calling external HTTP APIs from Spring Boot 3 / Spring Framework 6 with declarative
-  HttpExchange interfaces. Covers manual proxy registration, RestClient versus WebClient, and
-  timeout and error handling conventions.
+description: Use when calling external HTTP APIs from Spring Boot 3 / Spring Framework 6 with declarative HttpExchange interfaces. Covers manual proxy registration, RestClient versus WebClient, and timeout and error handling conventions.
 ---
 
 # Declarative HTTP Interface Clients (Boot 3)

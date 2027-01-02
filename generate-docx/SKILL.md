@@ -1,16 +1,7 @@
 ---
-name: docx-output
+name: generate-docx
 version: 4.1.0
-description: >
-  将大模型生成或修改的内容，按照对应中文文档排版国家标准与行业规范，
-  输出为格式严格正确的 Word (.docx) 文档。
-  支持 19 种文档类型，依据《Word文档类型与风格指南》全量实现所有排版规范，
-  包括党政公文、商业文档、学术论文、技术文档、医疗文档、营销策划、
-  法律文书、金融报告、工程文档等。
-  v4.1 架构：Markdown 语义层 + Pandoc 渲染引擎 + 14 个专属模板，
-  从根本上解决编号累加、标题污染、代码缩进、首页页码等顽固问题。
-  跨平台兼容 Windows / macOS / Linux，自动适配系统字体。
-  触发条件：用户要求"导出 Word"、"生成 docx"、"输出文档"、"按规范排版"等。
+description: 将大模型生成或修改的内容，按照对应中文文档排版国家标准与行业规范， 输出为格式严格正确的 Word (.docx) 文档。 支持 19 种文档类型，依据《Word文档类型与风格指南》全量实现所有排版规范， 包括党政公文、商业文档、学术论文、技术文档、医疗文档、营销策划、 法律文书、金融报告、工程文档等。 v4.1 架构：Markdown 语义层 + Pandoc 渲染引擎 + 14 个专属模板， 从根本上解决编号累加、标题污染、代码缩进、首页页码等顽固问题。 跨平台兼容 Windows / macOS / Linux，自动适配系统字体。 触发条件：用户要求"导出 Word"、"生成 docx"、"输出文档"、"按规范排版"等。
 author: OpenClaw User
 license: MIT
 tags: [docx, word, pandoc, markdown, chinese-standard, cross-platform]

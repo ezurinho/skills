@@ -1,8 +1,6 @@
 ---
 name: geological-surveying-scheduling-workload
-description: |
-  Plan schedules, caseloads and turnaround times for a engineering geologist and surveyor in field sites and laboratories.
-  TRIGGERS - Use when a engineering geologist and surveyor needs a scheduling & workload management for mining, construction and environmental clients in field sites and laboratories.
+description: Plan schedules, caseloads and turnaround times for a engineering geologist and surveyor in field sites and laboratories. TRIGGERS - Use when a engineering geologist and surveyor needs a scheduling & workload management for mining, construction and environmental clients in field sites and laboratories.
 category: Geological Surveying
 license: MIT
 version: 1.0

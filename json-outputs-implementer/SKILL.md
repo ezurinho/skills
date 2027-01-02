@@ -1,10 +1,6 @@
 ---
 name: json-outputs-implementer
-description: >-
-  Use PROACTIVELY when extracting structured data from text/images, classifying content, or formatting API responses with guaranteed schema compliance.
-  Implements Anthropic's JSON outputs mode with Pydantic/Zod SDK integration.
-  Covers schema design, validation, testing, and production optimization.
-  Not for tool parameter validation or agentic workflows (use strict-tool-implementer instead).
+description: Use PROACTIVELY when extracting structured data from text/images, classifying content, or formatting API responses with guaranteed schema compliance. Implements Anthropic's JSON outputs mode with Pydantic/Zod SDK integration. Covers schema design, validation, testing, and production optimization. Not for tool parameter validation or agentic workflows (use strict-tool-implementer instead).
 ---
 
 # JSON Outputs Implementer

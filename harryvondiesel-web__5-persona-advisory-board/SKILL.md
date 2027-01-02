@@ -1,5 +1,5 @@
 ---
-name: "5-persona-advisory-board"
+name: harryvondiesel-web__5-persona-advisory-board
 description: "One portable five-lens decision engine with debate, scoring, risk vetoes, validation thresholds, and decision contracts."
 license: "MIT"
 metadata:

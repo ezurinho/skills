@@ -1,9 +1,6 @@
 ---
 name: juicebox-local-dev-loop
-description: >-
-  Build a local Juicebox dev server with mock search and enrichment responses, and test code with
-  vitest without spending credits. Use when developing a recruiting integration offline. Trigger
-  with "juicebox local dev", "mock juicebox api", "juicebox dev server".
+description: Build a local Juicebox dev server with mock search and enrichment responses, and test code with vitest without spending credits. Use when developing a recruiting integration offline. Trigger with "juicebox local dev", "mock juicebox api", "juicebox dev server".
 allowed-tools: Read, Write, Edit, Bash(npm:*), Grep
 version: 1.17.0
 license: MIT

@@ -1,8 +1,6 @@
 ---
 name: investment-analysis-tools-equipment-checklist
-description: |
-  Select, check and maintain the tools and equipment a investment analyst relies on.
-  TRIGGERS - Use when a investment analyst needs a tools & equipment checklist for fund managers, investors and research subscribers in investment firms.
+description: Select, check and maintain the tools and equipment a investment analyst relies on. TRIGGERS - Use when a investment analyst needs a tools & equipment checklist for fund managers, investors and research subscribers in investment firms.
 category: Investment Analysis
 license: MIT
 version: 1.0

@@ -1,8 +1,6 @@
 ---
 name: industrial-engineering-tools-equipment-checklist
-description: |
-  Select, check and maintain the tools and equipment a industrial engineer relies on.
-  TRIGGERS - Use when a industrial engineer needs a tools & equipment checklist for manufacturing and service organisations in factories, warehouses and service operations.
+description: Select, check and maintain the tools and equipment a industrial engineer relies on. TRIGGERS - Use when a industrial engineer needs a tools & equipment checklist for manufacturing and service organisations in factories, warehouses and service operations.
 category: Industrial Engineering
 license: MIT
 version: 1.0

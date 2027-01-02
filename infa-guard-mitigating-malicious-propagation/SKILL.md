@@ -1,12 +1,6 @@
 ---
 name: "infa-guard-mitigating-malicious-propagation"
-description: >
-  Implement infection-aware security for LLM multi-agent systems using INFA-Guard's
-  three-category detection (benign/attacker/infected), topological constraint analysis,
-  and graduated remediation (replace attackers, rehabilitate infected agents). Use when:
-  "secure my multi-agent system", "detect prompt injection in agent swarm",
-  "prevent malicious propagation between agents", "add infection-aware guard to MAS",
-  "harden agent communication topology", "defend against agent-to-agent attacks".
+description: "Implement infection-aware security for LLM multi-agent systems using INFA-Guard's three-category detection (benign/attacker/infected), topological constraint analysis, and graduated remediation (replace attackers, rehabilitate infected agents). Use when: \"secure my multi-agent system\", \"detect prompt injection in agent swarm\", \"prevent malicious propagation between agents\", \"add infection-aware guard to MAS\", \"harden agent communication topology\", \"defend against agent-to-agent attacks\"."
 ---
 
 # INFA-Guard: Infection-Aware Safeguarding for LLM Multi-Agent Systems

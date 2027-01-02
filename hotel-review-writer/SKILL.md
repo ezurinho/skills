@@ -1,8 +1,6 @@
 ---
 name: hotel-review-writer
-description: |
-  Write hotel and accommodation reviews with details.
-  TRIGGERS - Use when user needs help with hotel-review-writer related tasks.
+description: Write hotel and accommodation reviews with details. TRIGGERS - Use when user needs help with hotel-review-writer related tasks.
 category: Travel & Tourism
 version: 1.0
 ---

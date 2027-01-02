@@ -1,23 +1,15 @@
 ---
 name: insurance-check-torlyai
 title: /insurance-check
-description: 'Verifies a travel insurance certificate meets Schengen visa
+description: "'Verifies a travel insurance certificate meets Schengen visa requirements. Checks coverage amount (≥€30,000 medical, in EUR), geographic scope (entire Schengen area), repatriation cover, policy dates (covers full trip + buffer), name match to passport, and certificate-page clarity. Reads the certificate file or text if attached; otherwise asks targeted questions. Use when the user asks to check their insurance, asks if it''s Schengen-compliant, or wants to know the insurance requirements. (Schengen-master skills)'"
 
-  requirements. Checks coverage amount (≥€30,000 medical, in EUR),
 
-  geographic scope (entire Schengen area), repatriation cover,
 
-  policy dates (covers full trip + buffer), name match to passport,
 
-  and certificate-page clarity. Reads the certificate file or text
 
-  if attached; otherwise asks targeted questions. Use when the user
 
-  asks to check their insurance, asks if it''s Schengen-compliant,
 
-  or wants to know the insurance requirements.
 
-  (Schengen-master skills)'
 author: torlyai
 author_url: https://github.com/torlyai/Schengen-master/tree/main/skills/insurance-check
 license: MIT

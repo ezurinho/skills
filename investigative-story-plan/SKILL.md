@@ -1,8 +1,6 @@
 ---
 name: investigative-story-plan
-description: |
-  Plan investigative stories with sources and research.
-  TRIGGERS - Use when user needs help with investigative-story-plan related tasks.
+description: Plan investigative stories with sources and research. TRIGGERS - Use when user needs help with investigative-story-plan related tasks.
 category: Journalism
 version: 1.0
 ---

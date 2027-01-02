@@ -1,8 +1,6 @@
 ---
 name: grant-reporting-template
-description: |
-  Create grant reporting templates.
-  TRIGGERS - Use when user needs help with grant-reporting-template related tasks.
+description: Create grant reporting templates. TRIGGERS - Use when user needs help with grant-reporting-template related tasks.
 category: Nonprofit
 version: 1.0
 ---

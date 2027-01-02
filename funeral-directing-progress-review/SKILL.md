@@ -1,8 +1,6 @@
 ---
 name: funeral-directing-progress-review
-description: |
-  Review progress for bereaved families against their plan and adjust it with evidence.
-  TRIGGERS - Use when a funeral director needs a progress review & adjustment for bereaved families in funeral homes, crematoria and cemeteries.
+description: Review progress for bereaved families against their plan and adjust it with evidence. TRIGGERS - Use when a funeral director needs a progress review & adjustment for bereaved families in funeral homes, crematoria and cemeteries.
 category: Funeral Directing
 license: MIT
 version: 1.0

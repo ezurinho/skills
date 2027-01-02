@@ -1,8 +1,6 @@
 ---
 name: insurance-underwriting-feedback-complaints
-description: |
-  Collect feedback from brokers, policyholders and insurers and handle complaints fairly and visibly.
-  TRIGGERS - Use when a insurance underwriter needs a feedback & complaints handling for brokers, policyholders and insurers in insurance offices.
+description: Collect feedback from brokers, policyholders and insurers and handle complaints fairly and visibly. TRIGGERS - Use when a insurance underwriter needs a feedback & complaints handling for brokers, policyholders and insurers in insurance offices.
 category: Insurance Underwriting
 license: MIT
 version: 1.0

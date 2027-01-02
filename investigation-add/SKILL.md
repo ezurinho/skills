@@ -1,11 +1,6 @@
 ---
 name: investigation-add
-description: >
-  Add data to an open investigation — documents, interview notes, or
-  observations. Processes batches against the documented pull criteria,
-  surfaces significant items, and logs everything reviewed for coverage
-  verification. Use when new evidence, interview notes, or document
-  productions come in for an open investigation.
+description: Add data to an open investigation — documents, interview notes, or observations. Processes batches against the documented pull criteria, surfaces significant items, and logs everything reviewed for coverage verification. Use when new evidence, interview notes, or document productions come in for an open investigation.
 argument-hint: "[matter name or slug, then paste or attach data]"
 ---
 

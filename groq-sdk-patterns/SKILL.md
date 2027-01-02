@@ -1,16 +1,11 @@
 ---
 name: groq-sdk-patterns
-description: 'Apply production-ready Groq SDK patterns for TypeScript and Python.
+description: "'Apply production-ready Groq SDK patterns for TypeScript and Python. Use when implementing Groq integrations, refactoring SDK usage, or establishing team coding standards for Groq. Trigger with phrases like \"groq SDK patterns\", \"groq best practices\", \"groq code patterns\", \"idiomatic groq\". '"
 
-  Use when implementing Groq integrations, refactoring SDK usage,
 
-  or establishing team coding standards for Groq.
 
-  Trigger with phrases like "groq SDK patterns", "groq best practices",
 
-  "groq code patterns", "idiomatic groq".
 
-  '
 allowed-tools: Read, Write, Edit
 version: 1.11.0
 license: MIT

@@ -1,8 +1,6 @@
 ---
 name: genetic-counselling-metrics-review
-description: |
-  Track, interpret and act on the outcome metrics that matter for a genetic counsellor.
-  TRIGGERS - Use when a genetic counsellor needs a metrics & outcomes review for individuals and families with or at risk of inherited conditions in a clinical genetics service.
+description: Track, interpret and act on the outcome metrics that matter for a genetic counsellor. TRIGGERS - Use when a genetic counsellor needs a metrics & outcomes review for individuals and families with or at risk of inherited conditions in a clinical genetics service.
 category: Genetic Counselling
 license: MIT
 version: 1.0

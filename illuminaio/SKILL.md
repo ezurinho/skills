@@ -1,5 +1,5 @@
 ---
-name: bioconductor-illuminaio
+name: illuminaio
 description: Tools for parsing Illumina's microarray output files, including IDAT.
 when_to_use: "Use when: Raw IDAT parsing: Reading raw binary Illumina IDAT files from expression or genotyping microarrays using readIDAT.; Metadata extraction: Extracting per-bead-type values (e.g., MeanBinData, NumBeadsBinData, DevBinData) directly from Illumina BeadChip platforms.; Custom pipeline building: Providing a mechanism for developers of downstream analysis packages to extract all possible information from ID. Not for: High-level analysis: For end-to-end normalization and differential expression analysis, use downstream packages because illuminaio is strictly designed for raw file parsing and leaves data retention choices to the user.; Affymetrix microarrays: For A"
 user-invocable: false

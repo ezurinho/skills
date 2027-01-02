@@ -1,8 +1,6 @@
 ---
 name: issue-tree-builder
-description: |
-  Build issue trees for problem solving.
-  TRIGGERS - Use when user needs help with issue-tree-builder related tasks.
+description: Build issue trees for problem solving. TRIGGERS - Use when user needs help with issue-tree-builder related tasks.
 category: Consulting
 version: 1.0
 ---

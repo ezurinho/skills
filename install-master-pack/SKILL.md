@@ -6,10 +6,7 @@ license: MIT
 source: upstream
 source_repo: https://github.com/SDF-01/GloriousAgentSkills
 tags: [equip, harness, devops, skills, agent-skills, gas]
-description: >-
-  Install a thin Agent Dev Ops rules/skills slice into another Software Projects
-  repo. Use for equip, /equip, bootstrap, or sync agent harness into a project.
-  For tailored installs use /equip-inspect and the equip-inspect skill.
+description: Install a thin Agent Dev Ops rules/skills slice into another Software Projects repo. Use for equip, /equip, bootstrap, or sync agent harness into a project. For tailored installs use /equip-inspect and the equip-inspect skill.
 ---
 
 # Install master pack into a target repo

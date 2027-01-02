@@ -1,10 +1,8 @@
 ---
 name: juicebox-multi-env-setup
-description: 'Configure Juicebox multi-environment.
+description: "'Configure Juicebox multi-environment. Trigger: \"juicebox environments\", \"juicebox staging\". '"
 
-  Trigger: "juicebox environments", "juicebox staging".
 
-  '
 allowed-tools: Read, Write, Edit, Grep
 version: 1.17.0
 license: MIT

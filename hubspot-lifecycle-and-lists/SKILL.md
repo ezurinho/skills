@@ -1,17 +1,6 @@
 ---
 name: hubspot-lifecycle-and-lists
-description: |
-  Manage HubSpot lifecycle stages and list segmentation in production without
-  silently destroying CRM trust. Covers lifecycle stage progression guards that
-  prevent regression, dynamic list criteria drift, static list orphan detection,
-  lead-scoring source-of-truth conflicts, webhook-missed-event recovery, and
-  cross-portal list sync. Use when moving contacts through the funnel, building
-  segment-based nurture flows, auditing list membership integrity, reconciling
-  external lead scores with HubSpot native scoring, or standing up a webhook
-  consumer that must never lose a membership-change event. Trigger with "hubspot
-  lifecycle", "hubspot list segmentation", "hubspot dynamic list", "hubspot static
-  list", "hubspot lead scoring conflict", "lifecycle regression", "list membership
-  webhook", "cross-portal list sync".
+description: Manage HubSpot lifecycle stages and list segmentation in production without silently destroying CRM trust. Covers lifecycle stage progression guards that prevent regression, dynamic list criteria drift, static list orphan detection, lead-scoring source-of-truth conflicts, webhook-missed-event recovery, and cross-portal list sync. Use when moving contacts through the funnel, building segment-based nurture flows, auditing list membership integrity, reconciling external lead scores with HubSpot native scoring, or standing up a webhook consumer that must never lose a membership-change event. Trigger with "hubspot lifecycle", "hubspot list segmentation", "hubspot dynamic list", "hubspot static list", "hubspot lead scoring conflict", "lifecycle regression", "list membership webhook", "cross-portal list sync".
 allowed-tools: Read, Write, Edit, Bash(curl:*), Bash(jq:*), Bash(python3:*), Grep
 version: 2.10.0
 license: MIT

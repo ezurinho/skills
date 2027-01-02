@@ -2,7 +2,7 @@
 name: gl-transitions
 description: "Open-source GLSL shader transitions for web video, HTML5 Canvas, Remotion (@remotion/gl-transitions), and creative coding. Covers standard GLSL transition signature (vec4 transition(vec2 uv)), texture sampling (getFromColor, getToColor, progress, ratio), custom uniform parameters, 50+ transition types (crossfade, wipe, cube, directional warp, ripple, kaleidoscope, glitch, morph), and WebGL render pipelines."
 category: graphics-processing
-risk: safe
+risk: low
 source: community
 source_repo: "gl-transitions/gl-transitions"
 author: "gl-transitions"

@@ -1,8 +1,6 @@
 ---
 name: inbound-playbook
-description: |
-  Create inbound marketing playbooks with funnels.
-  TRIGGERS - Use when user needs help with inbound-playbook related tasks.
+description: Create inbound marketing playbooks with funnels. TRIGGERS - Use when user needs help with inbound-playbook related tasks.
 category: Sales & Marketing
 version: 1.0
 ---

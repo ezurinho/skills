@@ -1,8 +1,6 @@
 ---
 name: horticulture-scheduling-workload
-description: |
-  Plan schedules, caseloads and turnaround times for a horticulturist and grower in nurseries, glasshouses and gardens.
-  TRIGGERS - Use when a horticulturist and grower needs a scheduling & workload management for garden centres, landscapers and the public in nurseries, glasshouses and gardens.
+description: Plan schedules, caseloads and turnaround times for a horticulturist and grower in nurseries, glasshouses and gardens. TRIGGERS - Use when a horticulturist and grower needs a scheduling & workload management for garden centres, landscapers and the public in nurseries, glasshouses and gardens.
 category: Horticulture
 license: MIT
 version: 1.0

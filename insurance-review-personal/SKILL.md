@@ -1,8 +1,6 @@
 ---
 name: insurance-review-personal
-description: |
-  Review personal insurance.
-  TRIGGERS - Use when user needs help with insurance-review-personal related tasks.
+description: Review personal insurance. TRIGGERS - Use when user needs help with insurance-review-personal related tasks.
 category: Personal Finance
 version: 1.0
 ---

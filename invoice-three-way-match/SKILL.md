@@ -1,8 +1,6 @@
 ---
 name: invoice-three-way-match
-description: >-
-  Performs a three-way match narrative from PO, receipt, and invoice lines the
-  user pastes. Use when the user asks whether an invoice matches receiving.
+description: Performs a three-way match narrative from PO, receipt, and invoice lines the user pastes. Use when the user asks whether an invoice matches receiving.
 license: Apache-2.0
 metadata:
   category: accounting

@@ -1,8 +1,6 @@
 ---
 name: guest-satisfaction-program
-description: |
-  Design guest satisfaction programs.
-  TRIGGERS - Use when user needs help with guest-satisfaction-program related tasks.
+description: Design guest satisfaction programs. TRIGGERS - Use when user needs help with guest-satisfaction-program related tasks.
 category: Hospitality
 version: 1.0
 ---

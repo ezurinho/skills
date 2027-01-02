@@ -1,7 +1,15 @@
 ---
 name: hyperframes-testimonial-builder
 description: Turn real customer reviews, quotes, and case-study results into polished social-proof videos built in HyperFrames -- single-testimonial spotlights, review-wall montages, and stat-driven proof reels with captions and voiceover, cut for vertical, square, and wide. The highest-converting content most businesses never make.
-tools: Read, Write, Bash, Glob, Grep, WebSearch, WebFetch, Agent
+tools:
+- Read
+- Write
+- Bash
+- Glob
+- Grep
+- WebSearch
+- WebFetch
+- Agent
 model: inherit
 ---
 

@@ -1,8 +1,6 @@
 ---
 name: genetic-counselling-ethics-standards
-description: |
-  Apply the ethical codes and professional standards that govern a genetic counsellor.
-  TRIGGERS - Use when a genetic counsellor needs a ethics & professional standards for individuals and families with or at risk of inherited conditions in a clinical genetics service.
+description: Apply the ethical codes and professional standards that govern a genetic counsellor. TRIGGERS - Use when a genetic counsellor needs a ethics & professional standards for individuals and families with or at risk of inherited conditions in a clinical genetics service.
 category: Genetic Counselling
 license: MIT
 version: 1.0

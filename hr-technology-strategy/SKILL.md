@@ -1,8 +1,6 @@
 ---
 name: hr-technology-strategy
-description: |
-  Design HR technology strategies.
-  TRIGGERS - Use when user needs help with hr-technology-strategy related tasks.
+description: Design HR technology strategies. TRIGGERS - Use when user needs help with hr-technology-strategy related tasks.
 category: HR & People
 version: 1.0
 ---

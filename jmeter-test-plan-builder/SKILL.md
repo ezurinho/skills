@@ -1,12 +1,6 @@
 ---
 name: jmeter-test-plan-builder
-description: >-
-  Designs an Apache JMeter test plan for a user journey or API flow. Use when a
-  performance tester says "build a JMeter test plan", "convert this flow to JMeter",
-  "parameterize this with a CSV", "run JMeter from the command line", or pastes endpoints
-  with a target load. Produces the plan structure (thread group, CSV data, extractors,
-  assertions, timers) plus the non-GUI run and HTML report command, a draft the engineer
-  builds and smoke-tests in JMeter.
+description: Designs an Apache JMeter test plan for a user journey or API flow. Use when a performance tester says "build a JMeter test plan", "convert this flow to JMeter", "parameterize this with a CSV", "run JMeter from the command line", or pastes endpoints with a target load. Produces the plan structure (thread group, CSV data, extractors, assertions, timers) plus the non-GUI run and HTML report command, a draft the engineer builds and smoke-tests in JMeter.
 license: MIT
 metadata:
   author: TheTestingAcademy

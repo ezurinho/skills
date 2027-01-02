@@ -1,8 +1,6 @@
 ---
 name: hvac-services-cost-estimate-quotes
-description: |
-  Build transparent, defensible cost estimates and quotes as a HVAC technician.
-  TRIGGERS - Use when a HVAC technician needs a cost estimates & quotes for building owners, facilities managers and homeowners in commercial buildings and homes.
+description: Build transparent, defensible cost estimates and quotes as a HVAC technician. TRIGGERS - Use when a HVAC technician needs a cost estimates & quotes for building owners, facilities managers and homeowners in commercial buildings and homes.
 category: HVAC Services
 license: MIT
 version: 1.0

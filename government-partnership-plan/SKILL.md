@@ -1,8 +1,6 @@
 ---
 name: government-partnership-plan
-description: |
-  Design public-private partnerships.
-  TRIGGERS - Use when user needs help with government-partnership-plan related tasks.
+description: Design public-private partnerships. TRIGGERS - Use when user needs help with government-partnership-plan related tasks.
 category: Government
 version: 1.0
 ---

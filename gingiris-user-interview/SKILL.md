@@ -1,25 +1,15 @@
 ---
 name: gingiris-user-interview
-description: '🇺🇸 User Interview & Cold-Start Operations Playbook — Evidence-led research, usability testing and
-  follow-up. Complete SOP for user screening, interview execution, Beta testing methodology, cold-start user operations,
-  churn analysis, and user grading systems.
+description: "'🇺🇸 User Interview & Cold-Start Operations Playbook — Evidence-led research, usability testing and follow-up. Complete SOP for user screening, interview execution, Beta testing methodology, cold-start user operations, churn analysis, and user grading systems. 🇨🇳 用户访谈与冷启动运营实战手册 — 基于真实行为、可用性观察与回访验证需求。包含用户筛选、访谈执行、Beta 测试设计、冷启动用户运营、流失分析、用户分级体系完整 SOP。 🇯🇵 ユーザーインタビュー＆コールドスタート運営プレイブック — 実際の行動とユーザビリティテストに基づく需要検証。ユーザースクリーニング、インタビュー実行、Betaテスト設計、コールドスタートユーザー運営、離脱分析、ユーザーグレーディング。 🇰🇷 사용자 인터뷰 & 콜드 스타트 운영 플레이북 — 실제 행동과 사용성 관찰에 기반한 수요 검증. 사용자 스크리닝, 인터뷰 실행, Beta 테스트 설계, 콜드 스타트 사용자 운영, 이탈 분석, 사용자 등급 시스템. Triggers: \"user interview\" | \"user research\" | \"customer discovery\" | \"PMF\" | \"product-market fit\" | \"beta test\" | \"beta testing\" | \"cold start users\" | \"cold start operations\" | \"churn analysis\" | \"user grading\" | \"用户访谈\" | \"用户调研\" | \"冷启动\" | \"冷启动运营\" | \"Beta测试\" | \"流失分析\" | \"用户分级\" '"
 
 
-  🇨🇳 用户访谈与冷启动运营实战手册 — 基于真实行为、可用性观察与回访验证需求。包含用户筛选、访谈执行、Beta 测试设计、冷启动用户运营、流失分析、用户分级体系完整 SOP。
 
 
-  🇯🇵 ユーザーインタビュー＆コールドスタート運営プレイブック — 実際の行動とユーザビリティテストに基づく需要検証。ユーザースクリーニング、インタビュー実行、Betaテスト設計、コールドスタートユーザー運営、離脱分析、ユーザーグレーディング。
 
 
-  🇰🇷 사용자 인터뷰 & 콜드 스타트 운영 플레이북 — 실제 행동과 사용성 관찰에 기반한 수요 검증. 사용자 스크리닝, 인터뷰 실행, Beta 테스트 설계, 콜드 스타트 사용자 운영, 이탈 분석, 사용자
-  등급 시스템.
 
 
-  Triggers: "user interview" | "user research" | "customer discovery" | "PMF" | "product-market fit" | "beta test"
-  | "beta testing" | "cold start users" | "cold start operations" | "churn analysis" | "user grading" | "用户访谈" |
-  "用户调研" | "冷启动" | "冷启动运营" | "Beta测试" | "流失分析" | "用户分级"
 
-  '
 metadata:
   version: 1.1.1
   when_to_use: 'Use this skill when you need to: conduct user interviews to find PMF, design Beta testing

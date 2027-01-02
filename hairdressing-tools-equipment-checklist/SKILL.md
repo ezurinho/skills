@@ -1,8 +1,6 @@
 ---
 name: hairdressing-tools-equipment-checklist
-description: |
-  Select, check and maintain the tools and equipment a hairdresser relies on.
-  TRIGGERS - Use when a hairdresser needs a tools & equipment checklist for salon clients in hair salons and barbershops.
+description: Select, check and maintain the tools and equipment a hairdresser relies on. TRIGGERS - Use when a hairdresser needs a tools & equipment checklist for salon clients in hair salons and barbershops.
 category: Hairdressing
 license: MIT
 version: 1.0

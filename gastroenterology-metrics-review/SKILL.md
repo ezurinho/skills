@@ -1,8 +1,6 @@
 ---
 name: gastroenterology-metrics-review
-description: |
-  Track, interpret and act on the outcome metrics that matter for a gastroenterologist.
-  TRIGGERS - Use when a gastroenterologist needs a metrics & outcomes review for patients with digestive system conditions in an endoscopy unit and gastroenterology clinic.
+description: Track, interpret and act on the outcome metrics that matter for a gastroenterologist. TRIGGERS - Use when a gastroenterologist needs a metrics & outcomes review for patients with digestive system conditions in an endoscopy unit and gastroenterology clinic.
 category: Gastroenterology
 license: MIT
 version: 1.0

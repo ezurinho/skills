@@ -1,11 +1,6 @@
 ---
 name: grammarly-api-reliability
-description: >-
-  Analyze a sanitized Grammarly asynchronous job receipt without sending requests,
-  reading document content, or guessing provider SLAs. Use when a Writing Score or
-  similar document job is PENDING, FAILED, or COMPLETED and a bounded retry decision
-  is needed. Trigger with "analyze Grammarly job receipt", "Grammarly 429 retry", or
-  "Grammarly job status".
+description: Analyze a sanitized Grammarly asynchronous job receipt without sending requests, reading document content, or guessing provider SLAs. Use when a Writing Score or similar document job is PENDING, FAILED, or COMPLETED and a bounded retry decision is needed. Trigger with "analyze Grammarly job receipt", "Grammarly 429 retry", or "Grammarly job status".
 allowed-tools: Bash(python3:*)
 version: 2.0.0
 author: Jeremy Longshore <jeremy@intentsolutions.io>

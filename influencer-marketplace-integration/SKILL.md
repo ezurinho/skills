@@ -2,7 +2,7 @@
 name: influencer-marketplace-integration
 description: "Connect to influencer networks to discover creators, manage campaign briefs, track deliverables, and measure ROI across Instagram, TikTok, and YouTube"
 category: marketing-growth
-risk: safe
+risk: low
 source: curated
 date_added: "2026-03-12"
 tags: [influencer, creator-economy, partnerships, grin, aspire, ltk]

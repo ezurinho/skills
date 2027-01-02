@@ -1,5 +1,5 @@
 ---
-name: glycoverse
+name: glycoverse__glycoverse.skill
 description: Discover and use Glycoverse R APIs for glycomics, glycoproteomics, and glycan analysis. Use when analyzing glycomics or glycoproteomics data, selecting Glycoverse functions, implementing or troubleshooting Glycoverse code, or finding package documentation.
 ---
 

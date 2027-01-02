@@ -1,14 +1,6 @@
 ---
-name: academic-code-review
-description: >
-  Evaluates student programming projects against weighted academic
-  rubrics. Inspects Git repositories, ZIP archives and individual
-  source files. Supports Python/Django, C#/ASP.NET, Java/JavaFX,
-  Java/Spring Boot, JavaScript/TypeScript and Kotlin/Android.
-  Collects verifiable evidence, calculates weighted scores and
-  generates Markdown, YAML, JSON and HTML evaluation reports.
-  Use when reviewing, assessing or grading student software
-  development assignments against an academic rubric.
+name: jmcandia__academic-code-review
+description: Evaluates student programming projects against weighted academic rubrics. Inspects Git repositories, ZIP archives and individual source files. Supports Python/Django, C#/ASP.NET, Java/JavaFX, Java/Spring Boot, JavaScript/TypeScript and Kotlin/Android. Collects verifiable evidence, calculates weighted scores and generates Markdown, YAML, JSON and HTML evaluation reports. Use when reviewing, assessing or grading student software development assignments against an academic rubric.
 ---
 
 # Academic Code Review

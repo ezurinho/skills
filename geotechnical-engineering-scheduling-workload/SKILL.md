@@ -1,8 +1,6 @@
 ---
 name: geotechnical-engineering-scheduling-workload
-description: |
-  Plan schedules, caseloads and turnaround times for a geotechnical engineer in site investigation teams and design offices.
-  TRIGGERS - Use when a geotechnical engineer needs a scheduling & workload management for developers, contractors and infrastructure owners in site investigation teams and design offices.
+description: Plan schedules, caseloads and turnaround times for a geotechnical engineer in site investigation teams and design offices. TRIGGERS - Use when a geotechnical engineer needs a scheduling & workload management for developers, contractors and infrastructure owners in site investigation teams and design offices.
 category: Geotechnical Engineering
 license: MIT
 version: 1.0

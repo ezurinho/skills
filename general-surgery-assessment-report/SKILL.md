@@ -1,8 +1,6 @@
 ---
 name: general-surgery-assessment-report
-description: |
-  Assess patients needing abdominal and general surgical care and write a defensible findings report as a general surgeon.
-  TRIGGERS - Use when a general surgeon needs a assessment & findings report for patients needing abdominal and general surgical care in a surgical ward, theatre and outpatient clinic.
+description: Assess patients needing abdominal and general surgical care and write a defensible findings report as a general surgeon. TRIGGERS - Use when a general surgeon needs a assessment & findings report for patients needing abdominal and general surgical care in a surgical ward, theatre and outpatient clinic.
 category: General Surgery
 license: MIT
 version: 1.0

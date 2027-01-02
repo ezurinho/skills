@@ -1,8 +1,6 @@
 ---
 name: jetson-customize-mgbe
-description: >-
-  Enable Jetson Thor 25G/10G/1G MGBE QSFP via kernel-DT overlay.
-  Do NOT use for UPHY lane allocation or ODMDATA edits.
+description: Enable Jetson Thor 25G/10G/1G MGBE QSFP via kernel-DT overlay. Do NOT use for UPHY lane allocation or ODMDATA edits.
 version: 0.0.1
 license: "Apache-2.0"
 metadata:

@@ -1,12 +1,6 @@
 ---
 name: input-sanitization-validation
-description: >
-  Use when reading any external input in WordPress — $_GET, $_POST, $_REQUEST,
-  $_COOKIE, REST params, shortcode/block attributes, option/meta values, or remote
-  API responses. Unslashes then sanitizes to the correct type (sanitize_text_field,
-  sanitize_email, absint, sanitize_key, wp_kses_post, esc_url_raw) and validates
-  values against expected sets. Apply proactively before storing or using any
-  untrusted value.
+description: Use when reading any external input in WordPress — $_GET, $_POST, $_REQUEST, $_COOKIE, REST params, shortcode/block attributes, option/meta values, or remote API responses. Unslashes then sanitizes to the correct type (sanitize_text_field, sanitize_email, absint, sanitize_key, wp_kses_post, esc_url_raw) and validates values against expected sets. Apply proactively before storing or using any untrusted value.
 compatibility: "Examples generally use PHP 7.4 syntax; check each API against target WordPress/PHP versions. Use maintained WordPress and supported PHP in production. Shell examples require their named tools."
 license: MIT
 metadata:

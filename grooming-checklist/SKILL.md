@@ -1,8 +1,6 @@
 ---
 name: grooming-checklist
-description: |
-  Create grooming checklists for pet care.
-  TRIGGERS - Use when user needs help with grooming-checklist related tasks.
+description: Create grooming checklists for pet care. TRIGGERS - Use when user needs help with grooming-checklist related tasks.
 category: Pet & Veterinary
 version: 1.0
 ---

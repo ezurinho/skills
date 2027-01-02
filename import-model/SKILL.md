@@ -1,13 +1,6 @@
 ---
 name: import-model
-description: >
-  Use when importing a new model architecture into MAX from a Hugging Face model ID.
-  Triggers on: "import a model into MAX", "add model to MAX", "bring up <HF model> in MAX".
-  Workflow: inspect the Hugging Face config and modeling code, then scaffold from
-  a similar ModuleV3 architecture. Implement each layer as a max.nn
-  Module that matches HF, serve, then verify against the Hugging Face reference.
-  When the server runs but output is wrong (gibberish, greedy mismatch,
-  coherent-then-diverges), load debug-model for the divergence hunt.
+description: "Use when importing a new model architecture into MAX from a Hugging Face model ID. Triggers on: \"import a model into MAX\", \"add model to MAX\", \"bring up <HF model> in MAX\". Workflow: inspect the Hugging Face config and modeling code, then scaffold from a similar ModuleV3 architecture. Implement each layer as a max.nn Module that matches HF, serve, then verify against the Hugging Face reference. When the server runs but output is wrong (gibberish, greedy mismatch, coherent-then-diverges), load debug-model for the divergence hunt."
 compatibility: Requires pixi env with MAX installed, network access to Hugging Face Hub, and a GPU for serving/verification.
 metadata:
   argument-hint: "[Hugging Face model ID, for example 'deepseek-ai/DeepSeek-R1-Distill-Llama-8B']"

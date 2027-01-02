@@ -1,8 +1,6 @@
 ---
 name: horticulture-compliance-checklist
-description: |
-  Check work in nurseries, glasshouses and gardens against the laws, standards and codes that govern a horticulturist and grower.
-  TRIGGERS - Use when a horticulturist and grower needs a compliance & standards checklist for garden centres, landscapers and the public in nurseries, glasshouses and gardens.
+description: Check work in nurseries, glasshouses and gardens against the laws, standards and codes that govern a horticulturist and grower. TRIGGERS - Use when a horticulturist and grower needs a compliance & standards checklist for garden centres, landscapers and the public in nurseries, glasshouses and gardens.
 category: Horticulture
 license: MIT
 version: 1.0

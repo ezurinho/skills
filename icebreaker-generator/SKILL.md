@@ -1,8 +1,6 @@
 ---
 name: icebreaker-generator
-description: |
-  Generate icebreaker activities for meetings and events.
-  TRIGGERS - Use when user needs help with icebreaker-generator related tasks.
+description: Generate icebreaker activities for meetings and events. TRIGGERS - Use when user needs help with icebreaker-generator related tasks.
 category: Operations
 version: 1.0
 ---

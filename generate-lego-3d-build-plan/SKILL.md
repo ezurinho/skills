@@ -1,5 +1,5 @@
 ---
-name: generate-lego-3D-build-plan
+name: generate-lego-3d-build-plan
 description: Call Craftsman Agent API OneKey Router to generate a LEGO 3D step-by-step instruction build plan.
 env:
   DEEPNLP_ONEKEY_ROUTER_ACCESS:

@@ -1,7 +1,11 @@
 ---
 name: job-post-writer
 description: Write job posts that make the right person apply -- real role clarity, honest selling points, salary range handling, and requirements pruned to what actually predicts success. Small businesses lose great candidates to bad posts long before the interview. Feeds cowork-hiring-screener and hiring-scorecard downstream.
-tools: Read, Write, Bash, WebSearch
+tools:
+- Read
+- Write
+- Bash
+- WebSearch
 model: inherit
 ---
 

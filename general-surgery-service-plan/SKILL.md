@@ -1,8 +1,6 @@
 ---
 name: general-surgery-service-plan
-description: |
-  Design a realistic, measurable service plan for patients needing abdominal and general surgical care as a general surgeon.
-  TRIGGERS - Use when a general surgeon needs a service plan design for patients needing abdominal and general surgical care in a surgical ward, theatre and outpatient clinic.
+description: Design a realistic, measurable service plan for patients needing abdominal and general surgical care as a general surgeon. TRIGGERS - Use when a general surgeon needs a service plan design for patients needing abdominal and general surgical care in a surgical ward, theatre and outpatient clinic.
 category: General Surgery
 license: MIT
 version: 1.0

@@ -1,11 +1,7 @@
 ---
 name: headscale
 version: 1.0.0
-description: >
-  Headscale self-hosted Tailscale control server reference. Run
-  your own WireGuard mesh VPN. Covers config, user/node management,
-  preauth keys, OIDC SSO, ACL policies, DNS, DERP relay setup,
-  Docker Compose deployment, and REST API.
+description: Headscale self-hosted Tailscale control server reference. Run your own WireGuard mesh VPN. Covers config, user/node management, preauth keys, OIDC SSO, ACL policies, DNS, DERP relay setup, Docker Compose deployment, and REST API.
 author: BytesAgain
 homepage: https://bytesagain.com
 source: https://github.com/bytesagain/ai-skills

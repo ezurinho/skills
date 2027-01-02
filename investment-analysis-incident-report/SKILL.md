@@ -1,8 +1,6 @@
 ---
 name: investment-analysis-incident-report
-description: |
-  Respond to, record and learn from incidents involving fund managers, investors and research subscribers in investment firms.
-  TRIGGERS - Use when a investment analyst needs a incident reporting & response for fund managers, investors and research subscribers in investment firms.
+description: Respond to, record and learn from incidents involving fund managers, investors and research subscribers in investment firms. TRIGGERS - Use when a investment analyst needs a incident reporting & response for fund managers, investors and research subscribers in investment firms.
 category: Investment Analysis
 license: MIT
 version: 1.0

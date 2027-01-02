@@ -1,8 +1,6 @@
 ---
 name: genetic-counselling-professional-development
-description: |
-  Plan and evidence continuing professional development for a practising genetic counsellor.
-  TRIGGERS - Use when a genetic counsellor needs a continuing professional development plan for individuals and families with or at risk of inherited conditions in a clinical genetics service.
+description: Plan and evidence continuing professional development for a practising genetic counsellor. TRIGGERS - Use when a genetic counsellor needs a continuing professional development plan for individuals and families with or at risk of inherited conditions in a clinical genetics service.
 category: Genetic Counselling
 license: MIT
 version: 1.0

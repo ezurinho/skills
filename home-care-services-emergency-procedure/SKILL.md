@@ -1,8 +1,6 @@
 ---
 name: home-care-services-emergency-procedure
-description: |
-  Respond to emergencies in clients' homes calmly, in role and in the right order.
-  TRIGGERS - Use when a home care manager and carer needs a emergency response procedure for people receiving care at home and their families in clients' homes.
+description: Respond to emergencies in clients' homes calmly, in role and in the right order. TRIGGERS - Use when a home care manager and carer needs a emergency response procedure for people receiving care at home and their families in clients' homes.
 category: Home Care Services
 license: MIT
 version: 1.0

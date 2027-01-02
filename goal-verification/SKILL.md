@@ -1,10 +1,6 @@
 ---
 name: goal-verification
-description: |
-  设计 Loop 的 Goal 和 Verification 环节: 将模糊目标转化为可验证的停止条件。
-  当用户发现 loop 产出质量不稳定、循环无法停止、或"不知道什么时候算做完"时使用。
-  不适用于: 目标已经非常清晰可量的任务、或非循环场景。
-  关键 trigger: "loop 停不下来"、"产出质量不稳定"、"怎么定义完成"、"goal 怎么写"。
+description: "设计 Loop 的 Goal 和 Verification 环节: 将模糊目标转化为可验证的停止条件。 当用户发现 loop 产出质量不稳定、循环无法停止、或\"不知道什么时候算做完\"时使用。 不适用于: 目标已经非常清晰可量的任务、或非循环场景。 关键 trigger: \"loop 停不下来\"、\"产出质量不稳定\"、\"怎么定义完成\"、\"goal 怎么写\"。"
 ---
 
 ## Source Metadata

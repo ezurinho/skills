@@ -1,16 +1,6 @@
 ---
 name: helix-investigation
-description: >
-  Deep-dive investigation of Helix test failures starting from AzDO build legs.
-  USE FOR: investigating recurring Helix test failures, downloading and analyzing
-  Helix console logs, comparing passing vs failing runs, identifying machine-specific
-  issues, XHarness timeout analysis, Android emulator DEVICE_NOT_FOUND errors,
-  bulk failure aggregation across legs, "why does this test fail on some machines",
-  "top 5 failing tests in the last 2 days", "download helix logs for build X",
-  "compare passing and failing helix runs", "what are the most common failures".
-  DO NOT USE FOR: high-level CI status checks (use ci-analysis), codeflow PRs
-  (use flow-analysis).
-  INVOKES: Helix and AzDO MCP tools, curl, gh CLI.
+description: "Deep-dive investigation of Helix test failures starting from AzDO build legs. USE FOR: investigating recurring Helix test failures, downloading and analyzing Helix console logs, comparing passing vs failing runs, identifying machine-specific issues, XHarness timeout analysis, Android emulator DEVICE_NOT_FOUND errors, bulk failure aggregation across legs, \"why does this test fail on some machines\", \"top 5 failing tests in the last 2 days\", \"download helix logs for build X\", \"compare passing and failing helix runs\", \"what are the most common failures\". DO NOT USE FOR: high-level CI status checks (use ci-analysis), codeflow PRs (use flow-analysis). INVOKES: Helix and AzDO MCP tools, curl, gh CLI."
 ---
 
 # Helix Investigation

@@ -1,8 +1,6 @@
 ---
 name: incorporation-guide
-description: |
-  Guide startup incorporation.
-  TRIGGERS - Use when user needs help with incorporation-guide related tasks.
+description: Guide startup incorporation. TRIGGERS - Use when user needs help with incorporation-guide related tasks.
 category: Startup
 version: 1.0
 ---

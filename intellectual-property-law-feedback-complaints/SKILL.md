@@ -1,8 +1,6 @@
 ---
 name: intellectual-property-law-feedback-complaints
-description: |
-  Collect feedback from creators, brands and technology companies and handle complaints fairly and visibly.
-  TRIGGERS - Use when a intellectual property solicitor needs a feedback & complaints handling for creators, brands and technology companies in a law firm and intellectual property offices.
+description: Collect feedback from creators, brands and technology companies and handle complaints fairly and visibly. TRIGGERS - Use when a intellectual property solicitor needs a feedback & complaints handling for creators, brands and technology companies in a law firm and intellectual property offices.
 category: Intellectual Property Law
 license: MIT
 version: 1.0

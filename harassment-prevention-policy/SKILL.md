@@ -1,8 +1,6 @@
 ---
 name: harassment-prevention-policy
-description: |
-  Create harassment prevention policies.
-  TRIGGERS - Use when user needs help with harassment-prevention-policy related tasks.
+description: Create harassment prevention policies. TRIGGERS - Use when user needs help with harassment-prevention-policy related tasks.
 category: HR & People
 version: 1.0
 ---

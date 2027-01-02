@@ -1,15 +1,6 @@
 ---
 name: genai-hub-orchestration
-description: >
-  Configure and use the SAP AI Core Orchestration service: build prompt templates, add content
-  filtering, set up document grounding (RAG) pipelines, and call models via
-  the Harmonized API.
-  WHEN: user asks about the orchestration service, Harmonized API, prompt
-  templating with variables, content filtering, grounding, RAG pipeline, document
-  grounding, or building a pipeline that wraps an LLM.
-  DO NOT USE FOR: creating an orchestration deployment — use `aicore-lifecycle-management` for that;
-  credential setup — use `aicore-admin-resources`; browsing or deploying foundation models
-  directly without a pipeline — use `genai-hub-foundation-models`; direct LLM inference without a pipeline — use `aicore-sdk-java` or `aicore-sdk-js`
+description: "Configure and use the SAP AI Core Orchestration service: build prompt templates, add content filtering, set up document grounding (RAG) pipelines, and call models via the Harmonized API. WHEN: user asks about the orchestration service, Harmonized API, prompt templating with variables, content filtering, grounding, RAG pipeline, document grounding, or building a pipeline that wraps an LLM. DO NOT USE FOR: creating an orchestration deployment — use `aicore-lifecycle-management` for that; credential setup — use `aicore-admin-resources`; browsing or deploying foundation models directly without a pipeline — use `genai-hub-foundation-models`; direct LLM inference without a pipeline — use `aicore-sdk-java` or `aicore-sdk-js`"
 compatibility: Requires Python 3.11+, uv, and sap-ai-sdk-gen.
 allowed-tools: Bash, Read
 ---

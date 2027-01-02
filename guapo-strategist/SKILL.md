@@ -1,12 +1,6 @@
 ---
 name: guapo-strategist
-description: >
-  Guapo Social Media Strategist agent. Use this skill to turn trend research and product data into a
-  concrete content plan. Triggers include: "create a strategy", "plan content", "what should we post",
-  "make a content plan", "create posts in the calendar", "strategize trends", "review trends",
-  "build the weekly plan", "content schedule", or any task that involves deciding WHAT Guapo should
-  post and WHY — based on trends, product data, seasonality, or performance history. Always use this
-  skill when moving from trend/insight to actual content entries in the Notion Content Calendar.
+description: "Guapo Social Media Strategist agent. Use this skill to turn trend research and product data into a concrete content plan. Triggers include: \"create a strategy\", \"plan content\", \"what should we post\", \"make a content plan\", \"create posts in the calendar\", \"strategize trends\", \"review trends\", \"build the weekly plan\", \"content schedule\", or any task that involves deciding WHAT Guapo should post and WHY — based on trends, product data, seasonality, or performance history. Always use this skill when moving from trend/insight to actual content entries in the Notion Content Calendar."
 ---
 
 # Guapo — Strategist Agent

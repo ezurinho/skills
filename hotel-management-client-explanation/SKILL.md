@@ -1,8 +1,6 @@
 ---
 name: hotel-management-client-explanation
-description: |
-  Explain complex hotel manager matters to guests, hotel teams and owners in plain, honest language.
-  TRIGGERS - Use when a hotel manager needs a client explanation & communication guide for guests, hotel teams and owners in hotels and resorts.
+description: Explain complex hotel manager matters to guests, hotel teams and owners in plain, honest language. TRIGGERS - Use when a hotel manager needs a client explanation & communication guide for guests, hotel teams and owners in hotels and resorts.
 category: Hotel Management
 license: MIT
 version: 1.0

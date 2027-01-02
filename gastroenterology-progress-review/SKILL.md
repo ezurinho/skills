@@ -1,8 +1,6 @@
 ---
 name: gastroenterology-progress-review
-description: |
-  Review progress for patients with digestive system conditions against their plan and adjust it with evidence.
-  TRIGGERS - Use when a gastroenterologist needs a progress review & adjustment for patients with digestive system conditions in an endoscopy unit and gastroenterology clinic.
+description: Review progress for patients with digestive system conditions against their plan and adjust it with evidence. TRIGGERS - Use when a gastroenterologist needs a progress review & adjustment for patients with digestive system conditions in an endoscopy unit and gastroenterology clinic.
 category: Gastroenterology
 license: MIT
 version: 1.0

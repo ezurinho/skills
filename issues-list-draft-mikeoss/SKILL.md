@@ -1,5 +1,5 @@
 ---
-name: "issues-list-draft"
+name: issues-list-draft-mikeoss
 description: "Review the uploaded agreement and draft a comprehensive issues list from the perspective of the party represented by the user/client."
 license: "CC-BY-4.0"
 metadata:

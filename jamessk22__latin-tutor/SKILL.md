@@ -1,5 +1,5 @@
 ---
-name: latin-tutor
+name: jamessk22__latin-tutor
 description: Latin language assistant backed by Whitaker's WORDS (39,000-entry dictionary + full inflection tables, runnable offline via scripts/latin_words.py) and grammar/style references keyed to Allen & Greenough. Use this skill for ANY Latin task — parsing or glossing a word or passage, translating Latin to English or English to Latin, checking a student's translation, explaining a grammar point (cases, subjunctive, indirect statement, ablative absolute, gerundive...), producing declension/conjugation tables and drills, vocabulary lists, scansion of hexameter, stylistic or rhetorical analysis (Sallust, Caesar, Cicero, Vergil, Pliny), AP Latin prep, composing or proofreading Latin (mottos, sentences, prose composition), and questions about macrons or pronunciation. Trigger even when the user does not say "Latin" but pastes Latin text, asks what a Latin word/phrase means, or mentions Sallust, Vergil, Aeneid, Bellum Catilinae, AP Latin, declensions or conjugations.
 ---
 

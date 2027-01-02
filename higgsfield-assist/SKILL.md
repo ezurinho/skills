@@ -1,9 +1,6 @@
 ---
 name: higgsfield-assist
-description: >
-  Use when the user asks about Higgsfield Assist (the built-in GPT-5 copilot),
-  how to use the platform's native AI assistant, credit optimization strategies,
-  plan selection, how to get more from fewer credits, or platform efficiency tips.
+description: Use when the user asks about Higgsfield Assist (the built-in GPT-5 copilot), how to use the platform's native AI assistant, credit optimization strategies, plan selection, how to get more from fewer credits, or platform efficiency tips.
 user-invocable: true
 metadata:
   tags: [higgsfield, assist, GPT-5, copilot, credits, pricing, optimization, efficiency]

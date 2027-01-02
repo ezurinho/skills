@@ -1,8 +1,6 @@
 ---
 name: healthcare-administration-stakeholder-presentation
-description: |
-  Present healthcare administrator findings and proposals to decision-makers and stakeholders.
-  TRIGGERS - Use when a healthcare administrator needs a stakeholder presentation for patients, clinical teams and service managers in hospital and clinic administration offices.
+description: Present healthcare administrator findings and proposals to decision-makers and stakeholders. TRIGGERS - Use when a healthcare administrator needs a stakeholder presentation for patients, clinical teams and service managers in hospital and clinic administration offices.
 category: Healthcare Administration
 license: MIT
 version: 1.0

@@ -1,8 +1,6 @@
 ---
 name: investment-portfolio-plan
-description: |
-  Plan investment portfolios.
-  TRIGGERS - Use when user needs help with investment-portfolio-plan related tasks.
+description: Plan investment portfolios. TRIGGERS - Use when user needs help with investment-portfolio-plan related tasks.
 category: Personal Finance
 version: 1.0
 ---

@@ -1,14 +1,6 @@
 ---
 name: go-performance-review
-description: >
-  Detect performance anti-patterns and apply optimization techniques in Go.
-  Covers allocations, benchmarks and benchstat, pprof and traces, GC and
-  GOMEMLIMIT tuning, PGO, and HTTP client reuse. Use when checking performance,
-  finding slow code, reducing allocations, profiling, or reviewing hot
-  paths. Trigger examples: "check performance", "find slow code", "reduce
-  allocations", "benchmark this", "profile", "optimize Go code".
-  Not for: concurrency correctness (go-concurrency-review), general style
-  (go-coding-standards).
+description: "Detect performance anti-patterns and apply optimization techniques in Go. Covers allocations, benchmarks and benchstat, pprof and traces, GC and GOMEMLIMIT tuning, PGO, and HTTP client reuse. Use when checking performance, finding slow code, reducing allocations, profiling, or reviewing hot paths. Trigger examples: \"check performance\", \"find slow code\", \"reduce allocations\", \"benchmark this\", \"profile\", \"optimize Go code\". Not for: concurrency correctness (go-concurrency-review), general style (go-coding-standards)."
 user-invocable: true
 license: MIT
 compatibility: Designed for Claude Code or similar AI coding agents working on Go projects. Requires the Go toolchain. benchstat is optional, for comparing benchmark runs.

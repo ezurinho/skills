@@ -1,5 +1,5 @@
 ---
-name: tyc-ip-infringement
+name: ip-infringement
 description: 产品上市与合作签约前的知产侵权预警，商标近似比对与专利覆盖范围分析
 category: legal
 version: 1.0

@@ -1,8 +1,6 @@
 ---
 name: help-center-writer
-description: |
-  Write help center articles with solutions.
-  TRIGGERS - Use when user needs help with help-center-writer related tasks.
+description: Write help center articles with solutions. TRIGGERS - Use when user needs help with help-center-writer related tasks.
 category: Content Creation
 version: 1.0
 ---

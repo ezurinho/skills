@@ -1,8 +1,6 @@
 ---
 name: industrial-engineering-professional-development
-description: |
-  Plan and evidence continuing professional development for a practising industrial engineer.
-  TRIGGERS - Use when a industrial engineer needs a continuing professional development plan for manufacturing and service organisations in factories, warehouses and service operations.
+description: Plan and evidence continuing professional development for a practising industrial engineer. TRIGGERS - Use when a industrial engineer needs a continuing professional development plan for manufacturing and service organisations in factories, warehouses and service operations.
 category: Industrial Engineering
 license: MIT
 version: 1.0

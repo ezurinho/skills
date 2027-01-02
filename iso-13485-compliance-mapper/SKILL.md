@@ -1,5 +1,5 @@
 ---
-name: HEA-043-iso-13485-compliance-mapper
+name: iso-13485-compliance-mapper
 description: "Generated Agentic skill for Healthcare. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

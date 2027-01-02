@@ -1,8 +1,6 @@
 ---
 name: higher-education-lecturing-case-conference-notes
-description: |
-  Prepare for, contribute to and record case conferences and multi-professional meetings.
-  TRIGGERS - Use when a university lecturer needs a case conference & meeting notes for undergraduate and postgraduate students in a university department.
+description: Prepare for, contribute to and record case conferences and multi-professional meetings. TRIGGERS - Use when a university lecturer needs a case conference & meeting notes for undergraduate and postgraduate students in a university department.
 category: Higher Education Lecturing
 license: MIT
 version: 1.0

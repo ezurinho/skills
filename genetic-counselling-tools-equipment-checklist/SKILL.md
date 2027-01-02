@@ -1,8 +1,6 @@
 ---
 name: genetic-counselling-tools-equipment-checklist
-description: |
-  Select, check and maintain the tools and equipment a genetic counsellor relies on.
-  TRIGGERS - Use when a genetic counsellor needs a tools & equipment checklist for individuals and families with or at risk of inherited conditions in a clinical genetics service.
+description: Select, check and maintain the tools and equipment a genetic counsellor relies on. TRIGGERS - Use when a genetic counsellor needs a tools & equipment checklist for individuals and families with or at risk of inherited conditions in a clinical genetics service.
 category: Genetic Counselling
 license: MIT
 version: 1.0

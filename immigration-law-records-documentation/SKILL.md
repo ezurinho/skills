@@ -1,8 +1,6 @@
 ---
 name: immigration-law-records-documentation
-description: |
-  Create and maintain accurate, auditable records for work with individuals, families and employers navigating immigration rules.
-  TRIGGERS - Use when a immigration solicitor needs a records & documentation for individuals, families and employers navigating immigration rules in a law firm and immigration tribunals.
+description: Create and maintain accurate, auditable records for work with individuals, families and employers navigating immigration rules. TRIGGERS - Use when a immigration solicitor needs a records & documentation for individuals, families and employers navigating immigration rules in a law firm and immigration tribunals.
 category: Immigration Law
 license: MIT
 version: 1.0

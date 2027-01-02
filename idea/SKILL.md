@@ -1,14 +1,6 @@
 ---
 name: idea
-description: |
-  Capture a fix / feature / research idea fast and turn it into a tracked GitHub
-  Issue plus a lightweight planning doc, so nothing gets lost and it shows up next
-  time you list your issues. Runs a short confirm-or-edit interview (infers
-  title/slug/type from your one-liner, you accept or correct), writes
-  docs/ideas/<date>-<slug>.md, files a labelled GitHub Issue via gh, and backlinks
-  the issue URL into the doc. Triggers on `/idea <one-liner>`, `/idea`, "capture
-  this idea", "file an idea", "log a thing to fix/build/research", "remember to
-  look into X".
+description: Capture a fix / feature / research idea fast and turn it into a tracked GitHub Issue plus a lightweight planning doc, so nothing gets lost and it shows up next time you list your issues. Runs a short confirm-or-edit interview (infers title/slug/type from your one-liner, you accept or correct), writes docs/ideas/<date>-<slug>.md, files a labelled GitHub Issue via gh, and backlinks the issue URL into the doc. Triggers on `/idea <one-liner>`, `/idea`, "capture this idea", "file an idea", "log a thing to fix/build/research", "remember to look into X".
 user_invocable: true
 args: "<one-liner describing the fix / feature / research idea> (optional — will prompt if omitted)"
 ---

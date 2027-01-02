@@ -1,14 +1,6 @@
 ---
 name: go-architecture-review
-description: >
-  Review Go project architecture: package structure, dependency direction,
-  layering, separation of concerns, domain modeling, and module boundaries.
-  Use when reviewing architecture, designing package layout, evaluating
-  dependency graphs, or refactoring monoliths into modules. Trigger
-  examples: "review architecture", "package structure", "project layout",
-  "dependency direction", "clean architecture Go", "module boundaries".
-  Not for: code-level style (go-coding-standards), endpoint design
-  (go-api-design).
+description: "Review Go project architecture: package structure, dependency direction, layering, separation of concerns, domain modeling, and module boundaries. Use when reviewing architecture, designing package layout, evaluating dependency graphs, or refactoring monoliths into modules. Trigger examples: \"review architecture\", \"package structure\", \"project layout\", \"dependency direction\", \"clean architecture Go\", \"module boundaries\". Not for: code-level style (go-coding-standards), endpoint design (go-api-design)."
 user-invocable: true
 license: MIT
 compatibility: Designed for Claude Code or similar AI coding agents working on Go projects. Requires the Go toolchain. Read-only: this skill reports findings, it does not edit code.

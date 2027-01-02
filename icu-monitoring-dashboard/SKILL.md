@@ -1,5 +1,5 @@
 ---
-name: HEA-097-icu-monitoring-dashboard
+name: icu-monitoring-dashboard
 description: "Generated Analytical skill for Healthcare. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

@@ -1,8 +1,6 @@
 ---
 name: genetic-counselling-new-client-onboarding
-description: |
-  Onboard individuals and families with or at risk of inherited conditions smoothly into a genetic counsellor's service in a clinical genetics service.
-  TRIGGERS - Use when a genetic counsellor needs a new client onboarding pack for individuals and families with or at risk of inherited conditions in a clinical genetics service.
+description: Onboard individuals and families with or at risk of inherited conditions smoothly into a genetic counsellor's service in a clinical genetics service. TRIGGERS - Use when a genetic counsellor needs a new client onboarding pack for individuals and families with or at risk of inherited conditions in a clinical genetics service.
 category: Genetic Counselling
 license: MIT
 version: 1.0

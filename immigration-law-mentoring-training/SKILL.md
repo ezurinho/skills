@@ -1,8 +1,6 @@
 ---
 name: immigration-law-mentoring-training
-description: |
-  Train and mentor junior colleagues toward competent, safe immigration solicitor practice.
-  TRIGGERS - Use when a immigration solicitor needs a mentoring & training junior staff for individuals, families and employers navigating immigration rules in a law firm and immigration tribunals.
+description: Train and mentor junior colleagues toward competent, safe immigration solicitor practice. TRIGGERS - Use when a immigration solicitor needs a mentoring & training junior staff for individuals, families and employers navigating immigration rules in a law firm and immigration tribunals.
 category: Immigration Law
 license: MIT
 version: 1.0

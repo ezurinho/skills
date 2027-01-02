@@ -1,8 +1,6 @@
 ---
 name: hazmat-transport
-description: |
-  Create hazardous materials transport procedures.
-  TRIGGERS - Use when user needs help with hazmat-transport related tasks.
+description: Create hazardous materials transport procedures. TRIGGERS - Use when user needs help with hazmat-transport related tasks.
 category: Transportation
 version: 1.0
 ---

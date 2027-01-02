@@ -1,8 +1,6 @@
 ---
 name: insurance-underwriting-follow-up-maintenance
-description: |
-  Plan follow-up and maintenance so gains for brokers, policyholders and insurers are checked and sustained.
-  TRIGGERS - Use when a insurance underwriter needs a follow-up & maintenance schedule for brokers, policyholders and insurers in insurance offices.
+description: Plan follow-up and maintenance so gains for brokers, policyholders and insurers are checked and sustained. TRIGGERS - Use when a insurance underwriter needs a follow-up & maintenance schedule for brokers, policyholders and insurers in insurance offices.
 category: Insurance Underwriting
 license: MIT
 version: 1.0

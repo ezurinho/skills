@@ -1,8 +1,6 @@
 ---
 name: furniture-specification
-description: |
-  Write furniture specifications with requirements.
-  TRIGGERS - Use when user needs help with furniture-specification related tasks.
+description: Write furniture specifications with requirements. TRIGGERS - Use when user needs help with furniture-specification related tasks.
 category: Interior Design
 version: 1.0
 ---

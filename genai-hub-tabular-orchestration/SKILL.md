@@ -1,17 +1,6 @@
 ---
 name: genai-hub-tabular-orchestration
-description: >
-  Manage the SAP AI Core Context Registry — data destinations (HDL connections), tabular artifacts
-  (CSV/Parquet/Delta files as queryable tables), and scenario configurations (named artifact bundles).
-  Also interactively build and send tabular prediction requests using the SAP AI Core Tabular
-  Prediction service (sap-rpt-1-small / sap-rpt-1-large).
-  Use this skill whenever the user mentions context registry, data destinations, tabular artifacts,
-  scenario configurations, TCR, HDL connections, or wants to register/list/delete structured data
-  sources in SAP AI Core. Always use this skill for any tabular-orchestration / tcr API work, even if the user
-  just asks "show me my data destinations" or "register this CSV as a tabular artifact".
-  Also use for: SAP AI Core tabular prediction, sap-rpt prediction, "predict a column with sap-rpt", TCR row classification.
-  NOT FOR general orchestration, generic ML prediction, or LLM pipelines — use `genai-hub-orchestration` for those.
-  NOT FOR general classification/prediction requests unrelated to SAP AI Core TCR (e.g. "predict sales next quarter", "classify this text").
+description: "Manage the SAP AI Core Context Registry — data destinations (HDL connections), tabular artifacts (CSV/Parquet/Delta files as queryable tables), and scenario configurations (named artifact bundles). Also interactively build and send tabular prediction requests using the SAP AI Core Tabular Prediction service (sap-rpt-1-small / sap-rpt-1-large). Use this skill whenever the user mentions context registry, data destinations, tabular artifacts, scenario configurations, TCR, HDL connections, or wants to register/list/delete structured data sources in SAP AI Core. Always use this skill for any tabular-orchestration / tcr API work, even if the user just asks \"show me my data destinations\" or \"register this CSV as a tabular artifact\". Also use for: SAP AI Core tabular prediction, sap-rpt prediction, \"predict a column with sap-rpt\", TCR row classification. NOT FOR general orchestration, generic ML prediction, or LLM pipelines — use `genai-hub-orchestration` for those. NOT FOR general classification/prediction requests unrelated to SAP AI Core TCR (e.g. \"predict sales next quarter\", \"classify this text\")."
 compatibility: Requires Python 3.11+, uv, sap-ai-sdk-core, and BTP CLI (btp) for registering
   HDL access. See references/SETUP.md for BTP CLI install and SSO login. All TCR API calls go to
   https://api.ai.{region}.ml.hana.ondemand.com/v2/tcr

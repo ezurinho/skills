@@ -1,11 +1,6 @@
 ---
 name: groq-migration-deep-dive
-description: |
-  Use when you are moving a codebase off OpenAI, Anthropic, or another LLM
-  provider onto Groq (or between Groq model generations) and want a
-  zero-downtime, feature-flagged cutover with a benchmark and rollback plan.
-  Trigger with phrases like "migrate to groq", "switch to groq",
-  "groq migration", "openai to groq", "groq replatform".
+description: Use when you are moving a codebase off OpenAI, Anthropic, or another LLM provider onto Groq (or between Groq model generations) and want a zero-downtime, feature-flagged cutover with a benchmark and rollback plan. Trigger with phrases like "migrate to groq", "switch to groq", "groq migration", "openai to groq", "groq replatform".
 allowed-tools: Read, Write, Edit, Bash(npm:*), Bash(node:*), Bash(kubectl:*)
 version: 1.11.0
 license: MIT

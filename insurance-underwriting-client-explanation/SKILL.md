@@ -1,8 +1,6 @@
 ---
 name: insurance-underwriting-client-explanation
-description: |
-  Explain complex insurance underwriter matters to brokers, policyholders and insurers in plain, honest language.
-  TRIGGERS - Use when a insurance underwriter needs a client explanation & communication guide for brokers, policyholders and insurers in insurance offices.
+description: Explain complex insurance underwriter matters to brokers, policyholders and insurers in plain, honest language. TRIGGERS - Use when a insurance underwriter needs a client explanation & communication guide for brokers, policyholders and insurers in insurance offices.
 category: Insurance Underwriting
 license: MIT
 version: 1.0

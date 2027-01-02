@@ -1,5 +1,5 @@
 ---
-name: SEC-068-iso-27001-gap-analyzer
+name: iso-27001-gap-analyzer
 description: "Generated Agentic skill for Cybersecurity. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

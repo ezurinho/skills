@@ -1,8 +1,6 @@
 ---
 name: gdpr-compliance-program
-description: |
-  Design GDPR compliance programs.
-  TRIGGERS - Use when user needs help with gdpr-compliance-program related tasks.
+description: Design GDPR compliance programs. TRIGGERS - Use when user needs help with gdpr-compliance-program related tasks.
 category: Legal
 version: 1.0
 ---

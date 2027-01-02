@@ -1,10 +1,7 @@
 ---
 name: jetson-video-pipeline
 license: "Apache-2.0"
-description: >-
-  Use when planning, executing, and independently validating Jetson Video
-  Codec SDK or PyNvVideoCodec encode/decode, transcode, segmentation,
-  container decode, AV1, or concise acceptance workflows.
+description: Use when planning, executing, and independently validating Jetson Video Codec SDK or PyNvVideoCodec encode/decode, transcode, segmentation, container decode, AV1, or concise acceptance workflows.
 metadata:
   author: "Vinit Bansal <vinitkumarb@nvidia.com>"
   tags: [jetson, video-codec-sdk, pynvvideocodec, pipeline, nvenc, nvdec]

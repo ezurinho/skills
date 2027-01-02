@@ -1,9 +1,6 @@
 ---
 name: import-and-optimize-cad-models
-description: >-
-  Imports and optimizes CAD models and point clouds with Asset Transformer Toolkit (Pixyz). Make
-  sure to use this skill when the user wants to import CAD or point cloud files, or build RuleSets,
-  Actions, or LODs for them.
+description: Imports and optimizes CAD models and point clouds with Asset Transformer Toolkit (Pixyz). Make sure to use this skill when the user wants to import CAD or point cloud files, or build RuleSets, Actions, or LODs for them.
 required_packages:
     com.unity.industry.toolkit: ">=4.0.0"
 category: game-development

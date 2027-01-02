@@ -1,8 +1,6 @@
 ---
 name: gym-retention-program
-description: |
-  Design gym member retention programs.
-  TRIGGERS - Use when user needs help with gym-retention-program related tasks.
+description: Design gym member retention programs. TRIGGERS - Use when user needs help with gym-retention-program related tasks.
 category: Sports & Fitness
 version: 1.0
 ---

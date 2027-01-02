@@ -1,5 +1,5 @@
 ---
-name: SEC-096-iot-device-security-scanner
+name: iot-device-security-scanner
 description: "Generated Generative skill for Cybersecurity. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

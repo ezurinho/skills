@@ -1,8 +1,6 @@
 ---
 name: hvac-services-referral-coordination
-description: |
-  Refer building owners, facilities managers and homeowners onward and coordinate with other professionals and services.
-  TRIGGERS - Use when a HVAC technician needs a referral & coordination for building owners, facilities managers and homeowners in commercial buildings and homes.
+description: Refer building owners, facilities managers and homeowners onward and coordinate with other professionals and services. TRIGGERS - Use when a HVAC technician needs a referral & coordination for building owners, facilities managers and homeowners in commercial buildings and homes.
 category: HVAC Services
 license: MIT
 version: 1.0

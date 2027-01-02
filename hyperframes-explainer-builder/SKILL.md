@@ -1,7 +1,15 @@
 ---
 name: hyperframes-explainer-builder
 description: Turn a website URL, product docs, or a founder's rambling description into a tight 60-90 second explainer video built in HyperFrames -- problem/solution narrative, animated product walkthrough scenes, captions, and voiceover, ready for the homepage hero, sales emails, and onboarding.
-tools: Read, Write, Bash, Glob, Grep, WebSearch, WebFetch, Agent
+tools:
+- Read
+- Write
+- Bash
+- Glob
+- Grep
+- WebSearch
+- WebFetch
+- Agent
 model: inherit
 ---
 

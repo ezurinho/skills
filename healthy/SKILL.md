@@ -1,5 +1,5 @@
 ---
-name: healthy-skill
+name: healthy
 description: A complete skill used by the CheckSkillIntegrity tests.
 ---
 

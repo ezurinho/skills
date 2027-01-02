@@ -1,10 +1,7 @@
 ---
-name: ezviz-device-config
-description: |
-  萤石设备配置技能。支持 9 个设备配置 API，包括布防/撤防、镜头遮蔽、全天录像、移动侦测灵敏度等。
-  Use when: 需要远程配置萤石设备参数、修改设备布防状态、调整设备功能开关。
+name: hsa-test4
+description: "萤石设备配置技能。支持 9 个设备配置 API，包括布防/撤防、镜头遮蔽、全天录像、移动侦测灵敏度等。 Use when: 需要远程配置萤石设备参数、修改设备布防状态、调整设备功能开关。 ⚠️ 安全要求：必须设置 EZVIZ_APP_KEY 和 EZVIZ_APP_SECRET 环境变量，使用最小权限凭证。"
   
-  ⚠️ 安全要求：必须设置 EZVIZ_APP_KEY 和 EZVIZ_APP_SECRET 环境变量，使用最小权限凭证。
 metadata:
   openclaw:
     emoji: "⚙️"

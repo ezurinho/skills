@@ -1,5 +1,5 @@
 ---
-name: inventpay
+name: inventpay-api
 description: Accept crypto payments, manage a digital storefront, and track balances through the InventPay REST API
 version: 1.0.0
 author: jams24

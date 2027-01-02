@@ -1,15 +1,7 @@
 ---
 name: isomorphism-check
-description: |
-  同型原理（Isomorphism Principle）に特化したコード一貫性チェックを実行する。
-  AIが生成したコードがコードベース既存の「同じ役割・同じ形」の実装と一致しているか検証する。
-  diffでは見えない比較対象を自動で探し出し、実装の形が揃っているかをチェックする。
+description: "同型原理（Isomorphism Principle）に特化したコード一貫性チェックを実行する。 AIが生成したコードがコードベース既存の「同じ役割・同じ形」の実装と一致しているか検証する。 diffでは見えない比較対象を自動で探し出し、実装の形が揃っているかをチェックする。 以下のトリガーで自動発動: - 「同型原理チェック」「同型チェック」「形が揃ってるか確認」 - 「他の箇所と同じ書き方か確認」「既存パターンと合わせて」 - 「isomorphism check」「isomorphism-check」 - /isomorphism-check [ファイルパスまたはディレクトリ]"
 
-  以下のトリガーで自動発動:
-  - 「同型原理チェック」「同型チェック」「形が揃ってるか確認」
-  - 「他の箇所と同じ書き方か確認」「既存パターンと合わせて」
-  - 「isomorphism check」「isomorphism-check」
-  - /isomorphism-check [ファイルパスまたはディレクトリ]
 allowed-tools: Read, Glob, Grep, Bash, Write
 ---
 

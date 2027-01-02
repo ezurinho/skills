@@ -1,9 +1,6 @@
 ---
 name: hootsuite-core-workflow-a
-description: |
-  Build Hootsuite publishing code that uploads media, checks processing status, and schedules single or bulk posts.
-  Use when scheduling social posts with images from code.
-  Trigger with "schedule a Hootsuite post", "bulk schedule Hootsuite".
+description: Build Hootsuite publishing code that uploads media, checks processing status, and schedules single or bulk posts. Use when scheduling social posts with images from code. Trigger with "schedule a Hootsuite post", "bulk schedule Hootsuite".
 allowed-tools: Read, Write, Edit, Bash(npm:*), Bash(curl:*), Grep
 version: 1.8.0
 license: MIT

@@ -1,8 +1,6 @@
 ---
 name: insurance-underwriting-tools-equipment-checklist
-description: |
-  Select, check and maintain the tools and equipment a insurance underwriter relies on.
-  TRIGGERS - Use when a insurance underwriter needs a tools & equipment checklist for brokers, policyholders and insurers in insurance offices.
+description: Select, check and maintain the tools and equipment a insurance underwriter relies on. TRIGGERS - Use when a insurance underwriter needs a tools & equipment checklist for brokers, policyholders and insurers in insurance offices.
 category: Insurance Underwriting
 license: MIT
 version: 1.0

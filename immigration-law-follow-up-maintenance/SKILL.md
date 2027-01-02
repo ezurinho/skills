@@ -1,8 +1,6 @@
 ---
 name: immigration-law-follow-up-maintenance
-description: |
-  Plan follow-up and maintenance so gains for individuals, families and employers navigating immigration rules are checked and sustained.
-  TRIGGERS - Use when a immigration solicitor needs a follow-up & maintenance schedule for individuals, families and employers navigating immigration rules in a law firm and immigration tribunals.
+description: Plan follow-up and maintenance so gains for individuals, families and employers navigating immigration rules are checked and sustained. TRIGGERS - Use when a immigration solicitor needs a follow-up & maintenance schedule for individuals, families and employers navigating immigration rules in a law firm and immigration tribunals.
 category: Immigration Law
 license: MIT
 version: 1.0

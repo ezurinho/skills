@@ -1,11 +1,6 @@
 ---
 name: job-find
-description: >-
-  Finds fifty open jobs that match the user, from companies' own careers
-  pages and the public job boards companies hire through (Greenhouse, Lever,
-  Ashby, SmartRecruiters), scores each one 0 to 100 against profile.md and
-  adds them to the tracker. Use for "find me jobs", "find me Marketing
-  Manager jobs", "what's open at...". Never reads Indeed, LinkedIn or Glassdoor.
+description: Finds fifty open jobs that match the user, from companies' own careers pages and the public job boards companies hire through (Greenhouse, Lever, Ashby, SmartRecruiters), scores each one 0 to 100 against profile.md and adds them to the tracker. Use for "find me jobs", "find me Marketing Manager jobs", "what's open at...". Never reads Indeed, LinkedIn or Glassdoor.
 ---
 
 # Find fifty jobs that match you

@@ -1,8 +1,6 @@
 ---
 name: industrial-engineering-handover-briefing
-description: |
-  Hand over manufacturing and service organisations or active work to another professional without losing critical detail.
-  TRIGGERS - Use when a industrial engineer needs a handover briefing for manufacturing and service organisations in factories, warehouses and service operations.
+description: Hand over manufacturing and service organisations or active work to another professional without losing critical detail. TRIGGERS - Use when a industrial engineer needs a handover briefing for manufacturing and service organisations in factories, warehouses and service operations.
 category: Industrial Engineering
 license: MIT
 version: 1.0

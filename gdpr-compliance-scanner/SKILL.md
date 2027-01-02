@@ -1,15 +1,9 @@
 ---
 name: gdpr-compliance-scanner
-description: 'Scan gdpr compliance scanner operations. Auto-activating skill for Security
-  Advanced.
+description: "'Scan gdpr compliance scanner operations. Auto-activating skill for Security Advanced. Triggers on: gdpr compliance scanner, gdpr compliance scanner Part of the Security Advanced skill category. Use when working with gdpr compliance scanner functionality. Trigger with phrases like \"gdpr compliance scanner\", \"gdpr scanner\", \"gdpr\". '"
 
-  Triggers on: gdpr compliance scanner, gdpr compliance scanner
 
-  Part of the Security Advanced skill category. Use when working with gdpr compliance
-  scanner functionality. Trigger with phrases like "gdpr compliance scanner", "gdpr
-  scanner", "gdpr".
 
-  '
 allowed-tools: Read, Write, Edit, Bash(cmd:*), Grep
 version: 1.0.0
 license: MIT

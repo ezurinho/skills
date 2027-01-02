@@ -1,8 +1,6 @@
 ---
 name: growth-experiment-tracker
-description: |
-  Track growth experiments with metrics.
-  TRIGGERS - Use when user needs help with growth-experiment-tracker related tasks.
+description: Track growth experiments with metrics. TRIGGERS - Use when user needs help with growth-experiment-tracker related tasks.
 category: Sales & Marketing
 version: 1.0
 ---

@@ -1,11 +1,6 @@
 ---
 name: ga4-report-forensics
-description: |
-  Investigate conflicting GA4 report numbers using request and response receipts.
-  Compare windows, identities, filters and row coverage; distinguish sampling,
-  thresholding and high-cardinality loss. Use when GA4 API and UI reports disagree
-  or exported rows are missing. Trigger with "GA4 user counts differ", "missing
-  GA4 rows" or "is this report sampled?".
+description: Investigate conflicting GA4 report numbers using request and response receipts. Compare windows, identities, filters and row coverage; distinguish sampling, thresholding and high-cardinality loss. Use when GA4 API and UI reports disagree or exported rows are missing. Trigger with "GA4 user counts differ", "missing GA4 rows" or "is this report sampled?".
 allowed-tools: Read, Bash(python3:*)
 version: 2.0.0
 author: Jeremy Longshore <jeremy@intentsolutions.io>

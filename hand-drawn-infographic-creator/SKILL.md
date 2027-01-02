@@ -1,7 +1,6 @@
 ---
 name: hand-drawn-infographic-creator
-description: Generate hand-drawn style diagrams and infographics for recovery education articles. Creates anatomist's notebook aesthetic visuals - brain diagrams, timelines, social comparisons, and process
-  flows using continuous line art, semantic color coding, and margin annotations.
+description: Generate hand-drawn style diagrams and infographics for recovery education articles. Creates anatomist's notebook aesthetic visuals - brain diagrams, timelines, social comparisons, and process flows using continuous line art, semantic color coding, and margin annotations.
 allowed-tools: Read, Write, Edit, mcp__stability-ai__*, mcp__ideogram__*, WebFetch, WebSearch, mcp__firecrawl__*
 metadata:
   category: Design & Creative

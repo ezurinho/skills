@@ -1,5 +1,5 @@
 ---
-name: skill-stack-thumbnails
+name: images
 description: Generate blog post thumbnails for Skill Stack using the brand aesthetic. Follows an iterative workflow - brainstorm concepts, get approval, generate with Gemini API.
 ---
 

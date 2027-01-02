@@ -1,8 +1,6 @@
 ---
 name: housekeeping-management-stakeholder-presentation
-description: |
-  Present housekeeping manager findings and proposals to decision-makers and stakeholders.
-  TRIGGERS - Use when a housekeeping manager needs a stakeholder presentation for hotel guests and housekeeping teams in hotels and serviced apartments.
+description: Present housekeeping manager findings and proposals to decision-makers and stakeholders. TRIGGERS - Use when a housekeeping manager needs a stakeholder presentation for hotel guests and housekeeping teams in hotels and serviced apartments.
 category: Housekeeping Management
 license: MIT
 version: 1.0

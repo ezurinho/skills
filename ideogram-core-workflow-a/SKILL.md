@@ -1,7 +1,6 @@
 ---
 name: ideogram-core-workflow-a
-description: >-
-  Select and operate the current Ideogram generation route across V4 sync, V4 async, transparency, and P-Image. Use when designing a text-to-image workflow with explicit latency and output contracts. Trigger with "generate with Ideogram V4", "choose an Ideogram model route", or "build transparent Ideogram images".
+description: Select and operate the current Ideogram generation route across V4 sync, V4 async, transparency, and P-Image. Use when designing a text-to-image workflow with explicit latency and output contracts. Trigger with "generate with Ideogram V4", "choose an Ideogram model route", or "build transparent Ideogram images".
 allowed-tools: Read,Glob,Grep,Write,Edit
 argument-hint: "<use-case> <latency-class> <output-contract>"
 version: 1.11.0

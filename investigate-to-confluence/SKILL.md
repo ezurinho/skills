@@ -1,13 +1,6 @@
 ---
 name: investigate-to-confluence
-description: >
-  Runs an evidence-based investigation of a bug, failure, or unexpected behavior with investigate and publishes the
-  resulting investigation report to a user-specified Confluence location. Use when the user wants something debugged,
-  diagnosed, or root-caused AND the findings posted to a Confluence space or page. Requires a configured Atlassian MCP
-  server. Does not investigate to a local file only — use investigate. Does not publish an arbitrary existing markdown
-  file — use markdown-to-confluence. Does not document an already-understood feature to Confluence — use
-  project-documentation-to-confluence. Does not plan or specify a new feature to Confluence — use
-  plan-a-feature-to-confluence. Does not publish to Jira — use work-items-to-jira.
+description: Runs an evidence-based investigation of a bug, failure, or unexpected behavior with investigate and publishes the resulting investigation report to a user-specified Confluence location. Use when the user wants something debugged, diagnosed, or root-caused AND the findings posted to a Confluence space or page. Requires a configured Atlassian MCP server. Does not investigate to a local file only — use investigate. Does not publish an arbitrary existing markdown file — use markdown-to-confluence. Does not document an already-understood feature to Confluence — use project-documentation-to-confluence. Does not plan or specify a new feature to Confluence — use plan-a-feature-to-confluence. Does not publish to Jira — use work-items-to-jira.
 argument-hint:
   "[symptom or question to investigate] [confluence location: page URL or space + parent] [--mode draft|live (default
   draft)]"

@@ -1,8 +1,6 @@
 ---
 name: gastroenterology-feedback-complaints
-description: |
-  Collect feedback from patients with digestive system conditions and handle complaints fairly and visibly.
-  TRIGGERS - Use when a gastroenterologist needs a feedback & complaints handling for patients with digestive system conditions in an endoscopy unit and gastroenterology clinic.
+description: Collect feedback from patients with digestive system conditions and handle complaints fairly and visibly. TRIGGERS - Use when a gastroenterologist needs a feedback & complaints handling for patients with digestive system conditions in an endoscopy unit and gastroenterology clinic.
 category: Gastroenterology
 license: MIT
 version: 1.0

@@ -1,10 +1,6 @@
 ---
 name: git-orchestrator
-description: |
-  Meta-orchestrator for managing ~/.claude as a private git repository with automatic
-  versioning, branch orchestration, and DAG-based issue tracking. Use when initializing
-  the config repo, committing configuration changes, managing feature branches, creating
-  worktrees for parallel experimentation, or investigating configuration history.
+description: Meta-orchestrator for managing ~/.claude as a private git repository with automatic versioning, branch orchestration, and DAG-based issue tracking. Use when initializing the config repo, committing configuration changes, managing feature branches, creating worktrees for parallel experimentation, or investigating configuration history.
 allowed-tools: Task, Bash, Read, Write, Edit, Grep, Glob, TodoWrite
 model: opus
 context: fork

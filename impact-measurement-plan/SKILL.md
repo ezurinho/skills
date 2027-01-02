@@ -1,8 +1,6 @@
 ---
 name: impact-measurement-plan
-description: |
-  Design impact measurement systems.
-  TRIGGERS - Use when user needs help with impact-measurement-plan related tasks.
+description: Design impact measurement systems. TRIGGERS - Use when user needs help with impact-measurement-plan related tasks.
 category: Nonprofit
 version: 1.0
 ---

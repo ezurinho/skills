@@ -1,8 +1,6 @@
 ---
 name: internal-audit
-description: |
-  Create internal audit programs with scope and procedures.
-  TRIGGERS - Use when user needs help with internal-audit related tasks.
+description: Create internal audit programs with scope and procedures. TRIGGERS - Use when user needs help with internal-audit related tasks.
 category: Finance
 version: 1.0
 ---

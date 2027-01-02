@@ -1,8 +1,6 @@
 ---
 name: hipaa-notice
-description: |
-  Write HIPAA privacy notices and acknowledgments.
-  TRIGGERS - Use when user needs help with hipaa-notice related tasks.
+description: Write HIPAA privacy notices and acknowledgments. TRIGGERS - Use when user needs help with hipaa-notice related tasks.
 category: Healthcare
 version: 1.0
 ---

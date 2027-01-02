@@ -1,8 +1,6 @@
 ---
 name: game-business-plan
-description: |
-  Create game studio business plans.
-  TRIGGERS - Use when user needs help with game-business-plan related tasks.
+description: Create game studio business plans. TRIGGERS - Use when user needs help with game-business-plan related tasks.
 category: Gaming
 version: 1.0
 ---

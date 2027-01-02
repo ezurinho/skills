@@ -1,8 +1,6 @@
 ---
 name: grant-writing-academic
-description: |
-  Guide academic grant writing.
-  TRIGGERS - Use when user needs help with grant-writing-academic related tasks.
+description: Guide academic grant writing. TRIGGERS - Use when user needs help with grant-writing-academic related tasks.
 category: Education
 version: 1.0
 ---

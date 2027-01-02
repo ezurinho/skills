@@ -1,8 +1,6 @@
 ---
 name: funeral-directing-records-documentation
-description: |
-  Create and maintain accurate, auditable records for work with bereaved families.
-  TRIGGERS - Use when a funeral director needs a records & documentation for bereaved families in funeral homes, crematoria and cemeteries.
+description: Create and maintain accurate, auditable records for work with bereaved families. TRIGGERS - Use when a funeral director needs a records & documentation for bereaved families in funeral homes, crematoria and cemeteries.
 category: Funeral Directing
 license: MIT
 version: 1.0

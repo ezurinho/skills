@@ -1,8 +1,6 @@
 ---
 name: healthcare-administration-formal-report-writing
-description: |
-  Write formal reports as a healthcare administrator that stand up to scrutiny from any reader.
-  TRIGGERS - Use when a healthcare administrator needs a formal report writing for patients, clinical teams and service managers in hospital and clinic administration offices.
+description: Write formal reports as a healthcare administrator that stand up to scrutiny from any reader. TRIGGERS - Use when a healthcare administrator needs a formal report writing for patients, clinical teams and service managers in hospital and clinic administration offices.
 category: Healthcare Administration
 license: MIT
 version: 1.0

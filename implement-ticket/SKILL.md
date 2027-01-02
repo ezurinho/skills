@@ -1,4 +1,5 @@
 ---
+name: implement-ticket
 description: Implements a claimed ticket in the local repository the way the repo and the matching best-practice skills prescribe. Covers reading the ticket and review comments, branch setup, code exploration, a plan.md negotiated as a contract with a fresh-context reviewer before any code, the driver/navigator loop with one commit per acceptance criterion, test-first bug fixes with frozen test files, the handoff.md for long runs, and a verifier subagent at the end. Use after pick-ticket, or with a REWORK or CONTINUE payload.
 ---
 

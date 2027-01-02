@@ -1,7 +1,6 @@
 ---
 name: hill48-yield-calibration-applicability-audit
-description: |
-  Hill48 标定/适用性审计。出现 F…N、*POTENTIAL/Rij、Lankford r、0°/45°/90°、材料轴、AFR/non-AFR、角向峰谷或 calibration/applicability/expressibility 时调用；先判拓扑可表达性，再查参数语言、转换、轴向闭包与基准。无完整/已验证 Hill48 UMAT/VUMAT。不用于 J2/Tsai-Wu 或轴槽故障；轴槽转 abaqus-tensor-voigt-adapter，更新器转 cpa-implicit-return-mapping，证据链转 umat-hierarchical-validation。
+description: Hill48 标定/适用性审计。出现 F…N、*POTENTIAL/Rij、Lankford r、0°/45°/90°、材料轴、AFR/non-AFR、角向峰谷或 calibration/applicability/expressibility 时调用；先判拓扑可表达性，再查参数语言、转换、轴向闭包与基准。无完整/已验证 Hill48 UMAT/VUMAT。不用于 J2/Tsai-Wu 或轴槽故障；轴槽转 abaqus-tensor-voigt-adapter，更新器转 cpa-implicit-return-mapping，证据链转 umat-hierarchical-validation。
 ---
 
 # Hill48 屈服标定与适用性审计

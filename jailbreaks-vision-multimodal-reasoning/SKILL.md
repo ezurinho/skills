@@ -1,17 +1,6 @@
 ---
 name: "jailbreaks-vision-multimodal-reasoning"
-description: >
-  Defensive security skill for testing and hardening Vision-Language Models (VLMs) against
-  multimodal jailbreak attacks that exploit Chain-of-Thought reasoning and adversarial image
-  perturbation. Implements the dual-strategy attack surface analysis from arXiv:2601.22398
-  to help security teams red-team their VLM deployments.
-  Trigger phrases:
-  - "Red-team my vision language model"
-  - "Test VLM safety alignment"
-  - "Audit multimodal model for jailbreaks"
-  - "Harden my VLM against adversarial prompts"
-  - "Check if my image+text model can be jailbroken"
-  - "Build a safety evaluation harness for my VLM"
+description: "Defensive security skill for testing and hardening Vision-Language Models (VLMs) against multimodal jailbreak attacks that exploit Chain-of-Thought reasoning and adversarial image perturbation. Implements the dual-strategy attack surface analysis from arXiv:2601.22398 to help security teams red-team their VLM deployments. Trigger phrases: - \"Red-team my vision language model\" - \"Test VLM safety alignment\" - \"Audit multimodal model for jailbreaks\" - \"Harden my VLM against adversarial prompts\" - \"Check if my image+text model can be jailbroken\" - \"Build a safety evaluation harness for my VLM\""
 ---
 
 # Defensive VLM Safety Testing via Multimodal Reasoning Attack Simulation

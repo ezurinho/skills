@@ -1,8 +1,6 @@
 ---
 name: hubzone-certification
-description: |
-  Guide HUBZone certification processes.
-  TRIGGERS - Use when user needs help with hubzone-certification related tasks.
+description: Guide HUBZone certification processes. TRIGGERS - Use when user needs help with hubzone-certification related tasks.
 category: Government
 version: 1.0
 ---

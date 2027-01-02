@@ -1,8 +1,6 @@
 ---
 name: indemnification-agreement
-description: |
-  Draft indemnification agreement outlines.
-  TRIGGERS - Use when user needs help with indemnification-agreement related tasks.
+description: Draft indemnification agreement outlines. TRIGGERS - Use when user needs help with indemnification-agreement related tasks.
 category: Legal
 version: 1.0
 ---

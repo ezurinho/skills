@@ -1,15 +1,9 @@
 ---
 name: intercom-core-workflow-a
-description: 'Manage Intercom contacts: create, search, update, merge leads into users.
+description: "'Manage Intercom contacts: create, search, update, merge leads into users. Use when building contact management features, syncing user data, or implementing contact search and segmentation against the Intercom REST API. Trigger with phrases like \"intercom contacts\", \"intercom users\", \"intercom leads\", \"create intercom contact\", \"search intercom contacts\", \"merge intercom lead\". '"
 
-  Use when building contact management features, syncing user data, or implementing
-  contact search and segmentation against the Intercom REST API.
 
-  Trigger with phrases like "intercom contacts", "intercom users",
-  "intercom leads", "create intercom contact", "search intercom contacts",
-  "merge intercom lead".
 
-  '
 allowed-tools: Read, Write, Edit, Bash(npm:*), Grep
 version: 1.6.0
 license: MIT

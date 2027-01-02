@@ -1,8 +1,6 @@
 ---
 name: housekeeping-management-new-client-onboarding
-description: |
-  Onboard hotel guests and housekeeping teams smoothly into a housekeeping manager's service in hotels and serviced apartments.
-  TRIGGERS - Use when a housekeeping manager needs a new client onboarding pack for hotel guests and housekeeping teams in hotels and serviced apartments.
+description: Onboard hotel guests and housekeeping teams smoothly into a housekeeping manager's service in hotels and serviced apartments. TRIGGERS - Use when a housekeeping manager needs a new client onboarding pack for hotel guests and housekeeping teams in hotels and serviced apartments.
 category: Housekeeping Management
 license: MIT
 version: 1.0

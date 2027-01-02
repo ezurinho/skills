@@ -1,14 +1,6 @@
 ---
 name: genai-hub-foundation-models
-description: >
-  List and explore foundation models available in SAP AI Core GenAI Hub: browse supported
-  providers, model names, versions, capabilities, and executable IDs needed to create deployments.
-  WHEN: user wants to see what models are available, find an executable-id or model-name for
-  deployment, browse providers (Azure OpenAI, Anthropic, Google, Mistral, Cohere, etc.), check
-  model capabilities or context length, get the correct model-name to pass to create_llm_deployment,
-  or get curl inference examples for a deployed model (chat completions, Responses API, embeddings,
-  image generation, etc.).
-  DO NOT USE FOR: creating or managing deployments — use `aicore-lifecycle-management`.
+description: "List and explore foundation models available in SAP AI Core GenAI Hub: browse supported providers, model names, versions, capabilities, and executable IDs needed to create deployments. WHEN: user wants to see what models are available, find an executable-id or model-name for deployment, browse providers (Azure OpenAI, Anthropic, Google, Mistral, Cohere, etc.), check model capabilities or context length, get the correct model-name to pass to create_llm_deployment, or get curl inference examples for a deployed model (chat completions, Responses API, embeddings, image generation, etc.). DO NOT USE FOR: creating or managing deployments — use `aicore-lifecycle-management`."
 compatibility: Requires Python 3.11+, uv, and sap-ai-sdk-core.
 allowed-tools: Bash, Read
 ---

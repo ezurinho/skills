@@ -1,8 +1,6 @@
 ---
 name: gmp-compliance
-description: |
-  Create GMP compliance checklists for manufacturing.
-  TRIGGERS - Use when user needs help with gmp-compliance related tasks.
+description: Create GMP compliance checklists for manufacturing. TRIGGERS - Use when user needs help with gmp-compliance related tasks.
 category: Biotech
 version: 1.0
 ---

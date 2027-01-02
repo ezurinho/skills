@@ -1,9 +1,6 @@
 ---
 name: github-analysis
-description: |
-  GitHub repository code analysis. Uses local script
-  `skills/scripts/github_analyze.js` to convert a repo into an AI-friendly
-  Markdown snapshot. No external API required.
+description: GitHub repository code analysis. Uses local script `skills/scripts/github_analyze.js` to convert a repo into an AI-friendly Markdown snapshot. No external API required.
 metadata:
   author: NotevenDe
   version: 1.2.0

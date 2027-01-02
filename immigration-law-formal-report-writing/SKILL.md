@@ -1,8 +1,6 @@
 ---
 name: immigration-law-formal-report-writing
-description: |
-  Write formal reports as a immigration solicitor that stand up to scrutiny from any reader.
-  TRIGGERS - Use when a immigration solicitor needs a formal report writing for individuals, families and employers navigating immigration rules in a law firm and immigration tribunals.
+description: Write formal reports as a immigration solicitor that stand up to scrutiny from any reader. TRIGGERS - Use when a immigration solicitor needs a formal report writing for individuals, families and employers navigating immigration rules in a law firm and immigration tribunals.
 category: Immigration Law
 license: MIT
 version: 1.0

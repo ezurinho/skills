@@ -1,13 +1,6 @@
 ---
 name: go-observability
-description: >
-  Structured logging, distributed tracing, metrics, and health checks for Go
-  services. Covers slog, OpenTelemetry, Prometheus, and observability best
-  practices. Use when: "add logging", "structured logs", "add tracing",
-  "OpenTelemetry", "add metrics", "Prometheus", "observability", "instrument
-  this code".
-  Not for: pprof profiling (go-performance-review), error handling
-  (go-error-handling), health endpoints (go-api-design).
+description: "Structured logging, distributed tracing, metrics, and health checks for Go services. Covers slog, OpenTelemetry, Prometheus, and observability best practices. Use when: \"add logging\", \"structured logs\", \"add tracing\", \"OpenTelemetry\", \"add metrics\", \"Prometheus\", \"observability\", \"instrument this code\". Not for: pprof profiling (go-performance-review), error handling (go-error-handling), health endpoints (go-api-design)."
 user-invocable: true
 license: MIT
 compatibility: Designed for Claude Code or similar AI coding agents working on Go projects. Requires the Go toolchain.

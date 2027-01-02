@@ -1,8 +1,6 @@
 ---
 name: funeral-directing-emergency-procedure
-description: |
-  Respond to emergencies in funeral homes, crematoria and cemeteries calmly, in role and in the right order.
-  TRIGGERS - Use when a funeral director needs a emergency response procedure for bereaved families in funeral homes, crematoria and cemeteries.
+description: Respond to emergencies in funeral homes, crematoria and cemeteries calmly, in role and in the right order. TRIGGERS - Use when a funeral director needs a emergency response procedure for bereaved families in funeral homes, crematoria and cemeteries.
 category: Funeral Directing
 license: MIT
 version: 1.0

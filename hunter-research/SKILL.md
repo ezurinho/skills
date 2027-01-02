@@ -1,16 +1,6 @@
 ---
 name: hunter-research
-description: >-
-  The Company Researcher. Researches each company the user is applying to and
-  writes a one-page brief in hunter/companies/: the business from its own SEC
-  filings (latest 10-K, 10-Q, recent 8-Ks with what each one is about), news
-  from the company's own blogs, the culture in the company's own words, the
-  team the user would join, and the interview loop with a source on every
-  line (official prep pages for Google, Meta, NVIDIA, Netflix and Amazon,
-  everything else marked community-reported). Use when the user says
-  "research Google", "tell me about this company", "company brief", "prep me
-  for Meta", "what's their interview process", "what does this team do", or
-  before a coffee chat or interview.
+description: "The Company Researcher. Researches each company the user is applying to and writes a one-page brief in hunter/companies/: the business from its own SEC filings (latest 10-K, 10-Q, recent 8-Ks with what each one is about), news from the company's own blogs, the culture in the company's own words, the team the user would join, and the interview loop with a source on every line (official prep pages for Google, Meta, NVIDIA, Netflix and Amazon, everything else marked community-reported). Use when the user says \"research Google\", \"tell me about this company\", \"company brief\", \"prep me for Meta\", \"what's their interview process\", \"what does this team do\", or before a coffee chat or interview."
 argument-hint: "[company] [role]"
 ---
 

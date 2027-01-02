@@ -1,11 +1,6 @@
 ---
 name: generate-logo
-description: |
-  Generates on-brand, editable SVG logo assets — wordmark, monogram, and
-  favicon — from the active brand profile, reusing its exact palette and
-  heading font. Vector output needs no account, key, or network.
-  Use when a user asks for a logo, wordmark, icon, monogram, or favicon.
-  Trigger with "make a logo", "generate a wordmark", or "/brand-make logo".
+description: Generates on-brand, editable SVG logo assets — wordmark, monogram, and favicon — from the active brand profile, reusing its exact palette and heading font. Vector output needs no account, key, or network. Use when a user asks for a logo, wordmark, icon, monogram, or favicon. Trigger with "make a logo", "generate a wordmark", or "/brand-make logo".
 allowed-tools: Read, Write, Glob, Bash(node:*)
 argument-hint: '[logo text — defaults to the brand name]'
 version: "0.5.1"

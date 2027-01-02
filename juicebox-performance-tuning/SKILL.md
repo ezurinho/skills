@@ -1,9 +1,6 @@
 ---
 name: juicebox-performance-tuning
-description: >-
-  Optimize Juicebox integrations with result caching, enrichment batches of 50, connection reuse and
-  429 handling, and monitor latency and queue waits. Use when searches or bulk enrichment run
-  slowly. Trigger with "juicebox slow", "optimize juicebox", "juicebox caching".
+description: Optimize Juicebox integrations with result caching, enrichment batches of 50, connection reuse and 429 handling, and monitor latency and queue waits. Use when searches or bulk enrichment run slowly. Trigger with "juicebox slow", "optimize juicebox", "juicebox caching".
 allowed-tools: Read, Write, Edit, Grep
 version: 1.17.0
 license: MIT

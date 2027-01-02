@@ -1,8 +1,6 @@
 ---
 name: insolvency-practice-cost-estimate-quotes
-description: |
-  Build transparent, defensible cost estimates and quotes as a insolvency practitioner.
-  TRIGGERS - Use when a insolvency practitioner needs a cost estimates & quotes for creditors, directors and insolvent businesses in an insolvency firm and courts.
+description: Build transparent, defensible cost estimates and quotes as a insolvency practitioner. TRIGGERS - Use when a insolvency practitioner needs a cost estimates & quotes for creditors, directors and insolvent businesses in an insolvency firm and courts.
 category: Insolvency Practice
 license: MIT
 version: 1.0

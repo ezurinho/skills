@@ -1,11 +1,6 @@
 ---
 name: goal-setter
-description: |
-  Helps set effective goals, prioritize work, and manage time.
-  Use when: setting OKRs or goals, quarterly planning, prioritizing work,
-  managing time, or diagnosing why goals aren't being met. Includes: NCT
-  Framework, GEM Prioritization, LNO Time Management frameworks.
-  Sources: Ravi Mehta, Gibson Biddle, Shreyas Doshi.
+description: "Helps set effective goals, prioritize work, and manage time. Use when: setting OKRs or goals, quarterly planning, prioritizing work, managing time, or diagnosing why goals aren't being met. Includes: NCT Framework, GEM Prioritization, LNO Time Management frameworks. Sources: Ravi Mehta, Gibson Biddle, Shreyas Doshi."
 ---
 
 # Goal Setter Skill

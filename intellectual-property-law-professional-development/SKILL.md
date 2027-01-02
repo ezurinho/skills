@@ -1,8 +1,6 @@
 ---
 name: intellectual-property-law-professional-development
-description: |
-  Plan and evidence continuing professional development for a practising intellectual property solicitor.
-  TRIGGERS - Use when a intellectual property solicitor needs a continuing professional development plan for creators, brands and technology companies in a law firm and intellectual property offices.
+description: Plan and evidence continuing professional development for a practising intellectual property solicitor. TRIGGERS - Use when a intellectual property solicitor needs a continuing professional development plan for creators, brands and technology companies in a law firm and intellectual property offices.
 category: Intellectual Property Law
 license: MIT
 version: 1.0

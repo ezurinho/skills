@@ -1,16 +1,11 @@
 ---
 name: hex-install-auth
-description: 'Install and configure Hex SDK/CLI authentication.
+description: "'Install and configure Hex SDK/CLI authentication. Use when setting up a new Hex integration, configuring API keys, or initializing Hex in your project. Trigger with phrases like \"install hex\", \"setup hex\", \"hex auth\", \"configure hex API key\". '"
 
-  Use when setting up a new Hex integration, configuring API keys,
 
-  or initializing Hex in your project.
 
-  Trigger with phrases like "install hex", "setup hex",
 
-  "hex auth", "configure hex API key".
 
-  '
 allowed-tools: Read, Write, Edit, Bash(npm:*), Bash(curl:*), Grep
 version: 1.7.0
 license: MIT

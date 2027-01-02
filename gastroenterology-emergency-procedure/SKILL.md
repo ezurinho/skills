@@ -1,8 +1,6 @@
 ---
 name: gastroenterology-emergency-procedure
-description: |
-  Respond to emergencies in an endoscopy unit and gastroenterology clinic calmly, in role and in the right order.
-  TRIGGERS - Use when a gastroenterologist needs a emergency response procedure for patients with digestive system conditions in an endoscopy unit and gastroenterology clinic.
+description: Respond to emergencies in an endoscopy unit and gastroenterology clinic calmly, in role and in the right order. TRIGGERS - Use when a gastroenterologist needs a emergency response procedure for patients with digestive system conditions in an endoscopy unit and gastroenterology clinic.
 category: Gastroenterology
 license: MIT
 version: 1.0

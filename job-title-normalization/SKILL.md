@@ -1,10 +1,6 @@
 ---
 name: job-title-normalization
-description: >-
-  Converts inconsistent job titles into standardized role, department,
-  and seniority labels. Use when the user provides records with
-  free-text titles and wants consistent role family, department, and
-  seniority fields.
+description: Converts inconsistent job titles into standardized role, department, and seniority labels. Use when the user provides records with free-text titles and wants consistent role family, department, and seniority fields.
 license: MIT
 metadata:
   author: ProfileSpider

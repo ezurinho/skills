@@ -1,8 +1,6 @@
 ---
 name: hvac-services-mentoring-training
-description: |
-  Train and mentor junior colleagues toward competent, safe HVAC technician practice.
-  TRIGGERS - Use when a HVAC technician needs a mentoring & training junior staff for building owners, facilities managers and homeowners in commercial buildings and homes.
+description: Train and mentor junior colleagues toward competent, safe HVAC technician practice. TRIGGERS - Use when a HVAC technician needs a mentoring & training junior staff for building owners, facilities managers and homeowners in commercial buildings and homes.
 category: HVAC Services
 license: MIT
 version: 1.0

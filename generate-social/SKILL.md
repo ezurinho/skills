@@ -1,12 +1,6 @@
 ---
 name: generate-social
-description: |
-  Generates platform-sized, on-brand social templates as SVG from the active
-  brand profile, with editable headline, subhead, and call-to-action zones.
-  Vector output needs no account, key, or network.
-  Use when a user asks for an Instagram post or story, an Open Graph or social
-  card, a YouTube thumbnail, or a banner.
-  Trigger with "make an Instagram post", "social card", or "/brand-make social".
+description: Generates platform-sized, on-brand social templates as SVG from the active brand profile, with editable headline, subhead, and call-to-action zones. Vector output needs no account, key, or network. Use when a user asks for an Instagram post or story, an Open Graph or social card, a YouTube thumbnail, or a banner. Trigger with "make an Instagram post", "social card", or "/brand-make social".
 allowed-tools: Read, Write, Glob, Bash(node:*)
 argument-hint: '[platform] [headline] [optional subhead] [optional cta]'
 version: "0.5.1"

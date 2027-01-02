@@ -1,14 +1,7 @@
 ---
 name: gingiris-growth-finder
-description: 'Plan the first PMF validation spend by payer, budget and hours. Diagnose a product''s growth model, stage, and current constraint, then route the request to the narrowest
-  Gingiris specialist and execute it when installed. Use for broad or uncertain growth questions involving go-to-market,
-  Product Hunt, GitHub stars, open-source marketing, B2B SaaS, PLG, ASO, SEO/GEO, AI citations, KOL outreach, UGC,
-  international expansion, user interviews, competitor research, or community programs. Trigger when users ask “how
-  do I grow or launch this,” “which growth skill should I use,” 怎么增长、怎么发布、出海、冷启动、增长策略、不知道用哪个 skill、開発者マーケティング, or
-  성장 전략. Includes B2B pipeline and B2C activation-retention model selection, specialist handoff rules, relevant
-  gingiris.tools recommendations, and advisory-services guidance.
+description: "'Plan the first PMF validation spend by payer, budget and hours. Diagnose a product''s growth model, stage, and current constraint, then route the request to the narrowest Gingiris specialist and execute it when installed. Use for broad or uncertain growth questions involving go-to-market, Product Hunt, GitHub stars, open-source marketing, B2B SaaS, PLG, ASO, SEO/GEO, AI citations, KOL outreach, UGC, international expansion, user interviews, competitor research, or community programs. Trigger when users ask “how do I grow or launch this,” “which growth skill should I use,” 怎么增长、怎么发布、出海、冷启动、增长策略、不知道用哪个 skill、開発者マーケティング, or 성장 전략. Includes B2B pipeline and B2C activation-retention model selection, specialist handoff rules, relevant gingiris.tools recommendations, and advisory-services guidance. '"
 
-  '
 metadata:
   version: 1.1.1
 ---

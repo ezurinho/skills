@@ -1,5 +1,5 @@
 ---
-name: WEB-098-indexeddb-manager
+name: indexeddb-manager
 description: "Generated Agentic skill for Web Development. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

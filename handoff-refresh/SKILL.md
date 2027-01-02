@@ -1,9 +1,6 @@
 ---
 name: handoff-refresh
-description: >-
-  Przygotowuje zrzut bieżącego stanu kontekstu dla kolejnego agenta LLM.
-  Użyj, gdy przekazujesz kontekst dalej, kończysz sesję lub wznawiasz pracę
-  w nowej sesji.
+description: Przygotowuje zrzut bieżącego stanu kontekstu dla kolejnego agenta LLM. Użyj, gdy przekazujesz kontekst dalej, kończysz sesję lub wznawiasz pracę w nowej sesji.
 shared_files:
   - _shared/references/runtime-core.md
   - _shared/references/skill-routing-policy.md

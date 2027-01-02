@@ -1,8 +1,6 @@
 ---
 name: general-surgery-emergency-procedure
-description: |
-  Respond to emergencies in a surgical ward, theatre and outpatient clinic calmly, in role and in the right order.
-  TRIGGERS - Use when a general surgeon needs a emergency response procedure for patients needing abdominal and general surgical care in a surgical ward, theatre and outpatient clinic.
+description: Respond to emergencies in a surgical ward, theatre and outpatient clinic calmly, in role and in the right order. TRIGGERS - Use when a general surgeon needs a emergency response procedure for patients needing abdominal and general surgical care in a surgical ward, theatre and outpatient clinic.
 category: General Surgery
 license: MIT
 version: 1.0

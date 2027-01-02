@@ -1,13 +1,6 @@
 ---
 name: journal-csi
-description: >
-  Write, position, polish, or check a manuscript for Computer Standards & Interfaces (CSI, Elsevier): how accepted CSI
-  papers frame novelty (a measured delta against a named standard, protocol, or tool), the evidence bar of recent papers
-  (measurement, uncertainty, repetitions, statistics, released artifacts), Guide for Authors limits (abstract, highlights,
-  keywords, research data Option C, generative-AI declaration, vitae), section structure, figure and table rules, and a
-  style profile measured from 17 CSI papers (2024-2027). Use when targeting CSI, after a desk reject for lack of novelty
-  elsewhere, or when the user mentions Computer Standards & Interfaces, CSI, or asks for gaya penulisan jurnal CSI.
-  Kata kunci: CSI, Computer Standards & Interfaces, standar, pengukuran, naskah jurnal, Elsevier, elsarticle.
+description: "Write, position, polish, or check a manuscript for Computer Standards & Interfaces (CSI, Elsevier): how accepted CSI papers frame novelty (a measured delta against a named standard, protocol, or tool), the evidence bar of recent papers (measurement, uncertainty, repetitions, statistics, released artifacts), Guide for Authors limits (abstract, highlights, keywords, research data Option C, generative-AI declaration, vitae), section structure, figure and table rules, and a style profile measured from 17 CSI papers (2024-2027). Use when targeting CSI, after a desk reject for lack of novelty elsewhere, or when the user mentions Computer Standards & Interfaces, CSI, or asks for gaya penulisan jurnal CSI. Kata kunci: CSI, Computer Standards & Interfaces, standar, pengukuran, naskah jurnal, Elsevier, elsarticle."
 license: GPL-3.0
 metadata:
   journal: Computer Standards & Interfaces

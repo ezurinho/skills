@@ -1,8 +1,6 @@
 ---
 name: genetic-counselling-session-delivery
-description: |
-  Prepare for and deliver a professional session or appointment for individuals and families with or at risk of inherited conditions in a clinical genetics service.
-  TRIGGERS - Use when a genetic counsellor needs a session delivery guide for individuals and families with or at risk of inherited conditions in a clinical genetics service.
+description: Prepare for and deliver a professional session or appointment for individuals and families with or at risk of inherited conditions in a clinical genetics service. TRIGGERS - Use when a genetic counsellor needs a session delivery guide for individuals and families with or at risk of inherited conditions in a clinical genetics service.
 category: Genetic Counselling
 license: MIT
 version: 1.0

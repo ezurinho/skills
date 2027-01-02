@@ -1,9 +1,6 @@
 ---
 name: hex-local-dev-loop
-description: |
-  Build a local Hex API project with a typed TypeScript client and Vitest tests that mock every response.
-  Use when developing Hex run automation without calling the live workspace.
-  Trigger with "set up Hex local development", "mock Hex API calls".
+description: Build a local Hex API project with a typed TypeScript client and Vitest tests that mock every response. Use when developing Hex run automation without calling the live workspace. Trigger with "set up Hex local development", "mock Hex API calls".
 allowed-tools: Read, Write, Edit, Bash(npm:*), Bash(pnpm:*), Grep
 version: 1.7.0
 license: MIT

@@ -1,11 +1,6 @@
 ---
 name: growth-planner
-description: >-
-  Turns an existing GROWTH-PLAN.md into a focused, achievable plan for the
-  current work session. Finds the highest-priority open epic, asks about current
-  constraints, and produces file-level next steps. Use when the user asks what
-  to work on next, wants to make progress on their growth plan, or asks to work
-  on a growth gap. Requires a GROWTH-PLAN.md (produced by repo-capability-analyst).
+description: Turns an existing GROWTH-PLAN.md into a focused, achievable plan for the current work session. Finds the highest-priority open epic, asks about current constraints, and produces file-level next steps. Use when the user asks what to work on next, wants to make progress on their growth plan, or asks to work on a growth gap. Requires a GROWTH-PLAN.md (produced by repo-capability-analyst).
 ---
 
 # Growth Planner

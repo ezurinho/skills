@@ -1,8 +1,6 @@
 ---
 name: geological-surveying-ethics-standards
-description: |
-  Apply the ethical codes and professional standards that govern a engineering geologist and surveyor.
-  TRIGGERS - Use when a engineering geologist and surveyor needs a ethics & professional standards for mining, construction and environmental clients in field sites and laboratories.
+description: Apply the ethical codes and professional standards that govern a engineering geologist and surveyor. TRIGGERS - Use when a engineering geologist and surveyor needs a ethics & professional standards for mining, construction and environmental clients in field sites and laboratories.
 category: Geological Surveying
 license: MIT
 version: 1.0

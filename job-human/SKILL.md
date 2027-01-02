@@ -1,10 +1,6 @@
 ---
 name: job-human
-description: >-
-  The humanizer: finds the words that make a cover letter, application answer
-  or email sound machine-written and rewrites them plainly in the user's own
-  voice. Use for "make this sound like me", "does this sound robotic", and on
-  everything the other job-* skills write.
+description: "The humanizer: finds the words that make a cover letter, application answer or email sound machine-written and rewrites them plainly in the user's own voice. Use for \"make this sound like me\", \"does this sound robotic\", and on everything the other job-* skills write."
 ---
 
 # Make it sound like you

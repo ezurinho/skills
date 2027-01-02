@@ -1,7 +1,6 @@
 ---
 name: instantly-cost-tuning
-description: >-
-  Measure Instantly plan, account, verification, and enrichment usage without embedding stale prices. Use when reviewing workspace consumption or preparing a plan-capacity decision. Trigger with "audit Instantly usage", "estimate Instantly capacity", or "review Instantly plan consumption".
+description: Measure Instantly plan, account, verification, and enrichment usage without embedding stale prices. Use when reviewing workspace consumption or preparing a plan-capacity decision. Trigger with "audit Instantly usage", "estimate Instantly capacity", or "review Instantly plan consumption".
 argument-hint: "[billing-period] [workspace]"
 allowed-tools: Read, Glob, Grep, WebFetch, Write, Edit
 version: 1.13.0

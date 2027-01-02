@@ -1,9 +1,6 @@
 ---
 name: hey
-description: |
-  Interact with HEY via the HEY CLI. Read and send emails, manage contacts,
-  boxes, labels, collections, calendars, todos, habits, time tracking, and journal entries. Use for ANY
-  HEY-related question or action.
+description: Interact with HEY via the HEY CLI. Read and send emails, manage contacts, boxes, labels, collections, calendars, todos, habits, time tracking, and journal entries. Use for ANY HEY-related question or action.
 triggers:
   # Direct invocations
   - hey

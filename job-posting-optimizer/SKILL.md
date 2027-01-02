@@ -1,8 +1,6 @@
 ---
 name: job-posting-optimizer
-description: |
-  Optimize job postings for reach and qualified applicants.
-  TRIGGERS - Use when user needs help with job-posting-optimizer related tasks.
+description: Optimize job postings for reach and qualified applicants. TRIGGERS - Use when user needs help with job-posting-optimizer related tasks.
 category: HR & People
 version: 1.0
 ---

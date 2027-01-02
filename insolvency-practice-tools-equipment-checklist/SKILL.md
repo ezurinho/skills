@@ -1,8 +1,6 @@
 ---
 name: insolvency-practice-tools-equipment-checklist
-description: |
-  Select, check and maintain the tools and equipment a insolvency practitioner relies on.
-  TRIGGERS - Use when a insolvency practitioner needs a tools & equipment checklist for creditors, directors and insolvent businesses in an insolvency firm and courts.
+description: Select, check and maintain the tools and equipment a insolvency practitioner relies on. TRIGGERS - Use when a insolvency practitioner needs a tools & equipment checklist for creditors, directors and insolvent businesses in an insolvency firm and courts.
 category: Insolvency Practice
 license: MIT
 version: 1.0

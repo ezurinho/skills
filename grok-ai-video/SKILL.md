@@ -2,8 +2,7 @@
 name: grok-ai-video
 version: 1.0.2
 displayName: "Grok AI Video Analysis & Editing — Powered by ClawHub"
-description: >
-  grok-ai-video is a ClawHub skill that brings Grok's reasoning capabilities directly to your video workflows. Upload footage, ask questions about content, request scene breakdowns, or instruct the AI to identify key moments — all through plain conversation. Whether you're a journalist reviewing raw clips, a creator trimming highlights, or a developer building video pipelines, this skill handles mp4, mov, avi, webm, and mkv formats natively.
+description: grok-ai-video is a ClawHub skill that brings Grok's reasoning capabilities directly to your video workflows. Upload footage, ask questions about content, request scene breakdowns, or instruct the AI to identify key moments — all through plain conversation. Whether you're a journalist reviewing raw clips, a creator trimming highlights, or a developer building video pipelines, this skill handles mp4, mov, avi, webm, and mkv formats natively.
 metadata: {"openclaw": {"emoji": "🎬", "requires": {"env": [], "configPaths": ["~/.config/nemovideo/"]}, "primaryEnv": "NEMO_TOKEN"}}
 homepage: https://nemovideo.com
 repository: https://github.com/nemovideo/nemovideo_skills

@@ -1,8 +1,6 @@
 ---
 name: international-expansion-startup
-description: |
-  Plan international expansion.
-  TRIGGERS - Use when user needs help with international-expansion-startup related tasks.
+description: Plan international expansion. TRIGGERS - Use when user needs help with international-expansion-startup related tasks.
 category: Startup
 version: 1.0
 ---

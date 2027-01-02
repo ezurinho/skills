@@ -1,8 +1,6 @@
 ---
 name: impact-investing-strategy
-description: |
-  Design impact investing.
-  TRIGGERS - Use when user needs help with impact-investing-strategy related tasks.
+description: Design impact investing. TRIGGERS - Use when user needs help with impact-investing-strategy related tasks.
 category: Social Impact
 version: 1.0
 ---

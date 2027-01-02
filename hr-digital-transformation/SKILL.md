@@ -1,8 +1,6 @@
 ---
 name: hr-digital-transformation
-description: |
-  Plan HR digital transformation.
-  TRIGGERS - Use when user needs help with hr-digital-transformation related tasks.
+description: Plan HR digital transformation. TRIGGERS - Use when user needs help with hr-digital-transformation related tasks.
 category: HR & People
 version: 1.0
 ---

@@ -1,9 +1,6 @@
 ---
 name: jetson-quick-start
-description: >-
-  Entry skill for Jetson / IGX BSP customization. Asks one core
-  click-to-select setup questionnaire and passes prefilled answers to
-  downstream setup skills.
+description: Entry skill for Jetson / IGX BSP customization. Asks one core click-to-select setup questionnaire and passes prefilled answers to downstream setup skills.
 version: 0.0.1
 license: "Apache-2.0"
 metadata:

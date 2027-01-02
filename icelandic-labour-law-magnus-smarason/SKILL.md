@@ -1,5 +1,5 @@
 ---
-name: "Icelandic Labour Law"
+name: icelandic-labour-law-magnus-smarason
 description: "Use this skill when asked about Icelandic employment law, labour relations, workplace rights, or collective agreements. Triggers on questions about hiring, termination, working conditions, parental leave, trade unions, collective bargaining, workplace safety, or the Félagsdómur labour court in Iceland."
 metadata:
   author: "Magnus Smári Smárason"

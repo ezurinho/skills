@@ -1,17 +1,6 @@
 ---
 name: js-dependency-hygiene
-description: >-
-  Audit, classify, and safely clean up unused, misplaced, or redundant
-  JavaScript/TypeScript dependencies across Web, Node.js, React Native, and
-  monorepo projects (`pnpm`, `npm`, `yarn`). Use when (1) finding unused
-  packages in `package.json`, (2) auditing `dependencies` vs `devDependencies`
-  placement, (3) verifying false positives from `knip` or static import scans
-  (native autolinking, Babel/ESLint/Metro/Jest configs, XML/Storyboard themes),
-  (4) pruning stale `pnpm-workspace.yaml` policy entries (`allowBuilds`,
-  `trustPolicyExclude`, `overrides`), or (5) cleaning lockfiles and native pods
-  after removing packages. DO NOT USE for version upgrades (use
-  `react-native-upgrade-workflow` for RN upgrades) or dead application source
-  code refactoring unrelated to dependencies.
+description: Audit, classify, and safely clean up unused, misplaced, or redundant JavaScript/TypeScript dependencies across Web, Node.js, React Native, and monorepo projects (`pnpm`, `npm`, `yarn`). Use when (1) finding unused packages in `package.json`, (2) auditing `dependencies` vs `devDependencies` placement, (3) verifying false positives from `knip` or static import scans (native autolinking, Babel/ESLint/Metro/Jest configs, XML/Storyboard themes), (4) pruning stale `pnpm-workspace.yaml` policy entries (`allowBuilds`, `trustPolicyExclude`, `overrides`), or (5) cleaning lockfiles and native pods after removing packages. DO NOT USE for version upgrades (use `react-native-upgrade-workflow` for RN upgrades) or dead application source code refactoring unrelated to dependencies.
 ---
 
 # JavaScript / TypeScript Dependency Hygiene Workflow

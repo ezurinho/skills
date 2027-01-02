@@ -1,5 +1,5 @@
 ---
-name: seo-16-image-compression
+name: image-compression
 description: Compression and formats (SEO). Use when the request involves: image compression, webp, avif, lazy loading, responsive images. Not for topics owned by sibling SEO skills or other categories; routed by seo-master.
 ---
 

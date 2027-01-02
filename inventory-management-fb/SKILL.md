@@ -1,8 +1,6 @@
 ---
 name: inventory-management-fb
-description: |
-  Design food and beverage inventory management.
-  TRIGGERS - Use when user needs help with inventory-management-fb related tasks.
+description: Design food and beverage inventory management. TRIGGERS - Use when user needs help with inventory-management-fb related tasks.
 category: Food & Beverage
 version: 1.0
 ---

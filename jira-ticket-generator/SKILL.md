@@ -1,15 +1,9 @@
 ---
 name: jira-ticket-generator
-description: 'Generate jira ticket generator operations. Auto-activating skill for
-  Enterprise Workflows.
+description: "'Generate jira ticket generator operations. Auto-activating skill for Enterprise Workflows. Triggers on: jira ticket generator, jira ticket generator Part of the Enterprise Workflows skill category. Use when working with jira ticket generator functionality. Trigger with phrases like \"jira ticket generator\", \"jira generator\", \"jira\". '"
 
-  Triggers on: jira ticket generator, jira ticket generator
 
-  Part of the Enterprise Workflows skill category. Use when working with jira ticket
-  generator functionality. Trigger with phrases like "jira ticket generator", "jira
-  generator", "jira".
 
-  '
 allowed-tools: Read, Write, Edit, Bash(cmd:*)
 version: 1.0.0
 license: MIT

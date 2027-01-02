@@ -1,8 +1,6 @@
 ---
 name: hotel-management-new-client-onboarding
-description: |
-  Onboard guests, hotel teams and owners smoothly into a hotel manager's service in hotels and resorts.
-  TRIGGERS - Use when a hotel manager needs a new client onboarding pack for guests, hotel teams and owners in hotels and resorts.
+description: Onboard guests, hotel teams and owners smoothly into a hotel manager's service in hotels and resorts. TRIGGERS - Use when a hotel manager needs a new client onboarding pack for guests, hotel teams and owners in hotels and resorts.
 category: Hotel Management
 license: MIT
 version: 1.0

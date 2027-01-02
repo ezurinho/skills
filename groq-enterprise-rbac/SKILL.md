@@ -1,13 +1,6 @@
 ---
 name: groq-enterprise-rbac
-description: |
-  Use when you run Groq inference for multiple teams and need per-team model
-  allow-lists, spending caps, rate limits, and key rotation — because Groq API
-  keys have no built-in scopes, so access control must live in your gateway.
-  Configure Groq organization management, API key scoping, spending controls,
-  and team access patterns. Trigger with phrases like "groq organization",
-  "groq RBAC", "groq enterprise", "groq team access", "groq spending limits",
-  "groq multi-team".
+description: Use when you run Groq inference for multiple teams and need per-team model allow-lists, spending caps, rate limits, and key rotation — because Groq API keys have no built-in scopes, so access control must live in your gateway. Configure Groq organization management, API key scoping, spending controls, and team access patterns. Trigger with phrases like "groq organization", "groq RBAC", "groq enterprise", "groq team access", "groq spending limits", "groq multi-team".
 allowed-tools: Read, Write, Edit
 version: 1.11.0
 license: MIT

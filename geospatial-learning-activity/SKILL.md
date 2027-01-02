@@ -1,5 +1,5 @@
 ---
-name: EDU-088-geospatial-learning-activity
+name: geospatial-learning-activity
 description: "Generated Agentic skill for Education. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

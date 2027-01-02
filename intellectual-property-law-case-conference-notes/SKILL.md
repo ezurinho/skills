@@ -1,8 +1,6 @@
 ---
 name: intellectual-property-law-case-conference-notes
-description: |
-  Prepare for, contribute to and record case conferences and multi-professional meetings.
-  TRIGGERS - Use when a intellectual property solicitor needs a case conference & meeting notes for creators, brands and technology companies in a law firm and intellectual property offices.
+description: Prepare for, contribute to and record case conferences and multi-professional meetings. TRIGGERS - Use when a intellectual property solicitor needs a case conference & meeting notes for creators, brands and technology companies in a law firm and intellectual property offices.
 category: Intellectual Property Law
 license: MIT
 version: 1.0

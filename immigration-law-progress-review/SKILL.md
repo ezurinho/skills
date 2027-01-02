@@ -1,8 +1,6 @@
 ---
 name: immigration-law-progress-review
-description: |
-  Review progress for individuals, families and employers navigating immigration rules against their plan and adjust it with evidence.
-  TRIGGERS - Use when a immigration solicitor needs a progress review & adjustment for individuals, families and employers navigating immigration rules in a law firm and immigration tribunals.
+description: Review progress for individuals, families and employers navigating immigration rules against their plan and adjust it with evidence. TRIGGERS - Use when a immigration solicitor needs a progress review & adjustment for individuals, families and employers navigating immigration rules in a law firm and immigration tribunals.
 category: Immigration Law
 license: MIT
 version: 1.0

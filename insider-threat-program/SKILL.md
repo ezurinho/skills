@@ -1,8 +1,6 @@
 ---
 name: insider-threat-program
-description: |
-  Design insider threat programs.
-  TRIGGERS - Use when user needs help with insider-threat-program related tasks.
+description: Design insider threat programs. TRIGGERS - Use when user needs help with insider-threat-program related tasks.
 category: Cybersecurity
 version: 1.0
 ---

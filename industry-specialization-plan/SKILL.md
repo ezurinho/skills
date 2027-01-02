@@ -1,8 +1,6 @@
 ---
 name: industry-specialization-plan
-description: |
-  Plan industry specialization.
-  TRIGGERS - Use when user needs help with industry-specialization-plan related tasks.
+description: Plan industry specialization. TRIGGERS - Use when user needs help with industry-specialization-plan related tasks.
 category: Professional Services
 version: 1.0
 ---

@@ -1,13 +1,6 @@
 ---
 name: "human-aligned-enhancement-programming-answers"
-description: >
-  Enhance programming answers by classifying user feedback comments as actionable
-  or non-actionable, then surgically incorporating valid concerns while preserving
-  original intent. Based on the AUTOCOMBAT technique from Bappon et al. (2026).
-  Trigger phrases: "improve this answer based on the comments", "incorporate feedback
-  into this code answer", "fix this Stack Overflow answer using the comments",
-  "enhance this programming answer with user feedback", "refine this technical answer
-  based on reviewer comments", "update this code based on the critique"
+description: "Enhance programming answers by classifying user feedback comments as actionable or non-actionable, then surgically incorporating valid concerns while preserving original intent. Based on the AUTOCOMBAT technique from Bappon et al. (2026). Trigger phrases: \"improve this answer based on the comments\", \"incorporate feedback into this code answer\", \"fix this Stack Overflow answer using the comments\", \"enhance this programming answer with user feedback\", \"refine this technical answer based on reviewer comments\", \"update this code based on the critique\""
 ---
 
 # Human-Aligned Enhancement of Programming Answers

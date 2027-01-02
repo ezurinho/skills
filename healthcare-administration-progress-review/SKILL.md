@@ -1,8 +1,6 @@
 ---
 name: healthcare-administration-progress-review
-description: |
-  Review progress for patients, clinical teams and service managers against their plan and adjust it with evidence.
-  TRIGGERS - Use when a healthcare administrator needs a progress review & adjustment for patients, clinical teams and service managers in hospital and clinic administration offices.
+description: Review progress for patients, clinical teams and service managers against their plan and adjust it with evidence. TRIGGERS - Use when a healthcare administrator needs a progress review & adjustment for patients, clinical teams and service managers in hospital and clinic administration offices.
 category: Healthcare Administration
 license: MIT
 version: 1.0

@@ -1,8 +1,6 @@
 ---
 name: industrial-robot-deployment
-description: |
-  Plan industrial robot deployments.
-  TRIGGERS - Use when user needs help with industrial-robot-deployment related tasks.
+description: Plan industrial robot deployments. TRIGGERS - Use when user needs help with industrial-robot-deployment related tasks.
 category: Robotics
 version: 1.0
 ---

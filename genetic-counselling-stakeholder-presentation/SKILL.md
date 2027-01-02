@@ -1,8 +1,6 @@
 ---
 name: genetic-counselling-stakeholder-presentation
-description: |
-  Present genetic counsellor findings and proposals to decision-makers and stakeholders.
-  TRIGGERS - Use when a genetic counsellor needs a stakeholder presentation for individuals and families with or at risk of inherited conditions in a clinical genetics service.
+description: Present genetic counsellor findings and proposals to decision-makers and stakeholders. TRIGGERS - Use when a genetic counsellor needs a stakeholder presentation for individuals and families with or at risk of inherited conditions in a clinical genetics service.
 category: Genetic Counselling
 license: MIT
 version: 1.0

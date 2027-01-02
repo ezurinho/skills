@@ -1,11 +1,7 @@
 ---
 name: google-cloud-auth-verification
 category: cloud
-description: Mandatory Step 0 pre-flight execution order and authentication verification
-  for Google Cloud Platform (GCP), Application Default Credentials (ADC), gcloud CLI,
-  Spark, Dataproc, BigQuery, GCS, and notebook runtimes. Use whenever interacting
-  with GCP resources, running Spark/PySpark pipelines, BigQuery queries, GCS paths
-  (gs://), or creating/running notebooks.
+description: Mandatory Step 0 pre-flight execution order and authentication verification for Google Cloud Platform (GCP), Application Default Credentials (ADC), gcloud CLI, Spark, Dataproc, BigQuery, GCS, and notebook runtimes. Use whenever interacting with GCP resources, running Spark/PySpark pipelines, BigQuery queries, GCS paths (gs://), or creating/running notebooks.
 license: Apache-2.0
 metadata:
   version: v3

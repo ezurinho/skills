@@ -1,11 +1,6 @@
 ---
 name: intercom-deploy-integration
-description: |
-  Deploy Intercom integrations to Vercel, Fly.io, and Cloud Run with proper secrets.
-  Use when deploying Intercom-powered applications to production, configuring
-  platform-specific secrets, or setting up signed webhook endpoints and health checks.
-  Trigger with phrases like "deploy intercom", "intercom Vercel",
-  "intercom production deploy", "intercom Cloud Run", "intercom Fly.io".
+description: Deploy Intercom integrations to Vercel, Fly.io, and Cloud Run with proper secrets. Use when deploying Intercom-powered applications to production, configuring platform-specific secrets, or setting up signed webhook endpoints and health checks. Trigger with phrases like "deploy intercom", "intercom Vercel", "intercom production deploy", "intercom Cloud Run", "intercom Fly.io".
 allowed-tools: Read, Write, Edit, Bash(vercel:*), Bash(fly:*), Bash(gcloud:*)
 version: 1.6.0
 license: MIT

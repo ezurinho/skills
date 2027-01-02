@@ -1,8 +1,6 @@
 ---
 name: independent-contractor-agreement
-description: |
-  Draft contractor agreement outlines with scope.
-  TRIGGERS - Use when user needs help with independent-contractor-agreement related tasks.
+description: Draft contractor agreement outlines with scope. TRIGGERS - Use when user needs help with independent-contractor-agreement related tasks.
 category: HR & People
 version: 1.0
 ---

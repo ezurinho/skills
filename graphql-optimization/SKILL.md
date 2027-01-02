@@ -1,8 +1,6 @@
 ---
 name: graphql-optimization
-description: |
-  Optimize GraphQL APIs with performance and caching.
-  TRIGGERS - Use when user needs help with graphql-optimization related tasks.
+description: Optimize GraphQL APIs with performance and caching. TRIGGERS - Use when user needs help with graphql-optimization related tasks.
 category: Development
 version: 1.0
 ---

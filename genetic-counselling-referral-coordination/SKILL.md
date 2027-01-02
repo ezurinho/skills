@@ -1,8 +1,6 @@
 ---
 name: genetic-counselling-referral-coordination
-description: |
-  Refer individuals and families with or at risk of inherited conditions onward and coordinate with other professionals and services.
-  TRIGGERS - Use when a genetic counsellor needs a referral & coordination for individuals and families with or at risk of inherited conditions in a clinical genetics service.
+description: Refer individuals and families with or at risk of inherited conditions onward and coordinate with other professionals and services. TRIGGERS - Use when a genetic counsellor needs a referral & coordination for individuals and families with or at risk of inherited conditions in a clinical genetics service.
 category: Genetic Counselling
 license: MIT
 version: 1.0

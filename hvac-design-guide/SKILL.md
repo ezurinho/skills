@@ -1,8 +1,6 @@
 ---
 name: hvac-design-guide
-description: |
-  Guide HVAC system design for building projects.
-  TRIGGERS - Use when user needs help with hvac-design-guide related tasks.
+description: Guide HVAC system design for building projects. TRIGGERS - Use when user needs help with hvac-design-guide related tasks.
 category: Construction
 version: 1.0
 ---

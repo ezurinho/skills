@@ -1,8 +1,6 @@
 ---
 name: general-surgery-professional-development
-description: |
-  Plan and evidence continuing professional development for a practising general surgeon.
-  TRIGGERS - Use when a general surgeon needs a continuing professional development plan for patients needing abdominal and general surgical care in a surgical ward, theatre and outpatient clinic.
+description: Plan and evidence continuing professional development for a practising general surgeon. TRIGGERS - Use when a general surgeon needs a continuing professional development plan for patients needing abdominal and general surgical care in a surgical ward, theatre and outpatient clinic.
 category: General Surgery
 license: MIT
 version: 1.0

@@ -1,8 +1,6 @@
 ---
 name: iso27001-checklist
-description: |
-  Build ISO 27001 compliance checklists.
-  TRIGGERS - Use when user needs help with iso27001-checklist related tasks.
+description: Build ISO 27001 compliance checklists. TRIGGERS - Use when user needs help with iso27001-checklist related tasks.
 category: Finance
 version: 1.0
 ---

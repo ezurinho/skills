@@ -1,8 +1,6 @@
 ---
 name: geotechnical-engineering-service-plan
-description: |
-  Design a realistic, measurable service plan for developers, contractors and infrastructure owners as a geotechnical engineer.
-  TRIGGERS - Use when a geotechnical engineer needs a service plan design for developers, contractors and infrastructure owners in site investigation teams and design offices.
+description: Design a realistic, measurable service plan for developers, contractors and infrastructure owners as a geotechnical engineer. TRIGGERS - Use when a geotechnical engineer needs a service plan design for developers, contractors and infrastructure owners in site investigation teams and design offices.
 category: Geotechnical Engineering
 license: MIT
 version: 1.0

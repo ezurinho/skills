@@ -1,11 +1,6 @@
 ---
-name: human-writing-style
-description: >
-  Vermeidet KI-typische Schreibmuster und erzeugt hochwertige Sach- und Fachtexte, die gelesen, gespeichert und erinnert werden.
-  Trigger bei Anfragen wie "schreibe einen Artikel", "erstelle einen LinkedIn-Post", "verfasse einen Blog-Beitrag",
-  "schreibe einen Text ueber", "ueberarbeite diesen Artikel", "schreibe einen Fachtext", "erstelle einen Sachtext",
-  "schreibe etwas ueber". Auch triggern bei "mach den Text menschlicher", "klingt zu sehr nach KI", "natuerlicher schreiben".
-  Basiert auf Wikipedia Signs of AI Writing (August 2025) und Journalismus-Forschung zu Leser-Retention.
+name: human-writing
+description: Vermeidet KI-typische Schreibmuster und erzeugt hochwertige Sach- und Fachtexte, die gelesen, gespeichert und erinnert werden. Trigger bei Anfragen wie "schreibe einen Artikel", "erstelle einen LinkedIn-Post", "verfasse einen Blog-Beitrag", "schreibe einen Text ueber", "ueberarbeite diesen Artikel", "schreibe einen Fachtext", "erstelle einen Sachtext", "schreibe etwas ueber". Auch triggern bei "mach den Text menschlicher", "klingt zu sehr nach KI", "natuerlicher schreiben". Basiert auf Wikipedia Signs of AI Writing (August 2025) und Journalismus-Forschung zu Leser-Retention.
 ---
 
 # Human Writing Style Guide

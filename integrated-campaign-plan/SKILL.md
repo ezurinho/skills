@@ -1,8 +1,6 @@
 ---
 name: integrated-campaign-plan
-description: |
-  Plan integrated marketing campaigns across channels.
-  TRIGGERS - Use when user needs help with integrated-campaign-plan related tasks.
+description: Plan integrated marketing campaigns across channels. TRIGGERS - Use when user needs help with integrated-campaign-plan related tasks.
 category: Sales & Marketing
 version: 1.0
 ---

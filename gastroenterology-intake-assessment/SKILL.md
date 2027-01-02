@@ -1,8 +1,6 @@
 ---
 name: gastroenterology-intake-assessment
-description: |
-  Run a structured intake and initial assessment for patients with digestive system conditions in an endoscopy unit and gastroenterology clinic.
-  TRIGGERS - Use when a gastroenterologist needs a intake & initial assessment for patients with digestive system conditions in an endoscopy unit and gastroenterology clinic.
+description: Run a structured intake and initial assessment for patients with digestive system conditions in an endoscopy unit and gastroenterology clinic. TRIGGERS - Use when a gastroenterologist needs a intake & initial assessment for patients with digestive system conditions in an endoscopy unit and gastroenterology clinic.
 category: Gastroenterology
 license: MIT
 version: 1.0

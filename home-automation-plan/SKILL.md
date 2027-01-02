@@ -1,8 +1,6 @@
 ---
 name: home-automation-plan
-description: |
-  Plan home automation.
-  TRIGGERS - Use when user needs help with home-automation-plan related tasks.
+description: Plan home automation. TRIGGERS - Use when user needs help with home-automation-plan related tasks.
 category: Home & DIY
 version: 1.0
 ---

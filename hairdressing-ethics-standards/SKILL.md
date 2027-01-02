@@ -1,8 +1,6 @@
 ---
 name: hairdressing-ethics-standards
-description: |
-  Apply the ethical codes and professional standards that govern a hairdresser.
-  TRIGGERS - Use when a hairdresser needs a ethics & professional standards for salon clients in hair salons and barbershops.
+description: Apply the ethical codes and professional standards that govern a hairdresser. TRIGGERS - Use when a hairdresser needs a ethics & professional standards for salon clients in hair salons and barbershops.
 category: Hairdressing
 license: MIT
 version: 1.0

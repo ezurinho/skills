@@ -1,14 +1,6 @@
 ---
 name: granola-workspace-exposure-auditor
-description: |
-  Audit who saw, shared or moved data in a Granola Enterprise workspace from the Audit API: external
-  access grants, transcript views by people other than the note's owner, data exports,
-  notes.transfer_out, API key use by key, MCP use by actor and failed logins, plus settings that
-  differ from your policy, each citing event IDs and collected_at. Narrows to one departing member
-  for offboarding. Use when a security or compliance lead needs to know who has been viewing
-  transcripts, whether anyone exported notes, or what a leaver touched. Trigger with "audit our
-  Granola workspace", "who has been viewing transcripts", "did anyone export notes" or "offboarding
-  check for a departing employee".
+description: "Audit who saw, shared or moved data in a Granola Enterprise workspace from the Audit API: external access grants, transcript views by people other than the note's owner, data exports, notes.transfer_out, API key use by key, MCP use by actor and failed logins, plus settings that differ from your policy, each citing event IDs and collected_at. Narrows to one departing member for offboarding. Use when a security or compliance lead needs to know who has been viewing transcripts, whether anyone exported notes, or what a leaver touched. Trigger with \"audit our Granola workspace\", \"who has been viewing transcripts\", \"did anyone export notes\" or \"offboarding check for a departing employee\"."
 allowed-tools: Read, Bash(python3:*)
 version: 2.0.0
 author: Jeremy Longshore <jeremy@intentsolutions.io>

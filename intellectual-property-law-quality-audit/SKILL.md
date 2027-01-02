@@ -1,8 +1,6 @@
 ---
 name: intellectual-property-law-quality-audit
-description: |
-  Audit the quality of intellectual property solicitor work in a law firm and intellectual property offices and drive measurable improvement.
-  TRIGGERS - Use when a intellectual property solicitor needs a quality audit for creators, brands and technology companies in a law firm and intellectual property offices.
+description: Audit the quality of intellectual property solicitor work in a law firm and intellectual property offices and drive measurable improvement. TRIGGERS - Use when a intellectual property solicitor needs a quality audit for creators, brands and technology companies in a law firm and intellectual property offices.
 category: Intellectual Property Law
 license: MIT
 version: 1.0

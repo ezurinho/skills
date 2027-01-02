@@ -1,14 +1,6 @@
 ---
 name: infx-curve-data-collector
-description: >
-  After the user has finished one or a series of AgentX (InferenceX agentic) benchmark runs at
-  one or more concurrency points, collect all results of that run series into one CSV curve
-  file with four columns — Line ID, Line Name (both given by the user), Y = Total Tokens per
-  $1 TCO (tok/$) and X = P90 Interactivity (tok/s/user) — computed exactly like the InferenceX
-  dashboard (Y = per-GPU total throughput x 3600 / $ per chip-hour, default "Owning at Large
-  Hyperscaler Volume" tier, MI355X $1.5; X = 1 / P90 full-response ITL). Saved to this skill's
-  outputs/ directory. Invoked manually by the user, e.g. "把这次 AgentX 测试的结果汇总成曲线
-  csv", "/infx-curve-data-collector", "collect the AgentX curve data for these runs".
+description: After the user has finished one or a series of AgentX (InferenceX agentic) benchmark runs at one or more concurrency points, collect all results of that run series into one CSV curve file with four columns — Line ID, Line Name (both given by the user), Y = Total Tokens per $1 TCO (tok/$) and X = P90 Interactivity (tok/s/user) — computed exactly like the InferenceX dashboard (Y = per-GPU total throughput x 3600 / $ per chip-hour, default "Owning at Large Hyperscaler Volume" tier, MI355X $1.5; X = 1 / P90 full-response ITL). Saved to this skill's outputs/ directory. Invoked manually by the user, e.g. "把这次 AgentX 测试的结果汇总成曲线 csv", "/infx-curve-data-collector", "collect the AgentX curve data for these runs".
 ---
 
 # InferenceX AgentX 曲线数据汇总

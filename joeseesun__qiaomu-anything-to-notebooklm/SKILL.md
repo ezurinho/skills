@@ -1,5 +1,5 @@
 ---
-name: qiaomu-anything-to-notebooklm
+name: joeseesun__qiaomu-anything-to-notebooklm
 description: 多源内容智能处理器：支持微信公众号、网页、YouTube、播客（小宇宙/喜马拉雅）、PDF、Markdown等，自动上传到NotebookLM并生成播客/PPT/思维导图等多种格式。支持深度分析模式和飞书文档自动创建
 user-invocable: true
 homepage: https://github.com/joeseesun/qiaomu-anything-to-notebooklm

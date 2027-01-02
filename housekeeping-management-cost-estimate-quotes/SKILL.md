@@ -1,8 +1,6 @@
 ---
 name: housekeeping-management-cost-estimate-quotes
-description: |
-  Build transparent, defensible cost estimates and quotes as a housekeeping manager.
-  TRIGGERS - Use when a housekeeping manager needs a cost estimates & quotes for hotel guests and housekeeping teams in hotels and serviced apartments.
+description: Build transparent, defensible cost estimates and quotes as a housekeeping manager. TRIGGERS - Use when a housekeeping manager needs a cost estimates & quotes for hotel guests and housekeeping teams in hotels and serviced apartments.
 category: Housekeeping Management
 license: MIT
 version: 1.0

@@ -1,8 +1,6 @@
 ---
 name: healthcare-interior-design
-description: |
-  Design healthcare interiors.
-  TRIGGERS - Use when user needs help with healthcare-interior-design related tasks.
+description: Design healthcare interiors. TRIGGERS - Use when user needs help with healthcare-interior-design related tasks.
 category: Interior Design
 version: 1.0
 ---

@@ -1,8 +1,6 @@
 ---
 name: insolvency-practice-records-documentation
-description: |
-  Create and maintain accurate, auditable records for work with creditors, directors and insolvent businesses.
-  TRIGGERS - Use when a insolvency practitioner needs a records & documentation for creditors, directors and insolvent businesses in an insolvency firm and courts.
+description: Create and maintain accurate, auditable records for work with creditors, directors and insolvent businesses. TRIGGERS - Use when a insolvency practitioner needs a records & documentation for creditors, directors and insolvent businesses in an insolvency firm and courts.
 category: Insolvency Practice
 license: MIT
 version: 1.0

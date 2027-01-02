@@ -1,7 +1,6 @@
 ---
 name: ideogram-cost-tuning
-description: >-
-  Govern Ideogram prepaid spend through admission budgets, route choice, output bounds, useful-result accounting, and cleanup. Use when reducing cost or designing billing controls. Trigger with "cut Ideogram spend", "budget Ideogram generations", or "audit Ideogram API cost".
+description: Govern Ideogram prepaid spend through admission budgets, route choice, output bounds, useful-result accounting, and cleanup. Use when reducing cost or designing billing controls. Trigger with "cut Ideogram spend", "budget Ideogram generations", or "audit Ideogram API cost".
 allowed-tools: Read,Glob,Grep,Write,Edit
 argument-hint: "<workload> <budget-window> <quality-floor>"
 version: 1.11.0

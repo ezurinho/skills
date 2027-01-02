@@ -1,8 +1,6 @@
 ---
 name: hiking-trip-planner
-description: |
-  Plan hiking trips.
-  TRIGGERS - Use when user needs help with hiking-trip-planner related tasks.
+description: Plan hiking trips. TRIGGERS - Use when user needs help with hiking-trip-planner related tasks.
 category: Outdoor & Adventure
 version: 1.0
 ---

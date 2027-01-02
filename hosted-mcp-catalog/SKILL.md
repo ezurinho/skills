@@ -1,5 +1,5 @@
 ---
-name: memstack-automation-hosted-mcp-catalog
+name: hosted-mcp-catalog
 description: "Use when the user says 'what MCP servers', 'find an MCP for', 'hosted MCP', 'list MCP servers', 'MCP catalog', 'available MCP tools', or needs to discover zero-setup hosted MCP servers they can use immediately. Do NOT use for building MCP servers or configuring local MCP."
 version: 1.0.0
 ---

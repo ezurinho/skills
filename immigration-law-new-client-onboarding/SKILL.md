@@ -1,8 +1,6 @@
 ---
 name: immigration-law-new-client-onboarding
-description: |
-  Onboard individuals, families and employers navigating immigration rules smoothly into a immigration solicitor's service in a law firm and immigration tribunals.
-  TRIGGERS - Use when a immigration solicitor needs a new client onboarding pack for individuals, families and employers navigating immigration rules in a law firm and immigration tribunals.
+description: Onboard individuals, families and employers navigating immigration rules smoothly into a immigration solicitor's service in a law firm and immigration tribunals. TRIGGERS - Use when a immigration solicitor needs a new client onboarding pack for individuals, families and employers navigating immigration rules in a law firm and immigration tribunals.
 category: Immigration Law
 license: MIT
 version: 1.0

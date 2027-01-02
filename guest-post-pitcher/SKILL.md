@@ -1,8 +1,6 @@
 ---
 name: guest-post-pitcher
-description: |
-  Write guest post pitches with topic ideas, credentials, and value propositions.
-  TRIGGERS - Use when user needs help with guest-post-pitcher related tasks.
+description: Write guest post pitches with topic ideas, credentials, and value propositions. TRIGGERS - Use when user needs help with guest-post-pitcher related tasks.
 category: Content Creation
 version: 1.0
 ---

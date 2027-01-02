@@ -1,8 +1,6 @@
 ---
 name: horticulture-ethics-standards
-description: |
-  Apply the ethical codes and professional standards that govern a horticulturist and grower.
-  TRIGGERS - Use when a horticulturist and grower needs a ethics & professional standards for garden centres, landscapers and the public in nurseries, glasshouses and gardens.
+description: Apply the ethical codes and professional standards that govern a horticulturist and grower. TRIGGERS - Use when a horticulturist and grower needs a ethics & professional standards for garden centres, landscapers and the public in nurseries, glasshouses and gardens.
 category: Horticulture
 license: MIT
 version: 1.0

@@ -1,8 +1,6 @@
 ---
 name: hairdressing-records-documentation
-description: |
-  Create and maintain accurate, auditable records for work with salon clients.
-  TRIGGERS - Use when a hairdresser needs a records & documentation for salon clients in hair salons and barbershops.
+description: Create and maintain accurate, auditable records for work with salon clients. TRIGGERS - Use when a hairdresser needs a records & documentation for salon clients in hair salons and barbershops.
 category: Hairdressing
 license: MIT
 version: 1.0

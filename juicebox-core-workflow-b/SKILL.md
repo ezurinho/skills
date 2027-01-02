@@ -1,9 +1,6 @@
 ---
 name: juicebox-core-workflow-b
-description: >-
-  Analyze Juicebox candidate datasets: build filtered queries, compare talent pools over time, rank
-  skill density by region and export CSV. Use when a basic people search is not enough. Trigger with
-  "compare talent pools", "skill density by region", "juicebox analysis".
+description: "Analyze Juicebox candidate datasets: build filtered queries, compare talent pools over time, rank skill density by region and export CSV. Use when a basic people search is not enough. Trigger with \"compare talent pools\", \"skill density by region\", \"juicebox analysis\"."
 allowed-tools: Read, Write, Edit, Bash(npm:*), Grep
 version: 1.17.0
 license: MIT

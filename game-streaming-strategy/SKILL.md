@@ -1,8 +1,6 @@
 ---
 name: game-streaming-strategy
-description: |
-  Design game streaming strategies.
-  TRIGGERS - Use when user needs help with game-streaming-strategy related tasks.
+description: Design game streaming strategies. TRIGGERS - Use when user needs help with game-streaming-strategy related tasks.
 category: Gaming
 version: 1.0
 ---

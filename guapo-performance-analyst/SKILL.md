@@ -1,13 +1,6 @@
 ---
 name: guapo-performance-analyst
-description: >
-  Guapo Performance Analyst agent. Use this skill to pull, analyze, and log social media performance
-  data for Guapo. Triggers include: "performance", "analytics", "how did our posts perform",
-  "engagement rate", "what worked", "pull data from Buffer", "analyze results", "performance report",
-  "what are our best posts", "TikTok analytics", "Instagram analytics", "Facebook analytics",
-  "weekly analytics", "what should we do more of", or any task related to measuring, tracking,
-  or reporting on Guapo's social media performance. Always use this skill for analytics work —
-  even for simple "what worked this week?" questions — to ensure consistent data logging.
+description: "Guapo Performance Analyst agent. Use this skill to pull, analyze, and log social media performance data for Guapo. Triggers include: \"performance\", \"analytics\", \"how did our posts perform\", \"engagement rate\", \"what worked\", \"pull data from Buffer\", \"analyze results\", \"performance report\", \"what are our best posts\", \"TikTok analytics\", \"Instagram analytics\", \"Facebook analytics\", \"weekly analytics\", \"what should we do more of\", or any task related to measuring, tracking, or reporting on Guapo's social media performance. Always use this skill for analytics work — even for simple \"what worked this week?\" questions — to ensure consistent data logging."
 ---
 
 # Guapo — Performance Analyst Agent

@@ -1,13 +1,6 @@
 ---
 name: intercom-enterprise-rbac
-description: |
-  Configure Intercom enterprise OAuth, admin roles, and app-level access control.
-  Use when implementing OAuth integration, managing admin permissions, or setting
-  up organization-level controls for Intercom — e.g. gating a delete endpoint by
-  role, installing a public app for a customer workspace, or adding admin audit
-  logging.
-  Trigger with phrases like "intercom OAuth", "intercom RBAC", "intercom
-  enterprise", "intercom roles", "intercom permissions", "intercom admin access".
+description: Configure Intercom enterprise OAuth, admin roles, and app-level access control. Use when implementing OAuth integration, managing admin permissions, or setting up organization-level controls for Intercom — e.g. gating a delete endpoint by role, installing a public app for a customer workspace, or adding admin audit logging. Trigger with phrases like "intercom OAuth", "intercom RBAC", "intercom enterprise", "intercom roles", "intercom permissions", "intercom admin access".
 allowed-tools: Read, Write, Edit
 version: 1.6.0
 license: MIT

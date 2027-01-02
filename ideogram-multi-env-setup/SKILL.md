@@ -1,7 +1,6 @@
 ---
 name: ideogram-multi-env-setup
-description: >-
-  Isolate Ideogram development, staging, and production across keys, budgets, webhook routes, storage, data, and promotion evidence. Use when designing or auditing environment separation. Trigger with "separate Ideogram environments", "configure Ideogram staging", or "audit Ideogram promotion".
+description: Isolate Ideogram development, staging, and production across keys, budgets, webhook routes, storage, data, and promotion evidence. Use when designing or auditing environment separation. Trigger with "separate Ideogram environments", "configure Ideogram staging", or "audit Ideogram promotion".
 allowed-tools: Read,Glob,Grep,Write,Edit
 argument-hint: "<environment-set> <team-boundary> <promotion-policy>"
 version: 1.11.0

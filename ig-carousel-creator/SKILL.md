@@ -1,13 +1,7 @@
 ---
 name: ig-carousel-creator
-description: |
-  Create high-engagement Instagram carousel content with hooks, depth progression, and CTAs.
+description: "Create high-engagement Instagram carousel content with hooks, depth progression, and CTAs. TRIGGERS - Use this skill when: - User wants to create Instagram carousel content - User mentions IG carousels, Instagram slides, or social media carousels - User wants to turn a topic into visual slide content - User asks for Instagram content creation"
   
-  TRIGGERS - Use this skill when:
-  - User wants to create Instagram carousel content
-  - User mentions IG carousels, Instagram slides, or social media carousels
-  - User wants to turn a topic into visual slide content
-  - User asks for Instagram content creation
 ---
 
 # Instagram Carousel Creator

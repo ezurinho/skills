@@ -1,8 +1,6 @@
 ---
 name: geological-surveying-supplies-procurement
-description: |
-  Specify, source and manage the supplies and materials used in field sites and laboratories.
-  TRIGGERS - Use when a engineering geologist and surveyor needs a supplies & procurement for mining, construction and environmental clients in field sites and laboratories.
+description: Specify, source and manage the supplies and materials used in field sites and laboratories. TRIGGERS - Use when a engineering geologist and surveyor needs a supplies & procurement for mining, construction and environmental clients in field sites and laboratories.
 category: Geological Surveying
 license: MIT
 version: 1.0

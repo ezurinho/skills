@@ -1,5 +1,5 @@
 ---
-name: HomeSafe-Bench
+name: homesafe-bench
 description: VLM indoor safety hazard detection benchmark inspired by HomeSafeBench (arXiv 2509.23690)
 version: 1.0.0
 category: analysis

@@ -1,12 +1,6 @@
 ---
 name: generate-doc-template
-description: |
-  Generates on-brand document and deck templates — letterhead, slide, and
-  one-pager — as SVG from the active brand profile, with editable title,
-  subtitle, and body zones. Vector output needs no account, key, or network.
-  Use when a user asks for a letterhead, a slide or deck master, or a branded
-  one-pager.
-  Trigger with "make a letterhead", "branded slide", or "/brand-make letterhead".
+description: Generates on-brand document and deck templates — letterhead, slide, and one-pager — as SVG from the active brand profile, with editable title, subtitle, and body zones. Vector output needs no account, key, or network. Use when a user asks for a letterhead, a slide or deck master, or a branded one-pager. Trigger with "make a letterhead", "branded slide", or "/brand-make letterhead".
 allowed-tools: Read, Write, Glob, Bash(node:*)
 argument-hint: '[kind] [title] [optional subtitle] [optional body]'
 version: "0.5.1"

@@ -1,15 +1,6 @@
 ---
 name: go-ci
-description: >
-  Continuous integration for Go projects: GitHub Actions pipelines, caching,
-  golangci-lint setup, test/coverage gates, vulnerability scanning, SAST
-  (CodeQL, gosec), Dependabot, action pinning, build matrices, Makefile
-  targets. Use when: "set up CI", "GitHub Actions for
-  Go", "add lint to the pipeline", "CI is slow", "coverage gate", "build
-  matrix", "write a Makefile", "run govulncheck in CI".
-  Not for: commit conventions (git-commit), choosing or auditing
-  dependencies (go-dependency-audit), writing the tests themselves
-  (go-test-quality), releases and signing (go-build-release).
+description: "Continuous integration for Go projects: GitHub Actions pipelines, caching, golangci-lint setup, test/coverage gates, vulnerability scanning, SAST (CodeQL, gosec), Dependabot, action pinning, build matrices, Makefile targets. Use when: \"set up CI\", \"GitHub Actions for Go\", \"add lint to the pipeline\", \"CI is slow\", \"coverage gate\", \"build matrix\", \"write a Makefile\", \"run govulncheck in CI\". Not for: commit conventions (git-commit), choosing or auditing dependencies (go-dependency-audit), writing the tests themselves (go-test-quality), releases and signing (go-build-release)."
 user-invocable: true
 license: MIT
 compatibility: Designed for Claude Code or similar AI coding agents working on Go projects. Requires the Go toolchain. Targets GitHub Actions.

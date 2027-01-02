@@ -1,5 +1,5 @@
 ---
-name: ray-sticker-shop
+name: imraywang__ray-sticker-shop
 description: 用 GPT Image 2.6 把一张照片或角色图做成整套定制动态表情包：形象一致的 GIF、符合微信规范的投稿素材包、上架文案和给客户的交付包。用于“做一套表情包”“把我家猫做成表情包”“接了个表情包定制单”“上架微信表情”“定制 GIF 表情”。不代替用户注册和提交，不做他人 IP。
 ---
 

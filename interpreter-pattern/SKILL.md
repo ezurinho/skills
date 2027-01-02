@@ -1,5 +1,5 @@
 ---
-name: Interpreter
+name: interpreter-pattern
 description: "定义语言的文法表示，并定义一个解释器来处理该表示"
 license: MIT
 ---

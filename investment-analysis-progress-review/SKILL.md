@@ -1,8 +1,6 @@
 ---
 name: investment-analysis-progress-review
-description: |
-  Review progress for fund managers, investors and research subscribers against their plan and adjust it with evidence.
-  TRIGGERS - Use when a investment analyst needs a progress review & adjustment for fund managers, investors and research subscribers in investment firms.
+description: Review progress for fund managers, investors and research subscribers against their plan and adjust it with evidence. TRIGGERS - Use when a investment analyst needs a progress review & adjustment for fund managers, investors and research subscribers in investment firms.
 category: Investment Analysis
 license: MIT
 version: 1.0

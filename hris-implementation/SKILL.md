@@ -1,8 +1,6 @@
 ---
 name: hris-implementation
-description: |
-  Implement HRIS systems.
-  TRIGGERS - Use when user needs help with hris-implementation related tasks.
+description: Implement HRIS systems. TRIGGERS - Use when user needs help with hris-implementation related tasks.
 category: HR & People
 version: 1.0
 ---

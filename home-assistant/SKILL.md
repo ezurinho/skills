@@ -1,5 +1,5 @@
 ---
-name: Home Assistant Automation
+name: home-assistant
 description: Automate smart home devices and create intelligent home automation workflows with Home Assistant
 version: 1.0.0
 author: Claude Office Skills

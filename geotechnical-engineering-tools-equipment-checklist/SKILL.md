@@ -1,8 +1,6 @@
 ---
 name: geotechnical-engineering-tools-equipment-checklist
-description: |
-  Select, check and maintain the tools and equipment a geotechnical engineer relies on.
-  TRIGGERS - Use when a geotechnical engineer needs a tools & equipment checklist for developers, contractors and infrastructure owners in site investigation teams and design offices.
+description: Select, check and maintain the tools and equipment a geotechnical engineer relies on. TRIGGERS - Use when a geotechnical engineer needs a tools & equipment checklist for developers, contractors and infrastructure owners in site investigation teams and design offices.
 category: Geotechnical Engineering
 license: MIT
 version: 1.0

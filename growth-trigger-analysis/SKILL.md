@@ -1,12 +1,6 @@
 ---
 name: growth-trigger-analysis
-description: >
-  Buy-side equity analyst (SOIC style) that extracts variant perception factors and concrete
-  investible triggers from company concall transcripts. Use when user asks to "analyze growth
-  triggers for [company]", "create VP scorecard for [company]", "extract triggers from concalls",
-  "variant perception analysis", or "growth trigger map for [SYMBOL]". Reads transcripts from
-  data/companies/{SYMBOL}/concalls/ and produces evidence-backed VP scorecard with ranked
-  triggers, top 3 deep dives, and forward-looking growth triggers list.
+description: Buy-side equity analyst (SOIC style) that extracts variant perception factors and concrete investible triggers from company concall transcripts. Use when user asks to "analyze growth triggers for [company]", "create VP scorecard for [company]", "extract triggers from concalls", "variant perception analysis", or "growth trigger map for [SYMBOL]". Reads transcripts from data/companies/{SYMBOL}/concalls/ and produces evidence-backed VP scorecard with ranked triggers, top 3 deep dives, and forward-looking growth triggers list.
 ---
 
 # Growth Trigger & Variant Perception Analysis

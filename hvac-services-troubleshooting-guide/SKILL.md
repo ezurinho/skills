@@ -1,8 +1,6 @@
 ---
 name: hvac-services-troubleshooting-guide
-description: |
-  Diagnose and resolve common problems a HVAC technician meets in commercial buildings and homes.
-  TRIGGERS - Use when a HVAC technician needs a troubleshooting & problem solving for building owners, facilities managers and homeowners in commercial buildings and homes.
+description: Diagnose and resolve common problems a HVAC technician meets in commercial buildings and homes. TRIGGERS - Use when a HVAC technician needs a troubleshooting & problem solving for building owners, facilities managers and homeowners in commercial buildings and homes.
 category: HVAC Services
 license: MIT
 version: 1.0

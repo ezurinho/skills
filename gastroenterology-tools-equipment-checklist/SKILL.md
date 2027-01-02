@@ -1,8 +1,6 @@
 ---
 name: gastroenterology-tools-equipment-checklist
-description: |
-  Select, check and maintain the tools and equipment a gastroenterologist relies on.
-  TRIGGERS - Use when a gastroenterologist needs a tools & equipment checklist for patients with digestive system conditions in an endoscopy unit and gastroenterology clinic.
+description: Select, check and maintain the tools and equipment a gastroenterologist relies on. TRIGGERS - Use when a gastroenterologist needs a tools & equipment checklist for patients with digestive system conditions in an endoscopy unit and gastroenterology clinic.
 category: Gastroenterology
 license: MIT
 version: 1.0

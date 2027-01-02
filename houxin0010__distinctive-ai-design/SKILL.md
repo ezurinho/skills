@@ -1,5 +1,5 @@
 ---
-name: distinctive-ai-design
+name: houxin0010__distinctive-ai-design
 description: 为网页、应用或游戏界面探索有辨识度的视觉方向，通过创意 brief、真实截图评审和减法精修改善设计。适用于新视觉概念、重新设计或消除模板感；普通功能修改、局部样式修复不需要启动整套流程。
 ---
 

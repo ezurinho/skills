@@ -1,8 +1,6 @@
 ---
 name: hvac-services-follow-up-maintenance
-description: |
-  Plan follow-up and maintenance so gains for building owners, facilities managers and homeowners are checked and sustained.
-  TRIGGERS - Use when a HVAC technician needs a follow-up & maintenance schedule for building owners, facilities managers and homeowners in commercial buildings and homes.
+description: Plan follow-up and maintenance so gains for building owners, facilities managers and homeowners are checked and sustained. TRIGGERS - Use when a HVAC technician needs a follow-up & maintenance schedule for building owners, facilities managers and homeowners in commercial buildings and homes.
 category: HVAC Services
 license: MIT
 version: 1.0

@@ -1,8 +1,6 @@
 ---
 name: insurance-agency-acquisition
-description: |
-  Guide agency acquisitions.
-  TRIGGERS - Use when user needs help with insurance-agency-acquisition related tasks.
+description: Guide agency acquisitions. TRIGGERS - Use when user needs help with insurance-agency-acquisition related tasks.
 category: Insurance
 version: 1.0
 ---

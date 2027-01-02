@@ -1,5 +1,5 @@
 ---
-name: bioconductor-genomicsupersignature
+name: genomicsupersignature
 description: Connect new gene expression profile with the relevant information from the existing databases, such as previous publications, MeSH terms, and gene sets.
 when_to_use: Use when: Interpreting RNA-seq experiments by connecting results to public databases and published studies; Identifying biologically relevant patterns through comparison with Replicable Axes of Variation (RAVs); Discovering enriched gene sets and associated literature for identified expression patterns; Annotating gene expression signatures with MeSH terms and biological context; Studies seeking to leverage. Not for: De novo discovery of novel biological patterns without reference to existing databases; Studies with fewer than 8 samples; Microarray data or other non-RNA-seq expression platforms (tool specifically designed for RNA-seq); Real-time or streaming anal
 user-invocable: false

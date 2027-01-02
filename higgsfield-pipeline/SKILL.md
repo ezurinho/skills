@@ -1,11 +1,6 @@
 ---
 name: higgsfield-pipeline
-description: >
-  Use when the user wants to create a complete multi-shot video, asks how to chain
-  Higgsfield tools together, wants to build a short film or branded content series,
-  asks "what's the full workflow", needs to connect Popcorn → image → video → Recast
-  → audio → assembly, or wants to understand how the platform works as a production
-  system rather than isolated tools.
+description: Use when the user wants to create a complete multi-shot video, asks how to chain Higgsfield tools together, wants to build a short film or branded content series, asks "what's the full workflow", needs to connect Popcorn → image → video → Recast → audio → assembly, or wants to understand how the platform works as a production system rather than isolated tools.
 user-invocable: true
 metadata:
   tags: [higgsfield, pipeline, workflow, chain, production, multi-shot, short-film, popcorn, recast]

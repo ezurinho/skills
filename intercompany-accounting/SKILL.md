@@ -1,8 +1,6 @@
 ---
 name: intercompany-accounting
-description: |
-  Design intercompany accounting processes.
-  TRIGGERS - Use when user needs help with intercompany-accounting related tasks.
+description: Design intercompany accounting processes. TRIGGERS - Use when user needs help with intercompany-accounting related tasks.
 category: Finance
 version: 1.0
 ---

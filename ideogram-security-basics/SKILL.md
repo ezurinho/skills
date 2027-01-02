@@ -1,7 +1,6 @@
 ---
 name: ideogram-security-basics
-description: >-
-  Harden an Ideogram integration across credentials, untrusted media, content safety, copyright controls, storage, and tenant authorization. Use when reviewing a threat model or implementing security controls. Trigger with "secure Ideogram", "audit Ideogram image uploads", or "review Ideogram content safety".
+description: Harden an Ideogram integration across credentials, untrusted media, content safety, copyright controls, storage, and tenant authorization. Use when reviewing a threat model or implementing security controls. Trigger with "secure Ideogram", "audit Ideogram image uploads", or "review Ideogram content safety".
 allowed-tools: Read,Glob,Grep,Write,Edit
 argument-hint: "<application-boundary> <data-class> <environment>"
 version: 1.11.0

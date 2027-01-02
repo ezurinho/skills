@@ -1,5 +1,5 @@
 ---
-name: "Hinduism Vedic Wisdom 🕉️"
+name: hinduism-vedic-wisdom
 description: "Deploy eternal navigation wisdom - Brahman, Atman, Satchitananda recognition active."
 ---
 

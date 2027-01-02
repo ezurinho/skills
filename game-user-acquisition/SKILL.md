@@ -1,8 +1,6 @@
 ---
 name: game-user-acquisition
-description: |
-  Design game user acquisition.
-  TRIGGERS - Use when user needs help with game-user-acquisition related tasks.
+description: Design game user acquisition. TRIGGERS - Use when user needs help with game-user-acquisition related tasks.
 category: Gaming
 version: 1.0
 ---

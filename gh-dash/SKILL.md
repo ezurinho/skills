@@ -1,17 +1,11 @@
 ---
 name: gh-dash
-description: 'Provides a GitHub pull request dashboard directly in the terminal. Use
-  when
+description: "'Provides a GitHub pull request dashboard directly in the terminal. Use when the user wants to view PR status, check CI/CD progress, review bot comments, or merge pull requests without leaving Claude Code. Trigger with phrases like \"show PR dashboard\", \"PR status\", \"check CI progress\", \"merge this PR\", or \"review pull request\". '"
 
-  the user wants to view PR status, check CI/CD progress, review bot comments,
 
-  or merge pull requests without leaving Claude Code. Trigger with phrases like
 
-  "show PR dashboard", "PR status", "check CI progress", "merge this PR",
 
-  or "review pull request".
 
-  '
 allowed-tools: Read, Write, Edit, Bash(gh:*), Bash(git:*), Glob, Grep
 version: 1.6.0
 author: Jake Kozloski <jakozloski@gmail.com>

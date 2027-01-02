@@ -1,5 +1,5 @@
 ---
-name: JSON验证器
+name: json-validator
 description: "当验证JSON文件、检查语法、调试JSON错误或格式化JSON时，在无效JSON到达下游之前捕获错误。"
 license: MIT
 ---

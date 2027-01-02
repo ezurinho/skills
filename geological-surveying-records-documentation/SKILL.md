@@ -1,8 +1,6 @@
 ---
 name: geological-surveying-records-documentation
-description: |
-  Create and maintain accurate, auditable records for work with mining, construction and environmental clients.
-  TRIGGERS - Use when a engineering geologist and surveyor needs a records & documentation for mining, construction and environmental clients in field sites and laboratories.
+description: Create and maintain accurate, auditable records for work with mining, construction and environmental clients. TRIGGERS - Use when a engineering geologist and surveyor needs a records & documentation for mining, construction and environmental clients in field sites and laboratories.
 category: Geological Surveying
 license: MIT
 version: 1.0

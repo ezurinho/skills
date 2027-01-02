@@ -1,6 +1,6 @@
 ---
 version: "2.0.0"
-name: ICP Filing Guide
+name: icp-filing
 description: "Guide through China ICP filing with checklists, timelines, and provider tips. Use when preparing materials, choosing providers, or tracking filing status."
 author: BytesAgain
 homepage: https://bytesagain.com

@@ -1,9 +1,6 @@
 ---
 name: hootsuite-rate-limits
-description: |
-  Implement Retry-After handling and a paced Hootsuite request queue, and check quota use before replaying posts.
-  Use when Hootsuite returns 429s or bulk scheduling runs too fast.
-  Trigger with "Hootsuite 429 error", "queue Hootsuite requests".
+description: Implement Retry-After handling and a paced Hootsuite request queue, and check quota use before replaying posts. Use when Hootsuite returns 429s or bulk scheduling runs too fast. Trigger with "Hootsuite 429 error", "queue Hootsuite requests".
 allowed-tools: Read, Write, Edit
 version: 1.8.0
 license: MIT

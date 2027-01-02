@@ -1,12 +1,6 @@
 ---
 name: generate-graphic
-description: |
-  Generates an on-brand marketing graphic — hero image, ad creative,
-  background, or texture — with an image model, optionally stamped with the
-  brand logo and a caption. Opt-in: needs a provider key and network access.
-  Use when a user wants a photographic or illustrative graphic, not a
-  text-heavy asset.
-  Trigger with "make a hero image", "ad background", or "/brand-make graphic".
+description: "Generates an on-brand marketing graphic — hero image, ad creative, background, or texture — with an image model, optionally stamped with the brand logo and a caption. Opt-in: needs a provider key and network access. Use when a user wants a photographic or illustrative graphic, not a text-heavy asset. Trigger with \"make a hero image\", \"ad background\", or \"/brand-make graphic\"."
 allowed-tools: Read, Write, Glob, Bash(node:*)
 argument-hint: '[subject to depict, e.g. "a mountain trail at dawn"]'
 version: "0.5.1"

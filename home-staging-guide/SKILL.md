@@ -1,8 +1,6 @@
 ---
 name: home-staging-guide
-description: |
-  Guide home staging.
-  TRIGGERS - Use when user needs help with home-staging-guide related tasks.
+description: Guide home staging. TRIGGERS - Use when user needs help with home-staging-guide related tasks.
 category: Home & Garden
 version: 1.0
 ---

@@ -1,8 +1,6 @@
 ---
 name: industrial-engineering-incident-report
-description: |
-  Respond to, record and learn from incidents involving manufacturing and service organisations in factories, warehouses and service operations.
-  TRIGGERS - Use when a industrial engineer needs a incident reporting & response for manufacturing and service organisations in factories, warehouses and service operations.
+description: Respond to, record and learn from incidents involving manufacturing and service organisations in factories, warehouses and service operations. TRIGGERS - Use when a industrial engineer needs a incident reporting & response for manufacturing and service organisations in factories, warehouses and service operations.
 category: Industrial Engineering
 license: MIT
 version: 1.0

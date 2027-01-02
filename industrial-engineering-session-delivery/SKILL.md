@@ -1,8 +1,6 @@
 ---
 name: industrial-engineering-session-delivery
-description: |
-  Prepare for and deliver a professional session or appointment for manufacturing and service organisations in factories, warehouses and service operations.
-  TRIGGERS - Use when a industrial engineer needs a session delivery guide for manufacturing and service organisations in factories, warehouses and service operations.
+description: Prepare for and deliver a professional session or appointment for manufacturing and service organisations in factories, warehouses and service operations. TRIGGERS - Use when a industrial engineer needs a session delivery guide for manufacturing and service organisations in factories, warehouses and service operations.
 category: Industrial Engineering
 license: MIT
 version: 1.0

@@ -1,11 +1,7 @@
 ---
 name: gcp-composer-troubleshooting
-description: 'Provides expert guidance for troubleshooting Cloud Composer (Apache
-  Airflow) and Orchestration pipelines. Use this skill when the user asks to generate
-  Root Cause Analysis (RCA), troubleshoot or fix a failed pipeline, DAG in Composer
-  environment and generate RCA report.
+description: "'Provides expert guidance for troubleshooting Cloud Composer (Apache Airflow) and Orchestration pipelines. Use this skill when the user asks to generate Root Cause Analysis (RCA), troubleshoot or fix a failed pipeline, DAG in Composer environment and generate RCA report. '"
 
-  '
 license: Apache-2.0
 metadata:
   version: v1

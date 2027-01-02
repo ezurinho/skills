@@ -1,8 +1,6 @@
 ---
 name: inventory-management-retail
-description: |
-  Design retail inventory management systems.
-  TRIGGERS - Use when user needs help with inventory-management-retail related tasks.
+description: Design retail inventory management systems. TRIGGERS - Use when user needs help with inventory-management-retail related tasks.
 category: Fashion & Retail
 version: 1.0
 ---

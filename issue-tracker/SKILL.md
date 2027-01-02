@@ -1,8 +1,6 @@
 ---
 name: issue-tracker
-description: |
-  Design issue tracking with categories and workflows.
-  TRIGGERS - Use when user needs help with issue-tracker related tasks.
+description: Design issue tracking with categories and workflows. TRIGGERS - Use when user needs help with issue-tracker related tasks.
 category: Operations
 version: 1.0
 ---

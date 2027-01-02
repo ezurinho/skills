@@ -1,8 +1,6 @@
 ---
 name: hr-compliance-audit
-description: |
-  Conduct HR compliance audits.
-  TRIGGERS - Use when user needs help with hr-compliance-audit related tasks.
+description: Conduct HR compliance audits. TRIGGERS - Use when user needs help with hr-compliance-audit related tasks.
 category: HR & People
 version: 1.0
 ---

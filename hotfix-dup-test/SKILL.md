@@ -1,4 +1,5 @@
 ---
+name: hotfix-dup-test
 version: "1.0.7"
 ---
 

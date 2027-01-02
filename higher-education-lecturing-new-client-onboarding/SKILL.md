@@ -1,8 +1,6 @@
 ---
 name: higher-education-lecturing-new-client-onboarding
-description: |
-  Onboard undergraduate and postgraduate students smoothly into a university lecturer's service in a university department.
-  TRIGGERS - Use when a university lecturer needs a new client onboarding pack for undergraduate and postgraduate students in a university department.
+description: Onboard undergraduate and postgraduate students smoothly into a university lecturer's service in a university department. TRIGGERS - Use when a university lecturer needs a new client onboarding pack for undergraduate and postgraduate students in a university department.
 category: Higher Education Lecturing
 license: MIT
 version: 1.0

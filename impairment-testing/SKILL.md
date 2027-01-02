@@ -1,8 +1,6 @@
 ---
 name: impairment-testing
-description: |
-  Guide asset impairment testing procedures.
-  TRIGGERS - Use when user needs help with impairment-testing related tasks.
+description: Guide asset impairment testing procedures. TRIGGERS - Use when user needs help with impairment-testing related tasks.
 category: Finance
 version: 1.0
 ---

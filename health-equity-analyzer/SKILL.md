@@ -1,5 +1,5 @@
 ---
-name: HEA-081-health-equity-analyzer
+name: health-equity-analyzer
 description: "Generated Generative skill for Healthcare. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

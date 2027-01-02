@@ -1,18 +1,6 @@
 ---
 name: handoff-to-worktree
-description: >
-  Packages the current chat (or one or more specific issues/topics) into
-  self-contained handoff files and launches each in its own fresh `claude`
-  session with a dedicated, meaningfully named git worktree — so work continues
-  without manual context copy-paste. Each child claude inherits the CALLER
-  session's permission mode (no hardcoded bypass). Requires cmux: by default each
-  handoff opens as a new cmux workspace; with `--tabs` (or "in this/the same
-  workspace", "as tabs") they open as tabs in the current workspace. Use when the
-  user wants to hand off work to a fresh Claude in its own worktree instead of
-  continuing inline. Trigger phrases: "handoff to worktree",
-  "handoff-to-worktree", "spin this off into its own claude", "fork this into a
-  worktree", "run it in a separate claude". No argument = handoff the whole chat
-  (one worktree); argument(s) = one handoff/worktree per issue or topic.
+description: "Packages the current chat (or one or more specific issues/topics) into self-contained handoff files and launches each in its own fresh `claude` session with a dedicated, meaningfully named git worktree — so work continues without manual context copy-paste. Each child claude inherits the CALLER session's permission mode (no hardcoded bypass). Requires cmux: by default each handoff opens as a new cmux workspace; with `--tabs` (or \"in this/the same workspace\", \"as tabs\") they open as tabs in the current workspace. Use when the user wants to hand off work to a fresh Claude in its own worktree instead of continuing inline. Trigger phrases: \"handoff to worktree\", \"handoff-to-worktree\", \"spin this off into its own claude\", \"fork this into a worktree\", \"run it in a separate claude\". No argument = handoff the whole chat (one worktree); argument(s) = one handoff/worktree per issue or topic."
 argument-hint: "[--tabs] [issue-code|topic ...]  (empty = whole chat; --tabs = tabs in the current workspace)"
 arguments:
   - target

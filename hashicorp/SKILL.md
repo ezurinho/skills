@@ -1,12 +1,7 @@
 ---
 name: hashicorp
 version: 1.0.0
-description: >
-  HashiCorp infrastructure automation suite reference. Covers
-  Terraform IaC (init/plan/apply, modules, state, OpenTofu),
-  Vault secrets management (KV, dynamic secrets, transit, PKI),
-  Consul service mesh and discovery, Packer image building,
-  and HCL configuration language.
+description: HashiCorp infrastructure automation suite reference. Covers Terraform IaC (init/plan/apply, modules, state, OpenTofu), Vault secrets management (KV, dynamic secrets, transit, PKI), Consul service mesh and discovery, Packer image building, and HCL configuration language.
 author: BytesAgain
 homepage: https://bytesagain.com
 source: https://github.com/bytesagain/ai-skills

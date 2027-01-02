@@ -1,8 +1,6 @@
 ---
 name: gas-pipeline-safety
-description: |
-  Create gas pipeline safety management programs.
-  TRIGGERS - Use when user needs help with gas-pipeline-safety related tasks.
+description: Create gas pipeline safety management programs. TRIGGERS - Use when user needs help with gas-pipeline-safety related tasks.
 category: Energy
 version: 1.0
 ---

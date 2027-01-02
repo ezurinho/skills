@@ -1,8 +1,6 @@
 ---
 name: ielts-speaking
-description: |
-  雅思口语素材工厂。话题分组 + 万能故事生成 + Part 3 追问预测 + 高分表达。
-  触发方式：/ielts-speaking、「口语素材」「话题分组」「万能故事」「Part 2 准备」
+description: 雅思口语素材工厂。话题分组 + 万能故事生成 + Part 3 追问预测 + 高分表达。 触发方式：/ielts-speaking、「口语素材」「话题分组」「万能故事」「Part 2 准备」
 metadata:
   version: 1.0.0
 ---

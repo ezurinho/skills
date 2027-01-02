@@ -1,8 +1,6 @@
 ---
 name: insurance-risk-placement
-description: |
-  Guide risk placement strategies.
-  TRIGGERS - Use when user needs help with insurance-risk-placement related tasks.
+description: Guide risk placement strategies. TRIGGERS - Use when user needs help with insurance-risk-placement related tasks.
 category: Insurance
 version: 1.0
 ---

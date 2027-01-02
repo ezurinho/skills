@@ -1,5 +1,5 @@
 ---
-name: EDU-080-infographic-educational-brief
+name: infographic-educational-brief
 description: "Generated Transformative skill for Education. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

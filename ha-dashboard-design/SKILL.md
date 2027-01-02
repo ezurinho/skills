@@ -1,14 +1,6 @@
 ---
-name: HA Dashboard Design
-description: >
-  Bespoke Home Assistant dashboards with original layouts, typography, CSS themes,
-  card-mod styles, and button-card templates. Nine distinct visual styles: Glassmorphism,
-  Dark Minimal, Material You, Nordic, Neon/Cyberpunk, Warm Home, Soft Pastel, Luxury Gold,
-  and Retro Terminal are starting points, not limits. Supports custom dashboards that do not
-  look like the stock Home Assistant UI. Use when the user wants their own visual identity,
-  asks about card styling, CSS for Home Assistant, card-mod, button-card templates, Lovelace
-  themes, dashboard aesthetics, or wants a specific visual style - even if they don't use the
-  words "design" or "CSS".
+name: ha-dashboard-design
+description: "Bespoke Home Assistant dashboards with original layouts, typography, CSS themes, card-mod styles, and button-card templates. Nine distinct visual styles: Glassmorphism, Dark Minimal, Material You, Nordic, Neon/Cyberpunk, Warm Home, Soft Pastel, Luxury Gold, and Retro Terminal are starting points, not limits. Supports custom dashboards that do not look like the stock Home Assistant UI. Use when the user wants their own visual identity, asks about card styling, CSS for Home Assistant, card-mod, button-card templates, Lovelace themes, dashboard aesthetics, or wants a specific visual style - even if they don't use the words \"design\" or \"CSS\"."
 source: https://github.com/tonylofgren/aurora-smart-home
 ---
 

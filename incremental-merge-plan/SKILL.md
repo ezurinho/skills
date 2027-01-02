@@ -1,9 +1,6 @@
 ---
 name: incremental-merge-plan
-description: >-
-  Writes an incremental load plan with the unique key, the strategy, and the
-  filter that keeps a rerun from duplicating rows. Use when the user asks how a
-  dbt model should increment or whether a reload will double-count.
+description: Writes an incremental load plan with the unique key, the strategy, and the filter that keeps a rerun from duplicating rows. Use when the user asks how a dbt model should increment or whether a reload will double-count.
 license: Apache-2.0
 compatibility: >-
   Python 3.10 or newer for scripts/check_strategy.py. No network and no extra

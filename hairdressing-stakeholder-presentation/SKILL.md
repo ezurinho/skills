@@ -1,8 +1,6 @@
 ---
 name: hairdressing-stakeholder-presentation
-description: |
-  Present hairdresser findings and proposals to decision-makers and stakeholders.
-  TRIGGERS - Use when a hairdresser needs a stakeholder presentation for salon clients in hair salons and barbershops.
+description: Present hairdresser findings and proposals to decision-makers and stakeholders. TRIGGERS - Use when a hairdresser needs a stakeholder presentation for salon clients in hair salons and barbershops.
 category: Hairdressing
 license: MIT
 version: 1.0

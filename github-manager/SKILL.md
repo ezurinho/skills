@@ -1,12 +1,6 @@
 ---
 name: github-manager
-description: >-
-  Personal superset of GitHub workflows: switch `gh` identity without touching
-  git config; evidence-first PR diffs; PR summaries (format + upload); systematic
-  code review; stacked PRs with Aviator (`av`); AIO-merge vs stacked-merge; merge
-  queues and branch cleanup. Use for `gh` auth mismatches, PR descriptions,
-  reviews, splitting stacks, addressing feedback, merging stacked work, or
-  cleaning local branches after merge.
+description: "Personal superset of GitHub workflows: switch `gh` identity without touching git config; evidence-first PR diffs; PR summaries (format + upload); systematic code review; stacked PRs with Aviator (`av`); AIO-merge vs stacked-merge; merge queues and branch cleanup. Use for `gh` auth mismatches, PR descriptions, reviews, splitting stacks, addressing feedback, merging stacked work, or cleaning local branches after merge."
 ---
 
 # GitHub Manager

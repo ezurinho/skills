@@ -1,8 +1,6 @@
 ---
 name: insolvency-practice-mentoring-training
-description: |
-  Train and mentor junior colleagues toward competent, safe insolvency practitioner practice.
-  TRIGGERS - Use when a insolvency practitioner needs a mentoring & training junior staff for creditors, directors and insolvent businesses in an insolvency firm and courts.
+description: Train and mentor junior colleagues toward competent, safe insolvency practitioner practice. TRIGGERS - Use when a insolvency practitioner needs a mentoring & training junior staff for creditors, directors and insolvent businesses in an insolvency firm and courts.
 category: Insolvency Practice
 license: MIT
 version: 1.0

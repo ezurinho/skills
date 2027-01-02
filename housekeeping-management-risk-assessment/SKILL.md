@@ -1,8 +1,6 @@
 ---
 name: housekeeping-management-risk-assessment
-description: |
-  Identify, score and control the risks in work for hotel guests and housekeeping teams in hotels and serviced apartments.
-  TRIGGERS - Use when a housekeeping manager needs a risk assessment for hotel guests and housekeeping teams in hotels and serviced apartments.
+description: Identify, score and control the risks in work for hotel guests and housekeeping teams in hotels and serviced apartments. TRIGGERS - Use when a housekeeping manager needs a risk assessment for hotel guests and housekeeping teams in hotels and serviced apartments.
 category: Housekeeping Management
 license: MIT
 version: 1.0

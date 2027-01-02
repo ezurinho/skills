@@ -1,8 +1,6 @@
 ---
 name: home-care-services-troubleshooting-guide
-description: |
-  Diagnose and resolve common problems a home care manager and carer meets in clients' homes.
-  TRIGGERS - Use when a home care manager and carer needs a troubleshooting & problem solving for people receiving care at home and their families in clients' homes.
+description: Diagnose and resolve common problems a home care manager and carer meets in clients' homes. TRIGGERS - Use when a home care manager and carer needs a troubleshooting & problem solving for people receiving care at home and their families in clients' homes.
 category: Home Care Services
 license: MIT
 version: 1.0

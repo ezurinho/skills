@@ -1,8 +1,6 @@
 ---
 name: horticulture-formal-report-writing
-description: |
-  Write formal reports as a horticulturist and grower that stand up to scrutiny from any reader.
-  TRIGGERS - Use when a horticulturist and grower needs a formal report writing for garden centres, landscapers and the public in nurseries, glasshouses and gardens.
+description: Write formal reports as a horticulturist and grower that stand up to scrutiny from any reader. TRIGGERS - Use when a horticulturist and grower needs a formal report writing for garden centres, landscapers and the public in nurseries, glasshouses and gardens.
 category: Horticulture
 license: MIT
 version: 1.0

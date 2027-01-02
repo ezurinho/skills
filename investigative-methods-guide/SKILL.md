@@ -1,8 +1,6 @@
 ---
 name: investigative-methods-guide
-description: |
-  Guide investigative methods.
-  TRIGGERS - Use when user needs help with investigative-methods-guide related tasks.
+description: Guide investigative methods. TRIGGERS - Use when user needs help with investigative-methods-guide related tasks.
 category: Journalism
 version: 1.0
 ---

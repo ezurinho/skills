@@ -1,13 +1,6 @@
 ---
 name: gen-form-filler
-description: >-
-  Fill existing Word (.docx) and Excel (.xlsx) forms with the user's own data
-  from Obsidian (ssot/個人/*.md or an external vault path), then apply simulated
-  red seals (大章 / 小章) to the signature block. Use when the user asks to
-  「幫我填這份表單／申請書」, 「用我的 Obsidian 資料填 docx/xlsx」, 「幫我蓋大小章」,
-  government grant applications (含自傳、商業計畫書), 應徵資料表, 報名表, or the
-  blank forms in practice/01-fill-forms/. Not for creating a resume (gen-resume)
-  and not for filling web forms in a browser.
+description: Fill existing Word (.docx) and Excel (.xlsx) forms with the user's own data from Obsidian (ssot/個人/*.md or an external vault path), then apply simulated red seals (大章 / 小章) to the signature block. Use when the user asks to 「幫我填這份表單／申請書」, 「用我的 Obsidian 資料填 docx/xlsx」, 「幫我蓋大小章」, government grant applications (含自傳、商業計畫書), 應徵資料表, 報名表, or the blank forms in practice/01-fill-forms/. Not for creating a resume (gen-resume) and not for filling web forms in a browser.
 ---
 
 # gen-form-filler

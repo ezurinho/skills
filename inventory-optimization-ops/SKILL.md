@@ -1,8 +1,6 @@
 ---
 name: inventory-optimization-ops
-description: |
-  Optimize inventory with analysis.
-  TRIGGERS - Use when user needs help with inventory-optimization-ops related tasks.
+description: Optimize inventory with analysis. TRIGGERS - Use when user needs help with inventory-optimization-ops related tasks.
 category: Operations
 version: 1.0
 ---

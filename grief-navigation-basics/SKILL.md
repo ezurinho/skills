@@ -1,7 +1,6 @@
 ---
 name: grief-navigation-basics
-description: >-
-  Practical guidance for navigating grief after loss. Use when someone has lost a person, relationship, job, or life chapter and needs help understanding what they're experiencing and how to move through it.
+description: Practical guidance for navigating grief after loss. Use when someone has lost a person, relationship, job, or life chapter and needs help understanding what they're experiencing and how to move through it.
 metadata:
   category: mind
   tagline: >-

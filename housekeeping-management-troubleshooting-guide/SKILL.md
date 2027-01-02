@@ -1,8 +1,6 @@
 ---
 name: housekeeping-management-troubleshooting-guide
-description: |
-  Diagnose and resolve common problems a housekeeping manager meets in hotels and serviced apartments.
-  TRIGGERS - Use when a housekeeping manager needs a troubleshooting & problem solving for hotel guests and housekeeping teams in hotels and serviced apartments.
+description: Diagnose and resolve common problems a housekeeping manager meets in hotels and serviced apartments. TRIGGERS - Use when a housekeeping manager needs a troubleshooting & problem solving for hotel guests and housekeeping teams in hotels and serviced apartments.
 category: Housekeeping Management
 license: MIT
 version: 1.0

@@ -1,8 +1,6 @@
 ---
 name: hvac-services-quality-audit
-description: |
-  Audit the quality of HVAC technician work in commercial buildings and homes and drive measurable improvement.
-  TRIGGERS - Use when a HVAC technician needs a quality audit for building owners, facilities managers and homeowners in commercial buildings and homes.
+description: Audit the quality of HVAC technician work in commercial buildings and homes and drive measurable improvement. TRIGGERS - Use when a HVAC technician needs a quality audit for building owners, facilities managers and homeowners in commercial buildings and homes.
 category: HVAC Services
 license: MIT
 version: 1.0

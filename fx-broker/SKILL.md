@@ -1,17 +1,6 @@
 ---
 name: fx-broker
-description: >-
-  Forex Order Executor for MetaTrader 5, DEMO accounts only by default. Shows
-  each order as a plain ticket (side, lots, pair, stop-loss, take-profit, max
-  loss), records the user's explicit "si" for that one order word for word,
-  then sends it to the logged-in MT5 demo account through the official
-  MetaTrader5 Python package, only if /fx-risk passed it today and order_check
-  accepts it. Also: account info, open positions, closing one position, and
-  syncing positions closed by stop or target so the daily loss limit stays
-  true. Refuses a real account. Use when the user says "coloca la orden",
-  "ejecuta", "compra", "vende", "place the order", "send it to MT5", "cierra
-  la posición", "mis posiciones", "conecta MT5", "cuenta demo", or after
-  /fx-risk passes.
+description: "Forex Order Executor for MetaTrader 5, DEMO accounts only by default. Shows each order as a plain ticket (side, lots, pair, stop-loss, take-profit, max loss), records the user's explicit \"si\" for that one order word for word, then sends it to the logged-in MT5 demo account through the official MetaTrader5 Python package, only if /fx-risk passed it today and order_check accepts it. Also: account info, open positions, closing one position, and syncing positions closed by stop or target so the daily loss limit stays true. Refuses a real account. Use when the user says \"coloca la orden\", \"ejecuta\", \"compra\", \"vende\", \"place the order\", \"send it to MT5\", \"cierra la posición\", \"mis posiciones\", \"conecta MT5\", \"cuenta demo\", or after /fx-risk passes."
 argument-hint: "[order number]"
 ---
 

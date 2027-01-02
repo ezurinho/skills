@@ -1,8 +1,6 @@
 ---
 name: housekeeping-management-formal-report-writing
-description: |
-  Write formal reports as a housekeeping manager that stand up to scrutiny from any reader.
-  TRIGGERS - Use when a housekeeping manager needs a formal report writing for hotel guests and housekeeping teams in hotels and serviced apartments.
+description: Write formal reports as a housekeeping manager that stand up to scrutiny from any reader. TRIGGERS - Use when a housekeeping manager needs a formal report writing for hotel guests and housekeeping teams in hotels and serviced apartments.
 category: Housekeeping Management
 license: MIT
 version: 1.0

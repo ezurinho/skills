@@ -1,7 +1,6 @@
 ---
 name: ideogram-webhooks-events
-description: >-
-  Verify and reconcile Ideogram async webhooks with Ed25519 signatures, replay controls, deduplication, and polling fallback. Use when implementing or auditing an event receiver. Trigger with "verify an Ideogram webhook", "build Ideogram async callbacks", or "debug duplicate Ideogram events".
+description: Verify and reconcile Ideogram async webhooks with Ed25519 signatures, replay controls, deduplication, and polling fallback. Use when implementing or auditing an event receiver. Trigger with "verify an Ideogram webhook", "build Ideogram async callbacks", or "debug duplicate Ideogram events".
 allowed-tools: Read,Glob,Grep,Write,Edit
 argument-hint: "<receiver-route> <environment> <replay-window>"
 version: 1.11.0

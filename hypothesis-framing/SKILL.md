@@ -1,12 +1,6 @@
 ---
 name: hypothesis-framing
-description: >
-  Write or refine a research hypothesis. Use when the user says "write a hypothesis",
-  "frame my hypothesis", "is my hypothesis testable", "null and alternative hypothesis",
-  "research hypothesis", "refine my hypothesis", "hypothesis statement", "H0 and H1",
-  "operationalize my hypothesis", "turn my research question into a hypothesis",
-  or needs to convert a research question or intuition into a falsifiable, testable
-  hypothesis with clear variables and predictions - even if they don't explicitly say "hypothesis".
+description: Write or refine a research hypothesis. Use when the user says "write a hypothesis", "frame my hypothesis", "is my hypothesis testable", "null and alternative hypothesis", "research hypothesis", "refine my hypothesis", "hypothesis statement", "H0 and H1", "operationalize my hypothesis", "turn my research question into a hypothesis", or needs to convert a research question or intuition into a falsifiable, testable hypothesis with clear variables and predictions - even if they don't explicitly say "hypothesis".
 ---
 
 ## Overview

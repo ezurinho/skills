@@ -1,8 +1,6 @@
 ---
 name: healthcare-analytics-plan
-description: |
-  Design healthcare analytics.
-  TRIGGERS - Use when user needs help with healthcare-analytics-plan related tasks.
+description: Design healthcare analytics. TRIGGERS - Use when user needs help with healthcare-analytics-plan related tasks.
 category: Healthcare
 version: 1.0
 ---

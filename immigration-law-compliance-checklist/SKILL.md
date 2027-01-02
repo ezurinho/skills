@@ -1,8 +1,6 @@
 ---
 name: immigration-law-compliance-checklist
-description: |
-  Check work in a law firm and immigration tribunals against the laws, standards and codes that govern a immigration solicitor.
-  TRIGGERS - Use when a immigration solicitor needs a compliance & standards checklist for individuals, families and employers navigating immigration rules in a law firm and immigration tribunals.
+description: Check work in a law firm and immigration tribunals against the laws, standards and codes that govern a immigration solicitor. TRIGGERS - Use when a immigration solicitor needs a compliance & standards checklist for individuals, families and employers navigating immigration rules in a law firm and immigration tribunals.
 category: Immigration Law
 license: MIT
 version: 1.0

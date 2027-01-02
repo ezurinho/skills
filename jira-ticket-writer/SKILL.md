@@ -1,12 +1,6 @@
 ---
 name: jira-ticket-writer
-description: |
-  Generates comprehensive Jira ticket descriptions from task requirements and code analysis.
-  Use when the user asks to create, write, generate, or document a Jira ticket, story, task,
-  or issue. Also use when documenting completed work from PRs/MRs, creating feature specs,
-  or generating engineering documentation for cross-functional visibility. Trigger phrases
-  include "create a Jira ticket", "write up this work", "document this PR", "generate a ticket",
-  or any request for structured engineering task documentation.
+description: Generates comprehensive Jira ticket descriptions from task requirements and code analysis. Use when the user asks to create, write, generate, or document a Jira ticket, story, task, or issue. Also use when documenting completed work from PRs/MRs, creating feature specs, or generating engineering documentation for cross-functional visibility. Trigger phrases include "create a Jira ticket", "write up this work", "document this PR", "generate a ticket", or any request for structured engineering task documentation.
 ---
 
 # Jira Ticket Writer

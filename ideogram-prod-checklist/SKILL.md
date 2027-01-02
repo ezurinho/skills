@@ -1,7 +1,6 @@
 ---
 name: ideogram-prod-checklist
-description: >-
-  Gate an Ideogram production release across billing, auth, safety, async completion, asset persistence, observability, and rollback. Use when approving a launch or reviewing release readiness. Trigger with "ship Ideogram to production", "run Ideogram preflight", or "audit an Ideogram release".
+description: Gate an Ideogram production release across billing, auth, safety, async completion, asset persistence, observability, and rollback. Use when approving a launch or reviewing release readiness. Trigger with "ship Ideogram to production", "run Ideogram preflight", or "audit an Ideogram release".
 allowed-tools: Read,Glob,Grep,Write,Edit
 argument-hint: "<release-sha> <environment> <owner>"
 version: 1.11.0

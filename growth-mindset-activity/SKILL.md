@@ -1,5 +1,5 @@
 ---
-name: EDU-061-growth-mindset-activity
+name: growth-mindset-activity
 description: "Generated Generative skill for Education. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

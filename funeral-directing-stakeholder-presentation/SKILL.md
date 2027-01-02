@@ -1,8 +1,6 @@
 ---
 name: funeral-directing-stakeholder-presentation
-description: |
-  Present funeral director findings and proposals to decision-makers and stakeholders.
-  TRIGGERS - Use when a funeral director needs a stakeholder presentation for bereaved families in funeral homes, crematoria and cemeteries.
+description: Present funeral director findings and proposals to decision-makers and stakeholders. TRIGGERS - Use when a funeral director needs a stakeholder presentation for bereaved families in funeral homes, crematoria and cemeteries.
 category: Funeral Directing
 license: MIT
 version: 1.0

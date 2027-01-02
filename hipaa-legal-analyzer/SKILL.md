@@ -1,5 +1,5 @@
 ---
-name: LEG-022-hipaa-legal-analyzer
+name: hipaa-legal-analyzer
 description: "Generated Analytical skill for Legal. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

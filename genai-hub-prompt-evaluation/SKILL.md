@@ -1,20 +1,6 @@
 ---
 name: genai-hub-prompt-evaluation
-description: >
-  Run GenAI evaluations on SAP AI Core: benchmark LLMs and prompts against a test dataset using
-  system-defined and custom (LLM-as-judge) metrics, then retrieve aggregate results. Supports all
-  three evaluation types — prompt registry, orchestration registry, and grounding (RAG)
-  orchestration registry.
-  WHEN: user wants to evaluate or benchmark an LLM / prompt / orchestration config, run a GenAI
-  evaluation, create or list evaluation metrics, define a custom LLM-as-a-judge metric, create a
-  prompt template (prompt registry) or an orchestration-registry config (with or without grounding)
-  for evaluation, create an evaluation configuration or execution, or fetch evaluation results /
-  scores for an execution.
-  DO NOT USE FOR: agent evaluation via the offline aeval service — use `aeval-offline-evaluation`;
-  building a production orchestration/RAG pipeline for inference — use `genai-hub-orchestration`;
-  generic executions, deployments, or artifacts unrelated to evaluation — use
-  `aicore-lifecycle-management`; credentials, resource groups, or object stores — use
-  `aicore-admin-resources`.
+description: "Run GenAI evaluations on SAP AI Core: benchmark LLMs and prompts against a test dataset using system-defined and custom (LLM-as-judge) metrics, then retrieve aggregate results. Supports all three evaluation types — prompt registry, orchestration registry, and grounding (RAG) orchestration registry. WHEN: user wants to evaluate or benchmark an LLM / prompt / orchestration config, run a GenAI evaluation, create or list evaluation metrics, define a custom LLM-as-a-judge metric, create a prompt template (prompt registry) or an orchestration-registry config (with or without grounding) for evaluation, create an evaluation configuration or execution, or fetch evaluation results / scores for an execution. DO NOT USE FOR: agent evaluation via the offline aeval service — use `aeval-offline-evaluation`; building a production orchestration/RAG pipeline for inference — use `genai-hub-orchestration`; generic executions, deployments, or artifacts unrelated to evaluation — use `aicore-lifecycle-management`; credentials, resource groups, or object stores — use `aicore-admin-resources`."
 compatibility: Requires Python 3.11+, uv, sap-ai-sdk-core, and requests. /v2 is appended to AICORE_BASE_URL automatically if not present.
 allowed-tools:
   - Read

@@ -1,8 +1,6 @@
 ---
 name: home-buying-guide
-description: |
-  Guide home buying processes.
-  TRIGGERS - Use when user needs help with home-buying-guide related tasks.
+description: Guide home buying processes. TRIGGERS - Use when user needs help with home-buying-guide related tasks.
 category: Home & DIY
 version: 1.0
 ---

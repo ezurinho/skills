@@ -1,5 +1,5 @@
 ---
-name: SEC-023-ids-ips-config-writer
+name: ids-ips-config-writer
 description: "Generated Agentic skill for Cybersecurity. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

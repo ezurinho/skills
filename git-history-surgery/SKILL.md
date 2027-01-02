@@ -1,15 +1,6 @@
 ---
 name: git-history-surgery
-description: >
-  Enforces plan-verify-execute discipline for complex git history operations.
-  Use this skill whenever the user asks to rebase, squash, fixup, reorder,
-  reword, split, or drop commits — any operation that rewrites history across
-  2+ commits. Also triggers for cherry-pick sequences, "clean up the history",
-  "tidy up commits", or reorganizing commits before a PR. Do NOT use for
-  simple commits, amend, single cherry-pick, revert, merge conflict resolution,
-  or branch operations. This skill prevents the common failure mode of jumping
-  into git commands without planning, which causes unintended side effects
-  like resetting too far back or mixing files across commits.
+description: Enforces plan-verify-execute discipline for complex git history operations. Use this skill whenever the user asks to rebase, squash, fixup, reorder, reword, split, or drop commits — any operation that rewrites history across 2+ commits. Also triggers for cherry-pick sequences, "clean up the history", "tidy up commits", or reorganizing commits before a PR. Do NOT use for simple commits, amend, single cherry-pick, revert, merge conflict resolution, or branch operations. This skill prevents the common failure mode of jumping into git commands without planning, which causes unintended side effects like resetting too far back or mixing files across commits.
 ---
 
 # Git History Surgery

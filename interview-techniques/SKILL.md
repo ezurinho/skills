@@ -1,5 +1,5 @@
 ---
-name: 访谈技巧与挑战应对
+name: interview-techniques
 description: 当进行访谈、需要获取信息或控制话题方向时使用。涵盖倾听引导技巧、应对公开对抗、处理信息拒绝等场景。
 ---
 

@@ -1,8 +1,6 @@
 ---
 name: funeral-directing-follow-up-maintenance
-description: |
-  Plan follow-up and maintenance so gains for bereaved families are checked and sustained.
-  TRIGGERS - Use when a funeral director needs a follow-up & maintenance schedule for bereaved families in funeral homes, crematoria and cemeteries.
+description: Plan follow-up and maintenance so gains for bereaved families are checked and sustained. TRIGGERS - Use when a funeral director needs a follow-up & maintenance schedule for bereaved families in funeral homes, crematoria and cemeteries.
 category: Funeral Directing
 license: MIT
 version: 1.0

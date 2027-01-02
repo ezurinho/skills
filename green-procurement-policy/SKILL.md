@@ -1,8 +1,6 @@
 ---
 name: green-procurement-policy
-description: |
-  Design green procurement policies with criteria.
-  TRIGGERS - Use when user needs help with green-procurement-policy related tasks.
+description: Design green procurement policies with criteria. TRIGGERS - Use when user needs help with green-procurement-policy related tasks.
 category: Sustainability
 version: 1.0
 ---

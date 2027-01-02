@@ -1,5 +1,5 @@
 ---
-name: taste-illustrate
+name: illustrate
 description: Draw a product, its output or a game's world for a drawn page (a game, a mascot app, an illustrated brand) when suitable artwork is missing. Never for a photographic page.
 ---
 

@@ -1,8 +1,6 @@
 ---
 name: infographic-script
-description: |
-  Write infographic content with data and flow.
-  TRIGGERS - Use when user needs help with infographic-script related tasks.
+description: Write infographic content with data and flow. TRIGGERS - Use when user needs help with infographic-script related tasks.
 category: Content Creation
 version: 1.0
 ---

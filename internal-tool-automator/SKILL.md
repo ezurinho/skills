@@ -1,5 +1,5 @@
 ---
-name: DEV-087-internal-tool-automator
+name: internal-tool-automator
 description: "Generated Analytical skill for DevOps. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

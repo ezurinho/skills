@@ -1,8 +1,6 @@
 ---
 name: higher-education-lecturing-referral-coordination
-description: |
-  Refer undergraduate and postgraduate students onward and coordinate with other professionals and services.
-  TRIGGERS - Use when a university lecturer needs a referral & coordination for undergraduate and postgraduate students in a university department.
+description: Refer undergraduate and postgraduate students onward and coordinate with other professionals and services. TRIGGERS - Use when a university lecturer needs a referral & coordination for undergraduate and postgraduate students in a university department.
 category: Higher Education Lecturing
 license: MIT
 version: 1.0

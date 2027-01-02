@@ -1,5 +1,5 @@
 ---
-name: WEB-090-icon-system-manager
+name: icon-system-manager
 description: "Generated Transformative skill for Web Development. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

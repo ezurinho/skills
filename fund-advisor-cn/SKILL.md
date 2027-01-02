@@ -1,6 +1,6 @@
 ---
 version: "2.0.0"
-name: Fund Advisor
+name: fund-advisor-cn
 description: "Screen Chinese funds, plan DCA strategies, and assess portfolio risk levels. Use when screening A-share funds, planning DCA, or comparing fund categories."
 author: BytesAgain
 homepage: https://bytesagain.com

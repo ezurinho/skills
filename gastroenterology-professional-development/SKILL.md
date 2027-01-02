@@ -1,8 +1,6 @@
 ---
 name: gastroenterology-professional-development
-description: |
-  Plan and evidence continuing professional development for a practising gastroenterologist.
-  TRIGGERS - Use when a gastroenterologist needs a continuing professional development plan for patients with digestive system conditions in an endoscopy unit and gastroenterology clinic.
+description: Plan and evidence continuing professional development for a practising gastroenterologist. TRIGGERS - Use when a gastroenterologist needs a continuing professional development plan for patients with digestive system conditions in an endoscopy unit and gastroenterology clinic.
 category: Gastroenterology
 license: MIT
 version: 1.0

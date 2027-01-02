@@ -1,15 +1,6 @@
 ---
 name: fx-news
-description: >-
-  Forex News Monitor. The week's economic calendar (the free feed behind
-  Forex Factory: time, currency, impact, forecast, previous) for the
-  currencies you trade, flagging high-impact events like Non-Farm Payrolls,
-  CPI and central-bank decisions, plus fresh headlines from FXStreet and
-  investingLive matched to your pairs and tagged. Saves the calendar so
-  /fx-risk blocks new trades around high-impact news. Use when the user says
-  "noticias forex", "calendario económico", "is there news today", "when is
-  NFP", "any Fed/ECB today", "why is EURUSD moving", "morning briefing",
-  or before /fx-entry.
+description: "Forex News Monitor. The week's economic calendar (the free feed behind Forex Factory: time, currency, impact, forecast, previous) for the currencies you trade, flagging high-impact events like Non-Farm Payrolls, CPI and central-bank decisions, plus fresh headlines from FXStreet and investingLive matched to your pairs and tagged. Saves the calendar so /fx-risk blocks new trades around high-impact news. Use when the user says \"noticias forex\", \"calendario económico\", \"is there news today\", \"when is NFP\", \"any Fed/ECB today\", \"why is EURUSD moving\", \"morning briefing\", or before /fx-entry."
 ---
 
 # fx-news

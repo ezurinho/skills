@@ -1,8 +1,6 @@
 ---
 name: gtm-motion-designer
-description: |
-  Design go-to-market motions for product launches.
-  TRIGGERS - Use when user needs help with gtm-motion-designer related tasks.
+description: Design go-to-market motions for product launches. TRIGGERS - Use when user needs help with gtm-motion-designer related tasks.
 category: Sales & Marketing
 version: 1.0
 ---

@@ -1,10 +1,7 @@
 ---
 name: jetson-video-capability
 license: "Apache-2.0"
-description: >-
-  Use when Jetson codec, profile, chroma, bit-depth, dimension, engine-count,
-  or operational support must be reconciled from live APIs, authenticated
-  NVIDIA samples, and NVIDIA documentation; also applies the content-DRM scope.
+description: Use when Jetson codec, profile, chroma, bit-depth, dimension, engine-count, or operational support must be reconciled from live APIs, authenticated NVIDIA samples, and NVIDIA documentation; also applies the content-DRM scope.
 metadata:
   author: "Vinit Bansal <vinitkumarb@nvidia.com>"
   tags: [jetson, video-codec-sdk, pynvvideocodec, nvenc, nvdec, capability]

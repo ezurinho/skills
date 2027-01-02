@@ -1,5 +1,5 @@
 ---
-name: alterlab-harness-canary
+name: harness-canary
 description: "TEST-ONLY canary for the behavioral eval harness (scripts/run_evals.py --behavioral --skill-dir benchmarks/harness-canary). Not a user-facing skill and not part of the catalog. Part of the AlterLab Academic Skills suite."
 metadata:
   version: "1.0.0"

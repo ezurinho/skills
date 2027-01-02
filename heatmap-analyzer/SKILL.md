@@ -1,5 +1,5 @@
 ---
-name: MAR-041-heatmap-analyzer
+name: heatmap-analyzer
 description: "Generated Generative skill for Marketing. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

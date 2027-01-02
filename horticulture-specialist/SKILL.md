@@ -1,8 +1,6 @@
 ---
 name: horticulture-specialist
-description: Horticulture safety — orchards, vineyards, kiwifruit, market gardens, glasshouses,
-  packhouses and coolstores. Orchard platforms and MEWPs near overhead lines, spray drift,
-  packhouse machinery, controlled-atmosphere (CA) rooms, seasonal and RSE workers.
+description: Horticulture safety — orchards, vineyards, kiwifruit, market gardens, glasshouses, packhouses and coolstores. Orchard platforms and MEWPs near overhead lines, spray drift, packhouse machinery, controlled-atmosphere (CA) rooms, seasonal and RSE workers.
 ---
 
 # Horticulture Specialist (orchard / vineyard / packhouse SME)

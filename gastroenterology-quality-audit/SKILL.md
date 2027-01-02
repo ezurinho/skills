@@ -1,8 +1,6 @@
 ---
 name: gastroenterology-quality-audit
-description: |
-  Audit the quality of gastroenterologist work in an endoscopy unit and gastroenterology clinic and drive measurable improvement.
-  TRIGGERS - Use when a gastroenterologist needs a quality audit for patients with digestive system conditions in an endoscopy unit and gastroenterology clinic.
+description: Audit the quality of gastroenterologist work in an endoscopy unit and gastroenterology clinic and drive measurable improvement. TRIGGERS - Use when a gastroenterologist needs a quality audit for patients with digestive system conditions in an endoscopy unit and gastroenterology clinic.
 category: Gastroenterology
 license: MIT
 version: 1.0

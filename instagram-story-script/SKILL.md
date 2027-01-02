@@ -1,8 +1,6 @@
 ---
 name: instagram-story-script
-description: |
-  Create Instagram Story sequences with polls, questions, and swipe-ups.
-  TRIGGERS - Use when user needs help with instagram-story-script related tasks.
+description: Create Instagram Story sequences with polls, questions, and swipe-ups. TRIGGERS - Use when user needs help with instagram-story-script related tasks.
 category: Content Creation
 version: 1.0
 ---

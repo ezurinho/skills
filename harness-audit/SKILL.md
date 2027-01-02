@@ -1,12 +1,6 @@
 ---
 name: harness-audit
-description: >
-  Audit any agent harness (loop mechanics, tools, sub-agent orchestration,
-  context management, resource signals, and request settings) for anti-patterns
-  and stale workarounds written for older models, across any LLM provider or
-  framework. Reports findings with file:line, provenance, and confidence plus a
-  proposed diff without editing files. Use when auditing an agent harness,
-  unhobbling an agent loop, or recalibrating harness code after a model upgrade.
+description: Audit any agent harness (loop mechanics, tools, sub-agent orchestration, context management, resource signals, and request settings) for anti-patterns and stale workarounds written for older models, across any LLM provider or framework. Reports findings with file:line, provenance, and confidence plus a proposed diff without editing files. Use when auditing an agent harness, unhobbling an agent loop, or recalibrating harness code after a model upgrade.
 ---
 
 # Harness Audit

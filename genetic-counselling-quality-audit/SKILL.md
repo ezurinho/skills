@@ -1,8 +1,6 @@
 ---
 name: genetic-counselling-quality-audit
-description: |
-  Audit the quality of genetic counsellor work in a clinical genetics service and drive measurable improvement.
-  TRIGGERS - Use when a genetic counsellor needs a quality audit for individuals and families with or at risk of inherited conditions in a clinical genetics service.
+description: Audit the quality of genetic counsellor work in a clinical genetics service and drive measurable improvement. TRIGGERS - Use when a genetic counsellor needs a quality audit for individuals and families with or at risk of inherited conditions in a clinical genetics service.
 category: Genetic Counselling
 license: MIT
 version: 1.0

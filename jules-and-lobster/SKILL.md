@@ -1,5 +1,5 @@
 ---
-name: jules-api
+name: jules-and-lobster
 description: "Use the Jules REST API (v1alpha) via curl to list sources, create sessions, monitor activities, approve plans, send messages, and retrieve outputs (e.g., PR URLs). Use when the user wants to delegate coding tasks to Jules programmatically. Requires JULES_API_KEY env var (obtain from https://jules.google.com/settings#api)."
 env:
   JULES_API_KEY:

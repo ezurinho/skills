@@ -1,8 +1,6 @@
 ---
 name: housekeeping-management-follow-up-maintenance
-description: |
-  Plan follow-up and maintenance so gains for hotel guests and housekeeping teams are checked and sustained.
-  TRIGGERS - Use when a housekeeping manager needs a follow-up & maintenance schedule for hotel guests and housekeeping teams in hotels and serviced apartments.
+description: Plan follow-up and maintenance so gains for hotel guests and housekeeping teams are checked and sustained. TRIGGERS - Use when a housekeeping manager needs a follow-up & maintenance schedule for hotel guests and housekeeping teams in hotels and serviced apartments.
 category: Housekeeping Management
 license: MIT
 version: 1.0

@@ -1,8 +1,6 @@
 ---
 name: geotechnical-engineering-quality-audit
-description: |
-  Audit the quality of geotechnical engineer work in site investigation teams and design offices and drive measurable improvement.
-  TRIGGERS - Use when a geotechnical engineer needs a quality audit for developers, contractors and infrastructure owners in site investigation teams and design offices.
+description: Audit the quality of geotechnical engineer work in site investigation teams and design offices and drive measurable improvement. TRIGGERS - Use when a geotechnical engineer needs a quality audit for developers, contractors and infrastructure owners in site investigation teams and design offices.
 category: Geotechnical Engineering
 license: MIT
 version: 1.0

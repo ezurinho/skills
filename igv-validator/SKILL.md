@@ -1,10 +1,6 @@
 ---
 name: igv-validator
-description: >-
-  Read-level validation of variant calls from any VCF, tumor/normal or tumor-only:
-  counts read support in the BAMs (SNVs, indels, SV breakpoints), compares it with
-  the caller's reported counts, flags artifact patterns, takes one IGV screenshot
-  per variant and writes a report.
+description: "Read-level validation of variant calls from any VCF, tumor/normal or tumor-only: counts read support in the BAMs (SNVs, indels, SV breakpoints), compares it with the caller's reported counts, flags artifact patterns, takes one IGV screenshot per variant and writes a report."
 license: MIT
 metadata:
   version: "0.1.0"

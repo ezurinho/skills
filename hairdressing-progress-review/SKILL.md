@@ -1,8 +1,6 @@
 ---
 name: hairdressing-progress-review
-description: |
-  Review progress for salon clients against their plan and adjust it with evidence.
-  TRIGGERS - Use when a hairdresser needs a progress review & adjustment for salon clients in hair salons and barbershops.
+description: Review progress for salon clients against their plan and adjust it with evidence. TRIGGERS - Use when a hairdresser needs a progress review & adjustment for salon clients in hair salons and barbershops.
 category: Hairdressing
 license: MIT
 version: 1.0

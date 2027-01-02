@@ -1,13 +1,6 @@
 ---
 name: "gamms-graph-based-adversarial"
-description: >
-  Build and run graph-based multi-agent adversarial simulations using the GAMMS framework.
-  Covers agent creation, graph environments (including OpenStreetMap road networks),
-  sensor configuration, adversarial rules, potential-field strategies, recording/replay,
-  and integration with ML libraries. Trigger phrases:
-  "simulate multi-agent on a graph", "GAMMS simulation", "adversarial agent modeling",
-  "graph-based agent environment", "multi-agent road network simulation",
-  "build a capture-the-flag simulation"
+description: "Build and run graph-based multi-agent adversarial simulations using the GAMMS framework. Covers agent creation, graph environments (including OpenStreetMap road networks), sensor configuration, adversarial rules, potential-field strategies, recording/replay, and integration with ML libraries. Trigger phrases: \"simulate multi-agent on a graph\", \"GAMMS simulation\", \"adversarial agent modeling\", \"graph-based agent environment\", \"multi-agent road network simulation\", \"build a capture-the-flag simulation\""
 ---
 
 # GAMMS: Graph-Based Adversarial Multiagent Modeling Simulator

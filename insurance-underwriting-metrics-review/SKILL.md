@@ -1,8 +1,6 @@
 ---
 name: insurance-underwriting-metrics-review
-description: |
-  Track, interpret and act on the outcome metrics that matter for a insurance underwriter.
-  TRIGGERS - Use when a insurance underwriter needs a metrics & outcomes review for brokers, policyholders and insurers in insurance offices.
+description: Track, interpret and act on the outcome metrics that matter for a insurance underwriter. TRIGGERS - Use when a insurance underwriter needs a metrics & outcomes review for brokers, policyholders and insurers in insurance offices.
 category: Insurance Underwriting
 license: MIT
 version: 1.0

@@ -1,5 +1,5 @@
 ---
-name: bio-data-visualization-ggplot2-fundamentals
+name: ggplot2-fundamentals
 description: Build publication-quality figures in R with ggplot2 using the grammar of graphics (data + aesthetics + geometries + scales + facets + themes) with CVD-safe palettes, cairo_pdf TrueType embedding, programmatic aes via tidy evaluation, and the theme_classic publication baseline. Use when producing static figures in R for papers, presentations, or reports.
 tool_type: r
 primary_tool: ggplot2

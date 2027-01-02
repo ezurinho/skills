@@ -1,11 +1,6 @@
 ---
 name: html-summary
-description: >
-  Convert a stakeholder summary markdown file into a single self-contained HTML executive report — bottom line and
-  decision asks up front, supporting detail later — styled with a Test Double-derived palette and self-contained mermaid
-  diagrams. Use when the user wants to turn a stakeholder summary, executive summary, or business summary into an HTML
-  report, generate an HTML version of a summary doc, or produce a shareable HTML file from a summary markdown. Produces
-  an HTML sibling file only; does not publish anything.
+description: Convert a stakeholder summary markdown file into a single self-contained HTML executive report — bottom line and decision asks up front, supporting detail later — styled with a Test Double-derived palette and self-contained mermaid diagrams. Use when the user wants to turn a stakeholder summary, executive summary, or business summary into an HTML report, generate an HTML version of a summary doc, or produce a shareable HTML file from a summary markdown. Produces an HTML sibling file only; does not publish anything.
 argument-hint: "[path to stakeholder-summary.md]"
 allowed-tools: Read, Write, Bash(bash "${CLAUDE_PLUGIN_ROOT}/scripts/han-config-dir.sh")
 ---

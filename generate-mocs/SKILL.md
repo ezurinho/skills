@@ -1,10 +1,7 @@
 ---
 name: generate-mocs
-description: |
-  Refresh paper and concept indexes (maps of content). English triggers: "refresh indexes", "update paper and concept indexes", "refresh MOCs".
+description: "Refresh paper and concept indexes (maps of content). English triggers: \"refresh indexes\", \"update paper and concept indexes\", \"refresh MOCs\". 重新生成 Obsidian 里的目录页 / 导航页（MOC）。 当用户说“更新索引”“更新论文和概念目录”“刷新论文和概念目录”“刷新MOC”时使用。"
 
-  重新生成 Obsidian 里的目录页 / 导航页（MOC）。
-  当用户说“更新索引”“更新论文和概念目录”“刷新论文和概念目录”“刷新MOC”时使用。
 ---
 
 ## Language / 语言

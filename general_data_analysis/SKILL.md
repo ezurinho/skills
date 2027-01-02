@@ -1,9 +1,7 @@
 ---
 id: general_data_analysis_index
-name: General Data Analysis Skills Index
-description: |
-  General-purpose skills for data analysis infrastructure: environment management,
-  parallel computing, and performance optimization.
+name: general_data_analysis
+description: "General-purpose skills for data analysis infrastructure: environment management, parallel computing, and performance optimization."
 tags: [environment, parallel, performance, conda, gpu]
 ---
 

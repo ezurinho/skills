@@ -1,8 +1,6 @@
 ---
 name: job-architecture
-description: |
-  Design job architecture with levels and bands.
-  TRIGGERS - Use when user needs help with job-architecture related tasks.
+description: Design job architecture with levels and bands. TRIGGERS - Use when user needs help with job-architecture related tasks.
 category: HR & People
 version: 1.0
 ---

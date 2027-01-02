@@ -1,9 +1,6 @@
 ---
 name: funnel-step-counts
-description: >-
-  Counts distinct actors at each step of an ordered funnel and the drop from the
-  previous step. Use when the user asks how many people reached each stage in an
-  event export.
+description: Counts distinct actors at each step of an ordered funnel and the drop from the previous step. Use when the user asks how many people reached each stage in an event export.
 license: Apache-2.0
 compatibility: >-
   Python 3.10 or newer for scripts/count_funnel.py. No network and no extra

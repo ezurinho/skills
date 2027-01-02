@@ -1,5 +1,5 @@
 ---
-name: gworkspace-gws-gmail-reply
+name: gws-gmail-reply
 description: "Gmail: Reply to a message (handles threading automatically)."
 metadata:
   version: 0.22.5

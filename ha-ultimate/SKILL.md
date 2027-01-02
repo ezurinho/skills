@@ -1,10 +1,6 @@
 ---
 name: ha-ultimate
-description: >
-  Definitive Home Assistant skill for AI agents. Control 25+ entity domains via REST API
-  with safety enforcement, webhooks, inventory generation, and a full CLI wrapper.
-  Lights, climate, locks, presence, weather, calendars, notifications, TTS, scripts,
-  automations, and more.
+description: Definitive Home Assistant skill for AI agents. Control 25+ entity domains via REST API with safety enforcement, webhooks, inventory generation, and a full CLI wrapper. Lights, climate, locks, presence, weather, calendars, notifications, TTS, scripts, automations, and more.
 metadata: {"openclaw":{"emoji":"🏠","requires":{"env":["HA_URL","HA_TOKEN"],"bins":["curl","jq"]},"optionalBins":["node"],"primaryEnv":"HA_TOKEN","configPaths":["$HOME/.config/homeassistant/config.json",".env"]}}
 ---
 

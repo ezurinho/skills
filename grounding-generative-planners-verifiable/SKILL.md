@@ -1,15 +1,6 @@
 ---
 name: "grounding-generative-planners-verifiable"
-description: >
-  Build neuro-symbolic safety verification pipelines using the VIRF (Verifiable Iterative Refinement Framework)
-  pattern: a Logic Tutor provides formal, causal feedback to an LLM planner, enabling intelligent plan repair
-  instead of mere rejection. Use this skill when:
-  - "Add safety verification to my LLM agent pipeline"
-  - "Build a plan validator with formal logic feedback"
-  - "Create a tutor-apprentice loop for safe AI planning"
-  - "Implement iterative plan refinement with ontology checks"
-  - "Add OWL-based safety constraints to my agent"
-  - "Build a verifiable planning system with correction feedback"
+description: "Build neuro-symbolic safety verification pipelines using the VIRF (Verifiable Iterative Refinement Framework) pattern: a Logic Tutor provides formal, causal feedback to an LLM planner, enabling intelligent plan repair instead of mere rejection. Use this skill when: - \"Add safety verification to my LLM agent pipeline\" - \"Build a plan validator with formal logic feedback\" - \"Create a tutor-apprentice loop for safe AI planning\" - \"Implement iterative plan refinement with ontology checks\" - \"Add OWL-based safety constraints to my agent\" - \"Build a verifiable planning system with correction feedback\""
 ---
 
 # Grounding Generative Planners in Verifiable Logic (VIRF Pattern)

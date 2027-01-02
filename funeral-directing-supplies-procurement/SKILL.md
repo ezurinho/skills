@@ -1,8 +1,6 @@
 ---
 name: funeral-directing-supplies-procurement
-description: |
-  Specify, source and manage the supplies and materials used in funeral homes, crematoria and cemeteries.
-  TRIGGERS - Use when a funeral director needs a supplies & procurement for bereaved families in funeral homes, crematoria and cemeteries.
+description: Specify, source and manage the supplies and materials used in funeral homes, crematoria and cemeteries. TRIGGERS - Use when a funeral director needs a supplies & procurement for bereaved families in funeral homes, crematoria and cemeteries.
 category: Funeral Directing
 license: MIT
 version: 1.0

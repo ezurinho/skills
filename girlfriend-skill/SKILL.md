@@ -1,5 +1,5 @@
 ---
-name: girlfriend-decoder
+name: girlfriend-skill
 description: "女朋友话语解码器 — 解读她的话外之音，分析她真正想要什么，化解情感危机，做一个懂她的人。| Girlfriend Message Decoder — decode what she really means, analyze her true needs, defuse emotional crises."
 argument-hint: "[她说的话 或 场景描述]"
 version: "1.0.0"

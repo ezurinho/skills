@@ -1,8 +1,6 @@
 ---
 name: home-energy-audit
-description: |
-  Conduct home energy audits.
-  TRIGGERS - Use when user needs help with home-energy-audit related tasks.
+description: Conduct home energy audits. TRIGGERS - Use when user needs help with home-energy-audit related tasks.
 category: Home & DIY
 version: 1.0
 ---

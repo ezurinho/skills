@@ -1,8 +1,6 @@
 ---
 name: game-ui-design
-description: |
-  Design game user interfaces with wireframes.
-  TRIGGERS - Use when user needs help with game-ui-design related tasks.
+description: Design game user interfaces with wireframes. TRIGGERS - Use when user needs help with game-ui-design related tasks.
 category: Gaming
 version: 1.0
 ---

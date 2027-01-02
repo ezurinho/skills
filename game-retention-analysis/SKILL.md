@@ -1,8 +1,6 @@
 ---
 name: game-retention-analysis
-description: |
-  Analyze game retention.
-  TRIGGERS - Use when user needs help with game-retention-analysis related tasks.
+description: Analyze game retention. TRIGGERS - Use when user needs help with game-retention-analysis related tasks.
 category: Gaming
 version: 1.0
 ---

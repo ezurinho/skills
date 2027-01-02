@@ -1,8 +1,6 @@
 ---
 name: intellectual-property-law-tools-equipment-checklist
-description: |
-  Select, check and maintain the tools and equipment a intellectual property solicitor relies on.
-  TRIGGERS - Use when a intellectual property solicitor needs a tools & equipment checklist for creators, brands and technology companies in a law firm and intellectual property offices.
+description: Select, check and maintain the tools and equipment a intellectual property solicitor relies on. TRIGGERS - Use when a intellectual property solicitor needs a tools & equipment checklist for creators, brands and technology companies in a law firm and intellectual property offices.
 category: Intellectual Property Law
 license: MIT
 version: 1.0

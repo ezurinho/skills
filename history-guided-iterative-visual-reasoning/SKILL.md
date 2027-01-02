@@ -1,15 +1,6 @@
 ---
 name: "history-guided-iterative-visual-reasoning"
-description: |
-  Apply the H-GIVR (History-Guided Iterative Visual Reasoning) framework for self-correcting
-  multimodal reasoning. Uses iterative re-observation of images with accumulated answer history
-  to dynamically correct errors and converge on accurate answers. Trigger phrases:
-  - "analyze this image iteratively"
-  - "use self-correction to answer this visual question"
-  - "reason about this image step by step with verification"
-  - "iteratively verify your answer about this image"
-  - "use history-guided reasoning on this screenshot"
-  - "double-check your visual analysis"
+description: "Apply the H-GIVR (History-Guided Iterative Visual Reasoning) framework for self-correcting multimodal reasoning. Uses iterative re-observation of images with accumulated answer history to dynamically correct errors and converge on accurate answers. Trigger phrases: - \"analyze this image iteratively\" - \"use self-correction to answer this visual question\" - \"reason about this image step by step with verification\" - \"iteratively verify your answer about this image\" - \"use history-guided reasoning on this screenshot\" - \"double-check your visual analysis\""
 ---
 
 # History-Guided Iterative Visual Reasoning with Self-Correction (H-GIVR)

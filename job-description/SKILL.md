@@ -4,7 +4,7 @@
 # ═══════════════════════════════════════════════════════════════════════════════
 
 # Basic Information
-name: Job Description Generator
+name: job-description
 description: ">"
 version: "1.0"
 author: claude-office-skills

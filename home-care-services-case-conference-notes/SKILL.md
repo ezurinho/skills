@@ -1,8 +1,6 @@
 ---
 name: home-care-services-case-conference-notes
-description: |
-  Prepare for, contribute to and record case conferences and multi-professional meetings.
-  TRIGGERS - Use when a home care manager and carer needs a case conference & meeting notes for people receiving care at home and their families in clients' homes.
+description: Prepare for, contribute to and record case conferences and multi-professional meetings. TRIGGERS - Use when a home care manager and carer needs a case conference & meeting notes for people receiving care at home and their families in clients' homes.
 category: Home Care Services
 license: MIT
 version: 1.0

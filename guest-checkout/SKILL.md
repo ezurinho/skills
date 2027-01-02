@@ -2,7 +2,7 @@
 name: guest-checkout
 description: "Allow shoppers to buy without creating an account, then invite them to save their details post-purchase to reduce checkout friction and increase conversion"
 category: payments-checkout
-risk: safe
+risk: low
 source: curated
 date_added: "2026-03-12"
 tags: [guest-checkout, account-creation, conversion, frictionless, email-capture, post-purchase]

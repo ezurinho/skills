@@ -1,8 +1,6 @@
 ---
 name: hotel-management-progress-review
-description: |
-  Review progress for guests, hotel teams and owners against their plan and adjust it with evidence.
-  TRIGGERS - Use when a hotel manager needs a progress review & adjustment for guests, hotel teams and owners in hotels and resorts.
+description: Review progress for guests, hotel teams and owners against their plan and adjust it with evidence. TRIGGERS - Use when a hotel manager needs a progress review & adjustment for guests, hotel teams and owners in hotels and resorts.
 category: Hotel Management
 license: MIT
 version: 1.0

@@ -1,8 +1,6 @@
 ---
 name: hr-analytics-dashboard
-description: |
-  Design HR analytics dashboards.
-  TRIGGERS - Use when user needs help with hr-analytics-dashboard related tasks.
+description: Design HR analytics dashboards. TRIGGERS - Use when user needs help with hr-analytics-dashboard related tasks.
 category: Data & Analytics
 version: 1.0
 ---

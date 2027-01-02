@@ -1,8 +1,6 @@
 ---
 name: grant-writing-framework
-description: |
-  Design grant writing frameworks.
-  TRIGGERS - Use when user needs help with grant-writing-framework related tasks.
+description: Design grant writing frameworks. TRIGGERS - Use when user needs help with grant-writing-framework related tasks.
 category: Social Impact
 version: 1.0
 ---

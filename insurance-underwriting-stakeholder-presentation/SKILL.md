@@ -1,8 +1,6 @@
 ---
 name: insurance-underwriting-stakeholder-presentation
-description: |
-  Present insurance underwriter findings and proposals to decision-makers and stakeholders.
-  TRIGGERS - Use when a insurance underwriter needs a stakeholder presentation for brokers, policyholders and insurers in insurance offices.
+description: Present insurance underwriter findings and proposals to decision-makers and stakeholders. TRIGGERS - Use when a insurance underwriter needs a stakeholder presentation for brokers, policyholders and insurers in insurance offices.
 category: Insurance Underwriting
 license: MIT
 version: 1.0

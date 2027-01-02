@@ -1,8 +1,6 @@
 ---
 name: general-surgery-metrics-review
-description: |
-  Track, interpret and act on the outcome metrics that matter for a general surgeon.
-  TRIGGERS - Use when a general surgeon needs a metrics & outcomes review for patients needing abdominal and general surgical care in a surgical ward, theatre and outpatient clinic.
+description: Track, interpret and act on the outcome metrics that matter for a general surgeon. TRIGGERS - Use when a general surgeon needs a metrics & outcomes review for patients needing abdominal and general surgical care in a surgical ward, theatre and outpatient clinic.
 category: General Surgery
 license: MIT
 version: 1.0

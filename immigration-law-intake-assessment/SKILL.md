@@ -1,8 +1,6 @@
 ---
 name: immigration-law-intake-assessment
-description: |
-  Run a structured intake and initial assessment for individuals, families and employers navigating immigration rules in a law firm and immigration tribunals.
-  TRIGGERS - Use when a immigration solicitor needs a intake & initial assessment for individuals, families and employers navigating immigration rules in a law firm and immigration tribunals.
+description: Run a structured intake and initial assessment for individuals, families and employers navigating immigration rules in a law firm and immigration tribunals. TRIGGERS - Use when a immigration solicitor needs a intake & initial assessment for individuals, families and employers navigating immigration rules in a law firm and immigration tribunals.
 category: Immigration Law
 license: MIT
 version: 1.0

@@ -1,8 +1,6 @@
 ---
 name: game-plan
-description: |
-  Create game plans with strategy and tactics.
-  TRIGGERS - Use when user needs help with game-plan related tasks.
+description: Create game plans with strategy and tactics. TRIGGERS - Use when user needs help with game-plan related tasks.
 category: Sports & Fitness
 version: 1.0
 ---

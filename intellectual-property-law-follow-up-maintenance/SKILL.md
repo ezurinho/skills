@@ -1,8 +1,6 @@
 ---
 name: intellectual-property-law-follow-up-maintenance
-description: |
-  Plan follow-up and maintenance so gains for creators, brands and technology companies are checked and sustained.
-  TRIGGERS - Use when a intellectual property solicitor needs a follow-up & maintenance schedule for creators, brands and technology companies in a law firm and intellectual property offices.
+description: Plan follow-up and maintenance so gains for creators, brands and technology companies are checked and sustained. TRIGGERS - Use when a intellectual property solicitor needs a follow-up & maintenance schedule for creators, brands and technology companies in a law firm and intellectual property offices.
 category: Intellectual Property Law
 license: MIT
 version: 1.0

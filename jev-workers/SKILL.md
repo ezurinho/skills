@@ -1,11 +1,6 @@
 ---
 name: jev-workers
-description: >-
-  Use when calling Jev from a Cloudflare Worker: copying the dependency-free
-  fetch client, caching Jev answers in KV, packing many small items into one
-  request, batching calls through a Queue consumer, or rate limiting Jev
-  calls with a Durable Object token bucket. Load this before wiring Jev into
-  a Worker, a Queue consumer, or any edge runtime with no Node built-ins.
+description: "Use when calling Jev from a Cloudflare Worker: copying the dependency-free fetch client, caching Jev answers in KV, packing many small items into one request, batching calls through a Queue consumer, or rate limiting Jev calls with a Durable Object token bucket. Load this before wiring Jev into a Worker, a Queue consumer, or any edge runtime with no Node built-ins."
 metadata:
   group: runtime
   wave: 1

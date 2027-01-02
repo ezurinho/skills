@@ -1,7 +1,6 @@
 ---
 name: grpc-services
-description: >
-  Use when implementing protobuf services, gRPC clients, interceptors, streaming or deadline propagation, not generic REST clients. Targets Spring Boot 3.
+description: Use when implementing protobuf services, gRPC clients, interceptors, streaming or deadline propagation, not generic REST clients. Targets Spring Boot 3.
 ---
 
 # gRPC Services (Boot 3)

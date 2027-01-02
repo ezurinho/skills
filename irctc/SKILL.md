@@ -1,5 +1,5 @@
 ---
-name: railradar
+name: irctc
 description: Indian Railways API for train tracking - live status, PNR, stations, trains between stations. Uses RailRadar API. No Zo-specific setup required - uses standard environment variables.
 metadata:
   author: ankitjh4

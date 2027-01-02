@@ -1,14 +1,6 @@
 ---
 name: hubspot-bulk-migration
-description: |
-  Bulk-migrate CRM data into HubSpot from Salesforce, Pipedrive, or Copper — or export
-  off HubSpot — with field mapping, ID continuity, association re-linking, dedup safety,
-  rate-limit budgeting, and rollback mitigation across 100K+ record datasets. Use when
-  migrating any source CRM to HubSpot, recovering from a failed import with duplicate or
-  unlinked records, or exporting out of HubSpot before switching platforms. Trigger with
-  "hubspot bulk migration", "salesforce to hubspot", "pipedrive to hubspot", "copper to
-  hubspot", "migrate off hubspot", "hubspot import dedup", "hubspot association relink",
-  "hubspot field mapping", "hubspot id continuity".
+description: Bulk-migrate CRM data into HubSpot from Salesforce, Pipedrive, or Copper — or export off HubSpot — with field mapping, ID continuity, association re-linking, dedup safety, rate-limit budgeting, and rollback mitigation across 100K+ record datasets. Use when migrating any source CRM to HubSpot, recovering from a failed import with duplicate or unlinked records, or exporting out of HubSpot before switching platforms. Trigger with "hubspot bulk migration", "salesforce to hubspot", "pipedrive to hubspot", "copper to hubspot", "migrate off hubspot", "hubspot import dedup", "hubspot association relink", "hubspot field mapping", "hubspot id continuity".
 allowed-tools: Read, Bash(curl:*), Bash(jq:*), Bash(python3:*)
 version: 2.10.0
 license: MIT

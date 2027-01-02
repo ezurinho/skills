@@ -1,9 +1,6 @@
 ---
 name: game-design-execution-compiler
-description: |
-  当一个成熟的 game-design-spec 或等效的游戏玩法包需要被编译为代理可执行的任务图时使用。
-  输出一个 execution-plan.json 加一个可供人工审阅的 execution-plan.md。
-  不要用于上游游戏玩法构思或直接的代码实现。
+description: 当一个成熟的 game-design-spec 或等效的游戏玩法包需要被编译为代理可执行的任务图时使用。 输出一个 execution-plan.json 加一个可供人工审阅的 execution-plan.md。 不要用于上游游戏玩法构思或直接的代码实现。
 ---
 
 # 游戏设计执行编译器

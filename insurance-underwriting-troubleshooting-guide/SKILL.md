@@ -1,8 +1,6 @@
 ---
 name: insurance-underwriting-troubleshooting-guide
-description: |
-  Diagnose and resolve common problems a insurance underwriter meets in insurance offices.
-  TRIGGERS - Use when a insurance underwriter needs a troubleshooting & problem solving for brokers, policyholders and insurers in insurance offices.
+description: Diagnose and resolve common problems a insurance underwriter meets in insurance offices. TRIGGERS - Use when a insurance underwriter needs a troubleshooting & problem solving for brokers, policyholders and insurers in insurance offices.
 category: Insurance Underwriting
 license: MIT
 version: 1.0

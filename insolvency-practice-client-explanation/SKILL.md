@@ -1,8 +1,6 @@
 ---
 name: insolvency-practice-client-explanation
-description: |
-  Explain complex insolvency practitioner matters to creditors, directors and insolvent businesses in plain, honest language.
-  TRIGGERS - Use when a insolvency practitioner needs a client explanation & communication guide for creditors, directors and insolvent businesses in an insolvency firm and courts.
+description: Explain complex insolvency practitioner matters to creditors, directors and insolvent businesses in plain, honest language. TRIGGERS - Use when a insolvency practitioner needs a client explanation & communication guide for creditors, directors and insolvent businesses in an insolvency firm and courts.
 category: Insolvency Practice
 license: MIT
 version: 1.0

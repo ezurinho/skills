@@ -1,17 +1,6 @@
 ---
 name: infx-bench-config-alignment
-description: >
-  Before any local InferenceX benchmark run (especially AgentX / agentic runs) that will be
-  compared with an InferenceX CI result, diff the local setup against that CI config item by
-  item so that only the change under test differs: synthetic acceptance length from the golden
-  curve (e.g. 3.51 for DSv4.1-Flash DSpark 5 tokens, thinking_on), agentx-harness version vs
-  infx/bench/agentic/requirements.txt, merged recipe base+override engine args/env (null
-  removals, scheduler flags), router args and listen-backlog shim, full warm-up and 3600 s,
-  vLLM code vs the CI image, non-alignable container packages, and the competitor's CI
-  artifact numbers. Produces a comparison table of every remaining difference and waits for
-  the user's confirmation before the run starts. Use automatically whenever planning or
-  launching an InferenceX / AgentX run, e.g. "跑一下 #5323 的 AgentX c512 对比",
-  "本地复现 InferenceX CI 的 DEP8 结果", "run the AgentX benchmark for this branch".
+description: "Before any local InferenceX benchmark run (especially AgentX / agentic runs) that will be compared with an InferenceX CI result, diff the local setup against that CI config item by item so that only the change under test differs: synthetic acceptance length from the golden curve (e.g. 3.51 for DSv4.1-Flash DSpark 5 tokens, thinking_on), agentx-harness version vs infx/bench/agentic/requirements.txt, merged recipe base+override engine args/env (null removals, scheduler flags), router args and listen-backlog shim, full warm-up and 3600 s, vLLM code vs the CI image, non-alignable container packages, and the competitor's CI artifact numbers. Produces a comparison table of every remaining difference and waits for the user's confirmation before the run starts. Use automatically whenever planning or launching an InferenceX / AgentX run, e.g. \"跑一下 #5323 的 AgentX c512 对比\", \"本地复现 InferenceX CI 的 DEP8 结果\", \"run the AgentX benchmark for this branch\"."
 ---
 
 # InferenceX 配置对齐检查

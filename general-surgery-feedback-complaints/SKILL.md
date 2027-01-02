@@ -1,8 +1,6 @@
 ---
 name: general-surgery-feedback-complaints
-description: |
-  Collect feedback from patients needing abdominal and general surgical care and handle complaints fairly and visibly.
-  TRIGGERS - Use when a general surgeon needs a feedback & complaints handling for patients needing abdominal and general surgical care in a surgical ward, theatre and outpatient clinic.
+description: Collect feedback from patients needing abdominal and general surgical care and handle complaints fairly and visibly. TRIGGERS - Use when a general surgeon needs a feedback & complaints handling for patients needing abdominal and general surgical care in a surgical ward, theatre and outpatient clinic.
 category: General Surgery
 license: MIT
 version: 1.0

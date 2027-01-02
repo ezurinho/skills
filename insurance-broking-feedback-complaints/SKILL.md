@@ -1,8 +1,6 @@
 ---
 name: insurance-broking-feedback-complaints
-description: |
-  Collect feedback from businesses and individuals buying insurance and handle complaints fairly and visibly.
-  TRIGGERS - Use when a insurance broker needs a feedback & complaints handling for businesses and individuals buying insurance in brokerages and client premises.
+description: Collect feedback from businesses and individuals buying insurance and handle complaints fairly and visibly. TRIGGERS - Use when a insurance broker needs a feedback & complaints handling for businesses and individuals buying insurance in brokerages and client premises.
 category: Insurance Broking
 license: MIT
 version: 1.0

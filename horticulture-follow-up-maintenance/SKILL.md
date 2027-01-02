@@ -1,8 +1,6 @@
 ---
 name: horticulture-follow-up-maintenance
-description: |
-  Plan follow-up and maintenance so gains for garden centres, landscapers and the public are checked and sustained.
-  TRIGGERS - Use when a horticulturist and grower needs a follow-up & maintenance schedule for garden centres, landscapers and the public in nurseries, glasshouses and gardens.
+description: Plan follow-up and maintenance so gains for garden centres, landscapers and the public are checked and sustained. TRIGGERS - Use when a horticulturist and grower needs a follow-up & maintenance schedule for garden centres, landscapers and the public in nurseries, glasshouses and gardens.
 category: Horticulture
 license: MIT
 version: 1.0

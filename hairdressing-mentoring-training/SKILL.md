@@ -1,8 +1,6 @@
 ---
 name: hairdressing-mentoring-training
-description: |
-  Train and mentor junior colleagues toward competent, safe hairdresser practice.
-  TRIGGERS - Use when a hairdresser needs a mentoring & training junior staff for salon clients in hair salons and barbershops.
+description: Train and mentor junior colleagues toward competent, safe hairdresser practice. TRIGGERS - Use when a hairdresser needs a mentoring & training junior staff for salon clients in hair salons and barbershops.
 category: Hairdressing
 license: MIT
 version: 1.0

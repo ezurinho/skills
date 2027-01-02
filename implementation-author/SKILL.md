@@ -1,18 +1,6 @@
 ---
 name: implementation-author
-description: >-
-  Implement an approved design as the feature's only code writer. Requires
-  docs/design/<feature>/proposal-approved.md, writes implementation-plan.md with
-  small dependency-ordered phases (files, tests, gate commands), then builds one
-  phase at a time, runs type-check, lint and tests before ticking a phase, and
-  stops to ask when the code cannot follow the design. Never approves a design
-  and never implements a draft proposal. Use when proposal-approved.md exists
-  and the user asks to implement the approved design, continue its phases or fix
-  the findings of an implementation review, such as "/implementation-author
-  bulk-price-import" or "implement the approved design for <feature>". Do NOT
-  use without an approved design, to run an OpenSpec change (execute-change), to
-  split a plan into feature spec files (convert-plan-to-feature), or to review
-  the code (implementation-review).
+description: Implement an approved design as the feature's only code writer. Requires docs/design/<feature>/proposal-approved.md, writes implementation-plan.md with small dependency-ordered phases (files, tests, gate commands), then builds one phase at a time, runs type-check, lint and tests before ticking a phase, and stops to ask when the code cannot follow the design. Never approves a design and never implements a draft proposal. Use when proposal-approved.md exists and the user asks to implement the approved design, continue its phases or fix the findings of an implementation review, such as "/implementation-author bulk-price-import" or "implement the approved design for <feature>". Do NOT use without an approved design, to run an OpenSpec change (execute-change), to split a plan into feature spec files (convert-plan-to-feature), or to review the code (implementation-review).
 ---
 # Implementation author
 

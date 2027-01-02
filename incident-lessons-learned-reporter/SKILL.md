@@ -1,5 +1,5 @@
 ---
-name: SEC-093-incident-lessons-learned-reporter
+name: incident-lessons-learned-reporter
 description: "Generated Agentic skill for Cybersecurity. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

@@ -1,10 +1,6 @@
 ---
 name: hld-diagram-sheet
-description: >-
-  Create one-page high-level design diagrams in the soft rounded architecture
-  style shown by the reference: pale blueprint background, mono text,
-  blue-gray cards, arrows, data stores, stream bus, small vector icons, and
-  side labels.
+description: "Create one-page high-level design diagrams in the soft rounded architecture style shown by the reference: pale blueprint background, mono text, blue-gray cards, arrows, data stores, stream bus, small vector icons, and side labels."
 metadata:
   version: "1.0.0"
 ---

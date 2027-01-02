@@ -1,8 +1,6 @@
 ---
 name: higher-education-lecturing-stakeholder-presentation
-description: |
-  Present university lecturer findings and proposals to decision-makers and stakeholders.
-  TRIGGERS - Use when a university lecturer needs a stakeholder presentation for undergraduate and postgraduate students in a university department.
+description: Present university lecturer findings and proposals to decision-makers and stakeholders. TRIGGERS - Use when a university lecturer needs a stakeholder presentation for undergraduate and postgraduate students in a university department.
 category: Higher Education Lecturing
 license: MIT
 version: 1.0

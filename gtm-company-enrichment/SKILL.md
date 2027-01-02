@@ -1,5 +1,5 @@
 ---
-name: gtm-pipeline:company-enrichment
+name: gtm-company-enrichment
 description: Enrich a company list with structured data and score against ICP. Phase 1: data enrichment (PhantomBuster SN, Parallel Task Group, SimilarWeb, Firecrawl, SerpAPI). Phase 2: ICP scoring by the agent (icp_score 0-100, optional gate ≥70). Use after company-search and before signal-search. Also triggers on "enrich companies", "ICP scoring", "score companies".
 ---
 

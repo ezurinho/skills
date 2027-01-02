@@ -1,8 +1,6 @@
 ---
 name: geological-surveying-case-conference-notes
-description: |
-  Prepare for, contribute to and record case conferences and multi-professional meetings.
-  TRIGGERS - Use when a engineering geologist and surveyor needs a case conference & meeting notes for mining, construction and environmental clients in field sites and laboratories.
+description: Prepare for, contribute to and record case conferences and multi-professional meetings. TRIGGERS - Use when a engineering geologist and surveyor needs a case conference & meeting notes for mining, construction and environmental clients in field sites and laboratories.
 category: Geological Surveying
 license: MIT
 version: 1.0

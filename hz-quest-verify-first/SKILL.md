@@ -1,12 +1,7 @@
 ---
 name: hz-quest-verify-first
 license: Apache-2.0
-description: >-
-  Verifies Meta Quest, Meta VR Glasses, and Horizon OS facts against current
-  Meta docs via metavr, not training data. Meta VR Glasses is not Ray-Ban Meta.
-  Use first for any Horizon OS question or code: Oculus/OVR/Meta XR packages,
-  com.oculus.* or com.meta.* IDs, manifests, store rules, .meta files,
-  developers.meta.com URLs, or an unclear build path.
+description: "Verifies Meta Quest, Meta VR Glasses, and Horizon OS facts against current Meta docs via metavr, not training data. Meta VR Glasses is not Ray-Ban Meta. Use first for any Horizon OS question or code: Oculus/OVR/Meta XR packages, com.oculus.* or com.meta.* IDs, manifests, store rules, .meta files, developers.meta.com URLs, or an unclear build path."
 allowed-tools: Bash(metavr:*), Bash(npx:*)
 ---
 

@@ -1,8 +1,6 @@
 ---
 name: funeral-directing-referral-coordination
-description: |
-  Refer bereaved families onward and coordinate with other professionals and services.
-  TRIGGERS - Use when a funeral director needs a referral & coordination for bereaved families in funeral homes, crematoria and cemeteries.
+description: Refer bereaved families onward and coordinate with other professionals and services. TRIGGERS - Use when a funeral director needs a referral & coordination for bereaved families in funeral homes, crematoria and cemeteries.
 category: Funeral Directing
 license: MIT
 version: 1.0

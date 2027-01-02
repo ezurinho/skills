@@ -1,7 +1,6 @@
 ---
 name: hook-maker
-description: >-
-  Use when the user asks to create or change an assistant lifecycle hook that must support multiple hosts or runtimes. Do not use for ordinary Git hooks or single-host automation.
+description: Use when the user asks to create or change an assistant lifecycle hook that must support multiple hosts or runtimes. Do not use for ordinary Git hooks or single-host automation.
 ---
 
 <!-- BEGIN BLUEPRINT INTERFACES -->

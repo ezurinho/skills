@@ -1,8 +1,6 @@
 ---
 name: insurance-underwriting-safety-protocol
-description: |
-  Work safely in insurance offices: a practical safety protocol for a insurance underwriter and brokers, policyholders and insurers.
-  TRIGGERS - Use when a insurance underwriter needs a safety protocol for brokers, policyholders and insurers in insurance offices.
+description: "Work safely in insurance offices: a practical safety protocol for a insurance underwriter and brokers, policyholders and insurers. TRIGGERS - Use when a insurance underwriter needs a safety protocol for brokers, policyholders and insurers in insurance offices."
 category: Insurance Underwriting
 license: MIT
 version: 1.0

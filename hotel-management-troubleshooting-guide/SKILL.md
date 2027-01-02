@@ -1,8 +1,6 @@
 ---
 name: hotel-management-troubleshooting-guide
-description: |
-  Diagnose and resolve common problems a hotel manager meets in hotels and resorts.
-  TRIGGERS - Use when a hotel manager needs a troubleshooting & problem solving for guests, hotel teams and owners in hotels and resorts.
+description: Diagnose and resolve common problems a hotel manager meets in hotels and resorts. TRIGGERS - Use when a hotel manager needs a troubleshooting & problem solving for guests, hotel teams and owners in hotels and resorts.
 category: Hotel Management
 license: MIT
 version: 1.0

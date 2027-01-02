@@ -1,8 +1,6 @@
 ---
 name: insurance-perpetuation-plan
-description: |
-  Design agency perpetuation plans.
-  TRIGGERS - Use when user needs help with insurance-perpetuation-plan related tasks.
+description: Design agency perpetuation plans. TRIGGERS - Use when user needs help with insurance-perpetuation-plan related tasks.
 category: Insurance
 version: 1.0
 ---

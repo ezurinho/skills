@@ -1,8 +1,6 @@
 ---
 name: general-surgery-progress-review
-description: |
-  Review progress for patients needing abdominal and general surgical care against their plan and adjust it with evidence.
-  TRIGGERS - Use when a general surgeon needs a progress review & adjustment for patients needing abdominal and general surgical care in a surgical ward, theatre and outpatient clinic.
+description: Review progress for patients needing abdominal and general surgical care against their plan and adjust it with evidence. TRIGGERS - Use when a general surgeon needs a progress review & adjustment for patients needing abdominal and general surgical care in a surgical ward, theatre and outpatient clinic.
 category: General Surgery
 license: MIT
 version: 1.0

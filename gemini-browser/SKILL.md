@@ -1,9 +1,6 @@
 ---
-name: Gemini Browser
-description: >-
-  Query Google Gemini via browser automation using OpenClaw's Browser Relay.
-  Use when you need to ask Gemini questions and get AI responses.
-  Requires OpenClaw with Browser Relay Chrome extension configured.
+name: gemini-browser
+description: Query Google Gemini via browser automation using OpenClaw's Browser Relay. Use when you need to ask Gemini questions and get AI responses. Requires OpenClaw with Browser Relay Chrome extension configured.
 ---
 
 # Gemini Browser Skill

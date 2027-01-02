@@ -1,8 +1,6 @@
 ---
 name: geotechnical-engineering-records-documentation
-description: |
-  Create and maintain accurate, auditable records for work with developers, contractors and infrastructure owners.
-  TRIGGERS - Use when a geotechnical engineer needs a records & documentation for developers, contractors and infrastructure owners in site investigation teams and design offices.
+description: Create and maintain accurate, auditable records for work with developers, contractors and infrastructure owners. TRIGGERS - Use when a geotechnical engineer needs a records & documentation for developers, contractors and infrastructure owners in site investigation teams and design offices.
 category: Geotechnical Engineering
 license: MIT
 version: 1.0

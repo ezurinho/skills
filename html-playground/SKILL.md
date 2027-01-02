@@ -1,9 +1,7 @@
 ---
 argument-hint: "[debrief [<slug>] | <topic>]"
 name: html-playground
-description:
-  Use to build interactive single-file HTML playgrounds, explorers, or tools with visual controls, live preview, and
-  prompt copy-out, or to save the current task's findings as an interactive HTML debrief/report.
+description: Use to build interactive single-file HTML playgrounds, explorers, or tools with visual controls, live preview, and prompt copy-out, or to save the current task's findings as an interactive HTML debrief/report.
 ---
 
 # HTML Playground Builder

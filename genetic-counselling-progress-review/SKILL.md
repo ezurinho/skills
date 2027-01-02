@@ -1,8 +1,6 @@
 ---
 name: genetic-counselling-progress-review
-description: |
-  Review progress for individuals and families with or at risk of inherited conditions against their plan and adjust it with evidence.
-  TRIGGERS - Use when a genetic counsellor needs a progress review & adjustment for individuals and families with or at risk of inherited conditions in a clinical genetics service.
+description: Review progress for individuals and families with or at risk of inherited conditions against their plan and adjust it with evidence. TRIGGERS - Use when a genetic counsellor needs a progress review & adjustment for individuals and families with or at risk of inherited conditions in a clinical genetics service.
 category: Genetic Counselling
 license: MIT
 version: 1.0

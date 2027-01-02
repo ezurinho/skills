@@ -1,10 +1,6 @@
 ---
 name: investigation-summary
-description: >
-  Draft an audience-specific summary from the privileged investigation memo —
-  HR, leadership, or outside counsel versions. Use when an investigation memo
-  needs to be communicated to an audience that should not see the full
-  privileged work product.
+description: Draft an audience-specific summary from the privileged investigation memo — HR, leadership, or outside counsel versions. Use when an investigation memo needs to be communicated to an audience that should not see the full privileged work product.
 argument-hint: "[matter name] [audience: hr / leadership / outside-counsel]"
 ---
 

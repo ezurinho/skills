@@ -1,10 +1,6 @@
 ---
 name: iso-implementation-guide
-description: |
-  ISO規格（ISO 9001品質、ISO 27001情報セキュリティ、ISO 22301事業継続等）の認証取得支援スキル。
-  ギャップ分析、文書化支援、内部監査、認証準備を提供。
-  Use when pursuing ISO certification, conducting gap analysis, or implementing ISO-compliant management systems.
-  Triggers: "ISO 9001", "ISO 27001", "ISO 22301", "ISO certification", "quality management", "ISMS", "gap analysis".
+description: "ISO規格（ISO 9001品質、ISO 27001情報セキュリティ、ISO 22301事業継続等）の認証取得支援スキル。 ギャップ分析、文書化支援、内部監査、認証準備を提供。 Use when pursuing ISO certification, conducting gap analysis, or implementing ISO-compliant management systems. Triggers: \"ISO 9001\", \"ISO 27001\", \"ISO 22301\", \"ISO certification\", \"quality management\", \"ISMS\", \"gap analysis\"."
 ---
 
 # ISO Implementation Guide（ISO認証取得支援）

@@ -1,9 +1,6 @@
 ---
 name: jetson-derive-carrier
-description: >-
-  Bootstrap a custom carrier board by forking carrier files and
-  scaffolding a DT overlay from the reference devkit. Use after
-  jetson-init-source; not for module-level or kernel-DTB changes.
+description: Bootstrap a custom carrier board by forking carrier files and scaffolding a DT overlay from the reference devkit. Use after jetson-init-source; not for module-level or kernel-DTB changes.
 version: 0.0.1
 license: "Apache-2.0"
 metadata:

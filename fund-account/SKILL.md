@@ -1,5 +1,5 @@
 ---
-name: bingx-fund-account
+name: fund-account
 description: BingX Fund Account management — query fund account balance, get asset overview across all account types, transfer assets between accounts, and perform internal P2P transfers. Use when the user asks about BingX fund account balance, asset overview, transferring assets between spot/futures/standard contract accounts, or sending internal transfers to other BingX users.
 ---
 

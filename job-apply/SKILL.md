@@ -1,11 +1,6 @@
 ---
 name: job-apply
-description: >-
-  Fills in a job application on the company's own site in the user's Chrome
-  (the Claude in Chrome connector): every field, the job's resume and
-  letter, the written questions in the user's voice. Stops before Submit for
-  the user to check, and submits only after a yes. Use for "fill in the
-  application", "apply to this one", "get these ready to send".
+description: "Fills in a job application on the company's own site in the user's Chrome (the Claude in Chrome connector): every field, the job's resume and letter, the written questions in the user's voice. Stops before Submit for the user to check, and submits only after a yes. Use for \"fill in the application\", \"apply to this one\", \"get these ready to send\"."
 ---
 
 # Fill in each application for you to check

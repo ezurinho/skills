@@ -1,5 +1,5 @@
 ---
-name: gworkspace-gws-sheets-read
+name: gws-sheets-read
 description: "Google Sheets: Read values from a spreadsheet."
 metadata:
   version: 0.22.5

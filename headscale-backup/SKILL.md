@@ -1,8 +1,6 @@
 ---
 name: headscale-backup
-description: Manage Headscale backups, restores, or migrations with a verified SQLite
-  snapshot and explicit recovery paths before upgrades, host moves, or disaster recovery;
-  do not use for server deployment, routine node management, or PostgreSQL backups.
+description: Manage Headscale backups, restores, or migrations with a verified SQLite snapshot and explicit recovery paths before upgrades, host moves, or disaster recovery; do not use for server deployment, routine node management, or PostgreSQL backups.
 metadata:
   category: devops
 ---

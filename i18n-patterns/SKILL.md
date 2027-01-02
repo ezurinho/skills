@@ -1,12 +1,6 @@
 ---
 name: i18n-patterns
-description: >-
-  Implements internationalization with Rails I18n for multi-language support.
-  Use when adding translations, managing locales, localizing dates/currencies,
-  pluralization, or when user mentions i18n, translations, locales, or
-  multi-language. WHEN NOT: English-only applications without localization
-  needs, formatting handled by presenters, or date/number formatting in
-  non-user-facing code.
+description: "Implements internationalization with Rails I18n for multi-language support. Use when adding translations, managing locales, localizing dates/currencies, pluralization, or when user mentions i18n, translations, locales, or multi-language. WHEN NOT: English-only applications without localization needs, formatting handled by presenters, or date/number formatting in non-user-facing code."
 paths: "config/locales/**/*.yml, app/views/**/*.erb"
 ---
 

@@ -1,19 +1,6 @@
 ---
 name: india-news
-description: >-
-  News Monitor for Indian stocks. Tracks breaking news on every NSE / BSE stock
-  you watch and flags what moves it: each company's NSE corporate
-  announcements (financial results, board meetings, dividends, bonus and
-  splits, acquisitions, credit ratings, resignations of key managers, SEBI
-  orders), Google News headlines from the India edition, and how far each
-  stock is from yesterday's close. Shows only what is new since the last
-  check, newest first, in India time (IST), tags each item (results, board
-  meeting, dividend/bonus/split, deal, rating, management, regulatory, block/
-  bulk deal, macro/RBI...) and never repeats one. Use when the user says "any
-  news on RELIANCE", "why is HDFC Bank falling", "what's the news on my
-  watchlist", "morning briefing", "pre-market news", "monitor the news", "did
-  anything break", "check the announcements", "any board meeting", or after
-  /india-scanner finds setups.
+description: "News Monitor for Indian stocks. Tracks breaking news on every NSE / BSE stock you watch and flags what moves it: each company's NSE corporate announcements (financial results, board meetings, dividends, bonus and splits, acquisitions, credit ratings, resignations of key managers, SEBI orders), Google News headlines from the India edition, and how far each stock is from yesterday's close. Shows only what is new since the last check, newest first, in India time (IST), tags each item (results, board meeting, dividend/bonus/split, deal, rating, management, regulatory, block/ bulk deal, macro/RBI...) and never repeats one. Use when the user says \"any news on RELIANCE\", \"why is HDFC Bank falling\", \"what's the news on my watchlist\", \"morning briefing\", \"pre-market news\", \"monitor the news\", \"did anything break\", \"check the announcements\", \"any board meeting\", or after /india-scanner finds setups."
 argument-hint: "[NSE symbols]"
 ---
 

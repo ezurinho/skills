@@ -1,7 +1,6 @@
 ---
 name: ideogram-incident-runbook
-description: >-
-  Analyze and contain Ideogram incidents involving credentials, billing, throttling, unsafe output, webhook loss, asset expiry, or storage failure. Use when coordinating production response and recovery. Trigger with "Ideogram incident", "contain an Ideogram outage", or "recover missing Ideogram images".
+description: Analyze and contain Ideogram incidents involving credentials, billing, throttling, unsafe output, webhook loss, asset expiry, or storage failure. Use when coordinating production response and recovery. Trigger with "Ideogram incident", "contain an Ideogram outage", or "recover missing Ideogram images".
 allowed-tools: Read,Glob,Grep,Write,Edit
 argument-hint: "<incident-id> <symptom> <environment>"
 version: 1.11.0

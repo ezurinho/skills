@@ -1,9 +1,6 @@
 ---
 name: giza
-description: >
-  Autonomous DeFi yield management on Giza -- onboarding, portfolio reviews, withdrawals,
-  rewards, and education. Connects to the Giza MCP server for autonomous stablecoin
-  yield across Base, Arbitrum, Plasma, and HyperEVM.
+description: Autonomous DeFi yield management on Giza -- onboarding, portfolio reviews, withdrawals, rewards, and education. Connects to the Giza MCP server for autonomous stablecoin yield across Base, Arbitrum, Plasma, and HyperEVM.
 user-invocable: true
 disable-model-invocation: false
 ---

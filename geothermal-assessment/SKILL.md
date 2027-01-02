@@ -1,8 +1,6 @@
 ---
 name: geothermal-assessment
-description: |
-  Assess geothermal energy potential for buildings.
-  TRIGGERS - Use when user needs help with geothermal-assessment related tasks.
+description: Assess geothermal energy potential for buildings. TRIGGERS - Use when user needs help with geothermal-assessment related tasks.
 category: Energy & Utilities
 version: 1.0
 ---

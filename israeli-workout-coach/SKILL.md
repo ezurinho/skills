@@ -1,17 +1,6 @@
 ---
 name: israeli-workout-coach
-description: >-
-  Not medical advice, physiotherapy, or dietetic therapy. Hebrew-first personal-training coach
-  that remembers your program and history across sessions. Onboards any split (PPL,
-  upper-lower, full-body, or custom) into an editable profile, then works as five roles:
-  next-workout coach with a home variant, free-Hebrew-text logger, nutrition framer that hands
-  specifics to israeli-nutrition-planner, analyst that trends estimated 1RM, volume, run pace
-  and RPE creep to catch plateaus and overtraining, and controlled routine-breaker. Use when
-  the user says "מה האימון שלי היום", "תרשום לי את האימון", "בנץ' 4 על 80", "תראה לי התקדמות",
-  "פלאטו", "next workout", "log my workout", or "am I overtraining". Includes Israeli-summer
-  heat rules, a health screen, and a disordered-eating guardrail. Do NOT use for clinical
-  rehab, medical dietary therapy, meal planning, or as a substitute for a certified trainer or
-  a licensed physiotherapist or dietitian.
+description: "Not medical advice, physiotherapy, or dietetic therapy. Hebrew-first personal-training coach that remembers your program and history across sessions. Onboards any split (PPL, upper-lower, full-body, or custom) into an editable profile, then works as five roles: next-workout coach with a home variant, free-Hebrew-text logger, nutrition framer that hands specifics to israeli-nutrition-planner, analyst that trends estimated 1RM, volume, run pace and RPE creep to catch plateaus and overtraining, and controlled routine-breaker. Use when the user says \"מה האימון שלי היום\", \"תרשום לי את האימון\", \"בנץ' 4 על 80\", \"תראה לי התקדמות\", \"פלאטו\", \"next workout\", \"log my workout\", or \"am I overtraining\". Includes Israeli-summer heat rules, a health screen, and a disordered-eating guardrail. Do NOT use for clinical rehab, medical dietary therapy, meal planning, or as a substitute for a certified trainer or a licensed physiotherapist or dietitian."
 license: MIT
 compatibility: >-
   Best on agents with a working directory (Claude Code, Cursor, Windsurf, Copilot, OpenCode,

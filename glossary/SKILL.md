@@ -1,17 +1,6 @@
 ---
 name: glossary
-description: >
-  Per-project glossary of key definitions, abbreviations, and command-phrases,
-  stored in `GLOSSARY.md` at the project root. Use this skill when the user
-  defines or asks about a project-specific term — variable names, dataset or
-  database names, acronyms — or sets up a command-phrase (a phrase that maps to
-  an action, e.g. "push" = commit and push the paper to GitHub). Triggers
-  include "add to glossary", "glossary: X means Y", "define X for this project",
-  "what does X mean here", "what does X stand for", "from now on X means Y",
-  "show the glossary", "what's in our glossary", and "remove X from glossary".
-  Also use proactively: offer to capture a term when the user defines one in
-  passing, or when you hit an undefined abbreviation or variable name in their
-  code or data. Loaded at session start by `/spin-up` so command-phrases stay active.
+description: "Per-project glossary of key definitions, abbreviations, and command-phrases, stored in `GLOSSARY.md` at the project root. Use this skill when the user defines or asks about a project-specific term — variable names, dataset or database names, acronyms — or sets up a command-phrase (a phrase that maps to an action, e.g. \"push\" = commit and push the paper to GitHub). Triggers include \"add to glossary\", \"glossary: X means Y\", \"define X for this project\", \"what does X mean here\", \"what does X stand for\", \"from now on X means Y\", \"show the glossary\", \"what's in our glossary\", and \"remove X from glossary\". Also use proactively: offer to capture a term when the user defines one in passing, or when you hit an undefined abbreviation or variable name in their code or data. Loaded at session start by `/spin-up` so command-phrases stay active."
 ---
 
 # Glossary: Per-Project Terms & Command-Phrases

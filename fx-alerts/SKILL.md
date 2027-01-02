@@ -1,15 +1,6 @@
 ---
 name: fx-alerts
-description: >-
-  Forex Clock and Price Alerts. Says whether spot Forex is open (Sunday 17:00
-  to Friday 17:00 New York), which sessions are live (Sydney, Tokyo, London,
-  New York, the London/NY overlap), the rollover window and the weekly close,
-  with daylight saving handled for each city. Gets quotes (Yahoo delayed, or
-  MT5 live bid/ask/spread), and rings once for a price above/below, the plan's
-  stop and target, a time like flat-by, or a session opening. Use when the
-  user says "está abierto forex", "qué sesión es", "is London open", "precio
-  de EURUSD", "avísame si EURUSD llega a", "watch my stop", "recuérdame
-  cerrar", or right after /fx-broker places a trade.
+description: Forex Clock and Price Alerts. Says whether spot Forex is open (Sunday 17:00 to Friday 17:00 New York), which sessions are live (Sydney, Tokyo, London, New York, the London/NY overlap), the rollover window and the weekly close, with daylight saving handled for each city. Gets quotes (Yahoo delayed, or MT5 live bid/ask/spread), and rings once for a price above/below, the plan's stop and target, a time like flat-by, or a session opening. Use when the user says "está abierto forex", "qué sesión es", "is London open", "precio de EURUSD", "avísame si EURUSD llega a", "watch my stop", "recuérdame cerrar", or right after /fx-broker places a trade.
 ---
 
 # fx-alerts

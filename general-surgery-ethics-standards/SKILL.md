@@ -1,8 +1,6 @@
 ---
 name: general-surgery-ethics-standards
-description: |
-  Apply the ethical codes and professional standards that govern a general surgeon.
-  TRIGGERS - Use when a general surgeon needs a ethics & professional standards for patients needing abdominal and general surgical care in a surgical ward, theatre and outpatient clinic.
+description: Apply the ethical codes and professional standards that govern a general surgeon. TRIGGERS - Use when a general surgeon needs a ethics & professional standards for patients needing abdominal and general surgical care in a surgical ward, theatre and outpatient clinic.
 category: General Surgery
 license: MIT
 version: 1.0

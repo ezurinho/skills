@@ -1,5 +1,5 @@
 ---
-name: gtm-pipeline:people-search
+name: gtm-people-search
 description: Find contacts at specific companies or by persona. Use when you have a company list and need contacts with specific roles (company mode), or when building a persona-based prospect list without a company list (persona mode). Also triggers on "find contacts", "search for people at [company]", "find [role] contacts", "people search".
 ---
 

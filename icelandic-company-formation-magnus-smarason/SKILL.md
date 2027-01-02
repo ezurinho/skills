@@ -1,5 +1,5 @@
 ---
-name: "Icelandic Company Formation"
+name: icelandic-company-formation-magnus-smarason
 description: "Use this skill when asked about forming, registering, or structuring a company in Iceland. Triggers on questions about Icelandic business entities (ehf, hf, sf, svf, ses), capital requirements, registration with Fyrirtækjaskrá, governance structures, or choosing the right entity type."
 metadata:
   author: "Magnus Smári Smárason"

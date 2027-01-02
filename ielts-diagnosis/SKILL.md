@@ -1,8 +1,6 @@
 ---
 name: ielts-diagnosis
-description: |
-  雅思数据驱动诊断 v3.0。读取所有历史数据，生成诊断报告 + 个性化备考计划。
-  触发方式：/ielts-diagnosis、「诊断」「备考计划」「我现在的水平」「给我制定计划」
+description: 雅思数据驱动诊断 v3.0。读取所有历史数据，生成诊断报告 + 个性化备考计划。 触发方式：/ielts-diagnosis、「诊断」「备考计划」「我现在的水平」「给我制定计划」
 metadata:
   version: 3.0.0
 ---

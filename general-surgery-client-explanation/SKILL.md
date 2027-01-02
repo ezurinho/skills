@@ -1,8 +1,6 @@
 ---
 name: general-surgery-client-explanation
-description: |
-  Explain complex general surgeon matters to patients needing abdominal and general surgical care in plain, honest language.
-  TRIGGERS - Use when a general surgeon needs a client explanation & communication guide for patients needing abdominal and general surgical care in a surgical ward, theatre and outpatient clinic.
+description: Explain complex general surgeon matters to patients needing abdominal and general surgical care in plain, honest language. TRIGGERS - Use when a general surgeon needs a client explanation & communication guide for patients needing abdominal and general surgical care in a surgical ward, theatre and outpatient clinic.
 category: General Surgery
 license: MIT
 version: 1.0

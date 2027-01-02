@@ -1,8 +1,6 @@
 ---
 name: hvac-services-new-client-onboarding
-description: |
-  Onboard building owners, facilities managers and homeowners smoothly into a HVAC technician's service in commercial buildings and homes.
-  TRIGGERS - Use when a HVAC technician needs a new client onboarding pack for building owners, facilities managers and homeowners in commercial buildings and homes.
+description: Onboard building owners, facilities managers and homeowners smoothly into a HVAC technician's service in commercial buildings and homes. TRIGGERS - Use when a HVAC technician needs a new client onboarding pack for building owners, facilities managers and homeowners in commercial buildings and homes.
 category: HVAC Services
 license: MIT
 version: 1.0

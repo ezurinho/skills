@@ -1,8 +1,6 @@
 ---
 name: industrial-engineering-stakeholder-presentation
-description: |
-  Present industrial engineer findings and proposals to decision-makers and stakeholders.
-  TRIGGERS - Use when a industrial engineer needs a stakeholder presentation for manufacturing and service organisations in factories, warehouses and service operations.
+description: Present industrial engineer findings and proposals to decision-makers and stakeholders. TRIGGERS - Use when a industrial engineer needs a stakeholder presentation for manufacturing and service organisations in factories, warehouses and service operations.
 category: Industrial Engineering
 license: MIT
 version: 1.0

@@ -1,8 +1,6 @@
 ---
 name: hospice-care-guide
-description: |
-  Guide hospice care processes and support.
-  TRIGGERS - Use when user needs help with hospice-care-guide related tasks.
+description: Guide hospice care processes and support. TRIGGERS - Use when user needs help with hospice-care-guide related tasks.
 category: Senior Care
 version: 1.0
 ---

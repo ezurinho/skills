@@ -1,10 +1,6 @@
 ---
 name: if-lang
-description: >-
-  Guide and reference for writing, organizing, linting, and testing Interactive
-  Fiction games in the `if-lang` (`.if`) scripting language. Use when creating
-  or editing `.if` game files (rooms, objects, commands, aliases, custom words,
-  callbacks, or config).
+description: Guide and reference for writing, organizing, linting, and testing Interactive Fiction games in the `if-lang` (`.if`) scripting language. Use when creating or editing `.if` game files (rooms, objects, commands, aliases, custom words, callbacks, or config).
 ---
 
 # `if-lang` Scripting Guide

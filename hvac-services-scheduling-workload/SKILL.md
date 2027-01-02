@@ -1,8 +1,6 @@
 ---
 name: hvac-services-scheduling-workload
-description: |
-  Plan schedules, caseloads and turnaround times for a HVAC technician in commercial buildings and homes.
-  TRIGGERS - Use when a HVAC technician needs a scheduling & workload management for building owners, facilities managers and homeowners in commercial buildings and homes.
+description: Plan schedules, caseloads and turnaround times for a HVAC technician in commercial buildings and homes. TRIGGERS - Use when a HVAC technician needs a scheduling & workload management for building owners, facilities managers and homeowners in commercial buildings and homes.
 category: HVAC Services
 license: MIT
 version: 1.0

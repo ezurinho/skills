@@ -1,10 +1,6 @@
 ---
 name: judgment-training
-description: |
-  当用户需要做方向性判断、评估「该往哪走/这事靠谱吗」、或想提升决策能力时调用。
-  核心理念: 判断力(知道行为长期后果)比努力重要; 清晰思考=从基础学科重建推理; 收集心智模型(复利/委托代理/可证伪性/基础数学)。
-  不适用于: 需要立即执行的具体任务步骤。
-  Triggers: 判断力/方向/第一性原理/心智模型/思维模型/判断靠不靠谱/judgment/mental model/first principles
+description: "当用户需要做方向性判断、评估「该往哪走/这事靠谱吗」、或想提升决策能力时调用。 核心理念: 判断力(知道行为长期后果)比努力重要; 清晰思考=从基础学科重建推理; 收集心智模型(复利/委托代理/可证伪性/基础数学)。 不适用于: 需要立即执行的具体任务步骤。 Triggers: 判断力/方向/第一性原理/心智模型/思维模型/判断靠不靠谱/judgment/mental model/first principles"
 source_book: 《纳瓦尔宝典：财富与幸福指南》 纳瓦尔·拉维坎特
 source_chapter: 第一章·财富 / 第二节 培养判断力 / 判断力与如何清晰地思考
 tags: [judgment, thinking, mental-models, learning]

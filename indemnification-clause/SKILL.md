@@ -1,8 +1,6 @@
 ---
 name: indemnification-clause
-description: |
-  Design indemnification clauses.
-  TRIGGERS - Use when user needs help with indemnification-clause related tasks.
+description: Design indemnification clauses. TRIGGERS - Use when user needs help with indemnification-clause related tasks.
 category: Legal
 version: 1.0
 ---

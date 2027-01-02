@@ -1,11 +1,6 @@
 ---
-name: GDKD-query
-description: >
-  Query the Gene-Drug Knowledge Database (GDKD) for variant-specific
-  gene–drug associations in oncology. Use when the user asks about
-  cancer genomic biomarkers, drug sensitivity/resistance by gene or
-  variant, targetable mutations, or clinical evidence for cancer
-  therapeutics.
+name: gdkd
+description: Query the Gene-Drug Knowledge Database (GDKD) for variant-specific gene–drug associations in oncology. Use when the user asks about cancer genomic biomarkers, drug sensitivity/resistance by gene or variant, targetable mutations, or clinical evidence for cancer therapeutics.
 ---
 
 # GDKD Query Skill

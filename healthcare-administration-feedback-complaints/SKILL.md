@@ -1,8 +1,6 @@
 ---
 name: healthcare-administration-feedback-complaints
-description: |
-  Collect feedback from patients, clinical teams and service managers and handle complaints fairly and visibly.
-  TRIGGERS - Use when a healthcare administrator needs a feedback & complaints handling for patients, clinical teams and service managers in hospital and clinic administration offices.
+description: Collect feedback from patients, clinical teams and service managers and handle complaints fairly and visibly. TRIGGERS - Use when a healthcare administrator needs a feedback & complaints handling for patients, clinical teams and service managers in hospital and clinic administration offices.
 category: Healthcare Administration
 license: MIT
 version: 1.0

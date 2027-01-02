@@ -1,10 +1,6 @@
 ---
 name: game-logic-architecture
-description: >-
-  Structure game logic: loops, state machines, ECS/components, events, saves,
-  and deterministic simulation. Use for gameplay systems, rules engines,
-  combat resolution, quest flags, and clean separation of view vs simulation
-  on web, mobile, Unity, Godot, and Unreal.
+description: "Structure game logic: loops, state machines, ECS/components, events, saves, and deterministic simulation. Use for gameplay systems, rules engines, combat resolution, quest flags, and clean separation of view vs simulation on web, mobile, Unity, Godot, and Unreal."
 category: game-development
 author: SDF-01
 license: MIT

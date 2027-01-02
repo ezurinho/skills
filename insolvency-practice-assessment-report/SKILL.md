@@ -1,8 +1,6 @@
 ---
 name: insolvency-practice-assessment-report
-description: |
-  Assess creditors, directors and insolvent businesses and write a defensible findings report as a insolvency practitioner.
-  TRIGGERS - Use when a insolvency practitioner needs a assessment & findings report for creditors, directors and insolvent businesses in an insolvency firm and courts.
+description: Assess creditors, directors and insolvent businesses and write a defensible findings report as a insolvency practitioner. TRIGGERS - Use when a insolvency practitioner needs a assessment & findings report for creditors, directors and insolvent businesses in an insolvency firm and courts.
 category: Insolvency Practice
 license: MIT
 version: 1.0

@@ -1,8 +1,6 @@
 ---
 name: investment-portfolio-design
-description: |
-  Design investment portfolios.
-  TRIGGERS - Use when user needs help with investment-portfolio-design related tasks.
+description: Design investment portfolios. TRIGGERS - Use when user needs help with investment-portfolio-design related tasks.
 category: Personal Finance
 version: 1.0
 ---

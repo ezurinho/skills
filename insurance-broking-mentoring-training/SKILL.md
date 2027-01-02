@@ -1,8 +1,6 @@
 ---
 name: insurance-broking-mentoring-training
-description: |
-  Train and mentor junior colleagues toward competent, safe insurance broker practice.
-  TRIGGERS - Use when a insurance broker needs a mentoring & training junior staff for businesses and individuals buying insurance in brokerages and client premises.
+description: Train and mentor junior colleagues toward competent, safe insurance broker practice. TRIGGERS - Use when a insurance broker needs a mentoring & training junior staff for businesses and individuals buying insurance in brokerages and client premises.
 category: Insurance Broking
 license: MIT
 version: 1.0

@@ -1,9 +1,7 @@
 ---
 name: jetson-video-recipe
 license: "Apache-2.0"
-description: >-
-  Use when turning a Jetson encoder use case into one surface-neutral recipe
-  with native Video Codec SDK and PyNvVideoCodec projections.
+description: Use when turning a Jetson encoder use case into one surface-neutral recipe with native Video Codec SDK and PyNvVideoCodec projections.
 metadata:
   author: "Vinit Bansal <vinitkumarb@nvidia.com>"
   tags: [jetson, video-codec-sdk, pynvvideocodec, nvenc, recipe]

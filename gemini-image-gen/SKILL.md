@@ -1,13 +1,6 @@
 ---
 name: gemini-image-gen
-description: >
-  Generate images using Google Gemini via Chrome browser automation. This skill should be
-  used when the user wants to create, generate, or produce images with Gemini, Google AI,
-  or Imagen. Supports resolution control (0.5K, 1K, 2K, 4K), aspect ratios, up to 14
-  reference images, style transfer, text rendering, image editing, and inpainting.
-  Automatically downloads generated images and moves them to the desired location.
-  Triggers on requests like "generate an image", "create a picture with Gemini",
-  "make me a 4K image", or "use Gemini to create artwork".
+description: Generate images using Google Gemini via Chrome browser automation. This skill should be used when the user wants to create, generate, or produce images with Gemini, Google AI, or Imagen. Supports resolution control (0.5K, 1K, 2K, 4K), aspect ratios, up to 14 reference images, style transfer, text rendering, image editing, and inpainting. Automatically downloads generated images and moves them to the desired location. Triggers on requests like "generate an image", "create a picture with Gemini", "make me a 4K image", or "use Gemini to create artwork".
 ---
 
 # Gemini Image Generation via Chrome

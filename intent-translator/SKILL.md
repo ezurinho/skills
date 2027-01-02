@@ -1,10 +1,7 @@
 ---
 name: intent-translator
 version: 2026.04.04
-description: |
-  Peter 的意圖翻譯系統。當 Peter 用口語下達任務時，自動辨識任務類型，
-  並逐一訪談補齊必要資訊，確保 Claude 100% 理解意圖後再執行。
-  這是所有任務的前置處理層，優先級最高。
+description: Peter 的意圖翻譯系統。當 Peter 用口語下達任務時，自動辨識任務類型， 並逐一訪談補齊必要資訊，確保 Claude 100% 理解意圖後再執行。 這是所有任務的前置處理層，優先級最高。
 last_updated: 2026-04-04T12:00:00+08:00
 ---
 

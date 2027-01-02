@@ -1,5 +1,5 @@
 ---
-name: icp-qualifier
+name: icp
 description: Qualifies a prospect against ICP — Director/VP/Founder/C-suite at SaaS or B2B, 10–500 employees. Returns a structured score with GO/NO-GO and dimension breakdown. Blocks disqualified prospects before any outreach.
 allowed-tools: WebSearch, WebFetch, Read
 effort: low

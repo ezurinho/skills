@@ -1,10 +1,6 @@
 ---
 name: interviewer-ai
-description: >-
-  Simulate a harsh Silicon Valley-style technical interview with 10 devil
-  questions tailored to a target job and wport-standard resume. Use when the
-  user wants interview prep, mock interview questions, 面試模擬, or 魔鬼面試題
-  for a specific wport job posting.
+description: Simulate a harsh Silicon Valley-style technical interview with 10 devil questions tailored to a target job and wport-standard resume. Use when the user wants interview prep, mock interview questions, 面試模擬, or 魔鬼面試題 for a specific wport job posting.
 ---
 
 # interviewer-ai

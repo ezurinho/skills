@@ -1,5 +1,5 @@
 ---
-name: gworkspace-gws-workflow-meeting-prep
+name: gws-workflow-meeting-prep
 description: "Google Workflow: Prepare for your next meeting: agenda, attendees, and linked docs."
 metadata:
   version: 0.22.5

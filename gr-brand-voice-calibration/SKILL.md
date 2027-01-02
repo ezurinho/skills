@@ -1,9 +1,7 @@
 ---
 name: gr-brand-voice-calibration
-description: 'Use this skill to calibrate an author''s or brand''s writing voice from original samples and edits,
-  separate authentic expression from AI rewrites, and validate a reusable voice guide in Chinese or English. 适用于文风校准、原声分析、去模板化与中英文声音迁移；输出来源索引、文风指南和试写复核。
+description: "'Use this skill to calibrate an author''s or brand''s writing voice from original samples and edits, separate authentic expression from AI rewrites, and validate a reusable voice guide in Chinese or English. 适用于文风校准、原声分析、去模板化与中英文声音迁移；输出来源索引、文风指南和试写复核。 '"
 
-  '
 metadata:
   author: Iris / Gingiris
   version: 1.1.0

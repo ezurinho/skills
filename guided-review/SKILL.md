@@ -1,11 +1,6 @@
 ---
 name: guided-review
-description: >
-  Review a PR together, one point at a time. Explains the change, folds in
-  an independent background code review, and drafts comments for individual
-  approval before posting. Handles stacks and revisits comments after pushes.
-  Use for joint critique. For a quick explanation use pr-brief, for a visual
-  walkthrough use interactive-review, and for an independent verdict use code-review.
+description: Review a PR together, one point at a time. Explains the change, folds in an independent background code review, and drafts comments for individual approval before posting. Handles stacks and revisits comments after pushes. Use for joint critique. For a quick explanation use pr-brief, for a visual walkthrough use interactive-review, and for an independent verdict use code-review.
 argument-hint: "[PR URL|#N]"
 disable-model-invocation: false
 allowed-tools:

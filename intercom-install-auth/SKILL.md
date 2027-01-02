@@ -1,11 +1,6 @@
 ---
 name: intercom-install-auth
-description: |
-  Install and configure Intercom API authentication with access tokens or OAuth.
-  Use when setting up a new Intercom integration, configuring API credentials,
-  or initializing the intercom-client SDK in your project.
-  Trigger with phrases like "install intercom", "setup intercom",
-  "intercom auth", "configure intercom API key", "intercom access token".
+description: Install and configure Intercom API authentication with access tokens or OAuth. Use when setting up a new Intercom integration, configuring API credentials, or initializing the intercom-client SDK in your project. Trigger with phrases like "install intercom", "setup intercom", "intercom auth", "configure intercom API key", "intercom access token".
 allowed-tools: Write, Bash(npm:*)
 version: 1.6.0
 license: MIT

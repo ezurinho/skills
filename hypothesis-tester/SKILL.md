@@ -1,9 +1,6 @@
 ---
 name: hypothesis-tester
-description: Structured hypothesis formulation, experiment design, and results interpretation
-  for Product Managers. Use when the user needs to validate an assumption, design
-  an A/B test, or evaluate results. Trigger with "hypothesis", "A/B test", "experiment",
-  "validate assumption", "test this", or "should we ship".
+description: Structured hypothesis formulation, experiment design, and results interpretation for Product Managers. Use when the user needs to validate an assumption, design an A/B test, or evaluate results. Trigger with "hypothesis", "A/B test", "experiment", "validate assumption", "test this", or "should we ship".
 version: 1.10.0
 author: Ahmed Khaled Mohamed <ahmd.khaled.a.mohamed@gmail.com>
 license: MIT

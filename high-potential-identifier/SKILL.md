@@ -1,5 +1,5 @@
 ---
-name: HR-019-high-potential-identifier
+name: high-potential-identifier
 description: "Generated Conversational skill for Human Resources. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

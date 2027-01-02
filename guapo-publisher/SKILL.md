@@ -1,12 +1,6 @@
 ---
 name: guapo-publisher
-description: >
-  Guapo Publisher agent. Use this skill to send approved posts to Buffer and track publishing status
-  in Notion. Triggers include: "send to Buffer", "publish posts", "schedule content", "publish",
-  "send approved posts", "prepare for publishing", "Buffer queue", "what's ready to publish",
-  "check publishing pipeline", or any task related to moving approved content from Notion into
-  Buffer and tracking what has been sent, scheduled, and published. Always use this skill for
-  publishing tasks — including simple "what's ready?" pipeline checks.
+description: "Guapo Publisher agent. Use this skill to send approved posts to Buffer and track publishing status in Notion. Triggers include: \"send to Buffer\", \"publish posts\", \"schedule content\", \"publish\", \"send approved posts\", \"prepare for publishing\", \"Buffer queue\", \"what's ready to publish\", \"check publishing pipeline\", or any task related to moving approved content from Notion into Buffer and tracking what has been sent, scheduled, and published. Always use this skill for publishing tasks — including simple \"what's ready?\" pipeline checks."
 ---
 
 # Guapo — Publisher Agent

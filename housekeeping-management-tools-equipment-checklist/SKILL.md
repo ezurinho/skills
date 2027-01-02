@@ -1,8 +1,6 @@
 ---
 name: housekeeping-management-tools-equipment-checklist
-description: |
-  Select, check and maintain the tools and equipment a housekeeping manager relies on.
-  TRIGGERS - Use when a housekeeping manager needs a tools & equipment checklist for hotel guests and housekeeping teams in hotels and serviced apartments.
+description: Select, check and maintain the tools and equipment a housekeeping manager relies on. TRIGGERS - Use when a housekeeping manager needs a tools & equipment checklist for hotel guests and housekeeping teams in hotels and serviced apartments.
 category: Housekeeping Management
 license: MIT
 version: 1.0

@@ -1,8 +1,6 @@
 ---
 name: home-care-services-metrics-review
-description: |
-  Track, interpret and act on the outcome metrics that matter for a home care manager and carer.
-  TRIGGERS - Use when a home care manager and carer needs a metrics & outcomes review for people receiving care at home and their families in clients' homes.
+description: Track, interpret and act on the outcome metrics that matter for a home care manager and carer. TRIGGERS - Use when a home care manager and carer needs a metrics & outcomes review for people receiving care at home and their families in clients' homes.
 category: Home Care Services
 license: MIT
 version: 1.0

@@ -1,8 +1,6 @@
 ---
 name: geotechnical-engineering-supplies-procurement
-description: |
-  Specify, source and manage the supplies and materials used in site investigation teams and design offices.
-  TRIGGERS - Use when a geotechnical engineer needs a supplies & procurement for developers, contractors and infrastructure owners in site investigation teams and design offices.
+description: Specify, source and manage the supplies and materials used in site investigation teams and design offices. TRIGGERS - Use when a geotechnical engineer needs a supplies & procurement for developers, contractors and infrastructure owners in site investigation teams and design offices.
 category: Geotechnical Engineering
 license: MIT
 version: 1.0

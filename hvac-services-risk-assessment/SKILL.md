@@ -1,8 +1,6 @@
 ---
 name: hvac-services-risk-assessment
-description: |
-  Identify, score and control the risks in work for building owners, facilities managers and homeowners in commercial buildings and homes.
-  TRIGGERS - Use when a HVAC technician needs a risk assessment for building owners, facilities managers and homeowners in commercial buildings and homes.
+description: Identify, score and control the risks in work for building owners, facilities managers and homeowners in commercial buildings and homes. TRIGGERS - Use when a HVAC technician needs a risk assessment for building owners, facilities managers and homeowners in commercial buildings and homes.
 category: HVAC Services
 license: MIT
 version: 1.0

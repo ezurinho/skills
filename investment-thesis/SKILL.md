@@ -1,8 +1,6 @@
 ---
 name: investment-thesis
-description: |
-  Write investment thesis documents.
-  TRIGGERS - Use when user needs help with investment-thesis related tasks.
+description: Write investment thesis documents. TRIGGERS - Use when user needs help with investment-thesis related tasks.
 category: Consulting
 version: 1.0
 ---

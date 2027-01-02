@@ -1,5 +1,5 @@
 ---
-name: gworkspace-gws-workflow-email-to-task
+name: gws-workflow-email-to-task
 description: "Google Workflow: Convert a Gmail message into a Google Tasks entry."
 metadata:
   version: 0.22.5

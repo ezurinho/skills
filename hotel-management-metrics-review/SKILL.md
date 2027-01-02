@@ -1,8 +1,6 @@
 ---
 name: hotel-management-metrics-review
-description: |
-  Track, interpret and act on the outcome metrics that matter for a hotel manager.
-  TRIGGERS - Use when a hotel manager needs a metrics & outcomes review for guests, hotel teams and owners in hotels and resorts.
+description: Track, interpret and act on the outcome metrics that matter for a hotel manager. TRIGGERS - Use when a hotel manager needs a metrics & outcomes review for guests, hotel teams and owners in hotels and resorts.
 category: Hotel Management
 license: MIT
 version: 1.0

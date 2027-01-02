@@ -6,9 +6,16 @@ author: Happy Technologies LLC
 tags: [admin, crud, tables, api, basics]
 platforms: [claude-code, claude-desktop, chatgpt, cursor, any]
 tools:
-  mcp: [SN-Query-Table, SN-Aggregate, SN-Create-Record, SN-Get-Record, SN-Update-Record, SN-Get-Table-Schema, SN-Discover-Table-Schema, SN-Batch-Create, SN-Batch-Update, SN-Bulk-Delete]
-  rest: ["/api/now/table/{table}"]
-  native: [Bash]
+- "mcp: [SN-Query-Table"
+- SN-Aggregate
+- SN-Create-Record
+- SN-Get-Record
+- SN-Update-Record
+- SN-Get-Table-Schema
+- SN-Discover-Table-Schema
+- SN-Batch-Create
+- SN-Batch-Update
+- "SN-Bulk-Delete] rest: [\"/api/now/table/{table}\"] native: [Bash]"
 complexity: beginner
 estimated_time: 10-15 minutes
 ---

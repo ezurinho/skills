@@ -1,8 +1,6 @@
 ---
 name: green-cleaning-program
-description: |
-  Design environmentally friendly cleaning programs.
-  TRIGGERS - Use when user needs help with green-cleaning-program related tasks.
+description: Design environmentally friendly cleaning programs. TRIGGERS - Use when user needs help with green-cleaning-program related tasks.
 category: Cleaning
 version: 1.0
 ---

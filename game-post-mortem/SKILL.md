@@ -1,8 +1,6 @@
 ---
 name: game-post-mortem
-description: |
-  Write game development post-mortems with analysis.
-  TRIGGERS - Use when user needs help with game-post-mortem related tasks.
+description: Write game development post-mortems with analysis. TRIGGERS - Use when user needs help with game-post-mortem related tasks.
 category: Gaming
 version: 1.0
 ---

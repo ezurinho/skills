@@ -1,8 +1,6 @@
 ---
 name: geological-surveying-tools-equipment-checklist
-description: |
-  Select, check and maintain the tools and equipment a engineering geologist and surveyor relies on.
-  TRIGGERS - Use when a engineering geologist and surveyor needs a tools & equipment checklist for mining, construction and environmental clients in field sites and laboratories.
+description: Select, check and maintain the tools and equipment a engineering geologist and surveyor relies on. TRIGGERS - Use when a engineering geologist and surveyor needs a tools & equipment checklist for mining, construction and environmental clients in field sites and laboratories.
 category: Geological Surveying
 license: MIT
 version: 1.0

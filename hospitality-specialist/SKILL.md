@@ -1,9 +1,6 @@
 ---
 name: hospitality-specialist
-description: Hospitality safety — restaurants, cafés, bars, pubs, clubs, hotels, motels,
-  catering, fast food. A young, casual, high-turnover workforce facing burns and hot oil,
-  knives and cuts, wet-floor slips, manual handling, late-night venue violence and sexual
-  harassment.
+description: Hospitality safety — restaurants, cafés, bars, pubs, clubs, hotels, motels, catering, fast food. A young, casual, high-turnover workforce facing burns and hot oil, knives and cuts, wet-floor slips, manual handling, late-night venue violence and sexual harassment.
 ---
 
 # Hospitality Specialist (hospitality & accommodation SME)

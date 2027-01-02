@@ -1,8 +1,6 @@
 ---
 name: game-accessibility
-description: |
-  Design accessibility features for games.
-  TRIGGERS - Use when user needs help with game-accessibility related tasks.
+description: Design accessibility features for games. TRIGGERS - Use when user needs help with game-accessibility related tasks.
 category: Gaming
 version: 1.0
 ---

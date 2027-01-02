@@ -1,5 +1,5 @@
 ---
-name: FIN-081-grant-budget-manager
+name: grant-budget-manager
 description: "Generated Generative skill for Finance. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

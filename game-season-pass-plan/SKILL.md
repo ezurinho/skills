@@ -1,8 +1,6 @@
 ---
 name: game-season-pass-plan
-description: |
-  Plan game season passes.
-  TRIGGERS - Use when user needs help with game-season-pass-plan related tasks.
+description: Plan game season passes. TRIGGERS - Use when user needs help with game-season-pass-plan related tasks.
 category: Gaming
 version: 1.0
 ---

@@ -1,7 +1,6 @@
 ---
 name: ideogram-ci-integration
-description: >-
-  Build deterministic CI for Ideogram adapters with sanitized schemas, fixtures, secret isolation, and a trusted optional live lane. Use when adding or auditing automated integration tests. Trigger with "test Ideogram in CI", "build Ideogram contract tests", or "secure an Ideogram GitHub workflow".
+description: Build deterministic CI for Ideogram adapters with sanitized schemas, fixtures, secret isolation, and a trusted optional live lane. Use when adding or auditing automated integration tests. Trigger with "test Ideogram in CI", "build Ideogram contract tests", or "secure an Ideogram GitHub workflow".
 allowed-tools: Read,Glob,Grep,Write,Edit
 argument-hint: "<ci-provider> <test-command> <trusted-live-policy>"
 version: 1.11.0

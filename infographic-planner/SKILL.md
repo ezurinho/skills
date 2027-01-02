@@ -1,8 +1,6 @@
 ---
 name: infographic-planner
-description: |
-  Plan infographics with data points, visual flow, and copy for each section.
-  TRIGGERS - Use when user needs help with infographic-planner related tasks.
+description: Plan infographics with data points, visual flow, and copy for each section. TRIGGERS - Use when user needs help with infographic-planner related tasks.
 category: Content Creation
 version: 1.0
 ---

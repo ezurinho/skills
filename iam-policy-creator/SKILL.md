@@ -1,14 +1,9 @@
 ---
 name: iam-policy-creator
-description: 'Create iam policy creator operations. Auto-activating skill for AWS
-  Skills.
+description: "'Create iam policy creator operations. Auto-activating skill for AWS Skills. Triggers on: iam policy creator, iam policy creator Part of the AWS Skills skill category. Use when working with iam policy creator functionality. Trigger with phrases like \"iam policy creator\", \"iam creator\", \"iam\". '"
 
-  Triggers on: iam policy creator, iam policy creator
 
-  Part of the AWS Skills skill category. Use when working with iam policy creator
-  functionality. Trigger with phrases like "iam policy creator", "iam creator", "iam".
 
-  '
 allowed-tools: Read, Write, Edit, Bash(aws:*)
 version: 1.0.0
 license: MIT

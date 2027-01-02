@@ -1,8 +1,6 @@
 ---
 name: insurance-social-media
-description: |
-  Create social media strategies for insurance agencies.
-  TRIGGERS - Use when user needs help with insurance-social-media related tasks.
+description: Create social media strategies for insurance agencies. TRIGGERS - Use when user needs help with insurance-social-media related tasks.
 category: Insurance
 version: 1.0
 ---

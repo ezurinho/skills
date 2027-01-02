@@ -1,10 +1,6 @@
 ---
 name: instapods-mcp
-description: >
-  Deploy and debug applications on InstaPods using MCP tools. Handles first
-  deploy, redeployment, failed deploy debugging, log analysis, and pod management.
-  Use when deploying apps, checking pod status, viewing logs, or debugging issues
-  via the InstaPods MCP server connected to Claude Desktop or Claude.ai.
+description: Deploy and debug applications on InstaPods using MCP tools. Handles first deploy, redeployment, failed deploy debugging, log analysis, and pod management. Use when deploying apps, checking pod status, viewing logs, or debugging issues via the InstaPods MCP server connected to Claude Desktop or Claude.ai.
 ---
 
 # InstaPods MCP — Deploy & Debug

@@ -1,12 +1,6 @@
 ---
-name: iauotpay-api
-description: |
-  Purchase API keys from iAutoPay Fact API using USDC on Base chain. Use this skill when:
-  - Buying API keys for AI agent payment services
-  - Managing API key subscriptions (1/7/30 days)
-  - Checking user account information and usage statistics
-  - Checking server information and pricing
-  - Integrating crypto payments for API access
+name: iautopay
+description: "Purchase API keys from iAutoPay Fact API using USDC on Base chain. Use this skill when: - Buying API keys for AI agent payment services - Managing API key subscriptions (1/7/30 days) - Checking user account information and usage statistics - Checking server information and pricing - Integrating crypto payments for API access"
 ---
 
 # iAutoPay Fact API

@@ -1,14 +1,9 @@
 ---
 name: generating-rest-apis
-description: 'Generate complete REST API implementations from OpenAPI specifications
-  or database schemas.
+description: "'Generate complete REST API implementations from OpenAPI specifications or database schemas. Use when generating RESTful API implementations. Trigger with phrases like \"generate REST API\", \"create RESTful API\", or \"build REST endpoints\". '"
 
-  Use when generating RESTful API implementations.
 
-  Trigger with phrases like "generate REST API", "create RESTful API", or "build REST
-  endpoints".
 
-  '
 allowed-tools: Read, Write, Edit, Grep, Glob, Bash(api:rest-*)
 version: 1.24.0
 author: Jeremy Longshore <jeremy@intentsolutions.io>

@@ -1,8 +1,6 @@
 ---
 name: investment-analysis-session-delivery
-description: |
-  Prepare for and deliver a professional session or appointment for fund managers, investors and research subscribers in investment firms.
-  TRIGGERS - Use when a investment analyst needs a session delivery guide for fund managers, investors and research subscribers in investment firms.
+description: Prepare for and deliver a professional session or appointment for fund managers, investors and research subscribers in investment firms. TRIGGERS - Use when a investment analyst needs a session delivery guide for fund managers, investors and research subscribers in investment firms.
 category: Investment Analysis
 license: MIT
 version: 1.0

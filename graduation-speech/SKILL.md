@@ -1,8 +1,6 @@
 ---
 name: graduation-speech
-description: |
-  Write graduation and commencement speeches.
-  TRIGGERS - Use when user needs help with graduation-speech related tasks.
+description: Write graduation and commencement speeches. TRIGGERS - Use when user needs help with graduation-speech related tasks.
 category: Education
 version: 1.0
 ---

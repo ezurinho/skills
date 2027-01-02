@@ -1,8 +1,6 @@
 ---
 name: higher-education-lecturing-mentoring-training
-description: |
-  Train and mentor junior colleagues toward competent, safe university lecturer practice.
-  TRIGGERS - Use when a university lecturer needs a mentoring & training junior staff for undergraduate and postgraduate students in a university department.
+description: Train and mentor junior colleagues toward competent, safe university lecturer practice. TRIGGERS - Use when a university lecturer needs a mentoring & training junior staff for undergraduate and postgraduate students in a university department.
 category: Higher Education Lecturing
 license: MIT
 version: 1.0

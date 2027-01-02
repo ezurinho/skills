@@ -1,5 +1,5 @@
 ---
-name: "JSON Editor — Advanced Logic Parser & Formatter"
+name: json-editor
 description: "Prettify, minify, and query JSON data with path notation. 支持 JSON 格式美化、压缩及路径提取 (JQ 风格)。Use when debugging APIs, cleaning nested data, or extracting specific fields from logs."
 version: "2.0.0"
 author: "BytesAgain"

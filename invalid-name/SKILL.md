@@ -1,5 +1,5 @@
 ---
-name: Invalid_Name
+name: invalid-name
 description: A skill with an invalid name format
 ---
 

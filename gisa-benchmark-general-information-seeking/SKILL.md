@@ -1,13 +1,6 @@
 ---
 name: "gisa-benchmark-general-information-seeking"
-description: >
-  Build structured information-seeking agents that decompose complex queries into
-  multi-turn search-and-browse workflows, aggregate results from multiple web sources,
-  and return answers in typed structured formats (items, sets, lists, tables).
-  Applies the GISA benchmark's ReAct-based agent architecture and evaluation methodology.
-  Trigger phrases: "build an information-seeking agent", "search agent pipeline",
-  "multi-turn web research agent", "structured web search workflow",
-  "aggregate information from multiple sources", "web research with structured output"
+description: "Build structured information-seeking agents that decompose complex queries into multi-turn search-and-browse workflows, aggregate results from multiple web sources, and return answers in typed structured formats (items, sets, lists, tables). Applies the GISA benchmark's ReAct-based agent architecture and evaluation methodology. Trigger phrases: \"build an information-seeking agent\", \"search agent pipeline\", \"multi-turn web research agent\", \"structured web search workflow\", \"aggregate information from multiple sources\", \"web research with structured output\""
 ---
 
 # GISA: Structured Multi-Turn Information-Seeking Agent Framework

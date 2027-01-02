@@ -1,5 +1,5 @@
 ---
-name: 基础设施分析器
+name: infrastructure-analyzer
 description: "当分析基础设施时，检查系统架构，优化资源配置，审查安全策略。验证基础设施配置，分析性能瓶颈，和最佳实践。"
 license: MIT
 ---

@@ -1,10 +1,6 @@
 ---
 name: goalcraft
-description: >-
-  Turn a rough draft, vague ambition, or messy task brief into a powerful Codex
-  /goal objective for persistent, evidence-checked work. Use when the user asks
-  to write, improve, format, sharpen, stress-test, or activate a Codex goal,
-  thread goal, durable goal, or /goal prompt.
+description: Turn a rough draft, vague ambition, or messy task brief into a powerful Codex /goal objective for persistent, evidence-checked work. Use when the user asks to write, improve, format, sharpen, stress-test, or activate a Codex goal, thread goal, durable goal, or /goal prompt.
 ---
 
 # Goalcraft

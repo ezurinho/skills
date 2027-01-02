@@ -1,10 +1,6 @@
 ---
 name: invest-deploy
-description: >-
-  Push xingai-invest-ai to git and deploy Fly.io backend (xingai-invest-ai-api).
-  Use when the user invokes /invest-deploy or asks to push/deploy Invest AI,
-  invert ai, or xingai-invest-ai to Fly.io. Runs commit, push, flyctl deploy,
-  and health checks end-to-end.
+description: Push xingai-invest-ai to git and deploy Fly.io backend (xingai-invest-ai-api). Use when the user invokes /invest-deploy or asks to push/deploy Invest AI, invert ai, or xingai-invest-ai to Fly.io. Runs commit, push, flyctl deploy, and health checks end-to-end.
 ---
 
 # Invest AI — Git Push + Fly Deploy

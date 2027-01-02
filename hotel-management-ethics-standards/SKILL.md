@@ -1,8 +1,6 @@
 ---
 name: hotel-management-ethics-standards
-description: |
-  Apply the ethical codes and professional standards that govern a hotel manager.
-  TRIGGERS - Use when a hotel manager needs a ethics & professional standards for guests, hotel teams and owners in hotels and resorts.
+description: Apply the ethical codes and professional standards that govern a hotel manager. TRIGGERS - Use when a hotel manager needs a ethics & professional standards for guests, hotel teams and owners in hotels and resorts.
 category: Hotel Management
 license: MIT
 version: 1.0

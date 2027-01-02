@@ -1,8 +1,6 @@
 ---
 name: insurance-broking-intake-assessment
-description: |
-  Run a structured intake and initial assessment for businesses and individuals buying insurance in brokerages and client premises.
-  TRIGGERS - Use when a insurance broker needs a intake & initial assessment for businesses and individuals buying insurance in brokerages and client premises.
+description: Run a structured intake and initial assessment for businesses and individuals buying insurance in brokerages and client premises. TRIGGERS - Use when a insurance broker needs a intake & initial assessment for businesses and individuals buying insurance in brokerages and client premises.
 category: Insurance Broking
 license: MIT
 version: 1.0

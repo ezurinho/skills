@@ -1,8 +1,6 @@
 ---
 name: geotechnical-engineering-session-delivery
-description: |
-  Prepare for and deliver a professional session or appointment for developers, contractors and infrastructure owners in site investigation teams and design offices.
-  TRIGGERS - Use when a geotechnical engineer needs a session delivery guide for developers, contractors and infrastructure owners in site investigation teams and design offices.
+description: Prepare for and deliver a professional session or appointment for developers, contractors and infrastructure owners in site investigation teams and design offices. TRIGGERS - Use when a geotechnical engineer needs a session delivery guide for developers, contractors and infrastructure owners in site investigation teams and design offices.
 category: Geotechnical Engineering
 license: MIT
 version: 1.0

@@ -1,5 +1,5 @@
 ---
-name: Fundraising Advisor
+name: fundraising-advisor
 description: Professional fundraising advisory skill for startups - AI-powered project assessment, pitch deck generation, valuation analysis, investor matching, and PDF processing (financial statements, OCR, reports)
 version: 1.0.0
 metadata:

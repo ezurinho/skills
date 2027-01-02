@@ -1,5 +1,5 @@
 ---
-name: tyc-ip-due-diligence
+name: ip-due-diligence
 description: 知识产权尽调 — 专利/商标/软著/著作权全维度盘点 + 技术竞争力评估，科技投资 / IPO 必备
 category: invest
 version: 1.0

@@ -1,5 +1,5 @@
 ---
-name: bioconductor-ggbio
+name: ggbio
 description: The ggbio package extends and specializes the grammar of graphics for biological data. The graphics are designed to answer common scientific questions, in particular those often asked of high throughput genomics data. All core Bioconductor
 when_to_use: "Use when: Construct an ideogram track for a specific genome (e.g., hg19) using Ideogram.; Plot gene models from OrganismDb, TxDb, or EnsDb objects using autoplot.; Visualize zoomed regions on an ideogram by passing a GRanges object to xlim.. Not for: For fetching specific gene/transcript information with a rich filtering system (use ensembldb instead).; For purely retrieving gene annotations without visualization (use Homo.sapiens or TxDb directly)."
 user-invocable: false

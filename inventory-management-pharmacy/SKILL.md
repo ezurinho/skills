@@ -1,8 +1,6 @@
 ---
 name: inventory-management-pharmacy
-description: |
-  Design pharmacy inventory management.
-  TRIGGERS - Use when user needs help with inventory-management-pharmacy related tasks.
+description: Design pharmacy inventory management. TRIGGERS - Use when user needs help with inventory-management-pharmacy related tasks.
 category: Pharmacy
 version: 1.0
 ---

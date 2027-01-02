@@ -1,8 +1,6 @@
 ---
 name: gastroenterology-safety-protocol
-description: |
-  Work safely in an endoscopy unit and gastroenterology clinic: a practical safety protocol for a gastroenterologist and patients with digestive system conditions.
-  TRIGGERS - Use when a gastroenterologist needs a safety protocol for patients with digestive system conditions in an endoscopy unit and gastroenterology clinic.
+description: "Work safely in an endoscopy unit and gastroenterology clinic: a practical safety protocol for a gastroenterologist and patients with digestive system conditions. TRIGGERS - Use when a gastroenterologist needs a safety protocol for patients with digestive system conditions in an endoscopy unit and gastroenterology clinic."
 category: Gastroenterology
 license: MIT
 version: 1.0

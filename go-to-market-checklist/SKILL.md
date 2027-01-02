@@ -1,10 +1,6 @@
 ---
 name: go-to-market-checklist
-description: |
-  Generate a pre-launch readiness checklist for feature releases. Use this skill when:
-  - A feature is nearing completion and you need a launch readiness checklist
-  - You want to ensure all pre-launch items are covered (docs, training, support, rollback)
-  - You are planning a phased rollout and need a structured go-to-market plan
+description: "Generate a pre-launch readiness checklist for feature releases. Use this skill when: - A feature is nearing completion and you need a launch readiness checklist - You want to ensure all pre-launch items are covered (docs, training, support, rollback) - You are planning a phased rollout and need a structured go-to-market plan"
 ---
 
 # Go-to-Market Checklist

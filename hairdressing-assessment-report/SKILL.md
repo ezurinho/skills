@@ -1,8 +1,6 @@
 ---
 name: hairdressing-assessment-report
-description: |
-  Assess salon clients and write a defensible findings report as a hairdresser.
-  TRIGGERS - Use when a hairdresser needs a assessment & findings report for salon clients in hair salons and barbershops.
+description: Assess salon clients and write a defensible findings report as a hairdresser. TRIGGERS - Use when a hairdresser needs a assessment & findings report for salon clients in hair salons and barbershops.
 category: Hairdressing
 license: MIT
 version: 1.0

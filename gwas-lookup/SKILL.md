@@ -1,7 +1,6 @@
 ---
 name: gwas-lookup
-description: Federated variant lookup across 8 genomic databases — GWAS Catalog, Open Targets, PheWeb (UKB, FinnGen, BBJ),
-  GTEx, and more.
+description: Federated variant lookup across 8 genomic databases — GWAS Catalog, Open Targets, PheWeb (UKB, FinnGen, BBJ), GTEx, and more.
 license: MIT
 metadata:
   version: 0.1.0

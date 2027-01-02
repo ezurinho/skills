@@ -1,11 +1,6 @@
 ---
-name: iuphar-pharmacology
-description: >
-  Query the IUPHAR/BPS Guide to Pharmacology REST API for drug targets, ligands
-  (drugs/compounds), and their interactions. Use whenever the user asks about
-  pharmacological targets, receptor–ligand relationships, drug mechanisms of
-  action, or wants to look up any drug or target name in IUPHAR. Supports
-  single entity or batch queries. No API key required.
+name: iuphar
+description: Query the IUPHAR/BPS Guide to Pharmacology REST API for drug targets, ligands (drugs/compounds), and their interactions. Use whenever the user asks about pharmacological targets, receptor–ligand relationships, drug mechanisms of action, or wants to look up any drug or target name in IUPHAR. Supports single entity or batch queries. No API key required.
 ---
 
 # IUPHAR/BPS Guide to Pharmacology Skill

@@ -1,8 +1,6 @@
 ---
 name: insurance-broking-professional-development
-description: |
-  Plan and evidence continuing professional development for a practising insurance broker.
-  TRIGGERS - Use when a insurance broker needs a continuing professional development plan for businesses and individuals buying insurance in brokerages and client premises.
+description: Plan and evidence continuing professional development for a practising insurance broker. TRIGGERS - Use when a insurance broker needs a continuing professional development plan for businesses and individuals buying insurance in brokerages and client premises.
 category: Insurance Broking
 license: MIT
 version: 1.0

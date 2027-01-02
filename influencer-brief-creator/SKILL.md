@@ -1,5 +1,5 @@
 ---
-name: MAR-013-influencer-brief-creator
+name: influencer-brief-creator
 description: "Generated Agentic skill for Marketing. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

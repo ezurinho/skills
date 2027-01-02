@@ -1,9 +1,6 @@
 ---
 name: gr-opc-service-validation
-description: >
-  Use this skill to validate an expertise-based solo service with a bounded showcase or paid pilot,
-  client-fit checks, pricing evidence, delivery capacity and repeat-demand signals.
-  适用于 OPC 服务验证、服务产品化、试单复盘和接单容量判断；输出可执行试单卡及继续/修改/停止决定。
+description: Use this skill to validate an expertise-based solo service with a bounded showcase or paid pilot, client-fit checks, pricing evidence, delivery capacity and repeat-demand signals. 适用于 OPC 服务验证、服务产品化、试单复盘和接单容量判断；输出可执行试单卡及继续/修改/停止决定。
 metadata:
   author: Iris / Gingiris
   version: "1.0.0"

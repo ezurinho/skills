@@ -1,8 +1,6 @@
 ---
 name: higher-education-lecturing-scheduling-workload
-description: |
-  Plan schedules, caseloads and turnaround times for a university lecturer in a university department.
-  TRIGGERS - Use when a university lecturer needs a scheduling & workload management for undergraduate and postgraduate students in a university department.
+description: Plan schedules, caseloads and turnaround times for a university lecturer in a university department. TRIGGERS - Use when a university lecturer needs a scheduling & workload management for undergraduate and postgraduate students in a university department.
 category: Higher Education Lecturing
 license: MIT
 version: 1.0

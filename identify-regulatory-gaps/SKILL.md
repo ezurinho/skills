@@ -1,17 +1,6 @@
 ---
 name: identify-regulatory-gaps
-description: >-
-  Identifies gaps against a standard: builds a requirement inventory from
-  retrieved legislation, regulator rules,
-  standards or internal policy text, traces every requirement into every supplied
-  document, and reports each pair in one state with citations on both sides. Use
-  when the user asks to "check this against the new regulations", "run a gap
-  analysis against the rulebook", "does this policy meet the guidance?", "which
-  live deals does this rule change affect?", "check these contracts against our
-  internal policy", or "which of our agreements cite the old article?". Do NOT use
-  for the same fields across contracts — use compare-key-terms instead; for
-  explaining a regulation with no document to test use Cowork's built-in web
-  research.
+description: "Identifies gaps against a standard: builds a requirement inventory from retrieved legislation, regulator rules, standards or internal policy text, traces every requirement into every supplied document, and reports each pair in one state with citations on both sides. Use when the user asks to \"check this against the new regulations\", \"run a gap analysis against the rulebook\", \"does this policy meet the guidance?\", \"which live deals does this rule change affect?\", \"check these contracts against our internal policy\", or \"which of our agreements cite the old article?\". Do NOT use for the same fields across contracts — use compare-key-terms instead; for explaining a regulation with no document to test use Cowork's built-in web research."
 metadata:
   displayName: Identify regulatory gaps
   category: analysis

@@ -1,5 +1,5 @@
 ---
-name: engineering-figure-agent
+name: heyu-233__engineering-figure-agent
 description: Use when the user needs engineering or research-paper figures: system architecture diagrams, algorithm workflows, hardware schematics, benchmark charts, ablation plots, figure briefs, redraws, image edits, or exact publication-style plots from numeric data. Covers Gemini, Nano Banana, OpenAI image models, and local plotting workflows.
 ---
 

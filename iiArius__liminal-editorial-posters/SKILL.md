@@ -1,5 +1,5 @@
 ---
-name: liminal-editorial-posters
+name: iiArius__liminal-editorial-posters
 description: Create one premium 3:4 split editorial poster per uploaded photo. Use when the user wants the original photograph preserved in the top 50% and its defining subject or connected narrative ensemble reconstructed in the bottom 50% through an adaptive low-saturation geometric window, frame-crossing photorealism, generous negative space, and refined editorial typography.
 ---
 

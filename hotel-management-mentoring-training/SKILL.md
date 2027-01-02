@@ -1,8 +1,6 @@
 ---
 name: hotel-management-mentoring-training
-description: |
-  Train and mentor junior colleagues toward competent, safe hotel manager practice.
-  TRIGGERS - Use when a hotel manager needs a mentoring & training junior staff for guests, hotel teams and owners in hotels and resorts.
+description: Train and mentor junior colleagues toward competent, safe hotel manager practice. TRIGGERS - Use when a hotel manager needs a mentoring & training junior staff for guests, hotel teams and owners in hotels and resorts.
 category: Hotel Management
 license: MIT
 version: 1.0

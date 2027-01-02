@@ -1,4 +1,5 @@
 ---
+name: git-setup
 description: Setup Git repositories with proper branch conventions for Laravel projects, Laravel packages, and Filament plugins.
 ---
 

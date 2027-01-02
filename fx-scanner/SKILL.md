@@ -1,15 +1,6 @@
 ---
 name: fx-scanner
-description: >-
-  Forex Chart Scanner. Scans the 28 major and cross currency pairs, long AND
-  short: a daily scan (20-day closing breakout up or down, trend above/below
-  the 20 and 50-day averages, RSI oversold / overbought and the bounce back)
-  and an intraday opening-range breakout scan on 5-minute bars for the London
-  or New York session. Free Yahoo data or MT5 bars. Writes fx/watchlist.json.
-  Use when the user says "escanea forex", "scan the pairs", "find me forex
-  setups", "qué pares rompen", "London breakout", "opening range forex",
-  "which pairs are oversold", "build my forex watchlist", or at the start of
-  a Forex session.
+description: "Forex Chart Scanner. Scans the 28 major and cross currency pairs, long AND short: a daily scan (20-day closing breakout up or down, trend above/below the 20 and 50-day averages, RSI oversold / overbought and the bounce back) and an intraday opening-range breakout scan on 5-minute bars for the London or New York session. Free Yahoo data or MT5 bars. Writes fx/watchlist.json. Use when the user says \"escanea forex\", \"scan the pairs\", \"find me forex setups\", \"qué pares rompen\", \"London breakout\", \"opening range forex\", \"which pairs are oversold\", \"build my forex watchlist\", or at the start of a Forex session."
 ---
 
 # fx-scanner

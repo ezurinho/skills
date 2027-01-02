@@ -1,6 +1,6 @@
 ---
 version: "1.0.0"
-name: Jsoncrackcom
+name: json-visualizer
 description: "✨ practical and open-source visualization application that transforms various data formats, such as json-visualizer, typescript, csv, diagrams, graph, json."
 ---
 

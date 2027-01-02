@@ -1,7 +1,6 @@
 ---
 name: game-realism-craft
-description: >-
-  【被动触发·写实游戏与WebGL渲染工艺】编写 Three.js / WebGL / WebGPU 3D 网页或 Godot / Unity / Unreal 写实游戏时激活。禁止裸基本体加泛光冒充成品，串联真实资产库、HDRI 环境光、PBR 物理材质、ACES/AgX 色调映射与 10 项视觉评分门禁。
+description: 【被动触发·写实游戏与WebGL渲染工艺】编写 Three.js / WebGL / WebGPU 3D 网页或 Godot / Unity / Unreal 写实游戏时激活。禁止裸基本体加泛光冒充成品，串联真实资产库、HDRI 环境光、PBR 物理材质、ACES/AgX 色调映射与 10 项视觉评分门禁。
 ---
 
 # Game Realism Craft — 写实游戏与 WebGL 实时渲染工艺（被动触发）

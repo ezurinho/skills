@@ -1,5 +1,5 @@
 ---
-name: sui-move-gas-optimization
+name: gas
 description: How Sui charges gas for Move execution, the patterns that lead to wasted gas, and the tools for measuring and verifying optimizations.
 version: 0.1.0
 capabilities:

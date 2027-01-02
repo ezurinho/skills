@@ -1,8 +1,6 @@
 ---
 name: green-bond-framework
-description: |
-  Design green bond frameworks.
-  TRIGGERS - Use when user needs help with green-bond-framework related tasks.
+description: Design green bond frameworks. TRIGGERS - Use when user needs help with green-bond-framework related tasks.
 category: Sustainability
 version: 1.0
 ---

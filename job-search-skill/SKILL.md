@@ -1,5 +1,5 @@
 ---
-name: linkedin-job-search-skill
+name: job-search-skill
 description: "LinkedIn 岗位发现与匹配排序。根据用户给的一份种子 JD 和简历，提取目标岗位画像，自动生成多组 LinkedIn Jobs 搜索，采集、去重并按证据给岗位分层，最终输出可直接投递的 shortlist。用户说‘帮我找工作’、‘在 LinkedIn 搜适合我的岗位’、‘找相似职位’、‘根据简历推荐岗位’、‘job search’、‘find jobs like this’时必须使用。只搜索和推荐，不自动投递、不代替用户登录、不绕过验证码。"
 compatibility: "需要可访问网页的浏览器工具；无浏览器时降级为生成可点击的 LinkedIn 搜索链接。"
 ---

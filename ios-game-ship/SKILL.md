@@ -1,9 +1,6 @@
 ---
 name: ios-game-ship
-description: >-
-  Ship games on Apple platforms: iOS/iPadOS Capacitor or native, Unity/Godot
-  iOS export, Game Center, safe areas, App Store requirements. Use when
-  targeting iPhone, iPad, or Apple Arcade-style constraints.
+description: "Ship games on Apple platforms: iOS/iPadOS Capacitor or native, Unity/Godot iOS export, Game Center, safe areas, App Store requirements. Use when targeting iPhone, iPad, or Apple Arcade-style constraints."
 category: game-development
 author: SDF-01
 license: MIT

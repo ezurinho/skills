@@ -1,8 +1,6 @@
 ---
 name: funeral-directing-mentoring-training
-description: |
-  Train and mentor junior colleagues toward competent, safe funeral director practice.
-  TRIGGERS - Use when a funeral director needs a mentoring & training junior staff for bereaved families in funeral homes, crematoria and cemeteries.
+description: Train and mentor junior colleagues toward competent, safe funeral director practice. TRIGGERS - Use when a funeral director needs a mentoring & training junior staff for bereaved families in funeral homes, crematoria and cemeteries.
 category: Funeral Directing
 license: MIT
 version: 1.0

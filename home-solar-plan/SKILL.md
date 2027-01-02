@@ -1,8 +1,6 @@
 ---
 name: home-solar-plan
-description: |
-  Plan home solar installations.
-  TRIGGERS - Use when user needs help with home-solar-plan related tasks.
+description: Plan home solar installations. TRIGGERS - Use when user needs help with home-solar-plan related tasks.
 category: Home & DIY
 version: 1.0
 ---

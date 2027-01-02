@@ -1,8 +1,6 @@
 ---
 name: injury-prevention
-description: |
-  Create injury prevention programs with screening.
-  TRIGGERS - Use when user needs help with injury-prevention related tasks.
+description: Create injury prevention programs with screening. TRIGGERS - Use when user needs help with injury-prevention related tasks.
 category: Sports & Fitness
 version: 1.0
 ---

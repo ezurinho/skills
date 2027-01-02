@@ -1,8 +1,6 @@
 ---
 name: home-care-services-records-documentation
-description: |
-  Create and maintain accurate, auditable records for work with people receiving care at home and their families.
-  TRIGGERS - Use when a home care manager and carer needs a records & documentation for people receiving care at home and their families in clients' homes.
+description: Create and maintain accurate, auditable records for work with people receiving care at home and their families. TRIGGERS - Use when a home care manager and carer needs a records & documentation for people receiving care at home and their families in clients' homes.
 category: Home Care Services
 license: MIT
 version: 1.0

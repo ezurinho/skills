@@ -1,5 +1,5 @@
 ---
-name: MAR-055-grant-writing-assistant
+name: grant-writing-assistant
 description: "Generated Transformative skill for Marketing. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

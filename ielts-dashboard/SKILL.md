@@ -1,8 +1,6 @@
 ---
 name: ielts-dashboard
-description: |
-  启动本地 IELTS Dashboard。React + Vite，浏览器查看备考数据可视化。
-  触发方式：/ielts-dashboard、「打开仪表盘」「看看进度」「dashboard」
+description: 启动本地 IELTS Dashboard。React + Vite，浏览器查看备考数据可视化。 触发方式：/ielts-dashboard、「打开仪表盘」「看看进度」「dashboard」
 metadata:
   version: 3.0.0
 ---

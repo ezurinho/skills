@@ -1,5 +1,5 @@
 ---
-name: engine-selection
+name: game-development-engine-selection
 description: Selects game engines and frameworks by platform, genre, and architecture (full canvas shell vs hybrid DOM shell + guest viewport). Covers Phaser, PixiJS, Kaplay, Canvas/WebGL, Three.js, Babylon.js, Go
 category: Creative & Media
 source: antigravity

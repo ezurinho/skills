@@ -1,8 +1,6 @@
 ---
 name: government-grant-management
-description: |
-  Manage government grants with compliance and reporting.
-  TRIGGERS - Use when user needs help with government-grant-management related tasks.
+description: Manage government grants with compliance and reporting. TRIGGERS - Use when user needs help with government-grant-management related tasks.
 category: Government
 version: 1.0
 ---

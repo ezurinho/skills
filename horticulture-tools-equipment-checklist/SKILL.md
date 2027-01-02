@@ -1,8 +1,6 @@
 ---
 name: horticulture-tools-equipment-checklist
-description: |
-  Select, check and maintain the tools and equipment a horticulturist and grower relies on.
-  TRIGGERS - Use when a horticulturist and grower needs a tools & equipment checklist for garden centres, landscapers and the public in nurseries, glasshouses and gardens.
+description: Select, check and maintain the tools and equipment a horticulturist and grower relies on. TRIGGERS - Use when a horticulturist and grower needs a tools & equipment checklist for garden centres, landscapers and the public in nurseries, glasshouses and gardens.
 category: Horticulture
 license: MIT
 version: 1.0

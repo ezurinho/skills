@@ -1,13 +1,6 @@
 ---
 name: htmlify
-description: >-
-  Convert a structured markdown document (design doc, spec, RFC, plan, research note) into a
-  polished, self-contained, interactive HTML page for human review — floating TOC, rendered
-  click-to-zoom Mermaid diagrams, syntax-highlighted code, an optional 🎓 Learning Panel for a
-  `## Learning Notes` section, and a text-selection commenting
-  system that saves to a sidecar JSON file and exports feedback. Use whenever the user wants a
-  readable, shareable, or comment-friendly HTML rendering of a markdown doc; prefer over hand-
-  writing HTML for that purpose.
+description: Convert a structured markdown document (design doc, spec, RFC, plan, research note) into a polished, self-contained, interactive HTML page for human review — floating TOC, rendered click-to-zoom Mermaid diagrams, syntax-highlighted code, an optional 🎓 Learning Panel for a `## Learning Notes` section, and a text-selection commenting system that saves to a sidecar JSON file and exports feedback. Use whenever the user wants a readable, shareable, or comment-friendly HTML rendering of a markdown doc; prefer over hand- writing HTML for that purpose.
 ---
 
 # htmlify

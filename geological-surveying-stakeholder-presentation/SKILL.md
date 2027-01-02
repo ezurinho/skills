@@ -1,8 +1,6 @@
 ---
 name: geological-surveying-stakeholder-presentation
-description: |
-  Present engineering geologist and surveyor findings and proposals to decision-makers and stakeholders.
-  TRIGGERS - Use when a engineering geologist and surveyor needs a stakeholder presentation for mining, construction and environmental clients in field sites and laboratories.
+description: Present engineering geologist and surveyor findings and proposals to decision-makers and stakeholders. TRIGGERS - Use when a engineering geologist and surveyor needs a stakeholder presentation for mining, construction and environmental clients in field sites and laboratories.
 category: Geological Surveying
 license: MIT
 version: 1.0

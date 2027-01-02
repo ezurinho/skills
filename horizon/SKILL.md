@@ -1,5 +1,5 @@
 ---
-name: memory-horizon
+name: horizon
 description: A test fixture that runs memory's horizon evaluation at one size and phase, asking the routine each case and judging each attempt deterministically.
 ---
 

@@ -1,7 +1,6 @@
 ---
 name: game-design-fundamentals
-description: >-
-  Genre-agnostic game design procedures: the design and playtest loop, core loops, difficulty and reward tuning and a design-document template. Use when you are shaping a new game or feature, a loop feels flat, players churn or quit early, or a difficulty curve or reward schedule needs tuning.
+description: "Genre-agnostic game design procedures: the design and playtest loop, core loops, difficulty and reward tuning and a design-document template. Use when you are shaping a new game or feature, a loop feels flat, players churn or quit early, or a difficulty curve or reward schedule needs tuning."
 category: game-development
 author: SDF-01
 license: MIT

@@ -1,5 +1,5 @@
 ---
-name: HR-013-headcount-planning-tool
+name: headcount-planning-tool
 description: "Generated Agentic skill for Human Resources. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

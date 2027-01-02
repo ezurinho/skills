@@ -1,5 +1,5 @@
 ---
-name: seo-03-https
+name: https
 description: HTTPS and security headers (SEO). Use when the request involves: https, ssl, mixed content, hsts, security headers. Not for topics owned by sibling SEO skills or other categories; routed by seo-master.
 ---
 

@@ -1,8 +1,6 @@
 ---
 name: insurance-producer-training
-description: |
-  Design producer training programs.
-  TRIGGERS - Use when user needs help with insurance-producer-training related tasks.
+description: Design producer training programs. TRIGGERS - Use when user needs help with insurance-producer-training related tasks.
 category: Insurance
 version: 1.0
 ---

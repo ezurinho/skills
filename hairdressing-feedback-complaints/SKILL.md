@@ -1,8 +1,6 @@
 ---
 name: hairdressing-feedback-complaints
-description: |
-  Collect feedback from salon clients and handle complaints fairly and visibly.
-  TRIGGERS - Use when a hairdresser needs a feedback & complaints handling for salon clients in hair salons and barbershops.
+description: Collect feedback from salon clients and handle complaints fairly and visibly. TRIGGERS - Use when a hairdresser needs a feedback & complaints handling for salon clients in hair salons and barbershops.
 category: Hairdressing
 license: MIT
 version: 1.0

@@ -1,5 +1,5 @@
 ---
-name: MAR-095-intent-signal-analyzer
+name: intent-signal-analyzer
 description: "Generated Transformative skill for Marketing. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

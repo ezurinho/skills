@@ -1,8 +1,6 @@
 ---
 name: funeral-directing-incident-report
-description: |
-  Respond to, record and learn from incidents involving bereaved families in funeral homes, crematoria and cemeteries.
-  TRIGGERS - Use when a funeral director needs a incident reporting & response for bereaved families in funeral homes, crematoria and cemeteries.
+description: Respond to, record and learn from incidents involving bereaved families in funeral homes, crematoria and cemeteries. TRIGGERS - Use when a funeral director needs a incident reporting & response for bereaved families in funeral homes, crematoria and cemeteries.
 category: Funeral Directing
 license: MIT
 version: 1.0

@@ -1,8 +1,6 @@
 ---
 name: iot-security-plan
-description: |
-  Design IoT security plans with device management.
-  TRIGGERS - Use when user needs help with iot-security-plan related tasks.
+description: Design IoT security plans with device management. TRIGGERS - Use when user needs help with iot-security-plan related tasks.
 category: Cybersecurity
 version: 1.0
 ---

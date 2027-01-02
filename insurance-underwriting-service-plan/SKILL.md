@@ -1,8 +1,6 @@
 ---
 name: insurance-underwriting-service-plan
-description: |
-  Design a realistic, measurable service plan for brokers, policyholders and insurers as a insurance underwriter.
-  TRIGGERS - Use when a insurance underwriter needs a service plan design for brokers, policyholders and insurers in insurance offices.
+description: Design a realistic, measurable service plan for brokers, policyholders and insurers as a insurance underwriter. TRIGGERS - Use when a insurance underwriter needs a service plan design for brokers, policyholders and insurers in insurance offices.
 category: Insurance Underwriting
 license: MIT
 version: 1.0

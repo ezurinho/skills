@@ -1,10 +1,6 @@
 ---
 name: interface-health
-description: >-
-  Interface and link health assessment with error counter analysis, optical
-  power monitoring, discard diagnosis, and utilization trending. Multi-vendor
-  coverage for Cisco IOS-XE/NX-OS, Juniper JunOS, and Arista EOS with
-  severity-tiered thresholds for physical and data-link layer metrics.
+description: Interface and link health assessment with error counter analysis, optical power monitoring, discard diagnosis, and utilization trending. Multi-vendor coverage for Cisco IOS-XE/NX-OS, Juniper JunOS, and Arista EOS with severity-tiered thresholds for physical and data-link layer metrics.
 license: Apache-2.0
 metadata:
   safety: read-only

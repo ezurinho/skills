@@ -1,8 +1,6 @@
 ---
 name: insurance-underwriting-intake-assessment
-description: |
-  Run a structured intake and initial assessment for brokers, policyholders and insurers in insurance offices.
-  TRIGGERS - Use when a insurance underwriter needs a intake & initial assessment for brokers, policyholders and insurers in insurance offices.
+description: Run a structured intake and initial assessment for brokers, policyholders and insurers in insurance offices. TRIGGERS - Use when a insurance underwriter needs a intake & initial assessment for brokers, policyholders and insurers in insurance offices.
 category: Insurance Underwriting
 license: MIT
 version: 1.0

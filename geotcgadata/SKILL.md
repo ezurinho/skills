@@ -1,5 +1,5 @@
 ---
-name: bioconductor-geotcgadata
+name: geotcgadata
 description: Gene Expression Omnibus(GEO) and The Cancer Genome Atlas (TCGA) provide us with a wealth of data, such as RNA-seq, DNA Methylation, SNP and Copy number variation data. It's easy to download data from TCGA using the gdc tool, but processing these data into a format suitable for bioinformatics analysis requires more work. This R package was developed to handle these data.
 when_to_use: Use when: GeoTcgaData; Differential expression analysis (GeoTcgaData); ATAC-seq chromatin accessibility (GeoTcgaData). Not for: Requires R ≥ 4.2.0 and Bioconductor ≥ 3.16
 user-invocable: false

@@ -1,8 +1,6 @@
 ---
 name: hotel-management-professional-development
-description: |
-  Plan and evidence continuing professional development for a practising hotel manager.
-  TRIGGERS - Use when a hotel manager needs a continuing professional development plan for guests, hotel teams and owners in hotels and resorts.
+description: Plan and evidence continuing professional development for a practising hotel manager. TRIGGERS - Use when a hotel manager needs a continuing professional development plan for guests, hotel teams and owners in hotels and resorts.
 category: Hotel Management
 license: MIT
 version: 1.0

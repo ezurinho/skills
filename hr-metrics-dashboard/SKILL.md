@@ -1,8 +1,6 @@
 ---
 name: hr-metrics-dashboard
-description: |
-  Design HR metrics dashboards.
-  TRIGGERS - Use when user needs help with hr-metrics-dashboard related tasks.
+description: Design HR metrics dashboards. TRIGGERS - Use when user needs help with hr-metrics-dashboard related tasks.
 category: HR & People
 version: 1.0
 ---

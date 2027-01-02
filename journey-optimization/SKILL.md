@@ -1,8 +1,6 @@
 ---
 name: journey-optimization
-description: |
-  Optimize customer journeys for satisfaction and conversion.
-  TRIGGERS - Use when user needs help with journey-optimization related tasks.
+description: Optimize customer journeys for satisfaction and conversion. TRIGGERS - Use when user needs help with journey-optimization related tasks.
 category: Consulting
 version: 1.0
 ---

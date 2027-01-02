@@ -1,5 +1,5 @@
 ---
-name: seo-03-core-web-vitals-inp
+name: inp
 description: INP (SEO). Use when the request involves: inp, interaction to next paint, responsiveness. Not for topics owned by sibling SEO skills or other categories; routed by seo-master.
 ---
 

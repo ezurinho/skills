@@ -1,9 +1,6 @@
 ---
 name: go-audit
-description: >-
-  Audit Go code and diffs for concurrency/goroutine leaks, context cancellation
-  bugs, unclosed resources, error handling issues, races, and hot-path
-  allocations. Use when reviewing, auditing, or hardening Go code.
+description: Audit Go code and diffs for concurrency/goroutine leaks, context cancellation bugs, unclosed resources, error handling issues, races, and hot-path allocations. Use when reviewing, auditing, or hardening Go code.
 ---
 
 # Go Systems Audit

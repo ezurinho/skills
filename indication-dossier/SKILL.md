@@ -1,9 +1,6 @@
 ---
 name: indication-dossier
-description: >
-  Generate a therapeutic indication dossier. Covers the patient population,
-  epidemiology, disease biology, standard of care, regulatory precedent, and
-  landmark clinical trials.
+description: Generate a therapeutic indication dossier. Covers the patient population, epidemiology, disease biology, standard of care, regulatory precedent, and landmark clinical trials.
 license: Apache-2.0
 ---
 

@@ -1,8 +1,6 @@
 ---
 name: ipo-planning-guide-startup
-description: |
-  Guide IPO planning.
-  TRIGGERS - Use when user needs help with ipo-planning-guide-startup related tasks.
+description: Guide IPO planning. TRIGGERS - Use when user needs help with ipo-planning-guide-startup related tasks.
 category: Startup
 version: 1.0
 ---

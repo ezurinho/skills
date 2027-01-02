@@ -1,11 +1,6 @@
 ---
 name: intercom-performance-tuning
-description: |
-  Optimize Intercom API performance with caching, search optimization, and pagination.
-  Use when experiencing slow API responses, implementing caching strategies,
-  or optimizing request throughput for Intercom integrations.
-  Trigger with phrases like "intercom performance", "optimize intercom",
-  "intercom latency", "intercom caching", "intercom slow", "intercom pagination".
+description: Optimize Intercom API performance with caching, search optimization, and pagination. Use when experiencing slow API responses, implementing caching strategies, or optimizing request throughput for Intercom integrations. Trigger with phrases like "intercom performance", "optimize intercom", "intercom latency", "intercom caching", "intercom slow", "intercom pagination".
 allowed-tools: Read, Write, Edit
 version: 1.6.0
 license: MIT

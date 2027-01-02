@@ -1,8 +1,6 @@
 ---
 name: genetic-counselling-case-conference-notes
-description: |
-  Prepare for, contribute to and record case conferences and multi-professional meetings.
-  TRIGGERS - Use when a genetic counsellor needs a case conference & meeting notes for individuals and families with or at risk of inherited conditions in a clinical genetics service.
+description: Prepare for, contribute to and record case conferences and multi-professional meetings. TRIGGERS - Use when a genetic counsellor needs a case conference & meeting notes for individuals and families with or at risk of inherited conditions in a clinical genetics service.
 category: Genetic Counselling
 license: MIT
 version: 1.0

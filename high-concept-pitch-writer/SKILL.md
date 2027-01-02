@@ -1,13 +1,6 @@
 ---
 name: high-concept-pitch-writer
-description: >
-  Compress a game vision into communication artifacts — the pitch that sells the game
-  to stakeholders, publishers, players, or your own team. Use this skill when:
-  (1) preparing to pitch a game concept to a publisher or investor, (2) writing a
-  store page, Kickstarter campaign, or press release, (3) aligning a team around a
-  shared understanding of the game, (4) testing whether a vision is focused enough to
-  communicate in one sentence, (5) creating comparison frames and mood references.
-  Medium-agnostic — works for digital, tabletop, and hybrid games.
+description: "Compress a game vision into communication artifacts — the pitch that sells the game to stakeholders, publishers, players, or your own team. Use this skill when: (1) preparing to pitch a game concept to a publisher or investor, (2) writing a store page, Kickstarter campaign, or press release, (3) aligning a team around a shared understanding of the game, (4) testing whether a vision is focused enough to communicate in one sentence, (5) creating comparison frames and mood references. Medium-agnostic — works for digital, tabletop, and hybrid games."
 category: game-development
 author: SDF-01
 license: MIT

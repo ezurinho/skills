@@ -1,11 +1,6 @@
 ---
 name: groq-hello-world
-description: |
-  Create a minimal working Groq chat completion example. Use when starting a new
-  Groq integration, testing your setup after installing the SDK, or learning the
-  basic Groq API request/response pattern before building something larger.
-  Trigger with phrases like "groq hello world", "groq example",
-  "groq quick start", "simple groq code".
+description: Create a minimal working Groq chat completion example. Use when starting a new Groq integration, testing your setup after installing the SDK, or learning the basic Groq API request/response pattern before building something larger. Trigger with phrases like "groq hello world", "groq example", "groq quick start", "simple groq code".
 allowed-tools: Read, Write, Edit
 version: 1.11.0
 license: MIT

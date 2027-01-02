@@ -1,8 +1,6 @@
 ---
 name: instagram-shop-setup
-description: |
-  Set up Instagram Shop with catalog.
-  TRIGGERS - Use when user needs help with instagram-shop-setup related tasks.
+description: Set up Instagram Shop with catalog. TRIGGERS - Use when user needs help with instagram-shop-setup related tasks.
 category: Ecommerce
 version: 1.0
 ---

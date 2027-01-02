@@ -1,8 +1,6 @@
 ---
 name: gastroenterology-formal-report-writing
-description: |
-  Write formal reports as a gastroenterologist that stand up to scrutiny from any reader.
-  TRIGGERS - Use when a gastroenterologist needs a formal report writing for patients with digestive system conditions in an endoscopy unit and gastroenterology clinic.
+description: Write formal reports as a gastroenterologist that stand up to scrutiny from any reader. TRIGGERS - Use when a gastroenterologist needs a formal report writing for patients with digestive system conditions in an endoscopy unit and gastroenterology clinic.
 category: Gastroenterology
 license: MIT
 version: 1.0

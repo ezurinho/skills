@@ -1,8 +1,6 @@
 ---
 name: genetic-counselling-formal-report-writing
-description: |
-  Write formal reports as a genetic counsellor that stand up to scrutiny from any reader.
-  TRIGGERS - Use when a genetic counsellor needs a formal report writing for individuals and families with or at risk of inherited conditions in a clinical genetics service.
+description: Write formal reports as a genetic counsellor that stand up to scrutiny from any reader. TRIGGERS - Use when a genetic counsellor needs a formal report writing for individuals and families with or at risk of inherited conditions in a clinical genetics service.
 category: Genetic Counselling
 license: MIT
 version: 1.0

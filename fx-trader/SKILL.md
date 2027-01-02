@@ -1,14 +1,6 @@
 ---
 name: fx-trader
-description: >-
-  Forex day-trading pack for MetaTrader 5 (demo account first): the overview,
-  first-time setup and the order of the fx-* skills. Creates fx/config.json
-  (USD account, 1:100, 1% risk per trade, 3% daily loss limit, demo only),
-  checks Python, time zones, the free data feed and the MT5 connection, and
-  walks the user through installing MT5 and opening a demo account. Use when
-  the user says "forex", "trade forex", "set up forex", "configura forex",
-  "conectar MT5", "cuenta demo", "how does the forex pack work", "fx setup",
-  or before the first /fx-scanner.
+description: "Forex day-trading pack for MetaTrader 5 (demo account first): the overview, first-time setup and the order of the fx-* skills. Creates fx/config.json (USD account, 1:100, 1% risk per trade, 3% daily loss limit, demo only), checks Python, time zones, the free data feed and the MT5 connection, and walks the user through installing MT5 and opening a demo account. Use when the user says \"forex\", \"trade forex\", \"set up forex\", \"configura forex\", \"conectar MT5\", \"cuenta demo\", \"how does the forex pack work\", \"fx setup\", or before the first /fx-scanner."
 ---
 
 # fx-trader

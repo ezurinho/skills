@@ -1,14 +1,6 @@
 ---
 name: hubspot-contact-dedup
-description: |
-  Deduplicate HubSpot contacts at production scale — surviving import storms, wrong-winner
-  merges, fuzzy-match blind spots, association orphans, rate-limit exhaustion, and silent
-  merge failures on conflicting lifecycle or opt-out status. Use when cleaning a CRM after
-  a bulk import, running a nightly dedup pipeline on millions of records, recovering from
-  a merge that destroyed the wrong timeline, or building fuzzy matching beyond HubSpot's
-  native email-uniqueness. Trigger with "hubspot dedup", "hubspot merge contacts",
-  "hubspot duplicate contacts", "hubspot contact cleanup", "hubspot import duplicates",
-  "hubspot fuzzy match contacts".
+description: Deduplicate HubSpot contacts at production scale — surviving import storms, wrong-winner merges, fuzzy-match blind spots, association orphans, rate-limit exhaustion, and silent merge failures on conflicting lifecycle or opt-out status. Use when cleaning a CRM after a bulk import, running a nightly dedup pipeline on millions of records, recovering from a merge that destroyed the wrong timeline, or building fuzzy matching beyond HubSpot's native email-uniqueness. Trigger with "hubspot dedup", "hubspot merge contacts", "hubspot duplicate contacts", "hubspot contact cleanup", "hubspot import duplicates", "hubspot fuzzy match contacts".
 allowed-tools: Read, Bash(curl:*), Bash(jq:*), Bash(python3:*)
 version: 2.10.0
 license: MIT

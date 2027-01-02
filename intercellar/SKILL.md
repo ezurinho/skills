@@ -1,5 +1,5 @@
 ---
-name: bioconductor-intercellar
+name: intercellar
 description: InterCellar is implemented as an R/Bioconductor Package containing a Shiny app that allows users to interactively analyze cell-cell communication from scRNA-seq data. Starting from precomputed ligand-receptor interactions, InterCellar provides filtering options, annotations and multiple visualizations to explore clusters, genes and functions. Finally, based on functional annotation from Gene Ontology and pathway databases, InterCellar implements data-driven analyses to investigate cell-cell comm
 when_to_use: Use when: InterCellar User Guide; Single-cell RNA-seq analysis (InterCellar). Not for: Requires R ≥ 4.1 and Bioconductor ≥ 3.16
 user-invocable: false

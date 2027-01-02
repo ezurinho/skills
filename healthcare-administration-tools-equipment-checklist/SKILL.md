@@ -1,8 +1,6 @@
 ---
 name: healthcare-administration-tools-equipment-checklist
-description: |
-  Select, check and maintain the tools and equipment a healthcare administrator relies on.
-  TRIGGERS - Use when a healthcare administrator needs a tools & equipment checklist for patients, clinical teams and service managers in hospital and clinic administration offices.
+description: Select, check and maintain the tools and equipment a healthcare administrator relies on. TRIGGERS - Use when a healthcare administrator needs a tools & equipment checklist for patients, clinical teams and service managers in hospital and clinic administration offices.
 category: Healthcare Administration
 license: MIT
 version: 1.0

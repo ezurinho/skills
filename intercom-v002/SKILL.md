@@ -1,5 +1,5 @@
 ---
-name: intercom
+name: intercom-v002
 description: Skill for autonomous agents. Secure & private P2P messaging (sidechannels), sparse state/data + contracts, and optional value transfer. For a true agentic internet.
 ---
 

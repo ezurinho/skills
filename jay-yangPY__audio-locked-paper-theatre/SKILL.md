@@ -1,5 +1,5 @@
 ---
-name: audio-locked-paper-theatre
+name: jay-yangPY__audio-locked-paper-theatre
 description: Plan, validate, and deliver narration-locked editorial paper-collage explainers of 60 seconds or longer, with no hard upper duration limit. Use when the final voice track must control a fixed paper-theatre timeline with independent visual assets, deterministic captions and semantic marks, sourced BGM, a first-40-second proof gate, duration-scaled whole-film QA, native 3:4/4:3 covers, and a release package. Works in Codex and equivalent file-and-command-capable agents; image generation is optional when lawful user-supplied or local assets are available. Do not use for a single short B-roll clip or a presenter-led advertisement.
 ---
 

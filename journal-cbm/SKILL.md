@@ -1,10 +1,6 @@
 ---
 name: journal-cbm
-description: >
-  Write, polish, or check a manuscript for Computers in Biology and Medicine (CBM, Elsevier): Guide for Authors limits
-  (abstract, highlights, keywords, declarations), section structure, figure and table rules, and a style profile measured
-  from six recent CBM papers. Use when targeting CBM, or when the user mentions "Computers in Biology and Medicine",
-  compbiomed, elsarticle for CBM, or asks for gaya penulisan / memoles naskah jurnal CBM.
+description: "Write, polish, or check a manuscript for Computers in Biology and Medicine (CBM, Elsevier): Guide for Authors limits (abstract, highlights, keywords, declarations), section structure, figure and table rules, and a style profile measured from six recent CBM papers. Use when targeting CBM, or when the user mentions \"Computers in Biology and Medicine\", compbiomed, elsarticle for CBM, or asks for gaya penulisan / memoles naskah jurnal CBM."
 license: GPL-3.0
 metadata:
   journal: Computers in Biology and Medicine

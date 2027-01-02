@@ -1,8 +1,6 @@
 ---
 name: insurance-broking-records-documentation
-description: |
-  Create and maintain accurate, auditable records for work with businesses and individuals buying insurance.
-  TRIGGERS - Use when a insurance broker needs a records & documentation for businesses and individuals buying insurance in brokerages and client premises.
+description: Create and maintain accurate, auditable records for work with businesses and individuals buying insurance. TRIGGERS - Use when a insurance broker needs a records & documentation for businesses and individuals buying insurance in brokerages and client premises.
 category: Insurance Broking
 license: MIT
 version: 1.0

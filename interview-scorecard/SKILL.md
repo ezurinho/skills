@@ -1,12 +1,6 @@
 ---
 name: interview-scorecard
-description: >
-  Build a structured interview scorecard for a role. Use when the user says
-  "create an interview scorecard", "build an interview guide", "what questions
-  should I ask for this role", "help me evaluate candidates consistently",
-  "design the interview process", or wants to assess candidates against defined
-  criteria - even if they don't explicitly say "scorecard". Also use when a
-  recruiter or hiring manager wants to prevent gut-feel hiring.
+description: Build a structured interview scorecard for a role. Use when the user says "create an interview scorecard", "build an interview guide", "what questions should I ask for this role", "help me evaluate candidates consistently", "design the interview process", or wants to assess candidates against defined criteria - even if they don't explicitly say "scorecard". Also use when a recruiter or hiring manager wants to prevent gut-feel hiring.
 ---
 
 ## Overview

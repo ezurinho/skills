@@ -1,8 +1,6 @@
 ---
 name: investment-analysis-formal-report-writing
-description: |
-  Write formal reports as a investment analyst that stand up to scrutiny from any reader.
-  TRIGGERS - Use when a investment analyst needs a formal report writing for fund managers, investors and research subscribers in investment firms.
+description: Write formal reports as a investment analyst that stand up to scrutiny from any reader. TRIGGERS - Use when a investment analyst needs a formal report writing for fund managers, investors and research subscribers in investment firms.
 category: Investment Analysis
 license: MIT
 version: 1.0

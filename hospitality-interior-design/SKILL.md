@@ -1,8 +1,6 @@
 ---
 name: hospitality-interior-design
-description: |
-  Design hospitality interiors with guest experience.
-  TRIGGERS - Use when user needs help with hospitality-interior-design related tasks.
+description: Design hospitality interiors with guest experience. TRIGGERS - Use when user needs help with hospitality-interior-design related tasks.
 category: Interior Design
 version: 1.0
 ---

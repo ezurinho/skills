@@ -1,8 +1,6 @@
 ---
 name: hotel-management-quality-audit
-description: |
-  Audit the quality of hotel manager work in hotels and resorts and drive measurable improvement.
-  TRIGGERS - Use when a hotel manager needs a quality audit for guests, hotel teams and owners in hotels and resorts.
+description: Audit the quality of hotel manager work in hotels and resorts and drive measurable improvement. TRIGGERS - Use when a hotel manager needs a quality audit for guests, hotel teams and owners in hotels and resorts.
 category: Hotel Management
 license: MIT
 version: 1.0

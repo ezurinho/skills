@@ -1,8 +1,6 @@
 ---
 name: healthcare-quality-metrics
-description: |
-  Design healthcare quality metrics programs.
-  TRIGGERS - Use when user needs help with healthcare-quality-metrics related tasks.
+description: Design healthcare quality metrics programs. TRIGGERS - Use when user needs help with healthcare-quality-metrics related tasks.
 category: Healthcare
 version: 1.0
 ---

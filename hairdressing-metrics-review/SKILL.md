@@ -1,8 +1,6 @@
 ---
 name: hairdressing-metrics-review
-description: |
-  Track, interpret and act on the outcome metrics that matter for a hairdresser.
-  TRIGGERS - Use when a hairdresser needs a metrics & outcomes review for salon clients in hair salons and barbershops.
+description: Track, interpret and act on the outcome metrics that matter for a hairdresser. TRIGGERS - Use when a hairdresser needs a metrics & outcomes review for salon clients in hair salons and barbershops.
 category: Hairdressing
 license: MIT
 version: 1.0

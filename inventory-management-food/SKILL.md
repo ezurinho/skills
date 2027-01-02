@@ -1,8 +1,6 @@
 ---
 name: inventory-management-food
-description: |
-  Design food inventory management with waste reduction.
-  TRIGGERS - Use when user needs help with inventory-management-food related tasks.
+description: Design food inventory management with waste reduction. TRIGGERS - Use when user needs help with inventory-management-food related tasks.
 category: Food & Beverage
 version: 1.0
 ---

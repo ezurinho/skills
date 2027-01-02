@@ -1,12 +1,6 @@
 ---
 name: harness-repo
-description: >
-  Bootstrap a new or existing repository for agent-first development, following OpenAI's
-  harness engineering approach: a short AGENTS.md map, docs/ knowledge base, security
-  baseline, golden-principles linter, per-stack CI, and an initial exec-plan, via an
-  idempotent scaffold script. Use when the user asks to initialise, bootstrap, scaffold,
-  or harness a repo. Also trigger for "harness engineering", "agent-first repo",
-  "init-repo", or "make this repo agent-ready".
+description: "Bootstrap a new or existing repository for agent-first development, following OpenAI's harness engineering approach: a short AGENTS.md map, docs/ knowledge base, security baseline, golden-principles linter, per-stack CI, and an initial exec-plan, via an idempotent scaffold script. Use when the user asks to initialise, bootstrap, scaffold, or harness a repo. Also trigger for \"harness engineering\", \"agent-first repo\", \"init-repo\", or \"make this repo agent-ready\"."
 ---
 
 # Harness Repo: the right starter, every time

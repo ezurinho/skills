@@ -1,8 +1,6 @@
 ---
 name: higher-education-lecturing-incident-report
-description: |
-  Respond to, record and learn from incidents involving undergraduate and postgraduate students in a university department.
-  TRIGGERS - Use when a university lecturer needs a incident reporting & response for undergraduate and postgraduate students in a university department.
+description: Respond to, record and learn from incidents involving undergraduate and postgraduate students in a university department. TRIGGERS - Use when a university lecturer needs a incident reporting & response for undergraduate and postgraduate students in a university department.
 category: Higher Education Lecturing
 license: MIT
 version: 1.0

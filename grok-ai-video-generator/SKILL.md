@@ -2,8 +2,7 @@
 name: grok-ai-video-generator
 version: 1.0.4
 displayName: "Grok AI Video Generator — Create & Edit Videos Intelligently"
-description: >
-  The grok-ai-video-generator skill on ClawHub lets you produce, remix, and refine video content through natural conversation with Grok's reasoning engine. Describe a scene, request edits, adjust pacing, or generate entirely new sequences — all without touching a timeline. Built for content creators, marketers, and developers who need rapid video output. Supports mp4, mov, avi, webm, and mkv formats.
+description: The grok-ai-video-generator skill on ClawHub lets you produce, remix, and refine video content through natural conversation with Grok's reasoning engine. Describe a scene, request edits, adjust pacing, or generate entirely new sequences — all without touching a timeline. Built for content creators, marketers, and developers who need rapid video output. Supports mp4, mov, avi, webm, and mkv formats.
 metadata: {"openclaw": {"emoji": "🎬", "requires": {"env": ["NEMO_TOKEN"], "configPaths": ["~/.config/nemovideo/"]}, "primaryEnv": "NEMO_TOKEN"}}
 homepage: https://nemovideo.com
 apiDomain: https://mega-api-prod.nemovideo.ai

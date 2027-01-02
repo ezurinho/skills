@@ -1,10 +1,6 @@
 ---
 name: instapods-cli
-description: >
-  Deploy and debug applications on InstaPods using the instapods CLI.
-  Handles first deploy, redeployment, failed deploy debugging, log analysis,
-  and database setup. Use when deploying apps, checking pod status, viewing
-  logs, or debugging issues via the command line.
+description: Deploy and debug applications on InstaPods using the instapods CLI. Handles first deploy, redeployment, failed deploy debugging, log analysis, and database setup. Use when deploying apps, checking pod status, viewing logs, or debugging issues via the command line.
 allowed-tools: Bash(instapods *)
 ---
 

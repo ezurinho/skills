@@ -1,6 +1,6 @@
 ---
 version: "2.0.0"
-name: Journal Prompt
+name: journal-prompt
 description: "Generate journal prompts for gratitude, reflection, and weekly review writing. Use when starting journals, writing gratitude entries, or finding new prompts."
 author: BytesAgain
 homepage: https://bytesagain.com

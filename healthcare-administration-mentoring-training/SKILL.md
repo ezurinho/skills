@@ -1,8 +1,6 @@
 ---
 name: healthcare-administration-mentoring-training
-description: |
-  Train and mentor junior colleagues toward competent, safe healthcare administrator practice.
-  TRIGGERS - Use when a healthcare administrator needs a mentoring & training junior staff for patients, clinical teams and service managers in hospital and clinic administration offices.
+description: Train and mentor junior colleagues toward competent, safe healthcare administrator practice. TRIGGERS - Use when a healthcare administrator needs a mentoring & training junior staff for patients, clinical teams and service managers in hospital and clinic administration offices.
 category: Healthcare Administration
 license: MIT
 version: 1.0

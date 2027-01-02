@@ -1,16 +1,6 @@
 ---
 name: hunter-cover
-description: >-
-  Cover Letter Writer. Writes a specific cover letter for every application:
-  addressed to the hiring manager or the team, opening with something real
-  about the company or the team from the research brief, one paragraph of
-  proof from the tailored resume (a result with a number), why this team, and
-  a clear ask, in 150 to 400 words. Then checks it with cover.py: company,
-  role and team named, at least one concrete proof point, no banned cliches,
-  no leftover placeholders, no other company's name pasted in, every number
-  traceable to the resume, reading level. Use when the user says "write a
-  cover letter", "cover letter for Google", "do I need a cover letter", "make
-  this letter better", "check my cover letter", or after /hunter-resume.
+description: "Cover Letter Writer. Writes a specific cover letter for every application: addressed to the hiring manager or the team, opening with something real about the company or the team from the research brief, one paragraph of proof from the tailored resume (a result with a number), why this team, and a clear ask, in 150 to 400 words. Then checks it with cover.py: company, role and team named, at least one concrete proof point, no banned cliches, no leftover placeholders, no other company's name pasted in, every number traceable to the resume, reading level. Use when the user says \"write a cover letter\", \"cover letter for Google\", \"do I need a cover letter\", \"make this letter better\", \"check my cover letter\", or after /hunter-resume."
 argument-hint: "[role id]"
 ---
 

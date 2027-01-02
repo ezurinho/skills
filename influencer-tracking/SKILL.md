@@ -2,7 +2,7 @@
 name: influencer-tracking
 description: "Measure influencer campaign ROI by generating unique UTM links per creator, attributing sales, and reporting revenue against campaign spend"
 category: marketing-growth
-risk: safe
+risk: low
 source: curated
 date_added: "2026-03-12"
 tags: [influencer, attribution, utm, roi, campaign-tracking, creator, ugc, instagram, tiktok]

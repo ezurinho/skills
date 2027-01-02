@@ -1,9 +1,6 @@
 ---
 name: higgsfield-camera
-description: >
-  Use when the user asks about camera movements, shot types, or how to describe
-  camera behavior in a Higgsfield prompt. Contains all named camera controls
-  with descriptions, best use cases, and example prompt phrases.
+description: Use when the user asks about camera movements, shot types, or how to describe camera behavior in a Higgsfield prompt. Contains all named camera controls with descriptions, best use cases, and example prompt phrases.
 user-invocable: true
 metadata:
   tags: [higgsfield, camera, movement, dolly, crane, FPV, orbit, shot]

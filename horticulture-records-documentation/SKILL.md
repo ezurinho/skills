@@ -1,8 +1,6 @@
 ---
 name: horticulture-records-documentation
-description: |
-  Create and maintain accurate, auditable records for work with garden centres, landscapers and the public.
-  TRIGGERS - Use when a horticulturist and grower needs a records & documentation for garden centres, landscapers and the public in nurseries, glasshouses and gardens.
+description: Create and maintain accurate, auditable records for work with garden centres, landscapers and the public. TRIGGERS - Use when a horticulturist and grower needs a records & documentation for garden centres, landscapers and the public in nurseries, glasshouses and gardens.
 category: Horticulture
 license: MIT
 version: 1.0

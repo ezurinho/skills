@@ -1,8 +1,6 @@
 ---
 name: group-benefits-design
-description: |
-  Design group benefit programs.
-  TRIGGERS - Use when user needs help with group-benefits-design related tasks.
+description: Design group benefit programs. TRIGGERS - Use when user needs help with group-benefits-design related tasks.
 category: Insurance
 version: 1.0
 ---

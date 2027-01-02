@@ -1,17 +1,6 @@
 ---
 name: inkjs-design
-description: |
-  Ink.js (React for CLI) design and implementation guide.
-  Use when:
-  (1) Creating or modifying Ink.js components
-  (2) Implementing Ink-specific hooks (useInput, useApp, useFocus)
-  (3) Handling emoji/icon width issues (string-width workarounds)
-  (4) Building terminal-responsive layouts
-  (5) Managing multi-screen navigation
-  (6) Implementing animations (spinners, progress bars)
-  (7) Optimizing performance (React.memo, useMemo)
-  (8) Handling keyboard input and shortcuts
-  (9) Testing CLI UI (ink-testing-library)
+description: "Ink.js (React for CLI) design and implementation guide. Use when: (1) Creating or modifying Ink.js components (2) Implementing Ink-specific hooks (useInput, useApp, useFocus) (3) Handling emoji/icon width issues (string-width workarounds) (4) Building terminal-responsive layouts (5) Managing multi-screen navigation (6) Implementing animations (spinners, progress bars) (7) Optimizing performance (React.memo, useMemo) (8) Handling keyboard input and shortcuts (9) Testing CLI UI (ink-testing-library)"
 ---
 
 # Ink.js Design

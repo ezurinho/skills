@@ -1,10 +1,6 @@
 ---
 name: integration-test-implementation
-description: |
-  Create integration tests that verify API endpoints, database interactions, service communication,
-  and inter-component behavior using Pytest or Jest. Use when implementing integration tests,
-  API endpoint tests, database integration tests, contract tests, authentication flow tests,
-  or when testing components working together with real or near-real dependencies.
+description: Create integration tests that verify API endpoints, database interactions, service communication, and inter-component behavior using Pytest or Jest. Use when implementing integration tests, API endpoint tests, database integration tests, contract tests, authentication flow tests, or when testing components working together with real or near-real dependencies.
 ---
 
 # Integration Test Implementation

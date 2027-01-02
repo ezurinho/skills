@@ -1,10 +1,6 @@
 ---
 name: j-rig
-description: >-
-  Inspect and use the J-Rig refiner CLI to bootstrap evaluation metadata, score
-  a skill with an authorized provider, propose edits and inspect stored candidates.
-  Use when improving an existing SKILL.md with evaluation evidence. Trigger with
-  "refine this skill", "bootstrap an eval set" or "skill refiner status".
+description: Inspect and use the J-Rig refiner CLI to bootstrap evaluation metadata, score a skill with an authorized provider, propose edits and inspect stored candidates. Use when improving an existing SKILL.md with evaluation evidence. Trigger with "refine this skill", "bootstrap an eval set" or "skill refiner status".
 allowed-tools: Read, Write, Edit, Glob, Bash(j-rig:*), Bash(git:*), Bash(pnpm exec j-rig:*)
 version: 0.2.0
 author: Jeremy Longshore <jeremy@intentsolutions.io>

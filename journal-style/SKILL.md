@@ -1,10 +1,6 @@
 ---
 name: journal-style
-description: >
-  General rules for writing and polishing a scientific journal manuscript in English, and a method to build a measured
-  style profile for any target journal from comparator papers (style_profile.py: sentence length, passive voice, hedging,
-  punctuation, transitions). Use when polishing a paper, matching a journal's writing style, checking claims and numbers
-  before submission, or creating a new journal-<name> skill. Kata kunci: gaya penulisan jurnal, memoles naskah, artikel ilmiah.
+description: "General rules for writing and polishing a scientific journal manuscript in English, and a method to build a measured style profile for any target journal from comparator papers (style_profile.py: sentence length, passive voice, hedging, punctuation, transitions). Use when polishing a paper, matching a journal's writing style, checking claims and numbers before submission, or creating a new journal-<name> skill. Kata kunci: gaya penulisan jurnal, memoles naskah, artikel ilmiah."
 license: GPL-3.0
 ---
 

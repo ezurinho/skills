@@ -1,8 +1,6 @@
 ---
 name: hr-budget-planning
-description: |
-  Plan HR budgets.
-  TRIGGERS - Use when user needs help with hr-budget-planning related tasks.
+description: Plan HR budgets. TRIGGERS - Use when user needs help with hr-budget-planning related tasks.
 category: HR & People
 version: 1.0
 ---

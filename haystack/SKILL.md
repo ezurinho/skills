@@ -1,10 +1,6 @@
 ---
 name: haystack
-description: >-
-  Build production search and NLP pipelines with Haystack. Pipeline DAG composition,
-  document stores, retrievers, PromptBuilder (Jinja2), generators, evaluation, Hayhooks
-  deployment. Use when building search pipelines or comparing NLP application frameworks.
-  Do not use this skill for unrelated requests; route to the nearest named specialist.
+description: Build production search and NLP pipelines with Haystack. Pipeline DAG composition, document stores, retrievers, PromptBuilder (Jinja2), generators, evaluation, Hayhooks deployment. Use when building search pipelines or comparing NLP application frameworks. Do not use this skill for unrelated requests; route to the nearest named specialist.
 license: MIT
 metadata:
   author: Magnus Hedemark

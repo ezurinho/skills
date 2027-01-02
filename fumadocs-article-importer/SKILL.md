@@ -1,10 +1,6 @@
 ---
 name: fumadocs-article-importer
-description: >
-  Import external articles into a Fumadocs project with automatic multi-language
-  translation (en, zh, fr), AI-powered classification into 8 categories,
-  image processing, and MDX conversion. Use this skill when the user wants to
-  import an article from a URL into their Fumadocs documentation site.
+description: Import external articles into a Fumadocs project with automatic multi-language translation (en, zh, fr), AI-powered classification into 8 categories, image processing, and MDX conversion. Use this skill when the user wants to import an article from a URL into their Fumadocs documentation site.
 ---
 
 # Fumadocs Article Importer

@@ -1,8 +1,6 @@
 ---
 name: higher-education-lecturing-handover-briefing
-description: |
-  Hand over undergraduate and postgraduate students or active work to another professional without losing critical detail.
-  TRIGGERS - Use when a university lecturer needs a handover briefing for undergraduate and postgraduate students in a university department.
+description: Hand over undergraduate and postgraduate students or active work to another professional without losing critical detail. TRIGGERS - Use when a university lecturer needs a handover briefing for undergraduate and postgraduate students in a university department.
 category: Higher Education Lecturing
 license: MIT
 version: 1.0

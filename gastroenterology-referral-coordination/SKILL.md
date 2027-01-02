@@ -1,8 +1,6 @@
 ---
 name: gastroenterology-referral-coordination
-description: |
-  Refer patients with digestive system conditions onward and coordinate with other professionals and services.
-  TRIGGERS - Use when a gastroenterologist needs a referral & coordination for patients with digestive system conditions in an endoscopy unit and gastroenterology clinic.
+description: Refer patients with digestive system conditions onward and coordinate with other professionals and services. TRIGGERS - Use when a gastroenterologist needs a referral & coordination for patients with digestive system conditions in an endoscopy unit and gastroenterology clinic.
 category: Gastroenterology
 license: MIT
 version: 1.0

@@ -1,10 +1,8 @@
 ---
 name: juicebox-enterprise-rbac
-description: 'Configure Juicebox team access.
+description: "'Configure Juicebox team access. Trigger: \"juicebox rbac\", \"juicebox team roles\". '"
 
-  Trigger: "juicebox rbac", "juicebox team roles".
 
-  '
 allowed-tools: Read, Write, Edit, Grep
 version: 1.17.0
 license: MIT

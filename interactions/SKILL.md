@@ -1,5 +1,5 @@
 ---
-name: webflow-mcp:interactions
+name: interactions
 version: 2026.09.21
 description: Create, update, list, and delete Webflow IX3 interactions (GSAP animations) through Webflow MCP. Use when the user wants click/hover/load/scroll/mouse-move animations, interaction timelines, or data_interactions_tool / create_interaction payloads.
 ---

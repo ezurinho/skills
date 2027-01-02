@@ -1,12 +1,6 @@
 ---
-name: scientific-fa-translation-skill
-description: >
-  Translate English scientific and technical material into formal, natural
-  academic Persian (Farsi), or review existing Persian translations for
-  accuracy, terminology, fluency, and RTL typography. Supports research
-  papers, textbooks, technical documentation, and print-ready Persian PDFs.
-  Use for scientific Persian translation, ترجمه علمی، ترجمه تخصصی، and
-  بازبینی ترجمه علمی.
+name: isArman__scientific-fa-translation-skill
+description: Translate English scientific and technical material into formal, natural academic Persian (Farsi), or review existing Persian translations for accuracy, terminology, fluency, and RTL typography. Supports research papers, textbooks, technical documentation, and print-ready Persian PDFs. Use for scientific Persian translation, ترجمه علمی، ترجمه تخصصی، and بازبینی ترجمه علمی.
 ---
 
 # Scientific Persian translation

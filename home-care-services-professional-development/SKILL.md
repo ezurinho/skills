@@ -1,8 +1,6 @@
 ---
 name: home-care-services-professional-development
-description: |
-  Plan and evidence continuing professional development for a practising home care manager and carer.
-  TRIGGERS - Use when a home care manager and carer needs a continuing professional development plan for people receiving care at home and their families in clients' homes.
+description: Plan and evidence continuing professional development for a practising home care manager and carer. TRIGGERS - Use when a home care manager and carer needs a continuing professional development plan for people receiving care at home and their families in clients' homes.
 category: Home Care Services
 license: MIT
 version: 1.0

@@ -1,8 +1,6 @@
 ---
 name: hairdressing-quality-audit
-description: |
-  Audit the quality of hairdresser work in hair salons and barbershops and drive measurable improvement.
-  TRIGGERS - Use when a hairdresser needs a quality audit for salon clients in hair salons and barbershops.
+description: Audit the quality of hairdresser work in hair salons and barbershops and drive measurable improvement. TRIGGERS - Use when a hairdresser needs a quality audit for salon clients in hair salons and barbershops.
 category: Hairdressing
 license: MIT
 version: 1.0

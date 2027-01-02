@@ -1,8 +1,6 @@
 ---
 name: impresion-3d
-description: >
-  Optimización de modelos, parámetros de impresión y resolución de problemas para impresión 3D (FDM y Resina).
-  Trigger: Cuando hables de archivos STL, soportes, laminado, fallos de impresión o materiales 3D.
+description: "Optimización de modelos, parámetros de impresión y resolución de problemas para impresión 3D (FDM y Resina). Trigger: Cuando hables de archivos STL, soportes, laminado, fallos de impresión o materiales 3D."
 metadata:
   author: SkullRender
   version: "1.0"

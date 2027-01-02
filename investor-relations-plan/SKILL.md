@@ -1,8 +1,6 @@
 ---
 name: investor-relations-plan
-description: |
-  Design investor relations plans.
-  TRIGGERS - Use when user needs help with investor-relations-plan related tasks.
+description: Design investor relations plans. TRIGGERS - Use when user needs help with investor-relations-plan related tasks.
 category: Startup
 version: 1.0
 ---

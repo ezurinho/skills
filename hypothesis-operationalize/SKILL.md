@@ -1,8 +1,6 @@
 ---
 name: hypothesis-operationalize
-description: >-
-  Operationalizes a hypothesis into measurable variables from definitions the
-  user supplies. Use when the user asks to make a hypothesis testable.
+description: Operationalizes a hypothesis into measurable variables from definitions the user supplies. Use when the user asks to make a hypothesis testable.
 license: Apache-2.0
 metadata:
   category: research-methods

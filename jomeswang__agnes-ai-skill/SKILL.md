@@ -1,5 +1,5 @@
 ---
-name: agnes-ai-skill
+name: jomeswang__agnes-ai-skill
 version: 1.2.2
 description: "Use when the user wants Agnes AI text, image, or video generation and should execute it through the agnes-ai-cli command line instead of hand-writing raw HTTP requests."
 tags:

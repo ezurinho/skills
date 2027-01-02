@@ -1,7 +1,6 @@
 ---
 name: initialize-tdd
-description: >-
-  Use when the user asks to initialize a brand-new TDD project. Do not use for adding TDD to an existing project.
+description: Use when the user asks to initialize a brand-new TDD project. Do not use for adding TDD to an existing project.
 ---
 
 

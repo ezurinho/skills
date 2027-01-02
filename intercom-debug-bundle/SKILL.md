@@ -1,18 +1,12 @@
 ---
 name: intercom-debug-bundle
-description: 'Collect Intercom debug evidence for support tickets and troubleshooting.
+description: "'Collect Intercom debug evidence for support tickets and troubleshooting. Use when encountering persistent Intercom API issues, auth or rate-limit failures, or preparing a diagnostic bundle to attach to an Intercom support ticket. Trigger with phrases like \"intercom debug\", \"intercom support bundle\", \"collect intercom logs\", \"intercom diagnostic\", \"intercom troubleshoot\". '"
 
-  Use when encountering persistent Intercom API issues, auth or rate-limit
 
-  failures, or preparing a diagnostic bundle to attach to an Intercom support
 
-  ticket.
 
-  Trigger with phrases like "intercom debug", "intercom support bundle",
 
-  "collect intercom logs", "intercom diagnostic", "intercom troubleshoot".
 
-  '
 allowed-tools: Bash(grep:*), Bash(curl:*), Bash(tar:*), Bash(npm:*), Bash(node:*)
 version: 1.6.0
 license: MIT

@@ -1,16 +1,6 @@
 ---
 name: hunter-interview
-description: >-
-  Interview Coach. Runs mock interviews with the questions this company
-  actually asks, from a question bank that cites each company's own published
-  interview-prep pages (Google, Meta, NVIDIA, Netflix, Amazon) and marks
-  everything else as community-reported. Shows the company's interview loop,
-  asks one question at a time, checks every answer for Situation, Task,
-  Action, Result and a number, coaches the weak part, logs the session and
-  tells you what to practice next. Use when the user says "mock interview",
-  "practice interview", "prep me for Google", "what does Amazon ask",
-  "Leadership Principles", "behavioral questions", "STAR", "system design
-  practice", "interview tomorrow", or when a role moves to screen or interview.
+description: Interview Coach. Runs mock interviews with the questions this company actually asks, from a question bank that cites each company's own published interview-prep pages (Google, Meta, NVIDIA, Netflix, Amazon) and marks everything else as community-reported. Shows the company's interview loop, asks one question at a time, checks every answer for Situation, Task, Action, Result and a number, coaches the weak part, logs the session and tells you what to practice next. Use when the user says "mock interview", "practice interview", "prep me for Google", "what does Amazon ask", "Leadership Principles", "behavioral questions", "STAR", "system design practice", "interview tomorrow", or when a role moves to screen or interview.
 argument-hint: "[company] [round]"
 ---
 

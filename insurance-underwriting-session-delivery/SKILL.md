@@ -1,8 +1,6 @@
 ---
 name: insurance-underwriting-session-delivery
-description: |
-  Prepare for and deliver a professional session or appointment for brokers, policyholders and insurers in insurance offices.
-  TRIGGERS - Use when a insurance underwriter needs a session delivery guide for brokers, policyholders and insurers in insurance offices.
+description: Prepare for and deliver a professional session or appointment for brokers, policyholders and insurers in insurance offices. TRIGGERS - Use when a insurance underwriter needs a session delivery guide for brokers, policyholders and insurers in insurance offices.
 category: Insurance Underwriting
 license: MIT
 version: 1.0

@@ -1,8 +1,6 @@
 ---
 name: geological-surveying-compliance-checklist
-description: |
-  Check work in field sites and laboratories against the laws, standards and codes that govern a engineering geologist and surveyor.
-  TRIGGERS - Use when a engineering geologist and surveyor needs a compliance & standards checklist for mining, construction and environmental clients in field sites and laboratories.
+description: Check work in field sites and laboratories against the laws, standards and codes that govern a engineering geologist and surveyor. TRIGGERS - Use when a engineering geologist and surveyor needs a compliance & standards checklist for mining, construction and environmental clients in field sites and laboratories.
 category: Geological Surveying
 license: MIT
 version: 1.0

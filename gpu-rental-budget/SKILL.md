@@ -3,7 +3,7 @@ name: gpu-rental-budget
 description: "Compare GPU rental quotes by total job cost before provisioning. Check whole-node rounding, time minimums, placement and whether an independent fallback fits a USD cap."
 category: cloud
 technologies: []
-risk: safe
+risk: low
 source: self
 source_type: self
 license: CC-BY-4.0

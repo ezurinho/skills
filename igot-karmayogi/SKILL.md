@@ -1,14 +1,6 @@
 ---
 name: igot-karmayogi
-description: >
-  Automates iGOT Karmayogi portal (portal.igotkarmayogi.gov.in) using OpenClaw's
-  built-in Playwright managed browser. Use this skill whenever the user mentions iGOT,
-  Karmayogi, government courses, civil servant training, Mission Karmayogi, or wants to:
-  play course videos, enroll in courses, complete assessments, download certificates, or
-  track learning progress. Trigger for phrases like "do my iGOT courses", "complete
-  karmayogi", "play the videos", "get my certificate from igot", "finish my assigned
-  courses", "continue my paused course". The skill launches its own browser, runs fully
-  autonomously, and only contacts the user for login and genuine errors after 3 retries.
+description: "Automates iGOT Karmayogi portal (portal.igotkarmayogi.gov.in) using OpenClaw's built-in Playwright managed browser. Use this skill whenever the user mentions iGOT, Karmayogi, government courses, civil servant training, Mission Karmayogi, or wants to: play course videos, enroll in courses, complete assessments, download certificates, or track learning progress. Trigger for phrases like \"do my iGOT courses\", \"complete karmayogi\", \"play the videos\", \"get my certificate from igot\", \"finish my assigned courses\", \"continue my paused course\". The skill launches its own browser, runs fully autonomously, and only contacts the user for login and genuine errors after 3 retries."
 metadata:
   clawdbot:
     emoji: "🎓"

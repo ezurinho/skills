@@ -1,8 +1,6 @@
 ---
 name: hotel-interior-design
-description: |
-  Design hotel interiors.
-  TRIGGERS - Use when user needs help with hotel-interior-design related tasks.
+description: Design hotel interiors. TRIGGERS - Use when user needs help with hotel-interior-design related tasks.
 category: Interior Design
 version: 1.0
 ---

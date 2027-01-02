@@ -1,8 +1,6 @@
 ---
 name: immigration-law-supplies-procurement
-description: |
-  Specify, source and manage the supplies and materials used in a law firm and immigration tribunals.
-  TRIGGERS - Use when a immigration solicitor needs a supplies & procurement for individuals, families and employers navigating immigration rules in a law firm and immigration tribunals.
+description: Specify, source and manage the supplies and materials used in a law firm and immigration tribunals. TRIGGERS - Use when a immigration solicitor needs a supplies & procurement for individuals, families and employers navigating immigration rules in a law firm and immigration tribunals.
 category: Immigration Law
 license: MIT
 version: 1.0

@@ -1,12 +1,6 @@
 ---
 name: gr
-description: >
-  Route product-growth requests to one Gingiris specialist skill. Use for broad
-  or explicit requests about PMF budgets, launch, Product Hunt, GitHub/open-source growth,
-  SEO/GEO, B2B/PLG, ASO, interviews, competitors, KOL, UGC, community, content,
-  backlinks, or README conversion, including 出海增长、产品发布、找增长渠道、竞品分析、
-  用户访谈、社区运营. Ask short multiple-choice questions only when the route is
-  unclear; then load and run one specialist rather than the full collection.
+description: Route product-growth requests to one Gingiris specialist skill. Use for broad or explicit requests about PMF budgets, launch, Product Hunt, GitHub/open-source growth, SEO/GEO, B2B/PLG, ASO, interviews, competitors, KOL, UGC, community, content, backlinks, or README conversion, including 出海增长、产品发布、找增长渠道、竞品分析、 用户访谈、社区运营. Ask short multiple-choice questions only when the route is unclear; then load and run one specialist rather than the full collection.
 ---
 
 # Gingiris Growth Router

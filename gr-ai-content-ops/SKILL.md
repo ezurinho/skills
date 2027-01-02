@@ -1,11 +1,6 @@
 ---
 name: gr-ai-content-ops
-description: >-
-  Build or audit an evidence-led AI content operation: competitor research, SEO/GEO keyword and content positioning, source libraries, channel roles,
-  weekly calendars, editorial gates, repurposing, distribution receipts and business
-  measurement. Use when planning 内容运营、内容矩阵、周排期、多平台分发、素材库 and content workflow
-  recovery, 选题、内容日历、内容SOP、一鱼多吃、内容复盘 and publishing receipts.
-  For a single supplied article rewrite, keep the scope to that deliverable.
+description: "Build or audit an evidence-led AI content operation: competitor research, SEO/GEO keyword and content positioning, source libraries, channel roles, weekly calendars, editorial gates, repurposing, distribution receipts and business measurement. Use when planning 内容运营、内容矩阵、周排期、多平台分发、素材库 and content workflow recovery, 选题、内容日历、内容SOP、一鱼多吃、内容复盘 and publishing receipts. For a single supplied article rewrite, keep the scope to that deliverable."
 license: MIT
 metadata:
   version: "1.5.0"

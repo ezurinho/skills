@@ -1,5 +1,5 @@
 ---
-name: jds-figure
+name: jadense-ai__jds-figure
 description: 按科研证据规划、绘制和续改可编辑论文插图。适用于数据图、机理图、三维装置、材料结构、多面板组图、图形摘要及按期刊规范检查和交付。
 ---
 

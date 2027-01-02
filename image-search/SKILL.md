@@ -1,5 +1,5 @@
 ---
-name: "image_search"
+name: image-search
 description: "Search the web by text query for image URLs and source pages for feeds, artifacts, and visual references. Does not identify a supplied image or person."
 metadata: { "includeInPrompt": true }
 ---

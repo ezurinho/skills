@@ -2,7 +2,7 @@
 name: image-zoom-360
 description: "Boost product confidence with high-res image zoom, 360-degree spin views, and inline video so shoppers can examine products closely before buying"
 category: storefront-ui
-risk: safe
+risk: low
 source: curated
 date_added: "2026-03-12"
 tags: [images, zoom, 360-view, video, product-gallery, media, performance]

@@ -1,8 +1,6 @@
 ---
 name: geological-surveying-cost-estimate-quotes
-description: |
-  Build transparent, defensible cost estimates and quotes as a engineering geologist and surveyor.
-  TRIGGERS - Use when a engineering geologist and surveyor needs a cost estimates & quotes for mining, construction and environmental clients in field sites and laboratories.
+description: Build transparent, defensible cost estimates and quotes as a engineering geologist and surveyor. TRIGGERS - Use when a engineering geologist and surveyor needs a cost estimates & quotes for mining, construction and environmental clients in field sites and laboratories.
 category: Geological Surveying
 license: MIT
 version: 1.0

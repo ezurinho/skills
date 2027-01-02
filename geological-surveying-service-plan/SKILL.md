@@ -1,8 +1,6 @@
 ---
 name: geological-surveying-service-plan
-description: |
-  Design a realistic, measurable service plan for mining, construction and environmental clients as a engineering geologist and surveyor.
-  TRIGGERS - Use when a engineering geologist and surveyor needs a service plan design for mining, construction and environmental clients in field sites and laboratories.
+description: Design a realistic, measurable service plan for mining, construction and environmental clients as a engineering geologist and surveyor. TRIGGERS - Use when a engineering geologist and surveyor needs a service plan design for mining, construction and environmental clients in field sites and laboratories.
 category: Geological Surveying
 license: MIT
 version: 1.0

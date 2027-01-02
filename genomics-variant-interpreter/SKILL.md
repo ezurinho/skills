@@ -1,9 +1,6 @@
 ---
 name: genomics-variant-interpreter
-description: >
-  Interpret genomic variants using ClinVar, gnomAD, and other genomic
-  databases. Provides pathogenicity classification and clinical significance
-  assessment.
+description: Interpret genomic variants using ClinVar, gnomAD, and other genomic databases. Provides pathogenicity classification and clinical significance assessment.
 ---
 
 # Genomic Variant Interpretation

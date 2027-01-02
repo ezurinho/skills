@@ -1,8 +1,6 @@
 ---
 name: geological-surveying-follow-up-maintenance
-description: |
-  Plan follow-up and maintenance so gains for mining, construction and environmental clients are checked and sustained.
-  TRIGGERS - Use when a engineering geologist and surveyor needs a follow-up & maintenance schedule for mining, construction and environmental clients in field sites and laboratories.
+description: Plan follow-up and maintenance so gains for mining, construction and environmental clients are checked and sustained. TRIGGERS - Use when a engineering geologist and surveyor needs a follow-up & maintenance schedule for mining, construction and environmental clients in field sites and laboratories.
 category: Geological Surveying
 license: MIT
 version: 1.0

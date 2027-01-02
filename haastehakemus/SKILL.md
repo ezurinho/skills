@@ -1,12 +1,6 @@
 ---
 name: haastehakemus
-description: >
-  Riita-asian haastehakemuksen laatiminen ja tarkistus oikeudenkäymiskaaren (4/1734)
-  mukaan: kantajan vaatimukset, niiden perusteet, todisteet, oikeudenkäyntikulut,
-  toimivalta ja prosessiosoite. Käytä tätä skilliä, kun käyttäjä panee vireille tai
-  laatii riita-asian kannetta käräjäoikeudessa, kirjoittaa haastehakemusta, kysyy mitä
-  kanteessa on esitettävä, miten vaatimus muotoillaan, tai mainitsee haastehakemuksen,
-  kanteen, kantajan, vastaajan tai vireillepanon.
+description: "Riita-asian haastehakemuksen laatiminen ja tarkistus oikeudenkäymiskaaren (4/1734) mukaan: kantajan vaatimukset, niiden perusteet, todisteet, oikeudenkäyntikulut, toimivalta ja prosessiosoite. Käytä tätä skilliä, kun käyttäjä panee vireille tai laatii riita-asian kannetta käräjäoikeudessa, kirjoittaa haastehakemusta, kysyy mitä kanteessa on esitettävä, miten vaatimus muotoillaan, tai mainitsee haastehakemuksen, kanteen, kantajan, vastaajan tai vireillepanon."
 ---
 
 # Haastehakemus — riita-asian kanne käräjäoikeudessa

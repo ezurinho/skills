@@ -1,8 +1,6 @@
 ---
 name: hotel-pre-opening-plan
-description: |
-  Plan hotel pre-opening activities.
-  TRIGGERS - Use when user needs help with hotel-pre-opening-plan related tasks.
+description: Plan hotel pre-opening activities. TRIGGERS - Use when user needs help with hotel-pre-opening-plan related tasks.
 category: Hospitality
 version: 1.0
 ---

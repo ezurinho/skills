@@ -1,8 +1,6 @@
 ---
 name: health-check-design
-description: |
-  Design health check endpoints and monitoring.
-  TRIGGERS - Use when user needs help with health-check-design related tasks.
+description: Design health check endpoints and monitoring. TRIGGERS - Use when user needs help with health-check-design related tasks.
 category: Development
 version: 1.0
 ---

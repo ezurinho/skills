@@ -1,12 +1,6 @@
 ---
 name: github-review
-description: |
-  Review a GitHub pull request — the PR-review behavior that used to live in the built-in
-  `/review`, split out now that `/review` is the review orchestrator. Fetches the PR with `gh`,
-  reviews the diff at an evidence-graded bar (only a fully-traced finding is blocking), and
-  optionally posts inline PR comments. For your uncommitted working diff use `/review` instead;
-  this command is specifically for a PR. Triggers on `/github-review`, `/github-review <pr>`,
-  "review this pull request", "review PR #N".
+description: "Review a GitHub pull request — the PR-review behavior that used to live in the built-in `/review`, split out now that `/review` is the review orchestrator. Fetches the PR with `gh`, reviews the diff at an evidence-graded bar (only a fully-traced finding is blocking), and optionally posts inline PR comments. For your uncommitted working diff use `/review` instead; this command is specifically for a PR. Triggers on `/github-review`, `/github-review <pr>`, \"review this pull request\", \"review PR #N\"."
 user_invocable: true
 ---
 

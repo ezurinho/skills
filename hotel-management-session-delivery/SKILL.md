@@ -1,8 +1,6 @@
 ---
 name: hotel-management-session-delivery
-description: |
-  Prepare for and deliver a professional session or appointment for guests, hotel teams and owners in hotels and resorts.
-  TRIGGERS - Use when a hotel manager needs a session delivery guide for guests, hotel teams and owners in hotels and resorts.
+description: Prepare for and deliver a professional session or appointment for guests, hotel teams and owners in hotels and resorts. TRIGGERS - Use when a hotel manager needs a session delivery guide for guests, hotel teams and owners in hotels and resorts.
 category: Hotel Management
 license: MIT
 version: 1.0

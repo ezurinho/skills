@@ -1,16 +1,11 @@
 ---
 name: intercom-common-errors
-description: 'Diagnose and fix Intercom API errors by HTTP status code and error type.
+description: "'Diagnose and fix Intercom API errors by HTTP status code and error type. Use when encountering Intercom errors, debugging failed API requests, or troubleshooting integration issues. Trigger with phrases like \"intercom error\", \"fix intercom\", \"intercom not working\", \"debug intercom\", \"intercom 401\", \"intercom 429\". '"
 
-  Use when encountering Intercom errors, debugging failed API requests,
 
-  or troubleshooting integration issues.
 
-  Trigger with phrases like "intercom error", "fix intercom",
 
-  "intercom not working", "debug intercom", "intercom 401", "intercom 429".
 
-  '
 allowed-tools: Read, Grep, Bash(curl:*)
 version: 1.6.0
 license: MIT

@@ -1,8 +1,6 @@
 ---
 name: industrial-engineering-new-client-onboarding
-description: |
-  Onboard manufacturing and service organisations smoothly into a industrial engineer's service in factories, warehouses and service operations.
-  TRIGGERS - Use when a industrial engineer needs a new client onboarding pack for manufacturing and service organisations in factories, warehouses and service operations.
+description: Onboard manufacturing and service organisations smoothly into a industrial engineer's service in factories, warehouses and service operations. TRIGGERS - Use when a industrial engineer needs a new client onboarding pack for manufacturing and service organisations in factories, warehouses and service operations.
 category: Industrial Engineering
 license: MIT
 version: 1.0

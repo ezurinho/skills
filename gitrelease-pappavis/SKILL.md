@@ -1,5 +1,5 @@
 ---
-name: gitrelease
+name: gitrelease-pappavis
 description: "Werk plaaslike GitHub-repositories veilig by en installeer die nuutste geskikte GitHub-release. Gebruik vir 'gitrelease update/check/status/rollback NAAM', insluitend ML-Studio, op macOS, Linux of Windows."
 ---
 

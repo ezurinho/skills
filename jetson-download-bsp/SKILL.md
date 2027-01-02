@@ -1,9 +1,6 @@
 ---
 name: jetson-download-bsp
-description: >-
-  Download NVIDIA Jetson Linux BSP artifacts (BSP tarball, sample
-  rootfs, public_sources, x-tools, guides) for the active target. Use
-  for Auto Setup; not for extraction or profile edits.
+description: Download NVIDIA Jetson Linux BSP artifacts (BSP tarball, sample rootfs, public_sources, x-tools, guides) for the active target. Use for Auto Setup; not for extraction or profile edits.
 version: 0.0.1
 license: "Apache-2.0"
 metadata:

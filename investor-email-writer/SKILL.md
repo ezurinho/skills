@@ -1,8 +1,6 @@
 ---
 name: investor-email-writer
-description: |
-  Write investor outreach emails.
-  TRIGGERS - Use when user needs help with investor-email-writer related tasks.
+description: Write investor outreach emails. TRIGGERS - Use when user needs help with investor-email-writer related tasks.
 category: Startup
 version: 1.0
 ---

@@ -1,8 +1,6 @@
 ---
 name: investment-analysis-cost-estimate-quotes
-description: |
-  Build transparent, defensible cost estimates and quotes as a investment analyst.
-  TRIGGERS - Use when a investment analyst needs a cost estimates & quotes for fund managers, investors and research subscribers in investment firms.
+description: Build transparent, defensible cost estimates and quotes as a investment analyst. TRIGGERS - Use when a investment analyst needs a cost estimates & quotes for fund managers, investors and research subscribers in investment firms.
 category: Investment Analysis
 license: MIT
 version: 1.0

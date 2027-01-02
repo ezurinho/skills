@@ -1,7 +1,6 @@
 ---
 name: ideogram-local-dev-loop
-description: >-
-  Build a fixture-first local loop for Ideogram multipart requests, async states, safety outcomes, and expiring assets. Use when developing or testing without uncontrolled API spend. Trigger with "mock Ideogram locally", "test Ideogram fixtures", or "debug an Ideogram adapter".
+description: Build a fixture-first local loop for Ideogram multipart requests, async states, safety outcomes, and expiring assets. Use when developing or testing without uncontrolled API spend. Trigger with "mock Ideogram locally", "test Ideogram fixtures", or "debug an Ideogram adapter".
 allowed-tools: Read,Glob,Grep,Write,Edit
 argument-hint: "<adapter-path> <test-command> [live-smoke-flag]"
 version: 1.11.0

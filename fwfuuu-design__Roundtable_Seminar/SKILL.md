@@ -1,5 +1,5 @@
 ---
-name: run-roundtable-seminar
+name: fwfuuu-design__Roundtable_Seminar
 description: Run a strict truth-seeking roundtable seminar in Chinese for a user-provided topic. Use when the user asks to start or continue a roundtable, seminar, multi-perspective debate, or expert dialogue that follows fixed commands: 可, 止, 深入此节, 引入新人物, 提问. The skill must dynamically invite exactly four real, top-tier domain figures for the initial round, allow later added real figures through 引入新人物, allow user questions through 提问, moderate dialectical discussion, synthesize each round with an ASCII thinking framework, and end only after the user stops.
 ---
 

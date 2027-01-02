@@ -1,5 +1,5 @@
 ---
-name: gworkspace-gws-modelarmor-sanitize-response
+name: gws-modelarmor-sanitize-response
 description: "Google Model Armor: Sanitize a model response through a Model Armor template."
 metadata:
   version: 0.22.5

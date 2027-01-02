@@ -1,8 +1,6 @@
 ---
 name: general-surgery-scheduling-workload
-description: |
-  Plan schedules, caseloads and turnaround times for a general surgeon in a surgical ward, theatre and outpatient clinic.
-  TRIGGERS - Use when a general surgeon needs a scheduling & workload management for patients needing abdominal and general surgical care in a surgical ward, theatre and outpatient clinic.
+description: Plan schedules, caseloads and turnaround times for a general surgeon in a surgical ward, theatre and outpatient clinic. TRIGGERS - Use when a general surgeon needs a scheduling & workload management for patients needing abdominal and general surgical care in a surgical ward, theatre and outpatient clinic.
 category: General Surgery
 license: MIT
 version: 1.0

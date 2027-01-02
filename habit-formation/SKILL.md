@@ -1,7 +1,6 @@
 ---
 name: habit-formation
-description: >-
-  Evidence-based techniques for building habits and changing behavior. Use when someone wants to start exercising, quit a bad habit, build a daily practice, or has repeatedly failed to make a change stick.
+description: Evidence-based techniques for building habits and changing behavior. Use when someone wants to start exercising, quit a bad habit, build a daily practice, or has repeatedly failed to make a change stick.
 metadata:
   category: mind
   tagline: >-

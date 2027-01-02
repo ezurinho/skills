@@ -1,5 +1,5 @@
 ---
-name: 高并发系统设计
+name: high-concurrency
 description: "当设计高并发系统时，分析并发模式，优化系统性能，解决资源竞争。验证并发架构，设计扩展策略，和最佳实践。"
 license: MIT
 ---

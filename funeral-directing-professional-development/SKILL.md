@@ -1,8 +1,6 @@
 ---
 name: funeral-directing-professional-development
-description: |
-  Plan and evidence continuing professional development for a practising funeral director.
-  TRIGGERS - Use when a funeral director needs a continuing professional development plan for bereaved families in funeral homes, crematoria and cemeteries.
+description: Plan and evidence continuing professional development for a practising funeral director. TRIGGERS - Use when a funeral director needs a continuing professional development plan for bereaved families in funeral homes, crematoria and cemeteries.
 category: Funeral Directing
 license: MIT
 version: 1.0

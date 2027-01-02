@@ -1,8 +1,6 @@
 ---
 name: internship-program-design
-description: |
-  Design internship programs with development.
-  TRIGGERS - Use when user needs help with internship-program-design related tasks.
+description: Design internship programs with development. TRIGGERS - Use when user needs help with internship-program-design related tasks.
 category: HR & People
 version: 1.0
 ---

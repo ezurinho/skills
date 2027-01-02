@@ -1,11 +1,6 @@
 ---
 name: jira-ticket-creator
-description: |
-  Create Jira tickets from meeting notes, user stories, or quick lists. Use this skill when:
-  - User says "create tickets", "make Jira tickets from", "push to Jira"
-  - User has meeting action items to convert to tickets
-  - User has user stories from a spec to push to the backlog
-  - User wants to batch-create tasks, stories, or bugs
+description: "Create Jira tickets from meeting notes, user stories, or quick lists. Use this skill when: - User says \"create tickets\", \"make Jira tickets from\", \"push to Jira\" - User has meeting action items to convert to tickets - User has user stories from a spec to push to the backlog - User wants to batch-create tasks, stories, or bugs"
 ---
 
 # Jira Ticket Creator

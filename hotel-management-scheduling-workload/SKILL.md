@@ -1,8 +1,6 @@
 ---
 name: hotel-management-scheduling-workload
-description: |
-  Plan schedules, caseloads and turnaround times for a hotel manager in hotels and resorts.
-  TRIGGERS - Use when a hotel manager needs a scheduling & workload management for guests, hotel teams and owners in hotels and resorts.
+description: Plan schedules, caseloads and turnaround times for a hotel manager in hotels and resorts. TRIGGERS - Use when a hotel manager needs a scheduling & workload management for guests, hotel teams and owners in hotels and resorts.
 category: Hotel Management
 license: MIT
 version: 1.0

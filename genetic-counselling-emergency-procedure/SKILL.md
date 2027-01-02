@@ -1,8 +1,6 @@
 ---
 name: genetic-counselling-emergency-procedure
-description: |
-  Respond to emergencies in a clinical genetics service calmly, in role and in the right order.
-  TRIGGERS - Use when a genetic counsellor needs a emergency response procedure for individuals and families with or at risk of inherited conditions in a clinical genetics service.
+description: Respond to emergencies in a clinical genetics service calmly, in role and in the right order. TRIGGERS - Use when a genetic counsellor needs a emergency response procedure for individuals and families with or at risk of inherited conditions in a clinical genetics service.
 category: Genetic Counselling
 license: MIT
 version: 1.0

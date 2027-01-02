@@ -1,5 +1,5 @@
 ---
-name: "Icelandic Privacy Review"
+name: icelandic-privacy-review-magnus-smarason
 description: "Use this skill when asked to review data protection or privacy compliance under Icelandic law and GDPR. Triggers on requests involving personal data processing, privacy policies, DPIA assessments, kennitala handling, Persónuvernd filings, or cross-border data transfers from Iceland."
 metadata:
   author: "Magnus Smári Smárason"

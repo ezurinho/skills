@@ -1,8 +1,6 @@
 ---
 name: insurance-broking-handover-briefing
-description: |
-  Hand over businesses and individuals buying insurance or active work to another professional without losing critical detail.
-  TRIGGERS - Use when a insurance broker needs a handover briefing for businesses and individuals buying insurance in brokerages and client premises.
+description: Hand over businesses and individuals buying insurance or active work to another professional without losing critical detail. TRIGGERS - Use when a insurance broker needs a handover briefing for businesses and individuals buying insurance in brokerages and client premises.
 category: Insurance Broking
 license: MIT
 version: 1.0

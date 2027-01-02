@@ -1,8 +1,6 @@
 ---
 name: government-cybersecurity-plan
-description: |
-  Design government cybersecurity.
-  TRIGGERS - Use when user needs help with government-cybersecurity-plan related tasks.
+description: Design government cybersecurity. TRIGGERS - Use when user needs help with government-cybersecurity-plan related tasks.
 category: Government
 version: 1.0
 ---

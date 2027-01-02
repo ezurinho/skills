@@ -1,5 +1,5 @@
 ---
-name: prompt-token-budget
+name: iulick27__prompt-token-budget
 description: Estimates prompt token counts and API cost across models without calling any API, and proposes meaning-preserving cuts to fit a budget. Use when the user asks what a prompt costs, whether it fits a context window, or how to shrink it.
 ---
 

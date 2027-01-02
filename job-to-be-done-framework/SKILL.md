@@ -1,8 +1,6 @@
 ---
 name: job-to-be-done-framework
-description: |
-  Apply jobs-to-be-done framework.
-  TRIGGERS - Use when user needs help with job-to-be-done-framework related tasks.
+description: Apply jobs-to-be-done framework. TRIGGERS - Use when user needs help with job-to-be-done-framework related tasks.
 category: Product Management
 version: 1.0
 ---

@@ -1,8 +1,6 @@
 ---
 name: funnel-analysis-tool
-description: |
-  Build funnel analysis tools and reports.
-  TRIGGERS - Use when user needs help with funnel-analysis-tool related tasks.
+description: Build funnel analysis tools and reports. TRIGGERS - Use when user needs help with funnel-analysis-tool related tasks.
 category: Data & Analytics
 version: 1.0
 ---

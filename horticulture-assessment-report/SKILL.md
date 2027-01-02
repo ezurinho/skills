@@ -1,8 +1,6 @@
 ---
 name: horticulture-assessment-report
-description: |
-  Assess garden centres, landscapers and the public and write a defensible findings report as a horticulturist and grower.
-  TRIGGERS - Use when a horticulturist and grower needs a assessment & findings report for garden centres, landscapers and the public in nurseries, glasshouses and gardens.
+description: Assess garden centres, landscapers and the public and write a defensible findings report as a horticulturist and grower. TRIGGERS - Use when a horticulturist and grower needs a assessment & findings report for garden centres, landscapers and the public in nurseries, glasshouses and gardens.
 category: Horticulture
 license: MIT
 version: 1.0

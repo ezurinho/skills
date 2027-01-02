@@ -1,8 +1,6 @@
 ---
 name: game-publisher-pitch
-description: |
-  Create game publisher pitches.
-  TRIGGERS - Use when user needs help with game-publisher-pitch related tasks.
+description: Create game publisher pitches. TRIGGERS - Use when user needs help with game-publisher-pitch related tasks.
 category: Gaming
 version: 1.0
 ---

@@ -1,13 +1,7 @@
 ---
 name: jetson-video-benchmark
 license: "Apache-2.0"
-description: >-
-  Use when measuring Jetson Video Codec SDK or PyNvVideoCodec encode/decode
-  throughput, comparing presets or surfaces, testing codec-worker capacity
-  with authenticated samples and user media, or producing a clearly labeled
-  documentation-derived planning estimate when representative media is absent.
-  Also use for a video request limited to PSNR or SSIM, to apply the terminal
-  scope response.
+description: Use when measuring Jetson Video Codec SDK or PyNvVideoCodec encode/decode throughput, comparing presets or surfaces, testing codec-worker capacity with authenticated samples and user media, or producing a clearly labeled documentation-derived planning estimate when representative media is absent. Also use for a video request limited to PSNR or SSIM, to apply the terminal scope response.
 metadata:
   author: "Vinit Bansal <vinitkumarb@nvidia.com>"
   tags: [jetson, video-codec-sdk, pynvvideocodec, benchmark, nvenc, nvdec]

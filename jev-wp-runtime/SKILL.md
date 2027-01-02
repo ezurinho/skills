@@ -1,11 +1,6 @@
 ---
 name: jev-wp-runtime
-description: >-
-  Use when calling Jev from WordPress or PHP: copying the dependency-free
-  REST client, caching a Jev answer in a transient, adding a WP-CLI command
-  or a REST route that asks Jev, or batching Jev calls through WP-Cron or
-  Action Scheduler. Load this before wiring Jev into a plugin, a theme, or
-  any PHP codebase with no Node or Python runtime beside it.
+description: "Use when calling Jev from WordPress or PHP: copying the dependency-free REST client, caching a Jev answer in a transient, adding a WP-CLI command or a REST route that asks Jev, or batching Jev calls through WP-Cron or Action Scheduler. Load this before wiring Jev into a plugin, a theme, or any PHP codebase with no Node or Python runtime beside it."
 metadata:
   group: wordpress
   wave: 1

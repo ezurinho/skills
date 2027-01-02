@@ -1,19 +1,6 @@
 ---
 name: india-budget
-description: >-
-  Budget Manager for NSE / BSE day trades. Sizes every position to your
-  budget and your max loss per trade in rupees, charges included. Reads the
-  trade plan from india-exit (entry, stop, target), finds the whole shares
-  that fit inside four limits (max loss at the stop plus Zerodha's round-trip
-  charges, position cap, max order, cash after your buffer, no MIS margin),
-  says which limit decided it, and writes ONE order proposal to
-  trader-in/orders.json: the entry in the exact shape of Zerodha Kite's
-  place_order plus an exit plan (SL-M stop and LIMIT target for MIS, a
-  two-leg GTT for CNC). A stop too far away for your max loss is a plain
-  refusal, not a smaller order. Nothing is placed. Use when the user says
-  "how many shares", "size this trade", "how much should I buy", "I have
-  ₹50,000", "I only want to risk ₹500 a trade", "set my rules", "keep 10% in
-  cash", or after /india-exit writes a plan.
+description: "Budget Manager for NSE / BSE day trades. Sizes every position to your budget and your max loss per trade in rupees, charges included. Reads the trade plan from india-exit (entry, stop, target), finds the whole shares that fit inside four limits (max loss at the stop plus Zerodha's round-trip charges, position cap, max order, cash after your buffer, no MIS margin), says which limit decided it, and writes ONE order proposal to trader-in/orders.json: the entry in the exact shape of Zerodha Kite's place_order plus an exit plan (SL-M stop and LIMIT target for MIS, a two-leg GTT for CNC). A stop too far away for your max loss is a plain refusal, not a smaller order. Nothing is placed. Use when the user says \"how many shares\", \"size this trade\", \"how much should I buy\", \"I have ₹50,000\", \"I only want to risk ₹500 a trade\", \"set my rules\", \"keep 10% in cash\", or after /india-exit writes a plan."
 argument-hint: "[budget in rupees]"
 ---
 

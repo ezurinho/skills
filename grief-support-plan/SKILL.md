@@ -1,8 +1,6 @@
 ---
 name: grief-support-plan
-description: |
-  Design grief support plans.
-  TRIGGERS - Use when user needs help with grief-support-plan related tasks.
+description: Design grief support plans. TRIGGERS - Use when user needs help with grief-support-plan related tasks.
 category: Life Transitions
 version: 1.0
 ---

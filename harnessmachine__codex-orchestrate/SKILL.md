@@ -1,5 +1,5 @@
 ---
-name: orchestrate
+name: harnessmachine__codex-orchestrate
 description: Use when work should be delegated across subagents while one orchestrator keeps decisions, scope, integration, and final acceptance.
 ---
 

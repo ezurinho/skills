@@ -1,5 +1,5 @@
 ---
-name: mingyu
+name: gaowei90098-creator__mingyu-skill
 description: 命语 AI 命理应用协作技能。Use when working on or using the 命语 project, including 八字排盘、紫微斗数排盘、AI 命理对话提示词、财富/运势/格局分析、每日指引、前端命盘展示、后端 FastAPI/Next.js API integration, or maintaining this repository without changing deployment configuration. Trigger on 命语、水滴、八字、紫微、斗数、命盘、排盘、格局、用神、大运、流年、财运、今日指引、mingyu.
 ---
 

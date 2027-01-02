@@ -1,8 +1,6 @@
 ---
 name: innovation-strategy
-description: |
-  Design innovation strategies.
-  TRIGGERS - Use when user needs help with innovation-strategy related tasks.
+description: Design innovation strategies. TRIGGERS - Use when user needs help with innovation-strategy related tasks.
 category: Consulting
 version: 1.0
 ---

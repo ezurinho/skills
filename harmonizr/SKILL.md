@@ -1,5 +1,5 @@
 ---
-name: bioconductor-harmonizr
+name: harmonizr
 description: An implementation, which takes input data and makes it available for proper batch effect removal by ComBat or Limma. The implementation appropriately handles missing values by dissecting the input matrix into smaller matrices with sufficient data to feed the ComBat or limma algorithm. The adjusted data is returned to the user as a rebuild matrix. The implementation is meant to make as much data available as possible with minimal data loss.
 when_to_use: Use when: An implementation, which takes input data and makes it available for proper batch effect removal by ComBat or Limma; HarmonizR_Vignette. Not for: Requires R ≥ 4.2.0 and Bioconductor ≥ 3.16
 user-invocable: false

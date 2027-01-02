@@ -1,15 +1,9 @@
 ---
 name: grpc-service-generator
-description: 'Generate grpc service generator operations. Auto-activating skill for
-  Backend Development.
+description: "'Generate grpc service generator operations. Auto-activating skill for Backend Development. Triggers on: grpc service generator, grpc service generator Part of the Backend Development skill category. Use when working with grpc service generator functionality. Trigger with phrases like \"grpc service generator\", \"grpc generator\", \"grpc\". '"
 
-  Triggers on: grpc service generator, grpc service generator
 
-  Part of the Backend Development skill category. Use when working with grpc service
-  generator functionality. Trigger with phrases like "grpc service generator", "grpc
-  generator", "grpc".
 
-  '
 allowed-tools: Read, Write, Edit, Bash(cmd:*), Grep
 version: 1.0.0
 license: MIT

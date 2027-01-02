@@ -1,8 +1,6 @@
 ---
 name: hotel-management-risk-assessment
-description: |
-  Identify, score and control the risks in work for guests, hotel teams and owners in hotels and resorts.
-  TRIGGERS - Use when a hotel manager needs a risk assessment for guests, hotel teams and owners in hotels and resorts.
+description: Identify, score and control the risks in work for guests, hotel teams and owners in hotels and resorts. TRIGGERS - Use when a hotel manager needs a risk assessment for guests, hotel teams and owners in hotels and resorts.
 category: Hotel Management
 license: MIT
 version: 1.0

@@ -1,18 +1,6 @@
 ---
 name: israeli-nutrition-planner
-description: >-
-  Plan meals and make dietary decisions based on Israeli Ministry of Health guidelines,
-  the Nutritional Rainbow diet, and front-of-package red/green labeling. Use when user asks
-  about "healthy eating Israel", "meal plan", "tochnit tazona", "keshet tazonit", "red label
-  food", "tiyug adom", "kosher meal plan", "halal meal plan", "Pesach menu", "weekly menu",
-  "what to eat", or "tazona briut". Covers the rainbow food groups, red-label thresholds
-  (sugar, sodium, saturated fat), the annually updated green label, kosher and halal
-  planning, Pesach kitniyot, fasting days (Yom Kippur, Ramadan, minor fasts), Israeli
-  nutrient gaps with supplement upper limits and drug interactions, pregnancy food safety,
-  allergen and gluten label reading, HMO dietitian entitlements, and GLP-1 context. This
-  skill refuses to set calorie or deficit targets and routes any sign of disordered eating
-  to care. Do NOT use for clinical nutrition therapy, eating disorder treatment, sports
-  nutrition, or medical dietary prescriptions.
+description: Plan meals and make dietary decisions based on Israeli Ministry of Health guidelines, the Nutritional Rainbow diet, and front-of-package red/green labeling. Use when user asks about "healthy eating Israel", "meal plan", "tochnit tazona", "keshet tazonit", "red label food", "tiyug adom", "kosher meal plan", "halal meal plan", "Pesach menu", "weekly menu", "what to eat", or "tazona briut". Covers the rainbow food groups, red-label thresholds (sugar, sodium, saturated fat), the annually updated green label, kosher and halal planning, Pesach kitniyot, fasting days (Yom Kippur, Ramadan, minor fasts), Israeli nutrient gaps with supplement upper limits and drug interactions, pregnancy food safety, allergen and gluten label reading, HMO dietitian entitlements, and GLP-1 context. This skill refuses to set calorie or deficit targets and routes any sign of disordered eating to care. Do NOT use for clinical nutrition therapy, eating disorder treatment, sports nutrition, or medical dietary prescriptions.
 license: MIT
 ---
 

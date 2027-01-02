@@ -1,8 +1,6 @@
 ---
 name: investment-analysis-supplies-procurement
-description: |
-  Specify, source and manage the supplies and materials used in investment firms.
-  TRIGGERS - Use when a investment analyst needs a supplies & procurement for fund managers, investors and research subscribers in investment firms.
+description: Specify, source and manage the supplies and materials used in investment firms. TRIGGERS - Use when a investment analyst needs a supplies & procurement for fund managers, investors and research subscribers in investment firms.
 category: Investment Analysis
 license: MIT
 version: 1.0

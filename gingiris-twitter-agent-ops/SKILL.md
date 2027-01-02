@@ -1,8 +1,6 @@
 ---
 name: gingiris-twitter-agent-ops
-description: 'Operate evidence-led X/Twitter and related social workflows: original-source intake, voice calibration,
-  single-post or thread selection, reviewed drafts, authorized publishing, delivery readback, G1–G4 preflight, fallback verification and reply operations.
-  Use for social operations, content planning, publishing checks, analytics and cross-platform adaptation. 适用于社媒运营、文风校准、内容规划、发布回读与数据复盘；区分草稿、发布授权和真实结果，按账号与任务选择格式，不把历史经验当通用平台规则。'
+description: "'Operate evidence-led X/Twitter and related social workflows: original-source intake, voice calibration, single-post or thread selection, reviewed drafts, authorized publishing, delivery readback, G1–G4 preflight, fallback verification and reply operations. Use for social operations, content planning, publishing checks, analytics and cross-platform adaptation. 适用于社媒运营、文风校准、内容规划、发布回读与数据复盘；区分草稿、发布授权和真实结果，按账号与任务选择格式，不把历史经验当通用平台规则。'"
 metadata:
   version: 2.4.0
   when_to_use: '当用户需要系统性运营 Twitter/X 账号时使用。适用于：

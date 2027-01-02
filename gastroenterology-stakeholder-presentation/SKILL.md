@@ -1,8 +1,6 @@
 ---
 name: gastroenterology-stakeholder-presentation
-description: |
-  Present gastroenterologist findings and proposals to decision-makers and stakeholders.
-  TRIGGERS - Use when a gastroenterologist needs a stakeholder presentation for patients with digestive system conditions in an endoscopy unit and gastroenterology clinic.
+description: Present gastroenterologist findings and proposals to decision-makers and stakeholders. TRIGGERS - Use when a gastroenterologist needs a stakeholder presentation for patients with digestive system conditions in an endoscopy unit and gastroenterology clinic.
 category: Gastroenterology
 license: MIT
 version: 1.0

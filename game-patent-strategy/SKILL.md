@@ -1,8 +1,6 @@
 ---
 name: game-patent-strategy
-description: |
-  Plan game IP protection and patent strategies.
-  TRIGGERS - Use when user needs help with game-patent-strategy related tasks.
+description: Plan game IP protection and patent strategies. TRIGGERS - Use when user needs help with game-patent-strategy related tasks.
 category: Gaming
 version: 1.0
 ---

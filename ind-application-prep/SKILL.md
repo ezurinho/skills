@@ -1,8 +1,6 @@
 ---
 name: ind-application-prep
-description: |
-  Prepare IND applications.
-  TRIGGERS - Use when user needs help with ind-application-prep related tasks.
+description: Prepare IND applications. TRIGGERS - Use when user needs help with ind-application-prep related tasks.
 category: Biotech
 version: 1.0
 ---

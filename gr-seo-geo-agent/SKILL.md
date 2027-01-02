@@ -1,7 +1,6 @@
 ---
 name: gr-seo-geo-agent
-description: |
-  [DEPRECATED — merged into gingiris-seo-geo-agent] SEO/GEO agent-ops SOP: daily 4-phase audit automation, GSC pipeline, AI traffic tracking, schema validation, IndexNow. Use the gingiris-seo-geo-agent skill instead.
+description: "[DEPRECATED — merged into gingiris-seo-geo-agent] SEO/GEO agent-ops SOP: daily 4-phase audit automation, GSC pipeline, AI traffic tracking, schema validation, IndexNow. Use the gingiris-seo-geo-agent skill instead."
 source: https://github.com/Gingiris-1031/gingiris-skills/tree/main/skills/gr-seo-geo-agent
 tags:
   - seo-agent

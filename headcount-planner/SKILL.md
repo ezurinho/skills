@@ -1,8 +1,6 @@
 ---
 name: headcount-planner
-description: |
-  Plan headcount with budgets and timing.
-  TRIGGERS - Use when user needs help with headcount-planner related tasks.
+description: Plan headcount with budgets and timing. TRIGGERS - Use when user needs help with headcount-planner related tasks.
 category: HR & People
 version: 1.0
 ---

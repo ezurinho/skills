@@ -1,4 +1,5 @@
 ---
+name: herd-php
 description: Run PHP commands with Laravel Herd on Windows. Supports multiple PHP versions (8.1-8.4), Composer, and testing tools.
 ---
 

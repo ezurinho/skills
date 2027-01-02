@@ -1,9 +1,6 @@
 ---
 name: iec-62304-compliance
-description: >
-  Modular skills for AI coding agents working on medical device software.
-  Aligned to IEC 62304, ISO 14971, FDA, and EU MDR standards for software
-  lifecycle management.
+description: Modular skills for AI coding agents working on medical device software. Aligned to IEC 62304, ISO 14971, FDA, and EU MDR standards for software lifecycle management.
 ---
 
 # IEC 62304 Medical Device Software Lifecycle

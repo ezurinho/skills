@@ -1,8 +1,6 @@
 ---
 name: home-theater-plan
-description: |
-  Plan home theaters.
-  TRIGGERS - Use when user needs help with home-theater-plan related tasks.
+description: Plan home theaters. TRIGGERS - Use when user needs help with home-theater-plan related tasks.
 category: Home & DIY
 version: 1.0
 ---

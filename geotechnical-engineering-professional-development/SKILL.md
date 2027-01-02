@@ -1,8 +1,6 @@
 ---
 name: geotechnical-engineering-professional-development
-description: |
-  Plan and evidence continuing professional development for a practising geotechnical engineer.
-  TRIGGERS - Use when a geotechnical engineer needs a continuing professional development plan for developers, contractors and infrastructure owners in site investigation teams and design offices.
+description: Plan and evidence continuing professional development for a practising geotechnical engineer. TRIGGERS - Use when a geotechnical engineer needs a continuing professional development plan for developers, contractors and infrastructure owners in site investigation teams and design offices.
 category: Geotechnical Engineering
 license: MIT
 version: 1.0

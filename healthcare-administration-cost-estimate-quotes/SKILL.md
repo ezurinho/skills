@@ -1,8 +1,6 @@
 ---
 name: healthcare-administration-cost-estimate-quotes
-description: |
-  Build transparent, defensible cost estimates and quotes as a healthcare administrator.
-  TRIGGERS - Use when a healthcare administrator needs a cost estimates & quotes for patients, clinical teams and service managers in hospital and clinic administration offices.
+description: Build transparent, defensible cost estimates and quotes as a healthcare administrator. TRIGGERS - Use when a healthcare administrator needs a cost estimates & quotes for patients, clinical teams and service managers in hospital and clinic administration offices.
 category: Healthcare Administration
 license: MIT
 version: 1.0

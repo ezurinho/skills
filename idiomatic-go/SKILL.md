@@ -1,4 +1,5 @@
 ---
+name: idiomatic-go
 description: Idiomatic Go — error handling, naming conventions, interfaces, zero values, and patterns that make Go code readable and maintainable. Use when writing or reviewing any Go code.
 ---
 

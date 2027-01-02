@@ -1,8 +1,6 @@
 ---
 name: gastroenterology-new-client-onboarding
-description: |
-  Onboard patients with digestive system conditions smoothly into a gastroenterologist's service in an endoscopy unit and gastroenterology clinic.
-  TRIGGERS - Use when a gastroenterologist needs a new client onboarding pack for patients with digestive system conditions in an endoscopy unit and gastroenterology clinic.
+description: Onboard patients with digestive system conditions smoothly into a gastroenterologist's service in an endoscopy unit and gastroenterology clinic. TRIGGERS - Use when a gastroenterologist needs a new client onboarding pack for patients with digestive system conditions in an endoscopy unit and gastroenterology clinic.
 category: Gastroenterology
 license: MIT
 version: 1.0

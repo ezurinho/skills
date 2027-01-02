@@ -1,5 +1,5 @@
 ---
-name: bioconductor-granulator
+name: granulator
 description: granulator is an R package for the cell type deconvolution of heterogeneous tissues based on bulk RNA-seq data or single cell RNA-seq expression profiles. The package provides a unified testing interface to rapidly run and benchmark multiple state-of-the-art deconvolution methods. Data for the deconvolution of peripheral blood mononuclear cells (PBMCs) into individual immune cell types is provided as well.
 when_to_use: Use when: Deconvoluting bulk RNA-seq data with granulator; Differential expression analysis (granulator); Single-cell RNA-seq analysis (granulator). Not for: Requires R ≥ 4.1 and Bioconductor ≥ 3.16
 user-invocable: false

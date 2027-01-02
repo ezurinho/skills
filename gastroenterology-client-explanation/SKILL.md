@@ -1,8 +1,6 @@
 ---
 name: gastroenterology-client-explanation
-description: |
-  Explain complex gastroenterologist matters to patients with digestive system conditions in plain, honest language.
-  TRIGGERS - Use when a gastroenterologist needs a client explanation & communication guide for patients with digestive system conditions in an endoscopy unit and gastroenterology clinic.
+description: Explain complex gastroenterologist matters to patients with digestive system conditions in plain, honest language. TRIGGERS - Use when a gastroenterologist needs a client explanation & communication guide for patients with digestive system conditions in an endoscopy unit and gastroenterology clinic.
 category: Gastroenterology
 license: MIT
 version: 1.0

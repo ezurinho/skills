@@ -1,5 +1,5 @@
 ---
-name: HR-070-glassdoor-response-writer
+name: glassdoor-response-writer
 description: "Generated Transformative skill for Human Resources. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

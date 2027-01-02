@@ -1,5 +1,5 @@
 ---
-name: taste-image-direction
+name: image-direction
 description: Compose local photographs into an editorial sequence for a place, project or product. Use it when crop, scale and the relationship between frames can show more than a uniform gallery.
 ---
 

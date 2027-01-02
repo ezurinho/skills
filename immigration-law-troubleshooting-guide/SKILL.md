@@ -1,8 +1,6 @@
 ---
 name: immigration-law-troubleshooting-guide
-description: |
-  Diagnose and resolve common problems a immigration solicitor meets in a law firm and immigration tribunals.
-  TRIGGERS - Use when a immigration solicitor needs a troubleshooting & problem solving for individuals, families and employers navigating immigration rules in a law firm and immigration tribunals.
+description: Diagnose and resolve common problems a immigration solicitor meets in a law firm and immigration tribunals. TRIGGERS - Use when a immigration solicitor needs a troubleshooting & problem solving for individuals, families and employers navigating immigration rules in a law firm and immigration tribunals.
 category: Immigration Law
 license: MIT
 version: 1.0

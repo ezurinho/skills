@@ -1,8 +1,6 @@
 ---
 name: geotechnical-engineering-emergency-procedure
-description: |
-  Respond to emergencies in site investigation teams and design offices calmly, in role and in the right order.
-  TRIGGERS - Use when a geotechnical engineer needs a emergency response procedure for developers, contractors and infrastructure owners in site investigation teams and design offices.
+description: Respond to emergencies in site investigation teams and design offices calmly, in role and in the right order. TRIGGERS - Use when a geotechnical engineer needs a emergency response procedure for developers, contractors and infrastructure owners in site investigation teams and design offices.
 category: Geotechnical Engineering
 license: MIT
 version: 1.0

@@ -1,7 +1,6 @@
 ---
 name: gwas-pipeline
-description: End-to-end GWAS automation wrapping PLINK2 for genotype QC and REGENIE for two-step whole-genome regression association
-  testing. Produces Manhattan plots, QQ plots, clumped lead variants, and structured summary statistics.
+description: End-to-end GWAS automation wrapping PLINK2 for genotype QC and REGENIE for two-step whole-genome regression association testing. Produces Manhattan plots, QQ plots, clumped lead variants, and structured summary statistics.
 license: MIT
 metadata:
   version: 0.1.0

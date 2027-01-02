@@ -1,8 +1,6 @@
 ---
 name: insurance-loss-control
-description: |
-  Design loss control programs.
-  TRIGGERS - Use when user needs help with insurance-loss-control related tasks.
+description: Design loss control programs. TRIGGERS - Use when user needs help with insurance-loss-control related tasks.
 category: Insurance
 version: 1.0
 ---

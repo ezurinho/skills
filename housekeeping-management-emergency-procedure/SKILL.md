@@ -1,8 +1,6 @@
 ---
 name: housekeeping-management-emergency-procedure
-description: |
-  Respond to emergencies in hotels and serviced apartments calmly, in role and in the right order.
-  TRIGGERS - Use when a housekeeping manager needs a emergency response procedure for hotel guests and housekeeping teams in hotels and serviced apartments.
+description: Respond to emergencies in hotels and serviced apartments calmly, in role and in the right order. TRIGGERS - Use when a housekeeping manager needs a emergency response procedure for hotel guests and housekeeping teams in hotels and serviced apartments.
 category: Housekeeping Management
 license: MIT
 version: 1.0

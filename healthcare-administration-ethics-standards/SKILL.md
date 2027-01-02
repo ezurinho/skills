@@ -1,8 +1,6 @@
 ---
 name: healthcare-administration-ethics-standards
-description: |
-  Apply the ethical codes and professional standards that govern a healthcare administrator.
-  TRIGGERS - Use when a healthcare administrator needs a ethics & professional standards for patients, clinical teams and service managers in hospital and clinic administration offices.
+description: Apply the ethical codes and professional standards that govern a healthcare administrator. TRIGGERS - Use when a healthcare administrator needs a ethics & professional standards for patients, clinical teams and service managers in hospital and clinic administration offices.
 category: Healthcare Administration
 license: MIT
 version: 1.0

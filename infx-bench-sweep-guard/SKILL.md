@@ -1,17 +1,6 @@
 ---
 name: infx-bench-sweep-guard
-description: >
-  Guard rails and fixed procedure for running a sweep of local InferenceX / AgentX benchmark
-  groups whose numbers go into
-  a vLLM PR. Enforces: (1) config alignment against a user-given InferenceX PR recipe via
-  infx-bench-config-alignment, with the diff table confirmed by the user before anything runs;
-  (2) an amd-smi GPU idle check before every group (busy GPUs stop the sweep at once) and a
-  timeout on every wait; (3) commit + push of each group's results to
-  vllm-work-files/tasks/TASK/ right after it finishes, so a container restart loses nothing;
-  (4) one automatic retry when a worker/engine dies or the run is unclean, then skip and record;
-  (5) a final comparison table and an update of the Performance section of the PR description.
-  Use whenever launching more than one InferenceX / AgentX benchmark run in a row, e.g. "跑一组 AgentX sweep 对比 A/B/C",
-  "按 InferenceX #5323 的 recipe 跑 c256/c384/c512 三个点", "run the AgentX sweep for this PR".
+description: "Guard rails and fixed procedure for running a sweep of local InferenceX / AgentX benchmark groups whose numbers go into a vLLM PR. Enforces: (1) config alignment against a user-given InferenceX PR recipe via infx-bench-config-alignment, with the diff table confirmed by the user before anything runs; (2) an amd-smi GPU idle check before every group (busy GPUs stop the sweep at once) and a timeout on every wait; (3) commit + push of each group's results to vllm-work-files/tasks/TASK/ right after it finishes, so a container restart loses nothing; (4) one automatic retry when a worker/engine dies or the run is unclean, then skip and record; (5) a final comparison table and an update of the Performance section of the PR description. Use whenever launching more than one InferenceX / AgentX benchmark run in a row, e.g. \"跑一组 AgentX sweep 对比 A/B/C\", \"按 InferenceX #5323 的 recipe 跑 c256/c384/c512 三个点\", \"run the AgentX sweep for this PR\"."
 ---
 
 # InferenceX sweep 保护流程

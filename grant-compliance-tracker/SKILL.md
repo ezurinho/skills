@@ -1,8 +1,6 @@
 ---
 name: grant-compliance-tracker
-description: |
-  Track grant compliance with reporting.
-  TRIGGERS - Use when user needs help with grant-compliance-tracker related tasks.
+description: Track grant compliance with reporting. TRIGGERS - Use when user needs help with grant-compliance-tracker related tasks.
 category: Nonprofit
 version: 1.0
 ---

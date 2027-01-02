@@ -1,16 +1,6 @@
 ---
 name: go-semantic-tools
-description: >
-  Navigate and analyze Go codebases semantically with the toolchain instead
-  of text search: gopls via its MCP server or CLI (references,
-  implementations, call hierarchy, rename, extract/inline code actions,
-  diagnostics), go list for the dependency graph, go doc for APIs. Use when:
-  "find all callers", "who implements this interface", "where is this used",
-  "trace the dependency graph", "explore this codebase", "find usages before
-  changing", "map the module".
-  Not for: performing the refactor (go-refactoring), judging the
-  architecture (go-architecture-review), writing documentation
-  (go-documentation).
+description: "Navigate and analyze Go codebases semantically with the toolchain instead of text search: gopls via its MCP server or CLI (references, implementations, call hierarchy, rename, extract/inline code actions, diagnostics), go list for the dependency graph, go doc for APIs. Use when: \"find all callers\", \"who implements this interface\", \"where is this used\", \"trace the dependency graph\", \"explore this codebase\", \"find usages before changing\", \"map the module\". Not for: performing the refactor (go-refactoring), judging the architecture (go-architecture-review), writing documentation (go-documentation)."
 user-invocable: true
 license: MIT
 compatibility: Designed for Claude Code or similar AI coding agents working on Go projects. Requires the Go toolchain. Requires gopls (go install golang.org/x/tools/gopls@latest); v0.20+ for the MCP server.

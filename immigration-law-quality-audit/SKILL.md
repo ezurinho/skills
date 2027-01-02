@@ -1,8 +1,6 @@
 ---
 name: immigration-law-quality-audit
-description: |
-  Audit the quality of immigration solicitor work in a law firm and immigration tribunals and drive measurable improvement.
-  TRIGGERS - Use when a immigration solicitor needs a quality audit for individuals, families and employers navigating immigration rules in a law firm and immigration tribunals.
+description: Audit the quality of immigration solicitor work in a law firm and immigration tribunals and drive measurable improvement. TRIGGERS - Use when a immigration solicitor needs a quality audit for individuals, families and employers navigating immigration rules in a law firm and immigration tribunals.
 category: Immigration Law
 license: MIT
 version: 1.0

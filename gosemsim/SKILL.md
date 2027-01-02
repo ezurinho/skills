@@ -1,5 +1,5 @@
 ---
-name: bioconductor-gosemsim
+name: gosemsim
 description: The semantic comparisons of Gene Ontology (GO) annotations provide quantitative ways to compute similarities between genes and gene groups, and have became important basis for many bioinformatics analysis approaches. GOSemSim is an R packag
 when_to_use: "Use when: Measuring semantic similarity among GO terms.; Computing functional similarity among gene products.; Performing GO semantic similarity analyses within stem cell transcriptional networks or other biomedical contexts.. Not for: For general biomedical knowledge mining tasks that do not involve Gene Ontology semantic similarity, refer to broader biomedical knowledge mining resources.; When performing analyses that do not require quantitative semantic comparisons of GO annotat"
 user-invocable: false

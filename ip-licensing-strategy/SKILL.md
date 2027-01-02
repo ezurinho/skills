@@ -1,8 +1,6 @@
 ---
 name: ip-licensing-strategy
-description: |
-  Design IP licensing strategies.
-  TRIGGERS - Use when user needs help with ip-licensing-strategy related tasks.
+description: Design IP licensing strategies. TRIGGERS - Use when user needs help with ip-licensing-strategy related tasks.
 category: Legal
 version: 1.0
 ---

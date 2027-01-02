@@ -1,10 +1,6 @@
 ---
 name: game-themes
-description: >-
-  Choose and lock a game theme (setting, tone, fantasy rules, visual/audio
-  pillars, player fantasy). Use when the user asks for game themes, atmosphere,
-  genre mashups, art direction pillars, or a coherent world before building
-  systems. Works for web, mobile, Unity, Godot, and Unreal.
+description: Choose and lock a game theme (setting, tone, fantasy rules, visual/audio pillars, player fantasy). Use when the user asks for game themes, atmosphere, genre mashups, art direction pillars, or a coherent world before building systems. Works for web, mobile, Unity, Godot, and Unreal.
 category: game-development
 author: SDF-01
 license: MIT

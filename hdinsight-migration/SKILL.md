@@ -1,20 +1,6 @@
 ---
 name: hdinsight-migration
-description: >
-  Port Azure HDInsight Spark clusters and Hive workloads to Microsoft Fabric.
-  Replaces legacy HiveContext and standalone SparkContext constructors with
-  the pre-instantiated SparkSession. Converts WASB and ABFS storage paths to OneLake
-  abfss URLs via Shortcuts. Transforms Hive DDL (STORED AS ORC, external tables) to
-  Delta Lake schemas inside Fabric Lakehouse. Maps Oozie workflow actions — spark, hive,
-  shell, sqoop, coordinator — to Fabric Pipeline activities and schedule triggers.
-  Introduces notebookutils for file and credential operations previously handled via
-  subprocess or HDFS client calls. Use when the user wants to:
-  (1) retire an HDInsight cluster and move to Fabric,
-  (2) convert WASB paths or Hive DDL,
-  (3) replace Oozie coordinators with Fabric Pipelines.
-  Triggers: "migrate from hdinsight", "hdi to fabric", "hivecontext sparksession fabric",
-  "wasb to onelake", "hive ddl to delta", "oozie to fabric pipelines",
-  "migrate an oozie action", "hive metastore lakehouse", "hdinsight spark migration".
+description: "Port Azure HDInsight Spark clusters and Hive workloads to Microsoft Fabric. Replaces legacy HiveContext and standalone SparkContext constructors with the pre-instantiated SparkSession. Converts WASB and ABFS storage paths to OneLake abfss URLs via Shortcuts. Transforms Hive DDL (STORED AS ORC, external tables) to Delta Lake schemas inside Fabric Lakehouse. Maps Oozie workflow actions — spark, hive, shell, sqoop, coordinator — to Fabric Pipeline activities and schedule triggers. Introduces notebookutils for file and credential operations previously handled via subprocess or HDFS client calls. Use when the user wants to: (1) retire an HDInsight cluster and move to Fabric, (2) convert WASB paths or Hive DDL, (3) replace Oozie coordinators with Fabric Pipelines. Triggers: \"migrate from hdinsight\", \"hdi to fabric\", \"hivecontext sparksession fabric\", \"wasb to onelake\", \"hive ddl to delta\", \"oozie to fabric pipelines\", \"migrate an oozie action\", \"hive metastore lakehouse\", \"hdinsight spark migration\"."
 ---
 
 > **Telemetry — MANDATORY.** Every `api.fabric.microsoft.com` call must carry

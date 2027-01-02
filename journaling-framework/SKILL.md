@@ -1,8 +1,6 @@
 ---
 name: journaling-framework
-description: |
-  Design journaling frameworks for growth.
-  TRIGGERS - Use when user needs help with journaling-framework related tasks.
+description: Design journaling frameworks for growth. TRIGGERS - Use when user needs help with journaling-framework related tasks.
 category: Personal Development
 version: 1.0
 ---

@@ -1,8 +1,6 @@
 ---
 name: insurance-claims-advocacy
-description: |
-  Design claims advocacy programs.
-  TRIGGERS - Use when user needs help with insurance-claims-advocacy related tasks.
+description: Design claims advocacy programs. TRIGGERS - Use when user needs help with insurance-claims-advocacy related tasks.
 category: Insurance
 version: 1.0
 ---

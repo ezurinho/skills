@@ -1,8 +1,6 @@
 ---
 name: geotechnical-engineering-handover-briefing
-description: |
-  Hand over developers, contractors and infrastructure owners or active work to another professional without losing critical detail.
-  TRIGGERS - Use when a geotechnical engineer needs a handover briefing for developers, contractors and infrastructure owners in site investigation teams and design offices.
+description: Hand over developers, contractors and infrastructure owners or active work to another professional without losing critical detail. TRIGGERS - Use when a geotechnical engineer needs a handover briefing for developers, contractors and infrastructure owners in site investigation teams and design offices.
 category: Geotechnical Engineering
 license: MIT
 version: 1.0

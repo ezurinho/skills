@@ -1,8 +1,6 @@
 ---
 name: hairdressing-handover-briefing
-description: |
-  Hand over salon clients or active work to another professional without losing critical detail.
-  TRIGGERS - Use when a hairdresser needs a handover briefing for salon clients in hair salons and barbershops.
+description: Hand over salon clients or active work to another professional without losing critical detail. TRIGGERS - Use when a hairdresser needs a handover briefing for salon clients in hair salons and barbershops.
 category: Hairdressing
 license: MIT
 version: 1.0

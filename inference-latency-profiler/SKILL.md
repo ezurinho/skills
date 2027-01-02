@@ -1,15 +1,9 @@
 ---
 name: inference-latency-profiler
-description: 'Profile inference latency profiler operations. Auto-activating skill
-  for ML Deployment.
+description: "'Profile inference latency profiler operations. Auto-activating skill for ML Deployment. Triggers on: inference latency profiler, inference latency profiler Part of the ML Deployment skill category. Use when working with inference latency profiler functionality. Trigger with phrases like \"inference latency profiler\", \"inference profiler\", \"inference\". '"
 
-  Triggers on: inference latency profiler, inference latency profiler
 
-  Part of the ML Deployment skill category. Use when working with inference latency
-  profiler functionality. Trigger with phrases like "inference latency profiler",
-  "inference profiler", "inference".
 
-  '
 allowed-tools: Read, Write, Edit, Bash(cmd:*), Grep
 version: 1.0.0
 license: MIT

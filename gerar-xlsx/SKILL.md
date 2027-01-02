@@ -1,11 +1,6 @@
 ---
 name: gerar-xlsx
-description: >-
-  Converts CSV lists (or Markdown GFM tables) to Excel (.xlsx) with the Poly
-  navy layout (header fill, zebra rows, frozen header, autofilter, optional
-  Legenda sheet, P0–P3 coloring). Use when the user runs /gerar-xlsx, asks to
-  gerar Excel/xlsx, exportar csv para xlsx, or wants the same spreadsheet
-  layout as pedido-apis-erp-protheus-campos-restantes.xlsx.
+description: Converts CSV lists (or Markdown GFM tables) to Excel (.xlsx) with the Poly navy layout (header fill, zebra rows, frozen header, autofilter, optional Legenda sheet, P0–P3 coloring). Use when the user runs /gerar-xlsx, asks to gerar Excel/xlsx, exportar csv para xlsx, or wants the same spreadsheet layout as pedido-apis-erp-protheus-campos-restantes.xlsx.
 ---
 
 # gerar-xlsx

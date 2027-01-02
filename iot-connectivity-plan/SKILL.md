@@ -1,8 +1,6 @@
 ---
 name: iot-connectivity-plan
-description: |
-  Plan IoT connectivity solutions.
-  TRIGGERS - Use when user needs help with iot-connectivity-plan related tasks.
+description: Plan IoT connectivity solutions. TRIGGERS - Use when user needs help with iot-connectivity-plan related tasks.
 category: Telecom
 version: 1.0
 ---

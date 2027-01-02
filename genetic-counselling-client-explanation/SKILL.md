@@ -1,8 +1,6 @@
 ---
 name: genetic-counselling-client-explanation
-description: |
-  Explain complex genetic counsellor matters to individuals and families with or at risk of inherited conditions in plain, honest language.
-  TRIGGERS - Use when a genetic counsellor needs a client explanation & communication guide for individuals and families with or at risk of inherited conditions in a clinical genetics service.
+description: Explain complex genetic counsellor matters to individuals and families with or at risk of inherited conditions in plain, honest language. TRIGGERS - Use when a genetic counsellor needs a client explanation & communication guide for individuals and families with or at risk of inherited conditions in a clinical genetics service.
 category: Genetic Counselling
 license: MIT
 version: 1.0

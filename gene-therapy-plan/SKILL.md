@@ -1,8 +1,6 @@
 ---
 name: gene-therapy-plan
-description: |
-  Plan gene therapy development programs.
-  TRIGGERS - Use when user needs help with gene-therapy-plan related tasks.
+description: Plan gene therapy development programs. TRIGGERS - Use when user needs help with gene-therapy-plan related tasks.
 category: Biotech
 version: 1.0
 ---

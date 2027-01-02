@@ -1,8 +1,6 @@
 ---
 name: funnel-builder
-description: |
-  Design complete sales funnels from awareness to conversion with page sequences and automation triggers.
-  TRIGGERS - Use when user needs help with funnel-builder related tasks.
+description: Design complete sales funnels from awareness to conversion with page sequences and automation triggers. TRIGGERS - Use when user needs help with funnel-builder related tasks.
 category: Sales & Marketing
 version: 1.0
 ---

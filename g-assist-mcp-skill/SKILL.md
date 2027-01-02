@@ -1,9 +1,6 @@
 ---
 name: g-assist-mcp-skill
-description: >-
-  Use this skill to check or change this machine's NVIDIA display and GPU settings,
-  such as resolution, refresh rate, V-Sync, G-SYNC, brightness, color, and GPU
-  performance.
+description: Use this skill to check or change this machine's NVIDIA display and GPU settings, such as resolution, refresh rate, V-Sync, G-SYNC, brightness, color, and GPU performance.
 license: CC-BY-4.0
 metadata:
   author: schopparapu <schopparapu@nvidia.com>

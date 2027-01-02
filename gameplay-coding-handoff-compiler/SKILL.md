@@ -1,9 +1,6 @@
 ---
 name: gameplay-coding-handoff-compiler
-description: |
-  当 $gameplay-design-orchestrator 已完成上游游戏玩法各阶段、
-  且本最终交接阶段恰好是下一步时使用；或者用于仅修订已锁定游戏玩法包的编码交接层。
-  不要将其作为上游游戏玩法设计流程的替代方案。
+description: 当 $gameplay-design-orchestrator 已完成上游游戏玩法各阶段、 且本最终交接阶段恰好是下一步时使用；或者用于仅修订已锁定游戏玩法包的编码交接层。 不要将其作为上游游戏玩法设计流程的替代方案。
 ---
 
 # 游戏玩法编码交接编译器

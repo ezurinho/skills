@@ -1,8 +1,6 @@
 ---
 name: ielts-vocab
-description: |
-  雅思词汇训练 v3.0。间隔重复 + 同义替换专项 + 写作高频词 + 数据持久化。
-  触发方式：/ielts-vocab、「背单词」「同义替换」「词汇练习」「写作词汇」
+description: 雅思词汇训练 v3.0。间隔重复 + 同义替换专项 + 写作高频词 + 数据持久化。 触发方式：/ielts-vocab、「背单词」「同义替换」「词汇练习」「写作词汇」
 metadata:
   version: 3.0.0
 ---

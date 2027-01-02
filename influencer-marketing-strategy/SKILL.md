@@ -1,8 +1,6 @@
 ---
 name: influencer-marketing-strategy
-description: |
-  Design influencer marketing strategies.
-  TRIGGERS - Use when user needs help with influencer-marketing-strategy related tasks.
+description: Design influencer marketing strategies. TRIGGERS - Use when user needs help with influencer-marketing-strategy related tasks.
 category: Sales & Marketing
 version: 1.0
 ---

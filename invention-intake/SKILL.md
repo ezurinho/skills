@@ -1,10 +1,6 @@
 ---
 name: invention-intake
-description: >
-  Invention disclosure first-pass screen — novelty, obviousness, §101
-  eligibility, bar dates, detectability, and strategic value. Use when an
-  invention disclosure comes in and needs triage on whether to pursue a
-  prior-art search and patent counsel review, investigate further, or decline.
+description: Invention disclosure first-pass screen — novelty, obviousness, §101 eligibility, bar dates, detectability, and strategic value. Use when an invention disclosure comes in and needs triage on whether to pursue a prior-art search and patent counsel review, investigate further, or decline.
 argument-hint: "[paste or describe the invention disclosure — or just the title and I'll ask]"
 ---
 

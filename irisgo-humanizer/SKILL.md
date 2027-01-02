@@ -1,5 +1,5 @@
 ---
-name: humanizer
+name: irisgo-humanizer
 description: Remove AI writing patterns based on Wikipedia's "Signs of AI writing" research. 24 pattern detection and rewriting rules for making AI-generated text sound natural.
 version: 1.0.0
 author: IrisGo.AI

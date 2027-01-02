@@ -1,8 +1,6 @@
 ---
 name: hairdressing-referral-coordination
-description: |
-  Refer salon clients onward and coordinate with other professionals and services.
-  TRIGGERS - Use when a hairdresser needs a referral & coordination for salon clients in hair salons and barbershops.
+description: Refer salon clients onward and coordinate with other professionals and services. TRIGGERS - Use when a hairdresser needs a referral & coordination for salon clients in hair salons and barbershops.
 category: Hairdressing
 license: MIT
 version: 1.0

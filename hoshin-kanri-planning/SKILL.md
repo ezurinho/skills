@@ -1,8 +1,6 @@
 ---
 name: hoshin-kanri-planning
-description: |
-  Implement Hoshin Kanri planning.
-  TRIGGERS - Use when user needs help with hoshin-kanri-planning related tasks.
+description: Implement Hoshin Kanri planning. TRIGGERS - Use when user needs help with hoshin-kanri-planning related tasks.
 category: Operations
 version: 1.0
 ---

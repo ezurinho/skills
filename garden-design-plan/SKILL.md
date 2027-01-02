@@ -1,8 +1,6 @@
 ---
 name: garden-design-plan
-description: |
-  Design gardens.
-  TRIGGERS - Use when user needs help with garden-design-plan related tasks.
+description: Design gardens. TRIGGERS - Use when user needs help with garden-design-plan related tasks.
 category: Home & DIY
 version: 1.0
 ---

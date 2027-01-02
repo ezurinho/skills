@@ -1,8 +1,6 @@
 ---
 name: intellectual-property-law-referral-coordination
-description: |
-  Refer creators, brands and technology companies onward and coordinate with other professionals and services.
-  TRIGGERS - Use when a intellectual property solicitor needs a referral & coordination for creators, brands and technology companies in a law firm and intellectual property offices.
+description: Refer creators, brands and technology companies onward and coordinate with other professionals and services. TRIGGERS - Use when a intellectual property solicitor needs a referral & coordination for creators, brands and technology companies in a law firm and intellectual property offices.
 category: Intellectual Property Law
 license: MIT
 version: 1.0

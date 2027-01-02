@@ -1,5 +1,5 @@
 ---
-name: LEG-100-international-trade-compliance
+name: international-trade-compliance
 description: "Generated Transformative skill for Legal. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

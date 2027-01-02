@@ -1,8 +1,6 @@
 ---
 name: investment-portfolio-review
-description: |
-  Review investment portfolios with rebalancing recommendations.
-  TRIGGERS - Use when user needs help with investment-portfolio-review related tasks.
+description: Review investment portfolios with rebalancing recommendations. TRIGGERS - Use when user needs help with investment-portfolio-review related tasks.
 category: Banking
 version: 1.0
 ---

@@ -1,19 +1,6 @@
 ---
 name: india-analyst
-description: >-
-  The Results Analyst for Indian stocks. Reads a company's quarterly results
-  straight from the XBRL files it filed with NSE (Ind-AS, and the banking
-  format for banks) and sums up what changed: revenue, EBITDA, operating and
-  net margins, net profit and diluted EPS, quarter by quarter, each against
-  the same quarter a year earlier, with the last four quarters, in rupee
-  crore. Consolidated by default, standalone on request; restates EPS across
-  a bonus or split; flags exceptional items and big other income; says when
-  the next results are due. Reads a concall transcript when you paste one,
-  and finds the company's own transcript filings. Use when the user says "how
-  were Reliance's results", "analyse the Q2 numbers", "what changed this
-  quarter", "is revenue growing", "compare margins", "HDFC Bank NII", "sum up
-  the concall", "when are the results", "does it report this week", or before
-  trading a stock around its results.
+description: "The Results Analyst for Indian stocks. Reads a company's quarterly results straight from the XBRL files it filed with NSE (Ind-AS, and the banking format for banks) and sums up what changed: revenue, EBITDA, operating and net margins, net profit and diluted EPS, quarter by quarter, each against the same quarter a year earlier, with the last four quarters, in rupee crore. Consolidated by default, standalone on request; restates EPS across a bonus or split; flags exceptional items and big other income; says when the next results are due. Reads a concall transcript when you paste one, and finds the company's own transcript filings. Use when the user says \"how were Reliance's results\", \"analyse the Q2 numbers\", \"what changed this quarter\", \"is revenue growing\", \"compare margins\", \"HDFC Bank NII\", \"sum up the concall\", \"when are the results\", \"does it report this week\", or before trading a stock around its results."
 argument-hint: "[NSE symbols]"
 ---
 

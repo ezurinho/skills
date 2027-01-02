@@ -1,8 +1,6 @@
 ---
 name: government-marketing
-description: |
-  Create marketing strategies for government sales.
-  TRIGGERS - Use when user needs help with government-marketing related tasks.
+description: Create marketing strategies for government sales. TRIGGERS - Use when user needs help with government-marketing related tasks.
 category: Government
 version: 1.0
 ---

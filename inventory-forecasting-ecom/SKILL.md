@@ -1,8 +1,6 @@
 ---
 name: inventory-forecasting-ecom
-description: |
-  Forecast ecommerce inventory needs.
-  TRIGGERS - Use when user needs help with inventory-forecasting-ecom related tasks.
+description: Forecast ecommerce inventory needs. TRIGGERS - Use when user needs help with inventory-forecasting-ecom related tasks.
 category: Ecommerce
 version: 1.0
 ---

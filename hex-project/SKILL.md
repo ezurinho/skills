@@ -1,13 +1,6 @@
 ---
 name: hex-project
-description: >
-  Full lifecycle management of Hex projects and apps from CoCo. Create, edit, run, deploy,
-  and publish Hex projects. Manage cells, runs, connections, and app deployments.
-  Use when: creating a Hex project, adding cells, running notebooks, deploying apps,
-  publishing Hex apps, managing Hex connections, exporting/importing projects.
-  Triggers: create hex project, new hex project, hex project, hex app, hex cell, hex run,
-  deploy hex, publish hex, hex notebook, run hex, export hex, import hex, hex connection,
-  hex data source, add cell, create cell, run cell, hex publish app.
+description: "Full lifecycle management of Hex projects and apps from CoCo. Create, edit, run, deploy, and publish Hex projects. Manage cells, runs, connections, and app deployments. Use when: creating a Hex project, adding cells, running notebooks, deploying apps, publishing Hex apps, managing Hex connections, exporting/importing projects. Triggers: create hex project, new hex project, hex project, hex app, hex cell, hex run, deploy hex, publish hex, hex notebook, run hex, export hex, import hex, hex connection, hex data source, add cell, create cell, run cell, hex publish app."
 ---
 
 # Hex Project Lifecycle

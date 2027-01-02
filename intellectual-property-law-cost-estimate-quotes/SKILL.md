@@ -1,8 +1,6 @@
 ---
 name: intellectual-property-law-cost-estimate-quotes
-description: |
-  Build transparent, defensible cost estimates and quotes as a intellectual property solicitor.
-  TRIGGERS - Use when a intellectual property solicitor needs a cost estimates & quotes for creators, brands and technology companies in a law firm and intellectual property offices.
+description: Build transparent, defensible cost estimates and quotes as a intellectual property solicitor. TRIGGERS - Use when a intellectual property solicitor needs a cost estimates & quotes for creators, brands and technology companies in a law firm and intellectual property offices.
 category: Intellectual Property Law
 license: MIT
 version: 1.0

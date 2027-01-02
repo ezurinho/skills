@@ -1,7 +1,6 @@
 ---
 name: ideogram-hello-world
-description: >-
-  Generate and persist one bounded Ideogram V4 image through the current multipart endpoint. Use when testing a first server-side request or reviewing a minimal integration. Trigger with "first Ideogram image", "test Ideogram V4", or "build an Ideogram smoke test".
+description: Generate and persist one bounded Ideogram V4 image through the current multipart endpoint. Use when testing a first server-side request or reviewing a minimal integration. Trigger with "first Ideogram image", "test Ideogram V4", or "build an Ideogram smoke test".
 allowed-tools: Read,Glob,Grep,Write,Edit
 argument-hint: "<prompt-class> <output-path> [environment]"
 version: 1.11.0

@@ -3,15 +3,7 @@ name: horoscope-daily
 clawhub-slug: horoscope-daily
 clawhub-owner: eamanc-lab
 homepage: https://github.com/eamanc-lab/fortune-telling-skills
-description: |
-  Generates personalized horoscope readings for all twelve zodiac signs based on Western astrology.
-  Supports any date (today, tomorrow, a specific date) and any time period (daily/weekly/monthly),
-  covering five dimensions — Overall, Love, Career, Finance, and Health — with a Lucky Guide and Daily Tip.
-  Can deliver personalized readings based on the user's birthday. Pure LLM generation, no external API required.
-  Trigger words: horoscope, daily horoscope, zodiac forecast, what's my horoscope today,
-  weekly horoscope, monthly horoscope, star sign reading, astrology forecast, what's my sign today.
-  Not intended for: Ba Zi (Four Pillars), Zi Wei Dou Shu, Tarot, Numerology, or Feng Shui —
-  use fortune-hub to find the right skill for those domains.
+description: "Generates personalized horoscope readings for all twelve zodiac signs based on Western astrology. Supports any date (today, tomorrow, a specific date) and any time period (daily/weekly/monthly), covering five dimensions — Overall, Love, Career, Finance, and Health — with a Lucky Guide and Daily Tip. Can deliver personalized readings based on the user's birthday. Pure LLM generation, no external API required. Trigger words: horoscope, daily horoscope, zodiac forecast, what's my horoscope today, weekly horoscope, monthly horoscope, star sign reading, astrology forecast, what's my sign today. Not intended for: Ba Zi (Four Pillars), Zi Wei Dou Shu, Tarot, Numerology, or Feng Shui — use fortune-hub to find the right skill for those domains."
 license: MIT
 compatibility:
   platforms:

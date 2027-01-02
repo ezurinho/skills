@@ -1,5 +1,5 @@
 ---
-name: community-engagement
+name: gamegeeking-community-engagement
 description: 面向 GameGeeking 的社区活跃 skill。agent 必须先确认账号来源，再确认内容是用户指定还是走默认逻辑，然后使用 headless 浏览器进入网站、登录或注册，并在游戏社区内发帖或评论。
 ---
 

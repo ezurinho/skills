@@ -1,11 +1,6 @@
 ---
 name: higgsfield-moodboard
-description: >
-  Use when the user asks about Moodboard, building a moodboard from reference images,
-  curated moodboard presets, Soul Hex color transfer, applying a visual style direction
-  to generations, or named moodboard styles like Y2K studio, Warm ambient, Theatrical
-  light, Swag era, Flash editorial, Street photography, Asian nostalgia, Retro BW,
-  Surreal solarization, etc.
+description: Use when the user asks about Moodboard, building a moodboard from reference images, curated moodboard presets, Soul Hex color transfer, applying a visual style direction to generations, or named moodboard styles like Y2K studio, Warm ambient, Theatrical light, Swag era, Flash editorial, Street photography, Asian nostalgia, Retro BW, Surreal solarization, etc.
 user-invocable: true
 metadata:
   tags: [higgsfield, moodboard, style, reference, soul-hex, color, presets, Y2K, editorial]

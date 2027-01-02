@@ -1,8 +1,6 @@
 ---
 name: insurance-agency-valuation
-description: |
-  Value insurance agencies.
-  TRIGGERS - Use when user needs help with insurance-agency-valuation related tasks.
+description: Value insurance agencies. TRIGGERS - Use when user needs help with insurance-agency-valuation related tasks.
 category: Insurance
 version: 1.0
 ---

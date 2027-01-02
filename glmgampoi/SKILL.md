@@ -1,5 +1,5 @@
 ---
-name: bioconductor-glmgampoi
+name: glmgampoi
 description: Fit linear models to overdispersed count data. The package can estimate the overdispersion and fit repeated models for matrix input. It is designed to handle large input datasets as they typically occur in single cell RNA-seq experiments.
 when_to_use: "Use when: Fitting Gamma-Poisson (negative binomial) generalized linear models on high-dimensional count data using glm_gp().; Performing differential expression analysis on single-cell RNA-seq data using quasi-likelihood ratio testing via test_de().; Aggregating single-cell counts into pseudobulk samples for multi-condition comparisons using pseudobulk().; Processing massive datasets (e.g., millions of cell. Not for: For standard bulk RNA-seq with small sample sizes, use DESeq2 or edgeR instead because they are classical methods heavily optimized for low-replicate bulk data.; For normalized or log-transformed data, use standard linear models instead because glmGa"
 user-invocable: false

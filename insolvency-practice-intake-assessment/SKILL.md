@@ -1,8 +1,6 @@
 ---
 name: insolvency-practice-intake-assessment
-description: |
-  Run a structured intake and initial assessment for creditors, directors and insolvent businesses in an insolvency firm and courts.
-  TRIGGERS - Use when a insolvency practitioner needs a intake & initial assessment for creditors, directors and insolvent businesses in an insolvency firm and courts.
+description: Run a structured intake and initial assessment for creditors, directors and insolvent businesses in an insolvency firm and courts. TRIGGERS - Use when a insolvency practitioner needs a intake & initial assessment for creditors, directors and insolvent businesses in an insolvency firm and courts.
 category: Insolvency Practice
 license: MIT
 version: 1.0

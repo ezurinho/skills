@@ -1,12 +1,6 @@
 ---
 name: ig-publish
-description: >-
-  Publish, schedule or queue a finished Instagram post (feed, reel, carousel
-  or story) through the PostZen MCP tools, verify it actually went out, and
-  log it. Use when the user says "post it", "publish this", "schedule it for
-  Tuesday", "put it in the queue", "connect my Instagram", or when another
-  skill in this pack has a copy-ready block and the user wants it posted
-  rather than pasted.
+description: Publish, schedule or queue a finished Instagram post (feed, reel, carousel or story) through the PostZen MCP tools, verify it actually went out, and log it. Use when the user says "post it", "publish this", "schedule it for Tuesday", "put it in the queue", "connect my Instagram", or when another skill in this pack has a copy-ready block and the user wants it posted rather than pasted.
 ---
 
 # ig-publish

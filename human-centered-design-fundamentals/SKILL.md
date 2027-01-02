@@ -1,7 +1,6 @@
 ---
 name: human-centered-design-fundamentals
-description: Apply cognitive psychology principles to design discoverable, understandable products through affordances, signifiers, feedback, and conceptual models. For physical and digital interfaces requiring
-  human interaction. NOT for pure aesthetics, marketing, or AI-only systems.
+description: Apply cognitive psychology principles to design discoverable, understandable products through affordances, signifiers, feedback, and conceptual models. For physical and digital interfaces requiring human interaction. NOT for pure aesthetics, marketing, or AI-only systems.
 allowed-tools: Read
 metadata:
   category: Design & Creative

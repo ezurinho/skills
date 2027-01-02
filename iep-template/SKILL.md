@@ -1,8 +1,6 @@
 ---
 name: iep-template
-description: |
-  Create IEP templates for individualized education.
-  TRIGGERS - Use when user needs help with iep-template related tasks.
+description: Create IEP templates for individualized education. TRIGGERS - Use when user needs help with iep-template related tasks.
 category: Education
 version: 1.0
 ---

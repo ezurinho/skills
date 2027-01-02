@@ -1,11 +1,6 @@
 ---
 name: job-morning
-description: >-
-  The every-morning run: a scheduled task in the Claude desktop app that
-  checks the user's list of companies for new jobs that fit them, rewrites
-  the resume and fills in the application for each one, and leaves every
-  application waiting for a yes. Use for "every morning at eight, check these
-  companies...", "check these companies every day", "set up the morning run".
+description: "The every-morning run: a scheduled task in the Claude desktop app that checks the user's list of companies for new jobs that fit them, rewrites the resume and fills in the application for each one, and leaves every application waiting for a yes. Use for \"every morning at eight, check these companies...\", \"check these companies every day\", \"set up the morning run\"."
 ---
 
 # Every morning at eight

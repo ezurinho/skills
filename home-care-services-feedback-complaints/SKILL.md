@@ -1,8 +1,6 @@
 ---
 name: home-care-services-feedback-complaints
-description: |
-  Collect feedback from people receiving care at home and their families and handle complaints fairly and visibly.
-  TRIGGERS - Use when a home care manager and carer needs a feedback & complaints handling for people receiving care at home and their families in clients' homes.
+description: Collect feedback from people receiving care at home and their families and handle complaints fairly and visibly. TRIGGERS - Use when a home care manager and carer needs a feedback & complaints handling for people receiving care at home and their families in clients' homes.
 category: Home Care Services
 license: MIT
 version: 1.0

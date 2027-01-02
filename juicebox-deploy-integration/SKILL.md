@@ -1,10 +1,8 @@
 ---
 name: juicebox-deploy-integration
-description: 'Deploy Juicebox integrations.
+description: "'Deploy Juicebox integrations. Trigger: \"deploy juicebox\", \"juicebox production deploy\". '"
 
-  Trigger: "deploy juicebox", "juicebox production deploy".
 
-  '
 allowed-tools: Read, Write, Edit, Bash(npm:*), Grep
 version: 1.17.0
 license: MIT

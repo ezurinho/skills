@@ -1,8 +1,6 @@
 ---
 name: green-building-certification
-description: |
-  Guide green building certification processes.
-  TRIGGERS - Use when user needs help with green-building-certification related tasks.
+description: Guide green building certification processes. TRIGGERS - Use when user needs help with green-building-certification related tasks.
 category: Sustainability
 version: 1.0
 ---

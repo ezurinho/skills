@@ -1,13 +1,6 @@
 ---
 name: grammarly-access-readiness
-description: |
-  Audit a Grammarly API OAuth configuration offline for recognized organization
-  access, least-privilege scopes, and documented API coverage. Use when reviewing
-  Grammarly Enterprise or institution-wide Grammarly for Education API readiness,
-  OAuth scope changes, or an AI/plagiarism access discrepancy. Trigger with
-  "Grammarly OAuth readiness", "Grammarly API scopes", or "Grammarly
-  institution-wide access". Do not use for
-  obtaining credentials, making API calls, or submitting documents.
+description: Audit a Grammarly API OAuth configuration offline for recognized organization access, least-privilege scopes, and documented API coverage. Use when reviewing Grammarly Enterprise or institution-wide Grammarly for Education API readiness, OAuth scope changes, or an AI/plagiarism access discrepancy. Trigger with "Grammarly OAuth readiness", "Grammarly API scopes", or "Grammarly institution-wide access". Do not use for obtaining credentials, making API calls, or submitting documents.
 allowed-tools: Bash(python3:*)
 version: 2.0.0
 author: Jeremy Longshore <jeremy@intentsolutions.io>

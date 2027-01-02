@@ -1,8 +1,6 @@
 ---
 name: ga4-setup-guide
-description: |
-  Set up Google Analytics 4 with events, conversions, and reports.
-  TRIGGERS - Use when user needs help with ga4-setup-guide related tasks.
+description: Set up Google Analytics 4 with events, conversions, and reports. TRIGGERS - Use when user needs help with ga4-setup-guide related tasks.
 category: Data & Analytics
 version: 1.0
 ---

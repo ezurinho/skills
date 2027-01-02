@@ -1,8 +1,6 @@
 ---
 name: goal-setting-framework
-description: |
-  Apply goal-setting frameworks like SMART and OKRs.
-  TRIGGERS - Use when user needs help with goal-setting-framework related tasks.
+description: Apply goal-setting frameworks like SMART and OKRs. TRIGGERS - Use when user needs help with goal-setting-framework related tasks.
 category: Personal Development
 version: 1.0
 ---

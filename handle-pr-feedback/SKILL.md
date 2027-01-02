@@ -1,9 +1,6 @@
 ---
 name: handle-pr-feedback
-description: >
-  Handle all unresolved GitHub PR feedback in one run. Independently evaluate
-  comments, choose and verify fixes, commit and push, then reply and resolve
-  each thread. Explain disagreements and report any genuine blockers.
+description: Handle all unresolved GitHub PR feedback in one run. Independently evaluate comments, choose and verify fixes, commit and push, then reply and resolve each thread. Explain disagreements and report any genuine blockers.
 argument-hint: "#N or N (PR number)"
 disable-model-invocation: false
 allowed-tools:

@@ -1,8 +1,6 @@
 ---
 name: game-press-kit
-description: |
-  Create game press kits for media coverage.
-  TRIGGERS - Use when user needs help with game-press-kit related tasks.
+description: Create game press kits for media coverage. TRIGGERS - Use when user needs help with game-press-kit related tasks.
 category: Gaming
 version: 1.0
 ---

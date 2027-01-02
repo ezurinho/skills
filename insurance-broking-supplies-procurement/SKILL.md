@@ -1,8 +1,6 @@
 ---
 name: insurance-broking-supplies-procurement
-description: |
-  Specify, source and manage the supplies and materials used in brokerages and client premises.
-  TRIGGERS - Use when a insurance broker needs a supplies & procurement for businesses and individuals buying insurance in brokerages and client premises.
+description: Specify, source and manage the supplies and materials used in brokerages and client premises. TRIGGERS - Use when a insurance broker needs a supplies & procurement for businesses and individuals buying insurance in brokerages and client premises.
 category: Insurance Broking
 license: MIT
 version: 1.0

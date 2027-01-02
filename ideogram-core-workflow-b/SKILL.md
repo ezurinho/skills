@@ -1,7 +1,6 @@
 ---
 name: ideogram-core-workflow-b
-description: >-
-  Choose among Ideogram edit, remix, describe, magic-prompt, upscale, background, reframe, and transformation tools. Use when modifying or analyzing an image under explicit rights and safety controls. Trigger with "edit with Ideogram", "describe an image for Ideogram", or "choose an Ideogram image tool".
+description: Choose among Ideogram edit, remix, describe, magic-prompt, upscale, background, reframe, and transformation tools. Use when modifying or analyzing an image under explicit rights and safety controls. Trigger with "edit with Ideogram", "describe an image for Ideogram", or "choose an Ideogram image tool".
 allowed-tools: Read,Glob,Grep,Write,Edit
 argument-hint: "<desired-change> <input-rights> <output-destination>"
 version: 1.11.0

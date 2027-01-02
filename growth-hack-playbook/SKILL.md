@@ -1,8 +1,6 @@
 ---
 name: growth-hack-playbook
-description: |
-  Create growth hacking playbooks with experiment frameworks and rapid testing cycles.
-  TRIGGERS - Use when user needs help with growth-hack-playbook related tasks.
+description: Create growth hacking playbooks with experiment frameworks and rapid testing cycles. TRIGGERS - Use when user needs help with growth-hack-playbook related tasks.
 category: Sales & Marketing
 version: 1.0
 ---

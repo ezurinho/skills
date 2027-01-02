@@ -1,11 +1,6 @@
 ---
 name: hmrc-tax-vat
-description: |
-  Look up UK tax guidance, VAT rates, and Making Tax Digital status.
-  Summarises HMRC guidance in plain English with key thresholds, rates,
-  and practical next steps. Use when someone asks "what's the VAT on X?",
-  "do I need to register for MTD?", or any UK tax question.
-  Requires the UK Legal MCP server.
+description: Look up UK tax guidance, VAT rates, and Making Tax Digital status. Summarises HMRC guidance in plain English with key thresholds, rates, and practical next steps. Use when someone asks "what's the VAT on X?", "do I need to register for MTD?", or any UK tax question. Requires the UK Legal MCP server.
 ---
 
 # HMRC Tax & VAT Guidance

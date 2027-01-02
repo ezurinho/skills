@@ -1,8 +1,6 @@
 ---
 name: hotel-marketing
-description: |
-  Create hotel marketing strategies with channels.
-  TRIGGERS - Use when user needs help with hotel-marketing related tasks.
+description: Create hotel marketing strategies with channels. TRIGGERS - Use when user needs help with hotel-marketing related tasks.
 category: Hospitality
 version: 1.0
 ---

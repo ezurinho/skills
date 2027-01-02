@@ -1,8 +1,6 @@
 ---
 name: investment-analysis-handover-briefing
-description: |
-  Hand over fund managers, investors and research subscribers or active work to another professional without losing critical detail.
-  TRIGGERS - Use when a investment analyst needs a handover briefing for fund managers, investors and research subscribers in investment firms.
+description: Hand over fund managers, investors and research subscribers or active work to another professional without losing critical detail. TRIGGERS - Use when a investment analyst needs a handover briefing for fund managers, investors and research subscribers in investment firms.
 category: Investment Analysis
 license: MIT
 version: 1.0

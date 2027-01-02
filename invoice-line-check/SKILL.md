@@ -1,9 +1,6 @@
 ---
 name: invoice-line-check
-description: >-
-  Sums invoice lines and says whether they match the total printed on the
-  invoice. Use when the user asks to check an invoice, a bill, or a vendor
-  statement against its lines.
+description: Sums invoice lines and says whether they match the total printed on the invoice. Use when the user asks to check an invoice, a bill, or a vendor statement against its lines.
 license: Apache-2.0
 compatibility: >-
   Python 3.10 or newer for scripts/check_invoice.py. No network and no extra

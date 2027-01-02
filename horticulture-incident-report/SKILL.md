@@ -1,8 +1,6 @@
 ---
 name: horticulture-incident-report
-description: |
-  Respond to, record and learn from incidents involving garden centres, landscapers and the public in nurseries, glasshouses and gardens.
-  TRIGGERS - Use when a horticulturist and grower needs a incident reporting & response for garden centres, landscapers and the public in nurseries, glasshouses and gardens.
+description: Respond to, record and learn from incidents involving garden centres, landscapers and the public in nurseries, glasshouses and gardens. TRIGGERS - Use when a horticulturist and grower needs a incident reporting & response for garden centres, landscapers and the public in nurseries, glasshouses and gardens.
 category: Horticulture
 license: MIT
 version: 1.0

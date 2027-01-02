@@ -1,8 +1,6 @@
 ---
 name: investment-analysis-feedback-complaints
-description: |
-  Collect feedback from fund managers, investors and research subscribers and handle complaints fairly and visibly.
-  TRIGGERS - Use when a investment analyst needs a feedback & complaints handling for fund managers, investors and research subscribers in investment firms.
+description: Collect feedback from fund managers, investors and research subscribers and handle complaints fairly and visibly. TRIGGERS - Use when a investment analyst needs a feedback & complaints handling for fund managers, investors and research subscribers in investment firms.
 category: Investment Analysis
 license: MIT
 version: 1.0

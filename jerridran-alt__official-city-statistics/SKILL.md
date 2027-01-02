@@ -1,5 +1,5 @@
 ---
-name: official-city-statistics
+name: jerridran-alt__official-city-statistics
 description: 从中国官方年鉴、发展公报和政府文件采集城市原始指标；一次读取同表全部城市，缓存证据、核查版本与口径，再按项目研究名单筛选导出。
 license: MIT
 ---

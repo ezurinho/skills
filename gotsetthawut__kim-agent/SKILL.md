@@ -1,15 +1,6 @@
 ---
-name: kim
-description: >
-  KIM (Knowledge Intelligence Manager) is your persistent local knowledge vault. Use KIM whenever
-  you want to STORE knowledge (notes, docs, summaries, code snippets, research), RETRIEVE stored
-  knowledge to answer questions or pass to other agents, LIST or SEARCH the vault, or ORGANIZE
-  existing entries. KIM is token-efficient: it always checks the local vault before going online,
-  saving tokens and time. Use KIM proactively whenever a user says "remember this", "save this for
-  later", "what did we learn about X", "pass this to another agent", "keep this knowledge",
-  "document this", "store this file", or asks a question whose answer might already be in the vault.
-  KIM understands Obsidian-style markdown and is seeded with knowledge about the
-  obsidian-digital-garden plugin repo (gotsetthawut/obsidian-digital-garden).
+name: gotsetthawut__kim-agent
+description: "KIM (Knowledge Intelligence Manager) is your persistent local knowledge vault. Use KIM whenever you want to STORE knowledge (notes, docs, summaries, code snippets, research), RETRIEVE stored knowledge to answer questions or pass to other agents, LIST or SEARCH the vault, or ORGANIZE existing entries. KIM is token-efficient: it always checks the local vault before going online, saving tokens and time. Use KIM proactively whenever a user says \"remember this\", \"save this for later\", \"what did we learn about X\", \"pass this to another agent\", \"keep this knowledge\", \"document this\", \"store this file\", or asks a question whose answer might already be in the vault. KIM understands Obsidian-style markdown and is seeded with knowledge about the obsidian-digital-garden plugin repo (gotsetthawut/obsidian-digital-garden)."
 ---
 
 # KIM — Knowledge Intelligence Manager

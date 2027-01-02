@@ -1,8 +1,6 @@
 ---
 name: home-care-services-intake-assessment
-description: |
-  Run a structured intake and initial assessment for people receiving care at home and their families in clients' homes.
-  TRIGGERS - Use when a home care manager and carer needs a intake & initial assessment for people receiving care at home and their families in clients' homes.
+description: Run a structured intake and initial assessment for people receiving care at home and their families in clients' homes. TRIGGERS - Use when a home care manager and carer needs a intake & initial assessment for people receiving care at home and their families in clients' homes.
 category: Home Care Services
 license: MIT
 version: 1.0

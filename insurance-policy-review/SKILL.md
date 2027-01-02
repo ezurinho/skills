@@ -1,8 +1,6 @@
 ---
 name: insurance-policy-review
-description: |
-  Conduct policy reviews.
-  TRIGGERS - Use when user needs help with insurance-policy-review related tasks.
+description: Conduct policy reviews. TRIGGERS - Use when user needs help with insurance-policy-review related tasks.
 category: Insurance
 version: 1.0
 ---

@@ -1,9 +1,6 @@
 ---
 name: hex-rate-limits
-description: |
-  Implement a limiter, retry backoff and batching for Hex run triggers, capped at 20 per minute and 60 per hour, and monitor deferred work.
-  Use when Hex runs return 429s or a batch exceeds the hourly cap.
-  Trigger with "Hex 429 error", "throttle Hex runs".
+description: Implement a limiter, retry backoff and batching for Hex run triggers, capped at 20 per minute and 60 per hour, and monitor deferred work. Use when Hex runs return 429s or a batch exceeds the hourly cap. Trigger with "Hex 429 error", "throttle Hex runs".
 allowed-tools: Read, Write, Edit
 version: 1.7.0
 license: MIT

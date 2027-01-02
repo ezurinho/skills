@@ -1,12 +1,6 @@
 ---
 name: jev-content-grouping
-description: >-
-  Use when assigning analytics content groups to pages, classifying pages
-  by URL and title into a taxonomy such as news, reviews, guides, tools,
-  landing, legal or other, or replacing a growing table of URL regular
-  expressions that keeps drifting out of date. Load this before adding
-  another regex to a content-group lookup table, and before building a
-  content-performance report that needs a reliable group column.
+description: Use when assigning analytics content groups to pages, classifying pages by URL and title into a taxonomy such as news, reviews, guides, tools, landing, legal or other, or replacing a growing table of URL regular expressions that keeps drifting out of date. Load this before adding another regex to a content-group lookup table, and before building a content-performance report that needs a reliable group column.
 metadata:
   group: analytics
   wave: 1

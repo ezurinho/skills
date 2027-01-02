@@ -1,8 +1,6 @@
 ---
 name: gdpr-compliance-analytics
-description: |
-  Design GDPR-compliant analytics systems.
-  TRIGGERS - Use when user needs help with gdpr-compliance-analytics related tasks.
+description: Design GDPR-compliant analytics systems. TRIGGERS - Use when user needs help with gdpr-compliance-analytics related tasks.
 category: Data & Analytics
 version: 1.0
 ---

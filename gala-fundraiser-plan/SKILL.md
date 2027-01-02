@@ -1,8 +1,6 @@
 ---
 name: gala-fundraiser-plan
-description: |
-  Plan gala fundraisers.
-  TRIGGERS - Use when user needs help with gala-fundraiser-plan related tasks.
+description: Plan gala fundraisers. TRIGGERS - Use when user needs help with gala-fundraiser-plan related tasks.
 category: Event Management
 version: 1.0
 ---

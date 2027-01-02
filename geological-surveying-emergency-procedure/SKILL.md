@@ -1,8 +1,6 @@
 ---
 name: geological-surveying-emergency-procedure
-description: |
-  Respond to emergencies in field sites and laboratories calmly, in role and in the right order.
-  TRIGGERS - Use when a engineering geologist and surveyor needs a emergency response procedure for mining, construction and environmental clients in field sites and laboratories.
+description: Respond to emergencies in field sites and laboratories calmly, in role and in the right order. TRIGGERS - Use when a engineering geologist and surveyor needs a emergency response procedure for mining, construction and environmental clients in field sites and laboratories.
 category: Geological Surveying
 license: MIT
 version: 1.0

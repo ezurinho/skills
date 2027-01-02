@@ -1,17 +1,6 @@
 ---
-name: incose-requirements
-description: |
-  Check, classify, write and revise needs and requirements with the INCOSE
-  needs-and-requirements model: need statements, design input requirements
-  and design output specifications. Check each statement against the INCOSE
-  Guide to Writing Requirements v4 rules R1-R42 and characteristics C1-C15.
-  Use when the user states something the system must do or be: a goal, a
-  threshold, a gate, a constraint, an acceptance criterion, "we need", "must",
-  "shall", "target", "at least". Use when you write or revise a requirement
-  register, a plan acceptance clause, a design decision or an interface
-  obligation. Use when a derived requirement proves infeasible or too costly.
-  Also use when the user says INCOSE, GtWR, NRM, need statement, design input,
-  design output, derived requirement, traceability, TBD or TBR.
+name: gitvendis__incose-requirements
+description: "Check, classify, write and revise needs and requirements with the INCOSE needs-and-requirements model: need statements, design input requirements and design output specifications. Check each statement against the INCOSE Guide to Writing Requirements v4 rules R1-R42 and characteristics C1-C15. Use when the user states something the system must do or be: a goal, a threshold, a gate, a constraint, an acceptance criterion, \"we need\", \"must\", \"shall\", \"target\", \"at least\". Use when you write or revise a requirement register, a plan acceptance clause, a design decision or an interface obligation. Use when a derived requirement proves infeasible or too costly. Also use when the user says INCOSE, GtWR, NRM, need statement, design input, design output, derived requirement, traceability, TBD or TBR."
 license: Apache-2.0
 compatibility: claude-code codex
 metadata:

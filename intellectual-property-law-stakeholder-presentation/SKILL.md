@@ -1,8 +1,6 @@
 ---
 name: intellectual-property-law-stakeholder-presentation
-description: |
-  Present intellectual property solicitor findings and proposals to decision-makers and stakeholders.
-  TRIGGERS - Use when a intellectual property solicitor needs a stakeholder presentation for creators, brands and technology companies in a law firm and intellectual property offices.
+description: Present intellectual property solicitor findings and proposals to decision-makers and stakeholders. TRIGGERS - Use when a intellectual property solicitor needs a stakeholder presentation for creators, brands and technology companies in a law firm and intellectual property offices.
 category: Intellectual Property Law
 license: MIT
 version: 1.0

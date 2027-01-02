@@ -1,8 +1,6 @@
 ---
 name: gh-issue-review
-description: >-
-  Wypycha gałąź, otwiera PR do domyślnej gałęzi repo, ustawia status In review
-  i opcjonalnie przydziela reviewera. Użyj, gdy issue jest gotowe do review.
+description: Wypycha gałąź, otwiera PR do domyślnej gałęzi repo, ustawia status In review i opcjonalnie przydziela reviewera. Użyj, gdy issue jest gotowe do review.
 shared_files:
   - _shared/references/runtime-core.md
   - _shared/references/skill-routing-policy.md

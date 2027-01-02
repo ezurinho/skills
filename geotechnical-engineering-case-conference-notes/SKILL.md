@@ -1,8 +1,6 @@
 ---
 name: geotechnical-engineering-case-conference-notes
-description: |
-  Prepare for, contribute to and record case conferences and multi-professional meetings.
-  TRIGGERS - Use when a geotechnical engineer needs a case conference & meeting notes for developers, contractors and infrastructure owners in site investigation teams and design offices.
+description: Prepare for, contribute to and record case conferences and multi-professional meetings. TRIGGERS - Use when a geotechnical engineer needs a case conference & meeting notes for developers, contractors and infrastructure owners in site investigation teams and design offices.
 category: Geotechnical Engineering
 license: MIT
 version: 1.0

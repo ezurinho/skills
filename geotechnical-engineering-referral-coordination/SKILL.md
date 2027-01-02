@@ -1,8 +1,6 @@
 ---
 name: geotechnical-engineering-referral-coordination
-description: |
-  Refer developers, contractors and infrastructure owners onward and coordinate with other professionals and services.
-  TRIGGERS - Use when a geotechnical engineer needs a referral & coordination for developers, contractors and infrastructure owners in site investigation teams and design offices.
+description: Refer developers, contractors and infrastructure owners onward and coordinate with other professionals and services. TRIGGERS - Use when a geotechnical engineer needs a referral & coordination for developers, contractors and infrastructure owners in site investigation teams and design offices.
 category: Geotechnical Engineering
 license: MIT
 version: 1.0

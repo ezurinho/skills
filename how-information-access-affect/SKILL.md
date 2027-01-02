@@ -1,15 +1,6 @@
 ---
 name: "how-information-access-affect"
-description: |
-  Build Extract-and-Evaluate (EaE) hierarchical monitoring pipelines that detect sabotage and misbehavior in LLM agent outputs.
-  Uses information filtering to exploit the "less-is-more" effect where monitors perform better with curated excerpts than full trajectories.
-  Trigger phrases:
-  - "monitor agent outputs for sabotage"
-  - "detect misbehavior in LLM agent traces"
-  - "build an oversight pipeline for AI agents"
-  - "extract and evaluate agent reasoning"
-  - "filter agent trajectories for suspicious behavior"
-  - "hierarchical LLM monitoring system"
+description: "Build Extract-and-Evaluate (EaE) hierarchical monitoring pipelines that detect sabotage and misbehavior in LLM agent outputs. Uses information filtering to exploit the \"less-is-more\" effect where monitors perform better with curated excerpts than full trajectories. Trigger phrases: - \"monitor agent outputs for sabotage\" - \"detect misbehavior in LLM agent traces\" - \"build an oversight pipeline for AI agents\" - \"extract and evaluate agent reasoning\" - \"filter agent trajectories for suspicious behavior\" - \"hierarchical LLM monitoring system\""
 ---
 
 # Extract-and-Evaluate (EaE) Hierarchical Monitoring for LLM Agent Oversight

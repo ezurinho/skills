@@ -1,19 +1,6 @@
 ---
 name: growing-leaf-category-tracker
-description: >
-  Finds the fastest-growing sub-categories under a chosen category on JoomPulse —
-  Mercado Livre (Brasil) or Shopee Brasil — ranked by month-over-month revenue
-  growth. On Mercado Livre it reaches the deep leaf niches below the third level;
-  on Shopee, category analytics stop at the third level, so it ranks there and says
-  plainly that deeper niches are folded into their level-3 ancestor. Use when a
-  seller picks a category and wants the niches inside it growing fastest now.
-  Triggers: "fast-growing subcategories", "which niches are growing in this
-  category", "growing categories on Shopee"; pt-BR "subcategorias em crescimento",
-  "nichos que mais crescem nesta categoria", "categorias em alta na Shopee". Ask
-  which marketplace when unclear; never mix the two. Sales and revenue are
-  JoomPulse estimates, not real transactions. For one category's opportunity index
-  use the category-opportunity-index skill; for new products inside a category, the
-  new-growing-products-in-category skill.
+description: "Finds the fastest-growing sub-categories under a chosen category on JoomPulse — Mercado Livre (Brasil) or Shopee Brasil — ranked by month-over-month revenue growth. On Mercado Livre it reaches the deep leaf niches below the third level; on Shopee, category analytics stop at the third level, so it ranks there and says plainly that deeper niches are folded into their level-3 ancestor. Use when a seller picks a category and wants the niches inside it growing fastest now. Triggers: \"fast-growing subcategories\", \"which niches are growing in this category\", \"growing categories on Shopee\"; pt-BR \"subcategorias em crescimento\", \"nichos que mais crescem nesta categoria\", \"categorias em alta na Shopee\". Ask which marketplace when unclear; never mix the two. Sales and revenue are JoomPulse estimates, not real transactions. For one category's opportunity index use the category-opportunity-index skill; for new products inside a category, the new-growing-products-in-category skill."
 ---
 
 # Growing Leaf Category Tracker

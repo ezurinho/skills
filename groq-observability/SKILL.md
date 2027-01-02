@@ -1,18 +1,11 @@
 ---
 name: groq-observability
-description: 'Set up observability for Groq integrations: latency histograms, token
-  throughput,
+description: "'Set up observability for Groq integrations: latency histograms, token throughput, rate limit gauges, cost tracking, and Prometheus alerts. Use when instrumenting Groq API calls, building a metrics dashboard, or wiring latency/cost/rate-limit alerts. Trigger with phrases like \"groq monitoring\", \"groq metrics\", \"groq observability\", \"monitor groq\", \"groq alerts\", \"groq dashboard\". '"
 
-  rate limit gauges, cost tracking, and Prometheus alerts.
 
-  Use when instrumenting Groq API calls, building a metrics dashboard, or wiring
-  latency/cost/rate-limit alerts.
 
-  Trigger with phrases like "groq monitoring", "groq metrics",
 
-  "groq observability", "monitor groq", "groq alerts", "groq dashboard".
 
-  '
 allowed-tools: Read, Write, Edit
 version: 1.11.0
 license: MIT

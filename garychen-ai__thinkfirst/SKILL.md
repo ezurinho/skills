@@ -1,5 +1,5 @@
 ---
-name: thinkfirst
+name: garychen-ai__thinkfirst
 description: Transform brain dumps, rough ideas, and vague requirements into professional, well-structured prompts following Claude's official best practices. Use this skill whenever the user wants to create a prompt, turn a rough idea into clear AI instructions, prepare for a work session, or describes what they want without clear structure. Triggers on phrases like "help me write a prompt", "brain dump", "turn this into a prompt", "I have a rough idea", "I want to build/create/make X" (when the goal is to craft the prompt, not execute it immediately), or when someone shares unstructured notes about what they need from AI. Also use when the user explicitly invokes /thinkfirst. This is the recommended starting point before any significant AI-assisted work.
 ---
 

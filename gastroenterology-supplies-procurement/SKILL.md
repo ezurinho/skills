@@ -1,8 +1,6 @@
 ---
 name: gastroenterology-supplies-procurement
-description: |
-  Specify, source and manage the supplies and materials used in an endoscopy unit and gastroenterology clinic.
-  TRIGGERS - Use when a gastroenterologist needs a supplies & procurement for patients with digestive system conditions in an endoscopy unit and gastroenterology clinic.
+description: Specify, source and manage the supplies and materials used in an endoscopy unit and gastroenterology clinic. TRIGGERS - Use when a gastroenterologist needs a supplies & procurement for patients with digestive system conditions in an endoscopy unit and gastroenterology clinic.
 category: Gastroenterology
 license: MIT
 version: 1.0

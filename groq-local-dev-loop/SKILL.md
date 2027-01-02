@@ -1,15 +1,10 @@
 ---
 name: groq-local-dev-loop
-description: 'Configure Groq local development with hot reload, mocking, and testing.
+description: "'Configure Groq local development with hot reload, mocking, and testing. Use when setting up a Groq development environment, configuring mocked vs live test workflows, or establishing a fast iteration cycle with Groq. Trigger with phrases like \"groq dev setup\", \"groq local development\", \"groq dev environment\", \"develop with groq\". '"
 
-  Use when setting up a Groq development environment, configuring mocked vs live
-  test workflows, or establishing a fast iteration cycle with Groq.
 
-  Trigger with phrases like "groq dev setup", "groq local development",
 
-  "groq dev environment", "develop with groq".
 
-  '
 allowed-tools: Read, Write, Edit, Bash(npm:*), Bash(pnpm:*)
 version: 1.11.0
 license: MIT

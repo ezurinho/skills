@@ -1,5 +1,5 @@
 ---
-name: LEG-009-ip-assignment-agreement
+name: ip-assignment-agreement
 description: "Generated Conversational skill for Legal. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

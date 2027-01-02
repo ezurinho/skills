@@ -1,13 +1,6 @@
 ---
 name: google-cloud-agent-sdk-master
-description: >-
-  Build, evaluate, deploy, publish, or modernize Google ADK agent applications
-  with Google's maintained agents-cli workflow. Use when a request mentions
-  Google Agent Development Kit, agents-cli, Gemini Enterprise Agent Platform,
-  Agent Runtime, Cloud Run or GKE agent deployment, or migration from Agent
-  Starter Pack. For Claude Code agents/*.md definitions, use agent-creator
-  instead. Trigger with "build a Google ADK agent", "deploy this ADK app", or
-  "migrate Agent Starter Pack".
+description: Build, evaluate, deploy, publish, or modernize Google ADK agent applications with Google's maintained agents-cli workflow. Use when a request mentions Google Agent Development Kit, agents-cli, Gemini Enterprise Agent Platform, Agent Runtime, Cloud Run or GKE agent deployment, or migration from Agent Starter Pack. For Claude Code agents/*.md definitions, use agent-creator instead. Trigger with "build a Google ADK agent", "deploy this ADK app", or "migrate Agent Starter Pack".
 argument-hint: "<build|enhance|evaluate|deploy|publish|migrate> [project-path]"
 allowed-tools: Read,Glob,Grep,WebFetch,WebSearch
 version: 2.26.0

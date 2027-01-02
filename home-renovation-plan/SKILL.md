@@ -1,8 +1,6 @@
 ---
 name: home-renovation-plan
-description: |
-  Plan home renovations.
-  TRIGGERS - Use when user needs help with home-renovation-plan related tasks.
+description: Plan home renovations. TRIGGERS - Use when user needs help with home-renovation-plan related tasks.
 category: Home & DIY
 version: 1.0
 ---

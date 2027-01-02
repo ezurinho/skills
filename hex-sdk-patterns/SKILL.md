@@ -1,16 +1,11 @@
 ---
 name: hex-sdk-patterns
-description: 'Apply production-ready Hex SDK patterns for TypeScript and Python.
+description: "'Apply production-ready Hex SDK patterns for TypeScript and Python. Use when implementing Hex integrations, refactoring SDK usage, or establishing team coding standards for Hex. Trigger with phrases like \"hex SDK patterns\", \"hex best practices\", \"hex code patterns\", \"idiomatic hex\". '"
 
-  Use when implementing Hex integrations, refactoring SDK usage,
 
-  or establishing team coding standards for Hex.
 
-  Trigger with phrases like "hex SDK patterns", "hex best practices",
 
-  "hex code patterns", "idiomatic hex".
 
-  '
 allowed-tools: Read, Write, Edit
 version: 1.7.0
 license: MIT

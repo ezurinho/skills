@@ -1,5 +1,5 @@
 ---
-name: DEV-083-hotfix-deploy-handler
+name: hotfix-deploy-handler
 description: "Generated Agentic skill for DevOps. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

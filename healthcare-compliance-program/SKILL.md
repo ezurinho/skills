@@ -1,8 +1,6 @@
 ---
 name: healthcare-compliance-program
-description: |
-  Design healthcare compliance.
-  TRIGGERS - Use when user needs help with healthcare-compliance-program related tasks.
+description: Design healthcare compliance. TRIGGERS - Use when user needs help with healthcare-compliance-program related tasks.
 category: Healthcare
 version: 1.0
 ---

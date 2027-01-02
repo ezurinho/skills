@@ -1,8 +1,6 @@
 ---
 name: insurance-underwriting-records-documentation
-description: |
-  Create and maintain accurate, auditable records for work with brokers, policyholders and insurers.
-  TRIGGERS - Use when a insurance underwriter needs a records & documentation for brokers, policyholders and insurers in insurance offices.
+description: Create and maintain accurate, auditable records for work with brokers, policyholders and insurers. TRIGGERS - Use when a insurance underwriter needs a records & documentation for brokers, policyholders and insurers in insurance offices.
 category: Insurance Underwriting
 license: MIT
 version: 1.0

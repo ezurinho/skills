@@ -1,5 +1,5 @@
 ---
-name: ifc-threejs-viewer
+name: ifc-threejs-viewer.skill
 title: "IFC 一键转 Web 查看器（含公网部署）"
 description: "输入一个 .ifc 模型，一键生成 three.js 网页查看器（按楼层/构件类型开关显示）并可发布为公网链接。全程只需一个 IFC 文件。"
 summary: "输入一个 .ifc 模型 → 一键生成 three.js 网页查看器（楼层/构件类型开关）→ 通过 WorkBuddy 发布为公网链接。全程只需一个 IFC 文件。"

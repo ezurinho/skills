@@ -1,10 +1,6 @@
 ---
 name: fumadocs-i18n
-description: >
-  Set up complete internationalization (i18n) for a Fumadocs project following
-  official best practices. Configures multi-language routing, language switcher,
-  sidebar filtering, and proper content organization for Next.js. Use this skill
-  when the user wants to add i18n support to their Fumadocs documentation site.
+description: Set up complete internationalization (i18n) for a Fumadocs project following official best practices. Configures multi-language routing, language switcher, sidebar filtering, and proper content organization for Next.js. Use this skill when the user wants to add i18n support to their Fumadocs documentation site.
 ---
 
 # Fumadocs Internationalization Setup

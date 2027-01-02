@@ -1,18 +1,6 @@
 ---
 name: interactive-flowchart-builder
-description: >
-  Build interactive "living workflow" flowcharts in the visual style of
-  https://statuesque-starship-49757d.netlify.app/revenue-engine - vanilla
-  HTML/CSS/JS files with a horizontal step bar, a vertical trunk that grows
-  per step, tool-to-tool columns with animated payload pills between brand-marked
-  tool nodes, alternating left/right step descriptions, and per-step outputs.
-  Use whenever the user says "build a flowchart", "interactive flowchart",
-  "living workflow", "revenue engine flowchart", "demand gen flowchart", "GTM
-  workflow diagram", "process diagram with animations", "Nebor-style flowchart",
-  or asks to recreate the workflow visual from the Nebor site. Always asks
-  which flowchart to build (Revenue Engine / Demand Gen / CRM & RevOps / Custom)
-  and waits for explicit approval of the step + tool + edge table before
-  generating any files.
+description: Build interactive "living workflow" flowcharts in the visual style of https://statuesque-starship-49757d.netlify.app/revenue-engine - vanilla HTML/CSS/JS files with a horizontal step bar, a vertical trunk that grows per step, tool-to-tool columns with animated payload pills between brand-marked tool nodes, alternating left/right step descriptions, and per-step outputs. Use whenever the user says "build a flowchart", "interactive flowchart", "living workflow", "revenue engine flowchart", "demand gen flowchart", "GTM workflow diagram", "process diagram with animations", "Nebor-style flowchart", or asks to recreate the workflow visual from the Nebor site. Always asks which flowchart to build (Revenue Engine / Demand Gen / CRM & RevOps / Custom) and waits for explicit approval of the step + tool + edge table before generating any files.
 ---
 
 ## When to invoke

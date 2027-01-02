@@ -1,8 +1,6 @@
 ---
 name: general-surgery-incident-report
-description: |
-  Respond to, record and learn from incidents involving patients needing abdominal and general surgical care in a surgical ward, theatre and outpatient clinic.
-  TRIGGERS - Use when a general surgeon needs a incident reporting & response for patients needing abdominal and general surgical care in a surgical ward, theatre and outpatient clinic.
+description: Respond to, record and learn from incidents involving patients needing abdominal and general surgical care in a surgical ward, theatre and outpatient clinic. TRIGGERS - Use when a general surgeon needs a incident reporting & response for patients needing abdominal and general surgical care in a surgical ward, theatre and outpatient clinic.
 category: General Surgery
 license: MIT
 version: 1.0

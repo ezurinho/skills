@@ -1,8 +1,6 @@
 ---
 name: gr-core
-description: >
-  Gingiris growth toolkit 主入口。当用户问"怎么做增长"、"怎么发 PH"、"SEO 掉了"、"写篇博客"、"分析对手"等出海增长问题时调用。
-  根据问题类型自动路由到对应子 skill（gr-seo-patrol / gr-blog-post / gr-ph-launch 等）。
+description: Gingiris growth toolkit 主入口。当用户问"怎么做增长"、"怎么发 PH"、"SEO 掉了"、"写篇博客"、"分析对手"等出海增长问题时调用。 根据问题类型自动路由到对应子 skill（gr-seo-patrol / gr-blog-post / gr-ph-launch 等）。
 when_to_use: |
   Use this skill when you need to: route a growth question to the right Gingiris sub-skill,
   get a recommended playbook for overseas growth, SEO, Product Hunt, OSS, B2B, ASO, or user

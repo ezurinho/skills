@@ -1,16 +1,6 @@
 ---
 name: get-reddit
-description: >-
-  Fetch and summarize a specific public Reddit thread, including its post body and
-  useful top-level comments, for idea discovery and development work.
-  Use when the user invokes $get-reddit or /get-reddit, provides a reddit.com or redd.it thread URL,
-  asks to fetch/read/summarize a Reddit post, says "use the Reddit fetch skill", or
-  wants ideas, implementation details, dissent, or practitioner reactions from a
-  thread. Run the bundled Playwright fetcher first (it reads the rendered page in real
-  Chrome); the Reddit MCP, web fetch, and `.json` API are blocked. Return a faithful thread summary,
-  idea signals, counterpoints, and an optional $evaluate handoff. Do not use for Reddit
-  search/discovery without a specific thread, private/quarantined content, posting,
-  voting, messaging, or account actions.
+description: Fetch and summarize a specific public Reddit thread, including its post body and useful top-level comments, for idea discovery and development work. Use when the user invokes $get-reddit or /get-reddit, provides a reddit.com or redd.it thread URL, asks to fetch/read/summarize a Reddit post, says "use the Reddit fetch skill", or wants ideas, implementation details, dissent, or practitioner reactions from a thread. Run the bundled Playwright fetcher first (it reads the rendered page in real Chrome); the Reddit MCP, web fetch, and `.json` API are blocked. Return a faithful thread summary, idea signals, counterpoints, and an optional $evaluate handoff. Do not use for Reddit search/discovery without a specific thread, private/quarantined content, posting, voting, messaging, or account actions.
 ---
 
 # Fetch a Reddit Thread

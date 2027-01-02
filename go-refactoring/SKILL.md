@@ -1,15 +1,6 @@
 ---
 name: go-refactoring
-description: >
-  Safe refactoring workflow for Go: behavior-preserving steps,
-  compiler-checked renames, extracting packages, breaking circular
-  dependencies, and strangler migrations — always behind green tests. Use
-  when: "refactor this", "rename across the codebase", "extract a package",
-  "break this circular dependency", "split this god package", "migrate
-  callers", "clean up without changing behavior".
-  Not for: choosing the target architecture (go-architecture-review),
-  adopting new language features (go-modernize), performance rewrites
-  (go-performance-review).
+description: "Safe refactoring workflow for Go: behavior-preserving steps, compiler-checked renames, extracting packages, breaking circular dependencies, and strangler migrations — always behind green tests. Use when: \"refactor this\", \"rename across the codebase\", \"extract a package\", \"break this circular dependency\", \"split this god package\", \"migrate callers\", \"clean up without changing behavior\". Not for: choosing the target architecture (go-architecture-review), adopting new language features (go-modernize), performance rewrites (go-performance-review)."
 user-invocable: true
 license: MIT
 compatibility: Designed for Claude Code or similar AI coding agents working on Go projects. Requires the Go toolchain. Requires git. gopls is optional, for semantic rename.

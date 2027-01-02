@@ -1,8 +1,6 @@
 ---
 name: home-security-plan
-description: |
-  Plan home security systems.
-  TRIGGERS - Use when user needs help with home-security-plan related tasks.
+description: Plan home security systems. TRIGGERS - Use when user needs help with home-security-plan related tasks.
 category: Home & DIY
 version: 1.0
 ---

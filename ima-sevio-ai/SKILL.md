@@ -1,15 +1,11 @@
 ---
-name: IMA Sevio AI Generation
+name: ima-sevio-ai
 version: 1.1.0
 category: file-generation
 author: IMA Studio (imastudio.com)
 keywords: imastudio, video generation, text-to-video, image-to-video, IMA, Ima Sevio, Sevio, IMA Video Pro, IMA Video Pro Fast
 argument-hint: "[text prompt or media URL]"
-description: >
-  IMA model generation with exactly two Sevio models: Ima Sevio 1.0 and Ima Sevio 1.0-Fast.
-  Supports text-to-video, image-to-video, first-last-frame, and reference-image workflows.
-  Keeps the same API flow, reflection retry mechanism, and interface contract as ima-video-ai.
-  Requires IMA API key.
+description: "IMA model generation with exactly two Sevio models: Ima Sevio 1.0 and Ima Sevio 1.0-Fast. Supports text-to-video, image-to-video, first-last-frame, and reference-image workflows. Keeps the same API flow, reflection retry mechanism, and interface contract as ima-video-ai. Requires IMA API key."
 requires:
   env:
     - IMA_API_KEY

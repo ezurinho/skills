@@ -1,8 +1,6 @@
 ---
 name: investment-analysis-troubleshooting-guide
-description: |
-  Diagnose and resolve common problems a investment analyst meets in investment firms.
-  TRIGGERS - Use when a investment analyst needs a troubleshooting & problem solving for fund managers, investors and research subscribers in investment firms.
+description: Diagnose and resolve common problems a investment analyst meets in investment firms. TRIGGERS - Use when a investment analyst needs a troubleshooting & problem solving for fund managers, investors and research subscribers in investment firms.
 category: Investment Analysis
 license: MIT
 version: 1.0

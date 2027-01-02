@@ -1,8 +1,6 @@
 ---
 name: insurance-broking-safety-protocol
-description: |
-  Work safely in brokerages and client premises: a practical safety protocol for a insurance broker and businesses and individuals buying insurance.
-  TRIGGERS - Use when a insurance broker needs a safety protocol for businesses and individuals buying insurance in brokerages and client premises.
+description: "Work safely in brokerages and client premises: a practical safety protocol for a insurance broker and businesses and individuals buying insurance. TRIGGERS - Use when a insurance broker needs a safety protocol for businesses and individuals buying insurance in brokerages and client premises."
 category: Insurance Broking
 license: MIT
 version: 1.0

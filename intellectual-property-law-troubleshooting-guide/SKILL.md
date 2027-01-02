@@ -1,8 +1,6 @@
 ---
 name: intellectual-property-law-troubleshooting-guide
-description: |
-  Diagnose and resolve common problems a intellectual property solicitor meets in a law firm and intellectual property offices.
-  TRIGGERS - Use when a intellectual property solicitor needs a troubleshooting & problem solving for creators, brands and technology companies in a law firm and intellectual property offices.
+description: Diagnose and resolve common problems a intellectual property solicitor meets in a law firm and intellectual property offices. TRIGGERS - Use when a intellectual property solicitor needs a troubleshooting & problem solving for creators, brands and technology companies in a law firm and intellectual property offices.
 category: Intellectual Property Law
 license: MIT
 version: 1.0

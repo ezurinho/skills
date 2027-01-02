@@ -1,13 +1,6 @@
 ---
 name: insecure-file-upload
-description: >
-  Use when testing file upload endpoints for unrestricted file upload, MIME type bypass,
-  magic byte spoofing, polyglot files, SVG XSS, XXE via Office documents, ZIP slip, and
-  path traversal in filenames. Trigger on: multipart/form-data endpoints, avatar/document
-  upload flows, import-from-file features, profile image, CSV/Excel import, DOCX/XLSX
-  parsing, image resizing pipelines, archive extraction, and any endpoint that stores
-  or serves user-supplied files. Detects extension bypass (shell.php.jpg), null byte
-  injection, double extension, ImageMagick exploits, and content-type confusion.
+description: "Use when testing file upload endpoints for unrestricted file upload, MIME type bypass, magic byte spoofing, polyglot files, SVG XSS, XXE via Office documents, ZIP slip, and path traversal in filenames. Trigger on: multipart/form-data endpoints, avatar/document upload flows, import-from-file features, profile image, CSV/Excel import, DOCX/XLSX parsing, image resizing pipelines, archive extraction, and any endpoint that stores or serves user-supplied files. Detects extension bypass (shell.php.jpg), null byte injection, double extension, ImageMagick exploits, and content-type confusion."
 license: Apache-2.0
 compatibility: Designed for Claude Code. Tools: Burp Suite, exiftool.
 metadata:

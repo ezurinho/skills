@@ -1,8 +1,6 @@
 ---
 name: geological-surveying-assessment-report
-description: |
-  Assess mining, construction and environmental clients and write a defensible findings report as a engineering geologist and surveyor.
-  TRIGGERS - Use when a engineering geologist and surveyor needs a assessment & findings report for mining, construction and environmental clients in field sites and laboratories.
+description: Assess mining, construction and environmental clients and write a defensible findings report as a engineering geologist and surveyor. TRIGGERS - Use when a engineering geologist and surveyor needs a assessment & findings report for mining, construction and environmental clients in field sites and laboratories.
 category: Geological Surveying
 license: MIT
 version: 1.0

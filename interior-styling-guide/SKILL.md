@@ -1,8 +1,6 @@
 ---
 name: interior-styling-guide
-description: |
-  Create interior styling guides with accessories.
-  TRIGGERS - Use when user needs help with interior-styling-guide related tasks.
+description: Create interior styling guides with accessories. TRIGGERS - Use when user needs help with interior-styling-guide related tasks.
 category: Interior Design
 version: 1.0
 ---

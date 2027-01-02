@@ -1,6 +1,6 @@
 ---
 version: "2.0.0"
-name: Intern Report
+name: intern-report
 description: "Generate internship reports, daily logs, weekly summaries, and reflections. Use when writing logs, composing summaries, or drafting final intern reports."
 author: BytesAgain
 homepage: https://bytesagain.com

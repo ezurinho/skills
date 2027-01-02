@@ -1,5 +1,5 @@
 ---
-name: invalid-governance-skill
+name: governance_invalid_manifest
 description: Test fixture for governance validation.
 ---
 

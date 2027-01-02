@@ -1,8 +1,6 @@
 ---
 name: healthcare-administration-risk-assessment
-description: |
-  Identify, score and control the risks in work for patients, clinical teams and service managers in hospital and clinic administration offices.
-  TRIGGERS - Use when a healthcare administrator needs a risk assessment for patients, clinical teams and service managers in hospital and clinic administration offices.
+description: Identify, score and control the risks in work for patients, clinical teams and service managers in hospital and clinic administration offices. TRIGGERS - Use when a healthcare administrator needs a risk assessment for patients, clinical teams and service managers in hospital and clinic administration offices.
 category: Healthcare Administration
 license: MIT
 version: 1.0

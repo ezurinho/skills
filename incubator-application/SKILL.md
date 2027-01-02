@@ -1,8 +1,6 @@
 ---
 name: incubator-application
-description: |
-  Write incubator applications.
-  TRIGGERS - Use when user needs help with incubator-application related tasks.
+description: Write incubator applications. TRIGGERS - Use when user needs help with incubator-application related tasks.
 category: Startup
 version: 1.0
 ---

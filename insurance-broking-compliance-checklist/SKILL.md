@@ -1,8 +1,6 @@
 ---
 name: insurance-broking-compliance-checklist
-description: |
-  Check work in brokerages and client premises against the laws, standards and codes that govern a insurance broker.
-  TRIGGERS - Use when a insurance broker needs a compliance & standards checklist for businesses and individuals buying insurance in brokerages and client premises.
+description: Check work in brokerages and client premises against the laws, standards and codes that govern a insurance broker. TRIGGERS - Use when a insurance broker needs a compliance & standards checklist for businesses and individuals buying insurance in brokerages and client premises.
 category: Insurance Broking
 license: MIT
 version: 1.0

@@ -1,8 +1,6 @@
 ---
 name: game-monetization-strategy
-description: |
-  Design game monetization strategies with IAP and ads.
-  TRIGGERS - Use when user needs help with game-monetization-strategy related tasks.
+description: Design game monetization strategies with IAP and ads. TRIGGERS - Use when user needs help with game-monetization-strategy related tasks.
 category: Gaming
 version: 1.0
 ---

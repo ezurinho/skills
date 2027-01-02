@@ -1,8 +1,6 @@
 ---
 name: horticulture-professional-development
-description: |
-  Plan and evidence continuing professional development for a practising horticulturist and grower.
-  TRIGGERS - Use when a horticulturist and grower needs a continuing professional development plan for garden centres, landscapers and the public in nurseries, glasshouses and gardens.
+description: Plan and evidence continuing professional development for a practising horticulturist and grower. TRIGGERS - Use when a horticulturist and grower needs a continuing professional development plan for garden centres, landscapers and the public in nurseries, glasshouses and gardens.
 category: Horticulture
 license: MIT
 version: 1.0

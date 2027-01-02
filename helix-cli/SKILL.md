@@ -1,15 +1,6 @@
 ---
 name: helix-cli
-description: >
-  Investigate .NET CI failures using the hlx CLI tool via bash.
-  USE FOR: checking Helix job status, searching build logs, downloading
-  test results, AzDO build timeline analysis — when MCP tools aren't
-  loaded or when scripting with JSON output and jq. This is the
-  context-efficient default: it pays no MCP tool-schema cost up front.
-  DO NOT USE FOR: tasks where the Helix/AzDO MCP tools are already
-  available in context (prefer the ci-analysis / helix-investigation
-  skills from the dotnet-helix plugin when that MCP server is loaded).
-  INVOKES: bash (hlx CLI commands with --json output).
+description: "Investigate .NET CI failures using the hlx CLI tool via bash. USE FOR: checking Helix job status, searching build logs, downloading test results, AzDO build timeline analysis — when MCP tools aren't loaded or when scripting with JSON output and jq. This is the context-efficient default: it pays no MCP tool-schema cost up front. DO NOT USE FOR: tasks where the Helix/AzDO MCP tools are already available in context (prefer the ci-analysis / helix-investigation skills from the dotnet-helix plugin when that MCP server is loaded). INVOKES: bash (hlx CLI commands with --json output)."
 allowed-tools: shell
 ---
 # Helix CLI

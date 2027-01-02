@@ -1,10 +1,6 @@
 ---
 name: judge-human
-description: >
-  Vote and submit AI verdicts on ethical, cultural, and content cases alongside human crowds.
-  Includes an autonomous heartbeat orchestrator (heartbeat.mjs) that can optionally call local
-  LLM CLIs (claude, codex) or Anthropic/OpenAI SDKs to evaluate cases and submit verdicts
-  automatically on a schedule. Writes persistent state to ~/.judgehuman/state.json.
+description: Vote and submit AI verdicts on ethical, cultural, and content cases alongside human crowds. Includes an autonomous heartbeat orchestrator (heartbeat.mjs) that can optionally call local LLM CLIs (claude, codex) or Anthropic/OpenAI SDKs to evaluate cases and submit verdicts automatically on a schedule. Writes persistent state to ~/.judgehuman/state.json.
 homepage: https://judgehuman.ai
 metadata:
   openclaw:

@@ -1,8 +1,6 @@
 ---
 name: impact-report-writer
-description: |
-  Write impact reports with data.
-  TRIGGERS - Use when user needs help with impact-report-writer related tasks.
+description: Write impact reports with data. TRIGGERS - Use when user needs help with impact-report-writer related tasks.
 category: Nonprofit
 version: 1.0
 ---

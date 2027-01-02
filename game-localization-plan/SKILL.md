@@ -1,8 +1,6 @@
 ---
 name: game-localization-plan
-description: |
-  Plan game localization with languages and testing.
-  TRIGGERS - Use when user needs help with game-localization-plan related tasks.
+description: Plan game localization with languages and testing. TRIGGERS - Use when user needs help with game-localization-plan related tasks.
 category: Gaming
 version: 1.0
 ---

@@ -1,13 +1,6 @@
 ---
 name: intake-meeting
-description: >
-  Run a recruiter-hiring manager intake meeting to kick off a search. Use when
-  the user says "I need to kick off hiring", "run the intake call", "prepare for
-  the intake meeting", "align with the hiring manager on this role", "we're
-  opening a req", or wants to define hiring criteria and process before sourcing
-  begins - even if they don't explicitly say "intake meeting". Also use when a
-  recruiter needs to get a hiring manager aligned on what "great" looks like before
-  anyone talks to a single candidate.
+description: Run a recruiter-hiring manager intake meeting to kick off a search. Use when the user says "I need to kick off hiring", "run the intake call", "prepare for the intake meeting", "align with the hiring manager on this role", "we're opening a req", or wants to define hiring criteria and process before sourcing begins - even if they don't explicitly say "intake meeting". Also use when a recruiter needs to get a hiring manager aligned on what "great" looks like before anyone talks to a single candidate.
 ---
 
 ## Overview

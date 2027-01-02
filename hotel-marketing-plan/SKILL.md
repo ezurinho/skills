@@ -1,8 +1,6 @@
 ---
 name: hotel-marketing-plan
-description: |
-  Create marketing plans for hotels and resorts.
-  TRIGGERS - Use when user needs help with hotel-marketing-plan related tasks.
+description: Create marketing plans for hotels and resorts. TRIGGERS - Use when user needs help with hotel-marketing-plan related tasks.
 category: Travel & Tourism
 version: 1.0
 ---

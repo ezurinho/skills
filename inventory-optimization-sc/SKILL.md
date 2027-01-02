@@ -1,8 +1,6 @@
 ---
 name: inventory-optimization-sc
-description: |
-  Optimize inventory levels.
-  TRIGGERS - Use when user needs help with inventory-optimization-sc related tasks.
+description: Optimize inventory levels. TRIGGERS - Use when user needs help with inventory-optimization-sc related tasks.
 category: Supply Chain
 version: 1.0
 ---

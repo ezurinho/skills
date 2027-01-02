@@ -1,5 +1,5 @@
 ---
-name: amazon-kdp
+name: joshyattridge__amazon-kdp-skill
 description: Full Amazon KDP automation via Playwright — sign in, download royalty reports, sync/update book metadata, pricing, content uploads, catalog audits. Use when the user mentions KDP, Kindle Direct Publishing, royalty reports, book metadata, keywords, categories, pricing, KDP Select, or Amazon author account automation.
 disable-model-invocation: true
 ---

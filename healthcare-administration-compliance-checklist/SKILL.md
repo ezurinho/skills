@@ -1,8 +1,6 @@
 ---
 name: healthcare-administration-compliance-checklist
-description: |
-  Check work in hospital and clinic administration offices against the laws, standards and codes that govern a healthcare administrator.
-  TRIGGERS - Use when a healthcare administrator needs a compliance & standards checklist for patients, clinical teams and service managers in hospital and clinic administration offices.
+description: Check work in hospital and clinic administration offices against the laws, standards and codes that govern a healthcare administrator. TRIGGERS - Use when a healthcare administrator needs a compliance & standards checklist for patients, clinical teams and service managers in hospital and clinic administration offices.
 category: Healthcare Administration
 license: MIT
 version: 1.0

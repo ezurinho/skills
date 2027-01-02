@@ -1,8 +1,6 @@
 ---
 name: honeymoon-planner
-description: |
-  Plan honeymoon trips with romantic experiences.
-  TRIGGERS - Use when user needs help with honeymoon-planner related tasks.
+description: Plan honeymoon trips with romantic experiences. TRIGGERS - Use when user needs help with honeymoon-planner related tasks.
 category: Travel & Tourism
 version: 1.0
 ---

@@ -1,8 +1,6 @@
 ---
 name: home-maintenance-schedule
-description: |
-  Create home maintenance schedules.
-  TRIGGERS - Use when user needs help with home-maintenance-schedule related tasks.
+description: Create home maintenance schedules. TRIGGERS - Use when user needs help with home-maintenance-schedule related tasks.
 category: Home & Garden
 version: 1.0
 ---

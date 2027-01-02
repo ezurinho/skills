@@ -1,8 +1,6 @@
 ---
 name: industrial-engineering-referral-coordination
-description: |
-  Refer manufacturing and service organisations onward and coordinate with other professionals and services.
-  TRIGGERS - Use when a industrial engineer needs a referral & coordination for manufacturing and service organisations in factories, warehouses and service operations.
+description: Refer manufacturing and service organisations onward and coordinate with other professionals and services. TRIGGERS - Use when a industrial engineer needs a referral & coordination for manufacturing and service organisations in factories, warehouses and service operations.
 category: Industrial Engineering
 license: MIT
 version: 1.0

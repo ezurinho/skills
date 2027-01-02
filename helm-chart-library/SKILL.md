@@ -1,8 +1,6 @@
 ---
 name: helm-chart-library
-description: |
-  Build Helm chart libraries.
-  TRIGGERS - Use when user needs help with helm-chart-library related tasks.
+description: Build Helm chart libraries. TRIGGERS - Use when user needs help with helm-chart-library related tasks.
 category: DevOps
 version: 1.0
 ---

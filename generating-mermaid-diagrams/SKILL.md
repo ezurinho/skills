@@ -1,9 +1,6 @@
 ---
 name: generating-mermaid-diagrams
-description: >-
-  Generates syntax-valid, render-safe Mermaid.js diagrams (flowcharts, sequence diagrams, state diagrams, ERDs, Gantt charts).
-  Use when a user asks to draw, visualize, map out, or document systems, workflows, API sequences, database schemas, or architectures.
-  Don't use for generic markdown tables, text-based descriptions, or non-visual data serialization.
+description: Generates syntax-valid, render-safe Mermaid.js diagrams (flowcharts, sequence diagrams, state diagrams, ERDs, Gantt charts). Use when a user asks to draw, visualize, map out, or document systems, workflows, API sequences, database schemas, or architectures. Don't use for generic markdown tables, text-based descriptions, or non-visual data serialization.
 ---
 
 # Generating Mermaid Diagrams

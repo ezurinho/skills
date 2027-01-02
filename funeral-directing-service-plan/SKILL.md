@@ -1,8 +1,6 @@
 ---
 name: funeral-directing-service-plan
-description: |
-  Design a realistic, measurable service plan for bereaved families as a funeral director.
-  TRIGGERS - Use when a funeral director needs a service plan design for bereaved families in funeral homes, crematoria and cemeteries.
+description: Design a realistic, measurable service plan for bereaved families as a funeral director. TRIGGERS - Use when a funeral director needs a service plan design for bereaved families in funeral homes, crematoria and cemeteries.
 category: Funeral Directing
 license: MIT
 version: 1.0

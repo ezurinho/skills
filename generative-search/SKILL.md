@@ -1,5 +1,5 @@
 ---
-name: seo-20-generative-search
+name: generative-search
 description: Generative search (SEO). Use when the request involves: generative search, google ai overviews, copilot. Not for topics owned by sibling SEO skills or other categories; routed by seo-master.
 ---
 

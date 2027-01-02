@@ -1,5 +1,5 @@
 ---
-name: tyc-funding-history
+name: funding-history
 description: 早期投资研究的融资历史溯源工具，结合各轮次股权变更推演估值区间变化趋势
 category: invest
 version: 1.0

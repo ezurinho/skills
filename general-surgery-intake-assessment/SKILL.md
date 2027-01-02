@@ -1,8 +1,6 @@
 ---
 name: general-surgery-intake-assessment
-description: |
-  Run a structured intake and initial assessment for patients needing abdominal and general surgical care in a surgical ward, theatre and outpatient clinic.
-  TRIGGERS - Use when a general surgeon needs a intake & initial assessment for patients needing abdominal and general surgical care in a surgical ward, theatre and outpatient clinic.
+description: Run a structured intake and initial assessment for patients needing abdominal and general surgical care in a surgical ward, theatre and outpatient clinic. TRIGGERS - Use when a general surgeon needs a intake & initial assessment for patients needing abdominal and general surgical care in a surgical ward, theatre and outpatient clinic.
 category: General Surgery
 license: MIT
 version: 1.0

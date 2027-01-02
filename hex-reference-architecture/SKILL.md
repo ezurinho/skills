@@ -1,16 +1,11 @@
 ---
 name: hex-reference-architecture
-description: 'Implement Hex reference architecture with best-practice project layout.
+description: "'Implement Hex reference architecture with best-practice project layout. Use when designing new Hex integrations, reviewing project structure, or establishing architecture standards for Hex applications. Trigger with phrases like \"hex architecture\", \"hex best practices\", \"hex project structure\", \"how to organize hex\", \"hex layout\". '"
 
-  Use when designing new Hex integrations, reviewing project structure,
 
-  or establishing architecture standards for Hex applications.
 
-  Trigger with phrases like "hex architecture", "hex best practices",
 
-  "hex project structure", "how to organize hex", "hex layout".
 
-  '
 allowed-tools: Read, Grep
 version: 1.7.0
 license: MIT

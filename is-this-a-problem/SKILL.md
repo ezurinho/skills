@@ -1,10 +1,6 @@
 ---
 name: is-this-a-problem
-description: >
-  Fast "is this a problem?" answer for the quick Slack question — pattern-matches
-  against your calibration. Use when the user says "is this a problem", "quick
-  question", "can we do X", "do I need legal review for", "sanity check", or
-  pastes a PM's question that needs a same-minute fine / needs a look / hold call.
+description: Fast "is this a problem?" answer for the quick Slack question — pattern-matches against your calibration. Use when the user says "is this a problem", "quick question", "can we do X", "do I need legal review for", "sanity check", or pastes a PM's question that needs a same-minute fine / needs a look / hold call.
 argument-hint: "[the question]"
 ---
 

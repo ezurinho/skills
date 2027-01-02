@@ -1,5 +1,5 @@
 ---
-name: EDU-025-gamification-point-system
+name: gamification-point-system
 description: "Generated Transformative skill for Education. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

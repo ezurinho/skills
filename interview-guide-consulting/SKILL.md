@@ -1,8 +1,6 @@
 ---
 name: interview-guide-consulting
-description: |
-  Design interview guides for research.
-  TRIGGERS - Use when user needs help with interview-guide-consulting related tasks.
+description: Design interview guides for research. TRIGGERS - Use when user needs help with interview-guide-consulting related tasks.
 category: Consulting
 version: 1.0
 ---

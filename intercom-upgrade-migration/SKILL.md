@@ -1,12 +1,6 @@
 ---
 name: intercom-upgrade-migration
-description: |
-  Upgrade the intercom-client SDK across major versions and handle Intercom API
-  version changes safely. Use when a project is pinned to an old intercom-client
-  release, when the v5 CommonJS API must move to the v6 TypeScript rewrite, or
-  when detecting breaking changes in a new Intercom release before shipping.
-  Trigger with phrases like "upgrade intercom", "intercom migration",
-  "intercom breaking changes", "update intercom SDK", "intercom API version".
+description: Upgrade the intercom-client SDK across major versions and handle Intercom API version changes safely. Use when a project is pinned to an old intercom-client release, when the v5 CommonJS API must move to the v6 TypeScript rewrite, or when detecting breaking changes in a new Intercom release before shipping. Trigger with phrases like "upgrade intercom", "intercom migration", "intercom breaking changes", "update intercom SDK", "intercom API version".
 allowed-tools: Read, Write, Edit, Bash(npm:*), Bash(git:*)
 version: 1.6.0
 license: MIT

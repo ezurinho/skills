@@ -1,8 +1,6 @@
 ---
 name: green-chemistry-plan
-description: |
-  Design green chemistry initiatives.
-  TRIGGERS - Use when user needs help with green-chemistry-plan related tasks.
+description: Design green chemistry initiatives. TRIGGERS - Use when user needs help with green-chemistry-plan related tasks.
 category: Climate Tech
 version: 1.0
 ---

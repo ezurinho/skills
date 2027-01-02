@@ -1,8 +1,6 @@
 ---
 name: higher-education-lecturing-troubleshooting-guide
-description: |
-  Diagnose and resolve common problems a university lecturer meets in a university department.
-  TRIGGERS - Use when a university lecturer needs a troubleshooting & problem solving for undergraduate and postgraduate students in a university department.
+description: Diagnose and resolve common problems a university lecturer meets in a university department. TRIGGERS - Use when a university lecturer needs a troubleshooting & problem solving for undergraduate and postgraduate students in a university department.
 category: Higher Education Lecturing
 license: MIT
 version: 1.0

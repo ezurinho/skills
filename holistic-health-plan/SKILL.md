@@ -1,8 +1,6 @@
 ---
 name: holistic-health-plan
-description: |
-  Create holistic health plans with modalities.
-  TRIGGERS - Use when user needs help with holistic-health-plan related tasks.
+description: Create holistic health plans with modalities. TRIGGERS - Use when user needs help with holistic-health-plan related tasks.
 category: Beauty & Wellness
 version: 1.0
 ---

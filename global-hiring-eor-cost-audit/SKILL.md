@@ -2,7 +2,7 @@
 name: global-hiring-eor-cost-audit
 description: "Estimate 2027 employer payroll taxes, contractor misclassification exposure, January EOR invoice changes, and EOR-vs-subsidiary break-even across 139 countries using primary-source CC BY 4.0 datasets and read-only MCP tools."
 category: human-resources
-risk: safe
+risk: low
 source: self
 source_type: self
 license: CC-BY-4.0

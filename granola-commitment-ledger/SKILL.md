@@ -1,12 +1,6 @@
 ---
 name: granola-commitment-ledger
-description: |
-  Build a ledger of decisions and commitments from Granola meeting notes over a closed window: every row
-  cites the note and the summary passage or transcript span, owners are marked stated or inferred, and
-  commitments are open, closed by a later note or overdue. A second run reports what is new, closed and
-  overdue. Use when someone asks what was decided, who owes what, or which follow-ups were dropped.
-  Trigger with "what did we decide", "action items from last week", "who owes what from the Acme calls"
-  or "follow-ups I dropped".
+description: "Build a ledger of decisions and commitments from Granola meeting notes over a closed window: every row cites the note and the summary passage or transcript span, owners are marked stated or inferred, and commitments are open, closed by a later note or overdue. A second run reports what is new, closed and overdue. Use when someone asks what was decided, who owes what, or which follow-ups were dropped. Trigger with \"what did we decide\", \"action items from last week\", \"who owes what from the Acme calls\" or \"follow-ups I dropped\"."
 allowed-tools: Read, Bash(python3:*)
 version: 2.0.0
 author: Jeremy Longshore <jeremy@intentsolutions.io>

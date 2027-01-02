@@ -1,8 +1,6 @@
 ---
 name: insurance-underwriting-quality-audit
-description: |
-  Audit the quality of insurance underwriter work in insurance offices and drive measurable improvement.
-  TRIGGERS - Use when a insurance underwriter needs a quality audit for brokers, policyholders and insurers in insurance offices.
+description: Audit the quality of insurance underwriter work in insurance offices and drive measurable improvement. TRIGGERS - Use when a insurance underwriter needs a quality audit for brokers, policyholders and insurers in insurance offices.
 category: Insurance Underwriting
 license: MIT
 version: 1.0

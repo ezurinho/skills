@@ -1,8 +1,6 @@
 ---
 name: immigration-law-professional-development
-description: |
-  Plan and evidence continuing professional development for a practising immigration solicitor.
-  TRIGGERS - Use when a immigration solicitor needs a continuing professional development plan for individuals, families and employers navigating immigration rules in a law firm and immigration tribunals.
+description: Plan and evidence continuing professional development for a practising immigration solicitor. TRIGGERS - Use when a immigration solicitor needs a continuing professional development plan for individuals, families and employers navigating immigration rules in a law firm and immigration tribunals.
 category: Immigration Law
 license: MIT
 version: 1.0

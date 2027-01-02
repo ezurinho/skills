@@ -1,11 +1,6 @@
 ---
 name: graphql-api-tester
-description: >-
-  Tests GraphQL APIs: queries, mutations, variables, the errors array, auth, depth and
-  complexity limits, and introspection settings. Use when an SDET says "write tests for
-  our GraphQL API", "test this mutation", "check GraphQL error handling", or pastes a
-  schema (SDL), query, or GraphQL endpoint. Produces a case matrix and test code, a
-  draft the engineer runs against a real GraphQL server.
+description: "Tests GraphQL APIs: queries, mutations, variables, the errors array, auth, depth and complexity limits, and introspection settings. Use when an SDET says \"write tests for our GraphQL API\", \"test this mutation\", \"check GraphQL error handling\", or pastes a schema (SDL), query, or GraphQL endpoint. Produces a case matrix and test code, a draft the engineer runs against a real GraphQL server."
 license: MIT
 metadata:
   author: TheTestingAcademy

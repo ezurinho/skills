@@ -1,8 +1,6 @@
 ---
 name: geological-surveying-troubleshooting-guide
-description: |
-  Diagnose and resolve common problems a engineering geologist and surveyor meets in field sites and laboratories.
-  TRIGGERS - Use when a engineering geologist and surveyor needs a troubleshooting & problem solving for mining, construction and environmental clients in field sites and laboratories.
+description: Diagnose and resolve common problems a engineering geologist and surveyor meets in field sites and laboratories. TRIGGERS - Use when a engineering geologist and surveyor needs a troubleshooting & problem solving for mining, construction and environmental clients in field sites and laboratories.
 category: Geological Surveying
 license: MIT
 version: 1.0

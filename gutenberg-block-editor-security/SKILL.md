@@ -1,12 +1,6 @@
 ---
 name: gutenberg-block-editor-security
-description: >
-  Use when building dynamic blocks or block-editor features - a render_callback,
-  server-side rendered blocks via ServerSideRender, REST-backed block data, or
-  register_rest_field for the editor. Sanitizes block attributes per type,
-  escapes server render output, sets a real permission_callback on editor REST
-  surfaces, and handles RichText content with wp_kses. Prevents stored XSS and
-  broken access control in the editor.
+description: Use when building dynamic blocks or block-editor features - a render_callback, server-side rendered blocks via ServerSideRender, REST-backed block data, or register_rest_field for the editor. Sanitizes block attributes per type, escapes server render output, sets a real permission_callback on editor REST surfaces, and handles RichText content with wp_kses. Prevents stored XSS and broken access control in the editor.
 compatibility: "Examples generally use PHP 7.4 syntax; check each API against target WordPress/PHP versions. Use maintained WordPress and supported PHP in production. Shell examples require their named tools."
 license: MIT
 metadata:

@@ -1,15 +1,6 @@
 ---
 name: google-developer-style
-description: >-
-  Applies the Google developer documentation style guide to all prose the
-  agent writes or edits: literal, plain, second-person, active-voice,
-  present-tense technical English with no figurative language, filler, hype,
-  or unverifiable claims. Use for every reply, plan, summary, commit message,
-  pull request description, code comment, docstring, README, changelog, and
-  docs page, and whenever the user mentions the Google style guide, developer
-  documentation style, technical writing, plain language, tone, wording,
-  phrasing, or copyediting, or asks to remove jargon, metaphors, "Claudeisms",
-  or AI-sounding language.
+description: "Applies the Google developer documentation style guide to all prose the agent writes or edits: literal, plain, second-person, active-voice, present-tense technical English with no figurative language, filler, hype, or unverifiable claims. Use for every reply, plan, summary, commit message, pull request description, code comment, docstring, README, changelog, and docs page, and whenever the user mentions the Google style guide, developer documentation style, technical writing, plain language, tone, wording, phrasing, or copyediting, or asks to remove jargon, metaphors, \"Claudeisms\", or AI-sounding language."
 license: MPL-2.0
 metadata:
   version: "0.1.0"

@@ -1,8 +1,6 @@
 ---
 name: game-merchandise-plan
-description: |
-  Plan game merchandise.
-  TRIGGERS - Use when user needs help with game-merchandise-plan related tasks.
+description: Plan game merchandise. TRIGGERS - Use when user needs help with game-merchandise-plan related tasks.
 category: Gaming
 version: 1.0
 ---

@@ -1,8 +1,6 @@
 ---
 name: government-budget-proposal
-description: |
-  Write government budget proposals with justification.
-  TRIGGERS - Use when user needs help with government-budget-proposal related tasks.
+description: Write government budget proposals with justification. TRIGGERS - Use when user needs help with government-budget-proposal related tasks.
 category: Government
 version: 1.0
 ---

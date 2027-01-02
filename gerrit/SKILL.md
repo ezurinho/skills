@@ -1,8 +1,6 @@
 ---
 name: gerrit
-description: >
-    Interact with Storj Gerrit team code collaboration service, which we just called it gerrit,
-    when the user ask to do it
+description: Interact with Storj Gerrit team code collaboration service, which we just called it gerrit, when the user ask to do it
 allowed-tools: bash, git, WebFetch
 ---
 

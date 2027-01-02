@@ -1,8 +1,6 @@
 ---
 name: home-care-services-mentoring-training
-description: |
-  Train and mentor junior colleagues toward competent, safe home care manager and carer practice.
-  TRIGGERS - Use when a home care manager and carer needs a mentoring & training junior staff for people receiving care at home and their families in clients' homes.
+description: Train and mentor junior colleagues toward competent, safe home care manager and carer practice. TRIGGERS - Use when a home care manager and carer needs a mentoring & training junior staff for people receiving care at home and their families in clients' homes.
 category: Home Care Services
 license: MIT
 version: 1.0

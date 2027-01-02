@@ -1,5 +1,5 @@
 ---
-name: dolphindb-skill
+name: hugo2046__dolphindb_skill
 description: "DolphinDB/DolphinScript 的数据库、SQL、流计算、回测与排障技能。用户提到 DolphinDB，或仓库/代码出现 dfs://、createPartitionedTable、context by、streamTable、subscribeTable、createTimeSeriesEngine、DStream::、Backtest:: 等专有线索时调用；已有 DolphinDB 上下文时，即使本轮只说“分区表”“实时 K 线”“回测报错”也要使用。用于按目标 Server/插件版本核对官方 API、选择 OLAP/TSDB/PKEY/IOT，并生成可验证的代码与方案。明确只涉及其他技术栈且无 DolphinDB 上下文时不调用。"
 version: 2.2.0
 source: https://docs.dolphindb.cn/zh/ + local documentation.latest.zh snapshot

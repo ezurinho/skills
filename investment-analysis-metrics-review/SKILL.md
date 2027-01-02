@@ -1,8 +1,6 @@
 ---
 name: investment-analysis-metrics-review
-description: |
-  Track, interpret and act on the outcome metrics that matter for a investment analyst.
-  TRIGGERS - Use when a investment analyst needs a metrics & outcomes review for fund managers, investors and research subscribers in investment firms.
+description: Track, interpret and act on the outcome metrics that matter for a investment analyst. TRIGGERS - Use when a investment analyst needs a metrics & outcomes review for fund managers, investors and research subscribers in investment firms.
 category: Investment Analysis
 license: MIT
 version: 1.0

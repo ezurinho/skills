@@ -1,7 +1,6 @@
 ---
 name: galaxy-bridge
-description: Galaxy tool discovery, intelligent recommendation, and execution — 8,000+ bioinformatics tools from usegalaxy.org
-  with multi-signal scoring and workflow suggestions
+description: Galaxy tool discovery, intelligent recommendation, and execution — 8,000+ bioinformatics tools from usegalaxy.org with multi-signal scoring and workflow suggestions
 license: MIT
 metadata:
   version: 0.2.0

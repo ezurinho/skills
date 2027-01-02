@@ -1,8 +1,6 @@
 ---
 name: game-marketing-plan
-description: |
-  Create game marketing plans with launch strategies.
-  TRIGGERS - Use when user needs help with game-marketing-plan related tasks.
+description: Create game marketing plans with launch strategies. TRIGGERS - Use when user needs help with game-marketing-plan related tasks.
 category: Gaming
 version: 1.0
 ---

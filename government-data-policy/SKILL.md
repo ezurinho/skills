@@ -1,8 +1,6 @@
 ---
 name: government-data-policy
-description: |
-  Create government data governance policies.
-  TRIGGERS - Use when user needs help with government-data-policy related tasks.
+description: Create government data governance policies. TRIGGERS - Use when user needs help with government-data-policy related tasks.
 category: Government
 version: 1.0
 ---

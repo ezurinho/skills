@@ -1,5 +1,5 @@
 ---
-name: "guarantee-agreement-review"
+name: guarantee-agreement-review-mikeoss
 description: "Review an uploaded guarantee, guaranty, or guarantee-and-indemnity agreement from the perspective of the party represented by the user."
 license: "CC-BY-4.0"
 metadata:

@@ -1,5 +1,5 @@
 ---
-name: seo-16-image-schema
+name: image-schema
 description: Image structured data (SEO). Use when the request involves: image schema, imageobject. Not for topics owned by sibling SEO skills or other categories; routed by seo-master.
 ---
 

@@ -1,9 +1,6 @@
 ---
 name: hootsuite-deploy-integration
-description: |
-  Deploy a Hootsuite scheduling endpoint to Vercel and manage rotating OAuth tokens in Redis so they survive redeploys.
-  Use when hosting a Hootsuite backend or losing tokens after a deploy.
-  Trigger with "deploy Hootsuite to Vercel", "store Hootsuite refresh tokens".
+description: Deploy a Hootsuite scheduling endpoint to Vercel and manage rotating OAuth tokens in Redis so they survive redeploys. Use when hosting a Hootsuite backend or losing tokens after a deploy. Trigger with "deploy Hootsuite to Vercel", "store Hootsuite refresh tokens".
 allowed-tools: Read, Write, Edit, Bash(vercel:*), Bash(fly:*), Bash(gcloud:*)
 version: 1.8.0
 license: MIT

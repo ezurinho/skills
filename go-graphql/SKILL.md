@@ -1,15 +1,6 @@
 ---
 name: go-graphql
-description: >
-  Build GraphQL servers in Go with gqlgen: schema-first generation, resolver
-  structure, the N+1 problem and dataloaders, complexity and depth limits,
-  error presentation, field-level authorization, and testing resolvers. Use
-  when implementing or reviewing a GraphQL API, when a query fans out into
-  hundreds of database calls, or when deciding what a resolver may expose.
-  Trigger examples: "GraphQL", "gqlgen", "resolver", "N+1 queries",
-  "dataloader", "query complexity limit", "GraphQL schema".
-  Not for: REST and OpenAPI (go-openapi), gRPC (go-grpc), general HTTP
-  middleware and shutdown (go-api-design).
+description: "Build GraphQL servers in Go with gqlgen: schema-first generation, resolver structure, the N+1 problem and dataloaders, complexity and depth limits, error presentation, field-level authorization, and testing resolvers. Use when implementing or reviewing a GraphQL API, when a query fans out into hundreds of database calls, or when deciding what a resolver may expose. Trigger examples: \"GraphQL\", \"gqlgen\", \"resolver\", \"N+1 queries\", \"dataloader\", \"query complexity limit\", \"GraphQL schema\". Not for: REST and OpenAPI (go-openapi), gRPC (go-grpc), general HTTP middleware and shutdown (go-api-design)."
 user-invocable: true
 license: MIT
 compatibility: Designed for Claude Code or similar AI coding agents working on Go projects. Requires the Go toolchain. gqlgen is installed as a module tool.

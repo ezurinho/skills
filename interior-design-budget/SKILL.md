@@ -1,8 +1,6 @@
 ---
 name: interior-design-budget
-description: |
-  Create interior design budgets with specifications.
-  TRIGGERS - Use when user needs help with interior-design-budget related tasks.
+description: Create interior design budgets with specifications. TRIGGERS - Use when user needs help with interior-design-budget related tasks.
 category: Interior Design
 version: 1.0
 ---

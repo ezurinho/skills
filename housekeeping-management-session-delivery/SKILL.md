@@ -1,8 +1,6 @@
 ---
 name: housekeeping-management-session-delivery
-description: |
-  Prepare for and deliver a professional session or appointment for hotel guests and housekeeping teams in hotels and serviced apartments.
-  TRIGGERS - Use when a housekeeping manager needs a session delivery guide for hotel guests and housekeeping teams in hotels and serviced apartments.
+description: Prepare for and deliver a professional session or appointment for hotel guests and housekeeping teams in hotels and serviced apartments. TRIGGERS - Use when a housekeeping manager needs a session delivery guide for hotel guests and housekeeping teams in hotels and serviced apartments.
 category: Housekeeping Management
 license: MIT
 version: 1.0

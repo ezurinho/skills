@@ -1,8 +1,6 @@
 ---
 name: insurance-e-and-o-prevention
-description: |
-  Design E&O prevention programs.
-  TRIGGERS - Use when user needs help with insurance-e-and-o-prevention related tasks.
+description: Design E&O prevention programs. TRIGGERS - Use when user needs help with insurance-e-and-o-prevention related tasks.
 category: Insurance
 version: 1.0
 ---

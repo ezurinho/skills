@@ -1,8 +1,6 @@
 ---
 name: hvac-services-compliance-checklist
-description: |
-  Check work in commercial buildings and homes against the laws, standards and codes that govern a HVAC technician.
-  TRIGGERS - Use when a HVAC technician needs a compliance & standards checklist for building owners, facilities managers and homeowners in commercial buildings and homes.
+description: Check work in commercial buildings and homes against the laws, standards and codes that govern a HVAC technician. TRIGGERS - Use when a HVAC technician needs a compliance & standards checklist for building owners, facilities managers and homeowners in commercial buildings and homes.
 category: HVAC Services
 license: MIT
 version: 1.0

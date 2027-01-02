@@ -1,5 +1,5 @@
 ---
-name: test-import-skill
+name: import-skill
 description: Fixture skill for the skill-up import e2e tests.
 ---
 

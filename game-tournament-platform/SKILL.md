@@ -1,8 +1,6 @@
 ---
 name: game-tournament-platform
-description: |
-  Design tournament platforms.
-  TRIGGERS - Use when user needs help with game-tournament-platform related tasks.
+description: Design tournament platforms. TRIGGERS - Use when user needs help with game-tournament-platform related tasks.
 category: Gaming
 version: 1.0
 ---

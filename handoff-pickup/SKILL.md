@@ -1,12 +1,6 @@
 ---
 name: handoff-pickup
-description: >
-  Consumer that resumes work from a persisted handoff. Finds latest (or a given ref)
-  through handoff-prompt's interface, reads it, restores verified state, re-verifies
-  only mutable runtime facts, and continues from Next action without re-asking known
-  context. Trigger: "pick up the handoff", "continue from the handoff", "resume",
-  "latest handoff", "/handoff-pickup", or a pickup prompt naming a handoff ref.
-  NOT trigger: writing a new handoff — use handoff-prompt; rules only — use handoff.
+description: "Consumer that resumes work from a persisted handoff. Finds latest (or a given ref) through handoff-prompt's interface, reads it, restores verified state, re-verifies only mutable runtime facts, and continues from Next action without re-asking known context. Trigger: \"pick up the handoff\", \"continue from the handoff\", \"resume\", \"latest handoff\", \"/handoff-pickup\", or a pickup prompt naming a handoff ref. NOT trigger: writing a new handoff — use handoff-prompt; rules only — use handoff."
 metadata:
   version: 1.1.0
   license: MIT

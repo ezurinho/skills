@@ -1,8 +1,6 @@
 ---
 name: home-care-services-supplies-procurement
-description: |
-  Specify, source and manage the supplies and materials used in clients' homes.
-  TRIGGERS - Use when a home care manager and carer needs a supplies & procurement for people receiving care at home and their families in clients' homes.
+description: Specify, source and manage the supplies and materials used in clients' homes. TRIGGERS - Use when a home care manager and carer needs a supplies & procurement for people receiving care at home and their families in clients' homes.
 category: Home Care Services
 license: MIT
 version: 1.0

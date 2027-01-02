@@ -1,8 +1,6 @@
 ---
 name: insolvency-practice-stakeholder-presentation
-description: |
-  Present insolvency practitioner findings and proposals to decision-makers and stakeholders.
-  TRIGGERS - Use when a insolvency practitioner needs a stakeholder presentation for creditors, directors and insolvent businesses in an insolvency firm and courts.
+description: Present insolvency practitioner findings and proposals to decision-makers and stakeholders. TRIGGERS - Use when a insolvency practitioner needs a stakeholder presentation for creditors, directors and insolvent businesses in an insolvency firm and courts.
 category: Insolvency Practice
 license: MIT
 version: 1.0

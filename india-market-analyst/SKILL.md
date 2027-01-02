@@ -1,18 +1,7 @@
 ---
 name: india-market-analyst
-description: |
-  Master workflow for analysing Indian stocks, indices and derivatives on NSE/BSE. Routes to the
-  specialised skills in this pack: technical analysis, multi-timeframe, RSI divergence, Fibonacci,
-  position sizing, stop-loss, trailing stops, risk-reward, F&O option chains, options strategies,
-  trading costs, tax, market structure, market pulse, market regime, sector rotation, market
-  breadth, FII/DII flows, macro regime, valuation, event calendar, stock screens, momentum scans,
-  breakouts, exhaustion reversals, results reactions, pair trading, backtesting, trading
-  discipline, thesis tracking, portfolio review, fundamentals, IPOs and broker integration.
+description: "Master workflow for analysing Indian stocks, indices and derivatives on NSE/BSE. Routes to the specialised skills in this pack: technical analysis, multi-timeframe, RSI divergence, Fibonacci, position sizing, stop-loss, trailing stops, risk-reward, F&O option chains, options strategies, trading costs, tax, market structure, market pulse, market regime, sector rotation, market breadth, FII/DII flows, macro regime, valuation, event calendar, stock screens, momentum scans, breakouts, exhaustion reversals, results reactions, pair trading, backtesting, trading discipline, thesis tracking, portfolio review, fundamentals, IPOs and broker integration. Use whenever the user asks to analyse, check or plan a trade in an Indian stock, index (NIFTY, BANKNIFTY, SENSEX) or F&O contract: \"analyze RELIANCE\", \"should I buy HDFCBANK\", \"what's the setup on NIFTY\", \"plan my trade in TCS\", \"review my Groww/Zerodha holdings\", or any buy/sell/hold question about NSE/BSE instruments."
 
-  Use whenever the user asks to analyse, check or plan a trade in an Indian stock, index (NIFTY,
-  BANKNIFTY, SENSEX) or F&O contract: "analyze RELIANCE", "should I buy HDFCBANK", "what's the setup
-  on NIFTY", "plan my trade in TCS", "review my Groww/Zerodha holdings", or any buy/sell/hold question
-  about NSE/BSE instruments.
 ---
 
 # India Market Analyst (orchestrator)

@@ -1,7 +1,6 @@
 ---
 name: jetpack-compose-performance
-description: >-
-  Diagnose and optimize Android Jetpack Compose UI code. Use this skill when analyzing performance bottlenecks of existing code to minimize recomposition overhead and prevent dropped frames and UI lag.
+description: Diagnose and optimize Android Jetpack Compose UI code. Use this skill when analyzing performance bottlenecks of existing code to minimize recomposition overhead and prevent dropped frames and UI lag.
 license: Apache-2.0
 metadata:
   author: Google LLC

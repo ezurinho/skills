@@ -1,9 +1,6 @@
 ---
 name: hootsuite-sdk-patterns
-description: |
-  Build reusable Hootsuite client helpers: TypeScript response types, a small Python client, and a formatter to check post length per network.
-  Use when structuring Hootsuite integration code.
-  Trigger with "Hootsuite Python client", "Hootsuite TypeScript types".
+description: "Build reusable Hootsuite client helpers: TypeScript response types, a small Python client, and a formatter to check post length per network. Use when structuring Hootsuite integration code. Trigger with \"Hootsuite Python client\", \"Hootsuite TypeScript types\"."
 allowed-tools: Read, Write, Edit
 version: 1.8.0
 license: MIT

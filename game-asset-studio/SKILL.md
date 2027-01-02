@@ -1,12 +1,6 @@
 ---
 name: game-asset-studio
-description: |
-  Step-by-step wizard that generates game image assets (characters, items, tiles, UI icons) as
-  transparent PNGs and packs them into a uniform-grid sprite sheet + manifest.json. Optional real
-  pixelization (palette quantization). Uses codex exec / gpt-image-2 (OAuth, no API key).
-  게임용 이미지 에셋(캐릭터·아이템·타일·아이콘)을 투명 PNG로 단계별 위저드로 생성하고, 균일 그리드
-  스프라이트 시트 + manifest.json으로 패킹. 옵션 픽셀화 후처리. codex exec/gpt-image-2 사용(OAuth, API 키 불필요).
-  Usage: /game-asset-studio rpg item set, /game-asset-studio pixel art enemies, "게임 에셋 만들어줘", "스프라이트 시트 만들어줘"
+description: "Step-by-step wizard that generates game image assets (characters, items, tiles, UI icons) as transparent PNGs and packs them into a uniform-grid sprite sheet + manifest.json. Optional real pixelization (palette quantization). Uses codex exec / gpt-image-2 (OAuth, no API key). 게임용 이미지 에셋(캐릭터·아이템·타일·아이콘)을 투명 PNG로 단계별 위저드로 생성하고, 균일 그리드 스프라이트 시트 + manifest.json으로 패킹. 옵션 픽셀화 후처리. codex exec/gpt-image-2 사용(OAuth, API 키 불필요). Usage: /game-asset-studio rpg item set, /game-asset-studio pixel art enemies, \"게임 에셋 만들어줘\", \"스프라이트 시트 만들어줘\""
 argument-hint: "[자유 설명 — 만들 에셋 세트 한 줄 요약]"
 allowed-tools:
   - Bash

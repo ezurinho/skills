@@ -1,8 +1,6 @@
 ---
 name: insurance-technology-plan
-description: |
-  Plan insurance technology adoption.
-  TRIGGERS - Use when user needs help with insurance-technology-plan related tasks.
+description: Plan insurance technology adoption. TRIGGERS - Use when user needs help with insurance-technology-plan related tasks.
 category: Insurance
 version: 1.0
 ---

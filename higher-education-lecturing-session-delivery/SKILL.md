@@ -1,8 +1,6 @@
 ---
 name: higher-education-lecturing-session-delivery
-description: |
-  Prepare for and deliver a professional session or appointment for undergraduate and postgraduate students in a university department.
-  TRIGGERS - Use when a university lecturer needs a session delivery guide for undergraduate and postgraduate students in a university department.
+description: Prepare for and deliver a professional session or appointment for undergraduate and postgraduate students in a university department. TRIGGERS - Use when a university lecturer needs a session delivery guide for undergraduate and postgraduate students in a university department.
 category: Higher Education Lecturing
 license: MIT
 version: 1.0

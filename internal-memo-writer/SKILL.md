@@ -1,8 +1,6 @@
 ---
 name: internal-memo-writer
-description: |
-  Write internal memos for company communications with clear action items.
-  TRIGGERS - Use when user needs help with internal-memo-writer related tasks.
+description: Write internal memos for company communications with clear action items. TRIGGERS - Use when user needs help with internal-memo-writer related tasks.
 category: Content Creation
 version: 1.0
 ---

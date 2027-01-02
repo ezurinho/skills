@@ -1,8 +1,6 @@
 ---
 name: home-care-services-stakeholder-presentation
-description: |
-  Present home care manager and carer findings and proposals to decision-makers and stakeholders.
-  TRIGGERS - Use when a home care manager and carer needs a stakeholder presentation for people receiving care at home and their families in clients' homes.
+description: Present home care manager and carer findings and proposals to decision-makers and stakeholders. TRIGGERS - Use when a home care manager and carer needs a stakeholder presentation for people receiving care at home and their families in clients' homes.
 category: Home Care Services
 license: MIT
 version: 1.0

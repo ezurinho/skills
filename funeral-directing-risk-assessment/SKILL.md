@@ -1,8 +1,6 @@
 ---
 name: funeral-directing-risk-assessment
-description: |
-  Identify, score and control the risks in work for bereaved families in funeral homes, crematoria and cemeteries.
-  TRIGGERS - Use when a funeral director needs a risk assessment for bereaved families in funeral homes, crematoria and cemeteries.
+description: Identify, score and control the risks in work for bereaved families in funeral homes, crematoria and cemeteries. TRIGGERS - Use when a funeral director needs a risk assessment for bereaved families in funeral homes, crematoria and cemeteries.
 category: Funeral Directing
 license: MIT
 version: 1.0

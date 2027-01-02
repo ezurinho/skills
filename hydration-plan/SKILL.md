@@ -1,8 +1,6 @@
 ---
 name: hydration-plan
-description: |
-  Design hydration plans.
-  TRIGGERS - Use when user needs help with hydration-plan related tasks.
+description: Design hydration plans. TRIGGERS - Use when user needs help with hydration-plan related tasks.
 category: Fitness & Nutrition
 version: 1.0
 ---

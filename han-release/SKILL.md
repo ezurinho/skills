@@ -1,13 +1,6 @@
 ---
 name: han-release
-description: >
-  Cut a Han release: update CHANGELOG.md with the changes since the last release, bump and tag every plugin that changed
-  as {plugin-name}--v{version} so a version-constrained dependency can resolve, and publish a GitHub release crediting
-  every merged pull request and closed issue to the people behind it. Use when releasing, cutting a release, shipping a
-  new Han version, publishing release notes, or tagging a version. Always stops for approval before creating any tag,
-  because a pushed tag is never moved. Requires the gh CLI, jq, the claude CLI, and a clean git checkout. This is a
-  repository-maintenance skill for the Han repo itself, not a general review or PR skill — use code-review for local
-  review, post-code-review-to-pr to post a PR review, and update-pr-description for PR bodies.
+description: "Cut a Han release: update CHANGELOG.md with the changes since the last release, bump and tag every plugin that changed as {plugin-name}--v{version} so a version-constrained dependency can resolve, and publish a GitHub release crediting every merged pull request and closed issue to the people behind it. Use when releasing, cutting a release, shipping a new Han version, publishing release notes, or tagging a version. Always stops for approval before creating any tag, because a pushed tag is never moved. Requires the gh CLI, jq, the claude CLI, and a clean git checkout. This is a repository-maintenance skill for the Han repo itself, not a general review or PR skill — use code-review for local review, post-code-review-to-pr to post a PR review, and update-pr-description for PR bodies."
 argument-hint: "[pause before publishing] [draft] [optional release context]"
 allowed-tools:
   Read, Edit, Write, Glob, Grep, Agent, Bash(git *), Bash(gh *), Bash(jq *), Bash(which *), Bash(grep *), Bash(sed *),

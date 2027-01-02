@@ -1,11 +1,6 @@
 ---
 name: image-editor
-description: >
-  Deterministic, pixel-verified image editing: format conversion
-  (PNG/JPG/WEBP/HEIC), EXIF/GPS stripping, resize, rotate, trim, irreversible
-  redaction, annotations, comparison sheets, and seamless region crop-align-
-  tone-clean-paste-back (WxH+X+Y, no halo/seam). Not for AI generation, memes,
-  printable ID copies, or web visual QA.
+description: "Deterministic, pixel-verified image editing: format conversion (PNG/JPG/WEBP/HEIC), EXIF/GPS stripping, resize, rotate, trim, irreversible redaction, annotations, comparison sheets, and seamless region crop-align- tone-clean-paste-back (WxH+X+Y, no halo/seam). Not for AI generation, memes, printable ID copies, or web visual QA."
 ---
 
 # Image Editor

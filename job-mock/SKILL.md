@@ -1,9 +1,6 @@
 ---
 name: job-mock
-description: >-
-  A practice interview, one question at a time; after each answer, a score
-  out of ten and one thing to say better. Use for "practice the interview
-  with me", "mock interview", "quiz me for my interview at...".
+description: A practice interview, one question at a time; after each answer, a score out of ten and one thing to say better. Use for "practice the interview with me", "mock interview", "quiz me for my interview at...".
 ---
 
 # Practice the interview with you

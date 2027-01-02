@@ -1,8 +1,6 @@
 ---
 name: insurance-broking-assessment-report
-description: |
-  Assess businesses and individuals buying insurance and write a defensible findings report as a insurance broker.
-  TRIGGERS - Use when a insurance broker needs a assessment & findings report for businesses and individuals buying insurance in brokerages and client premises.
+description: Assess businesses and individuals buying insurance and write a defensible findings report as a insurance broker. TRIGGERS - Use when a insurance broker needs a assessment & findings report for businesses and individuals buying insurance in brokerages and client premises.
 category: Insurance Broking
 license: MIT
 version: 1.0

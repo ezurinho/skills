@@ -1,5 +1,5 @@
 ---
-name: crack-open-models-dgx-spark
+name: jiayuqi7813__crack-open-models-dgx-spark
 description: Analyze an open-weight model and design, implement, evaluate, deploy, or publish the best architecture-specific refusal-behavior intervention on the local two-node DGX Spark cluster. Use for CRACK or abliteration work, derivative-method reconstruction, model-architecture and quantization forensics, runtime sidecars, native checkpoint edits, training decisions, matched Base/candidate evaluation, or reusable dual-DGX delivery. Do not use as a fixed recipe or when the request is only ordinary model serving with no behavioral modification.
 ---
 

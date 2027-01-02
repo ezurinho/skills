@@ -1,8 +1,6 @@
 ---
 name: hotel-digital-marketing
-description: |
-  Design hotel digital marketing strategies.
-  TRIGGERS - Use when user needs help with hotel-digital-marketing related tasks.
+description: Design hotel digital marketing strategies. TRIGGERS - Use when user needs help with hotel-digital-marketing related tasks.
 category: Hospitality
 version: 1.0
 ---

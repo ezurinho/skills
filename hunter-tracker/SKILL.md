@@ -1,16 +1,6 @@
 ---
 name: hunter-tracker
-description: >-
-  Pipeline Tracker. Tracks every role, contact and next step in one pipeline:
-  hunter/pipeline.json, the single file every hunter skill reads and writes.
-  Adds and updates roles and contacts, moves roles through the stages (saved,
-  applied, screen, interview, onsite, offer, rejected, withdrawn), shows a
-  summary by stage, what is coming up this week, what has gone stale, and
-  exports CSV for a spreadsheet. Owns the pipeline schema and validates it
-  after every change. Use when the user says "show my pipeline", "where am I
-  with each application", "add this job", "I applied", "I got an interview",
-  "I got rejected", "what's next", "what's stale", "export my applications",
-  or "track this".
+description: "Pipeline Tracker. Tracks every role, contact and next step in one pipeline: hunter/pipeline.json, the single file every hunter skill reads and writes. Adds and updates roles and contacts, moves roles through the stages (saved, applied, screen, interview, onsite, offer, rejected, withdrawn), shows a summary by stage, what is coming up this week, what has gone stale, and exports CSV for a spreadsheet. Owns the pipeline schema and validates it after every change. Use when the user says \"show my pipeline\", \"where am I with each application\", \"add this job\", \"I applied\", \"I got an interview\", \"I got rejected\", \"what's next\", \"what's stale\", \"export my applications\", or \"track this\"."
 argument-hint: "[summary | add | move | export]"
 ---
 

@@ -1,8 +1,6 @@
 ---
 name: individual-development-plan
-description: |
-  Write individual development plans with growth areas.
-  TRIGGERS - Use when user needs help with individual-development-plan related tasks.
+description: Write individual development plans with growth areas. TRIGGERS - Use when user needs help with individual-development-plan related tasks.
 category: HR & People
 version: 1.0
 ---

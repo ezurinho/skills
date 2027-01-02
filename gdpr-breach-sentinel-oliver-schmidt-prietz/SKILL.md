@@ -1,5 +1,5 @@
 ---
-name: gdpr-breach-sentinel
+name: gdpr-breach-sentinel-oliver-schmidt-prietz
 description: Helps assess a personal data breach under GDPR Articles 33 and 34. Works out whether it is a breach, who is aware since when, the latest time to notify the authority, whether the risk is low, a risk or a high risk, and whether the people affected must be told. Produces one result file, checked by a program, and drafts for the notification and the letter to the people. Use for "Datenpanne", "Datenschutzverletzung", "Meldung nach Art. 33", "72 Stunden", "data breach", "ransomware", "wrong e-mail recipient", "lost laptop", and when a processor must inform a controller. A proposal that the controller decides on, not legal advice. Not for impact assessments (DPIA), records of processing, or general security incident response.
 license: AGPL-3.0
 metadata:

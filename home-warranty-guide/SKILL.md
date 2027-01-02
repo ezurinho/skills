@@ -1,8 +1,6 @@
 ---
 name: home-warranty-guide
-description: |
-  Guide home warranty selection.
-  TRIGGERS - Use when user needs help with home-warranty-guide related tasks.
+description: Guide home warranty selection. TRIGGERS - Use when user needs help with home-warranty-guide related tasks.
 category: Home & Garden
 version: 1.0
 ---

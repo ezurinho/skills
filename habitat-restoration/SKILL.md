@@ -1,8 +1,6 @@
 ---
 name: habitat-restoration
-description: |
-  Plan habitat restoration projects.
-  TRIGGERS - Use when user needs help with habitat-restoration related tasks.
+description: Plan habitat restoration projects. TRIGGERS - Use when user needs help with habitat-restoration related tasks.
 category: Environmental
 version: 1.0
 ---

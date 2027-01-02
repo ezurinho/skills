@@ -1,5 +1,5 @@
 ---
-name: immortal-brain
+name: imortalbrain
 description: Agent AI Autonom Proactiv v5.0 pentru OpenClaw. Workflow automat cu cercetare, analiză, planificare și execuție. Feedback loop cu timeout 6 minute, conexiuni între task-uri și învățare continuă. Frecvență 2 minute cu raportare procentuală.
 ---
 

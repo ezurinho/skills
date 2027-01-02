@@ -1,11 +1,6 @@
 ---
 name: hex-setup
-description: >
-  Install, authenticate, and configure the Hex CLI for use with CoCo. Use when: setting up Hex,
-  installing Hex CLI, authenticating with Hex, configuring Hex profiles, verifying Hex connection,
-  Hex auth error, Hex not found, brew install hex.
-  Triggers: install hex, hex setup, hex auth, hex login, hex configure, hex not found,
-  hex authentication, hex profile, hex token, connect to hex.
+description: "Install, authenticate, and configure the Hex CLI for use with CoCo. Use when: setting up Hex, installing Hex CLI, authenticating with Hex, configuring Hex profiles, verifying Hex connection, Hex auth error, Hex not found, brew install hex. Triggers: install hex, hex setup, hex auth, hex login, hex configure, hex not found, hex authentication, hex profile, hex token, connect to hex."
 ---
 
 # Hex Setup — Install, Authenticate, Configure

@@ -1,8 +1,6 @@
 ---
 name: insolvency-practice-safety-protocol
-description: |
-  Work safely in an insolvency firm and courts: a practical safety protocol for a insolvency practitioner and creditors, directors and insolvent businesses.
-  TRIGGERS - Use when a insolvency practitioner needs a safety protocol for creditors, directors and insolvent businesses in an insolvency firm and courts.
+description: "Work safely in an insolvency firm and courts: a practical safety protocol for a insolvency practitioner and creditors, directors and insolvent businesses. TRIGGERS - Use when a insolvency practitioner needs a safety protocol for creditors, directors and insolvent businesses in an insolvency firm and courts."
 category: Insolvency Practice
 license: MIT
 version: 1.0

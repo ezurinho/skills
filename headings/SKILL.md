@@ -1,5 +1,5 @@
 ---
-name: seo-04-headings
+name: headings
 description: Headings (SEO). Use when the request involves: h1, h2, heading structure. Not for topics owned by sibling SEO skills or other categories; routed by seo-master.
 ---
 

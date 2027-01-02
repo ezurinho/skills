@@ -1,5 +1,5 @@
 ---
-name: fusion-resilient-agentic-data-pipeline-odt-contracts
+name: fusion-resilient-agentic-data-pipeline
 description: Design resilient, contract-driven Oracle Fusion data pipelines with Oracle Data Transforms as a first-class transformation target, using deterministic anti-hallucination controls and measurable quality gates.
 license: Apache-2.0
 compatibility: Requires access to Oracle Fusion extraction metadata references, OCI/ADB target context, Oracle Data Transforms runtime conventions, and Python 3.10+ for evaluation tooling.

@@ -1,12 +1,6 @@
 ---
 name: huk-js
-description: >-
-  Complete agent knowledge for @vorlaxen-labs/huk-js (HuK): HuK facade, all module
-  subpaths (string slugify Turkish locale, mask, escapeHtml, isEmail, object pick
-  clone, array compact groupBy, number currency clamp, date relative format, crypto
-  generateUuid hash, fn debounce retry, is empty, SSR storage). Zero dependencies,
-  tree-shaking, Node 18+. Use for utilities, i18n slugs, sanitization, DTOs, client
-  storage, or apps using bar-js alongside HuK.
+description: "Complete agent knowledge for @vorlaxen-labs/huk-js (HuK): HuK facade, all module subpaths (string slugify Turkish locale, mask, escapeHtml, isEmail, object pick clone, array compact groupBy, number currency clamp, date relative format, crypto generateUuid hash, fn debounce retry, is empty, SSR storage). Zero dependencies, tree-shaking, Node 18+. Use for utilities, i18n slugs, sanitization, DTOs, client storage, or apps using bar-js alongside HuK."
 ---
 # Core principle
 

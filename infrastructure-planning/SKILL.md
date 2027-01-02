@@ -1,9 +1,6 @@
 ---
 name: infrastructure-planning
-description: |
-  Plan cloud infrastructure with compute, storage, networking, cost optimization, and IaC templates.
-  Use when designing cloud infrastructure, selecting resources, estimating costs, creating Terraform
-  or CloudFormation templates, designing network architecture, or planning high availability.
+description: Plan cloud infrastructure with compute, storage, networking, cost optimization, and IaC templates. Use when designing cloud infrastructure, selecting resources, estimating costs, creating Terraform or CloudFormation templates, designing network architecture, or planning high availability.
 ---
 
 # Infrastructure Planning

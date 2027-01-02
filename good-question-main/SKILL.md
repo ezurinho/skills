@@ -1,5 +1,5 @@
 ---
-name: good-question
+name: good-question-main
 description: Use when a researcher is choosing, framing, refining, or stress-testing a research question, hypothesis, thesis topic, project idea, grant direction, paper angle, or stalled research direction.
 ---
 

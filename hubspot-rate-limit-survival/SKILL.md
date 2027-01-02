@@ -1,9 +1,6 @@
 ---
 name: hubspot-rate-limit-survival
-description: >-
-  Implement HubSpot quota controls: monitor rate headers, honor Retry-After, batch reads by 100 and
-  stop low-priority work near the daily cap. Use when a sync hits 429s or burns the daily quota.
-  Trigger with "hubspot 429", "hubspot daily limit", "hubspot batch api".
+description: "Implement HubSpot quota controls: monitor rate headers, honor Retry-After, batch reads by 100 and stop low-priority work near the daily cap. Use when a sync hits 429s or burns the daily quota. Trigger with \"hubspot 429\", \"hubspot daily limit\", \"hubspot batch api\"."
 allowed-tools: Read, Bash(curl:*), Bash(jq:*), Bash(python3:*)
 version: 2.10.0
 license: MIT

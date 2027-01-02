@@ -1,5 +1,5 @@
 ---
-name: "Icelandic Court Case Finder"
+name: icelandic-court-case-finder-magnus-smarason
 description: "Use this skill when asked to find, cite, analyze, or summarize Icelandic court decisions. Triggers on requests involving Hæstiréttur (Supreme Court), Landsréttur (Court of Appeal), Félagsdómur (Labour Court), héraðsdómur (District Court) case law, or Icelandic legal precedent research."
 metadata:
   author: "Magnus Smári Smárason"

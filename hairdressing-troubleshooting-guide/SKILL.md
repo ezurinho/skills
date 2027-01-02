@@ -1,8 +1,6 @@
 ---
 name: hairdressing-troubleshooting-guide
-description: |
-  Diagnose and resolve common problems a hairdresser meets in hair salons and barbershops.
-  TRIGGERS - Use when a hairdresser needs a troubleshooting & problem solving for salon clients in hair salons and barbershops.
+description: Diagnose and resolve common problems a hairdresser meets in hair salons and barbershops. TRIGGERS - Use when a hairdresser needs a troubleshooting & problem solving for salon clients in hair salons and barbershops.
 category: Hairdressing
 license: MIT
 version: 1.0

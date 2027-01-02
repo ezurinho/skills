@@ -1,8 +1,6 @@
 ---
 name: investment-analysis-intake-assessment
-description: |
-  Run a structured intake and initial assessment for fund managers, investors and research subscribers in investment firms.
-  TRIGGERS - Use when a investment analyst needs a intake & initial assessment for fund managers, investors and research subscribers in investment firms.
+description: Run a structured intake and initial assessment for fund managers, investors and research subscribers in investment firms. TRIGGERS - Use when a investment analyst needs a intake & initial assessment for fund managers, investors and research subscribers in investment firms.
 category: Investment Analysis
 license: MIT
 version: 1.0

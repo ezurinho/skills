@@ -1,10 +1,6 @@
 ---
 name: job-check
-description: >-
-  Keeps fake and risky job postings off the list: asks for money or bank
-  details, interviews only by chat app, a personal email address, no real
-  company website, the same job open for months. Use for "is this job real",
-  "check these postings", and inside /job-find and /job-morning.
+description: "Keeps fake and risky job postings off the list: asks for money or bank details, interviews only by chat app, a personal email address, no real company website, the same job open for months. Use for \"is this job real\", \"check these postings\", and inside /job-find and /job-morning."
 ---
 
 # Check a posting is real

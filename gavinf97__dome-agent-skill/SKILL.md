@@ -1,17 +1,6 @@
 ---
-name: dome-agent-skill
-description: >
-  Use this skill whenever the user wants to assess a supervised machine
-  learning paper against the DOME standard (Data, Optimisation, Model,
-  Evaluation), generate a DOME Registry entry, or submit a paper to the DOME
-  Registry (registry.dome-ml.org). Trigger on requests like "assess this
-  paper for DOME compliance", "generate a DOME entry for this DOI/paper",
-  "check this paper against DOME", "fill out the DOME schema for this
-  publication", "submit this paper to the DOME registry", or when the user
-  provides a paper URL/DOI (optionally with a code repository or other
-  links) and asks for a DOME report, DOME score, or DOME JSON. Also trigger
-  when the user asks how well a paper reports its data/model/evaluation
-  practices, or wants reproducibility/FAIR-style feedback grounded in DOME.
+name: gavinf97__dome-agent-skill
+description: Use this skill whenever the user wants to assess a supervised machine learning paper against the DOME standard (Data, Optimisation, Model, Evaluation), generate a DOME Registry entry, or submit a paper to the DOME Registry (registry.dome-ml.org). Trigger on requests like "assess this paper for DOME compliance", "generate a DOME entry for this DOI/paper", "check this paper against DOME", "fill out the DOME schema for this publication", "submit this paper to the DOME registry", or when the user provides a paper URL/DOI (optionally with a code repository or other links) and asks for a DOME report, DOME score, or DOME JSON. Also trigger when the user asks how well a paper reports its data/model/evaluation practices, or wants reproducibility/FAIR-style feedback grounded in DOME.
 ---
 
 # DOME Agent Skill

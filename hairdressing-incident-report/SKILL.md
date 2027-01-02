@@ -1,8 +1,6 @@
 ---
 name: hairdressing-incident-report
-description: |
-  Respond to, record and learn from incidents involving salon clients in hair salons and barbershops.
-  TRIGGERS - Use when a hairdresser needs a incident reporting & response for salon clients in hair salons and barbershops.
+description: Respond to, record and learn from incidents involving salon clients in hair salons and barbershops. TRIGGERS - Use when a hairdresser needs a incident reporting & response for salon clients in hair salons and barbershops.
 category: Hairdressing
 license: MIT
 version: 1.0

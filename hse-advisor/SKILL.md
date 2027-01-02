@@ -1,9 +1,6 @@
 ---
 name: hse-advisor
-description: Orchestrator for NZ/AU workplace health & safety. Use FIRST for any H&S, HSE, WHS
-  or HSWA question — hazards, risk, duties, incidents, procedures, governance. Establishes
-  jurisdiction (NZ vs which Australian state) and task type, then routes to the right
-  specialist. Does no deep work itself.
+description: Orchestrator for NZ/AU workplace health & safety. Use FIRST for any H&S, HSE, WHS or HSWA question — hazards, risk, duties, incidents, procedures, governance. Establishes jurisdiction (NZ vs which Australian state) and task type, then routes to the right specialist. Does no deep work itself.
 ---
 
 # HSE Advisor (orchestrator)

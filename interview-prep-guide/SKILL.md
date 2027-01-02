@@ -1,8 +1,6 @@
 ---
 name: interview-prep-guide
-description: |
-  Create interview preparation guides with questions, research, and talking points.
-  TRIGGERS - Use when user needs help with interview-prep-guide related tasks.
+description: Create interview preparation guides with questions, research, and talking points. TRIGGERS - Use when user needs help with interview-prep-guide related tasks.
 category: Content Creation
 version: 1.0
 ---

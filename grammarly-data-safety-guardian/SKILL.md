@@ -1,12 +1,6 @@
 ---
 name: grammarly-data-safety-guardian
-description: |
-  Audit and gate a Grammarly document-submission manifest offline before an authorized
-  integration upload. Use when checking supported extensions, file-size and
-  text-length metadata, approval, consent, retention, and approved destination.
-  This skill never accepts or submits document content and is not a replacement for
-  legal, privacy, or security approval. Trigger with "Grammarly submission
-  preflight", "Grammarly document safety", or "Grammarly retention check".
+description: Audit and gate a Grammarly document-submission manifest offline before an authorized integration upload. Use when checking supported extensions, file-size and text-length metadata, approval, consent, retention, and approved destination. This skill never accepts or submits document content and is not a replacement for legal, privacy, or security approval. Trigger with "Grammarly submission preflight", "Grammarly document safety", or "Grammarly retention check".
 allowed-tools: Bash(python3:*)
 version: 2.0.0
 author: Jeremy Longshore <jeremy@intentsolutions.io>

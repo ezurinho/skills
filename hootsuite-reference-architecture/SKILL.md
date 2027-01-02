@@ -1,17 +1,11 @@
 ---
 name: hootsuite-reference-architecture
-description: 'Implement Hootsuite reference architecture with best-practice project
-  layout.
+description: "'Implement Hootsuite reference architecture with best-practice project layout. Use when designing new Hootsuite integrations, reviewing project structure, or establishing architecture standards for Hootsuite applications. Trigger with phrases like \"hootsuite architecture\", \"hootsuite best practices\", \"hootsuite project structure\", \"how to organize hootsuite\", \"hootsuite layout\". '"
 
-  Use when designing new Hootsuite integrations, reviewing project structure,
 
-  or establishing architecture standards for Hootsuite applications.
 
-  Trigger with phrases like "hootsuite architecture", "hootsuite best practices",
 
-  "hootsuite project structure", "how to organize hootsuite", "hootsuite layout".
 
-  '
 allowed-tools: Read, Grep
 version: 1.8.0
 license: MIT

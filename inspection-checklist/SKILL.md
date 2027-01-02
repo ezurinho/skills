@@ -1,8 +1,6 @@
 ---
 name: inspection-checklist
-description: |
-  Create inspection checklists for quality assurance.
-  TRIGGERS - Use when user needs help with inspection-checklist related tasks.
+description: Create inspection checklists for quality assurance. TRIGGERS - Use when user needs help with inspection-checklist related tasks.
 category: Manufacturing
 version: 1.0
 ---

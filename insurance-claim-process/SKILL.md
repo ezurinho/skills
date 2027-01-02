@@ -1,8 +1,6 @@
 ---
 name: insurance-claim-process
-description: |
-  Design insurance claim processing procedures.
-  TRIGGERS - Use when user needs help with insurance-claim-process related tasks.
+description: Design insurance claim processing procedures. TRIGGERS - Use when user needs help with insurance-claim-process related tasks.
 category: Banking
 version: 1.0
 ---

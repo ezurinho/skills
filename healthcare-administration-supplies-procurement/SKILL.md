@@ -1,8 +1,6 @@
 ---
 name: healthcare-administration-supplies-procurement
-description: |
-  Specify, source and manage the supplies and materials used in hospital and clinic administration offices.
-  TRIGGERS - Use when a healthcare administrator needs a supplies & procurement for patients, clinical teams and service managers in hospital and clinic administration offices.
+description: Specify, source and manage the supplies and materials used in hospital and clinic administration offices. TRIGGERS - Use when a healthcare administrator needs a supplies & procurement for patients, clinical teams and service managers in hospital and clinic administration offices.
 category: Healthcare Administration
 license: MIT
 version: 1.0

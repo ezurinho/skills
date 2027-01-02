@@ -1,8 +1,6 @@
 ---
 name: go-to-market-template
-description: |
-  Create GTM templates.
-  TRIGGERS - Use when user needs help with go-to-market-template related tasks.
+description: Create GTM templates. TRIGGERS - Use when user needs help with go-to-market-template related tasks.
 category: Sales & Marketing
 version: 1.0
 ---

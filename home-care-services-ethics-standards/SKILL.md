@@ -1,8 +1,6 @@
 ---
 name: home-care-services-ethics-standards
-description: |
-  Apply the ethical codes and professional standards that govern a home care manager and carer.
-  TRIGGERS - Use when a home care manager and carer needs a ethics & professional standards for people receiving care at home and their families in clients' homes.
+description: Apply the ethical codes and professional standards that govern a home care manager and carer. TRIGGERS - Use when a home care manager and carer needs a ethics & professional standards for people receiving care at home and their families in clients' homes.
 category: Home Care Services
 license: MIT
 version: 1.0

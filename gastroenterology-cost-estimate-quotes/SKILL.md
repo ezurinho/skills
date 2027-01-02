@@ -1,8 +1,6 @@
 ---
 name: gastroenterology-cost-estimate-quotes
-description: |
-  Build transparent, defensible cost estimates and quotes as a gastroenterologist.
-  TRIGGERS - Use when a gastroenterologist needs a cost estimates & quotes for patients with digestive system conditions in an endoscopy unit and gastroenterology clinic.
+description: Build transparent, defensible cost estimates and quotes as a gastroenterologist. TRIGGERS - Use when a gastroenterologist needs a cost estimates & quotes for patients with digestive system conditions in an endoscopy unit and gastroenterology clinic.
 category: Gastroenterology
 license: MIT
 version: 1.0

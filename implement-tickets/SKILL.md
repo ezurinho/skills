@@ -1,11 +1,6 @@
 ---
 name: implement-tickets
-description: |
-  Use when the user asks to work on a ticket, find the next ticket, pick
-  up unblocked work, implement an issue, or claim a GitHub issue in this
-  repo's ticket-driven workflow. Triggers: "work on a ticket", "what
-  should I work on", "implement issue #N", "next ticket", "start a unit
-  of work", "find unblocked work".
+description: "Use when the user asks to work on a ticket, find the next ticket, pick up unblocked work, implement an issue, or claim a GitHub issue in this repo's ticket-driven workflow. Triggers: \"work on a ticket\", \"what should I work on\", \"implement issue #N\", \"next ticket\", \"start a unit of work\", \"find unblocked work\"."
 ---
 
 # Working on a ticket

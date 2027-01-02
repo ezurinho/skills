@@ -1,8 +1,6 @@
 ---
 name: funeral-directing-compliance-checklist
-description: |
-  Check work in funeral homes, crematoria and cemeteries against the laws, standards and codes that govern a funeral director.
-  TRIGGERS - Use when a funeral director needs a compliance & standards checklist for bereaved families in funeral homes, crematoria and cemeteries.
+description: Check work in funeral homes, crematoria and cemeteries against the laws, standards and codes that govern a funeral director. TRIGGERS - Use when a funeral director needs a compliance & standards checklist for bereaved families in funeral homes, crematoria and cemeteries.
 category: Funeral Directing
 license: MIT
 version: 1.0

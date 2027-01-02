@@ -1,19 +1,7 @@
 ---
 name: "hunt-instead-wait-evaluating"
-description: >
-  Autonomously explore databases and datasets to extract key insights without
-  predefined queries, using investigatory intelligence (hypothesis-driven,
-  goal-setting exploration) rather than executional intelligence (completing
-  assigned tasks). Applies the Deep Data Research (DDR) methodology from
-  Liu et al. 2026.
+description: "Autonomously explore databases and datasets to extract key insights without predefined queries, using investigatory intelligence (hypothesis-driven, goal-setting exploration) rather than executional intelligence (completing assigned tasks). Applies the Deep Data Research (DDR) methodology from Liu et al. 2026. Trigger phrases: - \"Explore this database and find interesting insights\" - \"What patterns or anomalies exist in this dataset?\" - \"Investigate this data and tell me what's important\" - \"Do a deep dive analysis on this database\" - \"Hunt for insights in these tables\" - \"What can we learn from this data without me telling you what to look for?\""
 
-  Trigger phrases:
-  - "Explore this database and find interesting insights"
-  - "What patterns or anomalies exist in this dataset?"
-  - "Investigate this data and tell me what's important"
-  - "Do a deep dive analysis on this database"
-  - "Hunt for insights in these tables"
-  - "What can we learn from this data without me telling you what to look for?"
 ---
 
 # Hunt Instead of Wait: Autonomous Deep Data Research

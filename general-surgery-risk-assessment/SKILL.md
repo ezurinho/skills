@@ -1,8 +1,6 @@
 ---
 name: general-surgery-risk-assessment
-description: |
-  Identify, score and control the risks in work for patients needing abdominal and general surgical care in a surgical ward, theatre and outpatient clinic.
-  TRIGGERS - Use when a general surgeon needs a risk assessment for patients needing abdominal and general surgical care in a surgical ward, theatre and outpatient clinic.
+description: Identify, score and control the risks in work for patients needing abdominal and general surgical care in a surgical ward, theatre and outpatient clinic. TRIGGERS - Use when a general surgeon needs a risk assessment for patients needing abdominal and general surgical care in a surgical ward, theatre and outpatient clinic.
 category: General Surgery
 license: MIT
 version: 1.0

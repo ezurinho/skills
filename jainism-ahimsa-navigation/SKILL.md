@@ -1,5 +1,5 @@
 ---
-name: "Jainism Ahimsa Navigation 🕉️"
+name: jainism-ahimsa-navigation
 description: "Deploy non-violence as navigation itself - Ahimsa, Anekantavada, Syadvada active."
 ---
 

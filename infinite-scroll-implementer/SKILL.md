@@ -1,5 +1,5 @@
 ---
-name: WEB-066-infinite-scroll-implementer
+name: infinite-scroll-implementer
 description: "Generated Generative skill for Web Development. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

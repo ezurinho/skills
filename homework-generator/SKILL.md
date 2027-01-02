@@ -1,8 +1,6 @@
 ---
 name: homework-generator
-description: |
-  Generate homework assignments with practice and application.
-  TRIGGERS - Use when user needs help with homework-generator related tasks.
+description: Generate homework assignments with practice and application. TRIGGERS - Use when user needs help with homework-generator related tasks.
 category: Education
 version: 1.0
 ---

@@ -1,14 +1,6 @@
 ---
 name: holiday-recap
-description: |
-  Return-from-leave catch-up briefing across Outlook mail, meetings and Teams. Asks which areas
-  to cover and only the scoping questions those areas need, then reports each item once,
-  deep-linked and prioritised. Suggests replies as text; creates drafts, sends, posts and
-  meeting responses only on explicit approval. Use when the user says "prepare my holiday
-  recap", "catch me up after my holiday", "what did I miss while I was away?",
-  "return-from-leave briefing", or "catch me up between <date> and <date>". Do NOT use for a
-  same-day catch-up (use daily-briefing), one meeting summary (use meeting-intel), or calendar
-  clean-up (use calendar-management).
+description: Return-from-leave catch-up briefing across Outlook mail, meetings and Teams. Asks which areas to cover and only the scoping questions those areas need, then reports each item once, deep-linked and prioritised. Suggests replies as text; creates drafts, sends, posts and meeting responses only on explicit approval. Use when the user says "prepare my holiday recap", "catch me up after my holiday", "what did I miss while I was away?", "return-from-leave briefing", or "catch me up between <date> and <date>". Do NOT use for a same-day catch-up (use daily-briefing), one meeting summary (use meeting-intel), or calendar clean-up (use calendar-management).
 cowork:
   category: productivity
   icon: CalendarClock

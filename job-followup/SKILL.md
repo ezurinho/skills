@@ -1,9 +1,6 @@
 ---
 name: job-followup
-description: >-
-  Writes the follow-up email for every application that's had no reply for a
-  week, saved as a draft for the user to send. Use for "follow up on my
-  applications", "they haven't replied", "write a follow-up email".
+description: Writes the follow-up email for every application that's had no reply for a week, saved as a draft for the user to send. Use for "follow up on my applications", "they haven't replied", "write a follow-up email".
 ---
 
 # Your follow-up email after a week

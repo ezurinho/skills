@@ -1,8 +1,6 @@
 ---
 name: hairdressing-case-conference-notes
-description: |
-  Prepare for, contribute to and record case conferences and multi-professional meetings.
-  TRIGGERS - Use when a hairdresser needs a case conference & meeting notes for salon clients in hair salons and barbershops.
+description: Prepare for, contribute to and record case conferences and multi-professional meetings. TRIGGERS - Use when a hairdresser needs a case conference & meeting notes for salon clients in hair salons and barbershops.
 category: Hairdressing
 license: MIT
 version: 1.0

@@ -1,8 +1,6 @@
 ---
 name: insurance-broking-follow-up-maintenance
-description: |
-  Plan follow-up and maintenance so gains for businesses and individuals buying insurance are checked and sustained.
-  TRIGGERS - Use when a insurance broker needs a follow-up & maintenance schedule for businesses and individuals buying insurance in brokerages and client premises.
+description: Plan follow-up and maintenance so gains for businesses and individuals buying insurance are checked and sustained. TRIGGERS - Use when a insurance broker needs a follow-up & maintenance schedule for businesses and individuals buying insurance in brokerages and client premises.
 category: Insurance Broking
 license: MIT
 version: 1.0

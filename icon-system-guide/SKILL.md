@@ -1,8 +1,6 @@
 ---
 name: icon-system-guide
-description: |
-  Design icon system guidelines.
-  TRIGGERS - Use when user needs help with icon-system-guide related tasks.
+description: Design icon system guidelines. TRIGGERS - Use when user needs help with icon-system-guide related tasks.
 category: UX Design
 version: 1.0
 ---

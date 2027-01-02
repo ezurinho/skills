@@ -1,8 +1,6 @@
 ---
 name: inbound-lead-process
-description: |
-  Design inbound lead handling processes.
-  TRIGGERS - Use when user needs help with inbound-lead-process related tasks.
+description: Design inbound lead handling processes. TRIGGERS - Use when user needs help with inbound-lead-process related tasks.
 category: Sales & Marketing
 version: 1.0
 ---

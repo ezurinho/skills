@@ -1,10 +1,6 @@
 ---
-name: HA Integration Dev
-description: >
-  Home Assistant custom integration development in Python. Covers custom_components,
-  DataUpdateCoordinator, config_flow, OAuth2, conversation agent, HACS publishing,
-  device registry, entity platforms, services, repair issues, diagnostics,
-  Bluetooth integrations, and multi-coordinator patterns.
+name: ha-integration-dev
+description: Home Assistant custom integration development in Python. Covers custom_components, DataUpdateCoordinator, config_flow, OAuth2, conversation agent, HACS publishing, device registry, entity platforms, services, repair issues, diagnostics, Bluetooth integrations, and multi-coordinator patterns.
 source: https://github.com/tonylofgren/aurora-smart-home
 ---
 

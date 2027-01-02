@@ -1,9 +1,6 @@
 ---
 name: gravitas-highstakes
-description: >
-  Mandatory checkpoint skill for irreversible/high-stakes changes (schema
-  migrations, file deletion, auth/security changes, production config,
-  force-pushes). Use when a task risks hard-to-reverse damage.
+description: Mandatory checkpoint skill for irreversible/high-stakes changes (schema migrations, file deletion, auth/security changes, production config, force-pushes). Use when a task risks hard-to-reverse damage.
 license: MIT
 ---
 

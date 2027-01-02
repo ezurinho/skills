@@ -1,11 +1,7 @@
 ---
-name: JavaScript
+name: javascript-skills
 license: MIT
-description: >
-  A comprehensive JavaScript style guide skill.
-  When activated, it provides best-practice JavaScript coding conventions and generates
-  code that strictly follows the style guide, covering variables, functions, objects,
-  arrays, classes, modules, async patterns, error handling, naming conventions, and more.
+description: A comprehensive JavaScript style guide skill. When activated, it provides best-practice JavaScript coding conventions and generates code that strictly follows the style guide, covering variables, functions, objects, arrays, classes, modules, async patterns, error handling, naming conventions, and more.
 ---
 
 # JavaScript Style Guide Skill

@@ -1,15 +1,6 @@
 ---
 name: go-concurrency-review
-description: >
-  Review and implement safe concurrency patterns in Go: goroutines,
-  channels, sync primitives, context propagation, and goroutine lifecycle
-  management. Use when writing concurrent code, reviewing async patterns,
-  checking thread safety, debugging race conditions, or designing
-  producer/consumer pipelines. Trigger examples: "check thread safety",
-  "review goroutines", "race condition", "channel patterns", "sync.Mutex",
-  "context cancellation", "goroutine leak".
-  Not for: general style (go-coding-standards), HTTP handler patterns
-  (go-api-design).
+description: "Review and implement safe concurrency patterns in Go: goroutines, channels, sync primitives, context propagation, and goroutine lifecycle management. Use when writing concurrent code, reviewing async patterns, checking thread safety, debugging race conditions, or designing producer/consumer pipelines. Trigger examples: \"check thread safety\", \"review goroutines\", \"race condition\", \"channel patterns\", \"sync.Mutex\", \"context cancellation\", \"goroutine leak\". Not for: general style (go-coding-standards), HTTP handler patterns (go-api-design)."
 user-invocable: true
 license: MIT
 compatibility: Designed for Claude Code or similar AI coding agents working on Go projects. Requires the Go toolchain. Race detection requires cgo (CGO_ENABLED=1).

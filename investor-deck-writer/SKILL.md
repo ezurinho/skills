@@ -1,8 +1,6 @@
 ---
 name: investor-deck-writer
-description: |
-  Write investor presentation decks.
-  TRIGGERS - Use when user needs help with investor-deck-writer related tasks.
+description: Write investor presentation decks. TRIGGERS - Use when user needs help with investor-deck-writer related tasks.
 category: Finance
 version: 1.0
 ---

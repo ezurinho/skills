@@ -1,8 +1,6 @@
 ---
 name: ghost-kitchen-plan
-description: |
-  Plan ghost kitchen operations with delivery focus.
-  TRIGGERS - Use when user needs help with ghost-kitchen-plan related tasks.
+description: Plan ghost kitchen operations with delivery focus. TRIGGERS - Use when user needs help with ghost-kitchen-plan related tasks.
 category: Food & Beverage
 version: 1.0
 ---

@@ -1,5 +1,5 @@
 ---
-name: DEV-057-gitops-workflow-builder
+name: gitops-workflow-builder
 description: "Generated Analytical skill for DevOps. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

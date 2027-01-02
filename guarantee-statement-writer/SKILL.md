@@ -1,8 +1,6 @@
 ---
 name: guarantee-statement-writer
-description: |
-  Craft compelling guarantee statements that reduce buyer risk and increase conversions.
-  TRIGGERS - Use when user needs help with guarantee-statement-writer related tasks.
+description: Craft compelling guarantee statements that reduce buyer risk and increase conversions. TRIGGERS - Use when user needs help with guarantee-statement-writer related tasks.
 category: Sales & Marketing
 version: 1.0
 ---

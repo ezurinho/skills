@@ -1,15 +1,6 @@
 ---
 name: fx-size
-description: >-
-  Forex Position Sizer. Turns the plan into lots: risk per trade as a percent
-  of the balance (1% default), the loss at the stop counting the spread, the
-  pip value in USD for any pair (direct, inverse or cross, from live rates),
-  the margin at your leverage (1:100), rounded DOWN to 0.01 lots, capped by
-  max lots and max margin. Says which limit decided it, refuses rather than
-  shrinking below the minimum lot, and writes ONE order to fx/orders.json in
-  MetaTrader 5's order_send shape. Nothing is placed. Use when the user says
-  "cuántos lotes", "tamaño de posición", "lot size", "how much should I
-  risk", "arriesgo 1%", "set my rules", or after /fx-plan.
+description: "Forex Position Sizer. Turns the plan into lots: risk per trade as a percent of the balance (1% default), the loss at the stop counting the spread, the pip value in USD for any pair (direct, inverse or cross, from live rates), the margin at your leverage (1:100), rounded DOWN to 0.01 lots, capped by max lots and max margin. Says which limit decided it, refuses rather than shrinking below the minimum lot, and writes ONE order to fx/orders.json in MetaTrader 5's order_send shape. Nothing is placed. Use when the user says \"cuántos lotes\", \"tamaño de posición\", \"lot size\", \"how much should I risk\", \"arriesgo 1%\", \"set my rules\", or after /fx-plan."
 ---
 
 # fx-size

@@ -1,8 +1,6 @@
 ---
 name: hr-communication-plan
-description: |
-  Design HR communications.
-  TRIGGERS - Use when user needs help with hr-communication-plan related tasks.
+description: Design HR communications. TRIGGERS - Use when user needs help with hr-communication-plan related tasks.
 category: HR & People
 version: 1.0
 ---

@@ -1,8 +1,6 @@
 ---
 name: hvac-services-handover-briefing
-description: |
-  Hand over building owners, facilities managers and homeowners or active work to another professional without losing critical detail.
-  TRIGGERS - Use when a HVAC technician needs a handover briefing for building owners, facilities managers and homeowners in commercial buildings and homes.
+description: Hand over building owners, facilities managers and homeowners or active work to another professional without losing critical detail. TRIGGERS - Use when a HVAC technician needs a handover briefing for building owners, facilities managers and homeowners in commercial buildings and homes.
 category: HVAC Services
 license: MIT
 version: 1.0

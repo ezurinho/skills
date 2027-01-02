@@ -1,5 +1,5 @@
 ---
-name: tyc-ip-asset
+name: ip-asset
 description: 科技型企业投资与并购前的知产资产核查，全量输出专利/商标/软件著作权数量与有效性
 category: legal
 version: 1.0

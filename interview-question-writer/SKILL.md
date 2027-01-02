@@ -1,8 +1,6 @@
 ---
 name: interview-question-writer
-description: |
-  Write interview questions for podcasts, media, and hiring.
-  TRIGGERS - Use when user needs help with interview-question-writer related tasks.
+description: Write interview questions for podcasts, media, and hiring. TRIGGERS - Use when user needs help with interview-question-writer related tasks.
 category: Content Creation
 version: 1.0
 ---

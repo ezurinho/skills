@@ -1,8 +1,6 @@
 ---
 name: home-care-services-service-plan
-description: |
-  Design a realistic, measurable service plan for people receiving care at home and their families as a home care manager and carer.
-  TRIGGERS - Use when a home care manager and carer needs a service plan design for people receiving care at home and their families in clients' homes.
+description: Design a realistic, measurable service plan for people receiving care at home and their families as a home care manager and carer. TRIGGERS - Use when a home care manager and carer needs a service plan design for people receiving care at home and their families in clients' homes.
 category: Home Care Services
 license: MIT
 version: 1.0

@@ -1,9 +1,6 @@
 ---
 name: hook-schreiber
-description: >-
-  Der Hook-Schreiber. Schreibt den Text-Hook für die ersten Sekunden eines Clips, dazu drei
-  Varianten. Nutze ihn, wenn der Nutzer sagt "Hook", "Einstieg", "erste Sekunden", "Text oben
-  im Clip" oder "wie fange ich den Clip an".
+description: Der Hook-Schreiber. Schreibt den Text-Hook für die ersten Sekunden eines Clips, dazu drei Varianten. Nutze ihn, wenn der Nutzer sagt "Hook", "Einstieg", "erste Sekunden", "Text oben im Clip" oder "wie fange ich den Clip an".
 argument-hint: "[Clip oder Moment]"
 ---
 

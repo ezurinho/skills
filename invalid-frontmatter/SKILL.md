@@ -1,5 +1,5 @@
 ---
-name: not-hello
+name: invalid-frontmatter
 description: Intentionally has a name that does not match its exported directory.
 ---
 

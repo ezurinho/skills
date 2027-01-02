@@ -1,8 +1,6 @@
 ---
 name: glmv-doc-based-writing
-description:
-  Write a textual content based on given document(s) and requirements, using ZhiPu GLM-V multimodal model.
-  Read and comprehend one or multiple documents (PDF/DOCX), write a content in Markdown format according to the specified requirements. Use when the user wants to draft a paper/article/essay/report/review/post/brief/proposal/plan, etc.
+description: Write a textual content based on given document(s) and requirements, using ZhiPu GLM-V multimodal model. Read and comprehend one or multiple documents (PDF/DOCX), write a content in Markdown format according to the specified requirements. Use when the user wants to draft a paper/article/essay/report/review/post/brief/proposal/plan, etc.
 metadata:
   openclaw:
     requires:

@@ -1,9 +1,6 @@
 ---
 name: gh-issue-status-set
-description: >-
-  Ustawia status issue w GitHub Projects v2 na podstawie brancha lub numeru
-  issue i danych z GitHub; dopytuje tylko o brakujące dane. Użyj, gdy chcesz
-  zaktualizować status issue w projekcie.
+description: Ustawia status issue w GitHub Projects v2 na podstawie brancha lub numeru issue i danych z GitHub; dopytuje tylko o brakujące dane. Użyj, gdy chcesz zaktualizować status issue w projekcie.
 shared_files:
   - _shared/references/runtime-core.md
   - _shared/references/skill-routing-policy.md

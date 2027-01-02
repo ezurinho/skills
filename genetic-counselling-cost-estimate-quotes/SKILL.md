@@ -1,8 +1,6 @@
 ---
 name: genetic-counselling-cost-estimate-quotes
-description: |
-  Build transparent, defensible cost estimates and quotes as a genetic counsellor.
-  TRIGGERS - Use when a genetic counsellor needs a cost estimates & quotes for individuals and families with or at risk of inherited conditions in a clinical genetics service.
+description: Build transparent, defensible cost estimates and quotes as a genetic counsellor. TRIGGERS - Use when a genetic counsellor needs a cost estimates & quotes for individuals and families with or at risk of inherited conditions in a clinical genetics service.
 category: Genetic Counselling
 license: MIT
 version: 1.0

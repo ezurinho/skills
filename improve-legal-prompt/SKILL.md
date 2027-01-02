@@ -1,17 +1,6 @@
 ---
 name: improve-legal-prompt
-description: >-
-  Turns a rough request or an existing draft into one ready-to-use Cowork
-  prompt, preserving the user's original legal objective while making document
-  scope, party perspective, constraints, missing information handling and
-  expected output explicit. Returns the prompt plus two or three improvement
-  notes, and never runs it. Use when the user asks to "optimize my prompt",
-  "rewrite my prompt for reviewing this agreement", "improve this prompt", "how
-  should I ask Cowork to revise the termination clause", "clarify this
-  instruction before I run it", or "why isn't my prompt working". Do NOT use for
-  the legal work itself — "rewrite this clause" or "make this paragraph clearer"
-  is edit-contract, a reasoned answer on a legal question is legal-reasoning,
-  and reviewing an agreement is review-contract.
+description: Turns a rough request or an existing draft into one ready-to-use Cowork prompt, preserving the user's original legal objective while making document scope, party perspective, constraints, missing information handling and expected output explicit. Returns the prompt plus two or three improvement notes, and never runs it. Use when the user asks to "optimize my prompt", "rewrite my prompt for reviewing this agreement", "improve this prompt", "how should I ask Cowork to revise the termination clause", "clarify this instruction before I run it", or "why isn't my prompt working". Do NOT use for the legal work itself — "rewrite this clause" or "make this paragraph clearer" is edit-contract, a reasoned answer on a legal question is legal-reasoning, and reviewing an agreement is review-contract.
 metadata:
   displayName: Improve legal prompt
   category: productivity

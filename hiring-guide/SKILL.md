@@ -1,11 +1,6 @@
 ---
 name: hiring-guide
-description: |
-  Guides hiring decisions for product managers and leaders.
-  Use when: hiring first PM, hiring leaders, designing interview processes,
-  evaluating candidates, or building PM teams. Includes: First PM Hiring,
-  Hiring Leaders Playbook, PM Competencies for interviewing.
-  Sources: Gokul Rajaram, Ravi Mehta.
+description: "Guides hiring decisions for product managers and leaders. Use when: hiring first PM, hiring leaders, designing interview processes, evaluating candidates, or building PM teams. Includes: First PM Hiring, Hiring Leaders Playbook, PM Competencies for interviewing. Sources: Gokul Rajaram, Ravi Mehta."
 ---
 
 # Hiring Guide Skill

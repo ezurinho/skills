@@ -1,8 +1,6 @@
 ---
 name: hotel-training-program
-description: |
-  Design hotel staff training programs.
-  TRIGGERS - Use when user needs help with hotel-training-program related tasks.
+description: Design hotel staff training programs. TRIGGERS - Use when user needs help with hotel-training-program related tasks.
 category: Hospitality
 version: 1.0
 ---

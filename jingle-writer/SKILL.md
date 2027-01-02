@@ -1,8 +1,6 @@
 ---
 name: jingle-writer
-description: |
-  Write advertising jingles and musical brand content with catchy hooks.
-  TRIGGERS - Use when user needs help with jingle-writer related tasks.
+description: Write advertising jingles and musical brand content with catchy hooks. TRIGGERS - Use when user needs help with jingle-writer related tasks.
 category: Content Creation
 version: 1.0
 ---

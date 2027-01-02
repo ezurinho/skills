@@ -1,8 +1,6 @@
 ---
 name: interior-design-portfolio
-description: |
-  Build interior design portfolios.
-  TRIGGERS - Use when user needs help with interior-design-portfolio related tasks.
+description: Build interior design portfolios. TRIGGERS - Use when user needs help with interior-design-portfolio related tasks.
 category: Interior Design
 version: 1.0
 ---

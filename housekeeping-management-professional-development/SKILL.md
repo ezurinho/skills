@@ -1,8 +1,6 @@
 ---
 name: housekeeping-management-professional-development
-description: |
-  Plan and evidence continuing professional development for a practising housekeeping manager.
-  TRIGGERS - Use when a housekeeping manager needs a continuing professional development plan for hotel guests and housekeeping teams in hotels and serviced apartments.
+description: Plan and evidence continuing professional development for a practising housekeeping manager. TRIGGERS - Use when a housekeeping manager needs a continuing professional development plan for hotel guests and housekeeping teams in hotels and serviced apartments.
 category: Housekeeping Management
 license: MIT
 version: 1.0

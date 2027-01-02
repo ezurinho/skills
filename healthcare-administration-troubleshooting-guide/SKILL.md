@@ -1,8 +1,6 @@
 ---
 name: healthcare-administration-troubleshooting-guide
-description: |
-  Diagnose and resolve common problems a healthcare administrator meets in hospital and clinic administration offices.
-  TRIGGERS - Use when a healthcare administrator needs a troubleshooting & problem solving for patients, clinical teams and service managers in hospital and clinic administration offices.
+description: Diagnose and resolve common problems a healthcare administrator meets in hospital and clinic administration offices. TRIGGERS - Use when a healthcare administrator needs a troubleshooting & problem solving for patients, clinical teams and service managers in hospital and clinic administration offices.
 category: Healthcare Administration
 license: MIT
 version: 1.0

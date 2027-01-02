@@ -1,8 +1,6 @@
 ---
 name: geotechnical-engineering-incident-report
-description: |
-  Respond to, record and learn from incidents involving developers, contractors and infrastructure owners in site investigation teams and design offices.
-  TRIGGERS - Use when a geotechnical engineer needs a incident reporting & response for developers, contractors and infrastructure owners in site investigation teams and design offices.
+description: Respond to, record and learn from incidents involving developers, contractors and infrastructure owners in site investigation teams and design offices. TRIGGERS - Use when a geotechnical engineer needs a incident reporting & response for developers, contractors and infrastructure owners in site investigation teams and design offices.
 category: Geotechnical Engineering
 license: MIT
 version: 1.0

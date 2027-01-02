@@ -1,8 +1,6 @@
 ---
 name: healthcare-workforce-plan
-description: |
-  Plan healthcare workforce with demand forecasting.
-  TRIGGERS - Use when user needs help with healthcare-workforce-plan related tasks.
+description: Plan healthcare workforce with demand forecasting. TRIGGERS - Use when user needs help with healthcare-workforce-plan related tasks.
 category: Healthcare
 version: 1.0
 ---

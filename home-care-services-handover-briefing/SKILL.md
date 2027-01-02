@@ -1,8 +1,6 @@
 ---
 name: home-care-services-handover-briefing
-description: |
-  Hand over people receiving care at home and their families or active work to another professional without losing critical detail.
-  TRIGGERS - Use when a home care manager and carer needs a handover briefing for people receiving care at home and their families in clients' homes.
+description: Hand over people receiving care at home and their families or active work to another professional without losing critical detail. TRIGGERS - Use when a home care manager and carer needs a handover briefing for people receiving care at home and their families in clients' homes.
 category: Home Care Services
 license: MIT
 version: 1.0

@@ -1,8 +1,6 @@
 ---
 name: general-surgery-referral-coordination
-description: |
-  Refer patients needing abdominal and general surgical care onward and coordinate with other professionals and services.
-  TRIGGERS - Use when a general surgeon needs a referral & coordination for patients needing abdominal and general surgical care in a surgical ward, theatre and outpatient clinic.
+description: Refer patients needing abdominal and general surgical care onward and coordinate with other professionals and services. TRIGGERS - Use when a general surgeon needs a referral & coordination for patients needing abdominal and general surgical care in a surgical ward, theatre and outpatient clinic.
 category: General Surgery
 license: MIT
 version: 1.0

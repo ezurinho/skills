@@ -1,8 +1,6 @@
 ---
 name: gifted-education-plan
-description: |
-  Design gifted education programs.
-  TRIGGERS - Use when user needs help with gifted-education-plan related tasks.
+description: Design gifted education programs. TRIGGERS - Use when user needs help with gifted-education-plan related tasks.
 category: Education
 version: 1.0
 ---

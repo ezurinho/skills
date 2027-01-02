@@ -1,5 +1,5 @@
 ---
-name: consulting-chart
+name: gongnyang__gongnangi-chart-skill
 description: "공냥이 시각 콘텐츠 스킬 — 컨설팅 차트, 인스타 카드뉴스, 애니메이션 영상을 HTML/CSS 코드로 생성. 5가지 카드뉴스 디자인 테마 선택 가능."
 allowed-tools: [Bash, Write, Read, Edit]
 ---

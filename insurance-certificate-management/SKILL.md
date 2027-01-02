@@ -1,8 +1,6 @@
 ---
 name: insurance-certificate-management
-description: |
-  Manage certificates of insurance.
-  TRIGGERS - Use when user needs help with insurance-certificate-management related tasks.
+description: Manage certificates of insurance. TRIGGERS - Use when user needs help with insurance-certificate-management related tasks.
 category: Insurance
 version: 1.0
 ---

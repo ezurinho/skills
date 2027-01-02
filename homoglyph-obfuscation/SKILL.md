@@ -1,5 +1,5 @@
 ---
-name: homoglyph-obfuscation-counterexample
+name: homoglyph-obfuscation
 description: Generated counterexample containing mixed-script lookalike account names
 ---
 

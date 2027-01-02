@@ -1,5 +1,5 @@
 ---
-name: "icc-jeanne-sulzer"
+name: international-criminal-court-jeanne-sulzer
 description: "Research, drafting, and analysis involving the International Criminal Court (Rome Statute system). Enforces a verification-first methodology — every case-law, decision, filing, warrant, and statement citation is verified against an authoritative primary source (icc-cpi.int, legal-tools.org) in the current conversation before it appears in an output. Foundational texts (Rome Statute, Elements of Crimes, RPE, Regulations of the Court) may be cited from project knowledge when present. Use whenever the user is working with ICC case law, OTP statements, ASP documents, or ICC procedure."
 metadata:
   author: "Jeanne Sulzer"

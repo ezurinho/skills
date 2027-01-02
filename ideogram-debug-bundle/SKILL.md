@@ -1,7 +1,6 @@
 ---
 name: ideogram-debug-bundle
-description: >-
-  Assemble a sanitized Ideogram support bundle with contract, status, queue, storage, and deployment evidence. Use when escalating an incident without exposing keys, prompts, images, or temporary URLs. Trigger with "build an Ideogram debug bundle", "sanitize Ideogram evidence", or "prepare an Ideogram support case".
+description: Assemble a sanitized Ideogram support bundle with contract, status, queue, storage, and deployment evidence. Use when escalating an incident without exposing keys, prompts, images, or temporary URLs. Trigger with "build an Ideogram debug bundle", "sanitize Ideogram evidence", or "prepare an Ideogram support case".
 allowed-tools: Read,Glob,Grep,Write,Edit
 argument-hint: "<incident-id> <time-window> <output-path>"
 version: 1.11.0

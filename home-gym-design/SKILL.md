@@ -1,8 +1,6 @@
 ---
 name: home-gym-design
-description: |
-  Design home gyms.
-  TRIGGERS - Use when user needs help with home-gym-design related tasks.
+description: Design home gyms. TRIGGERS - Use when user needs help with home-gym-design related tasks.
 category: Home & DIY
 version: 1.0
 ---

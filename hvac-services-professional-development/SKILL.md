@@ -1,8 +1,6 @@
 ---
 name: hvac-services-professional-development
-description: |
-  Plan and evidence continuing professional development for a practising HVAC technician.
-  TRIGGERS - Use when a HVAC technician needs a continuing professional development plan for building owners, facilities managers and homeowners in commercial buildings and homes.
+description: Plan and evidence continuing professional development for a practising HVAC technician. TRIGGERS - Use when a HVAC technician needs a continuing professional development plan for building owners, facilities managers and homeowners in commercial buildings and homes.
 category: HVAC Services
 license: MIT
 version: 1.0

@@ -1,8 +1,6 @@
 ---
 name: insurance-data-analytics
-description: |
-  Design insurance data analytics.
-  TRIGGERS - Use when user needs help with insurance-data-analytics related tasks.
+description: Design insurance data analytics. TRIGGERS - Use when user needs help with insurance-data-analytics related tasks.
 category: Insurance
 version: 1.0
 ---

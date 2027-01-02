@@ -1,7 +1,6 @@
 ---
 name: instantly-prod-checklist
-description: >-
-  Gate an Instantly integration release across identity, scopes, data, limits, operations, and rollback. Use when reviewing a production launch or material campaign-system change for approval. Trigger with "review Instantly launch readiness", "run the Instantly release checklist", or "approve an Instantly production change".
+description: Gate an Instantly integration release across identity, scopes, data, limits, operations, and rollback. Use when reviewing a production launch or material campaign-system change for approval. Trigger with "review Instantly launch readiness", "run the Instantly release checklist", or "approve an Instantly production change".
 argument-hint: "[release-sha] [workspace]"
 allowed-tools: Read, Glob, Grep, WebFetch, Write, Edit
 version: 1.13.0

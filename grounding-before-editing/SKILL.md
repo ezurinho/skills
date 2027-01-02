@@ -1,12 +1,6 @@
 ---
 name: grounding-before-editing
-description: >
-  Forces the agent to read a file's actual current contents before
-  editing, describing, or referencing it — instead of relying on
-  earlier conversation context, memory, or assumptions. Use before
-  any file edit, and especially when returning to a project after
-  a gap or late in a project when files have likely drifted from
-  what was last discussed.
+description: Forces the agent to read a file's actual current contents before editing, describing, or referencing it — instead of relying on earlier conversation context, memory, or assumptions. Use before any file edit, and especially when returning to a project after a gap or late in a project when files have likely drifted from what was last discussed.
 ---
 
 # Grounding Before Editing

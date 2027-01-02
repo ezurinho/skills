@@ -1,8 +1,6 @@
 ---
 name: genetic-counselling-risk-assessment
-description: |
-  Identify, score and control the risks in work for individuals and families with or at risk of inherited conditions in a clinical genetics service.
-  TRIGGERS - Use when a genetic counsellor needs a risk assessment for individuals and families with or at risk of inherited conditions in a clinical genetics service.
+description: Identify, score and control the risks in work for individuals and families with or at risk of inherited conditions in a clinical genetics service. TRIGGERS - Use when a genetic counsellor needs a risk assessment for individuals and families with or at risk of inherited conditions in a clinical genetics service.
 category: Genetic Counselling
 license: MIT
 version: 1.0

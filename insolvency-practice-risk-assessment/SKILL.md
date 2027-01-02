@@ -1,8 +1,6 @@
 ---
 name: insolvency-practice-risk-assessment
-description: |
-  Identify, score and control the risks in work for creditors, directors and insolvent businesses in an insolvency firm and courts.
-  TRIGGERS - Use when a insolvency practitioner needs a risk assessment for creditors, directors and insolvent businesses in an insolvency firm and courts.
+description: Identify, score and control the risks in work for creditors, directors and insolvent businesses in an insolvency firm and courts. TRIGGERS - Use when a insolvency practitioner needs a risk assessment for creditors, directors and insolvent businesses in an insolvency firm and courts.
 category: Insolvency Practice
 license: MIT
 version: 1.0

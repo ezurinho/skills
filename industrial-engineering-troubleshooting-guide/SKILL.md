@@ -1,8 +1,6 @@
 ---
 name: industrial-engineering-troubleshooting-guide
-description: |
-  Diagnose and resolve common problems a industrial engineer meets in factories, warehouses and service operations.
-  TRIGGERS - Use when a industrial engineer needs a troubleshooting & problem solving for manufacturing and service organisations in factories, warehouses and service operations.
+description: Diagnose and resolve common problems a industrial engineer meets in factories, warehouses and service operations. TRIGGERS - Use when a industrial engineer needs a troubleshooting & problem solving for manufacturing and service organisations in factories, warehouses and service operations.
 category: Industrial Engineering
 license: MIT
 version: 1.0

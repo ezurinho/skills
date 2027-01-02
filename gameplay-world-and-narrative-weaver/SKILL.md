@@ -1,9 +1,6 @@
 ---
 name: gameplay-world-and-narrative-weaver
-description: |
-  当 $gameplay-design-orchestrator 已锁定循环和节奏层、且本叙事包装阶段恰好是下一步时使用；
-  或者用于修订已锁定的游戏玩法包的世界观和叙事层。
-  不要在游戏玩法骨干存在之前用它来编造背景设定。
+description: 当 $gameplay-design-orchestrator 已锁定循环和节奏层、且本叙事包装阶段恰好是下一步时使用； 或者用于修订已锁定的游戏玩法包的世界观和叙事层。 不要在游戏玩法骨干存在之前用它来编造背景设定。
 ---
 
 # 游戏玩法世界观与叙事编织器

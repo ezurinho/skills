@@ -1,14 +1,6 @@
 ---
 name: hex-looker-migration
-description: >
-  Migrate Looker dashboards and Looks into Hex by fetching content over the Looker REST API,
-  writing a migration brief, delegating the build to Hex's notebook agent, and verifying with
-  a SQL-fidelity gate (numeric parity against Looker's own values) and a visual-QA loop.
-  Use when: converting Looker to Hex, porting Looker dashboards, rebuilding LookML content in Hex,
-  migrating Looks, Looker to Hex migration.
-  Triggers: migrate looker to hex, port looker dashboards, convert looker, rebuild looker in hex,
-  looker to hex, convert lookml, migrate looks, looker migration, port my looker dashboards,
-  lookml to hex.
+description: "Migrate Looker dashboards and Looks into Hex by fetching content over the Looker REST API, writing a migration brief, delegating the build to Hex's notebook agent, and verifying with a SQL-fidelity gate (numeric parity against Looker's own values) and a visual-QA loop. Use when: converting Looker to Hex, porting Looker dashboards, rebuilding LookML content in Hex, migrating Looks, Looker to Hex migration. Triggers: migrate looker to hex, port looker dashboards, convert looker, rebuild looker in hex, looker to hex, convert lookml, migrate looks, looker migration, port my looker dashboards, lookml to hex."
 ---
 
 # Looker → Hex Migration (generative-app build)

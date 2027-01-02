@@ -1,5 +1,5 @@
 ---
-name: SEC-017-ioc-extractor
+name: ioc-extractor
 description: "Generated Analytical skill for Cybersecurity. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

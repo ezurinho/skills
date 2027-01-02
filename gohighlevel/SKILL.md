@@ -1,7 +1,6 @@
 ---
 name: gohighlevel
-description: |
-  GoHighLevel integration. Manage Organizations. Use when the user wants to interact with GoHighLevel data.
+description: GoHighLevel integration. Manage Organizations. Use when the user wants to interact with GoHighLevel data.
 compatibility: Requires network access and a valid Membrane account (Free tier supported).
 license: MIT
 homepage: https://getmembrane.com

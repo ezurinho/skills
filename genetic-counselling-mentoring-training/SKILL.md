@@ -1,8 +1,6 @@
 ---
 name: genetic-counselling-mentoring-training
-description: |
-  Train and mentor junior colleagues toward competent, safe genetic counsellor practice.
-  TRIGGERS - Use when a genetic counsellor needs a mentoring & training junior staff for individuals and families with or at risk of inherited conditions in a clinical genetics service.
+description: Train and mentor junior colleagues toward competent, safe genetic counsellor practice. TRIGGERS - Use when a genetic counsellor needs a mentoring & training junior staff for individuals and families with or at risk of inherited conditions in a clinical genetics service.
 category: Genetic Counselling
 license: MIT
 version: 1.0

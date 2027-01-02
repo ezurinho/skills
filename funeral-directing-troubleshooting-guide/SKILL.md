@@ -1,8 +1,6 @@
 ---
 name: funeral-directing-troubleshooting-guide
-description: |
-  Diagnose and resolve common problems a funeral director meets in funeral homes, crematoria and cemeteries.
-  TRIGGERS - Use when a funeral director needs a troubleshooting & problem solving for bereaved families in funeral homes, crematoria and cemeteries.
+description: Diagnose and resolve common problems a funeral director meets in funeral homes, crematoria and cemeteries. TRIGGERS - Use when a funeral director needs a troubleshooting & problem solving for bereaved families in funeral homes, crematoria and cemeteries.
 category: Funeral Directing
 license: MIT
 version: 1.0

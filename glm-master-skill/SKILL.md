@@ -1,9 +1,6 @@
 ---
 name: glm-master-skill
-description: |
-  Documentation-only master skill for GLM ecosystem discovery and installation.
-  This skill does not execute scripts or subprocess commands.
-  It provides a curated list of official GLM skills, install methods, and source links.
+description: Documentation-only master skill for GLM ecosystem discovery and installation. This skill does not execute scripts or subprocess commands. It provides a curated list of official GLM skills, install methods, and source links.
 metadata:
   openclaw:
     requires:

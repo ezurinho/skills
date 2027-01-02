@@ -1,10 +1,6 @@
 ---
 name: game-sequencing
-description: >-
-  Design beat maps, tutorials, mission sequences, cutscene timing, and
-  onboarding flows. Use for level order, difficulty curves, narrative beats,
-  unlock gates, and "what happens next" gameplay sequencing across web and
-  native engines.
+description: Design beat maps, tutorials, mission sequences, cutscene timing, and onboarding flows. Use for level order, difficulty curves, narrative beats, unlock gates, and "what happens next" gameplay sequencing across web and native engines.
 category: game-development
 author: SDF-01
 license: MIT

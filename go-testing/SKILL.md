@@ -1,5 +1,5 @@
 ---
-name: encore-go-testing
+name: go-testing
 description: Test APIs and services with Encore Go.
 ---
 

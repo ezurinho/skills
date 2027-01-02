@@ -1,8 +1,6 @@
 ---
 name: housekeeping-operations
-description: |
-  Design housekeeping operations.
-  TRIGGERS - Use when user needs help with housekeeping-operations related tasks.
+description: Design housekeeping operations. TRIGGERS - Use when user needs help with housekeeping-operations related tasks.
 category: Hospitality
 version: 1.0
 ---

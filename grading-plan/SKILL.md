@@ -1,8 +1,6 @@
 ---
 name: grading-plan
-description: |
-  Design grading plans.
-  TRIGGERS - Use when user needs help with grading-plan related tasks.
+description: Design grading plans. TRIGGERS - Use when user needs help with grading-plan related tasks.
 category: Construction
 version: 1.0
 ---

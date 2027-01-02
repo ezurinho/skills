@@ -1,8 +1,6 @@
 ---
 name: game-ip-licensing
-description: |
-  Design game IP licensing strategies.
-  TRIGGERS - Use when user needs help with game-ip-licensing related tasks.
+description: Design game IP licensing strategies. TRIGGERS - Use when user needs help with game-ip-licensing related tasks.
 category: Gaming
 version: 1.0
 ---

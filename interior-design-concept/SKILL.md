@@ -1,8 +1,6 @@
 ---
 name: interior-design-concept
-description: |
-  Develop interior design concepts with mood boards.
-  TRIGGERS - Use when user needs help with interior-design-concept related tasks.
+description: Develop interior design concepts with mood boards. TRIGGERS - Use when user needs help with interior-design-concept related tasks.
 category: Interior Design
 version: 1.0
 ---

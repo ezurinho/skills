@@ -1,10 +1,8 @@
 ---
 name: juicebox-ci-integration
-description: 'Configure Juicebox CI/CD.
+description: "'Configure Juicebox CI/CD. Trigger: \"juicebox ci\", \"juicebox pipeline\". '"
 
-  Trigger: "juicebox ci", "juicebox pipeline".
 
-  '
 allowed-tools: Read, Write, Edit, Bash(npm:*), Grep
 version: 1.17.0
 license: MIT

@@ -1,8 +1,6 @@
 ---
 name: higher-education-lecturing-assessment-report
-description: |
-  Assess undergraduate and postgraduate students and write a defensible findings report as a university lecturer.
-  TRIGGERS - Use when a university lecturer needs a assessment & findings report for undergraduate and postgraduate students in a university department.
+description: Assess undergraduate and postgraduate students and write a defensible findings report as a university lecturer. TRIGGERS - Use when a university lecturer needs a assessment & findings report for undergraduate and postgraduate students in a university department.
 category: Higher Education Lecturing
 license: MIT
 version: 1.0

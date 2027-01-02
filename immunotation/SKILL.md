@@ -1,5 +1,5 @@
 ---
-name: bioconductor-immunotation
+name: immunotation
 description: MHC (major histocompatibility complex) molecules are cell surface complexes that present antigens to T cells.  The repertoire of antigens presented in a given genetic background largely depends on the sequence of the encoded MHC molecules, and thus, in humans, on the highly variable HLA (human leukocyte antigen) genes of the hyperpolymorphic HLA locus. More than 28,000 different HLA alleles have been reported, with significant differences in allele frequencies between human populations worldwide
 when_to_use: Use when: MHC (major histocompatibility complex) molecules are cell surface complexes that present antigens to T cells; User guide immunotation. Not for: Requires R ≥ 4.1 and Bioconductor ≥ 3.16
 user-invocable: false

@@ -1,10 +1,6 @@
 ---
 name: hardhat
-description: >
-  Use when creating an R modeling package that needs standardized preprocessing
-  for formula, data frame, matrix, and recipe interfaces. Covers: mold() for
-  training data preprocessing, forge() for prediction data validation,
-  blueprints, model constructors, spruce functions for output formatting.
+description: "Use when creating an R modeling package that needs standardized preprocessing for formula, data frame, matrix, and recipe interfaces. Covers: mold() for training data preprocessing, forge() for prediction data validation, blueprints, model constructors, spruce functions for output formatting."
 compatibility: R>=4.3, hardhat>=1.4.2
 ---
 

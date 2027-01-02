@@ -1,8 +1,6 @@
 ---
 name: geological-surveying-progress-review
-description: |
-  Review progress for mining, construction and environmental clients against their plan and adjust it with evidence.
-  TRIGGERS - Use when a engineering geologist and surveyor needs a progress review & adjustment for mining, construction and environmental clients in field sites and laboratories.
+description: Review progress for mining, construction and environmental clients against their plan and adjust it with evidence. TRIGGERS - Use when a engineering geologist and surveyor needs a progress review & adjustment for mining, construction and environmental clients in field sites and laboratories.
 category: Geological Surveying
 license: MIT
 version: 1.0

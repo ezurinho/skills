@@ -1,8 +1,6 @@
 ---
 name: hygiene-protocol
-description: |
-  Create hygiene and sanitation protocols for beauty businesses.
-  TRIGGERS - Use when user needs help with hygiene-protocol related tasks.
+description: Create hygiene and sanitation protocols for beauty businesses. TRIGGERS - Use when user needs help with hygiene-protocol related tasks.
 category: Beauty & Wellness
 version: 1.0
 ---

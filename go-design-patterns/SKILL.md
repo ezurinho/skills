@@ -1,13 +1,6 @@
 ---
 name: go-design-patterns
-description: >
-  Idiomatic Go design patterns: functional options, builder, factory,
-  strategy, middleware chain, pub/sub, and other patterns adapted for Go's
-  type system. Use when: "design pattern", "functional options", "builder
-  pattern", "factory pattern", "strategy pattern", "middleware chain",
-  "option pattern", "how to structure this".
-  Not for: interface design (go-interface-design), package layout
-  (go-architecture-review), concurrency patterns (go-concurrency-review).
+description: "Idiomatic Go design patterns: functional options, builder, factory, strategy, middleware chain, pub/sub, and other patterns adapted for Go's type system. Use when: \"design pattern\", \"functional options\", \"builder pattern\", \"factory pattern\", \"strategy pattern\", \"middleware chain\", \"option pattern\", \"how to structure this\". Not for: interface design (go-interface-design), package layout (go-architecture-review), concurrency patterns (go-concurrency-review)."
 user-invocable: true
 license: MIT
 compatibility: Designed for Claude Code or similar AI coding agents working on Go projects. Requires the Go toolchain.

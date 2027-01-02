@@ -1,5 +1,5 @@
 ---
-name: game-audio
+name: game-development-game-audio
 description: Game audio principles. Sound design, music integration, adaptive audio systems. 
 category: Development & Code Tools
 source: antigravity

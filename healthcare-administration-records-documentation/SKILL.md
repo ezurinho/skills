@@ -1,8 +1,6 @@
 ---
 name: healthcare-administration-records-documentation
-description: |
-  Create and maintain accurate, auditable records for work with patients, clinical teams and service managers.
-  TRIGGERS - Use when a healthcare administrator needs a records & documentation for patients, clinical teams and service managers in hospital and clinic administration offices.
+description: Create and maintain accurate, auditable records for work with patients, clinical teams and service managers. TRIGGERS - Use when a healthcare administrator needs a records & documentation for patients, clinical teams and service managers in hospital and clinic administration offices.
 category: Healthcare Administration
 license: MIT
 version: 1.0

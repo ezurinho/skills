@@ -1,12 +1,6 @@
 ---
 name: interactive-slide-builder
-description: >-
-  Design PowerPoint slides interactively, one slide at a time: ASCII layout sketch, element
-  inventory, grouping plan, and numbered animation order — all confirmed with the user before
-  any code runs. Builds with native PowerPoint shapes and proper grouping, never pasted single-
-  image slides. Use when the user wants careful per-slide composition, slide diagrams (boxes,
-  arrows, flowcharts), or ordered animations; prefer over the generic pptx skill for visual
-  slide design. Skip for bulk bullet-only decks or text extraction.
+description: "Design PowerPoint slides interactively, one slide at a time: ASCII layout sketch, element inventory, grouping plan, and numbered animation order — all confirmed with the user before any code runs. Builds with native PowerPoint shapes and proper grouping, never pasted single- image slides. Use when the user wants careful per-slide composition, slide diagrams (boxes, arrows, flowcharts), or ordered animations; prefer over the generic pptx skill for visual slide design. Skip for bulk bullet-only decks or text extraction."
 ---
 
 # Interactive Slide Builder

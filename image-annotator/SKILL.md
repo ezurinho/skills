@@ -1,8 +1,6 @@
 ---
 name: image-annotator
-description: >
-  Use when marking up or comparing existing raster images with callouts,
-  highlights, redactions, zooms, or diff heatmaps; it produces polished image artifacts.
+description: Use when marking up or comparing existing raster images with callouts, highlights, redactions, zooms, or diff heatmaps; it produces polished image artifacts.
 ---
 
 # Image Annotator

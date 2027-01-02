@@ -1,5 +1,5 @@
 ---
-name: Hive Task Router
+name: hive-task-router
 slug: hive-task-router
 version: 1.0.0
 description: Intelligent task routing system that identifies task types (web/code/data/doc/chat) and routes to optimal models with appropriate execution mode (subagent/main session). Supports any AI model provider via environment variables.

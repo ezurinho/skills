@@ -1,15 +1,6 @@
 ---
 name: internal-audit-assistant
-description: |
-  Internal audit support skill aligned with IIA (Institute of Internal Auditors) International Standards.
-  Provides risk-based audit planning, audit program development, workpaper documentation, finding
-  development (Condition/Criteria/Cause/Effect), and Corrective Action Request (CAR) tracking.
-  Use when: planning annual/quarterly audits, creating risk assessment matrices, developing audit
-  programs and test procedures, documenting audit workpapers, writing audit findings and reports,
-  tracking corrective actions and follow-ups, preparing for external audits (SOX, ISO).
-  Triggers: "internal audit", "audit plan", "audit program", "audit workpaper", "audit finding",
-  "risk assessment", "CAR tracking", "corrective action", "IIA Standards", "COSO framework",
-  "監査計画", "監査プログラム", "監査調書", "是正措置", "リスク評価".
+description: "Internal audit support skill aligned with IIA (Institute of Internal Auditors) International Standards. Provides risk-based audit planning, audit program development, workpaper documentation, finding development (Condition/Criteria/Cause/Effect), and Corrective Action Request (CAR) tracking. Use when: planning annual/quarterly audits, creating risk assessment matrices, developing audit programs and test procedures, documenting audit workpapers, writing audit findings and reports, tracking corrective actions and follow-ups, preparing for external audits (SOX, ISO). Triggers: \"internal audit\", \"audit plan\", \"audit program\", \"audit workpaper\", \"audit finding\", \"risk assessment\", \"CAR tracking\", \"corrective action\", \"IIA Standards\", \"COSO framework\", \"監査計画\", \"監査プログラム\", \"監査調書\", \"是正措置\", \"リスク評価\"."
 ---
 
 # Internal Audit Assistant（内部監査支援）

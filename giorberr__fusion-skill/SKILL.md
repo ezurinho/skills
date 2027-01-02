@@ -1,5 +1,5 @@
 ---
-name: fusion
+name: giorberr__fusion-skill
 description: "Create, inspect, edit, troubleshoot, and export Autodesk Fusion designs through the connected Fusion MCP and Fusion Python API. Use for Fusion CAD modeling, parametric parts, sketches, assemblies, sheet metal, mesh and surface workflows, CAM, and electronics inspection. Includes live API discovery, geometry selection, verification, and recovery. Does not apply to Blackmagic Fusion or unrelated products named Fusion."
 ---
 

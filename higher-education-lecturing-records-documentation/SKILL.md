@@ -1,8 +1,6 @@
 ---
 name: higher-education-lecturing-records-documentation
-description: |
-  Create and maintain accurate, auditable records for work with undergraduate and postgraduate students.
-  TRIGGERS - Use when a university lecturer needs a records & documentation for undergraduate and postgraduate students in a university department.
+description: Create and maintain accurate, auditable records for work with undergraduate and postgraduate students. TRIGGERS - Use when a university lecturer needs a records & documentation for undergraduate and postgraduate students in a university department.
 category: Higher Education Lecturing
 license: MIT
 version: 1.0

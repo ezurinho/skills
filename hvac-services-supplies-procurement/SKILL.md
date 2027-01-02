@@ -1,8 +1,6 @@
 ---
 name: hvac-services-supplies-procurement
-description: |
-  Specify, source and manage the supplies and materials used in commercial buildings and homes.
-  TRIGGERS - Use when a HVAC technician needs a supplies & procurement for building owners, facilities managers and homeowners in commercial buildings and homes.
+description: Specify, source and manage the supplies and materials used in commercial buildings and homes. TRIGGERS - Use when a HVAC technician needs a supplies & procurement for building owners, facilities managers and homeowners in commercial buildings and homes.
 category: HVAC Services
 license: MIT
 version: 1.0

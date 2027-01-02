@@ -1,8 +1,6 @@
 ---
 name: investment-analysis-risk-assessment
-description: |
-  Identify, score and control the risks in work for fund managers, investors and research subscribers in investment firms.
-  TRIGGERS - Use when a investment analyst needs a risk assessment for fund managers, investors and research subscribers in investment firms.
+description: Identify, score and control the risks in work for fund managers, investors and research subscribers in investment firms. TRIGGERS - Use when a investment analyst needs a risk assessment for fund managers, investors and research subscribers in investment firms.
 category: Investment Analysis
 license: MIT
 version: 1.0

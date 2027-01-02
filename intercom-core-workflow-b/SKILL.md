@@ -1,19 +1,12 @@
 ---
 name: intercom-core-workflow-b
-description: 'Manage Intercom conversations: create, reply, close, snooze, assign,
-  and tag.
+description: "'Manage Intercom conversations: create, reply, close, snooze, assign, and tag. Use when building conversation management features, automating replies, or implementing support workflow automation. Trigger with phrases like \"intercom conversations\", \"intercom reply\", \"intercom assign conversation\", \"intercom close conversation\", \"intercom snooze\", \"manage intercom conversations\". '"
 
-  Use when building conversation management features, automating replies,
 
-  or implementing support workflow automation.
 
-  Trigger with phrases like "intercom conversations", "intercom reply",
 
-  "intercom assign conversation", "intercom close conversation",
 
-  "intercom snooze", "manage intercom conversations".
 
-  '
 allowed-tools: Read, Write, Edit, Bash(npm:*), Grep
 version: 1.6.0
 license: MIT

@@ -1,5 +1,5 @@
 ---
-name: isds-research
+name: isds-research-cameron-russell
 version: 1.2.1
 maintainer: ccrnyc
 license: AGPL-3.0-only

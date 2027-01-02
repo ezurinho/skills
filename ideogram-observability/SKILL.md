@@ -1,7 +1,6 @@
 ---
 name: ideogram-observability
-description: >-
-  Instrument Ideogram request, queue, async, safety, storage, latency, and spend signals without logging image content. Use when building dashboards, alerts, or SLO evidence. Trigger with "monitor Ideogram", "add Ideogram metrics", or "audit Ideogram telemetry".
+description: Instrument Ideogram request, queue, async, safety, storage, latency, and spend signals without logging image content. Use when building dashboards, alerts, or SLO evidence. Trigger with "monitor Ideogram", "add Ideogram metrics", or "audit Ideogram telemetry".
 allowed-tools: Read,Glob,Grep,Write,Edit
 argument-hint: "<service> <slo> <environment>"
 version: 1.11.0

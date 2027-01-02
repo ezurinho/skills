@@ -1,14 +1,9 @@
 ---
 name: iam-binding-creator
-description: 'Create iam binding creator operations. Auto-activating skill for GCP
-  Skills.
+description: "'Create iam binding creator operations. Auto-activating skill for GCP Skills. Triggers on: iam binding creator, iam binding creator Part of the GCP Skills skill category. Use when working with iam binding creator functionality. Trigger with phrases like \"iam binding creator\", \"iam creator\", \"iam\". '"
 
-  Triggers on: iam binding creator, iam binding creator
 
-  Part of the GCP Skills skill category. Use when working with iam binding creator
-  functionality. Trigger with phrases like "iam binding creator", "iam creator", "iam".
 
-  '
 allowed-tools: Read, Write, Edit, Bash(gcloud:*)
 version: 1.0.0
 license: MIT

@@ -1,8 +1,6 @@
 ---
 name: game-testing-plan
-description: |
-  Create game testing plans with QA procedures.
-  TRIGGERS - Use when user needs help with game-testing-plan related tasks.
+description: Create game testing plans with QA procedures. TRIGGERS - Use when user needs help with game-testing-plan related tasks.
 category: Gaming
 version: 1.0
 ---

@@ -1,11 +1,6 @@
 ---
-name: Hammock
-description: |
-  Deep design and planning methodology based on Rich Hickey's Hammock Driven Development.
-  Use when: designing new features, investigating complex bugs, making architecture decisions,
-  planning refactors, or when user says "design this", "plan this", "think through",
-  "let's think deeply about", "hammock time". Guides through problem understanding,
-  research, tradeoffs analysis, and suggests hammock time for subconscious processing.
+name: hammock
+description: "Deep design and planning methodology based on Rich Hickey's Hammock Driven Development. Use when: designing new features, investigating complex bugs, making architecture decisions, planning refactors, or when user says \"design this\", \"plan this\", \"think through\", \"let's think deeply about\", \"hammock time\". Guides through problem understanding, research, tradeoffs analysis, and suggests hammock time for subconscious processing."
 ---
 
 # Hammock Driven Development

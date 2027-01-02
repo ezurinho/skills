@@ -1,5 +1,5 @@
 ---
-name: HR-079-hr-ticketing-workflow
+name: hr-ticketing-workflow
 description: "Generated Conversational skill for Human Resources. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

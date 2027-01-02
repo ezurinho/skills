@@ -1,8 +1,6 @@
 ---
 name: home-care-services-quality-audit
-description: |
-  Audit the quality of home care manager and carer work in clients' homes and drive measurable improvement.
-  TRIGGERS - Use when a home care manager and carer needs a quality audit for people receiving care at home and their families in clients' homes.
+description: Audit the quality of home care manager and carer work in clients' homes and drive measurable improvement. TRIGGERS - Use when a home care manager and carer needs a quality audit for people receiving care at home and their families in clients' homes.
 category: Home Care Services
 license: MIT
 version: 1.0

@@ -1,11 +1,6 @@
 ---
 name: investment-summary
-description: |
-  Generate a property investment summary from a Rightmove URL. Pulls the
-  listing details, area comparables, rental market, and key financials
-  into a structured investment brief. Use when someone shares a Rightmove
-  link and wants to know if it's worth buying, what the yield would be,
-  or how it compares to the area. Requires the Property MCP server.
+description: Generate a property investment summary from a Rightmove URL. Pulls the listing details, area comparables, rental market, and key financials into a structured investment brief. Use when someone shares a Rightmove link and wants to know if it's worth buying, what the yield would be, or how it compares to the area. Requires the Property MCP server.
 ---
 
 # Investment Summary Generator

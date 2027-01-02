@@ -1,8 +1,6 @@
 ---
 name: immigration-law-service-plan
-description: |
-  Design a realistic, measurable service plan for individuals, families and employers navigating immigration rules as a immigration solicitor.
-  TRIGGERS - Use when a immigration solicitor needs a service plan design for individuals, families and employers navigating immigration rules in a law firm and immigration tribunals.
+description: Design a realistic, measurable service plan for individuals, families and employers navigating immigration rules as a immigration solicitor. TRIGGERS - Use when a immigration solicitor needs a service plan design for individuals, families and employers navigating immigration rules in a law firm and immigration tribunals.
 category: Immigration Law
 license: MIT
 version: 1.0

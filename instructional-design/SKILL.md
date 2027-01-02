@@ -1,8 +1,6 @@
 ---
 name: instructional-design
-description: |
-  Apply instructional design models (ADDIE, SAM) to content.
-  TRIGGERS - Use when user needs help with instructional-design related tasks.
+description: Apply instructional design models (ADDIE, SAM) to content. TRIGGERS - Use when user needs help with instructional-design related tasks.
 category: Education
 version: 1.0
 ---

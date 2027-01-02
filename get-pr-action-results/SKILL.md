@@ -1,9 +1,6 @@
 ---
 name: get-pr-action-results
-description: >
-  Fetches GitHub Actions or GitLab CI results for a pull request or branch and
-  analyzes failures. Use this skill when you need to diagnose CI failures,
-  examine logs, and get suggested fixes.
+description: Fetches GitHub Actions or GitLab CI results for a pull request or branch and analyzes failures. Use this skill when you need to diagnose CI failures, examine logs, and get suggested fixes.
 user-invocable: false
 ---
 

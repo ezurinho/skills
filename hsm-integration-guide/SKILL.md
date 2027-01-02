@@ -1,5 +1,5 @@
 ---
-name: SEC-040-hsm-integration-guide
+name: hsm-integration-guide
 description: "Generated Transformative skill for Cybersecurity. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

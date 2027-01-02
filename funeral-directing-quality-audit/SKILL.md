@@ -1,8 +1,6 @@
 ---
 name: funeral-directing-quality-audit
-description: |
-  Audit the quality of funeral director work in funeral homes, crematoria and cemeteries and drive measurable improvement.
-  TRIGGERS - Use when a funeral director needs a quality audit for bereaved families in funeral homes, crematoria and cemeteries.
+description: Audit the quality of funeral director work in funeral homes, crematoria and cemeteries and drive measurable improvement. TRIGGERS - Use when a funeral director needs a quality audit for bereaved families in funeral homes, crematoria and cemeteries.
 category: Funeral Directing
 license: MIT
 version: 1.0

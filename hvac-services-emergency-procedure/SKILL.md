@@ -1,8 +1,6 @@
 ---
 name: hvac-services-emergency-procedure
-description: |
-  Respond to emergencies in commercial buildings and homes calmly, in role and in the right order.
-  TRIGGERS - Use when a HVAC technician needs a emergency response procedure for building owners, facilities managers and homeowners in commercial buildings and homes.
+description: Respond to emergencies in commercial buildings and homes calmly, in role and in the right order. TRIGGERS - Use when a HVAC technician needs a emergency response procedure for building owners, facilities managers and homeowners in commercial buildings and homes.
 category: HVAC Services
 license: MIT
 version: 1.0

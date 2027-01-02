@@ -1,11 +1,6 @@
 ---
 name: github-sensitive-data-cleanup
-description: >-
-  Scans and removes sensitive data (secrets, API keys, private domains/IPs, PII) from GitHub
-  repository history, then verifies and force-pushes safely. Use for 清理敏感数据 / 历史重写 / 泄露, "scan
-  sensitive data", "clean git history", "remove secrets from repo", or before any force push to a
-  public repo. Not for local-only Git recovery (use git-safety-net) or ordinary repository setup
-  (use auto-repo-setup).
+description: Scans and removes sensitive data (secrets, API keys, private domains/IPs, PII) from GitHub repository history, then verifies and force-pushes safely. Use for 清理敏感数据 / 历史重写 / 泄露, "scan sensitive data", "clean git history", "remove secrets from repo", or before any force push to a public repo. Not for local-only Git recovery (use git-safety-net) or ordinary repository setup (use auto-repo-setup).
 ---
 
 # GitHub Sensitive Data Cleanup

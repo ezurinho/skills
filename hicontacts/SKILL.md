@@ -1,5 +1,5 @@
 ---
-name: bioconductor-hicontacts
+name: hicontacts
 description: HiContacts provides a collection of tools to analyse and visualize Hi-C datasets imported in R by HiCExperiment.
 when_to_use: Use when: HiContacts provides a collection of tools to analyse and visualize Hi-C datasets imported in R by HiCExperiment.; Introduction to HiContacts. Not for: Requires R ≥ 4.2 and Bioconductor ≥ 3.16
 user-invocable: false

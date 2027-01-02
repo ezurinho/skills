@@ -1,8 +1,6 @@
 ---
 name: insurance-broking-troubleshooting-guide
-description: |
-  Diagnose and resolve common problems a insurance broker meets in brokerages and client premises.
-  TRIGGERS - Use when a insurance broker needs a troubleshooting & problem solving for businesses and individuals buying insurance in brokerages and client premises.
+description: Diagnose and resolve common problems a insurance broker meets in brokerages and client premises. TRIGGERS - Use when a insurance broker needs a troubleshooting & problem solving for businesses and individuals buying insurance in brokerages and client premises.
 category: Insurance Broking
 license: MIT
 version: 1.0

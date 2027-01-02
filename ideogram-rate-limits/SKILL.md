@@ -1,7 +1,6 @@
 ---
 name: ideogram-rate-limits
-description: >-
-  Control Ideogram concurrency with a bounded queue, deadlines, backoff, and fair tenant admission. Use when preventing 429 responses or sizing generation workers. Trigger with "tune Ideogram concurrency", "fix Ideogram throttling", or "design an Ideogram request queue".
+description: Control Ideogram concurrency with a bounded queue, deadlines, backoff, and fair tenant admission. Use when preventing 429 responses or sizing generation workers. Trigger with "tune Ideogram concurrency", "fix Ideogram throttling", or "design an Ideogram request queue".
 allowed-tools: Read,Glob,Grep,Write,Edit
 argument-hint: "<traffic-shape> <latency-slo> <tenant-policy>"
 version: 1.11.0

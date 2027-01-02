@@ -1,16 +1,11 @@
 ---
 name: intercom-rate-limits
-description: 'Handle Intercom API rate limits with backoff, queuing, and header monitoring.
+description: "'Handle Intercom API rate limits with backoff, queuing, and header monitoring. Use when handling 429 errors, implementing retry logic, or optimizing API request throughput for Intercom. Trigger with phrases like \"intercom rate limit\", \"intercom throttling\", \"intercom 429\", \"intercom retry\", \"intercom backoff\", \"intercom request limit\". '"
 
-  Use when handling 429 errors, implementing retry logic,
 
-  or optimizing API request throughput for Intercom.
 
-  Trigger with phrases like "intercom rate limit", "intercom throttling",
 
-  "intercom 429", "intercom retry", "intercom backoff", "intercom request limit".
 
-  '
 allowed-tools: Read, Write, Edit
 version: 1.6.0
 license: MIT

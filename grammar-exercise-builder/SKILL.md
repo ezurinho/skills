@@ -1,5 +1,5 @@
 ---
-name: EDU-085-grammar-exercise-builder
+name: grammar-exercise-builder
 description: "Generated Transformative skill for Education. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

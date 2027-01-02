@@ -1,8 +1,6 @@
 ---
 name: hotel-management-compliance-checklist
-description: |
-  Check work in hotels and resorts against the laws, standards and codes that govern a hotel manager.
-  TRIGGERS - Use when a hotel manager needs a compliance & standards checklist for guests, hotel teams and owners in hotels and resorts.
+description: Check work in hotels and resorts against the laws, standards and codes that govern a hotel manager. TRIGGERS - Use when a hotel manager needs a compliance & standards checklist for guests, hotel teams and owners in hotels and resorts.
 category: Hotel Management
 license: MIT
 version: 1.0

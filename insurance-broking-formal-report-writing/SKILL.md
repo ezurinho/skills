@@ -1,8 +1,6 @@
 ---
 name: insurance-broking-formal-report-writing
-description: |
-  Write formal reports as a insurance broker that stand up to scrutiny from any reader.
-  TRIGGERS - Use when a insurance broker needs a formal report writing for businesses and individuals buying insurance in brokerages and client premises.
+description: Write formal reports as a insurance broker that stand up to scrutiny from any reader. TRIGGERS - Use when a insurance broker needs a formal report writing for businesses and individuals buying insurance in brokerages and client premises.
 category: Insurance Broking
 license: MIT
 version: 1.0

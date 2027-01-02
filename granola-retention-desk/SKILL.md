@@ -1,13 +1,6 @@
 ---
 name: granola-retention-desk
-description: |
-  Plan deletion requests and legal holds for one person or company in Granola: detect every note
-  and transcript that names them, show why each matched, which legal holds block it, and the exact
-  proposed action (trash by default), as a dry-run plan with a SHA-256. Executes only that hashed
-  plan, after a drift check. Use when a customer asks you to delete their call, someone asks to
-  delete everything about a person, a hold is needed, or a leaver's notes need a decision.
-  Trigger with "delete everything about this person in Granola", "a customer asked us to delete
-  their call", "put a legal hold on these meetings" or "what happens to a leaver's notes".
+description: "Plan deletion requests and legal holds for one person or company in Granola: detect every note and transcript that names them, show why each matched, which legal holds block it, and the exact proposed action (trash by default), as a dry-run plan with a SHA-256. Executes only that hashed plan, after a drift check. Use when a customer asks you to delete their call, someone asks to delete everything about a person, a hold is needed, or a leaver's notes need a decision. Trigger with \"delete everything about this person in Granola\", \"a customer asked us to delete their call\", \"put a legal hold on these meetings\" or \"what happens to a leaver's notes\"."
 allowed-tools: Read, Bash(python3:*)
 version: 2.0.0
 author: Jeremy Longshore <jeremy@intentsolutions.io>

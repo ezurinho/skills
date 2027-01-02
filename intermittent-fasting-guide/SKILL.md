@@ -1,8 +1,6 @@
 ---
 name: intermittent-fasting-guide
-description: |
-  Guide intermittent fasting.
-  TRIGGERS - Use when user needs help with intermittent-fasting-guide related tasks.
+description: Guide intermittent fasting. TRIGGERS - Use when user needs help with intermittent-fasting-guide related tasks.
 category: Fitness & Nutrition
 version: 1.0
 ---

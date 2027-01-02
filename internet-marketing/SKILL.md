@@ -5,7 +5,7 @@ when_to_use: when planning marketing for new products/services, launching a star
 version: 0.1.0
 mode: subagent
 tools:
-  bash: false
+- "bash: false"
 ---
 
 # Solo Entrepreneur Marketing Strategist

@@ -1,5 +1,5 @@
 ---
-name: arabic-rtl-fixer-ai-skill
+name: ibadwi__arabic-rtl-fixer-ai-skill
 description: Create, edit, repair, and validate Arabic or Arabic-English content with logical-order Unicode, native RTL semantics, mixed-language handling, Arabic-capable typography, and format-specific QA. Use for Word, PowerPoint, PDF, web, spreadsheet, image, and reusable Arabic-copy tasks; pair it with the skill for the requested output format.
 ---
 

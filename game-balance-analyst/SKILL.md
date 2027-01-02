@@ -1,16 +1,6 @@
 ---
 name: game-balance-analyst
-description: >
-  Ensure meaningful choice — no dominant strategies, no dead options, no runaway
-  leaders or hopeless laggards. Use this skill when: (1) evaluating whether all
-  player options are viable, (2) identifying dominant strategies that eliminate
-  meaningful choice, (3) designing asymmetric balance (different factions,
-  characters, or roles that feel fair despite being different), (4) building
-  Monte Carlo or statistical models to test probabilistic systems, (5) creating
-  balance levers — the knobs you can turn to adjust without redesigning,
-  (6) diagnosing why a game feels unfair even when it technically isn't,
-  (7) building matchup matrices for competitive games. Medium-agnostic —
-  works for digital, tabletop, and hybrid games.
+description: "Ensure meaningful choice — no dominant strategies, no dead options, no runaway leaders or hopeless laggards. Use this skill when: (1) evaluating whether all player options are viable, (2) identifying dominant strategies that eliminate meaningful choice, (3) designing asymmetric balance (different factions, characters, or roles that feel fair despite being different), (4) building Monte Carlo or statistical models to test probabilistic systems, (5) creating balance levers — the knobs you can turn to adjust without redesigning, (6) diagnosing why a game feels unfair even when it technically isn't, (7) building matchup matrices for competitive games. Medium-agnostic — works for digital, tabletop, and hybrid games."
 category: game-development
 author: SDF-01
 license: MIT

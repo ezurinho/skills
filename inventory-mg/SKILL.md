@@ -1,5 +1,5 @@
 ---
-name: "Inventory Manager — Lite Stock & Asset Tracker"
+name: inventory-mg
 description: "Track inventory levels, manage stock items, and generate balance reports locally. 支持简单的库存管理、入库登记与余量查询。Use when managing personal assets, small office supplies, or home pantry items."
 version: "2.0.0"
 author: "BytesAgain"

@@ -1,7 +1,6 @@
 ---
 name: gateway-logging
-description: |
-  Logging standards for the CloudWeGo/Hertz API gateway. Trigger this skill whenever the user writes log statements in the gateway codebase, adds logging to domain services or middleware, asks about zerolog usage, asks about trace-aware logging, mentions Jaeger span integration with logs, or needs to add diagnostic logging to any gateway layer (domain service, middleware, infrastructure). Covers zerolog + tracelog conventions, log level selection, Jaeger span linkage, and field naming rules.
+description: Logging standards for the CloudWeGo/Hertz API gateway. Trigger this skill whenever the user writes log statements in the gateway codebase, adds logging to domain services or middleware, asks about zerolog usage, asks about trace-aware logging, mentions Jaeger span integration with logs, or needs to add diagnostic logging to any gateway layer (domain service, middleware, infrastructure). Covers zerolog + tracelog conventions, log level selection, Jaeger span linkage, and field naming rules.
 ---
 
 # Gateway Logging Standards

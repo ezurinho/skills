@@ -1,8 +1,6 @@
 ---
 name: hotel-management-assessment-report
-description: |
-  Assess guests, hotel teams and owners and write a defensible findings report as a hotel manager.
-  TRIGGERS - Use when a hotel manager needs a assessment & findings report for guests, hotel teams and owners in hotels and resorts.
+description: Assess guests, hotel teams and owners and write a defensible findings report as a hotel manager. TRIGGERS - Use when a hotel manager needs a assessment & findings report for guests, hotel teams and owners in hotels and resorts.
 category: Hotel Management
 license: MIT
 version: 1.0

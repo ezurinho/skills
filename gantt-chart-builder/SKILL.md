@@ -1,8 +1,6 @@
 ---
 name: gantt-chart-builder
-description: |
-  Build Gantt charts with tasks, dependencies, and critical path.
-  TRIGGERS - Use when user needs help with gantt-chart-builder related tasks.
+description: Build Gantt charts with tasks, dependencies, and critical path. TRIGGERS - Use when user needs help with gantt-chart-builder related tasks.
 category: Operations
 version: 1.0
 ---

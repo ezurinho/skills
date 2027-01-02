@@ -1,8 +1,6 @@
 ---
 name: intellectual-property-law-session-delivery
-description: |
-  Prepare for and deliver a professional session or appointment for creators, brands and technology companies in a law firm and intellectual property offices.
-  TRIGGERS - Use when a intellectual property solicitor needs a session delivery guide for creators, brands and technology companies in a law firm and intellectual property offices.
+description: Prepare for and deliver a professional session or appointment for creators, brands and technology companies in a law firm and intellectual property offices. TRIGGERS - Use when a intellectual property solicitor needs a session delivery guide for creators, brands and technology companies in a law firm and intellectual property offices.
 category: Intellectual Property Law
 license: MIT
 version: 1.0

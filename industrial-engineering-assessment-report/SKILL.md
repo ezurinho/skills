@@ -1,8 +1,6 @@
 ---
 name: industrial-engineering-assessment-report
-description: |
-  Assess manufacturing and service organisations and write a defensible findings report as a industrial engineer.
-  TRIGGERS - Use when a industrial engineer needs a assessment & findings report for manufacturing and service organisations in factories, warehouses and service operations.
+description: Assess manufacturing and service organisations and write a defensible findings report as a industrial engineer. TRIGGERS - Use when a industrial engineer needs a assessment & findings report for manufacturing and service organisations in factories, warehouses and service operations.
 category: Industrial Engineering
 license: MIT
 version: 1.0

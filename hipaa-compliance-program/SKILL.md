@@ -1,8 +1,6 @@
 ---
 name: hipaa-compliance-program
-description: |
-  Design HIPAA compliance programs.
-  TRIGGERS - Use when user needs help with hipaa-compliance-program related tasks.
+description: Design HIPAA compliance programs. TRIGGERS - Use when user needs help with hipaa-compliance-program related tasks.
 category: Healthcare
 version: 1.0
 ---

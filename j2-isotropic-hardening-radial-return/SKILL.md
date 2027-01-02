@@ -1,7 +1,6 @@
 ---
 name: j2-isotropic-hardening-radial-return
-description: |
-  为 Abaqus UMAT 实现/审查 3D 小应变关联 J2/von Mises+标量硬化时调用；信号：signed F_trial、radial return、Δγ、3G+H、hardening table、q≈0/local Newton。只主责径向标量特例。不用于非 3D 小应变/VUMAT、Hill48/non-AFR、随动/混合硬化、黏塑性或损伤；一般 F/G 转 cpa-implicit-return-mapping，参数/STATEV ABI 转 umat-props-statev-contract，trial 污染组合事务更新，切线专审转 FD audit。
+description: 为 Abaqus UMAT 实现/审查 3D 小应变关联 J2/von Mises+标量硬化时调用；信号：signed F_trial、radial return、Δγ、3G+H、hardening table、q≈0/local Newton。只主责径向标量特例。不用于非 3D 小应变/VUMAT、Hill48/non-AFR、随动/混合硬化、黏塑性或损伤；一般 F/G 转 cpa-implicit-return-mapping，参数/STATEV ABI 转 umat-props-statev-contract，trial 污染组合事务更新，切线专审转 FD audit。
 ---
 
 # 三维小应变 J2 标量硬化径向返回

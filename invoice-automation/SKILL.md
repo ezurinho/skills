@@ -1,5 +1,5 @@
 ---
-name: Invoice Automation
+name: invoice-automation
 description: Automate invoice generation, sending, tracking, and payment reconciliation across accounting platforms
 version: 1.0.0
 author: Claude Office Skills

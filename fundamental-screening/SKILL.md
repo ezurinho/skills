@@ -1,15 +1,7 @@
 ---
 name: fundamental-screening
-description: |
-  Fundamental and governance screening of Indian listed companies in the style of Screener.in:
-  valuation (P/E, P/B, EV/EBITDA, PEG vs history and peers), quality (ROCE, ROE, cash conversion,
-  debt), growth, sector-specific metrics (banks, NBFCs, IT, FMCG, manufacturing), shareholding pattern
-  (promoter, FII, DII, pledge), quarterly results reading, and India-specific red flags (promoter
-  pledging, related-party transactions, auditor exits, surveillance lists, SME and operator stocks).
+description: "Fundamental and governance screening of Indian listed companies in the style of Screener.in: valuation (P/E, P/B, EV/EBITDA, PEG vs history and peers), quality (ROCE, ROE, cash conversion, debt), growth, sector-specific metrics (banks, NBFCs, IT, FMCG, manufacturing), shareholding pattern (promoter, FII, DII, pledge), quarterly results reading, and India-specific red flags (promoter pledging, related-party transactions, auditor exits, surveillance lists, SME and operator stocks). Use when the user asks: \"is X fundamentally strong\", \"valuation of X\", \"should I invest long term in X\", \"compare X vs Y\", \"analyse quarterly results\", \"promoter pledge / holding\", \"red flags in X\", or wants a quality filter before a positional trade."
 
-  Use when the user asks: "is X fundamentally strong", "valuation of X", "should I invest long term in
-  X", "compare X vs Y", "analyse quarterly results", "promoter pledge / holding", "red flags in X", or
-  wants a quality filter before a positional trade.
 ---
 
 # Fundamental Screening (India)

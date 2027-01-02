@@ -1,8 +1,6 @@
 ---
 name: funeral-directing-tools-equipment-checklist
-description: |
-  Select, check and maintain the tools and equipment a funeral director relies on.
-  TRIGGERS - Use when a funeral director needs a tools & equipment checklist for bereaved families in funeral homes, crematoria and cemeteries.
+description: Select, check and maintain the tools and equipment a funeral director relies on. TRIGGERS - Use when a funeral director needs a tools & equipment checklist for bereaved families in funeral homes, crematoria and cemeteries.
 category: Funeral Directing
 license: MIT
 version: 1.0

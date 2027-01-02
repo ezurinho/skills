@@ -1,8 +1,6 @@
 ---
 name: intake-form
-description: |
-  Create patient intake forms with history and screening.
-  TRIGGERS - Use when user needs help with intake-form related tasks.
+description: Create patient intake forms with history and screening. TRIGGERS - Use when user needs help with intake-form related tasks.
 category: Healthcare
 version: 1.0
 ---

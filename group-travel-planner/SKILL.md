@@ -1,8 +1,6 @@
 ---
 name: group-travel-planner
-description: |
-  Plan group travel with logistics and coordination.
-  TRIGGERS - Use when user needs help with group-travel-planner related tasks.
+description: Plan group travel with logistics and coordination. TRIGGERS - Use when user needs help with group-travel-planner related tasks.
 category: Travel & Tourism
 version: 1.0
 ---

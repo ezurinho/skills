@@ -1,8 +1,6 @@
 ---
 name: immigration-law-case-conference-notes
-description: |
-  Prepare for, contribute to and record case conferences and multi-professional meetings.
-  TRIGGERS - Use when a immigration solicitor needs a case conference & meeting notes for individuals, families and employers navigating immigration rules in a law firm and immigration tribunals.
+description: Prepare for, contribute to and record case conferences and multi-professional meetings. TRIGGERS - Use when a immigration solicitor needs a case conference & meeting notes for individuals, families and employers navigating immigration rules in a law firm and immigration tribunals.
 category: Immigration Law
 license: MIT
 version: 1.0

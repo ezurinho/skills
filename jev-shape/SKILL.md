@@ -1,15 +1,6 @@
 ---
 name: jev-shape
-description: >-
-  Use when you have an expected output shape and need the Jev program that
-  produces it: a JSON Schema, a TypeScript type or interface, a Zod schema,
-  a Pydantic model, or a sample JSON object. Turns that shape into typed
-  Choice, Score, and Noul questions, a request sequencing plan, a
-  confidence policy, and the assembly code that turns answers back into the
-  shape. Load this to replace a language model structured-output call, to
-  decide which fields Jev can answer directly and which it must flag for
-  code or for a language model, or to design the question set for a new
-  recipe before writing any code by hand.
+description: "Use when you have an expected output shape and need the Jev program that produces it: a JSON Schema, a TypeScript type or interface, a Zod schema, a Pydantic model, or a sample JSON object. Turns that shape into typed Choice, Score, and Noul questions, a request sequencing plan, a confidence policy, and the assembly code that turns answers back into the shape. Load this to replace a language model structured-output call, to decide which fields Jev can answer directly and which it must flag for code or for a language model, or to design the question set for a new recipe before writing any code by hand."
 metadata:
   group: foundation
   wave: 1

@@ -1,5 +1,5 @@
 ---
-name: FIN-038-impact-investment-analyzer
+name: impact-investment-analyzer
 description: "Generated Agentic skill for Finance. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

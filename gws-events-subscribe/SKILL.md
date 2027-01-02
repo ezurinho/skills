@@ -1,5 +1,5 @@
 ---
-name: gworkspace-gws-events-subscribe
+name: gws-events-subscribe
 description: "Google Workspace Events: Subscribe to Workspace events and stream them as NDJSON."
 metadata:
   version: 0.22.5

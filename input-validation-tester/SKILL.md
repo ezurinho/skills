@@ -1,12 +1,6 @@
 ---
 name: input-validation-tester
-description: >-
-  Designs input validation and injection test cases (SQL injection, XSS, command and path
-  injection) using standard documented test strings, each with the expected encoding or
-  validation behavior. Use when a QA engineer says "test this form for injection", "check
-  input validation on these fields", "write XSS and SQLi test cases", or pastes a form or
-  API schema. Produces a probe matrix and a pytest draft for authorized testing of your
-  own app, which the engineer runs and verifies.
+description: Designs input validation and injection test cases (SQL injection, XSS, command and path injection) using standard documented test strings, each with the expected encoding or validation behavior. Use when a QA engineer says "test this form for injection", "check input validation on these fields", "write XSS and SQLi test cases", or pastes a form or API schema. Produces a probe matrix and a pytest draft for authorized testing of your own app, which the engineer runs and verifies.
 license: MIT
 metadata:
   author: TheTestingAcademy

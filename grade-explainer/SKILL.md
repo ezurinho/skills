@@ -1,5 +1,5 @@
 ---
-name: EDU-034-grade-explainer
+name: grade-explainer
 description: "Generated Conversational skill for Education. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

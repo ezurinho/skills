@@ -1,8 +1,6 @@
 ---
 name: intellectual-property-law-risk-assessment
-description: |
-  Identify, score and control the risks in work for creators, brands and technology companies in a law firm and intellectual property offices.
-  TRIGGERS - Use when a intellectual property solicitor needs a risk assessment for creators, brands and technology companies in a law firm and intellectual property offices.
+description: Identify, score and control the risks in work for creators, brands and technology companies in a law firm and intellectual property offices. TRIGGERS - Use when a intellectual property solicitor needs a risk assessment for creators, brands and technology companies in a law firm and intellectual property offices.
 category: Intellectual Property Law
 license: MIT
 version: 1.0

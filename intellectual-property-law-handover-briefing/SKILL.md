@@ -1,8 +1,6 @@
 ---
 name: intellectual-property-law-handover-briefing
-description: |
-  Hand over creators, brands and technology companies or active work to another professional without losing critical detail.
-  TRIGGERS - Use when a intellectual property solicitor needs a handover briefing for creators, brands and technology companies in a law firm and intellectual property offices.
+description: Hand over creators, brands and technology companies or active work to another professional without losing critical detail. TRIGGERS - Use when a intellectual property solicitor needs a handover briefing for creators, brands and technology companies in a law firm and intellectual property offices.
 category: Intellectual Property Law
 license: MIT
 version: 1.0

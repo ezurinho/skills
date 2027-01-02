@@ -1,5 +1,5 @@
 ---
-name: reasoning-trace-optimizer
+name: interleaved-thinking
 description: "Diagnoses repeated agent failures using recorded actions and tool results. Use to isolate the first unsupported decision and test a prompt or harness change against the same case."
 ---
 

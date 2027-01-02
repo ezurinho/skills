@@ -1,8 +1,6 @@
 ---
 name: home-care-services-tools-equipment-checklist
-description: |
-  Select, check and maintain the tools and equipment a home care manager and carer relies on.
-  TRIGGERS - Use when a home care manager and carer needs a tools & equipment checklist for people receiving care at home and their families in clients' homes.
+description: Select, check and maintain the tools and equipment a home care manager and carer relies on. TRIGGERS - Use when a home care manager and carer needs a tools & equipment checklist for people receiving care at home and their families in clients' homes.
 category: Home Care Services
 license: MIT
 version: 1.0

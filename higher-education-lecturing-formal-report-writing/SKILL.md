@@ -1,8 +1,6 @@
 ---
 name: higher-education-lecturing-formal-report-writing
-description: |
-  Write formal reports as a university lecturer that stand up to scrutiny from any reader.
-  TRIGGERS - Use when a university lecturer needs a formal report writing for undergraduate and postgraduate students in a university department.
+description: Write formal reports as a university lecturer that stand up to scrutiny from any reader. TRIGGERS - Use when a university lecturer needs a formal report writing for undergraduate and postgraduate students in a university department.
 category: Higher Education Lecturing
 license: MIT
 version: 1.0

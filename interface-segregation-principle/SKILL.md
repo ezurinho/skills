@@ -1,5 +1,5 @@
 ---
-name: 接口隔离原则
+name: interface-segregation-principle
 description: "客户端不应该被迫依赖它不使用的接口。多个专用接口优于一个通用接口。"
 license: MIT
 ---

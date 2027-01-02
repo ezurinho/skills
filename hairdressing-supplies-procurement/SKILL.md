@@ -1,8 +1,6 @@
 ---
 name: hairdressing-supplies-procurement
-description: |
-  Specify, source and manage the supplies and materials used in hair salons and barbershops.
-  TRIGGERS - Use when a hairdresser needs a supplies & procurement for salon clients in hair salons and barbershops.
+description: Specify, source and manage the supplies and materials used in hair salons and barbershops. TRIGGERS - Use when a hairdresser needs a supplies & procurement for salon clients in hair salons and barbershops.
 category: Hairdressing
 license: MIT
 version: 1.0

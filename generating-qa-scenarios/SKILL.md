@@ -1,9 +1,6 @@
 ---
 name: generating-qa-scenarios
-description: >-
-  Generates conversational user evaluation scenarios and test case checklists for software flows or user journeys. 
-  Use when a user asks to create a testing scenario, QA checklist, or evaluation questions for a feature. 
-  Don't use for unit testing or writing automated test code.
+description: Generates conversational user evaluation scenarios and test case checklists for software flows or user journeys. Use when a user asks to create a testing scenario, QA checklist, or evaluation questions for a feature. Don't use for unit testing or writing automated test code.
 ---
 
 # Generating QA Scenarios

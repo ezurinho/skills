@@ -1,8 +1,6 @@
 ---
 name: home-care-services-follow-up-maintenance
-description: |
-  Plan follow-up and maintenance so gains for people receiving care at home and their families are checked and sustained.
-  TRIGGERS - Use when a home care manager and carer needs a follow-up & maintenance schedule for people receiving care at home and their families in clients' homes.
+description: Plan follow-up and maintenance so gains for people receiving care at home and their families are checked and sustained. TRIGGERS - Use when a home care manager and carer needs a follow-up & maintenance schedule for people receiving care at home and their families in clients' homes.
 category: Home Care Services
 license: MIT
 version: 1.0

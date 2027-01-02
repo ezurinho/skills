@@ -1,13 +1,6 @@
 ---
 name: go-cli
-description: >
-  Build command-line tools in Go: flag handling, subcommands, stdin/stdout
-  discipline, exit codes, signal handling, and when Cobra/Viper earn their
-  weight over the standard library. Use when: "build a CLI", "add a
-  subcommand", "parse flags", "exit codes", "handle Ctrl+C", "cobra
-  command", "read from stdin", "CLI UX".
-  Not for: HTTP APIs (go-api-design), scaffolding (go-project-layout),
-  service configuration (go-architecture-review).
+description: "Build command-line tools in Go: flag handling, subcommands, stdin/stdout discipline, exit codes, signal handling, and when Cobra/Viper earn their weight over the standard library. Use when: \"build a CLI\", \"add a subcommand\", \"parse flags\", \"exit codes\", \"handle Ctrl+C\", \"cobra command\", \"read from stdin\", \"CLI UX\". Not for: HTTP APIs (go-api-design), scaffolding (go-project-layout), service configuration (go-architecture-review)."
 user-invocable: true
 license: MIT
 compatibility: Designed for Claude Code or similar AI coding agents working on Go projects. Requires the Go toolchain.

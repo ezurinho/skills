@@ -2,7 +2,7 @@
 name: jamstack-storefront
 description: "Build a blazing-fast storefront with Next.js or Astro that pre-renders product pages as static HTML and fetches live data from commerce APIs"
 category: headless-modern
-risk: safe
+risk: low
 source: curated
 date_added: "2026-03-12"
 tags: [jamstack, next.js, astro, static-generation, ssg, isr, headless, commerce, vercel, netlify]

@@ -1,9 +1,6 @@
 ---
 name: inspection-preparation
-description: >
-  Pre-inspection readiness — подготовка к плановой / внеплановой проверке любого
-  регулятора по 248-ФЗ. Internal audit с typical findings, документация в
-  порядок, сотрудники проинструктированы, outside-адв на готов.
+description: Pre-inspection readiness — подготовка к плановой / внеплановой проверке любого регулятора по 248-ФЗ. Internal audit с typical findings, документация в порядок, сотрудники проинструктированы, outside-адв на готов.
 argument-hint: "[regulator + дата проверки]"
 user_invocable: true
 ported_at: 2026-05-19

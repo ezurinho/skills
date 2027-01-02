@@ -1,5 +1,5 @@
 ---
-name: create-issue
+name: issue-authoring
 description: Writing GitHub Issues an autonomous agent can implement without guessing — GIVEN/WHEN/THEN acceptance criteria, the issue body structure, actionable Out-of-Scope and Rejected-approach notes, and the two-way epic ↔ sub-issue linkage that GitHub's UI and body-scanning scripts both depend on. Tracker-agnostic core; the project supplies its own scripts, labels, board, and design-system path.
 ---
 

@@ -1,8 +1,6 @@
 ---
 name: geological-surveying-formal-report-writing
-description: |
-  Write formal reports as a engineering geologist and surveyor that stand up to scrutiny from any reader.
-  TRIGGERS - Use when a engineering geologist and surveyor needs a formal report writing for mining, construction and environmental clients in field sites and laboratories.
+description: Write formal reports as a engineering geologist and surveyor that stand up to scrutiny from any reader. TRIGGERS - Use when a engineering geologist and surveyor needs a formal report writing for mining, construction and environmental clients in field sites and laboratories.
 category: Geological Surveying
 license: MIT
 version: 1.0

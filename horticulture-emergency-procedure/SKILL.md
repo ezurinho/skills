@@ -1,8 +1,6 @@
 ---
 name: horticulture-emergency-procedure
-description: |
-  Respond to emergencies in nurseries, glasshouses and gardens calmly, in role and in the right order.
-  TRIGGERS - Use when a horticulturist and grower needs a emergency response procedure for garden centres, landscapers and the public in nurseries, glasshouses and gardens.
+description: Respond to emergencies in nurseries, glasshouses and gardens calmly, in role and in the right order. TRIGGERS - Use when a horticulturist and grower needs a emergency response procedure for garden centres, landscapers and the public in nurseries, glasshouses and gardens.
 category: Horticulture
 license: MIT
 version: 1.0

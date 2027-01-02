@@ -1,16 +1,6 @@
 ---
 name: hubspot-warehouse-sync
-description: |
-  Sync HubSpot CRM data to a data warehouse (BigQuery, Snowflake, or Postgres) for
-  analytics and reporting. Covers initial backfill of millions of records under the
-  500K/day rate limit, incremental CDC polling via hs_lastmodifieddate, schema-drift
-  detection with ALTER TABLE generation, association sync for contacts/deals/companies,
-  and idempotent upsert patterns that prevent duplicate rows on retry. Use when building
-  a HubSpot → warehouse pipeline, resyncing after a schema change, debugging duplicate
-  rows or missing CDC updates, or recovering from a rate-limit burnout mid-backfill.
-  Trigger with "hubspot warehouse sync", "hubspot bigquery", "hubspot snowflake",
-  "hubspot postgres etl", "hubspot backfill", "hubspot cdc", "hubspot schema drift",
-  "hubspot duplicate rows", "hubspot to data warehouse".
+description: Sync HubSpot CRM data to a data warehouse (BigQuery, Snowflake, or Postgres) for analytics and reporting. Covers initial backfill of millions of records under the 500K/day rate limit, incremental CDC polling via hs_lastmodifieddate, schema-drift detection with ALTER TABLE generation, association sync for contacts/deals/companies, and idempotent upsert patterns that prevent duplicate rows on retry. Use when building a HubSpot → warehouse pipeline, resyncing after a schema change, debugging duplicate rows or missing CDC updates, or recovering from a rate-limit burnout mid-backfill. Trigger with "hubspot warehouse sync", "hubspot bigquery", "hubspot snowflake", "hubspot postgres etl", "hubspot backfill", "hubspot cdc", "hubspot schema drift", "hubspot duplicate rows", "hubspot to data warehouse".
 allowed-tools: Read, Write, Edit, Bash(curl:*), Bash(jq:*), Bash(python3:*), Grep
 version: 2.10.0
 license: MIT

@@ -1,5 +1,5 @@
 ---
-name: hyperstack-provisioning
+name: hyperstack
 description: Provision GPU VMs on HyperStack via the Infrahub REST API — list resources, import keypairs, create VMs, configure firewall rules, and poll for readiness.
 version: 1.0.0
 platforms: [linux, macos]

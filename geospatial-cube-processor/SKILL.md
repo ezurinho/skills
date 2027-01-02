@@ -1,16 +1,6 @@
 ---
 name: geospatial-cube-processor
-description: >
-  Expert at writing geospatial processing functions inline into the user's existing Python script or notebook.
-  Use this skill whenever the user wants to: mask or clip raster data to an admin boundary or country,
-  stack or combine multiple xarray Datasets into a single cube, compute zonal statistics or aggregate
-  raster values by region or time period, or export raster data as Cloud Optimized GeoTIFF (COG).
-  Works with any gridded source — climate, soil, elevation, land use — as long as it uses standard
-  lat/lon dimensions and EPSG:4326 CRS. Also triggers when the user mentions GADM boundaries, rioxarray
-  clipping, xarray merging, zonal stats, or COG export in the context of spatial analysis.
-  IMPORTANT: invoke this skill any time the user is working with xarray Datasets and wants to do
-  spatial operations, even if they don't use these exact terms — phrases like "clip to Ethiopia",
-  "combine my rasters", "average rainfall per district", or "save as GeoTIFF" are all strong signals.
+description: "Expert at writing geospatial processing functions inline into the user's existing Python script or notebook. Use this skill whenever the user wants to: mask or clip raster data to an admin boundary or country, stack or combine multiple xarray Datasets into a single cube, compute zonal statistics or aggregate raster values by region or time period, or export raster data as Cloud Optimized GeoTIFF (COG). Works with any gridded source — climate, soil, elevation, land use — as long as it uses standard lat/lon dimensions and EPSG:4326 CRS. Also triggers when the user mentions GADM boundaries, rioxarray clipping, xarray merging, zonal stats, or COG export in the context of spatial analysis. IMPORTANT: invoke this skill any time the user is working with xarray Datasets and wants to do spatial operations, even if they don't use these exact terms — phrases like \"clip to Ethiopia\", \"combine my rasters\", \"average rainfall per district\", or \"save as GeoTIFF\" are all strong signals."
 ---
 
 # Geospatial Cube Processor

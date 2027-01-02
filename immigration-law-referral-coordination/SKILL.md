@@ -1,8 +1,6 @@
 ---
 name: immigration-law-referral-coordination
-description: |
-  Refer individuals, families and employers navigating immigration rules onward and coordinate with other professionals and services.
-  TRIGGERS - Use when a immigration solicitor needs a referral & coordination for individuals, families and employers navigating immigration rules in a law firm and immigration tribunals.
+description: Refer individuals, families and employers navigating immigration rules onward and coordinate with other professionals and services. TRIGGERS - Use when a immigration solicitor needs a referral & coordination for individuals, families and employers navigating immigration rules in a law firm and immigration tribunals.
 category: Immigration Law
 license: MIT
 version: 1.0

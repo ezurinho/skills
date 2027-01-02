@@ -1,11 +1,6 @@
 ---
 name: ifcos-impl-materials
-description: >
-  Use when assigning materials to IFC elements -- single materials, layer sets (walls),
-  profile sets (beams/columns), or constituent sets (IFC4+). Prevents the common mistake
-  of using IfcMaterialConstituentSet in IFC2X3 (not available). Covers IfcMaterial,
-  IfcMaterialLayerSet, IfcMaterialProfileSet, material properties, and presentation.
-  Keywords: material, IfcMaterial, layer set, profile set, constituent set, material assignment, IfcMaterialLayerSet, IfcMaterialProfileSet, material properties, assign material, wall layers.
+description: "Use when assigning materials to IFC elements -- single materials, layer sets (walls), profile sets (beams/columns), or constituent sets (IFC4+). Prevents the common mistake of using IfcMaterialConstituentSet in IFC2X3 (not available). Covers IfcMaterial, IfcMaterialLayerSet, IfcMaterialProfileSet, material properties, and presentation. Keywords: material, IfcMaterial, layer set, profile set, constituent set, material assignment, IfcMaterialLayerSet, IfcMaterialProfileSet, material properties, assign material, wall layers."
 license: MIT
 compatibility: "Designed for Claude Code. Requires IfcOpenShell Python library."
 metadata:

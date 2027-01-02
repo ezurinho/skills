@@ -1,8 +1,6 @@
 ---
 name: genetic-counselling-service-plan
-description: |
-  Design a realistic, measurable service plan for individuals and families with or at risk of inherited conditions as a genetic counsellor.
-  TRIGGERS - Use when a genetic counsellor needs a service plan design for individuals and families with or at risk of inherited conditions in a clinical genetics service.
+description: Design a realistic, measurable service plan for individuals and families with or at risk of inherited conditions as a genetic counsellor. TRIGGERS - Use when a genetic counsellor needs a service plan design for individuals and families with or at risk of inherited conditions in a clinical genetics service.
 category: Genetic Counselling
 license: MIT
 version: 1.0

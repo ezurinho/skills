@@ -1,9 +1,6 @@
 ---
 name: jetson-build-source
-description: >-
-  Use when you need to rebuild the BSP overlay — DT, OOT modules,
-  or kernel — from changes under bsp_sources/. Triggers: build
-  bsp, rebuild dtb, rebuild kernel.
+description: "Use when you need to rebuild the BSP overlay — DT, OOT modules, or kernel — from changes under bsp_sources/. Triggers: build bsp, rebuild dtb, rebuild kernel."
 version: 0.0.1
 license: "Apache-2.0"
 argument-hint: "dt | oot | kernel | full"

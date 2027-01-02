@@ -1,8 +1,6 @@
 ---
 name: gastroenterology-risk-assessment
-description: |
-  Identify, score and control the risks in work for patients with digestive system conditions in an endoscopy unit and gastroenterology clinic.
-  TRIGGERS - Use when a gastroenterologist needs a risk assessment for patients with digestive system conditions in an endoscopy unit and gastroenterology clinic.
+description: Identify, score and control the risks in work for patients with digestive system conditions in an endoscopy unit and gastroenterology clinic. TRIGGERS - Use when a gastroenterologist needs a risk assessment for patients with digestive system conditions in an endoscopy unit and gastroenterology clinic.
 category: Gastroenterology
 license: MIT
 version: 1.0

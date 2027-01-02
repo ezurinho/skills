@@ -1,5 +1,5 @@
 ---
-name: skill-creator
+name: grub-404__claude-skill-skill
 description: Create new Claude Code skills with proper structure and conventions. Use when the user wants to create a new skill, scaffold skill templates, or understand skill anatomy.
 ---
 

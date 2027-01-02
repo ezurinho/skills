@@ -1,12 +1,6 @@
 ---
 name: hex-notebook-authoring
-description: >
-  Create, inspect, edit, run, and publish Hex notebooks and projects through a CLI-first workflow
-  from CoCo. Use when: creating a Hex notebook, editing Hex cells, running a Hex project locally,
-  staging changes, pushing to Hex, repairing Hex CLI access, authoring analysis in Hex.
-  Triggers: create hex notebook, edit hex notebook, add cell to hex, run hex project,
-  hex notebook, author hex notebook, stage hex changes, push hex changes, publish hex notebook,
-  edit this hex notebook locally, add a cell, run this hex project, hex CLI workflow.
+description: "Create, inspect, edit, run, and publish Hex notebooks and projects through a CLI-first workflow from CoCo. Use when: creating a Hex notebook, editing Hex cells, running a Hex project locally, staging changes, pushing to Hex, repairing Hex CLI access, authoring analysis in Hex. Triggers: create hex notebook, edit hex notebook, add cell to hex, run hex project, hex notebook, author hex notebook, stage hex changes, push hex changes, publish hex notebook, edit this hex notebook locally, add a cell, run this hex project, hex CLI workflow."
 ---
 
 # Hex Notebook Authoring

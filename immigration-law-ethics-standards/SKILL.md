@@ -1,8 +1,6 @@
 ---
 name: immigration-law-ethics-standards
-description: |
-  Apply the ethical codes and professional standards that govern a immigration solicitor.
-  TRIGGERS - Use when a immigration solicitor needs a ethics & professional standards for individuals, families and employers navigating immigration rules in a law firm and immigration tribunals.
+description: Apply the ethical codes and professional standards that govern a immigration solicitor. TRIGGERS - Use when a immigration solicitor needs a ethics & professional standards for individuals, families and employers navigating immigration rules in a law firm and immigration tribunals.
 category: Immigration Law
 license: MIT
 version: 1.0

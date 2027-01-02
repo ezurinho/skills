@@ -1,8 +1,6 @@
 ---
 name: home-ev-charger-plan
-description: |
-  Plan EV charger installations.
-  TRIGGERS - Use when user needs help with home-ev-charger-plan related tasks.
+description: Plan EV charger installations. TRIGGERS - Use when user needs help with home-ev-charger-plan related tasks.
 category: Home & DIY
 version: 1.0
 ---

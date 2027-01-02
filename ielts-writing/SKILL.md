@@ -1,8 +1,6 @@
 ---
 name: ielts-writing
-description: |
-  雅思写作批改教练。四维评分 + 句子级标注 + 改写对比 + 审题检查。
-  触发方式：/ielts-writing、「批改作文」「帮我看看这篇」「审题」「写作练习」
+description: 雅思写作批改教练。四维评分 + 句子级标注 + 改写对比 + 审题检查。 触发方式：/ielts-writing、「批改作文」「帮我看看这篇」「审题」「写作练习」
 metadata:
   version: 1.0.0
 ---

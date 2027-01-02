@@ -1,5 +1,5 @@
 ---
-name: Iterator
+name: iterator-pattern
 description: "提供一种方法顺序访问容器中的各个元素"
 license: MIT
 ---

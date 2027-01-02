@@ -1,8 +1,6 @@
 ---
 name: hairdressing-scheduling-workload
-description: |
-  Plan schedules, caseloads and turnaround times for a hairdresser in hair salons and barbershops.
-  TRIGGERS - Use when a hairdresser needs a scheduling & workload management for salon clients in hair salons and barbershops.
+description: Plan schedules, caseloads and turnaround times for a hairdresser in hair salons and barbershops. TRIGGERS - Use when a hairdresser needs a scheduling & workload management for salon clients in hair salons and barbershops.
 category: Hairdressing
 license: MIT
 version: 1.0

@@ -1,13 +1,6 @@
 ---
 name: go-context
-description: >
-  Correct usage of context.Context in Go: propagation, cancellation,
-  timeouts, deadlines, values, and common anti-patterns. Use when: "context
-  usage", "context.Context", "context cancellation", "timeout",
-  "context.WithTimeout", "context.WithCancel", "context values", "context
-  propagation".
-  Not for: concurrency beyond context (go-concurrency-review), HTTP
-  middleware (go-api-design), error handling (go-error-handling).
+description: "Correct usage of context.Context in Go: propagation, cancellation, timeouts, deadlines, values, and common anti-patterns. Use when: \"context usage\", \"context.Context\", \"context cancellation\", \"timeout\", \"context.WithTimeout\", \"context.WithCancel\", \"context values\", \"context propagation\". Not for: concurrency beyond context (go-concurrency-review), HTTP middleware (go-api-design), error handling (go-error-handling)."
 user-invocable: true
 license: MIT
 compatibility: Designed for Claude Code or similar AI coding agents working on Go projects. Requires the Go toolchain.

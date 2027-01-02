@@ -1,8 +1,6 @@
 ---
 name: hotel-management-incident-report
-description: |
-  Respond to, record and learn from incidents involving guests, hotel teams and owners in hotels and resorts.
-  TRIGGERS - Use when a hotel manager needs a incident reporting & response for guests, hotel teams and owners in hotels and resorts.
+description: Respond to, record and learn from incidents involving guests, hotel teams and owners in hotels and resorts. TRIGGERS - Use when a hotel manager needs a incident reporting & response for guests, hotel teams and owners in hotels and resorts.
 category: Hotel Management
 license: MIT
 version: 1.0

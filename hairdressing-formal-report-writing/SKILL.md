@@ -1,8 +1,6 @@
 ---
 name: hairdressing-formal-report-writing
-description: |
-  Write formal reports as a hairdresser that stand up to scrutiny from any reader.
-  TRIGGERS - Use when a hairdresser needs a formal report writing for salon clients in hair salons and barbershops.
+description: Write formal reports as a hairdresser that stand up to scrutiny from any reader. TRIGGERS - Use when a hairdresser needs a formal report writing for salon clients in hair salons and barbershops.
 category: Hairdressing
 license: MIT
 version: 1.0

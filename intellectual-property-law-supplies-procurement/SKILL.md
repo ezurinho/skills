@@ -1,8 +1,6 @@
 ---
 name: intellectual-property-law-supplies-procurement
-description: |
-  Specify, source and manage the supplies and materials used in a law firm and intellectual property offices.
-  TRIGGERS - Use when a intellectual property solicitor needs a supplies & procurement for creators, brands and technology companies in a law firm and intellectual property offices.
+description: Specify, source and manage the supplies and materials used in a law firm and intellectual property offices. TRIGGERS - Use when a intellectual property solicitor needs a supplies & procurement for creators, brands and technology companies in a law firm and intellectual property offices.
 category: Intellectual Property Law
 license: MIT
 version: 1.0

@@ -1,5 +1,5 @@
 ---
-name: "go"
+name: go__go
 description: "Go project layout, HTTP handlers, interfaces, goroutines, error wrapping, table-driven tests, slog logging"
 ---
 

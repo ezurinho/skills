@@ -1,5 +1,5 @@
 ---
-name: "google_tasks"
+name: google-tasks
 description: "Manage the user's Google Tasks: lists, task details, creation, updates, and completion."
 icon: "google_tasks"
 metadata: { "includeInPrompt": false }

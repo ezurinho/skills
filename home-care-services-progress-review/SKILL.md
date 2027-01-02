@@ -1,8 +1,6 @@
 ---
 name: home-care-services-progress-review
-description: |
-  Review progress for people receiving care at home and their families against their plan and adjust it with evidence.
-  TRIGGERS - Use when a home care manager and carer needs a progress review & adjustment for people receiving care at home and their families in clients' homes.
+description: Review progress for people receiving care at home and their families against their plan and adjust it with evidence. TRIGGERS - Use when a home care manager and carer needs a progress review & adjustment for people receiving care at home and their families in clients' homes.
 category: Home Care Services
 license: MIT
 version: 1.0

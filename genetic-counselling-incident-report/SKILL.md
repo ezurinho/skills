@@ -1,8 +1,6 @@
 ---
 name: genetic-counselling-incident-report
-description: |
-  Respond to, record and learn from incidents involving individuals and families with or at risk of inherited conditions in a clinical genetics service.
-  TRIGGERS - Use when a genetic counsellor needs a incident reporting & response for individuals and families with or at risk of inherited conditions in a clinical genetics service.
+description: Respond to, record and learn from incidents involving individuals and families with or at risk of inherited conditions in a clinical genetics service. TRIGGERS - Use when a genetic counsellor needs a incident reporting & response for individuals and families with or at risk of inherited conditions in a clinical genetics service.
 category: Genetic Counselling
 license: MIT
 version: 1.0

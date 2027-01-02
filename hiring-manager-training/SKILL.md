@@ -1,8 +1,6 @@
 ---
 name: hiring-manager-training
-description: |
-  Train hiring managers on best practices.
-  TRIGGERS - Use when user needs help with hiring-manager-training related tasks.
+description: Train hiring managers on best practices. TRIGGERS - Use when user needs help with hiring-manager-training related tasks.
 category: HR & People
 version: 1.0
 ---

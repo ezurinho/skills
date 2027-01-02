@@ -1,6 +1,6 @@
 ---
 version: "2.0.0"
-name: Gaokao Essay
+name: gaokao-essay
 description: "Generate Gaokao essays with argumentative and narrative templates and素材. Use when practicing prompts, studying models, or drafting essay openings."
 author: BytesAgain
 homepage: https://bytesagain.com

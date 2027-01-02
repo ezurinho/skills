@@ -1,15 +1,10 @@
 ---
 name: implementing-database-caching
-description: 'Process use when you need to implement multi-tier caching to improve
-  database performance.
+description: "'Process use when you need to implement multi-tier caching to improve database performance. This skill sets up Redis, in-memory caching, and CDN layers to reduce database load. Trigger with phrases like \"implement database caching\", \"add Redis cache layer\", \"improve query performance with caching\", or \"reduce database load\". '"
 
-  This skill sets up Redis, in-memory caching, and CDN layers to reduce database load.
 
-  Trigger with phrases like "implement database caching", "add Redis cache layer",
 
-  "improve query performance with caching", or "reduce database load".
 
-  '
 allowed-tools: Read, Write, Edit, Grep, Glob, Bash(redis-cli:*), Bash(docker:redis:*)
 version: 1.29.0
 author: Jeremy Longshore <jeremy@intentsolutions.io>

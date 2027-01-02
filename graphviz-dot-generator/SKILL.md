@@ -1,15 +1,9 @@
 ---
 name: graphviz-dot-generator
-description: 'Generate graphviz dot generator operations. Auto-activating skill for
-  Visual Content.
+description: "'Generate graphviz dot generator operations. Auto-activating skill for Visual Content. Triggers on: graphviz dot generator, graphviz dot generator Part of the Visual Content skill category. Use when working with graphviz dot generator functionality. Trigger with phrases like \"graphviz dot generator\", \"graphviz generator\", \"graphviz\". '"
 
-  Triggers on: graphviz dot generator, graphviz dot generator
 
-  Part of the Visual Content skill category. Use when working with graphviz dot generator
-  functionality. Trigger with phrases like "graphviz dot generator", "graphviz generator",
-  "graphviz".
 
-  '
 allowed-tools: Read, Write, Edit, Bash(cmd:*), Grep
 version: 1.0.0
 license: MIT

@@ -1,5 +1,5 @@
 ---
-name: Incident Cleanup
+name: incident-cleanup
 description: Cleans up failed runtime state after an incident.
 ---
 

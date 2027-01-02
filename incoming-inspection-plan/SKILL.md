@@ -1,8 +1,6 @@
 ---
 name: incoming-inspection-plan
-description: |
-  Design incoming inspection plans.
-  TRIGGERS - Use when user needs help with incoming-inspection-plan related tasks.
+description: Design incoming inspection plans. TRIGGERS - Use when user needs help with incoming-inspection-plan related tasks.
 category: Manufacturing
 version: 1.0
 ---

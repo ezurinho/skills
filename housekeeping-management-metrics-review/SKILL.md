@@ -1,8 +1,6 @@
 ---
 name: housekeeping-management-metrics-review
-description: |
-  Track, interpret and act on the outcome metrics that matter for a housekeeping manager.
-  TRIGGERS - Use when a housekeeping manager needs a metrics & outcomes review for hotel guests and housekeeping teams in hotels and serviced apartments.
+description: Track, interpret and act on the outcome metrics that matter for a housekeeping manager. TRIGGERS - Use when a housekeeping manager needs a metrics & outcomes review for hotel guests and housekeeping teams in hotels and serviced apartments.
 category: Housekeeping Management
 license: MIT
 version: 1.0

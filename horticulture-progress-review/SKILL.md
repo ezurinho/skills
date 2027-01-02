@@ -1,8 +1,6 @@
 ---
 name: horticulture-progress-review
-description: |
-  Review progress for garden centres, landscapers and the public against their plan and adjust it with evidence.
-  TRIGGERS - Use when a horticulturist and grower needs a progress review & adjustment for garden centres, landscapers and the public in nurseries, glasshouses and gardens.
+description: Review progress for garden centres, landscapers and the public against their plan and adjust it with evidence. TRIGGERS - Use when a horticulturist and grower needs a progress review & adjustment for garden centres, landscapers and the public in nurseries, glasshouses and gardens.
 category: Horticulture
 license: MIT
 version: 1.0

@@ -1,8 +1,6 @@
 ---
 name: home-care-services-incident-report
-description: |
-  Respond to, record and learn from incidents involving people receiving care at home and their families in clients' homes.
-  TRIGGERS - Use when a home care manager and carer needs a incident reporting & response for people receiving care at home and their families in clients' homes.
+description: Respond to, record and learn from incidents involving people receiving care at home and their families in clients' homes. TRIGGERS - Use when a home care manager and carer needs a incident reporting & response for people receiving care at home and their families in clients' homes.
 category: Home Care Services
 license: MIT
 version: 1.0

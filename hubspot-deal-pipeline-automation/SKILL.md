@@ -1,17 +1,6 @@
 ---
 name: hubspot-deal-pipeline-automation
-description: |
-  Automate and audit HubSpot deal pipeline operations without destroying real
-  pipeline — covering stage automation loops, stale-deal safe-close logic,
-  forecast reconciliation, custom property drift detection, quota dashboard
-  cache-busting, and multi-pipeline duplicate detection. Use when writing or
-  debugging workflow automations that move deals between stages, auditing
-  pipelines for stale or duplicated opportunities, reconciling forecast numbers
-  that disagree across reports, or hardening RevOps dashboards against property
-  deletions and reporting-cache lag. Trigger with "hubspot deal pipeline",
-  "hubspot stage automation", "hubspot stale deals", "hubspot forecast
-  reconciliation", "hubspot quota dashboard", "hubspot duplicate deals",
-  "revops pipeline audit".
+description: Automate and audit HubSpot deal pipeline operations without destroying real pipeline — covering stage automation loops, stale-deal safe-close logic, forecast reconciliation, custom property drift detection, quota dashboard cache-busting, and multi-pipeline duplicate detection. Use when writing or debugging workflow automations that move deals between stages, auditing pipelines for stale or duplicated opportunities, reconciling forecast numbers that disagree across reports, or hardening RevOps dashboards against property deletions and reporting-cache lag. Trigger with "hubspot deal pipeline", "hubspot stage automation", "hubspot stale deals", "hubspot forecast reconciliation", "hubspot quota dashboard", "hubspot duplicate deals", "revops pipeline audit".
 allowed-tools: Read, Write, Bash(curl:*), Bash(jq:*), Bash(python3:*)
 version: 2.10.0
 license: MIT

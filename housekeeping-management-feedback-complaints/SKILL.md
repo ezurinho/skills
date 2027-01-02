@@ -1,8 +1,6 @@
 ---
 name: housekeeping-management-feedback-complaints
-description: |
-  Collect feedback from hotel guests and housekeeping teams and handle complaints fairly and visibly.
-  TRIGGERS - Use when a housekeeping manager needs a feedback & complaints handling for hotel guests and housekeeping teams in hotels and serviced apartments.
+description: Collect feedback from hotel guests and housekeeping teams and handle complaints fairly and visibly. TRIGGERS - Use when a housekeeping manager needs a feedback & complaints handling for hotel guests and housekeeping teams in hotels and serviced apartments.
 category: Housekeeping Management
 license: MIT
 version: 1.0

@@ -1,8 +1,6 @@
 ---
 name: healthcare-administration-client-explanation
-description: |
-  Explain complex healthcare administrator matters to patients, clinical teams and service managers in plain, honest language.
-  TRIGGERS - Use when a healthcare administrator needs a client explanation & communication guide for patients, clinical teams and service managers in hospital and clinic administration offices.
+description: Explain complex healthcare administrator matters to patients, clinical teams and service managers in plain, honest language. TRIGGERS - Use when a healthcare administrator needs a client explanation & communication guide for patients, clinical teams and service managers in hospital and clinic administration offices.
 category: Healthcare Administration
 license: MIT
 version: 1.0

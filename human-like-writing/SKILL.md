@@ -1,11 +1,6 @@
 ---
 name: human-like-writing
-description: >
-  Write or rewrite any text so it reads as naturally human, in any genre:
-  code comments, PR reviews, summaries, text edits, emails, and academic
-  prose. Use before drafting or revising any piece of writing. Do NOT use
-  to detect or judge AI-written text; this skill produces writing, it does
-  not run a review pipeline.
+description: "Write or rewrite any text so it reads as naturally human, in any genre: code comments, PR reviews, summaries, text edits, emails, and academic prose. Use before drafting or revising any piece of writing. Do NOT use to detect or judge AI-written text; this skill produces writing, it does not run a review pipeline."
 ---
 
 # Human-Like Writing

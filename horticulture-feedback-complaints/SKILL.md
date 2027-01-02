@@ -1,8 +1,6 @@
 ---
 name: horticulture-feedback-complaints
-description: |
-  Collect feedback from garden centres, landscapers and the public and handle complaints fairly and visibly.
-  TRIGGERS - Use when a horticulturist and grower needs a feedback & complaints handling for garden centres, landscapers and the public in nurseries, glasshouses and gardens.
+description: Collect feedback from garden centres, landscapers and the public and handle complaints fairly and visibly. TRIGGERS - Use when a horticulturist and grower needs a feedback & complaints handling for garden centres, landscapers and the public in nurseries, glasshouses and gardens.
 category: Horticulture
 license: MIT
 version: 1.0

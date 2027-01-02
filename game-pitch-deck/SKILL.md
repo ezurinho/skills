@@ -1,8 +1,6 @@
 ---
 name: game-pitch-deck
-description: |
-  Create game pitch decks for publishers and investors.
-  TRIGGERS - Use when user needs help with game-pitch-deck related tasks.
+description: Create game pitch decks for publishers and investors. TRIGGERS - Use when user needs help with game-pitch-deck related tasks.
 category: Gaming
 version: 1.0
 ---

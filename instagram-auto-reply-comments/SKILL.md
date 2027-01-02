@@ -1,5 +1,5 @@
 ---
-name: comment-funnel
+name: instagram-auto-reply-comments
 description: "Automate Instagram comment-to-DM funnels using the Upload-Post API. Auto-reply to Instagram comments with private DMs, build lead capture funnels, and set up keyword-triggered DM automation (ManyChat alternative). Send automated direct messages to commenters on Instagram Reels and posts. Features 24/7 comment monitoring, smart AI semantic filtering, and scalable Instagram DM outreach campaigns via the official Meta Private Replies API. Perfect for comment automation, auto DMs, and lead magnets."
 version: "1.0.0"
 metadata:

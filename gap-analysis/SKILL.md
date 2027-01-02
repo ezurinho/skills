@@ -1,8 +1,6 @@
 ---
 name: gap-analysis
-description: |
-  Conduct gap analyses between current and desired states.
-  TRIGGERS - Use when user needs help with gap-analysis related tasks.
+description: Conduct gap analyses between current and desired states. TRIGGERS - Use when user needs help with gap-analysis related tasks.
 category: Consulting
 version: 1.0
 ---

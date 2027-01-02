@@ -1,8 +1,6 @@
 ---
-name: gradient-boostong
-description: >-
-  [TODO] Define the specific workflow this skill standardises, including default libraries,
-  quality checks, and expected deliverables.
+name: gradient-boosting
+description: "[TODO] Define the specific workflow this skill standardises, including default libraries, quality checks, and expected deliverables."
 version: 1.0.0
 tags:
   - data-science

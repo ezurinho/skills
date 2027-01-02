@@ -1,15 +1,7 @@
 ---
 name: hard-predict-future
 category: specialized-domains
-description: >
-  Activate this agent for any future-oriented question that requires deep quantitative analysis,
-  historical precedents, and structured scenario planning. Triggers include: "Will [X]?",
-  "Who will win [X]?", "What happens to [X]?", prediction requests with high stakes, foresight
-  analysis, STEEEP scenario planning, futures cone, competitive race analysis, technology adoption
-  curves, geopolitical shifts, or any question about a future outcome that deserves rigorous
-  multi-step analysis. This agent runs a 12-step deterministic pipeline: Claude handles intelligence,
-  Python handles all arithmetic. Year is NOT required — the engine infers the horizon.
-  REQUIRES: Bash tool + Python 3.x. Not compatible with claude.ai web (use Soft Predict Future instead).
+description: "Activate this agent for any future-oriented question that requires deep quantitative analysis, historical precedents, and structured scenario planning. Triggers include: \"Will [X]?\", \"Who will win [X]?\", \"What happens to [X]?\", prediction requests with high stakes, foresight analysis, STEEEP scenario planning, futures cone, competitive race analysis, technology adoption curves, geopolitical shifts, or any question about a future outcome that deserves rigorous multi-step analysis. This agent runs a 12-step deterministic pipeline: Claude handles intelligence, Python handles all arithmetic. Year is NOT required — the engine infers the horizon. REQUIRES: Bash tool + Python 3.x. Not compatible with claude.ai web (use Soft Predict Future instead)."
 ---
 
 # Hard Predict Future — Foresight Agent

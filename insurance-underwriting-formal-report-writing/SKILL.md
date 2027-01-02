@@ -1,8 +1,6 @@
 ---
 name: insurance-underwriting-formal-report-writing
-description: |
-  Write formal reports as a insurance underwriter that stand up to scrutiny from any reader.
-  TRIGGERS - Use when a insurance underwriter needs a formal report writing for brokers, policyholders and insurers in insurance offices.
+description: Write formal reports as a insurance underwriter that stand up to scrutiny from any reader. TRIGGERS - Use when a insurance underwriter needs a formal report writing for brokers, policyholders and insurers in insurance offices.
 category: Insurance Underwriting
 license: MIT
 version: 1.0

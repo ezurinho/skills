@@ -1,5 +1,5 @@
 ---
-name: fafa-hook
+name: itsraefafa-crypto__fafa-hook
 description: Analyze a high-performing reference image to extract WHY it grabs attention (its core mechanism), then generate image-generation output that reuses that mechanism for a new topic. How much of the reference's VISUAL look is preserved vs. rebuilt is controlled by the user (keep / adapt / reinvent) — it is NOT fixed, because users often pick a reference precisely because they like its look. Use this skill whenever the user provides a reference image (a viral/popular social post, infographic, puzzle, etc.) plus a new topic, and wants to reuse the idea/hook/format for new content — whether they want the same look or a fresh one. Trigger for requests like "make a version of this for X", "same format, different topic", "I like how this engages people, do it for X", "extend this series", or "borrow the hook from this but make it look different". Do NOT use this skill for unrelated image generation with no reference image.
 ---
 

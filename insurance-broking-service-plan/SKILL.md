@@ -1,8 +1,6 @@
 ---
 name: insurance-broking-service-plan
-description: |
-  Design a realistic, measurable service plan for businesses and individuals buying insurance as a insurance broker.
-  TRIGGERS - Use when a insurance broker needs a service plan design for businesses and individuals buying insurance in brokerages and client premises.
+description: Design a realistic, measurable service plan for businesses and individuals buying insurance as a insurance broker. TRIGGERS - Use when a insurance broker needs a service plan design for businesses and individuals buying insurance in brokerages and client premises.
 category: Insurance Broking
 license: MIT
 version: 1.0

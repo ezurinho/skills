@@ -1,8 +1,6 @@
 ---
 name: headless-commerce-design
-description: |
-  Design headless commerce architectures.
-  TRIGGERS - Use when user needs help with headless-commerce-design related tasks.
+description: Design headless commerce architectures. TRIGGERS - Use when user needs help with headless-commerce-design related tasks.
 category: Ecommerce
 version: 1.0
 ---

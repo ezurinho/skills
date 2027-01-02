@@ -1,8 +1,6 @@
 ---
 name: industrial-engineering-compliance-checklist
-description: |
-  Check work in factories, warehouses and service operations against the laws, standards and codes that govern a industrial engineer.
-  TRIGGERS - Use when a industrial engineer needs a compliance & standards checklist for manufacturing and service organisations in factories, warehouses and service operations.
+description: Check work in factories, warehouses and service operations against the laws, standards and codes that govern a industrial engineer. TRIGGERS - Use when a industrial engineer needs a compliance & standards checklist for manufacturing and service organisations in factories, warehouses and service operations.
 category: Industrial Engineering
 license: MIT
 version: 1.0

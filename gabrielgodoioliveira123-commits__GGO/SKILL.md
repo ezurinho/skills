@@ -1,5 +1,5 @@
 ---
-name: god-prompt
+name: gabrielgodoioliveira123-commits__GGO
 # This standard skill manifest is Markdown for Agent Skills compatibility.
 description: Create deeply researched, source-grounded GOD PROMPTS, integrating relevant GitHub Agent Skills, public prompt-engineering methods, permitted cloud documents, and user constraints. Use when a user asks for a master prompt, God Prompt, hyperprompt, exhaustive prompt architecture, prompt synthesis, or long-form APL prompt generation. Defaults to APL-formatted .txt deliverables, 300 evaluated configurations, at least 25 candidate prompt patterns and 25 skill references; supports recoverable multi-part expansion for 10,000+ user-configurable Word-equivalent pages when a model/API and budget are available.
 metadata:

@@ -1,8 +1,6 @@
 ---
 name: industrial-engineering-cost-estimate-quotes
-description: |
-  Build transparent, defensible cost estimates and quotes as a industrial engineer.
-  TRIGGERS - Use when a industrial engineer needs a cost estimates & quotes for manufacturing and service organisations in factories, warehouses and service operations.
+description: Build transparent, defensible cost estimates and quotes as a industrial engineer. TRIGGERS - Use when a industrial engineer needs a cost estimates & quotes for manufacturing and service organisations in factories, warehouses and service operations.
 category: Industrial Engineering
 license: MIT
 version: 1.0

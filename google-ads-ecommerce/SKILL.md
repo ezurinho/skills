@@ -2,7 +2,7 @@
 name: google-ads-ecommerce
 description: "Build and optimize Google Ads campaigns for ecommerce with Performance Max, Shopping feeds, conversion tracking, and Smart Bidding strategies for ROAS"
 category: marketing-growth
-risk: safe
+risk: low
 source: curated
 date_added: "2026-03-12"
 tags: [google-ads, pmax, shopping, sem, ppc, conversion-tracking, roas, smart-bidding]

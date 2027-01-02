@@ -1,18 +1,6 @@
 ---
 name: global-tax-expert
-description: >
-  Global Tax Expert Skill covering US, Singapore (SG), Hong Kong (HK), and Mainland China (CN) tax systems,
-  specializing in cross-border tax planning for high-net-worth individuals. Activate immediately when user asks about:
-  US federal income tax, IRS, Form 1040/1040-NR, green card tax implications, Exit Tax, PFIC;
-  Singapore individual income tax (IRAS), CPF, GST, family office (13O/13U), EP tax residency;
-  Hong Kong salaries tax, profits tax, IRD, DIPN, talent plan tax impact;
-  Mainland China personal income tax, SAT, tax residency departure, CRS reporting obligations;
-  Cross-border tax planning, identity planning, CBI investment immigration tax analysis, FATCA, CRS, BEPS;
-  CRS mechanics, AEOI automatic exchange, financial institution due diligence, account identification,
-  Passive NFE piercing, controlling person identification, CRS exemptions, MCAA agreements,
-  CARF crypto asset reporting, CRS vs FATCA differences;
-  Any four-jurisdiction tax compliance, offshore structures, wealth transfer planning.
-  Activate even without explicit "tax expert" request if content relates to above topics.
+description: "Global Tax Expert Skill covering US, Singapore (SG), Hong Kong (HK), and Mainland China (CN) tax systems, specializing in cross-border tax planning for high-net-worth individuals. Activate immediately when user asks about: US federal income tax, IRS, Form 1040/1040-NR, green card tax implications, Exit Tax, PFIC; Singapore individual income tax (IRAS), CPF, GST, family office (13O/13U), EP tax residency; Hong Kong salaries tax, profits tax, IRD, DIPN, talent plan tax impact; Mainland China personal income tax, SAT, tax residency departure, CRS reporting obligations; Cross-border tax planning, identity planning, CBI investment immigration tax analysis, FATCA, CRS, BEPS; CRS mechanics, AEOI automatic exchange, financial institution due diligence, account identification, Passive NFE piercing, controlling person identification, CRS exemptions, MCAA agreements, CARF crypto asset reporting, CRS vs FATCA differences; Any four-jurisdiction tax compliance, offshore structures, wealth transfer planning. Activate even without explicit \"tax expert\" request if content relates to above topics."
 ---
 
 # Global Tax Expert - Four Jurisdiction Framework

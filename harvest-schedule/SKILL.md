@@ -1,8 +1,6 @@
 ---
 name: harvest-schedule
-description: |
-  Create harvest schedules with labor and equipment planning.
-  TRIGGERS - Use when user needs help with harvest-schedule related tasks.
+description: Create harvest schedules with labor and equipment planning. TRIGGERS - Use when user needs help with harvest-schedule related tasks.
 category: Agriculture
 version: 1.0
 ---

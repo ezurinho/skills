@@ -1,8 +1,6 @@
 ---
 name: insurance-broking-stakeholder-presentation
-description: |
-  Present insurance broker findings and proposals to decision-makers and stakeholders.
-  TRIGGERS - Use when a insurance broker needs a stakeholder presentation for businesses and individuals buying insurance in brokerages and client premises.
+description: Present insurance broker findings and proposals to decision-makers and stakeholders. TRIGGERS - Use when a insurance broker needs a stakeholder presentation for businesses and individuals buying insurance in brokerages and client premises.
 category: Insurance Broking
 license: MIT
 version: 1.0

@@ -1,8 +1,6 @@
 ---
 name: janitorial-schedule
-description: |
-  Design janitorial cleaning schedules.
-  TRIGGERS - Use when user needs help with janitorial-schedule related tasks.
+description: Design janitorial cleaning schedules. TRIGGERS - Use when user needs help with janitorial-schedule related tasks.
 category: Cleaning
 version: 1.0
 ---

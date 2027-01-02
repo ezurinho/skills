@@ -1,8 +1,6 @@
 ---
 name: inclusive-hiring-program
-description: |
-  Design inclusive hiring.
-  TRIGGERS - Use when user needs help with inclusive-hiring-program related tasks.
+description: Design inclusive hiring. TRIGGERS - Use when user needs help with inclusive-hiring-program related tasks.
 category: Social Impact
 version: 1.0
 ---

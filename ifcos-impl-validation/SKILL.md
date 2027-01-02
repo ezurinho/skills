@@ -1,11 +1,6 @@
 ---
 name: ifcos-impl-validation
-description: >
-  Use when validating IFC files for schema compliance, IDS conformance, or custom quality
-  rules. Prevents the common mistake of only checking schema validity without verifying
-  property set completeness or spatial hierarchy correctness. Covers ifcopenshell.validate,
-  ifctester for IDS validation, georeference validation, and custom validation pipelines.
-  Keywords: validation, IDS, ifctester, ifcopenshell.validate, schema compliance, quality assurance, property set check, spatial hierarchy check, IFC validation, check model quality, find missing properties.
+description: "Use when validating IFC files for schema compliance, IDS conformance, or custom quality rules. Prevents the common mistake of only checking schema validity without verifying property set completeness or spatial hierarchy correctness. Covers ifcopenshell.validate, ifctester for IDS validation, georeference validation, and custom validation pipelines. Keywords: validation, IDS, ifctester, ifcopenshell.validate, schema compliance, quality assurance, property set check, spatial hierarchy check, IFC validation, check model quality, find missing properties."
 license: MIT
 compatibility: Designed for Claude Code. Requires Python 3.x.
 metadata:

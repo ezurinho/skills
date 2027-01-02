@@ -1,8 +1,6 @@
 ---
 name: home-organization-plan
-description: |
-  Plan home organization.
-  TRIGGERS - Use when user needs help with home-organization-plan related tasks.
+description: Plan home organization. TRIGGERS - Use when user needs help with home-organization-plan related tasks.
 category: Home & DIY
 version: 1.0
 ---

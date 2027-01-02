@@ -1,11 +1,6 @@
 ---
 name: houseplants
-description: >-
-  Maintain, identify, select, propagate, and troubleshoot indoor houseplants, including
-  tropical foliage, orchids, succulents, indoor herbs, and terrariums. Use for
-  watering, light and grow lights, potting mixes, pests, rescue, flowering, collection care,
-  Open Plantbook profiles and plant sensor readings. Do not use for outdoor landscape design, commercial crop
-  production, or diagnosis and treatment of human or animal poisoning.
+description: Maintain, identify, select, propagate, and troubleshoot indoor houseplants, including tropical foliage, orchids, succulents, indoor herbs, and terrariums. Use for watering, light and grow lights, potting mixes, pests, rescue, flowering, collection care, Open Plantbook profiles and plant sensor readings. Do not use for outdoor landscape design, commercial crop production, or diagnosis and treatment of human or animal poisoning.
 license: MIT
 compatibility: Python 3.9+ for optional scripts. Open Plantbook needs credentials for live access, POSIX for private files and optional Tk for graphical setup. Internet access helps verify plant identity, toxicity, and pesticide labels.
 ---

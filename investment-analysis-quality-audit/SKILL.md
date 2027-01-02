@@ -1,8 +1,6 @@
 ---
 name: investment-analysis-quality-audit
-description: |
-  Audit the quality of investment analyst work in investment firms and drive measurable improvement.
-  TRIGGERS - Use when a investment analyst needs a quality audit for fund managers, investors and research subscribers in investment firms.
+description: Audit the quality of investment analyst work in investment firms and drive measurable improvement. TRIGGERS - Use when a investment analyst needs a quality audit for fund managers, investors and research subscribers in investment firms.
 category: Investment Analysis
 license: MIT
 version: 1.0

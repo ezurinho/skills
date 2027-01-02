@@ -1,14 +1,9 @@
 ---
 name: generating-security-audit-reports
-description: 'Generate comprehensive security audit reports for applications and systems.
+description: "'Generate comprehensive security audit reports for applications and systems. Use when you need to assess security posture, identify vulnerabilities, evaluate compliance status, or create formal security documentation. Trigger with phrases like \"create security audit report\", \"generate security assessment\", \"audit security posture\", or \"PCI-DSS compliance report\". '"
 
-  Use when you need to assess security posture, identify vulnerabilities, evaluate
-  compliance status, or create formal security documentation.
 
-  Trigger with phrases like "create security audit report", "generate security assessment",
-  "audit security posture", or "PCI-DSS compliance report".
 
-  '
 allowed-tools: Read, Write, Edit, Grep, Glob, Bash(security-scan:*), Bash(report-gen:*)
 version: 1.29.0
 author: Jeremy Longshore <jeremy@intentsolutions.io>

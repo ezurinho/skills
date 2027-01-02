@@ -1,8 +1,6 @@
 ---
 name: habit-stacking-plan
-description: |
-  Design habit stacking plans.
-  TRIGGERS - Use when user needs help with habit-stacking-plan related tasks.
+description: Design habit stacking plans. TRIGGERS - Use when user needs help with habit-stacking-plan related tasks.
 category: Personal Development
 version: 1.0
 ---

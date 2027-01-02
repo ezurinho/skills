@@ -1,8 +1,6 @@
 ---
 name: intermodal-shipping
-description: |
-  Plan intermodal shipping with mode optimization.
-  TRIGGERS - Use when user needs help with intermodal-shipping related tasks.
+description: Plan intermodal shipping with mode optimization. TRIGGERS - Use when user needs help with intermodal-shipping related tasks.
 category: Transportation
 version: 1.0
 ---

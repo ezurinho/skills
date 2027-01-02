@@ -1,8 +1,6 @@
 ---
 name: investment-analysis-ethics-standards
-description: |
-  Apply the ethical codes and professional standards that govern a investment analyst.
-  TRIGGERS - Use when a investment analyst needs a ethics & professional standards for fund managers, investors and research subscribers in investment firms.
+description: Apply the ethical codes and professional standards that govern a investment analyst. TRIGGERS - Use when a investment analyst needs a ethics & professional standards for fund managers, investors and research subscribers in investment firms.
 category: Investment Analysis
 license: MIT
 version: 1.0

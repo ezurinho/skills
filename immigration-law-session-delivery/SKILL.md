@@ -1,8 +1,6 @@
 ---
 name: immigration-law-session-delivery
-description: |
-  Prepare for and deliver a professional session or appointment for individuals, families and employers navigating immigration rules in a law firm and immigration tribunals.
-  TRIGGERS - Use when a immigration solicitor needs a session delivery guide for individuals, families and employers navigating immigration rules in a law firm and immigration tribunals.
+description: Prepare for and deliver a professional session or appointment for individuals, families and employers navigating immigration rules in a law firm and immigration tribunals. TRIGGERS - Use when a immigration solicitor needs a session delivery guide for individuals, families and employers navigating immigration rules in a law firm and immigration tribunals.
 category: Immigration Law
 license: MIT
 version: 1.0

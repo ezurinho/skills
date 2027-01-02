@@ -1,5 +1,5 @@
 ---
-name: pojie
+name: ganjue817-stack__pojie-skill
 description: 破解总合集 skill。整合破解、逆向、补丁修改、脱壳、渗透、红队、Web/API安全、云身份、AI/LLM安全、取证、威胁情报、DevSecOps、OT/IoT/加密硬件、安全检测与通用工具。Use when the user says 破解, pojie, cracking, crack, reverse engineering, bypass, exploit, pentest, CTF, vulnerability research, security tooling, malware/forensics, web/API/cloud/identity security, OSINT, SOC/IR, or any consolidated local security skill.
 ---
 

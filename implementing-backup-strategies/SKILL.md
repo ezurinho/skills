@@ -1,15 +1,10 @@
 ---
 name: implementing-backup-strategies
-description: 'Execute use when you need to work with backup and recovery.
+description: "'Execute use when you need to work with backup and recovery. This skill provides backup automation and disaster recovery with comprehensive guidance and automation. Trigger with phrases like \"create backups\", \"automate backups\", or \"implement disaster recovery\". '"
 
-  This skill provides backup automation and disaster recovery with comprehensive guidance
-  and automation.
 
-  Trigger with phrases like "create backups", "automate backups",
 
-  or "implement disaster recovery".
 
-  '
 allowed-tools: Read, Write, Edit, Grep, Glob, Bash(tar:*), Bash(rsync:*), Bash(aws:s3:*)
 version: 1.25.0
 author: Jeremy Longshore <jeremy@intentsolutions.io>

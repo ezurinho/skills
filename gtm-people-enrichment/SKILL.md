@@ -1,5 +1,5 @@
 ---
-name: gtm-pipeline:people-enrichment
+name: gtm-people-enrichment
 description: Enrich contacts with work email, phone number, and/or LinkedIn URL. Use when you have a contact list that needs enrichment before outreach. Email waterfall (FullEnrich → Pipe0), phone (FullEnrich → Pipe0 → BetterContact). Enforces demo mode (email only, no phone). Also triggers on "enrich contacts", "find emails for", "get phone numbers for".
 ---
 

@@ -1,8 +1,6 @@
 ---
 name: game-dlc-strategy
-description: |
-  Design DLC strategies.
-  TRIGGERS - Use when user needs help with game-dlc-strategy related tasks.
+description: Design DLC strategies. TRIGGERS - Use when user needs help with game-dlc-strategy related tasks.
 category: Gaming
 version: 1.0
 ---

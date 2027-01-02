@@ -1,13 +1,6 @@
 ---
 name: incident-response-network
-description: >-
-  Network forensics evidence collection and analysis during security incidents.
-  Guides volatile evidence preservation, lateral movement detection via flow
-  records and ARP/MAC/CAM table analysis, and read-only containment
-  verification across Cisco IOS-XE/NX-OS, Juniper JunOS, and Arista EOS.
-  Scoped to network artifacts only — packet captures, flow data
-  (NetFlow/sFlow/IPFIX), forwarding tables, routing state, and device logs.
-  Not general incident response, endpoint forensics, or malware analysis.
+description: Network forensics evidence collection and analysis during security incidents. Guides volatile evidence preservation, lateral movement detection via flow records and ARP/MAC/CAM table analysis, and read-only containment verification across Cisco IOS-XE/NX-OS, Juniper JunOS, and Arista EOS. Scoped to network artifacts only — packet captures, flow data (NetFlow/sFlow/IPFIX), forwarding tables, routing state, and device logs. Not general incident response, endpoint forensics, or malware analysis.
 license: Apache-2.0
 metadata:
   safety: read-only

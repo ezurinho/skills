@@ -1,8 +1,6 @@
 ---
 name: hair-salon-pricing
-description: |
-  Design hair salon pricing strategies.
-  TRIGGERS - Use when user needs help with hair-salon-pricing related tasks.
+description: Design hair salon pricing strategies. TRIGGERS - Use when user needs help with hair-salon-pricing related tasks.
 category: Beauty & Wellness
 version: 1.0
 ---

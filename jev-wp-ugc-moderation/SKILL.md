@@ -1,12 +1,6 @@
 ---
 name: jev-wp-ugc-moderation
-description: >-
-  Use when moderating WordPress comments, forum posts, or user reviews:
-  holding or approving comments automatically, or detecting promotional
-  or abusive user-generated content before it publishes. Load this
-  before writing a `pre_comment_approved` handler, before deciding
-  whether to auto-delete a comment, or before building a review queue
-  for flagged user content.
+description: "Use when moderating WordPress comments, forum posts, or user reviews: holding or approving comments automatically, or detecting promotional or abusive user-generated content before it publishes. Load this before writing a `pre_comment_approved` handler, before deciding whether to auto-delete a comment, or before building a review queue for flagged user content."
 metadata:
   group: wordpress
   wave: 1

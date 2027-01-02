@@ -1,10 +1,6 @@
 ---
 name: if-lang-dev
-description: >-
-  Development guide for contributors and agents modifying the `if-lang` engine,
-  compilers, CLI/Web/MUD/WASM targets, linter/LSP, editor extensions,
-  documentation, or skills across the multi-repository workspace. Use when
-  adding, changing, or fixing language features or engine behavior.
+description: Development guide for contributors and agents modifying the `if-lang` engine, compilers, CLI/Web/MUD/WASM targets, linter/LSP, editor extensions, documentation, or skills across the multi-repository workspace. Use when adding, changing, or fixing language features or engine behavior.
 ---
 
 # `if-lang` Language & Engine Development Guide

@@ -1,8 +1,6 @@
 ---
 name: healthcare-innovation-plan
-description: |
-  Design healthcare innovation.
-  TRIGGERS - Use when user needs help with healthcare-innovation-plan related tasks.
+description: Design healthcare innovation. TRIGGERS - Use when user needs help with healthcare-innovation-plan related tasks.
 category: Healthcare
 version: 1.0
 ---

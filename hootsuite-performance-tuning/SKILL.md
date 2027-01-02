@@ -1,17 +1,11 @@
 ---
 name: hootsuite-performance-tuning
-description: 'Optimize Hootsuite API performance with caching, batching, and connection
-  pooling.
+description: "'Optimize Hootsuite API performance with caching, batching, and connection pooling. Use when experiencing slow API responses, implementing caching strategies, or optimizing request throughput for Hootsuite integrations. Trigger with phrases like \"hootsuite performance\", \"optimize hootsuite\", \"hootsuite latency\", \"hootsuite caching\", \"hootsuite slow\", \"hootsuite batch\". '"
 
-  Use when experiencing slow API responses, implementing caching strategies,
 
-  or optimizing request throughput for Hootsuite integrations.
 
-  Trigger with phrases like "hootsuite performance", "optimize hootsuite",
 
-  "hootsuite latency", "hootsuite caching", "hootsuite slow", "hootsuite batch".
 
-  '
 allowed-tools: Read, Write, Edit
 version: 1.8.0
 license: MIT

@@ -1,8 +1,6 @@
 ---
 name: insurance-underwriting-professional-development
-description: |
-  Plan and evidence continuing professional development for a practising insurance underwriter.
-  TRIGGERS - Use when a insurance underwriter needs a continuing professional development plan for brokers, policyholders and insurers in insurance offices.
+description: Plan and evidence continuing professional development for a practising insurance underwriter. TRIGGERS - Use when a insurance underwriter needs a continuing professional development plan for brokers, policyholders and insurers in insurance offices.
 category: Insurance Underwriting
 license: MIT
 version: 1.0

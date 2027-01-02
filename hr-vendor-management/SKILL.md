@@ -1,8 +1,6 @@
 ---
 name: hr-vendor-management
-description: |
-  Manage HR vendors.
-  TRIGGERS - Use when user needs help with hr-vendor-management related tasks.
+description: Manage HR vendors. TRIGGERS - Use when user needs help with hr-vendor-management related tasks.
 category: HR & People
 version: 1.0
 ---

@@ -1,8 +1,6 @@
 ---
 name: geotechnical-engineering-stakeholder-presentation
-description: |
-  Present geotechnical engineer findings and proposals to decision-makers and stakeholders.
-  TRIGGERS - Use when a geotechnical engineer needs a stakeholder presentation for developers, contractors and infrastructure owners in site investigation teams and design offices.
+description: Present geotechnical engineer findings and proposals to decision-makers and stakeholders. TRIGGERS - Use when a geotechnical engineer needs a stakeholder presentation for developers, contractors and infrastructure owners in site investigation teams and design offices.
 category: Geotechnical Engineering
 license: MIT
 version: 1.0

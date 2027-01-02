@@ -1,8 +1,6 @@
 ---
 name: ielts
-description: |
-  雅思备考 AI 教练系统入口。路由到写作 / 阅读 / 口语训练。
-  触发方式：/ielts、「我要备考雅思」「雅思怎么准备」「IELTS」
+description: 雅思备考 AI 教练系统入口。路由到写作 / 阅读 / 口语训练。 触发方式：/ielts、「我要备考雅思」「雅思怎么准备」「IELTS」
 metadata:
   version: 1.0.0
 ---

@@ -1,5 +1,5 @@
 ---
-name: seeking-world-news
+name: itsrainingpenguins__seeking-world-news
 description: A gamified way to discover world news and media. Generates a word bank (country, noun, verb, adjective), searches for current or historical news/media matching a chosen word combination, and scores points based on relevance and native-language content. Tracks which countries have already been "visited" so repeated play covers new ground over time. Trigger this whenever the user asks to play the news word-bank game, asks for a word bank of countries/nouns/verbs/adjectives, mentions "seeking world news," or asks about their score or visited-countries list from this game.
 ---
 

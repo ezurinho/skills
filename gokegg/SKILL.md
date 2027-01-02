@@ -1,5 +1,5 @@
 ---
-name: gokegg-analysis
+name: gokegg
 description: Use when performing GO and KEGG enrichment on a gene list from bulk RNA-seq or microarray studies, then generating a combined GO/KEGG dot chart. NOT for single-cell RNA-seq, methylation data, or non-expression data.
 license: MIT
 author: AIPOCH

@@ -1,5 +1,5 @@
 ---
-name: MAR-091-in-app-message-writer
+name: in-app-message-writer
 description: "Generated Generative skill for Marketing. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

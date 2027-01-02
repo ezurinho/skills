@@ -1,8 +1,6 @@
 ---
 name: horticulture-cost-estimate-quotes
-description: |
-  Build transparent, defensible cost estimates and quotes as a horticulturist and grower.
-  TRIGGERS - Use when a horticulturist and grower needs a cost estimates & quotes for garden centres, landscapers and the public in nurseries, glasshouses and gardens.
+description: Build transparent, defensible cost estimates and quotes as a horticulturist and grower. TRIGGERS - Use when a horticulturist and grower needs a cost estimates & quotes for garden centres, landscapers and the public in nurseries, glasshouses and gardens.
 category: Horticulture
 license: MIT
 version: 1.0

@@ -1,5 +1,5 @@
 ---
-name: GitHub Assistant
+name: github-assistant
 description: Interacts with GitHub using the EXTERNAL GitHub MCP Server (@modelcontextprotocol/server-github). Can search repos, list issues, get file contents, and more. USES EXTERNAL MCP SERVER.
 version: 1.0.0
 author: Skills Team

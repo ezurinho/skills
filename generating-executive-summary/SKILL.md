@@ -1,21 +1,6 @@
 ---
 name: generating-executive-summary
-description: |
-  Compose an exec-readable summary from a unified findings JSONL
-  plus the OWASP coverage report. Computes a single engagement
-  risk score (0-100, severity-weighted with OWASP-breadth and
-  governance terms), rolls up findings into headline counts, names
-  the top-3 remediation priorities with effort + impact estimates,
-  and produces a 1-2 page markdown document for a C-level or board
-  audience. Elides technical detail; the vulnerability report is
-  the deep document.
-  Use when: closing an engagement, preparing the exec-readout
-  meeting, packaging for board review, or producing a one-page
-  narrative for auditor / insurer / board.
-  Threshold: input findings missing produces CRITICAL operational
-  finding; otherwise the deliverable is the document itself.
-  Trigger with: "generate exec summary", "executive summary",
-  "C-level readout", "board pentest summary".
+description: "Compose an exec-readable summary from a unified findings JSONL plus the OWASP coverage report. Computes a single engagement risk score (0-100, severity-weighted with OWASP-breadth and governance terms), rolls up findings into headline counts, names the top-3 remediation priorities with effort + impact estimates, and produces a 1-2 page markdown document for a C-level or board audience. Elides technical detail; the vulnerability report is the deep document. Use when: closing an engagement, preparing the exec-readout meeting, packaging for board review, or producing a one-page narrative for auditor / insurer / board. Threshold: input findings missing produces CRITICAL operational finding; otherwise the deliverable is the document itself. Trigger with: \"generate exec summary\", \"executive summary\", \"C-level readout\", \"board pentest summary\"."
 allowed-tools:
   - Read
   - Write

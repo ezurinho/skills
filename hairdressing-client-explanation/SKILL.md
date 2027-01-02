@@ -1,8 +1,6 @@
 ---
 name: hairdressing-client-explanation
-description: |
-  Explain complex hairdresser matters to salon clients in plain, honest language.
-  TRIGGERS - Use when a hairdresser needs a client explanation & communication guide for salon clients in hair salons and barbershops.
+description: Explain complex hairdresser matters to salon clients in plain, honest language. TRIGGERS - Use when a hairdresser needs a client explanation & communication guide for salon clients in hair salons and barbershops.
 category: Hairdressing
 license: MIT
 version: 1.0

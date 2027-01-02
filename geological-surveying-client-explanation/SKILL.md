@@ -1,8 +1,6 @@
 ---
 name: geological-surveying-client-explanation
-description: |
-  Explain complex engineering geologist and surveyor matters to mining, construction and environmental clients in plain, honest language.
-  TRIGGERS - Use when a engineering geologist and surveyor needs a client explanation & communication guide for mining, construction and environmental clients in field sites and laboratories.
+description: Explain complex engineering geologist and surveyor matters to mining, construction and environmental clients in plain, honest language. TRIGGERS - Use when a engineering geologist and surveyor needs a client explanation & communication guide for mining, construction and environmental clients in field sites and laboratories.
 category: Geological Surveying
 license: MIT
 version: 1.0

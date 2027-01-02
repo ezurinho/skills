@@ -1,20 +1,6 @@
 ---
 name: high-demand-low-quality-finder
-description: >
-  Finds products in one category on JoomPulse — Mercado Livre (Brasil) or Shopee
-  Brasil — that have high demand but a low rating: listings that sell well yet
-  score at or below a rating threshold the user chooses, an opening to enter with
-  a better offer. Use it when a seller wants well-selling products to beat. Asks
-  for a marketplace, a category and a rating threshold, then returns the matching
-  listings ranked by demand. Triggers: "high demand low rating products", "low
-  quality opportunities", "products I can beat", "badly rated products on
-  Shopee"; pt-BR "produtos com muita demanda e nota baixa",
-  "oportunidades de baixa qualidade", "produtos mal avaliados que vendem",
-  "produtos mal avaliados na Shopee". Ask which marketplace when unclear; never
-  mix the two. Sales and revenue are JoomPulse estimates, not real transactions;
-  price, rating and reviews are real. For brand-new listings use the
-  new-growing-products-in-category skill; for one product and its competitors,
-  the ml-product-analysis skill.
+description: "Finds products in one category on JoomPulse — Mercado Livre (Brasil) or Shopee Brasil — that have high demand but a low rating: listings that sell well yet score at or below a rating threshold the user chooses, an opening to enter with a better offer. Use it when a seller wants well-selling products to beat. Asks for a marketplace, a category and a rating threshold, then returns the matching listings ranked by demand. Triggers: \"high demand low rating products\", \"low quality opportunities\", \"products I can beat\", \"badly rated products on Shopee\"; pt-BR \"produtos com muita demanda e nota baixa\", \"oportunidades de baixa qualidade\", \"produtos mal avaliados que vendem\", \"produtos mal avaliados na Shopee\". Ask which marketplace when unclear; never mix the two. Sales and revenue are JoomPulse estimates, not real transactions; price, rating and reviews are real. For brand-new listings use the new-growing-products-in-category skill; for one product and its competitors, the ml-product-analysis skill."
 ---
 
 # High-Demand, Low-Quality Finder

@@ -1,7 +1,6 @@
 ---
 name: ideogram-deploy-integration
-description: >-
-  Deploy an Ideogram server boundary with queues, storage, safety enforcement, observability, canaries, and rollback. Use when shipping a new runtime or changing production topology. Trigger with "deploy Ideogram", "ship an Ideogram worker", or "review Ideogram production architecture".
+description: Deploy an Ideogram server boundary with queues, storage, safety enforcement, observability, canaries, and rollback. Use when shipping a new runtime or changing production topology. Trigger with "deploy Ideogram", "ship an Ideogram worker", or "review Ideogram production architecture".
 allowed-tools: Read,Glob,Grep,Write,Edit
 argument-hint: "<platform> <release-sha> <environment>"
 version: 1.11.0

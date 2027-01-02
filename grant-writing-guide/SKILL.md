@@ -1,8 +1,6 @@
 ---
 name: grant-writing-guide
-description: |
-  Guide grant writing.
-  TRIGGERS - Use when user needs help with grant-writing-guide related tasks.
+description: Guide grant writing. TRIGGERS - Use when user needs help with grant-writing-guide related tasks.
 category: Writing
 version: 1.0
 ---

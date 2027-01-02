@@ -1,13 +1,9 @@
 ---
 name: generating-test-data
-description: 'Generate realistic test data including edge cases and boundary conditions.
+description: "'Generate realistic test data including edge cases and boundary conditions. Use when creating realistic fixtures or edge case test data. Trigger with phrases like \"generate test data\", \"create fixtures\", or \"setup test database\". '"
 
-  Use when creating realistic fixtures or edge case test data.
 
-  Trigger with phrases like "generate test data", "create fixtures", or "setup test
-  database".
 
-  '
 allowed-tools: Read, Write, Edit, Grep, Glob, Bash(test:data-*)
 version: 1.24.0
 author: Jeremy Longshore <jeremy@intentsolutions.io>

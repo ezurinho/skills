@@ -1,8 +1,6 @@
 ---
 name: hotel-management-service-plan
-description: |
-  Design a realistic, measurable service plan for guests, hotel teams and owners as a hotel manager.
-  TRIGGERS - Use when a hotel manager needs a service plan design for guests, hotel teams and owners in hotels and resorts.
+description: Design a realistic, measurable service plan for guests, hotel teams and owners as a hotel manager. TRIGGERS - Use when a hotel manager needs a service plan design for guests, hotel teams and owners in hotels and resorts.
 category: Hotel Management
 license: MIT
 version: 1.0

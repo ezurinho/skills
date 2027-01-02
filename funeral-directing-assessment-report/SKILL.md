@@ -1,8 +1,6 @@
 ---
 name: funeral-directing-assessment-report
-description: |
-  Assess bereaved families and write a defensible findings report as a funeral director.
-  TRIGGERS - Use when a funeral director needs a assessment & findings report for bereaved families in funeral homes, crematoria and cemeteries.
+description: Assess bereaved families and write a defensible findings report as a funeral director. TRIGGERS - Use when a funeral director needs a assessment & findings report for bereaved families in funeral homes, crematoria and cemeteries.
 category: Funeral Directing
 license: MIT
 version: 1.0

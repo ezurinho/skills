@@ -1,8 +1,6 @@
 ---
 name: higher-education-lecturing-supplies-procurement
-description: |
-  Specify, source and manage the supplies and materials used in a university department.
-  TRIGGERS - Use when a university lecturer needs a supplies & procurement for undergraduate and postgraduate students in a university department.
+description: Specify, source and manage the supplies and materials used in a university department. TRIGGERS - Use when a university lecturer needs a supplies & procurement for undergraduate and postgraduate students in a university department.
 category: Higher Education Lecturing
 license: MIT
 version: 1.0

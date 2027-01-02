@@ -1,5 +1,5 @@
 ---
-name: encore-go-getting-started
+name: go-getting-started
 description: Get started with Encore Go.
 ---
 

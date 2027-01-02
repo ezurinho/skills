@@ -1,10 +1,6 @@
 ---
 name: gerar-word
-description: >-
-  Converts Markdown specs to A4 Word (.docx) with the Poly navy layout
-  (header/footer bars, zebra tables, code blocks). Use when the user runs
-  /gerar-word, asks to gerar Word, exportar markdown para Word/docx, or wants
-  the same layout as the Pac integration spec PDFs in a .docx.
+description: Converts Markdown specs to A4 Word (.docx) with the Poly navy layout (header/footer bars, zebra tables, code blocks). Use when the user runs /gerar-word, asks to gerar Word, exportar markdown para Word/docx, or wants the same layout as the Pac integration spec PDFs in a .docx.
 ---
 
 # gerar-word

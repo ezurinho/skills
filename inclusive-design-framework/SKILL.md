@@ -1,8 +1,6 @@
 ---
 name: inclusive-design-framework
-description: |
-  Design inclusive frameworks.
-  TRIGGERS - Use when user needs help with inclusive-design-framework related tasks.
+description: Design inclusive frameworks. TRIGGERS - Use when user needs help with inclusive-design-framework related tasks.
 category: Accessibility
 version: 1.0
 ---

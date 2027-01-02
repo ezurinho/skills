@@ -1,8 +1,6 @@
 ---
 name: home-care-services-session-delivery
-description: |
-  Prepare for and deliver a professional session or appointment for people receiving care at home and their families in clients' homes.
-  TRIGGERS - Use when a home care manager and carer needs a session delivery guide for people receiving care at home and their families in clients' homes.
+description: Prepare for and deliver a professional session or appointment for people receiving care at home and their families in clients' homes. TRIGGERS - Use when a home care manager and carer needs a session delivery guide for people receiving care at home and their families in clients' homes.
 category: Home Care Services
 license: MIT
 version: 1.0

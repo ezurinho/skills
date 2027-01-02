@@ -1,8 +1,6 @@
 ---
 name: gouya
-description: >-
-  سبک نوشتن فارسی: ساده, کوتاه, مرتب, آدم‌وار; نه ترجمه‌زده, نه اداری. روی هر جواب فارسی اعمال
-  شود. Persian only; does not apply to other languages.
+description: "سبک نوشتن فارسی: ساده, کوتاه, مرتب, آدم‌وار; نه ترجمه‌زده, نه اداری. روی هر جواب فارسی اعمال شود. Persian only; does not apply to other languages."
 ---
 
 # گویا: فارسی ساده و آدم‌وار

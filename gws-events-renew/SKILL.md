@@ -1,5 +1,5 @@
 ---
-name: gworkspace-gws-events-renew
+name: gws-events-renew
 description: "Google Workspace Events: Renew/reactivate Workspace Events subscriptions."
 metadata:
   version: 0.22.5

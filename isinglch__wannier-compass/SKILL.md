@@ -1,5 +1,5 @@
 ---
-name: wannier-compass
+name: isinglch__wannier-compass
 description: Use VASP projected band evidence to select a complete orbital manifold and Wannier windows, run disentanglement-only trials, and review same-k band fits through MCP or CLI. Applies to prepared VASP materials; does not certify physical or symmetry acceptance.
 ---
 

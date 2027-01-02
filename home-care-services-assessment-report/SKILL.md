@@ -1,8 +1,6 @@
 ---
 name: home-care-services-assessment-report
-description: |
-  Assess people receiving care at home and their families and write a defensible findings report as a home care manager and carer.
-  TRIGGERS - Use when a home care manager and carer needs a assessment & findings report for people receiving care at home and their families in clients' homes.
+description: Assess people receiving care at home and their families and write a defensible findings report as a home care manager and carer. TRIGGERS - Use when a home care manager and carer needs a assessment & findings report for people receiving care at home and their families in clients' homes.
 category: Home Care Services
 license: MIT
 version: 1.0

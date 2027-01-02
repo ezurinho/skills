@@ -1,5 +1,5 @@
 ---
-name: bioconductor-genomicinstability
+name: genomicinstability
 description: This package contain functions to run genomic instability analysis (GIA) from scRNA-Seq data. GIA estimates the association between gene expression and genomic location of the coding genes. It uses the aREA algorithm to quantify the enrichment of sets of contiguous genes (loci-blocks) on the gene expression profiles and estimates the Genomic Instability Score (GIS) for each analyzed cell.
 when_to_use: Use when: Using genomicInstability; Single-cell RNA-seq analysis (genomicInstability). Not for: Requires R ≥ 4.1.0 and Bioconductor ≥ 3.16
 user-invocable: false

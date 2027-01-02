@@ -1,8 +1,6 @@
 ---
 name: insurance-broking-emergency-procedure
-description: |
-  Respond to emergencies in brokerages and client premises calmly, in role and in the right order.
-  TRIGGERS - Use when a insurance broker needs a emergency response procedure for businesses and individuals buying insurance in brokerages and client premises.
+description: Respond to emergencies in brokerages and client premises calmly, in role and in the right order. TRIGGERS - Use when a insurance broker needs a emergency response procedure for businesses and individuals buying insurance in brokerages and client premises.
 category: Insurance Broking
 license: MIT
 version: 1.0

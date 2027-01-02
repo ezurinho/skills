@@ -1,8 +1,6 @@
 ---
 name: geotechnical-engineering-safety-protocol
-description: |
-  Work safely in site investigation teams and design offices: a practical safety protocol for a geotechnical engineer and developers, contractors and infrastructure owners.
-  TRIGGERS - Use when a geotechnical engineer needs a safety protocol for developers, contractors and infrastructure owners in site investigation teams and design offices.
+description: "Work safely in site investigation teams and design offices: a practical safety protocol for a geotechnical engineer and developers, contractors and infrastructure owners. TRIGGERS - Use when a geotechnical engineer needs a safety protocol for developers, contractors and infrastructure owners in site investigation teams and design offices."
 category: Geotechnical Engineering
 license: MIT
 version: 1.0

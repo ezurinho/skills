@@ -1,11 +1,6 @@
 ---
 name: ip-clause-review
-description: >
-  Review the IP clauses in an agreement — assignment, ownership, license
-  grants, warranties, indemnities. Use when reviewing IP terms in employment,
-  consulting, SOW, vendor, or licensing agreements, when asked to check the
-  assignment language or license scope, or when an agreement with IP
-  provisions is pasted or attached.
+description: Review the IP clauses in an agreement — assignment, ownership, license grants, warranties, indemnities. Use when reviewing IP terms in employment, consulting, SOW, vendor, or licensing agreements, when asked to check the assignment language or license scope, or when an agreement with IP provisions is pasted or attached.
 argument-hint: "[file path | Drive link | paste text]"
 ---
 

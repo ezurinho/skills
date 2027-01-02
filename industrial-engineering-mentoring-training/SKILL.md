@@ -1,8 +1,6 @@
 ---
 name: industrial-engineering-mentoring-training
-description: |
-  Train and mentor junior colleagues toward competent, safe industrial engineer practice.
-  TRIGGERS - Use when a industrial engineer needs a mentoring & training junior staff for manufacturing and service organisations in factories, warehouses and service operations.
+description: Train and mentor junior colleagues toward competent, safe industrial engineer practice. TRIGGERS - Use when a industrial engineer needs a mentoring & training junior staff for manufacturing and service organisations in factories, warehouses and service operations.
 category: Industrial Engineering
 license: MIT
 version: 1.0

@@ -1,8 +1,6 @@
 ---
 name: inventory-count
-description: |
-  Design inventory count procedures with reconciliation.
-  TRIGGERS - Use when user needs help with inventory-count related tasks.
+description: Design inventory count procedures with reconciliation. TRIGGERS - Use when user needs help with inventory-count related tasks.
 category: Manufacturing
 version: 1.0
 ---

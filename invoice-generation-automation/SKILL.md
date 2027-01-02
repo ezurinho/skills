@@ -2,7 +2,7 @@
 name: invoice-generation-automation
 description: "Generate professional invoices automatically with custom branding, payment terms, line item details, tax breakdowns, and integration with accounting systems"
 category: payments-checkout
-risk: safe
+risk: low
 source: curated
 date_added: "2026-03-12"
 tags: [invoicing, billing, automation]

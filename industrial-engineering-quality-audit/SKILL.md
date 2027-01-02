@@ -1,8 +1,6 @@
 ---
 name: industrial-engineering-quality-audit
-description: |
-  Audit the quality of industrial engineer work in factories, warehouses and service operations and drive measurable improvement.
-  TRIGGERS - Use when a industrial engineer needs a quality audit for manufacturing and service organisations in factories, warehouses and service operations.
+description: Audit the quality of industrial engineer work in factories, warehouses and service operations and drive measurable improvement. TRIGGERS - Use when a industrial engineer needs a quality audit for manufacturing and service organisations in factories, warehouses and service operations.
 category: Industrial Engineering
 license: MIT
 version: 1.0

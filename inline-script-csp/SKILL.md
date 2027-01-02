@@ -1,4 +1,5 @@
 ---
+name: inline-script-csp
 description: "Keeping a strict Content-Security-Policy while a static site ships inline scripts (theme switch, analytics hook, island loader, WebMCP and AI loaders): hash every executable inline script at build time and add the sha256 sources to script-src in the headers file, treat JSON and JSON-LD script blocks as data, avoid unsafe-inline, and test that every inline script is covered. Use when adding inline scripts to a site with a CSP, when a CSP blocks an agent or AI feature, or when reviewing a policy that relies on unsafe-inline."
 ---
 

@@ -1,12 +1,6 @@
 ---
 name: growth-experiment
-description: >-
-  Design and document a marketing growth experiment. Use when the user says "run a growth
-  experiment", "test this channel", "growth test", "I want to experiment with [channel]",
-  "traction experiment", "acquisition experiment", "let's test if [channel] works for us",
-  "bullseye framework", "which channels should we try", "run a traction test", or wants
-  to systematically test a marketing or acquisition channel before committing budget.
-  For page-level conversion hypotheses, see page-cro. For copy variants to test, see ab-copy-writer. For recording the result, see retro.
+description: Design and document a marketing growth experiment. Use when the user says "run a growth experiment", "test this channel", "growth test", "I want to experiment with [channel]", "traction experiment", "acquisition experiment", "let's test if [channel] works for us", "bullseye framework", "which channels should we try", "run a traction test", or wants to systematically test a marketing or acquisition channel before committing budget. For page-level conversion hypotheses, see page-cro. For copy variants to test, see ab-copy-writer. For recording the result, see retro.
 metadata:
   grounded_in:
     - "Traction - Weinberg & Mares"

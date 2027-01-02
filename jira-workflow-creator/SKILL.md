@@ -1,15 +1,9 @@
 ---
 name: jira-workflow-creator
-description: 'Create jira workflow creator operations. Auto-activating skill for Enterprise
-  Workflows.
+description: "'Create jira workflow creator operations. Auto-activating skill for Enterprise Workflows. Triggers on: jira workflow creator, jira workflow creator Part of the Enterprise Workflows skill category. Use when working with jira workflow creator functionality. Trigger with phrases like \"jira workflow creator\", \"jira creator\", \"jira\". '"
 
-  Triggers on: jira workflow creator, jira workflow creator
 
-  Part of the Enterprise Workflows skill category. Use when working with jira workflow
-  creator functionality. Trigger with phrases like "jira workflow creator", "jira
-  creator", "jira".
 
-  '
 allowed-tools: Read, Write, Edit, Bash(cmd:*)
 version: 1.0.0
 license: MIT

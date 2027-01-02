@@ -1,8 +1,6 @@
 ---
 name: hybrid-event-design
-description: |
-  Design hybrid events.
-  TRIGGERS - Use when user needs help with hybrid-event-design related tasks.
+description: Design hybrid events. TRIGGERS - Use when user needs help with hybrid-event-design related tasks.
 category: Media
 version: 1.0
 ---

@@ -1,8 +1,6 @@
 ---
 name: geological-surveying-metrics-review
-description: |
-  Track, interpret and act on the outcome metrics that matter for a engineering geologist and surveyor.
-  TRIGGERS - Use when a engineering geologist and surveyor needs a metrics & outcomes review for mining, construction and environmental clients in field sites and laboratories.
+description: Track, interpret and act on the outcome metrics that matter for a engineering geologist and surveyor. TRIGGERS - Use when a engineering geologist and surveyor needs a metrics & outcomes review for mining, construction and environmental clients in field sites and laboratories.
 category: Geological Surveying
 license: MIT
 version: 1.0

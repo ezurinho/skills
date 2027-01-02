@@ -1,8 +1,6 @@
 ---
 name: insurance-underwriting-cost-estimate-quotes
-description: |
-  Build transparent, defensible cost estimates and quotes as a insurance underwriter.
-  TRIGGERS - Use when a insurance underwriter needs a cost estimates & quotes for brokers, policyholders and insurers in insurance offices.
+description: Build transparent, defensible cost estimates and quotes as a insurance underwriter. TRIGGERS - Use when a insurance underwriter needs a cost estimates & quotes for brokers, policyholders and insurers in insurance offices.
 category: Insurance Underwriting
 license: MIT
 version: 1.0

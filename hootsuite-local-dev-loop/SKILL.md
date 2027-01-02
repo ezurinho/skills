@@ -1,9 +1,6 @@
 ---
 name: hootsuite-local-dev-loop
-description: |
-  Build a local Hootsuite project with a token-refreshing TypeScript client and Vitest test scaffolding that mocks API responses.
-  Use when developing Hootsuite code without posting to real profiles.
-  Trigger with "set up Hootsuite local development", "mock Hootsuite API calls".
+description: Build a local Hootsuite project with a token-refreshing TypeScript client and Vitest test scaffolding that mocks API responses. Use when developing Hootsuite code without posting to real profiles. Trigger with "set up Hootsuite local development", "mock Hootsuite API calls".
 allowed-tools: Read, Write, Edit, Bash(npm:*), Bash(pnpm:*), Grep
 version: 1.8.0
 license: MIT

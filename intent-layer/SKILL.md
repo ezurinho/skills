@@ -1,9 +1,6 @@
 ---
 name: intent-layer
-description: >
-  Use when initializing or maintaining agent-friendly repo context, setting up AGENTS.md
-  or CLAUDE.md, adding local rules, defining verification commands, or checking whether
-  context files are stale.
+description: Use when initializing or maintaining agent-friendly repo context, setting up AGENTS.md or CLAUDE.md, adding local rules, defining verification commands, or checking whether context files are stale.
 ---
 
 # Intent Layer

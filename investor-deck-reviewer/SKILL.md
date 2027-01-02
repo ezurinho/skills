@@ -1,8 +1,6 @@
 ---
 name: investor-deck-reviewer
-description: |
-  Review and improve investor pitch decks for effectiveness.
-  TRIGGERS - Use when user needs help with investor-deck-reviewer related tasks.
+description: Review and improve investor pitch decks for effectiveness. TRIGGERS - Use when user needs help with investor-deck-reviewer related tasks.
 category: Finance
 version: 1.0
 ---

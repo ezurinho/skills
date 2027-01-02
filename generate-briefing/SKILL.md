@@ -1,11 +1,6 @@
 ---
 name: generate-briefing
-description: >-
-  Create the initial artifacts/current/briefing.md by aggregating implementation.md and BDD
-  artifacts (bdd-scenarios.md + verification-plan.md) into a concise review document for human
-  reviewers. Use when those source artifacts exist but briefing.md does not, or when the user
-  asks for a briefing after planning completes. For syncing an existing briefing after edits,
-  use apply-briefing-update instead.
+description: Create the initial artifacts/current/briefing.md by aggregating implementation.md and BDD artifacts (bdd-scenarios.md + verification-plan.md) into a concise review document for human reviewers. Use when those source artifacts exist but briefing.md does not, or when the user asks for a briefing after planning completes. For syncing an existing briefing after edits, use apply-briefing-update instead.
 ---
 
 # Generate Briefing

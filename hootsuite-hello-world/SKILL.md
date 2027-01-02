@@ -1,9 +1,6 @@
 ---
 name: hootsuite-hello-world
-description: |
-  Create a first Hootsuite script that lists social profiles, schedules a post and lists queued messages, plus curl commands to test the token.
-  Use when making a first Hootsuite API call.
-  Trigger with "Hootsuite hello world", "test my Hootsuite token".
+description: Create a first Hootsuite script that lists social profiles, schedules a post and lists queued messages, plus curl commands to test the token. Use when making a first Hootsuite API call. Trigger with "Hootsuite hello world", "test my Hootsuite token".
 allowed-tools: Read, Write, Edit, Bash(npm:*), Bash(curl:*)
 version: 1.8.0
 license: MIT

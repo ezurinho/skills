@@ -1,5 +1,5 @@
 ---
-name: gworkspace-gws-calendar-insert
+name: gws-calendar-insert
 description: "Google Calendar: Create a new event."
 metadata:
   version: 0.22.5

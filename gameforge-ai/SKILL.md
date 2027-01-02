@@ -1,5 +1,5 @@
 ---
-name: gameforge-ai-frontier
+name: gameforge-ai
 description: Frontier GameForge AI guides creators to tested 2D/3D browser games delivered as WebCanvas applications via the host API.
 ---
 

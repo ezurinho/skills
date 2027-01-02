@@ -1,9 +1,6 @@
 ---
 name: institutional-imperative
-description: |
-  用户在分析管理层决策、公司治理问题，或发现自己/组织在做"因为别人都这样做"的决策时。
-  语言信号:"为什么CEO做这么蠢的决定"/"同行都在这样做"/"董事会怎么不管"/"大公司为什么收购失败"
-  不适用于:不涉及组织决策的纯个人选择。
+description: 用户在分析管理层决策、公司治理问题，或发现自己/组织在做"因为别人都这样做"的决策时。 语言信号:"为什么CEO做这么蠢的决定"/"同行都在这样做"/"董事会怎么不管"/"大公司为什么收购失败" 不适用于:不涉及组织决策的纯个人选择。
 source_book: 《巴菲特致股东的信》 沃伦·巴菲特
 source_chapter: 1981年信 / 1989年信
 tags: [corporate-governance, institutional-imperative, management, groupthink]

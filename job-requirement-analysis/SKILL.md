@@ -1,10 +1,6 @@
 ---
 name: job-requirement-analysis
-description: >-
-  Guides recruiters through structured job requirement analysis covering 18 dimensions
-  (technical stack, seniority, culture fit, compensation, hiring process, and more).
-  Use when the user says "analyze this requirement", "intake call", "new role to fill",
-  shares raw notes from a hiring manager, or wants to break down a job before sourcing.
+description: Guides recruiters through structured job requirement analysis covering 18 dimensions (technical stack, seniority, culture fit, compensation, hiring process, and more). Use when the user says "analyze this requirement", "intake call", "new role to fill", shares raw notes from a hiring manager, or wants to break down a job before sourcing.
 ---
 
 # Job Requirement Analysis

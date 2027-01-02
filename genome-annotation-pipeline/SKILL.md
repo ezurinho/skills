@@ -1,5 +1,5 @@
 ---
-name: bio-workflows-genome-annotation-pipeline
+name: genome-annotation-pipeline
 description: End-to-end genome annotation pipeline from assembled contigs to functional annotation, covering repeat masking, gene prediction, and functional assignment for both prokaryotic and eukaryotic genomes. Use when annotating a newly assembled genome from scratch.
 tool_type: mixed
 primary_tool: Bakta

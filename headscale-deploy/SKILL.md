@@ -1,8 +1,6 @@
 ---
 name: headscale-deploy
-description: Deploy, configure, and maintain a self-hosted Headscale control server
-  on Linux or Docker. Use when setting up a new Headscale instance, troubleshooting
-  deployment issues, or configuring server settings.
+description: Deploy, configure, and maintain a self-hosted Headscale control server on Linux or Docker. Use when setting up a new Headscale instance, troubleshooting deployment issues, or configuring server settings.
 license: MIT
 compatibility: linux, docker
 metadata:

@@ -1,8 +1,6 @@
 ---
 name: government-ai-strategy
-description: |
-  Design government AI strategies.
-  TRIGGERS - Use when user needs help with government-ai-strategy related tasks.
+description: Design government AI strategies. TRIGGERS - Use when user needs help with government-ai-strategy related tasks.
 category: Government
 version: 1.0
 ---

@@ -1,11 +1,6 @@
 ---
 name: gap-surfacer
-description: >
-  Reference: shared gap- and comment-tracker framework backing /regulatory-legal:gaps
-  and /regulatory-legal:comments. Tracks open policy gaps with remediation status,
-  ingests gaps from policy-diff, surfaces what's open and aging, routes to owners,
-  and notifies gap owners via Slack with per-send confirmation. Loaded by the gaps
-  and comments skills before doing substantive work.
+description: "Reference: shared gap- and comment-tracker framework backing /regulatory-legal:gaps and /regulatory-legal:comments. Tracks open policy gaps with remediation status, ingests gaps from policy-diff, surfaces what's open and aging, routes to owners, and notifies gap owners via Slack with per-send confirmation. Loaded by the gaps and comments skills before doing substantive work."
 user-invocable: false
 ---
 

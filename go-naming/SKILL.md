@@ -1,15 +1,6 @@
 ---
 name: go-naming
-description: >
-  Go naming conventions for packages, files, types, functions, methods,
-  receivers, variables, constants, errors, acronyms and tests, grounded in
-  Effective Go and Go Code Review Comments. Use when: "what should I name
-  this", "name this package", "naming review", "is this name idiomatic",
-  "stuttering names", "Get prefix", "acronym casing", "error variable name",
-  "receiver name".
-  Not for: formatting, imports and declarations (go-coding-standards),
-  carrying out a rename across the codebase (go-semantic-tools,
-  go-refactoring).
+description: "Go naming conventions for packages, files, types, functions, methods, receivers, variables, constants, errors, acronyms and tests, grounded in Effective Go and Go Code Review Comments. Use when: \"what should I name this\", \"name this package\", \"naming review\", \"is this name idiomatic\", \"stuttering names\", \"Get prefix\", \"acronym casing\", \"error variable name\", \"receiver name\". Not for: formatting, imports and declarations (go-coding-standards), carrying out a rename across the codebase (go-semantic-tools, go-refactoring)."
 user-invocable: true
 license: MIT
 compatibility: Designed for Claude Code or similar AI coding agents working on Go projects. Requires the Go toolchain.

@@ -1,5 +1,5 @@
 ---
-name: WEB-100-geolocation-wrapper
+name: geolocation-wrapper
 description: "Generated Transformative skill for Web Development. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

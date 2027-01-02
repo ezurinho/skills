@@ -1,8 +1,6 @@
 ---
 name: intellectual-property-law-emergency-procedure
-description: |
-  Respond to emergencies in a law firm and intellectual property offices calmly, in role and in the right order.
-  TRIGGERS - Use when a intellectual property solicitor needs a emergency response procedure for creators, brands and technology companies in a law firm and intellectual property offices.
+description: Respond to emergencies in a law firm and intellectual property offices calmly, in role and in the right order. TRIGGERS - Use when a intellectual property solicitor needs a emergency response procedure for creators, brands and technology companies in a law firm and intellectual property offices.
 category: Intellectual Property Law
 license: MIT
 version: 1.0

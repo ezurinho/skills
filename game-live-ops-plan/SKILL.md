@@ -1,8 +1,6 @@
 ---
 name: game-live-ops-plan
-description: |
-  Plan game live operations with events and updates.
-  TRIGGERS - Use when user needs help with game-live-ops-plan related tasks.
+description: Plan game live operations with events and updates. TRIGGERS - Use when user needs help with game-live-ops-plan related tasks.
 category: Gaming
 version: 1.0
 ---

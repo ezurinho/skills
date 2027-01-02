@@ -1,7 +1,6 @@
 ---
 name: handling-overload
-description: >-
-  Prevent and handle overload: load shedding, throttling, queue management, and graceful degradation per Google SRE. Use when systems melt under traffic or retries, or designing anti-overload controls.
+description: "Prevent and handle overload: load shedding, throttling, queue management, and graceful degradation per Google SRE. Use when systems melt under traffic or retries, or designing anti-overload controls."
 ---
 
 # Handling Overload

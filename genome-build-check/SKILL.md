@@ -1,8 +1,6 @@
 ---
 name: genome-build-check
-description: >-
-  Tell whether a human VCF is on GRCh37 or GRCh38 from its contig lengths, positions and
-  header text, show the evidence, and refuse to guess when it is missing or contradictory.
+description: Tell whether a human VCF is on GRCh37 or GRCh38 from its contig lengths, positions and header text, show the evidence, and refuse to guess when it is missing or contradictory.
 license: MIT
 metadata:
   version: "0.1.0"

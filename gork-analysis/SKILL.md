@@ -1,9 +1,6 @@
 ---
 name: gork-analysis
-description: |
-  Gork data API. Uses Grok model to analyze tweet comments, extract
-  valuable intelligence from replies, and fetch latest community
-  sentiment on projects or topics.
+description: Gork data API. Uses Grok model to analyze tweet comments, extract valuable intelligence from replies, and fetch latest community sentiment on projects or topics.
 metadata:
   author: NotevenDe
   version: 1.2.0

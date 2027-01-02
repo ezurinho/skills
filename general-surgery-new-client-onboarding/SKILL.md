@@ -1,8 +1,6 @@
 ---
 name: general-surgery-new-client-onboarding
-description: |
-  Onboard patients needing abdominal and general surgical care smoothly into a general surgeon's service in a surgical ward, theatre and outpatient clinic.
-  TRIGGERS - Use when a general surgeon needs a new client onboarding pack for patients needing abdominal and general surgical care in a surgical ward, theatre and outpatient clinic.
+description: Onboard patients needing abdominal and general surgical care smoothly into a general surgeon's service in a surgical ward, theatre and outpatient clinic. TRIGGERS - Use when a general surgeon needs a new client onboarding pack for patients needing abdominal and general surgical care in a surgical ward, theatre and outpatient clinic.
 category: General Surgery
 license: MIT
 version: 1.0

@@ -1,14 +1,6 @@
 ---
 name: grammarly-document-evaluator
-description: |
-  Validate, plan, and explicitly execute Grammarly Writing Score, AI Detection,
-  or Plagiarism Detection document jobs using the documented create, presigned
-  upload, and poll lifecycle. Use when an operator needs to score a document,
-  detect AI-generated content, check originality, diagnose a malformed document
-  submission, or verify API result fields. Do not use for browser-editor grammar
-  suggestions, live text rewriting, license deletion, or undocumented webhooks.
-  Trigger with "score this document", "run Grammarly AI detection", "check this
-  document for plagiarism", or "diagnose this Grammarly document job".
+description: Validate, plan, and explicitly execute Grammarly Writing Score, AI Detection, or Plagiarism Detection document jobs using the documented create, presigned upload, and poll lifecycle. Use when an operator needs to score a document, detect AI-generated content, check originality, diagnose a malformed document submission, or verify API result fields. Do not use for browser-editor grammar suggestions, live text rewriting, license deletion, or undocumented webhooks. Trigger with "score this document", "run Grammarly AI detection", "check this document for plagiarism", or "diagnose this Grammarly document job".
 allowed-tools: Bash(python3:*)
 version: 2.0.0
 author: Jeremy Longshore <jeremy@intentsolutions.io>

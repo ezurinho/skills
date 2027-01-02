@@ -1,8 +1,6 @@
 ---
 name: healthcare-marketing-plan
-description: |
-  Create healthcare marketing plans with compliance.
-  TRIGGERS - Use when user needs help with healthcare-marketing-plan related tasks.
+description: Create healthcare marketing plans with compliance. TRIGGERS - Use when user needs help with healthcare-marketing-plan related tasks.
 category: Healthcare
 version: 1.0
 ---

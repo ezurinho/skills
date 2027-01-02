@@ -1,10 +1,8 @@
 ---
 name: juicebox-prod-checklist
-description: 'Execute Juicebox production checklist.
+description: "'Execute Juicebox production checklist. Trigger: \"juicebox production\", \"deploy juicebox\". '"
 
-  Trigger: "juicebox production", "deploy juicebox".
 
-  '
 allowed-tools: Read, Bash(curl:*), Grep
 version: 1.17.0
 license: MIT

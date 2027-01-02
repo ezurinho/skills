@@ -1,8 +1,6 @@
 ---
 name: funeral-directing-new-client-onboarding
-description: |
-  Onboard bereaved families smoothly into a funeral director's service in funeral homes, crematoria and cemeteries.
-  TRIGGERS - Use when a funeral director needs a new client onboarding pack for bereaved families in funeral homes, crematoria and cemeteries.
+description: Onboard bereaved families smoothly into a funeral director's service in funeral homes, crematoria and cemeteries. TRIGGERS - Use when a funeral director needs a new client onboarding pack for bereaved families in funeral homes, crematoria and cemeteries.
 category: Funeral Directing
 license: MIT
 version: 1.0

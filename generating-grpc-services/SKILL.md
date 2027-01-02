@@ -1,14 +1,9 @@
 ---
 name: generating-grpc-services
-description: 'Generate gRPC service definitions, stubs, and implementations from Protocol
-  Buffers.
+description: "'Generate gRPC service definitions, stubs, and implementations from Protocol Buffers. Use when creating high-performance gRPC services. Trigger with phrases like \"generate gRPC service\", \"create gRPC API\", or \"build gRPC server\". '"
 
-  Use when creating high-performance gRPC services.
 
-  Trigger with phrases like "generate gRPC service", "create gRPC API", or "build
-  gRPC server".
 
-  '
 allowed-tools: Read, Write, Edit, Grep, Glob, Bash(api:grpc-*)
 version: 1.24.0
 author: Jeremy Longshore <jeremy@intentsolutions.io>

@@ -1,15 +1,6 @@
 ---
 name: jev-publish-guardrails
-description: >-
-  Use when gating an article before it publishes: checking house-style rules
-  paragraph by paragraph, verifying that a claim matches the passage it
-  cites, detecting formulaic or generated-sounding prose, matching an
-  article's voice against an author brief, or cutting the cost of a
-  language-model review pass by sending it only what Jev flags. Load this
-  before writing a pull-request check for editorial content, before
-  deciding whether an unverified claim should block a publish, or before
-  sending a whole article to an expensive model for a review it does not
-  need to do in full.
+description: "Use when gating an article before it publishes: checking house-style rules paragraph by paragraph, verifying that a claim matches the passage it cites, detecting formulaic or generated-sounding prose, matching an article's voice against an author brief, or cutting the cost of a language-model review pass by sending it only what Jev flags. Load this before writing a pull-request check for editorial content, before deciding whether an unverified claim should block a publish, or before sending a whole article to an expensive model for a review it does not need to do in full."
 metadata:
   group: content
   wave: 1

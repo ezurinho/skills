@@ -1,8 +1,6 @@
 ---
 name: funeral-directing-handover-briefing
-description: |
-  Hand over bereaved families or active work to another professional without losing critical detail.
-  TRIGGERS - Use when a funeral director needs a handover briefing for bereaved families in funeral homes, crematoria and cemeteries.
+description: Hand over bereaved families or active work to another professional without losing critical detail. TRIGGERS - Use when a funeral director needs a handover briefing for bereaved families in funeral homes, crematoria and cemeteries.
 category: Funeral Directing
 license: MIT
 version: 1.0

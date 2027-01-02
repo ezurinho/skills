@@ -1,8 +1,6 @@
 ---
 name: horticulture-metrics-review
-description: |
-  Track, interpret and act on the outcome metrics that matter for a horticulturist and grower.
-  TRIGGERS - Use when a horticulturist and grower needs a metrics & outcomes review for garden centres, landscapers and the public in nurseries, glasshouses and gardens.
+description: Track, interpret and act on the outcome metrics that matter for a horticulturist and grower. TRIGGERS - Use when a horticulturist and grower needs a metrics & outcomes review for garden centres, landscapers and the public in nurseries, glasshouses and gardens.
 category: Horticulture
 license: MIT
 version: 1.0

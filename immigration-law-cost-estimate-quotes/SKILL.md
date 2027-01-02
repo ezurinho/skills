@@ -1,8 +1,6 @@
 ---
 name: immigration-law-cost-estimate-quotes
-description: |
-  Build transparent, defensible cost estimates and quotes as a immigration solicitor.
-  TRIGGERS - Use when a immigration solicitor needs a cost estimates & quotes for individuals, families and employers navigating immigration rules in a law firm and immigration tribunals.
+description: Build transparent, defensible cost estimates and quotes as a immigration solicitor. TRIGGERS - Use when a immigration solicitor needs a cost estimates & quotes for individuals, families and employers navigating immigration rules in a law firm and immigration tribunals.
 category: Immigration Law
 license: MIT
 version: 1.0

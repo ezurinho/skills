@@ -1,9 +1,6 @@
 ---
 name: job-thanks
-description: >-
-  A thank-you note the same day as each interview, naming something that was
-  said in it, saved as a draft. Use for "write a thank-you note", "I just had
-  my interview", "thank-you email to...".
+description: A thank-you note the same day as each interview, naming something that was said in it, saved as a draft. Use for "write a thank-you note", "I just had my interview", "thank-you email to...".
 ---
 
 # A thank-you note the same day
