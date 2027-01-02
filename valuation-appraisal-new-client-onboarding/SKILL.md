@@ -1,8 +1,6 @@
 ---
 name: valuation-appraisal-new-client-onboarding
-description: |
-  Onboard lenders, buyers, sellers and investors smoothly into a chartered valuation surveyor's service in properties and surveying offices.
-  TRIGGERS - Use when a chartered valuation surveyor needs a new client onboarding pack for lenders, buyers, sellers and investors in properties and surveying offices.
+description: Onboard lenders, buyers, sellers and investors smoothly into a chartered valuation surveyor's service in properties and surveying offices. TRIGGERS - Use when a chartered valuation surveyor needs a new client onboarding pack for lenders, buyers, sellers and investors in properties and surveying offices.
 category: Valuation & Appraisal
 license: MIT
 version: 1.0

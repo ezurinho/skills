@@ -1,5 +1,5 @@
 ---
-name: bioconductor-vsn
+name: vsn
 description: The package implements a method for normalising microarray intensities from single- and multiple-color arrays. It can also be used for data from other technologies, as long as they have similar format. The method uses a robust variant of th
 when_to_use: "Use when: Microarray Normalization: Normalizing and variance-stabilizing unnormalised microarray intensity data (e.g., two-colour spotted cDNA arrays or single-colour arrays) using justvsn or vsn2.; Affymetrix Preprocessing: Applying variance stabilization, background correction, and transformation to Affymetrix genechip data via the vsnrma wrapper.; Reference-Based Normalization: Normalizing new test array. Not for: For summarizing Affymetrix data without VSN's specific variance stabilization, use rma from the affy package because it provides standard robust multi-array average summarization.; For addressing variance dependencies on factors other than the mean i"
 user-invocable: false

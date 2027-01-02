@@ -2,7 +2,7 @@
 name: volume-pricing
 description: "Offer quantity-based price breaks so wholesale and bulk buyers automatically see lower prices as they add more units to their cart"
 category: pricing-promotions
-risk: safe
+risk: low
 source: curated
 date_added: "2026-03-12"
 tags: [volume-pricing, quantity-breaks, tiered-pricing, b2b, price-lists, bulk-discount]

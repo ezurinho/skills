@@ -1,8 +1,6 @@
 ---
 name: vps-deploy
-description: |
-  Deploy applications to VPS servers with automatic runtime detection, reverse proxy setup, SSL, and rollback support.
-  Trigger phrases: "deploy", "sunucuya gonder", "VPS'e kur", "push to server", "release to production"
+description: "Deploy applications to VPS servers with automatic runtime detection, reverse proxy setup, SSL, and rollback support. Trigger phrases: \"deploy\", \"sunucuya gonder\", \"VPS'e kur\", \"push to server\", \"release to production\""
 ---
 
 # VPS Deploy

@@ -1,17 +1,11 @@
 ---
 name: vercel-data-handling
-description: 'Implement data handling, PII protection, and GDPR/CCPA compliance for
-  Vercel deployments.
+description: "'Implement data handling, PII protection, and GDPR/CCPA compliance for Vercel deployments. Use when handling sensitive data in serverless functions, implementing data redaction, or ensuring privacy compliance on Vercel. Trigger with phrases like \"vercel data\", \"vercel PII\", \"vercel GDPR\", \"vercel data retention\", \"vercel privacy\", \"vercel compliance\". '"
 
-  Use when handling sensitive data in serverless functions, implementing data redaction,
 
-  or ensuring privacy compliance on Vercel.
 
-  Trigger with phrases like "vercel data", "vercel PII",
 
-  "vercel GDPR", "vercel data retention", "vercel privacy", "vercel compliance".
 
-  '
 allowed-tools: Read, Write, Edit
 version: 1.22.0
 license: MIT

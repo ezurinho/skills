@@ -1,11 +1,6 @@
 ---
 name: vibememo
-description: >
-  The decision trail capture system for software projects. Persists load-bearing architectural,
-  product, and strategic decisions to `.vibememo/` as structured JSON entries and maintains a
-  compressed human-readable narrative (`vibememo.md`). Invoke with /vibememo to capture a decision,
-  or let it activate automatically when significant decisions are made in conversation. Pairs with
-  the vibememo-eval companion skill for periodic quality checks.
+description: The decision trail capture system for software projects. Persists load-bearing architectural, product, and strategic decisions to `.vibememo/` as structured JSON entries and maintains a compressed human-readable narrative (`vibememo.md`). Invoke with /vibememo to capture a decision, or let it activate automatically when significant decisions are made in conversation. Pairs with the vibememo-eval companion skill for periodic quality checks.
 ---
 
 # VibeMemo — Decision Trail Capture

@@ -1,8 +1,6 @@
 ---
 name: valuation-appraisal-tools-equipment-checklist
-description: |
-  Select, check and maintain the tools and equipment a chartered valuation surveyor relies on.
-  TRIGGERS - Use when a chartered valuation surveyor needs a tools & equipment checklist for lenders, buyers, sellers and investors in properties and surveying offices.
+description: Select, check and maintain the tools and equipment a chartered valuation surveyor relies on. TRIGGERS - Use when a chartered valuation surveyor needs a tools & equipment checklist for lenders, buyers, sellers and investors in properties and surveying offices.
 category: Valuation & Appraisal
 license: MIT
 version: 1.0

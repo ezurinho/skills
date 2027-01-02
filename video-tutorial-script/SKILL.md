@@ -1,8 +1,6 @@
 ---
 name: video-tutorial-script
-description: |
-  Write scripts for video tutorials with screen actions and narration.
-  TRIGGERS - Use when user needs help with video-tutorial-script related tasks.
+description: Write scripts for video tutorials with screen actions and narration. TRIGGERS - Use when user needs help with video-tutorial-script related tasks.
 category: Content Creation
 version: 1.0
 ---

@@ -1,5 +1,5 @@
 ---
-name: 值对象 (Value Object)
+name: value-object
 description: "没有身份标识，通过属性值判断相等的对象。不可变，通常代表领域中的度量或描述。"
 ---
 

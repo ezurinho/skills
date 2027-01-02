@@ -1,8 +1,6 @@
 ---
 name: wedding-planning-metrics-review
-description: |
-  Track, interpret and act on the outcome metrics that matter for a wedding planner.
-  TRIGGERS - Use when a wedding planner needs a metrics & outcomes review for couples and their families in venues, suppliers and planning offices.
+description: Track, interpret and act on the outcome metrics that matter for a wedding planner. TRIGGERS - Use when a wedding planner needs a metrics & outcomes review for couples and their families in venues, suppliers and planning offices.
 category: Wedding Planning
 license: MIT
 version: 1.0

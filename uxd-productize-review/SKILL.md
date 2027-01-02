@@ -1,10 +1,7 @@
 ---
 name: uxd-productize-review
 version: 0.4.0
-description: >-
-  Evaluate changed areas of an existing prototype using checks the user
-  selects. Use when a user asks for Productize or wants a scoped review
-  with evidence and no fixes.
+description: Evaluate changed areas of an existing prototype using checks the user selects. Use when a user asks for Productize or wants a scoped review with evidence and no fixes.
 audience: "People reviewing changes to an existing prototype"
 inputs: "An existing prototype, the changed user action or outcome to review, inputs for the selected checks, and an agreed output workspace"
 outputs: "A traceable run record, selected check results, and a combined report at the end of Evaluate"

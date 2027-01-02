@@ -1,8 +1,6 @@
 ---
 name: wildlife-safari-planner
-description: |
-  Plan wildlife safaris.
-  TRIGGERS - Use when user needs help with wildlife-safari-planner related tasks.
+description: Plan wildlife safaris. TRIGGERS - Use when user needs help with wildlife-safari-planner related tasks.
 category: Outdoor & Adventure
 version: 1.0
 ---

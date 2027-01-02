@@ -1,5 +1,5 @@
 ---
-name: HR-055-workers-comp-case-manager
+name: workers-comp-case-manager
 description: "Generated Transformative skill for Human Resources. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

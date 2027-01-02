@@ -1,5 +1,5 @@
 ---
-name: resize-image
+name: zo-resize-image
 description: Resize images to specific dimensions or percentages
 metadata:
   author: Zo

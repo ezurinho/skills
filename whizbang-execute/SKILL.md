@@ -1,5 +1,5 @@
 ---
-name: "Whizbang Execute"
+name: whizbang-execute
 slug: "whizbang-execute"
 version: "1.0.0"
 description: "Use when you have an approved design doc and need to produce an implementation plan, then execute it step-by-step with TDD, per-task review, and verified completion."

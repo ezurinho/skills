@@ -1,8 +1,6 @@
 ---
 name: waste-management-compliance-checklist
-description: |
-  Check work in waste facilities and collection rounds against the laws, standards and codes that govern a waste operations manager.
-  TRIGGERS - Use when a waste operations manager needs a compliance & standards checklist for households, businesses and councils in waste facilities and collection rounds.
+description: Check work in waste facilities and collection rounds against the laws, standards and codes that govern a waste operations manager. TRIGGERS - Use when a waste operations manager needs a compliance & standards checklist for households, businesses and councils in waste facilities and collection rounds.
 category: Waste Management
 license: MIT
 version: 1.0

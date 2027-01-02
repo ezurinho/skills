@@ -1,8 +1,6 @@
 ---
 name: veterinary-nursing-service-plan
-description: |
-  Design a realistic, measurable service plan for animals in care and their owners as a veterinary nurse.
-  TRIGGERS - Use when a veterinary nurse needs a service plan design for animals in care and their owners in a veterinary practice.
+description: Design a realistic, measurable service plan for animals in care and their owners as a veterinary nurse. TRIGGERS - Use when a veterinary nurse needs a service plan design for animals in care and their owners in a veterinary practice.
 category: Veterinary Nursing
 license: MIT
 version: 1.0

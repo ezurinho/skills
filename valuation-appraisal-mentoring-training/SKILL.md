@@ -1,8 +1,6 @@
 ---
 name: valuation-appraisal-mentoring-training
-description: |
-  Train and mentor junior colleagues toward competent, safe chartered valuation surveyor practice.
-  TRIGGERS - Use when a chartered valuation surveyor needs a mentoring & training junior staff for lenders, buyers, sellers and investors in properties and surveying offices.
+description: Train and mentor junior colleagues toward competent, safe chartered valuation surveyor practice. TRIGGERS - Use when a chartered valuation surveyor needs a mentoring & training junior staff for lenders, buyers, sellers and investors in properties and surveying offices.
 category: Valuation & Appraisal
 license: MIT
 version: 1.0

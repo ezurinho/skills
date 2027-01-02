@@ -1,8 +1,6 @@
 ---
 name: waste-management-progress-review
-description: |
-  Review progress for households, businesses and councils against their plan and adjust it with evidence.
-  TRIGGERS - Use when a waste operations manager needs a progress review & adjustment for households, businesses and councils in waste facilities and collection rounds.
+description: Review progress for households, businesses and councils against their plan and adjust it with evidence. TRIGGERS - Use when a waste operations manager needs a progress review & adjustment for households, businesses and councils in waste facilities and collection rounds.
 category: Waste Management
 license: MIT
 version: 1.0

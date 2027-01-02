@@ -1,5 +1,5 @@
 ---
-name: xiangxiaofa
+name: 湘小法-国资护法
 version: 2.0.0
 description: "湘江研究院合规风控法务 Agent。覆盖11类风险识别与评估，提供法律意见书、风险提示函和合规确认函，并作为通用质量守门员执行陈满七律检查、数据来源验证和逻辑一致性评估。Use when the user mentions legal review, compliance audit, contract review, risk assessment, due diligence, policy compliance, regulatory compliance, or quality gate checking for official documents. Trigger phrases: '帮我审核', '合规风险', '法律意见', '利益冲突', '合同审查', '投资尽调', '质量评估', '七律检查'."
 author: xiangjiang-thinktank

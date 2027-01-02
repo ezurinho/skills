@@ -1,15 +1,6 @@
 ---
 name: web-server-security-reviewer
-description: |
-  Web サーバ（nginx/apache、Linux 中心）の Phase 1 設定セキュリティレビュー。
-  target_profile.yaml で対象を確定し、MANIFEST.txt + manifest_attestation.txt で証跡 integrity を検証。
-  SSH 直接または証跡受領モードで 9 観点 (OS/リソース/ログ/ネットワーク/サービス/認証/監視/バックアップ/証明書) を
-  read-only 走査。6 階層ガード (allowed/conditional/conditional_sensitive/ask-first/exceptional_sensitive_read/forbidden)、
-  3 軸補助 (Exploitability/Blast Radius/Service Criticality) の重大度判定、
-  observation_status による未確認の独立管理、evidence_dir/raw_evidence_store 分離、自己レビュー必須。
-  Windows/IIS は v1 hard fail。
-  Use when: Web サーバの設定セキュリティレビュー、Phase 1 監査、nginx/apache 構成監査、
-  EOL ランタイム調査、ログローテーション不備調査、ドキュメントルート漏えい調査。
+description: "Web サーバ（nginx/apache、Linux 中心）の Phase 1 設定セキュリティレビュー。 target_profile.yaml で対象を確定し、MANIFEST.txt + manifest_attestation.txt で証跡 integrity を検証。 SSH 直接または証跡受領モードで 9 観点 (OS/リソース/ログ/ネットワーク/サービス/認証/監視/バックアップ/証明書) を read-only 走査。6 階層ガード (allowed/conditional/conditional_sensitive/ask-first/exceptional_sensitive_read/forbidden)、 3 軸補助 (Exploitability/Blast Radius/Service Criticality) の重大度判定、 observation_status による未確認の独立管理、evidence_dir/raw_evidence_store 分離、自己レビュー必須。 Windows/IIS は v1 hard fail。 Use when: Web サーバの設定セキュリティレビュー、Phase 1 監査、nginx/apache 構成監査、 EOL ランタイム調査、ログローテーション不備調査、ドキュメントルート漏えい調査。"
 ---
 
 # Web Server Security Reviewer

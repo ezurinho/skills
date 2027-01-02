@@ -1,8 +1,6 @@
 ---
 name: veterinary-surgery-professional-development
-description: |
-  Plan and evidence continuing professional development for a practising veterinary surgeon.
-  TRIGGERS - Use when a veterinary surgeon needs a continuing professional development plan for animals and their owners in a veterinary practice and animal hospital.
+description: Plan and evidence continuing professional development for a practising veterinary surgeon. TRIGGERS - Use when a veterinary surgeon needs a continuing professional development plan for animals and their owners in a veterinary practice and animal hospital.
 category: Veterinary Surgery
 license: MIT
 version: 1.0

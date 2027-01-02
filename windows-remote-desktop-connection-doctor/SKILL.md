@@ -1,11 +1,6 @@
 ---
 name: windows-remote-desktop-connection-doctor
-description: >-
-  Diagnoses Windows App (Remote Desktop / AVD / W365 / direct PC) connection problems on macOS:
-  transport selection (UDP Shortpath vs WebSocket), VPN/proxy interference, and stuck "Configuring
-  remote PC..." dialogs. Use when a VDI connection is slow/stuck, transport shows WebSocket not UDP,
-  or Windows App freezes at a progress dialog. Not for general network diagnosis (use
-  debugging-network-issues or tunnel-doctor).
+description: "Diagnoses Windows App (Remote Desktop / AVD / W365 / direct PC) connection problems on macOS: transport selection (UDP Shortpath vs WebSocket), VPN/proxy interference, and stuck \"Configuring remote PC...\" dialogs. Use when a VDI connection is slow/stuck, transport shows WebSocket not UDP, or Windows App freezes at a progress dialog. Not for general network diagnosis (use debugging-network-issues or tunnel-doctor)."
 allowed-tools: Read, Grep, Bash
 ---
 

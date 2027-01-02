@@ -1,7 +1,6 @@
 ---
 name: visio-automation
-description: >-
-  Use when the user wants an AI agent to create, edit, convert, inspect, or repair editable Microsoft Visio diagrams with real Visio COM automation.
+description: Use when the user wants an AI agent to create, edit, convert, inspect, or repair editable Microsoft Visio diagrams with real Visio COM automation.
 ---
 
 # Visio Automation

@@ -1,8 +1,6 @@
 ---
 name: wildlife-photography-plan
-description: |
-  Plan wildlife photography expeditions.
-  TRIGGERS - Use when user needs help with wildlife-photography-plan related tasks.
+description: Plan wildlife photography expeditions. TRIGGERS - Use when user needs help with wildlife-photography-plan related tasks.
 category: Photography
 version: 1.0
 ---

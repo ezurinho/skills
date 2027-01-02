@@ -1,8 +1,6 @@
 ---
 name: virtual-event-platform
-description: |
-  Design virtual event platforms.
-  TRIGGERS - Use when user needs help with virtual-event-platform related tasks.
+description: Design virtual event platforms. TRIGGERS - Use when user needs help with virtual-event-platform related tasks.
 category: Media
 version: 1.0
 ---

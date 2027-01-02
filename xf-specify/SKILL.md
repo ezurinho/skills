@@ -1,16 +1,6 @@
 ---
 name: xf-specify
-description: >
-  Use this skill when the user asks to "turn these requirements into an XF
-  design", "specify this feature in XF", "what components do I need for...",
-  "plan the XF structure for this user story", "design this the XF way before I
-  code", "break this requirement into XF layers", or hands you client
-  requirements / user stories and wants them broken into a **programmable plan**
-  — the components to implement, their L×T type, dependencies, and the
-  **operations of each component** — before any code. Also trigger on "break
-  these requirements into tasks", "what do I need to build for...", "turn this
-  client requirement into an implementation plan / task list". This is
-  design-only — no code is written.
+description: Use this skill when the user asks to "turn these requirements into an XF design", "specify this feature in XF", "what components do I need for...", "plan the XF structure for this user story", "design this the XF way before I code", "break this requirement into XF layers", or hands you client requirements / user stories and wants them broken into a **programmable plan** — the components to implement, their L×T type, dependencies, and the **operations of each component** — before any code. Also trigger on "break these requirements into tasks", "what do I need to build for...", "turn this client requirement into an implementation plan / task list". This is design-only — no code is written.
 metadata:
   version: "0.5.0"
 ---

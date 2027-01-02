@@ -1,5 +1,5 @@
 ---
-name: tyc-vc-research
+name: vc-research
 description: 投资机构画像研究（TYC 独有），聚合机构被投/团队/管理基金/投资动态，输出机构尽调报告
 category: invest
 version: 1.0

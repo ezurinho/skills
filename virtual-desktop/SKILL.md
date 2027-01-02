@@ -1,14 +1,6 @@
 ---
 name: virtual-desktop
-description: >
-  Full Computer Use for OpenClaw via kasmweb/chrome Docker sidecar.
-  Navigate any website, click, type, fill forms, extract data, upload files,
-  screenshot on any platform including private authenticated accounts.
-  Principal logs in once via noVNC. Sessions saved permanently in Docker volume.
-  After one-time manual login via noVNC, agent can access authenticated platforms. CapSolver solves CAPTCHAs
-  automatically. Browserbase profile available for residential proxy and stealth.
-  Claude vision analyses screenshots and AI-generated images natively.
-  Every action logged. Every discovery improves performance via .learnings/.
+description: Full Computer Use for OpenClaw via kasmweb/chrome Docker sidecar. Navigate any website, click, type, fill forms, extract data, upload files, screenshot on any platform including private authenticated accounts. Principal logs in once via noVNC. Sessions saved permanently in Docker volume. After one-time manual login via noVNC, agent can access authenticated platforms. CapSolver solves CAPTCHAs automatically. Browserbase profile available for residential proxy and stealth. Claude vision analyses screenshots and AI-generated images natively. Every action logged. Every discovery improves performance via .learnings/.
 version: 3.0.0
 author: Georges Andronescu (Wesley Armando)
 license: MIT

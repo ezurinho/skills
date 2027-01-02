@@ -2,7 +2,7 @@
 name: variant-matrix
 description: "Generate and manage all size/color/material combinations for a product using your platform's variant tools with bulk price and inventory management"
 category: catalog-inventory
-risk: safe
+risk: low
 source: curated
 date_added: "2026-03-12"
 tags: [variants, sku, matrix, combinations, options, catalog, product-data]

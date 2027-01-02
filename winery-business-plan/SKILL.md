@@ -1,8 +1,6 @@
 ---
 name: winery-business-plan
-description: |
-  Create winery business plans with production and tasting room.
-  TRIGGERS - Use when user needs help with winery-business-plan related tasks.
+description: Create winery business plans with production and tasting room. TRIGGERS - Use when user needs help with winery-business-plan related tasks.
 category: Agriculture
 version: 1.0
 ---

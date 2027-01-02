@@ -1,8 +1,6 @@
 ---
 name: wildlife-management-progress-review
-description: |
-  Review progress for conservation bodies, landowners and the public against their plan and adjust it with evidence.
-  TRIGGERS - Use when a wildlife manager needs a progress review & adjustment for conservation bodies, landowners and the public in reserves, estates and rural areas.
+description: Review progress for conservation bodies, landowners and the public against their plan and adjust it with evidence. TRIGGERS - Use when a wildlife manager needs a progress review & adjustment for conservation bodies, landowners and the public in reserves, estates and rural areas.
 category: Wildlife Management
 license: MIT
 version: 1.0

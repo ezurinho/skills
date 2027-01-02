@@ -1,8 +1,6 @@
 ---
 name: warehouse-management-new-client-onboarding
-description: |
-  Onboard retailers, manufacturers and distribution clients smoothly into a warehouse manager's service in warehouses and distribution centres.
-  TRIGGERS - Use when a warehouse manager needs a new client onboarding pack for retailers, manufacturers and distribution clients in warehouses and distribution centres.
+description: Onboard retailers, manufacturers and distribution clients smoothly into a warehouse manager's service in warehouses and distribution centres. TRIGGERS - Use when a warehouse manager needs a new client onboarding pack for retailers, manufacturers and distribution clients in warehouses and distribution centres.
 category: Warehouse Management
 license: MIT
 version: 1.0

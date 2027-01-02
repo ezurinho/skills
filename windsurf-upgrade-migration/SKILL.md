@@ -1,17 +1,11 @@
 ---
 name: windsurf-upgrade-migration
-description: 'Upgrade Devin Desktop (formerly Windsurf) IDE, migrate settings from VS Code or Cursor, and handle
-  breaking changes.
+description: "'Upgrade Devin Desktop (formerly Windsurf) IDE, migrate settings from VS Code or Cursor, and handle breaking changes. Use when upgrading Windsurf versions, migrating from another editor, or handling configuration changes after updates. Trigger with phrases like \"upgrade windsurf\", \"windsurf update\", \"migrate to windsurf\", \"windsurf from cursor\", \"windsurf from vscode\". '"
 
-  Use when upgrading Windsurf versions, migrating from another editor,
 
-  or handling configuration changes after updates.
 
-  Trigger with phrases like "upgrade windsurf", "windsurf update",
 
-  "migrate to windsurf", "windsurf from cursor", "windsurf from vscode".
 
-  '
 allowed-tools: Read, Write, Edit, Bash(npm:*), Bash(git:*)
 argument-hint: "[scope or requirements]"
 version: 1.12.0

@@ -1,12 +1,6 @@
 ---
 name: xingai-video
-description: >-
-  XingAI alias for ConardLi web-video-presentation: turn an article or 口播稿 into
-  a clickable 16:9 Vite/React stage for screen-recording (Bilibili / YouTube /
-  视频号). Use when Xing asks for a web video, 录屏教程, cinematic product demo,
-  dynamic PPT that is not a slide deck, or /xingai-video. Applies XingAI defaults
-  (anti-AI-slop, honest claims, preferred themes, axing-daily visual reference)
-  then runs the full garden skill.
+description: "XingAI alias for ConardLi web-video-presentation: turn an article or 口播稿 into a clickable 16:9 Vite/React stage for screen-recording (Bilibili / YouTube / 视频号). Use when Xing asks for a web video, 录屏教程, cinematic product demo, dynamic PPT that is not a slide deck, or /xingai-video. Applies XingAI defaults (anti-AI-slop, honest claims, preferred themes, axing-daily visual reference) then runs the full garden skill."
 ---
 
 # XingAI Video (`/xingai-video`)

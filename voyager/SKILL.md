@@ -1,5 +1,5 @@
 ---
-name: bioconductor-voyager
+name: voyager
 description: SpatialFeatureExperiment (SFE) is a new S4 class for working with spatial single-cell genomics data. The voyager package implements basic exploratory spatial data analysis (ESDA) methods for SFE. Univariate methods include univariate global spatial ESDA methods such as Moran's I, permutation testing for Moran's I, and correlograms. Bivariate methods include Lee's L and cross variogram. Multivariate methods include MULTISPATI PCA and multivariate local Geary's C recently developed by Anselin. The
 when_to_use: Use when: SpatialFeatureExperiment (SFE) is a new S4 class for working with spatial single-cell genomics data; Functionality overview. Not for: Requires R ≥ 4.2.0 and Bioconductor ≥ 3.16
 user-invocable: false

@@ -1,8 +1,6 @@
 ---
 name: welding-safety-protocol
-description: |
-  Work safely in workshops, shipyards and construction sites: a practical safety protocol for a welder and fabrication companies, construction and repair clients.
-  TRIGGERS - Use when a welder needs a safety protocol for fabrication companies, construction and repair clients in workshops, shipyards and construction sites.
+description: "Work safely in workshops, shipyards and construction sites: a practical safety protocol for a welder and fabrication companies, construction and repair clients. TRIGGERS - Use when a welder needs a safety protocol for fabrication companies, construction and repair clients in workshops, shipyards and construction sites."
 category: Welding
 license: MIT
 version: 1.0

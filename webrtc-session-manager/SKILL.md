@@ -1,5 +1,5 @@
 ---
-name: WEB-105-webrtc-session-manager
+name: webrtc-session-manager
 description: "Generated Transformative skill for Web Development. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

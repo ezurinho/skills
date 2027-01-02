@@ -1,5 +1,5 @@
 ---
-name: webkit-integration
+name: webkit
 description: WebKit integration in SwiftUI using WebView and WebPage for embedding web content, navigation, JavaScript interop, and customization. Use when embedding web content in SwiftUI apps.
 allowed-tools: [Read, Glob, Grep]
 last_verified: 2026-07-16

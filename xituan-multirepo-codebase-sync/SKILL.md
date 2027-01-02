@@ -1,24 +1,6 @@
 ---
 name: xituan-multirepo-codebase-sync
-description: >-
-  Syncs the shared xituan_codebase Git submodule across xituan_backend, xituan_cms,
-  xituan_platform, xituan_site, xituan_wechat_app, xituan_app_customer, and
-  xituan_app_merchant using a fixed order: quality gates (wechat complete-check +
-  backend/cms/platform/site/customer/merchant tsc_lint) run twice—once before any Git work and once after
-  all branch/Git stages finish—then backend codebase first (when not skipped),
-  then six consumer codebases (when each parent main is not skipped), then seven main
-  repos, xituan_agent, and xituan_cursor (.cursor). Per main repo: if the main repo has
-  nothing to sync (clean, on master, aligned with origin/master), skip that entire project—no
-  submodule pull/commit/push for its codebase path and no main-repo pull/commit/push. Stash:
-  only pop/apply stashes created in the same run with a unique STASH_TAG; never bare stash pop
-  or historical stash@{n}. Every target repo must be on branch master before Git steps; if
-  checkout master fails, stop and hand off to the user. Main repos: commit all relevant
-  working-tree changes (not submodule pointer only) and push origin master unless the user
-  explicitly asked submodule-only bump. Agent runs git only in known paths—no exploratory
-  codebase search unless resolving conflicts or git errors. Commit messages written during
-  this flow must not include Cursor-related remarks or meta (see skill body). Use when the user asks to push
-  codebase submodule, full-repo commit, multirepo sync, align all projects after shared typing/util changes,
-  or push Cursor rules/skills/plans (xituan_cursor).
+description: "Syncs the shared xituan_codebase Git submodule across xituan_backend, xituan_cms, xituan_platform, xituan_site, xituan_wechat_app, xituan_app_customer, and xituan_app_merchant using a fixed order: quality gates (wechat complete-check + backend/cms/platform/site/customer/merchant tsc_lint) run twice—once before any Git work and once after all branch/Git stages finish—then backend codebase first (when not skipped), then six consumer codebases (when each parent main is not skipped), then seven main repos, xituan_agent, and xituan_cursor (.cursor). Per main repo: if the main repo has nothing to sync (clean, on master, aligned with origin/master), skip that entire project—no submodule pull/commit/push for its codebase path and no main-repo pull/commit/push. Stash: only pop/apply stashes created in the same run with a unique STASH_TAG; never bare stash pop or historical stash@{n}. Every target repo must be on branch master before Git steps; if checkout master fails, stop and hand off to the user. Main repos: commit all relevant working-tree changes (not submodule pointer only) and push origin master unless the user explicitly asked submodule-only bump. Agent runs git only in known paths—no exploratory codebase search unless resolving conflicts or git errors. Commit messages written during this flow must not include Cursor-related remarks or meta (see skill body). Use when the user asks to push codebase submodule, full-repo commit, multirepo sync, align all projects after shared typing/util changes, or push Cursor rules/skills/plans (xituan_cursor)."
 ---
 
 # Xituan multirepo: xituan_codebase + main projects + agent + cursor

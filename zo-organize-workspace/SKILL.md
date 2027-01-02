@@ -1,5 +1,5 @@
 ---
-name: organize-workspace
+name: zo-organize-workspace
 description: Organizes your scattered files into logical folders by project, type, and purpose
 metadata:
   author: Zo

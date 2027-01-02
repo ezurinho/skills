@@ -1,8 +1,6 @@
 ---
 name: wildlife-management-follow-up-maintenance
-description: |
-  Plan follow-up and maintenance so gains for conservation bodies, landowners and the public are checked and sustained.
-  TRIGGERS - Use when a wildlife manager needs a follow-up & maintenance schedule for conservation bodies, landowners and the public in reserves, estates and rural areas.
+description: Plan follow-up and maintenance so gains for conservation bodies, landowners and the public are checked and sustained. TRIGGERS - Use when a wildlife manager needs a follow-up & maintenance schedule for conservation bodies, landowners and the public in reserves, estates and rural areas.
 category: Wildlife Management
 license: MIT
 version: 1.0

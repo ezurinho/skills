@@ -1,9 +1,6 @@
 ---
 name: windsurf-data-handling
-description: 'Govern data processed through Devin Desktop (formerly Windsurf).
-  Use when mapping sensitive data, configuring context exclusions, reviewing vendor
-  controls, or preparing regulated-workload evidence. Trigger with "windsurf data
-  privacy", "windsurf PII", "GDPR", "data residency", or "AI data boundary".'
+description: "'Govern data processed through Devin Desktop (formerly Windsurf). Use when mapping sensitive data, configuring context exclusions, reviewing vendor controls, or preparing regulated-workload evidence. Trigger with \"windsurf data privacy\", \"windsurf PII\", \"GDPR\", \"data residency\", or \"AI data boundary\".'"
 allowed-tools: Read, Write, Edit
 argument-hint: "[scope or requirements]"
 version: 1.12.0

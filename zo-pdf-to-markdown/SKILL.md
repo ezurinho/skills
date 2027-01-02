@@ -1,5 +1,5 @@
 ---
-name: pdf-to-markdown
+name: zo-pdf-to-markdown
 description: Convert PDF files to Markdown format
 metadata:
   author: Zo

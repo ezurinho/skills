@@ -1,8 +1,6 @@
 ---
 name: vision-board-guide
-description: |
-  Guide vision board creation with goal visualization.
-  TRIGGERS - Use when user needs help with vision-board-guide related tasks.
+description: Guide vision board creation with goal visualization. TRIGGERS - Use when user needs help with vision-board-guide related tasks.
 category: Personal Development
 version: 1.0
 ---

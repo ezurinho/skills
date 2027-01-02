@@ -1,5 +1,5 @@
 ---
-name: english-retell-coach
+name: vickysy__english-retell-coach
 description: "Use when a learner's English reading/listening task includes retell audio, video, transcript, or teacher instructions, and the assistant must align task goals, learner level, output evidence, expression gaps, feedback, and teacher review."
 ---
 

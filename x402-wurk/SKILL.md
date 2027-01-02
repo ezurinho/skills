@@ -1,5 +1,5 @@
 ---
-name: wurk-x402
+name: x402-wurk
 version: 1.0.1
 description: Hire humans for microjobs (feedback, opinions, small tasks) and buy social growth services — all paid with USDC via x402 on Solana or Base.
 homepage: https://wurk.fun

@@ -1,8 +1,6 @@
 ---
 name: wind-energy-troubleshooting-guide
-description: |
-  Diagnose and resolve common problems a wind turbine technician meets in wind farms onshore and offshore.
-  TRIGGERS - Use when a wind turbine technician needs a troubleshooting & problem solving for energy companies and grid operators in wind farms onshore and offshore.
+description: Diagnose and resolve common problems a wind turbine technician meets in wind farms onshore and offshore. TRIGGERS - Use when a wind turbine technician needs a troubleshooting & problem solving for energy companies and grid operators in wind farms onshore and offshore.
 category: Wind Energy
 license: MIT
 version: 1.0

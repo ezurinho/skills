@@ -1,5 +1,5 @@
 ---
-name: x-fetcher
+name: x-fetcher-skill
 version: 1.1.0
 description: 抓取 X (Twitter) 推文和长文章的命令行工具。支持普通推文（文字、图片、视频链接）和 X Article 长文章（完整正文 + 内嵌图片按正文顺序，Markdown 格式），自动保存为 Markdown 文件。基于 Jane-xiaoer/x-fetcher 项目。Use when user mentions "抓取推文", "下载推文", "保存 X 文章", "fetch tweet", or provides x.com/twitter.com URLs.
 ---

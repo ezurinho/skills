@@ -1,8 +1,6 @@
 ---
 name: wellness-app-design
-description: |
-  Design wellness app features and user experience.
-  TRIGGERS - Use when user needs help with wellness-app-design related tasks.
+description: Design wellness app features and user experience. TRIGGERS - Use when user needs help with wellness-app-design related tasks.
 category: Beauty & Wellness
 version: 1.0
 ---

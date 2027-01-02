@@ -1,8 +1,6 @@
 ---
 name: waste-management-tools-equipment-checklist
-description: |
-  Select, check and maintain the tools and equipment a waste operations manager relies on.
-  TRIGGERS - Use when a waste operations manager needs a tools & equipment checklist for households, businesses and councils in waste facilities and collection rounds.
+description: Select, check and maintain the tools and equipment a waste operations manager relies on. TRIGGERS - Use when a waste operations manager needs a tools & equipment checklist for households, businesses and councils in waste facilities and collection rounds.
 category: Waste Management
 license: MIT
 version: 1.0

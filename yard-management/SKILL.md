@@ -1,8 +1,6 @@
 ---
 name: yard-management
-description: |
-  Design yard management systems.
-  TRIGGERS - Use when user needs help with yard-management related tasks.
+description: Design yard management systems. TRIGGERS - Use when user needs help with yard-management related tasks.
 category: Logistics
 version: 1.0
 ---

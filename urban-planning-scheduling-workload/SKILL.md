@@ -1,8 +1,6 @@
 ---
 name: urban-planning-scheduling-workload
-description: |
-  Plan schedules, caseloads and turnaround times for a town planner in planning departments and consultancy offices.
-  TRIGGERS - Use when a town planner needs a scheduling & workload management for developers, councils and communities in planning departments and consultancy offices.
+description: Plan schedules, caseloads and turnaround times for a town planner in planning departments and consultancy offices. TRIGGERS - Use when a town planner needs a scheduling & workload management for developers, councils and communities in planning departments and consultancy offices.
 category: Urban Planning
 license: MIT
 version: 1.0

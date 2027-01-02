@@ -1,8 +1,6 @@
 ---
 name: warranty-program-ecommerce
-description: |
-  Design ecommerce warranty programs.
-  TRIGGERS - Use when user needs help with warranty-program-ecommerce related tasks.
+description: Design ecommerce warranty programs. TRIGGERS - Use when user needs help with warranty-program-ecommerce related tasks.
 category: Ecommerce
 version: 1.0
 ---

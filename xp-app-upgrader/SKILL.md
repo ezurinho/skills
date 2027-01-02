@@ -1,10 +1,6 @@
 ---
 name: xp-app-upgrader
-description: >
-  Upgrade Enonic applications from XP 7 to XP 8 or between XP 8 releases.
-  Use for version-specific upgrade planning, descriptor and build migration,
-  API changes, partial xp8migrator runs, and post-upgrade deployment errors.
-  Skip brand-new applications and upgrades between XP 7.x minor versions.
+description: Upgrade Enonic applications from XP 7 to XP 8 or between XP 8 releases. Use for version-specific upgrade planning, descriptor and build migration, API changes, partial xp8migrator runs, and post-upgrade deployment errors. Skip brand-new applications and upgrades between XP 7.x minor versions.
 metadata:
   author: enonic
   xp-version: "7.x → 8.x; 8.x → later 8.x"

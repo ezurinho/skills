@@ -1,8 +1,6 @@
 ---
 name: water-treatment-feedback-complaints
-description: |
-  Collect feedback from the public, via water companies and handle complaints fairly and visibly.
-  TRIGGERS - Use when a water treatment operator needs a feedback & complaints handling for the public, via water companies in treatment works and pumping stations.
+description: Collect feedback from the public, via water companies and handle complaints fairly and visibly. TRIGGERS - Use when a water treatment operator needs a feedback & complaints handling for the public, via water companies in treatment works and pumping stations.
 category: Water Treatment
 license: MIT
 version: 1.0

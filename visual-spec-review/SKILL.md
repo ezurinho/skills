@@ -1,12 +1,6 @@
 ---
 name: visual-spec-review
-description: |
-  This skill should be used after visual-to-spec has produced 03_visual_spec/
-  and before design-system-governor or frontend implementation begins. It
-  independently reviews extracted visual specs against the reference screenshot,
-  UI type, layout paradigm, visible-element evidence, rejected assumptions, and
-  asset strategy, catching hallucinations, inconsistencies, and implementation
-  blockers.
+description: This skill should be used after visual-to-spec has produced 03_visual_spec/ and before design-system-governor or frontend implementation begins. It independently reviews extracted visual specs against the reference screenshot, UI type, layout paradigm, visible-element evidence, rejected assumptions, and asset strategy, catching hallucinations, inconsistencies, and implementation blockers.
 argument-hint: "[visual-spec-directory]"
 ---
 

@@ -1,18 +1,11 @@
 ---
 name: windsurf-policy-guardrails
-description: 'Implement team-wide Devin Desktop (formerly Windsurf) usage policies, code quality gates, and
-  Cascade guardrails.
+description: "'Implement team-wide Devin Desktop (formerly Windsurf) usage policies, code quality gates, and Cascade guardrails. Use when setting up code review policies for AI-generated code, configuring Turbo mode safety controls, or implementing CI gates for Cascade output. Trigger with phrases like \"windsurf policy\", \"windsurf guardrails\", \"cascade safety rules\", \"windsurf team rules\", \"AI code policy\". '"
 
-  Use when setting up code review policies for AI-generated code, configuring Turbo
-  mode
 
-  safety controls, or implementing CI gates for Cascade output.
 
-  Trigger with phrases like "windsurf policy", "windsurf guardrails",
 
-  "cascade safety rules", "windsurf team rules", "AI code policy".
 
-  '
 allowed-tools: Read, Write, Edit, Bash(npx:*)
 argument-hint: "[scope or requirements]"
 version: 1.12.0

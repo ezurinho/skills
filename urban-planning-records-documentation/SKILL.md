@@ -1,8 +1,6 @@
 ---
 name: urban-planning-records-documentation
-description: |
-  Create and maintain accurate, auditable records for work with developers, councils and communities.
-  TRIGGERS - Use when a town planner needs a records & documentation for developers, councils and communities in planning departments and consultancy offices.
+description: Create and maintain accurate, auditable records for work with developers, councils and communities. TRIGGERS - Use when a town planner needs a records & documentation for developers, councils and communities in planning departments and consultancy offices.
 category: Urban Planning
 license: MIT
 version: 1.0

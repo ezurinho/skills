@@ -1,5 +1,5 @@
 ---
-name: vague-utility
+name: vague-description
 description: Utility
 license: Apache-2.0
 ---

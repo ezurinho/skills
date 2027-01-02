@@ -1,11 +1,7 @@
 ---
 name: uxd-canvas-export
 version: 0.1.0
-description: >-
-  Export a canvas as a local HTML viewer, canvas.json, or Mermaid. Accepts a
-  local canvas or a Miro board. Use when sharing a journey map locally,
-  producing a static file, or preparing a canvas for publish. Does not update
-  Miro.
+description: Export a canvas as a local HTML viewer, canvas.json, or Mermaid. Accepts a local canvas or a Miro board. Use when sharing a journey map locally, producing a static file, or preparing a canvas for publish. Does not update Miro.
 ---
 
 # Export Canvas

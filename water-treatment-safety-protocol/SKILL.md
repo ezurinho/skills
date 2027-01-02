@@ -1,8 +1,6 @@
 ---
 name: water-treatment-safety-protocol
-description: |
-  Work safely in treatment works and pumping stations: a practical safety protocol for a water treatment operator and the public, via water companies.
-  TRIGGERS - Use when a water treatment operator needs a safety protocol for the public, via water companies in treatment works and pumping stations.
+description: "Work safely in treatment works and pumping stations: a practical safety protocol for a water treatment operator and the public, via water companies. TRIGGERS - Use when a water treatment operator needs a safety protocol for the public, via water companies in treatment works and pumping stations."
 category: Water Treatment
 license: MIT
 version: 1.0

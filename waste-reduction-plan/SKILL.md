@@ -1,8 +1,6 @@
 ---
 name: waste-reduction-plan
-description: |
-  Create waste reduction and recycling programs.
-  TRIGGERS - Use when user needs help with waste-reduction-plan related tasks.
+description: Create waste reduction and recycling programs. TRIGGERS - Use when user needs help with waste-reduction-plan related tasks.
 category: Energy & Utilities
 version: 1.0
 ---

@@ -1,13 +1,6 @@
 ---
-name: paper-reading
-description: >-
-  Produce source-grounded Chinese paper-reading notes or deep reviews in plain,
-  concise language, organized around background, the problem, method flow,
-  figures/tables, experimental findings, and limitations. Use for 论文阅读、论文精读、
-  论文解读、论文评述, or requests for a paper's core idea, method, evidence, and
-  takeaways. Do not use for full-paper bilingual translation (`nature-reader`), the
-  fixed 16-section Paper Card (`nature-paper-card`), formal referee reports
-  (`nature-reviewer`), or slide-deck production.
+name: xy-lo__paper-reading-skill
+description: Produce source-grounded Chinese paper-reading notes or deep reviews in plain, concise language, organized around background, the problem, method flow, figures/tables, experimental findings, and limitations. Use for 论文阅读、论文精读、 论文解读、论文评述, or requests for a paper's core idea, method, evidence, and takeaways. Do not use for full-paper bilingual translation (`nature-reader`), the fixed 16-section Paper Card (`nature-paper-card`), formal referee reports (`nature-reviewer`), or slide-deck production.
 ---
 
 # Paper Reading

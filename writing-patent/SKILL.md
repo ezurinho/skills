@@ -1,14 +1,6 @@
 ---
 name: writing-patent
-description: >
-  This skill should be used when the user asks to "写专利", "撰写专利申请文件",
-  "从技术交底书生成专利", "自动写专利", "generate patent from disclosure",
-  "run patent writing workflow", "执行专利写作流程",
-  or invokes the /patent-writer:write-patent command.
-  Orchestrates 6 specialized sub-agents in strict sequence to produce patent
-  application text content (Markdown) from a technical disclosure document.
-  附图 PNG 由 patent-diagram-drawing 技能在后续步骤中生成，
-  最终由 docx-merger agent 合并为 Word 专利申请文件。
+description: This skill should be used when the user asks to "写专利", "撰写专利申请文件", "从技术交底书生成专利", "自动写专利", "generate patent from disclosure", "run patent writing workflow", "执行专利写作流程", or invokes the /patent-writer:write-patent command. Orchestrates 6 specialized sub-agents in strict sequence to produce patent application text content (Markdown) from a technical disclosure document. 附图 PNG 由 patent-diagram-drawing 技能在后续步骤中生成， 最终由 docx-merger agent 合并为 Word 专利申请文件。
 version: 1.0.0
 ---
 

@@ -1,8 +1,6 @@
 ---
 name: welding-referral-coordination
-description: |
-  Refer fabrication companies, construction and repair clients onward and coordinate with other professionals and services.
-  TRIGGERS - Use when a welder needs a referral & coordination for fabrication companies, construction and repair clients in workshops, shipyards and construction sites.
+description: Refer fabrication companies, construction and repair clients onward and coordinate with other professionals and services. TRIGGERS - Use when a welder needs a referral & coordination for fabrication companies, construction and repair clients in workshops, shipyards and construction sites.
 category: Welding
 license: MIT
 version: 1.0

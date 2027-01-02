@@ -1,5 +1,5 @@
 ---
-name: Weather Automation
+name: weather-automation
 description: Automate weather-based workflows, forecasts, alerts, and location-aware notifications
 version: 1.0.0
 author: Claude Office Skills

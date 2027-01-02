@@ -1,8 +1,6 @@
 ---
 name: vet-behavior-consultation
-description: |
-  Design behavior consultation protocols.
-  TRIGGERS - Use when user needs help with vet-behavior-consultation related tasks.
+description: Design behavior consultation protocols. TRIGGERS - Use when user needs help with vet-behavior-consultation related tasks.
 category: Veterinary
 version: 1.0
 ---

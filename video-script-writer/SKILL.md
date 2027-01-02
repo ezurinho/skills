@@ -1,8 +1,6 @@
 ---
 name: video-script-writer
-description: |
-  Write scripts for short-form video (Reels, TikTok, Shorts) and long-form video content.
-  TRIGGERS - Use when user wants video scripts, Reels scripts, TikTok scripts, or Shorts scripts.
+description: Write scripts for short-form video (Reels, TikTok, Shorts) and long-form video content. TRIGGERS - Use when user wants video scripts, Reels scripts, TikTok scripts, or Shorts scripts.
 ---
 
 # Video Script Writer

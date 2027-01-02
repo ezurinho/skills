@@ -1,8 +1,6 @@
 ---
 name: wedding-planning-incident-report
-description: |
-  Respond to, record and learn from incidents involving couples and their families in venues, suppliers and planning offices.
-  TRIGGERS - Use when a wedding planner needs a incident reporting & response for couples and their families in venues, suppliers and planning offices.
+description: Respond to, record and learn from incidents involving couples and their families in venues, suppliers and planning offices. TRIGGERS - Use when a wedding planner needs a incident reporting & response for couples and their families in venues, suppliers and planning offices.
 category: Wedding Planning
 license: MIT
 version: 1.0

@@ -1,21 +1,6 @@
 ---
 name: voice-profile-generator
-description: >
-  Triggers on: "build my voice profile", "analyze my voice", "update my voice
-  profile", "get the latest meeting notes", "sync my meeting transcripts",
-  "refresh my voice profile", plus tool-specific phrasings naming any
-  supported transcription tool (Granola, Fireflies, Otter, Fathom, Read.ai,
-  tl;dv, Grain, Zoom, Google Meet, Microsoft Teams); pasted or attached
-  transcripts and writing samples (.txt/.md/.docx/.vtt), a folder path the
-  user points at containing any combination of those; AND writing-session
-  requests ("draft in my voice", "write as me", "edit to sound like me")
-  where the living profile should drive the draft and the post-session
-  feedback loop should run. Does NOT trigger for: generic writing help with
-  no voice-profile intent, transcribing raw audio, TTS or voice cloning,
-  capturing or recording calls. Produces: a single living
-  `references/voice-profile.md` updated in place on every build/sync, plus a
-  Post-Session Feedback Summary after each writing session asking whether to
-  update the profile.
+description: "Triggers on: \"build my voice profile\", \"analyze my voice\", \"update my voice profile\", \"get the latest meeting notes\", \"sync my meeting transcripts\", \"refresh my voice profile\", plus tool-specific phrasings naming any supported transcription tool (Granola, Fireflies, Otter, Fathom, Read.ai, tl;dv, Grain, Zoom, Google Meet, Microsoft Teams); pasted or attached transcripts and writing samples (.txt/.md/.docx/.vtt), a folder path the user points at containing any combination of those; AND writing-session requests (\"draft in my voice\", \"write as me\", \"edit to sound like me\") where the living profile should drive the draft and the post-session feedback loop should run. Does NOT trigger for: generic writing help with no voice-profile intent, transcribing raw audio, TTS or voice cloning, capturing or recording calls. Produces: a single living `references/voice-profile.md` updated in place on every build/sync, plus a Post-Session Feedback Summary after each writing session asking whether to update the profile."
 ---
 
 # Voice Profile Generator

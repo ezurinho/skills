@@ -1,11 +1,6 @@
 ---
 name: webshop-product-search
-description: >-
-  Performs an initial product search using a web interface by generating appropriate search
-  keywords based on interpreted query criteria. Use when starting a product discovery task,
-  when returning to search results after rejecting a product, or when the observation contains
-  a search interface prompt. The skill inputs structured search parameters and outputs a list
-  of candidate products from the search results page.
+description: Performs an initial product search using a web interface by generating appropriate search keywords based on interpreted query criteria. Use when starting a product discovery task, when returning to search results after rejecting a product, or when the observation contains a search interface prompt. The skill inputs structured search parameters and outputs a list of candidate products from the search results page.
 ---
 # Skill: WebShop Product Search
 

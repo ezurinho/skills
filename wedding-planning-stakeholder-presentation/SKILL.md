@@ -1,8 +1,6 @@
 ---
 name: wedding-planning-stakeholder-presentation
-description: |
-  Present wedding planner findings and proposals to decision-makers and stakeholders.
-  TRIGGERS - Use when a wedding planner needs a stakeholder presentation for couples and their families in venues, suppliers and planning offices.
+description: Present wedding planner findings and proposals to decision-makers and stakeholders. TRIGGERS - Use when a wedding planner needs a stakeholder presentation for couples and their families in venues, suppliers and planning offices.
 category: Wedding Planning
 license: MIT
 version: 1.0

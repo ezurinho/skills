@@ -1,10 +1,6 @@
 ---
 name: wiki-ingest-pdf
-description: >-
-  Use when adding one or more PDF files as sources in a llm-wiki knowledge base.
-  Covers source folder creation, PDF extraction, structured analysis, index update,
-  and wiki ingest. Triggers on: "add this PDF to the wiki", "ingest this paper",
-  "create a source for this file", "add as source in my wiki".
+description: "Use when adding one or more PDF files as sources in a llm-wiki knowledge base. Covers source folder creation, PDF extraction, structured analysis, index update, and wiki ingest. Triggers on: \"add this PDF to the wiki\", \"ingest this paper\", \"create a source for this file\", \"add as source in my wiki\"."
 metadata:
   version: "1.0.0"
 ---

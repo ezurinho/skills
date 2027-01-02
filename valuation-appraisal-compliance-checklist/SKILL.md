@@ -1,8 +1,6 @@
 ---
 name: valuation-appraisal-compliance-checklist
-description: |
-  Check work in properties and surveying offices against the laws, standards and codes that govern a chartered valuation surveyor.
-  TRIGGERS - Use when a chartered valuation surveyor needs a compliance & standards checklist for lenders, buyers, sellers and investors in properties and surveying offices.
+description: Check work in properties and surveying offices against the laws, standards and codes that govern a chartered valuation surveyor. TRIGGERS - Use when a chartered valuation surveyor needs a compliance & standards checklist for lenders, buyers, sellers and investors in properties and surveying offices.
 category: Valuation & Appraisal
 license: MIT
 version: 1.0

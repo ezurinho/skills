@@ -1,8 +1,6 @@
 ---
 name: wind-energy-handover-briefing
-description: |
-  Hand over energy companies and grid operators or active work to another professional without losing critical detail.
-  TRIGGERS - Use when a wind turbine technician needs a handover briefing for energy companies and grid operators in wind farms onshore and offshore.
+description: Hand over energy companies and grid operators or active work to another professional without losing critical detail. TRIGGERS - Use when a wind turbine technician needs a handover briefing for energy companies and grid operators in wind farms onshore and offshore.
 category: Wind Energy
 license: MIT
 version: 1.0

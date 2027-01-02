@@ -1,10 +1,6 @@
 ---
 name: zoho-calendar
-description: |
-  Zoho Calendar API integration with managed OAuth. Manage calendars and events with full scheduling capabilities.
-  Use this skill when users want to read, create, update, or delete calendar events, manage calendars, or schedule meetings.
-  For other third party apps, use the api-gateway skill (https://clawhub.ai/byungkyu/api-gateway).
-  Requires network access and valid Maton API key.
+description: Zoho Calendar API integration with managed OAuth. Manage calendars and events with full scheduling capabilities. Use this skill when users want to read, create, update, or delete calendar events, manage calendars, or schedule meetings. For other third party apps, use the api-gateway skill (https://clawhub.ai/byungkyu/api-gateway). Requires network access and valid Maton API key.
 metadata:
   author: maton
   version: "1.0"

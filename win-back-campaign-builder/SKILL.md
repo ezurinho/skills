@@ -1,5 +1,5 @@
 ---
-name: MAR-071-win-back-campaign-builder
+name: win-back-campaign-builder
 description: "Generated Generative skill for Marketing. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

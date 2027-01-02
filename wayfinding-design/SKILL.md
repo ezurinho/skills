@@ -1,8 +1,6 @@
 ---
 name: wayfinding-design
-description: |
-  Design wayfinding systems.
-  TRIGGERS - Use when user needs help with wayfinding-design related tasks.
+description: Design wayfinding systems. TRIGGERS - Use when user needs help with wayfinding-design related tasks.
 category: Architecture
 version: 1.0
 ---

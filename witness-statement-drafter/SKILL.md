@@ -1,11 +1,7 @@
 ---
 disable-model-invocation: true
 name: witness-statement-drafter
-description: >-
-  Draft first-person witness statements, affidavits, declarations, or proofs of
-  evidence from a witness's own account. Use when factual evidence must identify
-  personal knowledge, information sources, documents, exhibits, uncertainty,
-  language, preparation method, and current forum formalities.
+description: Draft first-person witness statements, affidavits, declarations, or proofs of evidence from a witness's own account. Use when factual evidence must identify personal knowledge, information sources, documents, exhibits, uncertainty, language, preparation method, and current forum formalities.
 ---
 
 # Witness Statement Drafter

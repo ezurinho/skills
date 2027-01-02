@@ -1,8 +1,6 @@
 ---
 name: water-treatment-supplies-procurement
-description: |
-  Specify, source and manage the supplies and materials used in treatment works and pumping stations.
-  TRIGGERS - Use when a water treatment operator needs a supplies & procurement for the public, via water companies in treatment works and pumping stations.
+description: Specify, source and manage the supplies and materials used in treatment works and pumping stations. TRIGGERS - Use when a water treatment operator needs a supplies & procurement for the public, via water companies in treatment works and pumping stations.
 category: Water Treatment
 license: MIT
 version: 1.0

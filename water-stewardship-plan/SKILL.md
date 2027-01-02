@@ -1,8 +1,6 @@
 ---
 name: water-stewardship-plan
-description: |
-  Design water stewardship plans.
-  TRIGGERS - Use when user needs help with water-stewardship-plan related tasks.
+description: Design water stewardship plans. TRIGGERS - Use when user needs help with water-stewardship-plan related tasks.
 category: Sustainability
 version: 1.0
 ---

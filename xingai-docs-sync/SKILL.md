@@ -1,13 +1,6 @@
 ---
 name: xingai-docs-sync
-description: >-
-  Syncs XingAI product docs to each repo's real conventions: bilingual ADRs,
-  ADR index/graphs, README version notes, plan checkboxes, BDRs in
-  business-plan, and CQRS/cross-repo link rules. Use when adding or updating
-  ADRs, README version notes, docs indexes, InvestSim/Invest AI/Research AI
-  docs, business-plan BDRs, docs sync, or /xingai-docs-sync. Complements
-  xingai-docs-pack (blog/design/wiki pack); this skill owns per-repo ADR+README
-  convention fidelity.
+description: "Syncs XingAI product docs to each repo's real conventions: bilingual ADRs, ADR index/graphs, README version notes, plan checkboxes, BDRs in business-plan, and CQRS/cross-repo link rules. Use when adding or updating ADRs, README version notes, docs indexes, InvestSim/Invest AI/Research AI docs, business-plan BDRs, docs sync, or /xingai-docs-sync. Complements xingai-docs-pack (blog/design/wiki pack); this skill owns per-repo ADR+README convention fidelity."
 ---
 
 # XingAI Docs Sync — Per-Repo ADR / README Conventions

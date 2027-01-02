@@ -1,8 +1,6 @@
 ---
 name: web-manifest
-description: |
-  Create web app manifests for PWA configuration.
-  TRIGGERS - Use when user needs help with web-manifest related tasks.
+description: Create web app manifests for PWA configuration. TRIGGERS - Use when user needs help with web-manifest related tasks.
 category: Development
 version: 1.0
 ---

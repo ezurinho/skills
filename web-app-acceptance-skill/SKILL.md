@@ -1,5 +1,5 @@
 ---
-name: web-app-acceptance
+name: web-app-acceptance-skill
 description: 对本地 Web 项目进行交付风险评审，并给出可发布、有条件发布或不建议发布的依据。当用户要求发布前判断、验收关键用户路径、评估问题是否阻塞、检查构建与链接，或需要一份可解释的发布决策单时使用。
 ---
 

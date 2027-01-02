@@ -1,7 +1,6 @@
 ---
 name: webflow-observability
-description: >-
-  Instrument a Webflow integration around API budgets, errors, cache behavior, webhooks, and deployments without leaking sensitive data. Use when adding metrics, logs, traces, or alerts. Trigger with "monitor Webflow", "Webflow observability", or "Webflow alerts".
+description: Instrument a Webflow integration around API budgets, errors, cache behavior, webhooks, and deployments without leaking sensitive data. Use when adding metrics, logs, traces, or alerts. Trigger with "monitor Webflow", "Webflow observability", or "Webflow alerts".
 argument-hint: "[project-path] [service-or-environment]"
 allowed-tools: Read, Glob, Grep, WebFetch, Write, Edit
 version: 1.6.0

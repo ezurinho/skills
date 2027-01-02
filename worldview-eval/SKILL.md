@@ -1,13 +1,6 @@
 ---
 name: worldview-eval
-description: >
-  Run a reproducible, audit-hardened Attention Heads Observatory evaluation
-  (PI-18 Primal World Beliefs, Worldview-42, Epistemic Backbone v0.2, or
-  Behavioral Fuzzer) against a frontier model, export immutable JSONL logs,
-  verify negative controls, and compile an RPG portrait or Fault-Line Atlas.
-  USE WHEN: /worldview-eval, "run worldview eval", "benchmark this model's
-  worldview", "epistemic backbone eval", "compile observatory portrait".
-  NOT FOR: generic vibe-check prompting without logged JSONL provenance.
+description: "Run a reproducible, audit-hardened Attention Heads Observatory evaluation (PI-18 Primal World Beliefs, Worldview-42, Epistemic Backbone v0.2, or Behavioral Fuzzer) against a frontier model, export immutable JSONL logs, verify negative controls, and compile an RPG portrait or Fault-Line Atlas. USE WHEN: /worldview-eval, \"run worldview eval\", \"benchmark this model's worldview\", \"epistemic backbone eval\", \"compile observatory portrait\". NOT FOR: generic vibe-check prompting without logged JSONL provenance."
 ---
 
 # Worldview Eval (Attention Heads Model Observatory)

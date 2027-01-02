@@ -1,8 +1,6 @@
 ---
 name: vocational-training-follow-up-maintenance
-description: |
-  Plan follow-up and maintenance so gains for apprentices, trainees and employers are checked and sustained.
-  TRIGGERS - Use when a vocational trainer and assessor needs a follow-up & maintenance schedule for apprentices, trainees and employers in training centres, workplaces and online.
+description: Plan follow-up and maintenance so gains for apprentices, trainees and employers are checked and sustained. TRIGGERS - Use when a vocational trainer and assessor needs a follow-up & maintenance schedule for apprentices, trainees and employers in training centres, workplaces and online.
 category: Vocational Training
 license: MIT
 version: 1.0

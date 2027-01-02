@@ -1,5 +1,5 @@
 ---
-name: portfolio-site
+name: zo-portfolio-site
 description: Build a personal portfolio to showcase your work and resume.
 metadata:
   author: Zo

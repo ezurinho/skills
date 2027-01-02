@@ -1,8 +1,6 @@
 ---
 name: warehouse-management-stakeholder-presentation
-description: |
-  Present warehouse manager findings and proposals to decision-makers and stakeholders.
-  TRIGGERS - Use when a warehouse manager needs a stakeholder presentation for retailers, manufacturers and distribution clients in warehouses and distribution centres.
+description: Present warehouse manager findings and proposals to decision-makers and stakeholders. TRIGGERS - Use when a warehouse manager needs a stakeholder presentation for retailers, manufacturers and distribution clients in warehouses and distribution centres.
 category: Warehouse Management
 license: MIT
 version: 1.0

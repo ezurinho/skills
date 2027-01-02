@@ -1,8 +1,6 @@
 ---
 name: "workflow-state-machines"
-description: >-
-  Use when designing, implementing, or debugging complex agentic workflows using state machine patterns. 
-  Keywords: state machine, durable execution, agent orchestration, graph-based agents, workflow checkpoints, C4 protocol.
+description: "Use when designing, implementing, or debugging complex agentic workflows using state machine patterns. Keywords: state machine, durable execution, agent orchestration, graph-based agents, workflow checkpoints, C4 protocol."
 ---
 
 # Workflow State Machines

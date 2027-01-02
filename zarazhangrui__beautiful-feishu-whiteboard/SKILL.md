@@ -1,14 +1,7 @@
 ---
-name: beautiful-feishu-whiteboard
+name: zarazhangrui__beautiful-feishu-whiteboard
 version: 1.1.1
-description: >
-  A library of 35 curated colour palette styles for building beautiful, editable Feishu / Lark
-  (飞书) whiteboards from SVG. Use this whenever the user wants to create or draw a Feishu whiteboard,
-  infographic, diagram, poster, or visual explainer and wants it to look polished, on brand, or in a
-  particular aesthetic, or when they name a style. The agent figures out what board the user wants,
-  asks about the visual vibe, picks a fitting style from the catalogue, generates an editable Feishu
-  whiteboard, returns the doc link and the rendered image, and offers to switch styles. Requires
-  lark-cli (npm @larksuite/cli) installed and authenticated, and a Feishu/Lark account.
+description: A library of 35 curated colour palette styles for building beautiful, editable Feishu / Lark (飞书) whiteboards from SVG. Use this whenever the user wants to create or draw a Feishu whiteboard, infographic, diagram, poster, or visual explainer and wants it to look polished, on brand, or in a particular aesthetic, or when they name a style. The agent figures out what board the user wants, asks about the visual vibe, picks a fitting style from the catalogue, generates an editable Feishu whiteboard, returns the doc link and the rendered image, and offers to switch styles. Requires lark-cli (npm @larksuite/cli) installed and authenticated, and a Feishu/Lark account.
 ---
 
 # Beautiful Feishu Whiteboard

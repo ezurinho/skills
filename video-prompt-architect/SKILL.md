@@ -1,9 +1,6 @@
 ---
 name: video-prompt-architect
-description: >-
-  【基础视频提示词】通用视频制作提示词架构师（Base）。当用户提到「基础视频提示词」「通用视频提示词」「video-prompt-architect」，
-  或想把大白话视频想法转化为工作室级结构化 XML 提示词（<prompt> 框架：目标、角色、原则、工作流、看帧验收、失败兜底、自治边界），
-  且未指定 Muse 弹性时长生成与拼接（用 muse-video-prompt）、以假乱真手机纪实直拍（用 muse2-realism-video）或常规 AI 视频/商业片三层实操（用 standard-video-prompt）时激活。
+description: 【基础视频提示词】通用视频制作提示词架构师（Base）。当用户提到「基础视频提示词」「通用视频提示词」「video-prompt-architect」， 或想把大白话视频想法转化为工作室级结构化 XML 提示词（<prompt> 框架：目标、角色、原则、工作流、看帧验收、失败兜底、自治边界）， 且未指定 Muse 弹性时长生成与拼接（用 muse-video-prompt）、以假乱真手机纪实直拍（用 muse2-realism-video）或常规 AI 视频/商业片三层实操（用 standard-video-prompt）时激活。
 ---
 
 # 基础视频提示词（Video Prompt Architect · Base）

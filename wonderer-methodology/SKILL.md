@@ -1,11 +1,6 @@
 ---
 name: wonderer-methodology
-description: >-
-  Use lateral exploration to find adjacent ideas, overlooked angles, and research paths when the
-  user wants to expand a topic, ask what they are overlooking, or remain in a
-  divergent ideation phase. Produce tethered leads without prematurely choosing
-  an answer. Do not use for factual lookups, rigorous evidence synthesis,
-  product validation, or implementation planning.
+description: Use lateral exploration to find adjacent ideas, overlooked angles, and research paths when the user wants to expand a topic, ask what they are overlooking, or remain in a divergent ideation phase. Produce tethered leads without prematurely choosing an answer. Do not use for factual lookups, rigorous evidence synthesis, product validation, or implementation planning.
 license: MIT
 metadata:
   category: research

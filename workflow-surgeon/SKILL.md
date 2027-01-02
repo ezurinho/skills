@@ -1,5 +1,5 @@
 ---
-name: Workflow Surgeon
+name: workflow-surgeon
 description: Repairs broken GitHub workflow behavior and action sequencing.
 ---
 

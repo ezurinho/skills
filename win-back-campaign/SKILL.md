@@ -1,8 +1,6 @@
 ---
 name: win-back-campaign
-description: |
-  Design win-back campaigns to re-engage lapsed customers with targeted offers.
-  TRIGGERS - Use when user needs help with win-back-campaign related tasks.
+description: Design win-back campaigns to re-engage lapsed customers with targeted offers. TRIGGERS - Use when user needs help with win-back-campaign related tasks.
 category: Sales & Marketing
 version: 1.0
 ---

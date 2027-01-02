@@ -1,8 +1,6 @@
 ---
 name: wildlife-management-stakeholder-presentation
-description: |
-  Present wildlife manager findings and proposals to decision-makers and stakeholders.
-  TRIGGERS - Use when a wildlife manager needs a stakeholder presentation for conservation bodies, landowners and the public in reserves, estates and rural areas.
+description: Present wildlife manager findings and proposals to decision-makers and stakeholders. TRIGGERS - Use when a wildlife manager needs a stakeholder presentation for conservation bodies, landowners and the public in reserves, estates and rural areas.
 category: Wildlife Management
 license: MIT
 version: 1.0

@@ -1,5 +1,5 @@
 ---
-name: n8n-workflow-patterns
+name: workflow-automation-n8n-workflow-patterns
 description: "Proven architectural patterns for building n8n workflows."
 risk: unknown
 source: community

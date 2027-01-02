@@ -1,8 +1,6 @@
 ---
 name: vendor-agreement-writer
-description: |
-  Write vendor agreements with SLAs.
-  TRIGGERS - Use when user needs help with vendor-agreement-writer related tasks.
+description: Write vendor agreements with SLAs. TRIGGERS - Use when user needs help with vendor-agreement-writer related tasks.
 category: Legal
 version: 1.0
 ---

@@ -1,11 +1,6 @@
 ---
 name: x-repurpose
-description: >-
-  Turn one long asset - a YouTube video, podcast, newsletter, blog post,
-  transcript, LinkedIn post or client call - into a week of X posts and one
-  thread. Use when the user says "repurpose this", "turn this into tweets",
-  "I have a video/newsletter/transcript", or pastes a long piece of content and
-  wants it on X.
+description: Turn one long asset - a YouTube video, podcast, newsletter, blog post, transcript, LinkedIn post or client call - into a week of X posts and one thread. Use when the user says "repurpose this", "turn this into tweets", "I have a video/newsletter/transcript", or pastes a long piece of content and wants it on X.
 ---
 
 # x-repurpose

@@ -1,11 +1,6 @@
 ---
 name: video-ad
-description: >
-  Create scroll-stopping video ads with Pexo. Give it your product, brand, or a photo and Pexo
-  writes the hook, sequences the shots, picks the best models, and delivers a finished ad with
-  music — ready to run on Meta, TikTok, or YouTube. Use for advertising/promo video: "video ad",
-  "make an ad", "product ad", "promo video", "commercial". NOT for explainer or tutorial content
-  (use the explainer-video skill).
+description: "Create scroll-stopping video ads with Pexo. Give it your product, brand, or a photo and Pexo writes the hook, sequences the shots, picks the best models, and delivers a finished ad with music — ready to run on Meta, TikTok, or YouTube. Use for advertising/promo video: \"video ad\", \"make an ad\", \"product ad\", \"promo video\", \"commercial\". NOT for explainer or tutorial content (use the explainer-video skill)."
 homepage: https://pexo.ai
 repository: https://github.com/pexoai/pexo-skills
 version: "0.1.0"

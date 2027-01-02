@@ -5,9 +5,7 @@ disable-model-invocation: true
 name: website-bootstrap
 skill-dependencies:
   - node-deps-bumper
-description:
-  Bootstrap a Vite or Next.js website in the current or specified folder. Update both local templates first, including
-  major versions.
+description: Bootstrap a Vite or Next.js website in the current or specified folder. Update both local templates first, including major versions.
 ---
 
 # Website Bootstrap

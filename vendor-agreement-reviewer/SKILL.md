@@ -1,5 +1,5 @@
 ---
-name: LEG-027-vendor-agreement-reviewer
+name: vendor-agreement-reviewer
 description: "Generated Analytical skill for Legal. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

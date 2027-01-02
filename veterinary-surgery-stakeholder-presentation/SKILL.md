@@ -1,8 +1,6 @@
 ---
 name: veterinary-surgery-stakeholder-presentation
-description: |
-  Present veterinary surgeon findings and proposals to decision-makers and stakeholders.
-  TRIGGERS - Use when a veterinary surgeon needs a stakeholder presentation for animals and their owners in a veterinary practice and animal hospital.
+description: Present veterinary surgeon findings and proposals to decision-makers and stakeholders. TRIGGERS - Use when a veterinary surgeon needs a stakeholder presentation for animals and their owners in a veterinary practice and animal hospital.
 category: Veterinary Surgery
 license: MIT
 version: 1.0

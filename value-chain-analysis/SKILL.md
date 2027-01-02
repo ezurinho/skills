@@ -1,8 +1,6 @@
 ---
 name: value-chain-analysis
-description: |
-  Conduct value chain analyses.
-  TRIGGERS - Use when user needs help with value-chain-analysis related tasks.
+description: Conduct value chain analyses. TRIGGERS - Use when user needs help with value-chain-analysis related tasks.
 category: Consulting
 version: 1.0
 ---

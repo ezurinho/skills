@@ -1,8 +1,6 @@
 ---
 name: wildlife-management-mentoring-training
-description: |
-  Train and mentor junior colleagues toward competent, safe wildlife manager practice.
-  TRIGGERS - Use when a wildlife manager needs a mentoring & training junior staff for conservation bodies, landowners and the public in reserves, estates and rural areas.
+description: Train and mentor junior colleagues toward competent, safe wildlife manager practice. TRIGGERS - Use when a wildlife manager needs a mentoring & training junior staff for conservation bodies, landowners and the public in reserves, estates and rural areas.
 category: Wildlife Management
 license: MIT
 version: 1.0

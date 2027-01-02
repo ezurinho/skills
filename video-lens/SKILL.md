@@ -1,9 +1,6 @@
 ---
 name: video-lens
-description: >-
-  Use when the user shares a YouTube URL or video transcript and wants a
-  structured summary, timestamped outline, key takeaways, or an interactive HTML
-  video study/report.
+description: Use when the user shares a YouTube URL or video transcript and wants a structured summary, timestamped outline, key takeaways, or an interactive HTML video study/report.
 ---
 
 # Video Lens

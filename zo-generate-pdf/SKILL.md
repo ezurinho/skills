@@ -1,5 +1,5 @@
 ---
-name: generate-pdf
+name: zo-generate-pdf
 description: Convert Markdown files to PDF format with professional formatting
 metadata:
   author: Zo

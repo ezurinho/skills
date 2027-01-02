@@ -1,8 +1,6 @@
 ---
 name: valuation-appraisal-risk-assessment
-description: |
-  Identify, score and control the risks in work for lenders, buyers, sellers and investors in properties and surveying offices.
-  TRIGGERS - Use when a chartered valuation surveyor needs a risk assessment for lenders, buyers, sellers and investors in properties and surveying offices.
+description: Identify, score and control the risks in work for lenders, buyers, sellers and investors in properties and surveying offices. TRIGGERS - Use when a chartered valuation surveyor needs a risk assessment for lenders, buyers, sellers and investors in properties and surveying offices.
 category: Valuation & Appraisal
 license: MIT
 version: 1.0

@@ -1,12 +1,6 @@
 ---
 name: writing-python
-description: >-
-  Conventions for writing and refactoring Python: SRP classes/files, file
-  ownership, strategy and gateway/service layout, package __init__ exports,
-  named imports, no stubs or lazy export helpers, clean import DAGs, tests
-  stay out of production, and a recommended backend server layout. Use whenever
-  creating, editing, moving, or reviewing Python code (.py files, packages,
-  refactors).
+description: "Conventions for writing and refactoring Python: SRP classes/files, file ownership, strategy and gateway/service layout, package __init__ exports, named imports, no stubs or lazy export helpers, clean import DAGs, tests stay out of production, and a recommended backend server layout. Use whenever creating, editing, moving, or reviewing Python code (.py files, packages, refactors)."
 ---
 
 # Writing Python

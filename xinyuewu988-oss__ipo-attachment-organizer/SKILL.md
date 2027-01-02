@@ -1,5 +1,5 @@
 ---
-name: ipo-attachment-organizer
+name: xinyuewu988-oss__ipo-attachment-organizer
 description: Inventory IPO project files, identify working-paper fields and explicit attachment requests, rank local attachment candidates, and organize only human-approved copies. Use when preparing IPO evidence for review.
 ---
 

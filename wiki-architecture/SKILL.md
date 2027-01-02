@@ -1,8 +1,6 @@
 ---
 name: wiki-architecture
-description: |
-  Design internal wiki architectures.
-  TRIGGERS - Use when user needs help with wiki-architecture related tasks.
+description: Design internal wiki architectures. TRIGGERS - Use when user needs help with wiki-architecture related tasks.
 category: Operations
 version: 1.0
 ---

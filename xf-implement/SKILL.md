@@ -1,12 +1,6 @@
 ---
 name: xf-implement
-description: >
-  Use this skill when the user asks to "implement this in XF", "generate XF
-  code for...", "build this feature following XF/CFAM", "write an XF component
-  for...", "program this in XF", "code this the XF way", "turn this design into
-  XF code", or hands you a feature/requirement and wants the actual
-  XF-compliant implementation. Use after a plan exists (or build the plan
-  inline) — this skill produces real source files.
+description: Use this skill when the user asks to "implement this in XF", "generate XF code for...", "build this feature following XF/CFAM", "write an XF component for...", "program this in XF", "code this the XF way", "turn this design into XF code", or hands you a feature/requirement and wants the actual XF-compliant implementation. Use after a plan exists (or build the plan inline) — this skill produces real source files.
 metadata:
   version: "0.5.0"
 ---

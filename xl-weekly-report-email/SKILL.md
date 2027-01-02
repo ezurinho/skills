@@ -1,5 +1,5 @@
 ---
-name: Weekly Report Email
+name: xl-weekly-report-email
 description: 通用周报收集和邮件推送技能，支持交互式填写周报内容，自动计算周数和日期范围，生成美观的HTML格式邮件。
 emoji: 📧
 trigger: 写周报

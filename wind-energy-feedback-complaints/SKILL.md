@@ -1,8 +1,6 @@
 ---
 name: wind-energy-feedback-complaints
-description: |
-  Collect feedback from energy companies and grid operators and handle complaints fairly and visibly.
-  TRIGGERS - Use when a wind turbine technician needs a feedback & complaints handling for energy companies and grid operators in wind farms onshore and offshore.
+description: Collect feedback from energy companies and grid operators and handle complaints fairly and visibly. TRIGGERS - Use when a wind turbine technician needs a feedback & complaints handling for energy companies and grid operators in wind farms onshore and offshore.
 category: Wind Energy
 license: MIT
 version: 1.0

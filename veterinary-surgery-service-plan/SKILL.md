@@ -1,8 +1,6 @@
 ---
 name: veterinary-surgery-service-plan
-description: |
-  Design a realistic, measurable service plan for animals and their owners as a veterinary surgeon.
-  TRIGGERS - Use when a veterinary surgeon needs a service plan design for animals and their owners in a veterinary practice and animal hospital.
+description: Design a realistic, measurable service plan for animals and their owners as a veterinary surgeon. TRIGGERS - Use when a veterinary surgeon needs a service plan design for animals and their owners in a veterinary practice and animal hospital.
 category: Veterinary Surgery
 license: MIT
 version: 1.0

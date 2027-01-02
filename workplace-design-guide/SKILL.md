@@ -1,8 +1,6 @@
 ---
 name: workplace-design-guide
-description: |
-  Design workplace layouts for productivity.
-  TRIGGERS - Use when user needs help with workplace-design-guide related tasks.
+description: Design workplace layouts for productivity. TRIGGERS - Use when user needs help with workplace-design-guide related tasks.
 category: HR & People
 version: 1.0
 ---

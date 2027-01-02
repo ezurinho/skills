@@ -1,12 +1,6 @@
 ---
 name: verifying-before-claiming-done
-description: >
-  Requires deterministic evidence before the agent tells the user a
-  task, fix, or feature is complete or working. Use before any
-  message that declares something done, fixed, or working — forces
-  an actual build/lint/test run or a traced code path, and honest
-  reporting when verification isn't possible, instead of asserting
-  success.
+description: Requires deterministic evidence before the agent tells the user a task, fix, or feature is complete or working. Use before any message that declares something done, fixed, or working — forces an actual build/lint/test run or a traced code path, and honest reporting when verification isn't possible, instead of asserting success.
 ---
 
 # Verify Before Claiming Done

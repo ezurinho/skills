@@ -1,4 +1,5 @@
 ---
+name: valid-frontmatter
 id: valid-frontmatter-skill
 description: A valid skill driven by frontmatter
 activation: always

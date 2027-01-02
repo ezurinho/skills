@@ -1,8 +1,6 @@
 ---
 name: wind-energy-cost-estimate-quotes
-description: |
-  Build transparent, defensible cost estimates and quotes as a wind turbine technician.
-  TRIGGERS - Use when a wind turbine technician needs a cost estimates & quotes for energy companies and grid operators in wind farms onshore and offshore.
+description: Build transparent, defensible cost estimates and quotes as a wind turbine technician. TRIGGERS - Use when a wind turbine technician needs a cost estimates & quotes for energy companies and grid operators in wind farms onshore and offshore.
 category: Wind Energy
 license: MIT
 version: 1.0

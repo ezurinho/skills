@@ -1,8 +1,6 @@
 ---
 name: warehouse-management-system
-description: |
-  Design warehouse management systems.
-  TRIGGERS - Use when user needs help with warehouse-management-system related tasks.
+description: Design warehouse management systems. TRIGGERS - Use when user needs help with warehouse-management-system related tasks.
 category: Transportation
 version: 1.0
 ---

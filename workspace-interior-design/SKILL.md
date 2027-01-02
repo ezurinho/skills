@@ -1,8 +1,6 @@
 ---
 name: workspace-interior-design
-description: |
-  Design workspace interiors.
-  TRIGGERS - Use when user needs help with workspace-interior-design related tasks.
+description: Design workspace interiors. TRIGGERS - Use when user needs help with workspace-interior-design related tasks.
 category: Interior Design
 version: 1.0
 ---

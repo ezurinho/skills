@@ -1,8 +1,6 @@
 ---
 name: veterinary-nursing-safety-protocol
-description: |
-  Work safely in a veterinary practice: a practical safety protocol for a veterinary nurse and animals in care and their owners.
-  TRIGGERS - Use when a veterinary nurse needs a safety protocol for animals in care and their owners in a veterinary practice.
+description: "Work safely in a veterinary practice: a practical safety protocol for a veterinary nurse and animals in care and their owners. TRIGGERS - Use when a veterinary nurse needs a safety protocol for animals in care and their owners in a veterinary practice."
 category: Veterinary Nursing
 license: MIT
 version: 1.0

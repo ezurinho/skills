@@ -1,11 +1,6 @@
 ---
 name: xingai-project-pick
-description: >-
-  Decides which XingAI project to create or upgrade next from an Opportunity
-  Radar issue (same context as the newsletter email). Emits a bilingual Decision
-  Card with one PICK, rejected alternatives, and do-not-build lines. Use when
-  the user asks to pick a XingAI project, 立项选型, Project Pick, Build Gate,
-  portfolio bet, or which opportunity from a Radar issue/email to build.
+description: Decides which XingAI project to create or upgrade next from an Opportunity Radar issue (same context as the newsletter email). Emits a bilingual Decision Card with one PICK, rejected alternatives, and do-not-build lines. Use when the user asks to pick a XingAI project, 立项选型, Project Pick, Build Gate, portfolio bet, or which opportunity from a Radar issue/email to build.
 ---
 
 # XingAI Project Pick

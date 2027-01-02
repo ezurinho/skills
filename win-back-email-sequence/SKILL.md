@@ -1,8 +1,6 @@
 ---
 name: win-back-email-sequence
-description: |
-  Write win-back email campaigns.
-  TRIGGERS - Use when user needs help with win-back-email-sequence related tasks.
+description: Write win-back email campaigns. TRIGGERS - Use when user needs help with win-back-email-sequence related tasks.
 category: Content Creation
 version: 1.0
 ---

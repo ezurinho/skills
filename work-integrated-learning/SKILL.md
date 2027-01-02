@@ -1,8 +1,6 @@
 ---
 name: work-integrated-learning
-description: |
-  Design work-integrated learning programs.
-  TRIGGERS - Use when user needs help with work-integrated-learning related tasks.
+description: Design work-integrated learning programs. TRIGGERS - Use when user needs help with work-integrated-learning related tasks.
 category: Education
 version: 1.0
 ---

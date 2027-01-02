@@ -1,8 +1,6 @@
 ---
 name: vegetarian-nutrition-plan
-description: |
-  Design vegetarian nutrition.
-  TRIGGERS - Use when user needs help with vegetarian-nutrition-plan related tasks.
+description: Design vegetarian nutrition. TRIGGERS - Use when user needs help with vegetarian-nutrition-plan related tasks.
 category: Fitness & Nutrition
 version: 1.0
 ---

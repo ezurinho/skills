@@ -1,8 +1,6 @@
 ---
 name: wellness-coaching-business
-description: |
-  Plan wellness coaching businesses.
-  TRIGGERS - Use when user needs help with wellness-coaching-business related tasks.
+description: Plan wellness coaching businesses. TRIGGERS - Use when user needs help with wellness-coaching-business related tasks.
 category: Wellness
 version: 1.0
 ---

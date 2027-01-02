@@ -1,11 +1,7 @@
 ---
 name: xquik-social-data
 version: 1.0.0
-description: >
-  Prepare and normalize Xquik X data for MCP clients. Build request plans for
-  tweet search, tweet lookup, and trends, or normalize supplied Xquik JSON into
-  compact records. Trigger when the user asks for Xquik, X data, Twitter data,
-  tweet search, trends, or social data ingest.
+description: Prepare and normalize Xquik X data for MCP clients. Build request plans for tweet search, tweet lookup, and trends, or normalize supplied Xquik JSON into compact records. Trigger when the user asks for Xquik, X data, Twitter data, tweet search, trends, or social data ingest.
 author: Xquik-dev
 license: MIT
 category: social-data

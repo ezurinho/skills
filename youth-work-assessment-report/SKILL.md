@@ -1,8 +1,6 @@
 ---
 name: youth-work-assessment-report
-description: |
-  Assess young people and their communities and write a defensible findings report as a youth worker.
-  TRIGGERS - Use when a youth worker needs a assessment & findings report for young people and their communities in youth centres, schools and outreach settings.
+description: Assess young people and their communities and write a defensible findings report as a youth worker. TRIGGERS - Use when a youth worker needs a assessment & findings report for young people and their communities in youth centres, schools and outreach settings.
 category: Youth Work
 license: MIT
 version: 1.0

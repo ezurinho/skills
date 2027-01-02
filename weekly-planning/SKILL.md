@@ -1,8 +1,6 @@
 ---
 name: weekly-planning
-description: |
-  Design weekly planning templates with priorities.
-  TRIGGERS - Use when user needs help with weekly-planning related tasks.
+description: Design weekly planning templates with priorities. TRIGGERS - Use when user needs help with weekly-planning related tasks.
 category: Personal Development
 version: 1.0
 ---

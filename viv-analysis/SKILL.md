@@ -1,9 +1,6 @@
 ---
 name: viv-analysis
-description: Assess vortex-induced vibration (VIV) for risers and tubular members
-  with natural frequency and safety factor calculations. Use for VIV susceptibility
-  analysis, natural frequency calculation, vortex shedding assessment, and tubular
-  member fatigue from VIV.
+description: Assess vortex-induced vibration (VIV) for risers and tubular members with natural frequency and safety factor calculations. Use for VIV susceptibility analysis, natural frequency calculation, vortex shedding assessment, and tubular member fatigue from VIV.
 updated: '2026-01-07'
 ---
 # VIV Analysis Skill

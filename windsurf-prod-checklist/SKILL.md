@@ -1,17 +1,11 @@
 ---
 name: windsurf-prod-checklist
-description: 'Execute Devin Desktop (formerly Windsurf) production readiness checklist for team and enterprise
-  deployments.
+description: "'Execute Devin Desktop (formerly Windsurf) production readiness checklist for team and enterprise deployments. Use when rolling out Windsurf to a team, preparing for enterprise deployment, or auditing production configuration. Trigger with phrases like \"windsurf production\", \"windsurf team rollout\", \"windsurf go-live\", \"windsurf enterprise deploy\", \"windsurf checklist\". '"
 
-  Use when rolling out Windsurf to a team, preparing for enterprise deployment,
 
-  or auditing production configuration.
 
-  Trigger with phrases like "windsurf production", "windsurf team rollout",
 
-  "windsurf go-live", "windsurf enterprise deploy", "windsurf checklist".
 
-  '
 allowed-tools: Read, Grep
 argument-hint: "[scope or requirements]"
 version: 1.12.0

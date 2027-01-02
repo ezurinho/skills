@@ -1,10 +1,6 @@
 ---
 name: user-guide-screenshot
-description: >-
-  Captures light-mode screenshots for CMS user-guide pages, stores them under
-  xituan_agent/user_guide with the same layout as S3 user_guide/, and syncs
-  that folder to the dev bucket. Use when adding or updating 使用说明 screenshots,
-  user_guide image paths, or the local-to-S3-dev sync.
+description: Captures light-mode screenshots for CMS user-guide pages, stores them under xituan_agent/user_guide with the same layout as S3 user_guide/, and syncs that folder to the dev bucket. Use when adding or updating 使用说明 screenshots, user_guide image paths, or the local-to-S3-dev sync.
 ---
 
 # User guide screenshots

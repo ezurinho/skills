@@ -1,7 +1,6 @@
 ---
 name: variant-annotation
-description: Annotate VCF variants with Ensembl VEP REST, ClinVar significance, gnomAD/population frequency context, and prioritized
-  variant ranking.
+description: Annotate VCF variants with Ensembl VEP REST, ClinVar significance, gnomAD/population frequency context, and prioritized variant ranking.
 license: MIT
 compatibility: "Needs network access to rest.ensembl.org"
 metadata:

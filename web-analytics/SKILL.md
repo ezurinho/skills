@@ -1,11 +1,6 @@
 ---
 name: web-analytics
-description: >-
-  Analyze Umami or GA4 traffic with evidence-backed specialist reviews and deliver a
-  concise portfolio pulse, decision brief, or deep dive. Use when the user asks to
-  check analytics, explain a traffic change, inspect funnels, compare site performance,
-  or prepare an analytics report. Trigger with "/analytics", "check my analytics",
-  "how's my traffic", "site stats", "traffic report", or "analytics brief".
+description: Analyze Umami or GA4 traffic with evidence-backed specialist reviews and deliver a concise portfolio pulse, decision brief, or deep dive. Use when the user asks to check analytics, explain a traffic change, inspect funnels, compare site performance, or prepare an analytics report. Trigger with "/analytics", "check my analytics", "how's my traffic", "site stats", "traffic report", or "analytics brief".
 allowed-tools: Read, Bash(date:*), Bash(curl:*), Bash(python3:*), Bash(source:*), Agent
 version: 1.5.0
 author: Jeremy Longshore <jeremy@intentsolutions.io>

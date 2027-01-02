@@ -1,8 +1,6 @@
 ---
 name: wildlife-management-records-documentation
-description: |
-  Create and maintain accurate, auditable records for work with conservation bodies, landowners and the public.
-  TRIGGERS - Use when a wildlife manager needs a records & documentation for conservation bodies, landowners and the public in reserves, estates and rural areas.
+description: Create and maintain accurate, auditable records for work with conservation bodies, landowners and the public. TRIGGERS - Use when a wildlife manager needs a records & documentation for conservation bodies, landowners and the public in reserves, estates and rural areas.
 category: Wildlife Management
 license: MIT
 version: 1.0

@@ -1,8 +1,6 @@
 ---
 name: zero-based-budgeting
-description: |
-  Implement zero-based budgeting processes.
-  TRIGGERS - Use when user needs help with zero-based-budgeting related tasks.
+description: Implement zero-based budgeting processes. TRIGGERS - Use when user needs help with zero-based-budgeting related tasks.
 category: Finance
 version: 1.0
 ---

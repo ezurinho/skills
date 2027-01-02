@@ -1,8 +1,6 @@
 ---
 name: wildlife-management-emergency-procedure
-description: |
-  Respond to emergencies in reserves, estates and rural areas calmly, in role and in the right order.
-  TRIGGERS - Use when a wildlife manager needs a emergency response procedure for conservation bodies, landowners and the public in reserves, estates and rural areas.
+description: Respond to emergencies in reserves, estates and rural areas calmly, in role and in the right order. TRIGGERS - Use when a wildlife manager needs a emergency response procedure for conservation bodies, landowners and the public in reserves, estates and rural areas.
 category: Wildlife Management
 license: MIT
 version: 1.0

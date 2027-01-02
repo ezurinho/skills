@@ -1,8 +1,6 @@
 ---
 name: vocational-training-client-explanation
-description: |
-  Explain complex vocational trainer and assessor matters to apprentices, trainees and employers in plain, honest language.
-  TRIGGERS - Use when a vocational trainer and assessor needs a client explanation & communication guide for apprentices, trainees and employers in training centres, workplaces and online.
+description: Explain complex vocational trainer and assessor matters to apprentices, trainees and employers in plain, honest language. TRIGGERS - Use when a vocational trainer and assessor needs a client explanation & communication guide for apprentices, trainees and employers in training centres, workplaces and online.
 category: Vocational Training
 license: MIT
 version: 1.0

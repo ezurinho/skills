@@ -1,8 +1,6 @@
 ---
 name: veterinary-nursing-handover-briefing
-description: |
-  Hand over animals in care and their owners or active work to another professional without losing critical detail.
-  TRIGGERS - Use when a veterinary nurse needs a handover briefing for animals in care and their owners in a veterinary practice.
+description: Hand over animals in care and their owners or active work to another professional without losing critical detail. TRIGGERS - Use when a veterinary nurse needs a handover briefing for animals in care and their owners in a veterinary practice.
 category: Veterinary Nursing
 license: MIT
 version: 1.0

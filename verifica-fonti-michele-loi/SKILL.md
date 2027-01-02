@@ -1,13 +1,6 @@
 ---
-name: verifica-fonti
-description: >
-  Controlla coerenza e plausibilità delle citazioni normative italiane ed
-  europee in un testo prodotto da un'altra skill legal-tech (o passato
-  dall'avvocato). Verifica formato, esistenza apparente, coerenza interna,
-  segnala citazioni sospette o non risolvibili. Usa quando una skill IT/EU
-  ha appena prodotto un output con riferimenti normativi, o quando
-  l'avvocato chiede esplicitamente "verifica le fonti", "controlla le
-  citazioni", "queste citazioni reggono?".
+name: verifica-fonti-michele-loi
+description: Controlla coerenza e plausibilità delle citazioni normative italiane ed europee in un testo prodotto da un'altra skill legal-tech (o passato dall'avvocato). Verifica formato, esistenza apparente, coerenza interna, segnala citazioni sospette o non risolvibili. Usa quando una skill IT/EU ha appena prodotto un output con riferimenti normativi, o quando l'avvocato chiede esplicitamente "verifica le fonti", "controlla le citazioni", "queste citazioni reggono?".
 allowed-tools:
   - WebFetch
   # Chrome MCP — Italgiure Cassazione (sncass) navigation, opt-in user-side

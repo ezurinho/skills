@@ -1,11 +1,6 @@
 ---
 name: web-article-archiver
-description: |
-  将单篇网页文章（知乎回答/专栏、微信公众号、B站专栏、飞书文档、一般博客）完整归档为 Obsidian Markdown，图片本地化到 Attachments 并以 WikiLink 注入正文。
-  触发词：「下载这篇文章」「归档这篇文章」「输出到 X 目录」「这个链接输出到」「抓取这个回答」。
-  适用场景：给定一个文章 URL 和一个目标目录，产出符合仓库规范的单篇 MD 文件（含 YAML Frontmatter、图片本地化、结构与原文一致）。
-  不适用：批量列表抓取（用 xueqiu-post-archiver / bili-dynamic-archiver）、PDF 转换、直播转录提炼（用 live-knowledge-distiller）。
-  局限：依赖用户已登录的 Chrome + Playwriter MCP 扩展；不负责 git commit/push（见「提交纪律」）。
+description: 将单篇网页文章（知乎回答/专栏、微信公众号、B站专栏、飞书文档、一般博客）完整归档为 Obsidian Markdown，图片本地化到 Attachments 并以 WikiLink 注入正文。 触发词：「下载这篇文章」「归档这篇文章」「输出到 X 目录」「这个链接输出到」「抓取这个回答」。 适用场景：给定一个文章 URL 和一个目标目录，产出符合仓库规范的单篇 MD 文件（含 YAML Frontmatter、图片本地化、结构与原文一致）。 不适用：批量列表抓取（用 xueqiu-post-archiver / bili-dynamic-archiver）、PDF 转换、直播转录提炼（用 live-knowledge-distiller）。 局限：依赖用户已登录的 Chrome + Playwriter MCP 扩展；不负责 git commit/push（见「提交纪律」）。
 metadata:
   craft:
     type: skill

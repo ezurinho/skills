@@ -1,8 +1,6 @@
 ---
 name: web3-dapp-plan
-description: |
-  Plan Web3 dApp development.
-  TRIGGERS - Use when user needs help with web3-dapp-plan related tasks.
+description: Plan Web3 dApp development. TRIGGERS - Use when user needs help with web3-dapp-plan related tasks.
 category: Crypto & Blockchain
 version: 1.0
 ---

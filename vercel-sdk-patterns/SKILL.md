@@ -1,17 +1,11 @@
 ---
 name: vercel-sdk-patterns
-description: 'Production-ready Vercel REST API patterns with typed fetch wrappers
-  and error handling.
+description: "'Production-ready Vercel REST API patterns with typed fetch wrappers and error handling. Use when integrating with the Vercel API programmatically, building deployment tools, or establishing team coding standards for Vercel API calls. Trigger with phrases like \"vercel SDK patterns\", \"vercel API wrapper\", \"vercel REST API client\", \"vercel best practices\", \"idiomatic vercel API\". '"
 
-  Use when integrating with the Vercel API programmatically, building deployment tools,
 
-  or establishing team coding standards for Vercel API calls.
 
-  Trigger with phrases like "vercel SDK patterns", "vercel API wrapper",
 
-  "vercel REST API client", "vercel best practices", "idiomatic vercel API".
 
-  '
 allowed-tools: Read, Write, Edit
 version: 1.22.0
 license: MIT

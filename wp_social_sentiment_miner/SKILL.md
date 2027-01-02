@@ -1,5 +1,5 @@
 ---
-name: wp-social-sentiment-miner
+name: wp_social_sentiment_miner
 version: "1.0.0"
 description: "Real-time cross-platform social sentiment and post scraper. Uses the Tavily tool to mine comments, reactions, and discussions on X (Twitter), LinkedIn, Reddit, and TikTok—bypassing the login blocks and paywalls that break standard scrapers."
 use_cases:

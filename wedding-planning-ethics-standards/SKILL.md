@@ -1,8 +1,6 @@
 ---
 name: wedding-planning-ethics-standards
-description: |
-  Apply the ethical codes and professional standards that govern a wedding planner.
-  TRIGGERS - Use when a wedding planner needs a ethics & professional standards for couples and their families in venues, suppliers and planning offices.
+description: Apply the ethical codes and professional standards that govern a wedding planner. TRIGGERS - Use when a wedding planner needs a ethics & professional standards for couples and their families in venues, suppliers and planning offices.
 category: Wedding Planning
 license: MIT
 version: 1.0

@@ -1,5 +1,5 @@
 ---
-name: bioconductor-zenith
+name: zenith
 description: Zenith performs gene set analysis on the result of differential expression using linear (mixed) modeling with dream by considering the correlation between gene expression traits.  This package implements the camera method from the limma package proposed by Wu and Smyth (2012).  Zenith is a simple extension of camera to be compatible with linear mixed models implemented in variancePartition::dream().
 when_to_use: Use when: Example usage of zenith on GEUVAIDIS RNA-seq; Example usage of zenith on RNA-seq; Differential expression analysis (zenith); Data normalization and preprocessing (zenith); Quality control and preprocessing (zenith). Not for: Requires R ≥ 4.2.0 and Bioconductor ≥ 3.16
 user-invocable: false

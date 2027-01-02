@@ -1,8 +1,6 @@
 ---
 name: veterinary-nursing-cost-estimate-quotes
-description: |
-  Build transparent, defensible cost estimates and quotes as a veterinary nurse.
-  TRIGGERS - Use when a veterinary nurse needs a cost estimates & quotes for animals in care and their owners in a veterinary practice.
+description: Build transparent, defensible cost estimates and quotes as a veterinary nurse. TRIGGERS - Use when a veterinary nurse needs a cost estimates & quotes for animals in care and their owners in a veterinary practice.
 category: Veterinary Nursing
 license: MIT
 version: 1.0

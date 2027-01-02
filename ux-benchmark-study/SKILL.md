@@ -1,8 +1,6 @@
 ---
 name: ux-benchmark-study
-description: |
-  Design UX benchmark studies.
-  TRIGGERS - Use when user needs help with ux-benchmark-study related tasks.
+description: Design UX benchmark studies. TRIGGERS - Use when user needs help with ux-benchmark-study related tasks.
 category: UX Design
 version: 1.0
 ---

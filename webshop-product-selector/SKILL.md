@@ -1,10 +1,6 @@
 ---
 name: webshop-product-selector
-description: >-
-  Selects the most promising product candidate from a filtered shortlist for detailed
-  inspection. Use when you are on a search results page with multiple viable items and need
-  to make a final selection based on a heuristic such as best feature match or lowest price.
-  Triggers navigation to the selected product's detail page via click[product_id].
+description: Selects the most promising product candidate from a filtered shortlist for detailed inspection. Use when you are on a search results page with multiple viable items and need to make a final selection based on a heuristic such as best feature match or lowest price. Triggers navigation to the selected product's detail page via click[product_id].
 ---
 # Instructions
 Use this skill when you are on a search results page with multiple product options that appear to meet the user's core requirements.

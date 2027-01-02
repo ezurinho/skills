@@ -1,8 +1,6 @@
 ---
 name: wind-energy-stakeholder-presentation
-description: |
-  Present wind turbine technician findings and proposals to decision-makers and stakeholders.
-  TRIGGERS - Use when a wind turbine technician needs a stakeholder presentation for energy companies and grid operators in wind farms onshore and offshore.
+description: Present wind turbine technician findings and proposals to decision-makers and stakeholders. TRIGGERS - Use when a wind turbine technician needs a stakeholder presentation for energy companies and grid operators in wind farms onshore and offshore.
 category: Wind Energy
 license: MIT
 version: 1.0

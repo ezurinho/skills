@@ -1,5 +1,5 @@
 ---
-name: seo-21-voice-search
+name: voice-search
 description: Voice and conversational (SEO). Use when the request involves: voice search, conversational. Not for topics owned by sibling SEO skills or other categories; routed by seo-master.
 ---
 

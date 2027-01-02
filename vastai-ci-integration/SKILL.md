@@ -1,7 +1,6 @@
 ---
 name: vastai-ci-integration
-description: >-
-  Run a credential-safe disposable Vast.ai GPU CI job with a scoped key, immutable image, cost ceiling, terminal-state deadline, and guaranteed destruction. Use when GPU-only acceptance must run in CI. Trigger with: "run GPU tests in CI", "add Vast.ai to GitHub Actions", "make Vast.ai CI clean up".
+description: "Run a credential-safe disposable Vast.ai GPU CI job with a scoped key, immutable image, cost ceiling, terminal-state deadline, and guaranteed destruction. Use when GPU-only acceptance must run in CI. Trigger with: \"run GPU tests in CI\", \"add Vast.ai to GitHub Actions\", \"make Vast.ai CI clean up\"."
 allowed-tools: Read, Grep, Write, Edit
 version: 2.0.0
 argument-hint: '[ci-provider-test-command-and-gpu-policy]'

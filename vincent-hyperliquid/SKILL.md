@@ -1,5 +1,5 @@
 ---
-name: Vincent - HyperLiquid for agents
+name: vincent-hyperliquid
 description: Use this skill to create a HyperLiquid perpetuals and spot wallet for your agent. Trade perps, manage spot balances, transfer USDC between sub-accounts, get prices, place orders — all without exposing private keys.
 homepage: https://heyvincent.ai
 source: https://github.com/HeyVincent-ai/Vincent

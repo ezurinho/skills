@@ -1,5 +1,5 @@
 ---
-name: xiangxiaoyan
+name: 湘小研
 version: 2.0.0
 description: "湘江研究院政策研究与RAG知识库 Agent。基于私有知识库进行政策检索、深度解读和报告辅助生成，具备向上汇报文体识别与自适应写作能力（陈满七律检查）。Use when the user mentions policy search, policy interpretation, RAG knowledge base queries, research report generation, official document writing with policy references, or Hunan state-owned enterprise policy brands. Trigger phrases: '政策检索', '政策解读', '知识库', '研究报告', '政策查询', '向上行文', '文体识别'."
 author: xiangjiang-thinktank

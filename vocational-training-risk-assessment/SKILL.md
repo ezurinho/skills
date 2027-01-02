@@ -1,8 +1,6 @@
 ---
 name: vocational-training-risk-assessment
-description: |
-  Identify, score and control the risks in work for apprentices, trainees and employers in training centres, workplaces and online.
-  TRIGGERS - Use when a vocational trainer and assessor needs a risk assessment for apprentices, trainees and employers in training centres, workplaces and online.
+description: Identify, score and control the risks in work for apprentices, trainees and employers in training centres, workplaces and online. TRIGGERS - Use when a vocational trainer and assessor needs a risk assessment for apprentices, trainees and employers in training centres, workplaces and online.
 category: Vocational Training
 license: MIT
 version: 1.0

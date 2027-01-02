@@ -15,8 +15,7 @@ tags:
   - minimax
   - hunyuan
   - pixverse
-description: >
-  Generate short AI videos from text or images — text-to-video, image-to-video, and reference-based generation — with zero API key setup. Use when the user wants to create a video clip, animate an image, or generate video from a description.
+description: Generate short AI videos from text or images — text-to-video, image-to-video, and reference-based generation — with zero API key setup. Use when the user wants to create a video clip, animate an image, or generate video from a description.
 metadata:
   openclaw:
     emoji: "🎬"

@@ -1,17 +1,6 @@
 ---
 name: verotusmenettely-ja-muutoksenhaku
-description: >
-  Verotusmenettely ja muutoksenhaku verotukseen Suomessa (laki
-  verotusmenettelystä 1558/1995). Käytä tätä skilliä, kun käyttäjä on saanut
-  verotuspäätöksen, jälkiverotus- tai veronkorotuspäätöksen tai
-  verotarkastuskertomuksen ja harkitsee muutoksenhakua, laatii
-  oikaisuvaatimusta verotuksen oikaisulautakunnalle tai valitusta
-  hallinto-oikeuteen tai KHO:hon, valmistelee ennakkoratkaisuhakemusta
-  (Verohallinto tai keskusverolautakunta), tai vastaa Verohallinnon
-  selvityspyyntöön tai kuulemiskirjeeseen. Triggeröi sanoista:
-  verotuspäätös, oikaisuvaatimus, verovalitus, jälkiverotus, veronkorotus,
-  verotarkastus, selvityspyyntö, ennakkoratkaisu, KVL, veronsaajien
-  oikeudenvalvontayksikkö, täytäntöönpanon keskeytys.
+description: "Verotusmenettely ja muutoksenhaku verotukseen Suomessa (laki verotusmenettelystä 1558/1995). Käytä tätä skilliä, kun käyttäjä on saanut verotuspäätöksen, jälkiverotus- tai veronkorotuspäätöksen tai verotarkastuskertomuksen ja harkitsee muutoksenhakua, laatii oikaisuvaatimusta verotuksen oikaisulautakunnalle tai valitusta hallinto-oikeuteen tai KHO:hon, valmistelee ennakkoratkaisuhakemusta (Verohallinto tai keskusverolautakunta), tai vastaa Verohallinnon selvityspyyntöön tai kuulemiskirjeeseen. Triggeröi sanoista: verotuspäätös, oikaisuvaatimus, verovalitus, jälkiverotus, veronkorotus, verotarkastus, selvityspyyntö, ennakkoratkaisu, KVL, veronsaajien oikeudenvalvontayksikkö, täytäntöönpanon keskeytys."
 ---
 
 # Verotusmenettely ja muutoksenhaku

@@ -1,15 +1,6 @@
 ---
 name: us-trust-advisor
-description: >
-  US Trust Architecture and Cross-Border Asset Allocation Expert Knowledge Base.
-  Activate this skill immediately when user asks about: trust establishment, trust architecture design,
-  irrevocable/revocable trusts, trustee/protector/settlor roles, wills/trust agreements,
-  sub-trusts/Private Trust Companies (PTC), family offices (SFO/MFO), cross-border asset protection,
-  estate tax planning (Estate Tax), CRS evasion compliance, FATCA, offshore trust jurisdictions
-  (Cook Islands, South Dakota, Cayman, BVI), European foundations, passport planning/investment immigration,
-  geopolitical asset defense, trust KYC compliance, trust fee structures, Asset Protection Trusts (APT)/ILIT/Dynasty Trusts.
-  Even if user doesn't explicitly say "trust", activate immediately for cross-border wealth transfer,
-  high-net-worth asset protection, identity planning, or CRS penetration risk involving offshore structures.
+description: "US Trust Architecture and Cross-Border Asset Allocation Expert Knowledge Base. Activate this skill immediately when user asks about: trust establishment, trust architecture design, irrevocable/revocable trusts, trustee/protector/settlor roles, wills/trust agreements, sub-trusts/Private Trust Companies (PTC), family offices (SFO/MFO), cross-border asset protection, estate tax planning (Estate Tax), CRS evasion compliance, FATCA, offshore trust jurisdictions (Cook Islands, South Dakota, Cayman, BVI), European foundations, passport planning/investment immigration, geopolitical asset defense, trust KYC compliance, trust fee structures, Asset Protection Trusts (APT)/ILIT/Dynasty Trusts. Even if user doesn't explicitly say \"trust\", activate immediately for cross-border wealth transfer, high-net-worth asset protection, identity planning, or CRS penetration risk involving offshore structures."
 ---
 
 # US Trust Architecture & Cross-Border Asset Allocation

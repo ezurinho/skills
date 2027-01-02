@@ -1,5 +1,5 @@
 ---
-name: HEA-024-vital-signs-analyzer
+name: vital-signs-analyzer
 description: "Generated Conversational skill for Healthcare. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

@@ -1,11 +1,6 @@
 ---
 name: viral-pop-landing
-description: >-
-  Build scroll-stopping DTC / social-ad style landing pages: packshot-led heroes,
-  one-outcome headlines, sticky CTAs, UGC continuity with paid social creative,
-  saturated pop color, condensed display type, and proof in the first viewport.
-  Use when the user asks for viral, pop, iconic, Meta/TikTok ad landing, DTC,
-  product launch spectacle, social-ad continuity, or "make it look like the ads."
+description: "Build scroll-stopping DTC / social-ad style landing pages: packshot-led heroes, one-outcome headlines, sticky CTAs, UGC continuity with paid social creative, saturated pop color, condensed display type, and proof in the first viewport. Use when the user asks for viral, pop, iconic, Meta/TikTok ad landing, DTC, product launch spectacle, social-ad continuity, or \"make it look like the ads.\""
 category: design
 author: SDF-01
 license: MIT

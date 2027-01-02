@@ -1,8 +1,6 @@
 ---
 name: water-treatment-service-plan
-description: |
-  Design a realistic, measurable service plan for the public, via water companies as a water treatment operator.
-  TRIGGERS - Use when a water treatment operator needs a service plan design for the public, via water companies in treatment works and pumping stations.
+description: Design a realistic, measurable service plan for the public, via water companies as a water treatment operator. TRIGGERS - Use when a water treatment operator needs a service plan design for the public, via water companies in treatment works and pumping stations.
 category: Water Treatment
 license: MIT
 version: 1.0

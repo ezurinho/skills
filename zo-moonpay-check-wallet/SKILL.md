@@ -1,5 +1,5 @@
 ---
-name: moonpay-check-wallet
+name: zo-moonpay-check-wallet
 description: Check MoonPay wallet balances, token holdings, and portfolio breakdown on Zo. Use when the user asks what is in their wallet, wants a portfolio summary, or needs balances before a MoonPay swap or buy flow.
 compatibility: Created for Zo Computer
 metadata:

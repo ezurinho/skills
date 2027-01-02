@@ -1,8 +1,6 @@
 ---
 name: vet-client-communication
-description: |
-  Design veterinary client communication systems.
-  TRIGGERS - Use when user needs help with vet-client-communication related tasks.
+description: Design veterinary client communication systems. TRIGGERS - Use when user needs help with vet-client-communication related tasks.
 category: Veterinary
 version: 1.0
 ---

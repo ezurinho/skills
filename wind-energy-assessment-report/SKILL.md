@@ -1,8 +1,6 @@
 ---
 name: wind-energy-assessment-report
-description: |
-  Assess energy companies and grid operators and write a defensible findings report as a wind turbine technician.
-  TRIGGERS - Use when a wind turbine technician needs a assessment & findings report for energy companies and grid operators in wind farms onshore and offshore.
+description: Assess energy companies and grid operators and write a defensible findings report as a wind turbine technician. TRIGGERS - Use when a wind turbine technician needs a assessment & findings report for energy companies and grid operators in wind farms onshore and offshore.
 category: Wind Energy
 license: MIT
 version: 1.0

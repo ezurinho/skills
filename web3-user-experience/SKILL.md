@@ -1,8 +1,6 @@
 ---
 name: web3-user-experience
-description: |
-  Design Web3 user experiences.
-  TRIGGERS - Use when user needs help with web3-user-experience related tasks.
+description: Design Web3 user experiences. TRIGGERS - Use when user needs help with web3-user-experience related tasks.
 category: Web3
 version: 1.0
 ---

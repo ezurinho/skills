@@ -1,8 +1,6 @@
 ---
 name: youtube-content-strategy
-description: |
-  Design YouTube content strategies.
-  TRIGGERS - Use when user needs help with youtube-content-strategy related tasks.
+description: Design YouTube content strategies. TRIGGERS - Use when user needs help with youtube-content-strategy related tasks.
 category: Content Creation
 version: 1.0
 ---

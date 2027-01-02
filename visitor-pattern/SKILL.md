@@ -1,5 +1,5 @@
 ---
-name: 访问者模式
+name: visitor-pattern
 description: "在不改变对象结构的前提下，为对象添加新的操作。"
 license: MIT
 ---

@@ -1,16 +1,7 @@
 ---
 name: working-capital-optimizer
 version: 1.0.0
-description: >
-  Analyze and optimize working capital for SMBs and growth-stage companies. Calculates DSO (Days Sales
-  Outstanding), DPO (Days Payable Outstanding), DIO (Days Inventory Outstanding), and the full Cash
-  Conversion Cycle (CCC). Identifies AR aging risks, AP extension opportunities, and inventory carrying
-  costs. Produces actionable improvement recommendations with projected cash flow impact. Use when:
-  a client has cash flow strain despite profitability, AR is aging, AP terms need renegotiating, or
-  a CFO wants to free up working capital without new financing.
-  NOT for: tax preparation, payroll, or capital structure decisions (debt vs equity raises). NOT for
-  real-time accounting integrations — use qbo-automation for live QBO data pulls. NOT for inventory
-  management software configuration (use vendor-specific skill).
+description: "Analyze and optimize working capital for SMBs and growth-stage companies. Calculates DSO (Days Sales Outstanding), DPO (Days Payable Outstanding), DIO (Days Inventory Outstanding), and the full Cash Conversion Cycle (CCC). Identifies AR aging risks, AP extension opportunities, and inventory carrying costs. Produces actionable improvement recommendations with projected cash flow impact. Use when: a client has cash flow strain despite profitability, AR is aging, AP terms need renegotiating, or a CFO wants to free up working capital without new financing. NOT for: tax preparation, payroll, or capital structure decisions (debt vs equity raises). NOT for real-time accounting integrations — use qbo-automation for live QBO data pulls. NOT for inventory management software configuration (use vendor-specific skill)."
 license: MIT
 author: PrecisionLedger
 tags:

@@ -1,7 +1,6 @@
 ---
 name: video-analysis-studio
-description: |
-  Analyzes existing demo videos and creates scene-based talk tracks, edited MP4s, and narrated or dubbed MP4s grounded in the footage. Use for "analyze this video", "write a talk track", "make a new video from this recording", "narrate this demo", "dub this video", or "redo the video and narration". Full workflow produces all three deliverables; talk-track-only never renders video. Do NOT use for screenshots or image generation alone (use image-operations), unrelated presentations (use pptx), arbitrary browsing (use browser), or editing this skill (use skills).
+description: Analyzes existing demo videos and creates scene-based talk tracks, edited MP4s, and narrated or dubbed MP4s grounded in the footage. Use for "analyze this video", "write a talk track", "make a new video from this recording", "narrate this demo", "dub this video", or "redo the video and narration". Full workflow produces all three deliverables; talk-track-only never renders video. Do NOT use for screenshots or image generation alone (use image-operations), unrelated presentations (use pptx), arbitrary browsing (use browser), or editing this skill (use skills).
 metadata:
   category: "custom"
   icon: "Video"

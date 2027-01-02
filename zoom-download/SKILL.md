@@ -1,10 +1,6 @@
 ---
 name: zoom-download
-description: >
-  This skill should be used when the user asks to "download Zoom recordings",
-  "grab recordings from Zoom", "get new Zoom videos", or needs to download
-  cloud recordings and analyze their content via frame extraction. Covers
-  file type selection, filename verification, and ffmpeg-based content analysis.
+description: This skill should be used when the user asks to "download Zoom recordings", "grab recordings from Zoom", "get new Zoom videos", or needs to download cloud recordings and analyze their content via frame extraction. Covers file type selection, filename verification, and ffmpeg-based content analysis.
 metadata:
   version: "0.1.0"
 ---

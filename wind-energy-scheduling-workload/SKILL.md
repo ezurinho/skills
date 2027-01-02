@@ -1,8 +1,6 @@
 ---
 name: wind-energy-scheduling-workload
-description: |
-  Plan schedules, caseloads and turnaround times for a wind turbine technician in wind farms onshore and offshore.
-  TRIGGERS - Use when a wind turbine technician needs a scheduling & workload management for energy companies and grid operators in wind farms onshore and offshore.
+description: Plan schedules, caseloads and turnaround times for a wind turbine technician in wind farms onshore and offshore. TRIGGERS - Use when a wind turbine technician needs a scheduling & workload management for energy companies and grid operators in wind farms onshore and offshore.
 category: Wind Energy
 license: MIT
 version: 1.0

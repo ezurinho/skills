@@ -1,14 +1,6 @@
 ---
 name: xituan-batch-deploy
-description: >-
-  Batch-deploys xituan multi-repos: confirm master, multirepo sync to origin/master
-  (sync skill runs wechat complete-check + backend/cms/platform/site/customer/merchant tsc_lint twice—
-  start and after Git stages), then checkout production → align with master →
-  push origin production → checkout master. Keywords: 批量部署, batch deploy. If the user
-  names repos, only those; if none named, all deployable main repos (skip repos with no
-  production branch). Expo apps have a Git `production` branch for store/EAS prod config;
-  `push origin production` still does not publish the store binary (EAS Build/Submit does).
-  Uses xituan-multirepo-codebase-sync rules for stash/master/commit messages and quality gates.
+description: "Batch-deploys xituan multi-repos: confirm master, multirepo sync to origin/master (sync skill runs wechat complete-check + backend/cms/platform/site/customer/merchant tsc_lint twice— start and after Git stages), then checkout production → align with master → push origin production → checkout master. Keywords: 批量部署, batch deploy. If the user names repos, only those; if none named, all deployable main repos (skip repos with no production branch). Expo apps have a Git `production` branch for store/EAS prod config; `push origin production` still does not publish the store binary (EAS Build/Submit does). Uses xituan-multirepo-codebase-sync rules for stash/master/commit messages and quality gates."
 ---
 
 # Xituan 批量部署（batch deploy）

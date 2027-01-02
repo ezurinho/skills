@@ -1,5 +1,5 @@
 ---
-name: codex-memory-guard
+name: wl1650918245__codex-memory-guard
 description: Guard task boundaries and preserve confirmed critical project state across Codex compaction. Use when a user wants topic-switch guidance, write-through critical memory, compact HANDOFF checkpoints, PreCompact and compact-resume hooks, four-layer Markdown memory initialization, or memory workflow auditing.
 ---
 

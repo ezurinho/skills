@@ -1,5 +1,5 @@
 ---
-name: winui
+name: winui-router
 description: "WinUI 3 uber skill: setup, winapp new/run, UI/XAML design, winapp find-ui samples, code review, UI automation, packaging, WPF migration, and agent session reports."
 ---
 

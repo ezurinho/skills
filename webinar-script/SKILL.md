@@ -1,8 +1,6 @@
 ---
 name: webinar-script
-description: |
-  Write webinar scripts with engagement and CTA.
-  TRIGGERS - Use when user needs help with webinar-script related tasks.
+description: Write webinar scripts with engagement and CTA. TRIGGERS - Use when user needs help with webinar-script related tasks.
 category: Content Creation
 version: 1.0
 ---

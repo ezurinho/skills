@@ -1,8 +1,6 @@
 ---
 name: wellness-brand-strategy
-description: |
-  Design wellness brand strategies.
-  TRIGGERS - Use when user needs help with wellness-brand-strategy related tasks.
+description: Design wellness brand strategies. TRIGGERS - Use when user needs help with wellness-brand-strategy related tasks.
 category: Wellness
 version: 1.0
 ---

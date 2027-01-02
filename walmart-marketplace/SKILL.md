@@ -1,8 +1,6 @@
 ---
 name: walmart-marketplace
-description: |
-  Design Walmart marketplace strategies.
-  TRIGGERS - Use when user needs help with walmart-marketplace related tasks.
+description: Design Walmart marketplace strategies. TRIGGERS - Use when user needs help with walmart-marketplace related tasks.
 category: Ecommerce
 version: 1.0
 ---

@@ -1,10 +1,6 @@
 ---
 name: weekly-team-report
-description: >-
-  Turn supplied meeting notes into a short, sectioned OSAC weekly update for
-  readers outside the immediate team. Use for an end-of-week report, a weekly
-  team summary, or a meeting-notes update with verified Jira links. Refresh
-  issue states and put linked issue keys before each description.
+description: Turn supplied meeting notes into a short, sectioned OSAC weekly update for readers outside the immediate team. Use for an end-of-week report, a weekly team summary, or a meeting-notes update with verified Jira links. Refresh issue states and put linked issue keys before each description.
 metadata:
   version: "0.2.0"
 ---

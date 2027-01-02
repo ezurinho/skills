@@ -1,5 +1,5 @@
 ---
-name: okx-cex-trade
+name: zo-okx-cex-trade
 description: Execute and manage OKX spot, perpetual, futures, and supported options trades on Zo. Use when the user wants to place, cancel, amend, or inspect tradable orders, but require explicit same-thread confirmation before any live execution.
 compatibility: Created for Zo Computer
 metadata:

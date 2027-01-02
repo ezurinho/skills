@@ -1,13 +1,6 @@
 ---
 name: validate-mcp
-description: |
-  Validate the MCP server configuration a Claude Code plugin or project declares, in a
-  .mcp.json file or an inline mcpServers block, against Anthropic's MCP reference. Checks the
-  transport type and its required fields, entries Claude Code would drop at load time,
-  reserved server names, field types and credentials written in plain text. Use when
-  reviewing a contributor's MCP configuration, auditing a plugin before release, or finding
-  out why a server does not appear. Trigger with "/validate-mcp", "validate this MCP config",
-  "check .mcp.json", "why is my MCP server missing".
+description: Validate the MCP server configuration a Claude Code plugin or project declares, in a .mcp.json file or an inline mcpServers block, against Anthropic's MCP reference. Checks the transport type and its required fields, entries Claude Code would drop at load time, reserved server names, field types and credentials written in plain text. Use when reviewing a contributor's MCP configuration, auditing a plugin before release, or finding out why a server does not appear. Trigger with "/validate-mcp", "validate this MCP config", "check .mcp.json", "why is my MCP server missing".
 allowed-tools: Read, Glob, Bash(jq:*), Bash(claude:*)
 version: 1.10.0
 author: Jeremy Longshore <jeremy@intentsolutions.io>

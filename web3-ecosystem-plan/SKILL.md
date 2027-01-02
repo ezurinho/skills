@@ -1,8 +1,6 @@
 ---
 name: web3-ecosystem-plan
-description: |
-  Design Web3 ecosystem plans.
-  TRIGGERS - Use when user needs help with web3-ecosystem-plan related tasks.
+description: Design Web3 ecosystem plans. TRIGGERS - Use when user needs help with web3-ecosystem-plan related tasks.
 category: Web3
 version: 1.0
 ---

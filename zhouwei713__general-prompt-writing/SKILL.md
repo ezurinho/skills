@@ -1,5 +1,5 @@
 ---
-name: general-prompt-writing
+name: zhouwei713__general-prompt-writing
 description: Create, refine, and score high quality prompts for any domain. Use when the user asks to write a prompt, optimize an existing prompt, turn a rough requirement into a reusable prompt, create prompts for writing, coding, design, research, business analysis, product planning, legal material organization, data analysis, video scripts, image generation, automation tasks, or package prompt writing guidance as a skill. For Chinese prompt writing requests such as 通用 Prompt 编写, 公众号文章 Prompt, 图片生成视频 Prompt, 编程任务 Prompt, 商业方案 Prompt, follow the Chinese methodology and templates in this skill.
 ---
 

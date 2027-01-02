@@ -1,8 +1,6 @@
 ---
 name: work-instruction
-description: |
-  Write work instructions with steps and quality checks.
-  TRIGGERS - Use when user needs help with work-instruction related tasks.
+description: Write work instructions with steps and quality checks. TRIGGERS - Use when user needs help with work-instruction related tasks.
 category: Manufacturing
 version: 1.0
 ---

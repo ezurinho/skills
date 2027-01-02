@@ -1,8 +1,6 @@
 ---
 name: validation-master-plan
-description: |
-  Write validation master plans.
-  TRIGGERS - Use when user needs help with validation-master-plan related tasks.
+description: Write validation master plans. TRIGGERS - Use when user needs help with validation-master-plan related tasks.
 category: Biotech
 version: 1.0
 ---

@@ -1,8 +1,6 @@
 ---
 name: vocational-training-professional-development
-description: |
-  Plan and evidence continuing professional development for a practising vocational trainer and assessor.
-  TRIGGERS - Use when a vocational trainer and assessor needs a continuing professional development plan for apprentices, trainees and employers in training centres, workplaces and online.
+description: Plan and evidence continuing professional development for a practising vocational trainer and assessor. TRIGGERS - Use when a vocational trainer and assessor needs a continuing professional development plan for apprentices, trainees and employers in training centres, workplaces and online.
 category: Vocational Training
 license: MIT
 version: 1.0

@@ -1,21 +1,6 @@
 ---
 name: video-forge
-description: >-
-  Make studio-grade videos entirely with code: the agent writes a render(t) web page,
-  Playwright screenshots it frame by frame, FFmpeg assembles the MP4. Ships a deterministic
-  animation kernel (keyframe interp with 30+ easings, analytic springs with presets, a
-  scene/layer timeline with relative anchors, named time events, seeded randomness, a live
-  theme system), a production FX library on top of it (glitch transitions, comet trails,
-  shockwave rings, radial bursts, light sweeps, motion blur), an edge-tts narration pipeline
-  (line-by-line synthesis with measured timings and a per-line cache, so every scene cut
-  lands exactly on a sentence end, plus automatic music ducking), burned-in subtitles with
-  SRT/ASS export, a determinism linter and golden-frame regression guard.
-  Use when the user asks to "make a video / promo / explainer / motion graphic" —
-  especially with voice-over, narration, subtitles, or "cool effects" — or wants to
-  upgrade from basic code-video workflows. Also matches Chinese requests:
-  做视频 带配音 加字幕 炫酷特效 宣传片 讲解片 旁白.
-  Not for: generating photoreal footage with video models, editing existing clips in
-  NLEs, or audio-only requests.
+description: "Make studio-grade videos entirely with code: the agent writes a render(t) web page, Playwright screenshots it frame by frame, FFmpeg assembles the MP4. Ships a deterministic animation kernel (keyframe interp with 30+ easings, analytic springs with presets, a scene/layer timeline with relative anchors, named time events, seeded randomness, a live theme system), a production FX library on top of it (glitch transitions, comet trails, shockwave rings, radial bursts, light sweeps, motion blur), an edge-tts narration pipeline (line-by-line synthesis with measured timings and a per-line cache, so every scene cut lands exactly on a sentence end, plus automatic music ducking), burned-in subtitles with SRT/ASS export, a determinism linter and golden-frame regression guard. Use when the user asks to \"make a video / promo / explainer / motion graphic\" — especially with voice-over, narration, subtitles, or \"cool effects\" — or wants to upgrade from basic code-video workflows. Also matches Chinese requests: 做视频 带配音 加字幕 炫酷特效 宣传片 讲解片 旁白. Not for: generating photoreal footage with video models, editing existing clips in NLEs, or audio-only requests."
 ---
 
 # video-forge — studio-grade videos, written as code

@@ -1,5 +1,5 @@
 ---
-name: WaveXis Web Scraping
+name: wavexis-web-scraping
 version: 1.0.0
 author: Mathias Paulenko Echeverz
 description: "Web scraping with wavexis. Stealth mode for anti-bot sites, crawl command for multi-page scraping, natural language selectors, shadow DOM scraping, batch processing."

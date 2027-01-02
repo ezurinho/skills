@@ -1,12 +1,6 @@
 ---
 name: zmail
-description: >-
-  Local-first email for agents: IMAP sync to maildir + SQLite (FTS5); CLI search, read, thread, who,
-  attachments. Requires Node 20+, npm install (`npm install -g @cirne/zmail` or `npx @cirne/zmail`),
-  native better-sqlite3 (rebuilt on first run if Node ABI mismatch), and IMAP credentials. OpenAI API
-  key required for `zmail setup` / wizard, `zmail ask`, and `zmail inbox`—those features can send
-  email-derived text to OpenAI. Optional `who --enrich` may call third-party search APIs. Source:
-  github.com/cirne/zmail.
+description: "Local-first email for agents: IMAP sync to maildir + SQLite (FTS5); CLI search, read, thread, who, attachments. Requires Node 20+, npm install (`npm install -g @cirne/zmail` or `npx @cirne/zmail`), native better-sqlite3 (rebuilt on first run if Node ABI mismatch), and IMAP credentials. OpenAI API key required for `zmail setup` / wizard, `zmail ask`, and `zmail inbox`—those features can send email-derived text to OpenAI. Optional `who --enrich` may call third-party search APIs. Source: github.com/cirne/zmail."
 license: "Refer to https://github.com/cirne/zmail for project license and terms."
 compatibility: >-
   Node.js 20+; npm; `zmail` on PATH after global install. Network: IMAP, OpenAI (ask/inbox/setup),

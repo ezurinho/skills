@@ -1,8 +1,6 @@
 ---
 name: web-analytics-implementation
-description: |
-  Implement web analytics.
-  TRIGGERS - Use when user needs help with web-analytics-implementation related tasks.
+description: Implement web analytics. TRIGGERS - Use when user needs help with web-analytics-implementation related tasks.
 category: Development
 version: 1.0
 ---

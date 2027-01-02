@@ -1,16 +1,11 @@
 ---
 name: windsurf-common-errors
-description: 'Diagnose and fix common Devin Desktop (formerly Windsurf) IDE and Cascade errors.
+description: "'Diagnose and fix common Devin Desktop (formerly Windsurf) IDE and Cascade errors. Use when Cascade stops working, Supercomplete fails, indexing hangs, or encountering Windsurf-specific issues. Trigger with phrases like \"windsurf error\", \"fix windsurf\", \"windsurf not working\", \"cascade broken\", \"windsurf slow\". '"
 
-  Use when Cascade stops working, Supercomplete fails, indexing hangs,
 
-  or encountering Windsurf-specific issues.
 
-  Trigger with phrases like "windsurf error", "fix windsurf",
 
-  "windsurf not working", "cascade broken", "windsurf slow".
 
-  '
 allowed-tools: Read, Grep, Bash(curl:*)
 argument-hint: "[scope or requirements]"
 version: 1.12.0

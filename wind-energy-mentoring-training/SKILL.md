@@ -1,8 +1,6 @@
 ---
 name: wind-energy-mentoring-training
-description: |
-  Train and mentor junior colleagues toward competent, safe wind turbine technician practice.
-  TRIGGERS - Use when a wind turbine technician needs a mentoring & training junior staff for energy companies and grid operators in wind farms onshore and offshore.
+description: Train and mentor junior colleagues toward competent, safe wind turbine technician practice. TRIGGERS - Use when a wind turbine technician needs a mentoring & training junior staff for energy companies and grid operators in wind farms onshore and offshore.
 category: Wind Energy
 license: MIT
 version: 1.0

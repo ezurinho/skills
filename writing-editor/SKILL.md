@@ -1,10 +1,7 @@
 ---
 argument-hint: "[text or file paths]"
 name: writing-editor
-description: >-
-  Edit user-provided English text or files with surgical corrections to grammar, spelling, punctuation, and clearly
-  awkward phrasing. Use for proofreading or making existing writing sound natural and casual while preserving the
-  author's meaning and voice. Not for drafting from scratch or broad rewrites.
+description: Edit user-provided English text or files with surgical corrections to grammar, spelling, punctuation, and clearly awkward phrasing. Use for proofreading or making existing writing sound natural and casual while preserving the author's meaning and voice. Not for drafting from scratch or broad rewrites.
 ---
 
 # Writing Editor

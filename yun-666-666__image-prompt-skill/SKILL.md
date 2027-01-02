@@ -1,5 +1,5 @@
 ---
-name: image-prompt
+name: yun-666-666__image-prompt-skill
 description: Craft, improve, translate, and test production-ready image-generation prompts for GPT Image, DALL·E, Midjourney, Flux, Stable Diffusion, and similar models. Use for 文生图/图生图 prompts, reusable enhancers, photography, original characters, known subjects, products, posters, concept art, storyboards, negative constraints, aspect ratios, prompt variants, and direct image-render requests.
 ---
 

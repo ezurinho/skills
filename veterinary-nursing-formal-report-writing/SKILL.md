@@ -1,8 +1,6 @@
 ---
 name: veterinary-nursing-formal-report-writing
-description: |
-  Write formal reports as a veterinary nurse that stand up to scrutiny from any reader.
-  TRIGGERS - Use when a veterinary nurse needs a formal report writing for animals in care and their owners in a veterinary practice.
+description: Write formal reports as a veterinary nurse that stand up to scrutiny from any reader. TRIGGERS - Use when a veterinary nurse needs a formal report writing for animals in care and their owners in a veterinary practice.
 category: Veterinary Nursing
 license: MIT
 version: 1.0

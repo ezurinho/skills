@@ -1,9 +1,6 @@
 ---
 name: viewport-overflow-scan
-description: >-
-  Flags CSS declarations that can force horizontal overflow at a viewport width
-  the user names. Use when the user asks why a layout might scroll sideways on
-  a narrow screen.
+description: Flags CSS declarations that can force horizontal overflow at a viewport width the user names. Use when the user asks why a layout might scroll sideways on a narrow screen.
 license: Apache-2.0
 compatibility: >-
   Python 3.10 or newer for scripts/scan_overflow.py. Reads a local CSS file. No

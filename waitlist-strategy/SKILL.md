@@ -1,8 +1,6 @@
 ---
 name: waitlist-strategy
-description: |
-  Design waitlist strategies for product launches.
-  TRIGGERS - Use when user needs help with waitlist-strategy related tasks.
+description: Design waitlist strategies for product launches. TRIGGERS - Use when user needs help with waitlist-strategy related tasks.
 category: Sales & Marketing
 version: 1.0
 ---

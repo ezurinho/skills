@@ -1,7 +1,6 @@
 ---
 name: xiaohongshu-founder-ip
-description: >-
-  Plan and produce source-backed Xiaohongshu (RED / RedNote) founder-brand image-text content: topic selection, Chinese drafts, card specifications, title options and weekly review. Use this skill for founder or consultant personal-brand accounts, including a single note within an ongoing workflow. Publishing requires explicit authorization and an available authenticated browser. 小红书创始人 IP 图文运营、选题、卡片与复盘。
+description: "Plan and produce source-backed Xiaohongshu (RED / RedNote) founder-brand image-text content: topic selection, Chinese drafts, card specifications, title options and weekly review. Use this skill for founder or consultant personal-brand accounts, including a single note within an ongoing workflow. Publishing requires explicit authorization and an available authenticated browser. 小红书创始人 IP 图文运营、选题、卡片与复盘。"
 metadata:
   author: Iris / Gingiris
   version: 1.3.0

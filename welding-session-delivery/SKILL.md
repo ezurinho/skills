@@ -1,8 +1,6 @@
 ---
 name: welding-session-delivery
-description: |
-  Prepare for and deliver a professional session or appointment for fabrication companies, construction and repair clients in workshops, shipyards and construction sites.
-  TRIGGERS - Use when a welder needs a session delivery guide for fabrication companies, construction and repair clients in workshops, shipyards and construction sites.
+description: Prepare for and deliver a professional session or appointment for fabrication companies, construction and repair clients in workshops, shipyards and construction sites. TRIGGERS - Use when a welder needs a session delivery guide for fabrication companies, construction and repair clients in workshops, shipyards and construction sites.
 category: Welding
 license: MIT
 version: 1.0

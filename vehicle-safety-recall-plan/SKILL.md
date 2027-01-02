@@ -1,8 +1,6 @@
 ---
 name: vehicle-safety-recall-plan
-description: |
-  Plan vehicle safety recalls.
-  TRIGGERS - Use when user needs help with vehicle-safety-recall-plan related tasks.
+description: Plan vehicle safety recalls. TRIGGERS - Use when user needs help with vehicle-safety-recall-plan related tasks.
 category: Automotive
 version: 1.0
 ---

@@ -1,7 +1,6 @@
 ---
 name: video2minutes
-description: |
-  動画ファイルから文字起こしと議事録を自動生成。Argument hint: [動画パス] --date [YYYY-MM-DD] --attendees [参加者]
+description: "動画ファイルから文字起こしと議事録を自動生成。Argument hint: [動画パス] --date [YYYY-MM-DD] --attendees [参加者]"
 allowed-tools: Bash(python3:*), Bash(source:*), Bash(cat:*), Bash(ls:*), Bash(pip3:*)
 ---
 

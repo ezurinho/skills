@@ -1,5 +1,5 @@
 ---
-name: "Word Counter — Deep Text Analysis & Readability"
+name: word-counter
 description: "Analyze word counts, character statistics, keyword frequency, and estimated reading time. 支持字数统计、词频分析及阅读时长预测。Use when auditing content length, optimizing SEO keywords, or checking document stats."
 version: "2.0.0"
 author: "BytesAgain"

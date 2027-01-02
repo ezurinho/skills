@@ -1,8 +1,6 @@
 ---
 name: youth-work-intake-assessment
-description: |
-  Run a structured intake and initial assessment for young people and their communities in youth centres, schools and outreach settings.
-  TRIGGERS - Use when a youth worker needs a intake & initial assessment for young people and their communities in youth centres, schools and outreach settings.
+description: Run a structured intake and initial assessment for young people and their communities in youth centres, schools and outreach settings. TRIGGERS - Use when a youth worker needs a intake & initial assessment for young people and their communities in youth centres, schools and outreach settings.
 category: Youth Work
 license: MIT
 version: 1.0

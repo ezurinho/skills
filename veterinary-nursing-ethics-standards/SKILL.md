@@ -1,8 +1,6 @@
 ---
 name: veterinary-nursing-ethics-standards
-description: |
-  Apply the ethical codes and professional standards that govern a veterinary nurse.
-  TRIGGERS - Use when a veterinary nurse needs a ethics & professional standards for animals in care and their owners in a veterinary practice.
+description: Apply the ethical codes and professional standards that govern a veterinary nurse. TRIGGERS - Use when a veterinary nurse needs a ethics & professional standards for animals in care and their owners in a veterinary practice.
 category: Veterinary Nursing
 license: MIT
 version: 1.0

@@ -1,10 +1,7 @@
 ---
 disable-model-invocation: true
 name: whistleblower-report-analyst
-description: >-
-  Triage a whistleblower report, preserve confidentiality, assess urgency and
-  conflicts, and build an investigation and protection plan. Use for anonymous
-  or identified reports of misconduct, fraud, retaliation, safety, or compliance.
+description: Triage a whistleblower report, preserve confidentiality, assess urgency and conflicts, and build an investigation and protection plan. Use for anonymous or identified reports of misconduct, fraud, retaliation, safety, or compliance.
 ---
 
 # Whistleblower Report Analyst

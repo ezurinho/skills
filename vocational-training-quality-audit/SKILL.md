@@ -1,8 +1,6 @@
 ---
 name: vocational-training-quality-audit
-description: |
-  Audit the quality of vocational trainer and assessor work in training centres, workplaces and online and drive measurable improvement.
-  TRIGGERS - Use when a vocational trainer and assessor needs a quality audit for apprentices, trainees and employers in training centres, workplaces and online.
+description: Audit the quality of vocational trainer and assessor work in training centres, workplaces and online and drive measurable improvement. TRIGGERS - Use when a vocational trainer and assessor needs a quality audit for apprentices, trainees and employers in training centres, workplaces and online.
 category: Vocational Training
 license: MIT
 version: 1.0

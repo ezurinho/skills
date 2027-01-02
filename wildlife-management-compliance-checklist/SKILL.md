@@ -1,8 +1,6 @@
 ---
 name: wildlife-management-compliance-checklist
-description: |
-  Check work in reserves, estates and rural areas against the laws, standards and codes that govern a wildlife manager.
-  TRIGGERS - Use when a wildlife manager needs a compliance & standards checklist for conservation bodies, landowners and the public in reserves, estates and rural areas.
+description: Check work in reserves, estates and rural areas against the laws, standards and codes that govern a wildlife manager. TRIGGERS - Use when a wildlife manager needs a compliance & standards checklist for conservation bodies, landowners and the public in reserves, estates and rural areas.
 category: Wildlife Management
 license: MIT
 version: 1.0

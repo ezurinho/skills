@@ -1,5 +1,5 @@
 ---
-name: codex-chat-history-cleaner
+name: xuanzhe1996__codex-chat-history-cleaner
 description: Safely inspect and clean local Codex chat history, archived sessions, search-index remnants, and self-referential cleanup traces. Use when a user asks why deleted or archived Codex chats still appear in search, wants to delete local chat records, scrub current-session references to old chats, or prepare a privacy-preserving cleanup workflow for sharing.
 ---
 

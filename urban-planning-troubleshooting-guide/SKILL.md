@@ -1,8 +1,6 @@
 ---
 name: urban-planning-troubleshooting-guide
-description: |
-  Diagnose and resolve common problems a town planner meets in planning departments and consultancy offices.
-  TRIGGERS - Use when a town planner needs a troubleshooting & problem solving for developers, councils and communities in planning departments and consultancy offices.
+description: Diagnose and resolve common problems a town planner meets in planning departments and consultancy offices. TRIGGERS - Use when a town planner needs a troubleshooting & problem solving for developers, councils and communities in planning departments and consultancy offices.
 category: Urban Planning
 license: MIT
 version: 1.0

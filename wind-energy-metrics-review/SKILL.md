@@ -1,8 +1,6 @@
 ---
 name: wind-energy-metrics-review
-description: |
-  Track, interpret and act on the outcome metrics that matter for a wind turbine technician.
-  TRIGGERS - Use when a wind turbine technician needs a metrics & outcomes review for energy companies and grid operators in wind farms onshore and offshore.
+description: Track, interpret and act on the outcome metrics that matter for a wind turbine technician. TRIGGERS - Use when a wind turbine technician needs a metrics & outcomes review for energy companies and grid operators in wind farms onshore and offshore.
 category: Wind Energy
 license: MIT
 version: 1.0

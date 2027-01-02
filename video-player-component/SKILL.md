@@ -1,5 +1,5 @@
 ---
-name: WEB-068-video-player-component
+name: video-player-component
 description: "Generated Agentic skill for Web Development. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

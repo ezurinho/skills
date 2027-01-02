@@ -1,8 +1,6 @@
 ---
 name: veterinary-surgery-session-delivery
-description: |
-  Prepare for and deliver a professional session or appointment for animals and their owners in a veterinary practice and animal hospital.
-  TRIGGERS - Use when a veterinary surgeon needs a session delivery guide for animals and their owners in a veterinary practice and animal hospital.
+description: Prepare for and deliver a professional session or appointment for animals and their owners in a veterinary practice and animal hospital. TRIGGERS - Use when a veterinary surgeon needs a session delivery guide for animals and their owners in a veterinary practice and animal hospital.
 category: Veterinary Surgery
 license: MIT
 version: 1.0

@@ -1,13 +1,6 @@
 ---
 name: veto
-description: >-
-  Manages guarded accounts receivable in Qonto for French businesses. Audits
-  client readiness, verifies French and EU business identity, prepares compliant
-  invoices and quotes, creates invoice-linked payment pages, drafts and sends
-  invoice emails after confirmation, checks payments, and prepares overdue
-  reminders. Use when the user asks to invoice or bill a client, create a quote, collect payment, check
-  whether an invoice was paid, follow up on an overdue invoice, audit clients,
-  or verify French invoice compliance.
+description: Manages guarded accounts receivable in Qonto for French businesses. Audits client readiness, verifies French and EU business identity, prepares compliant invoices and quotes, creates invoice-linked payment pages, drafts and sends invoice emails after confirmation, checks payments, and prepares overdue reminders. Use when the user asks to invoice or bill a client, create a quote, collect payment, check whether an invoice was paid, follow up on an overdue invoice, audit clients, or verify French invoice compliance.
 license: MIT
 allowed-tools: >-
   mcp__qonto__get_organization mcp__qonto__list_clients mcp__qonto__get_client

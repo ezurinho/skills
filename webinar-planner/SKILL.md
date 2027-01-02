@@ -1,8 +1,6 @@
 ---
 name: webinar-planner
-description: |
-  Plan webinars with agendas, promotional content, and follow-up sequences.
-  TRIGGERS - Use when user wants to plan a webinar, virtual event, or online presentation.
+description: Plan webinars with agendas, promotional content, and follow-up sequences. TRIGGERS - Use when user wants to plan a webinar, virtual event, or online presentation.
 ---
 
 # Webinar Planner

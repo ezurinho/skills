@@ -1,7 +1,6 @@
 ---
 name: wes-clinical-report-en
-description: Generates professional clinical PDF reports in English from WES (Whole Exome Sequencing) data with clinical interpretation
-  summary, pharmacogenomic alerts, and follow-up recommendations.
+description: Generates professional clinical PDF reports in English from WES (Whole Exome Sequencing) data with clinical interpretation summary, pharmacogenomic alerts, and follow-up recommendations.
 license: PROPRIETARY
 metadata:
   version: 1.0.0

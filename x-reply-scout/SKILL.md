@@ -1,9 +1,6 @@
 ---
 name: x-reply-scout
-description: >-
-  Ranks recent posts worth replying to for a niche and drafts short, specific
-  replies for a person to review. Use when the user gives target accounts or
-  keywords and wants a reply list rather than a post published for them.
+description: Ranks recent posts worth replying to for a niche and drafts short, specific replies for a person to review. Use when the user gives target accounts or keywords and wants a reply list rather than a post published for them.
 license: Apache-2.0
 metadata:
   category: marketing

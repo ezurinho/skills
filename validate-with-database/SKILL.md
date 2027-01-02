@@ -1,5 +1,5 @@
 ---
-name: Validate with Database
+name: validate-with-database
 description: Connect to live PostgreSQL database to validate schema assumptions, compare pg_dump vs pgschema output, and query system catalogs interactively
 ---
 

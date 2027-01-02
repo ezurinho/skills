@@ -1,8 +1,6 @@
 ---
 name: veterinary-nursing-emergency-procedure
-description: |
-  Respond to emergencies in a veterinary practice calmly, in role and in the right order.
-  TRIGGERS - Use when a veterinary nurse needs a emergency response procedure for animals in care and their owners in a veterinary practice.
+description: Respond to emergencies in a veterinary practice calmly, in role and in the right order. TRIGGERS - Use when a veterinary nurse needs a emergency response procedure for animals in care and their owners in a veterinary practice.
 category: Veterinary Nursing
 license: MIT
 version: 1.0

@@ -1,8 +1,6 @@
 ---
 name: wholesale-food-strategy
-description: |
-  Design wholesale distribution strategies for food.
-  TRIGGERS - Use when user needs help with wholesale-food-strategy related tasks.
+description: Design wholesale distribution strategies for food. TRIGGERS - Use when user needs help with wholesale-food-strategy related tasks.
 category: Food & Beverage
 version: 1.0
 ---

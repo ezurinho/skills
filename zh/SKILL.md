@@ -1,5 +1,5 @@
 ---
-name: {{skill-name}}-zh
+name: zh
 description: {{description}}
 ---
 

@@ -1,8 +1,6 @@
 ---
 name: valuation-appraisal-assessment-report
-description: |
-  Assess lenders, buyers, sellers and investors and write a defensible findings report as a chartered valuation surveyor.
-  TRIGGERS - Use when a chartered valuation surveyor needs a assessment & findings report for lenders, buyers, sellers and investors in properties and surveying offices.
+description: Assess lenders, buyers, sellers and investors and write a defensible findings report as a chartered valuation surveyor. TRIGGERS - Use when a chartered valuation surveyor needs a assessment & findings report for lenders, buyers, sellers and investors in properties and surveying offices.
 category: Valuation & Appraisal
 license: MIT
 version: 1.0

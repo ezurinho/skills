@@ -1,8 +1,6 @@
 ---
 name: visual-communication-guide
-description: |
-  Guide visual communications.
-  TRIGGERS - Use when user needs help with visual-communication-guide related tasks.
+description: Guide visual communications. TRIGGERS - Use when user needs help with visual-communication-guide related tasks.
 category: Communications
 version: 1.0
 ---

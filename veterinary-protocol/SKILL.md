@@ -1,8 +1,6 @@
 ---
 name: veterinary-protocol
-description: |
-  Create veterinary treatment protocols.
-  TRIGGERS - Use when user needs help with veterinary-protocol related tasks.
+description: Create veterinary treatment protocols. TRIGGERS - Use when user needs help with veterinary-protocol related tasks.
 category: Pet & Veterinary
 version: 1.0
 ---

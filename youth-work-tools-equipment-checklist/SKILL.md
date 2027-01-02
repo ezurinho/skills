@@ -1,8 +1,6 @@
 ---
 name: youth-work-tools-equipment-checklist
-description: |
-  Select, check and maintain the tools and equipment a youth worker relies on.
-  TRIGGERS - Use when a youth worker needs a tools & equipment checklist for young people and their communities in youth centres, schools and outreach settings.
+description: Select, check and maintain the tools and equipment a youth worker relies on. TRIGGERS - Use when a youth worker needs a tools & equipment checklist for young people and their communities in youth centres, schools and outreach settings.
 category: Youth Work
 license: MIT
 version: 1.0

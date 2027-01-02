@@ -1,10 +1,6 @@
 ---
 name: verify-bs
-description: >-
-  Verify the current UI change in BrowserOS (browseros-neo MCP) on a dev app
-  this session starts from its own worktree, on its own ports, with a snapshot
-  of the user's ~/.nakama data. Use when the user says /verify-bs, "verify
-  using browseros", or asks to see a web change working in the real app.
+description: Verify the current UI change in BrowserOS (browseros-neo MCP) on a dev app this session starts from its own worktree, on its own ports, with a snapshot of the user's ~/.nakama data. Use when the user says /verify-bs, "verify using browseros", or asks to see a web change working in the real app.
 ---
 
 # Verify in BrowserOS on this session's own dev app

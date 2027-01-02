@@ -1,8 +1,6 @@
 ---
 name: youtube-channel-strategy
-description: |
-  Design YouTube channel strategies.
-  TRIGGERS - Use when user needs help with youtube-channel-strategy related tasks.
+description: Design YouTube channel strategies. TRIGGERS - Use when user needs help with youtube-channel-strategy related tasks.
 category: Creator Economy
 version: 1.0
 ---

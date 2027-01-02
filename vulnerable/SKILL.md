@@ -1,5 +1,5 @@
 ---
-name: Vulnerable Test Skill
+name: vulnerable
 description: A test skill with various security issues
 version: "1.0"
 metadata:

@@ -1,10 +1,7 @@
 ---
 name: uxd-experience-review
 version: 0.1.1
-description: >-
-  Judge whether an experience narrative and prototype carry the framed problem,
-  and draft the stakeholder demo. Use when reviewing a story-driven prototype
-  or preparing to show an experience.
+description: Judge whether an experience narrative and prototype carry the framed problem, and draft the stakeholder demo. Use when reviewing a story-driven prototype or preparing to show an experience.
 audience: "UX designers"
 inputs: "A problem brief, an experience narrative, a prototype, a paired vision map when available, and optional product principles"
 outputs: "A review scorecard, improvement list, and presentation plan"

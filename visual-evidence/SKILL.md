@@ -1,20 +1,6 @@
 ---
 name: visual-evidence
-description: >-
-  Capture before/after screenshots of a UI change so a reviewer can see it, or
-  check, review, and upload existing screenshots. Use when implementing or
-  reviewing a visual change (a UI bug or CSS/layout/spacing/typography fix, a
-  new component or screen, a native app's window, menu, or menu bar item, a
-  CLI's or terminal view's colors or layout, theming, or a visual regression),
-  or when asked to "show the change", "add a screenshot", or "before/after".
-  Also use when holding screenshots or screen recordings from any source
-  (capture script, screenshot tests, user, QA) to put on a PR or issue:
-  "attach the screenshots", "upload the screenshots", or filling a PR's
-  Screenshots section. Capture early: a fix often destroys the *before*.
-  Uploads use `gh --attach` or an installed gh-imgup. Reviewing each image for
-  sensitive data before upload is mandatory. Not for non-visual work (logic,
-  backend, or docs with no output), an image that isn't rendered UI (a diagram
-  or photo), or an explicit request to upload with gh-imgup.
+description: "Capture before/after screenshots of a UI change so a reviewer can see it, or check, review, and upload existing screenshots. Use when implementing or reviewing a visual change (a UI bug or CSS/layout/spacing/typography fix, a new component or screen, a native app's window, menu, or menu bar item, a CLI's or terminal view's colors or layout, theming, or a visual regression), or when asked to \"show the change\", \"add a screenshot\", or \"before/after\". Also use when holding screenshots or screen recordings from any source (capture script, screenshot tests, user, QA) to put on a PR or issue: \"attach the screenshots\", \"upload the screenshots\", or filling a PR's Screenshots section. Capture early: a fix often destroys the *before*. Uploads use `gh --attach` or an installed gh-imgup. Reviewing each image for sensitive data before upload is mandatory. Not for non-visual work (logic, backend, or docs with no output), an image that isn't rendered UI (a diagram or photo), or an explicit request to upload with gh-imgup."
 ---
 
 # Visual Evidence

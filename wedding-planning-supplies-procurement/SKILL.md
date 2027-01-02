@@ -1,8 +1,6 @@
 ---
 name: wedding-planning-supplies-procurement
-description: |
-  Specify, source and manage the supplies and materials used in venues, suppliers and planning offices.
-  TRIGGERS - Use when a wedding planner needs a supplies & procurement for couples and their families in venues, suppliers and planning offices.
+description: Specify, source and manage the supplies and materials used in venues, suppliers and planning offices. TRIGGERS - Use when a wedding planner needs a supplies & procurement for couples and their families in venues, suppliers and planning offices.
 category: Wedding Planning
 license: MIT
 version: 1.0

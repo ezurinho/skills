@@ -1,8 +1,6 @@
 ---
 name: will-template
-description: |
-  Draft basic will outlines with estate planning.
-  TRIGGERS - Use when user needs help with will-template related tasks.
+description: Draft basic will outlines with estate planning. TRIGGERS - Use when user needs help with will-template related tasks.
 category: Legal
 version: 1.0
 ---

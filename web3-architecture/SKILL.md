@@ -1,18 +1,6 @@
 ---
 name: web3-architecture
-description: >-
-  Use when designing, evaluating, or documenting the architecture of Ethereum/EVM
-  smart-contract systems and dApps, producing an Architecture Decision Record (ADR)
-  as the output. Trigger whenever the user is weighing smart-contract or protocol
-  design trade-offs — upgradeable proxy vs. immutable, monolith vs. modular/Diamond,
-  custody and access-control models, oracle choice, on-chain vs. off-chain split,
-  L1 vs. L2, token standards — or asks to design, review, or "write up the decision"
-  for a protocol, contract, or Web3 system on EVM chains. Use it even when the user
-  never says "ADR" or "architecture": any request to decide how to structure an EVM
-  smart-contract system, or to security-review a proposed design, is in scope.
-  Security threat-modeling is built into the workflow, so also reach for this when
-  choosing a pattern that must resist reentrancy, oracle manipulation, flash-loan
-  attacks, or privileged-key compromise.
+description: "Use when designing, evaluating, or documenting the architecture of Ethereum/EVM smart-contract systems and dApps, producing an Architecture Decision Record (ADR) as the output. Trigger whenever the user is weighing smart-contract or protocol design trade-offs — upgradeable proxy vs. immutable, monolith vs. modular/Diamond, custody and access-control models, oracle choice, on-chain vs. off-chain split, L1 vs. L2, token standards — or asks to design, review, or \"write up the decision\" for a protocol, contract, or Web3 system on EVM chains. Use it even when the user never says \"ADR\" or \"architecture\": any request to decide how to structure an EVM smart-contract system, or to security-review a proposed design, is in scope. Security threat-modeling is built into the workflow, so also reach for this when choosing a pattern that must resist reentrancy, oracle manipulation, flash-loan attacks, or privileged-key compromise."
 ---
 
 # Web3 Architecture (EVM) — Decision Records

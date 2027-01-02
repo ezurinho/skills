@@ -1,8 +1,6 @@
 ---
 name: vendor-invoice-exception-log
-description: >-
-  Logs invoice exceptions from mismatches the user already found. Use when the
-  user asks to organize invoice exceptions before AP review.
+description: Logs invoice exceptions from mismatches the user already found. Use when the user asks to organize invoice exceptions before AP review.
 license: Apache-2.0
 metadata:
   category: finance-ops

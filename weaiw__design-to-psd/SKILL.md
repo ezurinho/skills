@@ -1,5 +1,5 @@
 ---
-name: design-to-psd
+name: weaiw__design-to-psd
 description: Convert a flat design image, poster, cover, screenshot, KV, social media graphic, or visual reference into a layered editable PSD with transparent PNG layer assets and a preview render. Use when the user asks to "还原成 PSD", "海报还原 PSD", "设计稿转 PSD", recreate a design as PSD, produce editable Photoshop layers from a single image, or create a PSD-compatible handoff without controlling Photoshop.
 ---
 

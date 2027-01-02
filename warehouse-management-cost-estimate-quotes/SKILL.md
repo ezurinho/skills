@@ -1,8 +1,6 @@
 ---
 name: warehouse-management-cost-estimate-quotes
-description: |
-  Build transparent, defensible cost estimates and quotes as a warehouse manager.
-  TRIGGERS - Use when a warehouse manager needs a cost estimates & quotes for retailers, manufacturers and distribution clients in warehouses and distribution centres.
+description: Build transparent, defensible cost estimates and quotes as a warehouse manager. TRIGGERS - Use when a warehouse manager needs a cost estimates & quotes for retailers, manufacturers and distribution clients in warehouses and distribution centres.
 category: Warehouse Management
 license: MIT
 version: 1.0

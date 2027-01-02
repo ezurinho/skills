@@ -1,9 +1,6 @@
 ---
 name: video-reverse-prompt
-description: >-
-  Use this when asked to reverse-engineer a video (up to about 1 minute) into a
-  detailed shot-by-shot prompt for Jimeng/Seedance, Kling or Wan, in the 全局视听DNA
-  + 拉片段 format: it splits the video into 15-second segments and chains them.
+description: "Use this when asked to reverse-engineer a video (up to about 1 minute) into a detailed shot-by-shot prompt for Jimeng/Seedance, Kling or Wan, in the 全局视听DNA + 拉片段 format: it splits the video into 15-second segments and chains them."
 ---
 # 视频反推（最长 1 分钟，输出「全局视听DNA + 拉片段」）
 

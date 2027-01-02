@@ -1,8 +1,6 @@
 ---
 name: vocational-training-scheduling-workload
-description: |
-  Plan schedules, caseloads and turnaround times for a vocational trainer and assessor in training centres, workplaces and online.
-  TRIGGERS - Use when a vocational trainer and assessor needs a scheduling & workload management for apprentices, trainees and employers in training centres, workplaces and online.
+description: Plan schedules, caseloads and turnaround times for a vocational trainer and assessor in training centres, workplaces and online. TRIGGERS - Use when a vocational trainer and assessor needs a scheduling & workload management for apprentices, trainees and employers in training centres, workplaces and online.
 category: Vocational Training
 license: MIT
 version: 1.0

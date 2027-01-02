@@ -1,10 +1,7 @@
 ---
 name: xiang-research
 version: 1.0.0
-description: "湘江研究院 Agentic 深度研究智能体。模仿深度智联 agentic.py 架构，
-  封装 deep-research Agent + 湘小协 GE 流水线 + 湘小法国资护法，
-  为国资国企改革、区域经济、产业政策等重大议题提供全流程异步深度研究服务。
-  Trigger phrases: '异步研究', '后台研究', 'deep research', '深度调研', '专题研究'."
+description: "\"湘江研究院 Agentic 深度研究智能体。模仿深度智联 agentic.py 架构， 封装 deep-research Agent + 湘小协 GE 流水线 + 湘小法国资护法， 为国资国企改革、区域经济、产业政策等重大议题提供全流程异步深度研究服务。 Trigger phrases: '异步研究', '后台研究', 'deep research', '深度调研', '专题研究'.\""
 author: xiangjiang-thinktank
 tags: [research, think-tank, agentic, async-task, state-owned-enterprise]
 compatibility: 需要 deep-research SKILL、湘小协 SKILL、湘小法 SKILL

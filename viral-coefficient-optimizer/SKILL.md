@@ -1,8 +1,6 @@
 ---
 name: viral-coefficient-optimizer
-description: |
-  Optimize viral coefficients.
-  TRIGGERS - Use when user needs help with viral-coefficient-optimizer related tasks.
+description: Optimize viral coefficients. TRIGGERS - Use when user needs help with viral-coefficient-optimizer related tasks.
 category: Startup
 version: 1.0
 ---

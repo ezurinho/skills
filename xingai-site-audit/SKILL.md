@@ -1,13 +1,6 @@
 ---
 name: xingai-site-audit
-description: >-
-  Scores a live website and/or its codebase from nine expert lenses (UX,
-  SEO, AEO, GEO, performance and accessibility, CTO, architecture,
-  internationalization, responsive and mobile-first design) and turns
-  the findings into a traffic-first fix list. Use when Xing asks to evaluate,
-  audit, score or review a site or project, including phrasings like "评估网站",
-  "打分", "网站体检", "SEO/AEO/GEO 检查", "多语言/i18n 检查", "响应式/移动端检查", "从 CTO 角度看", "怎么提升流量", or gives a
-  URL or repo and asks how good it is.
+description: Scores a live website and/or its codebase from nine expert lenses (UX, SEO, AEO, GEO, performance and accessibility, CTO, architecture, internationalization, responsive and mobile-first design) and turns the findings into a traffic-first fix list. Use when Xing asks to evaluate, audit, score or review a site or project, including phrasings like "评估网站", "打分", "网站体检", "SEO/AEO/GEO 检查", "多语言/i18n 检查", "响应式/移动端检查", "从 CTO 角度看", "怎么提升流量", or gives a URL or repo and asks how good it is.
 ---
 
 # XingAI Site Audit

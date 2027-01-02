@@ -1,8 +1,6 @@
 ---
 name: waiver-release
-description: |
-  Draft waiver and release outlines for liability.
-  TRIGGERS - Use when user needs help with waiver-release related tasks.
+description: Draft waiver and release outlines for liability. TRIGGERS - Use when user needs help with waiver-release related tasks.
 category: Legal
 version: 1.0
 ---

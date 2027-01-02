@@ -1,8 +1,6 @@
 ---
 name: veterinary-surgery-records-documentation
-description: |
-  Create and maintain accurate, auditable records for work with animals and their owners.
-  TRIGGERS - Use when a veterinary surgeon needs a records & documentation for animals and their owners in a veterinary practice and animal hospital.
+description: Create and maintain accurate, auditable records for work with animals and their owners. TRIGGERS - Use when a veterinary surgeon needs a records & documentation for animals and their owners in a veterinary practice and animal hospital.
 category: Veterinary Surgery
 license: MIT
 version: 1.0

@@ -1,8 +1,6 @@
 ---
 name: warehouse-management-progress-review
-description: |
-  Review progress for retailers, manufacturers and distribution clients against their plan and adjust it with evidence.
-  TRIGGERS - Use when a warehouse manager needs a progress review & adjustment for retailers, manufacturers and distribution clients in warehouses and distribution centres.
+description: Review progress for retailers, manufacturers and distribution clients against their plan and adjust it with evidence. TRIGGERS - Use when a warehouse manager needs a progress review & adjustment for retailers, manufacturers and distribution clients in warehouses and distribution centres.
 category: Warehouse Management
 license: MIT
 version: 1.0

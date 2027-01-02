@@ -2,7 +2,7 @@
 name: youtube-export
 description: DaVinci Resolve Deliver settings for great YouTube quality without 25 GB files - bitrate, profile, audio, burned-in subtitles and the colour tags that stop the "faded on YouTube" look. Use when the creator asks about export or render settings.
 category: media
-risk: safe
+risk: low
 author: appariciojunior
 license: CC-BY-NC-4.0
 source_repo: appariciojunior/video-editor-skills

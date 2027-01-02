@@ -1,5 +1,5 @@
 ---
-name: tyc-vendor
+name: vendor
 description: 采购准入阶段的供应商深度尽调工具，9 维度评估覆盖 34 类中国特有风险信号
 category: supply
 version: 1.0

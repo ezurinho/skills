@@ -1,8 +1,6 @@
 ---
 name: vision-workshop
-description: |
-  Facilitate vision workshops for organizational direction.
-  TRIGGERS - Use when user needs help with vision-workshop related tasks.
+description: Facilitate vision workshops for organizational direction. TRIGGERS - Use when user needs help with vision-workshop related tasks.
 category: Consulting
 version: 1.0
 ---

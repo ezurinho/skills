@@ -1,6 +1,6 @@
 ---
 version: "1.0.0"
-name: Wmr
+name: web-module-runner
 description: "👩‍🚀 The tiny all-in-one development tool for modern web apps. web-module-runner, javascript, build-tool, esmodules, preact."
 ---
 

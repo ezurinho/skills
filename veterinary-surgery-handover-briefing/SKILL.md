@@ -1,8 +1,6 @@
 ---
 name: veterinary-surgery-handover-briefing
-description: |
-  Hand over animals and their owners or active work to another professional without losing critical detail.
-  TRIGGERS - Use when a veterinary surgeon needs a handover briefing for animals and their owners in a veterinary practice and animal hospital.
+description: Hand over animals and their owners or active work to another professional without losing critical detail. TRIGGERS - Use when a veterinary surgeon needs a handover briefing for animals and their owners in a veterinary practice and animal hospital.
 category: Veterinary Surgery
 license: MIT
 version: 1.0

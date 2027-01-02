@@ -1,8 +1,6 @@
 ---
 name: vet-staff-training
-description: |
-  Design veterinary staff training programs.
-  TRIGGERS - Use when user needs help with vet-staff-training related tasks.
+description: Design veterinary staff training programs. TRIGGERS - Use when user needs help with vet-staff-training related tasks.
 category: Veterinary
 version: 1.0
 ---

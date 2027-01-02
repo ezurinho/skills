@@ -1,10 +1,6 @@
 ---
 name: visual-diff-fix
-description: |
-  This skill should be used after visual-acceptance-review has generated
-  fix-tasks.json. It applies precise visual fixes from structured diff tasks,
-  preserves source-of-truth contracts, avoids redesign and unrelated refactors,
-  validates each batch, and outputs resolved fix task reports.
+description: This skill should be used after visual-acceptance-review has generated fix-tasks.json. It applies precise visual fixes from structured diff tasks, preserves source-of-truth contracts, avoids redesign and unrelated refactors, validates each batch, and outputs resolved fix task reports.
 
 argument-hint: "[fix-tasks-json]"
 ---

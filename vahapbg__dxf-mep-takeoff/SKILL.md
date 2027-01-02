@@ -1,5 +1,5 @@
 ---
-name: dxf-mep-takeoff
+name: vahapbg__dxf-mep-takeoff
 description: Reads a mechanical (MEP) installation drawing (AutoCAD DWG/DXF), produces a quantity takeoff and prepares a price quote. Measures pipe length by system and diameter for domestic water, drainage, heating, underfloor heating, natural gas and fire lines, and counts radiators, sanitary fixtures and valves by block. Builds a quote spreadsheet with formulas from supplier prices and a profit margin. Use when the user sends a DWG/DXF plumbing or heating drawing, or asks for a takeoff, bill of quantities, material list or a quote from a drawing. Tuned for Turkish drawings (Turkish layer names, TRY, KDV).
 ---
 

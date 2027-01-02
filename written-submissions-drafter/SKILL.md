@@ -1,11 +1,7 @@
 ---
 disable-model-invocation: true
 name: written-submissions-drafter
-description: >-
-  Draft issue-led written submissions, skeleton arguments, briefs, or closing
-  notes tied to the record and current authorities. Use for applications,
-  trials, appeals, arbitrations, tribunals, or other hearings requiring concise
-  legal argument and precise relief.
+description: Draft issue-led written submissions, skeleton arguments, briefs, or closing notes tied to the record and current authorities. Use for applications, trials, appeals, arbitrations, tribunals, or other hearings requiring concise legal argument and precise relief.
 ---
 
 # Written Submissions Drafter

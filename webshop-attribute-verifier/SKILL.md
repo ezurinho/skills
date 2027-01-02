@@ -1,13 +1,6 @@
 ---
 name: webshop-attribute-verifier
-description: >
-  Verifies product attributes on a web shop detail page by extracting price, comparing color availability,
-  validating specifications, and confirming option selections against user requirements before purchase.
-  Use when you need to check if a product matches requirements, verify product details before buying,
-  confirm item specifications on an online store product page, or validate that price, color, size,
-  or other attributes satisfy the user's constraints. Outputs a `Thought:` assessment followed by a
-  `click[value]` action to select the matching option and proceed, or navigates back to search if
-  the product does not match.
+description: Verifies product attributes on a web shop detail page by extracting price, comparing color availability, validating specifications, and confirming option selections against user requirements before purchase. Use when you need to check if a product matches requirements, verify product details before buying, confirm item specifications on an online store product page, or validate that price, color, size, or other attributes satisfy the user's constraints. Outputs a `Thought:` assessment followed by a `click[value]` action to select the matching option and proceed, or navigates back to search if the product does not match.
 ---
 
 # Instructions

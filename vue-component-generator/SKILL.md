@@ -1,15 +1,9 @@
 ---
 name: vue-component-generator
-description: 'Generate vue component generator operations. Auto-activating skill for
-  Frontend Development.
+description: "'Generate vue component generator operations. Auto-activating skill for Frontend Development. Triggers on: vue component generator, vue component generator Part of the Frontend Development skill category. Use when working with vue component generator functionality. Trigger with phrases like \"vue component generator\", \"vue generator\", \"vue\". '"
 
-  Triggers on: vue component generator, vue component generator
 
-  Part of the Frontend Development skill category. Use when working with vue component
-  generator functionality. Trigger with phrases like "vue component generator", "vue
-  generator", "vue".
 
-  '
 allowed-tools: Read, Write, Edit, Bash(cmd:*), Grep
 version: 1.0.0
 license: MIT

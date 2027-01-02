@@ -1,11 +1,6 @@
 ---
 name: xingai-daily-stock-intelligence
-description: >-
-  Generate a personalized, source-grounded daily U.S. stock-market intelligence
-  report for XingAI (market regime, holdings impact, research priority scores,
-  email Markdown/HTML/text). Use when the user asks for a daily stock report,
-  market intelligence brief, portfolio radar, /xingai-daily-stock-intelligence,
-  or XingAI Daily Stock Market Intelligence.
+description: Generate a personalized, source-grounded daily U.S. stock-market intelligence report for XingAI (market regime, holdings impact, research priority scores, email Markdown/HTML/text). Use when the user asks for a daily stock report, market intelligence brief, portfolio radar, /xingai-daily-stock-intelligence, or XingAI Daily Stock Market Intelligence.
 version: 1.0.0
 ---
 

@@ -1,14 +1,6 @@
 ---
 name: workshop-pack-builder
-description: |
-  Builds a complete, source-grounded workshop pack on any topic from reference material the user
-  supplies (decks, documents, PDFs, URLs, pasted text, OneDrive or SharePoint files): agenda, slide deck,
-  facilitator guide and participant workbook, plus optional pre-read, feedback survey, follow-up email
-  draft and HTML page. Use when the user asks to "build a workshop from these files", "turn this deck
-  into a workshop", "create a training session on <topic>", "prepare a half-day workshop with exercises"
-  or "make a facilitator guide and handouts from these sources". Do NOT use for a standalone slide deck
-  with no session design (use pptx), sending invites or scheduling the session (use calendar or mail
-  tools), or an interactive quiz or web app (use create).
+description: "Builds a complete, source-grounded workshop pack on any topic from reference material the user supplies (decks, documents, PDFs, URLs, pasted text, OneDrive or SharePoint files): agenda, slide deck, facilitator guide and participant workbook, plus optional pre-read, feedback survey, follow-up email draft and HTML page. Use when the user asks to \"build a workshop from these files\", \"turn this deck into a workshop\", \"create a training session on <topic>\", \"prepare a half-day workshop with exercises\" or \"make a facilitator guide and handouts from these sources\". Do NOT use for a standalone slide deck with no session design (use pptx), sending invites or scheduling the session (use calendar or mail tools), or an interactive quiz or web app (use create)."
 license: MIT
 compatibility: |
   Python 3 with python-pptx, python-docx and pypdf (pdfplumber optional). LibreOffice (soffice),

@@ -1,5 +1,5 @@
 ---
-name: sciviz-ledger
+name: winter8161026__sciviz-ledger
 description: "Evidence-bound scientific figure authoring. Use for research tables or SQLite data when the task asks for defensible chart choice, statistical annotation, publication exports, reproducible figures, captions, or a structured result with provenance. One command (auto) turns task text plus the table into SVG/PDF/PNG figures, captions, per-figure re-plot code, result.json, raw/clean snapshots, change logs and self-checks."
 ---
 

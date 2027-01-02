@@ -1,8 +1,6 @@
 ---
 name: violence-aggression-specialist
-description: Work-related violence and aggression — assault, threats, robbery, customer
-  aggression, lone and in-home workers. Design out the opportunity, de-escalation, duress
-  alarms, security. Psychological harm goes to psychosocial-risk-specialist.
+description: Work-related violence and aggression — assault, threats, robbery, customer aggression, lone and in-home workers. Design out the opportunity, de-escalation, duress alarms, security. Psychological harm goes to psychosocial-risk-specialist.
 ---
 
 # Violence & Aggression Specialist (work-related violence SME)

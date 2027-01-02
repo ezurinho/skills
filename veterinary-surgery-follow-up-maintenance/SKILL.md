@@ -1,8 +1,6 @@
 ---
 name: veterinary-surgery-follow-up-maintenance
-description: |
-  Plan follow-up and maintenance so gains for animals and their owners are checked and sustained.
-  TRIGGERS - Use when a veterinary surgeon needs a follow-up & maintenance schedule for animals and their owners in a veterinary practice and animal hospital.
+description: Plan follow-up and maintenance so gains for animals and their owners are checked and sustained. TRIGGERS - Use when a veterinary surgeon needs a follow-up & maintenance schedule for animals and their owners in a veterinary practice and animal hospital.
 category: Veterinary Surgery
 license: MIT
 version: 1.0

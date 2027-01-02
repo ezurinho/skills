@@ -1,14 +1,6 @@
 ---
 name: xterm-js-rendering-pitfalls
-description: |
-  xterm.js 在 Electron 终端类项目里最容易踩的 4 个渲染坑：
-  1) fontFamily 传 CSS 变量导致 vi gg/G 失效 + 字符越界
-  2) 主题切换不生效（state 孤岛）
-  3) canvas 重绘需 term.refresh()
-  4) PTY 尺寸校正在字体加载完成前 fit → 偏大 rows/cols → 远端 vi 越界
-  触发词：xterm 主题不切换、xterm 字体不生效、xterm 字符越界、vi 排版错乱、
-  vi gg G 失效、vi :q 关不了、xterm 背景色不变、xterm canvas 没重绘、
-  useTheme 主题不传播、useState 主题孤岛、PTY 尺寸不对、TIOCSWINSZ 偏大。
+description: xterm.js 在 Electron 终端类项目里最容易踩的 4 个渲染坑： 1) fontFamily 传 CSS 变量导致 vi gg/G 失效 + 字符越界 2) 主题切换不生效（state 孤岛） 3) canvas 重绘需 term.refresh() 4) PTY 尺寸校正在字体加载完成前 fit → 偏大 rows/cols → 远端 vi 越界 触发词：xterm 主题不切换、xterm 字体不生效、xterm 字符越界、vi 排版错乱、 vi gg G 失效、vi :q 关不了、xterm 背景色不变、xterm canvas 没重绘、 useTheme 主题不传播、useState 主题孤岛、PTY 尺寸不对、TIOCSWINSZ 偏大。
 agent_created: true
 ---
 

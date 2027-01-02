@@ -1,5 +1,5 @@
 ---
-name: xiangxiaodang
+name: 湘小档
 version: 2.1.0
 description: "湘江研究院执行日志与决策记忆 Agent。记录Agent执行过程和决策上下文，支持三层记忆架构的历史检索（不回读全部日志，仅在需要时定向搜索），并提供决策索引维护和周汇总报告。Use when the user mentions execution logs, decision tracking, historical search, memory recall, audit trails, or asking how a previous task was done. Trigger phrases: '执行记录', '决策回溯', '历史检索', '之前怎么做的', '日志归档'."
 author: xiangjiang-thinktank

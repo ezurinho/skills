@@ -1,8 +1,6 @@
 ---
 name: vocational-training-case-conference-notes
-description: |
-  Prepare for, contribute to and record case conferences and multi-professional meetings.
-  TRIGGERS - Use when a vocational trainer and assessor needs a case conference & meeting notes for apprentices, trainees and employers in training centres, workplaces and online.
+description: Prepare for, contribute to and record case conferences and multi-professional meetings. TRIGGERS - Use when a vocational trainer and assessor needs a case conference & meeting notes for apprentices, trainees and employers in training centres, workplaces and online.
 category: Vocational Training
 license: MIT
 version: 1.0

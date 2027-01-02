@@ -1,12 +1,6 @@
 ---
 name: user-manual
-description: >-
-  Generate end-user documentation (user manuals, feature guides, how-to
-  instructions) for Angular applications by analyzing routes, components,
-  forms, and guards. Use whenever the user asks for a user manual, help
-  content, feature description for non-technical readers, instructions for
-  end users, or mentions "manual", "instrukcja", "podręcznik użytkownika",
-  "dokumentacja dla użytkownika", "help page" — the audience is NOT developers.
+description: Generate end-user documentation (user manuals, feature guides, how-to instructions) for Angular applications by analyzing routes, components, forms, and guards. Use whenever the user asks for a user manual, help content, feature description for non-technical readers, instructions for end users, or mentions "manual", "instrukcja", "podręcznik użytkownika", "dokumentacja dla użytkownika", "help page" — the audience is NOT developers.
 ---
 
 # User Manual Generator

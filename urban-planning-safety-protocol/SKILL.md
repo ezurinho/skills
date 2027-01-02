@@ -1,8 +1,6 @@
 ---
 name: urban-planning-safety-protocol
-description: |
-  Work safely in planning departments and consultancy offices: a practical safety protocol for a town planner and developers, councils and communities.
-  TRIGGERS - Use when a town planner needs a safety protocol for developers, councils and communities in planning departments and consultancy offices.
+description: "Work safely in planning departments and consultancy offices: a practical safety protocol for a town planner and developers, councils and communities. TRIGGERS - Use when a town planner needs a safety protocol for developers, councils and communities in planning departments and consultancy offices."
 category: Urban Planning
 license: MIT
 version: 1.0

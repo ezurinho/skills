@@ -1,8 +1,6 @@
 ---
 name: water-treatment-scheduling-workload
-description: |
-  Plan schedules, caseloads and turnaround times for a water treatment operator in treatment works and pumping stations.
-  TRIGGERS - Use when a water treatment operator needs a scheduling & workload management for the public, via water companies in treatment works and pumping stations.
+description: Plan schedules, caseloads and turnaround times for a water treatment operator in treatment works and pumping stations. TRIGGERS - Use when a water treatment operator needs a scheduling & workload management for the public, via water companies in treatment works and pumping stations.
 category: Water Treatment
 license: MIT
 version: 1.0

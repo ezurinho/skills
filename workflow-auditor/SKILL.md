@@ -1,10 +1,6 @@
 ---
 name: workflow-auditor
-description: |
-  Analyse a business workflow to find where time is actually lost and
-  recommend specific improvements. Use when someone asks to audit a process,
-  find bottlenecks, improve efficiency, or figure out where AI could help
-  in their business. Based on Theory of Constraints thinking.
+description: Analyse a business workflow to find where time is actually lost and recommend specific improvements. Use when someone asks to audit a process, find bottlenecks, improve efficiency, or figure out where AI could help in their business. Based on Theory of Constraints thinking.
 license: Apache-2.0
 compatibility: "No MCP required — standalone diagnostic skill."
 metadata:

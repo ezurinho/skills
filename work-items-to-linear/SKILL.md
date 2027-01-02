@@ -1,14 +1,6 @@
 ---
 name: work-items-to-linear
-description: >
-  Turn a work-items.md file (produced by /plan-work-items) into Linear issues, one per slice, in a single target Linear
-  team. Use when you want to publish work items as Linear issues, create implementation tickets to track in Linear, or
-  push a broken-down plan into a Linear team. Requires a configured Linear MCP server and a target team. Reads the
-  team's real workflow states, labels, Projects, and members and resolves every option against them before creating
-  anything; defaults each issue to the team's initial state, unassigned, uncategorized, with no parent or Project unless
-  you ask. Links within-file `Depends on` relationships as native Linear "blocked by" relations and annotates the source
-  file so re-runs resume cleanly. Does not produce the work-items file itself — use plan-work-items first. Does not post
-  to Jira — use work-items-to-jira. Does not post to GitHub — use work-items-to-issues.
+description: Turn a work-items.md file (produced by /plan-work-items) into Linear issues, one per slice, in a single target Linear team. Use when you want to publish work items as Linear issues, create implementation tickets to track in Linear, or push a broken-down plan into a Linear team. Requires a configured Linear MCP server and a target team. Reads the team's real workflow states, labels, Projects, and members and resolves every option against them before creating anything; defaults each issue to the team's initial state, unassigned, uncategorized, with no parent or Project unless you ask. Links within-file `Depends on` relationships as native Linear "blocked by" relations and annotates the source file so re-runs resume cleanly. Does not produce the work-items file itself — use plan-work-items first. Does not post to Jira — use work-items-to-jira. Does not post to GitHub — use work-items-to-issues.
 argument-hint:
   "[path to work-items.md] --team team [--project Linear project] [--parent issue id] [--state name] [--label name
   (repeatable)] [--assignee name, email, or me]"

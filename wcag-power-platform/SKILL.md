@@ -1,21 +1,6 @@
 ---
 name: wcag-power-platform
-description: >-
-  Ensure web apps, HTML pages, and Power Platform components meet WCAG 2.1
-  accessibility guidelines. Use this skill WHENEVER building, reviewing, or
-  refactoring any web UI or Power Platform artifact — standalone HTML/CSS/JS
-  pages, websites and single-page apps, React/web artifacts, PCF (PowerApps
-  Component Framework) controls, HTML/JS web resources, model-driven apps and
-  forms, canvas apps, or
-  Power Pages — even if the user does not say "accessibility". Trigger on
-  requests to create pages or components, build forms, style UI, add
-  buttons/inputs/grids/charts, theme an app, apply a Power Apps modern theme /
-  CustomTheme, implement dark mode / high-contrast / design tokens, fix a
-  control, write HTML/CSS/React, or audit a page against WCAG/ADA/Section
-  508/EN 301 549. Also trigger on "make this accessible", "a11y", "screen
-  reader", "keyboard navigation", "colour contrast", "dark mode", "theme",
-  "ARIA", or "WCAG". Apply the checks proactively so output conforms to WCAG
-  2.1 AA by default, across every theme variant.
+description: Ensure web apps, HTML pages, and Power Platform components meet WCAG 2.1 accessibility guidelines. Use this skill WHENEVER building, reviewing, or refactoring any web UI or Power Platform artifact — standalone HTML/CSS/JS pages, websites and single-page apps, React/web artifacts, PCF (PowerApps Component Framework) controls, HTML/JS web resources, model-driven apps and forms, canvas apps, or Power Pages — even if the user does not say "accessibility". Trigger on requests to create pages or components, build forms, style UI, add buttons/inputs/grids/charts, theme an app, apply a Power Apps modern theme / CustomTheme, implement dark mode / high-contrast / design tokens, fix a control, write HTML/CSS/React, or audit a page against WCAG/ADA/Section 508/EN 301 549. Also trigger on "make this accessible", "a11y", "screen reader", "keyboard navigation", "colour contrast", "dark mode", "theme", "ARIA", or "WCAG". Apply the checks proactively so output conforms to WCAG 2.1 AA by default, across every theme variant.
 ---
 
 # WCAG 2.1 for Web Apps & Power Platform

@@ -1,8 +1,6 @@
 ---
 name: warranty-tracker-construction
-description: |
-  Track construction warranties with expiration management.
-  TRIGGERS - Use when user needs help with warranty-tracker-construction related tasks.
+description: Track construction warranties with expiration management. TRIGGERS - Use when user needs help with warranty-tracker-construction related tasks.
 category: Construction
 version: 1.0
 ---

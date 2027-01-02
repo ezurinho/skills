@@ -1,12 +1,6 @@
 ---
 name: verified-delegation
-description: >-
-  Structures multi-agent delegation so trust comes from executed checks, not
-  agent self-reports: an orchestrator writes specs and reviews, cheaper workers
-  implement, and every task passes or fails by running the work. Use when
-  delegating to subagents or swarms, routing work across model price tiers, or
-  when the user mentions verified swarm, boss and worker agents, executed
-  checks, or a work constitution.
+description: "Structures multi-agent delegation so trust comes from executed checks, not agent self-reports: an orchestrator writes specs and reviews, cheaper workers implement, and every task passes or fails by running the work. Use when delegating to subagents or swarms, routing work across model price tiers, or when the user mentions verified swarm, boss and worker agents, executed checks, or a work constitution."
 ---
 
 # Verified delegation

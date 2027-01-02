@@ -1,8 +1,6 @@
 ---
 name: waste-management-stakeholder-presentation
-description: |
-  Present waste operations manager findings and proposals to decision-makers and stakeholders.
-  TRIGGERS - Use when a waste operations manager needs a stakeholder presentation for households, businesses and councils in waste facilities and collection rounds.
+description: Present waste operations manager findings and proposals to decision-makers and stakeholders. TRIGGERS - Use when a waste operations manager needs a stakeholder presentation for households, businesses and councils in waste facilities and collection rounds.
 category: Waste Management
 license: MIT
 version: 1.0

@@ -2,7 +2,7 @@
 name: webhook-architecture
 description: "Build a reliable event delivery system with automatic retries, HMAC signature verification, and dead-letter queues so no webhook is ever lost"
 category: integrations-apis
-risk: safe
+risk: low
 source: curated
 date_added: "2026-03-12"
 tags: [webhooks, reliability, retry, dead-letter-queue, signature-verification, outbox-pattern, event-delivery]

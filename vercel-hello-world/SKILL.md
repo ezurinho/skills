@@ -1,9 +1,6 @@
 ---
 name: vercel-hello-world
-description: >-
-  Create a minimal Vercel project with a static page and one serverless API route, deploy a preview,
-  test it with curl and promote it to production. Use when starting with Vercel or proving a new
-  setup works. Trigger with "vercel hello world", "first vercel deploy", "vercel quick start".
+description: Create a minimal Vercel project with a static page and one serverless API route, deploy a preview, test it with curl and promote it to production. Use when starting with Vercel or proving a new setup works. Trigger with "vercel hello world", "first vercel deploy", "vercel quick start".
 allowed-tools: Read, Write, Edit, Bash(vercel:*), Bash(npm:*), Bash(npx:*), Bash(curl:*)
 version: 1.22.0
 license: MIT

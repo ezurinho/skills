@@ -2,7 +2,7 @@
 name: woocommerce-plugin-development
 description: "Create custom WooCommerce plugins using action/filter hooks, the Settings API, and REST API extensions to add features without modifying core"
 category: platform-woocommerce
-risk: safe
+risk: low
 source: curated
 date_added: "2026-03-12"
 tags: [woocommerce, wordpress, plugin, hooks, filters, php, settings-api]

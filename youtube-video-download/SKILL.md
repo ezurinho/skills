@@ -1,13 +1,6 @@
 ---
 name: youtube-video-download
-description: >
-  Download a YouTube video or Short as a clean MP4 (H.264/AAC, ≤1080p) with
-  yt-dlp, verify the result with ffprobe, and recover from YouTube bot-check
-  blocks and format-ID drift by retrying with Chrome cookies. Use when asked to
-  download a YouTube video, save a Short for re-uploading or attaching to a
-  social post (Buffer/LinkedIn video limits), check a video's codec,
-  resolution, duration, or size, or when yt-dlp fails with "Sign in to confirm
-  you're not a bot" or "Requested format is not available".
+description: Download a YouTube video or Short as a clean MP4 (H.264/AAC, ≤1080p) with yt-dlp, verify the result with ffprobe, and recover from YouTube bot-check blocks and format-ID drift by retrying with Chrome cookies. Use when asked to download a YouTube video, save a Short for re-uploading or attaching to a social post (Buffer/LinkedIn video limits), check a video's codec, resolution, duration, or size, or when yt-dlp fails with "Sign in to confirm you're not a bot" or "Requested format is not available".
 ---
 
 # YouTube Video Download

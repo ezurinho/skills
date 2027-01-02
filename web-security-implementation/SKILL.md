@@ -1,8 +1,6 @@
 ---
 name: web-security-implementation
-description: |
-  Implement web security.
-  TRIGGERS - Use when user needs help with web-security-implementation related tasks.
+description: Implement web security. TRIGGERS - Use when user needs help with web-security-implementation related tasks.
 category: Development
 version: 1.0
 ---

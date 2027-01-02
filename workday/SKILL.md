@@ -1,10 +1,6 @@
 ---
 name: workday
-description: >
-  Track the user's tasks as markdown files in ~/work/workday.
-  Use when the user starts, updates, or finishes a task; asks what they're
-  working on, what's next, or what they did (standup); says "sync workday";
-  or wants to pick up an earlier workday task.
+description: Track the user's tasks as markdown files in ~/work/workday. Use when the user starts, updates, or finishes a task; asks what they're working on, what's next, or what they did (standup); says "sync workday"; or wants to pick up an earlier workday task.
 ---
 
 # Workday

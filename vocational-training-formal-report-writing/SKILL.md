@@ -1,8 +1,6 @@
 ---
 name: vocational-training-formal-report-writing
-description: |
-  Write formal reports as a vocational trainer and assessor that stand up to scrutiny from any reader.
-  TRIGGERS - Use when a vocational trainer and assessor needs a formal report writing for apprentices, trainees and employers in training centres, workplaces and online.
+description: Write formal reports as a vocational trainer and assessor that stand up to scrutiny from any reader. TRIGGERS - Use when a vocational trainer and assessor needs a formal report writing for apprentices, trainees and employers in training centres, workplaces and online.
 category: Vocational Training
 license: MIT
 version: 1.0

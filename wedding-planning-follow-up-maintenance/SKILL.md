@@ -1,8 +1,6 @@
 ---
 name: wedding-planning-follow-up-maintenance
-description: |
-  Plan follow-up and maintenance so gains for couples and their families are checked and sustained.
-  TRIGGERS - Use when a wedding planner needs a follow-up & maintenance schedule for couples and their families in venues, suppliers and planning offices.
+description: Plan follow-up and maintenance so gains for couples and their families are checked and sustained. TRIGGERS - Use when a wedding planner needs a follow-up & maintenance schedule for couples and their families in venues, suppliers and planning offices.
 category: Wedding Planning
 license: MIT
 version: 1.0

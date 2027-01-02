@@ -1,5 +1,5 @@
 ---
-name: WaveXis Network Testing
+name: wavexis-network-testing
 version: 1.0.0
 author: Mathias Paulenko Echeverz
 description: "Network testing with wavexis. HAR capture, request interception, response mocking, network throttling, WebSocket inspection, request modification."

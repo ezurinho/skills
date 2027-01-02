@@ -1,8 +1,6 @@
 ---
 name: valuation-appraisal-emergency-procedure
-description: |
-  Respond to emergencies in properties and surveying offices calmly, in role and in the right order.
-  TRIGGERS - Use when a chartered valuation surveyor needs a emergency response procedure for lenders, buyers, sellers and investors in properties and surveying offices.
+description: Respond to emergencies in properties and surveying offices calmly, in role and in the right order. TRIGGERS - Use when a chartered valuation surveyor needs a emergency response procedure for lenders, buyers, sellers and investors in properties and surveying offices.
 category: Valuation & Appraisal
 license: MIT
 version: 1.0

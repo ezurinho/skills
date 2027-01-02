@@ -1,14 +1,6 @@
 ---
 name: writing-skill
-description: >
-  SenzoStack content writing skill for B2B engineering and AI delivery audiences.
-  Trigger on any request to write, draft, create, edit, repurpose, or produce SenzoStack 
-  content in these formats: blog post, whitepaper, case study, LinkedIn post, or newsletter.
-  Includes creation from scratch AND repurposing Tier 1 assets (blog/whitepaper/case study) 
-  into Tier 2 distribution (LinkedIn/newsletter). Catch-all triggers: "write/create content 
-  about X", "turn this into a post", "make this more concise for LinkedIn", "condense for 
-  newsletter", "announce this", "promote this", "draft the X", or any request to edit/reformulate 
-  existing SenzoStack content.
+description: "SenzoStack content writing skill for B2B engineering and AI delivery audiences. Trigger on any request to write, draft, create, edit, repurpose, or produce SenzoStack content in these formats: blog post, whitepaper, case study, LinkedIn post, or newsletter. Includes creation from scratch AND repurposing Tier 1 assets (blog/whitepaper/case study) into Tier 2 distribution (LinkedIn/newsletter). Catch-all triggers: \"write/create content about X\", \"turn this into a post\", \"make this more concise for LinkedIn\", \"condense for newsletter\", \"announce this\", \"promote this\", \"draft the X\", or any request to edit/reformulate existing SenzoStack content."
 version: 1.0
 last-updated: 2026-05-05
 status: active

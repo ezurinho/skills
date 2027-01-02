@@ -1,10 +1,6 @@
 ---
 name: zomato-order
-description: >-
-  Order food from Zomato via browser automation. Uses a two-phase approach:
-  Phase 1 (setup) captures login cookies after manual login. Phase 2 (auto-order)
-  reuses cookies to create orders and share payment links. No OTP needed after
-  initial setup.
+description: "Order food from Zomato via browser automation. Uses a two-phase approach: Phase 1 (setup) captures login cookies after manual login. Phase 2 (auto-order) reuses cookies to create orders and share payment links. No OTP needed after initial setup."
 metadata:
   author: cosmicstack-labs
   version: 1.0.0

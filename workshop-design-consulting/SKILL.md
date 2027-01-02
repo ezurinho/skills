@@ -1,8 +1,6 @@
 ---
 name: workshop-design-consulting
-description: |
-  Design consulting workshops with activities.
-  TRIGGERS - Use when user needs help with workshop-design-consulting related tasks.
+description: Design consulting workshops with activities. TRIGGERS - Use when user needs help with workshop-design-consulting related tasks.
 category: Consulting
 version: 1.0
 ---

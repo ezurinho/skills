@@ -1,8 +1,6 @@
 ---
 name: wildlife-management-assessment-report
-description: |
-  Assess conservation bodies, landowners and the public and write a defensible findings report as a wildlife manager.
-  TRIGGERS - Use when a wildlife manager needs a assessment & findings report for conservation bodies, landowners and the public in reserves, estates and rural areas.
+description: Assess conservation bodies, landowners and the public and write a defensible findings report as a wildlife manager. TRIGGERS - Use when a wildlife manager needs a assessment & findings report for conservation bodies, landowners and the public in reserves, estates and rural areas.
 category: Wildlife Management
 license: MIT
 version: 1.0

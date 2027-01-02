@@ -1,8 +1,6 @@
 ---
 name: waste-technology-plan
-description: |
-  Design waste technology solutions.
-  TRIGGERS - Use when user needs help with waste-technology-plan related tasks.
+description: Design waste technology solutions. TRIGGERS - Use when user needs help with waste-technology-plan related tasks.
 category: Climate Tech
 version: 1.0
 ---

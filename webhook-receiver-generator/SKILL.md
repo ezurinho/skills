@@ -1,15 +1,9 @@
 ---
 name: webhook-receiver-generator
-description: 'Generate webhook receiver generator operations. Auto-activating skill
-  for API Integration.
+description: "'Generate webhook receiver generator operations. Auto-activating skill for API Integration. Triggers on: webhook receiver generator, webhook receiver generator Part of the API Integration skill category. Use when working with webhook receiver generator functionality. Trigger with phrases like \"webhook receiver generator\", \"webhook generator\", \"webhook\". '"
 
-  Triggers on: webhook receiver generator, webhook receiver generator
 
-  Part of the API Integration skill category. Use when working with webhook receiver
-  generator functionality. Trigger with phrases like "webhook receiver generator",
-  "webhook generator", "webhook".
 
-  '
 allowed-tools: Read, Write, Edit, Bash(cmd:*), Grep
 version: 1.0.0
 license: MIT

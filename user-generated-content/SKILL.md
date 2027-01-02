@@ -1,8 +1,6 @@
 ---
 name: user-generated-content
-description: |
-  Design UGC programs with moderation and curation.
-  TRIGGERS - Use when user needs help with user-generated-content related tasks.
+description: Design UGC programs with moderation and curation. TRIGGERS - Use when user needs help with user-generated-content related tasks.
 category: Content Creation
 version: 1.0
 ---

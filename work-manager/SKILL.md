@@ -1,16 +1,6 @@
 ---
 name: work-manager
-description: >
-  Schedule persistent, deferrable background work on Android with Jetpack
-  WorkManager. Use this skill when the user needs tasks that keep running
-  across app restarts and device reboots — immediate, long-running, or
-  deferrable/periodic work; WorkRequests and Workers; constraints, retry and
-  backoff, expedited work, and work chaining; or migrating off
-  FirebaseJobDispatcher or GcmNetworkManager. Applies even when the user
-  doesn't say "WorkManager" by name — e.g. "sync data in the background,"
-  "run a task even if the app is closed," "schedule a periodic upload." Skip
-  for in-process async work that can safely die with the process (use
-  coroutines) and for exact alarms (use AlarmManager).
+description: Schedule persistent, deferrable background work on Android with Jetpack WorkManager. Use this skill when the user needs tasks that keep running across app restarts and device reboots — immediate, long-running, or deferrable/periodic work; WorkRequests and Workers; constraints, retry and backoff, expedited work, and work chaining; or migrating off FirebaseJobDispatcher or GcmNetworkManager. Applies even when the user doesn't say "WorkManager" by name — e.g. "sync data in the background," "run a task even if the app is closed," "schedule a periodic upload." Skip for in-process async work that can safely die with the process (use coroutines) and for exact alarms (use AlarmManager).
 ---
 
 # WorkManager

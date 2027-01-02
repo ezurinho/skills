@@ -1,8 +1,6 @@
 ---
 name: yacht-charter-business
-description: |
-  Plan yacht charter businesses.
-  TRIGGERS - Use when user needs help with yacht-charter-business related tasks.
+description: Plan yacht charter businesses. TRIGGERS - Use when user needs help with yacht-charter-business related tasks.
 category: Marine
 version: 1.0
 ---

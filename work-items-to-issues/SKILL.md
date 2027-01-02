@@ -1,11 +1,6 @@
 ---
 name: work-items-to-issues
-description: >
-  Break a work-items.md file (produced by /plan-work-items) into independently-grabbable GitHub issues, one per slice,
-  in each slice's target repo. Use when you want to turn a work-items file into GitHub issues, publish work items as
-  issue tickets, or create implementation tickets that can be worked on and tracked on GitHub. Does not produce the
-  work-items file itself — use plan-work-items to break a plan into work items first. Does not review code or post pull
-  request comments — use post-code-review-to-pr for that.
+description: Break a work-items.md file (produced by /plan-work-items) into independently-grabbable GitHub issues, one per slice, in each slice's target repo. Use when you want to turn a work-items file into GitHub issues, publish work items as issue tickets, or create implementation tickets that can be worked on and tracked on GitHub. Does not produce the work-items file itself — use plan-work-items to break a plan into work items first. Does not review code or post pull request comments — use post-code-review-to-pr for that.
 argument-hint:
   "[path to work-items.md] [target repo(s), e.g. org/repo] [--label name (optional)] [--assignee user (optional)]"
 allowed-tools:

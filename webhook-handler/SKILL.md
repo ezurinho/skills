@@ -1,5 +1,5 @@
 ---
-name: WEB-037-webhook-handler
+name: webhook-handler
 description: "Generated Analytical skill for Web Development. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

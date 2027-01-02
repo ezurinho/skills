@@ -1,8 +1,6 @@
 ---
 name: wildlife-management-cost-estimate-quotes
-description: |
-  Build transparent, defensible cost estimates and quotes as a wildlife manager.
-  TRIGGERS - Use when a wildlife manager needs a cost estimates & quotes for conservation bodies, landowners and the public in reserves, estates and rural areas.
+description: Build transparent, defensible cost estimates and quotes as a wildlife manager. TRIGGERS - Use when a wildlife manager needs a cost estimates & quotes for conservation bodies, landowners and the public in reserves, estates and rural areas.
 category: Wildlife Management
 license: MIT
 version: 1.0

@@ -1,8 +1,6 @@
 ---
 name: valuation-appraisal-incident-report
-description: |
-  Respond to, record and learn from incidents involving lenders, buyers, sellers and investors in properties and surveying offices.
-  TRIGGERS - Use when a chartered valuation surveyor needs a incident reporting & response for lenders, buyers, sellers and investors in properties and surveying offices.
+description: Respond to, record and learn from incidents involving lenders, buyers, sellers and investors in properties and surveying offices. TRIGGERS - Use when a chartered valuation surveyor needs a incident reporting & response for lenders, buyers, sellers and investors in properties and surveying offices.
 category: Valuation & Appraisal
 license: MIT
 version: 1.0

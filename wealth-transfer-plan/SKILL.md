@@ -1,8 +1,6 @@
 ---
 name: wealth-transfer-plan
-description: |
-  Plan wealth transfers.
-  TRIGGERS - Use when user needs help with wealth-transfer-plan related tasks.
+description: Plan wealth transfers. TRIGGERS - Use when user needs help with wealth-transfer-plan related tasks.
 category: Personal Finance
 version: 1.0
 ---

@@ -1,5 +1,5 @@
 ---
-name: seo-11-wordpress-technical
+name: wordpress-technical
 description: WordPress technical (SEO). Use when the request involves: wordpress sitemap robots canonical. Not for topics owned by sibling SEO skills or other categories; routed by seo-master.
 ---
 

@@ -1,8 +1,6 @@
 ---
 name: warranty-agreement
-description: |
-  Draft warranty agreement outlines with coverage.
-  TRIGGERS - Use when user needs help with warranty-agreement related tasks.
+description: Draft warranty agreement outlines with coverage. TRIGGERS - Use when user needs help with warranty-agreement related tasks.
 category: Legal
 version: 1.0
 ---

@@ -1,8 +1,6 @@
 ---
 name: waste-management-formal-report-writing
-description: |
-  Write formal reports as a waste operations manager that stand up to scrutiny from any reader.
-  TRIGGERS - Use when a waste operations manager needs a formal report writing for households, businesses and councils in waste facilities and collection rounds.
+description: Write formal reports as a waste operations manager that stand up to scrutiny from any reader. TRIGGERS - Use when a waste operations manager needs a formal report writing for households, businesses and councils in waste facilities and collection rounds.
 category: Waste Management
 license: MIT
 version: 1.0

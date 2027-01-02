@@ -1,7 +1,6 @@
 ---
 name: vastai-data-handling
-description: >-
-  Manage datasets, checkpoints, models, and artifacts through Vast.ai instances, volumes, and cloud connections with integrity and teardown controls. Use when data must move to, from, or between Vast.ai resources. Trigger with: "copy data to Vast.ai", "protect Vast.ai checkpoints", "recover data before destroying an instance".
+description: "Manage datasets, checkpoints, models, and artifacts through Vast.ai instances, volumes, and cloud connections with integrity and teardown controls. Use when data must move to, from, or between Vast.ai resources. Trigger with: \"copy data to Vast.ai\", \"protect Vast.ai checkpoints\", \"recover data before destroying an instance\"."
 allowed-tools: Read, Grep, Write, Edit
 version: 2.0.0
 argument-hint: '[source-destination-data-class-and-recovery-objective]'

@@ -1,8 +1,6 @@
 ---
 name: vocational-training-metrics-review
-description: |
-  Track, interpret and act on the outcome metrics that matter for a vocational trainer and assessor.
-  TRIGGERS - Use when a vocational trainer and assessor needs a metrics & outcomes review for apprentices, trainees and employers in training centres, workplaces and online.
+description: Track, interpret and act on the outcome metrics that matter for a vocational trainer and assessor. TRIGGERS - Use when a vocational trainer and assessor needs a metrics & outcomes review for apprentices, trainees and employers in training centres, workplaces and online.
 category: Vocational Training
 license: MIT
 version: 1.0

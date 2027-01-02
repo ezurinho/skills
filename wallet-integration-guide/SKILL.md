@@ -1,8 +1,6 @@
 ---
 name: wallet-integration-guide
-description: |
-  Guide wallet integrations.
-  TRIGGERS - Use when user needs help with wallet-integration-guide related tasks.
+description: Guide wallet integrations. TRIGGERS - Use when user needs help with wallet-integration-guide related tasks.
 category: Crypto & Blockchain
 version: 1.0
 ---

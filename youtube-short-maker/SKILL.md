@@ -1,11 +1,6 @@
 ---
 name: youtube-short-maker
-description: >
-  Make YouTube Shorts that hold attention with Pexo — vertical 9:16, fast-paced, hook in the first
-  3 seconds. Describe your topic and Pexo writes the script, generates the shots, picks the models,
-  and assembles a finished Short with music and captions. Use for YouTube Shorts: "youtube short",
-  "make a youtube short", "shorts video", "short-form video". NOT for long-form or landscape
-  video.
+description: "Make YouTube Shorts that hold attention with Pexo — vertical 9:16, fast-paced, hook in the first 3 seconds. Describe your topic and Pexo writes the script, generates the shots, picks the models, and assembles a finished Short with music and captions. Use for YouTube Shorts: \"youtube short\", \"make a youtube short\", \"shorts video\", \"short-form video\". NOT for long-form or landscape video."
 homepage: https://pexo.ai
 repository: https://github.com/pexoai/pexo-skills
 version: "0.1.0"

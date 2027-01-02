@@ -1,7 +1,6 @@
 ---
 name: wood-cdm-abaqus-nonlocal-architecture-router
-description: |
-  当木材损伤驱动力需要邻域平均、梯度 PDE 或多个非局部场，用户在问“纯 UMAT 是否够”“UMATHT 能承载几个变量”“该用 UMAT+UMATHT、UEL 还是全局邻域机制”时调用。它依赖已选的空间正则化路线，并可与方向场组合；只审计信息闭包、字段和载体。不选择物理路线，也不把本地 STATEV 冒充非局部量。
+description: 当木材损伤驱动力需要邻域平均、梯度 PDE 或多个非局部场，用户在问“纯 UMAT 是否够”“UMATHT 能承载几个变量”“该用 UMAT+UMATHT、UEL 还是全局邻域机制”时调用。它依赖已选的空间正则化路线，并可与方向场组合；只审计信息闭包、字段和载体。不选择物理路线，也不把本地 STATEV 冒充非局部量。
 ---
 
 # 木材非局部损伤 Abaqus 架构路由器

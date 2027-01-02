@@ -1,5 +1,5 @@
 ---
-name: research-topic
+name: zo-research-topic
 description: Use Zo to research any topic comprehensively and write a report.
 metadata:
   author: Zo

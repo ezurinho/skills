@@ -1,7 +1,6 @@
 ---
 name: vastai-local-dev-loop
-description: >-
-  Build a fast local development loop that promotes a CPU-tested change to one disposable Vast.ai GPU canary and always tears it down. Use when iterating on images, startup scripts, or training code. Trigger with: "test locally then on Vast.ai", "build a GPU canary loop", "shorten Vast.ai iteration".
+description: "Build a fast local development loop that promotes a CPU-tested change to one disposable Vast.ai GPU canary and always tears it down. Use when iterating on images, startup scripts, or training code. Trigger with: \"test locally then on Vast.ai\", \"build a GPU canary loop\", \"shorten Vast.ai iteration\"."
 allowed-tools: Read, Grep, Write, Edit
 version: 2.0.0
 argument-hint: '[project-image-and-gpu-canary-policy]'

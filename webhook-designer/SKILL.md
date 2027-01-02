@@ -1,8 +1,6 @@
 ---
 name: webhook-designer
-description: |
-  Design webhook integrations with payload structures and error handling.
-  TRIGGERS - Use when user needs help with webhook-designer related tasks.
+description: Design webhook integrations with payload structures and error handling. TRIGGERS - Use when user needs help with webhook-designer related tasks.
 category: AI & Automation
 version: 1.0
 ---

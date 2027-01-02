@@ -1,10 +1,6 @@
 ---
 name: write-user-stories
-description: >
-  Write user stories with acceptance criteria. Use when the user says "write user stories",
-  "convert this to stories", "create acceptance criteria", "break this into tickets",
-  "story map", "walking skeleton", "story for this feature", or wants to translate
-  a feature idea into sprint-ready items - even if they don't explicitly say "user stories".
+description: Write user stories with acceptance criteria. Use when the user says "write user stories", "convert this to stories", "create acceptance criteria", "break this into tickets", "story map", "walking skeleton", "story for this feature", or wants to translate a feature idea into sprint-ready items - even if they don't explicitly say "user stories".
 ---
 
 ## Overview

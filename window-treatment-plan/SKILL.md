@@ -1,8 +1,6 @@
 ---
 name: window-treatment-plan
-description: |
-  Plan window treatments with style and function.
-  TRIGGERS - Use when user needs help with window-treatment-plan related tasks.
+description: Plan window treatments with style and function. TRIGGERS - Use when user needs help with window-treatment-plan related tasks.
 category: Interior Design
 version: 1.0
 ---

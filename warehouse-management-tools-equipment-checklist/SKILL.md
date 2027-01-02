@@ -1,8 +1,6 @@
 ---
 name: warehouse-management-tools-equipment-checklist
-description: |
-  Select, check and maintain the tools and equipment a warehouse manager relies on.
-  TRIGGERS - Use when a warehouse manager needs a tools & equipment checklist for retailers, manufacturers and distribution clients in warehouses and distribution centres.
+description: Select, check and maintain the tools and equipment a warehouse manager relies on. TRIGGERS - Use when a warehouse manager needs a tools & equipment checklist for retailers, manufacturers and distribution clients in warehouses and distribution centres.
 category: Warehouse Management
 license: MIT
 version: 1.0

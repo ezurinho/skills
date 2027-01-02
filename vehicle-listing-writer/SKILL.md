@@ -1,8 +1,6 @@
 ---
 name: vehicle-listing-writer
-description: |
-  Write compelling vehicle listings for sales.
-  TRIGGERS - Use when user needs help with vehicle-listing-writer related tasks.
+description: Write compelling vehicle listings for sales. TRIGGERS - Use when user needs help with vehicle-listing-writer related tasks.
 category: Automotive
 version: 1.0
 ---

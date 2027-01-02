@@ -1,8 +1,6 @@
 ---
 name: workload-balancer
-description: |
-  Balance workloads across team members fairly.
-  TRIGGERS - Use when user needs help with workload-balancer related tasks.
+description: Balance workloads across team members fairly. TRIGGERS - Use when user needs help with workload-balancer related tasks.
 category: Operations
 version: 1.0
 ---

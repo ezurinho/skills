@@ -1,12 +1,6 @@
 ---
 name: yandex-webmaster
-description: |
-  Управление сайтами через Yandex Webmaster API: индексация, поисковые запросы,
-  сайтмапы, переобход, ссылки, фиды, диагностика. Плюс scraping раздела
-  Alice / Share of Voice (нет публичного API).
-  Triggers: яндекс вебмастер, yandex webmaster, webmaster api,
-  вебмастер индексация, вебмастер запросы, вебмастер переобход,
-  share of voice, sov, алиса, alice efficiency, конкуренты в алисе.
+description: "Управление сайтами через Yandex Webmaster API: индексация, поисковые запросы, сайтмапы, переобход, ссылки, фиды, диагностика. Плюс scraping раздела Alice / Share of Voice (нет публичного API). Triggers: яндекс вебмастер, yandex webmaster, webmaster api, вебмастер индексация, вебмастер запросы, вебмастер переобход, share of voice, sov, алиса, alice efficiency, конкуренты в алисе."
 ---
 
 # yandex-webmaster

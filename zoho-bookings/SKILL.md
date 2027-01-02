@@ -1,10 +1,6 @@
 ---
 name: zoho-bookings
-description: |
-  Zoho Bookings API integration with managed OAuth. Manage appointments, services, staff, and workspaces.
-  Use this skill when users want to book appointments, manage services, view staff availability, or manage workspaces in Zoho Bookings.
-  For other third party apps, use the api-gateway skill (https://clawhub.ai/byungkyu/api-gateway).
-  Requires network access and valid Maton API key.
+description: Zoho Bookings API integration with managed OAuth. Manage appointments, services, staff, and workspaces. Use this skill when users want to book appointments, manage services, view staff availability, or manage workspaces in Zoho Bookings. For other third party apps, use the api-gateway skill (https://clawhub.ai/byungkyu/api-gateway). Requires network access and valid Maton API key.
 metadata:
   author: maton
   version: "1.0"

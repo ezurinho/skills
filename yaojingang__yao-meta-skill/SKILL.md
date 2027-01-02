@@ -1,5 +1,5 @@
 ---
-name: yao-meta-skill
+name: yaojingang__yao-meta-skill
 display_name: Yao 技能工厂
 display_name_en: Yao Meta Skill
 description: Create, improve, or evaluate an existing skill from workflows, prompts, SOPs, scripts. Use for migration/release/package, routing, evals/tests, install/trust checks, 优化已有 skill, 补 trigger 评测. Exclude summary/translation/docs, brainstorming, one-off prompts, copy-only edits, outline-only requests.

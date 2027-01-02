@@ -1,8 +1,6 @@
 ---
 name: veterinary-nursing-intake-assessment
-description: |
-  Run a structured intake and initial assessment for animals in care and their owners in a veterinary practice.
-  TRIGGERS - Use when a veterinary nurse needs a intake & initial assessment for animals in care and their owners in a veterinary practice.
+description: Run a structured intake and initial assessment for animals in care and their owners in a veterinary practice. TRIGGERS - Use when a veterinary nurse needs a intake & initial assessment for animals in care and their owners in a veterinary practice.
 category: Veterinary Nursing
 license: MIT
 version: 1.0

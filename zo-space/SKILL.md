@@ -1,9 +1,6 @@
 ---
 name: zo-space
-description: >
-  Comprehensive guide for building and managing zo.space routes (pages and APIs).
-  Use this skill whenever creating, editing, or debugging zo.space routes.
-  Covers architecture, available packages, patterns, limitations, and gotchas.
+description: Comprehensive guide for building and managing zo.space routes (pages and APIs). Use this skill whenever creating, editing, or debugging zo.space routes. Covers architecture, available packages, patterns, limitations, and gotchas.
 compatibility: Created for Zo Computer
 metadata:
   author: skeletorjs

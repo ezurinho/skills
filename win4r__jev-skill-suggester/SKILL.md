@@ -1,5 +1,5 @@
 ---
-name: jev-skill-suggester
+name: win4r__jev-skill-suggester
 description: 用 TypeSafe Jev 为当前任务推荐已安装 Skill，先筛选描述再核对候选正文，可返回无需技能或不确定。用于技能较多、相邻技能容易混淆、明确询问该用哪个 Skill 的场景；只建议入口，不执行或审计候选技能。
 ---
 

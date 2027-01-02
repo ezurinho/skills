@@ -1,13 +1,6 @@
 ---
 name: youtube-transcripts
-description: >
-  Download transcripts (auto-captions) for a single YouTube video, or for a
-  channel's videos within a date range, as timestamped markdown linked back to
-  the source video. Use when the user wants to grab transcripts/subtitles/
-  captions from a video or a channel, e.g. "get the transcript of this video",
-  "download transcripts for all AI Daily Brief videos from July 2026", "get the
-  captions from this channel for last month", "pull transcripts between two
-  dates". Requires yt-dlp installed.
+description: Download transcripts (auto-captions) for a single YouTube video, or for a channel's videos within a date range, as timestamped markdown linked back to the source video. Use when the user wants to grab transcripts/subtitles/ captions from a video or a channel, e.g. "get the transcript of this video", "download transcripts for all AI Daily Brief videos from July 2026", "get the captions from this channel for last month", "pull transcripts between two dates". Requires yt-dlp installed.
 ---
 
 # YouTube Transcripts

@@ -1,8 +1,6 @@
 ---
 name: workshop-design
-description: |
-  Design interactive workshops with activities and outcomes.
-  TRIGGERS - Use when user needs help with workshop-design related tasks.
+description: Design interactive workshops with activities and outcomes. TRIGGERS - Use when user needs help with workshop-design related tasks.
 category: Consulting
 version: 1.0
 ---

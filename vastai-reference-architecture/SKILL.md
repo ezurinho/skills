@@ -1,7 +1,6 @@
 ---
 name: vastai-reference-architecture
-description: >-
-  Design a governed Vast.ai GPU control plane that separates planning, paid mutation, execution, recovery, evidence, and teardown. Use when reviewing a production architecture spanning instances or Serverless. Trigger with: "design a Vast.ai architecture", "govern GPU workload lifecycles", "review a Vast.ai platform".
+description: "Design a governed Vast.ai GPU control plane that separates planning, paid mutation, execution, recovery, evidence, and teardown. Use when reviewing a production architecture spanning instances or Serverless. Trigger with: \"design a Vast.ai architecture\", \"govern GPU workload lifecycles\", \"review a Vast.ai platform\"."
 allowed-tools: Read, Grep, Write, Edit
 version: 2.0.0
 argument-hint: '[workload-types-slos-data-class-and-budget]'

@@ -1,8 +1,6 @@
 ---
 name: water-treatment-formal-report-writing
-description: |
-  Write formal reports as a water treatment operator that stand up to scrutiny from any reader.
-  TRIGGERS - Use when a water treatment operator needs a formal report writing for the public, via water companies in treatment works and pumping stations.
+description: Write formal reports as a water treatment operator that stand up to scrutiny from any reader. TRIGGERS - Use when a water treatment operator needs a formal report writing for the public, via water companies in treatment works and pumping stations.
 category: Water Treatment
 license: MIT
 version: 1.0

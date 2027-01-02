@@ -1,8 +1,6 @@
 ---
 name: vocational-training-incident-report
-description: |
-  Respond to, record and learn from incidents involving apprentices, trainees and employers in training centres, workplaces and online.
-  TRIGGERS - Use when a vocational trainer and assessor needs a incident reporting & response for apprentices, trainees and employers in training centres, workplaces and online.
+description: Respond to, record and learn from incidents involving apprentices, trainees and employers in training centres, workplaces and online. TRIGGERS - Use when a vocational trainer and assessor needs a incident reporting & response for apprentices, trainees and employers in training centres, workplaces and online.
 category: Vocational Training
 license: MIT
 version: 1.0

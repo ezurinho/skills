@@ -1,5 +1,5 @@
 ---
-name: bingx-wealth
+name: wealth
 description: BingX Wealth Dual-Currency Investment — query dual-currency product lists, get pre-order quotes, subscribe/place dual-currency orders, query active positions, and view historical order records. Use when the user asks about BingX wealth products, dual-currency investment, CALL/PUT structured earn quotes, dual-currency subscriptions, positions, or settlement records.
 ---
 

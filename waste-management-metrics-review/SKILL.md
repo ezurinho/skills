@@ -1,8 +1,6 @@
 ---
 name: waste-management-metrics-review
-description: |
-  Track, interpret and act on the outcome metrics that matter for a waste operations manager.
-  TRIGGERS - Use when a waste operations manager needs a metrics & outcomes review for households, businesses and councils in waste facilities and collection rounds.
+description: Track, interpret and act on the outcome metrics that matter for a waste operations manager. TRIGGERS - Use when a waste operations manager needs a metrics & outcomes review for households, businesses and councils in waste facilities and collection rounds.
 category: Waste Management
 license: MIT
 version: 1.0

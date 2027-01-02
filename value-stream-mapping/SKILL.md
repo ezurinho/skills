@@ -1,8 +1,6 @@
 ---
 name: value-stream-mapping
-description: |
-  Create value stream maps with optimization.
-  TRIGGERS - Use when user needs help with value-stream-mapping related tasks.
+description: Create value stream maps with optimization. TRIGGERS - Use when user needs help with value-stream-mapping related tasks.
 category: Operations
 version: 1.0
 ---

@@ -1,5 +1,5 @@
 ---
-name: godot-ui-integration
+name: zimo-xiao-zheng__godot-ui-integration
 description: Build or revise Godot UI from an approved design, separated art, or a visual reference when scene structure, gameplay binding, and runtime visual verification all matter. Use for complete Godot UI integration; use ordinary Godot UI guidance for isolated node or layout questions that do not require an end-to-end visual workflow.
 ---
 

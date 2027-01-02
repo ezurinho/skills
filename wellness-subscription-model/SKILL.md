@@ -1,8 +1,6 @@
 ---
 name: wellness-subscription-model
-description: |
-  Design wellness subscription models.
-  TRIGGERS - Use when user needs help with wellness-subscription-model related tasks.
+description: Design wellness subscription models. TRIGGERS - Use when user needs help with wellness-subscription-model related tasks.
 category: Wellness
 version: 1.0
 ---

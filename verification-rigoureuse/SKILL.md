@@ -1,8 +1,6 @@
 ---
 name: verification-rigoureuse
-description: >
-  Produire des réponses factuelles, transparentes et vérifiables en distinguant
-  clairement les faits, les sources, les incertitudes, les hypothèses et les opinions.
+description: Produire des réponses factuelles, transparentes et vérifiables en distinguant clairement les faits, les sources, les incertitudes, les hypothèses et les opinions.
 ---
 
 # Skill : Vérification rigoureuse des informations

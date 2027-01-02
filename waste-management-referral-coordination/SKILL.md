@@ -1,8 +1,6 @@
 ---
 name: waste-management-referral-coordination
-description: |
-  Refer households, businesses and councils onward and coordinate with other professionals and services.
-  TRIGGERS - Use when a waste operations manager needs a referral & coordination for households, businesses and councils in waste facilities and collection rounds.
+description: Refer households, businesses and councils onward and coordinate with other professionals and services. TRIGGERS - Use when a waste operations manager needs a referral & coordination for households, businesses and councils in waste facilities and collection rounds.
 category: Waste Management
 license: MIT
 version: 1.0

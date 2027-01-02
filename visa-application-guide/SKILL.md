@@ -1,8 +1,6 @@
 ---
 name: visa-application-guide
-description: |
-  Write visa application guides with requirements.
-  TRIGGERS - Use when user needs help with visa-application-guide related tasks.
+description: Write visa application guides with requirements. TRIGGERS - Use when user needs help with visa-application-guide related tasks.
 category: Travel
 version: 1.0
 ---

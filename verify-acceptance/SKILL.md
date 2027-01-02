@@ -1,4 +1,5 @@
 ---
+name: verify-acceptance
 description: Re-verifies every acceptance criterion against the finished branch with recorded evidence, runs the full quality gates, and only then ticks the criteria on the ticket. Never ticks from memory. Use after implement-ticket and before pull-request; the reviewer uses the same evidence format to re-check.
 ---
 

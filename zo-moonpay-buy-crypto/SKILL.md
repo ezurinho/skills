@@ -1,5 +1,5 @@
 ---
-name: moonpay-buy-crypto
+name: zo-moonpay-buy-crypto
 description: Generate a MoonPay fiat-to-crypto checkout flow on Zo. Use when the user wants to buy crypto with card or bank transfer and then complete the purchase in the Zo browser.
 compatibility: Created for Zo Computer
 metadata:

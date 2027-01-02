@@ -1,8 +1,6 @@
 ---
 name: veterinary-surgery-safety-protocol
-description: |
-  Work safely in a veterinary practice and animal hospital: a practical safety protocol for a veterinary surgeon and animals and their owners.
-  TRIGGERS - Use when a veterinary surgeon needs a safety protocol for animals and their owners in a veterinary practice and animal hospital.
+description: "Work safely in a veterinary practice and animal hospital: a practical safety protocol for a veterinary surgeon and animals and their owners. TRIGGERS - Use when a veterinary surgeon needs a safety protocol for animals and their owners in a veterinary practice and animal hospital."
 category: Veterinary Surgery
 license: MIT
 version: 1.0

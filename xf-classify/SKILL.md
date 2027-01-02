@@ -1,11 +1,6 @@
 ---
 name: xf-classify
-description: >
-  Use this skill when the user asks to "classify this component", "where does
-  this class belong in XF?", "what layer is this?", "what type is this?",
-  "help me classify my code for XF", "what should I rename this to?", or
-  "how do I migrate this to XF structure?". Also use when the user provides
-  existing code and wants to know its XF classification before refactoring.
+description: Use this skill when the user asks to "classify this component", "where does this class belong in XF?", "what layer is this?", "what type is this?", "help me classify my code for XF", "what should I rename this to?", or "how do I migrate this to XF structure?". Also use when the user provides existing code and wants to know its XF classification before refactoring.
 metadata:
   version: "0.5.0"
 ---

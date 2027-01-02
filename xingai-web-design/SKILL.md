@@ -1,10 +1,6 @@
 ---
 name: xingai-web-design
-description: >-
-  Builds and refines XingAI web UIs for *.xingai.app products. Applies
-  decision-system UX, hero sections, brand assets (logo, favicons), motion,
-  icon systems, SEO/AEO, legal/trust pages (Privacy, Terms, Disclaimer, About),
-  mobile chrome, oklch tokens, light/dark theme, i18n, and anti-AI-slop rules.
+description: Builds and refines XingAI web UIs for *.xingai.app products. Applies decision-system UX, hero sections, brand assets (logo, favicons), motion, icon systems, SEO/AEO, legal/trust pages (Privacy, Terms, Disclaimer, About), mobile chrome, oklch tokens, light/dark theme, i18n, and anti-AI-slop rules.
 ---
 
 # XingAI Web Design

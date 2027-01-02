@@ -1,5 +1,5 @@
 ---
-name: meeting-list
+name: zo-meeting-list
 description: Shows you all the people you've met with recently, organized by meeting
 metadata:
   author: Zo

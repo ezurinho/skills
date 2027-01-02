@@ -1,11 +1,6 @@
 ---
 name: video-story-generator
-description:
-  "Generates complete video stories from images or text. Supports flexible input
-  (1-N images, pure text, or mixed), selectable duration (24/48/72s) and visual
-  styles (Ghibli, Cyberpunk, Realistic, etc.). Handles script generation,
-  subject reference images, frame generation, video segments, background music,
-  and final video assembly with FFmpeg."
+description: Generates complete video stories from images or text. Supports flexible input (1-N images, pure text, or mixed), selectable duration (24/48/72s) and visual styles (Ghibli, Cyberpunk, Realistic, etc.). Handles script generation, subject reference images, frame generation, video segments, background music, and final video assembly with FFmpeg.
 ---
 
 # Video Story Generator

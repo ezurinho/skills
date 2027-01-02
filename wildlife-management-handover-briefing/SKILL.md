@@ -1,8 +1,6 @@
 ---
 name: wildlife-management-handover-briefing
-description: |
-  Hand over conservation bodies, landowners and the public or active work to another professional without losing critical detail.
-  TRIGGERS - Use when a wildlife manager needs a handover briefing for conservation bodies, landowners and the public in reserves, estates and rural areas.
+description: Hand over conservation bodies, landowners and the public or active work to another professional without losing critical detail. TRIGGERS - Use when a wildlife manager needs a handover briefing for conservation bodies, landowners and the public in reserves, estates and rural areas.
 category: Wildlife Management
 license: MIT
 version: 1.0

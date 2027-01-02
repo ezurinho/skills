@@ -1,10 +1,6 @@
 ---
 name: writing-style-guideline
-description: >-
-  Language-agnostic writing style guidelines covering structure, tone, rhetorical constraints, banned phrases, and review checks.
-  Use when writing any kind of content in any language. Including blog posts, notes, technical articles, technical writing, chitchat, social media posts, etc., even when you are just sending a text message.
-  Also use when reviewing or editing existing content for tone and style compliance.
-  For Traditional Chinese (zh-TW) content, apply `chinese-content-writing-guideline` alongside this skill.
+description: Language-agnostic writing style guidelines covering structure, tone, rhetorical constraints, banned phrases, and review checks. Use when writing any kind of content in any language. Including blog posts, notes, technical articles, technical writing, chitchat, social media posts, etc., even when you are just sending a text message. Also use when reviewing or editing existing content for tone and style compliance. For Traditional Chinese (zh-TW) content, apply `chinese-content-writing-guideline` alongside this skill.
 license: GFDL-1.3-or-later
 metadata:
   author: Jim@ChenJ.im

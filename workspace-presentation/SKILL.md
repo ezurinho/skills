@@ -1,5 +1,5 @@
 ---
-name: paper-reading-workspace-presentation
+name: workspace-presentation
 description: Create a React/Vite Workspace Presentation from one paper-reading source workspace or source chain. Use when the user wants to package, present, review, hand off, reread, or browse generated paper-reading artifacts in an interactive frontend.
 ---
 

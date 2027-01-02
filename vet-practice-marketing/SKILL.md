@@ -1,8 +1,6 @@
 ---
 name: vet-practice-marketing
-description: |
-  Create veterinary practice marketing strategies.
-  TRIGGERS - Use when user needs help with vet-practice-marketing related tasks.
+description: Create veterinary practice marketing strategies. TRIGGERS - Use when user needs help with vet-practice-marketing related tasks.
 category: Veterinary
 version: 1.0
 ---

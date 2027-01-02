@@ -1,8 +1,6 @@
 ---
 name: waste-management-cost-estimate-quotes
-description: |
-  Build transparent, defensible cost estimates and quotes as a waste operations manager.
-  TRIGGERS - Use when a waste operations manager needs a cost estimates & quotes for households, businesses and councils in waste facilities and collection rounds.
+description: Build transparent, defensible cost estimates and quotes as a waste operations manager. TRIGGERS - Use when a waste operations manager needs a cost estimates & quotes for households, businesses and councils in waste facilities and collection rounds.
 category: Waste Management
 license: MIT
 version: 1.0

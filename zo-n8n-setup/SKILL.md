@@ -1,5 +1,5 @@
 ---
-name: n8n-setup
+name: zo-n8n-setup
 description: Sets up n8n workflow automation tool so you can create automated workflows between different apps and services
 metadata:
   author: Zo

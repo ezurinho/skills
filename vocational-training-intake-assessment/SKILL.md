@@ -1,8 +1,6 @@
 ---
 name: vocational-training-intake-assessment
-description: |
-  Run a structured intake and initial assessment for apprentices, trainees and employers in training centres, workplaces and online.
-  TRIGGERS - Use when a vocational trainer and assessor needs a intake & initial assessment for apprentices, trainees and employers in training centres, workplaces and online.
+description: Run a structured intake and initial assessment for apprentices, trainees and employers in training centres, workplaces and online. TRIGGERS - Use when a vocational trainer and assessor needs a intake & initial assessment for apprentices, trainees and employers in training centres, workplaces and online.
 category: Vocational Training
 license: MIT
 version: 1.0

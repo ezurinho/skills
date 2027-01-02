@@ -2,7 +2,7 @@
 name: video-editor-setup
 description: Sets up an AI first-pass video editing workspace for DaVinci Resolve Studio with Claude Code - folders, tools, API keys handled safely, the Resolve template, and which small scripts to build first. Use for "set up my video editor", "start the video editing system", or before the first /edit-video when no workspace exists yet.
 category: media
-risk: safe
+risk: low
 author: appariciojunior
 license: CC-BY-NC-4.0
 source_repo: appariciojunior/video-editor-skills

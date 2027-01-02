@@ -1,8 +1,6 @@
 ---
 name: wildlife-management-risk-assessment
-description: |
-  Identify, score and control the risks in work for conservation bodies, landowners and the public in reserves, estates and rural areas.
-  TRIGGERS - Use when a wildlife manager needs a risk assessment for conservation bodies, landowners and the public in reserves, estates and rural areas.
+description: Identify, score and control the risks in work for conservation bodies, landowners and the public in reserves, estates and rural areas. TRIGGERS - Use when a wildlife manager needs a risk assessment for conservation bodies, landowners and the public in reserves, estates and rural areas.
 category: Wildlife Management
 license: MIT
 version: 1.0

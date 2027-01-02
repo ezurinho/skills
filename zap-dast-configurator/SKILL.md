@@ -1,11 +1,6 @@
 ---
 name: zap-dast-configurator
-description: >-
-  Configures OWASP ZAP baseline and full scans in CI with the ZAP Docker image, a rules
-  file to tune alerts, and report artifacts, then triages the findings. Use when a QA or
-  DevSecOps engineer says "add a ZAP scan to our pipeline", "set up DAST in CI", "tune
-  these ZAP alerts", or pastes a ZAP report. Produces a CI job, a rules file, and a triage
-  table for authorized scans of your own app, a draft the engineer runs and verifies.
+description: Configures OWASP ZAP baseline and full scans in CI with the ZAP Docker image, a rules file to tune alerts, and report artifacts, then triages the findings. Use when a QA or DevSecOps engineer says "add a ZAP scan to our pipeline", "set up DAST in CI", "tune these ZAP alerts", or pastes a ZAP report. Produces a CI job, a rules file, and a triage table for authorized scans of your own app, a draft the engineer runs and verifies.
 license: MIT
 metadata:
   author: TheTestingAcademy

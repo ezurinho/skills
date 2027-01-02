@@ -1,12 +1,6 @@
 ---
 name: win-back
-description: >-
-  Win-Back. Brings back the deals that went quiet. Finds lost deals worth one more try (bad timing,
-  budget, still thinking, no decision) once enough time has passed or on the date they asked you to
-  come back, plus open deals that went silent after every follow-up, and writes one short, honest
-  check-in from the reason it was lost. One win-back per deal, never to anyone who said no or
-  unsubscribed. Use when the user says "win back", "revive old deals", "follow up on lost deals",
-  "who went quiet", "re-engage", "dead leads", or once a week.
+description: Win-Back. Brings back the deals that went quiet. Finds lost deals worth one more try (bad timing, budget, still thinking, no decision) once enough time has passed or on the date they asked you to come back, plus open deals that went silent after every follow-up, and writes one short, honest check-in from the reason it was lost. One win-back per deal, never to anyone who said no or unsubscribed. Use when the user says "win back", "revive old deals", "follow up on lost deals", "who went quiet", "re-engage", "dead leads", or once a week.
 argument-hint: "[list | draft <deal>]"
 ---
 

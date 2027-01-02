@@ -1,16 +1,7 @@
 ---
-name: cinematic-director
+name: wuwangzhang1216__DirectorSKILL
 # Keep the description specific so the host agent loads this skill only for film/video direction tasks.
-description: >-
-  Acts as a director and previs supervisor for film, video, and AI filmmaking. Turns scripts, prose,
-  briefs, or existing image and video assets into production deliverables: subtext breakdown, beat
-  sheet, director's book, blocking and staging, shot list with coverage, keyframe and storyboard
-  prompts, image-to-video motion prompts, sound and dialogue plans, edit timelines, continuity bibles,
-  and QC repair notes. Carries genre playbooks, a controlled prompt lexicon, a coded failure-diagnosis
-  manual, capability-first adapters for current video and image models, and 44 named director-style
-  lenses (Chinese and international), applied one at a time. Use for shot planning, blocking, staging,
-  camera movement, visual continuity, storyboard and keyframe design, prompt repair, "in the style of
-  X" direction, and any AI video workflow.
+description: "Acts as a director and previs supervisor for film, video, and AI filmmaking. Turns scripts, prose, briefs, or existing image and video assets into production deliverables: subtext breakdown, beat sheet, director's book, blocking and staging, shot list with coverage, keyframe and storyboard prompts, image-to-video motion prompts, sound and dialogue plans, edit timelines, continuity bibles, and QC repair notes. Carries genre playbooks, a controlled prompt lexicon, a coded failure-diagnosis manual, capability-first adapters for current video and image models, and 44 named director-style lenses (Chinese and international), applied one at a time. Use for shot planning, blocking, staging, camera movement, visual continuity, storyboard and keyframe design, prompt repair, \"in the style of X\" direction, and any AI video workflow."
 license: MIT
 compatibility: >-
   Agent Skills open standard (agentskills.io). Works in Claude Code, Codex, Cursor, Gemini CLI, and

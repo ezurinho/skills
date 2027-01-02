@@ -1,8 +1,6 @@
 ---
 name: veterinary-marketing
-description: |
-  Create marketing plans for veterinary practices.
-  TRIGGERS - Use when user needs help with veterinary-marketing related tasks.
+description: Create marketing plans for veterinary practices. TRIGGERS - Use when user needs help with veterinary-marketing related tasks.
 category: Pet & Veterinary
 version: 1.0
 ---

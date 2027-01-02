@@ -1,7 +1,6 @@
 ---
 name: validating-workspace-builds
-description: >-
-  Provides build and lint validation checks for the active workspace. Use when self-correcting compilation failures, syntax errors, or linting violations across codebase files. Invoke a standardized validation script before completion to promote test-driven development. Don't use for drafting GitHub issue templates or codebase scans.
+description: Provides build and lint validation checks for the active workspace. Use when self-correcting compilation failures, syntax errors, or linting violations across codebase files. Invoke a standardized validation script before completion to promote test-driven development. Don't use for drafting GitHub issue templates or codebase scans.
 ---
 
 # Validating Workspace Builds

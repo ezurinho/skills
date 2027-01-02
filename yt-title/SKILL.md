@@ -1,10 +1,6 @@
 ---
 name: yt-title
-description: >-
-  Writes ten YouTube titles for a video from thirty proven title formulas,
-  checks each one the way YouTube and a phone show it, ranks them and marks
-  the top three for a title test. Use for "title ideas", "write me titles",
-  "what should I call this video".
+description: Writes ten YouTube titles for a video from thirty proven title formulas, checks each one the way YouTube and a phone show it, ranks them and marks the top three for a title test. Use for "title ideas", "write me titles", "what should I call this video".
 ---
 
 # Ten titles

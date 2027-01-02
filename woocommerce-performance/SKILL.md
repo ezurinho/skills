@@ -2,7 +2,7 @@
 name: woocommerce-performance
 description: "Fix slow WooCommerce stores by optimizing database queries, clearing transients, enabling Redis object caching, and configuring page caching"
 category: platform-woocommerce
-risk: safe
+risk: low
 source: curated
 date_added: "2026-03-12"
 tags: [woocommerce, performance, caching, redis, query-optimization, database, mysql, object-cache]

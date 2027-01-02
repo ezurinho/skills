@@ -1,15 +1,6 @@
 ---
 name: worktree-cleanup
-description: >-
-  Actually remove finished git worktrees and their branches after they have been
-  diagnosed: prove each one is merged (squash merges included) and clean, stop dev
-  servers still running inside, remove the worktree and branch with plain git, prune
-  dead registrations and empty shell folders, and report what was kept and why.
-  Trigger when the user says "clean up my worktrees", "delete the merged ones",
-  "remove this worktree and its branch", "帮我清理", "清一下 worktree", "把合过的都删了",
-  "哪些 worktree 可以删，删掉", or asks to act on a stale-check verdict. NOT for
-  diagnosing only (use stale-check), rebasing or moving work to a new branch, or
-  deleting anything whose work is not on the target branch unless the user names it.
+description: "Actually remove finished git worktrees and their branches after they have been diagnosed: prove each one is merged (squash merges included) and clean, stop dev servers still running inside, remove the worktree and branch with plain git, prune dead registrations and empty shell folders, and report what was kept and why. Trigger when the user says \"clean up my worktrees\", \"delete the merged ones\", \"remove this worktree and its branch\", \"帮我清理\", \"清一下 worktree\", \"把合过的都删了\", \"哪些 worktree 可以删，删掉\", or asks to act on a stale-check verdict. NOT for diagnosing only (use stale-check), rebasing or moving work to a new branch, or deleting anything whose work is not on the target branch unless the user names it."
 license: MIT
 compatibility: Needs git and bash. Uses the GitHub CLI `gh` to recognize squash merges when available. Reads its inventory from the stale-check skill's script when that is installed.
 ---

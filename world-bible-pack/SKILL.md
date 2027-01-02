@@ -1,10 +1,6 @@
 ---
 name: world-bible-pack
-description: >
-  Build a World Bible content pack: character portraits, a playable-window
-  map, location plates, and props. Use when the user runs /world-bible-pack,
-  says 内容集, 素材包, 立绘, 地图, 道具, or wants pictures from a locked
-  Core Rule Book. Not for writing the book — that is /core-rule-book.
+description: "Build a World Bible content pack: character portraits, a playable-window map, location plates, and props. Use when the user runs /world-bible-pack, says 内容集, 素材包, 立绘, 地图, 道具, or wants pictures from a locked Core Rule Book. Not for writing the book — that is /core-rule-book."
 argument-hint: "[world_path]"
 user-invocable: true
 metadata:

@@ -1,9 +1,6 @@
 ---
 name: video-script-outline
-description: >-
-  Outlines a video script with a hook, sections, and an on-screen fact only
-  when the user supplied it. Use when the user asks for a script outline from
-  notes they already have.
+description: Outlines a video script with a hook, sections, and an on-screen fact only when the user supplied it. Use when the user asks for a script outline from notes they already have.
 license: Apache-2.0
 metadata:
   category: media-content

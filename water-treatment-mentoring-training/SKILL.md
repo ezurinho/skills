@@ -1,8 +1,6 @@
 ---
 name: water-treatment-mentoring-training
-description: |
-  Train and mentor junior colleagues toward competent, safe water treatment operator practice.
-  TRIGGERS - Use when a water treatment operator needs a mentoring & training junior staff for the public, via water companies in treatment works and pumping stations.
+description: Train and mentor junior colleagues toward competent, safe water treatment operator practice. TRIGGERS - Use when a water treatment operator needs a mentoring & training junior staff for the public, via water companies in treatment works and pumping stations.
 category: Water Treatment
 license: MIT
 version: 1.0

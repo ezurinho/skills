@@ -1,8 +1,6 @@
 ---
 name: vegan-nutrition-plan
-description: |
-  Design vegan nutrition plans.
-  TRIGGERS - Use when user needs help with vegan-nutrition-plan related tasks.
+description: Design vegan nutrition plans. TRIGGERS - Use when user needs help with vegan-nutrition-plan related tasks.
 category: Fitness & Nutrition
 version: 1.0
 ---

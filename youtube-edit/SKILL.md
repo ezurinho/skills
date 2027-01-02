@@ -1,11 +1,6 @@
 ---
 name: youtube-edit
-description: >
-  Edit local YouTube creator footage with Claude Code using Parakeet timestamp
-  transcription, an FFmpeg-rendered JSON edit decision list, HyperFrames motion
-  graphics, evidence-backed browser b-roll, and optional Tella / licensed music
-  tools. Use when the user asks Claude Code to edit, rough-cut, polish, caption,
-  animate, cut Shorts from, or finish a YouTube video from local footage.
+description: Edit local YouTube creator footage with Claude Code using Parakeet timestamp transcription, an FFmpeg-rendered JSON edit decision list, HyperFrames motion graphics, evidence-backed browser b-roll, and optional Tella / licensed music tools. Use when the user asks Claude Code to edit, rough-cut, polish, caption, animate, cut Shorts from, or finish a YouTube video from local footage.
 argument-hint: "[path-to-video-or-project] [optional editing goal]"
 license: MIT
 ---

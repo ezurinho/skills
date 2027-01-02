@@ -1,8 +1,6 @@
 ---
 name: urban-planning-referral-coordination
-description: |
-  Refer developers, councils and communities onward and coordinate with other professionals and services.
-  TRIGGERS - Use when a town planner needs a referral & coordination for developers, councils and communities in planning departments and consultancy offices.
+description: Refer developers, councils and communities onward and coordinate with other professionals and services. TRIGGERS - Use when a town planner needs a referral & coordination for developers, councils and communities in planning departments and consultancy offices.
 category: Urban Planning
 license: MIT
 version: 1.0

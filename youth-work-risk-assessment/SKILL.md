@@ -1,8 +1,6 @@
 ---
 name: youth-work-risk-assessment
-description: |
-  Identify, score and control the risks in work for young people and their communities in youth centres, schools and outreach settings.
-  TRIGGERS - Use when a youth worker needs a risk assessment for young people and their communities in youth centres, schools and outreach settings.
+description: Identify, score and control the risks in work for young people and their communities in youth centres, schools and outreach settings. TRIGGERS - Use when a youth worker needs a risk assessment for young people and their communities in youth centres, schools and outreach settings.
 category: Youth Work
 license: MIT
 version: 1.0

@@ -1,8 +1,6 @@
 ---
 name: valuation-appraisal-formal-report-writing
-description: |
-  Write formal reports as a chartered valuation surveyor that stand up to scrutiny from any reader.
-  TRIGGERS - Use when a chartered valuation surveyor needs a formal report writing for lenders, buyers, sellers and investors in properties and surveying offices.
+description: Write formal reports as a chartered valuation surveyor that stand up to scrutiny from any reader. TRIGGERS - Use when a chartered valuation surveyor needs a formal report writing for lenders, buyers, sellers and investors in properties and surveying offices.
 category: Valuation & Appraisal
 license: MIT
 version: 1.0

@@ -12,8 +12,7 @@ tags:
   - voice-clone
   - elevenlabs
   - fal
-description: >
-  Tired of juggling multiple audio APIs? This skill gives you one-command access to TTS, music generation, sound effects, and voice cloning. Use when you want to generate any audio without managing multiple API keys.
+description: Tired of juggling multiple audio APIs? This skill gives you one-command access to TTS, music generation, sound effects, and voice cloning. Use when you want to generate any audio without managing multiple API keys.
 homepage: https://github.com/pexoai/audiomind-skill
 metadata:
   openclaw:

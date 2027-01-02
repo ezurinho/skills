@@ -1,16 +1,6 @@
 ---
 name: vps-ops
-description: >
-  Эксплуатация Python-приложений на одиночном VPS без Docker (nginx +
-  systemd + postgres + redis), три режима: deploy — unit-файл, server-блок,
-  TLS, бэкапы, firewall и аудит существующего деплоя; observe — Sentry,
-  healthcheck, структурные логи в journald, алерты на диск/память/TLS;
-  triage — идущий инцидент (рестарт-луп, 502/504, диск заполнен, postgres не
-  принимает соединения, бот молчит). Используй когда пользователь говорит
-  «прод лежит», «502», «диск заполнился», «nginx: configuration file test
-  failed», «как узнать, что прод упал», «хочу перевести логи на JSON»,
-  «создаём скрипт бэкапа базы», просит unit-файл или конфиг nginx. Медленные
-  запросы — postgres-performance.
+description: "Эксплуатация Python-приложений на одиночном VPS без Docker (nginx + systemd + postgres + redis), три режима: deploy — unit-файл, server-блок, TLS, бэкапы, firewall и аудит существующего деплоя; observe — Sentry, healthcheck, структурные логи в journald, алерты на диск/память/TLS; triage — идущий инцидент (рестарт-луп, 502/504, диск заполнен, postgres не принимает соединения, бот молчит). Используй когда пользователь говорит «прод лежит», «502», «диск заполнился», «nginx: configuration file test failed», «как узнать, что прод упал», «хочу перевести логи на JSON», «создаём скрипт бэкапа базы», просит unit-файл или конфиг nginx. Медленные запросы — postgres-performance."
 metadata:
   version: 1.1.2
   verified: 2026-09-10

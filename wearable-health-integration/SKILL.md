@@ -1,8 +1,6 @@
 ---
 name: wearable-health-integration
-description: |
-  Integrate wearable health data with care.
-  TRIGGERS - Use when user needs help with wearable-health-integration related tasks.
+description: Integrate wearable health data with care. TRIGGERS - Use when user needs help with wearable-health-integration related tasks.
 category: Healthcare
 version: 1.0
 ---

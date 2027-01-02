@@ -1,5 +1,5 @@
 ---
-name: "voice_design"
+name: voice-design
 description: "Choose or design a new speaking voice when the user asks for a new, different, custom, invented, or generated voice."
 metadata: { "includeInPrompt": false }
 ---

@@ -1,11 +1,6 @@
 ---
 name: vuln-report
-description: >
-  Write a vulnerability report. Use when the user says "vulnerability report",
-  "vuln report", "security finding", "write up this finding", "pentest finding",
-  "bug bounty report", "security disclosure", "CVE writeup", "document this vulnerability",
-  "how to report a security issue", or needs to formally document a security vulnerability
-  with evidence, impact, and remediation guidance - even if they don't explicitly say "report".
+description: Write a vulnerability report. Use when the user says "vulnerability report", "vuln report", "security finding", "write up this finding", "pentest finding", "bug bounty report", "security disclosure", "CVE writeup", "document this vulnerability", "how to report a security issue", or needs to formally document a security vulnerability with evidence, impact, and remediation guidance - even if they don't explicitly say "report".
 ---
 
 ## Overview

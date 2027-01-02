@@ -1,10 +1,6 @@
 ---
 name: welcome-ai-badger
-description: >-
-  Use when a repository should be set up with ai-badger — "welcome-ai-badger", "scaffold this
-  project", "add agent instructions here", "onboard this repo" — whether it is new or already has
-  agent files. Detects stacks, writes .ai-badger/, and generates each configured agent's
-  discovery file.
+description: Use when a repository should be set up with ai-badger — "welcome-ai-badger", "scaffold this project", "add agent instructions here", "onboard this repo" — whether it is new or already has agent files. Detects stacks, writes .ai-badger/, and generates each configured agent's discovery file.
 version: 1.0.0
 author: ai-badger
 license: MIT

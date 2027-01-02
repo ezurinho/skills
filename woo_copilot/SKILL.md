@@ -1,5 +1,5 @@
 ---
-name: woo-copilot
+name: woo_copilot
 version: "1.1.0"
 description: "Automated WooCommerce store pilot. Audits processing orders, flags delivery bottlenecks, monitors stock levels, and generates customer communication updates using the wordpress tool."
 use_cases:

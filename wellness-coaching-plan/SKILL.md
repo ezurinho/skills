@@ -1,8 +1,6 @@
 ---
 name: wellness-coaching-plan
-description: |
-  Create wellness coaching plans with goal setting.
-  TRIGGERS - Use when user needs help with wellness-coaching-plan related tasks.
+description: Create wellness coaching plans with goal setting. TRIGGERS - Use when user needs help with wellness-coaching-plan related tasks.
 category: Beauty & Wellness
 version: 1.0
 ---

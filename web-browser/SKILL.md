@@ -1,7 +1,6 @@
 ---
 name: web-browser
-description:
-  浏览器联网工具。当需要真实浏览器环境时使用此 skill，包括：需要登录态的操作、反爬严格的平台（小红书、微信公众号等）、页面交互操作、动态渲染内容抓取等。简单搜索和公开页面抓取可直接使用内置的 WebSearch/WebFetch，无需加载此 skill。
+description: 浏览器联网工具。当需要真实浏览器环境时使用此 skill，包括：需要登录态的操作、反爬严格的平台（小红书、微信公众号等）、页面交互操作、动态渲染内容抓取等。简单搜索和公开页面抓取可直接使用内置的 WebSearch/WebFetch，无需加载此 skill。
 ---
 
 # web-browser Skill

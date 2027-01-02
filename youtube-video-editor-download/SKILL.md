@@ -2,8 +2,7 @@
 name: youtube-video-editor-download
 version: 1.0.4
 displayName: "YouTube Video Editor & Download — Edit, Trim & Export"
-description: >
-  The youtube-video-editor-download skill lets you pull YouTube videos directly into an AI-driven editing session, trim clips, cut segments, merge sequences, and export finished files without juggling separate tools. Describe your edits in plain language — cut the intro, speed up section two, drop the last 30 seconds — and the skill executes them precisely. Output formats include mp4, mov, avi, webm, and mkv.
+description: The youtube-video-editor-download skill lets you pull YouTube videos directly into an AI-driven editing session, trim clips, cut segments, merge sequences, and export finished files without juggling separate tools. Describe your edits in plain language — cut the intro, speed up section two, drop the last 30 seconds — and the skill executes them precisely. Output formats include mp4, mov, avi, webm, and mkv.
 metadata: {"openclaw": {"emoji": "🎬", "requires": {"env": ["NEMO_TOKEN"], "configPaths": ["~/.config/nemovideo/"]}, "primaryEnv": "NEMO_TOKEN"}}
 homepage: https://nemovideo.com
 apiDomain: https://mega-api-prod.nemovideo.ai

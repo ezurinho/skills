@@ -1,5 +1,5 @@
 ---
-name: workflow-to-skill
+name: workflow-to-skill-adrian-lerer
 description: Converts a proven, repeated professional workflow into a portable and inspectable AI Skill with clear triggers, inputs, steps, outputs, verification, recovery, and limits. Use when a user asks to make a workflow reusable, package a process as a Skill, or preserve a successful multi-step method. Do not use for speculative processes that have not been performed or concretely specified.
 ---
 

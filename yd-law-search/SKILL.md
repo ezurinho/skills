@@ -1,15 +1,11 @@
 ---
 name: yd-law-search
 title: 元典法条/法规检索技能（yd-law-search）
-description: '元典法律法规检索技能（开放平台版 https://open.chineselaw.com）。
+description: "'元典法律法规检索技能（开放平台版 https://open.chineselaw.com）。 用于中国法律、行政法规、司法解释、部门规章、地方性法规等规范性文件的检索。 适合：法条语义检索、法条关键词检索、法规级别检索、法条/法规详情查询。 不负责最终法律结论；如需基于检索结果做法律分析，应继续调用 cs-china-lawyer-analyst； 若是\"做法律研究备忘录\"类完整流程，应交由 legal-research 编排技能调度。'"
 
-  用于中国法律、行政法规、司法解释、部门规章、地方性法规等规范性文件的检索。
 
-  适合：法条语义检索、法条关键词检索、法规级别检索、法条/法规详情查询。
 
-  不负责最终法律结论；如需基于检索结果做法律分析，应继续调用 cs-china-lawyer-analyst；
 
-  若是"做法律研究备忘录"类完整流程，应交由 legal-research 编排技能调度。'
 author: malnlda
 author_url: https://github.com/malnlda/legal-research/tree/main/skills/yd-law-search
 license: MIT

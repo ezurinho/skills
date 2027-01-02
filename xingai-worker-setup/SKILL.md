@@ -1,9 +1,6 @@
 ---
 name: xingai-worker-setup
-description: >-
-  Scaffolds the XingAI worker/cache boundary architecture for AI products.
-  Use when setting up a new worker, adding async AI pipelines, wiring cache
-  layers, or implementing the compute-then-cache pattern in any XingAI product.
+description: Scaffolds the XingAI worker/cache boundary architecture for AI products. Use when setting up a new worker, adding async AI pipelines, wiring cache layers, or implementing the compute-then-cache pattern in any XingAI product.
 ---
 
 # XingAI Worker Setup

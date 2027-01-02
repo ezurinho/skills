@@ -1,8 +1,6 @@
 ---
 name: water-treatment-follow-up-maintenance
-description: |
-  Plan follow-up and maintenance so gains for the public, via water companies are checked and sustained.
-  TRIGGERS - Use when a water treatment operator needs a follow-up & maintenance schedule for the public, via water companies in treatment works and pumping stations.
+description: Plan follow-up and maintenance so gains for the public, via water companies are checked and sustained. TRIGGERS - Use when a water treatment operator needs a follow-up & maintenance schedule for the public, via water companies in treatment works and pumping stations.
 category: Water Treatment
 license: MIT
 version: 1.0

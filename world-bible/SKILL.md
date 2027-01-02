@@ -1,13 +1,6 @@
 ---
-name: core-rule-book
-description: >
-  Core rule book (CRB) in text from multimodal seeds: world, roles, local
-  conflict, economy, opposition, famous faces, places, gear, timeline,
-  written art look. Shared substrate for later campaigns, like D&D under
-  Baldur's Gate. Not a campaign and not pictures. Use when the user runs
-  /core-rule-book, /crb, /world-bible, says core rule book, CRB, 核心规则书,
-  World Bible, WB, 世界圣经. Campaigns are /rpg-campaign-maker. Pictures
-  are /world-bible-pack.
+name: world-bible
+description: "Core rule book (CRB) in text from multimodal seeds: world, roles, local conflict, economy, opposition, famous faces, places, gear, timeline, written art look. Shared substrate for later campaigns, like D&D under Baldur's Gate. Not a campaign and not pictures. Use when the user runs /core-rule-book, /crb, /world-bible, says core rule book, CRB, 核心规则书, World Bible, WB, 世界圣经. Campaigns are /rpg-campaign-maker. Pictures are /world-bible-pack."
 argument-hint: "[world_path] [new|lock|ingest|primer|box|timeline|look|compile]"
 user-invocable: true
 metadata:

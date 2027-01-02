@@ -1,9 +1,6 @@
 ---
 name: visualization-expert
-description: |
-  Chart selection and data visualization guidance for effective data communication.
-  Use when: creating visualizations, choosing chart types, designing dashboards, or when user
-  mentions data visualization, charts, graphs, or needs help presenting data visually.
+description: "Chart selection and data visualization guidance for effective data communication. Use when: creating visualizations, choosing chart types, designing dashboards, or when user mentions data visualization, charts, graphs, or needs help presenting data visually."
 license: MIT
 metadata:
   author: awesome-llm-apps

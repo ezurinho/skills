@@ -1,8 +1,6 @@
 ---
 name: valuation-appraisal-follow-up-maintenance
-description: |
-  Plan follow-up and maintenance so gains for lenders, buyers, sellers and investors are checked and sustained.
-  TRIGGERS - Use when a chartered valuation surveyor needs a follow-up & maintenance schedule for lenders, buyers, sellers and investors in properties and surveying offices.
+description: Plan follow-up and maintenance so gains for lenders, buyers, sellers and investors are checked and sustained. TRIGGERS - Use when a chartered valuation surveyor needs a follow-up & maintenance schedule for lenders, buyers, sellers and investors in properties and surveying offices.
 category: Valuation & Appraisal
 license: MIT
 version: 1.0

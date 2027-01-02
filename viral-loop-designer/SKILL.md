@@ -1,8 +1,6 @@
 ---
 name: viral-loop-designer
-description: |
-  Design viral loop mechanics that incentivize sharing and organic growth.
-  TRIGGERS - Use when user needs help with viral-loop-designer related tasks.
+description: Design viral loop mechanics that incentivize sharing and organic growth. TRIGGERS - Use when user needs help with viral-loop-designer related tasks.
 category: Sales & Marketing
 version: 1.0
 ---

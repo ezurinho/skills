@@ -1,13 +1,10 @@
 ---
 name: yd-case-search
 title: 元典案例检索技能（yd-case-search）
-description: '元典案例检索技能（开放平台版 https://open.chineselaw.com）。
+description: "'元典案例检索技能（开放平台版 https://open.chineselaw.com）。 用于中国案例、类案、典型案例、权威案例的关键词检索与语义检索，以及案例详情拉取。 不负责最终法律结论；如需基于案例做论证，应继续调用 cs-china-lawyer-analyst； 若是\"做法律研究备忘录\"类完整流程，应交由 legal-research 编排技能调度。'"
 
-  用于中国案例、类案、典型案例、权威案例的关键词检索与语义检索，以及案例详情拉取。
 
-  不负责最终法律结论；如需基于案例做论证，应继续调用 cs-china-lawyer-analyst；
 
-  若是"做法律研究备忘录"类完整流程，应交由 legal-research 编排技能调度。'
 author: malnlda
 author_url: https://github.com/malnlda/legal-research/tree/main/skills/yd-case-search
 license: MIT

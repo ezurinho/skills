@@ -1,8 +1,6 @@
 ---
 name: wind-energy-compliance-checklist
-description: |
-  Check work in wind farms onshore and offshore against the laws, standards and codes that govern a wind turbine technician.
-  TRIGGERS - Use when a wind turbine technician needs a compliance & standards checklist for energy companies and grid operators in wind farms onshore and offshore.
+description: Check work in wind farms onshore and offshore against the laws, standards and codes that govern a wind turbine technician. TRIGGERS - Use when a wind turbine technician needs a compliance & standards checklist for energy companies and grid operators in wind farms onshore and offshore.
 category: Wind Energy
 license: MIT
 version: 1.0

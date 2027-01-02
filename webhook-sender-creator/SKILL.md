@@ -1,15 +1,9 @@
 ---
 name: webhook-sender-creator
-description: 'Create webhook sender creator operations. Auto-activating skill for
-  API Integration.
+description: "'Create webhook sender creator operations. Auto-activating skill for API Integration. Triggers on: webhook sender creator, webhook sender creator Part of the API Integration skill category. Use when working with webhook sender creator functionality. Trigger with phrases like \"webhook sender creator\", \"webhook creator\", \"webhook\". '"
 
-  Triggers on: webhook sender creator, webhook sender creator
 
-  Part of the API Integration skill category. Use when working with webhook sender
-  creator functionality. Trigger with phrases like "webhook sender creator", "webhook
-  creator", "webhook".
 
-  '
 allowed-tools: Read, Write, Edit, Bash(cmd:*), Grep
 version: 1.0.0
 license: MIT

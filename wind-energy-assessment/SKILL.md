@@ -1,8 +1,6 @@
 ---
 name: wind-energy-assessment
-description: |
-  Assess wind energy feasibility with site analysis.
-  TRIGGERS - Use when user needs help with wind-energy-assessment related tasks.
+description: Assess wind energy feasibility with site analysis. TRIGGERS - Use when user needs help with wind-energy-assessment related tasks.
 category: Energy
 version: 1.0
 ---

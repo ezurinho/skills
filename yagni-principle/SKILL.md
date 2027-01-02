@@ -1,5 +1,5 @@
 ---
-name: YAGNI原则
+name: yagni-principle
 description: "You Aren't Gonna Need It - 不要实现当前不需要的功能。专注于当前需求，避免推测性设计。"
 license: MIT
 ---

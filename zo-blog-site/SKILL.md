@@ -1,5 +1,5 @@
 ---
-name: blog-site
+name: zo-blog-site
 description: Build a blog or newsletter to share your thoughts.
 metadata:
   author: Zo

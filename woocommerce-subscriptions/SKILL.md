@@ -2,7 +2,7 @@
 name: woocommerce-subscriptions
 description: "Add subscription products to WooCommerce with automatic recurring billing, renewal notifications, and subscriber self-service management"
 category: platform-woocommerce
-risk: safe
+risk: low
 source: curated
 date_added: "2026-03-12"
 tags: [woocommerce, subscriptions, recurring-payments, billing, renewal, stripe, php]

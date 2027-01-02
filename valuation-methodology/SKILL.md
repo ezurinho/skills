@@ -1,8 +1,6 @@
 ---
 name: valuation-methodology
-description: |
-  Apply valuation methodologies for companies.
-  TRIGGERS - Use when user needs help with valuation-methodology related tasks.
+description: Apply valuation methodologies for companies. TRIGGERS - Use when user needs help with valuation-methodology related tasks.
 category: Finance
 version: 1.0
 ---

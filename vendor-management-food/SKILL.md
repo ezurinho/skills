@@ -1,8 +1,6 @@
 ---
 name: vendor-management-food
-description: |
-  Design food vendor management with quality and cost.
-  TRIGGERS - Use when user needs help with vendor-management-food related tasks.
+description: Design food vendor management with quality and cost. TRIGGERS - Use when user needs help with vendor-management-food related tasks.
 category: Food & Beverage
 version: 1.0
 ---

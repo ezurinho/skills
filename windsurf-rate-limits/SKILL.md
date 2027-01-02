@@ -1,9 +1,6 @@
 ---
 name: windsurf-rate-limits
-description: 'Analyze Devin Desktop (formerly Windsurf) quota limits, extra usage,
-  and model-cost tradeoffs. Use when usage is blocked, a reset is unclear, or a team
-  needs a current consumption plan. Trigger with phrases like "windsurf quota",
-  "windsurf rate limit", "out of usage", "extra usage", or "windsurf model cost".'
+description: "'Analyze Devin Desktop (formerly Windsurf) quota limits, extra usage, and model-cost tradeoffs. Use when usage is blocked, a reset is unclear, or a team needs a current consumption plan. Trigger with phrases like \"windsurf quota\", \"windsurf rate limit\", \"out of usage\", \"extra usage\", or \"windsurf model cost\".'"
 argument-hint: "[plan and usage symptom]"
 allowed-tools: Read, Grep
 version: 1.12.0

@@ -1,16 +1,11 @@
 ---
 name: windsurf-ci-integration
-description: 'Analyze and integrate Devin Desktop (formerly Windsurf) Cascade workflows into CI/CD pipelines and team automation.
+description: "'Analyze and integrate Devin Desktop (formerly Windsurf) Cascade workflows into CI/CD pipelines and team automation. Use when automating Cascade tasks in GitHub Actions, enforcing AI code quality gates, or setting up Windsurf config validation in CI. Trigger with phrases like \"windsurf CI\", \"windsurf GitHub Actions\", \"windsurf automation\", \"cascade CI\", \"windsurf pipeline\". '"
 
-  Use when automating Cascade tasks in GitHub Actions, enforcing AI code quality gates,
 
-  or setting up Windsurf config validation in CI.
 
-  Trigger with phrases like "windsurf CI", "windsurf GitHub Actions",
 
-  "windsurf automation", "cascade CI", "windsurf pipeline".
 
-  '
 argument-hint: "[repository or policy scope]"
 allowed-tools: Read, Write, Edit, Bash(gh:*)
 version: 1.12.0

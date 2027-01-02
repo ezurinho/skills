@@ -1,9 +1,6 @@
 ---
 name: xena-tcga-gene-query
-description: >-
-  Query TCGA tumor biology through the ucscxenatoolspy API. Supports
-  tumor-vs-normal differential expression, gene-gene correlation, survival
-  association, and cancer catalogue browsing across 30+ TCGA cancer types.
+description: Query TCGA tumor biology through the ucscxenatoolspy API. Supports tumor-vs-normal differential expression, gene-gene correlation, survival association, and cancer catalogue browsing across 30+ TCGA cancer types.
 license: MIT
 metadata:
   version: "0.1.0"

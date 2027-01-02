@@ -1,8 +1,6 @@
 ---
 name: vocational-training-tools-equipment-checklist
-description: |
-  Select, check and maintain the tools and equipment a vocational trainer and assessor relies on.
-  TRIGGERS - Use when a vocational trainer and assessor needs a tools & equipment checklist for apprentices, trainees and employers in training centres, workplaces and online.
+description: Select, check and maintain the tools and equipment a vocational trainer and assessor relies on. TRIGGERS - Use when a vocational trainer and assessor needs a tools & equipment checklist for apprentices, trainees and employers in training centres, workplaces and online.
 category: Vocational Training
 license: MIT
 version: 1.0

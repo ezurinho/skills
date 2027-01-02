@@ -1,11 +1,6 @@
 ---
 name: zero-tech-debt
-description: >
-  Refactor a feature toward its intended product architecture, removing obsolete
-  flows and unnecessary abstractions while preserving required behavior and
-  contracts. Use when a structural redesign or tech-debt cleanup is requested.
-  Trigger with "refactor properly", "remove legacy" or "zero-tech-debt";
-  use a focused patch for hotfixes and security backports.
+description: Refactor a feature toward its intended product architecture, removing obsolete flows and unnecessary abstractions while preserving required behavior and contracts. Use when a structural redesign or tech-debt cleanup is requested. Trigger with "refactor properly", "remove legacy" or "zero-tech-debt"; use a focused patch for hotfixes and security backports.
 allowed-tools: Read, Write, Edit, Glob, Grep, Bash(git:*), Bash(rg:*), Bash(fd:*)
 version: 1.2.0
 author: Jeremy Longshore <jeremy@intentsolutions.io>

@@ -1,7 +1,6 @@
 ---
 name: vastai-core-workflow-a
-description: >-
-  Analyze and execute a checkpointed Vast.ai training job from offer policy through artifact recovery and destruction. Use when a repeatable single-job GPU run needs budget and interruption controls. Trigger with: "run training on Vast.ai", "checkpoint a Vast.ai job", "recover Vast.ai training artifacts".
+description: "Analyze and execute a checkpointed Vast.ai training job from offer policy through artifact recovery and destruction. Use when a repeatable single-job GPU run needs budget and interruption controls. Trigger with: \"run training on Vast.ai\", \"checkpoint a Vast.ai job\", \"recover Vast.ai training artifacts\"."
 allowed-tools: Read, Grep, Write, Edit
 version: 2.0.0
 argument-hint: '[training-command-gpu-policy-and-checkpoint-target]'

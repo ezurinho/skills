@@ -1,10 +1,6 @@
 ---
 name: use-ts-sdk
-description:
-  "Orchestrates TypeScript SDK integration for Aptos dApps. Routes to granular skills for specific tasks (client setup,
-  accounts, transactions, view functions, types, wallet adapter). Use this skill for fullstack dApp integration or when
-  multiple SDK concerns are involved. Triggers on: 'typescript sdk', 'ts-sdk', 'aptos sdk', 'SDK setup', 'interact with
-  contract', 'call aptos', 'aptos javascript', 'frontend integration', 'fullstack'."
+description: "Orchestrates TypeScript SDK integration for Aptos dApps. Routes to granular skills for specific tasks (client setup, accounts, transactions, view functions, types, wallet adapter). Use this skill for fullstack dApp integration or when multiple SDK concerns are involved. Triggers on: 'typescript sdk', 'ts-sdk', 'aptos sdk', 'SDK setup', 'interact with contract', 'call aptos', 'aptos javascript', 'frontend integration', 'fullstack'."
 license: MIT
 metadata:
   author: aptos-labs

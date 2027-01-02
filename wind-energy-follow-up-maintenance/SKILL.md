@@ -1,8 +1,6 @@
 ---
 name: wind-energy-follow-up-maintenance
-description: |
-  Plan follow-up and maintenance so gains for energy companies and grid operators are checked and sustained.
-  TRIGGERS - Use when a wind turbine technician needs a follow-up & maintenance schedule for energy companies and grid operators in wind farms onshore and offshore.
+description: Plan follow-up and maintenance so gains for energy companies and grid operators are checked and sustained. TRIGGERS - Use when a wind turbine technician needs a follow-up & maintenance schedule for energy companies and grid operators in wind farms onshore and offshore.
 category: Wind Energy
 license: MIT
 version: 1.0

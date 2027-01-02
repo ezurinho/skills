@@ -1,5 +1,5 @@
 ---
-name: FIN-088-wacc-calculator
+name: wacc-calculator
 description: "Generated Agentic skill for Finance. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

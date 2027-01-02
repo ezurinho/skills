@@ -1,8 +1,6 @@
 ---
 name: web3-fundraising-guide
-description: |
-  Guide Web3 project fundraising.
-  TRIGGERS - Use when user needs help with web3-fundraising-guide related tasks.
+description: Guide Web3 project fundraising. TRIGGERS - Use when user needs help with web3-fundraising-guide related tasks.
 category: Web3
 version: 1.0
 ---

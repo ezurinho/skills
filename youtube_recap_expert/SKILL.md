@@ -1,5 +1,5 @@
 ---
-name: youtube-recap-expert
+name: youtube_recap_expert
 version: "2.0.0"
 description: "Finds YouTube videos and fetches video transcripts directly using the native youtube tool (or fallback scrapers) to extract key learning recaps."
 use_cases:

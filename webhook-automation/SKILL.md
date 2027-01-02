@@ -1,5 +1,5 @@
 ---
-name: Webhook Automation
+name: webhook-automation
 description: Build and manage webhook-based integrations for real-time event processing and API connections
 version: 1.0.0
 author: Claude Office Skills

@@ -1,8 +1,6 @@
 ---
 name: wedding-planning-risk-assessment
-description: |
-  Identify, score and control the risks in work for couples and their families in venues, suppliers and planning offices.
-  TRIGGERS - Use when a wedding planner needs a risk assessment for couples and their families in venues, suppliers and planning offices.
+description: Identify, score and control the risks in work for couples and their families in venues, suppliers and planning offices. TRIGGERS - Use when a wedding planner needs a risk assessment for couples and their families in venues, suppliers and planning offices.
 category: Wedding Planning
 license: MIT
 version: 1.0

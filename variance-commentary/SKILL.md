@@ -1,16 +1,6 @@
 ---
 name: "variance-commentary"
-description: >-
-  Drafts crisp variance commentary for actuals versus plan, forecast, prior
-  year, or prior quarter. Captures metric, segment, period, comparison basis,
-  magnitude, and drivers, then produces a three-part block — headline, drivers,
-  forward look — for each segment in scope, and searches recent email and chat
-  for grounding when drivers aren't supplied. Use when the user asks to "write
-  the variance commentary", "explain why we missed plan", "draft the actuals vs
-  forecast narrative", "why is revenue up versus last year", or "write
-  commentary for the variance slides". Do NOT use for computing the variance in
-  a model (do the spreadsheet work first), general stakeholder emails, or
-  forecast changes not tied to actuals.
+description: Drafts crisp variance commentary for actuals versus plan, forecast, prior year, or prior quarter. Captures metric, segment, period, comparison basis, magnitude, and drivers, then produces a three-part block — headline, drivers, forward look — for each segment in scope, and searches recent email and chat for grounding when drivers aren't supplied. Use when the user asks to "write the variance commentary", "explain why we missed plan", "draft the actuals vs forecast narrative", "why is revenue up versus last year", or "write commentary for the variance slides". Do NOT use for computing the variance in a model (do the spreadsheet work first), general stakeholder emails, or forecast changes not tied to actuals.
 metadata:
   icon: DocumentFlowchart
 license: MIT

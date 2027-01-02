@@ -1,8 +1,6 @@
 ---
 name: youth-work-records-documentation
-description: |
-  Create and maintain accurate, auditable records for work with young people and their communities.
-  TRIGGERS - Use when a youth worker needs a records & documentation for young people and their communities in youth centres, schools and outreach settings.
+description: Create and maintain accurate, auditable records for work with young people and their communities. TRIGGERS - Use when a youth worker needs a records & documentation for young people and their communities in youth centres, schools and outreach settings.
 category: Youth Work
 license: MIT
 version: 1.0

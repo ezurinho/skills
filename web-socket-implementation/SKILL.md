@@ -1,8 +1,6 @@
 ---
 name: web-socket-implementation
-description: |
-  Implement WebSocket systems.
-  TRIGGERS - Use when user needs help with web-socket-implementation related tasks.
+description: Implement WebSocket systems. TRIGGERS - Use when user needs help with web-socket-implementation related tasks.
 category: Development
 version: 1.0
 ---

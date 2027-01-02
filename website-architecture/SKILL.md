@@ -1,5 +1,5 @@
 ---
-name: seo-03-website-architecture
+name: website-architecture
 description: Website architecture (SEO). Use when the request involves: site structure, url hierarchy, navigation, silo, breadcrumbs, information architecture. Not for topics owned by sibling SEO skills or other categories; routed by seo-master.
 ---
 

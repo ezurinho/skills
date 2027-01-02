@@ -1,8 +1,6 @@
 ---
 name: welding-handover-briefing
-description: |
-  Hand over fabrication companies, construction and repair clients or active work to another professional without losing critical detail.
-  TRIGGERS - Use when a welder needs a handover briefing for fabrication companies, construction and repair clients in workshops, shipyards and construction sites.
+description: Hand over fabrication companies, construction and repair clients or active work to another professional without losing critical detail. TRIGGERS - Use when a welder needs a handover briefing for fabrication companies, construction and repair clients in workshops, shipyards and construction sites.
 category: Welding
 license: MIT
 version: 1.0

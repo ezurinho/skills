@@ -1,9 +1,6 @@
 ---
 name: windsurf-install-auth
-description: 'Install and authenticate Devin Desktop, the current name for Windsurf.
-  Use when performing first-time setup, the Windsurf-to-Devin Desktop update, organization
-  selection, or sign-in repair. Trigger with "install windsurf", "install Devin
-  Desktop", "windsurf auth", "sign in", or "choose organization".'
+description: "'Install and authenticate Devin Desktop, the current name for Windsurf. Use when performing first-time setup, the Windsurf-to-Devin Desktop update, organization selection, or sign-in repair. Trigger with \"install windsurf\", \"install Devin Desktop\", \"windsurf auth\", \"sign in\", or \"choose organization\".'"
 argument-hint: "[operating system and account type]"
 allowed-tools: Read
 version: 1.12.0

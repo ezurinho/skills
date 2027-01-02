@@ -1,8 +1,6 @@
 ---
 name: youth-work-mentoring-training
-description: |
-  Train and mentor junior colleagues toward competent, safe youth worker practice.
-  TRIGGERS - Use when a youth worker needs a mentoring & training junior staff for young people and their communities in youth centres, schools and outreach settings.
+description: Train and mentor junior colleagues toward competent, safe youth worker practice. TRIGGERS - Use when a youth worker needs a mentoring & training junior staff for young people and their communities in youth centres, schools and outreach settings.
 category: Youth Work
 license: MIT
 version: 1.0

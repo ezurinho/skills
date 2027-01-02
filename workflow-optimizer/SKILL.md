@@ -1,8 +1,6 @@
 ---
 name: workflow-optimizer
-description: |
-  Optimize workflows for speed, cost, and error reduction.
-  TRIGGERS - Use when user needs help with workflow-optimizer related tasks.
+description: Optimize workflows for speed, cost, and error reduction. TRIGGERS - Use when user needs help with workflow-optimizer related tasks.
 category: AI & Automation
 version: 1.0
 ---

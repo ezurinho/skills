@@ -1,7 +1,6 @@
 ---
 name: vastai-core-workflow-b
-description: >-
-  Build and roll out a Vast.ai Serverless endpoint with measured autoscaling, a canary template, and a zero-downtime worker update. Use when production inference capacity or model bytes change. Trigger with: "deploy Vast.ai Serverless", "tune a Vast.ai worker group", "roll a model without downtime".
+description: "Build and roll out a Vast.ai Serverless endpoint with measured autoscaling, a canary template, and a zero-downtime worker update. Use when production inference capacity or model bytes change. Trigger with: \"deploy Vast.ai Serverless\", \"tune a Vast.ai worker group\", \"roll a model without downtime\"."
 allowed-tools: Read, Grep, Write, Edit
 version: 2.0.0
 argument-hint: '[endpoint-slo-template-and-load-profile]'

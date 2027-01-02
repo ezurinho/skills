@@ -1,8 +1,6 @@
 ---
 name: valuation-appraisal-referral-coordination
-description: |
-  Refer lenders, buyers, sellers and investors onward and coordinate with other professionals and services.
-  TRIGGERS - Use when a chartered valuation surveyor needs a referral & coordination for lenders, buyers, sellers and investors in properties and surveying offices.
+description: Refer lenders, buyers, sellers and investors onward and coordinate with other professionals and services. TRIGGERS - Use when a chartered valuation surveyor needs a referral & coordination for lenders, buyers, sellers and investors in properties and surveying offices.
 category: Valuation & Appraisal
 license: MIT
 version: 1.0

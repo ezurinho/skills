@@ -1,15 +1,6 @@
 ---
 name: yuv-video-director
-description: >
-  Yuval's all-in-one AI video pipeline. Turns an idea/script into a finished, on-brand MP4 by
-  orchestrating HyperFrames (HTML→deterministic video render), Lottie (branded motion graphics),
-  ManimCE (math / neural-network / concept animations), and a transcribe→approve caption flow —
-  all wrapped in the YUV.AI Neon Studio brand (yuv-design-system) via a frame.md. Use whenever Yuval wants to make,
-  edit, or explain something as a video: promo, explainer, launch, social reel, "make a video
-  about X", "explain X as a video", "neural network animation", "turn this into a video",
-  captioned tutorial, 16:9 or 9:16. Triggers: video, explainer, promo, reel, manim, lottie,
-  hyperframes, animation, "make a video", "explain ... as a video", מצגת וידאו, סרטון, הסבר וידאו.
-  Routes each beat to the right engine, wraps in brand, self-verifies, and renders.
+description: "Yuval's all-in-one AI video pipeline. Turns an idea/script into a finished, on-brand MP4 by orchestrating HyperFrames (HTML→deterministic video render), Lottie (branded motion graphics), ManimCE (math / neural-network / concept animations), and a transcribe→approve caption flow — all wrapped in the YUV.AI Neon Studio brand (yuv-design-system) via a frame.md. Use whenever Yuval wants to make, edit, or explain something as a video: promo, explainer, launch, social reel, \"make a video about X\", \"explain X as a video\", \"neural network animation\", \"turn this into a video\", captioned tutorial, 16:9 or 9:16. Triggers: video, explainer, promo, reel, manim, lottie, hyperframes, animation, \"make a video\", \"explain ... as a video\", מצגת וידאו, סרטון, הסבר וידאו. Routes each beat to the right engine, wraps in brand, self-verifies, and renders."
 ---
 
 # yuv-video-director

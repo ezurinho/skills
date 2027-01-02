@@ -1,8 +1,6 @@
 ---
 name: wine-list-curator
-description: |
-  Curate wine lists with selection and pricing.
-  TRIGGERS - Use when user needs help with wine-list-curator related tasks.
+description: Curate wine lists with selection and pricing. TRIGGERS - Use when user needs help with wine-list-curator related tasks.
 category: Food & Beverage
 version: 1.0
 ---

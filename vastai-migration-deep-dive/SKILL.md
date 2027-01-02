@@ -1,7 +1,6 @@
 ---
 name: vastai-migration-deep-dive
-description: >-
-  Migrate a GPU workload from another provider to Vast.ai through inventory, container and data parity, a checkpointed canary, measured comparison, and rollback. Use when planning or executing a provider cutover. Trigger with: "migrate Runpod to Vast.ai", "move GPU jobs to Vast.ai", "validate a Vast.ai migration".
+description: "Migrate a GPU workload from another provider to Vast.ai through inventory, container and data parity, a checkpointed canary, measured comparison, and rollback. Use when planning or executing a provider cutover. Trigger with: \"migrate Runpod to Vast.ai\", \"move GPU jobs to Vast.ai\", \"validate a Vast.ai migration\"."
 allowed-tools: Read, Grep, Write, Edit
 version: 2.0.0
 argument-hint: '[source-provider-workload-and-cutover-objective]'

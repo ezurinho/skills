@@ -1,8 +1,6 @@
 ---
 name: waste-management-quality-audit
-description: |
-  Audit the quality of waste operations manager work in waste facilities and collection rounds and drive measurable improvement.
-  TRIGGERS - Use when a waste operations manager needs a quality audit for households, businesses and councils in waste facilities and collection rounds.
+description: Audit the quality of waste operations manager work in waste facilities and collection rounds and drive measurable improvement. TRIGGERS - Use when a waste operations manager needs a quality audit for households, businesses and councils in waste facilities and collection rounds.
 category: Waste Management
 license: MIT
 version: 1.0

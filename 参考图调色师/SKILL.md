@@ -1,5 +1,5 @@
 ---
-name: style-transfer-colorist
+name: 参考图调色师
 description: 参考图调色师（Style Transfer Colorist）。当用户要求“按这张照片给视频调色”“匹配参考图的影调”或“让不同镜头像同一个项目”时使用。以参考图和源视频为依据，分镜匹配色彩、检查时序和画质，交付可直接播放的完整视频。仅维护本技能文档时，不索要素材。
 ---
 

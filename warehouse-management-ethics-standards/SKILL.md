@@ -1,8 +1,6 @@
 ---
 name: warehouse-management-ethics-standards
-description: |
-  Apply the ethical codes and professional standards that govern a warehouse manager.
-  TRIGGERS - Use when a warehouse manager needs a ethics & professional standards for retailers, manufacturers and distribution clients in warehouses and distribution centres.
+description: Apply the ethical codes and professional standards that govern a warehouse manager. TRIGGERS - Use when a warehouse manager needs a ethics & professional standards for retailers, manufacturers and distribution clients in warehouses and distribution centres.
 category: Warehouse Management
 license: MIT
 version: 1.0

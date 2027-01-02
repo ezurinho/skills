@@ -1,17 +1,6 @@
 ---
 name: usb-peripheral-debugger
-description: >
-  Systematic debugging and configuration of USB HID peripherals on Linux: ownership detection,
-  daemon conflict resolution, RGB tool arbitration (OpenRGB, openrazer, Solaar, Polychromatic),
-  device-specific profile management, and USB protocol reverse engineering. Use whenever: a USB
-  peripheral (keyboard, mouse, headset, soundbar, custom LCD, controller) isn't responding as
-  expected; RGB lighting reverts or won't apply; two tools fight over the same device; you want to
-  identify which daemon or process currently controls a device; you need to reverse-engineer a USB
-  HID protocol to build Linux support; a peripheral daemon crashes or fork-bombs; or you want to
-  consolidate to a single RGB controller. Works on any Arch-based distro (Arch, CachyOS, Manjaro,
-  EndeavourOS) and any systemd distribution. Trigger even when the user just asks "what's
-  controlling my USB device" or "why does my keyboard go back to rainbow" or "how do I capture USB
-  traffic" — the skill is the right tool for all of these.
+description: "Systematic debugging and configuration of USB HID peripherals on Linux: ownership detection, daemon conflict resolution, RGB tool arbitration (OpenRGB, openrazer, Solaar, Polychromatic), device-specific profile management, and USB protocol reverse engineering. Use whenever: a USB peripheral (keyboard, mouse, headset, soundbar, custom LCD, controller) isn't responding as expected; RGB lighting reverts or won't apply; two tools fight over the same device; you want to identify which daemon or process currently controls a device; you need to reverse-engineer a USB HID protocol to build Linux support; a peripheral daemon crashes or fork-bombs; or you want to consolidate to a single RGB controller. Works on any Arch-based distro (Arch, CachyOS, Manjaro, EndeavourOS) and any systemd distribution. Trigger even when the user just asks \"what's controlling my USB device\" or \"why does my keyboard go back to rainbow\" or \"how do I capture USB traffic\" — the skill is the right tool for all of these."
 ---
 
 ## Output Style

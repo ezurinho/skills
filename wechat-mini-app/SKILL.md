@@ -1,6 +1,6 @@
 ---
 version: "2.0.0"
-name: WeChat Mini App Helper
+name: wechat-mini-app
 description: "Scaffold WeChat mini programs with page generation and deployment. Use when creating mini apps, generating pages, integrating APIs, or publishing builds."
 author: BytesAgain
 homepage: https://bytesagain.com

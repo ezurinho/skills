@@ -1,9 +1,6 @@
 ---
 name: wallet-watch-note
-description: >-
-  Writes a read-only note of balances and transfers the user pasted for one
-  address. Use when the user asks to watch a wallet. The skill does not move
-  funds or sign a transaction.
+description: Writes a read-only note of balances and transfers the user pasted for one address. Use when the user asks to watch a wallet. The skill does not move funds or sign a transaction.
 license: Apache-2.0
 compatibility: >-
   Python 3.10 or newer for scripts/watch_transfers.py. No network and no extra packages.

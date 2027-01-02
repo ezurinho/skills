@@ -1,18 +1,6 @@
 ---
 name: video-teach
-description: >-
-  Build a full study course from a list of YouTube lecture videos, laid out as
-  one workspace: one git repo, one `uv` project, one folder per
-  episode (`epN_<slug>/`) holding the downloaded-and-cleaned transcript, extracted
-  slide captures with an authoritative slides/README.md index, qmd resource
-  snapshots, marimo notebooks, and teach-skill lessons authored into an mdBook at
-  the repo root. Use when the user asks to "build a course from these videos",
-  "turn these lectures into lessons/episodes", "set up a course workspace for a
-  YouTube playlist", or otherwise wants the video→transcript→slides→lessons→
-  notebooks pipeline over one or more lecture URLs. Pairs with the `teach` skill
-  (pedagogy, workspace layout, lessons into the book, resources, verification
-  gates), the `teach-marimo` skill (companion notebooks), the `mdbook-authoring`
-  skill (book mechanics), and the `transcribe-video` skill (transcription).
+description: "Build a full study course from a list of YouTube lecture videos, laid out as one workspace: one git repo, one `uv` project, one folder per episode (`epN_<slug>/`) holding the downloaded-and-cleaned transcript, extracted slide captures with an authoritative slides/README.md index, qmd resource snapshots, marimo notebooks, and teach-skill lessons authored into an mdBook at the repo root. Use when the user asks to \"build a course from these videos\", \"turn these lectures into lessons/episodes\", \"set up a course workspace for a YouTube playlist\", or otherwise wants the video→transcript→slides→lessons→ notebooks pipeline over one or more lecture URLs. Pairs with the `teach` skill (pedagogy, workspace layout, lessons into the book, resources, verification gates), the `teach-marimo` skill (companion notebooks), the `mdbook-authoring` skill (book mechanics), and the `transcribe-video` skill (transcription)."
 version: 1.3.1
 ---
 

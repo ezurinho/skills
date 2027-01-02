@@ -1,8 +1,6 @@
 ---
 name: vocational-training-progress-review
-description: |
-  Review progress for apprentices, trainees and employers against their plan and adjust it with evidence.
-  TRIGGERS - Use when a vocational trainer and assessor needs a progress review & adjustment for apprentices, trainees and employers in training centres, workplaces and online.
+description: Review progress for apprentices, trainees and employers against their plan and adjust it with evidence. TRIGGERS - Use when a vocational trainer and assessor needs a progress review & adjustment for apprentices, trainees and employers in training centres, workplaces and online.
 category: Vocational Training
 license: MIT
 version: 1.0

@@ -3,7 +3,7 @@ name: verifeed-skillguard
 description: "Remote, zero-install pre-install static scan of a public GitHub repository, sub-folder, or pasted skill/rule file through the Verifeed SkillGuard API, returning PASS/WARN/FAIL with file and line evidence."
 category: security
 technologies: [Claude Code, MCP]
-risk: safe
+risk: low
 source: https://github.com/formtracklabs/verifeed-apify-integrations/tree/main/skills/verifeed-skillguard
 source_repo: formtracklabs/verifeed-apify-integrations
 source_type: community

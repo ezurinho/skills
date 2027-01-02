@@ -1,8 +1,6 @@
 ---
 name: veterinary-nursing-stakeholder-presentation
-description: |
-  Present veterinary nurse findings and proposals to decision-makers and stakeholders.
-  TRIGGERS - Use when a veterinary nurse needs a stakeholder presentation for animals in care and their owners in a veterinary practice.
+description: Present veterinary nurse findings and proposals to decision-makers and stakeholders. TRIGGERS - Use when a veterinary nurse needs a stakeholder presentation for animals in care and their owners in a veterinary practice.
 category: Veterinary Nursing
 license: MIT
 version: 1.0

@@ -1,8 +1,6 @@
 ---
 name: working-capital-analysis
-description: |
-  Analyze working capital requirements.
-  TRIGGERS - Use when user needs help with working-capital-analysis related tasks.
+description: Analyze working capital requirements. TRIGGERS - Use when user needs help with working-capital-analysis related tasks.
 category: Finance
 version: 1.0
 ---

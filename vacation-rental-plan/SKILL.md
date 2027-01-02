@@ -1,8 +1,6 @@
 ---
 name: vacation-rental-plan
-description: |
-  Design vacation rental strategies.
-  TRIGGERS - Use when user needs help with vacation-rental-plan related tasks.
+description: Design vacation rental strategies. TRIGGERS - Use when user needs help with vacation-rental-plan related tasks.
 category: Real Estate
 version: 1.0
 ---

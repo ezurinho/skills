@@ -1,18 +1,6 @@
 ---
 name: whiteboard-to-infographic
-description: >-
-  Convert a hand-drawn whiteboard photo (or sketched process/diagram) from a
-  discovery or working session into a polished, client-ready infographic as an
-  editable PowerPoint slide (.pptx). Use this whenever someone uploads or
-  references a photo of a whiteboard, a hand sketch of a process or system, or
-  session-capture notes and wants it "cleaned up", "made presentable", "turned
-  into a diagram/infographic", "converted for the client", or similar — even if
-  they don't say the word "infographic". Covers two layout archetypes — linear
-  process flows (left-to-right step rails) and network/topology maps (locations,
-  systems, or actors connected by labeled flows). Built for consulting/ERP
-  discovery capture but works for any whiteboard-to-deliverable conversion. Do
-  NOT use for charts/graphs from numeric data, for editing an existing polished
-  design, or for generating diagrams with no source sketch.
+description: Convert a hand-drawn whiteboard photo (or sketched process/diagram) from a discovery or working session into a polished, client-ready infographic as an editable PowerPoint slide (.pptx). Use this whenever someone uploads or references a photo of a whiteboard, a hand sketch of a process or system, or session-capture notes and wants it "cleaned up", "made presentable", "turned into a diagram/infographic", "converted for the client", or similar — even if they don't say the word "infographic". Covers two layout archetypes — linear process flows (left-to-right step rails) and network/topology maps (locations, systems, or actors connected by labeled flows). Built for consulting/ERP discovery capture but works for any whiteboard-to-deliverable conversion. Do NOT use for charts/graphs from numeric data, for editing an existing polished design, or for generating diagrams with no source sketch.
 ---
 
 # Whiteboard to Infographic

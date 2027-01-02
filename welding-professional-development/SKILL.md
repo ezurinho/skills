@@ -1,8 +1,6 @@
 ---
 name: welding-professional-development
-description: |
-  Plan and evidence continuing professional development for a practising welder.
-  TRIGGERS - Use when a welder needs a continuing professional development plan for fabrication companies, construction and repair clients in workshops, shipyards and construction sites.
+description: Plan and evidence continuing professional development for a practising welder. TRIGGERS - Use when a welder needs a continuing professional development plan for fabrication companies, construction and repair clients in workshops, shipyards and construction sites.
 category: Welding
 license: MIT
 version: 1.0

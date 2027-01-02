@@ -1,17 +1,6 @@
 ---
 name: ymparistovastuut
-description: >
-  Ympäristövastuiden arviointi Suomessa: pilaantuneen maaperän ja
-  pohjaveden puhdistusvastuu (YSL 527/2014), ympäristövahinkojen
-  korvaaminen (737/1994), ympäristörikosvastuu sekä ympäristö-due
-  diligence yrityskaupassa ja kiinteistökaupassa. Käytä tätä skilliä, kun
-  käyttäjä arvioi vastuuta pilaantuneesta maaperästä, naapurin tai
-  kolmannen kärsimää ympäristöhaittaa, ympäristövahingon korvausvastuuta,
-  ympäristörikosepäilyä, vakuuksia ja varauksia ympäristövelvoitteisiin
-  tai ympäristöriskejä transaktiossa. Triggeröi sanoista: pilaantunut
-  maaperä, PIMA, puhdistusvastuu, ympäristövahinko, immissio, naapuruus,
-  ympäristörikos, ympäristö-DD, saastunut tontti, öljyvahinko,
-  jätevastuu, ennallistaminen.
+description: "Ympäristövastuiden arviointi Suomessa: pilaantuneen maaperän ja pohjaveden puhdistusvastuu (YSL 527/2014), ympäristövahinkojen korvaaminen (737/1994), ympäristörikosvastuu sekä ympäristö-due diligence yrityskaupassa ja kiinteistökaupassa. Käytä tätä skilliä, kun käyttäjä arvioi vastuuta pilaantuneesta maaperästä, naapurin tai kolmannen kärsimää ympäristöhaittaa, ympäristövahingon korvausvastuuta, ympäristörikosepäilyä, vakuuksia ja varauksia ympäristövelvoitteisiin tai ympäristöriskejä transaktiossa. Triggeröi sanoista: pilaantunut maaperä, PIMA, puhdistusvastuu, ympäristövahinko, immissio, naapuruus, ympäristörikos, ympäristö-DD, saastunut tontti, öljyvahinko, jätevastuu, ennallistaminen."
 ---
 
 # Ympäristövastuut — pilaantuminen, korvaukset ja transaktiot

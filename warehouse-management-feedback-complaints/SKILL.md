@@ -1,8 +1,6 @@
 ---
 name: warehouse-management-feedback-complaints
-description: |
-  Collect feedback from retailers, manufacturers and distribution clients and handle complaints fairly and visibly.
-  TRIGGERS - Use when a warehouse manager needs a feedback & complaints handling for retailers, manufacturers and distribution clients in warehouses and distribution centres.
+description: Collect feedback from retailers, manufacturers and distribution clients and handle complaints fairly and visibly. TRIGGERS - Use when a warehouse manager needs a feedback & complaints handling for retailers, manufacturers and distribution clients in warehouses and distribution centres.
 category: Warehouse Management
 license: MIT
 version: 1.0

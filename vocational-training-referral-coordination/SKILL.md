@@ -1,8 +1,6 @@
 ---
 name: vocational-training-referral-coordination
-description: |
-  Refer apprentices, trainees and employers onward and coordinate with other professionals and services.
-  TRIGGERS - Use when a vocational trainer and assessor needs a referral & coordination for apprentices, trainees and employers in training centres, workplaces and online.
+description: Refer apprentices, trainees and employers onward and coordinate with other professionals and services. TRIGGERS - Use when a vocational trainer and assessor needs a referral & coordination for apprentices, trainees and employers in training centres, workplaces and online.
 category: Vocational Training
 license: MIT
 version: 1.0

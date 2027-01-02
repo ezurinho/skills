@@ -1,8 +1,6 @@
 ---
 name: veterinary-surgery-incident-report
-description: |
-  Respond to, record and learn from incidents involving animals and their owners in a veterinary practice and animal hospital.
-  TRIGGERS - Use when a veterinary surgeon needs a incident reporting & response for animals and their owners in a veterinary practice and animal hospital.
+description: Respond to, record and learn from incidents involving animals and their owners in a veterinary practice and animal hospital. TRIGGERS - Use when a veterinary surgeon needs a incident reporting & response for animals and their owners in a veterinary practice and animal hospital.
 category: Veterinary Surgery
 license: MIT
 version: 1.0

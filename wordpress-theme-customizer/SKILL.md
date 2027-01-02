@@ -1,13 +1,6 @@
 ---
 name: wordpress-theme-customizer
-description: >
-  Customize and configure any WordPress theme. Use this skill when the user wants to change the
-  design of their site, modify colors, typography, header, footer, layout, or any visual aspect
-  of the active theme. Also when they ask to "change the design", "customize the theme", "modify
-  the appearance", "configure the theme", "change colors", "change fonts", "adjust the header/footer",
-  or any request related to the visual appearance and configuration of the WordPress site. Searches
-  first for a theme-specific skill before performing scans. Compatible with both classic themes and
-  block (FSE) themes.
+description: Customize and configure any WordPress theme. Use this skill when the user wants to change the design of their site, modify colors, typography, header, footer, layout, or any visual aspect of the active theme. Also when they ask to "change the design", "customize the theme", "modify the appearance", "configure the theme", "change colors", "change fonts", "adjust the header/footer", or any request related to the visual appearance and configuration of the WordPress site. Searches first for a theme-specific skill before performing scans. Compatible with both classic themes and block (FSE) themes.
 ---
 
 # WordPress Theme Customizer

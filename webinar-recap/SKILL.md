@@ -1,8 +1,6 @@
 ---
 name: webinar-recap
-description: |
-  Write webinar recaps with key takeaways, resources, and next steps.
-  TRIGGERS - Use when user needs help with webinar-recap related tasks.
+description: Write webinar recaps with key takeaways, resources, and next steps. TRIGGERS - Use when user needs help with webinar-recap related tasks.
 category: Content Creation
 version: 1.0
 ---

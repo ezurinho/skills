@@ -1,9 +1,6 @@
 ---
 name: yc-weekly-growth-compass
-description: >-
-  Make weekly startup growth decisions using growth rate, user behavior, and experiment
-  evidence. Do not use this skill for runway, burn, or profitability trajectory analysis;
-  use `yc-default-alive-calculator` for financial sustainability.
+description: Make weekly startup growth decisions using growth rate, user behavior, and experiment evidence. Do not use this skill for runway, burn, or profitability trajectory analysis; use `yc-default-alive-calculator` for financial sustainability.
 license: MIT
 compatibility: Python 3.9+ with standard library only (no external dependencies).
   The growth-compass.py script uses only math, json, and sys.

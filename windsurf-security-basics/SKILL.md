@@ -1,9 +1,6 @@
 ---
 name: windsurf-security-basics
-description: 'Secure Devin Desktop (formerly Windsurf) with context boundaries,
-  repository controls, Rules, Hooks, and MCP review. Use when protecting secrets,
-  hardening a workspace, or assessing AI-editor risk. Trigger with "windsurf
-  security", "windsurf secrets", "codeiumignore", or "Cascade guardrails".'
+description: "'Secure Devin Desktop (formerly Windsurf) with context boundaries, repository controls, Rules, Hooks, and MCP review. Use when protecting secrets, hardening a workspace, or assessing AI-editor risk. Trigger with \"windsurf security\", \"windsurf secrets\", \"codeiumignore\", or \"Cascade guardrails\".'"
 allowed-tools: Read, Write, Grep
 argument-hint: "[scope or requirements]"
 version: 1.12.0

@@ -1,10 +1,6 @@
 ---
 name: webshop-search-executor
-description: >-
-  Executes a search on an e-commerce platform using parsed keywords. Use when you have
-  extracted search terms from a user query and need to perform the actual search[] action
-  on the WebShop interface. Takes structured search terms and performs a search action,
-  returning a list of product results for evaluation.
+description: Executes a search on an e-commerce platform using parsed keywords. Use when you have extracted search terms from a user query and need to perform the actual search[] action on the WebShop interface. Takes structured search terms and performs a search action, returning a list of product results for evaluation.
 ---
 # Instructions
 

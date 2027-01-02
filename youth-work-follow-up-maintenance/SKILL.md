@@ -1,8 +1,6 @@
 ---
 name: youth-work-follow-up-maintenance
-description: |
-  Plan follow-up and maintenance so gains for young people and their communities are checked and sustained.
-  TRIGGERS - Use when a youth worker needs a follow-up & maintenance schedule for young people and their communities in youth centres, schools and outreach settings.
+description: Plan follow-up and maintenance so gains for young people and their communities are checked and sustained. TRIGGERS - Use when a youth worker needs a follow-up & maintenance schedule for young people and their communities in youth centres, schools and outreach settings.
 category: Youth Work
 license: MIT
 version: 1.0

@@ -1,5 +1,5 @@
 ---
-name: issue-fixer
+name: username-service
 description: Implement a repository issue and verify the result.
 ---
 

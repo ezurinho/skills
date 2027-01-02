@@ -1,8 +1,6 @@
 ---
 name: voice-of-sales
-description: |
-  Design voice of sales feedback programs.
-  TRIGGERS - Use when user needs help with voice-of-sales related tasks.
+description: Design voice of sales feedback programs. TRIGGERS - Use when user needs help with voice-of-sales related tasks.
 category: Sales & Marketing
 version: 1.0
 ---

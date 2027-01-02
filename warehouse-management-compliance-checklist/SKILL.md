@@ -1,8 +1,6 @@
 ---
 name: warehouse-management-compliance-checklist
-description: |
-  Check work in warehouses and distribution centres against the laws, standards and codes that govern a warehouse manager.
-  TRIGGERS - Use when a warehouse manager needs a compliance & standards checklist for retailers, manufacturers and distribution clients in warehouses and distribution centres.
+description: Check work in warehouses and distribution centres against the laws, standards and codes that govern a warehouse manager. TRIGGERS - Use when a warehouse manager needs a compliance & standards checklist for retailers, manufacturers and distribution clients in warehouses and distribution centres.
 category: Warehouse Management
 license: MIT
 version: 1.0

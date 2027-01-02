@@ -1,5 +1,5 @@
 ---
-name: visionos-widgets
+name: widgets
 description: visionOS widget patterns including mounting styles, glass/paper textures, proximity-aware layouts, and spatial widget families. Use when creating or adapting widgets for visionOS.
 allowed-tools: [Read, Glob, Grep]
 last_verified: 2026-07-16

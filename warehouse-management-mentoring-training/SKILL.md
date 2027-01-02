@@ -1,8 +1,6 @@
 ---
 name: warehouse-management-mentoring-training
-description: |
-  Train and mentor junior colleagues toward competent, safe warehouse manager practice.
-  TRIGGERS - Use when a warehouse manager needs a mentoring & training junior staff for retailers, manufacturers and distribution clients in warehouses and distribution centres.
+description: Train and mentor junior colleagues toward competent, safe warehouse manager practice. TRIGGERS - Use when a warehouse manager needs a mentoring & training junior staff for retailers, manufacturers and distribution clients in warehouses and distribution centres.
 category: Warehouse Management
 license: MIT
 version: 1.0

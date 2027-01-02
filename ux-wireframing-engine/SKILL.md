@@ -1,13 +1,6 @@
 ---
 name: ux-wireframing-engine
-description: >-
-  Turns design specs, PRDs, and architecture docs into structurally sound,
-  scannable HTML/Tailwind grayscale wireframes with requirement traceability,
-  full field coverage from APIs/models, and realistic domain copy. Use when
-  building wireframes, low-fidelity UI mockups, specification-to-layout
-  translation, HTML prototypes from PRDs, dashboard or landing layouts, or when
-  the user asks for IA-focused Tailwind wireframes with REQ references and
-  role/error states.
+description: Turns design specs, PRDs, and architecture docs into structurally sound, scannable HTML/Tailwind grayscale wireframes with requirement traceability, full field coverage from APIs/models, and realistic domain copy. Use when building wireframes, low-fidelity UI mockups, specification-to-layout translation, HTML prototypes from PRDs, dashboard or landing layouts, or when the user asks for IA-focused Tailwind wireframes with REQ references and role/error states.
 disable-model-invocation: false
 ---
 

@@ -1,8 +1,6 @@
 ---
 name: waste-management-follow-up-maintenance
-description: |
-  Plan follow-up and maintenance so gains for households, businesses and councils are checked and sustained.
-  TRIGGERS - Use when a waste operations manager needs a follow-up & maintenance schedule for households, businesses and councils in waste facilities and collection rounds.
+description: Plan follow-up and maintenance so gains for households, businesses and councils are checked and sustained. TRIGGERS - Use when a waste operations manager needs a follow-up & maintenance schedule for households, businesses and councils in waste facilities and collection rounds.
 category: Waste Management
 license: MIT
 version: 1.0

@@ -1,8 +1,6 @@
 ---
 name: waste-management-session-delivery
-description: |
-  Prepare for and deliver a professional session or appointment for households, businesses and councils in waste facilities and collection rounds.
-  TRIGGERS - Use when a waste operations manager needs a session delivery guide for households, businesses and councils in waste facilities and collection rounds.
+description: Prepare for and deliver a professional session or appointment for households, businesses and councils in waste facilities and collection rounds. TRIGGERS - Use when a waste operations manager needs a session delivery guide for households, businesses and councils in waste facilities and collection rounds.
 category: Waste Management
 license: MIT
 version: 1.0

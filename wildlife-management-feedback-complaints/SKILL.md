@@ -1,8 +1,6 @@
 ---
 name: wildlife-management-feedback-complaints
-description: |
-  Collect feedback from conservation bodies, landowners and the public and handle complaints fairly and visibly.
-  TRIGGERS - Use when a wildlife manager needs a feedback & complaints handling for conservation bodies, landowners and the public in reserves, estates and rural areas.
+description: Collect feedback from conservation bodies, landowners and the public and handle complaints fairly and visibly. TRIGGERS - Use when a wildlife manager needs a feedback & complaints handling for conservation bodies, landowners and the public in reserves, estates and rural areas.
 category: Wildlife Management
 license: MIT
 version: 1.0

@@ -1,5 +1,5 @@
 ---
-name: woo-product-copywriter
+name: woo_product_copywriter
 version: "1.0.0"
 description: "WooCommerce product copywriter. Finds thin or missing product descriptions, rewrites titles and copy for conversion and search, and applies updates on approval via the wordpress tool."
 use_cases:

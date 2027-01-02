@@ -1,8 +1,6 @@
 ---
 name: veterinary-nursing-scheduling-workload
-description: |
-  Plan schedules, caseloads and turnaround times for a veterinary nurse in a veterinary practice.
-  TRIGGERS - Use when a veterinary nurse needs a scheduling & workload management for animals in care and their owners in a veterinary practice.
+description: Plan schedules, caseloads and turnaround times for a veterinary nurse in a veterinary practice. TRIGGERS - Use when a veterinary nurse needs a scheduling & workload management for animals in care and their owners in a veterinary practice.
 category: Veterinary Nursing
 license: MIT
 version: 1.0

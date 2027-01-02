@@ -1,5 +1,5 @@
 ---
-name: seo-31-url-migration
+name: url-migration
 description: URL migration (SEO). Use when the request involves: url structure change, redirect mapping, http to https. Not for topics owned by sibling SEO skills or other categories; routed by seo-master.
 ---
 

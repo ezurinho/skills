@@ -1,12 +1,7 @@
 ---
 name: x-ads
 displayName: "AdKit for X Ads (Twitter Ads): Campaigns, Ad Groups, Promoted Posts and Reporting"
-description: >
-  Create, edit, and report on X (Twitter) ads from an AI agent through the AdKit MCP
-  connector: campaigns, ad groups (line items), promoted posts, account defaults, and results.
-  Every campaign and ad change is saved as a draft that the user approves before it goes live.
-  Use when the user wants to run, change, or check X or Twitter ads. Not for X ad strategy or
-  creative advice.
+description: "Create, edit, and report on X (Twitter) ads from an AI agent through the AdKit MCP connector: campaigns, ad groups (line items), promoted posts, account defaults, and results. Every campaign and ad change is saved as a draft that the user approves before it goes live. Use when the user wants to run, change, or check X or Twitter ads. Not for X ad strategy or creative advice."
 version: 0.1.0
 metadata:
   openclaw:

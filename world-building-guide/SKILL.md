@@ -1,8 +1,6 @@
 ---
 name: world-building-guide
-description: |
-  Build fictional worlds with rules, history, and culture.
-  TRIGGERS - Use when user needs help with world-building-guide related tasks.
+description: Build fictional worlds with rules, history, and culture. TRIGGERS - Use when user needs help with world-building-guide related tasks.
 category: Media
 version: 1.0
 ---

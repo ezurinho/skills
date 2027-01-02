@@ -1,8 +1,6 @@
 ---
 name: whistleblower-policy
-description: |
-  Create whistleblower policies with protections.
-  TRIGGERS - Use when user needs help with whistleblower-policy related tasks.
+description: Create whistleblower policies with protections. TRIGGERS - Use when user needs help with whistleblower-policy related tasks.
 category: HR & People
 version: 1.0
 ---

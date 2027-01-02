@@ -1,8 +1,6 @@
 ---
 name: veterinary-surgery-assessment-report
-description: |
-  Assess animals and their owners and write a defensible findings report as a veterinary surgeon.
-  TRIGGERS - Use when a veterinary surgeon needs a assessment & findings report for animals and their owners in a veterinary practice and animal hospital.
+description: Assess animals and their owners and write a defensible findings report as a veterinary surgeon. TRIGGERS - Use when a veterinary surgeon needs a assessment & findings report for animals and their owners in a veterinary practice and animal hospital.
 category: Veterinary Surgery
 license: MIT
 version: 1.0

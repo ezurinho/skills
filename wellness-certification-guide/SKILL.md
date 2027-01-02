@@ -1,8 +1,6 @@
 ---
 name: wellness-certification-guide
-description: |
-  Guide wellness certifications.
-  TRIGGERS - Use when user needs help with wellness-certification-guide related tasks.
+description: Guide wellness certifications. TRIGGERS - Use when user needs help with wellness-certification-guide related tasks.
 category: Wellness
 version: 1.0
 ---

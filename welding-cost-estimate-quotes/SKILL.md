@@ -1,8 +1,6 @@
 ---
 name: welding-cost-estimate-quotes
-description: |
-  Build transparent, defensible cost estimates and quotes as a welder.
-  TRIGGERS - Use when a welder needs a cost estimates & quotes for fabrication companies, construction and repair clients in workshops, shipyards and construction sites.
+description: Build transparent, defensible cost estimates and quotes as a welder. TRIGGERS - Use when a welder needs a cost estimates & quotes for fabrication companies, construction and repair clients in workshops, shipyards and construction sites.
 category: Welding
 license: MIT
 version: 1.0

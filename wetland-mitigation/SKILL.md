@@ -1,8 +1,6 @@
 ---
 name: wetland-mitigation
-description: |
-  Plan wetland mitigation strategies.
-  TRIGGERS - Use when user needs help with wetland-mitigation related tasks.
+description: Plan wetland mitigation strategies. TRIGGERS - Use when user needs help with wetland-mitigation related tasks.
 category: Environmental
 version: 1.0
 ---

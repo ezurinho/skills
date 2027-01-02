@@ -1,5 +1,5 @@
 ---
-name: "written-discovery"
+name: written-discovery-elijah-stone
 description: "Drafts and answers written discovery in federal civil cases in the Northern and Eastern Districts of Texas: interrogatories, requests for production and requests for admission, with specific objections, Rule 34 withholding statements, client verifications, deficiency letters, and the local-rule conference before any motion. Use when serving, answering or challenging written discovery. Does not review documents for production; use defensive-document-review or offensive-document-review for that."
 license: "cc-by-4.0"
 metadata:

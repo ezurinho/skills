@@ -1,8 +1,6 @@
 ---
 name: valuation-appraisal-progress-review
-description: |
-  Review progress for lenders, buyers, sellers and investors against their plan and adjust it with evidence.
-  TRIGGERS - Use when a chartered valuation surveyor needs a progress review & adjustment for lenders, buyers, sellers and investors in properties and surveying offices.
+description: Review progress for lenders, buyers, sellers and investors against their plan and adjust it with evidence. TRIGGERS - Use when a chartered valuation surveyor needs a progress review & adjustment for lenders, buyers, sellers and investors in properties and surveying offices.
 category: Valuation & Appraisal
 license: MIT
 version: 1.0

@@ -1,8 +1,6 @@
 ---
 name: water-treatment-client-explanation
-description: |
-  Explain complex water treatment operator matters to the public, via water companies in plain, honest language.
-  TRIGGERS - Use when a water treatment operator needs a client explanation & communication guide for the public, via water companies in treatment works and pumping stations.
+description: Explain complex water treatment operator matters to the public, via water companies in plain, honest language. TRIGGERS - Use when a water treatment operator needs a client explanation & communication guide for the public, via water companies in treatment works and pumping stations.
 category: Water Treatment
 license: MIT
 version: 1.0

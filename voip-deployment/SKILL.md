@@ -1,8 +1,6 @@
 ---
 name: voip-deployment
-description: |
-  Plan VoIP system deployments for businesses.
-  TRIGGERS - Use when user needs help with voip-deployment related tasks.
+description: Plan VoIP system deployments for businesses. TRIGGERS - Use when user needs help with voip-deployment related tasks.
 category: Telecom
 version: 1.0
 ---

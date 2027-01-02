@@ -1,8 +1,6 @@
 ---
 name: work-life-balance
-description: |
-  Design work-life balance strategies with boundaries.
-  TRIGGERS - Use when user needs help with work-life-balance related tasks.
+description: Design work-life balance strategies with boundaries. TRIGGERS - Use when user needs help with work-life-balance related tasks.
 category: Personal Development
 version: 1.0
 ---

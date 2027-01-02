@@ -1,8 +1,6 @@
 ---
 name: working-capital-analyzer
-description: |
-  Analyze working capital cycles and optimization opportunities.
-  TRIGGERS - Use when user needs help with working-capital-analyzer related tasks.
+description: Analyze working capital cycles and optimization opportunities. TRIGGERS - Use when user needs help with working-capital-analyzer related tasks.
 category: Finance
 version: 1.0
 ---

@@ -1,17 +1,11 @@
 ---
 name: windsurf-incident-runbook
-description: 'Execute Devin Desktop (formerly Windsurf) incident response when AI features fail or cause production
-  issues.
+description: "'Execute Devin Desktop (formerly Windsurf) incident response when AI features fail or cause production issues. Use when Cascade breaks code, Windsurf service is down, AI-generated code causes production incidents, or team needs emergency Windsurf troubleshooting. Trigger with phrases like \"windsurf incident\", \"windsurf outage\", \"windsurf broke production\", \"cascade caused bug\", \"windsurf emergency\". '"
 
-  Use when Cascade breaks code, Windsurf service is down, AI-generated code causes
 
-  production incidents, or team needs emergency Windsurf troubleshooting.
 
-  Trigger with phrases like "windsurf incident", "windsurf outage",
 
-  "windsurf broke production", "cascade caused bug", "windsurf emergency".
 
-  '
 allowed-tools: Read, Grep, Bash(git:*), Bash(curl:*)
 argument-hint: "[scope or requirements]"
 version: 1.12.0

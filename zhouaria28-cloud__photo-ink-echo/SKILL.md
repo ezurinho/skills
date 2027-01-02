@@ -1,5 +1,5 @@
 ---
-name: photo-ink-echo
+name: zhouaria28-cloud__photo-ink-echo
 description: Transform one user-provided photograph into a restrained 9:16 editorial diptych with the untouched original photo above and a very small source-derived watercolor memory motif below. Use for photo-plus-watercolor editorials, quiet archival compositions, and strict 1:1 upper-photo/lower-art layouts that require one clear primary subject, two to four faint supporting cues, transparent unfinished edges, and very large warm-ivory negative space.
 ---
 

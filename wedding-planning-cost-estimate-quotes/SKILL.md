@@ -1,8 +1,6 @@
 ---
 name: wedding-planning-cost-estimate-quotes
-description: |
-  Build transparent, defensible cost estimates and quotes as a wedding planner.
-  TRIGGERS - Use when a wedding planner needs a cost estimates & quotes for couples and their families in venues, suppliers and planning offices.
+description: Build transparent, defensible cost estimates and quotes as a wedding planner. TRIGGERS - Use when a wedding planner needs a cost estimates & quotes for couples and their families in venues, suppliers and planning offices.
 category: Wedding Planning
 license: MIT
 version: 1.0

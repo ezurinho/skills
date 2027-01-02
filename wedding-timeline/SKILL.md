@@ -1,8 +1,6 @@
 ---
 name: wedding-timeline
-description: |
-  Create wedding day timelines with coordination.
-  TRIGGERS - Use when user needs help with wedding-timeline related tasks.
+description: Create wedding day timelines with coordination. TRIGGERS - Use when user needs help with wedding-timeline related tasks.
 category: Hospitality
 version: 1.0
 ---

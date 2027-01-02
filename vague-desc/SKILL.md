@@ -1,5 +1,5 @@
 ---
-name: vague-helper
+name: vague-desc
 description: A helpful tool utility assistant service agent for tasks
 allowed-tools: [read]
 ---

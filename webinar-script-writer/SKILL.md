@@ -1,5 +1,5 @@
 ---
-name: MAR-028-webinar-script-writer
+name: webinar-script-writer
 description: "Generated Agentic skill for Marketing. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

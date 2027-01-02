@@ -1,5 +1,5 @@
 ---
-name: easy-job-tutor
+name: yicLionel__Easy-Job-Tutor
 description: This skill should be used when the user asks for job description analysis, resume optimization, resume bullet rewriting, application emails, cover letters, LinkedIn or referral messages, interview preparation, or explicit ATS-friendly PDF resume generation, design, export, or formatting.
 ---
 

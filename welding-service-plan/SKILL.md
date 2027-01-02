@@ -1,8 +1,6 @@
 ---
 name: welding-service-plan
-description: |
-  Design a realistic, measurable service plan for fabrication companies, construction and repair clients as a welder.
-  TRIGGERS - Use when a welder needs a service plan design for fabrication companies, construction and repair clients in workshops, shipyards and construction sites.
+description: Design a realistic, measurable service plan for fabrication companies, construction and repair clients as a welder. TRIGGERS - Use when a welder needs a service plan design for fabrication companies, construction and repair clients in workshops, shipyards and construction sites.
 category: Welding
 license: MIT
 version: 1.0

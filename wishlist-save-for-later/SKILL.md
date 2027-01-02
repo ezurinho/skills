@@ -2,7 +2,7 @@
 name: wishlist-save-for-later
 description: "Let shoppers save products to a wishlist, share it with friends, and get notified when saved items come back in stock or drop in price"
 category: storefront-ui
-risk: safe
+risk: low
 source: curated
 date_added: "2026-03-12"
 tags: [wishlist, save-for-later, back-in-stock, sharing, favorites, alerts, cart]

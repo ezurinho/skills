@@ -1,5 +1,5 @@
 ---
-name: x-twitter-scraper
+name: xquik-x-twitter
 description: "X API & Twitter automation skill. Build integrations with the Xquik REST API, MCP server & webhooks: tweet search, user lookup, follower extraction, engagement metrics, giveaway draws, trending topics, account monitoring, reply/retweet/quote extraction, community & Space data, write actions (tweet, like, retweet, follow, DM, profile, media upload), Telegram integrations."
 homepage: https://xquik.com
 read_when:

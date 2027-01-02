@@ -1,8 +1,6 @@
 ---
 name: welding-metrics-review
-description: |
-  Track, interpret and act on the outcome metrics that matter for a welder.
-  TRIGGERS - Use when a welder needs a metrics & outcomes review for fabrication companies, construction and repair clients in workshops, shipyards and construction sites.
+description: Track, interpret and act on the outcome metrics that matter for a welder. TRIGGERS - Use when a welder needs a metrics & outcomes review for fabrication companies, construction and repair clients in workshops, shipyards and construction sites.
 category: Welding
 license: MIT
 version: 1.0

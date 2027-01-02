@@ -1,11 +1,6 @@
 ---
 name: x-profile
-description: >-
-  Score an X profile out of 100 against a 12-part rubric and rewrite the parts
-  that lose points - bio, pinned post, display name, header, link. Use when the
-  user says "optimize my profile", "fix my X bio", "score my Twitter profile",
-  "what should I pin", "rewrite my bio", or pastes their profile and asks how
-  it reads.
+description: Score an X profile out of 100 against a 12-part rubric and rewrite the parts that lose points - bio, pinned post, display name, header, link. Use when the user says "optimize my profile", "fix my X bio", "score my Twitter profile", "what should I pin", "rewrite my bio", or pastes their profile and asks how it reads.
 ---
 
 # x-profile

@@ -1,8 +1,6 @@
 ---
 name: vr-game-design
-description: |
-  Design VR game experiences.
-  TRIGGERS - Use when user needs help with vr-game-design related tasks.
+description: Design VR game experiences. TRIGGERS - Use when user needs help with vr-game-design related tasks.
 category: Gaming
 version: 1.0
 ---

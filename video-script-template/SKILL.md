@@ -1,8 +1,6 @@
 ---
 name: video-script-template
-description: |
-  Write video script templates for different lengths.
-  TRIGGERS - Use when user needs help with video-script-template related tasks.
+description: Write video script templates for different lengths. TRIGGERS - Use when user needs help with video-script-template related tasks.
 category: Content Creation
 version: 1.0
 ---

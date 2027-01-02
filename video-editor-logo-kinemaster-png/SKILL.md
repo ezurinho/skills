@@ -2,8 +2,7 @@
 name: video-editor-logo-kinemaster-png
 version: "1.0.6"
 displayName: "KineMaster PNG Logo Overlay Editor — AI-Powered Branding"
-description: >
-  Embed, resize, reposition, and animate KineMaster-style PNG logos directly into your video projects using conversational AI. This skill specializes in transparent PNG logo integration — handling watermark placement, opacity tuning, corner anchoring, and frame-accurate timing. Whether you're a content creator standardizing your brand across clips or an editor removing default KineMaster watermarks and replacing them with custom assets, this tool handles it precisely. Supports mp4, mov, avi, webm, and mkv formats.
+description: Embed, resize, reposition, and animate KineMaster-style PNG logos directly into your video projects using conversational AI. This skill specializes in transparent PNG logo integration — handling watermark placement, opacity tuning, corner anchoring, and frame-accurate timing. Whether you're a content creator standardizing your brand across clips or an editor removing default KineMaster watermarks and replacing them with custom assets, this tool handles it precisely. Supports mp4, mov, avi, webm, and mkv formats.
 metadata: {"openclaw": {"emoji": "🎬", "requires": {"env": [], "configPaths": ["~/.config/nemovideo/"]}, "primaryEnv": "NEMO_TOKEN"}}
 homepage: https://nemovideo.com
 repository: https://github.com/nemovideo/nemovideo_skills

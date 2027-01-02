@@ -1,8 +1,6 @@
 ---
 name: wind-energy-progress-review
-description: |
-  Review progress for energy companies and grid operators against their plan and adjust it with evidence.
-  TRIGGERS - Use when a wind turbine technician needs a progress review & adjustment for energy companies and grid operators in wind farms onshore and offshore.
+description: Review progress for energy companies and grid operators against their plan and adjust it with evidence. TRIGGERS - Use when a wind turbine technician needs a progress review & adjustment for energy companies and grid operators in wind farms onshore and offshore.
 category: Wind Energy
 license: MIT
 version: 1.0

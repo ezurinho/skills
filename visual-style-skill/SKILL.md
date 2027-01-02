@@ -1,5 +1,5 @@
 ---
-name: design-style
+name: visual-style-skill
 description: Help users select and apply a design style for their frontend projects from a curated collection of visual aesthetics.
 ---
 

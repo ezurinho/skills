@@ -1,8 +1,6 @@
 ---
 name: wildlife-management-scheduling-workload
-description: |
-  Plan schedules, caseloads and turnaround times for a wildlife manager in reserves, estates and rural areas.
-  TRIGGERS - Use when a wildlife manager needs a scheduling & workload management for conservation bodies, landowners and the public in reserves, estates and rural areas.
+description: Plan schedules, caseloads and turnaround times for a wildlife manager in reserves, estates and rural areas. TRIGGERS - Use when a wildlife manager needs a scheduling & workload management for conservation bodies, landowners and the public in reserves, estates and rural areas.
 category: Wildlife Management
 license: MIT
 version: 1.0

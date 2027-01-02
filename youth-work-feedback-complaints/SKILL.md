@@ -1,8 +1,6 @@
 ---
 name: youth-work-feedback-complaints
-description: |
-  Collect feedback from young people and their communities and handle complaints fairly and visibly.
-  TRIGGERS - Use when a youth worker needs a feedback & complaints handling for young people and their communities in youth centres, schools and outreach settings.
+description: Collect feedback from young people and their communities and handle complaints fairly and visibly. TRIGGERS - Use when a youth worker needs a feedback & complaints handling for young people and their communities in youth centres, schools and outreach settings.
 category: Youth Work
 license: MIT
 version: 1.0

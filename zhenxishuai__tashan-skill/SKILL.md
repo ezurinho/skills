@@ -1,5 +1,5 @@
 ---
-name: 他山
+name: zhenxishuai__tashan-skill
 description: 最佳实践学习、横向对标与自建 Prompt/Skill 方法论。用户想学习一个陌生方向、研究外部仓库/Skill/工具、横向对标多个方案、总结行业最佳实践、沉淀自己的 prompt、SOP 或 Skill 时必须使用。触发词包括：他山、取经、学习一下、研究一下、最佳实践、别人怎么做、帮我做成 prompt、做成 skill、这个方向我不懂、横向学习、把仓库拉下来学习。
 user_invocable: true
 ---

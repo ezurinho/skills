@@ -1,5 +1,5 @@
 ---
-name: taste-style-workspace
+name: workspace
 description: Use with workspace directions in Taste Skill for editors, settings, dashboards and queues.
 ---
 

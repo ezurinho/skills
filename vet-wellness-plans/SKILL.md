@@ -1,8 +1,6 @@
 ---
 name: vet-wellness-plans
-description: |
-  Design veterinary wellness plans.
-  TRIGGERS - Use when user needs help with vet-wellness-plans related tasks.
+description: Design veterinary wellness plans. TRIGGERS - Use when user needs help with vet-wellness-plans related tasks.
 category: Veterinary
 version: 1.0
 ---

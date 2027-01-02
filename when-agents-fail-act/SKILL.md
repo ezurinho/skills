@@ -1,11 +1,6 @@
 ---
 name: "when-agents-fail-act"
-description: >
-  Diagnose and fix tool invocation failures in multi-agent LLM systems using a 12-category error taxonomy
-  covering tool initialization, parameter handling, execution, and result interpretation.
-  Use when: "debug agent tool calls", "why is my agent failing to call tools",
-  "diagnose tool use errors", "improve agent reliability", "audit multi-agent tool invocations",
-  "evaluate tool-use reliability across models".
+description: "Diagnose and fix tool invocation failures in multi-agent LLM systems using a 12-category error taxonomy covering tool initialization, parameter handling, execution, and result interpretation. Use when: \"debug agent tool calls\", \"why is my agent failing to call tools\", \"diagnose tool use errors\", \"improve agent reliability\", \"audit multi-agent tool invocations\", \"evaluate tool-use reliability across models\"."
 ---
 
 # Diagnostic Framework for Tool Invocation Reliability in Multi-Agent LLM Systems

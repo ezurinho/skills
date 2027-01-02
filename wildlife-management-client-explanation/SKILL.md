@@ -1,8 +1,6 @@
 ---
 name: wildlife-management-client-explanation
-description: |
-  Explain complex wildlife manager matters to conservation bodies, landowners and the public in plain, honest language.
-  TRIGGERS - Use when a wildlife manager needs a client explanation & communication guide for conservation bodies, landowners and the public in reserves, estates and rural areas.
+description: Explain complex wildlife manager matters to conservation bodies, landowners and the public in plain, honest language. TRIGGERS - Use when a wildlife manager needs a client explanation & communication guide for conservation bodies, landowners and the public in reserves, estates and rural areas.
 category: Wildlife Management
 license: MIT
 version: 1.0

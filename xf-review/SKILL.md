@@ -1,11 +1,6 @@
 ---
 name: xf-review
-description: >
-  Use this skill when the user asks to "review this code for XF compliance",
-  "check if this follows the XF model", "audit XF violations", "what conformity
-  level is this?", "does this code follow CFAM?", "find XF violations", or
-  "review my architecture". Also use when the user pastes code and asks if the
-  structure is correct according to XF or CFAM.
+description: Use this skill when the user asks to "review this code for XF compliance", "check if this follows the XF model", "audit XF violations", "what conformity level is this?", "does this code follow CFAM?", "find XF violations", or "review my architecture". Also use when the user pastes code and asks if the structure is correct according to XF or CFAM.
 metadata:
   version: "0.5.0"
 ---

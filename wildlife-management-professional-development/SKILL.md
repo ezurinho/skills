@@ -1,8 +1,6 @@
 ---
 name: wildlife-management-professional-development
-description: |
-  Plan and evidence continuing professional development for a practising wildlife manager.
-  TRIGGERS - Use when a wildlife manager needs a continuing professional development plan for conservation bodies, landowners and the public in reserves, estates and rural areas.
+description: Plan and evidence continuing professional development for a practising wildlife manager. TRIGGERS - Use when a wildlife manager needs a continuing professional development plan for conservation bodies, landowners and the public in reserves, estates and rural areas.
 category: Wildlife Management
 license: MIT
 version: 1.0

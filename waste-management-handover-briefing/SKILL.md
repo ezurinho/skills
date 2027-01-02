@@ -1,8 +1,6 @@
 ---
 name: waste-management-handover-briefing
-description: |
-  Hand over households, businesses and councils or active work to another professional without losing critical detail.
-  TRIGGERS - Use when a waste operations manager needs a handover briefing for households, businesses and councils in waste facilities and collection rounds.
+description: Hand over households, businesses and councils or active work to another professional without losing critical detail. TRIGGERS - Use when a waste operations manager needs a handover briefing for households, businesses and councils in waste facilities and collection rounds.
 category: Waste Management
 license: MIT
 version: 1.0

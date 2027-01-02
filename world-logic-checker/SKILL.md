@@ -1,15 +1,6 @@
 ---
 name: world-logic-checker
-description: >
-  Keep the fiction internally consistent as the game scales. The rules of the
-  world, not the rules of the game. Use this skill when: (1) establishing the
-  foundational rules of a game's fictional world, (2) checking new content for
-  lore contradictions, (3) tracking implications of world-building decisions
-  ("if X is true, then Y must also be true"), (4) building faction/entity
-  relationship maps, (5) defining technology or magic system constraints,
-  (6) ensuring narrative content is consistent with established lore,
-  (7) maintaining a living world bible that scales with the project.
-  Medium-agnostic — works for digital, tabletop, and hybrid games.
+description: "Keep the fiction internally consistent as the game scales. The rules of the world, not the rules of the game. Use this skill when: (1) establishing the foundational rules of a game's fictional world, (2) checking new content for lore contradictions, (3) tracking implications of world-building decisions (\"if X is true, then Y must also be true\"), (4) building faction/entity relationship maps, (5) defining technology or magic system constraints, (6) ensuring narrative content is consistent with established lore, (7) maintaining a living world bible that scales with the project. Medium-agnostic — works for digital, tabletop, and hybrid games."
 category: game-development
 author: SDF-01
 license: MIT

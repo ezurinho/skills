@@ -1,8 +1,6 @@
 ---
 name: vet-practice-expansion
-description: |
-  Plan veterinary practice expansion strategies.
-  TRIGGERS - Use when user needs help with vet-practice-expansion related tasks.
+description: Plan veterinary practice expansion strategies. TRIGGERS - Use when user needs help with vet-practice-expansion related tasks.
 category: Veterinary
 version: 1.0
 ---

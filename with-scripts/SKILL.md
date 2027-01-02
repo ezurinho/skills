@@ -1,5 +1,5 @@
 ---
-name: skill-with-scripts
+name: with-scripts
 description: A template for skills that include executable code for deterministic operations.
 version: 1.0.0
 dependencies:

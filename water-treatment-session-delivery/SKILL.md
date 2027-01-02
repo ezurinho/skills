@@ -1,8 +1,6 @@
 ---
 name: water-treatment-session-delivery
-description: |
-  Prepare for and deliver a professional session or appointment for the public, via water companies in treatment works and pumping stations.
-  TRIGGERS - Use when a water treatment operator needs a session delivery guide for the public, via water companies in treatment works and pumping stations.
+description: Prepare for and deliver a professional session or appointment for the public, via water companies in treatment works and pumping stations. TRIGGERS - Use when a water treatment operator needs a session delivery guide for the public, via water companies in treatment works and pumping stations.
 category: Water Treatment
 license: MIT
 version: 1.0

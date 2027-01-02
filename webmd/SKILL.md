@@ -1,10 +1,6 @@
 ---
-name: webmd-drug-reviews
-description: >
-  Query the WebMD Drug Reviews dataset (~362 k patient reviews, 2007–2020).
-  Use whenever the user asks about patient-reported drug effectiveness,
-  ease of use, satisfaction ratings, side effects, or reviews for a
-  specific drug or medical condition.
+name: webmd
+description: Query the WebMD Drug Reviews dataset (~362 k patient reviews, 2007–2020). Use whenever the user asks about patient-reported drug effectiveness, ease of use, satisfaction ratings, side effects, or reviews for a specific drug or medical condition.
 ---
 
 # WebMD Drug Reviews Query Skill

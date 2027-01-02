@@ -1,10 +1,6 @@
 ---
 name: write-prd
-description: >
-  Write a Product Requirements Document (PRD). Use when the user says "write a PRD",
-  "document this feature", "product requirements for X", "write requirements",
-  "I need a PRD", "pitch this feature", or wants to formalize a feature or product
-  idea into a structured doc - even if they don't explicitly say "PRD".
+description: Write a Product Requirements Document (PRD). Use when the user says "write a PRD", "document this feature", "product requirements for X", "write requirements", "I need a PRD", "pitch this feature", or wants to formalize a feature or product idea into a structured doc - even if they don't explicitly say "PRD".
 ---
 
 ## Overview

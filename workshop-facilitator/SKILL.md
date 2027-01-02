@@ -1,8 +1,6 @@
 ---
 name: workshop-facilitator
-description: |
-  Design workshop agendas with activities, timing, and facilitation notes.
-  TRIGGERS - Use when user wants to plan a workshop, training session, or facilitated meeting.
+description: Design workshop agendas with activities, timing, and facilitation notes. TRIGGERS - Use when user wants to plan a workshop, training session, or facilitated meeting.
 ---
 
 # Workshop Facilitator

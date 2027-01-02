@@ -1,8 +1,6 @@
 ---
 name: wosb-certification
-description: |
-  Guide WOSB certification processes.
-  TRIGGERS - Use when user needs help with wosb-certification related tasks.
+description: Guide WOSB certification processes. TRIGGERS - Use when user needs help with wosb-certification related tasks.
 category: Government
 version: 1.0
 ---

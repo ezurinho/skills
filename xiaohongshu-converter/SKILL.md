@@ -1,8 +1,6 @@
 ---
 name: xiaohongshu-converter
-description: |
-  将通用写作 Skill 产出的内容转换为适合小红书平台发布的格式和风格。
-  小红书偏好生活化、亲切感、有颜值的内容风格，Emoji 适度使用不过密。
+description: 将通用写作 Skill 产出的内容转换为适合小红书平台发布的格式和风格。 小红书偏好生活化、亲切感、有颜值的内容风格，Emoji 适度使用不过密。
 user-invocable: false
 allowed-tools:
   - Read

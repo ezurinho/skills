@@ -1,12 +1,7 @@
 ---
 name: uxd-prototype-export
 version: 0.1.0
-description: >-
-  Export a prototype page or journey step as static HTML, a React component
-  tree, or a PatternFly implementation spec, and install the Prototype Bar
-  (Sources, Prototype|Eval, State, Export). Use when capturing the current
-  view, batch-exporting journey screens and page scenarios, or wiring
-  provenance/eval/scenario navigation into a prototype.
+description: Export a prototype page or journey step as static HTML, a React component tree, or a PatternFly implementation spec, and install the Prototype Bar (Sources, Prototype|Eval, State, Export). Use when capturing the current view, batch-exporting journey screens and page scenarios, or wiring provenance/eval/scenario navigation into a prototype.
 ---
 
 # Export Prototype

@@ -1,8 +1,6 @@
 ---
 name: wedding-photography-plan
-description: |
-  Plan wedding photography with shot lists and timelines.
-  TRIGGERS - Use when user needs help with wedding-photography-plan related tasks.
+description: Plan wedding photography with shot lists and timelines. TRIGGERS - Use when user needs help with wedding-photography-plan related tasks.
 category: Photography
 version: 1.0
 ---

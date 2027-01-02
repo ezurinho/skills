@@ -1,5 +1,5 @@
 ---
-name: shopify-editions-3d-site
+name: webdown-a__shopify-editions-3d-site
 description: Use when asked to build a Shopify Editions-style product launch site, immersive 3D commerce microsite, scroll-driven WebGL announcement page, or premium release page with 3D hero scenes, section navigation, product update cards, responsive fallbacks, and high-performance asset loading.
 ---
 

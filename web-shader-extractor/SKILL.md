@@ -1,12 +1,6 @@
 ---
 name: web-shader-extractor
-description: >
-  Use when a user gives or references a webpage URL and wants to extract,
-  reproduce, port, or locally replay a WebGL, WebGPU, Canvas, shader-like,
-  animated background, interactive 3D, or web visual effect. Locks the target
-  rendering surface group, records shader/resource/render graph/timing/input
-  evidence, builds an evidence-matched local baseline, then projectizes it.
-  Do not use for ordinary DOM/CSS page cloning.
+description: Use when a user gives or references a webpage URL and wants to extract, reproduce, port, or locally replay a WebGL, WebGPU, Canvas, shader-like, animated background, interactive 3D, or web visual effect. Locks the target rendering surface group, records shader/resource/render graph/timing/input evidence, builds an evidence-matched local baseline, then projectizes it. Do not use for ordinary DOM/CSS page cloning.
 ---
 
 # Web Shader Extractor

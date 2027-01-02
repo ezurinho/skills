@@ -1,17 +1,6 @@
 ---
 name: yritysverotus
-description: >
-  Yritysverotus Suomessa (laki elinkeinotulon verottamisesta 360/1968).
-  Käytä tätä skilliä, kun käyttäjä arvioi yrityksen tulon veronalaisuutta
-  tai menon vähennyskelpoisuutta, suunnittelee konserniavustusta,
-  osingonjaon verotusta tai yritysjärjestelyn (sulautuminen, jakautuminen,
-  liiketoimintasiirto, osakevaihto) verokohtelua, arvioi peitellyn osingon
-  tai veron kiertämisen riskiä, käsittelee siirtohinnoittelua tai
-  tappioiden vähentämistä, tai valmistelee sukupolvenvaihdosta. Triggeröi
-  sanoista: elinkeinoverotus, EVL, vähennyskelpoisuus, konserniavustus,
-  osinkoverotus, yritysjärjestelyn verotus, veroneutraali, peitelty osinko,
-  siirtohinnoittelu, tappioiden vähentäminen, sukupolvenvaihdos,
-  osakaslaina, korkovähennys.
+description: "Yritysverotus Suomessa (laki elinkeinotulon verottamisesta 360/1968). Käytä tätä skilliä, kun käyttäjä arvioi yrityksen tulon veronalaisuutta tai menon vähennyskelpoisuutta, suunnittelee konserniavustusta, osingonjaon verotusta tai yritysjärjestelyn (sulautuminen, jakautuminen, liiketoimintasiirto, osakevaihto) verokohtelua, arvioi peitellyn osingon tai veron kiertämisen riskiä, käsittelee siirtohinnoittelua tai tappioiden vähentämistä, tai valmistelee sukupolvenvaihdosta. Triggeröi sanoista: elinkeinoverotus, EVL, vähennyskelpoisuus, konserniavustus, osinkoverotus, yritysjärjestelyn verotus, veroneutraali, peitelty osinko, siirtohinnoittelu, tappioiden vähentäminen, sukupolvenvaihdos, osakaslaina, korkovähennys."
 ---
 
 # Yritysverotus — EVL, järjestelyt ja riskisäännökset

@@ -1,17 +1,13 @@
 ---
 name: vie-agentic-skill
 category: workflow
-risk: safe
+risk: low
 tags:
   - antigravity
   - agentic-skills
   - vietnam
   - installer
-description: >-
-  Search, discover, and install curated agentic skills from the Vie Agentic Skill (VAS)
-  catalog into Google Antigravity workspaces or global configurations without npx.
-  Use when the user or agent needs specialized playbooks for security, devops, testing,
-  fullstack, ai-ml, cloud, database, or workflow optimization.
+description: Search, discover, and install curated agentic skills from the Vie Agentic Skill (VAS) catalog into Google Antigravity workspaces or global configurations without npx. Use when the user or agent needs specialized playbooks for security, devops, testing, fullstack, ai-ml, cloud, database, or workflow optimization.
 ---
 
 # Vie Agentic Skill (VAS) for Google Antigravity

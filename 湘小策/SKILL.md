@@ -1,5 +1,5 @@
 ---
-name: xiangxiaoce
+name: 湘小策
 version: 1.0.0
 description: "湘江研究院智能顾问Agent（Advisor Pattern实现）。借鉴Anthropic Claude advisor_20260301策略，在Generator执行过程中提供轻量级战略校准服务。4类顾问能力：战略方向/方法论/国资语境/成本控制。单次输出300-500字结构化建议，通过use_skill调用触发，max_uses默认3次/任务。定位为五层质量保障体系的Layer 2（事中校准层），与Layer 4湘小法Evaluator（事后评估层）互补。Use when a Generator Agent needs strategic direction calibration during task execution, such as research framework validation, methodology selection, SOE compliance checking, or scope boundary decisions. Trigger phrases: '顾问咨询', '方向对吗', '框架是否合理', '这样分析行吗', '需要调整吗', '咨询顾问', '问问湘小策'."
 compatibility: 需要被Generator Agent通过use_skill调用；与湘小协IPC协议v1.2兼容；输出写入湘小档日志

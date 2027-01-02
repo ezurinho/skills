@@ -1,8 +1,6 @@
 ---
 name: youth-work-troubleshooting-guide
-description: |
-  Diagnose and resolve common problems a youth worker meets in youth centres, schools and outreach settings.
-  TRIGGERS - Use when a youth worker needs a troubleshooting & problem solving for young people and their communities in youth centres, schools and outreach settings.
+description: Diagnose and resolve common problems a youth worker meets in youth centres, schools and outreach settings. TRIGGERS - Use when a youth worker needs a troubleshooting & problem solving for young people and their communities in youth centres, schools and outreach settings.
 category: Youth Work
 license: MIT
 version: 1.0

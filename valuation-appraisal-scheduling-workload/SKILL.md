@@ -1,8 +1,6 @@
 ---
 name: valuation-appraisal-scheduling-workload
-description: |
-  Plan schedules, caseloads and turnaround times for a chartered valuation surveyor in properties and surveying offices.
-  TRIGGERS - Use when a chartered valuation surveyor needs a scheduling & workload management for lenders, buyers, sellers and investors in properties and surveying offices.
+description: Plan schedules, caseloads and turnaround times for a chartered valuation surveyor in properties and surveying offices. TRIGGERS - Use when a chartered valuation surveyor needs a scheduling & workload management for lenders, buyers, sellers and investors in properties and surveying offices.
 category: Valuation & Appraisal
 license: MIT
 version: 1.0

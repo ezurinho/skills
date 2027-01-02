@@ -1,8 +1,6 @@
 ---
 name: valuation-appraisal-metrics-review
-description: |
-  Track, interpret and act on the outcome metrics that matter for a chartered valuation surveyor.
-  TRIGGERS - Use when a chartered valuation surveyor needs a metrics & outcomes review for lenders, buyers, sellers and investors in properties and surveying offices.
+description: Track, interpret and act on the outcome metrics that matter for a chartered valuation surveyor. TRIGGERS - Use when a chartered valuation surveyor needs a metrics & outcomes review for lenders, buyers, sellers and investors in properties and surveying offices.
 category: Valuation & Appraisal
 license: MIT
 version: 1.0

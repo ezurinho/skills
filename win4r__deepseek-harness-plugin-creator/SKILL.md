@@ -1,5 +1,5 @@
 ---
-name: deepseek-harness-plugin-creator
+name: win4r__deepseek-harness-plugin-creator
 description: Scaffold, create, materially revise, validate, or debug external DeepSeek Harness/Cordis plugins and bundle layers, including Tools, Services, schedulers, Workers, providers, and Web client extensions. Use when the target explicitly concerns DeepSeek Harness, dsh, or @deepseek-ai/dsh-* development. Do not use for Codex plugins, generic Node packages, installation-only requests, or read-only reviews.
 ---
 

@@ -1,8 +1,6 @@
 ---
 name: waste-management-new-client-onboarding
-description: |
-  Onboard households, businesses and councils smoothly into a waste operations manager's service in waste facilities and collection rounds.
-  TRIGGERS - Use when a waste operations manager needs a new client onboarding pack for households, businesses and councils in waste facilities and collection rounds.
+description: Onboard households, businesses and councils smoothly into a waste operations manager's service in waste facilities and collection rounds. TRIGGERS - Use when a waste operations manager needs a new client onboarding pack for households, businesses and councils in waste facilities and collection rounds.
 category: Waste Management
 license: MIT
 version: 1.0

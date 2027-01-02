@@ -1,8 +1,6 @@
 ---
 name: water-treatment-metrics-review
-description: |
-  Track, interpret and act on the outcome metrics that matter for a water treatment operator.
-  TRIGGERS - Use when a water treatment operator needs a metrics & outcomes review for the public, via water companies in treatment works and pumping stations.
+description: Track, interpret and act on the outcome metrics that matter for a water treatment operator. TRIGGERS - Use when a water treatment operator needs a metrics & outcomes review for the public, via water companies in treatment works and pumping stations.
 category: Water Treatment
 license: MIT
 version: 1.0

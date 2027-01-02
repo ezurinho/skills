@@ -1,5 +1,5 @@
 ---
-name: webflow-university:migrate-cms
+name: wfu-migrate-cms
 description: "A Webflow University guided activity that walks you through migrating existing content into a Webflow CMS, including support for target sites with partial or existing Collections, and generates a custom, portable skill you can use to build and populate it well with any compatible agent."
 ---
 

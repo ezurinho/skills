@@ -1,8 +1,6 @@
 ---
 name: warehouse-layout
-description: |
-  Design warehouse layouts for efficiency and flow.
-  TRIGGERS - Use when user needs help with warehouse-layout related tasks.
+description: Design warehouse layouts for efficiency and flow. TRIGGERS - Use when user needs help with warehouse-layout related tasks.
 category: Manufacturing
 version: 1.0
 ---

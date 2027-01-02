@@ -1,8 +1,6 @@
 ---
 name: wedding-planning-troubleshooting-guide
-description: |
-  Diagnose and resolve common problems a wedding planner meets in venues, suppliers and planning offices.
-  TRIGGERS - Use when a wedding planner needs a troubleshooting & problem solving for couples and their families in venues, suppliers and planning offices.
+description: Diagnose and resolve common problems a wedding planner meets in venues, suppliers and planning offices. TRIGGERS - Use when a wedding planner needs a troubleshooting & problem solving for couples and their families in venues, suppliers and planning offices.
 category: Wedding Planning
 license: MIT
 version: 1.0

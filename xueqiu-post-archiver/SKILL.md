@@ -1,10 +1,6 @@
 ---
 name: xueqiu-post-archiver
-description: |
-  使用用户已登录的 Chrome 通过雪球 Web API 增量抓取任意用户的原贴（想法+长文），按月归档为 Obsidian Markdown 并维护年索引。
-  触发词：「抓取雪球」「归档雪球」「更新他的雪球」「雪球帖子归档」「雪球增量更新」。
-  适用场景：对任意雪球用户（uid）做全量或增量的原贴归档；按月分文件 + 年索引管理。
-  局限：依赖用户已登录的 Chrome、Playwriter MCP 扩展和雪球登录态；仅归档原贴，不归档回复与转发行为；不负责 git 提交。
+description: 使用用户已登录的 Chrome 通过雪球 Web API 增量抓取任意用户的原贴（想法+长文），按月归档为 Obsidian Markdown 并维护年索引。 触发词：「抓取雪球」「归档雪球」「更新他的雪球」「雪球帖子归档」「雪球增量更新」。 适用场景：对任意雪球用户（uid）做全量或增量的原贴归档；按月分文件 + 年索引管理。 局限：依赖用户已登录的 Chrome、Playwriter MCP 扩展和雪球登录态；仅归档原贴，不归档回复与转发行为；不负责 git 提交。
 metadata:
   craft:
     type: skill

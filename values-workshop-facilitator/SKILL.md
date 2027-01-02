@@ -1,5 +1,5 @@
 ---
-name: HR-072-values-workshop-facilitator
+name: values-workshop-facilitator
 description: "Generated Analytical skill for Human Resources. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

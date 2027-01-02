@@ -1,4 +1,5 @@
 ---
+name: vannmiljo
 description: Vannmiljo data pipeline — scrape water monitoring data from vannmiljo.miljodirektoratet.no, build GeoJSON, and ingest into ODP
 ---
 

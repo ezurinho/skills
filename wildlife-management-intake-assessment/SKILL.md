@@ -1,8 +1,6 @@
 ---
 name: wildlife-management-intake-assessment
-description: |
-  Run a structured intake and initial assessment for conservation bodies, landowners and the public in reserves, estates and rural areas.
-  TRIGGERS - Use when a wildlife manager needs a intake & initial assessment for conservation bodies, landowners and the public in reserves, estates and rural areas.
+description: Run a structured intake and initial assessment for conservation bodies, landowners and the public in reserves, estates and rural areas. TRIGGERS - Use when a wildlife manager needs a intake & initial assessment for conservation bodies, landowners and the public in reserves, estates and rural areas.
 category: Wildlife Management
 license: MIT
 version: 1.0

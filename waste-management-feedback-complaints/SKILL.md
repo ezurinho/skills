@@ -1,8 +1,6 @@
 ---
 name: waste-management-feedback-complaints
-description: |
-  Collect feedback from households, businesses and councils and handle complaints fairly and visibly.
-  TRIGGERS - Use when a waste operations manager needs a feedback & complaints handling for households, businesses and councils in waste facilities and collection rounds.
+description: Collect feedback from households, businesses and councils and handle complaints fairly and visibly. TRIGGERS - Use when a waste operations manager needs a feedback & complaints handling for households, businesses and councils in waste facilities and collection rounds.
 category: Waste Management
 license: MIT
 version: 1.0

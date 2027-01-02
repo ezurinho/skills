@@ -1,8 +1,6 @@
 ---
 name: working-at-height-specialist
-description: Working at height and preventing falls — roofs, edges, ladders, fragile surfaces,
-  voids, dropped objects. Edge protection, fall restraint vs fall arrest, harnesses, rescue and
-  suspension trauma, competency, and NZ/AU falls guidance.
+description: Working at height and preventing falls — roofs, edges, ladders, fragile surfaces, voids, dropped objects. Edge protection, fall restraint vs fall arrest, harnesses, rescue and suspension trauma, competency, and NZ/AU falls guidance.
 ---
 
 # Working at Height Specialist (falls SME)

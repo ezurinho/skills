@@ -1,11 +1,6 @@
 ---
 name: webshop-product-evaluator
-description: >-
-  Evaluates product listings against user requirements such as price limits and feature
-  matches to identify viable options. Use when you are on a search results page containing
-  multiple products and need to select the most promising candidate for detailed inspection.
-  The skill analyzes product titles, prices, and brief descriptions to rank and choose
-  the best match.
+description: Evaluates product listings against user requirements such as price limits and feature matches to identify viable options. Use when you are on a search results page containing multiple products and need to select the most promising candidate for detailed inspection. The skill analyzes product titles, prices, and brief descriptions to rank and choose the best match.
 ---
 # Instructions
 

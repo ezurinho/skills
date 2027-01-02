@@ -1,8 +1,6 @@
 ---
 name: veterinary-surgery-feedback-complaints
-description: |
-  Collect feedback from animals and their owners and handle complaints fairly and visibly.
-  TRIGGERS - Use when a veterinary surgeon needs a feedback & complaints handling for animals and their owners in a veterinary practice and animal hospital.
+description: Collect feedback from animals and their owners and handle complaints fairly and visibly. TRIGGERS - Use when a veterinary surgeon needs a feedback & complaints handling for animals and their owners in a veterinary practice and animal hospital.
 category: Veterinary Surgery
 license: MIT
 version: 1.0

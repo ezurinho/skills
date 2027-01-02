@@ -1,8 +1,6 @@
 ---
 name: valuation-appraisal-ethics-standards
-description: |
-  Apply the ethical codes and professional standards that govern a chartered valuation surveyor.
-  TRIGGERS - Use when a chartered valuation surveyor needs a ethics & professional standards for lenders, buyers, sellers and investors in properties and surveying offices.
+description: Apply the ethical codes and professional standards that govern a chartered valuation surveyor. TRIGGERS - Use when a chartered valuation surveyor needs a ethics & professional standards for lenders, buyers, sellers and investors in properties and surveying offices.
 category: Valuation & Appraisal
 license: MIT
 version: 1.0

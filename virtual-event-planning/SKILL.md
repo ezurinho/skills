@@ -1,8 +1,6 @@
 ---
 name: virtual-event-planning
-description: |
-  Plan virtual events.
-  TRIGGERS - Use when user needs help with virtual-event-planning related tasks.
+description: Plan virtual events. TRIGGERS - Use when user needs help with virtual-event-planning related tasks.
 category: Event Management
 version: 1.0
 ---

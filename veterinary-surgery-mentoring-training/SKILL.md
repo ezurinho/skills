@@ -1,8 +1,6 @@
 ---
 name: veterinary-surgery-mentoring-training
-description: |
-  Train and mentor junior colleagues toward competent, safe veterinary surgeon practice.
-  TRIGGERS - Use when a veterinary surgeon needs a mentoring & training junior staff for animals and their owners in a veterinary practice and animal hospital.
+description: Train and mentor junior colleagues toward competent, safe veterinary surgeon practice. TRIGGERS - Use when a veterinary surgeon needs a mentoring & training junior staff for animals and their owners in a veterinary practice and animal hospital.
 category: Veterinary Surgery
 license: MIT
 version: 1.0

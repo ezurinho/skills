@@ -1,8 +1,6 @@
 ---
 name: virtual-power-plant
-description: |
-  Design virtual power plants.
-  TRIGGERS - Use when user needs help with virtual-power-plant related tasks.
+description: Design virtual power plants. TRIGGERS - Use when user needs help with virtual-power-plant related tasks.
 category: Energy
 version: 1.0
 ---

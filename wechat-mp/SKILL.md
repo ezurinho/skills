@@ -1,5 +1,5 @@
 ---
-name: wechat-mp-suite
+name: wechat-mp
 description: 微信公众号运营工具集（wechat-mp）：Markdown/HTML 发文到草稿箱、样式美化与封面生成；支持草稿管理、用户管理（黑名单等）、评论管理、数据统计与多公众号同步。
 metadata: { "openclaw": { "emoji": "📣", "requires": { "bins": ["python3"], "env": ["WECHAT_MP_APP_ID", "WECHAT_MP_APP_SECRET"] } } }
 ---

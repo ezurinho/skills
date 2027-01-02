@@ -2,13 +2,7 @@
 name: voulai-trading
 version: 1.0.0
 author: zavodil
-description: >-
-  Trade a real on-chain crypto portfolio through the Voulai agent API. One
-  per-strategy API key lets you read market data, run backtests, fund the
-  strategy with a deposit address, and execute buys and sells that settle
-  gaslessly through NEAR Intents into a custody wallet. You can put money in
-  and trade it; you can never withdraw it — cashing out stays with the owner.
-  Every call you make is logged and shown to them.
+description: Trade a real on-chain crypto portfolio through the Voulai agent API. One per-strategy API key lets you read market data, run backtests, fund the strategy with a deposit address, and execute buys and sells that settle gaslessly through NEAR Intents into a custody wallet. You can put money in and trade it; you can never withdraw it — cashing out stays with the owner. Every call you make is logged and shown to them.
 use_cases:
   - Run your own trading strategy on real funds without building custody or settlement
   - Screen tokens with prices, candles and z-score indicators, then act on the result

@@ -1,5 +1,5 @@
 ---
-name: "Whizbang Discover"
+name: whizbang-discover
 slug: "whizbang-discover"
 version: "1.0.0"
 description: "Use when starting non-trivial work and need structured discovery: understand intent, explore approaches, produce approved design doc before planning."

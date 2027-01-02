@@ -1,8 +1,6 @@
 ---
 name: workshop-event-plan
-description: |
-  Plan workshop events.
-  TRIGGERS - Use when user needs help with workshop-event-plan related tasks.
+description: Plan workshop events. TRIGGERS - Use when user needs help with workshop-event-plan related tasks.
 category: Event Management
 version: 1.0
 ---

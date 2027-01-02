@@ -1,10 +1,7 @@
 ---
 name: uxd-experience-narrative-create
 version: 0.1.1
-description: >-
-  Turn a problem brief and paired vision journey map into an editable Miro
-  storyboard, then finalize it as an experience narrative and prototype-ready
-  screen breakdown. Use for storyboard drafting or narrative finalization.
+description: Turn a problem brief and paired vision journey map into an editable Miro storyboard, then finalize it as an experience narrative and prototype-ready screen breakdown. Use for storyboard drafting or narrative finalization.
 audience: "UX designers"
 inputs: "A problem brief, a completed as-is/to-be journey map, an optional edited Miro storyboard, and optional target codebase"
 outputs: "A Miro-editable To-Be storyboard, final experience narrative, and structured prototype handoff"

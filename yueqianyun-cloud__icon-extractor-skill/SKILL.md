@@ -1,5 +1,5 @@
 ---
-name: icon-extractor
+name: yueqianyun-cloud__icon-extractor-skill
 description: 从图片中批量提取图标并转换为透明背景PNG。自动检测深色/浅色背景。当用户需要裁剪图标、提取图标、切图、去除背景时使用。
 ---
 

@@ -1,9 +1,6 @@
 ---
 name: weekly-production-review
-description: |
-  Prepare Langfuse weekly production reviews covering failures, fixes, open
-  issues, and tracking gaps. Use for "what broke last week," production bugs,
-  Datadog alerts or error patterns, incident.io activity, or pager load.
+description: Prepare Langfuse weekly production reviews covering failures, fixes, open issues, and tracking gaps. Use for "what broke last week," production bugs, Datadog alerts or error patterns, incident.io activity, or pager load.
 ---
 
 # Weekly Production Review

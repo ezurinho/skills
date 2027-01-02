@@ -1,5 +1,5 @@
 ---
-name: HEA-059-wearable-data-interpreter
+name: wearable-data-interpreter
 description: "Generated Conversational skill for Healthcare. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

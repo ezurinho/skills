@@ -1,8 +1,6 @@
 ---
 name: youth-work-incident-report
-description: |
-  Respond to, record and learn from incidents involving young people and their communities in youth centres, schools and outreach settings.
-  TRIGGERS - Use when a youth worker needs a incident reporting & response for young people and their communities in youth centres, schools and outreach settings.
+description: Respond to, record and learn from incidents involving young people and their communities in youth centres, schools and outreach settings. TRIGGERS - Use when a youth worker needs a incident reporting & response for young people and their communities in youth centres, schools and outreach settings.
 category: Youth Work
 license: MIT
 version: 1.0

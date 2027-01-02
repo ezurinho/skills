@@ -1,11 +1,6 @@
 ---
 name: validate-skillmd
-description: |
-  Validate and grade SKILL.md files with the marketplace rubric, static production
-  checks, and optional J-Rig behavioral evidence. Use when creating a skill,
-  checking quality, preparing a marketplace submission, or reviewing evaluation
-  results. Trigger with "validate this skill", "grade my skill", "deep eval",
-  "check SKILL.md", or "/validate-skillmd".
+description: Validate and grade SKILL.md files with the marketplace rubric, static production checks, and optional J-Rig behavioral evidence. Use when creating a skill, checking quality, preparing a marketplace submission, or reviewing evaluation results. Trigger with "validate this skill", "grade my skill", "deep eval", "check SKILL.md", or "/validate-skillmd".
 allowed-tools: "Read,Edit,Write,Bash(python3:*),Bash(pnpm:*),Bash(scripts/run-jrig-eval.sh:*),Glob,Grep,AskUserQuestion"
 version: 7.3.0
 author: Jeremy Longshore <jeremy@intentsolutions.io>

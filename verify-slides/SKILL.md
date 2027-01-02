@@ -1,10 +1,6 @@
 ---
 name: verify-slides
-description: >-
-  On-demand subskill of tech-talk-slide-craft for end-to-end verification of open-slide decks.
-  Covers Launch, Doctor, tiered Drive (typecheck, static constraints S01-S08, copy/tone/desensitize
-  T01-T07, and real 1920x1080 Headless Chrome render checks R01-R06), Evidence inspection, safe
-  Cleanup, counterexample self-tests, and subjective visual/spoken-notes review rubrics.
+description: On-demand subskill of tech-talk-slide-craft for end-to-end verification of open-slide decks. Covers Launch, Doctor, tiered Drive (typecheck, static constraints S01-S08, copy/tone/desensitize T01-T07, and real 1920x1080 Headless Chrome render checks R01-R06), Evidence inspection, safe Cleanup, counterexample self-tests, and subjective visual/spoken-notes review rubrics.
 license: Apache-2.0
 author: github/cafe3310
 depends_on_skill:

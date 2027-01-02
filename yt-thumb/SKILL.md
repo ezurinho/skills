@@ -1,10 +1,6 @@
 ---
 name: yt-thumb
-description: >-
-  Makes three YouTube thumbnails to test from the user's own video file:
-  pulls the sharpest frames, adds four words at most in big letters, saves
-  each at 1280x720 under 2 MB, ready for YouTube Studio's Test & compare.
-  Use for "make me thumbnails", "thumbnail ideas", "thumbnails to test".
+description: "Makes three YouTube thumbnails to test from the user's own video file: pulls the sharpest frames, adds four words at most in big letters, saves each at 1280x720 under 2 MB, ready for YouTube Studio's Test & compare. Use for \"make me thumbnails\", \"thumbnail ideas\", \"thumbnails to test\"."
 ---
 
 # Three thumbnails to test

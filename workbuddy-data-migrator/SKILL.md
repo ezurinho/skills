@@ -1,8 +1,6 @@
 ---
 name: workbuddy-data-migrator
-description: |
-  安全迁移 WorkBuddy 用户数据目录到非系统盘或其他卷，保留原路径入口并支持校验与回滚。Windows 使用目录联接（junction）与 robocopy，目标须为固定 NTFS 盘；Linux/macOS 使用符号链接。适用于 WorkBuddy 占满 C 盘或系统盘、.workbuddy 过大、缓存/数据搬家、迁移数据目录、无损搬家。先只读检查，取得明确确认后再迁移；不把会话、数据库、配置和身份数据当作可删除缓存。
-  触发词：WorkBuddy 迁移、workbuddy-data-migrator、.workbuddy 太大、C 盘爆满、workbuddy 搬家、数据目录迁移、Linux 迁移、macOS 迁移。
+description: 安全迁移 WorkBuddy 用户数据目录到非系统盘或其他卷，保留原路径入口并支持校验与回滚。Windows 使用目录联接（junction）与 robocopy，目标须为固定 NTFS 盘；Linux/macOS 使用符号链接。适用于 WorkBuddy 占满 C 盘或系统盘、.workbuddy 过大、缓存/数据搬家、迁移数据目录、无损搬家。先只读检查，取得明确确认后再迁移；不把会话、数据库、配置和身份数据当作可删除缓存。 触发词：WorkBuddy 迁移、workbuddy-data-migrator、.workbuddy 太大、C 盘爆满、workbuddy 搬家、数据目录迁移、Linux 迁移、macOS 迁移。
 allowed-tools: Bash(python3:*) Bash(powershell.exe:*) Bash(ps:*) Read
 ---
 

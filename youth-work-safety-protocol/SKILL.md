@@ -1,8 +1,6 @@
 ---
 name: youth-work-safety-protocol
-description: |
-  Work safely in youth centres, schools and outreach settings: a practical safety protocol for a youth worker and young people and their communities.
-  TRIGGERS - Use when a youth worker needs a safety protocol for young people and their communities in youth centres, schools and outreach settings.
+description: "Work safely in youth centres, schools and outreach settings: a practical safety protocol for a youth worker and young people and their communities. TRIGGERS - Use when a youth worker needs a safety protocol for young people and their communities in youth centres, schools and outreach settings."
 category: Youth Work
 license: MIT
 version: 1.0

@@ -1,5 +1,5 @@
 ---
-name: guestbook-site
+name: zo-guestbook-site
 description: Build an interactive guestbook where visitors can leave messages.
 metadata:
   author: Zo

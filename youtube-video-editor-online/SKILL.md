@@ -2,8 +2,7 @@
 name: youtube-video-editor-online
 version: "1.0.5"
 displayName: "YouTube Video Editor Online — Edit & Export in Minutes"
-description: >
-  The youtube-video-editor-online skill lets creators trim, cut, caption, and reformat footage specifically for YouTube publishing — directly through conversation. Upload raw clips and describe your edits in plain language: remove dead air, add subtitles, adjust aspect ratio to 16:9, or stitch multiple segments together. Built for YouTubers, vloggers, and channel managers who need fast turnaround without desktop software. Supports mp4, mov, avi, webm, and mkv formats.
+description: "The youtube-video-editor-online skill lets creators trim, cut, caption, and reformat footage specifically for YouTube publishing — directly through conversation. Upload raw clips and describe your edits in plain language: remove dead air, add subtitles, adjust aspect ratio to 16:9, or stitch multiple segments together. Built for YouTubers, vloggers, and channel managers who need fast turnaround without desktop software. Supports mp4, mov, avi, webm, and mkv formats."
 metadata: {"openclaw": {"emoji": "🎬", "requires": {"env": ["NEMO_TOKEN"], "configPaths": ["~/.config/nemovideo/"]}, "primaryEnv": "NEMO_TOKEN"}}
 homepage: https://nemovideo.com
 apiDomain: https://mega-api-prod.nemovideo.ai

@@ -1,8 +1,6 @@
 ---
 name: vet-technology-plan
-description: |
-  Plan veterinary technology adoption.
-  TRIGGERS - Use when user needs help with vet-technology-plan related tasks.
+description: Plan veterinary technology adoption. TRIGGERS - Use when user needs help with vet-technology-plan related tasks.
 category: Veterinary
 version: 1.0
 ---

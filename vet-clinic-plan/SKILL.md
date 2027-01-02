@@ -1,8 +1,6 @@
 ---
 name: vet-clinic-plan
-description: |
-  Create veterinary clinic business plans.
-  TRIGGERS - Use when user needs help with vet-clinic-plan related tasks.
+description: Create veterinary clinic business plans. TRIGGERS - Use when user needs help with vet-clinic-plan related tasks.
 category: Pet & Veterinary
 version: 1.0
 ---

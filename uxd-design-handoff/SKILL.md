@@ -1,11 +1,7 @@
 ---
 name: uxd-design-handoff
 version: 0.1.0
-description: >-
-  Produce an implementation-ready design handoff spec from a validated design.
-  Maps UI elements to design system components, enumerates all states, and
-  generates testable acceptance criteria. Use when transitioning from design
-  to development.
+description: Produce an implementation-ready design handoff spec from a validated design. Maps UI elements to design system components, enumerates all states, and generates testable acceptance criteria. Use when transitioning from design to development.
 ---
 
 # Design Handoff

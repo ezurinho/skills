@@ -1,8 +1,6 @@
 ---
 name: wechat-converter
-description: |
-  将通用写作 Skill 产出的内容转换为适合微信公众号平台发布的格式和风格。
-  公众号偏好正式但不生硬、排版讲究、有深度的内容风格。
+description: 将通用写作 Skill 产出的内容转换为适合微信公众号平台发布的格式和风格。 公众号偏好正式但不生硬、排版讲究、有深度的内容风格。
 user-invocable: false
 allowed-tools:
   - Read

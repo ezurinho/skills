@@ -1,8 +1,6 @@
 ---
 name: wishlist-reminder
-description: |
-  Write wishlist reminder emails for conversion.
-  TRIGGERS - Use when user needs help with wishlist-reminder related tasks.
+description: Write wishlist reminder emails for conversion. TRIGGERS - Use when user needs help with wishlist-reminder related tasks.
 category: Ecommerce
 version: 1.0
 ---

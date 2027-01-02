@@ -1,13 +1,6 @@
 ---
 name: validate-hook
-description: |
-  Validate Claude Code hook configuration, in a plugin's hooks file, a settings file or an
-  inline manifest block, against Anthropic's hooks reference. Checks the top-level wrapper,
-  the 35 documented event names, the handler type and its required fields, undocumented
-  handler keys, conditional fields and matcher patterns. Use when reviewing a contributor's
-  hooks, auditing a plugin's hooks before release, or finding out why a hook never fires.
-  Trigger with "/validate-hook", "validate this hook", "check hooks.json",
-  "why does my hook not run".
+description: Validate Claude Code hook configuration, in a plugin's hooks file, a settings file or an inline manifest block, against Anthropic's hooks reference. Checks the top-level wrapper, the 35 documented event names, the handler type and its required fields, undocumented handler keys, conditional fields and matcher patterns. Use when reviewing a contributor's hooks, auditing a plugin's hooks before release, or finding out why a hook never fires. Trigger with "/validate-hook", "validate this hook", "check hooks.json", "why does my hook not run".
 allowed-tools: Read, Glob, Bash(jq:*), Bash(python3:*)
 version: 1.10.0
 author: Jeremy Longshore <jeremy@intentsolutions.io>

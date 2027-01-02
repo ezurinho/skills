@@ -1,8 +1,6 @@
 ---
 name: veterinary-surgery-referral-coordination
-description: |
-  Refer animals and their owners onward and coordinate with other professionals and services.
-  TRIGGERS - Use when a veterinary surgeon needs a referral & coordination for animals and their owners in a veterinary practice and animal hospital.
+description: Refer animals and their owners onward and coordinate with other professionals and services. TRIGGERS - Use when a veterinary surgeon needs a referral & coordination for animals and their owners in a veterinary practice and animal hospital.
 category: Veterinary Surgery
 license: MIT
 version: 1.0

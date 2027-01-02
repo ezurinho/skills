@@ -1,8 +1,6 @@
 ---
 name: wireless-site-survey
-description: |
-  Conduct wireless site surveys for coverage.
-  TRIGGERS - Use when user needs help with wireless-site-survey related tasks.
+description: Conduct wireless site surveys for coverage. TRIGGERS - Use when user needs help with wireless-site-survey related tasks.
 category: Telecom
 version: 1.0
 ---

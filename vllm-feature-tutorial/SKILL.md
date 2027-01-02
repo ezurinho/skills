@@ -1,12 +1,6 @@
 ---
 name: vllm-feature-tutorial
-description: >
-  Generate comprehensive Chinese technical tutorial documents for vLLM features and modules.
-  Produces deep-dive code walkthrough documents with Mermaid architecture/flow diagrams, comparison tables,
-  code snippets, and performance analysis. Output is saved as Markdown to the skill's outputs/ directory.
-  TRIGGER when: user asks to learn about a vLLM feature, module, or subsystem (e.g., "我想了解 vllm 中的 xxx",
-  "帮我生成 vllm xxx 的教程", "generate a tutorial for vllm's xxx feature", "vllm xxx 特性分析").
-  DO NOT TRIGGER when: user asks about non-vLLM projects, or asks for simple Q&A without requesting a tutorial document.
+description: "Generate comprehensive Chinese technical tutorial documents for vLLM features and modules. Produces deep-dive code walkthrough documents with Mermaid architecture/flow diagrams, comparison tables, code snippets, and performance analysis. Output is saved as Markdown to the skill's outputs/ directory. TRIGGER when: user asks to learn about a vLLM feature, module, or subsystem (e.g., \"我想了解 vllm 中的 xxx\", \"帮我生成 vllm xxx 的教程\", \"generate a tutorial for vllm's xxx feature\", \"vllm xxx 特性分析\"). DO NOT TRIGGER when: user asks about non-vLLM projects, or asks for simple Q&A without requesting a tutorial document."
 ---
 
 # vLLM Feature Tutorial Generator

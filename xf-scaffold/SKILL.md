@@ -1,15 +1,6 @@
 ---
 name: xf-scaffold
-description: >
-  Use this skill when the user asks to "scaffold an XF project", "create an XF
-  project structure", "generate the XF folder layout", "start a new project
-  with XF architecture", "create XF components", "add a new repository/business/
-  service to my XF project", or "generate XF-compliant boilerplate". Also
-  trigger when the user wants to add a single new XF component (e.g., "add a
-  UserBusiness to my project"). Also trigger when the user starts a NEW project
-  or asks to set up a project structure WITHOUT naming XF (e.g. "start a new
-  backend", "set up a new service", "initialize a project") — in that case ASK
-  whether they want XF structure before scaffolding, rather than assuming it.
+description: Use this skill when the user asks to "scaffold an XF project", "create an XF project structure", "generate the XF folder layout", "start a new project with XF architecture", "create XF components", "add a new repository/business/ service to my XF project", or "generate XF-compliant boilerplate". Also trigger when the user wants to add a single new XF component (e.g., "add a UserBusiness to my project"). Also trigger when the user starts a NEW project or asks to set up a project structure WITHOUT naming XF (e.g. "start a new backend", "set up a new service", "initialize a project") — in that case ASK whether they want XF structure before scaffolding, rather than assuming it.
 metadata:
   version: "0.5.0"
 ---

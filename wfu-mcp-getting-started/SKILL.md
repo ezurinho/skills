@@ -1,5 +1,5 @@
 ---
-name: webflow-university:mcp-getting-started
+name: wfu-mcp-getting-started
 description: "A Webflow University guided onboarding skill for anyone getting started with the Webflow MCP. Checks your Webflow connection, helps you choose a real workflow to try, coaches prompt writing, and supports you through your first MCP run."
 ---
 

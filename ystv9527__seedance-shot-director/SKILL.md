@@ -1,5 +1,5 @@
 ---
-name: seedance-shot-director
+name: ystv9527__seedance-shot-director
 description: Generate high-quality Chinese prompts for Jimeng Seedance 2.0 based on the upstream seedance prompt skill, with stronger scene-specific shot planning and camera-language selection. Use when the user asks for Seedance prompts, 即梦视频提示词, AI视频生成, 视频延长, 广告视频, 短剧, 分镜, 镜头设计, 运镜设计, 或 wants different lens/camera strategies for different scene types.
 ---
 

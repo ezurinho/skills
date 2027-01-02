@@ -1,5 +1,5 @@
 ---
-name: grok-agent-kit
+name: zhonglikui__grok-agent-kit
 description: Use when Codex has the grok-agent-kit MCP available and needs live X content, broader web grounding, or Grok synthesis across one or more related turns.
 ---
 

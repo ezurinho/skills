@@ -1,16 +1,6 @@
 ---
-name: wordpress-elementor-dev
-description: >
-  Expert WordPress and Elementor Pro development skill. Use this whenever the user
-  asks about WordPress theme development, Elementor Pro customization, plugin architecture,
-  custom post types, hooks/filters, Loop Grids, Dynamic Tags, Theme Builder templates,
-  off-canvas UIs, custom CSS/JS injection, performance optimization, or any PHP/JS/CSS
-  code targeting a WordPress or Elementor environment. Trigger even for general questions
-  like "how do I add a custom field in Elementor", "what hook should I use for X in
-  WordPress", "how do I override a WooCommerce template", or "how do I register a
-  custom widget" — do not wait for the user to explicitly say "use the skill."
-  Also trigger for ACF integration, REST API endpoints, child theme setup, WooCommerce
-  customization, WPML/multilingual setups, and any debugging of WordPress/Elementor issues.
+name: wp-elementor-skill
+description: Expert WordPress and Elementor Pro development skill. Use this whenever the user asks about WordPress theme development, Elementor Pro customization, plugin architecture, custom post types, hooks/filters, Loop Grids, Dynamic Tags, Theme Builder templates, off-canvas UIs, custom CSS/JS injection, performance optimization, or any PHP/JS/CSS code targeting a WordPress or Elementor environment. Trigger even for general questions like "how do I add a custom field in Elementor", "what hook should I use for X in WordPress", "how do I override a WooCommerce template", or "how do I register a custom widget" — do not wait for the user to explicitly say "use the skill." Also trigger for ACF integration, REST API endpoints, child theme setup, WooCommerce customization, WPML/multilingual setups, and any debugging of WordPress/Elementor issues.
 ---
 
 # WordPress & Elementor Pro — Skill Router

@@ -1,8 +1,6 @@
 ---
 name: water-treatment-emergency-procedure
-description: |
-  Respond to emergencies in treatment works and pumping stations calmly, in role and in the right order.
-  TRIGGERS - Use when a water treatment operator needs a emergency response procedure for the public, via water companies in treatment works and pumping stations.
+description: Respond to emergencies in treatment works and pumping stations calmly, in role and in the right order. TRIGGERS - Use when a water treatment operator needs a emergency response procedure for the public, via water companies in treatment works and pumping stations.
 category: Water Treatment
 license: MIT
 version: 1.0

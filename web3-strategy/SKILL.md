@@ -1,8 +1,6 @@
 ---
 name: web3-strategy
-description: |
-  Develop Web3 strategies for organizations.
-  TRIGGERS - Use when user needs help with web3-strategy related tasks.
+description: Develop Web3 strategies for organizations. TRIGGERS - Use when user needs help with web3-strategy related tasks.
 category: Crypto & Blockchain
 version: 1.0
 ---

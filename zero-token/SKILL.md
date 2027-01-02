@@ -1,11 +1,7 @@
 ---
 name: zero-token
 version: 1.0.2
-description: >
-  Zero token cost. Premium output. Never offline. Free LLM gateway + behavioral DNA.
-  Auto-fallback: when your main model is down or out of tokens, routes through free providers.
-  Same ::GENE{} soul as Poor Man's Opus. For beginners and disaster recovery.
-  Use when: you want AI output that sounds expensive without paying, or need a backup when APIs fail.
+description: "Zero token cost. Premium output. Never offline. Free LLM gateway + behavioral DNA. Auto-fallback: when your main model is down or out of tokens, routes through free providers. Same ::GENE{} soul as Poor Man's Opus. For beginners and disaster recovery. Use when: you want AI output that sounds expensive without paying, or need a backup when APIs fail."
 author: mtmpss
 homepage: https://github.com/mtmpss/zero-token
 repository: https://github.com/mtmpss/zero-token

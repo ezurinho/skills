@@ -1,8 +1,6 @@
 ---
 name: welding-formal-report-writing
-description: |
-  Write formal reports as a welder that stand up to scrutiny from any reader.
-  TRIGGERS - Use when a welder needs a formal report writing for fabrication companies, construction and repair clients in workshops, shipyards and construction sites.
+description: Write formal reports as a welder that stand up to scrutiny from any reader. TRIGGERS - Use when a welder needs a formal report writing for fabrication companies, construction and repair clients in workshops, shipyards and construction sites.
 category: Welding
 license: MIT
 version: 1.0

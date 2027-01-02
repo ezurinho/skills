@@ -1,11 +1,6 @@
 ---
 name: woocommerce-security
-description: >
-  Use when a plugin extends WooCommerce - reading or writing orders, customer
-  data, or hooking checkout, REST, or the Store API. Sanitizes input with wc_clean,
-  gates shop actions with WooCommerce capabilities like edit_shop_orders,
-  minimizes stored payment data, and escapes customer PII on output. Prevents
-  broken access control and PII / order data exposure.
+description: Use when a plugin extends WooCommerce - reading or writing orders, customer data, or hooking checkout, REST, or the Store API. Sanitizes input with wc_clean, gates shop actions with WooCommerce capabilities like edit_shop_orders, minimizes stored payment data, and escapes customer PII on output. Prevents broken access control and PII / order data exposure.
 compatibility: "Examples generally use PHP 7.4 syntax; check each API against target WordPress/PHP versions. Use maintained WordPress and supported PHP in production. Shell examples require their named tools."
 license: MIT
 metadata:

@@ -1,20 +1,6 @@
 ---
 name: video-edit-pipeline
-description: >
-  MASTER orchestration skill for producing a finished short-form video from raw
-  talking-head footage. Use for ANY request to edit, produce, recut, or "make an
-  ad/reel out of" talking-head footage — with or without a style reference —
-  including "edit this video", "edit this like the reference reel", "turn this
-  clip into a finished reel", "do the full edit", "make this look like their
-  winning ads", or a revision request on a previously delivered edit. It routes
-  every stage to the right specialist skill (reel-style-clone, branded-ad-edit,
-  reel-recut, arcads-video-edit, recap-video, talking-head-image-overlays, hook-splitter, edits-hook-overlay,
-  pre-shoot-edit (the split-screen edit built from the script before filming, take dropped in on edit day),
-  sound-design, ai-audio-sound-design,
-  video-qa, video-review-canvas, edl-tighten, hook-variations, naming-convention,
-  capcut-export) and
-  owns the intake → style → edit → QA → deliver → revise loop end to end. Do
-  NOT use for plain captions on untouched footage or single generated clips.
+description: MASTER orchestration skill for producing a finished short-form video from raw talking-head footage. Use for ANY request to edit, produce, recut, or "make an ad/reel out of" talking-head footage — with or without a style reference — including "edit this video", "edit this like the reference reel", "turn this clip into a finished reel", "do the full edit", "make this look like their winning ads", or a revision request on a previously delivered edit. It routes every stage to the right specialist skill (reel-style-clone, branded-ad-edit, reel-recut, arcads-video-edit, recap-video, talking-head-image-overlays, hook-splitter, edits-hook-overlay, pre-shoot-edit (the split-screen edit built from the script before filming, take dropped in on edit day), sound-design, ai-audio-sound-design, video-qa, video-review-canvas, edl-tighten, hook-variations, naming-convention, capcut-export) and owns the intake → style → edit → QA → deliver → revise loop end to end. Do NOT use for plain captions on untouched footage or single generated clips.
 ---
 
 # video-edit-pipeline — master orchestration

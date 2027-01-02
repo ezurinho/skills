@@ -1,8 +1,6 @@
 ---
 name: warehouse-management-safety-protocol
-description: |
-  Work safely in warehouses and distribution centres: a practical safety protocol for a warehouse manager and retailers, manufacturers and distribution clients.
-  TRIGGERS - Use when a warehouse manager needs a safety protocol for retailers, manufacturers and distribution clients in warehouses and distribution centres.
+description: "Work safely in warehouses and distribution centres: a practical safety protocol for a warehouse manager and retailers, manufacturers and distribution clients. TRIGGERS - Use when a warehouse manager needs a safety protocol for retailers, manufacturers and distribution clients in warehouses and distribution centres."
 category: Warehouse Management
 license: MIT
 version: 1.0

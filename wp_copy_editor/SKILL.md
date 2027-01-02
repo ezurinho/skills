@@ -1,5 +1,5 @@
 ---
-name: wp-copy-editor
+name: wp_copy_editor
 version: "1.0.0"
 description: "Grammar, style, and readability editor for WordPress posts. Fetches a post, reports issues with diff-style suggestions, and applies an edited revision on approval via the wordpress tool."
 use_cases:

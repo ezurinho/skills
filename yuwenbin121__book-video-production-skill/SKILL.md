@@ -1,5 +1,5 @@
 ---
-name: book-video-production
+name: yuwenbin121__book-video-production-skill
 description: Research, script, storyboard, illustrate, cover-design, voice, caption, score, build, inspect, and render fact-based Chinese book short videos for Douyin, Xiaohongshu, TikTok, or other vertical platforms. Use when Codex is asked to create or reproduce a book-review, book-introduction, knowledge, or reading-account video; turn a book, reference video, narration, transcript, images, or MP4 into a vertical social video; choose book-specific vintage scenery or cartoon illustrations; create a publishing cover; add restrained background music; or establish a reusable HyperFrames or Remotion production pipeline.
 ---
 

@@ -1,8 +1,6 @@
 ---
 name: workforce-development-gov
-description: |
-  Design workforce development programs.
-  TRIGGERS - Use when user needs help with workforce-development-gov related tasks.
+description: Design workforce development programs. TRIGGERS - Use when user needs help with workforce-development-gov related tasks.
 category: Government
 version: 1.0
 ---

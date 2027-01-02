@@ -1,8 +1,6 @@
 ---
 name: warehouse-management-referral-coordination
-description: |
-  Refer retailers, manufacturers and distribution clients onward and coordinate with other professionals and services.
-  TRIGGERS - Use when a warehouse manager needs a referral & coordination for retailers, manufacturers and distribution clients in warehouses and distribution centres.
+description: Refer retailers, manufacturers and distribution clients onward and coordinate with other professionals and services. TRIGGERS - Use when a warehouse manager needs a referral & coordination for retailers, manufacturers and distribution clients in warehouses and distribution centres.
 category: Warehouse Management
 license: MIT
 version: 1.0

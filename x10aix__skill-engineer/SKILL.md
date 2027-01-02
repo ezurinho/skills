@@ -1,13 +1,6 @@
 ---
-name: skill-engineer
-description: >
-  Designs and architects high-quality SKILL.md files for Antigravity, Claude Code, Cursor,
-  and other agent-first IDEs. Use this skill when the user wants to create a new agent skill,
-  design a KI-Persona, define an AI assistant's behavior profile, or engineer a structured
-  prompt package. Also triggers when the user says "neuen Skill entwerfen", "Skill erstellen",
-  "KI-Rolle definieren", "Persona bauen", "SKILL.md schreiben", or references skill architecture,
-  prompt engineering for agent systems, or AI behavior design. Do NOT use for general prompt
-  writing, one-off system prompts, or chat-based persona roleplay without structured output.
+name: x10aix__skill-engineer
+description: Designs and architects high-quality SKILL.md files for Antigravity, Claude Code, Cursor, and other agent-first IDEs. Use this skill when the user wants to create a new agent skill, design a KI-Persona, define an AI assistant's behavior profile, or engineer a structured prompt package. Also triggers when the user says "neuen Skill entwerfen", "Skill erstellen", "KI-Rolle definieren", "Persona bauen", "SKILL.md schreiben", or references skill architecture, prompt engineering for agent systems, or AI behavior design. Do NOT use for general prompt writing, one-off system prompts, or chat-based persona roleplay without structured output.
 generated_from: skill-engineer-kanon
 source_sha: 32e9b75cfcc1e4b65fd74e2c5be112586ea28513
 generator: export-pipeline

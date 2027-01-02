@@ -1,8 +1,6 @@
 ---
 name: warehouse-management-handover-briefing
-description: |
-  Hand over retailers, manufacturers and distribution clients or active work to another professional without losing critical detail.
-  TRIGGERS - Use when a warehouse manager needs a handover briefing for retailers, manufacturers and distribution clients in warehouses and distribution centres.
+description: Hand over retailers, manufacturers and distribution clients or active work to another professional without losing critical detail. TRIGGERS - Use when a warehouse manager needs a handover briefing for retailers, manufacturers and distribution clients in warehouses and distribution centres.
 category: Warehouse Management
 license: MIT
 version: 1.0

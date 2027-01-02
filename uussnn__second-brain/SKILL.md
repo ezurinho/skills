@@ -1,5 +1,5 @@
 ---
-name: "second-brain"
+name: uussnn__second-brain
 version: "4.1.0"
 description: "Полностью автономный, оффлайн-менеджер знаний на базе PARA. Организует заметки, выполняет векторный поиск и синтезирует информацию."
 author: "uussnn"

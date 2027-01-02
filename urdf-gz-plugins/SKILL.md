@@ -1,9 +1,6 @@
 ---
 name: urdf-gz-plugins
-description: >-
-  Lists Gazebo or gz-sim plugins to add to a URDF or Xacro from stated robot
-  needs. Use when the user asks which gz plugins belong on a model before a sim
-  bring-up.
+description: Lists Gazebo or gz-sim plugins to add to a URDF or Xacro from stated robot needs. Use when the user asks which gz plugins belong on a model before a sim bring-up.
 license: Apache-2.0
 metadata:
   category: robotics

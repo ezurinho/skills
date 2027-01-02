@@ -1,8 +1,6 @@
 ---
 name: vet-loyalty-program
-description: |
-  Design veterinary loyalty programs.
-  TRIGGERS - Use when user needs help with vet-loyalty-program related tasks.
+description: Design veterinary loyalty programs. TRIGGERS - Use when user needs help with vet-loyalty-program related tasks.
 category: Veterinary
 version: 1.0
 ---

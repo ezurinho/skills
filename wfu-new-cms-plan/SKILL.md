@@ -1,5 +1,5 @@
 ---
-name: webflow-university:new-cms-plan
+name: wfu-new-cms-plan
 description: "A Webflow University guided activity that walks you through planning a new Webflow CMS collection architecture from scratch, including support for sites with existing Collections, and generates a custom, portable skill you can use to build it well with any compatible agent."
 ---
 

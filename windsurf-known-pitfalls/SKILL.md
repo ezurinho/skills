@@ -1,16 +1,11 @@
 ---
 name: windsurf-known-pitfalls
-description: 'Identify and avoid Devin Desktop (formerly Windsurf) anti-patterns and common mistakes.
+description: "'Identify and avoid Devin Desktop (formerly Windsurf) anti-patterns and common mistakes. Use when onboarding new developers to Windsurf, reviewing AI workflow practices, or auditing Windsurf configuration for issues. Trigger with phrases like \"windsurf mistakes\", \"windsurf anti-patterns\", \"windsurf pitfalls\", \"windsurf what not to do\", \"windsurf gotchas\". '"
 
-  Use when onboarding new developers to Windsurf, reviewing AI workflow practices,
 
-  or auditing Windsurf configuration for issues.
 
-  Trigger with phrases like "windsurf mistakes", "windsurf anti-patterns",
 
-  "windsurf pitfalls", "windsurf what not to do", "windsurf gotchas".
 
-  '
 allowed-tools: Read, Grep
 argument-hint: "[scope or requirements]"
 version: 1.12.0

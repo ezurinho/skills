@@ -1,7 +1,6 @@
 ---
 name: vastai-deploy-integration
-description: >-
-  Deploy an immutable service or batch worker to a Vast.ai instance with template, health, artifact, rollback, and cleanup controls. Use when shipping an instance-based workload rather than Serverless. Trigger with: "deploy to a Vast.ai instance", "release a Vast.ai template", "roll back a Vast.ai deployment".
+description: "Deploy an immutable service or batch worker to a Vast.ai instance with template, health, artifact, rollback, and cleanup controls. Use when shipping an instance-based workload rather than Serverless. Trigger with: \"deploy to a Vast.ai instance\", \"release a Vast.ai template\", \"roll back a Vast.ai deployment\"."
 allowed-tools: Read, Grep, Write, Edit
 version: 2.0.0
 argument-hint: '[release-image-template-and-health-contract]'

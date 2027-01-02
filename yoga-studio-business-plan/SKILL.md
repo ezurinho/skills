@@ -1,8 +1,6 @@
 ---
 name: yoga-studio-business-plan
-description: |
-  Plan yoga studio businesses.
-  TRIGGERS - Use when user needs help with yoga-studio-business-plan related tasks.
+description: Plan yoga studio businesses. TRIGGERS - Use when user needs help with yoga-studio-business-plan related tasks.
 category: Wellness
 version: 1.0
 ---

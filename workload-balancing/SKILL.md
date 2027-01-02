@@ -1,8 +1,6 @@
 ---
 name: workload-balancing
-description: |
-  Balance workloads across teams.
-  TRIGGERS - Use when user needs help with workload-balancing related tasks.
+description: Balance workloads across teams. TRIGGERS - Use when user needs help with workload-balancing related tasks.
 category: Operations
 version: 1.0
 ---

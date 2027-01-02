@@ -1,10 +1,6 @@
 ---
 name: worked-example
-description: >-
-  Turns one solved problem the user supplies into a full worked example and a
-  faded copy with the last step left blank. Use when the user asks for a worked
-  example or a faded example for practice. It does not add a fact the solution
-  did not state.
+description: Turns one solved problem the user supplies into a full worked example and a faded copy with the last step left blank. Use when the user asks for a worked example or a faded example for practice. It does not add a fact the solution did not state.
 license: Apache-2.0
 metadata:
   category: education

@@ -1,8 +1,6 @@
 ---
 name: welcome-series-writer
-description: |
-  Write welcome email series with onboarding.
-  TRIGGERS - Use when user needs help with welcome-series-writer related tasks.
+description: Write welcome email series with onboarding. TRIGGERS - Use when user needs help with welcome-series-writer related tasks.
 category: Content Creation
 version: 1.0
 ---

@@ -1,11 +1,6 @@
 ---
 name: urn-nbn
-description: >
-  Use this skill when the user needs to resolve, register, or look up URN:NBN
-  (Uniform Resource Name: National Bibliography Number) identifiers for Dutch
-  publications. Trigger on "URN:NBN", "Nationale Resolver", "resolve a URN",
-  "register persistent identifier", "urn:nbn:nl:", or any question about the
-  KB (Koninklijke Bibliotheek) resolver API.
+description: "Use this skill when the user needs to resolve, register, or look up URN:NBN (Uniform Resource Name: National Bibliography Number) identifiers for Dutch publications. Trigger on \"URN:NBN\", \"Nationale Resolver\", \"resolve a URN\", \"register persistent identifier\", \"urn:nbn:nl:\", or any question about the KB (Koninklijke Bibliotheek) resolver API."
 ---
 
 # URN:NBN skill — SURF ORI

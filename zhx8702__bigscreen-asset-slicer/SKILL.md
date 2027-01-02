@@ -1,5 +1,5 @@
 ---
-name: bigscreen-asset-slicer
+name: zhx8702__bigscreen-asset-slicer
 description: Convert a supplied big-screen dashboard/cockpit screenshot into frontend-ready, reference-guided UI assets, slice manifests, and Vue rebuilds. Use when a page needs AI-generated or image-edited raster materials such as backgrounds, panel frames, title decorations, borders, icons, state badges, glows, or texture layers that should closely match a reference while keeping text/data live in frontend.
 ---
 

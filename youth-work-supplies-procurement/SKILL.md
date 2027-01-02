@@ -1,8 +1,6 @@
 ---
 name: youth-work-supplies-procurement
-description: |
-  Specify, source and manage the supplies and materials used in youth centres, schools and outreach settings.
-  TRIGGERS - Use when a youth worker needs a supplies & procurement for young people and their communities in youth centres, schools and outreach settings.
+description: Specify, source and manage the supplies and materials used in youth centres, schools and outreach settings. TRIGGERS - Use when a youth worker needs a supplies & procurement for young people and their communities in youth centres, schools and outreach settings.
 category: Youth Work
 license: MIT
 version: 1.0

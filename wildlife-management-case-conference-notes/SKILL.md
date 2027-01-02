@@ -1,8 +1,6 @@
 ---
 name: wildlife-management-case-conference-notes
-description: |
-  Prepare for, contribute to and record case conferences and multi-professional meetings.
-  TRIGGERS - Use when a wildlife manager needs a case conference & meeting notes for conservation bodies, landowners and the public in reserves, estates and rural areas.
+description: Prepare for, contribute to and record case conferences and multi-professional meetings. TRIGGERS - Use when a wildlife manager needs a case conference & meeting notes for conservation bodies, landowners and the public in reserves, estates and rural areas.
 category: Wildlife Management
 license: MIT
 version: 1.0

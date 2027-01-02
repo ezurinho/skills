@@ -1,8 +1,6 @@
 ---
 name: youth-work-quality-audit
-description: |
-  Audit the quality of youth worker work in youth centres, schools and outreach settings and drive measurable improvement.
-  TRIGGERS - Use when a youth worker needs a quality audit for young people and their communities in youth centres, schools and outreach settings.
+description: Audit the quality of youth worker work in youth centres, schools and outreach settings and drive measurable improvement. TRIGGERS - Use when a youth worker needs a quality audit for young people and their communities in youth centres, schools and outreach settings.
 category: Youth Work
 license: MIT
 version: 1.0

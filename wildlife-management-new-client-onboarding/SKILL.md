@@ -1,8 +1,6 @@
 ---
 name: wildlife-management-new-client-onboarding
-description: |
-  Onboard conservation bodies, landowners and the public smoothly into a wildlife manager's service in reserves, estates and rural areas.
-  TRIGGERS - Use when a wildlife manager needs a new client onboarding pack for conservation bodies, landowners and the public in reserves, estates and rural areas.
+description: Onboard conservation bodies, landowners and the public smoothly into a wildlife manager's service in reserves, estates and rural areas. TRIGGERS - Use when a wildlife manager needs a new client onboarding pack for conservation bodies, landowners and the public in reserves, estates and rural areas.
 category: Wildlife Management
 license: MIT
 version: 1.0

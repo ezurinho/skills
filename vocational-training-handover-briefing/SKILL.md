@@ -1,8 +1,6 @@
 ---
 name: vocational-training-handover-briefing
-description: |
-  Hand over apprentices, trainees and employers or active work to another professional without losing critical detail.
-  TRIGGERS - Use when a vocational trainer and assessor needs a handover briefing for apprentices, trainees and employers in training centres, workplaces and online.
+description: Hand over apprentices, trainees and employers or active work to another professional without losing critical detail. TRIGGERS - Use when a vocational trainer and assessor needs a handover briefing for apprentices, trainees and employers in training centres, workplaces and online.
 category: Vocational Training
 license: MIT
 version: 1.0

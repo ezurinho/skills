@@ -1,5 +1,5 @@
 ---
-name: ssh-setup
+name: zo-ssh-setup
 description: Sets up secure remote access to your Zo Computer so you can connect from anywhere
 metadata:
   author: Zo

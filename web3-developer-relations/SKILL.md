@@ -1,8 +1,6 @@
 ---
 name: web3-developer-relations
-description: |
-  Design Web3 developer relations.
-  TRIGGERS - Use when user needs help with web3-developer-relations related tasks.
+description: Design Web3 developer relations. TRIGGERS - Use when user needs help with web3-developer-relations related tasks.
 category: Web3
 version: 1.0
 ---

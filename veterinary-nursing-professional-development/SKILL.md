@@ -1,8 +1,6 @@
 ---
 name: veterinary-nursing-professional-development
-description: |
-  Plan and evidence continuing professional development for a practising veterinary nurse.
-  TRIGGERS - Use when a veterinary nurse needs a continuing professional development plan for animals in care and their owners in a veterinary practice.
+description: Plan and evidence continuing professional development for a practising veterinary nurse. TRIGGERS - Use when a veterinary nurse needs a continuing professional development plan for animals in care and their owners in a veterinary practice.
 category: Veterinary Nursing
 license: MIT
 version: 1.0

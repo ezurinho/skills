@@ -1,10 +1,6 @@
 ---
 name: workflow-composer
-description: >
-  Chain Vibery commands, skills, and agents into repeatable automated workflows.
-  Outputs: Executable workflow files, hook configurations, CI/CD integration.
-  Use when user has repetitive multi-step processes to automate.
-  Triggers: create workflow, automate this process, chain these commands, /workflow
+description: "Chain Vibery commands, skills, and agents into repeatable automated workflows. Outputs: Executable workflow files, hook configurations, CI/CD integration. Use when user has repetitive multi-step processes to automate. Triggers: create workflow, automate this process, chain these commands, /workflow"
 ---
 
 # Workflow Composer

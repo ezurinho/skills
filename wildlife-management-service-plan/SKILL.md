@@ -1,8 +1,6 @@
 ---
 name: wildlife-management-service-plan
-description: |
-  Design a realistic, measurable service plan for conservation bodies, landowners and the public as a wildlife manager.
-  TRIGGERS - Use when a wildlife manager needs a service plan design for conservation bodies, landowners and the public in reserves, estates and rural areas.
+description: Design a realistic, measurable service plan for conservation bodies, landowners and the public as a wildlife manager. TRIGGERS - Use when a wildlife manager needs a service plan design for conservation bodies, landowners and the public in reserves, estates and rural areas.
 category: Wildlife Management
 license: MIT
 version: 1.0

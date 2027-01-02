@@ -1,11 +1,6 @@
 ---
 name: webshop-product-detail-check
-description: >-
-  Examines a specific product's detailed page to verify it matches the user's requirements,
-  checking price, description, features, and reviews. Use when you have navigated to a
-  product detail page from search results and need to confirm the product meets all
-  user-specified constraints before purchasing. It provides a final suitability assessment
-  with a clear proceed-or-reject recommendation.
+description: Examines a specific product's detailed page to verify it matches the user's requirements, checking price, description, features, and reviews. Use when you have navigated to a product detail page from search results and need to confirm the product meets all user-specified constraints before purchasing. It provides a final suitability assessment with a clear proceed-or-reject recommendation.
 ---
 # Skill: Product Detail Verification
 

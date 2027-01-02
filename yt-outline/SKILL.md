@@ -1,8 +1,6 @@
 ---
 name: yt-outline
-description: Create a filmable YouTube outline and demo prep checklist from approved
-  brief and packaging artifacts. Use when planning screen actions, section timing
-  and rehearsals. Trigger with "outline this video" or "demo prep checklist".
+description: Create a filmable YouTube outline and demo prep checklist from approved brief and packaging artifacts. Use when planning screen actions, section timing and rehearsals. Trigger with "outline this video" or "demo prep checklist".
 allowed-tools: WebSearch, Read, Write
 version: 1.11.0
 author: Claude Code Plugins <jeremy@intentsolutions.io>

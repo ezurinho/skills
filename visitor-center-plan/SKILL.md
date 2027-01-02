@@ -1,8 +1,6 @@
 ---
 name: visitor-center-plan
-description: |
-  Plan visitor center operations and experiences.
-  TRIGGERS - Use when user needs help with visitor-center-plan related tasks.
+description: Plan visitor center operations and experiences. TRIGGERS - Use when user needs help with visitor-center-plan related tasks.
 category: Travel & Tourism
 version: 1.0
 ---

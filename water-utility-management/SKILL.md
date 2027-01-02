@@ -1,8 +1,6 @@
 ---
 name: water-utility-management
-description: |
-  Design water utility management systems.
-  TRIGGERS - Use when user needs help with water-utility-management related tasks.
+description: Design water utility management systems. TRIGGERS - Use when user needs help with water-utility-management related tasks.
 category: Energy
 version: 1.0
 ---

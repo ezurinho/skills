@@ -1,5 +1,5 @@
 ---
-name: docx-processing-openai
+name: word-editor-openai
 description: "Toolkit for comprehensive document reading, editing, and creation with visual quality control. Use to work with Word documents (.docx files) for: (1) Reading or extracting content from existing DOCX files, (2) Creating new Word documents with professional formatting, (3) Editing documents requiring precise typography and layout, or any other DOCX reading or generation tasks."
 metadata:
   author: OpenAI

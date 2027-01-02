@@ -1,8 +1,6 @@
 ---
 name: user-research-plan
-description: |
-  Plan user research studies.
-  TRIGGERS - Use when user needs help with user-research-plan related tasks.
+description: Plan user research studies. TRIGGERS - Use when user needs help with user-research-plan related tasks.
 category: Product Management
 version: 1.0
 ---

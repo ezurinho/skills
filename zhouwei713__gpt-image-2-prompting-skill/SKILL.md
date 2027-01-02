@@ -1,5 +1,5 @@
 ---
-name: gpt-image-2-prompting
+name: zhouwei713__gpt-image-2-prompting-skill
 description: Write high-quality GPT-Image-2 prompts with strong structure, layout logic, and production-ready visual direction. Use this skill whenever the user asks for image prompts, wants better GPT-Image-2 prompting, wants to upgrade a weak image prompt, asks for prompt templates, wants series-style prompt systems, needs prompts for posters, UI screens, information graphics, concept art, brand visuals, editorial layouts, or worldbuilding images, or wants funny, absurd, meme-like, fake-news-style, and highly shareable visual prompts. If the current Hermes environment exposes an image generation tool/model, this skill should also offer to generate an image from the finalized prompt after presenting the prompt.
 version: 1.0.0
 author: Hermes Agent

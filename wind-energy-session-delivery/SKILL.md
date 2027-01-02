@@ -1,8 +1,6 @@
 ---
 name: wind-energy-session-delivery
-description: |
-  Prepare for and deliver a professional session or appointment for energy companies and grid operators in wind farms onshore and offshore.
-  TRIGGERS - Use when a wind turbine technician needs a session delivery guide for energy companies and grid operators in wind farms onshore and offshore.
+description: Prepare for and deliver a professional session or appointment for energy companies and grid operators in wind farms onshore and offshore. TRIGGERS - Use when a wind turbine technician needs a session delivery guide for energy companies and grid operators in wind farms onshore and offshore.
 category: Wind Energy
 license: MIT
 version: 1.0

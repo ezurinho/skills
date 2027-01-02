@@ -1,11 +1,6 @@
 ---
 name: varun-reset-antigravity
-description: >-
-  Check Google Antigravity quota reset announcements, teasers, and live
-  `agy /usage` Gemini vs 3P (Claude/GPT) buckets; gate reset attribution and
-  forecast use-or-lose resets. Use for Antigravity/AGY 重置, Varun Mohan
-  (@_mohansolo), 额度突然满了, or Gemini vs 3P pool scope. Not for Codex resets
-  (tibo-reset-codex) or dollar calibration (ai-quota-calibrator).
+description: Check Google Antigravity quota reset announcements, teasers, and live `agy /usage` Gemini vs 3P (Claude/GPT) buckets; gate reset attribution and forecast use-or-lose resets. Use for Antigravity/AGY 重置, Varun Mohan (@_mohansolo), 额度突然满了, or Gemini vs 3P pool scope. Not for Codex resets (tibo-reset-codex) or dollar calibration (ai-quota-calibrator).
 ---
 
 # Varun Reset Antigravity — Google Antigravity 额度重置速查与信号监测

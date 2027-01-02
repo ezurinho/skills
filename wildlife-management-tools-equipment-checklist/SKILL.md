@@ -1,8 +1,6 @@
 ---
 name: wildlife-management-tools-equipment-checklist
-description: |
-  Select, check and maintain the tools and equipment a wildlife manager relies on.
-  TRIGGERS - Use when a wildlife manager needs a tools & equipment checklist for conservation bodies, landowners and the public in reserves, estates and rural areas.
+description: Select, check and maintain the tools and equipment a wildlife manager relies on. TRIGGERS - Use when a wildlife manager needs a tools & equipment checklist for conservation bodies, landowners and the public in reserves, estates and rural areas.
 category: Wildlife Management
 license: MIT
 version: 1.0

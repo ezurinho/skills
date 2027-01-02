@@ -1,8 +1,6 @@
 ---
 name: wind-energy-quality-audit
-description: |
-  Audit the quality of wind turbine technician work in wind farms onshore and offshore and drive measurable improvement.
-  TRIGGERS - Use when a wind turbine technician needs a quality audit for energy companies and grid operators in wind farms onshore and offshore.
+description: Audit the quality of wind turbine technician work in wind farms onshore and offshore and drive measurable improvement. TRIGGERS - Use when a wind turbine technician needs a quality audit for energy companies and grid operators in wind farms onshore and offshore.
 category: Wind Energy
 license: MIT
 version: 1.0

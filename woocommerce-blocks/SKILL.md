@@ -2,7 +2,7 @@
 name: woocommerce-blocks
 description: "Customize WooCommerce checkout and cart pages using Gutenberg blocks with server-side rendering, slot-fills, and extensibility hooks"
 category: platform-woocommerce
-risk: safe
+risk: low
 source: curated
 date_added: "2026-03-12"
 tags: [woocommerce, blocks, gutenberg, checkout, cart, inner-blocks, slot-fills, javascript]

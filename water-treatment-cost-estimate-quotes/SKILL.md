@@ -1,8 +1,6 @@
 ---
 name: water-treatment-cost-estimate-quotes
-description: |
-  Build transparent, defensible cost estimates and quotes as a water treatment operator.
-  TRIGGERS - Use when a water treatment operator needs a cost estimates & quotes for the public, via water companies in treatment works and pumping stations.
+description: Build transparent, defensible cost estimates and quotes as a water treatment operator. TRIGGERS - Use when a water treatment operator needs a cost estimates & quotes for the public, via water companies in treatment works and pumping stations.
 category: Water Treatment
 license: MIT
 version: 1.0

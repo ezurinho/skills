@@ -1,8 +1,6 @@
 ---
 name: welding-progress-review
-description: |
-  Review progress for fabrication companies, construction and repair clients against their plan and adjust it with evidence.
-  TRIGGERS - Use when a welder needs a progress review & adjustment for fabrication companies, construction and repair clients in workshops, shipyards and construction sites.
+description: Review progress for fabrication companies, construction and repair clients against their plan and adjust it with evidence. TRIGGERS - Use when a welder needs a progress review & adjustment for fabrication companies, construction and repair clients in workshops, shipyards and construction sites.
 category: Welding
 license: MIT
 version: 1.0

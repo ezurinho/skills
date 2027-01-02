@@ -1,8 +1,6 @@
 ---
 name: youth-work-professional-development
-description: |
-  Plan and evidence continuing professional development for a practising youth worker.
-  TRIGGERS - Use when a youth worker needs a continuing professional development plan for young people and their communities in youth centres, schools and outreach settings.
+description: Plan and evidence continuing professional development for a practising youth worker. TRIGGERS - Use when a youth worker needs a continuing professional development plan for young people and their communities in youth centres, schools and outreach settings.
 category: Youth Work
 license: MIT
 version: 1.0

@@ -1,8 +1,6 @@
 ---
 name: wildlife-management-incident-report
-description: |
-  Respond to, record and learn from incidents involving conservation bodies, landowners and the public in reserves, estates and rural areas.
-  TRIGGERS - Use when a wildlife manager needs a incident reporting & response for conservation bodies, landowners and the public in reserves, estates and rural areas.
+description: Respond to, record and learn from incidents involving conservation bodies, landowners and the public in reserves, estates and rural areas. TRIGGERS - Use when a wildlife manager needs a incident reporting & response for conservation bodies, landowners and the public in reserves, estates and rural areas.
 category: Wildlife Management
 license: MIT
 version: 1.0

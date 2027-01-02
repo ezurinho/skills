@@ -1,8 +1,6 @@
 ---
 name: volunteer-management-system
-description: |
-  Design volunteer management systems.
-  TRIGGERS - Use when user needs help with volunteer-management-system related tasks.
+description: Design volunteer management systems. TRIGGERS - Use when user needs help with volunteer-management-system related tasks.
 category: Nonprofit
 version: 1.0
 ---

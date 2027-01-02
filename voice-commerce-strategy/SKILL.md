@@ -1,8 +1,6 @@
 ---
 name: voice-commerce-strategy
-description: |
-  Design voice commerce strategies for assistants.
-  TRIGGERS - Use when user needs help with voice-commerce-strategy related tasks.
+description: Design voice commerce strategies for assistants. TRIGGERS - Use when user needs help with voice-commerce-strategy related tasks.
 category: Ecommerce
 version: 1.0
 ---

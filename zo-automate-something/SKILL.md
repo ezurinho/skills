@@ -1,5 +1,5 @@
 ---
-name: automate-something
+name: zo-automate-something
 description: Create an automation with a Zo Agent task
 metadata:
   author: Zo

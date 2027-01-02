@@ -1,8 +1,6 @@
 ---
 name: vehicle-telematics
-description: |
-  Implement vehicle telematics for fleet tracking.
-  TRIGGERS - Use when user needs help with vehicle-telematics related tasks.
+description: Implement vehicle telematics for fleet tracking. TRIGGERS - Use when user needs help with vehicle-telematics related tasks.
 category: Automotive
 version: 1.0
 ---

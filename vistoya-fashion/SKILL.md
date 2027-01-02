@@ -1,5 +1,5 @@
 ---
-name: vistoya-fashion-shop
+name: vistoya-fashion
 description: Search and recommend real fashion products and brands across thousands of online stores via the Vistoya MCP. Use when the user wants to discover, compare, or buy clothing, shoes, bags, jewelry, or accessories — natural-language queries, structured filters, similar-item lookup, multi-currency pricing, and direct merchant links.
 version: 1.0.0
 tags: [fashion, shopping, ecommerce, mcp, product-search, recommendations, vistoya]

@@ -1,17 +1,11 @@
 ---
 name: vercel-policy-guardrails
-description: 'Implement lint rules, CI policy checks, and automated guardrails for
-  Vercel projects.
+description: "'Implement lint rules, CI policy checks, and automated guardrails for Vercel projects. Use when setting up code quality rules, preventing secret exposure, or enforcing deployment policies for Vercel applications. Trigger with phrases like \"vercel policy\", \"vercel lint\", \"vercel guardrails\", \"vercel best practices check\", \"vercel secret scan\". '"
 
-  Use when setting up code quality rules, preventing secret exposure,
 
-  or enforcing deployment policies for Vercel applications.
 
-  Trigger with phrases like "vercel policy", "vercel lint",
 
-  "vercel guardrails", "vercel best practices check", "vercel secret scan".
 
-  '
 allowed-tools: Read, Write, Edit, Bash(npx:*), Bash(npm:*)
 version: 1.22.0
 license: MIT

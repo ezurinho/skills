@@ -1,8 +1,6 @@
 ---
 name: waste-management-incident-report
-description: |
-  Respond to, record and learn from incidents involving households, businesses and councils in waste facilities and collection rounds.
-  TRIGGERS - Use when a waste operations manager needs a incident reporting & response for households, businesses and councils in waste facilities and collection rounds.
+description: Respond to, record and learn from incidents involving households, businesses and councils in waste facilities and collection rounds. TRIGGERS - Use when a waste operations manager needs a incident reporting & response for households, businesses and councils in waste facilities and collection rounds.
 category: Waste Management
 license: MIT
 version: 1.0

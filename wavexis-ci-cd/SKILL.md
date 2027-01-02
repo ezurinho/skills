@@ -1,5 +1,5 @@
 ---
-name: WaveXis CI/CD Integration
+name: wavexis-ci-cd
 version: 1.0.0
 author: Mathias Paulenko Echeverz
 description: "Integrate wavexis into CI/CD pipelines. CI assertions, visual regression, screenshots in PRs, deploy gates with CWV budgets, Docker serve mode."

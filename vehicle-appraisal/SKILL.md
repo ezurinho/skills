@@ -1,8 +1,6 @@
 ---
 name: vehicle-appraisal
-description: |
-  Conduct vehicle appraisals with market analysis.
-  TRIGGERS - Use when user needs help with vehicle-appraisal related tasks.
+description: Conduct vehicle appraisals with market analysis. TRIGGERS - Use when user needs help with vehicle-appraisal related tasks.
 category: Automotive
 version: 1.0
 ---

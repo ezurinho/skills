@@ -1,17 +1,6 @@
 ---
 name: "why-ai-agents-systematically"
-description: >
-  Diagnose and fix systematic failure modes in LLM-based multi-agent systems
-  performing root cause analysis on cloud incidents. Applies the 12-pitfall
-  taxonomy from Kim et al. (2026) to audit agent architectures, harden
-  inter-agent communication, and eliminate hallucinated reasoning in
-  diagnostic workflows. Use when:
-  - "audit my agent pipeline for common failure modes"
-  - "why does my RCA agent keep hallucinating root causes"
-  - "harden multi-agent communication for incident response"
-  - "review this agent workflow for reasoning pitfalls"
-  - "my agents lose context across handoffs"
-  - "fix incomplete exploration in my diagnostic agent"
+description: "Diagnose and fix systematic failure modes in LLM-based multi-agent systems performing root cause analysis on cloud incidents. Applies the 12-pitfall taxonomy from Kim et al. (2026) to audit agent architectures, harden inter-agent communication, and eliminate hallucinated reasoning in diagnostic workflows. Use when: - \"audit my agent pipeline for common failure modes\" - \"why does my RCA agent keep hallucinating root causes\" - \"harden multi-agent communication for incident response\" - \"review this agent workflow for reasoning pitfalls\" - \"my agents lose context across handoffs\" - \"fix incomplete exploration in my diagnostic agent\""
 ---
 
 # Diagnosing and Fixing Systematic Failures in LLM Agent Systems

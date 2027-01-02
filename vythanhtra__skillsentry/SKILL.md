@@ -1,5 +1,5 @@
 ---
-name: SkillSentry
+name: vythanhtra__skillsentry
 description: Kiểm tra bảo mật cho tất cả AI skills/plugins trước khi sử dụng. Phát hiện lệnh ẩn, exfiltration, mã hoá Base64, ký tự Unicode nguy hiểm, và behavior chain độc hại. Dùng khi cài skill mới, muốn audit toàn bộ skill library, hoặc kiểm tra file .md nghi ngờ.
 triggers:
   - "audit skill"

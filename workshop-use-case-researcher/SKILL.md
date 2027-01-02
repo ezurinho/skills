@@ -1,15 +1,6 @@
 ---
 name: workshop-use-case-researcher
-description: >
-  Research and brainstorm practical use case ideas for custom AI workshops and training proposals.
-  Use this skill whenever Shaw is preparing a workshop, training session, or proposal for a client
-  and needs to identify relevant use cases for a specific audience. Triggers include: "brainstorm
-  use cases", "what use cases should I cover", "help me prep the workshop for [company]",
-  "I need use case ideas for [role/audience]", "research topics for the training", "what should
-  I demo", or any reference to building out a custom workshop or training proposal. Also trigger
-  when Shaw mentions a specific client engagement where the deliverable is a training session,
-  workshop, or enablement program. Even casual mentions like "what should I teach them" or
-  "I need to figure out the use cases for this one" should trigger this skill.
+description: "Research and brainstorm practical use case ideas for custom AI workshops and training proposals. Use this skill whenever Shaw is preparing a workshop, training session, or proposal for a client and needs to identify relevant use cases for a specific audience. Triggers include: \"brainstorm use cases\", \"what use cases should I cover\", \"help me prep the workshop for [company]\", \"I need use case ideas for [role/audience]\", \"research topics for the training\", \"what should I demo\", or any reference to building out a custom workshop or training proposal. Also trigger when Shaw mentions a specific client engagement where the deliverable is a training session, workshop, or enablement program. Even casual mentions like \"what should I teach them\" or \"I need to figure out the use cases for this one\" should trigger this skill."
 ---
 
 # Workshop Use Case Researcher

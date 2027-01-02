@@ -2,7 +2,7 @@
 name: win-back-reactivation
 description: "Re-engage lapsed customers with automated win-back campaigns using personalized comeback offers based on purchase history and inactivity windows"
 category: marketing-growth
-risk: safe
+risk: low
 source: curated
 date_added: "2026-03-12"
 tags: [win-back, reactivation, retention]

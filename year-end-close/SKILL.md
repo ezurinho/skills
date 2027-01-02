@@ -1,8 +1,6 @@
 ---
 name: year-end-close
-description: |
-  Design year-end close procedures with tax preparation.
-  TRIGGERS - Use when user needs help with year-end-close related tasks.
+description: Design year-end close procedures with tax preparation. TRIGGERS - Use when user needs help with year-end-close related tasks.
 category: Finance
 version: 1.0
 ---

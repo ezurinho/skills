@@ -1,13 +1,6 @@
 ---
 name: yhteistoiminta
-description: >
-  Yhteistoiminta ja muutosneuvottelut Suomen yhteistoimintalain (1333/2021) mukaan:
-  jatkuva vuoropuhelu, muutosneuvottelujen edellytykset ja kulku, neuvotteluesitys,
-  määräajat ja soveltamisala. Käytä tätä skilliä, kun käyttäjä suunnittelee tai arvioi
-  muutosneuvotteluja, henkilöstövaikutuksia, lomautuksia tai kollektiiviperusteisia
-  irtisanomisia, kysyy YT-velvoitteista, neuvotteluvelvollisuudesta tai
-  yhteistoimintamenettelystä. Triggeröi kun mainitaan yhteistoiminta, YT-neuvottelut,
-  muutosneuvottelut, jatkuva vuoropuhelu tai neuvotteluesitys.
+description: "Yhteistoiminta ja muutosneuvottelut Suomen yhteistoimintalain (1333/2021) mukaan: jatkuva vuoropuhelu, muutosneuvottelujen edellytykset ja kulku, neuvotteluesitys, määräajat ja soveltamisala. Käytä tätä skilliä, kun käyttäjä suunnittelee tai arvioi muutosneuvotteluja, henkilöstövaikutuksia, lomautuksia tai kollektiiviperusteisia irtisanomisia, kysyy YT-velvoitteista, neuvotteluvelvollisuudesta tai yhteistoimintamenettelystä. Triggeröi kun mainitaan yhteistoiminta, YT-neuvottelut, muutosneuvottelut, jatkuva vuoropuhelu tai neuvotteluesitys."
 ---
 
 # Yhteistoiminta ja muutosneuvottelut (yhteistoimintalaki 1333/2021)

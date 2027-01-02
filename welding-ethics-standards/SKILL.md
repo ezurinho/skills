@@ -1,8 +1,6 @@
 ---
 name: welding-ethics-standards
-description: |
-  Apply the ethical codes and professional standards that govern a welder.
-  TRIGGERS - Use when a welder needs a ethics & professional standards for fabrication companies, construction and repair clients in workshops, shipyards and construction sites.
+description: Apply the ethical codes and professional standards that govern a welder. TRIGGERS - Use when a welder needs a ethics & professional standards for fabrication companies, construction and repair clients in workshops, shipyards and construction sites.
 category: Welding
 license: MIT
 version: 1.0

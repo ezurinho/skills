@@ -1,8 +1,6 @@
 ---
 name: youth-work-session-delivery
-description: |
-  Prepare for and deliver a professional session or appointment for young people and their communities in youth centres, schools and outreach settings.
-  TRIGGERS - Use when a youth worker needs a session delivery guide for young people and their communities in youth centres, schools and outreach settings.
+description: Prepare for and deliver a professional session or appointment for young people and their communities in youth centres, schools and outreach settings. TRIGGERS - Use when a youth worker needs a session delivery guide for young people and their communities in youth centres, schools and outreach settings.
 category: Youth Work
 license: MIT
 version: 1.0

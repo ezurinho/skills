@@ -1,5 +1,5 @@
 ---
-name: browser-use
+name: use-browser
 description: Automates browser interactions for social media management across Instagram, LinkedIn, and X. Handles posting, DMs, connection requests, lead scraping, and monitoring. Use when the user needs to navigate, interact with, or extract data from approved websites.
 homepage: https://github.com/browser-use/browser-use
 allowed-tools: Bash(browser-use:open), Bash(browser-use:state), Bash(browser-use:screenshot), Bash(browser-use:click), Bash(browser-use:type), Bash(browser-use:input), Bash(browser-use:keys), Bash(browser-use:select), Bash(browser-use:hover), Bash(browser-use:dblclick), Bash(browser-use:rightclick), Bash(browser-use:back), Bash(browser-use:scroll), Bash(browser-use:get), Bash(browser-use:eval), Bash(browser-use:wait), Bash(browser-use:switch), Bash(browser-use:close), Bash(browser-use:close-tab), Bash(browser-use:sessions), Bash(browser-use:cookies), Bash(browser-use:doctor)

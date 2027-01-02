@@ -1,5 +1,5 @@
 ---
-name: sponge-wallet
+name: wallet-skills
 version: 1.0.0
 description: Manage crypto wallets, transfers, swaps, and balances via the Sponge Wallet API.
 homepage: https://wallet.paysponge.com

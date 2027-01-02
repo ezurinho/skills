@@ -1,8 +1,6 @@
 ---
 name: warehouse-management-client-explanation
-description: |
-  Explain complex warehouse manager matters to retailers, manufacturers and distribution clients in plain, honest language.
-  TRIGGERS - Use when a warehouse manager needs a client explanation & communication guide for retailers, manufacturers and distribution clients in warehouses and distribution centres.
+description: Explain complex warehouse manager matters to retailers, manufacturers and distribution clients in plain, honest language. TRIGGERS - Use when a warehouse manager needs a client explanation & communication guide for retailers, manufacturers and distribution clients in warehouses and distribution centres.
 category: Warehouse Management
 license: MIT
 version: 1.0

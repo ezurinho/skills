@@ -1,8 +1,6 @@
 ---
 name: wedding-planning-assessment-report
-description: |
-  Assess couples and their families and write a defensible findings report as a wedding planner.
-  TRIGGERS - Use when a wedding planner needs a assessment & findings report for couples and their families in venues, suppliers and planning offices.
+description: Assess couples and their families and write a defensible findings report as a wedding planner. TRIGGERS - Use when a wedding planner needs a assessment & findings report for couples and their families in venues, suppliers and planning offices.
 category: Wedding Planning
 license: MIT
 version: 1.0

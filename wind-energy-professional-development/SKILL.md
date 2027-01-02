@@ -1,8 +1,6 @@
 ---
 name: wind-energy-professional-development
-description: |
-  Plan and evidence continuing professional development for a practising wind turbine technician.
-  TRIGGERS - Use when a wind turbine technician needs a continuing professional development plan for energy companies and grid operators in wind farms onshore and offshore.
+description: Plan and evidence continuing professional development for a practising wind turbine technician. TRIGGERS - Use when a wind turbine technician needs a continuing professional development plan for energy companies and grid operators in wind farms onshore and offshore.
 category: Wind Energy
 license: MIT
 version: 1.0

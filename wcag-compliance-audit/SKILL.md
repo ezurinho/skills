@@ -1,8 +1,6 @@
 ---
 name: wcag-compliance-audit
-description: |
-  Audit WCAG compliance.
-  TRIGGERS - Use when user needs help with wcag-compliance-audit related tasks.
+description: Audit WCAG compliance. TRIGGERS - Use when user needs help with wcag-compliance-audit related tasks.
 category: Accessibility
 version: 1.0
 ---

@@ -1,8 +1,6 @@
 ---
 name: vocational-training-new-client-onboarding
-description: |
-  Onboard apprentices, trainees and employers smoothly into a vocational trainer and assessor's service in training centres, workplaces and online.
-  TRIGGERS - Use when a vocational trainer and assessor needs a new client onboarding pack for apprentices, trainees and employers in training centres, workplaces and online.
+description: Onboard apprentices, trainees and employers smoothly into a vocational trainer and assessor's service in training centres, workplaces and online. TRIGGERS - Use when a vocational trainer and assessor needs a new client onboarding pack for apprentices, trainees and employers in training centres, workplaces and online.
 category: Vocational Training
 license: MIT
 version: 1.0

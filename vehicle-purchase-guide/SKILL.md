@@ -1,8 +1,6 @@
 ---
 name: vehicle-purchase-guide
-description: |
-  Create vehicle purchase guides with comparison criteria.
-  TRIGGERS - Use when user needs help with vehicle-purchase-guide related tasks.
+description: Create vehicle purchase guides with comparison criteria. TRIGGERS - Use when user needs help with vehicle-purchase-guide related tasks.
 category: Automotive
 version: 1.0
 ---

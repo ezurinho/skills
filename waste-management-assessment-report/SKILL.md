@@ -1,8 +1,6 @@
 ---
 name: waste-management-assessment-report
-description: |
-  Assess households, businesses and councils and write a defensible findings report as a waste operations manager.
-  TRIGGERS - Use when a waste operations manager needs a assessment & findings report for households, businesses and councils in waste facilities and collection rounds.
+description: Assess households, businesses and councils and write a defensible findings report as a waste operations manager. TRIGGERS - Use when a waste operations manager needs a assessment & findings report for households, businesses and councils in waste facilities and collection rounds.
 category: Waste Management
 license: MIT
 version: 1.0

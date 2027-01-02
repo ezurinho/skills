@@ -1,7 +1,6 @@
 ---
 name: youre-fired
-description: >-
-  "You're fired", "fire yourself", or $youre-fired. Use when the user wants to hand active coding work to another agent, model, or chat, including "migrate this to" a replacement.
+description: "\"You're fired\", \"fire yourself\", or $youre-fired. Use when the user wants to hand active coding work to another agent, model, or chat, including \"migrate this to\" a replacement."
 ---
 
 # YOU'RE FIRED

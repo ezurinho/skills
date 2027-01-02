@@ -1,14 +1,7 @@
 ---
 name: uxd-kit
 version: 0.1.0
-description: >-
-  Operating perspective for building a PatternFly-based UI kit — return-as-spec
-  JSX, Rule 0 (nodes earn their place), three-tier kit (primitive → assembly →
-  page/domain), config cascade (TS props + CSS presentational), logic
-  passthrough, and base-support CSS. Use when authoring or refactoring JSX,
-  pages, kit primitives or assemblies, wrappers around PatternFly components,
-  configured statuses (LabelStatus), or when the user mentions scaffold,
-  outline, code efficiency, passthrough, or centralized capability.
+description: Operating perspective for building a PatternFly-based UI kit — return-as-spec JSX, Rule 0 (nodes earn their place), three-tier kit (primitive → assembly → page/domain), config cascade (TS props + CSS presentational), logic passthrough, and base-support CSS. Use when authoring or refactoring JSX, pages, kit primitives or assemblies, wrappers around PatternFly components, configured statuses (LabelStatus), or when the user mentions scaffold, outline, code efficiency, passthrough, or centralized capability.
 audience: "Front-end engineers and UX engineers building or consuming a shared component kit"
 inputs: "A page, component, or refactor to author or review, plus the project's kit location and export prefix"
 outputs: "Kit-conformant JSX/CSS, a tier and placement decision, or a review against the checklist"

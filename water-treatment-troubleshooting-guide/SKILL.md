@@ -1,8 +1,6 @@
 ---
 name: water-treatment-troubleshooting-guide
-description: |
-  Diagnose and resolve common problems a water treatment operator meets in treatment works and pumping stations.
-  TRIGGERS - Use when a water treatment operator needs a troubleshooting & problem solving for the public, via water companies in treatment works and pumping stations.
+description: Diagnose and resolve common problems a water treatment operator meets in treatment works and pumping stations. TRIGGERS - Use when a water treatment operator needs a troubleshooting & problem solving for the public, via water companies in treatment works and pumping stations.
 category: Water Treatment
 license: MIT
 version: 1.0

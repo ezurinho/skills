@@ -1,5 +1,5 @@
 ---
-name: windows_desktop_game_control
+name: windows-desktop-game-control
 description: Controls Windows GUI and DirectX desktop games using Python. Provides capabilities for cursor tracking, mouse movement, clicking, keyboard input simulation, and real-time screen capture.
 ---
 

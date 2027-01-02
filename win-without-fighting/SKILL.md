@@ -1,7 +1,6 @@
 ---
 name: win-without-fighting
-description: |
-  用于用户面对竞争、冲突、谈判或对抗时，希望低成本达成目标、避免硬碰硬、保全资源和关系。触发信号包括“不战而屈人之兵”“能不能不撕破脸赢”“怎么降级冲突”“上兵伐谋”。不用于操纵、胁迫、诈骗或现实伤害。
+description: 用于用户面对竞争、冲突、谈判或对抗时，希望低成本达成目标、避免硬碰硬、保全资源和关系。触发信号包括“不战而屈人之兵”“能不能不撕破脸赢”“怎么降级冲突”“上兵伐谋”。不用于操纵、胁迫、诈骗或现实伤害。
 source_book: 《孙子兵法》
 source_scope: 十三篇原文，规范底稿见 source/sunzi-original.txt
 tags: [sunzi, conflict, negotiation, low-cost, strategy]

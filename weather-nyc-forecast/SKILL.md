@@ -1,11 +1,6 @@
 ---
 name: weather-nyc-forecast
-description:
-  Composite 10-day Manhattan weather report that scrapes the Google Weather
-  card, calls OpenWeather, WeatherAPI, and optionally Visual Crossing, then
-  writes a single markdown summary. Use when you need a multi-source picture of
-  Manhattan/NYC weather and want the report generated automatically on a
-  schedule (every 6h, cron, or a runner job).
+description: Composite 10-day Manhattan weather report that scrapes the Google Weather card, calls OpenWeather, WeatherAPI, and optionally Visual Crossing, then writes a single markdown summary. Use when you need a multi-source picture of Manhattan/NYC weather and want the report generated automatically on a schedule (every 6h, cron, or a runner job).
 ---
 
 # Weather NYC Forecast

@@ -1,5 +1,5 @@
 ---
-name: LEG-067-workers-comp-policy-analyzer
+name: workers-comp-policy-analyzer
 description: "Generated Analytical skill for Legal. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

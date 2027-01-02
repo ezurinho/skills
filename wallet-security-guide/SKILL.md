@@ -1,8 +1,6 @@
 ---
 name: wallet-security-guide
-description: |
-  Create wallet security guides for users.
-  TRIGGERS - Use when user needs help with wallet-security-guide related tasks.
+description: Create wallet security guides for users. TRIGGERS - Use when user needs help with wallet-security-guide related tasks.
 category: Crypto & Blockchain
 version: 1.0
 ---

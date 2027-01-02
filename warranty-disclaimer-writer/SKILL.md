@@ -1,5 +1,5 @@
 ---
-name: LEG-036-warranty-disclaimer-writer
+name: warranty-disclaimer-writer
 description: "Generated Generative skill for Legal. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

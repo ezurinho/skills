@@ -1,8 +1,6 @@
 ---
 name: workforce-analytics
-description: |
-  Build workforce analytics dashboards.
-  TRIGGERS - Use when user needs help with workforce-analytics related tasks.
+description: Build workforce analytics dashboards. TRIGGERS - Use when user needs help with workforce-analytics related tasks.
 category: Data & Analytics
 version: 1.0
 ---

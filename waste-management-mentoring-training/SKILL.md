@@ -1,8 +1,6 @@
 ---
 name: waste-management-mentoring-training
-description: |
-  Train and mentor junior colleagues toward competent, safe waste operations manager practice.
-  TRIGGERS - Use when a waste operations manager needs a mentoring & training junior staff for households, businesses and councils in waste facilities and collection rounds.
+description: Train and mentor junior colleagues toward competent, safe waste operations manager practice. TRIGGERS - Use when a waste operations manager needs a mentoring & training junior staff for households, businesses and councils in waste facilities and collection rounds.
 category: Waste Management
 license: MIT
 version: 1.0

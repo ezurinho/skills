@@ -1,10 +1,6 @@
 ---
 name: yujie
-description: |
-  东北雨姐 Buddy 宠物。TUI 风格的虚拟宠物互动，东北话回应。
-  触发方式：/yujie、「雨姐」、「东北雨姐」
-  Dongbei Yujie virtual buddy pet with TUI display and interactive commands.
-  Trigger: /yujie, "雨姐", "东北雨姐"
+description: "东北雨姐 Buddy 宠物。TUI 风格的虚拟宠物互动，东北话回应。 触发方式：/yujie、「雨姐」、「东北雨姐」 Dongbei Yujie virtual buddy pet with TUI display and interactive commands. Trigger: /yujie, \"雨姐\", \"东北雨姐\""
 ---
 
 # 东北雨姐 Buddy

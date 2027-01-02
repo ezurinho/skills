@@ -1,8 +1,6 @@
 ---
 name: wedding-planning-handover-briefing
-description: |
-  Hand over couples and their families or active work to another professional without losing critical detail.
-  TRIGGERS - Use when a wedding planner needs a handover briefing for couples and their families in venues, suppliers and planning offices.
+description: Hand over couples and their families or active work to another professional without losing critical detail. TRIGGERS - Use when a wedding planner needs a handover briefing for couples and their families in venues, suppliers and planning offices.
 category: Wedding Planning
 license: MIT
 version: 1.0

@@ -1,8 +1,6 @@
 ---
 name: vet-anesthesia-protocol
-description: |
-  Design veterinary anesthesia protocols.
-  TRIGGERS - Use when user needs help with vet-anesthesia-protocol related tasks.
+description: Design veterinary anesthesia protocols. TRIGGERS - Use when user needs help with vet-anesthesia-protocol related tasks.
 category: Veterinary
 version: 1.0
 ---

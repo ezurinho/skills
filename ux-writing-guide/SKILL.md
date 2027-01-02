@@ -1,8 +1,6 @@
 ---
 name: ux-writing-guide
-description: |
-  Write UX writing guidelines.
-  TRIGGERS - Use when user needs help with ux-writing-guide related tasks.
+description: Write UX writing guidelines. TRIGGERS - Use when user needs help with ux-writing-guide related tasks.
 category: UX Design
 version: 1.0
 ---

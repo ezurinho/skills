@@ -1,8 +1,6 @@
 ---
 name: veterinary-surgery-new-client-onboarding
-description: |
-  Onboard animals and their owners smoothly into a veterinary surgeon's service in a veterinary practice and animal hospital.
-  TRIGGERS - Use when a veterinary surgeon needs a new client onboarding pack for animals and their owners in a veterinary practice and animal hospital.
+description: Onboard animals and their owners smoothly into a veterinary surgeon's service in a veterinary practice and animal hospital. TRIGGERS - Use when a veterinary surgeon needs a new client onboarding pack for animals and their owners in a veterinary practice and animal hospital.
 category: Veterinary Surgery
 license: MIT
 version: 1.0

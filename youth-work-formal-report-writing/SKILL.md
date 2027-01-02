@@ -1,8 +1,6 @@
 ---
 name: youth-work-formal-report-writing
-description: |
-  Write formal reports as a youth worker that stand up to scrutiny from any reader.
-  TRIGGERS - Use when a youth worker needs a formal report writing for young people and their communities in youth centres, schools and outreach settings.
+description: Write formal reports as a youth worker that stand up to scrutiny from any reader. TRIGGERS - Use when a youth worker needs a formal report writing for young people and their communities in youth centres, schools and outreach settings.
 category: Youth Work
 license: MIT
 version: 1.0

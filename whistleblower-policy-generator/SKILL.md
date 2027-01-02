@@ -1,5 +1,5 @@
 ---
-name: LEG-077-whistleblower-policy-generator
+name: whistleblower-policy-generator
 description: "Generated Analytical skill for Legal. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

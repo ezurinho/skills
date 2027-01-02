@@ -1,8 +1,6 @@
 ---
 name: welding-records-documentation
-description: |
-  Create and maintain accurate, auditable records for work with fabrication companies, construction and repair clients.
-  TRIGGERS - Use when a welder needs a records & documentation for fabrication companies, construction and repair clients in workshops, shipyards and construction sites.
+description: Create and maintain accurate, auditable records for work with fabrication companies, construction and repair clients. TRIGGERS - Use when a welder needs a records & documentation for fabrication companies, construction and repair clients in workshops, shipyards and construction sites.
 category: Welding
 license: MIT
 version: 1.0

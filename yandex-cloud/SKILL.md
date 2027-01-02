@@ -1,13 +1,6 @@
 ---
 name: yandex-cloud
-description: >
-  Use when managing Yandex Cloud infrastructure via the yc CLI: creating buckets,
-  uploading files, publishing static websites, checking billing, managing VMs,
-  configuring networks, DNS, certificates, serverless functions, databases, or any
-  Yandex Cloud resource. Triggers on mentions of Yandex Cloud, yc CLI, Object Storage
-  buckets, S3 on Yandex, static website hosting on Yandex, or any Yandex Cloud
-  service management. Always use this skill when the user mentions yandex cloud
-  infrastructure, even if they don't say "yc" explicitly.
+description: "Use when managing Yandex Cloud infrastructure via the yc CLI: creating buckets, uploading files, publishing static websites, checking billing, managing VMs, configuring networks, DNS, certificates, serverless functions, databases, or any Yandex Cloud resource. Triggers on mentions of Yandex Cloud, yc CLI, Object Storage buckets, S3 on Yandex, static website hosting on Yandex, or any Yandex Cloud service management. Always use this skill when the user mentions yandex cloud infrastructure, even if they don't say \"yc\" explicitly."
 ---
 
 # Yandex Cloud CLI (`yc`)

@@ -1,17 +1,6 @@
 ---
 name: usd-content-workspace-expert
-description: >-
-  Omniverse Storage APIs expert for the usd-content-workspace repository. Use when
-  deploying, assembling or extending the Storage APIs stack: choosing services,
-  building from source or using NGC artifacts, running Discovery, Storage and Metadata
-  as local processes without Kubernetes, deploying on MicroK8s, kind, EKS or AKS,
-  configuring authentication, permissions, notifications, thumbnails, Navigator, Kit,
-  Live Edit and experimental USD Search integration, pinning service and API versions,
-  writing custom adapters or services, running conformance, and handling security,
-  troubleshooting, upgrades and Nucleus migration. Routes single-component detail to
-  the in-repo Storage API, Storage Service, Permission Service, User Info Service and
-  Navigator CLI skills. Not for the ovstorage client library, ovlive, ovpackage or
-  usd-caches; for those it gives a basic answer and hands off to that product's expert.
+description: "Omniverse Storage APIs expert for the usd-content-workspace repository. Use when deploying, assembling or extending the Storage APIs stack: choosing services, building from source or using NGC artifacts, running Discovery, Storage and Metadata as local processes without Kubernetes, deploying on MicroK8s, kind, EKS or AKS, configuring authentication, permissions, notifications, thumbnails, Navigator, Kit, Live Edit and experimental USD Search integration, pinning service and API versions, writing custom adapters or services, running conformance, and handling security, troubleshooting, upgrades and Nucleus migration. Routes single-component detail to the in-repo Storage API, Storage Service, Permission Service, User Info Service and Navigator CLI skills. Not for the ovstorage client library, ovlive, ovpackage or usd-caches; for those it gives a basic answer and hands off to that product's expert."
 license: Apache-2.0
 ---
 

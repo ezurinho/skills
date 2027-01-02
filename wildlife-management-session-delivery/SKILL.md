@@ -1,8 +1,6 @@
 ---
 name: wildlife-management-session-delivery
-description: |
-  Prepare for and deliver a professional session or appointment for conservation bodies, landowners and the public in reserves, estates and rural areas.
-  TRIGGERS - Use when a wildlife manager needs a session delivery guide for conservation bodies, landowners and the public in reserves, estates and rural areas.
+description: Prepare for and deliver a professional session or appointment for conservation bodies, landowners and the public in reserves, estates and rural areas. TRIGGERS - Use when a wildlife manager needs a session delivery guide for conservation bodies, landowners and the public in reserves, estates and rural areas.
 category: Wildlife Management
 license: MIT
 version: 1.0

@@ -1,8 +1,6 @@
 ---
 name: wildlife-management-safety-protocol
-description: |
-  Work safely in reserves, estates and rural areas: a practical safety protocol for a wildlife manager and conservation bodies, landowners and the public.
-  TRIGGERS - Use when a wildlife manager needs a safety protocol for conservation bodies, landowners and the public in reserves, estates and rural areas.
+description: "Work safely in reserves, estates and rural areas: a practical safety protocol for a wildlife manager and conservation bodies, landowners and the public. TRIGGERS - Use when a wildlife manager needs a safety protocol for conservation bodies, landowners and the public in reserves, estates and rural areas."
 category: Wildlife Management
 license: MIT
 version: 1.0

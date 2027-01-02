@@ -1,8 +1,6 @@
 ---
 name: veterinary-surgery-formal-report-writing
-description: |
-  Write formal reports as a veterinary surgeon that stand up to scrutiny from any reader.
-  TRIGGERS - Use when a veterinary surgeon needs a formal report writing for animals and their owners in a veterinary practice and animal hospital.
+description: Write formal reports as a veterinary surgeon that stand up to scrutiny from any reader. TRIGGERS - Use when a veterinary surgeon needs a formal report writing for animals and their owners in a veterinary practice and animal hospital.
 category: Veterinary Surgery
 license: MIT
 version: 1.0

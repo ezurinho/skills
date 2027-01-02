@@ -1,8 +1,6 @@
 ---
 name: wedding-planning-emergency-procedure
-description: |
-  Respond to emergencies in venues, suppliers and planning offices calmly, in role and in the right order.
-  TRIGGERS - Use when a wedding planner needs a emergency response procedure for couples and their families in venues, suppliers and planning offices.
+description: Respond to emergencies in venues, suppliers and planning offices calmly, in role and in the right order. TRIGGERS - Use when a wedding planner needs a emergency response procedure for couples and their families in venues, suppliers and planning offices.
 category: Wedding Planning
 license: MIT
 version: 1.0

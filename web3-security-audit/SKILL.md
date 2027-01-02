@@ -1,8 +1,6 @@
 ---
 name: web3-security-audit
-description: |
-  Conduct Web3 security audits.
-  TRIGGERS - Use when user needs help with web3-security-audit related tasks.
+description: Conduct Web3 security audits. TRIGGERS - Use when user needs help with web3-security-audit related tasks.
 category: Web3
 version: 1.0
 ---

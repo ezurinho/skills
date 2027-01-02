@@ -1,8 +1,6 @@
 ---
 name: workshop-facilitator-guide
-description: |
-  Write workshop facilitation guides.
-  TRIGGERS - Use when user needs help with workshop-facilitator-guide related tasks.
+description: Write workshop facilitation guides. TRIGGERS - Use when user needs help with workshop-facilitator-guide related tasks.
 category: Content Creation
 version: 1.0
 ---

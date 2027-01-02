@@ -1,8 +1,6 @@
 ---
 name: urgency-scarcity-copy
-description: |
-  Write ethical urgency and scarcity copy for limited offers, deadlines, and exclusive access.
-  TRIGGERS - Use when user needs help with urgency-scarcity-copy related tasks.
+description: Write ethical urgency and scarcity copy for limited offers, deadlines, and exclusive access. TRIGGERS - Use when user needs help with urgency-scarcity-copy related tasks.
 category: Sales & Marketing
 version: 1.0
 ---

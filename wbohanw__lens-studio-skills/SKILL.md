@@ -1,5 +1,5 @@
 ---
-name: lens-studio-spectacles-ar
+name: wbohanw__lens-studio-skills
 description: Advanced patterns for building AR experiences on Snap Spectacles in Lens Studio — world-space anchoring vs camera-relative positioning, scene-graph enabled-state cascading, 3D object spawner from FBX pool, HTTP polling for external APIs (no WebSocket support), Botpress Chat channel name gotcha, TextToSpeech + typewriter subtitle HUD, ASR voice input and error codes, idle animation for static FBX meshes, Spectacles coordinate system, and full Lens Studio MCP tool reference (SetLensStudioProperty, GetLensStudioSceneGraph, scripting workflow, face filters, macOS UI automation). Use when building Spectacles apps with dynamic 3D content, AI backends, voice interaction, or when controlling Lens Studio via MCP from an AI agent. Companion to lens-studio-scripting.
 ---
 

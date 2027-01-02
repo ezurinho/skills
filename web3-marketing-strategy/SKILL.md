@@ -1,8 +1,6 @@
 ---
 name: web3-marketing-strategy
-description: |
-  Design Web3 marketing strategies.
-  TRIGGERS - Use when user needs help with web3-marketing-strategy related tasks.
+description: Design Web3 marketing strategies. TRIGGERS - Use when user needs help with web3-marketing-strategy related tasks.
 category: Web3
 version: 1.0
 ---

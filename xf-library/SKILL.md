@@ -1,16 +1,6 @@
 ---
 name: xf-library
-description: >
-  Use this skill when a developer asks which library to use for an
-  implementation need — "what library should I use for X?", "is there an XF
-  library for caching / Postgres / an HTTP client?", "recommend a package for
-  <need> in my stack", "do I build this or is there a library?", "find me a
-  reusable component for <need>". It frames the need as an XF capability and L×T
-  cell, resolves the concrete package **live** in the developer's ecosystem
-  (npm / NuGet / PyPI / Maven), and recommends the best fit — or tells them to
-  hand-write it. Advice-only: it recommends and shows the wiring, it does not
-  generate the implementation (hand that to `xf-implement`). For conceptual
-  questions use `xf-explain`; to actually build, `xf-implement` / `xf-scaffold`.
+description: "Use this skill when a developer asks which library to use for an implementation need — \"what library should I use for X?\", \"is there an XF library for caching / Postgres / an HTTP client?\", \"recommend a package for <need> in my stack\", \"do I build this or is there a library?\", \"find me a reusable component for <need>\". It frames the need as an XF capability and L×T cell, resolves the concrete package **live** in the developer's ecosystem (npm / NuGet / PyPI / Maven), and recommends the best fit — or tells them to hand-write it. Advice-only: it recommends and shows the wiring, it does not generate the implementation (hand that to `xf-implement`). For conceptual questions use `xf-explain`; to actually build, `xf-implement` / `xf-scaffold`."
 metadata:
   version: "0.5.0"
 ---

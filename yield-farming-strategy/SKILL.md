@@ -1,8 +1,6 @@
 ---
 name: yield-farming-strategy
-description: |
-  Design yield farming strategies.
-  TRIGGERS - Use when user needs help with yield-farming-strategy related tasks.
+description: Design yield farming strategies. TRIGGERS - Use when user needs help with yield-farming-strategy related tasks.
 category: Crypto & Blockchain
 version: 1.0
 ---

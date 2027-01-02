@@ -1,7 +1,6 @@
 ---
 name: void-solid-flexibility
-description: |
-  用于用户面对强对手、硬问题或正面竞争时，需要识别“实处”和“虚处”，避免硬碰硬，寻找突破点和机动路径。触发信号包括“避实击虚”“哪里是突破口”“对手太强怎么办”“虚实怎么用”。不用于规避法律责任或攻击弱势个人。
+description: 用于用户面对强对手、硬问题或正面竞争时，需要识别“实处”和“虚处”，避免硬碰硬，寻找突破点和机动路径。触发信号包括“避实击虚”“哪里是突破口”“对手太强怎么办”“虚实怎么用”。不用于规避法律责任或攻击弱势个人。
 source_book: 《孙子兵法》
 source_scope: 十三篇原文，规范底稿见 source/sunzi-original.txt
 tags: [sunzi, void-solid, leverage, flexibility, breakthrough]

@@ -1,8 +1,6 @@
 ---
 name: volunteer-recruitment
-description: |
-  Design volunteer recruitment strategies.
-  TRIGGERS - Use when user needs help with volunteer-recruitment related tasks.
+description: Design volunteer recruitment strategies. TRIGGERS - Use when user needs help with volunteer-recruitment related tasks.
 category: Nonprofit
 version: 1.0
 ---

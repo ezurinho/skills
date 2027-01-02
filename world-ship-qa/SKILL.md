@@ -1,14 +1,6 @@
 ---
 name: world-ship-qa
-description: >-
-  包装发布与质检：在玩通 sitting 之后做独立世界包校验、加载门、资源全量抽查、游客冷启动路径、参考壳对等门和版本发布清单。
-  For doki-mesh-world, a pack that only passes paths/loading/assets but is a
-  thinner shell than the shipped Strahd AVG on DokiDemo is not a pass — including
-  0.1.0-internal style previews. Use when the user runs /world-ship-qa, says 发布质检,
-  出包检查, 游客路径, 加载幕就绪, 资源抽查, world pack QA, or is about to upload or version a
-  narrative world/pack. Not for writing the pack or App SDK itself (those are
-  /doki-game-maker and /dokiimport), and not a substitute for the campaign
-  playtest gate.
+description: 包装发布与质检：在玩通 sitting 之后做独立世界包校验、加载门、资源全量抽查、游客冷启动路径、参考壳对等门和版本发布清单。 For doki-mesh-world, a pack that only passes paths/loading/assets but is a thinner shell than the shipped Strahd AVG on DokiDemo is not a pass — including 0.1.0-internal style previews. Use when the user runs /world-ship-qa, says 发布质检, 出包检查, 游客路径, 加载幕就绪, 资源抽查, world pack QA, or is about to upload or version a narrative world/pack. Not for writing the pack or App SDK itself (those are /doki-game-maker and /dokiimport), and not a substitute for the campaign playtest gate.
 ---
 # 包装发布与质检
 

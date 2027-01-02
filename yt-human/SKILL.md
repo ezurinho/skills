@@ -1,11 +1,6 @@
 ---
 name: yt-human
-description: >-
-  The humanizer. Takes the AI tells out of a YouTube script, description,
-  title or reply: em dashes, stock AI words, filler and the hidden
-  characters AI text carries, then scores it. Use for "humanize this",
-  "this sounds like AI", "make it sound like me", and before any draft from
-  another yt- skill goes out.
+description: "The humanizer. Takes the AI tells out of a YouTube script, description, title or reply: em dashes, stock AI words, filler and the hidden characters AI text carries, then scores it. Use for \"humanize this\", \"this sounds like AI\", \"make it sound like me\", and before any draft from another yt- skill goes out."
 ---
 
 # Humanize

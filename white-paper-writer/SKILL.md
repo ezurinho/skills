@@ -1,8 +1,6 @@
 ---
 name: white-paper-writer
-description: |
-  Write white papers with research and authority.
-  TRIGGERS - Use when user needs help with white-paper-writer related tasks.
+description: Write white papers with research and authority. TRIGGERS - Use when user needs help with white-paper-writer related tasks.
 category: Content Creation
 version: 1.0
 ---

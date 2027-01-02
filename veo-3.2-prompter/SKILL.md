@@ -1,7 +1,6 @@
 ---
 name: veo-3.2-prompter
-description: >
-  Expert prompt engineering for Google Veo 3.2 (Artemis engine). Use when the user wants to generate a video with Veo 3.2, needs help crafting cinematic prompts, or mentions Veo, Google video generation, or Artemis engine.
+description: Expert prompt engineering for Google Veo 3.2 (Artemis engine). Use when the user wants to generate a video with Veo 3.2, needs help crafting cinematic prompts, or mentions Veo, Google video generation, or Artemis engine.
 version: 0.1.0
 author: wells
 tags: [video, generation, prompt, veo, google, artemis, cinematic]

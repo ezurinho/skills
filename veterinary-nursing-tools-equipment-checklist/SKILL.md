@@ -1,8 +1,6 @@
 ---
 name: veterinary-nursing-tools-equipment-checklist
-description: |
-  Select, check and maintain the tools and equipment a veterinary nurse relies on.
-  TRIGGERS - Use when a veterinary nurse needs a tools & equipment checklist for animals in care and their owners in a veterinary practice.
+description: Select, check and maintain the tools and equipment a veterinary nurse relies on. TRIGGERS - Use when a veterinary nurse needs a tools & equipment checklist for animals in care and their owners in a veterinary practice.
 category: Veterinary Nursing
 license: MIT
 version: 1.0

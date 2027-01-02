@@ -1,12 +1,6 @@
 ---
 name: x-audit
-description: >-
-  Post-mortem on what the user has already published on X - which posts
-  actually worked, why, and what to stop doing - from their own analytics
-  export. Use when the user shares their X analytics CSV or past posts and
-  asks "what's working", "why did this flop", "read my analytics", "audit my
-  account", "what should I double down on", or wants to know whether links,
-  threads or a posting time actually matter for them.
+description: Post-mortem on what the user has already published on X - which posts actually worked, why, and what to stop doing - from their own analytics export. Use when the user shares their X analytics CSV or past posts and asks "what's working", "why did this flop", "read my analytics", "audit my account", "what should I double down on", or wants to know whether links, threads or a posting time actually matter for them.
 ---
 
 # x-audit

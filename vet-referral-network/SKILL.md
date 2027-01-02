@@ -1,8 +1,6 @@
 ---
 name: vet-referral-network
-description: |
-  Build veterinary referral networks.
-  TRIGGERS - Use when user needs help with vet-referral-network related tasks.
+description: Build veterinary referral networks. TRIGGERS - Use when user needs help with vet-referral-network related tasks.
 category: Veterinary
 version: 1.0
 ---

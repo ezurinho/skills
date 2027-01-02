@@ -1,5 +1,5 @@
 ---
-name: root_cause_analysis
+name: v2
 description: Perform root cause analysis and log analysis for failed jobs. Investigate AAP job failures using Splunk correlation and AgnosticD/AgnosticV configuration analysis. Correlates local Ansible/AAP job logs with Splunk OCP pod logs and retrieves relevant configuration from GitHub repositories.
 allowed-tools:
   - mcp__github__search_code

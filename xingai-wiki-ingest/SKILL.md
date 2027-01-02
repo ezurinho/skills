@@ -1,11 +1,6 @@
 ---
 name: xingai-wiki-ingest
-description: >-
-  Ingests URL, image, pasted context, or local files into the XingAI AI-Learning
-  Wiki as a critical bilingual (EN+中文) knowledge base: known/missing/rethink/
-  debate, never guess. Includes UX PNGs in the wiki when visuals are needed.
-  Use when attaching links, screenshots, or notes for the wiki, or
-  /xingai-wiki-ingest. Companion to xingai-ai-learning-wiki.
+description: "Ingests URL, image, pasted context, or local files into the XingAI AI-Learning Wiki as a critical bilingual (EN+中文) knowledge base: known/missing/rethink/ debate, never guess. Includes UX PNGs in the wiki when visuals are needed. Use when attaching links, screenshots, or notes for the wiki, or /xingai-wiki-ingest. Companion to xingai-ai-learning-wiki."
 ---
 
 # XingAI Wiki Ingest (URL / Image / Context)

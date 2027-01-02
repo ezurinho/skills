@@ -1,8 +1,6 @@
 ---
 name: web3-legal-framework
-description: |
-  Design Web3 legal frameworks.
-  TRIGGERS - Use when user needs help with web3-legal-framework related tasks.
+description: Design Web3 legal frameworks. TRIGGERS - Use when user needs help with web3-legal-framework related tasks.
 category: Web3
 version: 1.0
 ---

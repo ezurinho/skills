@@ -1,8 +1,6 @@
 ---
 name: weekly-review-system
-description: |
-  Design weekly review systems.
-  TRIGGERS - Use when user needs help with weekly-review-system related tasks.
+description: Design weekly review systems. TRIGGERS - Use when user needs help with weekly-review-system related tasks.
 category: Personal Development
 version: 1.0
 ---

@@ -1,16 +1,11 @@
 ---
 name: windsurf-architecture-variants
-description: 'Choose workspace architectures for different project scales in Devin Desktop (formerly Windsurf).
+description: "'Choose workspace architectures for different project scales in Devin Desktop (formerly Windsurf). Use when deciding how to structure Windsurf workspaces for monorepos, multi-service setups, or polyglot codebases. Trigger with phrases like \"windsurf workspace strategy\", \"windsurf monorepo\", \"windsurf project layout\", \"windsurf multi-service\", \"windsurf workspace size\". '"
 
-  Use when deciding how to structure Windsurf workspaces for monorepos,
 
-  multi-service setups, or polyglot codebases.
 
-  Trigger with phrases like "windsurf workspace strategy", "windsurf monorepo",
 
-  "windsurf project layout", "windsurf multi-service", "windsurf workspace size".
 
-  '
 allowed-tools: Read, Grep
 argument-hint: "[scope or requirements]"
 version: 1.12.0

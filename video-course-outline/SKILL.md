@@ -1,8 +1,6 @@
 ---
 name: video-course-outline
-description: |
-  Outline video courses with modules and lessons.
-  TRIGGERS - Use when user needs help with video-course-outline related tasks.
+description: Outline video courses with modules and lessons. TRIGGERS - Use when user needs help with video-course-outline related tasks.
 category: Education
 version: 1.0
 ---

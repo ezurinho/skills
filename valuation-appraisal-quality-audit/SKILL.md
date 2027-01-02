@@ -1,8 +1,6 @@
 ---
 name: valuation-appraisal-quality-audit
-description: |
-  Audit the quality of chartered valuation surveyor work in properties and surveying offices and drive measurable improvement.
-  TRIGGERS - Use when a chartered valuation surveyor needs a quality audit for lenders, buyers, sellers and investors in properties and surveying offices.
+description: Audit the quality of chartered valuation surveyor work in properties and surveying offices and drive measurable improvement. TRIGGERS - Use when a chartered valuation surveyor needs a quality audit for lenders, buyers, sellers and investors in properties and surveying offices.
 category: Valuation & Appraisal
 license: MIT
 version: 1.0

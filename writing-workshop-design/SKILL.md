@@ -1,8 +1,6 @@
 ---
 name: writing-workshop-design
-description: |
-  Design writing workshops.
-  TRIGGERS - Use when user needs help with writing-workshop-design related tasks.
+description: Design writing workshops. TRIGGERS - Use when user needs help with writing-workshop-design related tasks.
 category: Writing
 version: 1.0
 ---

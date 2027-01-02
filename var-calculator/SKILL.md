@@ -1,5 +1,5 @@
 ---
-name: FIN-029-var-calculator
+name: var-calculator
 description: "Generated Conversational skill for Finance. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

@@ -1,8 +1,6 @@
 ---
 name: wedding-planning-intake-assessment
-description: |
-  Run a structured intake and initial assessment for couples and their families in venues, suppliers and planning offices.
-  TRIGGERS - Use when a wedding planner needs a intake & initial assessment for couples and their families in venues, suppliers and planning offices.
+description: Run a structured intake and initial assessment for couples and their families in venues, suppliers and planning offices. TRIGGERS - Use when a wedding planner needs a intake & initial assessment for couples and their families in venues, suppliers and planning offices.
 category: Wedding Planning
 license: MIT
 version: 1.0

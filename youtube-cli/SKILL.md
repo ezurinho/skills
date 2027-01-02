@@ -1,13 +1,6 @@
 ---
 name: youtube-cli
-description: >
-  Use when listing videos from a YouTube channel or playlist (with filters),
-  listing playlists for a channel, fetching full video metadata, or downloading
-  captions/transcripts as VTT files. Invokes scripts/youtube-cli which uses
-  yt-dlp as a Python library with local caching. Triggers on: list channel
-  videos, get video metadata, fetch captions, list playlists, filter videos
-  by date/views/duration/title, YouTube channel scraping, transcript download.
-  Not for downloading video/audio files — use use-yt-dlp-cli for that.
+description: "Use when listing videos from a YouTube channel or playlist (with filters), listing playlists for a channel, fetching full video metadata, or downloading captions/transcripts as VTT files. Invokes scripts/youtube-cli which uses yt-dlp as a Python library with local caching. Triggers on: list channel videos, get video metadata, fetch captions, list playlists, filter videos by date/views/duration/title, YouTube channel scraping, transcript download. Not for downloading video/audio files — use use-yt-dlp-cli for that."
 ---
 
 # youtube-cli

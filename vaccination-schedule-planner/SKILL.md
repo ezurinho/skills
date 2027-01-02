@@ -1,5 +1,5 @@
 ---
-name: HEA-021-vaccination-schedule-planner
+name: vaccination-schedule-planner
 description: "Generated Generative skill for Healthcare. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

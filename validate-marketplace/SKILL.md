@@ -1,13 +1,6 @@
 ---
 name: validate-marketplace
-description: |
-  Validate a Claude Code marketplace catalog, the .claude-plugin/marketplace.json file,
-  against Anthropic's marketplace reference. Checks the required top-level fields, the
-  marketplace and plugin names, every plugin source form, relative paths that must exist on
-  disk, unknown keys and versions set in two places. Use when publishing a marketplace,
-  reviewing a contributor's catalog, or finding out why a plugin will not install from a
-  marketplace. Trigger with "/validate-marketplace", "validate this marketplace.json",
-  "audit this catalog", "check my marketplace".
+description: Validate a Claude Code marketplace catalog, the .claude-plugin/marketplace.json file, against Anthropic's marketplace reference. Checks the required top-level fields, the marketplace and plugin names, every plugin source form, relative paths that must exist on disk, unknown keys and versions set in two places. Use when publishing a marketplace, reviewing a contributor's catalog, or finding out why a plugin will not install from a marketplace. Trigger with "/validate-marketplace", "validate this marketplace.json", "audit this catalog", "check my marketplace".
 allowed-tools: Read, Glob, Skill, Bash(jq:*), Bash(claude:*)
 version: 1.10.0
 author: Jeremy Longshore <jeremy@intentsolutions.io>

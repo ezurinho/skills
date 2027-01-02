@@ -1,8 +1,6 @@
 ---
 name: veterinary-nursing-mentoring-training
-description: |
-  Train and mentor junior colleagues toward competent, safe veterinary nurse practice.
-  TRIGGERS - Use when a veterinary nurse needs a mentoring & training junior staff for animals in care and their owners in a veterinary practice.
+description: Train and mentor junior colleagues toward competent, safe veterinary nurse practice. TRIGGERS - Use when a veterinary nurse needs a mentoring & training junior staff for animals in care and their owners in a veterinary practice.
 category: Veterinary Nursing
 license: MIT
 version: 1.0

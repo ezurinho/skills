@@ -1,8 +1,6 @@
 ---
 name: ux-portfolio-builder
-description: |
-  Build UX design portfolios.
-  TRIGGERS - Use when user needs help with ux-portfolio-builder related tasks.
+description: Build UX design portfolios. TRIGGERS - Use when user needs help with ux-portfolio-builder related tasks.
 category: UX Design
 version: 1.0
 ---

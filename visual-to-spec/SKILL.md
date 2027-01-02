@@ -1,10 +1,6 @@
 ---
 name: visual-to-spec
-description: |
-  Use when a user provides a reference UI screenshot and asks to extract visual
-  specs, generate design tokens, create a component tree, or produce a frontend
-  implementation contract, including dashboards, landing pages, mobile screens,
-  image-led UIs, panorama scenes, 3D exhibit UIs, and screenshot-to-spec tasks.
+description: Use when a user provides a reference UI screenshot and asks to extract visual specs, generate design tokens, create a component tree, or produce a frontend implementation contract, including dashboards, landing pages, mobile screens, image-led UIs, panorama scenes, 3D exhibit UIs, and screenshot-to-spec tasks.
 argument-hint: "[reference-image]"
 ---
 Version: 2.0.0

@@ -1,8 +1,6 @@
 ---
 name: veterinary-nursing-assessment-report
-description: |
-  Assess animals in care and their owners and write a defensible findings report as a veterinary nurse.
-  TRIGGERS - Use when a veterinary nurse needs a assessment & findings report for animals in care and their owners in a veterinary practice.
+description: Assess animals in care and their owners and write a defensible findings report as a veterinary nurse. TRIGGERS - Use when a veterinary nurse needs a assessment & findings report for animals in care and their owners in a veterinary practice.
 category: Veterinary Nursing
 license: MIT
 version: 1.0

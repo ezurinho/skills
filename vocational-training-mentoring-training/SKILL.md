@@ -1,8 +1,6 @@
 ---
 name: vocational-training-mentoring-training
-description: |
-  Train and mentor junior colleagues toward competent, safe vocational trainer and assessor practice.
-  TRIGGERS - Use when a vocational trainer and assessor needs a mentoring & training junior staff for apprentices, trainees and employers in training centres, workplaces and online.
+description: Train and mentor junior colleagues toward competent, safe vocational trainer and assessor practice. TRIGGERS - Use when a vocational trainer and assessor needs a mentoring & training junior staff for apprentices, trainees and employers in training centres, workplaces and online.
 category: Vocational Training
 license: MIT
 version: 1.0

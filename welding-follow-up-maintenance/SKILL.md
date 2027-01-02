@@ -1,8 +1,6 @@
 ---
 name: welding-follow-up-maintenance
-description: |
-  Plan follow-up and maintenance so gains for fabrication companies, construction and repair clients are checked and sustained.
-  TRIGGERS - Use when a welder needs a follow-up & maintenance schedule for fabrication companies, construction and repair clients in workshops, shipyards and construction sites.
+description: Plan follow-up and maintenance so gains for fabrication companies, construction and repair clients are checked and sustained. TRIGGERS - Use when a welder needs a follow-up & maintenance schedule for fabrication companies, construction and repair clients in workshops, shipyards and construction sites.
 category: Welding
 license: MIT
 version: 1.0

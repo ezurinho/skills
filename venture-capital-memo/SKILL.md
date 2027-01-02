@@ -1,8 +1,6 @@
 ---
 name: venture-capital-memo
-description: |
-  Write venture capital investment memos.
-  TRIGGERS - Use when user needs help with venture-capital-memo related tasks.
+description: Write venture capital investment memos. TRIGGERS - Use when user needs help with venture-capital-memo related tasks.
 category: Finance
 version: 1.0
 ---

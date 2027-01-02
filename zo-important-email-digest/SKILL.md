@@ -1,5 +1,5 @@
 ---
-name: important-email-digest
+name: zo-important-email-digest
 description: Finds your most important emails from the past 2 days and texts you a summary with suggested follow-ups
 metadata:
   author: Zo

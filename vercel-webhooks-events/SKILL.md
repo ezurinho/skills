@@ -1,17 +1,11 @@
 ---
 name: vercel-webhooks-events
-description: 'Implement Vercel webhook handling with signature verification and event
-  processing.
+description: "'Implement Vercel webhook handling with signature verification and event processing. Use when setting up webhook endpoints, processing deployment events, or building integrations that react to Vercel deployment lifecycle. Trigger with phrases like \"vercel webhook\", \"vercel events\", \"vercel deployment.ready\", \"handle vercel events\", \"vercel webhook signature\". '"
 
-  Use when setting up webhook endpoints, processing deployment events,
 
-  or building integrations that react to Vercel deployment lifecycle.
 
-  Trigger with phrases like "vercel webhook", "vercel events",
 
-  "vercel deployment.ready", "handle vercel events", "vercel webhook signature".
 
-  '
 allowed-tools: Read, Write, Edit, Bash(curl:*)
 version: 1.22.0
 license: MIT

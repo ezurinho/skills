@@ -1,10 +1,6 @@
 ---
 name: value-creation-plan
-description: >-
-  Maps value-creation levers the user names onto an EBITDA bridge using only
-  figures they supplied. Use when the user asks for a post-close value creation
-  plan or an EBITDA bridge. A missing figure stays blank. This is not
-  investment advice.
+description: Maps value-creation levers the user names onto an EBITDA bridge using only figures they supplied. Use when the user asks for a post-close value creation plan or an EBITDA bridge. A missing figure stays blank. This is not investment advice.
 license: Apache-2.0
 metadata:
   category: finance-ops

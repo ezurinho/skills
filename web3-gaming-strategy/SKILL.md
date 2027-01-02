@@ -1,8 +1,6 @@
 ---
 name: web3-gaming-strategy
-description: |
-  Design Web3 gaming strategies.
-  TRIGGERS - Use when user needs help with web3-gaming-strategy related tasks.
+description: Design Web3 gaming strategies. TRIGGERS - Use when user needs help with web3-gaming-strategy related tasks.
 category: Web3
 version: 1.0
 ---

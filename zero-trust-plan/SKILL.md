@@ -1,8 +1,6 @@
 ---
 name: zero-trust-plan
-description: |
-  Design zero trust security architectures.
-  TRIGGERS - Use when user needs help with zero-trust-plan related tasks.
+description: Design zero trust security architectures. TRIGGERS - Use when user needs help with zero-trust-plan related tasks.
 category: Cybersecurity
 version: 1.0
 ---

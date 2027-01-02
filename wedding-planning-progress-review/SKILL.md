@@ -1,8 +1,6 @@
 ---
 name: wedding-planning-progress-review
-description: |
-  Review progress for couples and their families against their plan and adjust it with evidence.
-  TRIGGERS - Use when a wedding planner needs a progress review & adjustment for couples and their families in venues, suppliers and planning offices.
+description: Review progress for couples and their families against their plan and adjust it with evidence. TRIGGERS - Use when a wedding planner needs a progress review & adjustment for couples and their families in venues, suppliers and planning offices.
 category: Wedding Planning
 license: MIT
 version: 1.0

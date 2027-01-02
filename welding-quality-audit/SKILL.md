@@ -1,8 +1,6 @@
 ---
 name: welding-quality-audit
-description: |
-  Audit the quality of welder work in workshops, shipyards and construction sites and drive measurable improvement.
-  TRIGGERS - Use when a welder needs a quality audit for fabrication companies, construction and repair clients in workshops, shipyards and construction sites.
+description: Audit the quality of welder work in workshops, shipyards and construction sites and drive measurable improvement. TRIGGERS - Use when a welder needs a quality audit for fabrication companies, construction and repair clients in workshops, shipyards and construction sites.
 category: Welding
 license: MIT
 version: 1.0

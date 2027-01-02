@@ -1,5 +1,5 @@
 ---
-name: EDU-084-word-problem-generator
+name: word-problem-generator
 description: "Generated Conversational skill for Education. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

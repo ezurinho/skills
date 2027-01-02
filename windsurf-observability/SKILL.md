@@ -1,16 +1,11 @@
 ---
 name: windsurf-observability
-description: 'Monitor Devin Desktop (formerly Windsurf) AI adoption, feature usage, and team productivity metrics.
+description: "'Monitor Devin Desktop (formerly Windsurf) AI adoption, feature usage, and team productivity metrics. Use when tracking AI feature usage, measuring ROI, setting up dashboards, or analyzing Cascade effectiveness across your team. Trigger with phrases like \"windsurf monitoring\", \"windsurf metrics\", \"windsurf analytics\", \"windsurf usage\", \"windsurf adoption\". '"
 
-  Use when tracking AI feature usage, measuring ROI, setting up dashboards,
 
-  or analyzing Cascade effectiveness across your team.
 
-  Trigger with phrases like "windsurf monitoring", "windsurf metrics",
 
-  "windsurf analytics", "windsurf usage", "windsurf adoption".
 
-  '
 argument-hint: "[team and reporting period]"
 allowed-tools: Read, Write, Edit
 version: 1.12.0

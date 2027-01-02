@@ -1,8 +1,6 @@
 ---
 name: welding-new-client-onboarding
-description: |
-  Onboard fabrication companies, construction and repair clients smoothly into a welder's service in workshops, shipyards and construction sites.
-  TRIGGERS - Use when a welder needs a new client onboarding pack for fabrication companies, construction and repair clients in workshops, shipyards and construction sites.
+description: Onboard fabrication companies, construction and repair clients smoothly into a welder's service in workshops, shipyards and construction sites. TRIGGERS - Use when a welder needs a new client onboarding pack for fabrication companies, construction and repair clients in workshops, shipyards and construction sites.
 category: Welding
 license: MIT
 version: 1.0

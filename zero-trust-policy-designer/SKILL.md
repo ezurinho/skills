@@ -1,5 +1,5 @@
 ---
-name: SEC-029-zero-trust-policy-designer
+name: zero-trust-policy-designer
 description: "Generated Conversational skill for Cybersecurity. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

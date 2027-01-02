@@ -1,5 +1,5 @@
 ---
-name: weex-trading
+name: weex-trading-skills
 description: WEEX Futures exchange integration. Trade USDT-M perpetual futures with up to 125x leverage on WEEX.
 metadata:
   emoji: "🔵"

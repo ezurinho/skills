@@ -1,10 +1,6 @@
 ---
 name: zoho-mail
-description: |
-  Zoho Mail API integration with managed OAuth. Send, receive, and manage emails, folders, and labels.
-  Use this skill when users want to send emails, read messages, manage folders, or work with email labels in Zoho Mail.
-  For other third party apps, use the api-gateway skill (https://clawhub.ai/byungkyu/api-gateway).
-  Requires network access and valid Maton API key.
+description: Zoho Mail API integration with managed OAuth. Send, receive, and manage emails, folders, and labels. Use this skill when users want to send emails, read messages, manage folders, or work with email labels in Zoho Mail. For other third party apps, use the api-gateway skill (https://clawhub.ai/byungkyu/api-gateway). Requires network access and valid Maton API key.
 metadata:
   author: maton
   version: "1.0"

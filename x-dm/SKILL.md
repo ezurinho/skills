@@ -1,11 +1,6 @@
 ---
 name: x-dm
-description: >-
-  Write X DMs that get answered - the first message, the two follow-ups - and
-  triage the user's DM inbox and message requests. Use when the user says
-  "DM this person", "cold DM", "outreach on X", "how do I follow up", "what do
-  I say to this DM", "go through my message requests", or is reaching out to
-  someone specific on X.
+description: Write X DMs that get answered - the first message, the two follow-ups - and triage the user's DM inbox and message requests. Use when the user says "DM this person", "cold DM", "outreach on X", "how do I follow up", "what do I say to this DM", "go through my message requests", or is reaching out to someone specific on X.
 ---
 
 # x-dm

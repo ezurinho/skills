@@ -1,8 +1,6 @@
 ---
 name: water-safety-specialist
-description: Working in, on or above water — preventing drowning and hypothermia at water
-  edges, dams, canals, wharves, bridges and from boats. Lifejackets and PFDs, safety observer,
-  rescue plan, man overboard, lone work near water, diving operations.
+description: Working in, on or above water — preventing drowning and hypothermia at water edges, dams, canals, wharves, bridges and from boats. Lifejackets and PFDs, safety observer, rescue plan, man overboard, lone work near water, diving operations.
 ---
 
 # Water Safety Specialist (working on/near water SME)

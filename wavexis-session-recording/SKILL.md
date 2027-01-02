@@ -1,5 +1,5 @@
 ---
-name: WaveXis Session Recording
+name: wavexis-session-recording
 version: 1.0.0
 author: Mathias Paulenko Echeverz
 description: "Record and replay browser sessions with wavexis. Interactive recording, YAML session format, replay in CI."

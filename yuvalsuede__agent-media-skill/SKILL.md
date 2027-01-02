@@ -1,5 +1,5 @@
 ---
-name: agent-media
+name: yuvalsuede__agent-media-skill
 description: AI UGC video production from the terminal using the `agent-media` CLI.
 homepage: https://github.com/gitroomhq/agent-media
 metadata: {"clawdbot":{"emoji":"🌎","requires":{"bins":[],"env":[]}}}

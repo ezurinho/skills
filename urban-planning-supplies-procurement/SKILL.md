@@ -1,8 +1,6 @@
 ---
 name: urban-planning-supplies-procurement
-description: |
-  Specify, source and manage the supplies and materials used in planning departments and consultancy offices.
-  TRIGGERS - Use when a town planner needs a supplies & procurement for developers, councils and communities in planning departments and consultancy offices.
+description: Specify, source and manage the supplies and materials used in planning departments and consultancy offices. TRIGGERS - Use when a town planner needs a supplies & procurement for developers, councils and communities in planning departments and consultancy offices.
 category: Urban Planning
 license: MIT
 version: 1.0

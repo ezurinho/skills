@@ -1,9 +1,6 @@
 ---
 name: windsurf-core-workflow-b
-description: 'Choose and create Devin Desktop customizations: Rules, AGENTS.md,
-  Workflows, Skills, and Memories. Use when making Cascade behavior reusable or
-  deciding how a procedure should activate. Trigger with "windsurf workflow",
-  "Cascade skill", "windsurf rule", "AGENTS.md", or "Cascade memory".'
+description: "'Choose and create Devin Desktop customizations: Rules, AGENTS.md, Workflows, Skills, and Memories. Use when making Cascade behavior reusable or deciding how a procedure should activate. Trigger with \"windsurf workflow\", \"Cascade skill\", \"windsurf rule\", \"AGENTS.md\", or \"Cascade memory\".'"
 allowed-tools: Read, Write, Edit, Bash(npm:*), Grep
 argument-hint: "[scope or requirements]"
 version: 1.12.0

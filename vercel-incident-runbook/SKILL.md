@@ -1,17 +1,11 @@
 ---
 name: vercel-incident-runbook
-description: 'Vercel incident response procedures with triage, instant rollback, and
-  postmortem.
+description: "'Vercel incident response procedures with triage, instant rollback, and postmortem. Use when responding to Vercel-related outages, investigating production errors, or running post-incident reviews for deployment failures. Trigger with phrases like \"vercel incident\", \"vercel outage\", \"vercel down\", \"vercel on-call\", \"vercel emergency\", \"vercel broken\". '"
 
-  Use when responding to Vercel-related outages, investigating production errors,
 
-  or running post-incident reviews for deployment failures.
 
-  Trigger with phrases like "vercel incident", "vercel outage",
 
-  "vercel down", "vercel on-call", "vercel emergency", "vercel broken".
 
-  '
 allowed-tools: Read, Grep, Bash(vercel:*), Bash(curl:*)
 version: 1.22.0
 license: MIT

@@ -1,8 +1,6 @@
 ---
 name: utility-coordination-plan
-description: |
-  Coordinate utility plans.
-  TRIGGERS - Use when user needs help with utility-coordination-plan related tasks.
+description: Coordinate utility plans. TRIGGERS - Use when user needs help with utility-coordination-plan related tasks.
 category: Construction
 version: 1.0
 ---

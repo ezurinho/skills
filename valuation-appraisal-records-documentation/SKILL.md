@@ -1,8 +1,6 @@
 ---
 name: valuation-appraisal-records-documentation
-description: |
-  Create and maintain accurate, auditable records for work with lenders, buyers, sellers and investors.
-  TRIGGERS - Use when a chartered valuation surveyor needs a records & documentation for lenders, buyers, sellers and investors in properties and surveying offices.
+description: Create and maintain accurate, auditable records for work with lenders, buyers, sellers and investors. TRIGGERS - Use when a chartered valuation surveyor needs a records & documentation for lenders, buyers, sellers and investors in properties and surveying offices.
 category: Valuation & Appraisal
 license: MIT
 version: 1.0

@@ -1,10 +1,6 @@
 ---
 name: yt-hook
-description: >-
-  Writes three openings for the first fifteen seconds of a YouTube video,
-  each with what the viewer sees in the first second, built to keep the
-  promise of the title and thumbnail. Use for "write me an intro", "hook
-  for my video", "how should I open this".
+description: Writes three openings for the first fifteen seconds of a YouTube video, each with what the viewer sees in the first second, built to keep the promise of the title and thumbnail. Use for "write me an intro", "hook for my video", "how should I open this".
 ---
 
 # Three openings

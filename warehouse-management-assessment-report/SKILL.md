@@ -1,8 +1,6 @@
 ---
 name: warehouse-management-assessment-report
-description: |
-  Assess retailers, manufacturers and distribution clients and write a defensible findings report as a warehouse manager.
-  TRIGGERS - Use when a warehouse manager needs a assessment & findings report for retailers, manufacturers and distribution clients in warehouses and distribution centres.
+description: Assess retailers, manufacturers and distribution clients and write a defensible findings report as a warehouse manager. TRIGGERS - Use when a warehouse manager needs a assessment & findings report for retailers, manufacturers and distribution clients in warehouses and distribution centres.
 category: Warehouse Management
 license: MIT
 version: 1.0

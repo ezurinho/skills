@@ -1,14 +1,9 @@
 ---
 name: user-journey-mapper
-description: 'Manage user journey mapper operations. Auto-activating skill for Visual
-  Content.
+description: "'Manage user journey mapper operations. Auto-activating skill for Visual Content. Triggers on: user journey mapper, user journey mapper Part of the Visual Content skill category. Use when working with user journey mapper functionality. Trigger with phrases like \"user journey mapper\", \"user mapper\", \"user\". '"
 
-  Triggers on: user journey mapper, user journey mapper
 
-  Part of the Visual Content skill category. Use when working with user journey mapper
-  functionality. Trigger with phrases like "user journey mapper", "user mapper", "user".
 
-  '
 allowed-tools: Read, Write, Edit, Bash(cmd:*), Grep
 version: 1.0.0
 license: MIT

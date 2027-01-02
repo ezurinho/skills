@@ -1,6 +1,6 @@
 ---
 version: "2.0.0"
-name: Automation Recipe
+name: zapier-recipe
 description: "Design Zapier/Make automation recipes with triggers and actions. Use when building integrations, chaining workflows, configuring triggers, or templating."
 author: BytesAgain
 homepage: https://bytesagain.com

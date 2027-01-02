@@ -1,5 +1,5 @@
 ---
-name: storyboard-prompt-generator
+name: zhouwei713__storyboard-prompt-generator
 description: Generate a set of storyboard style image prompts from a user's idea. Use when the user asks for visual planning prompts, storyboard prompts, advertising storyboard prompts, director boards, concept boards, preproduction boards, visual proposal prompts, or says they have an idea and want multiple prompt options in the same style as a professional storyboard or visual planning table.
 ---
 

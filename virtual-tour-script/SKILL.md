@@ -1,8 +1,6 @@
 ---
 name: virtual-tour-script
-description: |
-  Write scripts for virtual property tours.
-  TRIGGERS - Use when user needs help with virtual-tour-script related tasks.
+description: Write scripts for virtual property tours. TRIGGERS - Use when user needs help with virtual-tour-script related tasks.
 category: Real Estate
 version: 1.0
 ---

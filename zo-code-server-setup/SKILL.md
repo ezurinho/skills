@@ -1,5 +1,5 @@
 ---
-name: code-server-setup
+name: zo-code-server-setup
 description: Sets up VS Code in your web browser so you can write and edit code from anywhere
 metadata:
   author: Zo

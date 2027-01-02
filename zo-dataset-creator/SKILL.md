@@ -1,12 +1,6 @@
 ---
 name: zo-dataset-creator
-description: >
-  Create Zo Datasets correctly formatted for the Zo UI. Use when creating a
-  new dataset from scratch, setting up a dataset with proper datapackage.json,
-  schema.yaml, and data.duckdb structure, fixing existing datasets that don't
-  display tables in the Zo UI, or generating schema.yaml from an existing
-  DuckDB database. Handles common pitfalls of manual schema formatting and
-  ensures all required files are present and correctly structured.
+description: Create Zo Datasets correctly formatted for the Zo UI. Use when creating a new dataset from scratch, setting up a dataset with proper datapackage.json, schema.yaml, and data.duckdb structure, fixing existing datasets that don't display tables in the Zo UI, or generating schema.yaml from an existing DuckDB database. Handles common pitfalls of manual schema formatting and ensures all required files are present and correctly structured.
 compatibility: Created for Zo Computer
 metadata:
   author: skeletorjs

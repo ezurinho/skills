@@ -1,5 +1,5 @@
 ---
-name: zelda-style-image-prompt
+name: xiaoTN__zelda-style-image-prompt
 description: Use when the user asks to generate authentic Nintendo Switch Breath of the Wild (BOTW) or Tears of the Kingdom (TOTK) live gameplay screenshots or image prompts. Uses a two-stage pipeline by default: (1) generate a clean, UI-free Zelda 3D gameplay scene image via a concise prompt, then (2) composite pixel-accurate BOTW/TOTK HUD overlays (hearts, stamina wheel, quick selector, Divine Beasts, minimap, weather/temp/sound, authentic Switch location/shrine/quest titles, button prompts, dialogue) via the bundled code compositor `scripts/compose_hud.mjs` with Figma BOTW UI Kit SVGs and multi-language game fonts.
 ---
 

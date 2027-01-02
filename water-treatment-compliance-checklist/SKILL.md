@@ -1,8 +1,6 @@
 ---
 name: water-treatment-compliance-checklist
-description: |
-  Check work in treatment works and pumping stations against the laws, standards and codes that govern a water treatment operator.
-  TRIGGERS - Use when a water treatment operator needs a compliance & standards checklist for the public, via water companies in treatment works and pumping stations.
+description: Check work in treatment works and pumping stations against the laws, standards and codes that govern a water treatment operator. TRIGGERS - Use when a water treatment operator needs a compliance & standards checklist for the public, via water companies in treatment works and pumping stations.
 category: Water Treatment
 license: MIT
 version: 1.0

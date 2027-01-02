@@ -1,11 +1,6 @@
 ---
 name: webshop-purchase-initiator
-description: >-
-  Initiates the purchase process by clicking the buy button once a product and its options
-  have been selected and verified against requirements. Use when you are on a product detail
-  page, all selection criteria (price, features, options) are satisfied, and the user is
-  ready to proceed to checkout. Confirms the final price meets budget constraints before
-  executing click[buy now].
+description: Initiates the purchase process by clicking the buy button once a product and its options have been selected and verified against requirements. Use when you are on a product detail page, all selection criteria (price, features, options) are satisfied, and the user is ready to proceed to checkout. Confirms the final price meets budget constraints before executing click[buy now].
 ---
 # Instructions
 

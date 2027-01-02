@@ -1,8 +1,6 @@
 ---
 name: waste-management-ethics-standards
-description: |
-  Apply the ethical codes and professional standards that govern a waste operations manager.
-  TRIGGERS - Use when a waste operations manager needs a ethics & professional standards for households, businesses and councils in waste facilities and collection rounds.
+description: Apply the ethical codes and professional standards that govern a waste operations manager. TRIGGERS - Use when a waste operations manager needs a ethics & professional standards for households, businesses and councils in waste facilities and collection rounds.
 category: Waste Management
 license: MIT
 version: 1.0

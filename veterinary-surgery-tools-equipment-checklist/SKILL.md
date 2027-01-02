@@ -1,8 +1,6 @@
 ---
 name: veterinary-surgery-tools-equipment-checklist
-description: |
-  Select, check and maintain the tools and equipment a veterinary surgeon relies on.
-  TRIGGERS - Use when a veterinary surgeon needs a tools & equipment checklist for animals and their owners in a veterinary practice and animal hospital.
+description: Select, check and maintain the tools and equipment a veterinary surgeon relies on. TRIGGERS - Use when a veterinary surgeon needs a tools & equipment checklist for animals and their owners in a veterinary practice and animal hospital.
 category: Veterinary Surgery
 license: MIT
 version: 1.0

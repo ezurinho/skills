@@ -1,8 +1,6 @@
 ---
 name: websocket-design
-description: |
-  Design WebSocket implementations for real-time.
-  TRIGGERS - Use when user needs help with websocket-design related tasks.
+description: Design WebSocket implementations for real-time. TRIGGERS - Use when user needs help with websocket-design related tasks.
 category: Development
 version: 1.0
 ---

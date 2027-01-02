@@ -1,8 +1,6 @@
 ---
 name: wellness-program-designer
-description: |
-  Design corporate wellness programs with activities.
-  TRIGGERS - Use when user needs help with wellness-program-designer related tasks.
+description: Design corporate wellness programs with activities. TRIGGERS - Use when user needs help with wellness-program-designer related tasks.
 category: Beauty & Wellness
 version: 1.0
 ---

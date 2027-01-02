@@ -1,7 +1,6 @@
 ---
 name: usb-endpoint-security
-description: >
-  Assess and harden a company's own endpoints against malicious USB devices (BadUSB and rogue HID keystroke injection, untrusted mass storage, rogue USB network adapters). Covers understanding how these attacks work, inventorying which USB device classes machines accept, verifying device-control policy, enforcing allowlists with USBGuard on Linux and device-control on Windows and macOS, and detecting suspicious USB insertions in logs. Defensive and authorized use only: for the organization's own fleet, to build countermeasures. Does not generate attack payloads. Kata kunci: keamanan endpoint, USB, BadUSB, HID injection, USBGuard, device control, kontrol perangkat, rogue USB, keystroke injection, pengerasan, deteksi, DevSecOps.
+description: "Assess and harden a company's own endpoints against malicious USB devices (BadUSB and rogue HID keystroke injection, untrusted mass storage, rogue USB network adapters). Covers understanding how these attacks work, inventorying which USB device classes machines accept, verifying device-control policy, enforcing allowlists with USBGuard on Linux and device-control on Windows and macOS, and detecting suspicious USB insertions in logs. Defensive and authorized use only: for the organization's own fleet, to build countermeasures. Does not generate attack payloads. Kata kunci: keamanan endpoint, USB, BadUSB, HID injection, USBGuard, device control, kontrol perangkat, rogue USB, keystroke injection, pengerasan, deteksi, DevSecOps."
 license: GPL-3.0
 compatibility: >
   Linux dengan USBGuard, udevadm, auditd untuk pengerasan dan deteksi; Windows lewat Group Policy / Microsoft Defender device control;

@@ -1,9 +1,6 @@
 ---
 name: validate-harness
-description: >
-  Validate the AI agent harness in this repository and produce a structured
-  markdown report. Only invoke this skill when the user explicitly runs the
-  /validate-harness slash command.
+description: Validate the AI agent harness in this repository and produce a structured markdown report. Only invoke this skill when the user explicitly runs the /validate-harness slash command.
 user-invocable: true
 allowed-tools: Bash, Read, Write, Glob
 ---

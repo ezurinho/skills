@@ -1,17 +1,6 @@
 ---
 name: web-scrape
-description: >
-  Web scraping skill for economists and applied researchers. Use this skill
-  whenever the user wants to extract data from websites, scrape tables, download
-  PDFs, access paywalled academic journals (JSTOR, ScienceDirect, Elsevier,
-  NBER, SSRN, AER, etc.), bulk-download papers, scrape government data, hit
-  REST APIs, or build reusable scraping scripts. Triggers on: "scrape", "download
-  PDF", "get data from", "pull from website", "extract table", "journal article",
-  "paywall", "curl", "Playwright", "bulk download", "DOI download", or any
-  request to collect data from an external URL. Always use this skill — even for
-  seemingly simple scrape tasks — because tool selection (curl vs. curl_yale vs.
-  browserless vs. Playwright) matters enormously and the wrong choice silently
-  fails.
+description: "Web scraping skill for economists and applied researchers. Use this skill whenever the user wants to extract data from websites, scrape tables, download PDFs, access paywalled academic journals (JSTOR, ScienceDirect, Elsevier, NBER, SSRN, AER, etc.), bulk-download papers, scrape government data, hit REST APIs, or build reusable scraping scripts. Triggers on: \"scrape\", \"download PDF\", \"get data from\", \"pull from website\", \"extract table\", \"journal article\", \"paywall\", \"curl\", \"Playwright\", \"bulk download\", \"DOI download\", or any request to collect data from an external URL. Always use this skill — even for seemingly simple scrape tasks — because tool selection (curl vs. curl_yale vs. browserless vs. Playwright) matters enormously and the wrong choice silently fails."
 curated-by: John Barrios
 collection: barrios-skills
 ---

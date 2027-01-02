@@ -1,8 +1,6 @@
 ---
 name: volunteer-training-program
-description: |
-  Design volunteer training programs.
-  TRIGGERS - Use when user needs help with volunteer-training-program related tasks.
+description: Design volunteer training programs. TRIGGERS - Use when user needs help with volunteer-training-program related tasks.
 category: Nonprofit
 version: 1.0
 ---

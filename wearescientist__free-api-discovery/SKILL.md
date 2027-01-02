@@ -1,5 +1,5 @@
 ---
-name: free-api-discovery
+name: wearescientist__free-api-discovery
 description: Use when the user wants free or public APIs, GraphQL endpoints, or live results from those sources through natural-language requests. Trigger on requests such as "find a free news API", "look for a crypto data API", "search GraphQL APIs", "help me grab the latest news", "show crypto market movers", or "find a no-key finance API". This skill uses a local combined index plus a direct-result router so large upstream catalogs do not need to be loaded into context.
 ---
 

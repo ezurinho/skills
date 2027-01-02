@@ -1,8 +1,6 @@
 ---
 name: window-display-plan
-description: |
-  Plan window displays with themes and schedules.
-  TRIGGERS - Use when user needs help with window-display-plan related tasks.
+description: Plan window displays with themes and schedules. TRIGGERS - Use when user needs help with window-display-plan related tasks.
 category: Fashion & Retail
 version: 1.0
 ---

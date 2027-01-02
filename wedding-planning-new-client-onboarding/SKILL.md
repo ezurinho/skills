@@ -1,8 +1,6 @@
 ---
 name: wedding-planning-new-client-onboarding
-description: |
-  Onboard couples and their families smoothly into a wedding planner's service in venues, suppliers and planning offices.
-  TRIGGERS - Use when a wedding planner needs a new client onboarding pack for couples and their families in venues, suppliers and planning offices.
+description: Onboard couples and their families smoothly into a wedding planner's service in venues, suppliers and planning offices. TRIGGERS - Use when a wedding planner needs a new client onboarding pack for couples and their families in venues, suppliers and planning offices.
 category: Wedding Planning
 license: MIT
 version: 1.0

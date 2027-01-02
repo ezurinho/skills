@@ -1,10 +1,6 @@
 ---
 name: user-story-creation
-description: |
-  Generate user stories in standard format with acceptance criteria, story points, and dependencies.
-  Use when writing user stories, creating backlog items, breaking down epics, performing story mapping,
-  defining sprint scope, or when user mentions user stories, backlog, epic breakdown, story points,
-  acceptance criteria, sprint planning, as a user, Given/When/Then, agile stories.
+description: Generate user stories in standard format with acceptance criteria, story points, and dependencies. Use when writing user stories, creating backlog items, breaking down epics, performing story mapping, defining sprint scope, or when user mentions user stories, backlog, epic breakdown, story points, acceptance criteria, sprint planning, as a user, Given/When/Then, agile stories.
 ---
 
 # User Story Creation

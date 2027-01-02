@@ -1,17 +1,6 @@
 ---
 name: validate-consistency
-description: |
-  Universal document consistency auditor. Runs deterministic drift checks across
-  docs, code, tests, and CI, resolves conflicts through a per-fact-class authority
-  registry (sot-map.yaml), and produces reports that structurally separate
-  deterministic findings from advisory LLM-judged findings. Each local run attempts
-  disclosure-approved report and index writes in the caller’s separate Intent OS
-  checkout; unavailable or rejected filing is reported as HELD.
-  Use when checking documentation accuracy before a release, after major refactors,
-  or when onboarding to a new codebase. Also invoked automatically by /release Phase
-  1.6.
-  Trigger with "/validate-consistency", "check consistency", "validate docs",
-  "audit documentation", "doc drift check".
+description: Universal document consistency auditor. Runs deterministic drift checks across docs, code, tests, and CI, resolves conflicts through a per-fact-class authority registry (sot-map.yaml), and produces reports that structurally separate deterministic findings from advisory LLM-judged findings. Each local run attempts disclosure-approved report and index writes in the caller’s separate Intent OS checkout; unavailable or rejected filing is reported as HELD. Use when checking documentation accuracy before a release, after major refactors, or when onboarding to a new codebase. Also invoked automatically by /release Phase 1.6. Trigger with "/validate-consistency", "check consistency", "validate docs", "audit documentation", "doc drift check".
 allowed-tools: Read, Glob, Grep, Bash(echo:*), Bash(git:*), Bash(diff:*), Bash(python3:*)
 argument-hint: '[optional path to sot-map.yaml — defaults to ~/000-projects/intent-os/sot-map.yaml]'
 version: 3.31.0

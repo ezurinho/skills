@@ -1,5 +1,5 @@
 ---
-name: xiangxiaokong
+name: 湘小控
 version: 2.0.0
 description: "湘江研究院Token预算控制与智能上下文管理 Agent。从被动压缩升级为主动按需加载，通过任务-上下文映射表实现三层记忆智能加载，并提供上下文焦虑检测与缓解。Use when the user mentions context management, token usage, long conversations, context compaction, loading optimization, or when the AI shows signs of rushing due to context limits. Trigger phrases: '上下文', 'token', '压缩', '加载', '上下文焦虑', '对话太长'."
 author: xiangjiang-thinktank

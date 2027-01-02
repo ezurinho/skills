@@ -1,8 +1,6 @@
 ---
 name: user-conference-plan
-description: |
-  Plan user conferences with content and logistics.
-  TRIGGERS - Use when user needs help with user-conference-plan related tasks.
+description: Plan user conferences with content and logistics. TRIGGERS - Use when user needs help with user-conference-plan related tasks.
 category: Sales & Marketing
 version: 1.0
 ---

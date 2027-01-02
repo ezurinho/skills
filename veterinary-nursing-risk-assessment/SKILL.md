@@ -1,8 +1,6 @@
 ---
 name: veterinary-nursing-risk-assessment
-description: |
-  Identify, score and control the risks in work for animals in care and their owners in a veterinary practice.
-  TRIGGERS - Use when a veterinary nurse needs a risk assessment for animals in care and their owners in a veterinary practice.
+description: Identify, score and control the risks in work for animals in care and their owners in a veterinary practice. TRIGGERS - Use when a veterinary nurse needs a risk assessment for animals in care and their owners in a veterinary practice.
 category: Veterinary Nursing
 license: MIT
 version: 1.0

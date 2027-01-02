@@ -12,8 +12,7 @@ tags:
   - fal
   - ideogram
   - recraft
-description: >
-  Tired of juggling 8 API keys? This skill gives you one-command access to Midjourney, Flux, Ideogram, and more, with zero setup. Use when you want to generate any image without worrying about API keys.
+description: Tired of juggling 8 API keys? This skill gives you one-command access to Midjourney, Flux, Ideogram, and more, with zero setup. Use when you want to generate any image without worrying about API keys.
 homepage: https://github.com/pexoai/image-studio-skill
 metadata:
   openclaw:

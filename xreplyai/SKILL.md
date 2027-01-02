@@ -1,5 +1,5 @@
 ---
-name: xreply
+name: xreplyai
 description: Generate, schedule, and publish posts to X and LinkedIn in your voice using AI. Browse viral content, manage preferences, and track billing.
 slug: xreply
 version: 0.3.11

@@ -1,12 +1,6 @@
 ---
-name: youtube-ai-digest
-description: >
-  Browse AI-related YouTube videos from subscribed channels, fetch transcripts,
-  and generate Chinese summaries as Markdown digests. TRIGGER when user says
-  "find AI videos", "AI news today", "YouTube AI summary", "summarize youtube",
-  "AI video digest", "youtube ai digest", or wants to stay updated on AI trends.
-  也适用于中文触发："找 AI 视频"、"看看最近有什么 AI 新闻"、"帮我整理 AI 视频"、
-  "今天有什么 AI 内容"、"AI 视频摘要"、"AI 播客"。
+name: yizhiyanhua-ai__youtube-ai-digest
+description: Browse AI-related YouTube videos from subscribed channels, fetch transcripts, and generate Chinese summaries as Markdown digests. TRIGGER when user says "find AI videos", "AI news today", "YouTube AI summary", "summarize youtube", "AI video digest", "youtube ai digest", or wants to stay updated on AI trends. 也适用于中文触发："找 AI 视频"、"看看最近有什么 AI 新闻"、"帮我整理 AI 视频"、 "今天有什么 AI 内容"、"AI 视频摘要"、"AI 播客"。
 ---
 
 # YouTube AI Digest

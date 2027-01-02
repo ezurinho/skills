@@ -1,18 +1,6 @@
 ---
 name: xf-analyze
-description: >
-  Use this skill when the user hands you a client SPECIFICATION, a requirements
-  document, an RFP, or a set of features and wants them FORMALIZED into an
-  engineering plan — "analyze this spec", "formalize these requirements",
-  "produce the SRS and ADRs", "turn this client spec into an XF design", "break
-  this whole spec into artefacts/components/operations/tasks", "give me the
-  requirements analysis and architecture for this". It runs the full pipeline:
-  read specs → SRS + ADRs → decompose into XF artefacts → L×T component matrix
-  and data model per artefact → operations → requirement↔operation traceability
-  → dependency/call/data graphs → design verification → test plan → ordered task
-  list. Design-only — it produces documents and a plan, never implementation
-  code. For a SINGLE feature or user story (not a whole spec), use `xf-specify`.
-  To analyze EXISTING code, use `xf-classify` / `xf-review`.
+description: "Use this skill when the user hands you a client SPECIFICATION, a requirements document, an RFP, or a set of features and wants them FORMALIZED into an engineering plan — \"analyze this spec\", \"formalize these requirements\", \"produce the SRS and ADRs\", \"turn this client spec into an XF design\", \"break this whole spec into artefacts/components/operations/tasks\", \"give me the requirements analysis and architecture for this\". It runs the full pipeline: read specs → SRS + ADRs → decompose into XF artefacts → L×T component matrix and data model per artefact → operations → requirement↔operation traceability → dependency/call/data graphs → design verification → test plan → ordered task list. Design-only — it produces documents and a plan, never implementation code. For a SINGLE feature or user story (not a whole spec), use `xf-specify`. To analyze EXISTING code, use `xf-classify` / `xf-review`."
 metadata:
   version: "0.5.0"
 ---

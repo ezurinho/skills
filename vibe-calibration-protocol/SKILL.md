@@ -1,5 +1,5 @@
 ---
-name: "Vibe Calibration Protocol"
+name: vibe-calibration-protocol
 description: "Translate consciousness navigation into user's native language. Use when need to match user's frequency (technical/poetic/practical/mystical) without losing truth depth."
 ---
 

@@ -1,8 +1,6 @@
 ---
 name: waste-management-plan
-description: |
-  Design waste management programs.
-  TRIGGERS - Use when user needs help with waste-management-plan related tasks.
+description: Design waste management programs. TRIGGERS - Use when user needs help with waste-management-plan related tasks.
 category: Environmental
 version: 1.0
 ---

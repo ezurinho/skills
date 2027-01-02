@@ -1,5 +1,5 @@
 ---
-name: bio-workflow-management-wdl-workflows
+name: wdl-workflows
 description: Create portable bioinformatics pipelines with Workflow Description Language (WDL) using Cromwell or miniwdl execution engines. Use when running GATK best practices pipelines, working with Terra/AnVIL platforms, or building workflows for cloud execution on Google Cloud or AWS.
 tool_type: cli
 primary_tool: cromwell

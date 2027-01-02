@@ -1,8 +1,6 @@
 ---
 name: welding-scheduling-workload
-description: |
-  Plan schedules, caseloads and turnaround times for a welder in workshops, shipyards and construction sites.
-  TRIGGERS - Use when a welder needs a scheduling & workload management for fabrication companies, construction and repair clients in workshops, shipyards and construction sites.
+description: Plan schedules, caseloads and turnaround times for a welder in workshops, shipyards and construction sites. TRIGGERS - Use when a welder needs a scheduling & workload management for fabrication companies, construction and repair clients in workshops, shipyards and construction sites.
 category: Welding
 license: MIT
 version: 1.0

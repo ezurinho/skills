@@ -1,8 +1,6 @@
 ---
 name: wind-energy-service-plan
-description: |
-  Design a realistic, measurable service plan for energy companies and grid operators as a wind turbine technician.
-  TRIGGERS - Use when a wind turbine technician needs a service plan design for energy companies and grid operators in wind farms onshore and offshore.
+description: Design a realistic, measurable service plan for energy companies and grid operators as a wind turbine technician. TRIGGERS - Use when a wind turbine technician needs a service plan design for energy companies and grid operators in wind farms onshore and offshore.
 category: Wind Energy
 license: MIT
 version: 1.0

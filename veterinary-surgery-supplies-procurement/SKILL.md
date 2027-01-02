@@ -1,8 +1,6 @@
 ---
 name: veterinary-surgery-supplies-procurement
-description: |
-  Specify, source and manage the supplies and materials used in a veterinary practice and animal hospital.
-  TRIGGERS - Use when a veterinary surgeon needs a supplies & procurement for animals and their owners in a veterinary practice and animal hospital.
+description: Specify, source and manage the supplies and materials used in a veterinary practice and animal hospital. TRIGGERS - Use when a veterinary surgeon needs a supplies & procurement for animals and their owners in a veterinary practice and animal hospital.
 category: Veterinary Surgery
 license: MIT
 version: 1.0

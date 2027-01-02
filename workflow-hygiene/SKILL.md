@@ -1,4 +1,5 @@
 ---
+name: workflow-hygiene
 description: The janitor's checks for the agentic-coding loop. Detects and repairs stale In Progress claims, tickets whose PR was closed unmerged, stuck reviews, stuck rework, merged-but-not-released tickets and missing artifact linkage, each with the evidence required before acting. Use in every janitor run, or by hand when the loop looks stuck.
 ---
 

@@ -1,18 +1,7 @@
 ---
 name: "vista-scene-aware-optimization-streaming"
-description: |
-  Implement Vista-style scene-aware streaming video processing pipelines with dynamic segmentation,
-  hierarchical compression, and selective recall. Use when building video QA systems, streaming video
-  analysis, real-time surveillance analytics, or any application that processes continuous video and
-  must answer queries against an ever-growing visual context.
+description: "Implement Vista-style scene-aware streaming video processing pipelines with dynamic segmentation, hierarchical compression, and selective recall. Use when building video QA systems, streaming video analysis, real-time surveillance analytics, or any application that processes continuous video and must answer queries against an ever-growing visual context. Trigger phrases: - \"streaming video question answering\" - \"scene-aware video segmentation and compression\" - \"build a video stream processing pipeline with memory management\" - \"real-time video QA with GPU/CPU memory offloading\" - \"long-form video understanding with selective recall\" - \"process continuous video frames and answer queries efficiently\""
 
-  Trigger phrases:
-  - "streaming video question answering"
-  - "scene-aware video segmentation and compression"
-  - "build a video stream processing pipeline with memory management"
-  - "real-time video QA with GPU/CPU memory offloading"
-  - "long-form video understanding with selective recall"
-  - "process continuous video frames and answer queries efficiently"
 ---
 
 # Vista: Scene-Aware Optimization for Streaming Video QA

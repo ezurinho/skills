@@ -1,8 +1,6 @@
 ---
 name: veterinary-surgery-client-explanation
-description: |
-  Explain complex veterinary surgeon matters to animals and their owners in plain, honest language.
-  TRIGGERS - Use when a veterinary surgeon needs a client explanation & communication guide for animals and their owners in a veterinary practice and animal hospital.
+description: Explain complex veterinary surgeon matters to animals and their owners in plain, honest language. TRIGGERS - Use when a veterinary surgeon needs a client explanation & communication guide for animals and their owners in a veterinary practice and animal hospital.
 category: Veterinary Surgery
 license: MIT
 version: 1.0

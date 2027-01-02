@@ -1,8 +1,6 @@
 ---
 name: wind-energy-ethics-standards
-description: |
-  Apply the ethical codes and professional standards that govern a wind turbine technician.
-  TRIGGERS - Use when a wind turbine technician needs a ethics & professional standards for energy companies and grid operators in wind farms onshore and offshore.
+description: Apply the ethical codes and professional standards that govern a wind turbine technician. TRIGGERS - Use when a wind turbine technician needs a ethics & professional standards for energy companies and grid operators in wind farms onshore and offshore.
 category: Wind Energy
 license: MIT
 version: 1.0

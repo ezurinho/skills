@@ -1,8 +1,6 @@
 ---
 name: warehouse-management-supplies-procurement
-description: |
-  Specify, source and manage the supplies and materials used in warehouses and distribution centres.
-  TRIGGERS - Use when a warehouse manager needs a supplies & procurement for retailers, manufacturers and distribution clients in warehouses and distribution centres.
+description: Specify, source and manage the supplies and materials used in warehouses and distribution centres. TRIGGERS - Use when a warehouse manager needs a supplies & procurement for retailers, manufacturers and distribution clients in warehouses and distribution centres.
 category: Warehouse Management
 license: MIT
 version: 1.0

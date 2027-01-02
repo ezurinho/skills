@@ -1,5 +1,5 @@
 ---
-name: Vincent - A wallet for agents
+name: vincent-agent-wallet
 description: Use this skill to safely create a wallet the agent can use for transfers, swaps, and any EVM chain transaction.  Also supports raw signing and polymarket betting.
 ---
 

@@ -1,21 +1,6 @@
 ---
 name: verification-agent
-description: >
-  Verify claims, quotations, citations and references against live primary sources, and
-  produce a reproducible audit record instead of an assertion. Use when asked to: check
-  whether a quotation, verse, statistic, date, attribution or citation is accurate; verify
-  references before publishing a report, thesis, article, slide deck or legal filing; confirm
-  a text against an authoritative database; cross-check a claim across independent sources;
-  build a citation register or verification appendix; find out whether two datasets agree;
-  detect a misattributed or fabricated quotation; or audit a document's existing citations.
-  Source-agnostic by design, with working providers for REST/JSON APIs, scraped HTML,
-  bulk corpora, bibliographic catalogues (OpenLibrary), DOI resolution (Crossref) and
-  reference works (Wikipedia) -- including scriptural tiers (Qur'an.com, sunnah.com and an
-  independent hadith corpus) with full diacritic handling for Arabic, Hebrew, Greek and
-  any script with optional marks. Covers content-addressed matching when sources disagree
-  on numbering, graded match verdicts, byte-level integrity checks, published-string
-  verification, and a catalogue of silent failure modes (identifier divergence, mojibake,
-  scraper blocking, false-positive keyword rules, missing glyphs, unreliable PDF text layers).
+description: "Verify claims, quotations, citations and references against live primary sources, and produce a reproducible audit record instead of an assertion. Use when asked to: check whether a quotation, verse, statistic, date, attribution or citation is accurate; verify references before publishing a report, thesis, article, slide deck or legal filing; confirm a text against an authoritative database; cross-check a claim across independent sources; build a citation register or verification appendix; find out whether two datasets agree; detect a misattributed or fabricated quotation; or audit a document's existing citations. Source-agnostic by design, with working providers for REST/JSON APIs, scraped HTML, bulk corpora, bibliographic catalogues (OpenLibrary), DOI resolution (Crossref) and reference works (Wikipedia) -- including scriptural tiers (Qur'an.com, sunnah.com and an independent hadith corpus) with full diacritic handling for Arabic, Hebrew, Greek and any script with optional marks. Covers content-addressed matching when sources disagree on numbering, graded match verdicts, byte-level integrity checks, published-string verification, and a catalogue of silent failure modes (identifier divergence, mojibake, scraper blocking, false-positive keyword rules, missing glyphs, unreliable PDF text layers)."
 license: MIT
 metadata:
   version: "1.0.0"

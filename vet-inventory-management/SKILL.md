@@ -1,8 +1,6 @@
 ---
 name: vet-inventory-management
-description: |
-  Design veterinary inventory management systems.
-  TRIGGERS - Use when user needs help with vet-inventory-management related tasks.
+description: Design veterinary inventory management systems. TRIGGERS - Use when user needs help with vet-inventory-management related tasks.
 category: Veterinary
 version: 1.0
 ---

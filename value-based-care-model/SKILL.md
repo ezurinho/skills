@@ -1,8 +1,6 @@
 ---
 name: value-based-care-model
-description: |
-  Design value-based care delivery models.
-  TRIGGERS - Use when user needs help with value-based-care-model related tasks.
+description: Design value-based care delivery models. TRIGGERS - Use when user needs help with value-based-care-model related tasks.
 category: Healthcare
 version: 1.0
 ---

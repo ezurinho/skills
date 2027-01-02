@@ -1,8 +1,6 @@
 ---
 name: welding-stakeholder-presentation
-description: |
-  Present welder findings and proposals to decision-makers and stakeholders.
-  TRIGGERS - Use when a welder needs a stakeholder presentation for fabrication companies, construction and repair clients in workshops, shipyards and construction sites.
+description: Present welder findings and proposals to decision-makers and stakeholders. TRIGGERS - Use when a welder needs a stakeholder presentation for fabrication companies, construction and repair clients in workshops, shipyards and construction sites.
 category: Welding
 license: MIT
 version: 1.0

@@ -1,13 +1,6 @@
 ---
 name: xf-document
-description: >
-  Use this skill when the user asks to "document this XF artifact", "generate
-  architecture docs for my XF project", "create a component catalog for my XF
-  project", "create a README for my XF artifact", "explain the structure of
-  this XF codebase", "produce an injection map", or "document the layers of my
-  XF code". Also trigger when the user wants Markdown documentation,
-  architecture docs, or a component inventory derived from an XF / CFAM
-  codebase.
+description: Use this skill when the user asks to "document this XF artifact", "generate architecture docs for my XF project", "create a component catalog for my XF project", "create a README for my XF artifact", "explain the structure of this XF codebase", "produce an injection map", or "document the layers of my XF code". Also trigger when the user wants Markdown documentation, architecture docs, or a component inventory derived from an XF / CFAM codebase.
 metadata:
   version: "0.5.0"
 ---

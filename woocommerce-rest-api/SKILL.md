@@ -2,7 +2,7 @@
 name: woocommerce-rest-api
 description: "Integrate or build headless frontends on WooCommerce using its REST API for products, orders, customers, and coupons with key authentication"
 category: platform-woocommerce
-risk: safe
+risk: low
 source: curated
 date_added: "2026-03-12"
 tags: [woocommerce, rest-api, headless, integration, products, orders, authentication, node]

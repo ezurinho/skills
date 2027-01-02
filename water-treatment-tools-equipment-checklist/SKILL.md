@@ -1,8 +1,6 @@
 ---
 name: water-treatment-tools-equipment-checklist
-description: |
-  Select, check and maintain the tools and equipment a water treatment operator relies on.
-  TRIGGERS - Use when a water treatment operator needs a tools & equipment checklist for the public, via water companies in treatment works and pumping stations.
+description: Select, check and maintain the tools and equipment a water treatment operator relies on. TRIGGERS - Use when a water treatment operator needs a tools & equipment checklist for the public, via water companies in treatment works and pumping stations.
 category: Water Treatment
 license: MIT
 version: 1.0

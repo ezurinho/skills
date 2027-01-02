@@ -1,8 +1,6 @@
 ---
 name: veterinary-surgery-cost-estimate-quotes
-description: |
-  Build transparent, defensible cost estimates and quotes as a veterinary surgeon.
-  TRIGGERS - Use when a veterinary surgeon needs a cost estimates & quotes for animals and their owners in a veterinary practice and animal hospital.
+description: Build transparent, defensible cost estimates and quotes as a veterinary surgeon. TRIGGERS - Use when a veterinary surgeon needs a cost estimates & quotes for animals and their owners in a veterinary practice and animal hospital.
 category: Veterinary Surgery
 license: MIT
 version: 1.0

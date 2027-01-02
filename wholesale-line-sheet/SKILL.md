@@ -1,8 +1,6 @@
 ---
 name: wholesale-line-sheet
-description: |
-  Create wholesale line sheets with pricing and terms.
-  TRIGGERS - Use when user needs help with wholesale-line-sheet related tasks.
+description: Create wholesale line sheets with pricing and terms. TRIGGERS - Use when user needs help with wholesale-line-sheet related tasks.
 category: Fashion & Retail
 version: 1.0
 ---

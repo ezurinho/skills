@@ -1,8 +1,6 @@
 ---
 name: wellness-retreat-business
-description: |
-  Plan wellness retreat businesses.
-  TRIGGERS - Use when user needs help with wellness-retreat-business related tasks.
+description: Plan wellness retreat businesses. TRIGGERS - Use when user needs help with wellness-retreat-business related tasks.
 category: Wellness
 version: 1.0
 ---

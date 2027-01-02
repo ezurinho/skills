@@ -1,10 +1,6 @@
 ---
 name: x-plan
-description: >-
-  Plan the user's week on X - what to post, when to post it, and who to engage
-  with. Use when the user says "plan my week", "what should I post", "content
-  calendar", "posting schedule", "I have nothing to post about", or wants a
-  weekly mix of posts, threads and replies and a list of accounts to engage.
+description: Plan the user's week on X - what to post, when to post it, and who to engage with. Use when the user says "plan my week", "what should I post", "content calendar", "posting schedule", "I have nothing to post about", or wants a weekly mix of posts, threads and replies and a list of accounts to engage.
 ---
 
 # x-plan

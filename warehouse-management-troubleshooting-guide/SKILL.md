@@ -1,8 +1,6 @@
 ---
 name: warehouse-management-troubleshooting-guide
-description: |
-  Diagnose and resolve common problems a warehouse manager meets in warehouses and distribution centres.
-  TRIGGERS - Use when a warehouse manager needs a troubleshooting & problem solving for retailers, manufacturers and distribution clients in warehouses and distribution centres.
+description: Diagnose and resolve common problems a warehouse manager meets in warehouses and distribution centres. TRIGGERS - Use when a warehouse manager needs a troubleshooting & problem solving for retailers, manufacturers and distribution clients in warehouses and distribution centres.
 category: Warehouse Management
 license: MIT
 version: 1.0

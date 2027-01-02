@@ -1,8 +1,6 @@
 ---
 name: weekly-priority-grid
-description: >-
-  Builds a weekly priority grid from tasks and constraints the user lists. Use
-  when the user asks what to prioritize this week.
+description: Builds a weekly priority grid from tasks and constraints the user lists. Use when the user asks what to prioritize this week.
 license: Apache-2.0
 metadata:
   category: productivity

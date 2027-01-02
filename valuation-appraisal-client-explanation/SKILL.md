@@ -1,8 +1,6 @@
 ---
 name: valuation-appraisal-client-explanation
-description: |
-  Explain complex chartered valuation surveyor matters to lenders, buyers, sellers and investors in plain, honest language.
-  TRIGGERS - Use when a chartered valuation surveyor needs a client explanation & communication guide for lenders, buyers, sellers and investors in properties and surveying offices.
+description: Explain complex chartered valuation surveyor matters to lenders, buyers, sellers and investors in plain, honest language. TRIGGERS - Use when a chartered valuation surveyor needs a client explanation & communication guide for lenders, buyers, sellers and investors in properties and surveying offices.
 category: Valuation & Appraisal
 license: MIT
 version: 1.0

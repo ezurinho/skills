@@ -1,8 +1,6 @@
 ---
 name: welding-incident-report
-description: |
-  Respond to, record and learn from incidents involving fabrication companies, construction and repair clients in workshops, shipyards and construction sites.
-  TRIGGERS - Use when a welder needs a incident reporting & response for fabrication companies, construction and repair clients in workshops, shipyards and construction sites.
+description: Respond to, record and learn from incidents involving fabrication companies, construction and repair clients in workshops, shipyards and construction sites. TRIGGERS - Use when a welder needs a incident reporting & response for fabrication companies, construction and repair clients in workshops, shipyards and construction sites.
 category: Welding
 license: MIT
 version: 1.0

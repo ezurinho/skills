@@ -1,16 +1,6 @@
 ---
 name: write-new-skill
-description: >-
-  Author a new skill, or substantially improve an existing one, for this
-  library according to docs/SKILL_STANDARD.md: decide whether a new skill is
-  warranted, research the domain, capture real expert judgment rather than
-  generic advice, write a description that routes correctly, structure depth
-  between SKILL.md and references/, keep it style- and model-neutral, and
-  validate it. Use when someone asks to add, write, create, draft, extend,
-  split, or review a skill or playbook in this library, or when a recurring
-  task type has no matching skill. Not for writing general documentation
-  (see technical-writing) or prompts for an application (see
-  prompt-engineering).
+description: "Author a new skill, or substantially improve an existing one, for this library according to docs/SKILL_STANDARD.md: decide whether a new skill is warranted, research the domain, capture real expert judgment rather than generic advice, write a description that routes correctly, structure depth between SKILL.md and references/, keep it style- and model-neutral, and validate it. Use when someone asks to add, write, create, draft, extend, split, or review a skill or playbook in this library, or when a recurring task type has no matching skill. Not for writing general documentation (see technical-writing) or prompts for an application (see prompt-engineering)."
 metadata:
   category: meta
   related: using-skills, technical-writing, prompt-engineering, web-research, literature-review, writing-review-and-editing, clarify-requirements

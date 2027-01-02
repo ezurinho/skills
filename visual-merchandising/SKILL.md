@@ -1,8 +1,6 @@
 ---
 name: visual-merchandising
-description: |
-  Design visual merchandising strategies for retail.
-  TRIGGERS - Use when user needs help with visual-merchandising related tasks.
+description: Design visual merchandising strategies for retail. TRIGGERS - Use when user needs help with visual-merchandising related tasks.
 category: Fashion
 version: 1.0
 ---

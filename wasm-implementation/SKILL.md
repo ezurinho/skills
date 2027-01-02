@@ -1,8 +1,6 @@
 ---
 name: wasm-implementation
-description: |
-  Implement WebAssembly solutions.
-  TRIGGERS - Use when user needs help with wasm-implementation related tasks.
+description: Implement WebAssembly solutions. TRIGGERS - Use when user needs help with wasm-implementation related tasks.
 category: Development
 version: 1.0
 ---

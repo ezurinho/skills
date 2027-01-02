@@ -1,8 +1,6 @@
 ---
 name: user-review-strategy
-description: |
-  Design user review collection strategies.
-  TRIGGERS - Use when user needs help with user-review-strategy related tasks.
+description: Design user review collection strategies. TRIGGERS - Use when user needs help with user-review-strategy related tasks.
 category: Ecommerce
 version: 1.0
 ---

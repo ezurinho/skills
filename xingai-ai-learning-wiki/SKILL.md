@@ -1,11 +1,6 @@
 ---
 name: xingai-ai-learning-wiki
-description: >-
-  Scans public xingaiapp GitHub repos and updates the XingAI AI-Learning Wiki as
-  a critical bilingual (EN+中文) knowledge base: known/missing/rethink/debate —
-  no copy-paste, no guessing. Includes UX PNGs on wiki pages when product/chrome
-  visuals are needed. Use when building/syncing the AI wiki, ingesting public
-  repos, linting, or /xingai-ai-learning-wiki.
+description: "Scans public xingaiapp GitHub repos and updates the XingAI AI-Learning Wiki as a critical bilingual (EN+中文) knowledge base: known/missing/rethink/debate — no copy-paste, no guessing. Includes UX PNGs on wiki pages when product/chrome visuals are needed. Use when building/syncing the AI wiki, ingesting public repos, linting, or /xingai-ai-learning-wiki."
 ---
 
 # XingAI AI-Learning Wiki Builder

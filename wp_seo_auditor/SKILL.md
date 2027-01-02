@@ -1,5 +1,5 @@
 ---
-name: wp-seo-auditor
+name: wp_seo_auditor
 version: "1.0.0"
 description: "On-page SEO auditor for WordPress posts. Scores titles, slugs, heading structure, keyword usage, links, and alt text; optionally benchmarks against live SERP competitors via Tavily/Firecrawl. Applies fixes on approval."
 use_cases:

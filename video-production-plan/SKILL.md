@@ -1,8 +1,6 @@
 ---
 name: video-production-plan
-description: |
-  Plan video productions with pre to post-production.
-  TRIGGERS - Use when user needs help with video-production-plan related tasks.
+description: Plan video productions with pre to post-production. TRIGGERS - Use when user needs help with video-production-plan related tasks.
 category: Photography
 version: 1.0
 ---

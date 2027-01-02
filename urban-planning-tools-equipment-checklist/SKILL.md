@@ -1,8 +1,6 @@
 ---
 name: urban-planning-tools-equipment-checklist
-description: |
-  Select, check and maintain the tools and equipment a town planner relies on.
-  TRIGGERS - Use when a town planner needs a tools & equipment checklist for developers, councils and communities in planning departments and consultancy offices.
+description: Select, check and maintain the tools and equipment a town planner relies on. TRIGGERS - Use when a town planner needs a tools & equipment checklist for developers, councils and communities in planning departments and consultancy offices.
 category: Urban Planning
 license: MIT
 version: 1.0

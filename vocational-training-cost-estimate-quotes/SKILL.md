@@ -1,8 +1,6 @@
 ---
 name: vocational-training-cost-estimate-quotes
-description: |
-  Build transparent, defensible cost estimates and quotes as a vocational trainer and assessor.
-  TRIGGERS - Use when a vocational trainer and assessor needs a cost estimates & quotes for apprentices, trainees and employers in training centres, workplaces and online.
+description: Build transparent, defensible cost estimates and quotes as a vocational trainer and assessor. TRIGGERS - Use when a vocational trainer and assessor needs a cost estimates & quotes for apprentices, trainees and employers in training centres, workplaces and online.
 category: Vocational Training
 license: MIT
 version: 1.0

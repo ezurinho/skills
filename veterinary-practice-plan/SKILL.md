@@ -1,8 +1,6 @@
 ---
 name: veterinary-practice-plan
-description: |
-  Plan veterinary practice operations and marketing.
-  TRIGGERS - Use when user needs help with veterinary-practice-plan related tasks.
+description: Plan veterinary practice operations and marketing. TRIGGERS - Use when user needs help with veterinary-practice-plan related tasks.
 category: Pet Industry
 version: 1.0
 ---

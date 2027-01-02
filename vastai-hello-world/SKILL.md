@@ -1,7 +1,6 @@
 ---
 name: vastai-hello-world
-description: >-
-  Rent, verify, use, and destroy a first Vast.ai GPU instance with bounded cost and explicit failure cleanup. Use when running a safe platform canary or onboarding exercise. Trigger with: "rent my first Vast.ai GPU", "run a Vast.ai canary", "test Vast.ai end to end".
+description: "Rent, verify, use, and destroy a first Vast.ai GPU instance with bounded cost and explicit failure cleanup. Use when running a safe platform canary or onboarding exercise. Trigger with: \"rent my first Vast.ai GPU\", \"run a Vast.ai canary\", \"test Vast.ai end to end\"."
 allowed-tools: Read, Grep, Write, Edit
 version: 2.0.0
 argument-hint: '[gpu-requirement-budget-and-image]'

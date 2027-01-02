@@ -1,15 +1,6 @@
 ---
 name: voooai
-description: >
-  Short drama & webtoon production, text-to-image, image-to-image, storyboard design,
-  text-to-video, image-to-video, video edit, style transfer, batch generation, music & soundtrack.
-  Describe your creative needs → backend generates workflow → execute → poll status → download results.
-  Upload reference files (images, videos, audio) → workflow uses them as input for generation.
-  If a node fails → retry that node with adjusted parameters. Complex tasks (short dramas, full ads) may take 3-5 min.
-  Your role: relay user requests verbatim to backend. Backend AI (Analyst + Expert + Reviewer) handles all creative decisions.
-  Do NOT rewrite prompts, decompose tasks, or construct workflows yourself — just forward and retrieve.
-  Requires VOOOAI_ACCESS_KEY (creative operations only, no billing/admin).
-  Use when: users request any visual or audio content creation, generation, editing, or modification.
+description: "Short drama & webtoon production, text-to-image, image-to-image, storyboard design, text-to-video, image-to-video, video edit, style transfer, batch generation, music & soundtrack. Describe your creative needs → backend generates workflow → execute → poll status → download results. Upload reference files (images, videos, audio) → workflow uses them as input for generation. If a node fails → retry that node with adjusted parameters. Complex tasks (short dramas, full ads) may take 3-5 min. Your role: relay user requests verbatim to backend. Backend AI (Analyst + Expert + Reviewer) handles all creative decisions. Do NOT rewrite prompts, decompose tasks, or construct workflows yourself — just forward and retrieve. Requires VOOOAI_ACCESS_KEY (creative operations only, no billing/admin). Use when: users request any visual or audio content creation, generation, editing, or modification."
 version: 1.0.2
 author: VoooAI Team
 license: MIT-0

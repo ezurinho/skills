@@ -1,8 +1,6 @@
 ---
 name: utility-customer-engagement
-description: |
-  Design utility customer engagement programs.
-  TRIGGERS - Use when user needs help with utility-customer-engagement related tasks.
+description: Design utility customer engagement programs. TRIGGERS - Use when user needs help with utility-customer-engagement related tasks.
 category: Energy
 version: 1.0
 ---

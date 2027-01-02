@@ -1,8 +1,6 @@
 ---
 name: welding-troubleshooting-guide
-description: |
-  Diagnose and resolve common problems a welder meets in workshops, shipyards and construction sites.
-  TRIGGERS - Use when a welder needs a troubleshooting & problem solving for fabrication companies, construction and repair clients in workshops, shipyards and construction sites.
+description: Diagnose and resolve common problems a welder meets in workshops, shipyards and construction sites. TRIGGERS - Use when a welder needs a troubleshooting & problem solving for fabrication companies, construction and repair clients in workshops, shipyards and construction sites.
 category: Welding
 license: MIT
 version: 1.0

@@ -1,8 +1,6 @@
 ---
 name: vector-db-designer
-description: |
-  Design vector database architectures for AI search and retrieval.
-  TRIGGERS - Use when user needs help with vector-db-designer related tasks.
+description: Design vector database architectures for AI search and retrieval. TRIGGERS - Use when user needs help with vector-db-designer related tasks.
 category: AI & Automation
 version: 1.0
 ---

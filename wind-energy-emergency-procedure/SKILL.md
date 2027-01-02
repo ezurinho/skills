@@ -1,8 +1,6 @@
 ---
 name: wind-energy-emergency-procedure
-description: |
-  Respond to emergencies in wind farms onshore and offshore calmly, in role and in the right order.
-  TRIGGERS - Use when a wind turbine technician needs a emergency response procedure for energy companies and grid operators in wind farms onshore and offshore.
+description: Respond to emergencies in wind farms onshore and offshore calmly, in role and in the right order. TRIGGERS - Use when a wind turbine technician needs a emergency response procedure for energy companies and grid operators in wind farms onshore and offshore.
 category: Wind Energy
 license: MIT
 version: 1.0

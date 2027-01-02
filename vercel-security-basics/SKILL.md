@@ -1,17 +1,11 @@
 ---
 name: vercel-security-basics
-description: 'Apply Vercel security best practices for secrets, headers, and access
-  control.
+description: "'Apply Vercel security best practices for secrets, headers, and access control. Use when securing API keys, configuring security headers, or auditing Vercel security configuration. Trigger with phrases like \"vercel security\", \"vercel secrets\", \"secure vercel\", \"vercel headers\", \"vercel CSP\". '"
 
-  Use when securing API keys, configuring security headers,
 
-  or auditing Vercel security configuration.
 
-  Trigger with phrases like "vercel security", "vercel secrets",
 
-  "secure vercel", "vercel headers", "vercel CSP".
 
-  '
 allowed-tools: Read, Write, Edit, Bash(vercel:*), Grep
 version: 1.22.0
 license: MIT

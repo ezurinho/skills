@@ -1,10 +1,6 @@
 ---
-name: Vincent - Polymarket for agents
-description: |
-  Polymarket prediction market trading for agents. Use this skill when users want to create a
-  Polymarket wallet, browse markets, place bets, manage positions, or withdraw funds.
-  Triggers on "polymarket", "prediction market", "place bet", "browse markets", "trade prediction",
-  "polymarket wallet", "betting", "market odds".
+name: vincentpolymarket
+description: Polymarket prediction market trading for agents. Use this skill when users want to create a Polymarket wallet, browse markets, place bets, manage positions, or withdraw funds. Triggers on "polymarket", "prediction market", "place bet", "browse markets", "trade prediction", "polymarket wallet", "betting", "market odds".
 allowed-tools: Read, Write, Bash(npx:@vincentai/cli*)
 version: 1.0.0
 author: HeyVincent <contact@heyvincent.ai>

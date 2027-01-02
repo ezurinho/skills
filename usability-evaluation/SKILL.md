@@ -1,17 +1,6 @@
 ---
 name: usability-evaluation
-description: >-
-  Evaluate how usable an interface, flow, or prototype is: expert reviews
-  (heuristic evaluation using Nielsen's heuristics or other lenses, cognitive
-  walkthroughs), moderated and unmoderated usability tests, task and scenario
-  design, think-aloud, metrics (task success, time on task, errors,
-  post-task and SUS-style questionnaires), severity rating, benchmarking, and
-  reporting findings that get fixed. Use when asked to test or review a
-  product's usability, plan a usability study, write test tasks, find UX
-  problems in a screen or flow, rate issue severity, or compare usability
-  before and after a change. For open-ended discovery research use
-  ux-research; for WCAG conformance use accessibility-audit; for opinion-based
-  design feedback use design-critique.
+description: "Evaluate how usable an interface, flow, or prototype is: expert reviews (heuristic evaluation using Nielsen's heuristics or other lenses, cognitive walkthroughs), moderated and unmoderated usability tests, task and scenario design, think-aloud, metrics (task success, time on task, errors, post-task and SUS-style questionnaires), severity rating, benchmarking, and reporting findings that get fixed. Use when asked to test or review a product's usability, plan a usability study, write test tasks, find UX problems in a screen or flow, rate issue severity, or compare usability before and after a change. For open-ended discovery research use ux-research; for WCAG conformance use accessibility-audit; for opinion-based design feedback use design-critique."
 metadata:
   category: design
   related: ux-research, design-critique, accessibility-audit, accessible-design, wireframing-and-prototyping, interaction-design, information-architecture, ux-writing, experiment-design, statistical-analysis, qa-test-planning, llm-evaluation

@@ -1,8 +1,6 @@
 ---
 name: vacation-rental-manager
-description: |
-  Design vacation rental management systems.
-  TRIGGERS - Use when user needs help with vacation-rental-manager related tasks.
+description: Design vacation rental management systems. TRIGGERS - Use when user needs help with vacation-rental-manager related tasks.
 category: Travel & Tourism
 version: 1.0
 ---

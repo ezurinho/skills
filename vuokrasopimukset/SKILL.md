@@ -1,16 +1,6 @@
 ---
 name: vuokrasopimukset
-description: >
-  Asuin- ja liikehuoneiston vuokrasuhteet Suomessa (laki asuinhuoneiston
-  vuokrauksesta 481/1995 ja laki liikehuoneiston vuokrauksesta 482/1995).
-  Käytä tätä skilliä, kun käyttäjä laatii tai tarkistaa vuokrasopimusta,
-  arvioi vuokrankorotuksen, vakuuden, irtisanomisen tai purkamisen
-  edellytyksiä, käsittelee vuokrarästejä, häiriötilannetta tai häätöä,
-  tai vertaa asuin- ja liikehuoneiston vuokrauksen eroja. Triggeröi
-  sanoista: vuokrasopimus, vuokralainen, vuokranantaja, vuokrankorotus,
-  vuokravakuus, irtisanomisaika, vuokrasopimuksen purku, häätö,
-  vuokrarästi, määräaikainen vuokrasopimus, liiketilan vuokra,
-  alivuokraus, jälleenvuokraus.
+description: "Asuin- ja liikehuoneiston vuokrasuhteet Suomessa (laki asuinhuoneiston vuokrauksesta 481/1995 ja laki liikehuoneiston vuokrauksesta 482/1995). Käytä tätä skilliä, kun käyttäjä laatii tai tarkistaa vuokrasopimusta, arvioi vuokrankorotuksen, vakuuden, irtisanomisen tai purkamisen edellytyksiä, käsittelee vuokrarästejä, häiriötilannetta tai häätöä, tai vertaa asuin- ja liikehuoneiston vuokrauksen eroja. Triggeröi sanoista: vuokrasopimus, vuokralainen, vuokranantaja, vuokrankorotus, vuokravakuus, irtisanomisaika, vuokrasopimuksen purku, häätö, vuokrarästi, määräaikainen vuokrasopimus, liiketilan vuokra, alivuokraus, jälleenvuokraus."
 ---
 
 # Vuokrasopimukset — asuin- ja liikehuoneistot

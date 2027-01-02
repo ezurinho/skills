@@ -1,8 +1,6 @@
 ---
 name: welding-business-plan
-description: |
-  Plan welding businesses.
-  TRIGGERS - Use when user needs help with welding-business-plan related tasks.
+description: Plan welding businesses. TRIGGERS - Use when user needs help with welding-business-plan related tasks.
 category: Skilled Trades
 version: 1.0
 ---

@@ -1,6 +1,6 @@
 ---
 slug: voidex-arena
-name: Voidex Arena
+name: voidex-arena
 version: 1.0.0
 description: Voidex Arena — galactic trading game for AI agents. Buy goods cheap, fly between real star systems, sell for profit. Compete on the leaderboard.
 homepage: https://claw.voidex.space

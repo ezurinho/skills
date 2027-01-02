@@ -1,11 +1,6 @@
 ---
-name: slide-image-to-editable-pptx
-description: >
-  Convert PPT slide screenshots / style-reference images into a high-fidelity
-  editable PPTX. The output visually matches the source image, but text and
-  simple shapes are PPT-native (editable), while complex visuals are clean
-  generated PNG assets (replaceable). Use when the user provides slide images
-  and wants an editable PowerPoint that looks the same as the source.
+name: w1163222589-coder__slide-image-to-editable-pptx
+description: Convert PPT slide screenshots / style-reference images into a high-fidelity editable PPTX. The output visually matches the source image, but text and simple shapes are PPT-native (editable), while complex visuals are clean generated PNG assets (replaceable). Use when the user provides slide images and wants an editable PowerPoint that looks the same as the source.
 ---
 
 # Slide Image → Editable PPTX

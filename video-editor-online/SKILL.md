@@ -2,8 +2,7 @@
 name: video-editor-online
 version: "1.0.0"
 displayName: "Video Editor Online — Cut, Trim & Transform Videos with AI"
-description: >
-  ClawHub's video-editor-online skill lets you edit videos through plain conversation — no timelines, no confusing software. Describe what you want: trim the first 10 seconds, merge two clips, mute audio, add subtitles, or extract a scene. The AI handles the rest. Works with mp4, mov, avi, webm, and mkv files. Built for content creators, educators, marketers, and anyone who needs fast edits without a steep learning curve. Supports mp4, mov, avi, webm, mkv.
+description: "ClawHub's video-editor-online skill lets you edit videos through plain conversation — no timelines, no confusing software. Describe what you want: trim the first 10 seconds, merge two clips, mute audio, add subtitles, or extract a scene. The AI handles the rest. Works with mp4, mov, avi, webm, and mkv files. Built for content creators, educators, marketers, and anyone who needs fast edits without a steep learning curve. Supports mp4, mov, avi, webm, mkv."
 metadata: {"openclaw": {"emoji": "🎬", "requires": {"env": [], "configPaths": ["~/.config/nemovideo/"]}, "primaryEnv": "NEMO_TOKEN"}}
 homepage: https://nemovideo.com
 repository: https://github.com/nemovideo/nemovideo_skills

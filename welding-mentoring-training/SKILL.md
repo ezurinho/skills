@@ -1,8 +1,6 @@
 ---
 name: welding-mentoring-training
-description: |
-  Train and mentor junior colleagues toward competent, safe welder practice.
-  TRIGGERS - Use when a welder needs a mentoring & training junior staff for fabrication companies, construction and repair clients in workshops, shipyards and construction sites.
+description: Train and mentor junior colleagues toward competent, safe welder practice. TRIGGERS - Use when a welder needs a mentoring & training junior staff for fabrication companies, construction and repair clients in workshops, shipyards and construction sites.
 category: Welding
 license: MIT
 version: 1.0

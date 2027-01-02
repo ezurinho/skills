@@ -1,8 +1,6 @@
 ---
 name: vehicle-inspection-checklist
-description: |
-  Create vehicle inspection checklists with safety criteria.
-  TRIGGERS - Use when user needs help with vehicle-inspection-checklist related tasks.
+description: Create vehicle inspection checklists with safety criteria. TRIGGERS - Use when user needs help with vehicle-inspection-checklist related tasks.
 category: Automotive
 version: 1.0
 ---

@@ -1,8 +1,6 @@
 ---
 name: wellness-retreat-plan
-description: |
-  Plan wellness retreats with programs and logistics.
-  TRIGGERS - Use when user needs help with wellness-retreat-plan related tasks.
+description: Plan wellness retreats with programs and logistics. TRIGGERS - Use when user needs help with wellness-retreat-plan related tasks.
 category: Beauty & Wellness
 version: 1.0
 ---

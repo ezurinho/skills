@@ -1,8 +1,6 @@
 ---
 name: vehicle-lifecycle-management
-description: |
-  Design vehicle lifecycle management.
-  TRIGGERS - Use when user needs help with vehicle-lifecycle-management related tasks.
+description: Design vehicle lifecycle management. TRIGGERS - Use when user needs help with vehicle-lifecycle-management related tasks.
 category: Automotive
 version: 1.0
 ---

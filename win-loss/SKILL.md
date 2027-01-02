@@ -1,16 +1,9 @@
 ---
-name: win-loss-analysis
+name: win-loss
 version: "2.0"
 author: genesys-growth
 last_updated: 2026-06-08
-description: >
-  Win/loss analysis for B2B SaaS. Analyzes sales call transcripts across
-  6 dimensions (product, messaging, GTM/sales, pricing, competition,
-  customer context) to extract why deals are won, lost, retained, or
-  churned. Produces aggregate patterns with verbatim-quote evidence,
-  frequency counts, confidence levels, and strategic recommendations.
-  Includes process steps, output template, quality checklist, extraction
-  patterns, and a worked 5-transcript example.
+description: Win/loss analysis for B2B SaaS. Analyzes sales call transcripts across 6 dimensions (product, messaging, GTM/sales, pricing, competition, customer context) to extract why deals are won, lost, retained, or churned. Produces aggregate patterns with verbatim-quote evidence, frequency counts, confidence levels, and strategic recommendations. Includes process steps, output template, quality checklist, extraction patterns, and a worked 5-transcript example.
 ---
 
 <!--

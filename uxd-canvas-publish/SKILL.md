@@ -2,10 +2,7 @@
 name: uxd-canvas-publish
 version: 0.1.0
 disable-model-invocation: true
-description: >-
-  Publish an exported canvas to a git repository, GitHub Pages, GitLab Pages,
-  or Vercel. Use when sharing a finished static copy for review or updating a
-  hosted preview. Creating or updating a Miro board is uxd-canvas-create.
+description: Publish an exported canvas to a git repository, GitHub Pages, GitLab Pages, or Vercel. Use when sharing a finished static copy for review or updating a hosted preview. Creating or updating a Miro board is uxd-canvas-create.
 ---
 
 # Publish Canvas

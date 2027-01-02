@@ -1,5 +1,5 @@
 ---
-name: content-boom-monitor
+name: xintu1314__content-boom-monitor
 description: Search Xiaohongshu (小红书) and Douyin (抖音) keywords for high-engagement posts and monitor competitor accounts for account-relative anomalies through Just One API, then normalize, deduplicate, rank, analyze, and publish selected results to Feishu Base. Use when the user asks to 搜关键词找爆款笔记或视频、建立或运行关键词爆款监控、对标账号监控、爆款雷达、竞品内容监控、异常作品检测、内容库更新、飞书内容监控日报, or calibrate these monitoring rules.
 ---
 

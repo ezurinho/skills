@@ -1,7 +1,6 @@
 ---
 name: virtual-threads
-description: >
-  Use when adopting virtual threads for blocking I/O, sizing concurrency limits or diagnosing carrier pinning. Not for accelerating CPU-bound work. Targets Spring Boot 3.
+description: Use when adopting virtual threads for blocking I/O, sizing concurrency limits or diagnosing carrier pinning. Not for accelerating CPU-bound work. Targets Spring Boot 3.
 ---
 
 # Virtual Threads (Boot 3)

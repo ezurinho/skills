@@ -1,8 +1,6 @@
 ---
 name: vet-compliance-checklist
-description: |
-  Create veterinary regulatory compliance checklists.
-  TRIGGERS - Use when user needs help with vet-compliance-checklist related tasks.
+description: Create veterinary regulatory compliance checklists. TRIGGERS - Use when user needs help with vet-compliance-checklist related tasks.
 category: Veterinary
 version: 1.0
 ---

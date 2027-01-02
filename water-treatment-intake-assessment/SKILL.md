@@ -1,8 +1,6 @@
 ---
 name: water-treatment-intake-assessment
-description: |
-  Run a structured intake and initial assessment for the public, via water companies in treatment works and pumping stations.
-  TRIGGERS - Use when a water treatment operator needs a intake & initial assessment for the public, via water companies in treatment works and pumping stations.
+description: Run a structured intake and initial assessment for the public, via water companies in treatment works and pumping stations. TRIGGERS - Use when a water treatment operator needs a intake & initial assessment for the public, via water companies in treatment works and pumping stations.
 category: Water Treatment
 license: MIT
 version: 1.0

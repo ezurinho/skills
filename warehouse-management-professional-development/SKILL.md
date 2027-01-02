@@ -1,8 +1,6 @@
 ---
 name: warehouse-management-professional-development
-description: |
-  Plan and evidence continuing professional development for a practising warehouse manager.
-  TRIGGERS - Use when a warehouse manager needs a continuing professional development plan for retailers, manufacturers and distribution clients in warehouses and distribution centres.
+description: Plan and evidence continuing professional development for a practising warehouse manager. TRIGGERS - Use when a warehouse manager needs a continuing professional development plan for retailers, manufacturers and distribution clients in warehouses and distribution centres.
 category: Warehouse Management
 license: MIT
 version: 1.0

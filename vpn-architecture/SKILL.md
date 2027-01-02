@@ -1,8 +1,6 @@
 ---
 name: vpn-architecture
-description: |
-  Design VPN architectures.
-  TRIGGERS - Use when user needs help with vpn-architecture related tasks.
+description: Design VPN architectures. TRIGGERS - Use when user needs help with vpn-architecture related tasks.
 category: DevOps
 version: 1.0
 ---

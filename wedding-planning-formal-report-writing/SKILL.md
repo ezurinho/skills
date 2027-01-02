@@ -1,8 +1,6 @@
 ---
 name: wedding-planning-formal-report-writing
-description: |
-  Write formal reports as a wedding planner that stand up to scrutiny from any reader.
-  TRIGGERS - Use when a wedding planner needs a formal report writing for couples and their families in venues, suppliers and planning offices.
+description: Write formal reports as a wedding planner that stand up to scrutiny from any reader. TRIGGERS - Use when a wedding planner needs a formal report writing for couples and their families in venues, suppliers and planning offices.
 category: Wedding Planning
 license: MIT
 version: 1.0

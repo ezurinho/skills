@@ -1,12 +1,6 @@
 ---
 name: white-label-ai-outreach
-description: >
-  Use this Skill when writing or reviewing cold outreach emails and exactly one
-  follow-up for white-label backend and AI systems consulting work. Targets
-  agency founders, RevOps leads, CRM implementers, AI automation shops, and
-  technical consultancies. Output is concise, specific, and first-person —
-  the sender's voice, not a generic template. Works for any solo consultant
-  or freelancer doing white-label technical work.
+description: Use this Skill when writing or reviewing cold outreach emails and exactly one follow-up for white-label backend and AI systems consulting work. Targets agency founders, RevOps leads, CRM implementers, AI automation shops, and technical consultancies. Output is concise, specific, and first-person — the sender's voice, not a generic template. Works for any solo consultant or freelancer doing white-label technical work.
 version: 1.0.0
 tags: [outreach, cold-email, b2b, white-label, ai, backend, freelance]
 ---

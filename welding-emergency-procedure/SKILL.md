@@ -1,8 +1,6 @@
 ---
 name: welding-emergency-procedure
-description: |
-  Respond to emergencies in workshops, shipyards and construction sites calmly, in role and in the right order.
-  TRIGGERS - Use when a welder needs a emergency response procedure for fabrication companies, construction and repair clients in workshops, shipyards and construction sites.
+description: Respond to emergencies in workshops, shipyards and construction sites calmly, in role and in the right order. TRIGGERS - Use when a welder needs a emergency response procedure for fabrication companies, construction and repair clients in workshops, shipyards and construction sites.
 category: Welding
 license: MIT
 version: 1.0

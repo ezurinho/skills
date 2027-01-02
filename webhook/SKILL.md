@@ -1,5 +1,5 @@
 ---
-name: webhook-trigger
+name: webhook
 description: "POST Aegis events to webhook URLs"
 version: 1.0.0
 

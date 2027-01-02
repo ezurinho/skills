@@ -1,8 +1,6 @@
 ---
 name: vet-client-education
-description: |
-  Design client education programs.
-  TRIGGERS - Use when user needs help with vet-client-education related tasks.
+description: Design client education programs. TRIGGERS - Use when user needs help with vet-client-education related tasks.
 category: Veterinary
 version: 1.0
 ---

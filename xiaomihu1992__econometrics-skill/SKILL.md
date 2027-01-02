@@ -1,5 +1,5 @@
 ---
-name: econometrics
+name: xiaomihu1992__econometrics-skill
 description: "Causal inference and applied econometric analysis on tabular data, from uploaded-data diagnostics and cleaning advice to treatment-effect estimation and publication-grade applied research design. Use for policy impact, ATE/ATT/LATE/ITT, OLS, propensity scores, IV/2SLS, DID/event studies, RDD, robustness checks, falsification tests, identification memos, 因果推断, 政策评估, 数据清洗建议, 稳健性检验, and 异质性分析."
 metadata: {"short-description": "Causal inference for tabular data", "version": "1.3.0", "author": "econometrics-agent"}
 ---

@@ -1,5 +1,5 @@
 ---
-name: seo-17-video-schema
+name: video-schema
 description: Video schema (SEO). Use when the request involves: videoobject. Not for topics owned by sibling SEO skills or other categories; routed by seo-master.
 ---
 

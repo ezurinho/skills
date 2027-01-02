@@ -1,8 +1,6 @@
 ---
 name: valuation-appraisal-cost-estimate-quotes
-description: |
-  Build transparent, defensible cost estimates and quotes as a chartered valuation surveyor.
-  TRIGGERS - Use when a chartered valuation surveyor needs a cost estimates & quotes for lenders, buyers, sellers and investors in properties and surveying offices.
+description: Build transparent, defensible cost estimates and quotes as a chartered valuation surveyor. TRIGGERS - Use when a chartered valuation surveyor needs a cost estimates & quotes for lenders, buyers, sellers and investors in properties and surveying offices.
 category: Valuation & Appraisal
 license: MIT
 version: 1.0

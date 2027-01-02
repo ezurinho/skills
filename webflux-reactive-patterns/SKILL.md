@@ -1,9 +1,6 @@
 ---
 name: webflux-reactive-patterns
-description: >
-  Use when the complete Spring Boot 3 request path is reactive: WebFlux controllers, Reactor
-  pipelines, R2DBC persistence, streaming, backpressure, or cancellation. For defining and
-  registering declarative outbound API interfaces, use http-interface-clients.
+description: "Use when the complete Spring Boot 3 request path is reactive: WebFlux controllers, Reactor pipelines, R2DBC persistence, streaming, backpressure, or cancellation. For defining and registering declarative outbound API interfaces, use http-interface-clients."
 ---
 
 # WebFlux Reactive Patterns

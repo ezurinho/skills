@@ -1,8 +1,6 @@
 ---
 name: wealth-management-plan
-description: |
-  Create wealth management plans with asset allocation.
-  TRIGGERS - Use when user needs help with wealth-management-plan related tasks.
+description: Create wealth management plans with asset allocation. TRIGGERS - Use when user needs help with wealth-management-plan related tasks.
 category: Banking
 version: 1.0
 ---

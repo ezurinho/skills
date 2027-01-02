@@ -1,5 +1,5 @@
 ---
-name: well-formed-target-skill
+name: well_formed_target_skill
 description: Minimal positive fixture for skill-completeness-v1 with required files and fields present.
 ---
 

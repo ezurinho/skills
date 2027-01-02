@@ -1,7 +1,6 @@
 ---
 name: vastai-sdk-patterns
-description: >-
-  Choose the correct Vast.ai Python client and implement typed, bounded, ownership-safe GPU lifecycles. Use when integrating the high-level SDK, SyncClient, AsyncClient, or Serverless client. Trigger with: "use the Vast.ai SDK", "wrap a Vast.ai instance lifecycle", "choose SyncClient or AsyncClient".
+description: "Choose the correct Vast.ai Python client and implement typed, bounded, ownership-safe GPU lifecycles. Use when integrating the high-level SDK, SyncClient, AsyncClient, or Serverless client. Trigger with: \"use the Vast.ai SDK\", \"wrap a Vast.ai instance lifecycle\", \"choose SyncClient or AsyncClient\"."
 allowed-tools: Read, Grep, Write, Edit
 version: 2.0.0
 argument-hint: '[client-mode-resource-and-lifecycle-owner]'

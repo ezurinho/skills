@@ -1,10 +1,6 @@
 ---
 name: xhs-ai-tools-writer
-description: >
-  小红书 AI 工具向编稿工作流。用于写/改小红书笔记：ChatGPT、Claude、Cursor、
-  Midjourney、效率插件等真实测评与场景干货。触发词：小红书、xhs、编稿、
-  笔记、标题、AI工具测评、Cursor、ChatGPT种草、科技干货。
-  Use when writing Xiaohongshu notes about AI tools, productivity apps, or tech how-tos.
+description: 小红书 AI 工具向编稿工作流。用于写/改小红书笔记：ChatGPT、Claude、Cursor、 Midjourney、效率插件等真实测评与场景干货。触发词：小红书、xhs、编稿、 笔记、标题、AI工具测评、Cursor、ChatGPT种草、科技干货。 Use when writing Xiaohongshu notes about AI tools, productivity apps, or tech how-tos.
 ---
 
 # XHS AI Tools Writer

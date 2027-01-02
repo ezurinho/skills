@@ -1,9 +1,6 @@
 ---
 name: workflow-permission-read
-description: >-
-  Reads permissions keys in a GitHub Actions workflow and checks each scope
-  against the documented access levels. Use when the user asks what
-  GITHUB_TOKEN access that file grants.
+description: Reads permissions keys in a GitHub Actions workflow and checks each scope against the documented access levels. Use when the user asks what GITHUB_TOKEN access that file grants.
 license: Apache-2.0
 compatibility: >-
   Python 3.10 or newer for scripts/read_permissions.py. Reads one local

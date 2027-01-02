@@ -1,8 +1,6 @@
 ---
 name: waste-management-safety-protocol
-description: |
-  Work safely in waste facilities and collection rounds: a practical safety protocol for a waste operations manager and households, businesses and councils.
-  TRIGGERS - Use when a waste operations manager needs a safety protocol for households, businesses and councils in waste facilities and collection rounds.
+description: "Work safely in waste facilities and collection rounds: a practical safety protocol for a waste operations manager and households, businesses and councils. TRIGGERS - Use when a waste operations manager needs a safety protocol for households, businesses and councils in waste facilities and collection rounds."
 category: Waste Management
 license: MIT
 version: 1.0

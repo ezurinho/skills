@@ -1,16 +1,11 @@
 ---
 name: windsurf-webhooks-events
-description: 'Build Devin Desktop (formerly Windsurf) extensions and integrate with VS Code extension API events.
+description: "'Build Devin Desktop (formerly Windsurf) extensions and integrate with VS Code extension API events. Use when building custom Windsurf extensions, tracking editor events, or integrating Windsurf with external tools via extension development. Trigger with phrases like \"windsurf extension\", \"windsurf events\", \"windsurf plugin\", \"build windsurf extension\", \"windsurf API\". '"
 
-  Use when building custom Windsurf extensions, tracking editor events,
 
-  or integrating Windsurf with external tools via extension development.
 
-  Trigger with phrases like "windsurf extension", "windsurf events",
 
-  "windsurf plugin", "build windsurf extension", "windsurf API".
 
-  '
 allowed-tools: Read, Write, Edit, Bash(npm:*), Bash(npx:*)
 argument-hint: "[scope or requirements]"
 version: 1.12.0

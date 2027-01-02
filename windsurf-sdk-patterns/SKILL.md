@@ -1,17 +1,11 @@
 ---
 name: windsurf-sdk-patterns
-description: 'Analyze and apply production-ready Devin Desktop (formerly Windsurf) workspace configuration and Cascade
-  interaction patterns.
+description: "'Analyze and apply production-ready Devin Desktop (formerly Windsurf) workspace configuration and Cascade interaction patterns. Use when configuring .devin/rules/project.md, workspace rules, MCP servers, or establishing team coding standards for Windsurf AI. Trigger with phrases like \"windsurf patterns\", \"windsurf best practices\", \"windsurf config patterns\", \"windsurfrules\", \"windsurf workspace\". '"
 
-  Use when configuring .devin/rules/project.md, workspace rules, MCP servers,
 
-  or establishing team coding standards for Windsurf AI.
 
-  Trigger with phrases like "windsurf patterns", "windsurf best practices",
 
-  "windsurf config patterns", "windsurfrules", "windsurf workspace".
 
-  '
 allowed-tools: Read, Write, Edit, Grep
 argument-hint: "[scope or requirements]"
 version: 1.12.0

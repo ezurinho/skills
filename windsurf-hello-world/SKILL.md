@@ -1,16 +1,11 @@
 ---
 name: windsurf-hello-world
-description: 'Create a first Devin Desktop (formerly Windsurf) Cascade and Supercomplete experience.
+description: "'Create a first Devin Desktop (formerly Windsurf) Cascade and Supercomplete experience. Use when starting with Windsurf, testing your setup, or learning basic Cascade and Supercomplete workflows. Trigger with phrases like \"windsurf hello world\", \"windsurf example\", \"windsurf quick start\", \"first windsurf project\", \"try windsurf\". '"
 
-  Use when starting with Windsurf, testing your setup,
 
-  or learning basic Cascade and Supercomplete workflows.
 
-  Trigger with phrases like "windsurf hello world", "windsurf example",
 
-  "windsurf quick start", "first windsurf project", "try windsurf".
 
-  '
 allowed-tools: Read, Write, Edit
 argument-hint: "[scope or requirements]"
 version: 1.12.0

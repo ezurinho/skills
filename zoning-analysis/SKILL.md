@@ -1,8 +1,6 @@
 ---
 name: zoning-analysis
-description: |
-  Conduct zoning analysis for building projects.
-  TRIGGERS - Use when user needs help with zoning-analysis related tasks.
+description: Conduct zoning analysis for building projects. TRIGGERS - Use when user needs help with zoning-analysis related tasks.
 category: Architecture
 version: 1.0
 ---

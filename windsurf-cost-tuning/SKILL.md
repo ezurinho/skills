@@ -1,9 +1,6 @@
 ---
 name: windsurf-cost-tuning
-description: 'Optimize Devin Desktop (formerly Windsurf) licensing through current
-  plan, seat, quota, and extra-usage analysis. Use when right-sizing a team,
-  forecasting usage, or reducing spend. Trigger with "windsurf cost", "windsurf
-  billing", "seat audit", "extra usage", or "windsurf budget".'
+description: "'Optimize Devin Desktop (formerly Windsurf) licensing through current plan, seat, quota, and extra-usage analysis. Use when right-sizing a team, forecasting usage, or reducing spend. Trigger with \"windsurf cost\", \"windsurf billing\", \"seat audit\", \"extra usage\", or \"windsurf budget\".'"
 argument-hint: "[team size, plan, and usage period]"
 allowed-tools: Read, Grep
 version: 1.12.0

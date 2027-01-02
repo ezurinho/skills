@@ -1,13 +1,6 @@
 ---
 name: xingai-team-visual
-description: >-
-  Generates consistent XingAI team illustrations, team diagrams, character
-  posters, About Us graphics, and org visuals using a fixed six-character
-  system: 星哥 (founder) plus five leaders 至尊宝, 小甜甜, 牛夫人, 二当家,
-  华安（唐伯虎）. Use when the user asks for XingAI team picture, team poster,
-  About/Team visual, 华府组织架构, character bible illustration,
-  /xingai-team-visual, or wants images that keep the same faces, costumes,
-  colors, roles, and hierarchy.
+description: "Generates consistent XingAI team illustrations, team diagrams, character posters, About Us graphics, and org visuals using a fixed six-character system: 星哥 (founder) plus five leaders 至尊宝, 小甜甜, 牛夫人, 二当家, 华安（唐伯虎）. Use when the user asks for XingAI team picture, team poster, About/Team visual, 华府组织架构, character bible illustration, /xingai-team-visual, or wants images that keep the same faces, costumes, colors, roles, and hierarchy."
 ---
 
 # XingAI Team Visual Skill

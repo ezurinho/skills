@@ -1,8 +1,6 @@
 ---
 name: wastewater-treatment-plan
-description: |
-  Plan wastewater treatment operations.
-  TRIGGERS - Use when user needs help with wastewater-treatment-plan related tasks.
+description: Plan wastewater treatment operations. TRIGGERS - Use when user needs help with wastewater-treatment-plan related tasks.
 category: Energy
 version: 1.0
 ---

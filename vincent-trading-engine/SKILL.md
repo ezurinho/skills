@@ -1,10 +1,6 @@
 ---
-name: Vincent - Trading Engine for agents
-description: |
-  Strategy-driven automated trading for Polymarket and HyperLiquid. Use this skill when users want to create
-  trading strategies, set stop-loss/take-profit/trailing stop rules, or manage automated trading.
-  Triggers on "trading strategy", "stop loss", "take profit", "trailing stop", "automated trading",
-  "trading engine", "trade rules", "strategy monitor".
+name: vincent-trading-engine
+description: Strategy-driven automated trading for Polymarket and HyperLiquid. Use this skill when users want to create trading strategies, set stop-loss/take-profit/trailing stop rules, or manage automated trading. Triggers on "trading strategy", "stop loss", "take profit", "trailing stop", "automated trading", "trading engine", "trade rules", "strategy monitor".
 allowed-tools: Read, Write, Bash(npx:@vincentai/cli*)
 version: 1.0.0
 author: HeyVincent <contact@heyvincent.ai>

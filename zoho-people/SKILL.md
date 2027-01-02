@@ -1,10 +1,6 @@
 ---
 name: zoho-people
-description: |
-  Zoho People API integration with managed OAuth. Manage employees, departments, designations, attendance, and leave.
-  Use this skill when users want to read, create, update, or query HR data like employees, departments, designations, and forms in Zoho People.
-  For other third party apps, use the api-gateway skill (https://clawhub.ai/byungkyu/api-gateway).
-  Requires network access and valid Maton API key.
+description: Zoho People API integration with managed OAuth. Manage employees, departments, designations, attendance, and leave. Use this skill when users want to read, create, update, or query HR data like employees, departments, designations, and forms in Zoho People. For other third party apps, use the api-gateway skill (https://clawhub.ai/byungkyu/api-gateway). Requires network access and valid Maton API key.
 metadata:
   author: maton
   version: "1.0"

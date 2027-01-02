@@ -1,8 +1,6 @@
 ---
 name: volunteer-recruitment-plan
-description: |
-  Plan volunteer recruitment strategies.
-  TRIGGERS - Use when user needs help with volunteer-recruitment-plan related tasks.
+description: Plan volunteer recruitment strategies. TRIGGERS - Use when user needs help with volunteer-recruitment-plan related tasks.
 category: Nonprofit
 version: 1.0
 ---

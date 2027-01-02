@@ -1,8 +1,6 @@
 ---
 name: voluntourism-plan
-description: |
-  Design voluntourism programs.
-  TRIGGERS - Use when user needs help with voluntourism-plan related tasks.
+description: Design voluntourism programs. TRIGGERS - Use when user needs help with voluntourism-plan related tasks.
 category: Travel & Tourism
 version: 1.0
 ---

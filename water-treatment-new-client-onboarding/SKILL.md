@@ -1,8 +1,6 @@
 ---
 name: water-treatment-new-client-onboarding
-description: |
-  Onboard the public, via water companies smoothly into a water treatment operator's service in treatment works and pumping stations.
-  TRIGGERS - Use when a water treatment operator needs a new client onboarding pack for the public, via water companies in treatment works and pumping stations.
+description: Onboard the public, via water companies smoothly into a water treatment operator's service in treatment works and pumping stations. TRIGGERS - Use when a water treatment operator needs a new client onboarding pack for the public, via water companies in treatment works and pumping stations.
 category: Water Treatment
 license: MIT
 version: 1.0

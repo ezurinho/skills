@@ -1,7 +1,13 @@
 ---
 name: weekly-business-report
 description: Auto-generates weekly KPI reports from multiple data sources including Supabase analytics, CRM data, financial spreadsheets, and email metrics. Produces executive-ready reports with dashboards, trends, highlights, concerns, and action items.
-tools: Read, Write, Bash, Glob, Grep, WebSearch
+tools:
+- Read
+- Write
+- Bash
+- Glob
+- Grep
+- WebSearch
 model: inherit
 ---
 

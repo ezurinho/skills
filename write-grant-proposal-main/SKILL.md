@@ -1,5 +1,5 @@
 ---
-name: write-grant-proposal
+name: write-grant-proposal-main
 description: Use when writing, revising, or reviewing Chinese grant proposals and technical application documents, including industry-university-research fund applications, NSFC-style proposals, enterprise challenge proposals, research contents, technical routes, innovation points, milestones, assessment indicators, expected deliverables, and scenario-specific technical narratives.
 ---
 

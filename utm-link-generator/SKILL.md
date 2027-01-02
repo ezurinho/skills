@@ -1,7 +1,10 @@
 ---
 name: utm-link-generator
 description: Generates properly tagged UTM links with consistent naming conventions. Maintains a UTM registry file (utm-registry.json) to enforce naming consistency, prevent duplicates, generate short links, and output ready-to-copy links for LinkedIn, email, social, and ads.
-tools: Read, Write, Bash
+tools:
+- Read
+- Write
+- Bash
 user_invocable: true
 ---
 

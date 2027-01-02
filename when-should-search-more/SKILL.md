@@ -1,14 +1,6 @@
 ---
 name: "when-should-search-more"
-description: >
-  Adaptive complex query optimization for RAG pipelines. Decides when a user query
-  needs decomposition into multiple sub-queries vs. a single search, then fuses
-  results with rank-score fusion. Use when building or improving retrieval-augmented
-  generation systems that handle complex, multi-hop, or ambiguous queries.
-  Triggers: "optimize my RAG queries", "improve retrieval for complex questions",
-  "build adaptive search pipeline", "handle multi-hop queries in RAG",
-  "my search results are poor for compound questions",
-  "implement query decomposition for retrieval"
+description: "Adaptive complex query optimization for RAG pipelines. Decides when a user query needs decomposition into multiple sub-queries vs. a single search, then fuses results with rank-score fusion. Use when building or improving retrieval-augmented generation systems that handle complex, multi-hop, or ambiguous queries. Triggers: \"optimize my RAG queries\", \"improve retrieval for complex questions\", \"build adaptive search pipeline\", \"handle multi-hop queries in RAG\", \"my search results are poor for compound questions\", \"implement query decomposition for retrieval\""
 ---
 
 # Adaptive Complex Query Optimization (ACQO)

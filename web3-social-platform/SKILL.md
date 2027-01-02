@@ -1,8 +1,6 @@
 ---
 name: web3-social-platform
-description: |
-  Design Web3 social platforms.
-  TRIGGERS - Use when user needs help with web3-social-platform related tasks.
+description: Design Web3 social platforms. TRIGGERS - Use when user needs help with web3-social-platform related tasks.
 category: Web3
 version: 1.0
 ---

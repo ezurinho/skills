@@ -1,8 +1,6 @@
 ---
 name: youth-work-service-plan
-description: |
-  Design a realistic, measurable service plan for young people and their communities as a youth worker.
-  TRIGGERS - Use when a youth worker needs a service plan design for young people and their communities in youth centres, schools and outreach settings.
+description: Design a realistic, measurable service plan for young people and their communities as a youth worker. TRIGGERS - Use when a youth worker needs a service plan design for young people and their communities in youth centres, schools and outreach settings.
 category: Youth Work
 license: MIT
 version: 1.0

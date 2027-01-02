@@ -1,8 +1,6 @@
 ---
 name: youth-work-client-explanation
-description: |
-  Explain complex youth worker matters to young people and their communities in plain, honest language.
-  TRIGGERS - Use when a youth worker needs a client explanation & communication guide for young people and their communities in youth centres, schools and outreach settings.
+description: Explain complex youth worker matters to young people and their communities in plain, honest language. TRIGGERS - Use when a youth worker needs a client explanation & communication guide for young people and their communities in youth centres, schools and outreach settings.
 category: Youth Work
 license: MIT
 version: 1.0

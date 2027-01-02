@@ -1,8 +1,6 @@
 ---
 name: wellness-travel-plan
-description: |
-  Design wellness travel packages.
-  TRIGGERS - Use when user needs help with wellness-travel-plan related tasks.
+description: Design wellness travel packages. TRIGGERS - Use when user needs help with wellness-travel-plan related tasks.
 category: Travel & Tourism
 version: 1.0
 ---

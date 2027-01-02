@@ -1,8 +1,6 @@
 ---
 name: weight-loss-plan
-description: |
-  Design weight loss plans.
-  TRIGGERS - Use when user needs help with weight-loss-plan related tasks.
+description: Design weight loss plans. TRIGGERS - Use when user needs help with weight-loss-plan related tasks.
 category: Fitness & Nutrition
 version: 1.0
 ---

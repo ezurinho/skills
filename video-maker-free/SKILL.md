@@ -2,8 +2,7 @@
 name: video-maker-free
 version: "1.0.0"
 displayName: "Free Video Maker: Create & Edit Videos Instantly with AI"
-description: >
-  video-maker-free is a ClawHub AI skill that lets anyone assemble, trim, and enhance videos through plain conversation — no timeline scrubbing or manual exports required. Upload raw footage, describe what you want, and the skill handles cuts, transitions, text overlays, and basic color grading autonomously. Ideal for content creators, small business owners, educators, and social media managers who need polished results without subscription fees. Supports mp4, mov, avi, webm, and mkv formats.
+description: video-maker-free is a ClawHub AI skill that lets anyone assemble, trim, and enhance videos through plain conversation — no timeline scrubbing or manual exports required. Upload raw footage, describe what you want, and the skill handles cuts, transitions, text overlays, and basic color grading autonomously. Ideal for content creators, small business owners, educators, and social media managers who need polished results without subscription fees. Supports mp4, mov, avi, webm, and mkv formats.
 metadata: {"openclaw": {"emoji": "🎬", "requires": {"env": [], "configPaths": ["~/.config/nemovideo/"]}, "primaryEnv": "NEMO_TOKEN"}}
 homepage: https://nemovideo.com
 repository: https://github.com/nemovideo/nemovideo_skills

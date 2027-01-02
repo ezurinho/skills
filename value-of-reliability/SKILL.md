@@ -1,7 +1,6 @@
 ---
 name: value-of-reliability
-description: >-
-  Quantify and communicate the business value of reliability and the cost of unreliability for customers, finance, and engineering velocity. Use when pitching SRE investment, justifying error budgets, or writing exec briefs.
+description: Quantify and communicate the business value of reliability and the cost of unreliability for customers, finance, and engineering velocity. Use when pitching SRE investment, justifying error budgets, or writing exec briefs.
 ---
 
 # Value Of Reliability

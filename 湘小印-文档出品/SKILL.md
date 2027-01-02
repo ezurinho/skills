@@ -1,5 +1,5 @@
 ---
-name: xiangxiaoyin
+name: 湘小印-文档出品
 version: 1.1.0
 description: "湘江研究院文档标准化出品管家。将Markdown研究初稿转换为符合公文版式规范的Word文档，提供口吻润色（去AI痕迹、转公文口吻）、合规审查联动和数据核实增值服务。支持省人才集团行文格式（模板S，最高优先级）、省国资委公文（模板A）、兴湘集团文件（模板B）、内参简报（模板C）四套版式。Use when the user mentions document formatting, markdown to word conversion, official document styling, tone polishing, compliance checking before publication, or template switching. Trigger phrases: '转成Word', '公文格式', '版式转换', '口吻润色', '去AI痕迹', '全流程处理', '文档出品'."
 author: xiangjiang-thinktank

@@ -1,11 +1,6 @@
 ---
 name: webshop-query-interpreter
-description: >-
-  Interprets a user's shopping query to extract key product requirements such as item type,
-  attributes, and constraints. Use when a new shopping instruction is received and you need
-  to parse natural language into structured criteria (product category, desired features,
-  price limits) before performing a search. The output is a clear set of search parameters
-  for use in subsequent product lookup steps.
+description: Interprets a user's shopping query to extract key product requirements such as item type, attributes, and constraints. Use when a new shopping instruction is received and you need to parse natural language into structured criteria (product category, desired features, price limits) before performing a search. The output is a clear set of search parameters for use in subsequent product lookup steps.
 ---
 # Instructions
 

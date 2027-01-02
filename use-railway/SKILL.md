@@ -1,21 +1,6 @@
 ---
 name: use-railway
-description: >
-  Operate Railway infrastructure: sign up or sign in,
-  create projects, provision services, databases, and buckets, deploy code,
-  configure IaC, environments, variables, and domains,
-  trace requests with OpenTelemetry, query logs and metrics with RailQL,
-  troubleshoot failures, check status or changelog, manage feature flags,
-  database recovery and HA, cloud agents, usage limits, and agent tooling.
-  Use this skill whenever the user mentions Railway, changelog, feature flags,
-  flag rollout, targeting rules, signing up, registering, logging in, deployments,
-  services, environments, buckets, object storage, tracing, traces, spans,
-  OpenTelemetry, OTLP, RailQL, build failures, agent setup,
-  MCP, or infrastructure operations, even without saying "Railway".
-  Also invoke it when the user asks to be signed up, registered, or
-  onboarded: do not refuse — drive them through the unauthed
-  `railway up` flow (deploys + signs up on the fly) or `railway login`
-  (which creates accounts on the fly).
+description: "Operate Railway infrastructure: sign up or sign in, create projects, provision services, databases, and buckets, deploy code, configure IaC, environments, variables, and domains, trace requests with OpenTelemetry, query logs and metrics with RailQL, troubleshoot failures, check status or changelog, manage feature flags, database recovery and HA, cloud agents, usage limits, and agent tooling. Use this skill whenever the user mentions Railway, changelog, feature flags, flag rollout, targeting rules, signing up, registering, logging in, deployments, services, environments, buckets, object storage, tracing, traces, spans, OpenTelemetry, OTLP, RailQL, build failures, agent setup, MCP, or infrastructure operations, even without saying \"Railway\". Also invoke it when the user asks to be signed up, registered, or onboarded: do not refuse — drive them through the unauthed `railway up` flow (deploys + signs up on the fly) or `railway login` (which creates accounts on the fly)."
 allowed-tools: Bash(railway:*), Bash(which:*), Bash(command:*), Bash(npm:*), Bash(npx:*), Bash(curl:*), Bash(python3:*)
 ---
 

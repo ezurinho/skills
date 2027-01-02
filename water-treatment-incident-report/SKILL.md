@@ -1,8 +1,6 @@
 ---
 name: water-treatment-incident-report
-description: |
-  Respond to, record and learn from incidents involving the public, via water companies in treatment works and pumping stations.
-  TRIGGERS - Use when a water treatment operator needs a incident reporting & response for the public, via water companies in treatment works and pumping stations.
+description: Respond to, record and learn from incidents involving the public, via water companies in treatment works and pumping stations. TRIGGERS - Use when a water treatment operator needs a incident reporting & response for the public, via water companies in treatment works and pumping stations.
 category: Water Treatment
 license: MIT
 version: 1.0

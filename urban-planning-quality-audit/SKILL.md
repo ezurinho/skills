@@ -1,8 +1,6 @@
 ---
 name: urban-planning-quality-audit
-description: |
-  Audit the quality of town planner work in planning departments and consultancy offices and drive measurable improvement.
-  TRIGGERS - Use when a town planner needs a quality audit for developers, councils and communities in planning departments and consultancy offices.
+description: Audit the quality of town planner work in planning departments and consultancy offices and drive measurable improvement. TRIGGERS - Use when a town planner needs a quality audit for developers, councils and communities in planning departments and consultancy offices.
 category: Urban Planning
 license: MIT
 version: 1.0

@@ -1,10 +1,6 @@
 ---
 name: youtube-publish
-description: >
-  This skill should be used when the user asks to "upload videos to YouTube",
-  "publish videos on YouTube", "set YouTube titles and descriptions",
-  "add timestamps to YouTube videos", or needs to edit video metadata,
-  assign playlists, and publish in YouTube Studio.
+description: This skill should be used when the user asks to "upload videos to YouTube", "publish videos on YouTube", "set YouTube titles and descriptions", "add timestamps to YouTube videos", or needs to edit video metadata, assign playlists, and publish in YouTube Studio.
 metadata:
   version: "0.1.0"
 ---

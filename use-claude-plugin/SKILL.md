@@ -1,5 +1,5 @@
 ---
-name: plugin-search-and-use
+name: use-claude-plugin
 description: 使用的 Claude Plugin 完成特定任务，可利用如 Knowledge Work Plugins 中的专业技能
 author: github/cafe3310
 depends_on_skill: []

@@ -1,8 +1,6 @@
 ---
 name: wedding-planning-client-explanation
-description: |
-  Explain complex wedding planner matters to couples and their families in plain, honest language.
-  TRIGGERS - Use when a wedding planner needs a client explanation & communication guide for couples and their families in venues, suppliers and planning offices.
+description: Explain complex wedding planner matters to couples and their families in plain, honest language. TRIGGERS - Use when a wedding planner needs a client explanation & communication guide for couples and their families in venues, suppliers and planning offices.
 category: Wedding Planning
 license: MIT
 version: 1.0

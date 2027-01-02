@@ -1,8 +1,6 @@
 ---
 name: warehouse-management-follow-up-maintenance
-description: |
-  Plan follow-up and maintenance so gains for retailers, manufacturers and distribution clients are checked and sustained.
-  TRIGGERS - Use when a warehouse manager needs a follow-up & maintenance schedule for retailers, manufacturers and distribution clients in warehouses and distribution centres.
+description: Plan follow-up and maintenance so gains for retailers, manufacturers and distribution clients are checked and sustained. TRIGGERS - Use when a warehouse manager needs a follow-up & maintenance schedule for retailers, manufacturers and distribution clients in warehouses and distribution centres.
 category: Warehouse Management
 license: MIT
 version: 1.0

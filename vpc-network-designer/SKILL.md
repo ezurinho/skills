@@ -1,15 +1,9 @@
 ---
 name: vpc-network-designer
-description: 'Build vpc network designer operations. Auto-activating skill for AWS
-  Skills.
+description: "'Build vpc network designer operations. Auto-activating skill for AWS Skills. Triggers on: vpc network designer, vpc network designer Part of the AWS Skills skill category. Use when working with vpc network designer functionality. Trigger with phrases like \"vpc network designer\", \"vpc designer\", \"vpc\". '"
 
-  Triggers on: vpc network designer, vpc network designer
 
-  Part of the AWS Skills skill category. Use when working with vpc network designer
-  functionality. Trigger with phrases like "vpc network designer", "vpc designer",
-  "vpc".
 
-  '
 allowed-tools: Read, Write, Edit, Bash(aws:*)
 version: 1.0.0
 license: MIT

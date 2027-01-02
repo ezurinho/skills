@@ -1,8 +1,6 @@
 ---
 name: veterinary-nursing-troubleshooting-guide
-description: |
-  Diagnose and resolve common problems a veterinary nurse meets in a veterinary practice.
-  TRIGGERS - Use when a veterinary nurse needs a troubleshooting & problem solving for animals in care and their owners in a veterinary practice.
+description: Diagnose and resolve common problems a veterinary nurse meets in a veterinary practice. TRIGGERS - Use when a veterinary nurse needs a troubleshooting & problem solving for animals in care and their owners in a veterinary practice.
 category: Veterinary Nursing
 license: MIT
 version: 1.0

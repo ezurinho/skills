@@ -1,5 +1,5 @@
 ---
-name: reunion
+name: yangdongchen66-boop__reunion-skill
 description: 重逢 - 让逝去的亲人以另一种方式继续陪伴
 user-invocable: true
 ---

@@ -1,5 +1,5 @@
 ---
-name: youtube-content-insights
+name: youtube_content_insights
 version: "1.1.0"
 description: "Comprehensive YouTube intelligence, comment sentiment analysis, video transcript summarization, creator channel auditing, and engagement analytics using the youtube tool."
 use_cases:

@@ -10,8 +10,7 @@ tags:
   - image-to-video
   - multi-modal
   - orchestration
-description: >
-  AI creative director that turns a user's natural-language idea into a complete storyboard and generates all assets — images, video clips, and audio — automatically. The user only describes what they want; all prompt engineering is handled internally.
+description: AI creative director that turns a user's natural-language idea into a complete storyboard and generates all assets — images, video clips, and audio — automatically. The user only describes what they want; all prompt engineering is handled internally.
 metadata:
   openclaw:
     emoji: "🎬"

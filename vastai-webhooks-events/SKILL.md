@@ -1,7 +1,6 @@
 ---
 name: vastai-webhooks-events
-description: >-
-  Analyze, verify, and operate Vast.ai notification webhooks with exact-body HMAC, replay protection, deduplication, durable enqueue, and failure-aware acknowledgment. Use when notification events must drive automation. Trigger with: "receive Vast.ai webhooks", "verify X-Vast-Signature-256", "handle duplicate Vast.ai events".
+description: "Analyze, verify, and operate Vast.ai notification webhooks with exact-body HMAC, replay protection, deduplication, durable enqueue, and failure-aware acknowledgment. Use when notification events must drive automation. Trigger with: \"receive Vast.ai webhooks\", \"verify X-Vast-Signature-256\", \"handle duplicate Vast.ai events\"."
 allowed-tools: Read, Grep, Write, Edit
 version: 2.0.0
 argument-hint: '[client-or-host-event-keys-and-public-https-endpoint]'

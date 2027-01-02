@@ -1,8 +1,6 @@
 ---
 name: utility-bill-analysis
-description: |
-  Analyze utility bills for savings opportunities.
-  TRIGGERS - Use when user needs help with utility-bill-analysis related tasks.
+description: Analyze utility bills for savings opportunities. TRIGGERS - Use when user needs help with utility-bill-analysis related tasks.
 category: Energy & Utilities
 version: 1.0
 ---

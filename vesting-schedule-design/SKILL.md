@@ -1,8 +1,6 @@
 ---
 name: vesting-schedule-design
-description: |
-  Design vesting schedules.
-  TRIGGERS - Use when user needs help with vesting-schedule-design related tasks.
+description: Design vesting schedules. TRIGGERS - Use when user needs help with vesting-schedule-design related tasks.
 category: Startup
 version: 1.0
 ---

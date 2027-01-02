@@ -1,9 +1,6 @@
 ---
 name: warehouse-scan-review
-description: >-
-  Reads a warehouse query for partition filters, unbounded joins, and select-star
-  scans. Use when the user asks why a BigQuery, Snowflake, Redshift, or dbt
-  query might read more data than they expect.
+description: Reads a warehouse query for partition filters, unbounded joins, and select-star scans. Use when the user asks why a BigQuery, Snowflake, Redshift, or dbt query might read more data than they expect.
 license: Apache-2.0
 metadata:
   category: data-engineering

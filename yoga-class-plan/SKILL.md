@@ -1,8 +1,6 @@
 ---
 name: yoga-class-plan
-description: |
-  Design yoga class plans with sequences and themes.
-  TRIGGERS - Use when user needs help with yoga-class-plan related tasks.
+description: Design yoga class plans with sequences and themes. TRIGGERS - Use when user needs help with yoga-class-plan related tasks.
 category: Beauty & Wellness
 version: 1.0
 ---

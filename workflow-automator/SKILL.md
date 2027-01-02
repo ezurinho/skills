@@ -1,7 +1,14 @@
 ---
 name: workflow-automator
 description: Takes a manual business workflow description and designs the automated version. Maps current steps, handoffs, decision points, and bottlenecks. Designs automated flow with triggers, conditions, actions, and error handling. Outputs workflow-automation.md with before/after Mermaid diagrams, tool recommendations, implementation steps, and time savings estimate.
-tools: Read, Write, Glob, Grep, Bash, WebSearch, WebFetch
+tools:
+- Read
+- Write
+- Glob
+- Grep
+- Bash
+- WebSearch
+- WebFetch
 model: inherit
 ---
 

@@ -1,8 +1,6 @@
 ---
 name: vet-practice-valuation
-description: |
-  Value veterinary practices for sale or acquisition.
-  TRIGGERS - Use when user needs help with vet-practice-valuation related tasks.
+description: Value veterinary practices for sale or acquisition. TRIGGERS - Use when user needs help with vet-practice-valuation related tasks.
 category: Veterinary
 version: 1.0
 ---

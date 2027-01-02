@@ -1,8 +1,6 @@
 ---
 name: wildlife-management-metrics-review
-description: |
-  Track, interpret and act on the outcome metrics that matter for a wildlife manager.
-  TRIGGERS - Use when a wildlife manager needs a metrics & outcomes review for conservation bodies, landowners and the public in reserves, estates and rural areas.
+description: Track, interpret and act on the outcome metrics that matter for a wildlife manager. TRIGGERS - Use when a wildlife manager needs a metrics & outcomes review for conservation bodies, landowners and the public in reserves, estates and rural areas.
 category: Wildlife Management
 license: MIT
 version: 1.0

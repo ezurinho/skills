@@ -1,8 +1,6 @@
 ---
 name: values-clarification
-description: |
-  Guide values clarification exercises.
-  TRIGGERS - Use when user needs help with values-clarification related tasks.
+description: Guide values clarification exercises. TRIGGERS - Use when user needs help with values-clarification related tasks.
 category: Personal Development
 version: 1.0
 ---

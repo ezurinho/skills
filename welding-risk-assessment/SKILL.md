@@ -1,8 +1,6 @@
 ---
 name: welding-risk-assessment
-description: |
-  Identify, score and control the risks in work for fabrication companies, construction and repair clients in workshops, shipyards and construction sites.
-  TRIGGERS - Use when a welder needs a risk assessment for fabrication companies, construction and repair clients in workshops, shipyards and construction sites.
+description: Identify, score and control the risks in work for fabrication companies, construction and repair clients in workshops, shipyards and construction sites. TRIGGERS - Use when a welder needs a risk assessment for fabrication companies, construction and repair clients in workshops, shipyards and construction sites.
 category: Welding
 license: MIT
 version: 1.0

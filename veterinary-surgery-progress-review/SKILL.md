@@ -1,8 +1,6 @@
 ---
 name: veterinary-surgery-progress-review
-description: |
-  Review progress for animals and their owners against their plan and adjust it with evidence.
-  TRIGGERS - Use when a veterinary surgeon needs a progress review & adjustment for animals and their owners in a veterinary practice and animal hospital.
+description: Review progress for animals and their owners against their plan and adjust it with evidence. TRIGGERS - Use when a veterinary surgeon needs a progress review & adjustment for animals and their owners in a veterinary practice and animal hospital.
 category: Veterinary Surgery
 license: MIT
 version: 1.0

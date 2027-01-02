@@ -1,17 +1,6 @@
 ---
 name: website-and-landing-pages
-description: >-
-  Build content-first websites and marketing pages: define the goal and
-  audience, structure pages and visual hierarchy around one primary action,
-  write or place real content before styling, choose static vs CMS vs
-  framework by who edits it and how often, and ship it fast, responsive,
-  accessible and indexable, with working forms and analytics. Visual direction
-  is derived from the brand and audience, never a default look. Use when asked
-  for a landing page, homepage, marketing site, product or launch page,
-  portfolio, small-business or event site, waitlist page, or a redesign of an
-  existing site. Not for web applications with accounts and app logic
-  (full-stack-app-build), documentation portals (documentation-site), or deep
-  SEO strategy (seo).
+description: "Build content-first websites and marketing pages: define the goal and audience, structure pages and visual hierarchy around one primary action, write or place real content before styling, choose static vs CMS vs framework by who edits it and how often, and ship it fast, responsive, accessible and indexable, with working forms and analytics. Visual direction is derived from the brand and audience, never a default look. Use when asked for a landing page, homepage, marketing site, product or launch page, portfolio, small-business or event site, waitlist page, or a redesign of an existing site. Not for web applications with accounts and app logic (full-stack-app-build), documentation portals (documentation-site), or deep SEO strategy (seo)."
 metadata:
   category: app-generation
   related: copywriting, seo, visual-design, layout-and-responsive-design, accessible-design, information-architecture, frontend-development, web-performance-audit, ux-writing, documentation-site, design-systems

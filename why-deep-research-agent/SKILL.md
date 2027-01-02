@@ -1,16 +1,6 @@
 ---
 name: "why-deep-research-agent"
-description: >
-  Audit and diagnose hallucinations in multi-step AI research agent workflows using the PIES taxonomy
-  (Planning/Summarization x Explicit/Implicit). Decomposes agent trajectories into atomic sub-queries,
-  actions, and claims, then systematically detects fabrication, misattribution, noise domination,
-  action deviation, and restriction neglect. Use this skill when:
-  - "audit my research agent for hallucinations"
-  - "why is my deep research pipeline producing wrong answers"
-  - "evaluate the reliability of my agent's research trajectory"
-  - "diagnose hallucination propagation in my multi-step agent"
-  - "check if my agent is ignoring retrieved information"
-  - "find where my research agent goes off track"
+description: "Audit and diagnose hallucinations in multi-step AI research agent workflows using the PIES taxonomy (Planning/Summarization x Explicit/Implicit). Decomposes agent trajectories into atomic sub-queries, actions, and claims, then systematically detects fabrication, misattribution, noise domination, action deviation, and restriction neglect. Use this skill when: - \"audit my research agent for hallucinations\" - \"why is my deep research pipeline producing wrong answers\" - \"evaluate the reliability of my agent's research trajectory\" - \"diagnose hallucination propagation in my multi-step agent\" - \"check if my agent is ignoring retrieved information\" - \"find where my research agent goes off track\""
 ---
 
 # Why Deep Research Agent: Trajectory-Level Hallucination Diagnosis

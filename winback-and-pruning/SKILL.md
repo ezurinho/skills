@@ -1,12 +1,6 @@
 ---
 name: winback-and-pruning
-description: >-
-  Analyzes a completed/failed/paused automation's task_results, buckets them by
-  status×reason, separates recoverable cohorts from terminal ones, and produces a
-  win-back plan or a prune/blocklist recommendation. Use when the user wants a
-  post-mortem, failure analysis, win-back, "how is this automation doing", or how to
-  handle silent creators. Affiliate (分销) context.
-  Chinese triggers: 复盘 / 失败分析 / winback / 唤回 / 这条自动化表现如何 / 沉默达人怎么处理.
+description: "Analyzes a completed/failed/paused automation's task_results, buckets them by status×reason, separates recoverable cohorts from terminal ones, and produces a win-back plan or a prune/blocklist recommendation. Use when the user wants a post-mortem, failure analysis, win-back, \"how is this automation doing\", or how to handle silent creators. Affiliate (分销) context. Chinese triggers: 复盘 / 失败分析 / winback / 唤回 / 这条自动化表现如何 / 沉默达人怎么处理."
 ---
 
 # Winback & Pruning · 唤回与汰换

@@ -1,19 +1,6 @@
 ---
 name: write-plainly
-description: >-
-  Write prose a busy, capable reader understands on the first pass: lead
-  with the point, use short concrete sentences, ordinary words, contractions,
-  and active verbs, and state disagreement, uncertainty, and next steps
-  directly. Use when writing or rewriting anything a person will read, such
-  as chat replies, status updates, PR and issue text, plans, reviews,
-  handoffs, docs, and commit bodies. Also use when the user asks to "write
-  plainly", "plain English", "plain language", "tighten this", "cut the
-  jargon", "make it less formal", "make this readable", or asks whether text
-  is clear. Not for creative or stylized writing (verse, fiction, marketing
-  copy), translation, scaffolding or auditing agent config files, imitating a
-  named person's voice, code identifiers, commands, or quoted text (keep those
-  exact), or wording fixed by law, a template, or a project style guide that
-  says otherwise.
+description: "Write prose a busy, capable reader understands on the first pass: lead with the point, use short concrete sentences, ordinary words, contractions, and active verbs, and state disagreement, uncertainty, and next steps directly. Use when writing or rewriting anything a person will read, such as chat replies, status updates, PR and issue text, plans, reviews, handoffs, docs, and commit bodies. Also use when the user asks to \"write plainly\", \"plain English\", \"plain language\", \"tighten this\", \"cut the jargon\", \"make it less formal\", \"make this readable\", or asks whether text is clear. Not for creative or stylized writing (verse, fiction, marketing copy), translation, scaffolding or auditing agent config files, imitating a named person's voice, code identifiers, commands, or quoted text (keep those exact), or wording fixed by law, a template, or a project style guide that says otherwise."
 ---
 
 # Write Plainly

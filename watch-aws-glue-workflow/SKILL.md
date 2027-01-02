@@ -1,12 +1,6 @@
 ---
 name: watch-aws-glue-workflow
-description: >
-  Use when watching a running AWS Glue workflow, monitoring per-node (job/crawler) progress,
-  or setting up background workflow monitoring. Supports three modes: long-poll-with-exit
-  (re-launch in loop, no cmux/tmux needed), cmux-keystrokes (background task, sends keystrokes
-  to Claude Code terminal), and tmux-keystrokes (no cmux dependency). Triggers on "watch glue workflow", "monitor glue
-  workflow", "check workflow status", "glue workflow finished", or any request to track an
-  AWS Glue workflow run.
+description: "Use when watching a running AWS Glue workflow, monitoring per-node (job/crawler) progress, or setting up background workflow monitoring. Supports three modes: long-poll-with-exit (re-launch in loop, no cmux/tmux needed), cmux-keystrokes (background task, sends keystrokes to Claude Code terminal), and tmux-keystrokes (no cmux dependency). Triggers on \"watch glue workflow\", \"monitor glue workflow\", \"check workflow status\", \"glue workflow finished\", or any request to track an AWS Glue workflow run."
 ---
 
 # AWS Glue Workflow Watcher

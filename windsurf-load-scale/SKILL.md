@@ -1,17 +1,11 @@
 ---
 name: windsurf-load-scale
-description: 'Scale Devin Desktop (formerly Windsurf) adoption across large organizations with workspace strategies
-  and performance tuning.
+description: "'Scale Devin Desktop (formerly Windsurf) adoption across large organizations with workspace strategies and performance tuning. Use when rolling out Windsurf to 50+ developers, managing large monorepo workspaces, or planning enterprise-scale deployment. Trigger with phrases like \"windsurf at scale\", \"windsurf large team\", \"windsurf monorepo\", \"windsurf organization\", \"windsurf 100 developers\". '"
 
-  Use when rolling out Windsurf to 50+ developers, managing large monorepo workspaces,
 
-  or planning enterprise-scale deployment.
 
-  Trigger with phrases like "windsurf at scale", "windsurf large team",
 
-  "windsurf monorepo", "windsurf organization", "windsurf 100 developers".
 
-  '
 argument-hint: "[team size and repository topology]"
 allowed-tools: Read, Write, Edit
 version: 1.12.0

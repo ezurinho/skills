@@ -1,17 +1,11 @@
 ---
 name: vercel-advanced-troubleshooting
-description: 'Advanced debugging for hard-to-diagnose Vercel issues including cold
-  starts, edge errors, and function tracing.
+description: "'Advanced debugging for hard-to-diagnose Vercel issues including cold starts, edge errors, and function tracing. Use when standard troubleshooting fails, investigating intermittent failures, or preparing evidence for Vercel support escalation. Trigger with phrases like \"vercel hard bug\", \"vercel mystery error\", \"vercel intermittent failure\", \"difficult vercel issue\", \"vercel deep debug\". '"
 
-  Use when standard troubleshooting fails, investigating intermittent failures,
 
-  or preparing evidence for Vercel support escalation.
 
-  Trigger with phrases like "vercel hard bug", "vercel mystery error",
 
-  "vercel intermittent failure", "difficult vercel issue", "vercel deep debug".
 
-  '
 allowed-tools: Read, Grep, Bash(vercel:*), Bash(curl:*), Bash(jq:*)
 version: 1.22.0
 license: MIT

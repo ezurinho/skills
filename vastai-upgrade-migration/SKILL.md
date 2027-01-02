@@ -1,7 +1,6 @@
 ---
 name: vastai-upgrade-migration
-description: >-
-  Upgrade or roll back the Vast.ai CLI, Python SDK import surface, and workload template without speculative API-version changes. Use when changing a client pin, SDK import, or production template. Trigger with: "upgrade Vast.ai CLI", "migrate from vastai_sdk", "roll a Vast.ai template update".
+description: "Upgrade or roll back the Vast.ai CLI, Python SDK import surface, and workload template without speculative API-version changes. Use when changing a client pin, SDK import, or production template. Trigger with: \"upgrade Vast.ai CLI\", \"migrate from vastai_sdk\", \"roll a Vast.ai template update\"."
 allowed-tools: Read, Grep, Write, Edit
 version: 2.0.0
 argument-hint: '[current-version-target-version-and-workloads]'

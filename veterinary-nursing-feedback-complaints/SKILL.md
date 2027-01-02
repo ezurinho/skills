@@ -1,8 +1,6 @@
 ---
 name: veterinary-nursing-feedback-complaints
-description: |
-  Collect feedback from animals in care and their owners and handle complaints fairly and visibly.
-  TRIGGERS - Use when a veterinary nurse needs a feedback & complaints handling for animals in care and their owners in a veterinary practice.
+description: Collect feedback from animals in care and their owners and handle complaints fairly and visibly. TRIGGERS - Use when a veterinary nurse needs a feedback & complaints handling for animals in care and their owners in a veterinary practice.
 category: Veterinary Nursing
 license: MIT
 version: 1.0

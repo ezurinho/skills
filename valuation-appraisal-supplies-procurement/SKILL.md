@@ -1,8 +1,6 @@
 ---
 name: valuation-appraisal-supplies-procurement
-description: |
-  Specify, source and manage the supplies and materials used in properties and surveying offices.
-  TRIGGERS - Use when a chartered valuation surveyor needs a supplies & procurement for lenders, buyers, sellers and investors in properties and surveying offices.
+description: Specify, source and manage the supplies and materials used in properties and surveying offices. TRIGGERS - Use when a chartered valuation surveyor needs a supplies & procurement for lenders, buyers, sellers and investors in properties and surveying offices.
 category: Valuation & Appraisal
 license: MIT
 version: 1.0

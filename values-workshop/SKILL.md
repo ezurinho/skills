@@ -1,8 +1,6 @@
 ---
 name: values-workshop
-description: |
-  Design values workshops for culture development.
-  TRIGGERS - Use when user needs help with values-workshop related tasks.
+description: Design values workshops for culture development. TRIGGERS - Use when user needs help with values-workshop related tasks.
 category: Consulting
 version: 1.0
 ---

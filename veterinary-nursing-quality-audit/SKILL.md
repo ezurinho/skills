@@ -1,8 +1,6 @@
 ---
 name: veterinary-nursing-quality-audit
-description: |
-  Audit the quality of veterinary nurse work in a veterinary practice and drive measurable improvement.
-  TRIGGERS - Use when a veterinary nurse needs a quality audit for animals in care and their owners in a veterinary practice.
+description: Audit the quality of veterinary nurse work in a veterinary practice and drive measurable improvement. TRIGGERS - Use when a veterinary nurse needs a quality audit for animals in care and their owners in a veterinary practice.
 category: Veterinary Nursing
 license: MIT
 version: 1.0

@@ -1,8 +1,6 @@
 ---
 name: youth-work-case-conference-notes
-description: |
-  Prepare for, contribute to and record case conferences and multi-professional meetings.
-  TRIGGERS - Use when a youth worker needs a case conference & meeting notes for young people and their communities in youth centres, schools and outreach settings.
+description: Prepare for, contribute to and record case conferences and multi-professional meetings. TRIGGERS - Use when a youth worker needs a case conference & meeting notes for young people and their communities in youth centres, schools and outreach settings.
 category: Youth Work
 license: MIT
 version: 1.0

@@ -1,8 +1,6 @@
 ---
 name: waste-management-service-plan
-description: |
-  Design a realistic, measurable service plan for households, businesses and councils as a waste operations manager.
-  TRIGGERS - Use when a waste operations manager needs a service plan design for households, businesses and councils in waste facilities and collection rounds.
+description: Design a realistic, measurable service plan for households, businesses and councils as a waste operations manager. TRIGGERS - Use when a waste operations manager needs a service plan design for households, businesses and councils in waste facilities and collection rounds.
 category: Waste Management
 license: MIT
 version: 1.0

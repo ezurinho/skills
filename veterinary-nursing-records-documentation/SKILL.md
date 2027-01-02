@@ -1,8 +1,6 @@
 ---
 name: veterinary-nursing-records-documentation
-description: |
-  Create and maintain accurate, auditable records for work with animals in care and their owners.
-  TRIGGERS - Use when a veterinary nurse needs a records & documentation for animals in care and their owners in a veterinary practice.
+description: Create and maintain accurate, auditable records for work with animals in care and their owners. TRIGGERS - Use when a veterinary nurse needs a records & documentation for animals in care and their owners in a veterinary practice.
 category: Veterinary Nursing
 license: MIT
 version: 1.0

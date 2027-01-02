@@ -1,18 +1,11 @@
 ---
 name: vercel-multi-env-setup
-description: 'Configure Vercel across development, preview, and production environments
-  with scoped secrets.
+description: "'Configure Vercel across development, preview, and production environments with scoped secrets. Use when setting up per-environment configuration, managing environment-specific variables, or implementing environment isolation on Vercel. Trigger with phrases like \"vercel environments\", \"vercel staging\", \"vercel dev prod\", \"vercel environment setup\", \"vercel env scoping\". '"
 
-  Use when setting up per-environment configuration, managing environment-specific
-  variables,
 
-  or implementing environment isolation on Vercel.
 
-  Trigger with phrases like "vercel environments", "vercel staging",
 
-  "vercel dev prod", "vercel environment setup", "vercel env scoping".
 
-  '
 allowed-tools: Read, Write, Edit, Bash(vercel:*)
 version: 1.22.0
 license: MIT

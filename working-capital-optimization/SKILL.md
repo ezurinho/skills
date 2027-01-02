@@ -1,8 +1,6 @@
 ---
 name: working-capital-optimization
-description: |
-  Optimize working capital management.
-  TRIGGERS - Use when user needs help with working-capital-optimization related tasks.
+description: Optimize working capital management. TRIGGERS - Use when user needs help with working-capital-optimization related tasks.
 category: Finance
 version: 1.0
 ---

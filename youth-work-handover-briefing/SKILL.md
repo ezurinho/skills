@@ -1,8 +1,6 @@
 ---
 name: youth-work-handover-briefing
-description: |
-  Hand over young people and their communities or active work to another professional without losing critical detail.
-  TRIGGERS - Use when a youth worker needs a handover briefing for young people and their communities in youth centres, schools and outreach settings.
+description: Hand over young people and their communities or active work to another professional without losing critical detail. TRIGGERS - Use when a youth worker needs a handover briefing for young people and their communities in youth centres, schools and outreach settings.
 category: Youth Work
 license: MIT
 version: 1.0

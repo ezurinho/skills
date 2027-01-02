@@ -1,5 +1,5 @@
 ---
-name: create-slidedeck
+name: zo-create-slidedeck
 description: Turn any reference material into a polished, visually cohesive slide deck.
 metadata:
   author: rob.zo.computer

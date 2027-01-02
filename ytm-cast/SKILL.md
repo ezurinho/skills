@@ -1,5 +1,5 @@
 ---
-name: youtube-music-cast
+name: ytm-cast
 description: Download music from YouTube/YouTube Music and stream to Chromecast via Home Assistant. Complete CLI toolset with web server integration, configuration wizard, and playback controls.
 version: "6.0.0"
 author: Wobo

@@ -1,5 +1,5 @@
 ---
-name: seo-09-woocommerce-technical
+name: woocommerce-technical
 description: Woo technical (SEO). Use when the request involves: woocommerce sitemap, woo speed, woo permalink. Not for topics owned by sibling SEO skills or other categories; routed by seo-master.
 ---
 

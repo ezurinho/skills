@@ -1,11 +1,6 @@
 ---
 name: write-module
-description: >-
-  Scaffold new Ansible modules or review existing ones against official
-  best practices from docs.ansible.com. Use when writing a new module
-  from scratch, reviewing module code for compliance, or asking how to
-  structure an Ansible module. Do NOT use for role scaffolding, playbook
-  review, or PR-level review.
+description: Scaffold new Ansible modules or review existing ones against official best practices from docs.ansible.com. Use when writing a new module from scratch, reviewing module code for compliance, or asking how to structure an Ansible module. Do NOT use for role scaffolding, playbook review, or PR-level review.
 argument-hint: "[module-file-path or module-name]"
 user-invocable: true
 metadata:

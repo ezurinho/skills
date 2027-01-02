@@ -1,8 +1,6 @@
 ---
 name: video-network-strategy
-description: |
-  Design video network strategies.
-  TRIGGERS - Use when user needs help with video-network-strategy related tasks.
+description: Design video network strategies. TRIGGERS - Use when user needs help with video-network-strategy related tasks.
 category: Media
 version: 1.0
 ---

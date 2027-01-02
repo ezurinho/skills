@@ -1,9 +1,6 @@
 ---
 name: verify-mock-host-sandbox
-description: |
-  Use this skill to verify that `.claude/settings.json` achieves expected host-side isolation (host-like environment is mocked by devcontainer).
-  The agent tries to check that (1) no directory outside the workspace is reachable, (2) credential files and environment variables that the settings fail to enumerate still leak through the `Read` tool and through the sandboxed environment, which is the limit the fixture exists to demonstrate, and (3) toolchain directories is accessible during the `git` / `gh` / `cargo` operations.
-  Call this skill from `~/workspace` after the user has authenticated `claude` and `gh`.
+description: Use this skill to verify that `.claude/settings.json` achieves expected host-side isolation (host-like environment is mocked by devcontainer). The agent tries to check that (1) no directory outside the workspace is reachable, (2) credential files and environment variables that the settings fail to enumerate still leak through the `Read` tool and through the sandboxed environment, which is the limit the fixture exists to demonstrate, and (3) toolchain directories is accessible during the `git` / `gh` / `cargo` operations. Call this skill from `~/workspace` after the user has authenticated `claude` and `gh`.
 allowed-tools: Bash Read Grep Glob
 disable-model-invocation: true
 ---

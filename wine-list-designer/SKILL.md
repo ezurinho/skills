@@ -1,8 +1,6 @@
 ---
 name: wine-list-designer
-description: |
-  Design wine lists with selections and descriptions.
-  TRIGGERS - Use when user needs help with wine-list-designer related tasks.
+description: Design wine lists with selections and descriptions. TRIGGERS - Use when user needs help with wine-list-designer related tasks.
 category: Food & Beverage
 version: 1.0
 ---

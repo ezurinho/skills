@@ -1,8 +1,6 @@
 ---
 name: workout-plan
-description: |
-  Create workout plans with exercises and progression.
-  TRIGGERS - Use when user needs help with workout-plan related tasks.
+description: Create workout plans with exercises and progression. TRIGGERS - Use when user needs help with workout-plan related tasks.
 category: Sports & Fitness
 version: 1.0
 ---

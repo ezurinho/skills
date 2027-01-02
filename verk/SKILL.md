@@ -1,11 +1,6 @@
 ---
 name: verk
-description: >-
-  Work with Verk workspaces, projects, tasks, subtasks, comments, analytics, and
-  file uploads through the Verk MCP server. Use when the user asks to check
-  their Verk agenda (my_day), search or inspect tasks and projects, create or
-  update tasks, convert notes into batch tasks, post task comments, or attach
-  files in Verk.
+description: Work with Verk workspaces, projects, tasks, subtasks, comments, analytics, and file uploads through the Verk MCP server. Use when the user asks to check their Verk agenda (my_day), search or inspect tasks and projects, create or update tasks, convert notes into batch tasks, post task comments, or attach files in Verk.
 ---
 
 # Verk Workspace Assistant

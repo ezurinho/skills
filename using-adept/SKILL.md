@@ -1,4 +1,5 @@
 ---
+name: using-adept
 id: using-adept
 description: "Use the `adept` CLI to author AI skills once and render them into Claude Code, Cursor, Codex, Copilot, and OpenCode. Apply when installing/syncing skills, editing skill.yaml/SKILL.md, or touching .adeptability/."
 activation: agent

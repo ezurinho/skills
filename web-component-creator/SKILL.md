@@ -1,5 +1,5 @@
 ---
-name: WEB-095-web-component-creator
+name: web-component-creator
 description: "Generated Transformative skill for Web Development. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

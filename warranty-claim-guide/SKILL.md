@@ -1,8 +1,6 @@
 ---
 name: warranty-claim-guide
-description: |
-  Guide warranty claim processes and documentation.
-  TRIGGERS - Use when user needs help with warranty-claim-guide related tasks.
+description: Guide warranty claim processes and documentation. TRIGGERS - Use when user needs help with warranty-claim-guide related tasks.
 category: Automotive
 version: 1.0
 ---

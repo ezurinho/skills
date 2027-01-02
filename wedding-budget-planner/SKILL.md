@@ -1,8 +1,6 @@
 ---
 name: wedding-budget-planner
-description: |
-  Plan wedding budgets.
-  TRIGGERS - Use when user needs help with wedding-budget-planner related tasks.
+description: Plan wedding budgets. TRIGGERS - Use when user needs help with wedding-budget-planner related tasks.
 category: Personal Finance
 version: 1.0
 ---

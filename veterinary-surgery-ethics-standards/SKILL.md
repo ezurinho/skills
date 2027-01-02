@@ -1,8 +1,6 @@
 ---
 name: veterinary-surgery-ethics-standards
-description: |
-  Apply the ethical codes and professional standards that govern a veterinary surgeon.
-  TRIGGERS - Use when a veterinary surgeon needs a ethics & professional standards for animals and their owners in a veterinary practice and animal hospital.
+description: Apply the ethical codes and professional standards that govern a veterinary surgeon. TRIGGERS - Use when a veterinary surgeon needs a ethics & professional standards for animals and their owners in a veterinary practice and animal hospital.
 category: Veterinary Surgery
 license: MIT
 version: 1.0

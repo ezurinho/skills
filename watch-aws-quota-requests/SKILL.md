@@ -1,10 +1,6 @@
 ---
 name: watch-aws-quota-requests
-description: >
-  Use when tracking AWS Service Quotas increase requests, waiting for quota approvals, or
-  monitoring pending quota changes. Triggers on "watch quota request", "monitor service
-  quota", "track quota increase", "quota approval status", "notify when quota approved",
-  or any request to monitor AWS Service Quotas requests.
+description: Use when tracking AWS Service Quotas increase requests, waiting for quota approvals, or monitoring pending quota changes. Triggers on "watch quota request", "monitor service quota", "track quota increase", "quota approval status", "notify when quota approved", or any request to monitor AWS Service Quotas requests.
 ---
 
 # AWS Service Quota Request Watcher

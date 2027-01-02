@@ -2,7 +2,7 @@
 name: video-commerce-integration
 description: "Enable shoppable video experiences with live shopping events, interactive product hotspots, and one-click checkout directly from video and livestream content"
 category: marketing-growth
-risk: safe
+risk: low
 source: curated
 date_added: "2026-03-12"
 tags: [video-commerce, live-shopping, shoppable-video]

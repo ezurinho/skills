@@ -1,5 +1,5 @@
 ---
-name: epub-to-markdown
+name: zo-epub-to-markdown
 description: Convert EPUB ebooks to Markdown format
 metadata:
   author: Zo

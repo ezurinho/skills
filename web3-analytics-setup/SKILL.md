@@ -1,8 +1,6 @@
 ---
 name: web3-analytics-setup
-description: |
-  Set up Web3 analytics.
-  TRIGGERS - Use when user needs help with web3-analytics-setup related tasks.
+description: Set up Web3 analytics. TRIGGERS - Use when user needs help with web3-analytics-setup related tasks.
 category: Web3
 version: 1.0
 ---

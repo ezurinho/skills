@@ -1,10 +1,7 @@
 ---
 name: uxd-problem-brief-create
 version: 0.1.1
-description: >-
-  Frame a product problem as a brief: who is affected, the current condition,
-  evidence versus assumptions, and what is in scope. Use when framing a problem,
-  writing a problem statement, or preparing an experience narrative.
+description: "Frame a product problem as a brief: who is affected, the current condition, evidence versus assumptions, and what is in scope. Use when framing a problem, writing a problem statement, or preparing an experience narrative."
 audience: "UX designers and product managers"
 inputs: "A problem, feature request, or discovery brief, plus optional evidence"
 outputs: "A problem brief in markdown"

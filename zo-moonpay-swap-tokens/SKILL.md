@@ -1,5 +1,5 @@
 ---
-name: moonpay-swap-tokens
+name: zo-moonpay-swap-tokens
 description: Swap tokens or bridge assets with MoonPay on Zo. Use when the user wants to swap one token for another, bridge between supported chains, or move crypto through a MoonPay wallet workflow.
 compatibility: Created for Zo Computer
 metadata:

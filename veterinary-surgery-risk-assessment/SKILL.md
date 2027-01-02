@@ -1,8 +1,6 @@
 ---
 name: veterinary-surgery-risk-assessment
-description: |
-  Identify, score and control the risks in work for animals and their owners in a veterinary practice and animal hospital.
-  TRIGGERS - Use when a veterinary surgeon needs a risk assessment for animals and their owners in a veterinary practice and animal hospital.
+description: Identify, score and control the risks in work for animals and their owners in a veterinary practice and animal hospital. TRIGGERS - Use when a veterinary surgeon needs a risk assessment for animals and their owners in a veterinary practice and animal hospital.
 category: Veterinary Surgery
 license: MIT
 version: 1.0

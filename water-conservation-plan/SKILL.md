@@ -1,8 +1,6 @@
 ---
 name: water-conservation-plan
-description: |
-  Create water conservation plans with efficiency measures.
-  TRIGGERS - Use when user needs help with water-conservation-plan related tasks.
+description: Create water conservation plans with efficiency measures. TRIGGERS - Use when user needs help with water-conservation-plan related tasks.
 category: Sustainability
 version: 1.0
 ---

@@ -1,8 +1,6 @@
 ---
 name: veterinary-surgery-quality-audit
-description: |
-  Audit the quality of veterinary surgeon work in a veterinary practice and animal hospital and drive measurable improvement.
-  TRIGGERS - Use when a veterinary surgeon needs a quality audit for animals and their owners in a veterinary practice and animal hospital.
+description: Audit the quality of veterinary surgeon work in a veterinary practice and animal hospital and drive measurable improvement. TRIGGERS - Use when a veterinary surgeon needs a quality audit for animals and their owners in a veterinary practice and animal hospital.
 category: Veterinary Surgery
 license: MIT
 version: 1.0

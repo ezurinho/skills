@@ -1,10 +1,6 @@
 ---
 name: user-disclosure-check
-description: >
-  RU-unique. Verify обязательные disclosure к users об AI usage. РФ specifics:
-  ст.16 152-ФЗ — право знать про automated decisions; ст.10 ФЗ-149 — обязанности
-  information services; ФЗ-2300-1 «О защите прав потребителей» для consumer
-  context; sectoral disclosures (банковский / медицинский / education).
+description: "RU-unique. Verify обязательные disclosure к users об AI usage. РФ specifics: ст.16 152-ФЗ — право знать про automated decisions; ст.10 ФЗ-149 — обязанности information services; ФЗ-2300-1 «О защите прав потребителей» для consumer context; sectoral disclosures (банковский / медицинский / education)."
 argument-hint: "[AI feature + user context]"
 user_invocable: true
 ported_at: 2026-05-19

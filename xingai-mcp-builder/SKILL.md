@@ -1,11 +1,6 @@
 ---
 name: xingai-mcp-builder
-description: >-
-  Builds or extends XingAI MCP servers and gateways (Python-first) with
-  read/write separation, fail-closed gates, sanitized outputs, and mock-before-live
-  drills. Use when creating MCP tools, FastMCP/Python MCP SDK servers, Robinhood
-  or claims MCP gateways, control-plane APIs for MCP UIs, or when the user mentions
-  MCP builder, tool annotations, OAuth/PKCE MCP, or agent execution gates.
+description: Builds or extends XingAI MCP servers and gateways (Python-first) with read/write separation, fail-closed gates, sanitized outputs, and mock-before-live drills. Use when creating MCP tools, FastMCP/Python MCP SDK servers, Robinhood or claims MCP gateways, control-plane APIs for MCP UIs, or when the user mentions MCP builder, tool annotations, OAuth/PKCE MCP, or agent execution gates.
 ---
 
 # XingAI MCP Builder

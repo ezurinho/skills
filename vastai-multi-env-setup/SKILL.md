@@ -1,7 +1,6 @@
 ---
 name: vastai-multi-env-setup
-description: >-
-  Separate development, staging, and production Vast.ai identities, templates, labels, budgets, data, and evidence so one environment cannot mutate another. Use when establishing or auditing environment isolation. Trigger with: "set up Vast.ai environments", "separate Vast.ai prod and dev", "govern Vast.ai templates by environment".
+description: "Separate development, staging, and production Vast.ai identities, templates, labels, budgets, data, and evidence so one environment cannot mutate another. Use when establishing or auditing environment isolation. Trigger with: \"set up Vast.ai environments\", \"separate Vast.ai prod and dev\", \"govern Vast.ai templates by environment\"."
 allowed-tools: Read, Grep, Write, Edit
 version: 2.0.0
 argument-hint: '[environments-teams-and-promotion-policy]'

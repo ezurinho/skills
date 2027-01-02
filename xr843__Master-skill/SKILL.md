@@ -1,5 +1,5 @@
 ---
-name: create-master
+name: xr843__Master-skill
 description: 基于佛教经典文献，生成特定高僧大德的 AI 教学角色
 argument-hint: <法师名称>
 version: 1.0.0

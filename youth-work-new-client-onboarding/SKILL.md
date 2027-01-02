@@ -1,8 +1,6 @@
 ---
 name: youth-work-new-client-onboarding
-description: |
-  Onboard young people and their communities smoothly into a youth worker's service in youth centres, schools and outreach settings.
-  TRIGGERS - Use when a youth worker needs a new client onboarding pack for young people and their communities in youth centres, schools and outreach settings.
+description: Onboard young people and their communities smoothly into a youth worker's service in youth centres, schools and outreach settings. TRIGGERS - Use when a youth worker needs a new client onboarding pack for young people and their communities in youth centres, schools and outreach settings.
 category: Youth Work
 license: MIT
 version: 1.0

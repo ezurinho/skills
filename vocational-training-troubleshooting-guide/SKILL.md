@@ -1,8 +1,6 @@
 ---
 name: vocational-training-troubleshooting-guide
-description: |
-  Diagnose and resolve common problems a vocational trainer and assessor meets in training centres, workplaces and online.
-  TRIGGERS - Use when a vocational trainer and assessor needs a troubleshooting & problem solving for apprentices, trainees and employers in training centres, workplaces and online.
+description: Diagnose and resolve common problems a vocational trainer and assessor meets in training centres, workplaces and online. TRIGGERS - Use when a vocational trainer and assessor needs a troubleshooting & problem solving for apprentices, trainees and employers in training centres, workplaces and online.
 category: Vocational Training
 license: MIT
 version: 1.0

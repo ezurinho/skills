@@ -1,8 +1,6 @@
 ---
 name: veterinary-nursing-progress-review
-description: |
-  Review progress for animals in care and their owners against their plan and adjust it with evidence.
-  TRIGGERS - Use when a veterinary nurse needs a progress review & adjustment for animals in care and their owners in a veterinary practice.
+description: Review progress for animals in care and their owners against their plan and adjust it with evidence. TRIGGERS - Use when a veterinary nurse needs a progress review & adjustment for animals in care and their owners in a veterinary practice.
 category: Veterinary Nursing
 license: MIT
 version: 1.0

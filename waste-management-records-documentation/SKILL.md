@@ -1,8 +1,6 @@
 ---
 name: waste-management-records-documentation
-description: |
-  Create and maintain accurate, auditable records for work with households, businesses and councils.
-  TRIGGERS - Use when a waste operations manager needs a records & documentation for households, businesses and councils in waste facilities and collection rounds.
+description: Create and maintain accurate, auditable records for work with households, businesses and councils. TRIGGERS - Use when a waste operations manager needs a records & documentation for households, businesses and councils in waste facilities and collection rounds.
 category: Waste Management
 license: MIT
 version: 1.0

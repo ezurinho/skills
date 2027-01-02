@@ -1,5 +1,5 @@
 ---
-name: moonpay-virtual-account
+name: zo-moonpay-virtual-account
 description: Set up and operate MoonPay virtual accounts on Zo for fiat onramp and offramp flows. Use when the user wants to complete KYC, register payout or deposit details, or move between fiat and supported stablecoins.
 compatibility: Created for Zo Computer
 metadata:

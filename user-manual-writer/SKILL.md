@@ -1,8 +1,6 @@
 ---
 name: user-manual-writer
-description: |
-  Write user manuals with clear instructions, diagrams, and troubleshooting.
-  TRIGGERS - Use when user needs help with user-manual-writer related tasks.
+description: Write user manuals with clear instructions, diagrams, and troubleshooting. TRIGGERS - Use when user needs help with user-manual-writer related tasks.
 category: Content Creation
 version: 1.0
 ---

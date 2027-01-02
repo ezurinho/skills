@@ -1,5 +1,5 @@
 ---
-name: WEB-104-web-bluetooth-handler
+name: web-bluetooth-handler
 description: "Generated Conversational skill for Web Development. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

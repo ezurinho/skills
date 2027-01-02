@@ -1,8 +1,6 @@
 ---
 name: vineyard-management
-description: |
-  Design vineyard management plans with seasonal operations.
-  TRIGGERS - Use when user needs help with vineyard-management related tasks.
+description: Design vineyard management plans with seasonal operations. TRIGGERS - Use when user needs help with vineyard-management related tasks.
 category: Agriculture
 version: 1.0
 ---

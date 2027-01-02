@@ -1,8 +1,6 @@
 ---
 name: welding-tools-equipment-checklist
-description: |
-  Select, check and maintain the tools and equipment a welder relies on.
-  TRIGGERS - Use when a welder needs a tools & equipment checklist for fabrication companies, construction and repair clients in workshops, shipyards and construction sites.
+description: Select, check and maintain the tools and equipment a welder relies on. TRIGGERS - Use when a welder needs a tools & equipment checklist for fabrication companies, construction and repair clients in workshops, shipyards and construction sites.
 category: Welding
 license: MIT
 version: 1.0

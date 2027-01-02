@@ -1,5 +1,5 @@
 ---
-name: building-python-web-apps
+name: web-app-architecture
 description: Provides an opinionated reference architecture for production Python web apps — FastAPI + async SQLAlchemy + Postgres, pydantic-settings config, Stripe billing, server-rendered Jinja or a decoupled SPA, deployed as a single Docker image on a managed platform via Terraform. Use when starting a new SaaS/web app, choosing a stack, structuring routers/services/models, wiring Stripe webhooks, protecting FastAPI docs or OpenAPI routes, setting up config/secrets, reviewing a Terraform plan for a web service or database, or deciding how to deploy.
 ---
 

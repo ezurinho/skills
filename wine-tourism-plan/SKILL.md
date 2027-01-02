@@ -1,8 +1,6 @@
 ---
 name: wine-tourism-plan
-description: |
-  Design wine tourism experiences.
-  TRIGGERS - Use when user needs help with wine-tourism-plan related tasks.
+description: Design wine tourism experiences. TRIGGERS - Use when user needs help with wine-tourism-plan related tasks.
 category: Travel & Tourism
 version: 1.0
 ---

@@ -1,8 +1,6 @@
 ---
 name: vip-tier-system
-description: |
-  Design VIP tier systems with benefits and progression.
-  TRIGGERS - Use when user needs help with vip-tier-system related tasks.
+description: Design VIP tier systems with benefits and progression. TRIGGERS - Use when user needs help with vip-tier-system related tasks.
 category: Ecommerce
 version: 1.0
 ---

@@ -1,7 +1,6 @@
 ---
 name: vastai-prod-checklist
-description: >-
-  Analyze readiness and issue a production go/no-go decision for a Vast.ai renter workload using retained evidence for cost, capacity, security, recovery, observability, and teardown. Use when a release needs production approval. Trigger with: "approve Vast.ai production", "run the Vast.ai launch checklist", "is this Vast.ai workload production ready".
+description: "Analyze readiness and issue a production go/no-go decision for a Vast.ai renter workload using retained evidence for cost, capacity, security, recovery, observability, and teardown. Use when a release needs production approval. Trigger with: \"approve Vast.ai production\", \"run the Vast.ai launch checklist\", \"is this Vast.ai workload production ready\"."
 allowed-tools: Read, Grep, Write, Edit
 version: 2.0.0
 argument-hint: '[release-id-workload-and-slo]'

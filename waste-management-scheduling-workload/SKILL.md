@@ -1,8 +1,6 @@
 ---
 name: waste-management-scheduling-workload
-description: |
-  Plan schedules, caseloads and turnaround times for a waste operations manager in waste facilities and collection rounds.
-  TRIGGERS - Use when a waste operations manager needs a scheduling & workload management for households, businesses and councils in waste facilities and collection rounds.
+description: Plan schedules, caseloads and turnaround times for a waste operations manager in waste facilities and collection rounds. TRIGGERS - Use when a waste operations manager needs a scheduling & workload management for households, businesses and councils in waste facilities and collection rounds.
 category: Waste Management
 license: MIT
 version: 1.0

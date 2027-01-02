@@ -1,14 +1,6 @@
 ---
 name: verify-before-respond
-description: >
-  Use when about to agree with, disagree with, or implement any user statement —
-  proposals ("I want to do X", "should we use Y instead of Z"), opinions
-  ("isn't this redundant?", "X is wrong"), technical judgments, or feedback.
-  Requires investigation (read code, check docs, verify facts) before any
-  verbal acknowledgment or implementation. Forbids reflexive agreement like
-  "You're right", "Yes", "Good point", "Got it". Generalizes the pattern from
-  superpowers' receiving-code-review and verification-before-completion to
-  all user inputs, not just code review or completion claims.
+description: Use when about to agree with, disagree with, or implement any user statement — proposals ("I want to do X", "should we use Y instead of Z"), opinions ("isn't this redundant?", "X is wrong"), technical judgments, or feedback. Requires investigation (read code, check docs, verify facts) before any verbal acknowledgment or implementation. Forbids reflexive agreement like "You're right", "Yes", "Good point", "Got it". Generalizes the pattern from superpowers' receiving-code-review and verification-before-completion to all user inputs, not just code review or completion claims.
 ---
 
 # Verify Before Respond

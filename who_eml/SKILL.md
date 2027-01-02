@@ -1,9 +1,6 @@
 ---
-name: WHO-EML-query
-description: >
-  Query the WHO Model List of Essential Medicines (23rd list, 2023).
-  Use whenever the user asks about essential medicines, WHO-recommended drugs,
-  dosage forms, therapeutic sections, or AWaRe antibiotic classification.
+name: who_eml
+description: Query the WHO Model List of Essential Medicines (23rd list, 2023). Use whenever the user asks about essential medicines, WHO-recommended drugs, dosage forms, therapeutic sections, or AWaRe antibiotic classification.
 ---
 
 # WHO Essential Medicines List Query Skill

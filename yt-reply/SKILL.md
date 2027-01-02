@@ -1,10 +1,6 @@
 ---
 name: yt-reply
-description: >-
-  Reads the comments on the user's YouTube videos in YouTube Studio through
-  Chrome and drafts a reply to each in the user's voice; posts and hearts
-  only after the user says yes. Use for "reply to my comments", "answer my
-  YouTube comments", "what are people saying".
+description: Reads the comments on the user's YouTube videos in YouTube Studio through Chrome and drafts a reply to each in the user's voice; posts and hearts only after the user says yes. Use for "reply to my comments", "answer my YouTube comments", "what are people saying".
 ---
 
 # Reply to your comments

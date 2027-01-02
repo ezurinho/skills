@@ -1,5 +1,5 @@
 ---
-name: photo-relic-editorial
+name: wnby__photo-relic-editorial
 description: "Create distinctive Photo Relic editorial artworks from user-provided photographs: preserve the real photo and pair it with a recognizable, artful abstract relic shaped like memory, modern printmaking, quiet Eastern restraint, and source-derived light. Use when the user asks to turn a photo into minimal art, photographic relic posters, abstract editorial photography, gallery-like photo posters, Douyin-ready art series covers, graphic photo abstraction, afterimage compositions, or similar visual treatments while keeping the original photograph truthful."
 ---
 

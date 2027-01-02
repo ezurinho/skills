@@ -1,8 +1,6 @@
 ---
 name: youth-sports-program
-description: |
-  Design youth sports programs.
-  TRIGGERS - Use when user needs help with youth-sports-program related tasks.
+description: Design youth sports programs. TRIGGERS - Use when user needs help with youth-sports-program related tasks.
 category: Sports & Fitness
 version: 1.0
 ---

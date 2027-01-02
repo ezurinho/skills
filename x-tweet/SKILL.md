@@ -1,11 +1,6 @@
 ---
 name: x-tweet
-description: >
-  Screenshot a tweet/X post as a PNG and/or download a video from it. Use when
-  asked to screenshot an X/Twitter post, capture a tweet as an image, download
-  a Twitter/X video, save a tweet video as MP4, grab a tweet's media, or get a
-  tweet's text and engagement counts as a rendered card. Also triggers on
-  "tweet screenshot", "X post image", "save tweet video", "download X video".
+description: Screenshot a tweet/X post as a PNG and/or download a video from it. Use when asked to screenshot an X/Twitter post, capture a tweet as an image, download a Twitter/X video, save a tweet video as MP4, grab a tweet's media, or get a tweet's text and engagement counts as a rendered card. Also triggers on "tweet screenshot", "X post image", "save tweet video", "download X video".
 ---
 
 # x-tweet

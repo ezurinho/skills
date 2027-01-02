@@ -2,12 +2,7 @@
 name: virtual-desktop-pro
 version: 4.0.0
 homepage: https://github.com/openclaw-skills/virtual-desktop
-description: >
-  Persistent authenticated browser for OpenClaw via kasmweb/chrome Docker sidecar.
-  Principal logs in once via noVNC — sessions saved permanently in Docker volume.
-  Agent navigates any website, clicks, fills forms, extracts data, uploads files,
-  takes screenshots, solves CAPTCHAs autonomously, and analyses pages with Claude Vision.
-  Use when the task requires a real authenticated browser, not a static fetch.
+description: Persistent authenticated browser for OpenClaw via kasmweb/chrome Docker sidecar. Principal logs in once via noVNC — sessions saved permanently in Docker volume. Agent navigates any website, clicks, fills forms, extracts data, uploads files, takes screenshots, solves CAPTCHAs autonomously, and analyses pages with Claude Vision. Use when the task requires a real authenticated browser, not a static fetch.
 metadata:
   openclaw:
     emoji: "🖥️"

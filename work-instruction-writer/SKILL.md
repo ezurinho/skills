@@ -1,8 +1,6 @@
 ---
 name: work-instruction-writer
-description: |
-  Write manufacturing work instructions.
-  TRIGGERS - Use when user needs help with work-instruction-writer related tasks.
+description: Write manufacturing work instructions. TRIGGERS - Use when user needs help with work-instruction-writer related tasks.
 category: Manufacturing
 version: 1.0
 ---

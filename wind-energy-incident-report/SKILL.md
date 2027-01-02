@@ -1,8 +1,6 @@
 ---
 name: wind-energy-incident-report
-description: |
-  Respond to, record and learn from incidents involving energy companies and grid operators in wind farms onshore and offshore.
-  TRIGGERS - Use when a wind turbine technician needs a incident reporting & response for energy companies and grid operators in wind farms onshore and offshore.
+description: Respond to, record and learn from incidents involving energy companies and grid operators in wind farms onshore and offshore. TRIGGERS - Use when a wind turbine technician needs a incident reporting & response for energy companies and grid operators in wind farms onshore and offshore.
 category: Wind Energy
 license: MIT
 version: 1.0

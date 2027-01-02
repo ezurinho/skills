@@ -1,5 +1,5 @@
 ---
-name: stakeholder-radar
+name: vednikolic__stakeholder-radar
 description: "Build evidence-based stakeholder profiles from real artifacts (meeting notes, Slack threads, emails, doc comments, review threads, presentations) and simulate how reviewers will react to a document before the real review. Works on any document: PRDs, proposals, briefs, budgets, strategy docs, design specs, architecture decisions, slide decks, policy changes, roadmaps. Use when the user wants to anticipate objections, prepare for a review or approval meeting, build a stakeholder profile, update a profile with new evidence, run a multi-stakeholder simulation, or audit profile coverage. Trigger on: stakeholder profile, anticipate feedback, review prep, what will [person] push back on, update my [name] profile, simulate a review, stakeholder radar, build a persona from artifacts."
 argument-hint: /build-profile | /update-profile | /simulate | /synthesize | /audit-profile
 user-invocable: true

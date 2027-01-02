@@ -1,8 +1,6 @@
 ---
 name: wedding-planning-tools-equipment-checklist
-description: |
-  Select, check and maintain the tools and equipment a wedding planner relies on.
-  TRIGGERS - Use when a wedding planner needs a tools & equipment checklist for couples and their families in venues, suppliers and planning offices.
+description: Select, check and maintain the tools and equipment a wedding planner relies on. TRIGGERS - Use when a wedding planner needs a tools & equipment checklist for couples and their families in venues, suppliers and planning offices.
 category: Wedding Planning
 license: MIT
 version: 1.0

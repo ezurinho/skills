@@ -1,8 +1,6 @@
 ---
 name: welding-supplies-procurement
-description: |
-  Specify, source and manage the supplies and materials used in workshops, shipyards and construction sites.
-  TRIGGERS - Use when a welder needs a supplies & procurement for fabrication companies, construction and repair clients in workshops, shipyards and construction sites.
+description: Specify, source and manage the supplies and materials used in workshops, shipyards and construction sites. TRIGGERS - Use when a welder needs a supplies & procurement for fabrication companies, construction and repair clients in workshops, shipyards and construction sites.
 category: Welding
 license: MIT
 version: 1.0

@@ -1,8 +1,6 @@
 ---
 name: wellness-technology-plan
-description: |
-  Plan wellness technology.
-  TRIGGERS - Use when user needs help with wellness-technology-plan related tasks.
+description: Plan wellness technology. TRIGGERS - Use when user needs help with wellness-technology-plan related tasks.
 category: Wellness
 version: 1.0
 ---

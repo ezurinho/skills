@@ -1,7 +1,6 @@
 ---
 name: wood-cdm-thermodynamic-closure
-description: |
-  当木材 CDM 只有失效指标、经验 d(kappa) 或“刚度乘 (1-d)”，用户要审计自由能、有效应力、损伤驱动力、耗散、Kuhn-Tucker 条件与卸载/再加载是否闭合时调用。机制尚未冻结先用 wood-cdm-mechanism-router；仅审计六维受损算子转 wood-cdm-damaged-operator-closure。不代替参数标定或 DDSDDE 审计。
+description: 当木材 CDM 只有失效指标、经验 d(kappa) 或“刚度乘 (1-d)”，用户要审计自由能、有效应力、损伤驱动力、耗散、Kuhn-Tucker 条件与卸载/再加载是否闭合时调用。机制尚未冻结先用 wood-cdm-mechanism-router；仅审计六维受损算子转 wood-cdm-damaged-operator-closure。不代替参数标定或 DDSDDE 审计。
 ---
 
 # 木材 CDM 热力学闭包审计

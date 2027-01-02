@@ -1,15 +1,6 @@
 ---
 name: write-post
-description: |
-  Turn a rough brief into a blog deep-dive draft. Takes a topic or brief, gathers the
-  relevant sources, runs one short focused interview to pin down the angle and the
-  claims, then writes a draft to docs/posts/<date>-<slug>.md. The default output is a
-  rich outline — a dense, factual skeleton meant to be rewritten in your own voice —
-  not finished prose. Pass `--draft` for full prose, `--outline` to force the outline.
-  This is the no-BS technical counterpart to `/brag` (which builds a sales/hype
-  showcase page); reach for write-post when the goal is an accurate deep dive.
-  Triggers on `/write-post <topic>`, "write a blog post about", "draft a deep dive on",
-  "help me write a post on".
+description: Turn a rough brief into a blog deep-dive draft. Takes a topic or brief, gathers the relevant sources, runs one short focused interview to pin down the angle and the claims, then writes a draft to docs/posts/<date>-<slug>.md. The default output is a rich outline — a dense, factual skeleton meant to be rewritten in your own voice — not finished prose. Pass `--draft` for full prose, `--outline` to force the outline. This is the no-BS technical counterpart to `/brag` (which builds a sales/hype showcase page); reach for write-post when the goal is an accurate deep dive. Triggers on `/write-post <topic>`, "write a blog post about", "draft a deep dive on", "help me write a post on".
 user_invocable: true
 ---
 

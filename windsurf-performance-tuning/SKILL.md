@@ -1,17 +1,11 @@
 ---
 name: windsurf-performance-tuning
-description: 'Optimize Devin Desktop (formerly Windsurf) IDE performance: indexing speed, Cascade responsiveness,
-  and memory usage.
+description: "'Optimize Devin Desktop (formerly Windsurf) IDE performance: indexing speed, Cascade responsiveness, and memory usage. Use when Windsurf is slow, indexing takes too long, Cascade times out, or the IDE uses too much memory. Trigger with phrases like \"windsurf slow\", \"windsurf performance\", \"optimize windsurf\", \"windsurf memory\", \"cascade slow\", \"indexing slow\". '"
 
-  Use when Windsurf is slow, indexing takes too long, Cascade times out,
 
-  or the IDE uses too much memory.
 
-  Trigger with phrases like "windsurf slow", "windsurf performance",
 
-  "optimize windsurf", "windsurf memory", "cascade slow", "indexing slow".
 
-  '
 allowed-tools: Read, Write, Edit, Grep
 argument-hint: "[scope or requirements]"
 version: 1.12.0

@@ -1,5 +1,5 @@
 ---
-name: image-to-svg
+name: zyipeng__image-to-svg
 description: Convert user-provided raster images into clean editable transparent-background SVG for icons, logos, UI glyphs, wordmarks, text marks, and other flat graphic assets. Use for PNG, JPG, WebP, or screenshot inputs, including non-transparent images whose background must be separated before vector reconstruction, combined logo-and-text lockups, pixel-faithful icon replication, and requests to turn an image icon or logo into SVG. Do not use for ordinary photo vectorization or bitmap-only output.
 ---
 

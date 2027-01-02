@@ -1,5 +1,5 @@
 ---
-name: FIN-054-write-off-policy-writer
+name: write-off-policy-writer
 description: "Generated Conversational skill for Finance. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

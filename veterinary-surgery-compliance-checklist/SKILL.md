@@ -1,8 +1,6 @@
 ---
 name: veterinary-surgery-compliance-checklist
-description: |
-  Check work in a veterinary practice and animal hospital against the laws, standards and codes that govern a veterinary surgeon.
-  TRIGGERS - Use when a veterinary surgeon needs a compliance & standards checklist for animals and their owners in a veterinary practice and animal hospital.
+description: Check work in a veterinary practice and animal hospital against the laws, standards and codes that govern a veterinary surgeon. TRIGGERS - Use when a veterinary surgeon needs a compliance & standards checklist for animals and their owners in a veterinary practice and animal hospital.
 category: Veterinary Surgery
 license: MIT
 version: 1.0

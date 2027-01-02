@@ -1,8 +1,6 @@
 ---
 name: ux-metrics-framework
-description: |
-  Design UX metrics frameworks.
-  TRIGGERS - Use when user needs help with ux-metrics-framework related tasks.
+description: Design UX metrics frameworks. TRIGGERS - Use when user needs help with ux-metrics-framework related tasks.
 category: UX Design
 version: 1.0
 ---

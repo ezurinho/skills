@@ -1,8 +1,6 @@
 ---
 name: vendor-scorecard
-description: |
-  Create vendor scorecards with performance metrics.
-  TRIGGERS - Use when user needs help with vendor-scorecard related tasks.
+description: Create vendor scorecards with performance metrics. TRIGGERS - Use when user needs help with vendor-scorecard related tasks.
 category: Consulting
 version: 1.0
 ---

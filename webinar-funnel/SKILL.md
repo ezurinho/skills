@@ -1,8 +1,6 @@
 ---
 name: webinar-funnel
-description: |
-  Design webinar funnels for lead generation.
-  TRIGGERS - Use when user needs help with webinar-funnel related tasks.
+description: Design webinar funnels for lead generation. TRIGGERS - Use when user needs help with webinar-funnel related tasks.
 category: Sales & Marketing
 version: 1.0
 ---

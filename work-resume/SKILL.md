@@ -1,9 +1,6 @@
 ---
 name: work-resume
-description: >
-  Use when returning to a paused branch — user says "work-resume", "resume",
-  or "go back to that branch". Invoked from main to restore a previously
-  paused work session. Handles multiple paused branches via stack.
+description: Use when returning to a paused branch — user says "work-resume", "resume", or "go back to that branch". Invoked from main to restore a previously paused work session. Handles multiple paused branches via stack.
 ---
 
 # work-resume

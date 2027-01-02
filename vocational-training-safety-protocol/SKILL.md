@@ -1,8 +1,6 @@
 ---
 name: vocational-training-safety-protocol
-description: |
-  Work safely in training centres, workplaces and online: a practical safety protocol for a vocational trainer and assessor and apprentices, trainees and employers.
-  TRIGGERS - Use when a vocational trainer and assessor needs a safety protocol for apprentices, trainees and employers in training centres, workplaces and online.
+description: "Work safely in training centres, workplaces and online: a practical safety protocol for a vocational trainer and assessor and apprentices, trainees and employers. TRIGGERS - Use when a vocational trainer and assessor needs a safety protocol for apprentices, trainees and employers in training centres, workplaces and online."
 category: Vocational Training
 license: MIT
 version: 1.0

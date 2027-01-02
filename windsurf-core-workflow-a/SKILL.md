@@ -1,16 +1,10 @@
 ---
 name: windsurf-core-workflow-a
-description: 'Execute Devin Desktop''s primary workflow: Cascade Code mode for multi-file
-  agentic coding.
+description: "'Execute Devin Desktop''s primary workflow: Cascade Code mode for multi-file agentic coding. Use when building features, refactoring across files, or performing complex code tasks. Trigger with phrases like \"windsurf cascade write\", \"windsurf agentic coding\", \"windsurf multi-file edit\", \"cascade code mode\", \"windsurf build feature\". '"
 
-  Use when building features, refactoring across files, or performing complex code
-  tasks.
 
-  Trigger with phrases like "windsurf cascade write", "windsurf agentic coding",
 
-  "windsurf multi-file edit", "cascade code mode", "windsurf build feature".
 
-  '
 allowed-tools: Read, Write, Edit, Bash(npm:*), Grep
 argument-hint: "[scope or requirements]"
 version: 1.12.0

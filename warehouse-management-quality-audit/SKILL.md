@@ -1,8 +1,6 @@
 ---
 name: warehouse-management-quality-audit
-description: |
-  Audit the quality of warehouse manager work in warehouses and distribution centres and drive measurable improvement.
-  TRIGGERS - Use when a warehouse manager needs a quality audit for retailers, manufacturers and distribution clients in warehouses and distribution centres.
+description: Audit the quality of warehouse manager work in warehouses and distribution centres and drive measurable improvement. TRIGGERS - Use when a warehouse manager needs a quality audit for retailers, manufacturers and distribution clients in warehouses and distribution centres.
 category: Warehouse Management
 license: MIT
 version: 1.0

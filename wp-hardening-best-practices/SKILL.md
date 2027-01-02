@@ -1,11 +1,6 @@
 ---
 name: wp-hardening-best-practices
-description: >
-  Use when configuring or hardening a WordPress site, editing wp-config.php, writing
-  .htaccess or nginx rules, setting file permissions, or advising on deployment security.
-  Covers security keys, DISALLOW_FILE_EDIT, FORCE_SSL_ADMIN, disabling debug output,
-  blocking PHP execution in uploads, protecting sensitive files, and least-privilege file
-  permissions. Apply proactively when setting up or reviewing a site's configuration.
+description: Use when configuring or hardening a WordPress site, editing wp-config.php, writing .htaccess or nginx rules, setting file permissions, or advising on deployment security. Covers security keys, DISALLOW_FILE_EDIT, FORCE_SSL_ADMIN, disabling debug output, blocking PHP execution in uploads, protecting sensitive files, and least-privilege file permissions. Apply proactively when setting up or reviewing a site's configuration.
 compatibility: "Examples generally use PHP 7.4 syntax; check each API against target WordPress/PHP versions. Use maintained WordPress and supported PHP in production. Shell examples require their named tools."
 license: MIT
 metadata:

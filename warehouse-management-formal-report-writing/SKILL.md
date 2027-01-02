@@ -1,8 +1,6 @@
 ---
 name: warehouse-management-formal-report-writing
-description: |
-  Write formal reports as a warehouse manager that stand up to scrutiny from any reader.
-  TRIGGERS - Use when a warehouse manager needs a formal report writing for retailers, manufacturers and distribution clients in warehouses and distribution centres.
+description: Write formal reports as a warehouse manager that stand up to scrutiny from any reader. TRIGGERS - Use when a warehouse manager needs a formal report writing for retailers, manufacturers and distribution clients in warehouses and distribution centres.
 category: Warehouse Management
 license: MIT
 version: 1.0

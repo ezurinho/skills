@@ -1,8 +1,6 @@
 ---
 name: water-treatment-stakeholder-presentation
-description: |
-  Present water treatment operator findings and proposals to decision-makers and stakeholders.
-  TRIGGERS - Use when a water treatment operator needs a stakeholder presentation for the public, via water companies in treatment works and pumping stations.
+description: Present water treatment operator findings and proposals to decision-makers and stakeholders. TRIGGERS - Use when a water treatment operator needs a stakeholder presentation for the public, via water companies in treatment works and pumping stations.
 category: Water Treatment
 license: MIT
 version: 1.0

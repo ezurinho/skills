@@ -1,8 +1,6 @@
 ---
 name: warranty-clause-design
-description: |
-  Design warranty clauses for agreements.
-  TRIGGERS - Use when user needs help with warranty-clause-design related tasks.
+description: Design warranty clauses for agreements. TRIGGERS - Use when user needs help with warranty-clause-design related tasks.
 category: Legal
 version: 1.0
 ---

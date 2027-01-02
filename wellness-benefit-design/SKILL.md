@@ -1,8 +1,6 @@
 ---
 name: wellness-benefit-design
-description: |
-  Design employee wellness benefits.
-  TRIGGERS - Use when user needs help with wellness-benefit-design related tasks.
+description: Design employee wellness benefits. TRIGGERS - Use when user needs help with wellness-benefit-design related tasks.
 category: HR & People
 version: 1.0
 ---

@@ -1,11 +1,6 @@
 ---
 name: xp-app-debugger
-description: >
-  Debug Enonic XP application errors. Analyzes build failures (Gradle,
-  TypeScript) and server runtime errors (Nashorn/JS stack traces in
-  server.log). Use when the user asks to debug, troubleshoot, or fix
-  errors in an XP app, or pastes XP log output containing ERROR or
-  WARN entries.
+description: Debug Enonic XP application errors. Analyzes build failures (Gradle, TypeScript) and server runtime errors (Nashorn/JS stack traces in server.log). Use when the user asks to debug, troubleshoot, or fix errors in an XP app, or pastes XP log output containing ERROR or WARN entries.
 allowed-tools: Bash(tail:*) Bash(grep:*) Bash(lsof:*) Bash(pgrep:*) Bash(curl:*) Bash(./gradlew:*) Bash(enonic:*) Read Edit Grep Glob
 metadata:
   author: enonic

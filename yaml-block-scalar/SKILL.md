@@ -1,8 +1,6 @@
 ---
 name: yaml-block-scalar
-description: >-
-  Folded description that spans
-  several lines.
+description: Folded description that spans several lines.
 metadata:
   notes: |
     Literal block

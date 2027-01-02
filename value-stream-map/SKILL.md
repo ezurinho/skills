@@ -1,8 +1,6 @@
 ---
 name: value-stream-map
-description: |
-  Create value stream maps identifying waste and flow.
-  TRIGGERS - Use when user needs help with value-stream-map related tasks.
+description: Create value stream maps identifying waste and flow. TRIGGERS - Use when user needs help with value-stream-map related tasks.
 category: Operations
 version: 1.0
 ---

@@ -1,5 +1,5 @@
 ---
-name: zerotoken-openclaw
+name: zerotoken
 description: Use when using ZeroToken MCP via OpenClaw for browser automation, trajectory recording and low-token replay, especially for recurring or scheduled browser tasks.
 ---
 

@@ -1,14 +1,8 @@
 ---
 name: youdotcom-api
-description: >
-  Integrate You.com APIs (Research, Search, Contents) into any language using
-  direct HTTP calls — no SDK required.
+description: "Integrate You.com APIs (Research, Search, Contents) into any language using direct HTTP calls — no SDK required. - MANDATORY TRIGGERS: YDC API, You.com API integration, ydc-api, direct API integration, no SDK, Research API, youdotcom API, you.com REST API - Use when: developer wants to call You.com APIs directly without an SDK wrapper"
 
-  - MANDATORY TRIGGERS: YDC API, You.com API integration, ydc-api, direct API
-  integration, no SDK, Research API, youdotcom API, you.com REST API
 
-  - Use when: developer wants to call You.com APIs directly without an SDK
-  wrapper
 license: MIT
 compatibility: Any language with HTTP client support (curl, fetch, requests, httpx, etc.)
 allowed-tools: Read Write Edit Bash(pip:install) Bash(npm:install) Bash(bun:add)

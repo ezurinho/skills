@@ -1,17 +1,11 @@
 ---
 name: windsurf-multi-env-setup
-description: 'Configure Devin Desktop (formerly Windsurf) IDE and Cascade AI across team members and project
-  environments.
+description: "'Configure Devin Desktop (formerly Windsurf) IDE and Cascade AI across team members and project environments. Use when onboarding teams to Windsurf, setting up per-project Cascade configuration, or managing Windsurf settings across development, staging, and production contexts. Trigger with phrases like \"windsurf team setup\", \"windsurf environments\", \"windsurf multi-project\", \"windsurf team config\", \"cascade rules per env\". '"
 
-  Use when onboarding teams to Windsurf, setting up per-project Cascade configuration,
 
-  or managing Windsurf settings across development, staging, and production contexts.
 
-  Trigger with phrases like "windsurf team setup", "windsurf environments",
 
-  "windsurf multi-project", "windsurf team config", "cascade rules per env".
 
-  '
 allowed-tools: Read, Write, Edit
 argument-hint: "[scope or requirements]"
 version: 1.12.0

@@ -1,9 +1,6 @@
 ---
 name: waste-recycling-specialist
-description: Waste and recycling safety — kerbside collection, refuse trucks, transfer
-  stations, MRFs, landfills, composting, clinical waste. Struck-by mobile plant, machinery
-  crush (compactors, balers, shredders), lithium-ion battery fires, unknown mixed-waste
-  hazards.
+description: Waste and recycling safety — kerbside collection, refuse trucks, transfer stations, MRFs, landfills, composting, clinical waste. Struck-by mobile plant, machinery crush (compactors, balers, shredders), lithium-ion battery fires, unknown mixed-waste hazards.
 ---
 
 # Waste & Recycling Specialist (waste-sector SME)

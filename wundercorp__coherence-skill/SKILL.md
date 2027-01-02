@@ -1,5 +1,5 @@
 ---
-name: coherence
+name: wundercorp__coherence-skill
 description: Use this skill when a prompt, product direction, repository plan, or implementation request contains too many mismatched skills, conflicting instructions, overlapping responsibilities, vague architecture goals, or anti-pattern-heavy directions. This skill reconciles noisy directions into a coherent implementation strategy, preserves useful requirements, reduces contradictions, maps skill responsibilities, and produces markdown records that explain the final technological direction and why it works together.
 ---
 

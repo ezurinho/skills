@@ -2,7 +2,7 @@
 name: whisperx-captions
 description: "Run word-level forced phoneme alignment and multi-speaker diarization using WhisperX (BSD-2-Clause, faster-whisper backend). Includes triage against faster-whisper, OpenAI Whisper, and Microsoft VibeVoice-ASR for accurate synced subtitles and long-form meeting transcripts."
 category: voice-agents
-risk: safe
+risk: low
 source: local-original
 author: "Vie Agentic Skill contributors"
 license: MIT

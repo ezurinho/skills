@@ -1,10 +1,6 @@
 ---
 name: yt-stats
-description: >-
-  A weekly report from YouTube Studio through Chrome: views, watch time,
-  how often people click the thumbnail, subscribers, the best and worst
-  video, and what to repeat. Use for "how is my channel doing", "weekly
-  YouTube report", "my YouTube stats".
+description: "A weekly report from YouTube Studio through Chrome: views, watch time, how often people click the thumbnail, subscribers, the best and worst video, and what to repeat. Use for \"how is my channel doing\", \"weekly YouTube report\", \"my YouTube stats\"."
 ---
 
 # This week on your channel

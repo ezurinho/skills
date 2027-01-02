@@ -1,5 +1,5 @@
 ---
-name: "wide_research"
+name: wide-research
 description: "Use when the user needs broad parallel research across many independent inputs with a shared output schema."
 metadata: { "includeInPrompt": false }
 ---

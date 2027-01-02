@@ -1,8 +1,6 @@
 ---
 name: vet-telemedicine-setup
-description: |
-  Set up veterinary telemedicine services.
-  TRIGGERS - Use when user needs help with vet-telemedicine-setup related tasks.
+description: Set up veterinary telemedicine services. TRIGGERS - Use when user needs help with vet-telemedicine-setup related tasks.
 category: Veterinary
 version: 1.0
 ---

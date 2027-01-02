@@ -1,8 +1,6 @@
 ---
 name: water-treatment-records-documentation
-description: |
-  Create and maintain accurate, auditable records for work with the public, via water companies.
-  TRIGGERS - Use when a water treatment operator needs a records & documentation for the public, via water companies in treatment works and pumping stations.
+description: Create and maintain accurate, auditable records for work with the public, via water companies. TRIGGERS - Use when a water treatment operator needs a records & documentation for the public, via water companies in treatment works and pumping stations.
 category: Water Treatment
 license: MIT
 version: 1.0

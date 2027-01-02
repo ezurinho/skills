@@ -1,9 +1,6 @@
 ---
 name: vercel-install-auth
-description: >-
-  Install the Vercel CLI and log in or set a CI access token, link a project, pull environment
-  variables and test API access; fix token and team errors. Use when setting up Vercel on a machine
-  or build runner. Trigger with "install vercel", "vercel login", "vercel token", "vercel link".
+description: Install the Vercel CLI and log in or set a CI access token, link a project, pull environment variables and test API access; fix token and team errors. Use when setting up Vercel on a machine or build runner. Trigger with "install vercel", "vercel login", "vercel token", "vercel link".
 allowed-tools: Read, Write, Edit, Bash(npm:*), Bash(npx:*), Bash(vercel:*), Grep
 version: 1.22.0
 license: MIT

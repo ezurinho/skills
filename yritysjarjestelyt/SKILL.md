@@ -1,16 +1,6 @@
 ---
 name: yritysjarjestelyt
-description: >
-  Yritysjärjestelyjen oikeudellinen jäsennys Suomen oikeuden mukaan:
-  osakekauppa, liiketoimintakauppa, sulautuminen, jakautuminen ja
-  oikeudellinen due diligence. Käytä tätä skilliä, kun käyttäjä valmistelee,
-  arvioi tai dokumentoi yrityskauppaa tai -järjestelyä, vertailee
-  osakekauppaa ja liiketoimintakauppaa, suunnittelee sulautumista tai
-  jakautumista, laatii tai käy läpi due diligence -listaa, kauppakirjaa
-  (SPA/APA) tai aiesopimusta, tai kysyy yrityskauppavalvonnasta. Triggeröi
-  sanoista: yrityskauppa, yritysjärjestely, osakekauppa, liiketoimintakauppa,
-  sulautuminen, fuusio, jakautuminen, due diligence, DD, SPA, APA, term
-  sheet, aiesopimus, LOI, closing, kilpailuviranomainen, KKV.
+description: "Yritysjärjestelyjen oikeudellinen jäsennys Suomen oikeuden mukaan: osakekauppa, liiketoimintakauppa, sulautuminen, jakautuminen ja oikeudellinen due diligence. Käytä tätä skilliä, kun käyttäjä valmistelee, arvioi tai dokumentoi yrityskauppaa tai -järjestelyä, vertailee osakekauppaa ja liiketoimintakauppaa, suunnittelee sulautumista tai jakautumista, laatii tai käy läpi due diligence -listaa, kauppakirjaa (SPA/APA) tai aiesopimusta, tai kysyy yrityskauppavalvonnasta. Triggeröi sanoista: yrityskauppa, yritysjärjestely, osakekauppa, liiketoimintakauppa, sulautuminen, fuusio, jakautuminen, due diligence, DD, SPA, APA, term sheet, aiesopimus, LOI, closing, kilpailuviranomainen, KKV."
 ---
 
 # Yritysjärjestelyt — rakenne, due diligence ja toteutus

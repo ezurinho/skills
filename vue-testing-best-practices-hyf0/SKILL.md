@@ -1,5 +1,5 @@
 ---
-name: vue-testing-best-practices
+name: vue-testing-best-practices-hyf0
 version: 1.0.0
 license: MIT
 author: github.com/vuejs-ai

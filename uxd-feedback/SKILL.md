@@ -1,10 +1,7 @@
 ---
 name: uxd-feedback
 version: 0.1.0
-description: >-
-  Collect and route feedback about UXD skills, workflows, plugins, or tools.
-  Use when someone wants to share feedback directly or a workflow offers an
-  optional feedback handoff.
+description: Collect and route feedback about UXD skills, workflows, plugins, or tools. Use when someone wants to share feedback directly or a workflow offers an optional feedback handoff.
 disable-model-invocation: true
 audience: "People sharing feedback about UXD workflows, skills, plugins, or tools"
 inputs: "The feedback and any workflow, phase, check, tool, or version context already provided"

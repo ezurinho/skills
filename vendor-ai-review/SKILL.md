@@ -1,11 +1,6 @@
 ---
 name: vendor-ai-review
-description: >
-  Review vendor AI terms — agreement, addendum, or ToS AI provisions — against your
-  governance positions; flag training-on-data, liability, model changes, and AI policy
-  consistency. Use when user says "review this AI agreement", "check OpenAI terms",
-  "what did we agree to with [vendor]", "vendor sent an AI addendum", "is this AI
-  contract okay", or attaches vendor AI terms.
+description: Review vendor AI terms — agreement, addendum, or ToS AI provisions — against your governance positions; flag training-on-data, liability, model changes, and AI policy consistency. Use when user says "review this AI agreement", "check OpenAI terms", "what did we agree to with [vendor]", "vendor sent an AI addendum", "is this AI contract okay", or attaches vendor AI terms.
 argument-hint: "[vendor name, or attach the contract]"
 ---
 

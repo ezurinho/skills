@@ -1,5 +1,5 @@
 ---
-name: workwork
+name: work-work
 description: Academic review writer and formatting assistant for Chinese academic papers. Use this skill when users need to format, check, and refine academic literature reviews, reference lists, or generate compliant Word documents according to Chinese academic standards.
 ---
 

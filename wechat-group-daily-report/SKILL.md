@@ -1,9 +1,6 @@
 ---
 name: wechat-group-daily-report
-description: >-
-  生成微信群聊可视化日报（Markdown 聊天记录 + Agent 结构化分析 + HTML/PNG）。
-  WeChatDaily 项目专用 Skill。当用户提到微信群日报、群聊报告、群分析、
-  导出群聊天记录、生成 HTML 群报时使用。
+description: 生成微信群聊可视化日报（Markdown 聊天记录 + Agent 结构化分析 + HTML/PNG）。 WeChatDaily 项目专用 Skill。当用户提到微信群日报、群聊报告、群分析、 导出群聊天记录、生成 HTML 群报时使用。
 ---
 
 # 微信群聊日报生成

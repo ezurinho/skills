@@ -1,8 +1,6 @@
 ---
 name: vocational-training-emergency-procedure
-description: |
-  Respond to emergencies in training centres, workplaces and online calmly, in role and in the right order.
-  TRIGGERS - Use when a vocational trainer and assessor needs a emergency response procedure for apprentices, trainees and employers in training centres, workplaces and online.
+description: Respond to emergencies in training centres, workplaces and online calmly, in role and in the right order. TRIGGERS - Use when a vocational trainer and assessor needs a emergency response procedure for apprentices, trainees and employers in training centres, workplaces and online.
 category: Vocational Training
 license: MIT
 version: 1.0

@@ -1,8 +1,6 @@
 ---
 name: whitepaper-writer
-description: |
-  Write authoritative whitepapers with research, analysis, and recommendations.
-  TRIGGERS - Use when user needs help with whitepaper-writer related tasks.
+description: Write authoritative whitepapers with research, analysis, and recommendations. TRIGGERS - Use when user needs help with whitepaper-writer related tasks.
 category: Content Creation
 version: 1.0
 ---

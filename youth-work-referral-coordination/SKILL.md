@@ -1,8 +1,6 @@
 ---
 name: youth-work-referral-coordination
-description: |
-  Refer young people and their communities onward and coordinate with other professionals and services.
-  TRIGGERS - Use when a youth worker needs a referral & coordination for young people and their communities in youth centres, schools and outreach settings.
+description: Refer young people and their communities onward and coordinate with other professionals and services. TRIGGERS - Use when a youth worker needs a referral & coordination for young people and their communities in youth centres, schools and outreach settings.
 category: Youth Work
 license: MIT
 version: 1.0

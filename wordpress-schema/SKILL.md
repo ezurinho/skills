@@ -1,5 +1,5 @@
 ---
-name: seo-11-wordpress-schema
+name: wordpress-schema
 description: WordPress schema (SEO). Use when the request involves: wordpress schema. Not for topics owned by sibling SEO skills or other categories; routed by seo-master.
 ---
 

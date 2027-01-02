@@ -1,5 +1,5 @@
 ---
-name: deployment-config-guide
+name: user-simulator
 description: Ask for missing deployment settings and summarize the requested configuration without deploying it.
 ---
 

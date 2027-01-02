@@ -1,17 +1,6 @@
 ---
 name: ymparistolupa-ja-valvonta
-description: >
-  Ympäristöluvat, ilmoitukset ja valvonta Suomen ympäristönsuojelulain
-  (527/2014) mukaan. Käytä tätä skilliä, kun käyttäjä arvioi toiminnan
-  luvanvaraisuutta tai luvan muutostarvetta, valmistelee tai jäsentää
-  ympäristölupahakemusta tai vesilupaa, arvioi YVA-menettelyn tarvetta,
-  laatii muistutusta tai lausuntoa lupahankkeesta, valittaa
-  lupapäätöksestä tai vastaa valvontaviranomaisen (Lupa- ja
-  valvontavirasto, kunnan ympäristönsuojeluviranomainen)
-  selvityspyyntöön tai hallintopakkoon. Triggeröi sanoista:
-  ympäristölupa, vesilupa, luvanvaraisuus, YVA, Natura-arviointi,
-  lupamääräys, BAT, muistutus, kuulutus, hallintopakko, uhkasakko,
-  Lupa- ja valvontavirasto, LVV, päästöraja.
+description: "Ympäristöluvat, ilmoitukset ja valvonta Suomen ympäristönsuojelulain (527/2014) mukaan. Käytä tätä skilliä, kun käyttäjä arvioi toiminnan luvanvaraisuutta tai luvan muutostarvetta, valmistelee tai jäsentää ympäristölupahakemusta tai vesilupaa, arvioi YVA-menettelyn tarvetta, laatii muistutusta tai lausuntoa lupahankkeesta, valittaa lupapäätöksestä tai vastaa valvontaviranomaisen (Lupa- ja valvontavirasto, kunnan ympäristönsuojeluviranomainen) selvityspyyntöön tai hallintopakkoon. Triggeröi sanoista: ympäristölupa, vesilupa, luvanvaraisuus, YVA, Natura-arviointi, lupamääräys, BAT, muistutus, kuulutus, hallintopakko, uhkasakko, Lupa- ja valvontavirasto, LVV, päästöraja."
 ---
 
 # Ympäristölupa ja valvonta

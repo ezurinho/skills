@@ -1,15 +1,6 @@
 ---
 name: vllm-weekly-progress-report
-description: >
-  Write the user's weekly vLLM progress report for the work-group meeting: query with gh every PR
-  the user created (in any repository, e.g. vllm-project/vllm and Inferact/amd-kernels) from last
-  week's Tuesday up to now, keep draft / open / merged PRs (closed-unmerged ones are dropped), plus
-  every PR still open now even if it was created earlier, and put them one per row into an English Markdown table with the columns Owner (always "Shen,
-  Shanshan") / PR Link / Progress this week / Current issue / blocker / Performance evidence /
-  Next plan, each cell 1-2 plain-text sentences; uncertain cells are asked one by one (the user may
-  say to leave a cell blank); ends with a short English summary of the week. Saved to this skill's
-  outputs/ directory, one sub-directory per run. Invoked manually, e.g. "/vllm-weekly-progress-report", "帮我写本周的工作周报",
-  "生成这周组会汇报的 PR 进展表", "write my weekly progress report".
+description: "Write the user's weekly vLLM progress report for the work-group meeting: query with gh every PR the user created (in any repository, e.g. vllm-project/vllm and Inferact/amd-kernels) from last week's Tuesday up to now, keep draft / open / merged PRs (closed-unmerged ones are dropped), plus every PR still open now even if it was created earlier, and put them one per row into an English Markdown table with the columns Owner (always \"Shen, Shanshan\") / PR Link / Progress this week / Current issue / blocker / Performance evidence / Next plan, each cell 1-2 plain-text sentences; uncertain cells are asked one by one (the user may say to leave a cell blank); ends with a short English summary of the week. Saved to this skill's outputs/ directory, one sub-directory per run. Invoked manually, e.g. \"/vllm-weekly-progress-report\", \"帮我写本周的工作周报\", \"生成这周组会汇报的 PR 进展表\", \"write my weekly progress report\"."
 ---
 
 # vLLM 每周工作进展汇报

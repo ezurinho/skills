@@ -1,10 +1,6 @@
 ---
 name: ux-verification
-description: >-
-  Before handing a UI change to a person, have fresh-context agents use the
-  running app as a user would, in a real browser, and report what is broken
-  with evidence; reproduce, fix and re-check before the handoff. Use after a
-  UI change passes its own checks; skip changes nothing renders.
+description: Before handing a UI change to a person, have fresh-context agents use the running app as a user would, in a real browser, and report what is broken with evidence; reproduce, fix and re-check before the handoff. Use after a UI change passes its own checks; skip changes nothing renders.
 ---
 
 # UX verification

@@ -1,8 +1,6 @@
 ---
 name: veterinary-surgery-emergency-procedure
-description: |
-  Respond to emergencies in a veterinary practice and animal hospital calmly, in role and in the right order.
-  TRIGGERS - Use when a veterinary surgeon needs a emergency response procedure for animals and their owners in a veterinary practice and animal hospital.
+description: Respond to emergencies in a veterinary practice and animal hospital calmly, in role and in the right order. TRIGGERS - Use when a veterinary surgeon needs a emergency response procedure for animals and their owners in a veterinary practice and animal hospital.
 category: Veterinary Surgery
 license: MIT
 version: 1.0

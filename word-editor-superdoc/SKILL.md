@@ -1,5 +1,5 @@
 ---
-name: docx-processing-superdoc
+name: word-editor-superdoc
 description: Edit, query, and transform Word documents with the SuperDoc CLI v1 operation surface. Use when the user asks to read, search, modify, comment, or review changes in .docx files.
 metadata:
   author: Superdoc

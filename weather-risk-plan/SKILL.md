@@ -1,8 +1,6 @@
 ---
 name: weather-risk-plan
-description: |
-  Create weather risk management plans for farming operations.
-  TRIGGERS - Use when user needs help with weather-risk-plan related tasks.
+description: Create weather risk management plans for farming operations. TRIGGERS - Use when user needs help with weather-risk-plan related tasks.
 category: Agriculture
 version: 1.0
 ---

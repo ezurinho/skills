@@ -1,10 +1,6 @@
 ---
 name: xingai-docs-pack
-description: >-
-  Creates any missing XingAI ADRs, tech blog posts, enterprise design articles,
-  and AI-Learning Wiki pages for the current product/change, then commits and
-  pushes to git. Use when the user asks for missing docs, a docs pack, ADR +
-  blog + design + wiki sync, documentation catch-up, or /xingai-docs-pack.
+description: Creates any missing XingAI ADRs, tech blog posts, enterprise design articles, and AI-Learning Wiki pages for the current product/change, then commits and pushes to git. Use when the user asks for missing docs, a docs pack, ADR + blog + design + wiki sync, documentation catch-up, or /xingai-docs-pack.
 ---
 
 # XingAI Docs Pack — Missing ADR / Blog / Design / Wiki + Push

@@ -1,8 +1,6 @@
 ---
 name: vendor-risk-assessment
-description: |
-  Assess vendor risks with security and compliance evaluation.
-  TRIGGERS - Use when user needs help with vendor-risk-assessment related tasks.
+description: Assess vendor risks with security and compliance evaluation. TRIGGERS - Use when user needs help with vendor-risk-assessment related tasks.
 category: Finance
 version: 1.0
 ---

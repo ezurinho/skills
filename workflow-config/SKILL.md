@@ -1,4 +1,5 @@
 ---
+name: workflow-config
 description: Resolves the configuration every agentic-coding agent runs on. Reads the repo's WORKFLOW.md, then AGENTS.md / CLAUDE.md / CONTRIBUTING.md, then discovers the best-practice skills in the session that fit the codebase, then falls back to documented defaults. Also generates a WORKFLOW.md for a repo that has none. Run first in every coder, reviewer and janitor run, or interactively to set up a repository for the loop.
 ---
 

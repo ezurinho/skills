@@ -1,11 +1,7 @@
 ---
 name: zerotier
 version: 1.0.0
-description: >
-  ZeroTier software-defined networking reference. Virtual Ethernet
-  (Layer 2) anywhere. Covers network creation, flow rules, DNS,
-  Ethernet bridging to physical LANs, self-hosted controller,
-  Docker deployment, and Tailscale comparison guide.
+description: ZeroTier software-defined networking reference. Virtual Ethernet (Layer 2) anywhere. Covers network creation, flow rules, DNS, Ethernet bridging to physical LANs, self-hosted controller, Docker deployment, and Tailscale comparison guide.
 author: BytesAgain
 homepage: https://bytesagain.com
 source: https://github.com/bytesagain/ai-skills

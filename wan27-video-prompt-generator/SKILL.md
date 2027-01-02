@@ -1,12 +1,6 @@
 ---
 name: wan27-video-prompt-generator
-description: >
-  Generates production-ready Wan 2.7 video prompts from reference images,
-  reference videos, and basic creative ideas. Use when a user wants to
-  create, clone, or adapt a video using Wan 2.7 — including text-to-video,
-  image-to-video, video-extend, and instruction-based video editing workflows.
-  Triggers: "make a video of", "clone this video", "animate this image",
-  "create a Wan prompt", "video from reference", "I want a video that looks like".
+description: "Generates production-ready Wan 2.7 video prompts from reference images, reference videos, and basic creative ideas. Use when a user wants to create, clone, or adapt a video using Wan 2.7 — including text-to-video, image-to-video, video-extend, and instruction-based video editing workflows. Triggers: \"make a video of\", \"clone this video\", \"animate this image\", \"create a Wan prompt\", \"video from reference\", \"I want a video that looks like\"."
 version: 1.0.0
 ---
 

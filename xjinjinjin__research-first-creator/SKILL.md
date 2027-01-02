@@ -1,5 +1,5 @@
 ---
-name: research-first-creator
+name: xjinjinjin__research-first-creator
 description: Research-first design gate for creating or substantially updating Agent Skills. Use whenever the user asks to create, build, design, make, improve, rewrite, optimize, expand, or troubleshoot a Skill/SKILL.md/workflow skill, unless the user explicitly says to skip the research gate. Before implementation, require fresh multi-source research, audit similar existing skills, extract expert practice and failure modes, show research findings, conduct at least three non-redundant decision rounds, issue a Design Freeze, then hand off to the available skill-creator/builder for implementation, validation, and packaging.
 ---
 

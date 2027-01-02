@@ -1,8 +1,6 @@
 ---
 name: window-installation-spec
-description: |
-  Write window installation specs.
-  TRIGGERS - Use when user needs help with window-installation-spec related tasks.
+description: Write window installation specs. TRIGGERS - Use when user needs help with window-installation-spec related tasks.
 category: Construction
 version: 1.0
 ---

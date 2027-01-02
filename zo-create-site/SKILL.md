@@ -1,5 +1,5 @@
 ---
-name: create-site
+name: zo-create-site
 description: Create a site hosted on your Zo server. Private by default, publish with a click.
 metadata:
   author: Zo

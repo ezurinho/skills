@@ -1,5 +1,5 @@
 ---
-name: wp-content-research-writer
+name: wp_content_research_writer
 version: "1.0.0"
 description: "Research-to-publish pipeline. Researches a topic with Tavily, deep-reads sources with Firecrawl, drafts a cited WordPress post, and hands off to the draft-first publish flow."
 use_cases:

@@ -1,8 +1,6 @@
 ---
 name: veterinary-surgery-intake-assessment
-description: |
-  Run a structured intake and initial assessment for animals and their owners in a veterinary practice and animal hospital.
-  TRIGGERS - Use when a veterinary surgeon needs a intake & initial assessment for animals and their owners in a veterinary practice and animal hospital.
+description: Run a structured intake and initial assessment for animals and their owners in a veterinary practice and animal hospital. TRIGGERS - Use when a veterinary surgeon needs a intake & initial assessment for animals and their owners in a veterinary practice and animal hospital.
 category: Veterinary Surgery
 license: MIT
 version: 1.0

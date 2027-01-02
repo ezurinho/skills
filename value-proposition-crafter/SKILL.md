@@ -1,5 +1,5 @@
 ---
-name: MAR-020-value-proposition-crafter
+name: value-proposition-crafter
 description: "Generated Transformative skill for Marketing. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

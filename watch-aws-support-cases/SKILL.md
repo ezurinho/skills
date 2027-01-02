@@ -1,10 +1,6 @@
 ---
 name: watch-aws-support-cases
-description: >
-  Use when watching open AWS Support cases, tracking case resolution, or getting notified about
-  status or severity changes. Requires Business or Enterprise support plan. Triggers on
-  "watch support case", "monitor AWS support", "track support ticket", "notify on support
-  reply", "watch case status", or any request to monitor AWS Support cases.
+description: Use when watching open AWS Support cases, tracking case resolution, or getting notified about status or severity changes. Requires Business or Enterprise support plan. Triggers on "watch support case", "monitor AWS support", "track support ticket", "notify on support reply", "watch case status", or any request to monitor AWS Support cases.
 ---
 
 # AWS Support Case Watcher

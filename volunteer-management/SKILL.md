@@ -1,8 +1,6 @@
 ---
 name: volunteer-management
-description: |
-  Create volunteer management systems and procedures.
-  TRIGGERS - Use when user needs help with volunteer-management related tasks.
+description: Create volunteer management systems and procedures. TRIGGERS - Use when user needs help with volunteer-management related tasks.
 category: Nonprofit
 version: 1.0
 ---

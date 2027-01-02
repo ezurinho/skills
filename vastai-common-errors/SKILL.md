@@ -1,7 +1,6 @@
 ---
 name: vastai-common-errors
-description: >-
-  Classify Vast.ai authentication, offer, instance-state, SSH, image, credit, and API failures before choosing a recovery action. Use when automation is stuck or a GPU workload cannot start. Trigger with: "diagnose Vast.ai", "why is my instance scheduling", "fix a Vast.ai CLI error".
+description: "Classify Vast.ai authentication, offer, instance-state, SSH, image, credit, and API failures before choosing a recovery action. Use when automation is stuck or a GPU workload cannot start. Trigger with: \"diagnose Vast.ai\", \"why is my instance scheduling\", \"fix a Vast.ai CLI error\"."
 allowed-tools: Read, Grep, Write, Edit
 version: 2.0.0
 argument-hint: '[command-instance-id-and-redacted-error]'

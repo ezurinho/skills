@@ -1,10 +1,6 @@
 ---
 name: xbsl-validate
-description: >
-  Read-only validation for 1С:Предприятие.Элемент YAML metadata files. Use when
-  Codex needs to check project `.yaml` files, fixture trees, examples, or
-  generated artifacts against xbsl-meta-add coverage, common invariants, and
-  type grammar without running 1С or modifying inputs.
+description: Read-only validation for 1С:Предприятие.Элемент YAML metadata files. Use when Codex needs to check project `.yaml` files, fixture trees, examples, or generated artifacts against xbsl-meta-add coverage, common invariants, and type grammar without running 1С or modifying inputs.
 ---
 
 # xbsl-validate

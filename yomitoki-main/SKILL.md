@@ -1,5 +1,5 @@
 ---
-name: yomitoki
+name: yomitoki-main
 description: "Turn a research paper into a faithful, technical, code-augmented HTML reading note."
 ---
 

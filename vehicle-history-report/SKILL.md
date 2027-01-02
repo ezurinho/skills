@@ -1,8 +1,6 @@
 ---
 name: vehicle-history-report
-description: |
-  Guide vehicle history report analysis for buyers.
-  TRIGGERS - Use when user needs help with vehicle-history-report related tasks.
+description: Guide vehicle history report analysis for buyers. TRIGGERS - Use when user needs help with vehicle-history-report related tasks.
 category: Automotive
 version: 1.0
 ---

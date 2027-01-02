@@ -1,8 +1,6 @@
 ---
 name: wildlife-management-troubleshooting-guide
-description: |
-  Diagnose and resolve common problems a wildlife manager meets in reserves, estates and rural areas.
-  TRIGGERS - Use when a wildlife manager needs a troubleshooting & problem solving for conservation bodies, landowners and the public in reserves, estates and rural areas.
+description: Diagnose and resolve common problems a wildlife manager meets in reserves, estates and rural areas. TRIGGERS - Use when a wildlife manager needs a troubleshooting & problem solving for conservation bodies, landowners and the public in reserves, estates and rural areas.
 category: Wildlife Management
 license: MIT
 version: 1.0

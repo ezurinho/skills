@@ -1,12 +1,6 @@
 ---
 name: zenodo-github-release-sync
-description: >
-  Use this skill when a project needs its GitHub release and Zenodo archival
-  deposition kept in sync — creating or updating a Zenodo version via the
-  REST API, writing a .zenodo.json, or attaching a project's primary output
-  files alongside the code snapshot. Trigger on "publish to Zenodo", "new
-  Zenodo version", "sync the release to Zenodo", "get a DOI", "update
-  .zenodo.json", or "CITATION.cff".
+description: Use this skill when a project needs its GitHub release and Zenodo archival deposition kept in sync — creating or updating a Zenodo version via the REST API, writing a .zenodo.json, or attaching a project's primary output files alongside the code snapshot. Trigger on "publish to Zenodo", "new Zenodo version", "sync the release to Zenodo", "get a DOI", "update .zenodo.json", or "CITATION.cff".
 ---
 
 # Zenodo / GitHub Release Sync — SURF ORI

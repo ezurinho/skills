@@ -1,8 +1,6 @@
 ---
 name: valuation-appraisal-professional-development
-description: |
-  Plan and evidence continuing professional development for a practising chartered valuation surveyor.
-  TRIGGERS - Use when a chartered valuation surveyor needs a continuing professional development plan for lenders, buyers, sellers and investors in properties and surveying offices.
+description: Plan and evidence continuing professional development for a practising chartered valuation surveyor. TRIGGERS - Use when a chartered valuation surveyor needs a continuing professional development plan for lenders, buyers, sellers and investors in properties and surveying offices.
 category: Valuation & Appraisal
 license: MIT
 version: 1.0

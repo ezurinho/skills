@@ -1,8 +1,6 @@
 ---
 name: video-editing-workflow
-description: |
-  Design video editing workflows with standards.
-  TRIGGERS - Use when user needs help with video-editing-workflow related tasks.
+description: Design video editing workflows with standards. TRIGGERS - Use when user needs help with video-editing-workflow related tasks.
 category: Photography
 version: 1.0
 ---

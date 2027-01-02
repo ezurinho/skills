@@ -1,8 +1,6 @@
 ---
 name: year-end-close-checklist
-description: |
-  Create year-end close checklists.
-  TRIGGERS - Use when user needs help with year-end-close-checklist related tasks.
+description: Create year-end close checklists. TRIGGERS - Use when user needs help with year-end-close-checklist related tasks.
 category: Finance
 version: 1.0
 ---

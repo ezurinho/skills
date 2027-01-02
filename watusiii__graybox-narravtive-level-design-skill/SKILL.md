@@ -1,5 +1,5 @@
 ---
-name: graybox-level-design
+name: watusiii__graybox-narravtive-level-design-skill
 description: Generate a NEW game level from scratch by conversation, data-first, with a YAML level file as the source of truth. Use when the user wants to create, generate, start, or block out a new level, room, area, or map ("make a new level", "generate the next level", "design the next area", "block out the research lab", "new graybox", "walkthrough for Phase"). Works for any narrative, top-down, tactical, or isometric game (e.g. Phase, OSL Shooter). Bootstraps a level folder with its own level.yaml and generators that render a 2D map, a 3D walkable browser graybox with tactile dialogue, and an engine-ready OBJ.
 ---
 

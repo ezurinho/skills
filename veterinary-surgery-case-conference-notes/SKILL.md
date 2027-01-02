@@ -1,8 +1,6 @@
 ---
 name: veterinary-surgery-case-conference-notes
-description: |
-  Prepare for, contribute to and record case conferences and multi-professional meetings.
-  TRIGGERS - Use when a veterinary surgeon needs a case conference & meeting notes for animals and their owners in a veterinary practice and animal hospital.
+description: Prepare for, contribute to and record case conferences and multi-professional meetings. TRIGGERS - Use when a veterinary surgeon needs a case conference & meeting notes for animals and their owners in a veterinary practice and animal hospital.
 category: Veterinary Surgery
 license: MIT
 version: 1.0

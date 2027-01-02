@@ -1,17 +1,11 @@
 ---
 name: windsurf-migration-deep-dive
-description: 'Migrate to Devin Desktop (formerly Windsurf) from VS Code, Cursor, or other AI IDEs with full
-  configuration transfer.
+description: "'Migrate to Devin Desktop (formerly Windsurf) from VS Code, Cursor, or other AI IDEs with full configuration transfer. Use when migrating a team to Windsurf, transferring Cursor rules, or evaluating Windsurf against other AI editors. Trigger with phrases like \"migrate to windsurf\", \"switch to windsurf\", \"windsurf from cursor\", \"windsurf from copilot\", \"windsurf evaluation\". '"
 
-  Use when migrating a team to Windsurf, transferring Cursor rules,
 
-  or evaluating Windsurf against other AI editors.
 
-  Trigger with phrases like "migrate to windsurf", "switch to windsurf",
 
-  "windsurf from cursor", "windsurf from copilot", "windsurf evaluation".
 
-  '
 argument-hint: "[source editor and migration scope]"
 allowed-tools: Read, Write, Edit, Bash(npm:*), Bash(node:*)
 version: 1.12.0

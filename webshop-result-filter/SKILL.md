@@ -1,11 +1,6 @@
 ---
 name: webshop-result-filter
-description: >-
-  Filters search results by evaluating product listings against specific user constraints
-  like price, features, or ratings. Use when you are on a search results page and need to
-  systematically identify which products meet all given criteria before selecting one for
-  closer inspection. Takes a list of products with their details and outputs a filtered
-  subset that meets the defined requirements.
+description: Filters search results by evaluating product listings against specific user constraints like price, features, or ratings. Use when you are on a search results page and need to systematically identify which products meet all given criteria before selecting one for closer inspection. Takes a list of products with their details and outputs a filtered subset that meets the defined requirements.
 ---
 # Skill: webshop-result-filter
 

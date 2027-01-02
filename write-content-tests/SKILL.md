@@ -1,11 +1,6 @@
 ---
 name: write-content-tests
-description: >-
-  Write functional tests for Ansible content (roles, playbooks) using
-  Molecule. Focuses on verifying intended outcomes — does the automation
-  achieve its goal? — not retesting built-in modules. Use when writing
-  new Molecule scenarios, verify playbooks, or improving existing tests.
-  Do NOT use for Python module unit/integration tests (use write-module-tests).
+description: Write functional tests for Ansible content (roles, playbooks) using Molecule. Focuses on verifying intended outcomes — does the automation achieve its goal? — not retesting built-in modules. Use when writing new Molecule scenarios, verify playbooks, or improving existing tests. Do NOT use for Python module unit/integration tests (use write-module-tests).
 argument-hint: "[role-path or scenario-description]"
 user-invocable: true
 metadata:

@@ -1,5 +1,5 @@
 ---
-name: okx-cex-portfolio
+name: zo-okx-cex-portfolio
 description: Inspect OKX account balances, positions, PnL, bills, fee levels, and related account state on Zo. Use when the user asks about holdings, positions, realized or unrealized PnL, transfers, or account configuration.
 compatibility: Created for Zo Computer
 metadata:

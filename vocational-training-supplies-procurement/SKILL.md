@@ -1,8 +1,6 @@
 ---
 name: vocational-training-supplies-procurement
-description: |
-  Specify, source and manage the supplies and materials used in training centres, workplaces and online.
-  TRIGGERS - Use when a vocational trainer and assessor needs a supplies & procurement for apprentices, trainees and employers in training centres, workplaces and online.
+description: Specify, source and manage the supplies and materials used in training centres, workplaces and online. TRIGGERS - Use when a vocational trainer and assessor needs a supplies & procurement for apprentices, trainees and employers in training centres, workplaces and online.
 category: Vocational Training
 license: MIT
 version: 1.0

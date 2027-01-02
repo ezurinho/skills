@@ -1,8 +1,6 @@
 ---
 name: veterinary-nursing-referral-coordination
-description: |
-  Refer animals in care and their owners onward and coordinate with other professionals and services.
-  TRIGGERS - Use when a veterinary nurse needs a referral & coordination for animals in care and their owners in a veterinary practice.
+description: Refer animals in care and their owners onward and coordinate with other professionals and services. TRIGGERS - Use when a veterinary nurse needs a referral & coordination for animals in care and their owners in a veterinary practice.
 category: Veterinary Nursing
 license: MIT
 version: 1.0

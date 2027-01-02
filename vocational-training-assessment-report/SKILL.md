@@ -1,8 +1,6 @@
 ---
 name: vocational-training-assessment-report
-description: |
-  Assess apprentices, trainees and employers and write a defensible findings report as a vocational trainer and assessor.
-  TRIGGERS - Use when a vocational trainer and assessor needs a assessment & findings report for apprentices, trainees and employers in training centres, workplaces and online.
+description: Assess apprentices, trainees and employers and write a defensible findings report as a vocational trainer and assessor. TRIGGERS - Use when a vocational trainer and assessor needs a assessment & findings report for apprentices, trainees and employers in training centres, workplaces and online.
 category: Vocational Training
 license: MIT
 version: 1.0

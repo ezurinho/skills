@@ -1,10 +1,7 @@
 ---
-name: "wearables_comms"
+name: wearables-comms
 title: "Wearables Calls and Messages"
-description: >-
-  Required for every call or text-message request originating on a wearable:
-  resolve named recipients from synced device contacts and invoke the
-  originating wearable, not a paired phone.
+description: "Required for every call or text-message request originating on a wearable: resolve named recipients from synced device contacts and invoke the originating wearable, not a paired phone."
 metadata: { "includeInPrompt": true, "devices": ["audio-wearable", "mcu-wearable"] }
 ---
 

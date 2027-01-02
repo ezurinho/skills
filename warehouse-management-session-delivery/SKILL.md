@@ -1,8 +1,6 @@
 ---
 name: warehouse-management-session-delivery
-description: |
-  Prepare for and deliver a professional session or appointment for retailers, manufacturers and distribution clients in warehouses and distribution centres.
-  TRIGGERS - Use when a warehouse manager needs a session delivery guide for retailers, manufacturers and distribution clients in warehouses and distribution centres.
+description: Prepare for and deliver a professional session or appointment for retailers, manufacturers and distribution clients in warehouses and distribution centres. TRIGGERS - Use when a warehouse manager needs a session delivery guide for retailers, manufacturers and distribution clients in warehouses and distribution centres.
 category: Warehouse Management
 license: MIT
 version: 1.0

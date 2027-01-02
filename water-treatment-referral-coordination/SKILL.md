@@ -1,8 +1,6 @@
 ---
 name: water-treatment-referral-coordination
-description: |
-  Refer the public, via water companies onward and coordinate with other professionals and services.
-  TRIGGERS - Use when a water treatment operator needs a referral & coordination for the public, via water companies in treatment works and pumping stations.
+description: Refer the public, via water companies onward and coordinate with other professionals and services. TRIGGERS - Use when a water treatment operator needs a referral & coordination for the public, via water companies in treatment works and pumping stations.
 category: Water Treatment
 license: MIT
 version: 1.0

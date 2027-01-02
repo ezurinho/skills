@@ -1,12 +1,6 @@
 ---
 name: work-iq-signalboard
-description: >-
-  Build a lively, quantitative Work IQ Signalboard as a self-contained HTML
-  dashboard of the signed-in user's last 28 days of Calendar, Mail, and Teams
-  chat activity. Use whenever the user asks "show me my Work IQ signals",
-  "build my Work IQ Signalboard", "make a Work IQ dashboard", or wants a visual
-  of recent Microsoft 365 work patterns. Use Work IQ before responding, tolerate
-  unavailable sources without guessing, and return the rendered HTML file.
+description: Build a lively, quantitative Work IQ Signalboard as a self-contained HTML dashboard of the signed-in user's last 28 days of Calendar, Mail, and Teams chat activity. Use whenever the user asks "show me my Work IQ signals", "build my Work IQ Signalboard", "make a Work IQ dashboard", or wants a visual of recent Microsoft 365 work patterns. Use Work IQ before responding, tolerate unavailable sources without guessing, and return the rendered HTML file.
 ---
 
 # Work IQ Signalboard

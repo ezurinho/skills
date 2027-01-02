@@ -1,5 +1,5 @@
 ---
-name: moonpay-auth
+name: zo-moonpay-auth
 description: Set up the MoonPay CLI on Zo, authenticate the current user, and create or inspect local wallets. Use when MoonPay commands fail because the user is not logged in, when a wallet is missing, or when a MoonPay flow needs login completed before continuing.
 compatibility: Created for Zo Computer
 metadata:

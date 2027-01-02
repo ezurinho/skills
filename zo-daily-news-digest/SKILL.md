@@ -1,5 +1,5 @@
 ---
-name: daily-news-digest
+name: zo-daily-news-digest
 description: Fetch the latest headlines on a topic you care about and email it to you every morning.
 metadata:
   author: Zo

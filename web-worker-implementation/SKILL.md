@@ -1,8 +1,6 @@
 ---
 name: web-worker-implementation
-description: |
-  Implement Web Workers.
-  TRIGGERS - Use when user needs help with web-worker-implementation related tasks.
+description: Implement Web Workers. TRIGGERS - Use when user needs help with web-worker-implementation related tasks.
 category: Development
 version: 1.0
 ---

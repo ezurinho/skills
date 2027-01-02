@@ -1,16 +1,6 @@
 ---
 name: wireframing-and-prototyping
-description: >-
-  Turn ideas into sketches, wireframes, mockups, and interactive prototypes
-  at the right fidelity to answer a specific question: choosing low- vs.
-  high-fidelity, paper sketches vs. design-tool prototypes vs. coded
-  prototypes, what to prototype for which question, using realistic content,
-  annotating for stakeholders and developers, testing prototypes with users,
-  and avoiding premature polish. Use when exploring layout or flow options,
-  sketching screens, building a clickable prototype for a test or demo,
-  deciding how much fidelity is needed, or annotating wireframes. For final
-  visual styling use visual-design; for a working MVP product use
-  mvp-prototyping; for testing method detail use usability-evaluation.
+description: "Turn ideas into sketches, wireframes, mockups, and interactive prototypes at the right fidelity to answer a specific question: choosing low- vs. high-fidelity, paper sketches vs. design-tool prototypes vs. coded prototypes, what to prototype for which question, using realistic content, annotating for stakeholders and developers, testing prototypes with users, and avoiding premature polish. Use when exploring layout or flow options, sketching screens, building a clickable prototype for a test or demo, deciding how much fidelity is needed, or annotating wireframes. For final visual styling use visual-design; for a working MVP product use mvp-prototyping; for testing method detail use usability-evaluation."
 metadata:
   category: design
   related: ui-design-fundamentals, interaction-design, information-architecture, usability-evaluation, ux-research, visual-design, mvp-prototyping, design-to-code-handoff, frontend-development, design-critique, ux-writing, accessible-design, layout-and-responsive-design

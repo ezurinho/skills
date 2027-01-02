@@ -1,15 +1,9 @@
 ---
 name: vitepress-config-creator
-description: 'Create vitepress config creator operations. Auto-activating skill for
-  Technical Documentation.
+description: "'Create vitepress config creator operations. Auto-activating skill for Technical Documentation. Triggers on: vitepress config creator, vitepress config creator Part of the Technical Documentation skill category. Use when configuring systems or services. Trigger with phrases like \"vitepress config creator\", \"vitepress creator\", \"vitepress\". '"
 
-  Triggers on: vitepress config creator, vitepress config creator
 
-  Part of the Technical Documentation skill category. Use when configuring systems
-  or services. Trigger with phrases like "vitepress config creator", "vitepress creator",
-  "vitepress".
 
-  '
 allowed-tools: Read, Write, Edit, Bash(cmd:*), Grep
 version: 1.0.0
 license: MIT

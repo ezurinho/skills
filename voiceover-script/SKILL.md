@@ -1,8 +1,6 @@
 ---
 name: voiceover-script
-description: |
-  Write voiceover scripts for commercials and content.
-  TRIGGERS - Use when user needs help with voiceover-script related tasks.
+description: Write voiceover scripts for commercials and content. TRIGGERS - Use when user needs help with voiceover-script related tasks.
 category: Music & Audio
 version: 1.0
 ---

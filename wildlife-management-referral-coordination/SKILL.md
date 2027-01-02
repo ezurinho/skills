@@ -1,8 +1,6 @@
 ---
 name: wildlife-management-referral-coordination
-description: |
-  Refer conservation bodies, landowners and the public onward and coordinate with other professionals and services.
-  TRIGGERS - Use when a wildlife manager needs a referral & coordination for conservation bodies, landowners and the public in reserves, estates and rural areas.
+description: Refer conservation bodies, landowners and the public onward and coordinate with other professionals and services. TRIGGERS - Use when a wildlife manager needs a referral & coordination for conservation bodies, landowners and the public in reserves, estates and rural areas.
 category: Wildlife Management
 license: MIT
 version: 1.0

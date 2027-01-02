@@ -1,8 +1,6 @@
 ---
 name: welding-compliance-checklist
-description: |
-  Check work in workshops, shipyards and construction sites against the laws, standards and codes that govern a welder.
-  TRIGGERS - Use when a welder needs a compliance & standards checklist for fabrication companies, construction and repair clients in workshops, shipyards and construction sites.
+description: Check work in workshops, shipyards and construction sites against the laws, standards and codes that govern a welder. TRIGGERS - Use when a welder needs a compliance & standards checklist for fabrication companies, construction and repair clients in workshops, shipyards and construction sites.
 category: Welding
 license: MIT
 version: 1.0

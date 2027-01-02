@@ -1,8 +1,6 @@
 ---
 name: welding-client-explanation
-description: |
-  Explain complex welder matters to fabrication companies, construction and repair clients in plain, honest language.
-  TRIGGERS - Use when a welder needs a client explanation & communication guide for fabrication companies, construction and repair clients in workshops, shipyards and construction sites.
+description: Explain complex welder matters to fabrication companies, construction and repair clients in plain, honest language. TRIGGERS - Use when a welder needs a client explanation & communication guide for fabrication companies, construction and repair clients in workshops, shipyards and construction sites.
 category: Welding
 license: MIT
 version: 1.0

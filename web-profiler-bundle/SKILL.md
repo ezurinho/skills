@@ -1,5 +1,5 @@
 ---
-name: Web Profiler Bundle
+name: web-profiler-bundle
 description: "Profile HTTP requests with timing, memory, and query breakdowns. Use when debugging slow routes, analyzing queries, inspecting middleware, or optimizing."
 version: "1.0.0"
 license: MIT

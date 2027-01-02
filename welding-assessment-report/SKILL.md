@@ -1,8 +1,6 @@
 ---
 name: welding-assessment-report
-description: |
-  Assess fabrication companies, construction and repair clients and write a defensible findings report as a welder.
-  TRIGGERS - Use when a welder needs a assessment & findings report for fabrication companies, construction and repair clients in workshops, shipyards and construction sites.
+description: Assess fabrication companies, construction and repair clients and write a defensible findings report as a welder. TRIGGERS - Use when a welder needs a assessment & findings report for fabrication companies, construction and repair clients in workshops, shipyards and construction sites.
 category: Welding
 license: MIT
 version: 1.0

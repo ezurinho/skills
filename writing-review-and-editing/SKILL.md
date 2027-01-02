@@ -1,18 +1,6 @@
 ---
 name: writing-review-and-editing
-description: >-
-  Review and edit any piece of writing — reports, articles, essays, docs,
-  proposals, emails, web copy, fiction, academic drafts — to make it clearer,
-  tighter, better organized, and right for its audience while keeping the
-  author's voice. Covers diagnosing what a draft needs, structural editing
-  before line editing, clarity and concision, audience fit, consistency,
-  choosing between giving feedback and rewriting, tracked-change discipline,
-  and final proofreading passes. Use when asked to "edit", "proofread",
-  "review my draft", "tighten this", "make this clearer", "give feedback on my
-  writing", "polish", or "copyedit". For checking whether claims are true use
-  fact-checking; for removing generic AI-sounding prose use
-  ai-content-authenticity; for writing technical docs from scratch use
-  technical-writing.
+description: Review and edit any piece of writing — reports, articles, essays, docs, proposals, emails, web copy, fiction, academic drafts — to make it clearer, tighter, better organized, and right for its audience while keeping the author's voice. Covers diagnosing what a draft needs, structural editing before line editing, clarity and concision, audience fit, consistency, choosing between giving feedback and rewriting, tracked-change discipline, and final proofreading passes. Use when asked to "edit", "proofread", "review my draft", "tighten this", "make this clearer", "give feedback on my writing", "polish", or "copyedit". For checking whether claims are true use fact-checking; for removing generic AI-sounding prose use ai-content-authenticity; for writing technical docs from scratch use technical-writing.
 metadata:
   category: quality
   related: fact-checking, ai-content-authenticity, technical-writing, business-communication, copywriting, ux-writing, presentations, literature-review

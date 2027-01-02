@@ -1,8 +1,6 @@
 ---
 name: vocational-training-compliance-checklist
-description: |
-  Check work in training centres, workplaces and online against the laws, standards and codes that govern a vocational trainer and assessor.
-  TRIGGERS - Use when a vocational trainer and assessor needs a compliance & standards checklist for apprentices, trainees and employers in training centres, workplaces and online.
+description: Check work in training centres, workplaces and online against the laws, standards and codes that govern a vocational trainer and assessor. TRIGGERS - Use when a vocational trainer and assessor needs a compliance & standards checklist for apprentices, trainees and employers in training centres, workplaces and online.
 category: Vocational Training
 license: MIT
 version: 1.0

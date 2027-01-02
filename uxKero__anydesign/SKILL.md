@@ -1,5 +1,5 @@
 ---
-name: anydesign
+name: uxKero__anydesign
 description: "Extract the design of a screenshot, website URL or Figma file into a design.md with tokens, components, layout and brand rules, or copy one element (navbar, card, illustration) into an element.md with a rebuild or image-generation prompt. Use when the user wants to document, replicate, audit or reverse-engineer a visual design: its design system, palette, typography or style."
 ---
 

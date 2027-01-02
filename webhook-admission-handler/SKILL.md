@@ -1,5 +1,5 @@
 ---
-name: DEV-072-webhook-admission-handler
+name: webhook-admission-handler
 description: "Generated Analytical skill for DevOps. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

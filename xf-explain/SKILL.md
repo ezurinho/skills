@@ -1,12 +1,6 @@
 ---
 name: xf-explain
-description: >
-  Use this skill when the user asks to "explain XF", "what is the XF model?",
-  "explain CFAM", "how does the injection pattern work?", "what is the difference
-  between Business and Interaction?", "why can't Interaction call Access?",
-  "what does Λ=2 mean?", "explain the layer system", "what suffix should I use?",
-  "how do I use R, B, A?", or any question about understanding the XF
-  Architecture Model concepts, principles, or decisions.
+description: Use this skill when the user asks to "explain XF", "what is the XF model?", "explain CFAM", "how does the injection pattern work?", "what is the difference between Business and Interaction?", "why can't Interaction call Access?", "what does Λ=2 mean?", "explain the layer system", "what suffix should I use?", "how do I use R, B, A?", or any question about understanding the XF Architecture Model concepts, principles, or decisions.
 metadata:
   version: "0.5.0"
 ---

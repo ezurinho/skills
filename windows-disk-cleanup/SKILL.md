@@ -1,17 +1,6 @@
 ---
 name: windows-disk-cleanup
-description: >-
-  Find what fills a Windows machine's disk and what can be removed without harm, give the user the
-  commands to remove it, and re-measure after they run them. Measures with a bundled read-only
-  PowerShell script (reported size AND real on-disk size, so cloud placeholders, sparse and
-  compressed files are not mistaken for waste), sorts every large item into safe to delete /
-  cache / shrink / your call / do not delete. Use whenever the user asks to free disk space,
-  clean up the C drive, find what is taking space, check which files or folders can be removed,
-  asks whether the folders a program left behind after it was uninstalled can be deleted, or
-  pastes `du`, TreeSize or WinDirStat output and asks what is safe to delete; also for "check
-  again" after a cleanup. Do NOT use for cleaning up
-  after a coding session in a repository (branches, scratch files, worktrees - session-cleanup),
-  for removing dead code (dead-code-removal), or on Linux or macOS.
+description: Find what fills a Windows machine's disk and what can be removed without harm, give the user the commands to remove it, and re-measure after they run them. Measures with a bundled read-only PowerShell script (reported size AND real on-disk size, so cloud placeholders, sparse and compressed files are not mistaken for waste), sorts every large item into safe to delete / cache / shrink / your call / do not delete. Use whenever the user asks to free disk space, clean up the C drive, find what is taking space, check which files or folders can be removed, asks whether the folders a program left behind after it was uninstalled can be deleted, or pastes `du`, TreeSize or WinDirStat output and asks what is safe to delete; also for "check again" after a cleanup. Do NOT use for cleaning up after a coding session in a repository (branches, scratch files, worktrees - session-cleanup), for removing dead code (dead-code-removal), or on Linux or macOS.
 ---
 
 # windows-disk-cleanup

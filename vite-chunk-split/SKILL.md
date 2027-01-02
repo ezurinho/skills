@@ -1,13 +1,6 @@
 ---
 name: vite-chunk-split
-description: >
-  Fix Vite single-chunk bundles that cause slow page loads and break MCP Playwright testing.
-  Auto-detects heavy dependencies, converts static page imports to React.lazy, adds Suspense
-  boundaries in layout components, and configures vendor chunk splitting in vite.config.ts.
-  Use when a Vite + React SPA ships everything in one JS chunk, when MCP Playwright times out
-  on navigation or snapshots, when build output shows a single chunk over 500KB, or when pages
-  load libraries they don't use. Also applies to Vue/Svelte projects with Vite — adapt the
-  lazy-loading syntax to the framework's equivalent (defineAsyncComponent, dynamic import).
+description: Fix Vite single-chunk bundles that cause slow page loads and break MCP Playwright testing. Auto-detects heavy dependencies, converts static page imports to React.lazy, adds Suspense boundaries in layout components, and configures vendor chunk splitting in vite.config.ts. Use when a Vite + React SPA ships everything in one JS chunk, when MCP Playwright times out on navigation or snapshots, when build output shows a single chunk over 500KB, or when pages load libraries they don't use. Also applies to Vue/Svelte projects with Vite — adapt the lazy-loading syntax to the framework's equivalent (defineAsyncComponent, dynamic import).
 ---
 
 # Vite Chunk Split

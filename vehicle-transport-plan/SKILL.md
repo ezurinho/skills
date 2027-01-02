@@ -1,8 +1,6 @@
 ---
 name: vehicle-transport-plan
-description: |
-  Plan vehicle transport logistics with routing.
-  TRIGGERS - Use when user needs help with vehicle-transport-plan related tasks.
+description: Plan vehicle transport logistics with routing. TRIGGERS - Use when user needs help with vehicle-transport-plan related tasks.
 category: Automotive
 version: 1.0
 ---

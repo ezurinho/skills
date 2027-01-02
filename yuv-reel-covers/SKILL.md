@@ -1,11 +1,6 @@
 ---
 name: yuv-reel-covers
-description: >
-  Covers for Instagram Reels, TikTok, YouTube and feed posts in the YUV.AI Neon Studio look: a huge
-  Hebrew or English headline BEHIND a cutout of the subject, an optional punch line IN FRONT, a black
-  studio stage with cyan and violet-blue light, and one word in the cyan-to-violet gradient. One command
-  per cover, plus an offline browser studio with AI cutout. Use for cover, reel cover, thumbnail,
-  עטיפה, קאבר, תמבנייל, or to make an Instagram grid look consistent.
+description: "Covers for Instagram Reels, TikTok, YouTube and feed posts in the YUV.AI Neon Studio look: a huge Hebrew or English headline BEHIND a cutout of the subject, an optional punch line IN FRONT, a black studio stage with cyan and violet-blue light, and one word in the cyan-to-violet gradient. One command per cover, plus an offline browser studio with AI cutout. Use for cover, reel cover, thumbnail, עטיפה, קאבר, תמבנייל, or to make an Instagram grid look consistent."
 ---
 
 # yuv-reel-covers

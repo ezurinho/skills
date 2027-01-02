@@ -1,10 +1,7 @@
 ---
 name: uxd-vision-create
 version: 0.3.0
-description: >-
-  Coordinate problem framing, paired journey mapping, narrative, prototyping,
-  and review for a future-state UX vision. Use when planning a vision prototype
-  or facilitating the workshops that shape one.
+description: Coordinate problem framing, paired journey mapping, narrative, prototyping, and review for a future-state UX vision. Use when planning a vision prototype or facilitating the workshops that shape one.
 audience: "UX designers, product managers, and engineering partners"
 inputs: "A product area or problem, available user evidence, and optionally a target prototype workspace"
 outputs: "A problem brief, paired vision journey map, experience narrative, interactive prototype, review plan, and a traceable run record"

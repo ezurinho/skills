@@ -1,11 +1,6 @@
 ---
 name: work-items-to-jira
-description: >
-  Break a work-items.md file (produced by /plan-work-items) into independently-grabbable Jira tickets, one per slice, in
-  a single Jira project. Use when you want to turn a work-items file into Jira tickets, publish work items as Jira
-  issues, or create implementation tickets that can be worked on and tracked in Jira. Requires a configured Atlassian
-  MCP server. Does not produce the work-items file itself — use plan-work-items to break a plan into work items first.
-  Does not post to GitHub — use work-items-to-issues for GitHub issues.
+description: Break a work-items.md file (produced by /plan-work-items) into independently-grabbable Jira tickets, one per slice, in a single Jira project. Use when you want to turn a work-items file into Jira tickets, publish work items as Jira issues, or create implementation tickets that can be worked on and tracked in Jira. Requires a configured Atlassian MCP server. Does not produce the work-items file itself — use plan-work-items to break a plan into work items first. Does not post to GitHub — use work-items-to-issues for GitHub issues.
 argument-hint:
   "[path to work-items.md] [--project KEY or --board name] [--parent KEY, epic or story (optional; --epic is a
   deprecated alias)] [--type issue type, default Story] [--assignee accountId or email (optional)] [--column name,

@@ -1,8 +1,6 @@
 ---
 name: voice-interface-writer
-description: |
-  Write voice interface scripts for assistants.
-  TRIGGERS - Use when user needs help with voice-interface-writer related tasks.
+description: Write voice interface scripts for assistants. TRIGGERS - Use when user needs help with voice-interface-writer related tasks.
 category: Content Creation
 version: 1.0
 ---

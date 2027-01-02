@@ -1,7 +1,6 @@
 ---
 name: wood-fiber-orientation-field-pipeline
-description: |
-  当木材含节疤、年轮或纤维偏转，需要把激光、CT、表面纹理或髓心信息转成 Abaqus 积分点 L/R/T，裂纹位置对 Orientation、插值、分辨率敏感，或仅凭照片就被要求生成精确三维方向场时调用。先过方向数据充分性门；证据不足则输出 BLOCKED_BY_ORIENTATION_DATA。输出可追溯正交方向场，但不负责本构更新或 Voigt 剪切数学。
+description: 当木材含节疤、年轮或纤维偏转，需要把激光、CT、表面纹理或髓心信息转成 Abaqus 积分点 L/R/T，裂纹位置对 Orientation、插值、分辨率敏感，或仅凭照片就被要求生成精确三维方向场时调用。先过方向数据充分性门；证据不足则输出 BLOCKED_BY_ORIENTATION_DATA。输出可追溯正交方向场，但不负责本构更新或 Voigt 剪切数学。
 ---
 
 # 木材纤维与 L/R/T 方向场管线

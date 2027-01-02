@@ -1,8 +1,6 @@
 ---
 name: web-application-security
-description: |
-  Design web application security controls.
-  TRIGGERS - Use when user needs help with web-application-security related tasks.
+description: Design web application security controls. TRIGGERS - Use when user needs help with web-application-security related tasks.
 category: Cybersecurity
 version: 1.0
 ---

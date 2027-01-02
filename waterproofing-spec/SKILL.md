@@ -1,8 +1,6 @@
 ---
 name: waterproofing-spec
-description: |
-  Write waterproofing specifications for construction.
-  TRIGGERS - Use when user needs help with waterproofing-spec related tasks.
+description: Write waterproofing specifications for construction. TRIGGERS - Use when user needs help with waterproofing-spec related tasks.
 category: Construction
 version: 1.0
 ---

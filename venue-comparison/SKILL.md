@@ -1,8 +1,6 @@
 ---
 name: venue-comparison
-description: |
-  Compare venues with criteria and scoring.
-  TRIGGERS - Use when user needs help with venue-comparison related tasks.
+description: Compare venues with criteria and scoring. TRIGGERS - Use when user needs help with venue-comparison related tasks.
 category: Hospitality
 version: 1.0
 ---

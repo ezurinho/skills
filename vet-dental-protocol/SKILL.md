@@ -1,8 +1,6 @@
 ---
 name: vet-dental-protocol
-description: |
-  Design veterinary dental protocols.
-  TRIGGERS - Use when user needs help with vet-dental-protocol related tasks.
+description: Design veterinary dental protocols. TRIGGERS - Use when user needs help with vet-dental-protocol related tasks.
 category: Veterinary
 version: 1.0
 ---

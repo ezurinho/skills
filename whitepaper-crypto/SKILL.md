@@ -1,8 +1,6 @@
 ---
 name: whitepaper-crypto
-description: |
-  Write crypto project whitepapers.
-  TRIGGERS - Use when user needs help with whitepaper-crypto related tasks.
+description: Write crypto project whitepapers. TRIGGERS - Use when user needs help with whitepaper-crypto related tasks.
 category: Crypto & Blockchain
 version: 1.0
 ---

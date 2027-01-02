@@ -1,8 +1,6 @@
 ---
 name: waste-management-intake-assessment
-description: |
-  Run a structured intake and initial assessment for households, businesses and councils in waste facilities and collection rounds.
-  TRIGGERS - Use when a waste operations manager needs a intake & initial assessment for households, businesses and councils in waste facilities and collection rounds.
+description: Run a structured intake and initial assessment for households, businesses and councils in waste facilities and collection rounds. TRIGGERS - Use when a waste operations manager needs a intake & initial assessment for households, businesses and councils in waste facilities and collection rounds.
 category: Waste Management
 license: MIT
 version: 1.0

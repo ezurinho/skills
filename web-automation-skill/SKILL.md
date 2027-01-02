@@ -1,20 +1,6 @@
 ---
 name: web-automation-skill
-description: >
-  Gets a user's existing Selenium, Playwright, Cypress or WebdriverIO suite
-  running on the TestMu AI (formerly LambdaTest) cloud browser grid quickly,
-  step by step: detect the framework, check credentials, choose the fastest
-  path (no-code-change SDK or CLI where one exists, otherwise a remote
-  driver or CDP endpoint), pick browsers and operating systems, open a tunnel
-  for localhost, run, read results and triage failures, then optionally
-  scale out on HyperExecute. Use when the user says "run my Selenium /
-  Playwright / Cypress tests on the cloud", "cross-browser", "run on
-  LambdaTest / TestMu AI", "Selenium grid", "hub.lambdatest.com",
-  "cdp.lambdatest.com", "lambdatest-cypress", "Safari / Edge / Firefox
-  testing", "parallel browser runs", or "move my web tests to TestMu AI". It
-  runs tests that already exist, or an official sample when there are none;
-  to write new tests, hand over to selenium-skill, playwright-skill,
-  cypress-skill or webdriverio-skill.
+description: "Gets a user's existing Selenium, Playwright, Cypress or WebdriverIO suite running on the TestMu AI (formerly LambdaTest) cloud browser grid quickly, step by step: detect the framework, check credentials, choose the fastest path (no-code-change SDK or CLI where one exists, otherwise a remote driver or CDP endpoint), pick browsers and operating systems, open a tunnel for localhost, run, read results and triage failures, then optionally scale out on HyperExecute. Use when the user says \"run my Selenium / Playwright / Cypress tests on the cloud\", \"cross-browser\", \"run on LambdaTest / TestMu AI\", \"Selenium grid\", \"hub.lambdatest.com\", \"cdp.lambdatest.com\", \"lambdatest-cypress\", \"Safari / Edge / Firefox testing\", \"parallel browser runs\", or \"move my web tests to TestMu AI\". It runs tests that already exist, or an official sample when there are none; to write new tests, hand over to selenium-skill, playwright-skill, cypress-skill or webdriverio-skill."
 license: MIT
 metadata:
   author: TestMu AI

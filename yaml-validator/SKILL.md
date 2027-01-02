@@ -1,5 +1,5 @@
 ---
-name: YAML验证器
+name: yaml-validator
 description: "当验证YAML文件、检查Kubernetes清单、调试Docker Compose或验证配置文件时，在部署前验证YAML。"
 license: MIT
 ---

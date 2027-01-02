@@ -1,8 +1,6 @@
 ---
 name: water-treatment-assessment-report
-description: |
-  Assess the public, via water companies and write a defensible findings report as a water treatment operator.
-  TRIGGERS - Use when a water treatment operator needs a assessment & findings report for the public, via water companies in treatment works and pumping stations.
+description: Assess the public, via water companies and write a defensible findings report as a water treatment operator. TRIGGERS - Use when a water treatment operator needs a assessment & findings report for the public, via water companies in treatment works and pumping stations.
 category: Water Treatment
 license: MIT
 version: 1.0

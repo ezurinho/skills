@@ -1,8 +1,6 @@
 ---
 name: vocational-training-session-delivery
-description: |
-  Prepare for and deliver a professional session or appointment for apprentices, trainees and employers in training centres, workplaces and online.
-  TRIGGERS - Use when a vocational trainer and assessor needs a session delivery guide for apprentices, trainees and employers in training centres, workplaces and online.
+description: Prepare for and deliver a professional session or appointment for apprentices, trainees and employers in training centres, workplaces and online. TRIGGERS - Use when a vocational trainer and assessor needs a session delivery guide for apprentices, trainees and employers in training centres, workplaces and online.
 category: Vocational Training
 license: MIT
 version: 1.0

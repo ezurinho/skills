@@ -1,5 +1,5 @@
 ---
-name: enrich-csv
+name: zo-enrich-csv
 description: Adds new columns to your spreadsheet by generating information for each row
 metadata:
   author: Zo

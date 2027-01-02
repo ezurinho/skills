@@ -1,10 +1,6 @@
 ---
 name: use-spark
-description: >-
-  Use the spark CLI to access the user's Spark email data - list emails,
-  search by topic, read threads, check calendar events, find availability,
-  look up contacts, and view team info. Use when the user asks about their
-  emails, calendar, contacts, meetings, or scheduling.
+description: Use the spark CLI to access the user's Spark email data - list emails, search by topic, read threads, check calendar events, find availability, look up contacts, and view team info. Use when the user asks about their emails, calendar, contacts, meetings, or scheduling.
 metadata:
   version: 1.1.0
   requires:

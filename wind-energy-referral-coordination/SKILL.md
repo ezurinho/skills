@@ -1,8 +1,6 @@
 ---
 name: wind-energy-referral-coordination
-description: |
-  Refer energy companies and grid operators onward and coordinate with other professionals and services.
-  TRIGGERS - Use when a wind turbine technician needs a referral & coordination for energy companies and grid operators in wind farms onshore and offshore.
+description: Refer energy companies and grid operators onward and coordinate with other professionals and services. TRIGGERS - Use when a wind turbine technician needs a referral & coordination for energy companies and grid operators in wind farms onshore and offshore.
 category: Wind Energy
 license: MIT
 version: 1.0

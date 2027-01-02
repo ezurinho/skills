@@ -1,5 +1,5 @@
 ---
-name: Web3 & Blockchain Development
+name: web3-blockchain
 skill_id: web3-blockchain
 version: 1.0.0
 description: Production-grade Web3 development with Solidity smart contracts, ethers.js/web3.js integration, DApp architecture, security patterns, and AI-enhanced blockchain development (ChatWeb3, Aider + Gemini 2024)

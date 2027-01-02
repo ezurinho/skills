@@ -1,8 +1,6 @@
 ---
 name: wedding-planning-feedback-complaints
-description: |
-  Collect feedback from couples and their families and handle complaints fairly and visibly.
-  TRIGGERS - Use when a wedding planner needs a feedback & complaints handling for couples and their families in venues, suppliers and planning offices.
+description: Collect feedback from couples and their families and handle complaints fairly and visibly. TRIGGERS - Use when a wedding planner needs a feedback & complaints handling for couples and their families in venues, suppliers and planning offices.
 category: Wedding Planning
 license: MIT
 version: 1.0

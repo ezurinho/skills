@@ -1,14 +1,6 @@
 ---
-name: build-in-zo
-description: >-
-  Designs, diagrams, and builds applications, multi-agent systems, and
-  automations in a Zo workspace through the Zo Cloud API using MCP, the
-  TypeScript or Python SDK, HTTP, or the Zo CLI. Resolves the workspace and
-  effective principal, surveys live limits and docs, writes clean private HTML
-  architecture plans with exportable schematics to /workspace/_zo-plans/ in
-  Knowledge, and verifies deployed workloads end to end. Use when a user wants
-  to plan, explain, build, or change something in their Zo workspace. Does not
-  cover developing Zo itself.
+name: zo-build-in-zo
+description: Designs, diagrams, and builds applications, multi-agent systems, and automations in a Zo workspace through the Zo Cloud API using MCP, the TypeScript or Python SDK, HTTP, or the Zo CLI. Resolves the workspace and effective principal, surveys live limits and docs, writes clean private HTML architecture plans with exportable schematics to /workspace/_zo-plans/ in Knowledge, and verifies deployed workloads end to end. Use when a user wants to plan, explain, build, or change something in their Zo workspace. Does not cover developing Zo itself.
 metadata:
   author: Zo
   category: Official

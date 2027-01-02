@@ -1,8 +1,6 @@
 ---
 name: wedding-planning-quality-audit
-description: |
-  Audit the quality of wedding planner work in venues, suppliers and planning offices and drive measurable improvement.
-  TRIGGERS - Use when a wedding planner needs a quality audit for couples and their families in venues, suppliers and planning offices.
+description: Audit the quality of wedding planner work in venues, suppliers and planning offices and drive measurable improvement. TRIGGERS - Use when a wedding planner needs a quality audit for couples and their families in venues, suppliers and planning offices.
 category: Wedding Planning
 license: MIT
 version: 1.0

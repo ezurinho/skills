@@ -1,8 +1,6 @@
 ---
 name: wildlife-management-ethics-standards
-description: |
-  Apply the ethical codes and professional standards that govern a wildlife manager.
-  TRIGGERS - Use when a wildlife manager needs a ethics & professional standards for conservation bodies, landowners and the public in reserves, estates and rural areas.
+description: Apply the ethical codes and professional standards that govern a wildlife manager. TRIGGERS - Use when a wildlife manager needs a ethics & professional standards for conservation bodies, landowners and the public in reserves, estates and rural areas.
 category: Wildlife Management
 license: MIT
 version: 1.0

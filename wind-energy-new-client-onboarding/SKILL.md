@@ -1,8 +1,6 @@
 ---
 name: wind-energy-new-client-onboarding
-description: |
-  Onboard energy companies and grid operators smoothly into a wind turbine technician's service in wind farms onshore and offshore.
-  TRIGGERS - Use when a wind turbine technician needs a new client onboarding pack for energy companies and grid operators in wind farms onshore and offshore.
+description: Onboard energy companies and grid operators smoothly into a wind turbine technician's service in wind farms onshore and offshore. TRIGGERS - Use when a wind turbine technician needs a new client onboarding pack for energy companies and grid operators in wind farms onshore and offshore.
 category: Wind Energy
 license: MIT
 version: 1.0

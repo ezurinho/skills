@@ -1,5 +1,5 @@
 ---
-name: SEC-060-vpc-flow-log-analyzer
+name: vpc-flow-log-analyzer
 description: "Generated Transformative skill for Cybersecurity. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

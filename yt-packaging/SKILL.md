@@ -1,8 +1,6 @@
 ---
 name: yt-packaging
-description: Develop title and thumbnail concept pairs from an approved YouTube brief
-  and record the user selection. Use when preparing packaging before outlining. Trigger
-  with "package this video", "title ideas" or "thumbnail concepts".
+description: Develop title and thumbnail concept pairs from an approved YouTube brief and record the user selection. Use when preparing packaging before outlining. Trigger with "package this video", "title ideas" or "thumbnail concepts".
 allowed-tools: WebSearch, Read, Write
 version: 1.11.0
 author: Claude Code Plugins <jeremy@intentsolutions.io>

@@ -1,8 +1,6 @@
 ---
 name: wellness-program-hr
-description: |
-  Design employee wellness programs.
-  TRIGGERS - Use when user needs help with wellness-program-hr related tasks.
+description: Design employee wellness programs. TRIGGERS - Use when user needs help with wellness-program-hr related tasks.
 category: HR & People
 version: 1.0
 ---

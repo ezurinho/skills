@@ -5,8 +5,7 @@ version: 0.1.0
 display_name: 视觉设计稿转 Vue 3 代码
 author: DevTeam
 license: MIT
-description: |
-  将用户上传的视觉设计（截图、手绘草图、Figma 导出）转换为可运行的 Vue 3 + Vite + TypeScript 项目骨架与组件代码。
+description: 将用户上传的视觉设计（截图、手绘草图、Figma 导出）转换为可运行的 Vue 3 + Vite + TypeScript 项目骨架与组件代码。
 tags:
   - frontend
   - vue

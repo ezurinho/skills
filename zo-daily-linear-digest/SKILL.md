@@ -1,5 +1,5 @@
 ---
-name: daily-linear-digest
+name: zo-daily-linear-digest
 description: Creates an automation to email you a summary of your Linear activity from the previous day
 metadata:
   author: Zo

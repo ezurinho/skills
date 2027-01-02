@@ -1,6 +1,6 @@
 ---
 version: "2.0.0"
-name: Webpack Config
+name: webpack-config
 description: "Generate Webpack/Vite configs with plugins and code splitting. Use when initializing builds, adding loaders, configuring tree-shaking, or migrating tools."
 author: BytesAgain
 homepage: https://bytesagain.com

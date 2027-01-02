@@ -1,8 +1,6 @@
 ---
 name: warehouse-management-scheduling-workload
-description: |
-  Plan schedules, caseloads and turnaround times for a warehouse manager in warehouses and distribution centres.
-  TRIGGERS - Use when a warehouse manager needs a scheduling & workload management for retailers, manufacturers and distribution clients in warehouses and distribution centres.
+description: Plan schedules, caseloads and turnaround times for a warehouse manager in warehouses and distribution centres. TRIGGERS - Use when a warehouse manager needs a scheduling & workload management for retailers, manufacturers and distribution clients in warehouses and distribution centres.
 category: Warehouse Management
 license: MIT
 version: 1.0

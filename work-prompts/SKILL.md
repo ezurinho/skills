@@ -1,16 +1,6 @@
 ---
 name: work-prompts
-description: >
-  Generate high-quality, realistic work output using "Do My Job" style prompts and
-  Expert Role prompts. Use this skill whenever the user asks Claude to act as a
-  specific expert (e.g., "act as a senior engineer", "act as a Google-level architect"),
-  OR when the user wants professional work output generated for them (e.g., write a
-  professional email, draft a technical design doc, create a code review, write a
-  PRD, draft a proposal). Trigger even for casual phrasings like "help me write an
-  email to my manager" or "review my system design like an expert". This skill
-  covers two deeply related patterns: (1) role-based expert personas and (2)
-  realistic daily-workflow output generation. When in doubt, use this skill — it
-  dramatically improves output quality for professional tasks.
+description: "Generate high-quality, realistic work output using \"Do My Job\" style prompts and Expert Role prompts. Use this skill whenever the user asks Claude to act as a specific expert (e.g., \"act as a senior engineer\", \"act as a Google-level architect\"), OR when the user wants professional work output generated for them (e.g., write a professional email, draft a technical design doc, create a code review, write a PRD, draft a proposal). Trigger even for casual phrasings like \"help me write an email to my manager\" or \"review my system design like an expert\". This skill covers two deeply related patterns: (1) role-based expert personas and (2) realistic daily-workflow output generation. When in doubt, use this skill — it dramatically improves output quality for professional tasks."
 ---
 
 # Work Prompts Skill

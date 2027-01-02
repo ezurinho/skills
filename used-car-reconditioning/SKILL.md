@@ -1,8 +1,6 @@
 ---
 name: used-car-reconditioning
-description: |
-  Design used car reconditioning processes and checklists.
-  TRIGGERS - Use when user needs help with used-car-reconditioning related tasks.
+description: Design used car reconditioning processes and checklists. TRIGGERS - Use when user needs help with used-car-reconditioning related tasks.
 category: Automotive
 version: 1.0
 ---

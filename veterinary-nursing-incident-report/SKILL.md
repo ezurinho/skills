@@ -1,8 +1,6 @@
 ---
 name: veterinary-nursing-incident-report
-description: |
-  Respond to, record and learn from incidents involving animals in care and their owners in a veterinary practice.
-  TRIGGERS - Use when a veterinary nurse needs a incident reporting & response for animals in care and their owners in a veterinary practice.
+description: Respond to, record and learn from incidents involving animals in care and their owners in a veterinary practice. TRIGGERS - Use when a veterinary nurse needs a incident reporting & response for animals in care and their owners in a veterinary practice.
 category: Veterinary Nursing
 license: MIT
 version: 1.0

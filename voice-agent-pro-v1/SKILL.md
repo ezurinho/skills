@@ -1,14 +1,6 @@
 ---
-name: voice-agent-pro-v3
-description: >
-  Gives any OpenClaw agent a complete voice layer via ElevenLabs.
-  Clones the principal's voice from audio samples, converts any text
-  to MP3 audio (VSL, podcasts, video narrations, nurturing sequences),
-  and deploys a conversational AI agent for automated inbound and
-  outbound calls via Twilio. Use when the agent needs to generate
-  audio content, call leads, or answer prospects 24/7 in the
-  principal's cloned voice. Requires ELEVENLABS_API_KEY and
-  ELEVENLABS_VOICE_ID — see Setup section in SKILL.md.
+name: voice-agent-pro-v1
+description: Gives any OpenClaw agent a complete voice layer via ElevenLabs. Clones the principal's voice from audio samples, converts any text to MP3 audio (VSL, podcasts, video narrations, nurturing sequences), and deploys a conversational AI agent for automated inbound and outbound calls via Twilio. Use when the agent needs to generate audio content, call leads, or answer prospects 24/7 in the principal's cloned voice. Requires ELEVENLABS_API_KEY and ELEVENLABS_VOICE_ID — see Setup section in SKILL.md.
 version: 3.1.0
 author: Wesley Armando (Georges Andronescu)
 license: MIT

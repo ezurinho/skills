@@ -1,17 +1,11 @@
 ---
 name: windsurf-advanced-troubleshooting
-description: 'Advanced Devin Desktop (formerly Windsurf) debugging for hard-to-diagnose IDE, Cascade, and indexing
-  issues.
+description: "'Advanced Devin Desktop (formerly Windsurf) debugging for hard-to-diagnose IDE, Cascade, and indexing issues. Use when standard troubleshooting fails, Cascade produces consistently wrong output, or investigating deep configuration problems. Trigger with phrases like \"windsurf deep debug\", \"windsurf mystery error\", \"windsurf impossible to fix\", \"cascade keeps failing\", \"windsurf advanced debug\". '"
 
-  Use when standard troubleshooting fails, Cascade produces consistently wrong output,
 
-  or investigating deep configuration problems.
 
-  Trigger with phrases like "windsurf deep debug", "windsurf mystery error",
 
-  "windsurf impossible to fix", "cascade keeps failing", "windsurf advanced debug".
 
-  '
 allowed-tools: Read, Grep, Bash(ls:*), Bash(curl:*), Bash(find:*)
 argument-hint: "[scope or requirements]"
 version: 1.12.0

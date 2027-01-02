@@ -1,16 +1,6 @@
 ---
 name: yrityskauppavalvonta
-description: >
-  Yrityskauppavalvonta Suomessa ja EU:ssa (kilpailulaki 948/2011 4 luku,
-  EU:n sulautuma-asetus). Käytä tätä skilliä, kun käyttäjä arvioi,
-  pitääkö yrityskauppa ilmoittaa KKV:lle tai komissiolle, valmistelee
-  yrityskauppailmoitusta, suunnittelee kaupan aikataulua
-  täytäntöönpanokiellon kanssa, arvioi sitoumusten tarvetta tai
-  gun jumping -riskiä, tai vastaa viranomaisen tietopyyntöihin
-  yrityskauppatutkinnassa. Triggeröi sanoista: yrityskauppailmoitus,
-  liikevaihtorajat, KKV-ilmoitus, täytäntöönpanokielto, gun jumping,
-  ensi vaihe, toinen vaihe, sitoumukset, yrityskaupan kielto,
-  sulautuma-asetus, EUMR, liitännäisrajoitukset.
+description: "Yrityskauppavalvonta Suomessa ja EU:ssa (kilpailulaki 948/2011 4 luku, EU:n sulautuma-asetus). Käytä tätä skilliä, kun käyttäjä arvioi, pitääkö yrityskauppa ilmoittaa KKV:lle tai komissiolle, valmistelee yrityskauppailmoitusta, suunnittelee kaupan aikataulua täytäntöönpanokiellon kanssa, arvioi sitoumusten tarvetta tai gun jumping -riskiä, tai vastaa viranomaisen tietopyyntöihin yrityskauppatutkinnassa. Triggeröi sanoista: yrityskauppailmoitus, liikevaihtorajat, KKV-ilmoitus, täytäntöönpanokielto, gun jumping, ensi vaihe, toinen vaihe, sitoumukset, yrityskaupan kielto, sulautuma-asetus, EUMR, liitännäisrajoitukset."
 ---
 
 # Yrityskauppavalvonta — ilmoitus, menettely ja täytäntöönpanokielto

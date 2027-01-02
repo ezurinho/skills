@@ -1,8 +1,6 @@
 ---
 name: youth-work-scheduling-workload
-description: |
-  Plan schedules, caseloads and turnaround times for a youth worker in youth centres, schools and outreach settings.
-  TRIGGERS - Use when a youth worker needs a scheduling & workload management for young people and their communities in youth centres, schools and outreach settings.
+description: Plan schedules, caseloads and turnaround times for a youth worker in youth centres, schools and outreach settings. TRIGGERS - Use when a youth worker needs a scheduling & workload management for young people and their communities in youth centres, schools and outreach settings.
 category: Youth Work
 license: MIT
 version: 1.0

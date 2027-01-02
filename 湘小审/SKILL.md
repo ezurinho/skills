@@ -1,5 +1,5 @@
 ---
-name: xiangxiaoshen
+name: 湘小审
 version: 1.0.0
 description: "湘江研究院权限审批与操作安全 Agent。在敏感操作执行前进行风险评估和审批，按低/中/高/极高四级分级处理，防止Agent越权操作或泄露数据。Use when the user mentions executing sensitive operations, permission approval, security review, risk assessment for actions, or preventing unauthorized access. Trigger phrases: '权限审批', '风险评估', '操作安全', '能不能执行', '是否安全'."
 author: xiangjiang-thinktank

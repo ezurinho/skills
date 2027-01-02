@@ -1,8 +1,6 @@
 ---
 name: warehouse-management-metrics-review
-description: |
-  Track, interpret and act on the outcome metrics that matter for a warehouse manager.
-  TRIGGERS - Use when a warehouse manager needs a metrics & outcomes review for retailers, manufacturers and distribution clients in warehouses and distribution centres.
+description: Track, interpret and act on the outcome metrics that matter for a warehouse manager. TRIGGERS - Use when a warehouse manager needs a metrics & outcomes review for retailers, manufacturers and distribution clients in warehouses and distribution centres.
 category: Warehouse Management
 license: MIT
 version: 1.0

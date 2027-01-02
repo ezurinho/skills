@@ -1,5 +1,5 @@
 ---
-name: qingchuan-meteo
+name: xiaoguo123456__qc-meteo
 description: 通过晴川观象气象开放平台（qc-meteo CLI 或 REST API）查询中国 3,577 城商业级天气与全国实时气象预警、任意经纬度 4 大全球数值天气预报模型（ECMWF IFS/AIFS、NOAA GFS、CMA GRAPES）、51 成员集合预报、ERA5 历史数据、29 省电力现货电价与 17,842 新能源场站风光功率预测。当用户需要查询天气、气象预警、风光新能源气象/功率曲线、电力现货电价、多模型分歧度或导出 CSV 数据时使用此 Skill。
 ---
 

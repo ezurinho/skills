@@ -1,5 +1,5 @@
 ---
-name: "voice_selector"
+name: voice-selector
 description: "Provides the static system voice catalog used by Jarvis. It does not define a user-facing workflow."
 metadata: { "includeInPrompt": false, "voiceOnly": true }
 ---

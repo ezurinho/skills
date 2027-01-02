@@ -1,5 +1,5 @@
 ---
-name: user-feedback-insight
+name: user-feedback-insight-skill
 description: Use when analyzing user interviews, customer feedback, support tickets, survey free text, app reviews, or feedback files to identify product problems and opportunities; also use when evidence is duplicated, contradictory, sampled, or easy to overgeneralize.
 ---
 

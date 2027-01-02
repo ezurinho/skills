@@ -1,8 +1,6 @@
 ---
 name: wind-energy-tools-equipment-checklist
-description: |
-  Select, check and maintain the tools and equipment a wind turbine technician relies on.
-  TRIGGERS - Use when a wind turbine technician needs a tools & equipment checklist for energy companies and grid operators in wind farms onshore and offshore.
+description: Select, check and maintain the tools and equipment a wind turbine technician relies on. TRIGGERS - Use when a wind turbine technician needs a tools & equipment checklist for energy companies and grid operators in wind farms onshore and offshore.
 category: Wind Energy
 license: MIT
 version: 1.0

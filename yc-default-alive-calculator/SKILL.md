@@ -1,9 +1,6 @@
 ---
 name: yc-default-alive-calculator
-description: >-
-  Evaluate startup runway, burn, revenue, and profitability trajectory using the Default
-  Alive / Default Dead framework. Do not use this skill for weekly growth experiments or
-  operating growth decisions; use `yc-weekly-growth-compass` for those decisions.
+description: Evaluate startup runway, burn, revenue, and profitability trajectory using the Default Alive / Default Dead framework. Do not use this skill for weekly growth experiments or operating growth decisions; use `yc-weekly-growth-compass` for those decisions.
 license: MIT
 compatibility: Python 3.9+ with standard library only (no external dependencies).
   The default-alive.py script uses only math, json, and sys.

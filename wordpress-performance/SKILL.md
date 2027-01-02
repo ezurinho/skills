@@ -1,5 +1,5 @@
 ---
-name: seo-11-wordpress-performance
+name: wordpress-performance
 description: WordPress performance (SEO). Use when the request involves: wordpress speed, wp rocket, cache. Not for topics owned by sibling SEO skills or other categories; routed by seo-master.
 ---
 

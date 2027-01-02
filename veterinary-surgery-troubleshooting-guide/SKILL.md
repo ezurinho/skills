@@ -1,8 +1,6 @@
 ---
 name: veterinary-surgery-troubleshooting-guide
-description: |
-  Diagnose and resolve common problems a veterinary surgeon meets in a veterinary practice and animal hospital.
-  TRIGGERS - Use when a veterinary surgeon needs a troubleshooting & problem solving for animals and their owners in a veterinary practice and animal hospital.
+description: Diagnose and resolve common problems a veterinary surgeon meets in a veterinary practice and animal hospital. TRIGGERS - Use when a veterinary surgeon needs a troubleshooting & problem solving for animals and their owners in a veterinary practice and animal hospital.
 category: Veterinary Surgery
 license: MIT
 version: 1.0

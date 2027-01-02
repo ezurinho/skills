@@ -1,9 +1,6 @@
 ---
 name: x-thread-drafter
-description: >-
-  Drafts an X thread with a hook, a few concrete posts, and a character count
-  for each post. Use when the user asks for a thread, an X post series, or a
-  launch thread.
+description: Drafts an X thread with a hook, a few concrete posts, and a character count for each post. Use when the user asks for a thread, an X post series, or a launch thread.
 license: Apache-2.0
 metadata:
   category: marketing

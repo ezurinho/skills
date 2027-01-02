@@ -1,5 +1,5 @@
 ---
-name: extract-text-from-image
+name: zo-extract-text-from-image
 description: Extract text from images, scanned documents, and PDFs using OCR
 metadata:
   author: Zo

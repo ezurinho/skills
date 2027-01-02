@@ -1,8 +1,6 @@
 ---
 name: wind-energy-risk-assessment
-description: |
-  Identify, score and control the risks in work for energy companies and grid operators in wind farms onshore and offshore.
-  TRIGGERS - Use when a wind turbine technician needs a risk assessment for energy companies and grid operators in wind farms onshore and offshore.
+description: Identify, score and control the risks in work for energy companies and grid operators in wind farms onshore and offshore. TRIGGERS - Use when a wind turbine technician needs a risk assessment for energy companies and grid operators in wind farms onshore and offshore.
 category: Wind Energy
 license: MIT
 version: 1.0

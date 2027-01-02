@@ -1,5 +1,5 @@
 ---
-name: valid-test-skill
+name: valid-skill
 description: A valid test skill for unit testing
 version: 1.0.0
 tags:

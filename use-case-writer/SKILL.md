@@ -1,11 +1,6 @@
 ---
 name: use-case-writer
-description: >
-  Write structured use cases with main and alternate flows. Use when the user says
-  "write a use case", "document the user flow", "use case diagram", "actor goal list",
-  "main success scenario", "fully dressed use case", "what does the user do step by step",
-  "system behavior for this feature", "interaction flow" - even if they don't explicitly
-  say "use case".
+description: Write structured use cases with main and alternate flows. Use when the user says "write a use case", "document the user flow", "use case diagram", "actor goal list", "main success scenario", "fully dressed use case", "what does the user do step by step", "system behavior for this feature", "interaction flow" - even if they don't explicitly say "use case".
 ---
 
 ## Reference Files

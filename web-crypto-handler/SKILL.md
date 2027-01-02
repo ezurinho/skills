@@ -1,5 +1,5 @@
 ---
-name: WEB-099-web-crypto-handler
+name: web-crypto-handler
 description: "Generated Conversational skill for Web Development. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

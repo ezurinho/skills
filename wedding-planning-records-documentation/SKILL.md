@@ -1,8 +1,6 @@
 ---
 name: wedding-planning-records-documentation
-description: |
-  Create and maintain accurate, auditable records for work with couples and their families.
-  TRIGGERS - Use when a wedding planner needs a records & documentation for couples and their families in venues, suppliers and planning offices.
+description: Create and maintain accurate, auditable records for work with couples and their families. TRIGGERS - Use when a wedding planner needs a records & documentation for couples and their families in venues, suppliers and planning offices.
 category: Wedding Planning
 license: MIT
 version: 1.0

@@ -1,8 +1,6 @@
 ---
 name: warehouse-management-intake-assessment
-description: |
-  Run a structured intake and initial assessment for retailers, manufacturers and distribution clients in warehouses and distribution centres.
-  TRIGGERS - Use when a warehouse manager needs a intake & initial assessment for retailers, manufacturers and distribution clients in warehouses and distribution centres.
+description: Run a structured intake and initial assessment for retailers, manufacturers and distribution clients in warehouses and distribution centres. TRIGGERS - Use when a warehouse manager needs a intake & initial assessment for retailers, manufacturers and distribution clients in warehouses and distribution centres.
 category: Warehouse Management
 license: MIT
 version: 1.0

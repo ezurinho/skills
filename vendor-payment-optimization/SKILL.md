@@ -1,8 +1,6 @@
 ---
 name: vendor-payment-optimization
-description: |
-  Optimize vendor payment processes.
-  TRIGGERS - Use when user needs help with vendor-payment-optimization related tasks.
+description: Optimize vendor payment processes. TRIGGERS - Use when user needs help with vendor-payment-optimization related tasks.
 category: Finance
 version: 1.0
 ---

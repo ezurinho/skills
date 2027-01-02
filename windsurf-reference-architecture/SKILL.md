@@ -1,17 +1,11 @@
 ---
 name: windsurf-reference-architecture
-description: 'Implement Devin Desktop (formerly Windsurf) reference architecture with optimal project structure
-  and AI configuration.
+description: "'Implement Devin Desktop (formerly Windsurf) reference architecture with optimal project structure and AI configuration. Use when designing workspace configuration for Windsurf, setting up team standards, or establishing architecture patterns that maximize Cascade effectiveness. Trigger with phrases like \"windsurf architecture\", \"windsurf project structure\", \"windsurf best practices\", \"windsurf team setup\", \"optimize for cascade\". '"
 
-  Use when designing workspace configuration for Windsurf, setting up team standards,
 
-  or establishing architecture patterns that maximize Cascade effectiveness.
 
-  Trigger with phrases like "windsurf architecture", "windsurf project structure",
 
-  "windsurf best practices", "windsurf team setup", "optimize for cascade".
 
-  '
 allowed-tools: Read, Grep
 argument-hint: "[scope or requirements]"
 version: 1.12.0

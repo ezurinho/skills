@@ -2,7 +2,7 @@
 name: voice-and-audio
 description: Voice treatment for creator videos in DaVinci Resolve - loudness normalization, diagnosing a muffled or "underwater" voice from the spectrum, Voice Isolation, an EQ recipe, and fixing clips that normalization made worse. Use when building the timeline's audio step or when the creator says their voice sounds bad.
 category: media
-risk: safe
+risk: low
 author: appariciojunior
 license: CC-BY-NC-4.0
 source_repo: appariciojunior/video-editor-skills

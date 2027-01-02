@@ -1,5 +1,5 @@
 ---
-name: reddit-vote-admission
+name: vote-admission
 description: A test fixture that composes reddit with the packages it calls.
 ---
 

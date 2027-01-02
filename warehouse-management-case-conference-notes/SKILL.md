@@ -1,8 +1,6 @@
 ---
 name: warehouse-management-case-conference-notes
-description: |
-  Prepare for, contribute to and record case conferences and multi-professional meetings.
-  TRIGGERS - Use when a warehouse manager needs a case conference & meeting notes for retailers, manufacturers and distribution clients in warehouses and distribution centres.
+description: Prepare for, contribute to and record case conferences and multi-professional meetings. TRIGGERS - Use when a warehouse manager needs a case conference & meeting notes for retailers, manufacturers and distribution clients in warehouses and distribution centres.
 category: Warehouse Management
 license: MIT
 version: 1.0

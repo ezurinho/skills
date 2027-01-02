@@ -1,8 +1,6 @@
 ---
 name: waste-management-troubleshooting-guide
-description: |
-  Diagnose and resolve common problems a waste operations manager meets in waste facilities and collection rounds.
-  TRIGGERS - Use when a waste operations manager needs a troubleshooting & problem solving for households, businesses and councils in waste facilities and collection rounds.
+description: Diagnose and resolve common problems a waste operations manager meets in waste facilities and collection rounds. TRIGGERS - Use when a waste operations manager needs a troubleshooting & problem solving for households, businesses and councils in waste facilities and collection rounds.
 category: Waste Management
 license: MIT
 version: 1.0

@@ -1,17 +1,6 @@
 ---
 name: vahingonkorvaus
-description: >
-  Vahingonkorvausvastuun arviointi Suomen oikeuden mukaan
-  (vahingonkorvauslaki 412/1974). Käytä tätä skilliä, kun käyttäjä arvioi
-  korvausvastuun syntymistä tai puolustautuu korvausvaatimusta vastaan:
-  tuottamus, syy-yhteys, vahinkolajit ja korvauksen määrä,
-  sopimusperusteisen ja sopimuksenulkoisen vastuun rajanveto,
-  työnantajan isännänvastuu, ankara vastuu erityislaeissa
-  (tuotevastuu, ympäristövahinko) tai korvauksen sovittelu. Triggeröi
-  sanoista: vahingonkorvaus, korvausvastuu, tuottamus, syy-yhteys,
-  isännänvastuu, esinevahinko, henkilövahinko, puhdas varallisuusvahinko,
-  ankara vastuu, tuotevastuu, korvauksen sovittelu, myötävaikutus,
-  vastuuvakuutus.
+description: "Vahingonkorvausvastuun arviointi Suomen oikeuden mukaan (vahingonkorvauslaki 412/1974). Käytä tätä skilliä, kun käyttäjä arvioi korvausvastuun syntymistä tai puolustautuu korvausvaatimusta vastaan: tuottamus, syy-yhteys, vahinkolajit ja korvauksen määrä, sopimusperusteisen ja sopimuksenulkoisen vastuun rajanveto, työnantajan isännänvastuu, ankara vastuu erityislaeissa (tuotevastuu, ympäristövahinko) tai korvauksen sovittelu. Triggeröi sanoista: vahingonkorvaus, korvausvastuu, tuottamus, syy-yhteys, isännänvastuu, esinevahinko, henkilövahinko, puhdas varallisuusvahinko, ankara vastuu, tuotevastuu, korvauksen sovittelu, myötävaikutus, vastuuvakuutus."
 ---
 
 # Vahingonkorvaus — vastuun arviointi ja vaatimuksen jäsennys

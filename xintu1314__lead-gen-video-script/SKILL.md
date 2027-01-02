@@ -1,5 +1,5 @@
 ---
-name: lead-gen-video-script
+name: xintu1314__lead-gen-video-script
 description: Diagnose, structure, write, and evaluate Chinese lead-generation short-video scripts for consultants, educators, professional-service providers, and other high-ticket businesses. Use when the user asks for 获客型短视频、精准客户内容、高客单成交内容、客户痛点诊断、说服逻辑设计、获客脚本审核，或希望通过短视频筛选客户、建立专业信任并承接咨询转化。Do not use for general AI tutorials, entertainment scripts, pure traffic-oriented viral content, or ordinary product explainers.
 ---
 

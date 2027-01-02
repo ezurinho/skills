@@ -1,8 +1,6 @@
 ---
 name: warehouse-management-records-documentation
-description: |
-  Create and maintain accurate, auditable records for work with retailers, manufacturers and distribution clients.
-  TRIGGERS - Use when a warehouse manager needs a records & documentation for retailers, manufacturers and distribution clients in warehouses and distribution centres.
+description: Create and maintain accurate, auditable records for work with retailers, manufacturers and distribution clients. TRIGGERS - Use when a warehouse manager needs a records & documentation for retailers, manufacturers and distribution clients in warehouses and distribution centres.
 category: Warehouse Management
 license: MIT
 version: 1.0

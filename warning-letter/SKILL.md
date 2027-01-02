@@ -1,8 +1,6 @@
 ---
 name: warning-letter
-description: |
-  Write employee warning letters with documentation.
-  TRIGGERS - Use when user needs help with warning-letter related tasks.
+description: Write employee warning letters with documentation. TRIGGERS - Use when user needs help with warning-letter related tasks.
 category: HR & People
 version: 1.0
 ---

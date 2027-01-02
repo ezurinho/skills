@@ -1,8 +1,6 @@
 ---
 name: wedding-planning-scheduling-workload
-description: |
-  Plan schedules, caseloads and turnaround times for a wedding planner in venues, suppliers and planning offices.
-  TRIGGERS - Use when a wedding planner needs a scheduling & workload management for couples and their families in venues, suppliers and planning offices.
+description: Plan schedules, caseloads and turnaround times for a wedding planner in venues, suppliers and planning offices. TRIGGERS - Use when a wedding planner needs a scheduling & workload management for couples and their families in venues, suppliers and planning offices.
 category: Wedding Planning
 license: MIT
 version: 1.0

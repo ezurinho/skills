@@ -1,7 +1,6 @@
 ---
 name: vastai-security-basics
-description: >-
-  Harden Vast.ai renter access across scoped API keys, SSH, images, hosts, data, and teardown. Use when reviewing security before placing workloads on marketplace hardware. Trigger with: "secure Vast.ai", "review Vast.ai credentials", "protect data on a rented GPU".
+description: "Harden Vast.ai renter access across scoped API keys, SSH, images, hosts, data, and teardown. Use when reviewing security before placing workloads on marketplace hardware. Trigger with: \"secure Vast.ai\", \"review Vast.ai credentials\", \"protect data on a rented GPU\"."
 allowed-tools: Read, Grep, Write, Edit
 version: 2.0.0
 argument-hint: '[workload-sensitivity-and-required-resources]'

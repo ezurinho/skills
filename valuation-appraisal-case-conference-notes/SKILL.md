@@ -1,8 +1,6 @@
 ---
 name: valuation-appraisal-case-conference-notes
-description: |
-  Prepare for, contribute to and record case conferences and multi-professional meetings.
-  TRIGGERS - Use when a chartered valuation surveyor needs a case conference & meeting notes for lenders, buyers, sellers and investors in properties and surveying offices.
+description: Prepare for, contribute to and record case conferences and multi-professional meetings. TRIGGERS - Use when a chartered valuation surveyor needs a case conference & meeting notes for lenders, buyers, sellers and investors in properties and surveying offices.
 category: Valuation & Appraisal
 license: MIT
 version: 1.0

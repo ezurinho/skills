@@ -1,5 +1,5 @@
 ---
-name: avoid-overkill
+name: yeahjack__avoid-overkill
 description: Keep engineering and academic writing proportional, evidence-grounded, and centered on the intended outcome. Use for coding, tests, ML experiments, technical reviews, papers, rebuttals, and paper sections when Codex may add speculative checks, fallbacks, abstractions, scope creep, defensive qualifications, self-weakening claims, work-log narration, literal translations, or AI-styled prose.
 ---
 

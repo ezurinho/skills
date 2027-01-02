@@ -1,8 +1,6 @@
 ---
 name: writing-routine-design
-description: |
-  Design writing routines.
-  TRIGGERS - Use when user needs help with writing-routine-design related tasks.
+description: Design writing routines. TRIGGERS - Use when user needs help with writing-routine-design related tasks.
 category: Writing
 version: 1.0
 ---

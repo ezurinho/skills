@@ -1,8 +1,6 @@
 ---
 name: wedding-planning-referral-coordination
-description: |
-  Refer couples and their families onward and coordinate with other professionals and services.
-  TRIGGERS - Use when a wedding planner needs a referral & coordination for couples and their families in venues, suppliers and planning offices.
+description: Refer couples and their families onward and coordinate with other professionals and services. TRIGGERS - Use when a wedding planner needs a referral & coordination for couples and their families in venues, suppliers and planning offices.
 category: Wedding Planning
 license: MIT
 version: 1.0

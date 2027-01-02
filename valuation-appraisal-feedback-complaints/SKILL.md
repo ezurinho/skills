@@ -1,8 +1,6 @@
 ---
 name: valuation-appraisal-feedback-complaints
-description: |
-  Collect feedback from lenders, buyers, sellers and investors and handle complaints fairly and visibly.
-  TRIGGERS - Use when a chartered valuation surveyor needs a feedback & complaints handling for lenders, buyers, sellers and investors in properties and surveying offices.
+description: Collect feedback from lenders, buyers, sellers and investors and handle complaints fairly and visibly. TRIGGERS - Use when a chartered valuation surveyor needs a feedback & complaints handling for lenders, buyers, sellers and investors in properties and surveying offices.
 category: Valuation & Appraisal
 license: MIT
 version: 1.0

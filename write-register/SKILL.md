@@ -1,14 +1,6 @@
 ---
 name: write-register
-description: >
-  Picks the right writing register per output segment, automatically. Chat answers
-  stay dense without going telegraphic; text destined for a file reads as
-  deliberately written rather than as compressed chat or formulaic AI prose; code
-  and structured data are left byte-exact. Replaces the separate caveman
-  (compression) and stop-slop (AI-tell removal) skills, and fixes their conflict.
-  Use when the user says "精簡一點", "少廢話", "講重點", "野人模式", "be brief",
-  "less tokens", "這段讀起來很 AI", "sounds like AI", "幫我潤稿", "remove AI tells",
-  "check this draft", or invokes /write-register.
+description: Picks the right writing register per output segment, automatically. Chat answers stay dense without going telegraphic; text destined for a file reads as deliberately written rather than as compressed chat or formulaic AI prose; code and structured data are left byte-exact. Replaces the separate caveman (compression) and stop-slop (AI-tell removal) skills, and fixes their conflict. Use when the user says "精簡一點", "少廢話", "講重點", "野人模式", "be brief", "less tokens", "這段讀起來很 AI", "sounds like AI", "幫我潤稿", "remove AI tells", "check this draft", or invokes /write-register.
 argument-hint: "[check <file> | fix <file>]"
 ---
 

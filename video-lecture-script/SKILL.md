@@ -1,5 +1,5 @@
 ---
-name: EDU-078-video-lecture-script
+name: video-lecture-script
 description: "Generated Agentic skill for Education. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

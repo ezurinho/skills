@@ -1,18 +1,11 @@
 ---
 name: vercel-architecture-variants
-description: 'Choose and implement Vercel architecture blueprints for different scales
-  and use cases.
+description: "'Choose and implement Vercel architecture blueprints for different scales and use cases. Use when designing new Vercel projects, choosing between static, serverless, and edge architectures, or planning how to structure a multi-project Vercel deployment. Trigger with phrases like \"vercel architecture\", \"vercel blueprint\", \"how to structure vercel\", \"vercel monorepo\", \"vercel multi-project\". '"
 
-  Use when designing new Vercel projects, choosing between static, serverless, and
-  edge architectures,
 
-  or planning how to structure a multi-project Vercel deployment.
 
-  Trigger with phrases like "vercel architecture", "vercel blueprint",
 
-  "how to structure vercel", "vercel monorepo", "vercel multi-project".
 
-  '
 allowed-tools: Read, Write, Edit, Grep
 version: 1.22.0
 license: MIT

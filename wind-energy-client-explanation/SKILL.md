@@ -1,8 +1,6 @@
 ---
 name: wind-energy-client-explanation
-description: |
-  Explain complex wind turbine technician matters to energy companies and grid operators in plain, honest language.
-  TRIGGERS - Use when a wind turbine technician needs a client explanation & communication guide for energy companies and grid operators in wind farms onshore and offshore.
+description: Explain complex wind turbine technician matters to energy companies and grid operators in plain, honest language. TRIGGERS - Use when a wind turbine technician needs a client explanation & communication guide for energy companies and grid operators in wind farms onshore and offshore.
 category: Wind Energy
 license: MIT
 version: 1.0

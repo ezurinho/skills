@@ -1,8 +1,6 @@
 ---
 name: valuation-appraisal-safety-protocol
-description: |
-  Work safely in properties and surveying offices: a practical safety protocol for a chartered valuation surveyor and lenders, buyers, sellers and investors.
-  TRIGGERS - Use when a chartered valuation surveyor needs a safety protocol for lenders, buyers, sellers and investors in properties and surveying offices.
+description: "Work safely in properties and surveying offices: a practical safety protocol for a chartered valuation surveyor and lenders, buyers, sellers and investors. TRIGGERS - Use when a chartered valuation surveyor needs a safety protocol for lenders, buyers, sellers and investors in properties and surveying offices."
 category: Valuation & Appraisal
 license: MIT
 version: 1.0

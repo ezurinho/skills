@@ -1,9 +1,9 @@
 ---
-name: "WhatsApp Business Suite — AI Leads, Channels, Campaigns & 32 MCP Tools"
+name: whatsapp-automation-a2a
 version: "2.16.3"
 description: "Automate WhatsApp at scale — mine leads from groups with AI, broadcast to channel followers, bulk message with ban-safe delays, schedule campaigns, auto-reply in your voice, collect reviews, and track delivery. 90+ REST endpoints, 32 MCP tools for Claude & GPT, Python SDK. No Meta Business API required. Free tier available."
 source: "MoltFlow Team"
-risk: safe
+risk: low
 homepage: "https://molt.waiflow.app"
 requiredEnv:
   - MOLTFLOW_API_KEY

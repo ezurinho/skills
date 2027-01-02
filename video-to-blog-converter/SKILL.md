@@ -1,8 +1,6 @@
 ---
 name: video-to-blog-converter
-description: |
-  Convert video content into blog posts.
-  TRIGGERS - Use when user needs help with video-to-blog-converter related tasks.
+description: Convert video content into blog posts. TRIGGERS - Use when user needs help with video-to-blog-converter related tasks.
 category: Content Creation
 version: 1.0
 ---

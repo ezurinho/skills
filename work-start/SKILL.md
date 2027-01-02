@@ -1,9 +1,6 @@
 ---
 name: work-start
-description: >
-  Use when a task or session is beginning — the opening directive in any
-  work-item prompt, or when the user says they are beginning work. Handles
-  both new and existing branches. NOT optional, must NOT be skipped.
+description: Use when a task or session is beginning — the opening directive in any work-item prompt, or when the user says they are beginning work. Handles both new and existing branches. NOT optional, must NOT be skipped.
 slash-command: false
 ---
 

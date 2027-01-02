@@ -1,17 +1,11 @@
 ---
 name: windsurf-deploy-integration
-description: 'Deploy applications using Devin Desktop (formerly Windsurf)''s built-in deployment features and
-  Cascade automation.
+description: "'Deploy applications using Devin Desktop (formerly Windsurf)''s built-in deployment features and Cascade automation. Use when deploying apps from Windsurf, configuring Netlify/Vercel integration, or building deployment workflows with Cascade. Trigger with phrases like \"deploy windsurf\", \"windsurf deploy\", \"windsurf netlify\", \"windsurf vercel\", \"cascade deploy\". '"
 
-  Use when deploying apps from Windsurf, configuring Netlify/Vercel integration,
 
-  or building deployment workflows with Cascade.
 
-  Trigger with phrases like "deploy windsurf", "windsurf deploy",
 
-  "windsurf netlify", "windsurf vercel", "cascade deploy".
 
-  '
 allowed-tools: Read, Write, Edit, Bash(npm:*), Bash(npx:*), Bash(git:*)
 argument-hint: "[scope or requirements]"
 version: 1.12.0

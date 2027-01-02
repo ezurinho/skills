@@ -1,8 +1,6 @@
 ---
 name: veterinary-nursing-metrics-review
-description: |
-  Track, interpret and act on the outcome metrics that matter for a veterinary nurse.
-  TRIGGERS - Use when a veterinary nurse needs a metrics & outcomes review for animals in care and their owners in a veterinary practice.
+description: Track, interpret and act on the outcome metrics that matter for a veterinary nurse. TRIGGERS - Use when a veterinary nurse needs a metrics & outcomes review for animals in care and their owners in a veterinary practice.
 category: Veterinary Nursing
 license: MIT
 version: 1.0

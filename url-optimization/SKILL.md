@@ -1,5 +1,5 @@
 ---
-name: seo-04-url-optimization
+name: url-optimization
 description: URL optimization (SEO). Use when the request involves: url, slug, permalink. Not for topics owned by sibling SEO skills or other categories; routed by seo-master.
 ---
 

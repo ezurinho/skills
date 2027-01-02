@@ -1,8 +1,6 @@
 ---
 name: wildlife-management-supplies-procurement
-description: |
-  Specify, source and manage the supplies and materials used in reserves, estates and rural areas.
-  TRIGGERS - Use when a wildlife manager needs a supplies & procurement for conservation bodies, landowners and the public in reserves, estates and rural areas.
+description: Specify, source and manage the supplies and materials used in reserves, estates and rural areas. TRIGGERS - Use when a wildlife manager needs a supplies & procurement for conservation bodies, landowners and the public in reserves, estates and rural areas.
 category: Wildlife Management
 license: MIT
 version: 1.0

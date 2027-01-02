@@ -1,13 +1,6 @@
 ---
 name: xituan-codebase-change-scope
-description: >-
-  Decides which repos need codebase-related edits when changing shared
-  submodules/xituan_codebase—map consumers by imports and API surface, update only
-  apps that use new or changed exports, avoid treating every consumer submodule as
-  in-scope by default. Use when adding or modifying shared types, enums, utils, API
-  contracts, or any file under xituan_codebase and follow-up work in backend/cms/
-  platform/site/wechat/customer/merchant apps. For git pull/push order across all repos, use
-  xituan-multirepo-codebase-sync instead; this skill does not replace that workflow.
+description: Decides which repos need codebase-related edits when changing shared submodules/xituan_codebase—map consumers by imports and API surface, update only apps that use new or changed exports, avoid treating every consumer submodule as in-scope by default. Use when adding or modifying shared types, enums, utils, API contracts, or any file under xituan_codebase and follow-up work in backend/cms/ platform/site/wechat/customer/merchant apps. For git pull/push order across all repos, use xituan-multirepo-codebase-sync instead; this skill does not replace that workflow.
 ---
 
 # Xituan shared codebase: scoped change behavior (not full multirepo Git sync)

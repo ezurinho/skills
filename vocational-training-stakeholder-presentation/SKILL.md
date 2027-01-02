@@ -1,8 +1,6 @@
 ---
 name: vocational-training-stakeholder-presentation
-description: |
-  Present vocational trainer and assessor findings and proposals to decision-makers and stakeholders.
-  TRIGGERS - Use when a vocational trainer and assessor needs a stakeholder presentation for apprentices, trainees and employers in training centres, workplaces and online.
+description: Present vocational trainer and assessor findings and proposals to decision-makers and stakeholders. TRIGGERS - Use when a vocational trainer and assessor needs a stakeholder presentation for apprentices, trainees and employers in training centres, workplaces and online.
 category: Vocational Training
 license: MIT
 version: 1.0

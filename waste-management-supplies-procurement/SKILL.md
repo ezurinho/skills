@@ -1,8 +1,6 @@
 ---
 name: waste-management-supplies-procurement
-description: |
-  Specify, source and manage the supplies and materials used in waste facilities and collection rounds.
-  TRIGGERS - Use when a waste operations manager needs a supplies & procurement for households, businesses and councils in waste facilities and collection rounds.
+description: Specify, source and manage the supplies and materials used in waste facilities and collection rounds. TRIGGERS - Use when a waste operations manager needs a supplies & procurement for households, businesses and councils in waste facilities and collection rounds.
 category: Waste Management
 license: MIT
 version: 1.0

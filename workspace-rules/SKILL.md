@@ -1,10 +1,6 @@
 ---
 name: workspace-rules
-description: >-
-  Give a repo its house rules at the cheapest layer: what the workspace tells a session up front,
-  plus what turns the build red afterwards (linter setting, architecture test, hook). Triggers:
-  "house rules", "write a CLAUDE.md", "set up .claude", "turn this rule into a test", «قانون
-  بذار», «قوانین پروژه».
+description: "Give a repo its house rules at the cheapest layer: what the workspace tells a session up front, plus what turns the build red afterwards (linter setting, architecture test, hook). Triggers: \"house rules\", \"write a CLAUDE.md\", \"set up .claude\", \"turn this rule into a test\", «قانون بذار», «قوانین پروژه»."
 ---
 
 A repo's rules sit at two layers: what its workspace tells a model before a line exists, and what its build catches after one is written. Telling costs a line in a file the model already reads; catching costs a red build, a turn, and a check somebody maintains forever. A rule belongs at the cheapest layer that holds it, and getting that call right is most of this pass. One test governs both: **if you could have written the rule without opening this repo, the model already knows it and the line is a tax.**

@@ -1,8 +1,6 @@
 ---
 name: warranty-management
-description: |
-  Design warranty management systems for construction.
-  TRIGGERS - Use when user needs help with warranty-management related tasks.
+description: Design warranty management systems for construction. TRIGGERS - Use when user needs help with warranty-management related tasks.
 category: Architecture
 version: 1.0
 ---

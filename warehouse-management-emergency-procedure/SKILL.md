@@ -1,8 +1,6 @@
 ---
 name: warehouse-management-emergency-procedure
-description: |
-  Respond to emergencies in warehouses and distribution centres calmly, in role and in the right order.
-  TRIGGERS - Use when a warehouse manager needs a emergency response procedure for retailers, manufacturers and distribution clients in warehouses and distribution centres.
+description: Respond to emergencies in warehouses and distribution centres calmly, in role and in the right order. TRIGGERS - Use when a warehouse manager needs a emergency response procedure for retailers, manufacturers and distribution clients in warehouses and distribution centres.
 category: Warehouse Management
 license: MIT
 version: 1.0

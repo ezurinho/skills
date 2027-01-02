@@ -1,8 +1,6 @@
 ---
 name: voluntary-benefits-strategy
-description: |
-  Design voluntary benefits strategies.
-  TRIGGERS - Use when user needs help with voluntary-benefits-strategy related tasks.
+description: Design voluntary benefits strategies. TRIGGERS - Use when user needs help with voluntary-benefits-strategy related tasks.
 category: Insurance
 version: 1.0
 ---

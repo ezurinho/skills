@@ -1,11 +1,7 @@
 ---
 name: uxd-evaluate-design-heuristics
 version: 0.1.0
-description: >-
-  Score a design against accessibility, visual hierarchy, content, and state
-  coverage heuristics. Use when a team asks for an AI design critique,
-  a heuristic review, or a neutral evaluation of one or more design directions.
-  Works with screenshots, Figma context, or any visual input.
+description: Score a design against accessibility, visual hierarchy, content, and state coverage heuristics. Use when a team asks for an AI design critique, a heuristic review, or a neutral evaluation of one or more design directions. Works with screenshots, Figma context, or any visual input.
 ---
 
 # Evaluate Design Heuristics

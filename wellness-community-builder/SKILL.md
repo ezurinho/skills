@@ -1,8 +1,6 @@
 ---
 name: wellness-community-builder
-description: |
-  Build wellness communities.
-  TRIGGERS - Use when user needs help with wellness-community-builder related tasks.
+description: Build wellness communities. TRIGGERS - Use when user needs help with wellness-community-builder related tasks.
 category: Wellness
 version: 1.0
 ---

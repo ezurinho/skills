@@ -1,5 +1,5 @@
 ---
-name: object-oriented-programming
+name: wbusby88__oop-skill
 description: Use when planning, implementing, extending, refactoring, or reviewing application code in a repository with a chosen object-oriented style, when a user requests objects throughout an application, or when workflows drift into free helpers, hidden dependencies, anemic models, or broad managers.
 ---
 

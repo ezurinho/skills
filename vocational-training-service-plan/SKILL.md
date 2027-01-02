@@ -1,8 +1,6 @@
 ---
 name: vocational-training-service-plan
-description: |
-  Design a realistic, measurable service plan for apprentices, trainees and employers as a vocational trainer and assessor.
-  TRIGGERS - Use when a vocational trainer and assessor needs a service plan design for apprentices, trainees and employers in training centres, workplaces and online.
+description: Design a realistic, measurable service plan for apprentices, trainees and employers as a vocational trainer and assessor. TRIGGERS - Use when a vocational trainer and assessor needs a service plan design for apprentices, trainees and employers in training centres, workplaces and online.
 category: Vocational Training
 license: MIT
 version: 1.0

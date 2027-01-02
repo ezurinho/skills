@@ -1,8 +1,6 @@
 ---
 name: wedding-planning-service-plan
-description: |
-  Design a realistic, measurable service plan for couples and their families as a wedding planner.
-  TRIGGERS - Use when a wedding planner needs a service plan design for couples and their families in venues, suppliers and planning offices.
+description: Design a realistic, measurable service plan for couples and their families as a wedding planner. TRIGGERS - Use when a wedding planner needs a service plan design for couples and their families in venues, suppliers and planning offices.
 category: Wedding Planning
 license: MIT
 version: 1.0

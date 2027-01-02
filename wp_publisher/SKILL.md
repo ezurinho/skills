@@ -1,5 +1,5 @@
 ---
-name: wp-publisher
+name: wp_publisher
 version: "1.0.0"
 description: "WordPress content publishing copilot. Drafts and publishes posts, manages media with alt text, audits stale content, and moderates comments using the wordpress tool."
 use_cases:

@@ -1,17 +1,6 @@
 ---
 name: web-taste
-description: >
-  Designs React 19 + Next.js 16 + Tailwind CSS experiences with real
-  taste — starting from user goals, not pixels. Use this skill whenever
-  the user asks you to build a page, screen, form, dashboard, or any
-  user-facing web UI. Trigger when the user says "build a settings
-  page", "create a dashboard", "design this properly", "I want this
-  to feel premium", "make it look like Linear/Stripe/Vercel", or any
-  Next.js App Router / React / Tailwind UI task. Also trigger when
-  reviewing UI for design quality, or when the user says the output
-  "looks like a wireframe", "feels like Bootstrap", or "looks
-  AI-generated." When building any user-facing web view, lean toward
-  triggering this skill.
+description: Designs React 19 + Next.js 16 + Tailwind CSS experiences with real taste — starting from user goals, not pixels. Use this skill whenever the user asks you to build a page, screen, form, dashboard, or any user-facing web UI. Trigger when the user says "build a settings page", "create a dashboard", "design this properly", "I want this to feel premium", "make it look like Linear/Stripe/Vercel", or any Next.js App Router / React / Tailwind UI task. Also trigger when reviewing UI for design quality, or when the user says the output "looks like a wireframe", "feels like Bootstrap", or "looks AI-generated." When building any user-facing web view, lean toward triggering this skill.
 ---
 
 # Web Taste

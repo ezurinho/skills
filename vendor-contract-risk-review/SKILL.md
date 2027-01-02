@@ -1,9 +1,6 @@
 ---
 name: vendor-contract-risk-review
-description: >-
-  Use this skill whenever a user shares a vendor contract, SOW, or supplier
-  agreement draft and wants a first-pass risk review before it goes to legal,
-  before recommending any change to contract terms.
+description: Use this skill whenever a user shares a vendor contract, SOW, or supplier agreement draft and wants a first-pass risk review before it goes to legal, before recommending any change to contract terms.
 ---
 
 Read the contract for the clauses that commonly cause problems later, flag

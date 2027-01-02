@@ -1,5 +1,5 @@
 ---
-name: WaveXis Performance Audit
+name: wavexis-performance-audit
 version: 1.0.0
 author: Mathias Paulenko Echeverz
 description: "Performance auditing with wavexis. Core Web Vitals measurement (LCP, CLS, INP), CPU traces, JS/CSS coverage, heap snapshots, Lighthouse audits, CI budgets."

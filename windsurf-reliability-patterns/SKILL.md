@@ -1,18 +1,11 @@
 ---
 name: windsurf-reliability-patterns
-description: 'Implement reliable Devin Desktop (formerly Windsurf) Cascade workflows with checkpoints, rollback, and
-  incremental editing.
+description: "'Implement reliable Devin Desktop (formerly Windsurf) Cascade workflows with checkpoints, rollback, and incremental editing. Use when building fault-tolerant AI coding workflows, preventing Cascade from breaking builds, or establishing safe practices for multi-file AI edits. Trigger with phrases like \"windsurf reliability\", \"cascade safety\", \"windsurf rollback\", \"cascade checkpoint\", \"safe cascade workflow\". '"
 
-  Use when building fault-tolerant AI coding workflows, preventing Cascade from breaking
-  builds,
 
-  or establishing safe practices for multi-file AI edits.
 
-  Trigger with phrases like "windsurf reliability", "cascade safety",
 
-  "windsurf rollback", "cascade checkpoint", "safe cascade workflow".
 
-  '
 allowed-tools: Read, Write, Edit, Bash(git:*)
 argument-hint: "[scope or requirements]"
 version: 1.12.0

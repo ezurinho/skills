@@ -1,14 +1,6 @@
 ---
 name: "yoloe-26-integrating-yolo26-yoloe"
-description: |
-  Build and deploy real-time open-vocabulary instance segmentation pipelines using YOLOE-26, which combines YOLOv26's NMS-free architecture with YOLOE's open-vocabulary embedding heads. Covers text-prompted, visual-prompted, and prompt-free segmentation via the Ultralytics API.
-  Trigger phrases:
-  - "Set up YOLOE-26 for open-vocabulary segmentation"
-  - "Detect and segment arbitrary object classes in real time"
-  - "Build a visual prompt segmentation pipeline with YOLO"
-  - "Deploy open-vocabulary instance segmentation with TensorRT"
-  - "Segment objects by text description without retraining"
-  - "Use YOLOE for prompt-free object detection"
+description: "Build and deploy real-time open-vocabulary instance segmentation pipelines using YOLOE-26, which combines YOLOv26's NMS-free architecture with YOLOE's open-vocabulary embedding heads. Covers text-prompted, visual-prompted, and prompt-free segmentation via the Ultralytics API. Trigger phrases: - \"Set up YOLOE-26 for open-vocabulary segmentation\" - \"Detect and segment arbitrary object classes in real time\" - \"Build a visual prompt segmentation pipeline with YOLO\" - \"Deploy open-vocabulary instance segmentation with TensorRT\" - \"Segment objects by text description without retraining\" - \"Use YOLOE for prompt-free object detection\""
 ---
 
 # YOLOE-26: Real-Time Open-Vocabulary Instance Segmentation

@@ -1,8 +1,6 @@
 ---
 name: veterinary-nursing-new-client-onboarding
-description: |
-  Onboard animals in care and their owners smoothly into a veterinary nurse's service in a veterinary practice.
-  TRIGGERS - Use when a veterinary nurse needs a new client onboarding pack for animals in care and their owners in a veterinary practice.
+description: Onboard animals in care and their owners smoothly into a veterinary nurse's service in a veterinary practice. TRIGGERS - Use when a veterinary nurse needs a new client onboarding pack for animals in care and their owners in a veterinary practice.
 category: Veterinary Nursing
 license: MIT
 version: 1.0

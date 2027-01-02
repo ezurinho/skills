@@ -1,8 +1,6 @@
 ---
 name: water-quality-plan
-description: |
-  Design water quality management programs.
-  TRIGGERS - Use when user needs help with water-quality-plan related tasks.
+description: Design water quality management programs. TRIGGERS - Use when user needs help with water-quality-plan related tasks.
 category: Environmental
 version: 1.0
 ---

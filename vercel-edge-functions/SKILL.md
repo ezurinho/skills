@@ -1,17 +1,11 @@
 ---
 name: vercel-edge-functions
-description: 'Build, migrate and debug low-latency Vercel functions and middleware,
-  including existing Edge Functions.
+description: "'Build, migrate and debug low-latency Vercel functions and middleware, including existing Edge Functions. Use when choosing between the Edge and Node.js runtimes, routing by country, running A/B tests, or checking sign-in before the cache. Trigger with phrases like \"vercel edge function\", \"vercel edge runtime\", \"deploy edge function\", \"vercel middleware\", \"@vercel/edge\". '"
 
-  Use when choosing between the Edge and Node.js runtimes, routing by country,
 
-  running A/B tests, or checking sign-in before the cache.
 
-  Trigger with phrases like "vercel edge function", "vercel edge runtime",
 
-  "deploy edge function", "vercel middleware", "@vercel/edge".
 
-  '
 allowed-tools: Read, Write, Edit, Bash(vercel:*), Bash(npm:*), Grep
 version: 1.22.0
 license: MIT

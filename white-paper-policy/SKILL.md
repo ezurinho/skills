@@ -1,8 +1,6 @@
 ---
 name: white-paper-policy
-description: |
-  Write policy white papers with research and proposals.
-  TRIGGERS - Use when user needs help with white-paper-policy related tasks.
+description: Write policy white papers with research and proposals. TRIGGERS - Use when user needs help with white-paper-policy related tasks.
 category: Nonprofit
 version: 1.0
 ---

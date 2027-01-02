@@ -1,7 +1,6 @@
 ---
 name: wechat-article-publisher
-description: Publish Markdown/HTML articles to WeChat Official Account (微信公众号) drafts via API
-  新手引导：输入 `/公众号发布 新手`、「这个怎么用」「第一次用」「能干嘛」时，走 SKILL.md 的〈新手上路〉，不要直接开始干活。
+description: Publish Markdown/HTML articles to WeChat Official Account (微信公众号) drafts via API 新手引导：输入 `/公众号发布 新手`、「这个怎么用」「第一次用」「能干嘛」时，走 SKILL.md 的〈新手上路〉，不要直接开始干活。
 ---
 
 # WeChat Article Publisher

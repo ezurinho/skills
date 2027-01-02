@@ -1,8 +1,6 @@
 ---
 name: video-marketing-strategy
-description: |
-  Design video marketing strategies with distribution.
-  TRIGGERS - Use when user needs help with video-marketing-strategy related tasks.
+description: Design video marketing strategies with distribution. TRIGGERS - Use when user needs help with video-marketing-strategy related tasks.
 category: Sales & Marketing
 version: 1.0
 ---

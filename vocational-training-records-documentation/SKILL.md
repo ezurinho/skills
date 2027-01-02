@@ -1,8 +1,6 @@
 ---
 name: vocational-training-records-documentation
-description: |
-  Create and maintain accurate, auditable records for work with apprentices, trainees and employers.
-  TRIGGERS - Use when a vocational trainer and assessor needs a records & documentation for apprentices, trainees and employers in training centres, workplaces and online.
+description: Create and maintain accurate, auditable records for work with apprentices, trainees and employers. TRIGGERS - Use when a vocational trainer and assessor needs a records & documentation for apprentices, trainees and employers in training centres, workplaces and online.
 category: Vocational Training
 license: MIT
 version: 1.0

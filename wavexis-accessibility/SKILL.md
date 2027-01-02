@@ -1,5 +1,5 @@
 ---
-name: WaveXis Accessibility
+name: wavexis-accessibility
 version: 1.0.0
 author: Mathias Paulenko Echeverz
 description: "Accessibility auditing with wavexis. a11y tree snapshots, axe-core audits, node traversal, CI gates for WCAG compliance."

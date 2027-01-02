@@ -1,7 +1,6 @@
 ---
 name: weekly-brief-for-education
-description: |
-  Maintains a running weekly brief for education faculty, staff, and leaders: priorities, commitments, decisions, risks, open questions, and upcoming work, reconciled from calendar, meetings, messages, and files. Carries accepted decisions and owners across weeks. Use when the user asks to "build my weekly brief", "what happened this week", "prep my week ahead", "update my weekly brief", "what commitments am I carrying", or "what changed since last week". Do NOT use for a single meeting recap (use meeting-intel), a one-off daily catch-up (use daily-briefing), or an audience-facing status message (use stakeholder-comms).
+description: "Maintains a running weekly brief for education faculty, staff, and leaders: priorities, commitments, decisions, risks, open questions, and upcoming work, reconciled from calendar, meetings, messages, and files. Carries accepted decisions and owners across weeks. Use when the user asks to \"build my weekly brief\", \"what happened this week\", \"prep my week ahead\", \"update my weekly brief\", \"what commitments am I carrying\", or \"what changed since last week\". Do NOT use for a single meeting recap (use meeting-intel), a one-off daily catch-up (use daily-briefing), or an audience-facing status message (use stakeholder-comms)."
 metadata:
   category: productivity
   icon: CalendarWeekNumbers

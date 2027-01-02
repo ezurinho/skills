@@ -1,14 +1,7 @@
 ---
 name: uxd-prototype-create
 version: "2.0.1"
-description: >-
-  Create or refine a UX prototype from a Jira ticket, Figma design, feature
-  description, or rough idea. Enumerates user journeys and page states
-  (empty/error/alternate conditions), wires mock data via ?state=, writes a
-  design spec for
-  QE test-plan ingest, and supports export of each step × state. Use when
-  starting a new prototype, integrating into an existing codebase, generating
-  standalone HTML, or applying evaluation feedback.
+description: Create or refine a UX prototype from a Jira ticket, Figma design, feature description, or rough idea. Enumerates user journeys and page states (empty/error/alternate conditions), wires mock data via ?state=, writes a design spec for QE test-plan ingest, and supports export of each step × state. Use when starting a new prototype, integrating into an existing codebase, generating standalone HTML, or applying evaluation feedback.
 ---
 
 # Create Prototype

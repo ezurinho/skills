@@ -1,8 +1,6 @@
 ---
 name: water-treatment-risk-assessment
-description: |
-  Identify, score and control the risks in work for the public, via water companies in treatment works and pumping stations.
-  TRIGGERS - Use when a water treatment operator needs a risk assessment for the public, via water companies in treatment works and pumping stations.
+description: Identify, score and control the risks in work for the public, via water companies in treatment works and pumping stations. TRIGGERS - Use when a water treatment operator needs a risk assessment for the public, via water companies in treatment works and pumping stations.
 category: Water Treatment
 license: MIT
 version: 1.0

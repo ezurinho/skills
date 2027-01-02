@@ -1,5 +1,5 @@
 ---
-name: love-roommate
+name: zhoutian1995__love-roommate
 description: Use when a user wants to turn an authorized one-to-eight-person photo into a humorous photorealistic desktop pet on Windows x64 or Apple-silicon macOS.
 ---
 

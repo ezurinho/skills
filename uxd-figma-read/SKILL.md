@@ -1,11 +1,7 @@
 ---
 name: uxd-figma-read
 version: 0.1.0
-description: >-
-  Retrieve design context from a Figma file. Use when any workflow needs
-  screenshots, page structure, node metadata, or design tokens from a Figma URL.
-  Handles URL parsing, Figma MCP detection with REST API fallback, page
-  discovery, and frame export. Pair with other skills that need Figma input.
+description: Retrieve design context from a Figma file. Use when any workflow needs screenshots, page structure, node metadata, or design tokens from a Figma URL. Handles URL parsing, Figma MCP detection with REST API fallback, page discovery, and frame export. Pair with other skills that need Figma input.
 ---
 
 # Get Figma

@@ -1,11 +1,7 @@
 ---
 name: uxd-canvas-create
 version: 0.1.1
-description: >-
-  Create or refine a canvas as local JSON Canvas, a Miro board, or both.
-  Covers journey maps, service blueprints, architecture diagrams, user flows,
-  affinity maps, mind maps, and Mermaid diagrams. Use when turning a brief,
-  research, an existing canvas, or a Miro board into a spatial artifact.
+description: Create or refine a canvas as local JSON Canvas, a Miro board, or both. Covers journey maps, service blueprints, architecture diagrams, user flows, affinity maps, mind maps, and Mermaid diagrams. Use when turning a brief, research, an existing canvas, or a Miro board into a spatial artifact.
 ---
 
 # Create Canvas

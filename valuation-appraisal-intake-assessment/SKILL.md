@@ -1,8 +1,6 @@
 ---
 name: valuation-appraisal-intake-assessment
-description: |
-  Run a structured intake and initial assessment for lenders, buyers, sellers and investors in properties and surveying offices.
-  TRIGGERS - Use when a chartered valuation surveyor needs a intake & initial assessment for lenders, buyers, sellers and investors in properties and surveying offices.
+description: Run a structured intake and initial assessment for lenders, buyers, sellers and investors in properties and surveying offices. TRIGGERS - Use when a chartered valuation surveyor needs a intake & initial assessment for lenders, buyers, sellers and investors in properties and surveying offices.
 category: Valuation & Appraisal
 license: MIT
 version: 1.0

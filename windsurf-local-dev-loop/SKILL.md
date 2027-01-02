@@ -1,17 +1,11 @@
 ---
 name: windsurf-local-dev-loop
-description: 'Configure Devin Desktop (formerly Windsurf) local development workflow with Cascade, Previews,
-  and terminal integration.
+description: "'Configure Devin Desktop (formerly Windsurf) local development workflow with Cascade, Previews, and terminal integration. Use when setting up a development environment, configuring Turbo mode, or establishing a fast iteration cycle with Windsurf AI. Trigger with phrases like \"windsurf dev setup\", \"windsurf local development\", \"windsurf dev environment\", \"windsurf workflow\", \"develop with windsurf\". '"
 
-  Use when setting up a development environment, configuring Turbo mode,
 
-  or establishing a fast iteration cycle with Windsurf AI.
 
-  Trigger with phrases like "windsurf dev setup", "windsurf local development",
 
-  "windsurf dev environment", "windsurf workflow", "develop with windsurf".
 
-  '
 allowed-tools: Read, Write, Edit, Bash(npm:*), Bash(pnpm:*), Grep
 argument-hint: "[scope or requirements]"
 version: 1.12.0

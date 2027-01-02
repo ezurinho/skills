@@ -1,7 +1,6 @@
 ---
 name: vastai-debug-bundle
-description: >-
-  Collect a minimal, redacted Vast.ai diagnostic manifest that support can act on without exposing API keys, SSH material, workload secrets, or unnecessary customer data. Use when escalating a platform or workload fault. Trigger with: "build a Vast.ai debug bundle", "collect Vast.ai support evidence", "redact Vast.ai diagnostics".
+description: "Collect a minimal, redacted Vast.ai diagnostic manifest that support can act on without exposing API keys, SSH material, workload secrets, or unnecessary customer data. Use when escalating a platform or workload fault. Trigger with: \"build a Vast.ai debug bundle\", \"collect Vast.ai support evidence\", \"redact Vast.ai diagnostics\"."
 allowed-tools: Read, Grep, Write, Edit
 version: 2.0.0
 argument-hint: '[incident-window-and-resource-ids]'

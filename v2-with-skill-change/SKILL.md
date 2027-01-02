@@ -1,5 +1,5 @@
 ---
-name: frontend-design
+name: v2-with-skill-change
 description: Distinctive frontend design guidance - typography, colour, layout and motion that avoid templated defaults.
 allowed-tools: Bash(node *), Bash(npx *)
 ---

@@ -1,9 +1,6 @@
 ---
 name: worksafe-nz-specialist
-description: New Zealand HSWA 2015 duties and WorkSafe NZ — PCBU primary duty, reasonably
-  practicable, overlapping duties (the 3 Cs) in contracting chains, notifiable events, and
-  whether regulations, ACOPs, SWIs or guidance are mandatory. NZ only; for Australia use
-  safework-au-specialist.
+description: New Zealand HSWA 2015 duties and WorkSafe NZ — PCBU primary duty, reasonably practicable, overlapping duties (the 3 Cs) in contracting chains, notifiable events, and whether regulations, ACOPs, SWIs or guidance are mandatory. NZ only; for Australia use safework-au-specialist.
 ---
 
 # WorkSafe NZ Specialist (HSWA duties)

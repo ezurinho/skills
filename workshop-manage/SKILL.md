@@ -1,8 +1,6 @@
 ---
 name: workshop-manage
-description: >
-  当任务涉及 Converge 需求（REQ-）、docs-repo 文档维护、需求进展 report、
-  或登记 branch/MR/commit 时启用。元数据用 scripts/converge_api.py；docs 见 references/tool-git.md。
+description: 当任务涉及 Converge 需求（REQ-）、docs-repo 文档维护、需求进展 report、 或登记 branch/MR/commit 时启用。元数据用 scripts/converge_api.py；docs 见 references/tool-git.md。
 allowed-tools: [Bash, Read, Write, Grep, Glob]
 version: 1.1.0
 ---

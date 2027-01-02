@@ -1,8 +1,6 @@
 ---
 name: virtual-care-program
-description: |
-  Design virtual care programs.
-  TRIGGERS - Use when user needs help with virtual-care-program related tasks.
+description: Design virtual care programs. TRIGGERS - Use when user needs help with virtual-care-program related tasks.
 category: Healthcare
 version: 1.0
 ---

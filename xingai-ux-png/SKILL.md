@@ -1,11 +1,6 @@
 ---
 name: xingai-ux-png
-description: >-
-  Evaluates source posters/diagrams against XingAI courses, fixes wrong claims,
-  adds corrections, then draws an original UX PNG (never a copy). Files under
-  wiki/assets/ux; optional bilingual critique. Use when the user says draw UX
-  png, /xingai-ux-png, or attaches an infographic that needs a corrected XingAI
-  map. Companion to xingai-wiki-ingest.
+description: Evaluates source posters/diagrams against XingAI courses, fixes wrong claims, adds corrections, then draws an original UX PNG (never a copy). Files under wiki/assets/ux; optional bilingual critique. Use when the user says draw UX png, /xingai-ux-png, or attaches an infographic that needs a corrected XingAI map. Companion to xingai-wiki-ingest.
 version: 1.2.0
 ---
 

@@ -1,8 +1,6 @@
 ---
 name: urban-planning-stakeholder-presentation
-description: |
-  Present town planner findings and proposals to decision-makers and stakeholders.
-  TRIGGERS - Use when a town planner needs a stakeholder presentation for developers, councils and communities in planning departments and consultancy offices.
+description: Present town planner findings and proposals to decision-makers and stakeholders. TRIGGERS - Use when a town planner needs a stakeholder presentation for developers, councils and communities in planning departments and consultancy offices.
 category: Urban Planning
 license: MIT
 version: 1.0

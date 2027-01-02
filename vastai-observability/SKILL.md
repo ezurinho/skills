@@ -1,7 +1,6 @@
 ---
 name: vastai-observability
-description: >-
-  Observe Vast.ai renter instances and Serverless resources using actionable state, logs, queue, utilization, balance, and cost signals. Use when building dashboards, alerts, or release telemetry. Trigger with: "monitor Vast.ai", "alert on Vast.ai instances", "observe Vast.ai Serverless".
+description: "Observe Vast.ai renter instances and Serverless resources using actionable state, logs, queue, utilization, balance, and cost signals. Use when building dashboards, alerts, or release telemetry. Trigger with: \"monitor Vast.ai\", \"alert on Vast.ai instances\", \"observe Vast.ai Serverless\"."
 allowed-tools: Read, Grep, Write, Edit
 version: 2.0.0
 argument-hint: '[resource-scope-slos-and-alert-destinations]'

@@ -1,8 +1,6 @@
 ---
 name: vet-social-media-plan
-description: |
-  Plan veterinary social media.
-  TRIGGERS - Use when user needs help with vet-social-media-plan related tasks.
+description: Plan veterinary social media. TRIGGERS - Use when user needs help with vet-social-media-plan related tasks.
 category: Veterinary
 version: 1.0
 ---

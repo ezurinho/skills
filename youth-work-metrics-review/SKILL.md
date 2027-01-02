@@ -1,8 +1,6 @@
 ---
 name: youth-work-metrics-review
-description: |
-  Track, interpret and act on the outcome metrics that matter for a youth worker.
-  TRIGGERS - Use when a youth worker needs a metrics & outcomes review for young people and their communities in youth centres, schools and outreach settings.
+description: Track, interpret and act on the outcome metrics that matter for a youth worker. TRIGGERS - Use when a youth worker needs a metrics & outcomes review for young people and their communities in youth centres, schools and outreach settings.
 category: Youth Work
 license: MIT
 version: 1.0

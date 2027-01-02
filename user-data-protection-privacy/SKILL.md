@@ -1,11 +1,6 @@
 ---
 name: user-data-protection-privacy
-description: >
-  Use when a WordPress plugin or theme stores, processes, or exposes personal data —
-  emails, names, IP addresses, user content, or analytics. Registers data exporters and
-  erasers via wp_privacy_personal_data_exporters / _erasers, declares privacy policy
-  content, anonymizes IPs, and minimizes/secures PII. Helps meet GDPR/CCPA obligations.
-  Apply proactively whenever code touches personally identifiable information.
+description: Use when a WordPress plugin or theme stores, processes, or exposes personal data — emails, names, IP addresses, user content, or analytics. Registers data exporters and erasers via wp_privacy_personal_data_exporters / _erasers, declares privacy policy content, anonymizes IPs, and minimizes/secures PII. Helps meet GDPR/CCPA obligations. Apply proactively whenever code touches personally identifiable information.
 compatibility: "Examples generally use PHP 7.4 syntax; check each API against target WordPress/PHP versions. Use maintained WordPress and supported PHP in production. Shell examples require their named tools."
 license: MIT
 metadata:

@@ -2,8 +2,7 @@
 name: video-trimmer-free-download
 version: 1.0.3
 displayName: "Video Trimmer Free Download — Cut & Export Any Clip Instantly"
-description: >
-  ClawHub's video-trimmer-free-download skill lets you trim video clips through a simple chat conversation — no software installation, no subscription wall. Specify your start and end timestamps, and the AI handles the cut, preserving original quality. Ideal for content creators, students, and social media editors who need clean, precise trims without bloated desktop apps. Supports mp4, mov, avi, webm, and mkv formats.
+description: ClawHub's video-trimmer-free-download skill lets you trim video clips through a simple chat conversation — no software installation, no subscription wall. Specify your start and end timestamps, and the AI handles the cut, preserving original quality. Ideal for content creators, students, and social media editors who need clean, precise trims without bloated desktop apps. Supports mp4, mov, avi, webm, and mkv formats.
 metadata: {"openclaw": {"emoji": "✂️", "requires": {"env": ["NEMO_TOKEN"], "configPaths": ["~/.config/nemovideo/"]}, "primaryEnv": "NEMO_TOKEN"}}
 homepage: https://nemovideo.com
 apiDomain: https://mega-api-prod.nemovideo.ai

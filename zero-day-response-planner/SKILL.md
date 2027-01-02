@@ -1,5 +1,5 @@
 ---
-name: SEC-011-zero-day-response-planner
+name: zero-day-response-planner
 description: "Generated Generative skill for Cybersecurity. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

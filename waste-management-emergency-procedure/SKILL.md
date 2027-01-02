@@ -1,8 +1,6 @@
 ---
 name: waste-management-emergency-procedure
-description: |
-  Respond to emergencies in waste facilities and collection rounds calmly, in role and in the right order.
-  TRIGGERS - Use when a waste operations manager needs a emergency response procedure for households, businesses and councils in waste facilities and collection rounds.
+description: Respond to emergencies in waste facilities and collection rounds calmly, in role and in the right order. TRIGGERS - Use when a waste operations manager needs a emergency response procedure for households, businesses and councils in waste facilities and collection rounds.
 category: Waste Management
 license: MIT
 version: 1.0

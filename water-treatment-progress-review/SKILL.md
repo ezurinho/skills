@@ -1,8 +1,6 @@
 ---
 name: water-treatment-progress-review
-description: |
-  Review progress for the public, via water companies against their plan and adjust it with evidence.
-  TRIGGERS - Use when a water treatment operator needs a progress review & adjustment for the public, via water companies in treatment works and pumping stations.
+description: Review progress for the public, via water companies against their plan and adjust it with evidence. TRIGGERS - Use when a water treatment operator needs a progress review & adjustment for the public, via water companies in treatment works and pumping stations.
 category: Water Treatment
 license: MIT
 version: 1.0

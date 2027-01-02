@@ -1,5 +1,5 @@
 ---
-name: gc-minimal-zine-poster-v0-1
+name: yub369302-cyber__gc-minimal-zine-poster
 description: Generate Minimal Zine Poster v0.1 poetic paper-poster prompts and the matching generated image. Use when the user gives a theme, sentence, object, mood, article idea, photo, or content brief and wants a quiet Japanese/Korean zine-like editorial poster with large negative space, aged paper texture, experimental typography, restrained color accents, and a generated bitmap image.
 ---
 

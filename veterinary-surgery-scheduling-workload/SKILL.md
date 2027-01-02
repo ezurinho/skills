@@ -1,8 +1,6 @@
 ---
 name: veterinary-surgery-scheduling-workload
-description: |
-  Plan schedules, caseloads and turnaround times for a veterinary surgeon in a veterinary practice and animal hospital.
-  TRIGGERS - Use when a veterinary surgeon needs a scheduling & workload management for animals and their owners in a veterinary practice and animal hospital.
+description: Plan schedules, caseloads and turnaround times for a veterinary surgeon in a veterinary practice and animal hospital. TRIGGERS - Use when a veterinary surgeon needs a scheduling & workload management for animals and their owners in a veterinary practice and animal hospital.
 category: Veterinary Surgery
 license: MIT
 version: 1.0

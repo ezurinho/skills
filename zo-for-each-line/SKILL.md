@@ -1,5 +1,5 @@
 ---
-name: for-each-line
+name: zo-for-each-line
 description: Processes every line of a file one by one, transforming or extracting information from each line
 metadata:
   author: Zo

@@ -1,8 +1,6 @@
 ---
 name: veterinary-nursing-compliance-checklist
-description: |
-  Check work in a veterinary practice against the laws, standards and codes that govern a veterinary nurse.
-  TRIGGERS - Use when a veterinary nurse needs a compliance & standards checklist for animals in care and their owners in a veterinary practice.
+description: Check work in a veterinary practice against the laws, standards and codes that govern a veterinary nurse. TRIGGERS - Use when a veterinary nurse needs a compliance & standards checklist for animals in care and their owners in a veterinary practice.
 category: Veterinary Nursing
 license: MIT
 version: 1.0

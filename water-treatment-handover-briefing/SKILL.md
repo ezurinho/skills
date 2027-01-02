@@ -1,8 +1,6 @@
 ---
 name: water-treatment-handover-briefing
-description: |
-  Hand over the public, via water companies or active work to another professional without losing critical detail.
-  TRIGGERS - Use when a water treatment operator needs a handover briefing for the public, via water companies in treatment works and pumping stations.
+description: Hand over the public, via water companies or active work to another professional without losing critical detail. TRIGGERS - Use when a water treatment operator needs a handover briefing for the public, via water companies in treatment works and pumping stations.
 category: Water Treatment
 license: MIT
 version: 1.0

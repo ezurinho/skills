@@ -1,24 +1,6 @@
 ---
-name: vertexai-to-zenml-migration
-description: >-
-  Migrate Vertex AI Pipelines (Kubeflow Pipelines v2 / PipelineJob workflows)
-  to idiomatic ZenML pipelines. Handles concept mapping
-  (`@dsl.pipeline` -> `@pipeline`, `@dsl.component` -> `@step`,
-  `PipelineJob.create_schedule(...)` -> `Schedule(...)`), artifact-contract
-  translation (`Input[Dataset]`, `InputPath`, `.uri`, `.path`),
-  Google Cloud Pipeline Components (GCPC) rewrites, dynamic control flow
-  (`dsl.If`, `dsl.ParallelFor`, `dsl.Collected`), resource/config migration,
-  and flags unsupported patterns (compiled template workflows, `dsl.ExitHandler`,
-  path-coupled artifacts, schedule lifecycle parity) for human review. Use this
-  skill whenever the user mentions Vertex AI Pipelines migration, KFP v2 to
-  ZenML, PipelineJob migration, GCPC migration, or asks how a Vertex/KFP concept
-  maps to ZenML — even if they do not explicitly say "migrate". Also use when
-  they paste KFP DSL code, compiled pipeline YAML/JSON, Vertex submission code,
-  or describe a workflow using Vertex/KFP terminology (`dsl.component`,
-  `dsl.pipeline`, `dsl.If`, `dsl.ParallelFor`, `PipelineJob`, GCPC) in a ZenML
-  context. If the user just asks a quick conceptual question ("what is the
-  ZenML equivalent of `dsl.importer`?"), answer it directly from the concept map
-  — no need to run the full migration workflow.
+name: vertexai-migration
+description: Migrate Vertex AI Pipelines (Kubeflow Pipelines v2 / PipelineJob workflows) to idiomatic ZenML pipelines. Handles concept mapping (`@dsl.pipeline` -> `@pipeline`, `@dsl.component` -> `@step`, `PipelineJob.create_schedule(...)` -> `Schedule(...)`), artifact-contract translation (`Input[Dataset]`, `InputPath`, `.uri`, `.path`), Google Cloud Pipeline Components (GCPC) rewrites, dynamic control flow (`dsl.If`, `dsl.ParallelFor`, `dsl.Collected`), resource/config migration, and flags unsupported patterns (compiled template workflows, `dsl.ExitHandler`, path-coupled artifacts, schedule lifecycle parity) for human review. Use this skill whenever the user mentions Vertex AI Pipelines migration, KFP v2 to ZenML, PipelineJob migration, GCPC migration, or asks how a Vertex/KFP concept maps to ZenML — even if they do not explicitly say "migrate". Also use when they paste KFP DSL code, compiled pipeline YAML/JSON, Vertex submission code, or describe a workflow using Vertex/KFP terminology (`dsl.component`, `dsl.pipeline`, `dsl.If`, `dsl.ParallelFor`, `PipelineJob`, GCPC) in a ZenML context. If the user just asks a quick conceptual question ("what is the ZenML equivalent of `dsl.importer`?"), answer it directly from the concept map — no need to run the full migration workflow.
 ---
 
 # Migrate Vertex AI Pipelines to ZenML

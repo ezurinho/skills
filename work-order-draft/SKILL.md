@@ -1,8 +1,6 @@
 ---
 name: work-order-draft
-description: >-
-  Drafts a maintenance work order from symptoms and asset ids the user states.
-  Use when the user wants a work order before a tech is assigned.
+description: Drafts a maintenance work order from symptoms and asset ids the user states. Use when the user wants a work order before a tech is assigned.
 license: Apache-2.0
 metadata:
   category: built-environment

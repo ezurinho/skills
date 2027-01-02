@@ -1,8 +1,6 @@
 ---
 name: warehouse-management-incident-report
-description: |
-  Respond to, record and learn from incidents involving retailers, manufacturers and distribution clients in warehouses and distribution centres.
-  TRIGGERS - Use when a warehouse manager needs a incident reporting & response for retailers, manufacturers and distribution clients in warehouses and distribution centres.
+description: Respond to, record and learn from incidents involving retailers, manufacturers and distribution clients in warehouses and distribution centres. TRIGGERS - Use when a warehouse manager needs a incident reporting & response for retailers, manufacturers and distribution clients in warehouses and distribution centres.
 category: Warehouse Management
 license: MIT
 version: 1.0

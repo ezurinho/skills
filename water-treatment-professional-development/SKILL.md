@@ -1,8 +1,6 @@
 ---
 name: water-treatment-professional-development
-description: |
-  Plan and evidence continuing professional development for a practising water treatment operator.
-  TRIGGERS - Use when a water treatment operator needs a continuing professional development plan for the public, via water companies in treatment works and pumping stations.
+description: Plan and evidence continuing professional development for a practising water treatment operator. TRIGGERS - Use when a water treatment operator needs a continuing professional development plan for the public, via water companies in treatment works and pumping stations.
 category: Water Treatment
 license: MIT
 version: 1.0

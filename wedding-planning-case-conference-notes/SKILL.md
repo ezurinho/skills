@@ -1,8 +1,6 @@
 ---
 name: wedding-planning-case-conference-notes
-description: |
-  Prepare for, contribute to and record case conferences and multi-professional meetings.
-  TRIGGERS - Use when a wedding planner needs a case conference & meeting notes for couples and their families in venues, suppliers and planning offices.
+description: Prepare for, contribute to and record case conferences and multi-professional meetings. TRIGGERS - Use when a wedding planner needs a case conference & meeting notes for couples and their families in venues, suppliers and planning offices.
 category: Wedding Planning
 license: MIT
 version: 1.0

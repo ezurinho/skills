@@ -1,8 +1,6 @@
 ---
 name: warehouse-automation-plan
-description: |
-  Plan warehouse automation.
-  TRIGGERS - Use when user needs help with warehouse-automation-plan related tasks.
+description: Plan warehouse automation. TRIGGERS - Use when user needs help with warehouse-automation-plan related tasks.
 category: Supply Chain
 version: 1.0
 ---

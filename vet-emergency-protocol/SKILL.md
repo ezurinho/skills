@@ -1,8 +1,6 @@
 ---
 name: vet-emergency-protocol
-description: |
-  Design veterinary emergency response protocols.
-  TRIGGERS - Use when user needs help with vet-emergency-protocol related tasks.
+description: Design veterinary emergency response protocols. TRIGGERS - Use when user needs help with vet-emergency-protocol related tasks.
 category: Veterinary
 version: 1.0
 ---

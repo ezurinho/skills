@@ -1,9 +1,6 @@
 ---
 name: vercel-deploy-preview
-description: >-
-  Create Vercel preview deployments by CLI, API or Git push, check their status, and manage preview
-  variables and access protection. Use when a pull request needs a shareable test URL. Trigger with
-  "vercel preview url", "deploy preview", "vercel pr preview".
+description: Create Vercel preview deployments by CLI, API or Git push, check their status, and manage preview variables and access protection. Use when a pull request needs a shareable test URL. Trigger with "vercel preview url", "deploy preview", "vercel pr preview".
 allowed-tools: Read, Write, Edit, Bash(vercel:*), Bash(curl:*), Bash(git:*), Grep
 version: 1.22.0
 license: MIT

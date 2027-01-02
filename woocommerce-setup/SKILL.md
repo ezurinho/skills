@@ -1,8 +1,6 @@
 ---
 name: woocommerce-setup
-description: |
-  Guide WooCommerce store setup and configuration.
-  TRIGGERS - Use when user needs help with woocommerce-setup related tasks.
+description: Guide WooCommerce store setup and configuration. TRIGGERS - Use when user needs help with woocommerce-setup related tasks.
 category: Ecommerce
 version: 1.0
 ---

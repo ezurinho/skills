@@ -1,5 +1,5 @@
 ---
-name: 版本管理器
+name: version-manager
 description: "当管理版本时，分析版本号，优化发布流程，解决依赖冲突。验证版本规范，设计发布策略，和最佳实践。"
 license: MIT
 ---

@@ -2,8 +2,7 @@
 name: youtube-video-clip-maker
 version: "1.0.5"
 displayName: "YouTube Video Clip Maker — Trim & Export Highlights Fast"
-description: >
-  The youtube-video-clip-maker skill lets you extract precise clips from longer videos by simply describing what you want — no timeline scrubbing or manual keyframe work required. Paste a video, tell the AI which moments matter, and receive a trimmed, export-ready clip in seconds. Perfect for YouTubers pulling highlights, educators clipping lectures, and marketers repurposing long-form content into shorts. Supports mp4, mov, avi, webm, and mkv formats.
+description: The youtube-video-clip-maker skill lets you extract precise clips from longer videos by simply describing what you want — no timeline scrubbing or manual keyframe work required. Paste a video, tell the AI which moments matter, and receive a trimmed, export-ready clip in seconds. Perfect for YouTubers pulling highlights, educators clipping lectures, and marketers repurposing long-form content into shorts. Supports mp4, mov, avi, webm, and mkv formats.
 metadata: {"openclaw": {"emoji": "✂️", "requires": {"env": ["NEMO_TOKEN"], "configPaths": ["~/.config/nemovideo/"]}, "primaryEnv": "NEMO_TOKEN"}}
 homepage: https://nemovideo.com
 apiDomain: https://mega-api-prod.nemovideo.ai

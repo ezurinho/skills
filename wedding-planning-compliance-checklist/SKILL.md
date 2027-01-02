@@ -1,8 +1,6 @@
 ---
 name: wedding-planning-compliance-checklist
-description: |
-  Check work in venues, suppliers and planning offices against the laws, standards and codes that govern a wedding planner.
-  TRIGGERS - Use when a wedding planner needs a compliance & standards checklist for couples and their families in venues, suppliers and planning offices.
+description: Check work in venues, suppliers and planning offices against the laws, standards and codes that govern a wedding planner. TRIGGERS - Use when a wedding planner needs a compliance & standards checklist for couples and their families in venues, suppliers and planning offices.
 category: Wedding Planning
 license: MIT
 version: 1.0

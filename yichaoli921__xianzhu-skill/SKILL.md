@@ -1,5 +1,5 @@
 ---
-name: xianzhu-skill
+name: yichaoli921__xianzhu-skill
 description: Use when the user wants to diagnose, stabilize, or improve empirical significance in an economics project under a fixed research question. Trigger whenever the user says things like "试到显著", "换口径", "调参", "试模型", "为什么不显著", "结果方向对但不显著怎么办", or needs a structured search path across x, y, sample, fixed effects, event-study alignment, controls, and admissible specification search. Do not use this skill to invent the research question itself, to fabricate substitute indicators without support, or to hide unsuccessful attempts.
 version: 2.0.2
 ---

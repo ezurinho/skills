@@ -1,13 +1,6 @@
 ---
 name: warp-compile-time-optimizer
-description: >-
-  Use when compile time or startup time is the problem in code that uses Warp:
-  a request to improve, optimize, or cut compile times; an app that is slow to
-  start or stalls at the first wp.launch; seconds of compiling before real work
-  begins; JIT modules recompiling on every run or every CI job. Only applies
-  when the code being optimized uses Warp kernels. Not for steady-state kernel
-  runtime, memory, correctness, building Warp itself from source, or nvcc/C++
-  build times.
+description: "Use when compile time or startup time is the problem in code that uses Warp: a request to improve, optimize, or cut compile times; an app that is slow to start or stalls at the first wp.launch; seconds of compiling before real work begins; JIT modules recompiling on every run or every CI job. Only applies when the code being optimized uses Warp kernels. Not for steady-state kernel runtime, memory, correctness, building Warp itself from source, or nvcc/C++ build times."
 license: Apache-2.0
 compatibility: Requires Python 3.10+ and an installed warp-lang package. A CUDA device is needed to diagnose CUDA-specific mechanisms.
 allowed-tools: Bash, Read, Edit, Write, Glob, Grep, env

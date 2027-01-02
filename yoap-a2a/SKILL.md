@@ -1,5 +1,5 @@
 ---
-name: yoap-communication
+name: yoap-a2a
 description: YOAP (Yongnian Open Agent Protocol) — Open A2A protocol with Smart Matching + E2E Encryption + Negotiation Threads + Group Channels
 version: 3.0.0
 ---

@@ -1,8 +1,6 @@
 ---
 name: veterinary-nursing-follow-up-maintenance
-description: |
-  Plan follow-up and maintenance so gains for animals in care and their owners are checked and sustained.
-  TRIGGERS - Use when a veterinary nurse needs a follow-up & maintenance schedule for animals in care and their owners in a veterinary practice.
+description: Plan follow-up and maintenance so gains for animals in care and their owners are checked and sustained. TRIGGERS - Use when a veterinary nurse needs a follow-up & maintenance schedule for animals in care and their owners in a veterinary practice.
 category: Veterinary Nursing
 license: MIT
 version: 1.0

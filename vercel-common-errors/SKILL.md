@@ -1,16 +1,11 @@
 ---
 name: vercel-common-errors
-description: 'Diagnose and fix common Vercel deployment and function errors.
+description: "'Diagnose and fix common Vercel deployment and function errors. Use when encountering Vercel errors, debugging failed deployments, or troubleshooting serverless function issues. Trigger with phrases like \"vercel error\", \"fix vercel\", \"vercel not working\", \"debug vercel\", \"vercel 500\", \"vercel build failed\". '"
 
-  Use when encountering Vercel errors, debugging failed deployments,
 
-  or troubleshooting serverless function issues.
 
-  Trigger with phrases like "vercel error", "fix vercel",
 
-  "vercel not working", "debug vercel", "vercel 500", "vercel build failed".
 
-  '
 allowed-tools: Read, Grep, Bash(vercel:*), Bash(curl:*)
 version: 1.22.0
 license: MIT

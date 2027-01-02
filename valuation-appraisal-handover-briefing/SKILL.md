@@ -1,8 +1,6 @@
 ---
 name: valuation-appraisal-handover-briefing
-description: |
-  Hand over lenders, buyers, sellers and investors or active work to another professional without losing critical detail.
-  TRIGGERS - Use when a chartered valuation surveyor needs a handover briefing for lenders, buyers, sellers and investors in properties and surveying offices.
+description: Hand over lenders, buyers, sellers and investors or active work to another professional without losing critical detail. TRIGGERS - Use when a chartered valuation surveyor needs a handover briefing for lenders, buyers, sellers and investors in properties and surveying offices.
 category: Valuation & Appraisal
 license: MIT
 version: 1.0

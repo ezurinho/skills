@@ -1,5 +1,5 @@
 ---
-name: youtube-competitor-analyst
+name: youtube_competitor_analyst
 version: "1.0.0"
 description: "Guided YouTube competitor analysis: interviews the user first, then runs a fixed 5-phase workflow (competitor discovery, channel profiling, outlier detection, comment mining, content-gap report) using the youtube tool with a strict quota budget."
 use_cases:

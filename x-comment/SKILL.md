@@ -1,11 +1,6 @@
 ---
 name: x-comment
-description: >-
-  Write replies on other people's X posts and threads that read as a person
-  with something to add, not a reply guy. Use when the user pastes a post and
-  wants a reply, says "reply to this", "comment on this thread", "engage with
-  this", "what do I say here", "quote tweet this", or wants a batch of replies
-  for their daily engagement round.
+description: Write replies on other people's X posts and threads that read as a person with something to add, not a reply guy. Use when the user pastes a post and wants a reply, says "reply to this", "comment on this thread", "engage with this", "what do I say here", "quote tweet this", or wants a batch of replies for their daily engagement round.
 ---
 
 # x-comment

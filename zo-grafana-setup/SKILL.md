@@ -1,5 +1,5 @@
 ---
-name: grafana-setup
+name: zo-grafana-setup
 description: Sets up a visual dashboard to explore and analyze your system logs and data
 metadata:
   author: Zo

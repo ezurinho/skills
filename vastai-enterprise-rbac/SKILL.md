@@ -1,7 +1,6 @@
 ---
 name: vastai-enterprise-rbac
-description: >-
-  Design and verify native Vast.ai Teams roles plus scoped API keys for least-privilege renter operations. Use when onboarding members, separating duties, or constraining automation. Trigger with: "configure Vast.ai RBAC", "create a Vast.ai team role", "scope a Vast.ai API key".
+description: "Design and verify native Vast.ai Teams roles plus scoped API keys for least-privilege renter operations. Use when onboarding members, separating duties, or constraining automation. Trigger with: \"configure Vast.ai RBAC\", \"create a Vast.ai team role\", \"scope a Vast.ai API key\"."
 allowed-tools: Read, Grep, Write, Edit
 version: 2.0.0
 argument-hint: '[team-actors-resources-and-required-actions]'

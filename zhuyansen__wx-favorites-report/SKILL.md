@@ -1,9 +1,6 @@
 ---
-name: wx-favorites-report
-description: |
-  微信收藏可视化：从加密的微信本地数据库端到端解密、解析，生成交互式 HTML 可视化报告。
-  触发词：/wx-favorites-report、微信收藏可视化、收藏报告、收藏分析
-  支持输入：加密/解密后的 Favorite.db（SQLite）或 CSV/JSON 导出文件
+name: zhuyansen__wx-favorites-report
+description: 微信收藏可视化：从加密的微信本地数据库端到端解密、解析，生成交互式 HTML 可视化报告。 触发词：/wx-favorites-report、微信收藏可视化、收藏报告、收藏分析 支持输入：加密/解密后的 Favorite.db（SQLite）或 CSV/JSON 导出文件
 ---
 
 # 微信收藏可视化 Skill

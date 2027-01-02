@@ -1,8 +1,6 @@
 ---
 name: usability-heuristic-review
-description: |
-  Conduct heuristic usability reviews.
-  TRIGGERS - Use when user needs help with usability-heuristic-review related tasks.
+description: Conduct heuristic usability reviews. TRIGGERS - Use when user needs help with usability-heuristic-review related tasks.
 category: UX Design
 version: 1.0
 ---

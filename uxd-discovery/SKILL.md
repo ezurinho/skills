@@ -1,10 +1,7 @@
 ---
 name: uxd-discovery
 version: 0.1.0
-description: >-
-  Produce a structured UX discovery brief from a feature request, Jira issue,
-  or problem statement. Use when framing a design problem, identifying
-  strategic decisions, or scoping design work.
+description: Produce a structured UX discovery brief from a feature request, Jira issue, or problem statement. Use when framing a design problem, identifying strategic decisions, or scoping design work.
 ---
 
 # UX Discovery Brief

@@ -1,10 +1,6 @@
 ---
 name: wiki-raw-organizer
-description: >
-  Obsidian wiki의 raw 폴더에 있는 미정리 노트·메모·스크랩을 wiki 구조에 맞게 정제하여 저장하는 스킬.
-  사용자가 "raw 폴더 정리해줘", "raw에 새 파일 넣었어", "raw 폴더 wiki에 추가해줘", "raw 업데이트했어" 같은 말을 하거나,
-  raw 폴더에 새로 추가된 메모·기사·이력·지식을 wiki에 반영해달라고 할 때 반드시 이 스킬을 사용한다.
-  외국어 기사(clippings)가 포함된 경우에도 이 스킬을 사용해 번역본을 함께 생성한다.
+description: Obsidian wiki의 raw 폴더에 있는 미정리 노트·메모·스크랩을 wiki 구조에 맞게 정제하여 저장하는 스킬. 사용자가 "raw 폴더 정리해줘", "raw에 새 파일 넣었어", "raw 폴더 wiki에 추가해줘", "raw 업데이트했어" 같은 말을 하거나, raw 폴더에 새로 추가된 메모·기사·이력·지식을 wiki에 반영해달라고 할 때 반드시 이 스킬을 사용한다. 외국어 기사(clippings)가 포함된 경우에도 이 스킬을 사용해 번역본을 함께 생성한다.
 ---
 
 # Obsidian Wiki Raw Organizer

@@ -1,8 +1,6 @@
 ---
 name: welding-intake-assessment
-description: |
-  Run a structured intake and initial assessment for fabrication companies, construction and repair clients in workshops, shipyards and construction sites.
-  TRIGGERS - Use when a welder needs a intake & initial assessment for fabrication companies, construction and repair clients in workshops, shipyards and construction sites.
+description: Run a structured intake and initial assessment for fabrication companies, construction and repair clients in workshops, shipyards and construction sites. TRIGGERS - Use when a welder needs a intake & initial assessment for fabrication companies, construction and repair clients in workshops, shipyards and construction sites.
 category: Welding
 license: MIT
 version: 1.0

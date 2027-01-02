@@ -1,8 +1,6 @@
 ---
 name: veterinary-nursing-case-conference-notes
-description: |
-  Prepare for, contribute to and record case conferences and multi-professional meetings.
-  TRIGGERS - Use when a veterinary nurse needs a case conference & meeting notes for animals in care and their owners in a veterinary practice.
+description: Prepare for, contribute to and record case conferences and multi-professional meetings. TRIGGERS - Use when a veterinary nurse needs a case conference & meeting notes for animals in care and their owners in a veterinary practice.
 category: Veterinary Nursing
 license: MIT
 version: 1.0

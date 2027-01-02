@@ -1,8 +1,6 @@
 ---
 name: waste-management-client-explanation
-description: |
-  Explain complex waste operations manager matters to households, businesses and councils in plain, honest language.
-  TRIGGERS - Use when a waste operations manager needs a client explanation & communication guide for households, businesses and councils in waste facilities and collection rounds.
+description: Explain complex waste operations manager matters to households, businesses and councils in plain, honest language. TRIGGERS - Use when a waste operations manager needs a client explanation & communication guide for households, businesses and councils in waste facilities and collection rounds.
 category: Waste Management
 license: MIT
 version: 1.0

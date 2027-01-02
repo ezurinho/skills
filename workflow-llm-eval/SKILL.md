@@ -1,10 +1,6 @@
 ---
 name: workflow-llm-eval
-description: >-
-  Runs LLM-based workflow eval 11 only: checks the analysis.md Appendix for plausible
-  hardware reference values (platform, memory BW, MAF) and writes a one-row results CSV.
-  Use when the user asks for a workflow LLM eval, eval 11, or Appendix hardware
-  reference scoring. Scripted evals 8–10, 12 live in workflow_scripted_evals.py.
+description: "Runs LLM-based workflow eval 11 only: checks the analysis.md Appendix for plausible hardware reference values (platform, memory BW, MAF) and writes a one-row results CSV. Use when the user asks for a workflow LLM eval, eval 11, or Appendix hardware reference scoring. Scripted evals 8–10, 12 live in workflow_scripted_evals.py."
 ---
 
 <!--

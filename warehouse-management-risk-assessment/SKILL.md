@@ -1,8 +1,6 @@
 ---
 name: warehouse-management-risk-assessment
-description: |
-  Identify, score and control the risks in work for retailers, manufacturers and distribution clients in warehouses and distribution centres.
-  TRIGGERS - Use when a warehouse manager needs a risk assessment for retailers, manufacturers and distribution clients in warehouses and distribution centres.
+description: Identify, score and control the risks in work for retailers, manufacturers and distribution clients in warehouses and distribution centres. TRIGGERS - Use when a warehouse manager needs a risk assessment for retailers, manufacturers and distribution clients in warehouses and distribution centres.
 category: Warehouse Management
 license: MIT
 version: 1.0

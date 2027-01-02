@@ -1,11 +1,6 @@
 ---
 name: writing-style-distiller
-description: >-
-  Distills executable <writing_style> XML configuration from author names, 
-  literary texts, excerpt samples, or style descriptions; also critiques and 
-  rewrites existing style prompts. Use when asked for 文风蒸馏, 文风配置, 
-  写作风格分析, 文风批改, AIRP writing style prompts, SillyTavern 酒馆预设文风, 
-  角色卡文风, writing style distillation, style profiles, or <writing_style> XML.
+description: Distills executable <writing_style> XML configuration from author names, literary texts, excerpt samples, or style descriptions; also critiques and rewrites existing style prompts. Use when asked for 文风蒸馏, 文风配置, 写作风格分析, 文风批改, AIRP writing style prompts, SillyTavern 酒馆预设文风, 角色卡文风, writing style distillation, style profiles, or <writing_style> XML.
 ---
 
 # Writing Style Distiller v2

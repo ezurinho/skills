@@ -1,8 +1,6 @@
 ---
 name: veterinary-surgery-metrics-review
-description: |
-  Track, interpret and act on the outcome metrics that matter for a veterinary surgeon.
-  TRIGGERS - Use when a veterinary surgeon needs a metrics & outcomes review for animals and their owners in a veterinary practice and animal hospital.
+description: Track, interpret and act on the outcome metrics that matter for a veterinary surgeon. TRIGGERS - Use when a veterinary surgeon needs a metrics & outcomes review for animals and their owners in a veterinary practice and animal hospital.
 category: Veterinary Surgery
 license: MIT
 version: 1.0

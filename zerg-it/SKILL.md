@@ -1,7 +1,6 @@
 ---
 name: zerg-it
-description: >-
-  "Zerg it", "zerging", "mass zerg", or $zerg-it on this job. Take the swarm you were gonna do and aim for ten times the agents and ten times the effort.
+description: "\"Zerg it\", \"zerging\", \"mass zerg\", or $zerg-it on this job. Take the swarm you were gonna do and aim for ten times the agents and ten times the effort."
 ---
 
 # ZERG IT

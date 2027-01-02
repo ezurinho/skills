@@ -1,15 +1,9 @@
 ---
 name: windsurf-enterprise-sso
-description: 'Configure enterprise SSO integration for Windsurf. Activate when users
-  mention
+description: "'Configure enterprise SSO integration for Windsurf. Activate when users mention \"sso configuration\", \"single sign-on\", \"enterprise authentication\", \"saml setup\", or \"identity provider\". Handles enterprise identity integration. Use when working with windsurf enterprise sso functionality. Trigger with phrases like \"windsurf enterprise sso\", \"windsurf sso\", \"windsurf\". '"
 
-  "sso configuration", "single sign-on", "enterprise authentication", "saml setup",
 
-  or "identity provider". Handles enterprise identity integration. Use when working
-  with windsurf enterprise sso functionality. Trigger with phrases like "windsurf
-  enterprise sso", "windsurf sso", "windsurf".
 
-  '
 allowed-tools: Read,Write,Edit,Bash(cmd:*)
 version: 1.0.0
 license: MIT

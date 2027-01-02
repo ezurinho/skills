@@ -1,8 +1,6 @@
 ---
 name: wealth-management-practice
-description: |
-  Plan wealth management.
-  TRIGGERS - Use when user needs help with wealth-management-practice related tasks.
+description: Plan wealth management. TRIGGERS - Use when user needs help with wealth-management-practice related tasks.
 category: Professional Services
 version: 1.0
 ---

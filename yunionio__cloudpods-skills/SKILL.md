@@ -1,9 +1,6 @@
 ---
-name: cloudpods-skills
-description: >-
-  通过 MCP climc 工具操作融合云管 / Cloudpods（虚拟机、磁盘、网络、账单、监控），
-  并依据官方文档回答产品问题。用户提到 cloudpods-skills、融合云管、Cloudpods、虚拟机、磁盘、
-  账单、监控、创建虚机，或询问如何配置/操作云资源、接入 MCP、填写地址和密钥时使用。
+name: yunionio__cloudpods-skills
+description: 通过 MCP climc 工具操作融合云管 / Cloudpods（虚拟机、磁盘、网络、账单、监控）， 并依据官方文档回答产品问题。用户提到 cloudpods-skills、融合云管、Cloudpods、虚拟机、磁盘、 账单、监控、创建虚机，或询问如何配置/操作云资源、接入 MCP、填写地址和密钥时使用。
 ---
 
 # 融合云管 MCP

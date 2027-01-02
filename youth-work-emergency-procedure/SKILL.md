@@ -1,8 +1,6 @@
 ---
 name: youth-work-emergency-procedure
-description: |
-  Respond to emergencies in youth centres, schools and outreach settings calmly, in role and in the right order.
-  TRIGGERS - Use when a youth worker needs a emergency response procedure for young people and their communities in youth centres, schools and outreach settings.
+description: Respond to emergencies in youth centres, schools and outreach settings calmly, in role and in the right order. TRIGGERS - Use when a youth worker needs a emergency response procedure for young people and their communities in youth centres, schools and outreach settings.
 category: Youth Work
 license: MIT
 version: 1.0

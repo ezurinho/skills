@@ -1,12 +1,6 @@
 ---
 name: work
-description: >
-  Use when the user says "work", "work end", "work pause", or "work resume" —
-  detects current branch state and routes to the correct work lifecycle skill
-  automatically. "work" alone starts new work or shows the pause stack.
-  "work end" closes the branch. "work pause" saves state. "work resume" shows
-  the stack and returns to a paused branch. Replaces needing to know which
-  lifecycle skill to invoke.
+description: Use when the user says "work", "work end", "work pause", or "work resume" — detects current branch state and routes to the correct work lifecycle skill automatically. "work" alone starts new work or shows the pause stack. "work end" closes the branch. "work pause" saves state. "work resume" shows the stack and returns to a paused branch. Replaces needing to know which lifecycle skill to invoke.
 ---
 
 # work

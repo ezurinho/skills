@@ -1,8 +1,6 @@
 ---
 name: water-treatment-quality-audit
-description: |
-  Audit the quality of water treatment operator work in treatment works and pumping stations and drive measurable improvement.
-  TRIGGERS - Use when a water treatment operator needs a quality audit for the public, via water companies in treatment works and pumping stations.
+description: Audit the quality of water treatment operator work in treatment works and pumping stations and drive measurable improvement. TRIGGERS - Use when a water treatment operator needs a quality audit for the public, via water companies in treatment works and pumping stations.
 category: Water Treatment
 license: MIT
 version: 1.0

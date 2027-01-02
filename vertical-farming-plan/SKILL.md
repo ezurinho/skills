@@ -1,8 +1,6 @@
 ---
 name: vertical-farming-plan
-description: |
-  Plan vertical farming operations.
-  TRIGGERS - Use when user needs help with vertical-farming-plan related tasks.
+description: Plan vertical farming operations. TRIGGERS - Use when user needs help with vertical-farming-plan related tasks.
 category: Agriculture
 version: 1.0
 ---

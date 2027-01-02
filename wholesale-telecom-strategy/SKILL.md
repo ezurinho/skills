@@ -1,8 +1,6 @@
 ---
 name: wholesale-telecom-strategy
-description: |
-  Design wholesale telecom strategies.
-  TRIGGERS - Use when user needs help with wholesale-telecom-strategy related tasks.
+description: Design wholesale telecom strategies. TRIGGERS - Use when user needs help with wholesale-telecom-strategy related tasks.
 category: Telecom
 version: 1.0
 ---

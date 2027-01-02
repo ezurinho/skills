@@ -1,7 +1,6 @@
 ---
 name: vastai-install-auth
-description: >-
-  Install the supported Vast.ai CLI and establish a least-privilege authentication boundary without leaking or persisting the wrong key. Use when bootstrapping a workstation, CI runner, or automation account. Trigger with: "install Vast.ai", "configure VAST_API_KEY", "create a scoped Vast.ai key".
+description: "Install the supported Vast.ai CLI and establish a least-privilege authentication boundary without leaking or persisting the wrong key. Use when bootstrapping a workstation, CI runner, or automation account. Trigger with: \"install Vast.ai\", \"configure VAST_API_KEY\", \"create a scoped Vast.ai key\"."
 allowed-tools: Read, Grep, Write, Edit
 version: 2.0.0
 argument-hint: '[workstation-or-ci-and-required-operations]'

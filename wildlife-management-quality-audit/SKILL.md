@@ -1,8 +1,6 @@
 ---
 name: wildlife-management-quality-audit
-description: |
-  Audit the quality of wildlife manager work in reserves, estates and rural areas and drive measurable improvement.
-  TRIGGERS - Use when a wildlife manager needs a quality audit for conservation bodies, landowners and the public in reserves, estates and rural areas.
+description: Audit the quality of wildlife manager work in reserves, estates and rural areas and drive measurable improvement. TRIGGERS - Use when a wildlife manager needs a quality audit for conservation bodies, landowners and the public in reserves, estates and rural areas.
 category: Wildlife Management
 license: MIT
 version: 1.0

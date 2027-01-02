@@ -1,8 +1,6 @@
 ---
 name: valuation-appraisal-stakeholder-presentation
-description: |
-  Present chartered valuation surveyor findings and proposals to decision-makers and stakeholders.
-  TRIGGERS - Use when a chartered valuation surveyor needs a stakeholder presentation for lenders, buyers, sellers and investors in properties and surveying offices.
+description: Present chartered valuation surveyor findings and proposals to decision-makers and stakeholders. TRIGGERS - Use when a chartered valuation surveyor needs a stakeholder presentation for lenders, buyers, sellers and investors in properties and surveying offices.
 category: Valuation & Appraisal
 license: MIT
 version: 1.0

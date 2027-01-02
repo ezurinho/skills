@@ -1,8 +1,6 @@
 ---
 name: wind-energy-case-conference-notes
-description: |
-  Prepare for, contribute to and record case conferences and multi-professional meetings.
-  TRIGGERS - Use when a wind turbine technician needs a case conference & meeting notes for energy companies and grid operators in wind farms onshore and offshore.
+description: Prepare for, contribute to and record case conferences and multi-professional meetings. TRIGGERS - Use when a wind turbine technician needs a case conference & meeting notes for energy companies and grid operators in wind farms onshore and offshore.
 category: Wind Energy
 license: MIT
 version: 1.0

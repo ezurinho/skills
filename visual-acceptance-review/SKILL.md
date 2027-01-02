@@ -1,11 +1,6 @@
 ---
 name: visual-acceptance-review
-description: |
-  This skill should be used after spec-compliance-review and before
-  visual-diff-fix. It captures or analyzes actual browser screenshots and
-  compares them against the reference design, responsive spec, visual tokens,
-  layout spec, component tree, UI type, layout paradigm, and asset strategy.
-  It outputs structured visual diff reports and fix-tasks without modifying code.
+description: This skill should be used after spec-compliance-review and before visual-diff-fix. It captures or analyzes actual browser screenshots and compares them against the reference design, responsive spec, visual tokens, layout spec, component tree, UI type, layout paradigm, and asset strategy. It outputs structured visual diff reports and fix-tasks without modifying code.
 
 argument-hint: "[dev-server-url-or-actual-screenshot]"
 ---

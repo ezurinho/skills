@@ -1,5 +1,5 @@
 ---
-name: youtube-to-ebook
+name: zarazhangrui__youtube-to-ebook
 description: Transform YouTube videos into beautifully formatted ebook articles with transcripts
 ---
 

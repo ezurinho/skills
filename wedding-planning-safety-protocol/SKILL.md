@@ -1,8 +1,6 @@
 ---
 name: wedding-planning-safety-protocol
-description: |
-  Work safely in venues, suppliers and planning offices: a practical safety protocol for a wedding planner and couples and their families.
-  TRIGGERS - Use when a wedding planner needs a safety protocol for couples and their families in venues, suppliers and planning offices.
+description: "Work safely in venues, suppliers and planning offices: a practical safety protocol for a wedding planner and couples and their families. TRIGGERS - Use when a wedding planner needs a safety protocol for couples and their families in venues, suppliers and planning offices."
 category: Wedding Planning
 license: MIT
 version: 1.0

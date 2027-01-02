@@ -1,10 +1,6 @@
 ---
 name: web-search-router
-description: >
-  Route web search, extraction, crawling, entity lookup, or monitoring to the
-  Linkup, Parallel, Tavily, TinyFish, or Firecrawl CLIs. Use when the user
-  names one of them, or for bot-protected pages, schema extraction, LinkedIn,
-  batch or entity lookups, monitoring, or cost-controlled crawls.
+description: Route web search, extraction, crawling, entity lookup, or monitoring to the Linkup, Parallel, Tavily, TinyFish, or Firecrawl CLIs. Use when the user names one of them, or for bot-protected pages, schema extraction, LinkedIn, batch or entity lookups, monitoring, or cost-controlled crawls.
 ---
 
 # Web search router

@@ -1,8 +1,6 @@
 ---
 name: waste-management-case-conference-notes
-description: |
-  Prepare for, contribute to and record case conferences and multi-professional meetings.
-  TRIGGERS - Use when a waste operations manager needs a case conference & meeting notes for households, businesses and councils in waste facilities and collection rounds.
+description: Prepare for, contribute to and record case conferences and multi-professional meetings. TRIGGERS - Use when a waste operations manager needs a case conference & meeting notes for households, businesses and councils in waste facilities and collection rounds.
 category: Waste Management
 license: MIT
 version: 1.0

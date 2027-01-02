@@ -1,8 +1,6 @@
 ---
 name: vaccine-schedule-tracker
-description: >
-  CDC/WHO immunization schedule tracker for pediatric and adult vaccinations.
-  Identifies overdue vaccines and generates catch-up schedules.
+description: CDC/WHO immunization schedule tracker for pediatric and adult vaccinations. Identifies overdue vaccines and generates catch-up schedules.
 ---
 
 # Immunization Schedule Tracker

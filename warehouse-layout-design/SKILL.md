@@ -1,8 +1,6 @@
 ---
 name: warehouse-layout-design
-description: |
-  Design warehouse layouts.
-  TRIGGERS - Use when user needs help with warehouse-layout-design related tasks.
+description: Design warehouse layouts. TRIGGERS - Use when user needs help with warehouse-layout-design related tasks.
 category: Supply Chain
 version: 1.0
 ---

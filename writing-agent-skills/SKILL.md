@@ -1,11 +1,6 @@
 ---
 name: writing-agent-skills
-description: >
-  Use when authoring, reviewing, or refactoring an agent Skill: writing SKILL.md
-  frontmatter/body, structuring scripts/references/assets folders, tightening a
-  trigger description, or deciding whether to keep, fix, or retire a skill.
-  [DO NOT] trigger for general coding, prose writing, or non-skill
-  documentation; for building a skill's eval suite use evaluating-agent-skills.
+description: "Use when authoring, reviewing, or refactoring an agent Skill: writing SKILL.md frontmatter/body, structuring scripts/references/assets folders, tightening a trigger description, or deciding whether to keep, fix, or retire a skill. [DO NOT] trigger for general coding, prose writing, or non-skill documentation; for building a skill's eval suite use evaluating-agent-skills."
 ---
 
 # Writing Agent Skills

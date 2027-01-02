@@ -1,12 +1,6 @@
 ---
 name: xf-test
-description: >
-  Use this skill when the user asks to "write tests for this XF component",
-  "how do I test XF code", "design a test strategy for my XF artifact", "mock
-  the injection for testing", "how do I test a Business logical in isolation",
-  "test my XF repository", or "what should test coverage look like for XF".
-  Also trigger when the user wants help unit-testing XF / CFAM code while
-  respecting layer isolation.
+description: Use this skill when the user asks to "write tests for this XF component", "how do I test XF code", "design a test strategy for my XF artifact", "mock the injection for testing", "how do I test a Business logical in isolation", "test my XF repository", or "what should test coverage look like for XF". Also trigger when the user wants help unit-testing XF / CFAM code while respecting layer isolation.
 metadata:
   version: "0.5.0"
 ---

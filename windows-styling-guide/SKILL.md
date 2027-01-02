@@ -1,15 +1,6 @@
 ---
 name: windows-styling-guide
-description: >
-  Translate Windows 11 Fluent Design Language into KDE Plasma theming constructs.
-  Use this skill whenever the user wants to make KDE look like Windows 11, recreate
-  the Fluent Design aesthetic in Plasma, replicate Windows UI elements (Mica/Acrylic
-  translucency, rounded corners, elevation shadows, accent colors, Segoe typography),
-  or asks about "Windows-style KDE theme", "Windows 11 theme for KDE", "Fluent theme",
-  "make KDE look like Windows", "mica effect in KDE", or any Windows visual design
-  concept in a KDE context. Always invoke alongside the kde-theming skill — this
-  skill provides the design token mapping; kde-theming provides the implementation
-  mechanics.
+description: Translate Windows 11 Fluent Design Language into KDE Plasma theming constructs. Use this skill whenever the user wants to make KDE look like Windows 11, recreate the Fluent Design aesthetic in Plasma, replicate Windows UI elements (Mica/Acrylic translucency, rounded corners, elevation shadows, accent colors, Segoe typography), or asks about "Windows-style KDE theme", "Windows 11 theme for KDE", "Fluent theme", "make KDE look like Windows", "mica effect in KDE", or any Windows visual design concept in a KDE context. Always invoke alongside the kde-theming skill — this skill provides the design token mapping; kde-theming provides the implementation mechanics.
 ---
 
 # Windows 11 Fluent Design → KDE Theming Guide

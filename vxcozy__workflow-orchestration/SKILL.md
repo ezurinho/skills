@@ -1,10 +1,6 @@
 ---
-name: workflow-orchestration
-description: |
-  Disciplined task execution with planning, verification, and self-improvement loops.
-  Use when starting non-trivial tasks (3+ steps), fixing bugs, building features,
-  refactoring code, or when rigorous execution with quality gates is needed.
-  Includes subagent delegation, lessons tracking, and staff-engineer-level verification.
+name: vxcozy__workflow-orchestration
+description: Disciplined task execution with planning, verification, and self-improvement loops. Use when starting non-trivial tasks (3+ steps), fixing bugs, building features, refactoring code, or when rigorous execution with quality gates is needed. Includes subagent delegation, lessons tracking, and staff-engineer-level verification.
 license: MIT
 metadata:
   author: vxcozy

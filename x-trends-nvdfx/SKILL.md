@@ -1,5 +1,5 @@
 ---
-name: x-trends
+name: x-trends-nvdfx
 description: Search and analyze trending topics on X (Twitter). Use when you need to find current trends, explore hashtags, get trending topics by location, or analyze what's popular on X right now.
 metadata: {"openclaw":{"requires":{"bins":["twurl"]},"install":[{"id":"ruby","kind":"gem","package":"twurl","bins":["twurl"],"label":"Install twurl CLI (gem)"}]}}
 ---

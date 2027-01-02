@@ -1,10 +1,6 @@
 ---
 name: x-bug-triage
-description: |
-    Analyze bounded public X data through the live intake tools, then exercise the
-    repository's local heuristic, synthetic evidence, routing, draft, and command
-    contracts with explicit prototype labels. Use when evaluating this triage
-    system or collecting an approved X sample. Trigger with "/x-bug-triage".
+description: Analyze bounded public X data through the live intake tools, then exercise the repository's local heuristic, synthetic evidence, routing, draft, and command contracts with explicit prototype labels. Use when evaluating this triage system or collecting an approved X sample. Trigger with "/x-bug-triage".
 allowed-tools: "Read, Bash(bun:*), mcp__triage__resolve_username, mcp__triage__fetch_mentions, mcp__triage__search_recent, mcp__triage__search_archive, mcp__triage__fetch_conversation, mcp__triage__fetch_quote_tweets, mcp__triage__search_issues, mcp__triage__inspect_recent_commits, mcp__triage__inspect_code_paths, mcp__triage__check_recent_deploys, mcp__triage__lookup_service_owner, mcp__triage__lookup_oncall, mcp__triage__parse_codeowners, mcp__triage__lookup_recent_assignees, mcp__triage__lookup_recent_committers, mcp__triage__create_draft_issue, mcp__triage__check_existing_issues, mcp__triage__confirm_and_file, mcp__triage__parse_review_command"
 version: 0.3.1
 author: Jeremy Longshore <jeremy@intentsolutions.io>

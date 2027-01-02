@@ -1,10 +1,7 @@
 ---
 name: uxd-evaluate-code-heuristics
 version: 0.1.0
-description: >-
-  Evaluate code changes against UX heuristics — state coverage, content
-  quality, destructive action safety, and accessibility. Works on any UI
-  codebase without screenshots or rendered output.
+description: Evaluate code changes against UX heuristics — state coverage, content quality, destructive action safety, and accessibility. Works on any UI codebase without screenshots or rendered output.
 ---
 
 # UX Heuristic Evaluation — Code

@@ -1,8 +1,6 @@
 ---
 name: wedding-planning-session-delivery
-description: |
-  Prepare for and deliver a professional session or appointment for couples and their families in venues, suppliers and planning offices.
-  TRIGGERS - Use when a wedding planner needs a session delivery guide for couples and their families in venues, suppliers and planning offices.
+description: Prepare for and deliver a professional session or appointment for couples and their families in venues, suppliers and planning offices. TRIGGERS - Use when a wedding planner needs a session delivery guide for couples and their families in venues, suppliers and planning offices.
 category: Wedding Planning
 license: MIT
 version: 1.0

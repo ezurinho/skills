@@ -1,8 +1,6 @@
 ---
 name: vehicle-recall-response
-description: |
-  Design vehicle recall response procedures.
-  TRIGGERS - Use when user needs help with vehicle-recall-response related tasks.
+description: Design vehicle recall response procedures. TRIGGERS - Use when user needs help with vehicle-recall-response related tasks.
 category: Automotive
 version: 1.0
 ---

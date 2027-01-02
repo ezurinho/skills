@@ -1,7 +1,6 @@
 ---
 name: zeroclaw-simplify-review
-description: >-
-  ZeroClaw-specific simplify preflight. Checks reuse, known project pitfalls, and avoidable complexity before commit or maintainer review.
+description: ZeroClaw-specific simplify preflight. Checks reuse, known project pitfalls, and avoidable complexity before commit or maintainer review.
 version: "0.1.0"
 author: zeroclaw-labs
 license: MIT

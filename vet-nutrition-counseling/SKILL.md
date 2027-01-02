@@ -1,8 +1,6 @@
 ---
 name: vet-nutrition-counseling
-description: |
-  Design veterinary nutrition counseling.
-  TRIGGERS - Use when user needs help with vet-nutrition-counseling related tasks.
+description: Design veterinary nutrition counseling. TRIGGERS - Use when user needs help with vet-nutrition-counseling related tasks.
 category: Veterinary
 version: 1.0
 ---

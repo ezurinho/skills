@@ -1,8 +1,6 @@
 ---
 name: vocational-training-ethics-standards
-description: |
-  Apply the ethical codes and professional standards that govern a vocational trainer and assessor.
-  TRIGGERS - Use when a vocational trainer and assessor needs a ethics & professional standards for apprentices, trainees and employers in training centres, workplaces and online.
+description: Apply the ethical codes and professional standards that govern a vocational trainer and assessor. TRIGGERS - Use when a vocational trainer and assessor needs a ethics & professional standards for apprentices, trainees and employers in training centres, workplaces and online.
 category: Vocational Training
 license: MIT
 version: 1.0

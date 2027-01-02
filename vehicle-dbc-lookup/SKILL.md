@@ -1,13 +1,6 @@
 ---
 name: vehicle-dbc-lookup
-description: >
-  Look up what is already known about a passenger car's CAN data before reverse engineering it: DBC files for
-  proprietary CAN messages, UDS request lists with DBC files (EV battery SoC / SoH, cell voltages, tire pressures, ...)
-  and the standard OBD2 PIDs each model year answers. Covers 800+ cars in the CSS Electronics vehicle DBC database and
-  downloads only the files for the user's car. Use whenever the user names a car (make / model / year) and wants to
-  decode, log, request or reverse engineer its data, or asks "is there a DBC for my ...", "which UDS / OBD2 data can I
-  get from my ...", "battery SoC from my Kia EV6". NOT for trucks / J1939, machines, ships, sensor modules, or when the
-  user already has the right DBC.
+description: "Look up what is already known about a passenger car's CAN data before reverse engineering it: DBC files for proprietary CAN messages, UDS request lists with DBC files (EV battery SoC / SoH, cell voltages, tire pressures, ...) and the standard OBD2 PIDs each model year answers. Covers 800+ cars in the CSS Electronics vehicle DBC database and downloads only the files for the user's car. Use whenever the user names a car (make / model / year) and wants to decode, log, request or reverse engineer its data, or asks \"is there a DBC for my ...\", \"which UDS / OBD2 data can I get from my ...\", \"battery SoC from my Kia EV6\". NOT for trucks / J1939, machines, ships, sensor modules, or when the user already has the right DBC."
 ---
 
 # Vehicle DBC lookup

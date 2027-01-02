@@ -1,5 +1,5 @@
 ---
-name: threejs-prompt-enhancer
+name: xbl916__threejs-prompt-skills
 description: 将一句普通创意、已有描述或可见参考增强成可直接用于 Three.js 创作的中文提示词。适合三维场景、单体模型、交互作品、游戏环境和特效。用户要求优化、扩写或反推三维提示词时使用。
 ---
 

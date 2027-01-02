@@ -1,5 +1,5 @@
 ---
-name: FIN-091-waterfall-distribution-model
+name: waterfall-distribution-model
 description: "Generated Generative skill for Finance. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

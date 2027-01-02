@@ -1,8 +1,6 @@
 ---
 name: warehouse-management-service-plan
-description: |
-  Design a realistic, measurable service plan for retailers, manufacturers and distribution clients as a warehouse manager.
-  TRIGGERS - Use when a warehouse manager needs a service plan design for retailers, manufacturers and distribution clients in warehouses and distribution centres.
+description: Design a realistic, measurable service plan for retailers, manufacturers and distribution clients as a warehouse manager. TRIGGERS - Use when a warehouse manager needs a service plan design for retailers, manufacturers and distribution clients in warehouses and distribution centres.
 category: Warehouse Management
 license: MIT
 version: 1.0

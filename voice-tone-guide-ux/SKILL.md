@@ -1,8 +1,6 @@
 ---
 name: voice-tone-guide-ux
-description: |
-  Design voice and tone guides.
-  TRIGGERS - Use when user needs help with voice-tone-guide-ux related tasks.
+description: Design voice and tone guides. TRIGGERS - Use when user needs help with voice-tone-guide-ux related tasks.
 category: UX Design
 version: 1.0
 ---

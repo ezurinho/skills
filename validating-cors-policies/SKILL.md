@@ -1,8 +1,6 @@
 ---
 name: validating-cors-policies
-description: Validate CORS policies for security issues and misconfigurations. Use
-  when reviewing cross-origin resource sharing. Trigger with 'validate CORS', 'check
-  CORS policy', or 'review cross-origin'.
+description: Validate CORS policies for security issues and misconfigurations. Use when reviewing cross-origin resource sharing. Trigger with 'validate CORS', 'check CORS policy', or 'review cross-origin'.
 version: 1.25.0
 allowed-tools: Read, WebFetch, Grep
 license: MIT

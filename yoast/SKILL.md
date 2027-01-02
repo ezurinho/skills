@@ -1,5 +1,5 @@
 ---
-name: seo-11-yoast
+name: yoast
 description: Yoast SEO (SEO). Use when the request involves: yoast. Not for topics owned by sibling SEO skills or other categories; routed by seo-master.
 ---
 

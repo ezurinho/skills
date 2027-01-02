@@ -1,8 +1,6 @@
 ---
 name: writing-group-facilitation
-description: |
-  Facilitate writing groups.
-  TRIGGERS - Use when user needs help with writing-group-facilitation related tasks.
+description: Facilitate writing groups. TRIGGERS - Use when user needs help with writing-group-facilitation related tasks.
 category: Writing
 version: 1.0
 ---

@@ -1,10 +1,6 @@
 ---
 name: verify-desktop
-description: >-
-  Verify a change in the Nakama desktop app (Electron) from this worktree:
-  Code mode screens, desktop-only routes (NAKAMA_DESKTOP=1) such as
-  /v1/code/*, or anything that needs the Electron user agent. Use when the
-  user says /verify-desktop or asks to check a change "in the desktop app".
+description: "Verify a change in the Nakama desktop app (Electron) from this worktree: Code mode screens, desktop-only routes (NAKAMA_DESKTOP=1) such as /v1/code/*, or anything that needs the Electron user agent. Use when the user says /verify-desktop or asks to check a change \"in the desktop app\"."
 ---
 
 # Verify in the desktop app

@@ -1,8 +1,6 @@
 ---
 name: water-treatment-ethics-standards
-description: |
-  Apply the ethical codes and professional standards that govern a water treatment operator.
-  TRIGGERS - Use when a water treatment operator needs a ethics & professional standards for the public, via water companies in treatment works and pumping stations.
+description: Apply the ethical codes and professional standards that govern a water treatment operator. TRIGGERS - Use when a water treatment operator needs a ethics & professional standards for the public, via water companies in treatment works and pumping stations.
 category: Water Treatment
 license: MIT
 version: 1.0

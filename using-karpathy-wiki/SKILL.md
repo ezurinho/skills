@@ -1,7 +1,6 @@
 ---
 name: using-karpathy-wiki
-description: |
-  Auto-loaded by the SessionStart hook. Defines when to capture and routes the main agent or detached ingester to the appropriate on-demand skill.
+description: Auto-loaded by the SessionStart hook. Defines when to capture and routes the main agent or detached ingester to the appropriate on-demand skill.
 ---
 
 <SUBAGENT-STOP>

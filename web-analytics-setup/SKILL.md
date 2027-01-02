@@ -1,8 +1,6 @@
 ---
 name: web-analytics-setup
-description: |
-  Set up web analytics with GA4 configuration.
-  TRIGGERS - Use when user needs help with web-analytics-setup related tasks.
+description: Set up web analytics with GA4 configuration. TRIGGERS - Use when user needs help with web-analytics-setup related tasks.
 category: Data & Analytics
 version: 1.0
 ---

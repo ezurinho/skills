@@ -1,8 +1,6 @@
 ---
 name: utility-rate-analysis
-description: |
-  Analyze utility rates with optimization strategies.
-  TRIGGERS - Use when user needs help with utility-rate-analysis related tasks.
+description: Analyze utility rates with optimization strategies. TRIGGERS - Use when user needs help with utility-rate-analysis related tasks.
 category: Energy
 version: 1.0
 ---

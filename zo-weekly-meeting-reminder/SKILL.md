@@ -1,5 +1,5 @@
 ---
-name: weekly-meeting-reminder
+name: zo-weekly-meeting-reminder
 description: Get an email every Sunday evening listing your meetings for the coming week.
 metadata:
   author: Zo

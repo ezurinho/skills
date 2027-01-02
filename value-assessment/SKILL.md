@@ -1,7 +1,6 @@
 ---
 name: value-assessment
-description: |
-  当用户需要评估某项投资、收购标的、商业机会或重大资源投入是否"值得"时调用。典型触发信号:涉及"内在价值""安全边际""护城河""定价权""买还是不买"等决策。不适用于纯心理学偏差分析(用 misjudgment-checklist)或规模效应判断(用 scale-advantage-analysis)。
+description: 当用户需要评估某项投资、收购标的、商业机会或重大资源投入是否"值得"时调用。典型触发信号:涉及"内在价值""安全边际""护城河""定价权""买还是不买"等决策。不适用于纯心理学偏差分析(用 misjudgment-checklist)或规模效应判断(用 scale-advantage-analysis)。
 source_book: 《穷查理宝典》 查理·芒格
 source_chapter: 第二章 投资评估 + 第二讲/第三讲
 tags: [投资评估, 安全边际, 护城河, 定价权]

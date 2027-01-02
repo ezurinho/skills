@@ -1,12 +1,6 @@
 ---
 name: worker-classification
-description: >
-  Classify a proposed worker engagement — employee, IC, temp, or vendor — by
-  running the applicable jurisdiction tests and flagging misclassification gaps
-  between the intended arrangement and what the facts actually support.
-  Prospective use only. Use when someone says "we want to bring on a
-  contractor", "is this a vendor or a temp", "how should we classify this
-  person", or describes a proposed working arrangement.
+description: Classify a proposed worker engagement — employee, IC, temp, or vendor — by running the applicable jurisdiction tests and flagging misclassification gaps between the intended arrangement and what the facts actually support. Prospective use only. Use when someone says "we want to bring on a contractor", "is this a vendor or a temp", "how should we classify this person", or describes a proposed working arrangement.
 argument-hint: "[describe the proposed arrangement, or just start and I'll ask]"
 ---
 

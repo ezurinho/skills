@@ -1,9 +1,6 @@
 ---
 name: vercel-reliability-patterns
-description: >-
-  Implement circuit breakers, retries, stale cache fallback, idempotency keys and health check
-  rollback for Vercel functions. Use when a dependency outage or bad deploy breaks a Vercel app.
-  Trigger with "vercel circuit breaker", "vercel reliability", "vercel automatic rollback".
+description: Implement circuit breakers, retries, stale cache fallback, idempotency keys and health check rollback for Vercel functions. Use when a dependency outage or bad deploy breaks a Vercel app. Trigger with "vercel circuit breaker", "vercel reliability", "vercel automatic rollback".
 allowed-tools: Read, Write, Edit
 version: 1.22.0
 license: MIT

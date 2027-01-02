@@ -1,8 +1,6 @@
 ---
 name: virtual-classroom-design
-description: |
-  Design virtual classroom experiences.
-  TRIGGERS - Use when user needs help with virtual-classroom-design related tasks.
+description: Design virtual classroom experiences. TRIGGERS - Use when user needs help with virtual-classroom-design related tasks.
 category: Education
 version: 1.0
 ---

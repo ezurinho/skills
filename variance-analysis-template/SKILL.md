@@ -1,8 +1,6 @@
 ---
 name: variance-analysis-template
-description: |
-  Create variance analysis templates.
-  TRIGGERS - Use when user needs help with variance-analysis-template related tasks.
+description: Create variance analysis templates. TRIGGERS - Use when user needs help with variance-analysis-template related tasks.
 category: Finance
 version: 1.0
 ---

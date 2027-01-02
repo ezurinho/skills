@@ -1,8 +1,6 @@
 ---
 name: vocational-training-feedback-complaints
-description: |
-  Collect feedback from apprentices, trainees and employers and handle complaints fairly and visibly.
-  TRIGGERS - Use when a vocational trainer and assessor needs a feedback & complaints handling for apprentices, trainees and employers in training centres, workplaces and online.
+description: Collect feedback from apprentices, trainees and employers and handle complaints fairly and visibly. TRIGGERS - Use when a vocational trainer and assessor needs a feedback & complaints handling for apprentices, trainees and employers in training centres, workplaces and online.
 category: Vocational Training
 license: MIT
 version: 1.0

@@ -1,8 +1,6 @@
 ---
 name: wedding-planning-professional-development
-description: |
-  Plan and evidence continuing professional development for a practising wedding planner.
-  TRIGGERS - Use when a wedding planner needs a continuing professional development plan for couples and their families in venues, suppliers and planning offices.
+description: Plan and evidence continuing professional development for a practising wedding planner. TRIGGERS - Use when a wedding planner needs a continuing professional development plan for couples and their families in venues, suppliers and planning offices.
 category: Wedding Planning
 license: MIT
 version: 1.0

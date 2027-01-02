@@ -1,10 +1,6 @@
 ---
 name: watch-aws-glue-job
-description: >
-  Use when watching a running AWS Glue job or monitoring Glue job status in the background,
-  including CloudWatch metrics such as CPU, heap, records, and executors. Triggers on
-  "watch glue job", "monitor glue run", "check glue status", "glue job finished", or any
-  request to track an AWS Glue job run.
+description: Use when watching a running AWS Glue job or monitoring Glue job status in the background, including CloudWatch metrics such as CPU, heap, records, and executors. Triggers on "watch glue job", "monitor glue run", "check glue status", "glue job finished", or any request to track an AWS Glue job run.
 ---
 
 # AWS Glue Job Watcher

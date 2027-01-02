@@ -1,17 +1,11 @@
 ---
 name: vercel-migration-deep-dive
-description: 'Migrate to Vercel from other platforms or re-architecture existing Vercel
-  deployments.
+description: "'Migrate to Vercel from other platforms or re-architecture existing Vercel deployments. Use when migrating from Netlify, AWS, or Cloudflare to Vercel, or when re-platforming an existing Vercel application. Trigger with phrases like \"migrate to vercel\", \"vercel migration\", \"switch to vercel\", \"netlify to vercel\", \"aws to vercel\", \"vercel replatform\". '"
 
-  Use when migrating from Netlify, AWS, or Cloudflare to Vercel,
 
-  or when re-platforming an existing Vercel application.
 
-  Trigger with phrases like "migrate to vercel", "vercel migration",
 
-  "switch to vercel", "netlify to vercel", "aws to vercel", "vercel replatform".
 
-  '
 allowed-tools: Read, Write, Edit, Bash(vercel:*), Bash(npm:*), Bash(npx:*)
 version: 1.22.0
 license: MIT

@@ -1,16 +1,6 @@
 ---
 name: yhtion-hallinto
-description: >
-  Osakeyhtiön perustaminen, hallinto ja johdon vastuu Suomen osakeyhtiölain
-  (624/2006) mukaan. Käytä tätä skilliä, kun käyttäjä perustaa osakeyhtiötä,
-  laatii tai muuttaa yhtiöjärjestystä, valmistelee yhtiökokousta tai
-  hallituksen kokousta (kutsu, esityslista, pöytäkirja), arvioi hallituksen
-  jäsenen tai toimitusjohtajan velvollisuuksia ja vastuuta, suunnittelee
-  osingonjakoa tai muuta varojenjakoa, tai kysyy vähemmistöosakkaan
-  oikeuksista. Triggeröi sanoista: osakeyhtiö, oy, yhtiöjärjestys,
-  yhtiökokous, hallituksen kokous, hallituksen vastuu, toimitusjohtaja,
-  osingonjako, varojenjako, SVOP, osakeanti, vähemmistöosakas,
-  kaupparekisteri, PRH.
+description: "Osakeyhtiön perustaminen, hallinto ja johdon vastuu Suomen osakeyhtiölain (624/2006) mukaan. Käytä tätä skilliä, kun käyttäjä perustaa osakeyhtiötä, laatii tai muuttaa yhtiöjärjestystä, valmistelee yhtiökokousta tai hallituksen kokousta (kutsu, esityslista, pöytäkirja), arvioi hallituksen jäsenen tai toimitusjohtajan velvollisuuksia ja vastuuta, suunnittelee osingonjakoa tai muuta varojenjakoa, tai kysyy vähemmistöosakkaan oikeuksista. Triggeröi sanoista: osakeyhtiö, oy, yhtiöjärjestys, yhtiökokous, hallituksen kokous, hallituksen vastuu, toimitusjohtaja, osingonjako, varojenjako, SVOP, osakeanti, vähemmistöosakas, kaupparekisteri, PRH."
 ---
 
 # Yhtiön hallinto — perustaminen, toimielimet, varojenjako ja vastuu

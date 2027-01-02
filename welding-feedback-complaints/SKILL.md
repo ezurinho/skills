@@ -1,8 +1,6 @@
 ---
 name: welding-feedback-complaints
-description: |
-  Collect feedback from fabrication companies, construction and repair clients and handle complaints fairly and visibly.
-  TRIGGERS - Use when a welder needs a feedback & complaints handling for fabrication companies, construction and repair clients in workshops, shipyards and construction sites.
+description: Collect feedback from fabrication companies, construction and repair clients and handle complaints fairly and visibly. TRIGGERS - Use when a welder needs a feedback & complaints handling for fabrication companies, construction and repair clients in workshops, shipyards and construction sites.
 category: Welding
 license: MIT
 version: 1.0

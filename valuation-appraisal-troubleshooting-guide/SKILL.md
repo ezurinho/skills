@@ -1,8 +1,6 @@
 ---
 name: valuation-appraisal-troubleshooting-guide
-description: |
-  Diagnose and resolve common problems a chartered valuation surveyor meets in properties and surveying offices.
-  TRIGGERS - Use when a chartered valuation surveyor needs a troubleshooting & problem solving for lenders, buyers, sellers and investors in properties and surveying offices.
+description: Diagnose and resolve common problems a chartered valuation surveyor meets in properties and surveying offices. TRIGGERS - Use when a chartered valuation surveyor needs a troubleshooting & problem solving for lenders, buyers, sellers and investors in properties and surveying offices.
 category: Valuation & Appraisal
 license: MIT
 version: 1.0

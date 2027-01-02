@@ -1,8 +1,6 @@
 ---
 name: waste-management-risk-assessment
-description: |
-  Identify, score and control the risks in work for households, businesses and councils in waste facilities and collection rounds.
-  TRIGGERS - Use when a waste operations manager needs a risk assessment for households, businesses and councils in waste facilities and collection rounds.
+description: Identify, score and control the risks in work for households, businesses and councils in waste facilities and collection rounds. TRIGGERS - Use when a waste operations manager needs a risk assessment for households, businesses and councils in waste facilities and collection rounds.
 category: Waste Management
 license: MIT
 version: 1.0

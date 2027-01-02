@@ -1,8 +1,6 @@
 ---
 name: web-analytics-audit
-description: |
-  Audit web analytics setups for accuracy, coverage, and actionability.
-  TRIGGERS - Use when user needs help with web-analytics-audit related tasks.
+description: Audit web analytics setups for accuracy, coverage, and actionability. TRIGGERS - Use when user needs help with web-analytics-audit related tasks.
 category: Data & Analytics
 version: 1.0
 ---

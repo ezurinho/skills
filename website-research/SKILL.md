@@ -1,10 +1,6 @@
 ---
 name: website-research
-description: >
-  Use this skill when you want to research a website. Visits the target URL,
-  extracts signals relevant to B2B outreach (services, target market, tech stack,
-  social proof, pain indicators), and produces a structured research brief ready
-  to use in cold email personalization.
+description: Use this skill when you want to research a website. Visits the target URL, extracts signals relevant to B2B outreach (services, target market, tech stack, social proof, pain indicators), and produces a structured research brief ready to use in cold email personalization.
 version: 1.0.0
 tags: [research, prospecting, b2b, outreach, cold-email, website, context]
 ---

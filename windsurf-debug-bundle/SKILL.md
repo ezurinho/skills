@@ -1,17 +1,11 @@
 ---
 name: windsurf-debug-bundle
-description: 'Collect Devin Desktop (formerly Windsurf) diagnostic information for troubleshooting and support
-  tickets.
+description: "'Collect Devin Desktop (formerly Windsurf) diagnostic information for troubleshooting and support tickets. Use when encountering persistent issues, preparing support tickets, or collecting diagnostic data for Windsurf problems. Trigger with phrases like \"windsurf debug\", \"windsurf support\", \"windsurf diagnostic\", \"windsurf logs\", \"windsurf not working\". '"
 
-  Use when encountering persistent issues, preparing support tickets,
 
-  or collecting diagnostic data for Windsurf problems.
 
-  Trigger with phrases like "windsurf debug", "windsurf support",
 
-  "windsurf diagnostic", "windsurf logs", "windsurf not working".
 
-  '
 allowed-tools: Read, Bash(grep:*), Bash(ls:*), Bash(tar:*), Grep
 argument-hint: "[scope or requirements]"
 version: 1.12.0

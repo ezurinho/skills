@@ -1,5 +1,5 @@
 ---
-name: DAT-059-word2vec-trainer
+name: word2vec-trainer
 description: "Generated Conversational skill for Data Science. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

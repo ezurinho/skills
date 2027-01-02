@@ -1,5 +1,5 @@
 ---
-name: okx-cex-market
+name: zo-okx-cex-market
 description: Query OKX market data on Zo, including prices, candles, order books, funding rates, open interest, instruments, and technical indicators. Use for read-only market questions and never for account or trading actions.
 compatibility: Created for Zo Computer
 metadata:

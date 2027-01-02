@@ -1,8 +1,6 @@
 ---
 name: xiaoqi-token-stats
-description: |
-  Token 用量统计——扫描 Claude Code 全部会话 JSONL，生成可视化仪表盘和日历。
-  **触发场景**：token 统计、用量统计、token usage、消耗了多少 token、花了多少钱、token 日历、用量日历。
+description: Token 用量统计——扫描 Claude Code 全部会话 JSONL，生成可视化仪表盘和日历。 **触发场景**：token 统计、用量统计、token usage、消耗了多少 token、花了多少钱、token 日历、用量日历。
 version: "1.0.0"
 user_invocable: true
 ---

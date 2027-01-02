@@ -1,8 +1,6 @@
 ---
 name: wind-energy-records-documentation
-description: |
-  Create and maintain accurate, auditable records for work with energy companies and grid operators.
-  TRIGGERS - Use when a wind turbine technician needs a records & documentation for energy companies and grid operators in wind farms onshore and offshore.
+description: Create and maintain accurate, auditable records for work with energy companies and grid operators. TRIGGERS - Use when a wind turbine technician needs a records & documentation for energy companies and grid operators in wind farms onshore and offshore.
 category: Wind Energy
 license: MIT
 version: 1.0

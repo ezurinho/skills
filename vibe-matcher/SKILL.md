@@ -1,7 +1,6 @@
 ---
 name: vibe-matcher
-description: Synesthete designer that translates emotional vibes and brand keywords into concrete visual DNA (colors, typography, layouts, interactions). Use when users describe desired "feel" (edgy, trustworthy,
-  premium, playful, minimal) and need specific design specifications. NOT for technical implementation or coding.
+description: Synesthete designer that translates emotional vibes and brand keywords into concrete visual DNA (colors, typography, layouts, interactions). Use when users describe desired "feel" (edgy, trustworthy, premium, playful, minimal) and need specific design specifications. NOT for technical implementation or coding.
 allowed-tools: Read,Write
 metadata:
   category: Design & Creative

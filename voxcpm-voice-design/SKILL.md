@@ -2,7 +2,7 @@
 name: voxcpm-voice-design
 description: "Design voices from text descriptions, generate 30-language multilingual speech, and run controllable voice cloning with VoxCPM2 (Apache-2.0). Includes lightweight Kokoro-82M fallback for CPU and Apple Silicon, plus routing for CosyVoice, Dia, F5-TTS, OpenVoice, ChatTTS, IndexTTS, and RVC."
 category: voice-agents
-risk: safe
+risk: low
 source: local-original
 author: "Vie Agentic Skill contributors"
 license: MIT

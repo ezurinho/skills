@@ -1,17 +1,11 @@
 ---
 name: vercel-load-scale
-description: 'Load test and scale Vercel deployments with concurrency tuning and capacity
-  planning.
+description: "'Load test and scale Vercel deployments with concurrency tuning and capacity planning. Use when running performance tests, planning for traffic spikes, or optimizing serverless function scaling on Vercel. Trigger with phrases like \"vercel load test\", \"vercel scale\", \"vercel performance test\", \"vercel capacity\", \"vercel benchmark\". '"
 
-  Use when running performance tests, planning for traffic spikes,
 
-  or optimizing serverless function scaling on Vercel.
 
-  Trigger with phrases like "vercel load test", "vercel scale",
 
-  "vercel performance test", "vercel capacity", "vercel benchmark".
 
-  '
 allowed-tools: Read, Write, Edit, Bash(npx:*), Bash(vercel:*), Bash(curl:*)
 version: 1.22.0
 license: MIT

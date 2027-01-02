@@ -1,8 +1,6 @@
 ---
 name: wedding-plan
-description: |
-  Plan weddings with vendors, timelines, and budgets.
-  TRIGGERS - Use when user needs help with wedding-plan related tasks.
+description: Plan weddings with vendors, timelines, and budgets. TRIGGERS - Use when user needs help with wedding-plan related tasks.
 category: Hospitality
 version: 1.0
 ---

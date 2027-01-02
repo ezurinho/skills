@@ -1,8 +1,6 @@
 ---
 name: wedding-planning-mentoring-training
-description: |
-  Train and mentor junior colleagues toward competent, safe wedding planner practice.
-  TRIGGERS - Use when a wedding planner needs a mentoring & training junior staff for couples and their families in venues, suppliers and planning offices.
+description: Train and mentor junior colleagues toward competent, safe wedding planner practice. TRIGGERS - Use when a wedding planner needs a mentoring & training junior staff for couples and their families in venues, suppliers and planning offices.
 category: Wedding Planning
 license: MIT
 version: 1.0

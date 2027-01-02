@@ -1,11 +1,6 @@
 ---
 name: x-reply
-description: >-
-  Handle the replies under the user's own X posts - sort every one, then draft
-  answers in the order that matters. Use when the user pastes the replies on
-  their post, says "reply to these", "handle my replies", "someone said X under
-  my post", "how do I answer this", or is dealing with a critic, a troll or a
-  lead in their mentions.
+description: Handle the replies under the user's own X posts - sort every one, then draft answers in the order that matters. Use when the user pastes the replies on their post, says "reply to these", "handle my replies", "someone said X under my post", "how do I answer this", or is dealing with a critic, a troll or a lead in their mentions.
 ---
 
 # x-reply
