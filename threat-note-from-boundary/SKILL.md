@@ -1,8 +1,6 @@
 ---
 name: threat-note-from-boundary
-description: >-
-  Writes a threat note from a system boundary and assets the user describes. Use
-  when the user asks what to worry about before a design review.
+description: Writes a threat note from a system boundary and assets the user describes. Use when the user asks what to worry about before a design review.
 license: Apache-2.0
 metadata:
   category: security-ops

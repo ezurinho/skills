@@ -1,8 +1,6 @@
 ---
 name: social-media-policy
-description: |
-  Write social media policies for employees.
-  TRIGGERS - Use when user needs help with social-media-policy related tasks.
+description: Write social media policies for employees. TRIGGERS - Use when user needs help with social-media-policy related tasks.
 category: HR & People
 version: 1.0
 ---

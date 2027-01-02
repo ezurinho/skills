@@ -1,5 +1,5 @@
 ---
-name: timedoctor
+name: timedoctor-skill
 description: Integrates with TimeDoctor API to pull employee time tracking data, worklogs, statistics, and productivity metrics using simple Python scripts
 version: 1.0.0
 author: JehadurRE

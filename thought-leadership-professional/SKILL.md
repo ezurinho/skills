@@ -1,8 +1,6 @@
 ---
 name: thought-leadership-professional
-description: |
-  Build thought leadership.
-  TRIGGERS - Use when user needs help with thought-leadership-professional related tasks.
+description: Build thought leadership. TRIGGERS - Use when user needs help with thought-leadership-professional related tasks.
 category: Professional Services
 version: 1.0
 ---

@@ -1,7 +1,6 @@
 ---
 name: sre-communication
-description: >-
-  Improve SRE communication and collaboration: production meetings, stakeholder updates, and cross-team clarity from Google SRE. Use for meeting design and stakeholder management.
+description: "Improve SRE communication and collaboration: production meetings, stakeholder updates, and cross-team clarity from Google SRE. Use for meeting design and stakeholder management."
 ---
 
 # SRE Communication

@@ -1,8 +1,6 @@
 ---
 name: training-program-designer
-description: |
-  Design training programs with objectives and evaluation.
-  TRIGGERS - Use when user needs help with training-program-designer related tasks.
+description: Design training programs with objectives and evaluation. TRIGGERS - Use when user needs help with training-program-designer related tasks.
 category: HR & People
 version: 1.0
 ---

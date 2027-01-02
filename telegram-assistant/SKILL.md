@@ -1,10 +1,6 @@
 ---
 name: telegram-assistant
-description: >-
-  Full-featured Telegram bot skill with inline queries and media support.
-  Communicates with users through the Telegram Bot API, handles media, manages
-  group interactions, and supports inline queries. Use when the user wants to
-  interact with Telegram, build a bot, or send Telegram messages.
+description: Full-featured Telegram bot skill with inline queries and media support. Communicates with users through the Telegram Bot API, handles media, manages group interactions, and supports inline queries. Use when the user wants to interact with Telegram, build a bot, or send Telegram messages.
 version: "0.4.0"
 author: zeroclaw-labs
 license: MIT

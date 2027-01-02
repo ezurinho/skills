@@ -1,10 +1,6 @@
 ---
 name: tauri-desktop-ui-patterns
-description: >-
-  Patterns for building desktop operator consoles in Tauri (React + TypeScript),
-  focusing on real-time data binding, live list refresh, modal workflows, and
-  keeping state synchronized with backend APIs. Covers schedule management,
-  job triggers, run history, and recovery operations.
+description: Patterns for building desktop operator consoles in Tauri (React + TypeScript), focusing on real-time data binding, live list refresh, modal workflows, and keeping state synchronized with backend APIs. Covers schedule management, job triggers, run history, and recovery operations.
 metadata:
   last_verified: "2026-08-25"
   source: "internal"

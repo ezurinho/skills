@@ -1,5 +1,5 @@
 ---
-name: Structured Problem Solving (McKinsey Method)
+name: structured-problem-solving-mckinsey
 description: Use when structuring complex business problems, decomposing strategic issues into analyzable components, or validating hypotheses to ensure rigorous, MECE-compliant analysis without over-engineering or boiling the ocean.
 ---
 

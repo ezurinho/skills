@@ -1,5 +1,5 @@
 ---
-name: bingx-spot-trade
+name: spot-trade
 description: BingX spot trading — place/cancel orders, query orders, view trade fills, manage OCO orders, and check commission rates. Use when the user asks about BingX spot order placement, cancellation, open orders, order history, transaction details, OCO orders, or spot trading commission rates.
 ---
 

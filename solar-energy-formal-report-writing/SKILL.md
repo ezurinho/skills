@@ -1,8 +1,6 @@
 ---
 name: solar-energy-formal-report-writing
-description: |
-  Write formal reports as a solar PV engineer that stand up to scrutiny from any reader.
-  TRIGGERS - Use when a solar PV engineer needs a formal report writing for homeowners, businesses and energy companies in rooftops, solar farms and offices.
+description: Write formal reports as a solar PV engineer that stand up to scrutiny from any reader. TRIGGERS - Use when a solar PV engineer needs a formal report writing for homeowners, businesses and energy companies in rooftops, solar farms and offices.
 category: Solar Energy
 license: MIT
 version: 1.0

@@ -1,5 +1,5 @@
 ---
-name: SEC-083-third-party-risk-assessor
+name: third-party-risk-assessor
 description: "Generated Agentic skill for Cybersecurity. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

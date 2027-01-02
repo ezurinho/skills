@@ -1,8 +1,6 @@
 ---
 name: spa-marketing-plan
-description: |
-  Create spa marketing plans with seasonal promotions.
-  TRIGGERS - Use when user needs help with spa-marketing-plan related tasks.
+description: Create spa marketing plans with seasonal promotions. TRIGGERS - Use when user needs help with spa-marketing-plan related tasks.
 category: Beauty & Wellness
 version: 1.0
 ---

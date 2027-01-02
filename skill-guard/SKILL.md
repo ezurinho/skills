@@ -1,14 +1,6 @@
 ---
 name: skill-guard
-description: >-
-  Use whenever installing, cloning, downloading, copying, linking, auditing, or
-  writing agent skills or plugins from a repository, URL, CLI (npx skills,
-  git clone, install.py, agy plugin install), or local files into skill
-  directories (.agents/skills, ~/.gemini/config, ~/.claude/skills,
-  ~/.cursor/skills, ~/.codex/skills, ~/.codeium/windsurf/skills,
-  ~/.config/opencode/skills). Scans SKILL.md, scripts/, hooks, and configs into
-  Critical, Medium, and Low risk tiers, gating Critical installs on explicit
-  user confirmation while allowing Medium and Low with warnings.
+description: Use whenever installing, cloning, downloading, copying, linking, auditing, or writing agent skills or plugins from a repository, URL, CLI (npx skills, git clone, install.py, agy plugin install), or local files into skill directories (.agents/skills, ~/.gemini/config, ~/.claude/skills, ~/.cursor/skills, ~/.codex/skills, ~/.codeium/windsurf/skills, ~/.config/opencode/skills). Scans SKILL.md, scripts/, hooks, and configs into Critical, Medium, and Low risk tiers, gating Critical installs on explicit user confirmation while allowing Medium and Low with warnings.
 ---
 
 # Skill Guard

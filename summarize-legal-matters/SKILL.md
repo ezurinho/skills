@@ -1,17 +1,6 @@
 ---
 name: summarize-legal-matters
-description: >-
-  Summarizes what happened across named legal matters over a defined period,
-  drawn from the user's Outlook mail, Teams chats and calendar, grouped by
-  matter into developments, decisions, actions, deadlines, open questions and
-  provisional items, with a link or reader-facing reference for every entry.
-  Runs one-off or on a recurring schedule. Use when the user asks to "summarize
-  my matters", "give me a weekly matter update", "what's happened on the
-  Redgrave matter this week", "set up a weekly legal matter report", or "which
-  deadlines are overdue across my matters". Do NOT use to build a chronology
-  from supplied case papers — use build-case-chronology instead; for what
-  changed between document versions use summarize-redlines, and for meeting
-  minutes use draft-minutes-and-resolutions.
+description: Summarizes what happened across named legal matters over a defined period, drawn from the user's Outlook mail, Teams chats and calendar, grouped by matter into developments, decisions, actions, deadlines, open questions and provisional items, with a link or reader-facing reference for every entry. Runs one-off or on a recurring schedule. Use when the user asks to "summarize my matters", "give me a weekly matter update", "what's happened on the Redgrave matter this week", "set up a weekly legal matter report", or "which deadlines are overdue across my matters". Do NOT use to build a chronology from supplied case papers — use build-case-chronology instead; for what changed between document versions use summarize-redlines, and for meeting minutes use draft-minutes-and-resolutions.
 metadata:
   displayName: Summarize legal matters
   category: productivity

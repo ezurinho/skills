@@ -1,8 +1,6 @@
 ---
 name: smb-sales-plan
-description: |
-  Plan SMB sales strategies with velocity.
-  TRIGGERS - Use when user needs help with smb-sales-plan related tasks.
+description: Plan SMB sales strategies with velocity. TRIGGERS - Use when user needs help with smb-sales-plan related tasks.
 category: Sales & Marketing
 version: 1.0
 ---

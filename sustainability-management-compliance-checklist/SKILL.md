@@ -1,8 +1,6 @@
 ---
 name: sustainability-management-compliance-checklist
-description: |
-  Check work in organisations across all sectors against the laws, standards and codes that govern a sustainability manager.
-  TRIGGERS - Use when a sustainability manager needs a compliance & standards checklist for businesses, investors and regulators in organisations across all sectors.
+description: Check work in organisations across all sectors against the laws, standards and codes that govern a sustainability manager. TRIGGERS - Use when a sustainability manager needs a compliance & standards checklist for businesses, investors and regulators in organisations across all sectors.
 category: Sustainability Management
 license: MIT
 version: 1.0

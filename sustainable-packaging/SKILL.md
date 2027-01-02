@@ -1,8 +1,6 @@
 ---
 name: sustainable-packaging
-description: |
-  Design sustainable packaging strategies.
-  TRIGGERS - Use when user needs help with sustainable-packaging related tasks.
+description: Design sustainable packaging strategies. TRIGGERS - Use when user needs help with sustainable-packaging related tasks.
 category: Sustainability
 version: 1.0
 ---

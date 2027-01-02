@@ -1,8 +1,6 @@
 ---
 name: shopify-store-setup
-description: |
-  Set up Shopify stores with configuration.
-  TRIGGERS - Use when user needs help with shopify-store-setup related tasks.
+description: Set up Shopify stores with configuration. TRIGGERS - Use when user needs help with shopify-store-setup related tasks.
 category: Ecommerce
 version: 1.0
 ---

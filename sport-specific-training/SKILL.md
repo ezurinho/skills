@@ -1,8 +1,6 @@
 ---
 name: sport-specific-training
-description: |
-  Design sport-specific training programs.
-  TRIGGERS - Use when user needs help with sport-specific-training related tasks.
+description: Design sport-specific training programs. TRIGGERS - Use when user needs help with sport-specific-training related tasks.
 category: Sports & Fitness
 version: 1.0
 ---

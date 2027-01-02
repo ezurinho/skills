@@ -4,7 +4,7 @@
 # ═══════════════════════════════════════════════════════════════════════════════
 
 # Basic Information
-name: Suspicious Email Analyzer
+name: suspicious-email
 description: "Analyze emails for phishing, scam indicators, and security threats"
 version: "1.0"
 author: claude-office-skills

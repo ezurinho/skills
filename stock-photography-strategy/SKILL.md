@@ -1,8 +1,6 @@
 ---
 name: stock-photography-strategy
-description: |
-  Design stock photography strategies for passive income.
-  TRIGGERS - Use when user needs help with stock-photography-strategy related tasks.
+description: Design stock photography strategies for passive income. TRIGGERS - Use when user needs help with stock-photography-strategy related tasks.
 category: Photography
 version: 1.0
 ---

@@ -1,5 +1,5 @@
 ---
-name: pyqt-styling
+name: styling
 description: "Use when styling PyQt/PySide6 widgets with QSS - selectors and pseudo-states, stylesheet application, common style properties, widget-specific styling, or building a dark theme"
 metadata:
   author: mte90

@@ -1,8 +1,6 @@
 ---
 name: soil-health-plan
-description: |
-  Create soil health management plans with testing and amendments.
-  TRIGGERS - Use when user needs help with soil-health-plan related tasks.
+description: Create soil health management plans with testing and amendments. TRIGGERS - Use when user needs help with soil-health-plan related tasks.
 category: Agriculture
 version: 1.0
 ---

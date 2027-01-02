@@ -1,7 +1,6 @@
 ---
 name: stackblitz-security-basics
-description: >-
-  Threat-model a WebContainer or StackBlitz embed across host, runtime, user-code, filesystem, dependency, network, preview, secret, and persistence boundaries. Use when preparing to execute untrusted code, enable private packages, or ship an interactive browser IDE. Trigger with "StackBlitz security review", "secure WebContainers", or "WebContainer threat model".
+description: Threat-model a WebContainer or StackBlitz embed across host, runtime, user-code, filesystem, dependency, network, preview, secret, and persistence boundaries. Use when preparing to execute untrusted code, enable private packages, or ship an interactive browser IDE. Trigger with "StackBlitz security review", "secure WebContainers", or "WebContainer threat model".
 argument-hint: "[project-path] [trust-boundary]"
 allowed-tools: Read, Glob, Grep, WebFetch, Write, Edit
 version: 1.7.0

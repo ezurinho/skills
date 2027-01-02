@@ -1,8 +1,6 @@
 ---
 name: succession-plan-accounting
-description: |
-  Plan succession for accounting firm partners.
-  TRIGGERS - Use when user needs help with succession-plan-accounting related tasks.
+description: Plan succession for accounting firm partners. TRIGGERS - Use when user needs help with succession-plan-accounting related tasks.
 category: Accounting
 version: 1.0
 ---

@@ -1,8 +1,6 @@
 ---
 name: travel-expense-tracker
-description: |
-  Design travel expense tracking systems.
-  TRIGGERS - Use when user needs help with travel-expense-tracker related tasks.
+description: Design travel expense tracking systems. TRIGGERS - Use when user needs help with travel-expense-tracker related tasks.
 category: Travel & Tourism
 version: 1.0
 ---

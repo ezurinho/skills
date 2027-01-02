@@ -1,9 +1,6 @@
 ---
 name: spend-report
-description: >-
-  Totals a spend export by vendor and checks the grand total against the rows.
-  Use when the user asks for a spend report, a bookkeeping summary, or where
-  the money in a CSV went.
+description: Totals a spend export by vendor and checks the grand total against the rows. Use when the user asks for a spend report, a bookkeeping summary, or where the money in a CSV went.
 license: Apache-2.0
 compatibility: >-
   Python 3.10 or newer for scripts/sum_spend.py. No network and no extra

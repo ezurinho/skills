@@ -1,8 +1,6 @@
 ---
 name: travel-content-calendar
-description: |
-  Create travel content calendars with seasonal themes.
-  TRIGGERS - Use when user needs help with travel-content-calendar related tasks.
+description: Create travel content calendars with seasonal themes. TRIGGERS - Use when user needs help with travel-content-calendar related tasks.
 category: Travel
 version: 1.0
 ---

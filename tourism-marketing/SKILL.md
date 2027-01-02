@@ -1,8 +1,6 @@
 ---
 name: tourism-marketing
-description: |
-  Create tourism marketing plans for destinations.
-  TRIGGERS - Use when user needs help with tourism-marketing related tasks.
+description: Create tourism marketing plans for destinations. TRIGGERS - Use when user needs help with tourism-marketing related tasks.
 category: Travel & Tourism
 version: 1.0
 ---

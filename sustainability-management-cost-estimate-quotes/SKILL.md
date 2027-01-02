@@ -1,8 +1,6 @@
 ---
 name: sustainability-management-cost-estimate-quotes
-description: |
-  Build transparent, defensible cost estimates and quotes as a sustainability manager.
-  TRIGGERS - Use when a sustainability manager needs a cost estimates & quotes for businesses, investors and regulators in organisations across all sectors.
+description: Build transparent, defensible cost estimates and quotes as a sustainability manager. TRIGGERS - Use when a sustainability manager needs a cost estimates & quotes for businesses, investors and regulators in organisations across all sectors.
 category: Sustainability Management
 license: MIT
 version: 1.0

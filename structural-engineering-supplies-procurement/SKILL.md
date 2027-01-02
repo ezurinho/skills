@@ -1,8 +1,6 @@
 ---
 name: structural-engineering-supplies-procurement
-description: |
-  Specify, source and manage the supplies and materials used in design offices and construction sites.
-  TRIGGERS - Use when a structural engineer needs a supplies & procurement for architects, builders and building owners in design offices and construction sites.
+description: Specify, source and manage the supplies and materials used in design offices and construction sites. TRIGGERS - Use when a structural engineer needs a supplies & procurement for architects, builders and building owners in design offices and construction sites.
 category: Structural Engineering
 license: MIT
 version: 1.0

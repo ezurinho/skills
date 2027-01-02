@@ -1,18 +1,11 @@
 ---
 name: tracking-crypto-prices
-description: 'Track real-time cryptocurrency prices across exchanges with historical
-  data and alerts.
+description: "'Track real-time cryptocurrency prices across exchanges with historical data and alerts. Provides price data infrastructure for dependent skills (portfolio, tax, DeFi, arbitrage). Use when checking crypto prices, monitoring markets, or fetching historical price data. Trigger with phrases like \"check price\", \"BTC price\", \"crypto prices\", \"price history\", \"get quote for\", \"what''s ETH trading at\", \"show me top coins\", or \"track my watchlist\". '"
 
-  Provides price data infrastructure for dependent skills (portfolio, tax, DeFi, arbitrage).
 
-  Use when checking crypto prices, monitoring markets, or fetching historical price
-  data.
 
-  Trigger with phrases like "check price", "BTC price", "crypto prices", "price history",
 
-  "get quote for", "what''s ETH trading at", "show me top coins", or "track my watchlist".
 
-  '
 allowed-tools: Read, Write, Edit, Grep, Glob, Bash(python:*)
 version: 1.28.0
 author: Jeremy Longshore <jeremy@intentsolutions.io>

@@ -1,8 +1,6 @@
 ---
 name: ticket-pricing
-description: |
-  Design ticket pricing strategies with dynamic pricing.
-  TRIGGERS - Use when user needs help with ticket-pricing related tasks.
+description: Design ticket pricing strategies with dynamic pricing. TRIGGERS - Use when user needs help with ticket-pricing related tasks.
 category: Sports & Fitness
 version: 1.0
 ---

@@ -1,18 +1,6 @@
 ---
 name: trader-in-alerts
-description: >-
-  Price Alerts. Rings when a price, a stop or the opening bell hits. Turns
-  the trade plan into three alerts in one go (the stop, the target and "flat
-  by close" at your flat-by time), plus above / below / stop / target levels,
-  percent moves from the previous close, any time of day, and the NSE
-  opening bell, each ringing once so you are not spammed. Knows NSE hours
-  with the 2026 holidays (2027 once NSE publishes it) and no early closes, works
-  out IST itself, fetches free delayed quotes (Yahoo chart JSON, SYMBOL.NS)
-  one ticker at a time, and writes trader/prices.json for sizing and the
-  risk check. Use when the user says "alert me when", "tell me if RELIANCE hits",
-  "watch my stop", "watch my trade", "remind me to close by 3:10 PM", "is the
-  market open", "when does the market open", "get me a price", or right
-  after /trader-in-exit writes a plan.
+description: Price Alerts. Rings when a price, a stop or the opening bell hits. Turns the trade plan into three alerts in one go (the stop, the target and "flat by close" at your flat-by time), plus above / below / stop / target levels, percent moves from the previous close, any time of day, and the NSE opening bell, each ringing once so you are not spammed. Knows NSE hours with the 2026 holidays (2027 once NSE publishes it) and no early closes, works out IST itself, fetches free delayed quotes (Yahoo chart JSON, SYMBOL.NS) one ticker at a time, and writes trader/prices.json for sizing and the risk check. Use when the user says "alert me when", "tell me if RELIANCE hits", "watch my stop", "watch my trade", "remind me to close by 3:10 PM", "is the market open", "when does the market open", "get me a price", or right after /trader-in-exit writes a plan.
 argument-hint: "[ticker] [price]"
 ---
 

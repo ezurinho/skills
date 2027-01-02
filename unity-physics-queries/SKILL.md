@@ -1,9 +1,6 @@
 ---
 name: unity-physics-queries
-description: >
-  Unity physics query correctness patterns. Catches common mistakes with Raycast, SphereCast,
-  OverlapSphere, NonAlloc allocation, LayerMask construction, trigger interaction, hit ordering,
-  and query type selection. PATTERN format: WHEN/WRONG/RIGHT/GOTCHA. Based on Unity 6.3 LTS.
+description: "Unity physics query correctness patterns. Catches common mistakes with Raycast, SphereCast, OverlapSphere, NonAlloc allocation, LayerMask construction, trigger interaction, hit ordering, and query type selection. PATTERN format: WHEN/WRONG/RIGHT/GOTCHA. Based on Unity 6.3 LTS."
 globs:
   - "**/*.cs"
 ---

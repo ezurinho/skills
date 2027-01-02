@@ -1,9 +1,6 @@
 ---
 name: startup-strategy
-description: >-
-  A comprehensive skill for building and scaling startups — covering lean
-  methodology, product-market fit, growth frameworks, fundraising strategy,
-  team building, and common pitfalls that kill young companies.
+description: A comprehensive skill for building and scaling startups — covering lean methodology, product-market fit, growth frameworks, fundraising strategy, team building, and common pitfalls that kill young companies.
 metadata:
   author: cosmicstack-labs
   version: 1.0.0

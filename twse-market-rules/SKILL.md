@@ -1,7 +1,6 @@
 ---
 name: twse-market-rules
-description: |
-  Taiwan Stock Exchange (TWSE) centralized-market rules and broker-operation knowledge from official manuals. Use for listed securities, TWSE order and trading sessions, odd lots, after-hours and block trading, margin trading, securities lending, day trading, account opening, settlement/default handling, ETF/ETN and warrant operations, liquidity providers, FIX/TCP/IP, market data, and broker computer procedures. Do not use TPEx rules as substitutes for TWSE rules.
+description: Taiwan Stock Exchange (TWSE) centralized-market rules and broker-operation knowledge from official manuals. Use for listed securities, TWSE order and trading sessions, odd lots, after-hours and block trading, margin trading, securities lending, day trading, account opening, settlement/default handling, ETF/ETN and warrant operations, liquidity providers, FIX/TCP/IP, market data, and broker computer procedures. Do not use TPEx rules as substitutes for TWSE rules.
 ---
 
 # TWSE Market Rules

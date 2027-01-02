@@ -1,8 +1,6 @@
 ---
 name: storybook-setup
-description: |
-  Set up Storybook for component development.
-  TRIGGERS - Use when user needs help with storybook-setup related tasks.
+description: Set up Storybook for component development. TRIGGERS - Use when user needs help with storybook-setup related tasks.
 category: Development
 version: 1.0
 ---

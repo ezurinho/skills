@@ -1,11 +1,6 @@
 ---
 name: test-case-format-converter
-description: >-
-  Convert test cases between formats (spreadsheet or CSV rows, Jira Xray or Zephyr import
-  CSV, Gherkin, Markdown) without losing steps or expected results. Use when a tester says
-  "convert these test cases to Xray CSV", "turn this spreadsheet into Gherkin",
-  "migrate our cases to Zephyr", or pastes cases in one format and names another. Produces
-  the converted output plus a field mapping and loss report, as a draft for review.
+description: Convert test cases between formats (spreadsheet or CSV rows, Jira Xray or Zephyr import CSV, Gherkin, Markdown) without losing steps or expected results. Use when a tester says "convert these test cases to Xray CSV", "turn this spreadsheet into Gherkin", "migrate our cases to Zephyr", or pastes cases in one format and names another. Produces the converted output plus a field mapping and loss report, as a draft for review.
 license: MIT
 metadata:
   author: TheTestingAcademy

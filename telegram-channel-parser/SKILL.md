@@ -1,12 +1,6 @@
 ---
 name: telegram-channel-parser
-description: |
-  Парсинг публичных Telegram-каналов через веб-превью t.me/s/.
-  Посты, метрики, аналитика, дайджесты, конкурентный анализ.
-  Полные результаты в файлах, краткая выдача в терминале.
-  Triggers: telegram канал, telegram channel, парсинг телеграм,
-  дайджест каналов, telegram digest, анализ канала, шер-парад,
-  telegram analytics, мониторинг каналов.
+description: "Парсинг публичных Telegram-каналов через веб-превью t.me/s/. Посты, метрики, аналитика, дайджесты, конкурентный анализ. Полные результаты в файлах, краткая выдача в терминале. Triggers: telegram канал, telegram channel, парсинг телеграм, дайджест каналов, telegram digest, анализ канала, шер-парад, telegram analytics, мониторинг каналов."
 ---
 
 # telegram-channel-parser

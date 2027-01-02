@@ -1,8 +1,6 @@
 ---
 name: team-norms
-description: |
-  Establish team norms for collaboration and communication.
-  TRIGGERS - Use when user needs help with team-norms related tasks.
+description: Establish team norms for collaboration and communication. TRIGGERS - Use when user needs help with team-norms related tasks.
 category: Operations
 version: 1.0
 ---

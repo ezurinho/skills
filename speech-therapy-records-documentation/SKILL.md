@@ -1,8 +1,6 @@
 ---
 name: speech-therapy-records-documentation
-description: |
-  Create and maintain accurate, auditable records for work with children and adults with communication or swallowing difficulties.
-  TRIGGERS - Use when a speech and language therapist needs a records & documentation for children and adults with communication or swallowing difficulties in clinics, schools, hospital wards and homes.
+description: Create and maintain accurate, auditable records for work with children and adults with communication or swallowing difficulties. TRIGGERS - Use when a speech and language therapist needs a records & documentation for children and adults with communication or swallowing difficulties in clinics, schools, hospital wards and homes.
 category: Speech & Language Therapy
 license: MIT
 version: 1.0

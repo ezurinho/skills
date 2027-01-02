@@ -1,5 +1,5 @@
 ---
-name: seo-10-shopify-migration
+name: shopify-migration
 description: Shopify migration (SEO). Use when the request involves: migrate to shopify. Not for topics owned by sibling SEO skills or other categories; routed by seo-master.
 ---
 

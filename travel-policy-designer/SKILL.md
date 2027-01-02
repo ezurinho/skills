@@ -1,8 +1,6 @@
 ---
 name: travel-policy-designer
-description: |
-  Design corporate travel policies.
-  TRIGGERS - Use when user needs help with travel-policy-designer related tasks.
+description: Design corporate travel policies. TRIGGERS - Use when user needs help with travel-policy-designer related tasks.
 category: Operations
 version: 1.0
 ---

@@ -1,8 +1,6 @@
 ---
 name: teacher-evaluation-system
-description: |
-  Design teacher evaluation systems.
-  TRIGGERS - Use when user needs help with teacher-evaluation-system related tasks.
+description: Design teacher evaluation systems. TRIGGERS - Use when user needs help with teacher-evaluation-system related tasks.
 category: Education
 version: 1.0
 ---

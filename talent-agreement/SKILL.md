@@ -1,8 +1,6 @@
 ---
 name: talent-agreement
-description: |
-  Draft talent agreement outlines with terms.
-  TRIGGERS - Use when user needs help with talent-agreement related tasks.
+description: Draft talent agreement outlines with terms. TRIGGERS - Use when user needs help with talent-agreement related tasks.
 category: Media
 version: 1.0
 ---

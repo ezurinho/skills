@@ -1,8 +1,6 @@
 ---
 name: tour-guiding-mentoring-training
-description: |
-  Train and mentor junior colleagues toward competent, safe tour guide practice.
-  TRIGGERS - Use when a tour guide needs a mentoring & training junior staff for tourists and tour operators in tourist sites, cities and attractions.
+description: Train and mentor junior colleagues toward competent, safe tour guide practice. TRIGGERS - Use when a tour guide needs a mentoring & training junior staff for tourists and tour operators in tourist sites, cities and attractions.
 category: Tour Guiding
 license: MIT
 version: 1.0

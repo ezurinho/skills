@@ -1,14 +1,6 @@
 ---
 name: spectrocloud-poc-docs
-description: >-
-  Build, test, and publish prospect-facing self-guided POC/POV guide sites for Spectro Cloud
-  Palette. Full lifecycle - intake, scaffold an MkDocs Material site, author phased guides
-  grounded in the spectrocloud-* technical skills, static QA (secret scan, link/anchor check,
-  fence lint), optional live execution of annotated command blocks through a pluggable lab
-  adapter, a critic loop, and gated publishing through a pluggable deploy provider (Cloudflare
-  Pages with Access OTP gating is the default). Use when a prospect needs a step-by-step POC
-  guide site, when asked to "packify" or productize POC docs, or to verify a guide's commands
-  actually work before sending it to a customer.
+description: Build, test, and publish prospect-facing self-guided POC/POV guide sites for Spectro Cloud Palette. Full lifecycle - intake, scaffold an MkDocs Material site, author phased guides grounded in the spectrocloud-* technical skills, static QA (secret scan, link/anchor check, fence lint), optional live execution of annotated command blocks through a pluggable lab adapter, a critic loop, and gated publishing through a pluggable deploy provider (Cloudflare Pages with Access OTP gating is the default). Use when a prospect needs a step-by-step POC guide site, when asked to "packify" or productize POC docs, or to verify a guide's commands actually work before sending it to a customer.
 ---
 
 # Spectro Cloud POC Docs — Build → Test → Publish

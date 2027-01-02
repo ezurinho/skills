@@ -1,16 +1,6 @@
 ---
 name: slackbot-builder
-description: >
- Design or harden Slack bot transport and interaction architecture: signed Events
- API ingress, fast acknowledgement, idempotency, causal thread context, Block Kit
- actions, message rendering correctness (Markdown, rich text, links and citations),
- durable agent execution, multi-workspace operation, or Slack-specific
- delivery of typed follow-up controls and privacy-bounded execution receipts. Use
- for new Slack bots, broad Slack architecture audits, or changes to these Slack
- contracts. Do not use for deployment, standalone visual testing, unrelated
- copywriting or visual design,
- general answer quality, channel-agnostic transcript or receipt schemas, core
- suggestion generation, or merely operating Slack.
+description: "Design or harden Slack bot transport and interaction architecture: signed Events API ingress, fast acknowledgement, idempotency, causal thread context, Block Kit actions, message rendering correctness (Markdown, rich text, links and citations), durable agent execution, multi-workspace operation, or Slack-specific delivery of typed follow-up controls and privacy-bounded execution receipts. Use for new Slack bots, broad Slack architecture audits, or changes to these Slack contracts. Do not use for deployment, standalone visual testing, unrelated copywriting or visual design, general answer quality, channel-agnostic transcript or receipt schemas, core suggestion generation, or merely operating Slack."
 license: MIT
 metadata:
  author: swyx

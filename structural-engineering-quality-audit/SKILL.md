@@ -1,8 +1,6 @@
 ---
 name: structural-engineering-quality-audit
-description: |
-  Audit the quality of structural engineer work in design offices and construction sites and drive measurable improvement.
-  TRIGGERS - Use when a structural engineer needs a quality audit for architects, builders and building owners in design offices and construction sites.
+description: Audit the quality of structural engineer work in design offices and construction sites and drive measurable improvement. TRIGGERS - Use when a structural engineer needs a quality audit for architects, builders and building owners in design offices and construction sites.
 category: Structural Engineering
 license: MIT
 version: 1.0

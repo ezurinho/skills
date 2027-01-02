@@ -1,17 +1,6 @@
 ---
 name: trader-in-entry
-description: >-
-  Entry Timer for the Indian market (NSE, IST). Watches a setup bar by bar and tells you the moment to get in.
-  Reads free Yahoo 1-minute or 5-minute bars, builds the opening range (the
-  first 15 minutes by default) and calls the entry on the first completed bar
-  that CLOSES above the range high, or above a level you give it (like a
-  20-day high from the scanner), with an optional volume check. Says waiting
-  and how far, triggered with the time and the price, expired, or not open
-  yet, and writes trader/entry.json for /trader-in-exit. Long side only. It never
-  places an order. Use when the user says "tell me when to get in", "watch
-  RELIANCE", "has it broken out", "did it break the opening range", "entry
-  signal", "time my entry", "check my watchlist", or after /trader-in-scanner
-  and /trader-in-news, before /trader-in-exit.
+description: Entry Timer for the Indian market (NSE, IST). Watches a setup bar by bar and tells you the moment to get in. Reads free Yahoo 1-minute or 5-minute bars, builds the opening range (the first 15 minutes by default) and calls the entry on the first completed bar that CLOSES above the range high, or above a level you give it (like a 20-day high from the scanner), with an optional volume check. Says waiting and how far, triggered with the time and the price, expired, or not open yet, and writes trader/entry.json for /trader-in-exit. Long side only. It never places an order. Use when the user says "tell me when to get in", "watch RELIANCE", "has it broken out", "did it break the opening range", "entry signal", "time my entry", "check my watchlist", or after /trader-in-scanner and /trader-in-news, before /trader-in-exit.
 argument-hint: "[TICKER] [--setup orb|level] [--interval 5m|1m]"
 ---
 

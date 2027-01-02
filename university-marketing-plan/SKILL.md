@@ -1,8 +1,6 @@
 ---
 name: university-marketing-plan
-description: |
-  Create university marketing plans with enrollment.
-  TRIGGERS - Use when user needs help with university-marketing-plan related tasks.
+description: Create university marketing plans with enrollment. TRIGGERS - Use when user needs help with university-marketing-plan related tasks.
 category: Education
 version: 1.0
 ---

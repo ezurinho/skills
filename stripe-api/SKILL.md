@@ -1,10 +1,6 @@
 ---
-name: stripe
-description: |
-  Stripe API integration with managed OAuth. Manage customers, subscriptions, invoices, products, prices, and payments.
-  Use this skill when users want to process payments, manage billing, or handle subscriptions with Stripe.
-  For other third party apps, use the api-gateway skill (https://clawhub.ai/byungkyu/api-gateway).
-  Requires network access and valid Maton API key.
+name: stripe-api
+description: Stripe API integration with managed OAuth. Manage customers, subscriptions, invoices, products, prices, and payments. Use this skill when users want to process payments, manage billing, or handle subscriptions with Stripe. For other third party apps, use the api-gateway skill (https://clawhub.ai/byungkyu/api-gateway). Requires network access and valid Maton API key.
 metadata:
   author: maton
   version: "1.0"

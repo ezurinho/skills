@@ -1,5 +1,5 @@
 ---
-name: tRPC
+name: trpc-best-practices
 description: Expert guidance for tRPC (TypeScript Remote Procedure Call) including router setup, procedures, middleware, context, client configuration, and Next.js integration. Use this when building type-safe APIs, integrating tRPC with Next.js, or implementing client-server communication with full TypeScript inference.
 ---
 

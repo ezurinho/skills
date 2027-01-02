@@ -1,5 +1,5 @@
 ---
-name: aicoo
+name: systemind-team__AICOO-Skills
 description: "Aicoo Skills — your AI COO. Onboard to Aicoo, sign in, build your agent's memory from your files and repo, share your agent via a link, invite teammates, sync notes and context, talk to other people's agents, and browse or post on Aicoo Square. Triggers: 'onboard aicoo', 'set up aicoo', 'sign in to aicoo', 'build my memory', 'share my agent', 'invite my team', 'sync to aicoo', 'my notes', 'talk to their agent', 'aicoo square', 'daily brief', 'my aicoo network'."
 ---
 # Aicoo Skills — Share Your AI Agent

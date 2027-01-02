@@ -1,8 +1,6 @@
 ---
 name: speech-therapy-quality-audit
-description: |
-  Audit the quality of speech and language therapist work in clinics, schools, hospital wards and homes and drive measurable improvement.
-  TRIGGERS - Use when a speech and language therapist needs a quality audit for children and adults with communication or swallowing difficulties in clinics, schools, hospital wards and homes.
+description: Audit the quality of speech and language therapist work in clinics, schools, hospital wards and homes and drive measurable improvement. TRIGGERS - Use when a speech and language therapist needs a quality audit for children and adults with communication or swallowing difficulties in clinics, schools, hospital wards and homes.
 category: Speech & Language Therapy
 license: MIT
 version: 1.0

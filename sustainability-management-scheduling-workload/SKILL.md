@@ -1,8 +1,6 @@
 ---
 name: sustainability-management-scheduling-workload
-description: |
-  Plan schedules, caseloads and turnaround times for a sustainability manager in organisations across all sectors.
-  TRIGGERS - Use when a sustainability manager needs a scheduling & workload management for businesses, investors and regulators in organisations across all sectors.
+description: Plan schedules, caseloads and turnaround times for a sustainability manager in organisations across all sectors. TRIGGERS - Use when a sustainability manager needs a scheduling & workload management for businesses, investors and regulators in organisations across all sectors.
 category: Sustainability Management
 license: MIT
 version: 1.0

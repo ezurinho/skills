@@ -1,8 +1,6 @@
 ---
 name: statistical-analysis-plan
-description: |
-  Plan statistical analyses.
-  TRIGGERS - Use when user needs help with statistical-analysis-plan related tasks.
+description: Plan statistical analyses. TRIGGERS - Use when user needs help with statistical-analysis-plan related tasks.
 category: Science & Research
 version: 1.0
 ---

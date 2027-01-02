@@ -1,5 +1,5 @@
 ---
-name: subagent-driven-development
+name: subagent-driven-development copy
 description: "Execute approved tsq plans via subagents, aggregation reviews, integration."
 source: https://github.com/obra/superpowers/tree/main/skills/subagent-driven-development
 license: MIT

@@ -1,8 +1,6 @@
 ---
 name: trade-show-fashion
-description: |
-  Plan fashion trade show participation.
-  TRIGGERS - Use when user needs help with trade-show-fashion related tasks.
+description: Plan fashion trade show participation. TRIGGERS - Use when user needs help with trade-show-fashion related tasks.
 category: Fashion & Retail
 version: 1.0
 ---

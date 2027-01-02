@@ -1,5 +1,5 @@
 ---
-name: "Task Planner — Professional Task Manager & Scheduler"
+name: task-planner
 description: "Manage tasks, set priorities, and track deadlines locally. Supports bilingual (EN/CN) documentation. 支持个人任务管理、优先级设定及到期提醒。100% private, no cloud sync. Use when organizing daily work, planning projects, or tracking completion."
 version: "3.0.5"
 author: "BytesAgain"

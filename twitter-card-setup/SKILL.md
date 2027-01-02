@@ -1,8 +1,6 @@
 ---
 name: twitter-card-setup
-description: |
-  Set up Twitter Cards for rich social previews.
-  TRIGGERS - Use when user needs help with twitter-card-setup related tasks.
+description: Set up Twitter Cards for rich social previews. TRIGGERS - Use when user needs help with twitter-card-setup related tasks.
 category: Development
 version: 1.0
 ---

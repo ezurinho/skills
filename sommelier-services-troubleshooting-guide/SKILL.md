@@ -1,8 +1,6 @@
 ---
 name: sommelier-services-troubleshooting-guide
-description: |
-  Diagnose and resolve common problems a sommelier meets in restaurants and wine merchants.
-  TRIGGERS - Use when a sommelier needs a troubleshooting & problem solving for restaurant guests and hospitality businesses in restaurants and wine merchants.
+description: Diagnose and resolve common problems a sommelier meets in restaurants and wine merchants. TRIGGERS - Use when a sommelier needs a troubleshooting & problem solving for restaurant guests and hospitality businesses in restaurants and wine merchants.
 category: Sommelier Services
 license: MIT
 version: 1.0

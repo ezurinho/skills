@@ -1,5 +1,5 @@
 ---
-name: update_test
+name: update-test
 description: Can you check out branch "{{ BRANCH_NAME }}", and run {{ TEST_COMMAND_TO_RUN }}. 
 category: Development & Code Tools
 source: openhands

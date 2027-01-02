@@ -1,13 +1,6 @@
 ---
 name: submission-cover-letter
-description: >
-  Write and check the cover letter of a journal submission so an editor can judge fit and contribution in minutes: scope
-  fit in the journal's own aims-and-scope words, the contribution stated as a measured delta against a named standard,
-  tool, or protocol, the evidence with numbers, precedent papers from the same journal cited by volume and article number,
-  explicit scope limits, data and declarations, and no unhedged first/only claims. Includes a template and a checker that
-  keeps .md, .docx, and .pdf copies identical, enforces a page limit and required phrases, and catches leftover
-  placeholders. Use when drafting, shortening, or auditing a cover letter before submission or resubmission. Kata kunci:
-  cover letter, surat pengantar, submisi jurnal, editor, desk reject, Elsevier.
+description: "Write and check the cover letter of a journal submission so an editor can judge fit and contribution in minutes: scope fit in the journal's own aims-and-scope words, the contribution stated as a measured delta against a named standard, tool, or protocol, the evidence with numbers, precedent papers from the same journal cited by volume and article number, explicit scope limits, data and declarations, and no unhedged first/only claims. Includes a template and a checker that keeps .md, .docx, and .pdf copies identical, enforces a page limit and required phrases, and catches leftover placeholders. Use when drafting, shortening, or auditing a cover letter before submission or resubmission. Kata kunci: cover letter, surat pengantar, submisi jurnal, editor, desk reject, Elsevier."
 license: GPL-3.0
 compatibility: Python 3 (pustaka standar). Salinan PDF butuh pdftotext dan pdfinfo (poppler-utils).
 metadata:

@@ -1,5 +1,5 @@
 ---
-name: 前端测试
+name: testing-frontend
 description: "当编写前端测试时，设计测试策略，优化测试覆盖率，解决测试问题。验证测试架构，实施自动化测试，和最佳实践。"
 license: MIT
 ---

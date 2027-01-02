@@ -1,7 +1,6 @@
 ---
 name: sre-engagement-model
-description: >-
-  Design SRE engagement models: PRR-style gates, tiered engagement, outcomes-focused partnerships, and exit criteria — from Workbook and Book 2e. Use when taking on or offboarding services.
+description: "Design SRE engagement models: PRR-style gates, tiered engagement, outcomes-focused partnerships, and exit criteria — from Workbook and Book 2e. Use when taking on or offboarding services."
 ---
 
 # SRE Engagement Model

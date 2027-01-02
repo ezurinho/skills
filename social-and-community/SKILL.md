@@ -1,4 +1,5 @@
 ---
+name: social-and-community
 description: Organic social and community as growth channels — choosing platforms by where the audience already is, the engagement triggers that reliably work, native formats per platform, creator and employee advocacy, building an owned community versus renting attention, moderation and health metrics, social listening for ideas and objections, and measuring social against pipeline rather than vanity metrics. Use when planning organic social or building a community.
 ---
 

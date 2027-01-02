@@ -1,14 +1,6 @@
 ---
 name: spam-word-checker
-description: >
-  Always-on spam and deliverability guardrails for cold email copy. Apply these rules whenever
-  writing, reviewing, or QA-ing subject lines, openers, follow-ups, CTAs, or any cold outreach
-  copy. Trigger on phrases like "check this for spam", "spam word check", "deliverability review",
-  "QA this copy", "flag banned words", "check subject line", "is this safe to send", "scan for
-  spam triggers", or any time cold email copy is being generated or reviewed. Also trigger
-  automatically as a background rule whenever the campaign-copywriting or cold-email-copywriting
-  skill is active -- these guardrails apply to EVERY piece of outbound copy generated, even if
-  the user does not explicitly ask for a check.
+description: Always-on spam and deliverability guardrails for cold email copy. Apply these rules whenever writing, reviewing, or QA-ing subject lines, openers, follow-ups, CTAs, or any cold outreach copy. Trigger on phrases like "check this for spam", "spam word check", "deliverability review", "QA this copy", "flag banned words", "check subject line", "is this safe to send", "scan for spam triggers", or any time cold email copy is being generated or reviewed. Also trigger automatically as a background rule whenever the campaign-copywriting or cold-email-copywriting skill is active -- these guardrails apply to EVERY piece of outbound copy generated, even if the user does not explicitly ask for a check.
 ---
 
 # Spam Word Checker

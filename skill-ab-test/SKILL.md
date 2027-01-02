@@ -1,16 +1,6 @@
 ---
 name: skill-ab-test
-description: >-
-  A/B test a skill version by regenerating its artifacts fresh and comparing
-  against artifacts made by the older version. Use when the user asks to
-  "A/B test this skill", "regenerate with the new skill and compare against
-  the old outputs", "check whether the skill rewrite improved or regressed",
-  "validate a skill refactor against real outputs", or wants to turn
-  old-vs-new artifact differences into concrete skill edits. The artifact is
-  anything a skill produces end to end (a course, a document set, a codebase
-  scaffold); the reference instance is a teach-skill A/B over three study
-  courses. Not for reviewing the skill text itself (use a meta-review for
-  that) - this skill measures outputs.
+description: A/B test a skill version by regenerating its artifacts fresh and comparing against artifacts made by the older version. Use when the user asks to "A/B test this skill", "regenerate with the new skill and compare against the old outputs", "check whether the skill rewrite improved or regressed", "validate a skill refactor against real outputs", or wants to turn old-vs-new artifact differences into concrete skill edits. The artifact is anything a skill produces end to end (a course, a document set, a codebase scaffold); the reference instance is a teach-skill A/B over three study courses. Not for reviewing the skill text itself (use a meta-review for that) - this skill measures outputs.
 ---
 
 # Skill A/B test: regenerate fresh, compare, improve the skill

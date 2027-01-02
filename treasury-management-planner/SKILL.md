@@ -1,5 +1,5 @@
 ---
-name: FIN-049-treasury-management-planner
+name: treasury-management-planner
 description: "Generated Conversational skill for Finance. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

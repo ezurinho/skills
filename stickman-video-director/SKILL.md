@@ -2,7 +2,7 @@
 name: stickman-video-director
 description: "Direct and produce faceless stickman explainer videos from script to MP4: story beats, storyboard approval table, consistent 2D stickman rig rules, planted-foot motion, Kokoro/VoxCPM2 voiceover timing, frame audit, and FFmpeg assembly."
 category: video
-risk: safe
+risk: low
 source: local-original
 author: "Vie Agentic Skill contributors"
 license: MIT

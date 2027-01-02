@@ -1,8 +1,6 @@
 ---
 name: tax-advisory-mentoring-training
-description: |
-  Train and mentor junior colleagues toward competent, safe tax adviser practice.
-  TRIGGERS - Use when a tax adviser needs a mentoring & training junior staff for individuals and businesses planning their tax affairs in an accountancy or advisory firm.
+description: Train and mentor junior colleagues toward competent, safe tax adviser practice. TRIGGERS - Use when a tax adviser needs a mentoring & training junior staff for individuals and businesses planning their tax affairs in an accountancy or advisory firm.
 category: Tax Advisory
 license: MIT
 version: 1.0

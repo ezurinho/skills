@@ -1,8 +1,6 @@
 ---
 name: tax-law-cost-estimate-quotes
-description: |
-  Build transparent, defensible cost estimates and quotes as a tax solicitor.
-  TRIGGERS - Use when a tax solicitor needs a cost estimates & quotes for individuals, businesses and charities with tax questions in a law firm and tax tribunals.
+description: Build transparent, defensible cost estimates and quotes as a tax solicitor. TRIGGERS - Use when a tax solicitor needs a cost estimates & quotes for individuals, businesses and charities with tax questions in a law firm and tax tribunals.
 category: Tax Law
 license: MIT
 version: 1.0

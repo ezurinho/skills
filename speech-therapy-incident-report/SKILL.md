@@ -1,8 +1,6 @@
 ---
 name: speech-therapy-incident-report
-description: |
-  Respond to, record and learn from incidents involving children and adults with communication or swallowing difficulties in clinics, schools, hospital wards and homes.
-  TRIGGERS - Use when a speech and language therapist needs a incident reporting & response for children and adults with communication or swallowing difficulties in clinics, schools, hospital wards and homes.
+description: Respond to, record and learn from incidents involving children and adults with communication or swallowing difficulties in clinics, schools, hospital wards and homes. TRIGGERS - Use when a speech and language therapist needs a incident reporting & response for children and adults with communication or swallowing difficulties in clinics, schools, hospital wards and homes.
 category: Speech & Language Therapy
 license: MIT
 version: 1.0

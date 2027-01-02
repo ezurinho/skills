@@ -1,13 +1,6 @@
 ---
 name: update-documentation
-description: >-
-  Use whenever documentation must change to match something that already changed — after a code
-  change, ADR, schema change or PR lands, and when the user says "update the docs", "document
-  this", "add a how-to for X", "the README is wrong", "this doc is stale", or a reviewer reports
-  docs drift. Also use before creating any new document, to decide where it belongs. Triggers
-  include a doc that contradicts the code, a fact nobody can source, and a new page with no
-  obvious home. Not for creating the docs tree (use scaffold-documentation) and not for
-  reorganising it wholesale (use migrate-documentation).
+description: Use whenever documentation must change to match something that already changed — after a code change, ADR, schema change or PR lands, and when the user says "update the docs", "document this", "add a how-to for X", "the README is wrong", "this doc is stale", or a reviewer reports docs drift. Also use before creating any new document, to decide where it belongs. Triggers include a doc that contradicts the code, a fact nobody can source, and a new page with no obvious home. Not for creating the docs tree (use scaffold-documentation) and not for reorganising it wholesale (use migrate-documentation).
 version: 1.0.0
 author: ai-badger
 license: MIT

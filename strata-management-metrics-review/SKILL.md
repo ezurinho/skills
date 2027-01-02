@@ -1,8 +1,6 @@
 ---
 name: strata-management-metrics-review
-description: |
-  Track, interpret and act on the outcome metrics that matter for a strata manager.
-  TRIGGERS - Use when a strata manager needs a metrics & outcomes review for lot owners, owners corporations and residents in residential complexes and management offices.
+description: Track, interpret and act on the outcome metrics that matter for a strata manager. TRIGGERS - Use when a strata manager needs a metrics & outcomes review for lot owners, owners corporations and residents in residential complexes and management offices.
 category: Strata Management
 license: MIT
 version: 1.0

@@ -1,8 +1,6 @@
 ---
 name: total-addressable-market
-description: |
-  Calculate TAM, SAM, SOM with methodology.
-  TRIGGERS - Use when user needs help with total-addressable-market related tasks.
+description: Calculate TAM, SAM, SOM with methodology. TRIGGERS - Use when user needs help with total-addressable-market related tasks.
 category: Sales & Marketing
 version: 1.0
 ---

@@ -1,8 +1,6 @@
 ---
 name: status-report-template
-description: |
-  Create project status report templates.
-  TRIGGERS - Use when user needs help with status-report-template related tasks.
+description: Create project status report templates. TRIGGERS - Use when user needs help with status-report-template related tasks.
 category: Consulting
 version: 1.0
 ---

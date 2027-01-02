@@ -1,8 +1,6 @@
 ---
 name: sports-coaching-tools-equipment-checklist
-description: |
-  Select, check and maintain the tools and equipment a sports coach relies on.
-  TRIGGERS - Use when a sports coach needs a tools & equipment checklist for athletes and teams from grassroots to elite in clubs, schools and performance centres.
+description: Select, check and maintain the tools and equipment a sports coach relies on. TRIGGERS - Use when a sports coach needs a tools & equipment checklist for athletes and teams from grassroots to elite in clubs, schools and performance centres.
 category: Sports Coaching
 license: MIT
 version: 1.0

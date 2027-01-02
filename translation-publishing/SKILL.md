@@ -1,8 +1,6 @@
 ---
 name: translation-publishing
-description: |
-  Plan translation publishing.
-  TRIGGERS - Use when user needs help with translation-publishing related tasks.
+description: Plan translation publishing. TRIGGERS - Use when user needs help with translation-publishing related tasks.
 category: Publishing
 version: 1.0
 ---

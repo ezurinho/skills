@@ -1,8 +1,6 @@
 ---
 name: stakeholder-analysis
-description: |
-  Conduct stakeholder analyses.
-  TRIGGERS - Use when user needs help with stakeholder-analysis related tasks.
+description: Conduct stakeholder analyses. TRIGGERS - Use when user needs help with stakeholder-analysis related tasks.
 category: Consulting
 version: 1.0
 ---

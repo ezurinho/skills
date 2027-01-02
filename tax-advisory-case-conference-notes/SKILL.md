@@ -1,8 +1,6 @@
 ---
 name: tax-advisory-case-conference-notes
-description: |
-  Prepare for, contribute to and record case conferences and multi-professional meetings.
-  TRIGGERS - Use when a tax adviser needs a case conference & meeting notes for individuals and businesses planning their tax affairs in an accountancy or advisory firm.
+description: Prepare for, contribute to and record case conferences and multi-professional meetings. TRIGGERS - Use when a tax adviser needs a case conference & meeting notes for individuals and businesses planning their tax affairs in an accountancy or advisory firm.
 category: Tax Advisory
 license: MIT
 version: 1.0

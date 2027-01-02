@@ -1,10 +1,6 @@
 ---
 name: tronscan-token-scanner
-description: |
-  Scan TRON tokens for total supply, market cap, price, rating, launch time, holders.
-  Includes TRX: TRX price, TRX supply, market cap, daily net change, and supply trend.
-  Use when user asks "how is this token", "USDT price", "top holders", "TRX market cap", "token due diligence", "supply of contract address", or provides a token contract address.
-  Do NOT use for token list or trending rankings (use tronscan-token-list or tronscan-data-insights).
+description: "Scan TRON tokens for total supply, market cap, price, rating, launch time, holders. Includes TRX: TRX price, TRX supply, market cap, daily net change, and supply trend. Use when user asks \"how is this token\", \"USDT price\", \"top holders\", \"TRX market cap\", \"token due diligence\", \"supply of contract address\", or provides a token contract address. Do NOT use for token list or trending rankings (use tronscan-token-list or tronscan-data-insights)."
 metadata:
   author: tronscan-mcp
   version: "1.0"

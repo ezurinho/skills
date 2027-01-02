@@ -1,8 +1,6 @@
 ---
 name: sile-rust
-description: >-
-  sile's personal Rust coding conventions. Use when creating, writing,
-  or reviewing Rust code in personal projects.
+description: sile's personal Rust coding conventions. Use when creating, writing, or reviewing Rust code in personal projects.
 ---
 
 # sile-rust

@@ -1,5 +1,5 @@
 ---
-name: SEC-085-supply-chain-risk-analyzer
+name: supply-chain-risk-analyzer
 description: "Generated Transformative skill for Cybersecurity. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

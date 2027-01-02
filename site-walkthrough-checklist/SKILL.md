@@ -1,8 +1,6 @@
 ---
 name: site-walkthrough-checklist
-description: >-
-  Builds a site walkthrough checklist from areas and risks the user names. Use
-  when the user asks for an inspection checklist before a visit.
+description: Builds a site walkthrough checklist from areas and risks the user names. Use when the user asks for an inspection checklist before a visit.
 license: Apache-2.0
 metadata:
   category: built-environment

@@ -1,5 +1,5 @@
 ---
-name: bioconductor-syntenet
+name: syntenet
 description: syntenet can be used to infer synteny networks from whole-genome protein sequences and analyze them. Anchor pairs are detected with the MCScanX algorithm, which was ported to this package with the Rcpp framework for R and C++ integration. Anchor pairs from synteny analyses are treated as an undirected unweighted graph (i.e., a synteny network), and users can perform: i. network clustering; ii. phylogenomic profiling (by identifying which species contain which clusters) and; iii. microsynteny-bas
 when_to_use: Use when: Inference and Analysis of Synteny Networks. Not for: Requires R ≥ 4.2 and Bioconductor ≥ 3.16
 user-invocable: false

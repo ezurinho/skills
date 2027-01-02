@@ -1,8 +1,6 @@
 ---
 name: speech-therapy-intake-assessment
-description: |
-  Run a structured intake and initial assessment for children and adults with communication or swallowing difficulties in clinics, schools, hospital wards and homes.
-  TRIGGERS - Use when a speech and language therapist needs a intake & initial assessment for children and adults with communication or swallowing difficulties in clinics, schools, hospital wards and homes.
+description: Run a structured intake and initial assessment for children and adults with communication or swallowing difficulties in clinics, schools, hospital wards and homes. TRIGGERS - Use when a speech and language therapist needs a intake & initial assessment for children and adults with communication or swallowing difficulties in clinics, schools, hospital wards and homes.
 category: Speech & Language Therapy
 license: MIT
 version: 1.0

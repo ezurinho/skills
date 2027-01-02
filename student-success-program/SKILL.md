@@ -1,8 +1,6 @@
 ---
 name: student-success-program
-description: |
-  Design student success programs.
-  TRIGGERS - Use when user needs help with student-success-program related tasks.
+description: Design student success programs. TRIGGERS - Use when user needs help with student-success-program related tasks.
 category: Education
 version: 1.0
 ---

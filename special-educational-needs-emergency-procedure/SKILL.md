@@ -1,8 +1,6 @@
 ---
 name: special-educational-needs-emergency-procedure
-description: |
-  Respond to emergencies in mainstream and specialist school settings calmly, in role and in the right order.
-  TRIGGERS - Use when a SEN coordinator and specialist teacher needs a emergency response procedure for children and young people with special educational needs, and their families in mainstream and specialist school settings.
+description: Respond to emergencies in mainstream and specialist school settings calmly, in role and in the right order. TRIGGERS - Use when a SEN coordinator and specialist teacher needs a emergency response procedure for children and young people with special educational needs, and their families in mainstream and specialist school settings.
 category: Special Educational Needs
 license: MIT
 version: 1.0

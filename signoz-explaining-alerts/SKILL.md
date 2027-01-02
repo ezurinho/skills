@@ -1,14 +1,6 @@
 ---
 name: signoz-explaining-alerts
-description: >
-  Describe what an existing SigNoz alert rule does in plain language: the signal
-  it watches, its threshold and evaluation behavior, where it notifies, and how
-  often it has fired. Make sure to use this skill whenever the user asks "what
-  does this alert do", "explain alert X", "walk me through this rule", "how does
-  my [Y] alert work", "is this alert configured correctly", "who would this
-  alert page", "is this alert muted for maintenance", or asks for an
-  interpretation of an existing rule. Use `signoz-investigating-alerts` to
-  diagnose a specific firing incident.
+description: "Describe what an existing SigNoz alert rule does in plain language: the signal it watches, its threshold and evaluation behavior, where it notifies, and how often it has fired. Make sure to use this skill whenever the user asks \"what does this alert do\", \"explain alert X\", \"walk me through this rule\", \"how does my [Y] alert work\", \"is this alert configured correctly\", \"who would this alert page\", \"is this alert muted for maintenance\", or asks for an interpretation of an existing rule. Use `signoz-investigating-alerts` to diagnose a specific firing incident."
 argument-hint: <alert name or rule id>
 ---
 

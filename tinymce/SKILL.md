@@ -1,18 +1,6 @@
 ---
 name: tinymce
-description: >-
-  Install, configure, upgrade, and troubleshoot TinyMCE, the rich text editor,
-  in any JavaScript project. Use it for self-hosted installs from npm or ZIP,
-  license keys (GPL and commercial), on-premises premium plugins and services,
-  changing or extending an existing TinyMCE setup, moving between Tiny Cloud and
-  self-hosted, framework wrappers (React, Vue, Angular, Svelte, Next.js, …),
-  upgrading TinyMCE 5, 6, or 7 to TinyMCE 8 (with its framework wrapper and
-  custom plugins), fixing errors after a TinyMCE version bump, switching from
-  another editor (CKEditor, Quill, Tiptap, Froala, Lexical, …), deployment,
-  validating a configuration, and an editor that is read-only, blank, or
-  missing features. For a first-time Tiny Cloud setup in a project with no
-  TinyMCE yet, the tinymce-setup skill leads when it is installed. Not for
-  writing new custom plugins, downgrades, or TinyMCE 4.
+description: Install, configure, upgrade, and troubleshoot TinyMCE, the rich text editor, in any JavaScript project. Use it for self-hosted installs from npm or ZIP, license keys (GPL and commercial), on-premises premium plugins and services, changing or extending an existing TinyMCE setup, moving between Tiny Cloud and self-hosted, framework wrappers (React, Vue, Angular, Svelte, Next.js, …), upgrading TinyMCE 5, 6, or 7 to TinyMCE 8 (with its framework wrapper and custom plugins), fixing errors after a TinyMCE version bump, switching from another editor (CKEditor, Quill, Tiptap, Froala, Lexical, …), deployment, validating a configuration, and an editor that is read-only, blank, or missing features. For a first-time Tiny Cloud setup in a project with no TinyMCE yet, the tinymce-setup skill leads when it is installed. Not for writing new custom plugins, downgrades, or TinyMCE 4.
 license: MIT
 allowed-tools:
   - Read

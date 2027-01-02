@@ -1,9 +1,6 @@
 ---
 name: skeall
-description: |
-  Agent Skills (SKILL.md) builder, auditor, and improver for cross-platform LLM agents.
-  Use for "skeall", "build a skill", "create skill", "improve skill", "audit skill",
-  "skill review", or any SKILL.md question. Follows agentskills.io standard.
+description: Agent Skills (SKILL.md) builder, auditor, and improver for cross-platform LLM agents. Use for "skeall", "build a skill", "create skill", "improve skill", "audit skill", "skill review", or any SKILL.md question. Follows agentskills.io standard.
 ---
 
 # Skeall

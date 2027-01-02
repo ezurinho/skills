@@ -1,8 +1,6 @@
 ---
 name: tax-law-client-explanation
-description: |
-  Explain complex tax solicitor matters to individuals, businesses and charities with tax questions in plain, honest language.
-  TRIGGERS - Use when a tax solicitor needs a client explanation & communication guide for individuals, businesses and charities with tax questions in a law firm and tax tribunals.
+description: Explain complex tax solicitor matters to individuals, businesses and charities with tax questions in plain, honest language. TRIGGERS - Use when a tax solicitor needs a client explanation & communication guide for individuals, businesses and charities with tax questions in a law firm and tax tribunals.
 category: Tax Law
 license: MIT
 version: 1.0

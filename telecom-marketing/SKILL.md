@@ -1,8 +1,6 @@
 ---
 name: telecom-marketing
-description: |
-  Create marketing plans for telecom companies.
-  TRIGGERS - Use when user needs help with telecom-marketing related tasks.
+description: Create marketing plans for telecom companies. TRIGGERS - Use when user needs help with telecom-marketing related tasks.
 category: Telecom
 version: 1.0
 ---

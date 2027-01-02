@@ -1,8 +1,6 @@
 ---
 name: spc-implementation
-description: |
-  Implement statistical process control.
-  TRIGGERS - Use when user needs help with spc-implementation related tasks.
+description: Implement statistical process control. TRIGGERS - Use when user needs help with spc-implementation related tasks.
 category: Manufacturing
 version: 1.0
 ---

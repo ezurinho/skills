@@ -1,9 +1,6 @@
 ---
 name: spring-incident-response
-description: >
-  Use when triaging a suspected Spring Boot security incident from logs, alerts, deployment
-  records or diagnostic artifacts. Preserve evidence, separate hypotheses from observations,
-  and obtain approval before active collection or containment changes.
+description: Use when triaging a suspected Spring Boot security incident from logs, alerts, deployment records or diagnostic artifacts. Preserve evidence, separate hypotheses from observations, and obtain approval before active collection or containment changes.
 ---
 
 # Spring Incident Response

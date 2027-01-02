@@ -1,5 +1,5 @@
 ---
-name: csm-suggested-steps
+name: suggested-steps
 version: 1.0.5
 description: Generate suggested resolution steps for CSM cases based on product, issue type, and historical resolutions from similar cases
 author: Happy Technologies LLC

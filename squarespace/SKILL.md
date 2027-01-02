@@ -1,9 +1,6 @@
 ---
 name: squarespace
-description: |
-  Squarespace Commerce API integration with managed OAuth. Manage products, inventory, orders, customer profiles, and transactions.
-  Use this skill when users want to manage e-commerce operations on Squarespace stores.
-  For other third party apps, use the api-gateway skill (https://clawhub.ai/byungkyu/api-gateway).
+description: Squarespace Commerce API integration with managed OAuth. Manage products, inventory, orders, customer profiles, and transactions. Use this skill when users want to manage e-commerce operations on Squarespace stores. For other third party apps, use the api-gateway skill (https://clawhub.ai/byungkyu/api-gateway).
 compatibility: Requires network access and valid Maton API key
 metadata:
   author: maton

@@ -1,9 +1,6 @@
 ---
 name: skill-evolver
-description: >-
-  Researches and improves a specified existing Skill using successful/failed work and competitor
-  evidence. Use for 优化这个Skill, 从成功和失败经验改进Skill, or 研究竞品后优化指定技能.
-  Routine creation and editing use skill-creator.
+description: Researches and improves a specified existing Skill using successful/failed work and competitor evidence. Use for 优化这个Skill, 从成功和失败经验改进Skill, or 研究竞品后优化指定技能. Routine creation and editing use skill-creator.
 argument-hint: "<target Skill> [desired result or evidence]"
 ---
 

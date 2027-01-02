@@ -1,8 +1,6 @@
 ---
 name: structural-engineering-intake-assessment
-description: |
-  Run a structured intake and initial assessment for architects, builders and building owners in design offices and construction sites.
-  TRIGGERS - Use when a structural engineer needs a intake & initial assessment for architects, builders and building owners in design offices and construction sites.
+description: Run a structured intake and initial assessment for architects, builders and building owners in design offices and construction sites. TRIGGERS - Use when a structural engineer needs a intake & initial assessment for architects, builders and building owners in design offices and construction sites.
 category: Structural Engineering
 license: MIT
 version: 1.0

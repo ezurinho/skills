@@ -1,15 +1,10 @@
 ---
 name: twinmind-migration-deep-dive
-description: 'Migrate from other meeting AI tools (Otter.
+description: "'Migrate from other meeting AI tools (Otter. Use when implementing migration deep dive, or managing TwinMind meeting AI operations. Trigger with phrases like \"twinmind migration deep dive\", \"twinmind migration deep dive\". '"
 
-  Use when implementing migration deep dive,
 
-  or managing TwinMind meeting AI operations.
 
-  Trigger with phrases like "twinmind migration deep dive", "twinmind migration deep
-  dive".
 
-  '
 allowed-tools: Read, Write, Edit, Bash(npm:*), Bash(curl:*), Grep
 version: 1.15.0
 license: MIT

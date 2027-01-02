@@ -1,8 +1,6 @@
 ---
 name: side-project-plan
-description: |
-  Plan side projects with execution.
-  TRIGGERS - Use when user needs help with side-project-plan related tasks.
+description: Plan side projects with execution. TRIGGERS - Use when user needs help with side-project-plan related tasks.
 category: Personal Development
 version: 1.0
 ---

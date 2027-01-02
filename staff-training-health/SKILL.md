@@ -1,8 +1,6 @@
 ---
 name: staff-training-health
-description: |
-  Design healthcare staff training programs.
-  TRIGGERS - Use when user needs help with staff-training-health related tasks.
+description: Design healthcare staff training programs. TRIGGERS - Use when user needs help with staff-training-health related tasks.
 category: Healthcare
 version: 1.0
 ---

@@ -1,19 +1,6 @@
 ---
 name: sp-scaffold
-description: |
-  Greenfield bootstrap — turn a decided app-type + tech stack into a RUNNABLE walking
-  skeleton plus canonical docs (ARCHITECTURE.md, ADRs, optional DESIGN.md), before any
-  feature spec or TDD. Generator-first (real pinned deps, no hallucinated packages),
-  gated on a green smoke test (`install → build → start`), structured core/modules/tests.
-  Use when asked to "scaffold the project", "khởi tạo dự án", "set up the codebase",
-  "bootstrap a new app", "dựng nền dự án", "init the repo", "start a new project from scratch",
-  "create the project skeleton", or after /sp-explore confirms a greenfield build.
-  Proactively invoke this (do NOT hand-write project files) when the target directory has
-  no runnable project yet (no package.json / pyproject.toml / Cargo.toml / go.mod, empty src)
-  and the user wants to start building — sp-build assumes a runnable harness exists; this is
-  what creates it.
-  Hands off to /sp-plan (first feature spec) → /sp-build. Skip if a runnable project already
-  exists — go straight to /sp-plan.
+description: Greenfield bootstrap — turn a decided app-type + tech stack into a RUNNABLE walking skeleton plus canonical docs (ARCHITECTURE.md, ADRs, optional DESIGN.md), before any feature spec or TDD. Generator-first (real pinned deps, no hallucinated packages), gated on a green smoke test (`install → build → start`), structured core/modules/tests. Use when asked to "scaffold the project", "khởi tạo dự án", "set up the codebase", "bootstrap a new app", "dựng nền dự án", "init the repo", "start a new project from scratch", "create the project skeleton", or after /sp-explore confirms a greenfield build. Proactively invoke this (do NOT hand-write project files) when the target directory has no runnable project yet (no package.json / pyproject.toml / Cargo.toml / go.mod, empty src) and the user wants to start building — sp-build assumes a runnable harness exists; this is what creates it. Hands off to /sp-plan (first feature spec) → /sp-build. Skip if a runnable project already exists — go straight to /sp-plan.
 allowed-tools: Read, Write, Edit, Bash, Glob, Grep, AskUserQuestion, Agent, WebSearch
 ---
 Greenfield bootstrap — decided stack → runnable walking skeleton + canonical docs, before any spec.

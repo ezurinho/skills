@@ -1,8 +1,6 @@
 ---
 name: tax-advisory-progress-review
-description: |
-  Review progress for individuals and businesses planning their tax affairs against their plan and adjust it with evidence.
-  TRIGGERS - Use when a tax adviser needs a progress review & adjustment for individuals and businesses planning their tax affairs in an accountancy or advisory firm.
+description: Review progress for individuals and businesses planning their tax affairs against their plan and adjust it with evidence. TRIGGERS - Use when a tax adviser needs a progress review & adjustment for individuals and businesses planning their tax affairs in an accountancy or advisory firm.
 category: Tax Advisory
 license: MIT
 version: 1.0

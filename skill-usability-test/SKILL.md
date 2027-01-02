@@ -1,11 +1,7 @@
 ---
 name: skill-usability-test
 argument-hint: "[対象文書]"
-description: >-
-  Agent SkillやCLAUDE.md等のルール文書のように、AIが読んで従う文書のusability testを行うスキル。
-  文書を実際に使うtierのmodelのsubagentにゴールを与え、検証したい文書の記述を頼りに進められるかを手を貸さずに観察し、終了後にインタビューとtranscriptの監査で判断の根拠を確認する。
-  ユーザーが「skillのusability testをして」「skillをE2Eテストして」「手順書だけで完遂できるか試して」と言った時に使用する。
-  手順の追加や組み替え、新しいコマンドの組み込み、ガイドラインの判断基準の変更のように、文書のワークフロー構成や判断基準に影響する変更をした後に、実行をユーザーに提案する。
+description: Agent SkillやCLAUDE.md等のルール文書のように、AIが読んで従う文書のusability testを行うスキル。 文書を実際に使うtierのmodelのsubagentにゴールを与え、検証したい文書の記述を頼りに進められるかを手を貸さずに観察し、終了後にインタビューとtranscriptの監査で判断の根拠を確認する。 ユーザーが「skillのusability testをして」「skillをE2Eテストして」「手順書だけで完遂できるか試して」と言った時に使用する。 手順の追加や組み替え、新しいコマンドの組み込み、ガイドラインの判断基準の変更のように、文書のワークフロー構成や判断基準に影響する変更をした後に、実行をユーザーに提案する。
 ---
 
 # AIが読んで従う文書のusability test手順

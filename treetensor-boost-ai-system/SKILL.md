@@ -1,16 +1,6 @@
 ---
 name: "treetensor-boost-ai-system"
-description: >
-  Implement TreeTensor-based nested data handling for AI systems using the DI-treetensor library.
-  Replaces manual recursive traversal of hierarchical data (dicts-of-tensors, nested observations,
-  multi-agent states) with tree-structured tensor operations that auto-propagate through the hierarchy.
-  Use this skill when:
-  - "Help me batch nested dictionary observations for RL training"
-  - "Stack variable-structure game states into a training batch"
-  - "Apply a neural network to nested observation data without manual loops"
-  - "Simplify my multi-agent data pipeline that has deeply nested dicts"
-  - "Convert my recursive tensor processing code to use TreeTensor"
-  - "Handle heterogeneous nested data in PyTorch without boilerplate"
+description: "Implement TreeTensor-based nested data handling for AI systems using the DI-treetensor library. Replaces manual recursive traversal of hierarchical data (dicts-of-tensors, nested observations, multi-agent states) with tree-structured tensor operations that auto-propagate through the hierarchy. Use this skill when: - \"Help me batch nested dictionary observations for RL training\" - \"Stack variable-structure game states into a training batch\" - \"Apply a neural network to nested observation data without manual loops\" - \"Simplify my multi-agent data pipeline that has deeply nested dicts\" - \"Convert my recursive tensor processing code to use TreeTensor\" - \"Handle heterogeneous nested data in PyTorch without boilerplate\""
 ---
 
 # TreeTensor: Nested Data Handling for AI Systems

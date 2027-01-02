@@ -1,4 +1,5 @@
 ---
+name: structured-data-jsonld
 description: Structured data via JSON-LD — the Google-preferred format for Article, Product, Organization, Person, BreadcrumbList, FAQPage, HowTo, Recipe, Event, LocalBusiness, VideoObject, Course, JobPosting, SoftwareApplication, and Dataset. Includes @graph for multi-entity pages, framework integration (Astro/Nuxt/Next), id-based entity linking, dynamic per-page generation, validation, mismatch prevention, and a complete checklist for rich-result eligibility. Use when adding or auditing JSON-LD on a page.
 ---
 

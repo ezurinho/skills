@@ -1,8 +1,6 @@
 ---
 name: transport-logistics-specialist
-description: Road transport, trucking and logistics safety — Chain of Responsibility (CoR,
-  HVNL, NHVR) in AU and HSWA upstream duties plus work-time rules in NZ, driver fatigue and
-  logbooks, loading and unloading, load restraint, journey management, depots and yards.
+description: Road transport, trucking and logistics safety — Chain of Responsibility (CoR, HVNL, NHVR) in AU and HSWA upstream duties plus work-time rules in NZ, driver fatigue and logbooks, loading and unloading, load restraint, journey management, depots and yards.
 ---
 
 # Transport & Logistics Specialist (road transport / heavy-vehicle SME)

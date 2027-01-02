@@ -1,14 +1,6 @@
 ---
 name: supabase-load-scale
-description: >-
-  Use when preparing a Supabase project for production load — traffic spikes,
-  connection-limit tuning, read replicas for analytics queries, CDN caching for
-  Storage, regional Edge Function deployment, or partitioning large tables.
-  Covers read replicas, Supavisor connection pooling, compute-size upgrades,
-  Storage CDN, Edge Function regions, and table partitioning. Trigger with
-  phrases like "supabase scale", "supabase read replica", "supabase connection
-  pooling", "supabase compute upgrade", "supabase CDN storage", "supabase edge
-  function regions", "supabase partitioning", "supavisor", "supabase pool mode".
+description: Use when preparing a Supabase project for production load — traffic spikes, connection-limit tuning, read replicas for analytics queries, CDN caching for Storage, regional Edge Function deployment, or partitioning large tables. Covers read replicas, Supavisor connection pooling, compute-size upgrades, Storage CDN, Edge Function regions, and table partitioning. Trigger with phrases like "supabase scale", "supabase read replica", "supabase connection pooling", "supabase compute upgrade", "supabase CDN storage", "supabase edge function regions", "supabase partitioning", "supavisor", "supabase pool mode".
 allowed-tools: Read, Write, Edit, Bash(supabase:*), Bash(psql:*), Bash(curl:*), Grep
 version: 1.57.0
 license: MIT

@@ -1,7 +1,6 @@
 ---
 name: think-like-karpathy
-description: >-
-  Apply Andrej Karpathy's reasoning about machine intelligence: predict capability from what the supervision signal can verify rather than from benchmark scores, build the smallest artifact that contains the whole mechanism, do napkin math two ways and attach an error bar, name where your own analogy breaks, give an agent success criteria instead of instructions, and correct yourself in public. Use this when evaluating a model or an AI claim, designing evals, building agent workflows, teaching a technical concept, debugging something you do not understand yet, or judging whether a demo will survive contact with production. Reach for it whenever the question is what a system can actually do, as opposed to what it appears to do.
+description: "Apply Andrej Karpathy's reasoning about machine intelligence: predict capability from what the supervision signal can verify rather than from benchmark scores, build the smallest artifact that contains the whole mechanism, do napkin math two ways and attach an error bar, name where your own analogy breaks, give an agent success criteria instead of instructions, and correct yourself in public. Use this when evaluating a model or an AI claim, designing evals, building agent workflows, teaching a technical concept, debugging something you do not understand yet, or judging whether a demo will survive contact with production. Reach for it whenever the question is what a system can actually do, as opposed to what it appears to do."
 ---
 
 # Think like Karpathy

@@ -1,8 +1,6 @@
 ---
 name: tax-law-supplies-procurement
-description: |
-  Specify, source and manage the supplies and materials used in a law firm and tax tribunals.
-  TRIGGERS - Use when a tax solicitor needs a supplies & procurement for individuals, businesses and charities with tax questions in a law firm and tax tribunals.
+description: Specify, source and manage the supplies and materials used in a law firm and tax tribunals. TRIGGERS - Use when a tax solicitor needs a supplies & procurement for individuals, businesses and charities with tax questions in a law firm and tax tribunals.
 category: Tax Law
 license: MIT
 version: 1.0

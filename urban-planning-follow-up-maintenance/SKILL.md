@@ -1,8 +1,6 @@
 ---
 name: urban-planning-follow-up-maintenance
-description: |
-  Plan follow-up and maintenance so gains for developers, councils and communities are checked and sustained.
-  TRIGGERS - Use when a town planner needs a follow-up & maintenance schedule for developers, councils and communities in planning departments and consultancy offices.
+description: Plan follow-up and maintenance so gains for developers, councils and communities are checked and sustained. TRIGGERS - Use when a town planner needs a follow-up & maintenance schedule for developers, councils and communities in planning departments and consultancy offices.
 category: Urban Planning
 license: MIT
 version: 1.0

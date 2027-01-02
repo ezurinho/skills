@@ -1,10 +1,6 @@
 ---
 name: supplier-qualification
-description: >-
-  Assesses potential suppliers against defined commercial,
-  operational, and compliance requirements. Use when the user provides
-  supplier records plus sourcing requirements and wants a consistent
-  shortlist with strengths and risks.
+description: Assesses potential suppliers against defined commercial, operational, and compliance requirements. Use when the user provides supplier records plus sourcing requirements and wants a consistent shortlist with strengths and risks.
 license: MIT
 metadata:
   author: ProfileSpider

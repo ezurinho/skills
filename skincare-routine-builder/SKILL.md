@@ -1,8 +1,6 @@
 ---
 name: skincare-routine-builder
-description: |
-  Build personalized skincare routines with product recommendations.
-  TRIGGERS - Use when user needs help with skincare-routine-builder related tasks.
+description: Build personalized skincare routines with product recommendations. TRIGGERS - Use when user needs help with skincare-routine-builder related tasks.
 category: Beauty & Wellness
 version: 1.0
 ---

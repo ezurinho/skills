@@ -1,8 +1,6 @@
 ---
 name: telecom-revenue-assurance
-description: |
-  Design revenue assurance programs.
-  TRIGGERS - Use when user needs help with telecom-revenue-assurance related tasks.
+description: Design revenue assurance programs. TRIGGERS - Use when user needs help with telecom-revenue-assurance related tasks.
 category: Telecom
 version: 1.0
 ---

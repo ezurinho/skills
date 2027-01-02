@@ -1,8 +1,6 @@
 ---
 name: subrogation-tracker
-description: |
-  Track subrogation claims with recovery management.
-  TRIGGERS - Use when user needs help with subrogation-tracker related tasks.
+description: Track subrogation claims with recovery management. TRIGGERS - Use when user needs help with subrogation-tracker related tasks.
 category: Insurance
 version: 1.0
 ---

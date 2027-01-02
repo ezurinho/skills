@@ -1,8 +1,6 @@
 ---
 name: sommelier-services-supplies-procurement
-description: |
-  Specify, source and manage the supplies and materials used in restaurants and wine merchants.
-  TRIGGERS - Use when a sommelier needs a supplies & procurement for restaurant guests and hospitality businesses in restaurants and wine merchants.
+description: Specify, source and manage the supplies and materials used in restaurants and wine merchants. TRIGGERS - Use when a sommelier needs a supplies & procurement for restaurant guests and hospitality businesses in restaurants and wine merchants.
 category: Sommelier Services
 license: MIT
 version: 1.0

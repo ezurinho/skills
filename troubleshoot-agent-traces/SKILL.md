@@ -1,5 +1,5 @@
 ---
-name: monte-carlo-troubleshoot-agent-traces
+name: troubleshoot-agent-traces
 description: Troubleshoots Monte Carlo AI agent alerts and traces — eval score drops, latency/token spikes, trajectory and validation breaches. Not for data incidents (monte-carlo-analyze-root-cause) or monitor creation (monte-carlo-monitoring-advisor).
 when_to_use: |
   Use when the user wants to investigate an AI agent alert, trace, or behavior problem:

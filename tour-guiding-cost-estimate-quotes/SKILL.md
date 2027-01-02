@@ -1,8 +1,6 @@
 ---
 name: tour-guiding-cost-estimate-quotes
-description: |
-  Build transparent, defensible cost estimates and quotes as a tour guide.
-  TRIGGERS - Use when a tour guide needs a cost estimates & quotes for tourists and tour operators in tourist sites, cities and attractions.
+description: Build transparent, defensible cost estimates and quotes as a tour guide. TRIGGERS - Use when a tour guide needs a cost estimates & quotes for tourists and tour operators in tourist sites, cities and attractions.
 category: Tour Guiding
 license: MIT
 version: 1.0

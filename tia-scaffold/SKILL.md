@@ -1,15 +1,6 @@
 ---
 name: tia-scaffold
-description: >-
-  Build a TIA project FROM a validated project-spec — the create-from-spec pipeline:
-  subnets → devices → modules → network/IP → tag tables/tags → block shells → protection
-  setup → compile. USE WHEN the user says "scaffold / build / create the project from this
-  spec", "generate the TIA project", after spec-validate + spec-plan. Class M-off (offline
-  mutation): drives the tia MCP M3/M5 tools; requires a project already OPEN (connecting is
-  the G1 gate). Applies the verified bare-CPU protection recipe (RECIPES.md) so the result
-  compiles clean. DO NOT USE to download/deploy (that is gated G3 → use tia-handoff), to
-  validate or plan a spec (use spec-validate / spec-plan first), to interpret/repair
-  compile errors (use tia-verify), or to open/connect a project (that is the human G1 gate).
+description: "Build a TIA project FROM a validated project-spec — the create-from-spec pipeline: subnets → devices → modules → network/IP → tag tables/tags → block shells → protection setup → compile. USE WHEN the user says \"scaffold / build / create the project from this spec\", \"generate the TIA project\", after spec-validate + spec-plan. Class M-off (offline mutation): drives the tia MCP M3/M5 tools; requires a project already OPEN (connecting is the G1 gate). Applies the verified bare-CPU protection recipe (RECIPES.md) so the result compiles clean. DO NOT USE to download/deploy (that is gated G3 → use tia-handoff), to validate or plan a spec (use spec-validate / spec-plan first), to interpret/repair compile errors (use tia-verify), or to open/connect a project (that is the human G1 gate)."
 ---
 
 # tia-scaffold — create a project from a spec (class M-off)

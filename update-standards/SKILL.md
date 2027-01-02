@@ -1,7 +1,6 @@
 ---
 name: update-standards
-description: >-
-  Use when the user asks to create, change, or audit a canonical repository standard. Do not use for generic policy or documentation work.
+description: Use when the user asks to create, change, or audit a canonical repository standard. Do not use for generic policy or documentation work.
 ---
 
 <!-- BEGIN BLUEPRINT INTERFACES -->

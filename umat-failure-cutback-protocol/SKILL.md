@@ -1,7 +1,6 @@
 ---
 name: umat-failure-cutback-protocol
-description: |
-  当 UMAT 局部预算耗尽，出现 infinite loop、warning-after-submit、silent exhaustion，或要设计 clean rollback、failure code、PNEWDT/cutback handshake 时调用。区分 J2 不返回、污染返回、假成功与 NPROPS/NSTATV 等配置错误；仅合法输入下可由缩步恢复的失败请求 cutback。日常 local DT/漂移修正不用；原子回滚由 `umat-transactional-state-update` 主责，槽位错误由 `umat-props-statev-contract` 定位。
+description: 当 UMAT 局部预算耗尽，出现 infinite loop、warning-after-submit、silent exhaustion，或要设计 clean rollback、failure code、PNEWDT/cutback handshake 时调用。区分 J2 不返回、污染返回、假成功与 NPROPS/NSTATV 等配置错误；仅合法输入下可由缩步恢复的失败请求 cutback。日常 local DT/漂移修正不用；原子回滚由 `umat-transactional-state-update` 主责，槽位错误由 `umat-props-statev-contract` 定位。
 ---
 
 # UMAT 局部失败到全局 Cutback 的升级协议

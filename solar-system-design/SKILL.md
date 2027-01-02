@@ -1,8 +1,6 @@
 ---
 name: solar-system-design
-description: |
-  Design solar PV systems with sizing and layout.
-  TRIGGERS - Use when user needs help with solar-system-design related tasks.
+description: Design solar PV systems with sizing and layout. TRIGGERS - Use when user needs help with solar-system-design related tasks.
 category: Energy & Utilities
 version: 1.0
 ---

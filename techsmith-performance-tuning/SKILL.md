@@ -1,7 +1,6 @@
 ---
 name: techsmith-performance-tuning
-description: >-
-  Optimize Snagit capture and Camtasia project/export throughput from measured workstation bottlenecks and safe concurrency limits. Use when queues are slow, unstable, or resource-bound. Trigger with "TechSmith performance", "Camtasia export tuning", or "Snagit capture throughput".
+description: Optimize Snagit capture and Camtasia project/export throughput from measured workstation bottlenecks and safe concurrency limits. Use when queues are slow, unstable, or resource-bound. Trigger with "TechSmith performance", "Camtasia export tuning", or "Snagit capture throughput".
 argument-hint: "[workload-manifest] [workstation-alias]"
 allowed-tools: Read, Glob, Grep, WebFetch, Write, Edit
 version: 1.6.0

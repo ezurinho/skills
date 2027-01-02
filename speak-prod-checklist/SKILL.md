@@ -1,15 +1,10 @@
 ---
 name: speak-prod-checklist
-description: 'Production readiness checklist for Speak language learning integrations:
-  auth, audio pipeline, monitoring, and compliance.
+description: "'Production readiness checklist for Speak language learning integrations: auth, audio pipeline, monitoring, and compliance. Use when implementing prod checklist features, or troubleshooting Speak language learning integration issues. Trigger with phrases like \"speak prod checklist\", \"speak prod checklist\". '"
 
-  Use when implementing prod checklist features,
 
-  or troubleshooting Speak language learning integration issues.
 
-  Trigger with phrases like "speak prod checklist", "speak prod checklist".
 
-  '
 allowed-tools: Read, Write, Edit, Bash(npm:*), Bash(curl:*), Grep
 version: 1.14.0
 license: MIT

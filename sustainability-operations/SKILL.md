@@ -1,8 +1,6 @@
 ---
 name: sustainability-operations
-description: |
-  Design sustainability operations.
-  TRIGGERS - Use when user needs help with sustainability-operations related tasks.
+description: Design sustainability operations. TRIGGERS - Use when user needs help with sustainability-operations related tasks.
 category: Operations
 version: 1.0
 ---

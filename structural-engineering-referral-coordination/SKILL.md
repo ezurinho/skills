@@ -1,8 +1,6 @@
 ---
 name: structural-engineering-referral-coordination
-description: |
-  Refer architects, builders and building owners onward and coordinate with other professionals and services.
-  TRIGGERS - Use when a structural engineer needs a referral & coordination for architects, builders and building owners in design offices and construction sites.
+description: Refer architects, builders and building owners onward and coordinate with other professionals and services. TRIGGERS - Use when a structural engineer needs a referral & coordination for architects, builders and building owners in design offices and construction sites.
 category: Structural Engineering
 license: MIT
 version: 1.0

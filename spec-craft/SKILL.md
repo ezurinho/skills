@@ -1,13 +1,6 @@
 ---
 name: spec-craft
-description: >-
-  Write, review, and maintain a formal specification so it stays concise, precise,
-  timeless, and implementation-agnostic — and does not devolve into redundant prose that
-  eventually needs a rewrite. Use when authoring a new spec document, editing or reviewing
-  a change to an existing spec, restructuring a spec set, or auditing a spec against the
-  code it governs. Encodes one-home-per-concept, honest algebraic data types,
-  exact-but-agnostic pseudocode, math-over-prose, the three-lens audit, and discrepancy
-  discipline.
+description: Write, review, and maintain a formal specification so it stays concise, precise, timeless, and implementation-agnostic — and does not devolve into redundant prose that eventually needs a rewrite. Use when authoring a new spec document, editing or reviewing a change to an existing spec, restructuring a spec set, or auditing a spec against the code it governs. Encodes one-home-per-concept, honest algebraic data types, exact-but-agnostic pseudocode, math-over-prose, the three-lens audit, and discrepancy discipline.
 ---
 
 # Spec-craft

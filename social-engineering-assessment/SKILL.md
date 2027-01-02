@@ -1,5 +1,5 @@
 ---
-name: SEC-043-social-engineering-assessment
+name: social-engineering-assessment
 description: "Generated Agentic skill for Cybersecurity. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

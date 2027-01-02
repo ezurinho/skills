@@ -1,8 +1,6 @@
 ---
 name: tower-lease-analysis
-description: |
-  Analyze tower lease agreements and costs.
-  TRIGGERS - Use when user needs help with tower-lease-analysis related tasks.
+description: Analyze tower lease agreements and costs. TRIGGERS - Use when user needs help with tower-lease-analysis related tasks.
 category: Telecom
 version: 1.0
 ---

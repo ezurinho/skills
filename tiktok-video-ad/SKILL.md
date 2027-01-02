@@ -1,11 +1,6 @@
 ---
 name: tiktok-video-ad
-description: >
-  Create native TikTok video ads with Pexo — vertical 9:16, sound-on, hook-first. Give it your
-  product and Pexo writes the script in TikTok's voice, sequences fast-paced shots, picks the
-  models, and delivers a ready-to-post ad with trending-style music. Use for TikTok ads: "tiktok
-  ad", "tiktok video ad", "ad for tiktok", "vertical video ad". NOT for landscape or long-form ads
-  (use the video-ad skill).
+description: "Create native TikTok video ads with Pexo — vertical 9:16, sound-on, hook-first. Give it your product and Pexo writes the script in TikTok's voice, sequences fast-paced shots, picks the models, and delivers a ready-to-post ad with trending-style music. Use for TikTok ads: \"tiktok ad\", \"tiktok video ad\", \"ad for tiktok\", \"vertical video ad\". NOT for landscape or long-form ads (use the video-ad skill)."
 homepage: https://pexo.ai
 repository: https://github.com/pexoai/pexo-skills
 version: "0.1.0"

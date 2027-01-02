@@ -1,8 +1,6 @@
 ---
 name: team-building-activity
-description: |
-  Design team building activities for collaboration.
-  TRIGGERS - Use when user needs help with team-building-activity related tasks.
+description: Design team building activities for collaboration. TRIGGERS - Use when user needs help with team-building-activity related tasks.
 category: Operations
 version: 1.0
 ---

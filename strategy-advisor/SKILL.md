@@ -1,12 +1,6 @@
 ---
 name: strategy-advisor
-description: |
-  Helps with product and business strategy using proven frameworks.
-  Use when: defining product direction, building strategy documents, diagnosing
-  strategy vs execution problems, prioritizing strategically, or assessing
-  competitive position. Includes: Product Strategy Stack, DHM, Seven Powers,
-  Execution vs Strategy Diagnosis frameworks.
-  Sources: Ravi Mehta, Gibson Biddle, Hamilton Helmer, Shreyas Doshi, Ami Vora.
+description: "Helps with product and business strategy using proven frameworks. Use when: defining product direction, building strategy documents, diagnosing strategy vs execution problems, prioritizing strategically, or assessing competitive position. Includes: Product Strategy Stack, DHM, Seven Powers, Execution vs Strategy Diagnosis frameworks. Sources: Ravi Mehta, Gibson Biddle, Hamilton Helmer, Shreyas Doshi, Ami Vora."
 ---
 
 # Strategy Advisor Skill

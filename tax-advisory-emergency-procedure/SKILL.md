@@ -1,8 +1,6 @@
 ---
 name: tax-advisory-emergency-procedure
-description: |
-  Respond to emergencies in an accountancy or advisory firm calmly, in role and in the right order.
-  TRIGGERS - Use when a tax adviser needs a emergency response procedure for individuals and businesses planning their tax affairs in an accountancy or advisory firm.
+description: Respond to emergencies in an accountancy or advisory firm calmly, in role and in the right order. TRIGGERS - Use when a tax adviser needs a emergency response procedure for individuals and businesses planning their tax affairs in an accountancy or advisory firm.
 category: Tax Advisory
 license: MIT
 version: 1.0

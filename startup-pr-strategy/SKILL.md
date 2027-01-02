@@ -1,8 +1,6 @@
 ---
 name: startup-pr-strategy
-description: |
-  Design startup PR strategies.
-  TRIGGERS - Use when user needs help with startup-pr-strategy related tasks.
+description: Design startup PR strategies. TRIGGERS - Use when user needs help with startup-pr-strategy related tasks.
 category: Startup
 version: 1.0
 ---

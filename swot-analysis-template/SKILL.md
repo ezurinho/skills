@@ -1,8 +1,6 @@
 ---
 name: swot-analysis-template
-description: |
-  Create SWOT analysis templates.
-  TRIGGERS - Use when user needs help with swot-analysis-template related tasks.
+description: Create SWOT analysis templates. TRIGGERS - Use when user needs help with swot-analysis-template related tasks.
 category: Consulting
 version: 1.0
 ---

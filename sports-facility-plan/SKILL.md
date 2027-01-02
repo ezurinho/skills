@@ -1,8 +1,6 @@
 ---
 name: sports-facility-plan
-description: |
-  Plan sports facilities.
-  TRIGGERS - Use when user needs help with sports-facility-plan related tasks.
+description: Plan sports facilities. TRIGGERS - Use when user needs help with sports-facility-plan related tasks.
 category: Sports Business
 version: 1.0
 ---

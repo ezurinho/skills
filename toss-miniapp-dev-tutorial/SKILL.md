@@ -1,4 +1,5 @@
 ---
+name: toss-miniapp-dev-tutorial
 description: "앱인토스 미니앱 개발 튜토리얼 관련 질문에 사용하세요. 다음 상황에서 이 스킬을 활성화하세요: React Native 미니앱 개발 시작, WebView 미니앱 개발 시작, Granite 프레임워크 설정, granite.config.ts 구성, ait init 명령어 사용, 번들(.ait) 파일 생성, Metro 개발 서버 실행, 파일 기반 라우팅, iOS/Android 샌드박스 앱 연결, adb reverse 포트 설정, TDS(Toss Design System) 패키지 설치, @apps-in-toss/framework 또는 @apps-in-toss/web-framework 설치, LLM/AI 도구 설정, MCP 서버 연결, Cursor @docs 기능, llms.txt 활용, Unity WebGL 미니앱 전환 방법"
 ---
 

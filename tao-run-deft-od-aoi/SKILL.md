@@ -1,10 +1,6 @@
 ---
 name: tao-run-deft-od-aoi
-description: >-
-  Run a binary industrial-inspection DEFT loop with TAO RT-DETR: measure on
-  frozen KPI/test roles, mine gap-similar real and clean images with SigLIP,
-  accumulate admitted COCO data, retrain from one base checkpoint, and select
-  by KPI AP50. Use for iterative AOI defect detection, not generic multiclass OD.
+description: "Run a binary industrial-inspection DEFT loop with TAO RT-DETR: measure on frozen KPI/test roles, mine gap-similar real and clean images with SigLIP, accumulate admitted COCO data, retrain from one base checkpoint, and select by KPI AP50. Use for iterative AOI defect detection, not generic multiclass OD."
 license: Apache-2.0 AND CC-BY-4.0
 compatibility: Requires TAO RT-DETR and Data Services images, CUDA GPUs, and normalized COCO roles.
 metadata:

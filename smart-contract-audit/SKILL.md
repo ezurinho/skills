@@ -1,8 +1,6 @@
 ---
 name: smart-contract-audit
-description: |
-  Design smart contract audit checklists.
-  TRIGGERS - Use when user needs help with smart-contract-audit related tasks.
+description: Design smart contract audit checklists. TRIGGERS - Use when user needs help with smart-contract-audit related tasks.
 category: Crypto & Blockchain
 version: 1.0
 ---

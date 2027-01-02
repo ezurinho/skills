@@ -1,17 +1,6 @@
 ---
 name: ui-migration-screenshots
-description: >-
-  Capture faithful, full-page reference screenshots of an existing web app's UI
-  before or during a frontend migration (for example Bulma/Bootstrap + Vue to
-  Livewire/Flux + Tailwind), so the rebuilt UI can keep a familiar 1:1 mapping
-  for end users who treat the app as a tool. Use this whenever the user wants to
-  screenshot or snapshot the current UI, capture every admin/staff/student page
-  for reference, grab login-only or role-gated pages (including via
-  impersonation), or says things like "screenshot the old UI", "capture the
-  current pages", or "reference shots for the migration". Drives a real browser
-  with Playwright rather than the in-browser Chrome screenshot tool, which only
-  captures the viewport and cannot save full pages to disk. Tuned for Laravel
-  apps but the capture technique applies to any web app.
+description: Capture faithful, full-page reference screenshots of an existing web app's UI before or during a frontend migration (for example Bulma/Bootstrap + Vue to Livewire/Flux + Tailwind), so the rebuilt UI can keep a familiar 1:1 mapping for end users who treat the app as a tool. Use this whenever the user wants to screenshot or snapshot the current UI, capture every admin/staff/student page for reference, grab login-only or role-gated pages (including via impersonation), or says things like "screenshot the old UI", "capture the current pages", or "reference shots for the migration". Drives a real browser with Playwright rather than the in-browser Chrome screenshot tool, which only captures the viewport and cannot save full pages to disk. Tuned for Laravel apps but the capture technique applies to any web app.
 ---
 
 # UI migration screenshots

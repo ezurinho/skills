@@ -1,8 +1,6 @@
 ---
 name: speech-therapy-mentoring-training
-description: |
-  Train and mentor junior colleagues toward competent, safe speech and language therapist practice.
-  TRIGGERS - Use when a speech and language therapist needs a mentoring & training junior staff for children and adults with communication or swallowing difficulties in clinics, schools, hospital wards and homes.
+description: Train and mentor junior colleagues toward competent, safe speech and language therapist practice. TRIGGERS - Use when a speech and language therapist needs a mentoring & training junior staff for children and adults with communication or swallowing difficulties in clinics, schools, hospital wards and homes.
 category: Speech & Language Therapy
 license: MIT
 version: 1.0

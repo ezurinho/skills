@@ -1,22 +1,8 @@
 ---
 name: skill-with-prompt-engineering
-description: |
-  A Prompt Engineering assistant based on Gen AI Space's 16-technique framework.
-  Helps with two things: creating ready-to-use prompts, and building high-quality SKILL.md files.
-  Most people write weak skills because they don't know prompt engineering principles.
-  This skill fixes that.
+description: "A Prompt Engineering assistant based on Gen AI Space's 16-technique framework. Helps with two things: creating ready-to-use prompts, and building high-quality SKILL.md files. Most people write weak skills because they don't know prompt engineering principles. This skill fixes that. Use this skill whenever someone asks to: - Create a prompt for any task (chatbot, assistant, agent, analysis, writing, etc.) - Improve or review an existing prompt - Choose the right prompting technique for a task - Create or improve a system prompt - Design an AI assistant for an organization or business - Build a new Claude skill / write a SKILL.md - \"Make Claude always do X\" - \"Create a skill for...\" Primary language: English"
 
-  Use this skill whenever someone asks to:
-  - Create a prompt for any task (chatbot, assistant, agent, analysis, writing, etc.)
-  - Improve or review an existing prompt
-  - Choose the right prompting technique for a task
-  - Create or improve a system prompt
-  - Design an AI assistant for an organization or business
-  - Build a new Claude skill / write a SKILL.md
-  - "Make Claude always do X"
-  - "Create a skill for..."
 
-  Primary language: English
 ---
 
 # Gen AI Space Prompt Engineering Skill

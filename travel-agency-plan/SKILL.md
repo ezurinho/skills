@@ -1,8 +1,6 @@
 ---
 name: travel-agency-plan
-description: |
-  Create travel agency business plans with niches.
-  TRIGGERS - Use when user needs help with travel-agency-plan related tasks.
+description: Create travel agency business plans with niches. TRIGGERS - Use when user needs help with travel-agency-plan related tasks.
 category: Travel
 version: 1.0
 ---

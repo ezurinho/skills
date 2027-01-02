@@ -1,8 +1,6 @@
 ---
 name: telecom-billing-system
-description: |
-  Design telecom billing systems and processes.
-  TRIGGERS - Use when user needs help with telecom-billing-system related tasks.
+description: Design telecom billing systems and processes. TRIGGERS - Use when user needs help with telecom-billing-system related tasks.
 category: Telecom
 version: 1.0
 ---

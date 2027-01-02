@@ -1,10 +1,7 @@
 ---
 name: ui-modernization
 version: 1.0.0
-description: >
-  Plan migration of a legacy UI to a modern React component architecture. Produces a component
-  inventory, a target component tree, and starter React + test stubs. Trigger on: modernize
-  UI, convert to React, UI migration, frontend modernization.
+description: "Plan migration of a legacy UI to a modern React component architecture. Produces a component inventory, a target component tree, and starter React + test stubs. Trigger on: modernize UI, convert to React, UI migration, frontend modernization."
 author: sarveshtalele
 license: MIT
 category: frontend

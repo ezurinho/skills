@@ -1,8 +1,6 @@
 ---
 name: show-file
-description: "Display a file in a dedicated tmux pane to the right. Markdown files are rendered with glow; all
-  others open in nvim read-only. Use whenever surfacing a file reference in your response to the user — not on
-  silent exploration reads."
+description: "\"Display a file in a dedicated tmux pane to the right. Markdown files are rendered with glow; all others open in nvim read-only. Use whenever surfacing a file reference in your response to the user — not on silent exploration reads.\""
 ---
 
 # Show File — tmux right-pane viewer

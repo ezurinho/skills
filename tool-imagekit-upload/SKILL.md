@@ -1,5 +1,5 @@
 ---
-name: imagekit-upload
+name: tool-imagekit-upload
 description: Upload existing images to ImageKit and return CDN URLs.
 dependencies: []
 version: 1.0.0

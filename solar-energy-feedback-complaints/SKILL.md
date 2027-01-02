@@ -1,8 +1,6 @@
 ---
 name: solar-energy-feedback-complaints
-description: |
-  Collect feedback from homeowners, businesses and energy companies and handle complaints fairly and visibly.
-  TRIGGERS - Use when a solar PV engineer needs a feedback & complaints handling for homeowners, businesses and energy companies in rooftops, solar farms and offices.
+description: Collect feedback from homeowners, businesses and energy companies and handle complaints fairly and visibly. TRIGGERS - Use when a solar PV engineer needs a feedback & complaints handling for homeowners, businesses and energy companies in rooftops, solar farms and offices.
 category: Solar Energy
 license: MIT
 version: 1.0

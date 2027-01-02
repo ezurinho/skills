@@ -1,5 +1,5 @@
 ---
-name: taste-style-type
+name: type
 description: Use for type directions in Taste Skill and pages led by lettering.
 ---
 

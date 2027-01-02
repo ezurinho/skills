@@ -1,20 +1,6 @@
 ---
 name: toimeksianto
-description: >
-  Uuden toimeksiannon, jutun tai asian aloitus ja aineiston haltuunotto
-  suomalaisessa juridisessa työssä. Käytä tätä skilliä AINA kun käyttäjä
-  aloittaa uuden toimeksiannon tai jutun, tuo asiakirjan tai asiakirjanipun
-  käsiteltäväksi, pyytää järjestämään juttukansion tai työtilan, tai antaa
-  juridista aineistoa ILMAN ohjetta siitä, mitä sillä pitäisi tehdä.
-  Triggeröi myös kun pitää kartoittaa määräajat (valitusaika,
-  oikaisuvaatimusaika, vastausaika, vanhentuminen), koota toimeksiantomuistio
-  tai tehdä esteellisyys- ja eturistiriitatarkistuksen muistilista.
-  Triggeröi ilmaisuista: uusi juttu, uusi toimeksianto, uusi asiakas,
-  asiakas toimitti, saimme aineiston, mitä tälle pitäisi tehdä, järjestä
-  tämä, juttukansio, asiakansio, määräaikojen kartoitus. Kun käyttäjä on
-  saanut kirjelmän, haasteen, lausumapyynnön tai päätöksen ja kysyy mistä
-  aloittaa, ÄLÄ vastaa sisältöön suoraan – tämä skill kartoittaa määräajat
-  ensin, ja sen ohittaminen voi hukata valitus- tai vastausajan.
+description: "Uuden toimeksiannon, jutun tai asian aloitus ja aineiston haltuunotto suomalaisessa juridisessa työssä. Käytä tätä skilliä AINA kun käyttäjä aloittaa uuden toimeksiannon tai jutun, tuo asiakirjan tai asiakirjanipun käsiteltäväksi, pyytää järjestämään juttukansion tai työtilan, tai antaa juridista aineistoa ILMAN ohjetta siitä, mitä sillä pitäisi tehdä. Triggeröi myös kun pitää kartoittaa määräajat (valitusaika, oikaisuvaatimusaika, vastausaika, vanhentuminen), koota toimeksiantomuistio tai tehdä esteellisyys- ja eturistiriitatarkistuksen muistilista. Triggeröi ilmaisuista: uusi juttu, uusi toimeksianto, uusi asiakas, asiakas toimitti, saimme aineiston, mitä tälle pitäisi tehdä, järjestä tämä, juttukansio, asiakansio, määräaikojen kartoitus. Kun käyttäjä on saanut kirjelmän, haasteen, lausumapyynnön tai päätöksen ja kysyy mistä aloittaa, ÄLÄ vastaa sisältöön suoraan – tämä skill kartoittaa määräajat ensin, ja sen ohittaminen voi hukata valitus- tai vastausajan."
 ---
 
 # Toimeksianto — jutun aloitus ja aineiston haltuunotto

@@ -1,12 +1,6 @@
 ---
 name: state-judge
-description: >-
-  Use when designing or reviewing stateful systems (databases, journals,
-  workflows, agents): checks correctness under evidenced retry, crash, and concurrency risks
-  (idempotency, consistency, atomicity) and data-access efficiency (repeated
-  reads/writes, N+1 and slow queries, missing or unsafe caching, unbatched
-  writes).
-  Part of the dev-loop skill pack (entry: dev-loop).
+description: "Use when designing or reviewing stateful systems (databases, journals, workflows, agents): checks correctness under evidenced retry, crash, and concurrency risks (idempotency, consistency, atomicity) and data-access efficiency (repeated reads/writes, N+1 and slow queries, missing or unsafe caching, unbatched writes). Part of the dev-loop skill pack (entry: dev-loop)."
 ---
 # State judge
 

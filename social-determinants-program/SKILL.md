@@ -1,8 +1,6 @@
 ---
 name: social-determinants-program
-description: |
-  Design social determinants of health programs.
-  TRIGGERS - Use when user needs help with social-determinants-program related tasks.
+description: Design social determinants of health programs. TRIGGERS - Use when user needs help with social-determinants-program related tasks.
 category: Healthcare
 version: 1.0
 ---

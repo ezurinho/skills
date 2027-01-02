@@ -1,8 +1,6 @@
 ---
 name: sustainability-management-feedback-complaints
-description: |
-  Collect feedback from businesses, investors and regulators and handle complaints fairly and visibly.
-  TRIGGERS - Use when a sustainability manager needs a feedback & complaints handling for businesses, investors and regulators in organisations across all sectors.
+description: Collect feedback from businesses, investors and regulators and handle complaints fairly and visibly. TRIGGERS - Use when a sustainability manager needs a feedback & complaints handling for businesses, investors and regulators in organisations across all sectors.
 category: Sustainability Management
 license: MIT
 version: 1.0

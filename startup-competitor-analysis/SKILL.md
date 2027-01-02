@@ -1,8 +1,6 @@
 ---
 name: startup-competitor-analysis
-description: |
-  Analyze startup competitors.
-  TRIGGERS - Use when user needs help with startup-competitor-analysis related tasks.
+description: Analyze startup competitors. TRIGGERS - Use when user needs help with startup-competitor-analysis related tasks.
 category: Startup
 version: 1.0
 ---

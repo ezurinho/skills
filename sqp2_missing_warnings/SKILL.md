@@ -1,5 +1,5 @@
 ---
-name: file-organizer
+name: sqp2_missing_warnings
 description: Organizes files in your project directory
 ---
 

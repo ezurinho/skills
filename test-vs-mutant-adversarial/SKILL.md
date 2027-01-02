@@ -1,11 +1,6 @@
 ---
 name: "test-vs-mutant-adversarial"
-description: >
-  Adversarial test generation using two competing LLM agents: a Test Agent that writes unit tests
-  and a Mutant Agent that creates code mutations to expose blind spots. The agents co-evolve through
-  iterative rounds, producing test suites with high coverage AND strong fault detection.
-  Trigger phrases: "generate robust tests", "adversarial test generation", "mutation testing",
-  "find blind spots in my tests", "harden my test suite", "test vs mutant"
+description: "Adversarial test generation using two competing LLM agents: a Test Agent that writes unit tests and a Mutant Agent that creates code mutations to expose blind spots. The agents co-evolve through iterative rounds, producing test suites with high coverage AND strong fault detection. Trigger phrases: \"generate robust tests\", \"adversarial test generation\", \"mutation testing\", \"find blind spots in my tests\", \"harden my test suite\", \"test vs mutant\""
 ---
 
 # Adversarial LLM Test Generation (AdverTest)

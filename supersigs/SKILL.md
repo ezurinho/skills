@@ -1,5 +1,5 @@
 ---
-name: bioconductor-supersigs
+name: supersigs
 description: Generate SuperSigs (supervised mutational signatures) from single nucleotide variants in the cancer genome. Functions included in the package allow the user to learn supervised mutational signatures from their data and apply them to new data. The methodology is based on the one described in Afsari (2021, ELife).
 when_to_use: Use when: Generate SuperSigs (supervised mutational signatures) from single nucleotide variants in the cancer genome. Not for: Requires R ≥ 4.1 and Bioconductor ≥ 3.16
 user-invocable: false

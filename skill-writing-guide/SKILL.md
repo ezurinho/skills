@@ -1,10 +1,6 @@
 ---
 name: skill-writing-guide
-description: >
-  Reference for writing and improving Claude Code skills. Use when
-  the user asks to create a new skill, improve an existing skill,
-  turn a conversation workflow into a reusable skill, or says anything
-  like "make this a skill", "save this as a skill", or "let's capture this."
+description: Reference for writing and improving Claude Code skills. Use when the user asks to create a new skill, improve an existing skill, turn a conversation workflow into a reusable skill, or says anything like "make this a skill", "save this as a skill", or "let's capture this."
 ---
 
 # Skill Writing Conventions

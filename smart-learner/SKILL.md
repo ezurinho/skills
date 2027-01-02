@@ -1,15 +1,7 @@
 ---
 name: smart-learner
 homepage: https://github.com/HeXavi8/skills
-description: >
-  🎓 Your personal learning assistant — explains any concept with clarity and depth,
-  making complex ideas intuitive through diagrams and analogies.
-  Auto-archives notes, tracks mastery of every sub-concept, and tests understanding
-  with real interview-style questions. Remembers your learning progress across sessions,
-  schedules reviews based on the forgetting curve, and passively senses knowledge
-  growth within active learning sessions.
-  Gets smarter about you over time — records your learning preferences and always
-  teaches in the way that works best for you.
+description: 🎓 Your personal learning assistant — explains any concept with clarity and depth, making complex ideas intuitive through diagrams and analogies. Auto-archives notes, tracks mastery of every sub-concept, and tests understanding with real interview-style questions. Remembers your learning progress across sessions, schedules reviews based on the forgetting curve, and passively senses knowledge growth within active learning sessions. Gets smarter about you over time — records your learning preferences and always teaches in the way that works best for you.
 version: 1.0.2
 file_access:
   read:

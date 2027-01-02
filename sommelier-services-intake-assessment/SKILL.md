@@ -1,8 +1,6 @@
 ---
 name: sommelier-services-intake-assessment
-description: |
-  Run a structured intake and initial assessment for restaurant guests and hospitality businesses in restaurants and wine merchants.
-  TRIGGERS - Use when a sommelier needs a intake & initial assessment for restaurant guests and hospitality businesses in restaurants and wine merchants.
+description: Run a structured intake and initial assessment for restaurant guests and hospitality businesses in restaurants and wine merchants. TRIGGERS - Use when a sommelier needs a intake & initial assessment for restaurant guests and hospitality businesses in restaurants and wine merchants.
 category: Sommelier Services
 license: MIT
 version: 1.0

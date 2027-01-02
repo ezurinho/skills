@@ -1,14 +1,6 @@
 ---
 name: swedish-sie-import-export
-description: >
-  Swedish SIE4 file format: parsing, validation, generation, troubleshooting. All record types
-  (#VER, #TRANS, #IB, #UB, #RES, #KONTO, #RAR, #FLAGGA, #KSUMMA, #SRU, etc.), SIE types 1-4,
-  encoding detection (CP437/UTF-8/Latin-1), mojibake diagnosis, verification balance integrity,
-  IB/UB continuity, multi-year migration, diffing, audit trail under BFL, BAS account classes,
-  SRU tax codes, and error patterns. Trigger on ANY SIE question: import, export, parsing,
-  validation, encoding issues, garbled å/ä/ö, unbalanced verifications, IB/UB mismatch,
-  #FLAGGA, SIE migration between Fortnox/Visma/BL/SpeedLedger/Bokio, .SE/.SI files,
-  verification series, or code reading/writing SIE data. Always use over training data.
+description: "Swedish SIE4 file format: parsing, validation, generation, troubleshooting. All record types (#VER, #TRANS, #IB, #UB, #RES, #KONTO, #RAR, #FLAGGA, #KSUMMA, #SRU, etc.), SIE types 1-4, encoding detection (CP437/UTF-8/Latin-1), mojibake diagnosis, verification balance integrity, IB/UB continuity, multi-year migration, diffing, audit trail under BFL, BAS account classes, SRU tax codes, and error patterns. Trigger on ANY SIE question: import, export, parsing, validation, encoding issues, garbled å/ä/ö, unbalanced verifications, IB/UB mismatch, #FLAGGA, SIE migration between Fortnox/Visma/BL/SpeedLedger/Bokio, .SE/.SI files, verification series, or code reading/writing SIE data. Always use over training data."
 ---
 <!-- SPDX-License-Identifier: MIT; Copyright (c) Accounted contributors. Generated mirror; edit the Accounted source. -->
 

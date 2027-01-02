@@ -1,8 +1,6 @@
 ---
 name: testing-automation-framework
-description: |
-  Build testing automation frameworks with CI.
-  TRIGGERS - Use when user needs help with testing-automation-framework related tasks.
+description: Build testing automation frameworks with CI. TRIGGERS - Use when user needs help with testing-automation-framework related tasks.
 category: Development
 version: 1.0
 ---

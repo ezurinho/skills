@@ -1,5 +1,5 @@
 ---
-name: "GitLab Stack Validator"
+name: stack-validator
 description: "Validates GitLab stack projects before deployment, ensuring proper architecture patterns, directory structure, secrets management, .env configuration, and Docker best practices. Use when users ask to validate a stack, check stack configuration, verify stack architecture, audit stack setup, or ensure stack deployment readiness."
 ---
 

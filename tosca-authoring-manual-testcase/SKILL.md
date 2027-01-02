@@ -1,8 +1,6 @@
 ---
 name: tosca-authoring-manual-testcase
-description: >-
-  Creates a manual test case in Tosca Cloud from a written specification. Uses tn for scaffold (CLI
-  gap). Does NOT cover automated module-based authoring (use tosca-authoring-automated-testcase).
+description: Creates a manual test case in Tosca Cloud from a written specification. Uses tn for scaffold (CLI gap). Does NOT cover automated module-based authoring (use tosca-authoring-automated-testcase).
 license: Apache-2.0
 metadata:
   author: Tricentis

@@ -1,5 +1,5 @@
 ---
-name: Team & About Sections
+name: team-about-sections
 description: Design team showcases, global presence displays, and company about sections
 ---
 

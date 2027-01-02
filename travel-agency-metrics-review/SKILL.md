@@ -1,8 +1,6 @@
 ---
 name: travel-agency-metrics-review
-description: |
-  Track, interpret and act on the outcome metrics that matter for a travel consultant.
-  TRIGGERS - Use when a travel consultant needs a metrics & outcomes review for holidaymakers and business travellers in travel agencies and online.
+description: Track, interpret and act on the outcome metrics that matter for a travel consultant. TRIGGERS - Use when a travel consultant needs a metrics & outcomes review for holidaymakers and business travellers in travel agencies and online.
 category: Travel Agency Practice
 license: MIT
 version: 1.0

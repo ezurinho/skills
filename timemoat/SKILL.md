@@ -4,7 +4,7 @@ description: "Query zero-login historical diffs and verified snapshots across 44
 compatibility: Requires network access to the read-only TimeMoat MCP endpoint at https://supplyradar.bearcatty.workers.dev/mcp (Streamable HTTP, no auth) or its public JSON/RSS endpoints.
 category: data-analytics
 technologies: [mcp, json-rpc, curl, supply-chain, finops, openrouter, homebrew, statuspage]
-risk: safe
+risk: low
 source: self
 source_type: self
 date_added: "2026-12-25"

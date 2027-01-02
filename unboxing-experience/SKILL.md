@@ -1,8 +1,6 @@
 ---
 name: unboxing-experience
-description: |
-  Design memorable unboxing experiences with packaging, inserts, and surprise elements.
-  TRIGGERS - Use when user needs help with unboxing-experience related tasks.
+description: Design memorable unboxing experiences with packaging, inserts, and surprise elements. TRIGGERS - Use when user needs help with unboxing-experience related tasks.
 category: Sales & Marketing
 version: 1.0
 ---

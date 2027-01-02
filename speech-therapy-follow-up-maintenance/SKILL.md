@@ -1,8 +1,6 @@
 ---
 name: speech-therapy-follow-up-maintenance
-description: |
-  Plan follow-up and maintenance so gains for children and adults with communication or swallowing difficulties are checked and sustained.
-  TRIGGERS - Use when a speech and language therapist needs a follow-up & maintenance schedule for children and adults with communication or swallowing difficulties in clinics, schools, hospital wards and homes.
+description: Plan follow-up and maintenance so gains for children and adults with communication or swallowing difficulties are checked and sustained. TRIGGERS - Use when a speech and language therapist needs a follow-up & maintenance schedule for children and adults with communication or swallowing difficulties in clinics, schools, hospital wards and homes.
 category: Speech & Language Therapy
 license: MIT
 version: 1.0

@@ -1,8 +1,6 @@
 ---
 name: strata-management-risk-assessment
-description: |
-  Identify, score and control the risks in work for lot owners, owners corporations and residents in residential complexes and management offices.
-  TRIGGERS - Use when a strata manager needs a risk assessment for lot owners, owners corporations and residents in residential complexes and management offices.
+description: Identify, score and control the risks in work for lot owners, owners corporations and residents in residential complexes and management offices. TRIGGERS - Use when a strata manager needs a risk assessment for lot owners, owners corporations and residents in residential complexes and management offices.
 category: Strata Management
 license: MIT
 version: 1.0

@@ -1,10 +1,6 @@
 ---
-name: twilio
-description: |
-  Twilio API integration with managed OAuth. SMS, voice calls, phone numbers, and communications.
-  Use this skill when users want to send SMS messages, make voice calls, manage phone numbers, or work with Twilio resources.
-  For other third party apps, use the api-gateway skill (https://clawhub.ai/byungkyu/api-gateway).
-  Requires network access and valid Maton API key.
+name: twilio-api
+description: Twilio API integration with managed OAuth. SMS, voice calls, phone numbers, and communications. Use this skill when users want to send SMS messages, make voice calls, manage phone numbers, or work with Twilio resources. For other third party apps, use the api-gateway skill (https://clawhub.ai/byungkyu/api-gateway). Requires network access and valid Maton API key.
 metadata:
   author: maton
   version: "1.0"

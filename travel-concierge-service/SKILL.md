@@ -1,8 +1,6 @@
 ---
 name: travel-concierge-service
-description: |
-  Design travel concierge services.
-  TRIGGERS - Use when user needs help with travel-concierge-service related tasks.
+description: Design travel concierge services. TRIGGERS - Use when user needs help with travel-concierge-service related tasks.
 category: Travel & Tourism
 version: 1.0
 ---

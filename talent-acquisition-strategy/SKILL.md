@@ -1,8 +1,6 @@
 ---
 name: talent-acquisition-strategy
-description: |
-  Design talent acquisition strategies.
-  TRIGGERS - Use when user needs help with talent-acquisition-strategy related tasks.
+description: Design talent acquisition strategies. TRIGGERS - Use when user needs help with talent-acquisition-strategy related tasks.
 category: HR & People
 version: 1.0
 ---

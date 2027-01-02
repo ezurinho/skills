@@ -1,8 +1,6 @@
 ---
 name: spectrum-management
-description: |
-  Design spectrum management strategies.
-  TRIGGERS - Use when user needs help with spectrum-management related tasks.
+description: Design spectrum management strategies. TRIGGERS - Use when user needs help with spectrum-management related tasks.
 category: Telecom
 version: 1.0
 ---

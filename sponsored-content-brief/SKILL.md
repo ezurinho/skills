@@ -1,8 +1,6 @@
 ---
 name: sponsored-content-brief
-description: |
-  Write sponsored content briefs with requirements.
-  TRIGGERS - Use when user needs help with sponsored-content-brief related tasks.
+description: Write sponsored content briefs with requirements. TRIGGERS - Use when user needs help with sponsored-content-brief related tasks.
 category: Content Creation
 version: 1.0
 ---

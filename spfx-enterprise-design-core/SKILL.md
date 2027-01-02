@@ -1,8 +1,6 @@
 ---
 name: spfx-enterprise-design-core
-description: >-
-  [MM] SPFx web parts/extensions core design guidance။ Layout, hierarchy,
-  commanding, text, empty states, responsive — SPFx UX တည်ဆောက်/review သည့်အခါ။
+description: "[MM] SPFx web parts/extensions core design guidance။ Layout, hierarchy, commanding, text, empty states, responsive — SPFx UX တည်ဆောက်/review သည့်အခါ။"
 ---
 
 # SPFx Enterprise Design Core

@@ -1,16 +1,6 @@
 ---
 name: ticket-refine
-description: >
-  Audits a draft ticket against the code and systems it will touch before it is
-  assigned, so its scope holds up when a developer starts: confirms the goal,
-  sends read-only investigators across every repo, doc, and ticket likely to
-  be involved, trims the extra scope they claim down to what the goal cannot be
-  met without, and recommends what to change in the ticket and what, if
-  anything, belongs in a separate one. Reads the ticket from Jira, GitHub, Notion,
-  a markdown file, or the prompt. Invoked as /medley-tools:ticket-refine, or when
-  the user asks to "refine this ticket", "review this ticket", "is this ticket
-  ready", "audit the scope of this ticket", "groom this ticket", or "what is
-  this ticket missing".
+description: "Audits a draft ticket against the code and systems it will touch before it is assigned, so its scope holds up when a developer starts: confirms the goal, sends read-only investigators across every repo, doc, and ticket likely to be involved, trims the extra scope they claim down to what the goal cannot be met without, and recommends what to change in the ticket and what, if anything, belongs in a separate one. Reads the ticket from Jira, GitHub, Notion, a markdown file, or the prompt. Invoked as /medley-tools:ticket-refine, or when the user asks to \"refine this ticket\", \"review this ticket\", \"is this ticket ready\", \"audit the scope of this ticket\", \"groom this ticket\", or \"what is this ticket missing\"."
 metadata:
   author: medley-tools
   version: 1.0.0

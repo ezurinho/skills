@@ -1,8 +1,6 @@
 ---
 name: tax-advisory-formal-report-writing
-description: |
-  Write formal reports as a tax adviser that stand up to scrutiny from any reader.
-  TRIGGERS - Use when a tax adviser needs a formal report writing for individuals and businesses planning their tax affairs in an accountancy or advisory firm.
+description: Write formal reports as a tax adviser that stand up to scrutiny from any reader. TRIGGERS - Use when a tax adviser needs a formal report writing for individuals and businesses planning their tax affairs in an accountancy or advisory firm.
 category: Tax Advisory
 license: MIT
 version: 1.0

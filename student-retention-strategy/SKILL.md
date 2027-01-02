@@ -1,8 +1,6 @@
 ---
 name: student-retention-strategy
-description: |
-  Design student retention strategies for institutions.
-  TRIGGERS - Use when user needs help with student-retention-strategy related tasks.
+description: Design student retention strategies for institutions. TRIGGERS - Use when user needs help with student-retention-strategy related tasks.
 category: Education
 version: 1.0
 ---

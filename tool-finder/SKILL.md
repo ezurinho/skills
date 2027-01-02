@@ -1,9 +1,7 @@
 ---
 coordination: exempt
 name: tool-finder
-description:
-  Use to find, compare, and recommend current tools, packages, libraries, CLIs, VSCode extensions, agent skills,
-  databases, or infrastructure options for a development task, including Swift for iOS/macOS and Kotlin for Android.
+description: Use to find, compare, and recommend current tools, packages, libraries, CLIs, VSCode extensions, agent skills, databases, or infrastructure options for a development task, including Swift for iOS/macOS and Kotlin for Android.
 ---
 
 # Tool Finder

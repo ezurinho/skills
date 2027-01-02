@@ -1,12 +1,6 @@
 ---
 name: "symphony-synergistic-multi-agent-planning"
-description: >
-  Orchestrate heterogeneous multi-agent MCTS planning for complex reasoning and search tasks.
-  Uses a pool of diverse LLM-based agents with distinct roles (planner, executor, verifier, reflector)
-  to generate diverse solution branches via Monte Carlo Tree Search, producing more robust plans
-  than any single-agent approach. Trigger phrases: "use SYMPHONY planning", "multi-agent MCTS",
-  "heterogeneous agent planning", "diverse rollout search", "synergistic planning agents",
-  "multi-model tree search"
+description: "Orchestrate heterogeneous multi-agent MCTS planning for complex reasoning and search tasks. Uses a pool of diverse LLM-based agents with distinct roles (planner, executor, verifier, reflector) to generate diverse solution branches via Monte Carlo Tree Search, producing more robust plans than any single-agent approach. Trigger phrases: \"use SYMPHONY planning\", \"multi-agent MCTS\", \"heterogeneous agent planning\", \"diverse rollout search\", \"synergistic planning agents\", \"multi-model tree search\""
 ---
 
 # SYMPHONY: Synergistic Multi-Agent Planning with Heterogeneous Language Model Assembly

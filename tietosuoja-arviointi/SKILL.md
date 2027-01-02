@@ -1,14 +1,6 @@
 ---
 name: tietosuoja-arviointi
-description: >
-  Henkilötietojen käsittelyn tietosuoja-arviointi: käsittelyperuste, käsittelyn
-  periaatteet ja vaikutustenarvioinnin (DPIA) tarve EU:n tietosuoja-asetuksen
-  (2016/679) ja kansallisen tietosuojalain (1050/2018) mukaan. Käytä tätä skilliä,
-  kun käyttäjä suunnittelee uutta henkilötietojen käsittelyä, järjestelmää, palvelua
-  tai rekisteriä ja kysyy, saako tietoja käsitellä, millä perusteella, tarvitaanko
-  vaikutustenarviointi (DPIA), onko kyse arkaluonteisista tiedoista, tai mainitsee
-  GDPR:n, tietosuojan, henkilötiedot, rekisterinpitäjän, käsittelijän, suostumuksen,
-  oikeutetun edun tai profiloinnin.
+description: "Henkilötietojen käsittelyn tietosuoja-arviointi: käsittelyperuste, käsittelyn periaatteet ja vaikutustenarvioinnin (DPIA) tarve EU:n tietosuoja-asetuksen (2016/679) ja kansallisen tietosuojalain (1050/2018) mukaan. Käytä tätä skilliä, kun käyttäjä suunnittelee uutta henkilötietojen käsittelyä, järjestelmää, palvelua tai rekisteriä ja kysyy, saako tietoja käsitellä, millä perusteella, tarvitaanko vaikutustenarviointi (DPIA), onko kyse arkaluonteisista tiedoista, tai mainitsee GDPR:n, tietosuojan, henkilötiedot, rekisterinpitäjän, käsittelijän, suostumuksen, oikeutetun edun tai profiloinnin."
 ---
 
 # Tietosuoja-arviointi — käsittelyperuste ja DPIA

@@ -1,14 +1,6 @@
 ---
 name: task-contracts
-description: >
-  How to define what success means for a robot task before writing the program: goal relations,
-  the verifier that judges each trial (and that the program cannot influence), unknown as a
-  legitimate outcome, budgets, resets, and which trials are for development and which are held
-  out. Use this skill whenever a robot task is requested or changes ("pick up the red block",
-  "stack these", "sort by colour", "make it wave", "put the tube in the rack"), before writing a
-  robot program, when someone asks "did it work?" about a robot run, when a run's success was
-  judged by the program itself or by eye, and when designing an evaluation or benchmark for a
-  robot. Pair with trial-evaluation for how many trials and how to report them.
+description: "How to define what success means for a robot task before writing the program: goal relations, the verifier that judges each trial (and that the program cannot influence), unknown as a legitimate outcome, budgets, resets, and which trials are for development and which are held out. Use this skill whenever a robot task is requested or changes (\"pick up the red block\", \"stack these\", \"sort by colour\", \"make it wave\", \"put the tube in the rack\"), before writing a robot program, when someone asks \"did it work?\" about a robot run, when a run's success was judged by the program itself or by eye, and when designing an evaluation or benchmark for a robot. Pair with trial-evaluation for how many trials and how to report them."
 ---
 
 # Task Contracts

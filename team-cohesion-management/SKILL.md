@@ -1,5 +1,5 @@
 ---
-name: 团队凝聚力管理
+name: team-cohesion-management
 description: 当担任团队领导且需要提升团队表现或凝聚力时使用。通过适当的活动和工作过程中的合作建立融洽的团队关系。
 ---
 

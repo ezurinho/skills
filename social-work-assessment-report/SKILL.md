@@ -1,8 +1,6 @@
 ---
 name: social-work-assessment-report
-description: |
-  Assess children, adults and families needing support and write a defensible findings report as a social worker.
-  TRIGGERS - Use when a social worker needs a assessment & findings report for children, adults and families needing support in local authority offices, homes and community settings.
+description: Assess children, adults and families needing support and write a defensible findings report as a social worker. TRIGGERS - Use when a social worker needs a assessment & findings report for children, adults and families needing support in local authority offices, homes and community settings.
 category: Social Work
 license: MIT
 version: 1.0

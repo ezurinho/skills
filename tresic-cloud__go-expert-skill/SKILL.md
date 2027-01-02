@@ -1,5 +1,5 @@
 ---
-name: go-expert
+name: tresic-cloud__go-expert-skill
 description: Expert guidance for Go (Golang) development following industry best practices. Use when writing Go code, reviewing PRs, bootstrapping new services, configuring linters, implementing observability, or troubleshooting Go applications. Covers SOLID principles, Gang of Four design patterns, domain-driven structure, error handling, context patterns, concurrency, testing, structured logging, health endpoints, and CI gates.
 license: MIT
 metadata:

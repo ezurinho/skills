@@ -1,12 +1,7 @@
 ---
-name: your-skill-name
-description: |
-  Brief description of what this skill does and when to trigger it.
+name: skill-template
+description: "Brief description of what this skill does and when to trigger it. TRIGGERS - Use this skill when: - Trigger condition 1 - Trigger condition 2 - Trigger condition 3"
   
-  TRIGGERS - Use this skill when:
-  - Trigger condition 1
-  - Trigger condition 2
-  - Trigger condition 3
 ---
 
 # Skill Name

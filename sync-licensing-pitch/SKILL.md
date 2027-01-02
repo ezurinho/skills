@@ -1,8 +1,6 @@
 ---
 name: sync-licensing-pitch
-description: |
-  Write sync licensing pitches for film and TV.
-  TRIGGERS - Use when user needs help with sync-licensing-pitch related tasks.
+description: Write sync licensing pitches for film and TV. TRIGGERS - Use when user needs help with sync-licensing-pitch related tasks.
 category: Music & Audio
 version: 1.0
 ---

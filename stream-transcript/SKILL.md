@@ -1,14 +1,6 @@
 ---
 name: stream-transcript
-description: >
-  Extract plaintext WebVTT transcripts and detect slide transitions from Microsoft Stream
-  (on SharePoint) video recordings. Use when the user wants to download, extract, or retrieve
-  a transcript/captions from a Microsoft Stream video, Teams meeting recording, or
-  SharePoint-hosted video. Also supports detecting slide changes and capturing screenshots.
-  Triggers: "get the transcript", "download transcript", "extract captions",
-  "stream transcript", "meeting recording transcript", "detect slides",
-  "capture slides", "slide transitions". Requires the Playwright MCP server for browser
-  authentication.
+description: "Extract plaintext WebVTT transcripts and detect slide transitions from Microsoft Stream (on SharePoint) video recordings. Use when the user wants to download, extract, or retrieve a transcript/captions from a Microsoft Stream video, Teams meeting recording, or SharePoint-hosted video. Also supports detecting slide changes and capturing screenshots. Triggers: \"get the transcript\", \"download transcript\", \"extract captions\", \"stream transcript\", \"meeting recording transcript\", \"detect slides\", \"capture slides\", \"slide transitions\". Requires the Playwright MCP server for browser authentication."
 ---
 
 # Stream Transcript & Slide Extractor

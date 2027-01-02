@@ -1,5 +1,5 @@
 ---
-name: sablier-vesting
+name: token-vesting
 description: Create and manage token vesting streams using the Sablier Lockup protocol (linear, dynamic, tranched).
 homepage: https://docs.sablier.com
 disable-model-invocation: true

@@ -1,5 +1,5 @@
 ---
-name: EDU-037-teacher-professional-development-plan
+name: teacher-professional-development-plan
 description: "Generated Analytical skill for Education. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

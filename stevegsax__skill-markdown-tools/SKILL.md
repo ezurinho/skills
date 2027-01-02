@@ -1,15 +1,6 @@
 ---
-name: markdown-tools
-description: >
-  Use local CLI tools for all markdown operations instead of writing custom scripts.
-  Applies whenever working with markdown files — linting, querying, extracting, transforming,
-  restructuring, converting formats, or generating documents from templates.
-  Trigger on: markdown linting, fixing markdown, extracting sections/headings/links/tables,
-  restructuring markdown, converting markdown to/from HTML/DOCX/PDF/RST/LaTeX,
-  querying markdown structure, generating documents from templates, TOC generation,
-  frontmatter extraction, markdown table manipulation, checking markdown style.
-  Even if the user doesn't say "markdown" explicitly, use this skill when the task involves
-  .md files, document conversion, or structured text processing that these tools handle.
+name: stevegsax__skill-markdown-tools
+description: "Use local CLI tools for all markdown operations instead of writing custom scripts. Applies whenever working with markdown files — linting, querying, extracting, transforming, restructuring, converting formats, or generating documents from templates. Trigger on: markdown linting, fixing markdown, extracting sections/headings/links/tables, restructuring markdown, converting markdown to/from HTML/DOCX/PDF/RST/LaTeX, querying markdown structure, generating documents from templates, TOC generation, frontmatter extraction, markdown table manipulation, checking markdown style. Even if the user doesn't say \"markdown\" explicitly, use this skill when the task involves .md files, document conversion, or structured text processing that these tools handle."
 allowed-tools: Bash(markdownlint-cli2 *), Bash(mq *), Bash(jinja2 *), Bash(pandoc *), Bash(git rev-parse *)
 ---
 

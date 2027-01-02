@@ -1,16 +1,6 @@
 ---
 name: sql-and-queries
-description: >-
-  Write SQL that is correct first and fast second, in any dialect: joins and
-  their row-multiplication traps, aggregation and GROUP BY, window functions,
-  CTEs and subqueries, NULL and three-valued logic, set operations, upserts,
-  pagination, transactions and locking in queries, reading query plans,
-  indexing for specific queries, fixing N+1 access from application code, and
-  safe parameterised queries. Use when writing or reviewing a query, a report,
-  or ORM code that generates SQL; when a query returns wrong counts or
-  duplicates; when a query is slow; when reading an EXPLAIN plan; or when
-  porting SQL between engines. For schema and table design use
-  database-design; for schema changes use database-migrations.
+description: "Write SQL that is correct first and fast second, in any dialect: joins and their row-multiplication traps, aggregation and GROUP BY, window functions, CTEs and subqueries, NULL and three-valued logic, set operations, upserts, pagination, transactions and locking in queries, reading query plans, indexing for specific queries, fixing N+1 access from application code, and safe parameterised queries. Use when writing or reviewing a query, a report, or ORM code that generates SQL; when a query returns wrong counts or duplicates; when a query is slow; when reading an EXPLAIN plan; or when porting SQL between engines. For schema and table design use database-design; for schema changes use database-migrations."
 metadata:
   category: development
   related: database-design, database-migrations, performance-optimization, backend-development, data-analysis, secure-coding, debugging

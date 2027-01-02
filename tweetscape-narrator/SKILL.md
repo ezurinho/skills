@@ -1,9 +1,6 @@
 ---
 name: tweetscape-narrator
-description: |
-  David Attenborough-style nature documentary narration of social media feeds.
-  Fetches posts from Bluesky, analyzes the "digital ecosystem," generates narration,
-  synthesizes voice with ElevenLabs, and renders a documentary-style video with Remotion.
+description: David Attenborough-style nature documentary narration of social media feeds. Fetches posts from Bluesky, analyzes the "digital ecosystem," generates narration, synthesizes voice with ElevenLabs, and renders a documentary-style video with Remotion.
 compatibility: Created for Zo Computer
 metadata:
   author: rc2.zo.computer

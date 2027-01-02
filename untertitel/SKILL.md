@@ -1,9 +1,6 @@
 ---
 name: untertitel
-description: >-
-  Die Untertitel. Brennt große, gut lesbare Untertitel Wort für Wort in einen Clip ein,
-  deutsch oder englisch. Nutze ihn, wenn der Nutzer sagt "Untertitel", "Captions einbrennen",
-  "Wort für Wort", "Text im Clip" oder einen geschnittenen Clip aus gta6/clips gibt.
+description: Die Untertitel. Brennt große, gut lesbare Untertitel Wort für Wort in einen Clip ein, deutsch oder englisch. Nutze ihn, wenn der Nutzer sagt "Untertitel", "Captions einbrennen", "Wort für Wort", "Text im Clip" oder einen geschnittenen Clip aus gta6/clips gibt.
 argument-hint: "[Clip-Datei, Sprache]"
 ---
 

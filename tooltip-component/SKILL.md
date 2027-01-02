@@ -1,5 +1,5 @@
 ---
-name: WEB-079-tooltip-component
+name: tooltip-component
 description: "Generated Conversational skill for Web Development. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

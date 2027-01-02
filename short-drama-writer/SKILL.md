@@ -1,6 +1,6 @@
 ---
 version: "2.0.0"
-name: Short Drama Writer
+name: short-drama-writer
 description: "Draft vertical short drama scripts with plot and character design. Use when writing episodes, outlining arcs, crafting hooks, designing cliffhangers."
 author: BytesAgain
 homepage: https://bytesagain.com

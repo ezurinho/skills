@@ -1,8 +1,6 @@
 ---
 name: sports-photography-plan
-description: |
-  Plan sports photography coverage.
-  TRIGGERS - Use when user needs help with sports-photography-plan related tasks.
+description: Plan sports photography coverage. TRIGGERS - Use when user needs help with sports-photography-plan related tasks.
 category: Photography
 version: 1.0
 ---

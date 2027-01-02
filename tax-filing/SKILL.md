@@ -1,14 +1,6 @@
 ---
 name: tax-filing
-description: >
-  End-to-end corporate and personal tax preparation: data gathering from Xero/bank statements/Gmail/Obsidian/Google Drive,
-  P&L generation, IRS compliance analysis, tax calculation, document staging, and payment guidance.
-  Use this skill when the user mentions tax filing, tax preparation, P&L report, Form 1120, Form 1040, 
-  corporate tax, personal tax return, Sorsher, accountant meeting, tax deadline, estimated tax payment,
-  IRS payment, extension filing, 1099, W-2, bank statement analysis for taxes, constructive dividends,
-  home office deduction, or any tax-year financial preparation. Also activate when the user wants to
-  analyze business expenses, calculate tax liability, prepare audit documentation, or generate invoices
-  for foreign contractors. This skill handles both C-Corp (Form 1120) and personal MFJ (Form 1040) returns.
+description: "End-to-end corporate and personal tax preparation: data gathering from Xero/bank statements/Gmail/Obsidian/Google Drive, P&L generation, IRS compliance analysis, tax calculation, document staging, and payment guidance. Use this skill when the user mentions tax filing, tax preparation, P&L report, Form 1120, Form 1040, corporate tax, personal tax return, Sorsher, accountant meeting, tax deadline, estimated tax payment, IRS payment, extension filing, 1099, W-2, bank statement analysis for taxes, constructive dividends, home office deduction, or any tax-year financial preparation. Also activate when the user wants to analyze business expenses, calculate tax liability, prepare audit documentation, or generate invoices for foreign contractors. This skill handles both C-Corp (Form 1120) and personal MFJ (Form 1040) returns."
 version: 1.0.2
 metadata:
   version: 1.0.2

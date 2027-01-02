@@ -1,4 +1,5 @@
 ---
+name: task-tracking
 description: Automatic todo list creation and tracking for complex tasks. Activates when tasks have 3+ steps, user provides multiple items, or work requires careful planning. Ensures progress visibility and prevents forgotten steps.
 triggers:
   - complex task

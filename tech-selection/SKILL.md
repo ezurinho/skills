@@ -1,11 +1,6 @@
 ---
 name: tech-selection
-description: >-
-  Gated checklist to choose or review a library, framework, storage, data format, model,
-  build-vs-buy or architecture. Run favorites-search before external research when installed.
-  Compare candidates and trade-offs; select within authorization or return user-owned choices.
-  Use for 用哪个 / 选什么框架 / 要不要自建 / A 还是 B / 这个方案行不行 and before committing to one.
-  Research reports → deep-research.
+description: Gated checklist to choose or review a library, framework, storage, data format, model, build-vs-buy or architecture. Run favorites-search before external research when installed. Compare candidates and trade-offs; select within authorization or return user-owned choices. Use for 用哪个 / 选什么框架 / 要不要自建 / A 还是 B / 这个方案行不行 and before committing to one. Research reports → deep-research.
 argument-hint: "<decision to make>"
 ---
 

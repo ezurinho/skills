@@ -1,8 +1,6 @@
 ---
 name: terms-of-service-writer
-description: |
-  Create terms of service drafts for digital products and services.
-  TRIGGERS - Use when user wants terms of service, terms and conditions, or user agreements.
+description: Create terms of service drafts for digital products and services. TRIGGERS - Use when user wants terms of service, terms and conditions, or user agreements.
 ---
 
 # Terms of Service Writer

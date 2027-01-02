@@ -1,8 +1,6 @@
 ---
 name: social-innovation-lab
-description: |
-  Design social innovation labs.
-  TRIGGERS - Use when user needs help with social-innovation-lab related tasks.
+description: Design social innovation labs. TRIGGERS - Use when user needs help with social-innovation-lab related tasks.
 category: Social Impact
 version: 1.0
 ---

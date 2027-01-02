@@ -1,8 +1,6 @@
 ---
 name: spa-menu-designer
-description: |
-  Design spa service menus with pricing and descriptions.
-  TRIGGERS - Use when user needs help with spa-menu-designer related tasks.
+description: Design spa service menus with pricing and descriptions. TRIGGERS - Use when user needs help with spa-menu-designer related tasks.
 category: Beauty & Wellness
 version: 1.0
 ---

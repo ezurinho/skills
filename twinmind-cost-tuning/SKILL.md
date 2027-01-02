@@ -1,15 +1,10 @@
 ---
 name: twinmind-cost-tuning
-description: 'Optimize TwinMind costs across Free, Pro ($10/mo), and Enterprise tiers
-  with usage monitoring and tier selection guidance.
+description: "'Optimize TwinMind costs across Free, Pro ($10/mo), and Enterprise tiers with usage monitoring and tier selection guidance. Use when implementing cost tuning, or managing TwinMind meeting AI operations. Trigger with phrases like \"twinmind cost tuning\", \"twinmind cost tuning\". '"
 
-  Use when implementing cost tuning,
 
-  or managing TwinMind meeting AI operations.
 
-  Trigger with phrases like "twinmind cost tuning", "twinmind cost tuning".
 
-  '
 allowed-tools: Read, Write, Edit, Bash(npm:*), Bash(curl:*), Grep
 version: 1.15.0
 license: MIT

@@ -1,5 +1,5 @@
 ---
-name: bingx-sub-account
+name: sub-account
 description: Use when the user asks to create or list BingX sub-accounts, freeze or unfreeze accounts, transfer assets, or query deposits or API key metadata. Guide users to the official console to create, edit, or delete sub-account API keys.
 ---
 

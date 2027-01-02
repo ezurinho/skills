@@ -1,5 +1,5 @@
 ---
-name: transcript-topic-scanner
+name: transcript-analysis-topic-scanner
 description: Analyze an event or conference keynote transcript and recommend the best newsletter topic. Scans the transcript for the strongest material, then outputs one recommended angle plus a couple of alternates as a topic brief. Say "scan this transcript for a newsletter topic", "analyze this keynote transcript", "what should I write about from this talk", "find the newsletter angle in this transcript", or "run the topic scanner".
 user-invocable: true
 ---

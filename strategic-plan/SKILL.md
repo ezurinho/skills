@@ -1,8 +1,6 @@
 ---
 name: strategic-plan
-description: |
-  Develop strategic plans with vision and goals.
-  TRIGGERS - Use when user needs help with strategic-plan related tasks.
+description: Develop strategic plans with vision and goals. TRIGGERS - Use when user needs help with strategic-plan related tasks.
 category: Operations
 version: 1.0
 ---

@@ -1,5 +1,5 @@
 ---
-name: unslop
+name: theclaymethod__unslop
 description: Edit or audit prose for AI writing patterns. Use when someone wants to humanize a draft, remove slop, flag robotic phrasing, or learn and write in an author's voice.
 license: MIT
 user-invocable: true

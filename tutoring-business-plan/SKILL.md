@@ -1,8 +1,6 @@
 ---
 name: tutoring-business-plan
-description: |
-  Create tutoring business plans with services.
-  TRIGGERS - Use when user needs help with tutoring-business-plan related tasks.
+description: Create tutoring business plans with services. TRIGGERS - Use when user needs help with tutoring-business-plan related tasks.
 category: Childcare
 version: 1.0
 ---

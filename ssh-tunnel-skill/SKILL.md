@@ -1,5 +1,5 @@
 ---
-name: ssh-tunnel
+name: ssh-tunnel-skill
 description: Automatically discover and safely prepare SSH transport for MCP endpoints on a LAN. Check/install/enable OS-native SSH tools on the local host, connect clients, validate tools/list, and optionally use local Ollama for diagnostics.
 ---
 

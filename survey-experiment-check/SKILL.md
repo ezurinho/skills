@@ -1,5 +1,5 @@
 ---
-name: survey-experiment-eval
+name: survey-experiment-check
 description: Evaluates survey experiment designs for economics research. Produces a structured diagnostic report covering identification, randomization, power, survey instrument quality, demand effects, ethics, pre-registration, and analysis plan. Use this skill whenever the user describes a survey experiment, shares a pre-analysis plan, uploads a survey instrument or Qualtrics file, asks "does this design work", "review my experiment", "what's wrong with this RCT", "check my survey experiment", "evaluate my experimental design", "audit my design", or discusses any planned or ongoing survey-based randomized experiment in an economics or political economy context. Also trigger when the user shares treatment arm descriptions, experimental vignettes, or asks about power calculations for a survey experiment. Trigger even for partial designs - the skill handles incomplete information gracefully by flagging what's missing.
 ---
 

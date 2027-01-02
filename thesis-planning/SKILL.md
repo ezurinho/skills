@@ -1,13 +1,6 @@
 ---
 name: thesis-planning
-description: >
-  Staged planning process for a thesis or academic research document - from
-  exploratory reading through a research question, a thematic literature map,
-  a working table of contents, per-chapter drafting, and reverse-outline
-  verification. Use when the user is planning or advancing a thesis,
-  dissertation, or research monograph. Do NOT use for fiction, business
-  reports, short papers, or single-article writing - those need a different
-  planning shape.
+description: Staged planning process for a thesis or academic research document - from exploratory reading through a research question, a thematic literature map, a working table of contents, per-chapter drafting, and reverse-outline verification. Use when the user is planning or advancing a thesis, dissertation, or research monograph. Do NOT use for fiction, business reports, short papers, or single-article writing - those need a different planning shape.
 ---
 
 # Thesis Planning

@@ -1,8 +1,6 @@
 ---
 name: sommelier-services-quality-audit
-description: |
-  Audit the quality of sommelier work in restaurants and wine merchants and drive measurable improvement.
-  TRIGGERS - Use when a sommelier needs a quality audit for restaurant guests and hospitality businesses in restaurants and wine merchants.
+description: Audit the quality of sommelier work in restaurants and wine merchants and drive measurable improvement. TRIGGERS - Use when a sommelier needs a quality audit for restaurant guests and hospitality businesses in restaurants and wine merchants.
 category: Sommelier Services
 license: MIT
 version: 1.0

@@ -1,10 +1,6 @@
 ---
 name: smoothsend-gasless
-description:
-  "How to sponsor gas fees for Aptos dApp users using SmoothSend. Paid commercial service: free on testnet, credit-based
-  on mainnet. Covers 3-line wallet adapter integration (transactionSubmitter), Script Composer for fee-in-token
-  stablecoin transfers. Triggers on: 'gasless', 'sponsor gas', 'users pay no APT', 'transactionSubmitter', 'SmoothSend',
-  'fee payer', 'pay gas for users', 'no gas required'."
+description: "How to sponsor gas fees for Aptos dApp users using SmoothSend. Paid commercial service: free on testnet, credit-based on mainnet. Covers 3-line wallet adapter integration (transactionSubmitter), Script Composer for fee-in-token stablecoin transfers. Triggers on: 'gasless', 'sponsor gas', 'users pay no APT', 'transactionSubmitter', 'SmoothSend', 'fee payer', 'pay gas for users', 'no gas required'."
 metadata:
   author: ivedmohan
   version: "1.0"

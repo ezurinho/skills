@@ -1,12 +1,6 @@
 ---
 name: tech-product-landing
-description: >
-  Build production-grade landing pages for software/CLI tools, developer libraries, and technical products.
-  Uses the "Maxsim-style" design system: dark theme, blue accent glows, framer-motion animations, geometric
-  hero grid, marquee tech stack, tabbed docs, and timeline how-it-works sections.
-  Trigger when user says "create a landing page for my software", "build a product site", "make a landing page
-  like maxsim-flutter", "developer landing page", or "CLI tool website". Stack: Vite + React + TypeScript +
-  Tailwind CSS v4 + Framer Motion + Lucide React.
+description: "Build production-grade landing pages for software/CLI tools, developer libraries, and technical products. Uses the \"Maxsim-style\" design system: dark theme, blue accent glows, framer-motion animations, geometric hero grid, marquee tech stack, tabbed docs, and timeline how-it-works sections. Trigger when user says \"create a landing page for my software\", \"build a product site\", \"make a landing page like maxsim-flutter\", \"developer landing page\", or \"CLI tool website\". Stack: Vite + React + TypeScript + Tailwind CSS v4 + Framer Motion + Lucide React."
 ---
 
 # Tech Product Landing Page

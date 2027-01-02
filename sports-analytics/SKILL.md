@@ -1,8 +1,6 @@
 ---
 name: sports-analytics
-description: |
-  Apply sports analytics for performance insights.
-  TRIGGERS - Use when user needs help with sports-analytics related tasks.
+description: Apply sports analytics for performance insights. TRIGGERS - Use when user needs help with sports-analytics related tasks.
 category: Sports & Fitness
 version: 1.0
 ---

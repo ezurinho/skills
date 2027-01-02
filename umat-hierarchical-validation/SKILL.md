@@ -1,7 +1,6 @@
 ---
 name: umat-hierarchical-validation
-description: |
-  当用户要验证/验收 UMAT、设计 verification/benchmark matrix，或把 INP fixture、JOB_COMPLETED、ODB/cloud plot 当成通过证据时调用。建立命题级 evidence ledger，按 SHA-256 去重并沿算子→材料点→单元体→离散/切线→边值问题推进。单一语法/数据流故障或仅 DDSDDE 审计不用；最小复现若先出现 UMAT 语义偏差交 `umat-semantic-debugging`，切线专项交 `ddsdde-finite-difference-audit`。
+description: 当用户要验证/验收 UMAT、设计 verification/benchmark matrix，或把 INP fixture、JOB_COMPLETED、ODB/cloud plot 当成通过证据时调用。建立命题级 evidence ledger，按 SHA-256 去重并沿算子→材料点→单元体→离散/切线→边值问题推进。单一语法/数据流故障或仅 DDSDDE 审计不用；最小复现若先出现 UMAT 语义偏差交 `umat-semantic-debugging`，切线专项交 `ddsdde-finite-difference-audit`。
 ---
 
 # UMAT 从原子模块到边值问题的分层验证矩阵

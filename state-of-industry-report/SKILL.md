@@ -1,8 +1,6 @@
 ---
 name: state-of-industry-report
-description: |
-  Create state of industry report templates.
-  TRIGGERS - Use when user needs help with state-of-industry-report related tasks.
+description: Create state of industry report templates. TRIGGERS - Use when user needs help with state-of-industry-report related tasks.
 category: Content Creation
 version: 1.0
 ---

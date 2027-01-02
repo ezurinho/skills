@@ -1,8 +1,6 @@
 ---
 name: social-work-new-client-onboarding
-description: |
-  Onboard children, adults and families needing support smoothly into a social worker's service in local authority offices, homes and community settings.
-  TRIGGERS - Use when a social worker needs a new client onboarding pack for children, adults and families needing support in local authority offices, homes and community settings.
+description: Onboard children, adults and families needing support smoothly into a social worker's service in local authority offices, homes and community settings. TRIGGERS - Use when a social worker needs a new client onboarding pack for children, adults and families needing support in local authority offices, homes and community settings.
 category: Social Work
 license: MIT
 version: 1.0

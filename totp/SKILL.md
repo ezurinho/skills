@@ -1,11 +1,7 @@
 ---
 name: totp
 version: 1.0.0
-description: >
-  TOTP (RFC 6238) time-based one-time password reference. Covers
-  algorithm internals, Python pyotp/Node.js otpauth/Go implementation,
-  otpauth:// URI format, QR code generation, backup codes, rate
-  limiting, security best practices, and database schema.
+description: TOTP (RFC 6238) time-based one-time password reference. Covers algorithm internals, Python pyotp/Node.js otpauth/Go implementation, otpauth:// URI format, QR code generation, backup codes, rate limiting, security best practices, and database schema.
 author: BytesAgain
 homepage: https://bytesagain.com
 source: https://github.com/bytesagain/ai-skills

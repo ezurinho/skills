@@ -1,20 +1,6 @@
 ---
 name: unbranded-products-in-category
-description: >
-  Finds products with no brand (unbranded / no-name / generic) in one category on
-  JoomPulse — Mercado Livre (Brasil) or Shopee Brasil: an opening for your own brand
-  / private label, where buyers aren't brand-anchored. Asks for a marketplace and a
-  category, ranks the no-brand listings by estimated demand, and returns a product
-  table. Triggers: "unbranded products", "products without a
-  brand", "private-label opportunities", "unbranded products on Shopee"; pt-BR
-  "produtos sem marca", "genéricos que vendem", "oportunidade de marca própria",
-  "produtos sem marca na Shopee". Ask which marketplace when unclear; never mix the
-  two. Sales and revenue are JoomPulse estimates, not real transactions; price,
-  rating and reviews are real. On Shopee the unbranded set is a lower bound. NOT for
-  ranking brands (use top-brand-position-tracker), new listings (use
-  new-growing-products-in-category), high-demand low-rated products (use
-  high-demand-low-quality-finder), or niches without platinum sellers (use
-  uncontested-niche-finder).
+description: "Finds products with no brand (unbranded / no-name / generic) in one category on JoomPulse — Mercado Livre (Brasil) or Shopee Brasil: an opening for your own brand / private label, where buyers aren't brand-anchored. Asks for a marketplace and a category, ranks the no-brand listings by estimated demand, and returns a product table. Triggers: \"unbranded products\", \"products without a brand\", \"private-label opportunities\", \"unbranded products on Shopee\"; pt-BR \"produtos sem marca\", \"genéricos que vendem\", \"oportunidade de marca própria\", \"produtos sem marca na Shopee\". Ask which marketplace when unclear; never mix the two. Sales and revenue are JoomPulse estimates, not real transactions; price, rating and reviews are real. On Shopee the unbranded set is a lower bound. NOT for ranking brands (use top-brand-position-tracker), new listings (use new-growing-products-in-category), high-demand low-rated products (use high-demand-low-quality-finder), or niches without platinum sellers (use uncontested-niche-finder)."
 ---
 
 # Unbranded Products In Category

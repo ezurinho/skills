@@ -1,8 +1,6 @@
 ---
 name: strata-management-records-documentation
-description: |
-  Create and maintain accurate, auditable records for work with lot owners, owners corporations and residents.
-  TRIGGERS - Use when a strata manager needs a records & documentation for lot owners, owners corporations and residents in residential complexes and management offices.
+description: Create and maintain accurate, auditable records for work with lot owners, owners corporations and residents. TRIGGERS - Use when a strata manager needs a records & documentation for lot owners, owners corporations and residents in residential complexes and management offices.
 category: Strata Management
 license: MIT
 version: 1.0

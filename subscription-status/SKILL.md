@@ -1,5 +1,5 @@
 ---
-name: "subscription_status"
+name: subscription-status
 description: "Answer questions about the user's Muse subscription, account or plan, current tier, usage, credits, remaining balance, quota, usage or rate limits, billing, reset timing, available subscription tiers, plan prices and costs, upgrades, or the subscription product catalog."
 metadata: { "includeInPrompt": true }
 ---

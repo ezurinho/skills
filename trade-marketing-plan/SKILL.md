@@ -1,8 +1,6 @@
 ---
 name: trade-marketing-plan
-description: |
-  Design trade marketing.
-  TRIGGERS - Use when user needs help with trade-marketing-plan related tasks.
+description: Design trade marketing. TRIGGERS - Use when user needs help with trade-marketing-plan related tasks.
 category: Skilled Trades
 version: 1.0
 ---

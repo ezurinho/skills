@@ -1,8 +1,6 @@
 ---
 name: travel-agency-case-conference-notes
-description: |
-  Prepare for, contribute to and record case conferences and multi-professional meetings.
-  TRIGGERS - Use when a travel consultant needs a case conference & meeting notes for holidaymakers and business travellers in travel agencies and online.
+description: Prepare for, contribute to and record case conferences and multi-professional meetings. TRIGGERS - Use when a travel consultant needs a case conference & meeting notes for holidaymakers and business travellers in travel agencies and online.
 category: Travel Agency Practice
 license: MIT
 version: 1.0

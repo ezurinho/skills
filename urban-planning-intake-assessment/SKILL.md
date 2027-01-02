@@ -1,8 +1,6 @@
 ---
 name: urban-planning-intake-assessment
-description: |
-  Run a structured intake and initial assessment for developers, councils and communities in planning departments and consultancy offices.
-  TRIGGERS - Use when a town planner needs a intake & initial assessment for developers, councils and communities in planning departments and consultancy offices.
+description: Run a structured intake and initial assessment for developers, councils and communities in planning departments and consultancy offices. TRIGGERS - Use when a town planner needs a intake & initial assessment for developers, councils and communities in planning departments and consultancy offices.
 category: Urban Planning
 license: MIT
 version: 1.0

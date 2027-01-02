@@ -1,10 +1,6 @@
 ---
 name: toscactl-reference
-description: >
-  Use when the user mentions Tosca, toscactl, test automation, playlists,
-  test cases, modules, workspaces, or any Tricentis Tosca Cloud concepts.
-  Provides the full toscactl CLI reference for answering questions and
-  using the tool correctly.
+description: Use when the user mentions Tosca, toscactl, test automation, playlists, test cases, modules, workspaces, or any Tricentis Tosca Cloud concepts. Provides the full toscactl CLI reference for answering questions and using the tool correctly.
 user-invocable: false
 allowed-tools: Bash(toscactl *)
 ---

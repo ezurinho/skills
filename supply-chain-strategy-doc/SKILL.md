@@ -1,8 +1,6 @@
 ---
 name: supply-chain-strategy-doc
-description: |
-  Write supply chain strategy documents.
-  TRIGGERS - Use when user needs help with supply-chain-strategy-doc related tasks.
+description: Write supply chain strategy documents. TRIGGERS - Use when user needs help with supply-chain-strategy-doc related tasks.
 category: Supply Chain
 version: 1.0
 ---

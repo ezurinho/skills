@@ -1,8 +1,6 @@
 ---
 name: sommelier-services-records-documentation
-description: |
-  Create and maintain accurate, auditable records for work with restaurant guests and hospitality businesses.
-  TRIGGERS - Use when a sommelier needs a records & documentation for restaurant guests and hospitality businesses in restaurants and wine merchants.
+description: Create and maintain accurate, auditable records for work with restaurant guests and hospitality businesses. TRIGGERS - Use when a sommelier needs a records & documentation for restaurant guests and hospitality businesses in restaurants and wine merchants.
 category: Sommelier Services
 license: MIT
 version: 1.0

@@ -1,8 +1,6 @@
 ---
 name: solar-energy-new-client-onboarding
-description: |
-  Onboard homeowners, businesses and energy companies smoothly into a solar PV engineer's service in rooftops, solar farms and offices.
-  TRIGGERS - Use when a solar PV engineer needs a new client onboarding pack for homeowners, businesses and energy companies in rooftops, solar farms and offices.
+description: Onboard homeowners, businesses and energy companies smoothly into a solar PV engineer's service in rooftops, solar farms and offices. TRIGGERS - Use when a solar PV engineer needs a new client onboarding pack for homeowners, businesses and energy companies in rooftops, solar farms and offices.
 category: Solar Energy
 license: MIT
 version: 1.0

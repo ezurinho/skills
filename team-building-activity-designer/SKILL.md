@@ -1,5 +1,5 @@
 ---
-name: HR-088-team-building-activity-designer
+name: team-building-activity-designer
 description: "Generated Agentic skill for Human Resources. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

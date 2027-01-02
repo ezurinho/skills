@@ -1,12 +1,6 @@
 ---
 name: spec-and-ship
-description: >-
-  Use when building, adding, or significantly changing any non-trivial feature,
-  system, refactor, integration, or migration that will be built out through
-  Agent Orchestrator (AO) workers. Also triggers on "interview me", "ask me
-  questions first", "help me spec this out", "I want to build X", "let's plan Y
-  before we code", or handing over a spec doc / PRD / design brief to start work.
-  Skip for bug fixes, one-liners, and cosmetic tweaks.
+description: Use when building, adding, or significantly changing any non-trivial feature, system, refactor, integration, or migration that will be built out through Agent Orchestrator (AO) workers. Also triggers on "interview me", "ask me questions first", "help me spec this out", "I want to build X", "let's plan Y before we code", or handing over a spec doc / PRD / design brief to start work. Skip for bug fixes, one-liners, and cosmetic tweaks.
 ---
 
 # Spec and Ship

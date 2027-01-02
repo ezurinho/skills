@@ -1,8 +1,6 @@
 ---
 name: strata-management-follow-up-maintenance
-description: |
-  Plan follow-up and maintenance so gains for lot owners, owners corporations and residents are checked and sustained.
-  TRIGGERS - Use when a strata manager needs a follow-up & maintenance schedule for lot owners, owners corporations and residents in residential complexes and management offices.
+description: Plan follow-up and maintenance so gains for lot owners, owners corporations and residents are checked and sustained. TRIGGERS - Use when a strata manager needs a follow-up & maintenance schedule for lot owners, owners corporations and residents in residential complexes and management offices.
 category: Strata Management
 license: MIT
 version: 1.0

@@ -1,8 +1,6 @@
 ---
 name: strata-management-client-explanation
-description: |
-  Explain complex strata manager matters to lot owners, owners corporations and residents in plain, honest language.
-  TRIGGERS - Use when a strata manager needs a client explanation & communication guide for lot owners, owners corporations and residents in residential complexes and management offices.
+description: Explain complex strata manager matters to lot owners, owners corporations and residents in plain, honest language. TRIGGERS - Use when a strata manager needs a client explanation & communication guide for lot owners, owners corporations and residents in residential complexes and management offices.
 category: Strata Management
 license: MIT
 version: 1.0

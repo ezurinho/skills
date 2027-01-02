@@ -1,15 +1,6 @@
 ---
 name: team-multiplier
-description: >
-  Assess whether your leadership behaviors amplify or diminish your team using
-  Liz Wiseman's Multipliers framework. Use when a leader asks "am I a good
-  manager", "why isn't my team performing at their potential", "I feel like I'm
-  doing all the thinking for my team", "my team seems dependent on me", "I want
-  to be a better leader", "how do I empower my people", or "my team is smart but
-  underperforming". Also trigger when someone describes always having the best
-  ideas in the room, team members not taking initiative, reports waiting for
-  direction before acting, or a leader who feels exhausted from carrying the team.
-  Diminisher patterns are often invisible to the leader exhibiting them.
+description: Assess whether your leadership behaviors amplify or diminish your team using Liz Wiseman's Multipliers framework. Use when a leader asks "am I a good manager", "why isn't my team performing at their potential", "I feel like I'm doing all the thinking for my team", "my team seems dependent on me", "I want to be a better leader", "how do I empower my people", or "my team is smart but underperforming". Also trigger when someone describes always having the best ideas in the room, team members not taking initiative, reports waiting for direction before acting, or a leader who feels exhausted from carrying the team. Diminisher patterns are often invisible to the leader exhibiting them.
 ---
 
 ## Overview

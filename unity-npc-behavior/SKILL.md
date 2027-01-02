@@ -1,10 +1,6 @@
 ---
 name: unity-npc-behavior
-description: >
-  Unity NPC behavior design-to-code translation. Perception system architecture,
-  decision layer patterns, action execution pipeline, faction & relationship systems,
-  NPC memory & forgetting, crowd & squad coordination. DESIGN INTENT format:
-  INTENT/WRONG/RIGHT/SCAFFOLD/DESIGN HOOK. Based on Unity 6.3 LTS.
+description: "Unity NPC behavior design-to-code translation. Perception system architecture, decision layer patterns, action execution pipeline, faction & relationship systems, NPC memory & forgetting, crowd & squad coordination. DESIGN INTENT format: INTENT/WRONG/RIGHT/SCAFFOLD/DESIGN HOOK. Based on Unity 6.3 LTS."
 globs:
   - "**/*.cs"
   - "**/*.asset"

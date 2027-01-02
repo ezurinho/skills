@@ -1,13 +1,6 @@
 ---
 name: simplify-db-schema
-description:
-  Review and simplify a database schema — inconsistent naming, dead columns and
-  indexes, missing constraints, wrong types, junk-drawer JSONB, drifting
-  denormalized copies. Use when asked to audit, clean up, simplify, or pay down
-  tech debt in a Postgres schema, or to find unused columns and indexes, missing
-  foreign keys, or tables that should be merged. Produces a findings document,
-  unapplied migration files, and app-code diffs; never applies a migration and
-  never edits code.
+description: Review and simplify a database schema — inconsistent naming, dead columns and indexes, missing constraints, wrong types, junk-drawer JSONB, drifting denormalized copies. Use when asked to audit, clean up, simplify, or pay down tech debt in a Postgres schema, or to find unused columns and indexes, missing foreign keys, or tables that should be merged. Produces a findings document, unapplied migration files, and app-code diffs; never applies a migration and never edits code.
 ---
 
 # Simplify DB Schema

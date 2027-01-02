@@ -1,7 +1,6 @@
 ---
 name: sql-atomic-conversion
-description: Single SQL dialect conversion skill. The agent autonomously analyzes SQL semantics and browses rules by category, suitable for non-nested simple SQL.
-  For complex SQL (multi-level nesting requiring recursive decomposition), use the sql-conversion skill instead.
+description: Single SQL dialect conversion skill. The agent autonomously analyzes SQL semantics and browses rules by category, suitable for non-nested simple SQL. For complex SQL (multi-level nesting requiring recursive decomposition), use the sql-conversion skill instead.
 ---
 
 # Single SQL Dialect Conversion

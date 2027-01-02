@@ -1,9 +1,6 @@
 ---
 name: stock-screener
-description: >-
-  Screen stocks by fundamental and technical criteria using EODHD screener —
-  filter by market cap, P/E, dividend yield, sector, signals, and more.
-  Use when the user wants to find stocks matching specific criteria.
+description: Screen stocks by fundamental and technical criteria using EODHD screener — filter by market cap, P/E, dividend yield, sector, signals, and more. Use when the user wants to find stocks matching specific criteria.
 version: 0.4.0
 ---
 

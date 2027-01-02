@@ -1,8 +1,6 @@
 ---
 name: sommelier-services-new-client-onboarding
-description: |
-  Onboard restaurant guests and hospitality businesses smoothly into a sommelier's service in restaurants and wine merchants.
-  TRIGGERS - Use when a sommelier needs a new client onboarding pack for restaurant guests and hospitality businesses in restaurants and wine merchants.
+description: Onboard restaurant guests and hospitality businesses smoothly into a sommelier's service in restaurants and wine merchants. TRIGGERS - Use when a sommelier needs a new client onboarding pack for restaurant guests and hospitality businesses in restaurants and wine merchants.
 category: Sommelier Services
 license: MIT
 version: 1.0

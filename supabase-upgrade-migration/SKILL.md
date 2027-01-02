@@ -1,10 +1,6 @@
 ---
 name: supabase-upgrade-migration
-description: "Upgrade Supabase SDK and CLI versions with breaking-change detection\
-  \ and automated code migration.\nUse when upgrading @supabase/supabase-js (v1\u2192\
-  v2 or minor bumps), migrating auth/realtime/storage\nAPIs, or updating the Supabase\
-  \ CLI. Trigger with phrases like \"upgrade supabase\",\n\"supabase breaking changes\"\
-  , \"migrate supabase v2\", \"update supabase SDK\".\n"
+description: "\"Upgrade Supabase SDK and CLI versions with breaking-change detection\\ \\ and automated code migration.\\nUse when upgrading @supabase/supabase-js (v1\\u2192\\ v2 or minor bumps), migrating auth/realtime/storage\\nAPIs, or updating the Supabase\\ \\ CLI. Trigger with phrases like \\\"upgrade supabase\\\",\\n\\\"supabase breaking changes\\\"\\ , \\\"migrate supabase v2\\\", \\\"update supabase SDK\\\".\\n\""
 allowed-tools: Read, Write, Edit, Grep, Glob, Bash(npm list:*), Bash(pip show:*),
   Bash(git status:*), Bash(git diff:*)
 version: 1.57.0

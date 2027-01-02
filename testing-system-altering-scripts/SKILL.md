@@ -1,11 +1,6 @@
 ---
 name: testing-system-altering-scripts
-description: >-
-  Use when verifying, testing, or running a script or tool that installs
-  software, runs a curl-pipe-to-shell installer, modifies PATH or shell
-  profiles/dotfiles, writes outside the project's own working directory, or
-  otherwise changes state on the machine it runs on — before running it
-  directly on the host.
+description: Use when verifying, testing, or running a script or tool that installs software, runs a curl-pipe-to-shell installer, modifies PATH or shell profiles/dotfiles, writes outside the project's own working directory, or otherwise changes state on the machine it runs on — before running it directly on the host.
 ---
 
 # Testing System-Altering Scripts

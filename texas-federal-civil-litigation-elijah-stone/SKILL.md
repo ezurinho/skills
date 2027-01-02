@@ -1,5 +1,5 @@
 ---
-name: "texas-federal-civil-litigation"
+name: texas-federal-civil-litigation-elijah-stone
 description: "Answers civil procedure questions for the Northern and Eastern Districts of Texas from the bundled federal rules, local rules and Fifth Circuit pattern jury instructions, and drafts federal complaints, subpoenas and protective orders, including a .docx complaint generator. Use for FRCP or FRE questions, NDTX or EDTX local rules, removal, scheduling, or federal pleading in Texas. Federal court only; for Texas state court use texas-civil-litigation, and for discovery requests use written-discovery."
 license: "cc-by-4.0"
 metadata:

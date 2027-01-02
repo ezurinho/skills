@@ -1,7 +1,6 @@
 ---
 name: tool-applicability
-description: >-
-  Use when the user asks whether a specific mathematical theorem, method, framework, or formalism applies to a target problem. Do not use for generic software tools, line-by-line proof review, or broad strategy without a candidate mathematical tool.
+description: Use when the user asks whether a specific mathematical theorem, method, framework, or formalism applies to a target problem. Do not use for generic software tools, line-by-line proof review, or broad strategy without a candidate mathematical tool.
 ---
 
 <!-- BEGIN BLUEPRINT INTERFACES -->

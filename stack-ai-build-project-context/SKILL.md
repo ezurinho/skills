@@ -1,14 +1,6 @@
 ---
 name: stack-ai-build-project-context
-description: >
-  Enriquece uma stack de IA instalada com evidência do repositório. Use para registrar ou revisar
-  contexto no AGENTS.md, skills de fluxo, referências e guardrails. Investiga a arquitetura e as
-  convenções de implementação, incluindo unidades do sistema, acesso a dados, autenticação,
-  autorização, validação e integrações. Na rodada de enriquecimento, identifica a pasta da
-  aplicação e complementa em ops/ as lacunas de execução e testes. Acione também para escolher
-  onde registrar uma convenção, conferir a stack contra o código atual ou preparar agentes para
-  uma codebase desconhecida. Implementação de funcionalidades, revisão de código, dicionário de
-  dados e documentação para usuários ficam fora do escopo.
+description: Enriquece uma stack de IA instalada com evidência do repositório. Use para registrar ou revisar contexto no AGENTS.md, skills de fluxo, referências e guardrails. Investiga a arquitetura e as convenções de implementação, incluindo unidades do sistema, acesso a dados, autenticação, autorização, validação e integrações. Na rodada de enriquecimento, identifica a pasta da aplicação e complementa em ops/ as lacunas de execução e testes. Acione também para escolher onde registrar uma convenção, conferir a stack contra o código atual ou preparar agentes para uma codebase desconhecida. Implementação de funcionalidades, revisão de código, dicionário de dados e documentação para usuários ficam fora do escopo.
 ---
 
 # stack-ai-build-project-context

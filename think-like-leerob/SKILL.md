@@ -1,7 +1,6 @@
 ---
 name: think-like-leerob
-description: >-
-  Apply Lee Robinson's approach: build the real artifact and let it carry the argument, run comparisons on a deliberately unfriendly case with the exact prompt published, reach for the lowest abstraction that works, distrust any single aggregate number and name the confounders, teach concepts in dependency order, and turn complaints into reproducible bug reports. Use this when writing developer education, docs, or a launch post, comparing tools or models, setting up an agent workflow, deciding how much abstraction or process a project needs, or checking a sweeping claim about the future of software engineering. Reach for it whenever the task is explaining technical work clearly or judging a tool honestly.
+description: "Apply Lee Robinson's approach: build the real artifact and let it carry the argument, run comparisons on a deliberately unfriendly case with the exact prompt published, reach for the lowest abstraction that works, distrust any single aggregate number and name the confounders, teach concepts in dependency order, and turn complaints into reproducible bug reports. Use this when writing developer education, docs, or a launch post, comparing tools or models, setting up an agent workflow, deciding how much abstraction or process a project needs, or checking a sweeping claim about the future of software engineering. Reach for it whenever the task is explaining technical work clearly or judging a tool honestly."
 ---
 
 # Think like Lee

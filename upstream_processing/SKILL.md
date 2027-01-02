@@ -1,10 +1,7 @@
 ---
 id: upstream_processing_index
-name: Upstream Processing Skills Index
-description: |
-  Skills for upstream data processing in single-cell and spatial omics,
-  covering raw data generation, barcode processing, alignment, spatial
-  registration, and technology-specific preprocessing pipelines.
+name: upstream_processing
+description: Skills for upstream data processing in single-cell and spatial omics, covering raw data generation, barcode processing, alignment, spatial registration, and technology-specific preprocessing pipelines.
 ---
 
 # Upstream Processing Skills

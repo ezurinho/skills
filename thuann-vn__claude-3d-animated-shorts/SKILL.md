@@ -1,5 +1,5 @@
 ---
-name: claude-3d-animated-shorts
+name: thuann-vn__claude-3d-animated-shorts
 description: Make vertical (9:16) animated story Shorts with real 3D cartoon characters in three.js, in the style of the RicksClips YouTube channel. White deadpan heads, pear bodies, noodle limbs, lit 3D sets (office, home, rail), a cinematic darker grade, word-by-word captions and the story-first explainer formula. Use when asked for a 3D animated short, a RicksClips-style video, or to extend this engine.
 ---
 

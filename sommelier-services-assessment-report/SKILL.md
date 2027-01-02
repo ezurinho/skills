@@ -1,8 +1,6 @@
 ---
 name: sommelier-services-assessment-report
-description: |
-  Assess restaurant guests and hospitality businesses and write a defensible findings report as a sommelier.
-  TRIGGERS - Use when a sommelier needs a assessment & findings report for restaurant guests and hospitality businesses in restaurants and wine merchants.
+description: Assess restaurant guests and hospitality businesses and write a defensible findings report as a sommelier. TRIGGERS - Use when a sommelier needs a assessment & findings report for restaurant guests and hospitality businesses in restaurants and wine merchants.
 category: Sommelier Services
 license: MIT
 version: 1.0

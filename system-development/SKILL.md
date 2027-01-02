@@ -1,10 +1,7 @@
 ---
 name: system-development
 version: 2026.04.04
-description: |
-  程式開發與除錯技能，涵蓋 Claude Code、AI 輔助開發、Debug、Code Review、測試。
-  當 Peter 提到程式、開發、debug、錯誤、bug、測試、重構、code review 時，
-  務必使用此技能。支援 TypeScript、Python、JavaScript、Apps Script 等。
+description: 程式開發與除錯技能，涵蓋 Claude Code、AI 輔助開發、Debug、Code Review、測試。 當 Peter 提到程式、開發、debug、錯誤、bug、測試、重構、code review 時， 務必使用此技能。支援 TypeScript、Python、JavaScript、Apps Script 等。
 last_updated: 2026-04-04T11:30:00+08:00
 update_sources:
   - Anthropic Claude Code Documentation

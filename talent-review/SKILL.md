@@ -1,8 +1,6 @@
 ---
 name: talent-review
-description: |
-  Design talent review processes with calibration.
-  TRIGGERS - Use when user needs help with talent-review related tasks.
+description: Design talent review processes with calibration. TRIGGERS - Use when user needs help with talent-review related tasks.
 category: HR & People
 version: 1.0
 ---

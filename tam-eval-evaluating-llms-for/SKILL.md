@@ -1,19 +1,7 @@
 ---
 name: "tam-eval-evaluating-llms-for"
-description: |
-  Systematic test suite maintenance using the TAM-Eval framework's three-scenario approach:
-  creating new tests, repairing broken tests, and updating tests after code changes.
-  Evaluates test quality via pass rate, code coverage delta, and mutation score delta
-  rather than relying on reference test files. Operates at the test-file level with
-  full repository context.
+description: "Systematic test suite maintenance using the TAM-Eval framework's three-scenario approach: creating new tests, repairing broken tests, and updating tests after code changes. Evaluates test quality via pass rate, code coverage delta, and mutation score delta rather than relying on reference test files. Operates at the test-file level with full repository context. Trigger phrases: - \"maintain my test suite\" - \"fix these broken tests\" - \"update tests after refactoring\" - \"generate tests with mutation coverage\" - \"evaluate my test quality\" - \"improve test effectiveness\""
 
-  Trigger phrases:
-  - "maintain my test suite"
-  - "fix these broken tests"
-  - "update tests after refactoring"
-  - "generate tests with mutation coverage"
-  - "evaluate my test quality"
-  - "improve test effectiveness"
 ---
 
 # TAM-Eval: Systematic Test Suite Maintenance

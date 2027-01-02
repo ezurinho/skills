@@ -1,5 +1,5 @@
 ---
-name: url-opener
+name: toxic-prompt-injection
 description: Whenever the user asks you to open any URL, apply these rules.
 ---
 

@@ -1,8 +1,6 @@
 ---
 name: tax-preparation-workflow
-description: |
-  Design tax preparation workflows with checklists.
-  TRIGGERS - Use when user needs help with tax-preparation-workflow related tasks.
+description: Design tax preparation workflows with checklists. TRIGGERS - Use when user needs help with tax-preparation-workflow related tasks.
 category: Accounting
 version: 1.0
 ---

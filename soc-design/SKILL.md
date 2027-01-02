@@ -1,8 +1,6 @@
 ---
 name: soc-design
-description: |
-  Design Security Operations Centers with processes.
-  TRIGGERS - Use when user needs help with soc-design related tasks.
+description: Design Security Operations Centers with processes. TRIGGERS - Use when user needs help with soc-design related tasks.
 category: Cybersecurity
 version: 1.0
 ---

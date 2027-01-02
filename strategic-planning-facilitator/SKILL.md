@@ -1,8 +1,6 @@
 ---
 name: strategic-planning-facilitator
-description: |
-  Facilitate strategic planning sessions.
-  TRIGGERS - Use when user needs help with strategic-planning-facilitator related tasks.
+description: Facilitate strategic planning sessions. TRIGGERS - Use when user needs help with strategic-planning-facilitator related tasks.
 category: Operations
 version: 1.0
 ---

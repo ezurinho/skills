@@ -1,9 +1,6 @@
 ---
 name: tao-train-rtdetr
-description: RT-DETR (Real-Time DEtection TRansformer) for 2D object detection. Designed for real-time inference with
-  competitive accuracy and supports distillation and quantization for deployment optimization. Use when training, evaluating,
-  distilling, quantizing, exporting, or running inference for a TAO RT-DETR model. Trigger phrases include "train RT-DETR",
-  "real-time DETR", "low-latency object detection", "RT-DETR distillation / quantization".
+description: RT-DETR (Real-Time DEtection TRansformer) for 2D object detection. Designed for real-time inference with competitive accuracy and supports distillation and quantization for deployment optimization. Use when training, evaluating, distilling, quantizing, exporting, or running inference for a TAO RT-DETR model. Trigger phrases include "train RT-DETR", "real-time DETR", "low-latency object detection", "RT-DETR distillation / quantization".
 license: Apache-2.0 AND CC-BY-4.0
 compatibility: Requires docker + nvidia-container-toolkit.
 metadata:

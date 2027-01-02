@@ -1,5 +1,5 @@
 ---
-name: Animation Principles - Universal Reference
+name: universal-reference
 description: Use when discussing animation principles with users of unknown skill level, or when providing a balanced reference that works for any experience level
 ---
 

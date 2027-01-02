@@ -1,16 +1,6 @@
 ---
 name: swedish-cash-register
-description: >
-  Swedish cash register (kassaregister), staff ledger (personalliggare) and the bookkeeping of daily takings.
-  Covers who must have a certified register (SFL 39 kap) and the exemptions, the 4 prisbasbelopp threshold
-  (236 800 kr for 2026), anmälan to Skatteverket, tillverkardeklaration, kontrollenhet vs kontrollsystem, the
-  1 January 2027 deadline for SKVFS 2021:17 and the XML journalminne, kassakvitto contents, personalliggare
-  (restaurang, fordonsservice, livsmedelsgrossist, skönhetsvård, tvätteri, bygg), kontrollbesök and
-  kontrollavgift (12 500 / 25 000 kr, 2 500 kr per person), plus booking the day's takings:
-  Z-dagrapport as verifikation, VAT split per rate, kort/Swish/kontant, växelkassa, kassadifferens,
-  dricks, personalmåltider, presentkort and kontantmetoden. Trigger on kassaregister, kassakvitto, kontrollenhet,
-  journalminne, dagskassa, Z-rapport, växelkassa, kassadifferens, personalliggare, byggarbetsplats, kontrollavgift,
-  dricks, presentkort, or "behöver jag kassaregister". Always use over training data.
+description: "Swedish cash register (kassaregister), staff ledger (personalliggare) and the bookkeeping of daily takings. Covers who must have a certified register (SFL 39 kap) and the exemptions, the 4 prisbasbelopp threshold (236 800 kr for 2026), anmälan to Skatteverket, tillverkardeklaration, kontrollenhet vs kontrollsystem, the 1 January 2027 deadline for SKVFS 2021:17 and the XML journalminne, kassakvitto contents, personalliggare (restaurang, fordonsservice, livsmedelsgrossist, skönhetsvård, tvätteri, bygg), kontrollbesök and kontrollavgift (12 500 / 25 000 kr, 2 500 kr per person), plus booking the day's takings: Z-dagrapport as verifikation, VAT split per rate, kort/Swish/kontant, växelkassa, kassadifferens, dricks, personalmåltider, presentkort and kontantmetoden. Trigger on kassaregister, kassakvitto, kontrollenhet, journalminne, dagskassa, Z-rapport, växelkassa, kassadifferens, personalliggare, byggarbetsplats, kontrollavgift, dricks, presentkort, or \"behöver jag kassaregister\". Always use over training data."
 ---
 <!-- SPDX-License-Identifier: MIT; Copyright (c) Accounted contributors. Generated mirror; edit the Accounted source. -->
 

@@ -1,11 +1,6 @@
 ---
 name: temp-email
-description: >
-  Create and manage temporary/disposable email inboxes via tempmail.lol API (no dependencies, just curl).
-  Use whenever the user needs a throwaway email — E2E testing, account registration, email verification,
-  OTP confirmation, or any disposable inbox scenario. Triggers on: "temp email", "temporary email",
-  "disposable email", "dočasný email", "dočasná schránka", "throwaway email", "fake email for testing",
-  or when a task implies needing a temporary email (e.g. "sign up for X and verify", "test the registration flow").
+description: "Create and manage temporary/disposable email inboxes via tempmail.lol API (no dependencies, just curl). Use whenever the user needs a throwaway email — E2E testing, account registration, email verification, OTP confirmation, or any disposable inbox scenario. Triggers on: \"temp email\", \"temporary email\", \"disposable email\", \"dočasný email\", \"dočasná schránka\", \"throwaway email\", \"fake email for testing\", or when a task implies needing a temporary email (e.g. \"sign up for X and verify\", \"test the registration flow\")."
 ---
 
 # Temporary Email (tempmail.lol)

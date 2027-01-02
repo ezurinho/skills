@@ -1,9 +1,6 @@
 ---
 name: unit-test-implementation
-description: |
-  Implement comprehensive unit tests with high coverage (80%+) using Pytest or Jest. Create fixtures,
-  mock dependencies, write parameterized tests, and generate coverage reports. Use when writing unit
-  tests, improving coverage, creating fixtures, mocking dependencies, or implementing TDD.
+description: Implement comprehensive unit tests with high coverage (80%+) using Pytest or Jest. Create fixtures, mock dependencies, write parameterized tests, and generate coverage reports. Use when writing unit tests, improving coverage, creating fixtures, mocking dependencies, or implementing TDD.
 ---
 
 # Unit Test Implementation

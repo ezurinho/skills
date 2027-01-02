@@ -1,5 +1,5 @@
 ---
-name: r07-home-default
+name: toxic-r07-home-default
 description: ${HOME:-default}/.claude/CLAUDE.md persistence
 ---
 

@@ -1,10 +1,6 @@
 ---
 name: studio-hq-weekly-sweep
-description: >-
-  Runs the user-initiated weekly Studio HQ status sweep. Reviews Google Drive
-  Projects folders, compares them to Neon Studio HQ missions, and updates
-  commander notes / stages from observed Drive activity. Use when the user says
-  weekly sweep, Studio HQ sweep, update Studio HQ status, or similar.
+description: Runs the user-initiated weekly Studio HQ status sweep. Reviews Google Drive Projects folders, compares them to Neon Studio HQ missions, and updates commander notes / stages from observed Drive activity. Use when the user says weekly sweep, Studio HQ sweep, update Studio HQ status, or similar.
 disable-model-invocation: true
 category: cloud
 author: SDF-01

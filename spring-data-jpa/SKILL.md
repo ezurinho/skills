@@ -1,8 +1,6 @@
 ---
 name: spring-data-jpa
-description: >
-  Use when generating JPA entities, repositories, queries, or anything touching the persistence
-  layer. Covers entity conventions, N+1 prevention, projections, and query patterns.
+description: Use when generating JPA entities, repositories, queries, or anything touching the persistence layer. Covers entity conventions, N+1 prevention, projections, and query patterns.
 ---
 
 # Spring Data JPA

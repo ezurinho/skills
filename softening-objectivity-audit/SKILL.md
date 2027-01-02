@@ -1,7 +1,6 @@
 ---
 name: softening-objectivity-audit
-description: |
-  当 UMAT 含 stiffness degradation、RecursiveDamage、dmg←dmg/e、局部软化或 element deletion，且需判断结果是否依赖 UMAT 调用/增量次数、mesh size、fracture energy/CELENT 或耗散能时调用。它是强制 objectivity audit，不是固定正则化配方；同峰值但不同终值刚度、Aborted ODB 或单张 SDV 云图都不能通过。
+description: 当 UMAT 含 stiffness degradation、RecursiveDamage、dmg←dmg/e、局部软化或 element deletion，且需判断结果是否依赖 UMAT 调用/增量次数、mesh size、fracture energy/CELENT 或耗散能时调用。它是强制 objectivity audit，不是固定正则化配方；同峰值但不同终值刚度、Aborted ODB 或单张 SDV 云图都不能通过。
 ---
 
 # 软化退化的增量、网格与能量客观性审计门

@@ -1,8 +1,6 @@
 ---
 name: tour-guiding-follow-up-maintenance
-description: |
-  Plan follow-up and maintenance so gains for tourists and tour operators are checked and sustained.
-  TRIGGERS - Use when a tour guide needs a follow-up & maintenance schedule for tourists and tour operators in tourist sites, cities and attractions.
+description: Plan follow-up and maintenance so gains for tourists and tour operators are checked and sustained. TRIGGERS - Use when a tour guide needs a follow-up & maintenance schedule for tourists and tour operators in tourist sites, cities and attractions.
 category: Tour Guiding
 license: MIT
 version: 1.0

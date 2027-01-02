@@ -1,8 +1,6 @@
 ---
 name: sustainability-management-client-explanation
-description: |
-  Explain complex sustainability manager matters to businesses, investors and regulators in plain, honest language.
-  TRIGGERS - Use when a sustainability manager needs a client explanation & communication guide for businesses, investors and regulators in organisations across all sectors.
+description: Explain complex sustainability manager matters to businesses, investors and regulators in plain, honest language. TRIGGERS - Use when a sustainability manager needs a client explanation & communication guide for businesses, investors and regulators in organisations across all sectors.
 category: Sustainability Management
 license: MIT
 version: 1.0

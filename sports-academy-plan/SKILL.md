@@ -1,8 +1,6 @@
 ---
 name: sports-academy-plan
-description: |
-  Plan sports academies.
-  TRIGGERS - Use when user needs help with sports-academy-plan related tasks.
+description: Plan sports academies. TRIGGERS - Use when user needs help with sports-academy-plan related tasks.
 category: Sports Business
 version: 1.0
 ---

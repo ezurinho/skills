@@ -1,10 +1,6 @@
 ---
 name: unity-surface-preflight
-description: >
-  Use when about to touch a Unity project for the first time in a session; before editing any
-  scene, prefab, or asset file in a Unity repo; when a status probe reports no instances; when
-  more than one Editor may be running; when a command returns AMBIGUOUS_EDITOR, exit 6, or times
-  out; when deciding between running something headless and driving an open Editor.
+description: Use when about to touch a Unity project for the first time in a session; before editing any scene, prefab, or asset file in a Unity repo; when a status probe reports no instances; when more than one Editor may be running; when a command returns AMBIGUOUS_EDITOR, exit 6, or times out; when deciding between running something headless and driving an open Editor.
 ---
 
 # Unity surface preflight

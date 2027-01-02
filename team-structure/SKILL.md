@@ -1,8 +1,6 @@
 ---
 name: team-structure
-description: |
-  Design team structures optimized for objectives.
-  TRIGGERS - Use when user needs help with team-structure related tasks.
+description: Design team structures optimized for objectives. TRIGGERS - Use when user needs help with team-structure related tasks.
 category: HR & People
 version: 1.0
 ---

@@ -1,8 +1,6 @@
 ---
 name: solar-energy-referral-coordination
-description: |
-  Refer homeowners, businesses and energy companies onward and coordinate with other professionals and services.
-  TRIGGERS - Use when a solar PV engineer needs a referral & coordination for homeowners, businesses and energy companies in rooftops, solar farms and offices.
+description: Refer homeowners, businesses and energy companies onward and coordinate with other professionals and services. TRIGGERS - Use when a solar PV engineer needs a referral & coordination for homeowners, businesses and energy companies in rooftops, solar farms and offices.
 category: Solar Energy
 license: MIT
 version: 1.0

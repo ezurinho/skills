@@ -1,8 +1,6 @@
 ---
 name: sports-coaching-quality-audit
-description: |
-  Audit the quality of sports coach work in clubs, schools and performance centres and drive measurable improvement.
-  TRIGGERS - Use when a sports coach needs a quality audit for athletes and teams from grassroots to elite in clubs, schools and performance centres.
+description: Audit the quality of sports coach work in clubs, schools and performance centres and drive measurable improvement. TRIGGERS - Use when a sports coach needs a quality audit for athletes and teams from grassroots to elite in clubs, schools and performance centres.
 category: Sports Coaching
 license: MIT
 version: 1.0

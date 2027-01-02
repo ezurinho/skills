@@ -1,13 +1,9 @@
 ---
 name: testing-visual-regression
-description: 'Detect visual changes in UI components using screenshot comparison.
+description: "'Detect visual changes in UI components using screenshot comparison. Use when detecting unintended UI changes or pixel differences. Trigger with phrases like \"test visual changes\", \"compare screenshots\", or \"detect UI regressions\". '"
 
-  Use when detecting unintended UI changes or pixel differences.
 
-  Trigger with phrases like "test visual changes", "compare screenshots", or "detect
-  UI regressions".
 
-  '
 allowed-tools: Read, Write, Edit, Grep, Glob, Bash(test:visual-*)
 version: 1.25.0
 author: Jeremy Longshore <jeremy@intentsolutions.io>

@@ -1,8 +1,6 @@
 ---
 name: smart-city-plan
-description: |
-  Design smart city plans.
-  TRIGGERS - Use when user needs help with smart-city-plan related tasks.
+description: Design smart city plans. TRIGGERS - Use when user needs help with smart-city-plan related tasks.
 category: Government
 version: 1.0
 ---

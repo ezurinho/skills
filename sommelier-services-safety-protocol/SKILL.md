@@ -1,8 +1,6 @@
 ---
 name: sommelier-services-safety-protocol
-description: |
-  Work safely in restaurants and wine merchants: a practical safety protocol for a sommelier and restaurant guests and hospitality businesses.
-  TRIGGERS - Use when a sommelier needs a safety protocol for restaurant guests and hospitality businesses in restaurants and wine merchants.
+description: "Work safely in restaurants and wine merchants: a practical safety protocol for a sommelier and restaurant guests and hospitality businesses. TRIGGERS - Use when a sommelier needs a safety protocol for restaurant guests and hospitality businesses in restaurants and wine merchants."
 category: Sommelier Services
 license: MIT
 version: 1.0

@@ -1,19 +1,6 @@
 ---
 name: simulation-output-analysis
-description: >
-  Statistical analysis of stochastic-simulation OUTPUT (Glynn school): batch-means and
-  regenerative confidence intervals with the variance-inflation correction (naive iid
-  SEs are wrong by the integrated autocorrelation time), warm-up/initial-transient
-  deletion (MSER-family), valid sequential stopping, MCMC standard errors and ESS,
-  unbiased estimation via randomized truncation (Rhee–Glynn; couplings), and
-  Monte Carlo gradient estimation (IPA vs likelihood-ratio vs SPSA). Use whenever a
-  simulation or MCMC run produces numbers someone will act on — "how long should this
-  run", "CI for a steady-state metric", "is the warm-up over", "MCMC standard error",
-  "stop when the CI is tight enough", "unbiased parallel replications", "gradient of a
-  simulation output" — and as the audit catching iid standard errors on autocorrelated
-  output. Owns OUTPUT statistics only: NOT code correctness (numerical-vv), NOT
-  rare-event measure design (rare-event-is), NOT arbitrary-peeking validity
-  (anytime-valid).
+description: "Statistical analysis of stochastic-simulation OUTPUT (Glynn school): batch-means and regenerative confidence intervals with the variance-inflation correction (naive iid SEs are wrong by the integrated autocorrelation time), warm-up/initial-transient deletion (MSER-family), valid sequential stopping, MCMC standard errors and ESS, unbiased estimation via randomized truncation (Rhee–Glynn; couplings), and Monte Carlo gradient estimation (IPA vs likelihood-ratio vs SPSA). Use whenever a simulation or MCMC run produces numbers someone will act on — \"how long should this run\", \"CI for a steady-state metric\", \"is the warm-up over\", \"MCMC standard error\", \"stop when the CI is tight enough\", \"unbiased parallel replications\", \"gradient of a simulation output\" — and as the audit catching iid standard errors on autocorrelated output. Owns OUTPUT statistics only: NOT code correctness (numerical-vv), NOT rare-event measure design (rare-event-is), NOT arbitrary-peeking validity (anytime-valid)."
 compatibility: "Bundled scripts/soa_demo.py (stdlib): AR(1) known-answer verification —
   naive-CI collapse by the predicted sqrt(tau) factor, batch-means coverage restored,
   tau recovered, warm-up bias eliminated, batch-count robustness. Production: mcmcse

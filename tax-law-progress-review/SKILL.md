@@ -1,8 +1,6 @@
 ---
 name: tax-law-progress-review
-description: |
-  Review progress for individuals, businesses and charities with tax questions against their plan and adjust it with evidence.
-  TRIGGERS - Use when a tax solicitor needs a progress review & adjustment for individuals, businesses and charities with tax questions in a law firm and tax tribunals.
+description: Review progress for individuals, businesses and charities with tax questions against their plan and adjust it with evidence. TRIGGERS - Use when a tax solicitor needs a progress review & adjustment for individuals, businesses and charities with tax questions in a law firm and tax tribunals.
 category: Tax Law
 license: MIT
 version: 1.0

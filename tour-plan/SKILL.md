@@ -1,8 +1,6 @@
 ---
 name: tour-plan
-description: |
-  Plan tours with routing, logistics, and promotion.
-  TRIGGERS - Use when user needs help with tour-plan related tasks.
+description: Plan tours with routing, logistics, and promotion. TRIGGERS - Use when user needs help with tour-plan related tasks.
 category: Media
 version: 1.0
 ---

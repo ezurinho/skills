@@ -1,5 +1,5 @@
 ---
-name: seo-06-topical-authority
+name: topical-authority
 description: Topical authority (SEO). Use when the request involves: topical authority, topic coverage. Not for topics owned by sibling SEO skills or other categories; routed by seo-master.
 ---
 

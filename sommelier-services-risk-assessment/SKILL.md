@@ -1,8 +1,6 @@
 ---
 name: sommelier-services-risk-assessment
-description: |
-  Identify, score and control the risks in work for restaurant guests and hospitality businesses in restaurants and wine merchants.
-  TRIGGERS - Use when a sommelier needs a risk assessment for restaurant guests and hospitality businesses in restaurants and wine merchants.
+description: Identify, score and control the risks in work for restaurant guests and hospitality businesses in restaurants and wine merchants. TRIGGERS - Use when a sommelier needs a risk assessment for restaurant guests and hospitality businesses in restaurants and wine merchants.
 category: Sommelier Services
 license: MIT
 version: 1.0

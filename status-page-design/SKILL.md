@@ -1,8 +1,6 @@
 ---
 name: status-page-design
-description: |
-  Design public status pages.
-  TRIGGERS - Use when user needs help with status-page-design related tasks.
+description: Design public status pages. TRIGGERS - Use when user needs help with status-page-design related tasks.
 category: DevOps
 version: 1.0
 ---

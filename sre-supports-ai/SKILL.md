@@ -1,7 +1,6 @@
 ---
 name: sre-supports-ai
-description: >-
-  Operate AI/ML systems reliably: AI SLOs, accelerator capacity, model qualification, observability of nondeterministic systems, and safety — from SRE Book 2e Ch20. Use when productionizing models/agents/GPU fleets.
+description: "Operate AI/ML systems reliably: AI SLOs, accelerator capacity, model qualification, observability of nondeterministic systems, and safety — from SRE Book 2e Ch20. Use when productionizing models/agents/GPU fleets."
 ---
 
 # How SRE Supports AI

@@ -1,5 +1,5 @@
 ---
-name: Twilio SMS Automation
+name: twilio-sms
 description: Automate SMS communications, two-way messaging, notifications, and voice workflows with Twilio
 version: 1.0.0
 author: Claude Office Skills

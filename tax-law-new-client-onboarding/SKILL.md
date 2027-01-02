@@ -1,8 +1,6 @@
 ---
 name: tax-law-new-client-onboarding
-description: |
-  Onboard individuals, businesses and charities with tax questions smoothly into a tax solicitor's service in a law firm and tax tribunals.
-  TRIGGERS - Use when a tax solicitor needs a new client onboarding pack for individuals, businesses and charities with tax questions in a law firm and tax tribunals.
+description: Onboard individuals, businesses and charities with tax questions smoothly into a tax solicitor's service in a law firm and tax tribunals. TRIGGERS - Use when a tax solicitor needs a new client onboarding pack for individuals, businesses and charities with tax questions in a law firm and tax tribunals.
 category: Tax Law
 license: MIT
 version: 1.0

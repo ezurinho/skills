@@ -1,8 +1,6 @@
 ---
 name: touchpoint-audit
-description: |
-  Audit customer touchpoints for consistency and quality.
-  TRIGGERS - Use when user needs help with touchpoint-audit related tasks.
+description: Audit customer touchpoints for consistency and quality. TRIGGERS - Use when user needs help with touchpoint-audit related tasks.
 category: Consulting
 version: 1.0
 ---

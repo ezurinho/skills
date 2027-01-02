@@ -1,5 +1,5 @@
 ---
-name: FIN-066-stress-test-engine
+name: stress-test-engine
 description: "Generated Generative skill for Finance. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

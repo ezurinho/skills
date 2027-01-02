@@ -1,6 +1,6 @@
 ---
 version: "1.0.0"
-name: Doccano
+name: text-annotator
 description: "Open source annotation tool for machine learning practitioners. text-annotator, python, annotation-tool, data-labeling, dataset, datasets."
 ---
 

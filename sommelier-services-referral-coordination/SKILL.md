@@ -1,8 +1,6 @@
 ---
 name: sommelier-services-referral-coordination
-description: |
-  Refer restaurant guests and hospitality businesses onward and coordinate with other professionals and services.
-  TRIGGERS - Use when a sommelier needs a referral & coordination for restaurant guests and hospitality businesses in restaurants and wine merchants.
+description: Refer restaurant guests and hospitality businesses onward and coordinate with other professionals and services. TRIGGERS - Use when a sommelier needs a referral & coordination for restaurant guests and hospitality businesses in restaurants and wine merchants.
 category: Sommelier Services
 license: MIT
 version: 1.0

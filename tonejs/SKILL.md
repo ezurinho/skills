@@ -2,7 +2,7 @@
 name: tonejs
 description: "Interactive Web Audio framework for audio synthesis, sound effects, music scheduling, and offline stem rendering with Tone.js. Covers Tone.Synth, Tone.PolySynth, Tone.Sampler, Tone.Transport (BPM, timeline ticks, loops), audio effects (Reverb, FeedbackDelay, Distortion, Filter, Limiter), signal routing (connect, chain, fan), user gesture audio context unlocking, and Tone.Offline export for video sound tracks."
 category: media
-risk: safe
+risk: low
 source: community
 source_repo: "Tonejs/Tone.js"
 author: "Tonejs"

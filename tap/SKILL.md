@@ -4,14 +4,7 @@ compatibility: Bun is required. Rendering and site scripts also require Lightpan
 metadata:
   author: vaayne
   version: "1.0.0"
-description: >
-  Read the public web: search for sources, read one page as Markdown, and run
-  site scripts for structured records (X/Twitter via FxEmbed, Exa search,
-  GitHub, Hacker News, Reddit, Wikipedia, Bilibili bundled; a catalog of more
-  installable with one command). Use for any task that needs something from
-  a public website: a topic without a URL, a URL to read, a site's records
-  (a tweet, a timeline, a repo's stats, a front page, a ranking), or a page
-  that only renders with JavaScript.
+description: "Read the public web: search for sources, read one page as Markdown, and run site scripts for structured records (X/Twitter via FxEmbed, Exa search, GitHub, Hacker News, Reddit, Wikipedia, Bilibili bundled; a catalog of more installable with one command). Use for any task that needs something from a public website: a topic without a URL, a URL to read, a site's records (a tweet, a timeline, a repo's stats, a front page, a ranking), or a page that only renders with JavaScript."
 ---
 
 # Tap

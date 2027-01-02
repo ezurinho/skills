@@ -1,12 +1,6 @@
 ---
 name: symbolic-execution-assistant
-description: >
-  Performs symbolic execution to detect potential errors by exploring execution paths, solving
-  path constraints, and generating test inputs. Use when you need to analyze code for bugs like
-  null dereferences, division by zero, buffer overflows, or assertion violations. Also use to
-  generate test inputs that exercise different code paths, find edge cases, or explore all
-  reachable program states. Supports Python, Java, and C/C++ through manual symbolic execution
-  techniques and integration with tools like KLEE, angr, Z3, and Symbolic PathFinder.
+description: Performs symbolic execution to detect potential errors by exploring execution paths, solving path constraints, and generating test inputs. Use when you need to analyze code for bugs like null dereferences, division by zero, buffer overflows, or assertion violations. Also use to generate test inputs that exercise different code paths, find edge cases, or explore all reachable program states. Supports Python, Java, and C/C++ through manual symbolic execution techniques and integration with tools like KLEE, angr, Z3, and Symbolic PathFinder.
 ---
 
 # Symbolic Execution Assistant

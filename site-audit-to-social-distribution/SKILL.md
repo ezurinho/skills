@@ -1,14 +1,6 @@
 ---
 name: site-audit-to-social-distribution
-description: >
-  Find weak pages, technical issues, and content gaps in SE Ranking, then coordinate the fix end-to-end
-  in Planable — drafting the rewritten page copy in a Universal content page for feedback and approval,
-  and scheduling the supporting social distribution. Use this skill whenever the user wants to act on a
-  site/SEO audit by getting content fixed and promoted, or says things like "audit the site and help us
-  fix the weak pages", "we need to rewrite these pages and approve the new copy", "coordinate a content
-  refresh", "turn audit findings into an action plan with social distribution", or "which pages should we
-  fix and how do we get the updates reviewed". Always activate when SE Ranking findings need to become
-  reviewed, approved content plus a social push.
+description: Find weak pages, technical issues, and content gaps in SE Ranking, then coordinate the fix end-to-end in Planable — drafting the rewritten page copy in a Universal content page for feedback and approval, and scheduling the supporting social distribution. Use this skill whenever the user wants to act on a site/SEO audit by getting content fixed and promoted, or says things like "audit the site and help us fix the weak pages", "we need to rewrite these pages and approve the new copy", "coordinate a content refresh", "turn audit findings into an action plan with social distribution", or "which pages should we fix and how do we get the updates reviewed". Always activate when SE Ranking findings need to become reviewed, approved content plus a social push.
 ---
 
 # Site audit → coordinated rewrite + social distribution

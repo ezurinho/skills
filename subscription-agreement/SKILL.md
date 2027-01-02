@@ -1,5 +1,5 @@
 ---
-name: LEG-051-subscription-agreement
+name: subscription-agreement
 description: "Generated Generative skill for Legal. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

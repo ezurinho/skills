@@ -1,9 +1,6 @@
 ---
 name: skills-manage
-description: >
-  Use when discovering, installing, removing, updating, running, or scaffolding
-  Agent Skills with the `skills` CLI; it applies correct scope, agent targeting
-  (Claude Code, Codex, OpenCode, Antigravity), telemetry, and lockfile workflows.
+description: Use when discovering, installing, removing, updating, running, or scaffolding Agent Skills with the `skills` CLI; it applies correct scope, agent targeting (Claude Code, Codex, OpenCode, Antigravity), telemetry, and lockfile workflows.
 ---
 
 # Skills Manage

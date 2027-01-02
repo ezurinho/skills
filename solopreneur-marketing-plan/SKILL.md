@@ -1,8 +1,6 @@
 ---
 name: solopreneur-marketing-plan
-description: |
-  Create solopreneur marketing plans with channels.
-  TRIGGERS - Use when user needs help with solopreneur-marketing-plan related tasks.
+description: Create solopreneur marketing plans with channels. TRIGGERS - Use when user needs help with solopreneur-marketing-plan related tasks.
 category: Freelance
 version: 1.0
 ---

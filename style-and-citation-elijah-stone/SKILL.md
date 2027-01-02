@@ -1,5 +1,5 @@
 ---
-name: "style-and-citation"
+name: style-and-citation-elijah-stone
 description: "Applies a litigation house style to court filings and correspondence: a named Word style on every paragraph (with a pleading template, a .docx generator module and an audit script), Bluebook citation form with Texas Greenbook conventions, and format and length rules for Texas state courts and the Northern and Eastern Districts of Texas. Use when formatting, style-checking or cite-checking a document, generating a .docx, or answering citation-form or page-limit questions. Checks form, not whether a case is good law; use cite-verify for that."
 license: "cc-by-4.0"
 metadata:

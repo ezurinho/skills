@@ -1,8 +1,6 @@
 ---
 name: solar-proposal
-description: |
-  Write solar installation proposals with ROI analysis.
-  TRIGGERS - Use when user needs help with solar-proposal related tasks.
+description: Write solar installation proposals with ROI analysis. TRIGGERS - Use when user needs help with solar-proposal related tasks.
 category: Energy & Utilities
 version: 1.0
 ---

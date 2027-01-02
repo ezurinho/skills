@@ -1,15 +1,6 @@
 ---
 name: sqlite-db-generator
-description: >
-  Design and build a local SQLite database — brainstorm entities, define schemas, write records,
-  query data, and expose a standard interface other skills can consume. Use this skill whenever
-  the user wants to persist structured data locally, think through a data model, create or update
-  a SQLite schema, insert or update records, run queries, bulk import/export data, or build a
-  lightweight local store for an agent or CLI tool. Also trigger when the user edits schema.sql
-  and wants the skill and db to reflect those changes. Trigger phrases: "create a sqlite db",
-  "set up a local database", "store this in sqlite", "help me design a schema", "what tables
-  do I need", "save records to a db", "query my local db", "update the schema", "add a table",
-  "sync the schema", "export my data", "import records".
+description: "Design and build a local SQLite database — brainstorm entities, define schemas, write records, query data, and expose a standard interface other skills can consume. Use this skill whenever the user wants to persist structured data locally, think through a data model, create or update a SQLite schema, insert or update records, run queries, bulk import/export data, or build a lightweight local store for an agent or CLI tool. Also trigger when the user edits schema.sql and wants the skill and db to reflect those changes. Trigger phrases: \"create a sqlite db\", \"set up a local database\", \"store this in sqlite\", \"help me design a schema\", \"what tables do I need\", \"save records to a db\", \"query my local db\", \"update the schema\", \"add a table\", \"sync the schema\", \"export my data\", \"import records\"."
 ---
 
 # SQLite Store Skill

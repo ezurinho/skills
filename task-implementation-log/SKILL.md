@@ -1,7 +1,6 @@
 ---
 name: task-implementation-log
-description: |
-  Generate detailed task implementation logs from Pull Requests and Jira tickets. Use when the user asks to create a log, document a completed task, generate a task summary, or references a PR link with terms like "create log", "document this change", "summarize this PR", or "generate implementation log".
+description: Generate detailed task implementation logs from Pull Requests and Jira tickets. Use when the user asks to create a log, document a completed task, generate a task summary, or references a PR link with terms like "create log", "document this change", "summarize this PR", or "generate implementation log".
 ---
 
 # Task Implementation Log Generator

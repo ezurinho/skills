@@ -1,11 +1,6 @@
 ---
 name: supply-chain-consultant
-description: |
-  サプライチェーン最適化コンサルティングスキル。需要予測、在庫最適化、調達戦略、
-  物流ネットワーク設計、S&OP(Sales and Operations Planning)を支援。
-  Use when optimizing supply chain operations, improving inventory management, designing logistics networks,
-  or conducting supply chain risk assessments.
-  Triggers: "supply chain", "在庫最適化", "inventory optimization", "demand forecasting", "S&OP", "procurement strategy", "logistics network".
+description: "サプライチェーン最適化コンサルティングスキル。需要予測、在庫最適化、調達戦略、 物流ネットワーク設計、S&OP(Sales and Operations Planning)を支援。 Use when optimizing supply chain operations, improving inventory management, designing logistics networks, or conducting supply chain risk assessments. Triggers: \"supply chain\", \"在庫最適化\", \"inventory optimization\", \"demand forecasting\", \"S&OP\", \"procurement strategy\", \"logistics network\"."
 ---
 
 # Supply Chain Consultant

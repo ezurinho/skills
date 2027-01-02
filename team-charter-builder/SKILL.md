@@ -1,8 +1,6 @@
 ---
 name: team-charter-builder
-description: |
-  Build team charters with agreements.
-  TRIGGERS - Use when user needs help with team-charter-builder related tasks.
+description: Build team charters with agreements. TRIGGERS - Use when user needs help with team-charter-builder related tasks.
 category: Operations
 version: 1.0
 ---

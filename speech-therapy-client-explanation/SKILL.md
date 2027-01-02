@@ -1,8 +1,6 @@
 ---
 name: speech-therapy-client-explanation
-description: |
-  Explain complex speech and language therapist matters to children and adults with communication or swallowing difficulties in plain, honest language.
-  TRIGGERS - Use when a speech and language therapist needs a client explanation & communication guide for children and adults with communication or swallowing difficulties in clinics, schools, hospital wards and homes.
+description: Explain complex speech and language therapist matters to children and adults with communication or swallowing difficulties in plain, honest language. TRIGGERS - Use when a speech and language therapist needs a client explanation & communication guide for children and adults with communication or swallowing difficulties in clinics, schools, hospital wards and homes.
 category: Speech & Language Therapy
 license: MIT
 version: 1.0

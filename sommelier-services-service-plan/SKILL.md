@@ -1,8 +1,6 @@
 ---
 name: sommelier-services-service-plan
-description: |
-  Design a realistic, measurable service plan for restaurant guests and hospitality businesses as a sommelier.
-  TRIGGERS - Use when a sommelier needs a service plan design for restaurant guests and hospitality businesses in restaurants and wine merchants.
+description: Design a realistic, measurable service plan for restaurant guests and hospitality businesses as a sommelier. TRIGGERS - Use when a sommelier needs a service plan design for restaurant guests and hospitality businesses in restaurants and wine merchants.
 category: Sommelier Services
 license: MIT
 version: 1.0

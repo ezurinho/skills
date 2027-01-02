@@ -1,8 +1,6 @@
 ---
 name: tax-advisory-compliance-checklist
-description: |
-  Check work in an accountancy or advisory firm against the laws, standards and codes that govern a tax adviser.
-  TRIGGERS - Use when a tax adviser needs a compliance & standards checklist for individuals and businesses planning their tax affairs in an accountancy or advisory firm.
+description: Check work in an accountancy or advisory firm against the laws, standards and codes that govern a tax adviser. TRIGGERS - Use when a tax adviser needs a compliance & standards checklist for individuals and businesses planning their tax affairs in an accountancy or advisory firm.
 category: Tax Advisory
 license: MIT
 version: 1.0

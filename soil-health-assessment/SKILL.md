@@ -1,8 +1,6 @@
 ---
 name: soil-health-assessment
-description: |
-  Assess soil health with testing, amendments, and monitoring.
-  TRIGGERS - Use when user needs help with soil-health-assessment related tasks.
+description: Assess soil health with testing, amendments, and monitoring. TRIGGERS - Use when user needs help with soil-health-assessment related tasks.
 category: Agriculture
 version: 1.0
 ---

@@ -1,8 +1,6 @@
 ---
 name: sla-breach-queue-sort
-description: >-
-  Sorts a pasted ticket queue by SLA risk from ages and targets the user
-  supplies. Use when the user asks which tickets breach first.
+description: Sorts a pasted ticket queue by SLA risk from ages and targets the user supplies. Use when the user asks which tickets breach first.
 license: Apache-2.0
 metadata:
   category: customer-support

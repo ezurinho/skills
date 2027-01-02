@@ -1,5 +1,5 @@
 ---
-name: taste-style-space
+name: space
 description: Frame architecture, venues and routes in Taste Skill.
 ---
 

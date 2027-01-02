@@ -1,11 +1,6 @@
 ---
 name: tech-talk-slide-craft
-description: >-
-  Workflow, visual taste, revision habits, deterministic verification scripts, stage-cue handoff,
-  and on-demand style-reference curation for building clean, paper-white technical talk Slide Decks
-  with open-slide in cafe3310's style. Use whenever the user asks to create, restructure, declutter,
-  tone-polish, verify, export, write stage scripts, or curate/archive style references (external web
-  slides, videos, style guides, PNG compression) for a technical presentation deck.
+description: Workflow, visual taste, revision habits, deterministic verification scripts, stage-cue handoff, and on-demand style-reference curation for building clean, paper-white technical talk Slide Decks with open-slide in cafe3310's style. Use whenever the user asks to create, restructure, declutter, tone-polish, verify, export, write stage scripts, or curate/archive style references (external web slides, videos, style guides, PNG compression) for a technical presentation deck.
 license: Apache-2.0
 author: github/cafe3310
 depends_on_skill:

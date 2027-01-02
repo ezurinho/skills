@@ -1,8 +1,6 @@
 ---
 name: structural-engineering-professional-development
-description: |
-  Plan and evidence continuing professional development for a practising structural engineer.
-  TRIGGERS - Use when a structural engineer needs a continuing professional development plan for architects, builders and building owners in design offices and construction sites.
+description: Plan and evidence continuing professional development for a practising structural engineer. TRIGGERS - Use when a structural engineer needs a continuing professional development plan for architects, builders and building owners in design offices and construction sites.
 category: Structural Engineering
 license: MIT
 version: 1.0

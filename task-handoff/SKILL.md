@@ -8,9 +8,7 @@ coordination: exempt
 name: task-handoff
 skill-dependencies:
   - orchestration
-description:
-  Create one decision-complete task handoff in its repository or on the Desktop for cross-repository work, return a
-  command for a fresh interactive Codex session, and recommend Codex subagent delegation for complex tasks.
+description: Create one decision-complete task handoff in its repository or on the Desktop for cross-repository work, return a command for a fresh interactive Codex session, and recommend Codex subagent delegation for complex tasks.
 ---
 
 # Task Handoff

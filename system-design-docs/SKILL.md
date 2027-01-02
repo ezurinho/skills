@@ -1,12 +1,6 @@
 ---
 name: system-design-docs
-description: >-
-  Creates bilingual enterprise system design documentation (English + Chinese
-  markdown), layered system-design UX mockup PNGs, 5W framework, examples, and
-  anti-patterns aligned with XingAI enterprise patterns. Use when writing
-  architecture docs, platform design articles, generating architecture poster
-  diagrams, or helping non-technical stakeholders and developers share the same
-  mental model — not web UI mockups.
+description: Creates bilingual enterprise system design documentation (English + Chinese markdown), layered system-design UX mockup PNGs, 5W framework, examples, and anti-patterns aligned with XingAI enterprise patterns. Use when writing architecture docs, platform design articles, generating architecture poster diagrams, or helping non-technical stakeholders and developers share the same mental model — not web UI mockups.
 ---
 
 # System Design Documentation

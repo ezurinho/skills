@@ -1,8 +1,6 @@
 ---
 name: strategy-workshop
-description: |
-  Facilitate strategy workshops with frameworks and outputs.
-  TRIGGERS - Use when user needs help with strategy-workshop related tasks.
+description: Facilitate strategy workshops with frameworks and outputs. TRIGGERS - Use when user needs help with strategy-workshop related tasks.
 category: Consulting
 version: 1.0
 ---

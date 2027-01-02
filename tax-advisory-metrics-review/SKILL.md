@@ -1,8 +1,6 @@
 ---
 name: tax-advisory-metrics-review
-description: |
-  Track, interpret and act on the outcome metrics that matter for a tax adviser.
-  TRIGGERS - Use when a tax adviser needs a metrics & outcomes review for individuals and businesses planning their tax affairs in an accountancy or advisory firm.
+description: Track, interpret and act on the outcome metrics that matter for a tax adviser. TRIGGERS - Use when a tax adviser needs a metrics & outcomes review for individuals and businesses planning their tax affairs in an accountancy or advisory firm.
 category: Tax Advisory
 license: MIT
 version: 1.0

@@ -1,7 +1,6 @@
 ---
 name: umat-transactional-state-update
-description: |
-  当 UMAT 更新会失败/重试，出现半更新输出、NaN 污染、跨步历史复活，或提到 trial/committed、rollback、atomic commit、KINC event 时调用。把 STRESS、全部 STATEV、DDSDDE、能量/热耦合量、事件、删除和局部路径封成同一输出事务；KINC 只作步内增量号。仅查槽位契约时不用；更新机制由对应更新器主责，预算耗尽后的 PNEWDT/cutback 由 `umat-failure-cutback-protocol` 主责。
+description: 当 UMAT 更新会失败/重试，出现半更新输出、NaN 污染、跨步历史复活，或提到 trial/committed、rollback、atomic commit、KINC event 时调用。把 STRESS、全部 STATEV、DDSDDE、能量/热耦合量、事件、删除和局部路径封成同一输出事务；KINC 只作步内增量号。仅查槽位契约时不用；更新机制由对应更新器主责，预算耗尽后的 PNEWDT/cutback 由 `umat-failure-cutback-protocol` 主责。
 ---
 
 # UMAT 事务式状态更新与原子提交

@@ -1,8 +1,6 @@
 ---
 name: training-needs-analysis
-description: |
-  Analyze training needs with gap identification.
-  TRIGGERS - Use when user needs help with training-needs-analysis related tasks.
+description: Analyze training needs with gap identification. TRIGGERS - Use when user needs help with training-needs-analysis related tasks.
 category: HR & People
 version: 1.0
 ---

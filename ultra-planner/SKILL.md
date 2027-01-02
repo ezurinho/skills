@@ -1,5 +1,5 @@
 ---
-name: "UltraPlan Autonomous Planner"
+name: ultra-planner
 description: "Advanced autonomous planning system with viral automation, predictive support, and $100M ARR methodology. Use when creating strategic plans, scaling operations, or implementing autonomous business systems."
 ---
 

@@ -1,8 +1,6 @@
 ---
 name: sustainability-report
-description: |
-  Write sustainability reports with ESG metrics.
-  TRIGGERS - Use when user needs help with sustainability-report related tasks.
+description: Write sustainability reports with ESG metrics. TRIGGERS - Use when user needs help with sustainability-report related tasks.
 category: Manufacturing
 version: 1.0
 ---

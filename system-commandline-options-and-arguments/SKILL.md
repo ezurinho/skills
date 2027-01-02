@@ -1,12 +1,7 @@
 ---
 name: system-commandline-options-and-arguments
 version: 2.0.0
-description: >-
-  Use when declaring or configuring System.CommandLine inputs — Option<T> and Argument<T>: names vs
-  aliases, Description, HelpName, completion, Required, DefaultValueFactory, Arity, stable-2.x
-  case-insensitive known values, collection parsing, existing file/directory requirements, rejecting
-  bad input, and checking explicit option presence across a command. This is where CompletionSources,
-  CustomParser, Validators.Add, GetResult, and result.AddError belong.
+description: "Use when declaring or configuring System.CommandLine inputs — Option<T> and Argument<T>: names vs aliases, Description, HelpName, completion, Required, DefaultValueFactory, Arity, stable-2.x case-insensitive known values, collection parsing, existing file/directory requirements, rejecting bad input, and checking explicit option presence across a command. This is where CompletionSources, CustomParser, Validators.Add, GetResult, and result.AddError belong."
 ---
 
 # System.CommandLine: options & arguments

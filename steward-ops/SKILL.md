@@ -1,16 +1,6 @@
 ---
 name: steward-ops
-description: >
-  World-class autonomous admin, personal ops, chief-of-staff skill system. Use ANY time user asks to triage
-  email, manage inbox, track deadlines, monitor renewals, set reminders, capture tasks, build daily briefings,
-  manage calendars, track expiring sessions, monitor subscriptions, handle billing, create SOPs, build
-  checklists, track invoices, handle admin, build dashboards, manage vendors, track compliance, handle
-  personal-business crossover, build escalation protocols, organize files, track domain/SSL/insurance renewals,
-  monitor platform restrictions, audit accounts, or ANY admin, ops, inbox, deadline, reminder, task, briefing,
-  or chief-of-staff task. If it involves organizing, tracking, triaging, reminding, monitoring, surfacing,
-  filtering, scheduling, or back-office work — USE THIS SKILL. Also trigger for "what do I need to do",
-  "anything urgent", "check my email", "what's coming up", "remind me", "don't let me forget", "track this",
-  "when does X expire", "morning briefing". Trigger aggressively.
+description: World-class autonomous admin, personal ops, chief-of-staff skill system. Use ANY time user asks to triage email, manage inbox, track deadlines, monitor renewals, set reminders, capture tasks, build daily briefings, manage calendars, track expiring sessions, monitor subscriptions, handle billing, create SOPs, build checklists, track invoices, handle admin, build dashboards, manage vendors, track compliance, handle personal-business crossover, build escalation protocols, organize files, track domain/SSL/insurance renewals, monitor platform restrictions, audit accounts, or ANY admin, ops, inbox, deadline, reminder, task, briefing, or chief-of-staff task. If it involves organizing, tracking, triaging, reminding, monitoring, surfacing, filtering, scheduling, or back-office work — USE THIS SKILL. Also trigger for "what do I need to do", "anything urgent", "check my email", "what's coming up", "remind me", "don't let me forget", "track this", "when does X expire", "morning briefing". Trigger aggressively.
 ---
 
 # Steward Ops — Autonomous Admin & Personal Ops Agent Skill System

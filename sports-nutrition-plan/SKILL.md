@@ -1,8 +1,6 @@
 ---
 name: sports-nutrition-plan
-description: |
-  Design sports nutrition plans.
-  TRIGGERS - Use when user needs help with sports-nutrition-plan related tasks.
+description: Design sports nutrition plans. TRIGGERS - Use when user needs help with sports-nutrition-plan related tasks.
 category: Sports & Fitness
 version: 1.0
 ---

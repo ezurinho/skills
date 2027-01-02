@@ -1,15 +1,9 @@
 ---
 name: slack-bot-creator
-description: 'Create slack bot creator operations. Auto-activating skill for Business
-  Automation.
+description: "'Create slack bot creator operations. Auto-activating skill for Business Automation. Triggers on: slack bot creator, slack bot creator Part of the Business Automation skill category. Use when working with slack bot creator functionality. Trigger with phrases like \"slack bot creator\", \"slack creator\", \"slack\". '"
 
-  Triggers on: slack bot creator, slack bot creator
 
-  Part of the Business Automation skill category. Use when working with slack bot
-  creator functionality. Trigger with phrases like "slack bot creator", "slack creator",
-  "slack".
 
-  '
 allowed-tools: Read, Write, Edit, Bash(cmd:*)
 version: 1.0.0
 license: MIT

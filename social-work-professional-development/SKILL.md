@@ -1,8 +1,6 @@
 ---
 name: social-work-professional-development
-description: |
-  Plan and evidence continuing professional development for a practising social worker.
-  TRIGGERS - Use when a social worker needs a continuing professional development plan for children, adults and families needing support in local authority offices, homes and community settings.
+description: Plan and evidence continuing professional development for a practising social worker. TRIGGERS - Use when a social worker needs a continuing professional development plan for children, adults and families needing support in local authority offices, homes and community settings.
 category: Social Work
 license: MIT
 version: 1.0

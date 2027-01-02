@@ -1,11 +1,6 @@
 ---
 name: sync-local
-description: >
-  Use when the user wants to sync installed skills to the latest version from
-  the cloned repository — says "sync skills", "update installed skills",
-  "sync local", or invokes /sync-local. DEV-ONLY: requires a cloned
-  repository with scripts/claude-skill on PATH. Not available to marketplace
-  plugin installs.
+description: "Use when the user wants to sync installed skills to the latest version from the cloned repository — says \"sync skills\", \"update installed skills\", \"sync local\", or invokes /sync-local. DEV-ONLY: requires a cloned repository with scripts/claude-skill on PATH. Not available to marketplace plugin installs."
 ---
 
 # Sync Local Skills

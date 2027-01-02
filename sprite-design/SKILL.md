@@ -1,11 +1,6 @@
 ---
 name: sprite-design
-description: >
-  Guide and .sprite engine for 2D game sprites, tilesets, and frame animations
-  in Ebitengine. Covers the two-step AI character sheet to chroma-key grid
-  pipeline with nano-banana, normalization into .sprite, .aseprite, .png, and
-  .json containers, procedural SDF sprites, visual QA checks, and zero-allocation
-  AnimationController state machines.
+description: Guide and .sprite engine for 2D game sprites, tilesets, and frame animations in Ebitengine. Covers the two-step AI character sheet to chroma-key grid pipeline with nano-banana, normalization into .sprite, .aseprite, .png, and .json containers, procedural SDF sprites, visual QA checks, and zero-allocation AnimationController state machines.
 license: Apache-2.0
 metadata:
   category: game-dev

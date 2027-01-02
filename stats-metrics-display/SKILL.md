@@ -1,5 +1,5 @@
 ---
-name: Stats & Metrics Display
+name: stats-metrics-display
 description: Display key statistics and metrics with visual impact
 ---
 

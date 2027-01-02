@@ -1,8 +1,6 @@
 ---
 name: underwriting-guidelines
-description: |
-  Create insurance underwriting guidelines with criteria.
-  TRIGGERS - Use when user needs help with underwriting-guidelines related tasks.
+description: Create insurance underwriting guidelines with criteria. TRIGGERS - Use when user needs help with underwriting-guidelines related tasks.
 category: Banking
 version: 1.0
 ---

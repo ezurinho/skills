@@ -1,8 +1,6 @@
 ---
 name: special-educational-needs-records-documentation
-description: |
-  Create and maintain accurate, auditable records for work with children and young people with special educational needs, and their families.
-  TRIGGERS - Use when a SEN coordinator and specialist teacher needs a records & documentation for children and young people with special educational needs, and their families in mainstream and specialist school settings.
+description: Create and maintain accurate, auditable records for work with children and young people with special educational needs, and their families. TRIGGERS - Use when a SEN coordinator and specialist teacher needs a records & documentation for children and young people with special educational needs, and their families in mainstream and specialist school settings.
 category: Special Educational Needs
 license: MIT
 version: 1.0

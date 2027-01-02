@@ -1,8 +1,6 @@
 ---
 name: small-business-plan-gov
-description: |
-  Create small business plans for government.
-  TRIGGERS - Use when user needs help with small-business-plan-gov related tasks.
+description: Create small business plans for government. TRIGGERS - Use when user needs help with small-business-plan-gov related tasks.
 category: Government
 version: 1.0
 ---

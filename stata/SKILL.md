@@ -1,11 +1,6 @@
 ---
 name: stata
-description: >
-  Comprehensive Stata reference for writing correct .do files, data management,
-  econometrics, causal inference, graphics, Mata programming, and 17+ community
-  packages (reghdfe, estout, did, rdrobust, etc.). Covers syntax, options,
-  gotchas, and idiomatic patterns. Use this skill whenever the user asks you to
-  write, debug, or explain Stata code.
+description: Comprehensive Stata reference for writing correct .do files, data management, econometrics, causal inference, graphics, Mata programming, and 17+ community packages (reghdfe, estout, did, rdrobust, etc.). Covers syntax, options, gotchas, and idiomatic patterns. Use this skill whenever the user asks you to write, debug, or explain Stata code.
 triggers:
   - stata
   - .do file

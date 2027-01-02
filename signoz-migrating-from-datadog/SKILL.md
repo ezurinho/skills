@@ -1,18 +1,6 @@
 ---
 name: signoz-migrating-from-datadog
-description: >
-  Guides a Datadog to SigNoz migration from discovery and dual shipping
-  through resource conversion, comparison, rollback and on-call handover.
-  Make sure to use this skill whenever the user says "move us off
-  Datadog", "audit this repo for a SigNoz migration", "migrate our Datadog saved
-  searches", "which Datadog monitors do we still need?", "compare Datadog
-  and SigNoz coverage", "why is our Datadog canary missing in SigNoz?",
-  "resume the DD rollout", "close the monitor migration", "report a Datadog
-  conversion defect" or "can we turn off the Datadog Agent?", even if they
-  do not say "cutover" or "migration". Coordinate the final check of a
-  completed migration, including after a manual fix.
-  Use signoz-migrating-datadog-instrumentation for collection-only edits
-  and the individual converters for a single dashboard, monitor or query.
+description: Guides a Datadog to SigNoz migration from discovery and dual shipping through resource conversion, comparison, rollback and on-call handover. Make sure to use this skill whenever the user says "move us off Datadog", "audit this repo for a SigNoz migration", "migrate our Datadog saved searches", "which Datadog monitors do we still need?", "compare Datadog and SigNoz coverage", "why is our Datadog canary missing in SigNoz?", "resume the DD rollout", "close the monitor migration", "report a Datadog conversion defect" or "can we turn off the Datadog Agent?", even if they do not say "cutover" or "migration". Coordinate the final check of a completed migration, including after a manual fix. Use signoz-migrating-datadog-instrumentation for collection-only edits and the individual converters for a single dashboard, monitor or query.
 argument-hint: <service, environment, repo or checkpoint, and requested stage>
 ---
 

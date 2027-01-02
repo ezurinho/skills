@@ -1,8 +1,6 @@
 ---
 name: solar-energy-supplies-procurement
-description: |
-  Specify, source and manage the supplies and materials used in rooftops, solar farms and offices.
-  TRIGGERS - Use when a solar PV engineer needs a supplies & procurement for homeowners, businesses and energy companies in rooftops, solar farms and offices.
+description: Specify, source and manage the supplies and materials used in rooftops, solar farms and offices. TRIGGERS - Use when a solar PV engineer needs a supplies & procurement for homeowners, businesses and energy companies in rooftops, solar farms and offices.
 category: Solar Energy
 license: MIT
 version: 1.0

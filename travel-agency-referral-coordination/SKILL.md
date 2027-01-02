@@ -1,8 +1,6 @@
 ---
 name: travel-agency-referral-coordination
-description: |
-  Refer holidaymakers and business travellers onward and coordinate with other professionals and services.
-  TRIGGERS - Use when a travel consultant needs a referral & coordination for holidaymakers and business travellers in travel agencies and online.
+description: Refer holidaymakers and business travellers onward and coordinate with other professionals and services. TRIGGERS - Use when a travel consultant needs a referral & coordination for holidaymakers and business travellers in travel agencies and online.
 category: Travel Agency Practice
 license: MIT
 version: 1.0

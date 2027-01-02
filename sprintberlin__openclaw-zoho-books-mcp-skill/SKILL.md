@@ -1,5 +1,5 @@
 ---
-name: "zoho-books-mcp"
+name: sprintberlin__openclaw-zoho-books-mcp-skill
 description: "Zoho Books MCP endpoint setup, multi-account routing, organization selection, action profiles, helper CLIs, and safe accounting workflows."
 ---
 

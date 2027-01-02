@@ -1,8 +1,6 @@
 ---
 name: trade-estimating-system
-description: |
-  Design estimating systems.
-  TRIGGERS - Use when user needs help with trade-estimating-system related tasks.
+description: Design estimating systems. TRIGGERS - Use when user needs help with trade-estimating-system related tasks.
 category: Skilled Trades
 version: 1.0
 ---

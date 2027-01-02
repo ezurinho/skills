@@ -1,8 +1,6 @@
 ---
 name: technology-consulting-deck
-description: |
-  Create technology consulting presentations.
-  TRIGGERS - Use when user needs help with technology-consulting-deck related tasks.
+description: Create technology consulting presentations. TRIGGERS - Use when user needs help with technology-consulting-deck related tasks.
 category: Consulting
 version: 1.0
 ---

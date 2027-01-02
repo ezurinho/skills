@@ -1,8 +1,6 @@
 ---
 name: telecom-customer-experience
-description: |
-  Design telecom customer experience programs.
-  TRIGGERS - Use when user needs help with telecom-customer-experience related tasks.
+description: Design telecom customer experience programs. TRIGGERS - Use when user needs help with telecom-customer-experience related tasks.
 category: Telecom
 version: 1.0
 ---

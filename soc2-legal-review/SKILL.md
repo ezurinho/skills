@@ -1,5 +1,5 @@
 ---
-name: LEG-023-soc2-legal-review
+name: soc2-legal-review
 description: "Generated Agentic skill for Legal. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

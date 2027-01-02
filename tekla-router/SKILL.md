@@ -1,5 +1,5 @@
 ---
-name: tekla
+name: tekla-router
 version: 1.0.7
 display_name: Tekla
 display_name_en: Tekla

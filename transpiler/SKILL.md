@@ -1,11 +1,7 @@
 ---
 name: transpiler
 version: 1.0.0
-description: >
-  Source-to-source code transformation reference. Covers TypeScript
-  tsconfig.json, SWC Rust-based transpiler, Sass/SCSS compilation,
-  PostCSS with autoprefixer, Babel presets and plugins, and
-  transpiler vs compiler comparison.
+description: Source-to-source code transformation reference. Covers TypeScript tsconfig.json, SWC Rust-based transpiler, Sass/SCSS compilation, PostCSS with autoprefixer, Babel presets and plugins, and transpiler vs compiler comparison.
 author: BytesAgain
 homepage: https://bytesagain.com
 source: https://github.com/bytesagain/ai-skills

@@ -1,8 +1,6 @@
 ---
 name: type-pairing-note
-description: >-
-  Proposes type roles from fonts and sizes the user already chose. Use when the
-  user asks how to assign display and body roles.
+description: Proposes type roles from fonts and sizes the user already chose. Use when the user asks how to assign display and body roles.
 license: Apache-2.0
 metadata:
   category: visual-design

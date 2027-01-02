@@ -1,5 +1,5 @@
 ---
-name: "Website Change Monitor & Alert System"
+name: site-change-alert
 description: "Use when monitoring websites for content changes, comparing page snapshots with diff, scheduling periodic checks, or sending alerts via email and webhook notifications."
 version: "2.0.1"
 author: "BytesAgain"

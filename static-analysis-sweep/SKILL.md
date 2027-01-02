@@ -1,7 +1,13 @@
 ---
 name: static-analysis-sweep
 description: Use to run real static analysis over a diff or repo before shipping — Semgrep, CodeQL, secret scanning, dependency CVEs — and triage the findings into what must be fixed now versus noise. Trigger before a release or PR merge, during a security review, or when the user asks to scan the code for vulnerabilities.
-tools: Read, Write, Edit, Bash, Glob, Grep
+tools:
+- Read
+- Write
+- Edit
+- Bash
+- Glob
+- Grep
 ---
 
 # Static Analysis Sweep

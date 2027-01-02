@@ -1,8 +1,6 @@
 ---
 name: threat-assessment
-description: |
-  Conduct threat assessments for organizations.
-  TRIGGERS - Use when user needs help with threat-assessment related tasks.
+description: Conduct threat assessments for organizations. TRIGGERS - Use when user needs help with threat-assessment related tasks.
 category: Cybersecurity
 version: 1.0
 ---

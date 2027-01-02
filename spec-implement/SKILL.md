@@ -1,8 +1,6 @@
 ---
 name: spec-implement
-description: >-
-  Implement an approved feature spec from docs/specs/. Use when
-  the user asks to implement a named spec or continue spec-based feature work.
+description: Implement an approved feature spec from docs/specs/. Use when the user asks to implement a named spec or continue spec-based feature work.
 ---
 
 # Implement an approved feature spec

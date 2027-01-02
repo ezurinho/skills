@@ -1,13 +1,6 @@
 ---
 name: unreal-pcg-python
-description: >
-  Guide for Unreal Engine 5.x PCG (Procedural Content Generation) Python integration.
-  Covers the PCGPythonInterop plugin, the Execute Python Script node, PCG Python API
-  (PCGComponent, PCGBlueprintElement, PCGSpatialData, PCGPointData), editor automation,
-  custom PCG nodes via Python, and known limitations.
-  Use when the user asks about PCG Python, PCGPythonInterop, Execute Python Script node,
-  Python scripting for procedural generation, automating PCG graphs with Python,
-  or creating custom PCG nodes with Python/Blueprint.
+description: Guide for Unreal Engine 5.x PCG (Procedural Content Generation) Python integration. Covers the PCGPythonInterop plugin, the Execute Python Script node, PCG Python API (PCGComponent, PCGBlueprintElement, PCGSpatialData, PCGPointData), editor automation, custom PCG nodes via Python, and known limitations. Use when the user asks about PCG Python, PCGPythonInterop, Execute Python Script node, Python scripting for procedural generation, automating PCG graphs with Python, or creating custom PCG nodes with Python/Blueprint.
 ---
 
 # Unreal Engine PCG Python Integration Guide

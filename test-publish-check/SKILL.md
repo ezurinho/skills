@@ -1,6 +1,6 @@
 ---
 version: "2.0.0"
-name: Test & Publish Checker
+name: test-publish-check
 description: "Run pre-publish checks on code quality, API status, and deploy config. Use when validating releases, configuring gates, checking status, listing blockers."
 author: BytesAgain
 homepage: https://bytesagain.com

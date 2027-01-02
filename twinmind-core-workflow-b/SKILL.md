@@ -1,17 +1,11 @@
 ---
 name: twinmind-core-workflow-b
-description: 'Execute TwinMind secondary workflow: Action item extraction and follow-up
-  automation.
+description: "'Execute TwinMind secondary workflow: Action item extraction and follow-up automation. Use when automating meeting follow-ups, extracting tasks, or integrating with project management tools. Trigger with phrases like \"twinmind action items\", \"meeting follow-up automation\", \"extract tasks from meeting\". '"
 
-  Use when automating meeting follow-ups, extracting tasks,
 
-  or integrating with project management tools.
 
-  Trigger with phrases like "twinmind action items",
 
-  "meeting follow-up automation", "extract tasks from meeting".
 
-  '
 allowed-tools: Read, Write, Edit, Bash(npm:*), Grep
 version: 1.15.0
 license: MIT

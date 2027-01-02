@@ -1,8 +1,6 @@
 ---
 name: tax-advisory-supplies-procurement
-description: |
-  Specify, source and manage the supplies and materials used in an accountancy or advisory firm.
-  TRIGGERS - Use when a tax adviser needs a supplies & procurement for individuals and businesses planning their tax affairs in an accountancy or advisory firm.
+description: Specify, source and manage the supplies and materials used in an accountancy or advisory firm. TRIGGERS - Use when a tax adviser needs a supplies & procurement for individuals and businesses planning their tax affairs in an accountancy or advisory firm.
 category: Tax Advisory
 license: MIT
 version: 1.0

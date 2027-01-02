@@ -1,8 +1,6 @@
 ---
 name: underwriting-checklist
-description: |
-  Create underwriting checklists for risk assessment and approval.
-  TRIGGERS - Use when user needs help with underwriting-checklist related tasks.
+description: Create underwriting checklists for risk assessment and approval. TRIGGERS - Use when user needs help with underwriting-checklist related tasks.
 category: Insurance
 version: 1.0
 ---

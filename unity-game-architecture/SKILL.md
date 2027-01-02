@@ -1,10 +1,6 @@
 ---
 name: unity-game-architecture
-description: >
-  Unity game architecture decision patterns. Service Locator vs Singleton vs DI,
-  Event Bus vs ScriptableObject channels, MonoBehaviour vs plain C#, component composition,
-  manager bootstrap sequences. DECISION format: WHEN/DECISION/SCAFFOLD/GOTCHA.
-  Based on Unity 6.3 LTS.
+description: "Unity game architecture decision patterns. Service Locator vs Singleton vs DI, Event Bus vs ScriptableObject channels, MonoBehaviour vs plain C#, component composition, manager bootstrap sequences. DECISION format: WHEN/DECISION/SCAFFOLD/GOTCHA. Based on Unity 6.3 LTS."
 globs:
   - "**/*.cs"
 ---

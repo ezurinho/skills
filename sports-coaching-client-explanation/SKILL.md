@@ -1,8 +1,6 @@
 ---
 name: sports-coaching-client-explanation
-description: |
-  Explain complex sports coach matters to athletes and teams from grassroots to elite in plain, honest language.
-  TRIGGERS - Use when a sports coach needs a client explanation & communication guide for athletes and teams from grassroots to elite in clubs, schools and performance centres.
+description: Explain complex sports coach matters to athletes and teams from grassroots to elite in plain, honest language. TRIGGERS - Use when a sports coach needs a client explanation & communication guide for athletes and teams from grassroots to elite in clubs, schools and performance centres.
 category: Sports Coaching
 license: MIT
 version: 1.0

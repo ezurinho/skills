@@ -1,8 +1,6 @@
 ---
 name: structured-interview-guide
-description: |
-  Design structured interview guides.
-  TRIGGERS - Use when user needs help with structured-interview-guide related tasks.
+description: Design structured interview guides. TRIGGERS - Use when user needs help with structured-interview-guide related tasks.
 category: HR & People
 version: 1.0
 ---

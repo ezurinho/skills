@@ -1,9 +1,6 @@
 ---
-name: unitox-query
-description: >
-  Query the UniTox drug toxicity database. Use whenever the user asks about
-  organ-system toxicity ratings for a drug, multi-organ toxicity profiles,
-  or wants to look up any entity (drug name, SMILES, SPL_ID) in UniTox.
+name: unitox
+description: Query the UniTox drug toxicity database. Use whenever the user asks about organ-system toxicity ratings for a drug, multi-organ toxicity profiles, or wants to look up any entity (drug name, SMILES, SPL_ID) in UniTox.
 ---
 
 # UniTox Query Skill

@@ -1,8 +1,6 @@
 ---
 name: short-term-rental-strategy
-description: |
-  Design short-term rental strategies.
-  TRIGGERS - Use when user needs help with short-term-rental-strategy related tasks.
+description: Design short-term rental strategies. TRIGGERS - Use when user needs help with short-term-rental-strategy related tasks.
 category: Real Estate
 version: 1.0
 ---

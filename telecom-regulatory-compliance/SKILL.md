@@ -1,8 +1,6 @@
 ---
 name: telecom-regulatory-compliance
-description: |
-  Create telecom regulatory compliance programs.
-  TRIGGERS - Use when user needs help with telecom-regulatory-compliance related tasks.
+description: Create telecom regulatory compliance programs. TRIGGERS - Use when user needs help with telecom-regulatory-compliance related tasks.
 category: Telecom
 version: 1.0
 ---

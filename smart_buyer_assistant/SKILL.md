@@ -1,5 +1,5 @@
 ---
-name: smart-buyer-assistant
+name: smart_buyer_assistant
 version: "1.0.0"
 description: "Scouts various e-commerce platforms (Google Shopping, Amazon, eBay, Walmart, Best Buy, etc.) for products, extracts detailed specs and user reviews, and monitors deals or price drops."
 use_cases:

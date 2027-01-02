@@ -1,8 +1,6 @@
 ---
 name: sports-merchandise-plan
-description: |
-  Plan sports merchandise.
-  TRIGGERS - Use when user needs help with sports-merchandise-plan related tasks.
+description: Plan sports merchandise. TRIGGERS - Use when user needs help with sports-merchandise-plan related tasks.
 category: Sports Business
 version: 1.0
 ---

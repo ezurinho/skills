@@ -1,13 +1,6 @@
 ---
 name: spfx
-description: >-
-  [MM] SharePoint Framework (SPFx) development. Trigger: "create SPFx project",
-  "new web part", "SPFx extension", "upgrade SPFx", "SPFx upgrade",
-  "update SPFx version", "scaffold SPFx", "SPFx React", "SPFx design",
-  "web part styling", "Fluent UI in SPFx", "PnPjs", "read SharePoint list",
-  "call Microsoft Graph from SPFx". Yeoman create, CLI for Microsoft 365
-  upgrade, gulp toolchain (ဤ repo: SPFx 1.20), React WP design, PnPjs data။
-  ဤ repo ကို Heft သို့ migrate ရန် မသုံး။
+description: "[MM] SharePoint Framework (SPFx) development. Trigger: \"create SPFx project\", \"new web part\", \"SPFx extension\", \"upgrade SPFx\", \"SPFx upgrade\", \"update SPFx version\", \"scaffold SPFx\", \"SPFx React\", \"SPFx design\", \"web part styling\", \"Fluent UI in SPFx\", \"PnPjs\", \"read SharePoint list\", \"call Microsoft Graph from SPFx\". Yeoman create, CLI for Microsoft 365 upgrade, gulp toolchain (ဤ repo: SPFx 1.20), React WP design, PnPjs data။ ဤ repo ကို Heft သို့ migrate ရန် မသုံး။"
 argument-hint: 'Describe what you need: create, upgrade, design, or data access'
 ---
 

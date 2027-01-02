@@ -1,12 +1,6 @@
 ---
 name: spec-interrogator
-description: >
-  Activates when the user wants to create a technical specification from scratch, or when
-  spec-evaluator identifies gaps that require targeted clarification. Triggers on phrases like
-  "create a spec", "write a spec", "let's define a spec", "help me spec out", "spec this out",
-  "I need a spec for", "define the spec", or when re-entering interrogation mode after an
-  evaluation pass. Also use this skill when a user describes a system, feature, or service
-  and there is no existing spec document yet. Never batch questions — always one at a time.
+description: Activates when the user wants to create a technical specification from scratch, or when spec-evaluator identifies gaps that require targeted clarification. Triggers on phrases like "create a spec", "write a spec", "let's define a spec", "help me spec out", "spec this out", "I need a spec for", "define the spec", or when re-entering interrogation mode after an evaluation pass. Also use this skill when a user describes a system, feature, or service and there is no existing spec document yet. Never batch questions — always one at a time.
 ---
 
 # Spec Interrogator

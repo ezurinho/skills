@@ -1,8 +1,6 @@
 ---
 name: tour-guiding-ethics-standards
-description: |
-  Apply the ethical codes and professional standards that govern a tour guide.
-  TRIGGERS - Use when a tour guide needs a ethics & professional standards for tourists and tour operators in tourist sites, cities and attractions.
+description: Apply the ethical codes and professional standards that govern a tour guide. TRIGGERS - Use when a tour guide needs a ethics & professional standards for tourists and tour operators in tourist sites, cities and attractions.
 category: Tour Guiding
 license: MIT
 version: 1.0

@@ -1,5 +1,5 @@
 ---
-name: TronScan Data Lookup
+name: tronscan-skill
 description: Query TRON blockchain data via the TronScan API — accounts, transactions, tokens, blocks, contracts, transfers, and chain statistics.
 version: 3.1.0
 dependencies:

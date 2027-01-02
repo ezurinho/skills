@@ -1,8 +1,6 @@
 ---
 name: social-proof-content
-description: |
-  Create social proof content strategies.
-  TRIGGERS - Use when user needs help with social-proof-content related tasks.
+description: Create social proof content strategies. TRIGGERS - Use when user needs help with social-proof-content related tasks.
 category: Content Creation
 version: 1.0
 ---

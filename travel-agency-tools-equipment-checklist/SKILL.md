@@ -1,8 +1,6 @@
 ---
 name: travel-agency-tools-equipment-checklist
-description: |
-  Select, check and maintain the tools and equipment a travel consultant relies on.
-  TRIGGERS - Use when a travel consultant needs a tools & equipment checklist for holidaymakers and business travellers in travel agencies and online.
+description: Select, check and maintain the tools and equipment a travel consultant relies on. TRIGGERS - Use when a travel consultant needs a tools & equipment checklist for holidaymakers and business travellers in travel agencies and online.
 category: Travel Agency Practice
 license: MIT
 version: 1.0

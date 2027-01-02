@@ -1,16 +1,10 @@
 ---
 name: twinmind-reference-architecture
-description: 'Production architecture for meeting AI systems using TwinMind: transcription
-  pipeline, memory vault, action item workflow, and calendar integration.
+description: "'Production architecture for meeting AI systems using TwinMind: transcription pipeline, memory vault, action item workflow, and calendar integration. Use when implementing reference architecture, or managing TwinMind meeting AI operations. Trigger with phrases like \"twinmind reference architecture\", \"twinmind reference architecture\". '"
 
-  Use when implementing reference architecture,
 
-  or managing TwinMind meeting AI operations.
 
-  Trigger with phrases like "twinmind reference architecture", "twinmind reference
-  architecture".
 
-  '
 allowed-tools: Read, Write, Edit, Bash(npm:*), Bash(curl:*), Grep
 version: 1.15.0
 license: MIT

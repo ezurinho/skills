@@ -1,8 +1,6 @@
 ---
 name: sports-coaching-compliance-checklist
-description: |
-  Check work in clubs, schools and performance centres against the laws, standards and codes that govern a sports coach.
-  TRIGGERS - Use when a sports coach needs a compliance & standards checklist for athletes and teams from grassroots to elite in clubs, schools and performance centres.
+description: Check work in clubs, schools and performance centres against the laws, standards and codes that govern a sports coach. TRIGGERS - Use when a sports coach needs a compliance & standards checklist for athletes and teams from grassroots to elite in clubs, schools and performance centres.
 category: Sports Coaching
 license: MIT
 version: 1.0

@@ -1,8 +1,6 @@
 ---
 name: thesis-guide
-description: |
-  Guide thesis writing with structure.
-  TRIGGERS - Use when user needs help with thesis-guide related tasks.
+description: Guide thesis writing with structure. TRIGGERS - Use when user needs help with thesis-guide related tasks.
 category: Education
 version: 1.0
 ---

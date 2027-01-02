@@ -1,8 +1,6 @@
 ---
 name: technical-community-plan
-description: |
-  Build technical communities.
-  TRIGGERS - Use when user needs help with technical-community-plan related tasks.
+description: Build technical communities. TRIGGERS - Use when user needs help with technical-community-plan related tasks.
 category: Sales & Marketing
 version: 1.0
 ---

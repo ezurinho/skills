@@ -1,8 +1,6 @@
 ---
 name: sustainability-management-handover-briefing
-description: |
-  Hand over businesses, investors and regulators or active work to another professional without losing critical detail.
-  TRIGGERS - Use when a sustainability manager needs a handover briefing for businesses, investors and regulators in organisations across all sectors.
+description: Hand over businesses, investors and regulators or active work to another professional without losing critical detail. TRIGGERS - Use when a sustainability manager needs a handover briefing for businesses, investors and regulators in organisations across all sectors.
 category: Sustainability Management
 license: MIT
 version: 1.0

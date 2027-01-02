@@ -1,8 +1,6 @@
 ---
 name: sustainability-management-follow-up-maintenance
-description: |
-  Plan follow-up and maintenance so gains for businesses, investors and regulators are checked and sustained.
-  TRIGGERS - Use when a sustainability manager needs a follow-up & maintenance schedule for businesses, investors and regulators in organisations across all sectors.
+description: Plan follow-up and maintenance so gains for businesses, investors and regulators are checked and sustained. TRIGGERS - Use when a sustainability manager needs a follow-up & maintenance schedule for businesses, investors and regulators in organisations across all sectors.
 category: Sustainability Management
 license: MIT
 version: 1.0

@@ -1,8 +1,6 @@
 ---
 name: troubleshoot-sc4s
-description: Diagnose SC4S collector startup, ingestion, parsing, metadata, buffering, resource, and management
-  API problems with MCP or operator-run commands. Keep troubleshooting within SC4S; identify external failures and
-  hand off to their owner.
+description: Diagnose SC4S collector startup, ingestion, parsing, metadata, buffering, resource, and management API problems with MCP or operator-run commands. Keep troubleshooting within SC4S; identify external failures and hand off to their owner.
 license: Apache-2.0
 allowed-tools:
 - web

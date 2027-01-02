@@ -1,12 +1,6 @@
 ---
 name: system-swarm-review
-description: >
-  This skill should be used when the user asks to "run a system review",
-  "do a full audit", "swarm review", "run the review agents", or "audit
-  this project". Deploys a configurable swarm of specialized agents that
-  review a codebase in parallel through project-specific user personas
-  and specialist lenses. Do NOT trigger for single-topic questions like
-  "check my security".
+description: This skill should be used when the user asks to "run a system review", "do a full audit", "swarm review", "run the review agents", or "audit this project". Deploys a configurable swarm of specialized agents that review a codebase in parallel through project-specific user personas and specialist lenses. Do NOT trigger for single-topic questions like "check my security".
 version: 2
 argument-hint: "[project path or description]"
 ---

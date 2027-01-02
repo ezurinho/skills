@@ -1,12 +1,6 @@
 ---
 name: spec-gate
-description: >-
-  Use before building something whose requirements are unclear, inherited, or spread across people:
-  a new feature or project, taking over half-finished work, or a request that could be read two ways.
-  Scaled to size: for small work it is a one-line deliverable check and a question or two; for large
-  work it inventories what already exists and produces a short list of blocking decisions with
-  recommendations. Moves requirement gaps before implementation instead of into review or testing.
-  Part of the dev-loop skill pack (entry: dev-loop).
+description: "Use before building something whose requirements are unclear, inherited, or spread across people: a new feature or project, taking over half-finished work, or a request that could be read two ways. Scaled to size: for small work it is a one-line deliverable check and a question or two; for large work it inventories what already exists and produces a short list of blocking decisions with recommendations. Moves requirement gaps before implementation instead of into review or testing. Part of the dev-loop skill pack (entry: dev-loop)."
 ---
 # Spec gate
 

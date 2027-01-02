@@ -1,10 +1,6 @@
 ---
 name: text-in-image
-description: >
-  Render posters, packaging mockups, and UI-style stills with exact on-image
-  copy via NexLLM MCP generate_image. Use for "poster with text", "packaging
-  label", "text in image", "exact copy on image", "title card", or
-  "UI mockup image".
+description: Render posters, packaging mockups, and UI-style stills with exact on-image copy via NexLLM MCP generate_image. Use for "poster with text", "packaging label", "text in image", "exact copy on image", "title card", or "UI mockup image".
 ---
 
 # Text in image

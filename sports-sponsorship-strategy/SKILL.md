@@ -1,8 +1,6 @@
 ---
 name: sports-sponsorship-strategy
-description: |
-  Design sports sponsorship.
-  TRIGGERS - Use when user needs help with sports-sponsorship-strategy related tasks.
+description: Design sports sponsorship. TRIGGERS - Use when user needs help with sports-sponsorship-strategy related tasks.
 category: Sports Business
 version: 1.0
 ---

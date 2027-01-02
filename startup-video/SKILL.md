@@ -1,11 +1,6 @@
 ---
 name: startup-video
-description: >
-  Make a video for your startup with Pexo. Describe your company, product, or vision (or paste your
-  site) and Pexo writes the script, generates the shots, picks the models, and returns a finished,
-  publish-ready startup video with music — for your homepage, fundraising deck, or social channels.
-  Use for startup brand and intro videos: "startup video", "video for my startup", "company intro
-  video", "about us video". NOT for paid ad campaigns (use the video-ad skill).
+description: "Make a video for your startup with Pexo. Describe your company, product, or vision (or paste your site) and Pexo writes the script, generates the shots, picks the models, and returns a finished, publish-ready startup video with music — for your homepage, fundraising deck, or social channels. Use for startup brand and intro videos: \"startup video\", \"video for my startup\", \"company intro video\", \"about us video\". NOT for paid ad campaigns (use the video-ad skill)."
 homepage: https://pexo.ai
 repository: https://github.com/pexoai/pexo-skills
 version: "0.1.0"

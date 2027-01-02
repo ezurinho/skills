@@ -1,8 +1,6 @@
 ---
 name: startup-hiring-plan
-description: |
-  Plan startup hiring strategies.
-  TRIGGERS - Use when user needs help with startup-hiring-plan related tasks.
+description: Plan startup hiring strategies. TRIGGERS - Use when user needs help with startup-hiring-plan related tasks.
 category: Startup
 version: 1.0
 ---

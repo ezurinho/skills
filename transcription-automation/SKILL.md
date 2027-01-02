@@ -1,5 +1,5 @@
 ---
-name: Transcription Automation
+name: transcription-automation
 description: Automate audio/video transcription, meeting notes, subtitle generation, and content processing
 version: 1.0.0
 author: Claude Office Skills

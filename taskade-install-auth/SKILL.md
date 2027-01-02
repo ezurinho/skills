@@ -1,7 +1,6 @@
 ---
 name: taskade-install-auth
-description: >-
-  Configure Taskade API access with a personal access token or OAuth 2.0, and connect an agent client to the hosted Taskade MCP server. Use when connecting an application or agent to Taskade. Trigger with "Taskade auth", "Taskade API token", or "connect the Taskade MCP server".
+description: Configure Taskade API access with a personal access token or OAuth 2.0, and connect an agent client to the hosted Taskade MCP server. Use when connecting an application or agent to Taskade. Trigger with "Taskade auth", "Taskade API token", or "connect the Taskade MCP server".
 argument-hint: "[repository-path] [token|oauth|mcp]"
 allowed-tools: Read, Glob, Grep, Write, Edit
 version: 1.0.0

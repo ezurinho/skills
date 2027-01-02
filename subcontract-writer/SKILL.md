@@ -1,9 +1,6 @@
 ---
 name: subcontract-writer
-description: >
-  Generate a complete subcontract from a firm's template, awarded bid, and
-  project specs. Outputs a Word document. Triggers: 'subcontract', 'sub
-  agreement', 'write contract', 'draft subcontract'. Requires awarded bid.
+description: "Generate a complete subcontract from a firm's template, awarded bid, and project specs. Outputs a Word document. Triggers: 'subcontract', 'sub agreement', 'write contract', 'draft subcontract'. Requires awarded bid."
 argument-hint: "<scope_of_work>"
 disable-model-invocation: true
 ---

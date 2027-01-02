@@ -1,8 +1,6 @@
 ---
 name: sports-coaching-incident-report
-description: |
-  Respond to, record and learn from incidents involving athletes and teams from grassroots to elite in clubs, schools and performance centres.
-  TRIGGERS - Use when a sports coach needs a incident reporting & response for athletes and teams from grassroots to elite in clubs, schools and performance centres.
+description: Respond to, record and learn from incidents involving athletes and teams from grassroots to elite in clubs, schools and performance centres. TRIGGERS - Use when a sports coach needs a incident reporting & response for athletes and teams from grassroots to elite in clubs, schools and performance centres.
 category: Sports Coaching
 license: MIT
 version: 1.0

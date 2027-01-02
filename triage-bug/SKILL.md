@@ -1,11 +1,7 @@
 ---
 name: triage-bug
 license: MIT
-description: >
-  Use when investigating a bug, error, or regression in a Ruby or Rails codebase.
-  Creates a failing reproduction test, isolates the broken code path, and
-  produces a minimal fix plan. Trigger words: debug, broken, error, regression,
-  stack trace, failing test, bug report, Ruby bug, Rails error, .rb file broken.
+description: "Use when investigating a bug, error, or regression in a Ruby or Rails codebase. Creates a failing reproduction test, isolates the broken code path, and produces a minimal fix plan. Trigger words: debug, broken, error, regression, stack trace, failing test, bug report, Ruby bug, Rails error, .rb file broken."
 metadata:
   version: 1.0.0
   user-invocable: "true"

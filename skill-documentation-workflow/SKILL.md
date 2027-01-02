@@ -1,5 +1,5 @@
 ---
-name: {{SKILL_NAME}}
+name: skill-documentation-workflow
 description: "{{DESCRIPTION}}"
 license: MIT
 compatibility: "Requires Python 3.10+"

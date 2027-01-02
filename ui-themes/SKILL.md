@@ -1,9 +1,6 @@
 ---
 name: ui-themes
-description: >-
-  Lists and applies a personal catalog of reusable UI design themes (looks/templates). Use when
-  the user asks to show looks, list themes, pick a design template, apply a
-  theme, design primitives, lime-lab, lavish, lapis, ledger, or ui-themes.
+description: Lists and applies a personal catalog of reusable UI design themes (looks/templates). Use when the user asks to show looks, list themes, pick a design template, apply a theme, design primitives, lime-lab, lavish, lapis, ledger, or ui-themes.
 ---
 
 # UI Themes

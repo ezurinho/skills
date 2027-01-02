@@ -1,17 +1,6 @@
 ---
 name: signoz-generating-queries
-description: >
-  Generate, write, or run an ad-hoc query against SigNoz observability data
-  (metrics, logs, or traces) without wrapping it in a dashboard panel or alert.
-  Make sure to use this skill whenever the user asks "show me error rates",
-  "query logs for timeout errors", "what's the p99 latency for the cart
-  service", "how many requests hit the payment endpoint", "find slow traces",
-  "errors in the last hour", "plot log volume", "show this trace waterfall",
-  "show this agent conversation", "which agent runs cost the most", "LLM token
-  usage by model", "LLM calls from agent runs with many tool calls", "why does
-  AI Observability show no data", "who deleted the checkout dashboard", or
-  otherwise asks an exploratory question that needs live observability data,
-  even if they don't say "query" or "search" explicitly.
+description: Generate, write, or run an ad-hoc query against SigNoz observability data (metrics, logs, or traces) without wrapping it in a dashboard panel or alert. Make sure to use this skill whenever the user asks "show me error rates", "query logs for timeout errors", "what's the p99 latency for the cart service", "how many requests hit the payment endpoint", "find slow traces", "errors in the last hour", "plot log volume", "show this trace waterfall", "show this agent conversation", "which agent runs cost the most", "LLM token usage by model", "LLM calls from agent runs with many tool calls", "why does AI Observability show no data", "who deleted the checkout dashboard", or otherwise asks an exploratory question that needs live observability data, even if they don't say "query" or "search" explicitly.
 ---
 
 # Generating queries

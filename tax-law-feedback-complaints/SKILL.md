@@ -1,8 +1,6 @@
 ---
 name: tax-law-feedback-complaints
-description: |
-  Collect feedback from individuals, businesses and charities with tax questions and handle complaints fairly and visibly.
-  TRIGGERS - Use when a tax solicitor needs a feedback & complaints handling for individuals, businesses and charities with tax questions in a law firm and tax tribunals.
+description: Collect feedback from individuals, businesses and charities with tax questions and handle complaints fairly and visibly. TRIGGERS - Use when a tax solicitor needs a feedback & complaints handling for individuals, businesses and charities with tax questions in a law firm and tax tribunals.
 category: Tax Law
 license: MIT
 version: 1.0

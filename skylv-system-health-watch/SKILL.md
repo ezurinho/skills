@@ -1,7 +1,7 @@
 ---
 description: Real-time monitoring of agent memory, API calls, and errors
 keywords: monitoring, health, metrics, observability
-name: skylv-self-health-monitor
+name: skylv-system-health-watch
 triggers: self health monitor
 ---
 

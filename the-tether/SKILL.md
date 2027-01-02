@@ -1,12 +1,6 @@
 ---
 name: the-tether
-description: >-
-  How to install this Book of Spells into a conduit so its gathered skills become
-  usable — by symlink, not by copy. Use whenever the user wants to install, set
-  up, enable, add, or "load" the Book's spells into their agent; asks where skills
-  go or how a conduit finds them; or asks how to keep the spells up to date. The
-  companion to the-grimoire (which *finds* spells once they are installed): this
-  one *shelves the Book* so the grimoire has something to find.
+description: "How to install this Book of Spells into a conduit so its gathered skills become usable — by symlink, not by copy. Use whenever the user wants to install, set up, enable, add, or \"load\" the Book's spells into their agent; asks where skills go or how a conduit finds them; or asks how to keep the spells up to date. The companion to the-grimoire (which *finds* spells once they are installed): this one *shelves the Book* so the grimoire has something to find."
 ---
 
 # 🔗 The Tethering of the Book — Installing the Spells

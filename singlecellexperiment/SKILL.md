@@ -1,5 +1,5 @@
 ---
-name: bioconductor-singlecellexperiment
+name: singlecellexperiment
 description: Defines a S4 class for storing data from single-cell experiments. This includes specialized methods to store and retrieve spike-in information, dimensionality reduction coordinates and size factors for each cell, along with the usual metada
 when_to_use: "Use when: Store and manipulate scRNA-seq count matrices + metadata; Add dimensionality reductions (PCA, UMAP, t-SNE) to the object; Track multiple assay representations (counts, logcounts, normalized); Pass data between Bioconductor scRNA-seq tools (scran, scater, batchelor)"
 user-invocable: false

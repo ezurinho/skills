@@ -1,8 +1,6 @@
 ---
 name: threads-strategy
-description: |
-  Design Threads content strategies.
-  TRIGGERS - Use when user needs help with threads-strategy related tasks.
+description: Design Threads content strategies. TRIGGERS - Use when user needs help with threads-strategy related tasks.
 category: Content Creation
 version: 1.0
 ---

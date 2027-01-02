@@ -1,8 +1,6 @@
 ---
 name: tolerance-stack-note
-description: >-
-  Builds a tolerance stack note from dimensions and fits the user pastes. Use
-  when the user asks whether a stack-up will assemble.
+description: Builds a tolerance stack note from dimensions and fits the user pastes. Use when the user asks whether a stack-up will assemble.
 license: Apache-2.0
 metadata:
   category: materials-mech

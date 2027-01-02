@@ -1,8 +1,6 @@
 ---
 name: surge-cli
-description: >
-  Use when publishing or managing a static site with Surge, including previews,
-  domains, revisions, rollback, or removal; it provides safe CLI deployment workflows.
+description: Use when publishing or managing a static site with Surge, including previews, domains, revisions, rollback, or removal; it provides safe CLI deployment workflows.
 ---
 
 # Surge CLI

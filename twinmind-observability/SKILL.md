@@ -1,15 +1,10 @@
 ---
 name: twinmind-observability
-description: 'Monitor TwinMind transcription quality, meeting coverage, action item
-  extraction rates, and memory vault health.
+description: "'Monitor TwinMind transcription quality, meeting coverage, action item extraction rates, and memory vault health. Use when implementing observability, or managing TwinMind meeting AI operations. Trigger with phrases like \"twinmind observability\", \"twinmind observability\". '"
 
-  Use when implementing observability,
 
-  or managing TwinMind meeting AI operations.
 
-  Trigger with phrases like "twinmind observability", "twinmind observability".
 
-  '
 allowed-tools: Read, Write, Edit, Bash(npm:*), Bash(curl:*), Grep
 version: 1.15.0
 license: MIT

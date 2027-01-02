@@ -1,8 +1,6 @@
 ---
 name: trade-finance
-description: |
-  Design trade finance products with documentation.
-  TRIGGERS - Use when user needs help with trade-finance related tasks.
+description: Design trade finance products with documentation. TRIGGERS - Use when user needs help with trade-finance related tasks.
 category: Banking
 version: 1.0
 ---

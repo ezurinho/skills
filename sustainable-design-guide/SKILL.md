@@ -1,8 +1,6 @@
 ---
 name: sustainable-design-guide
-description: |
-  Guide sustainable architectural design strategies.
-  TRIGGERS - Use when user needs help with sustainable-design-guide related tasks.
+description: Guide sustainable architectural design strategies. TRIGGERS - Use when user needs help with sustainable-design-guide related tasks.
 category: Architecture
 version: 1.0
 ---

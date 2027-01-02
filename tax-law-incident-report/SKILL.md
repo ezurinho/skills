@@ -1,8 +1,6 @@
 ---
 name: tax-law-incident-report
-description: |
-  Respond to, record and learn from incidents involving individuals, businesses and charities with tax questions in a law firm and tax tribunals.
-  TRIGGERS - Use when a tax solicitor needs a incident reporting & response for individuals, businesses and charities with tax questions in a law firm and tax tribunals.
+description: Respond to, record and learn from incidents involving individuals, businesses and charities with tax questions in a law firm and tax tribunals. TRIGGERS - Use when a tax solicitor needs a incident reporting & response for individuals, businesses and charities with tax questions in a law firm and tax tribunals.
 category: Tax Law
 license: MIT
 version: 1.0

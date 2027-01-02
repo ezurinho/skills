@@ -1,12 +1,6 @@
 ---
 name: test-estimation-calculator
-description: >-
-  Estimate test effort with a work breakdown structure (WBS) and three-point PERT
-  estimates, with explicit assumptions and buffer. Use when a QA lead says
-  "estimate the testing effort", "how many days do we need to test this",
-  "give me a PERT estimate", or pastes a scope or feature list. Produces a WBS table with
-  O/M/P/E per task, totals, a confidence range and a commit number, as a draft that stops
-  for human review.
+description: Estimate test effort with a work breakdown structure (WBS) and three-point PERT estimates, with explicit assumptions and buffer. Use when a QA lead says "estimate the testing effort", "how many days do we need to test this", "give me a PERT estimate", or pastes a scope or feature list. Produces a WBS table with O/M/P/E per task, totals, a confidence range and a commit number, as a draft that stops for human review.
 license: MIT
 metadata:
   author: TheTestingAcademy

@@ -1,12 +1,6 @@
 ---
 name: terraform-drift-analyzer
-description: |
-  Detects infrastructure drift between Terraform *.tf declarations and live AWS
-  resources (EC2, S3, IAM, Security Groups). Give Claude your *.tf files and get
-  a single report.md with an embedded Mermaid architecture diagram and a full
-  drift analysis. Use this skill whenever the user mentions Terraform drift,
-  infrastructure drift, tf files vs AWS, what changed in AWS, or wants to compare
-  their Terraform code against live cloud resources.
+description: Detects infrastructure drift between Terraform *.tf declarations and live AWS resources (EC2, S3, IAM, Security Groups). Give Claude your *.tf files and get a single report.md with an embedded Mermaid architecture diagram and a full drift analysis. Use this skill whenever the user mentions Terraform drift, infrastructure drift, tf files vs AWS, what changed in AWS, or wants to compare their Terraform code against live cloud resources.
 ---
 
 # Terraform Drift Analyzer — Pipeline Guide

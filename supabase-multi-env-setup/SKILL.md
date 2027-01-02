@@ -1,12 +1,6 @@
 ---
 name: supabase-multi-env-setup
-description: |
-  Configure Supabase across development, staging, and production with separate projects,
-  environment-specific secrets, and safe migration promotion.
-  Use when setting up multi-environment deployments, isolating dev from prod data,
-  configuring per-environment Supabase projects, or promoting migrations through environments.
-  Trigger with "supabase environments", "supabase staging", "supabase dev prod",
-  "supabase multi-project", "supabase env config", "database branching".
+description: Configure Supabase across development, staging, and production with separate projects, environment-specific secrets, and safe migration promotion. Use when setting up multi-environment deployments, isolating dev from prod data, configuring per-environment Supabase projects, or promoting migrations through environments. Trigger with "supabase environments", "supabase staging", "supabase dev prod", "supabase multi-project", "supabase env config", "database branching".
 allowed-tools: Read, Write, Edit, Bash(npx supabase:*), Bash(supabase:*), Bash(vercel:*)
 version: 1.57.0
 license: MIT

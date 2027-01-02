@@ -1,14 +1,6 @@
 ---
 name: "t2vtree-user-centered-visual-analytics"
-description: >
-  Build tree-structured, agent-assisted thought-to-video authoring systems where
-  each generation step is a node binding intent, prompts, parameters, and outputs.
-  Four collaborating agents (Master, Knowledge, Workflow, Prompt) translate user
-  intent into editable executable plans. Supports branching exploration, provenance
-  tracking, and convergent stitching assembly.
-  Trigger phrases: "build a video authoring pipeline", "tree-based video generation",
-  "agent-assisted video creation", "thought-to-video workflow", "branching video
-  exploration system", "multi-scene video authoring with agents"
+description: "Build tree-structured, agent-assisted thought-to-video authoring systems where each generation step is a node binding intent, prompts, parameters, and outputs. Four collaborating agents (Master, Knowledge, Workflow, Prompt) translate user intent into editable executable plans. Supports branching exploration, provenance tracking, and convergent stitching assembly. Trigger phrases: \"build a video authoring pipeline\", \"tree-based video generation\", \"agent-assisted video creation\", \"thought-to-video workflow\", \"branching video exploration system\", \"multi-scene video authoring with agents\""
 ---
 
 # T2VTree: Tree-Structured Agent-Assisted Thought-to-Video Authoring

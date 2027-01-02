@@ -1,5 +1,5 @@
 ---
-name: bio-genome-assembly-short-read-assembly
+name: short-read-assembly
 description: De novo genome assembly from Illumina short reads using SPAdes. Covers bacterial, fungal, and small eukaryotic genome assembly, as well as metagenome and transcriptome assembly modes. Use when assembling genomes from Illumina reads.
 tool_type: cli
 primary_tool: SPAdes

@@ -1,16 +1,10 @@
 ---
 name: shopify-rate-limits
-description: 'Handle Shopify API rate limits for both REST (leaky bucket) and GraphQL
-  (calculated query cost).
+description: "'Handle Shopify API rate limits for both REST (leaky bucket) and GraphQL (calculated query cost). Use when hitting 429 errors, implementing retry logic, or optimizing API request throughput. Trigger with phrases like \"shopify rate limit\", \"shopify throttling\", \"shopify 429\", \"shopify THROTTLED\", \"shopify query cost\", \"shopify backoff\". '"
 
-  Use when hitting 429 errors, implementing retry logic, or optimizing API request
-  throughput.
 
-  Trigger with phrases like "shopify rate limit", "shopify throttling",
 
-  "shopify 429", "shopify THROTTLED", "shopify query cost", "shopify backoff".
 
-  '
 allowed-tools: Read, Write, Edit
 version: 2.7.0
 license: MIT

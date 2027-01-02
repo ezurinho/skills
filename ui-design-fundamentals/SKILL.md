@@ -1,17 +1,6 @@
 ---
 name: ui-design-fundamentals
-description: >-
-  Design user interfaces that are clear, usable and fit their product:
-  visual hierarchy, alignment, proximity and grouping, contrast, consistency,
-  affordances and signifiers, information density, the full set of UI states
-  (empty, loading, partial, error, success, disabled), and choosing between
-  common component patterns (modal vs. inline, tabs vs. accordion, table vs.
-  cards, menus, toasts). Derives design direction from the product, audience,
-  platform and existing brand rather than a default aesthetic. Use when asked
-  to design, mock up, lay out, improve, redesign or "make look better" a
-  screen, page, form, dashboard, settings panel or app UI, or when building a
-  UI in code without a designer. For typography/color/visual language use
-  visual-design; for tokens and component libraries use design-systems.
+description: "Design user interfaces that are clear, usable and fit their product: visual hierarchy, alignment, proximity and grouping, contrast, consistency, affordances and signifiers, information density, the full set of UI states (empty, loading, partial, error, success, disabled), and choosing between common component patterns (modal vs. inline, tabs vs. accordion, table vs. cards, menus, toasts). Derives design direction from the product, audience, platform and existing brand rather than a default aesthetic. Use when asked to design, mock up, lay out, improve, redesign or \"make look better\" a screen, page, form, dashboard, settings panel or app UI, or when building a UI in code without a designer. For typography/color/visual language use visual-design; for tokens and component libraries use design-systems."
 metadata:
   category: design
   related: visual-design, layout-and-responsive-design, interaction-design, accessible-design, design-systems, information-architecture, ux-writing, wireframing-and-prototyping, design-critique, frontend-development

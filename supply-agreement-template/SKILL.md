@@ -1,8 +1,6 @@
 ---
 name: supply-agreement-template
-description: |
-  Create supply agreement templates.
-  TRIGGERS - Use when user needs help with supply-agreement-template related tasks.
+description: Create supply agreement templates. TRIGGERS - Use when user needs help with supply-agreement-template related tasks.
 category: Legal
 version: 1.0
 ---

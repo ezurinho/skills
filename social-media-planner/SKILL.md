@@ -1,5 +1,5 @@
 ---
-name: social-media-scheduler
+name: social-media-planner
 description: When user asks to plan social media posts, create content calendar, write captions, generate hashtags, schedule posts, plan content strategy, write tweets, create Instagram captions, plan LinkedIn posts, batch content creation, track post ideas, or any social media content task. 18-feature AI social media content planner with caption writer, hashtag generator, content calendar, post templates, and analytics tracking. All data stays local — NO external API calls, NO network requests, NO data sent to any server. Does NOT post to social media — generates text content for user to copy and post manually.
 metadata: {"clawdbot":{"emoji":"📱","requires":{"tools":["read","write"]}}}
 ---

@@ -1,4 +1,5 @@
 ---
+name: toss-miniapp-maintenance
 description: "앱인토스 스킬 최신화 및 유지보수. 다음 상황에서 이 스킬을 활성화하세요: 스킬 업데이트, 문서 최신화, stale 체크, 스킬 freshness 확인, toss-miniapp 스킬 갱신, 플러그인 유지보수, 앱인토스 문서 변경사항 반영"
 ---
 

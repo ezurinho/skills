@@ -1,16 +1,6 @@
 ---
 name: "swe-pruner-self-adaptive-context-pruning"
-description: |
-  Apply SWE-Pruner's goal-conditioned context pruning to reduce token usage when working with large codebases.
-  Teaches Claude to selectively skim code like a human programmer: formulate an explicit focus goal,
-  score lines by relevance, and drop low-value content while preserving syntactic structure.
-  Trigger phrases:
-  - "prune the context" / "reduce context size"
-  - "too much code, focus on what matters"
-  - "compress this code for the task"
-  - "skim this file for [specific concern]"
-  - "only show me the relevant parts"
-  - "reduce token usage on this codebase"
+description: "Apply SWE-Pruner's goal-conditioned context pruning to reduce token usage when working with large codebases. Teaches Claude to selectively skim code like a human programmer: formulate an explicit focus goal, score lines by relevance, and drop low-value content while preserving syntactic structure. Trigger phrases: - \"prune the context\" / \"reduce context size\" - \"too much code, focus on what matters\" - \"compress this code for the task\" - \"skim this file for [specific concern]\" - \"only show me the relevant parts\" - \"reduce token usage on this codebase\""
 ---
 
 # SWE-Pruner: Self-Adaptive Context Pruning for Coding Agents

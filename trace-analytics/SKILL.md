@@ -1,13 +1,6 @@
 ---
 name: trace-analytics
-description: >
-  Investigate distributed traces and spans in OpenSearch. Use this skill when
-  the user wants to analyze traces, investigate slow spans, find error spans,
-  track agent invocations, measure token usage, reconstruct trace trees,
-  query service maps, or debug distributed systems through trace data.
-  Activate even if the user says traceId, spanId, OpenTelemetry, OTel,
-  distributed tracing, latency, span duration, service map, or trace
-  investigation without mentioning OpenSearch.
+description: Investigate distributed traces and spans in OpenSearch. Use this skill when the user wants to analyze traces, investigate slow spans, find error spans, track agent invocations, measure token usage, reconstruct trace trees, query service maps, or debug distributed systems through trace data. Activate even if the user says traceId, spanId, OpenTelemetry, OTel, distributed tracing, latency, span duration, service map, or trace investigation without mentioning OpenSearch.
 compatibility: Requires a running OpenSearch cluster with OTel trace data. PPL queries require the SQL plugin (built-in).
 metadata:
   author: opensearch-project

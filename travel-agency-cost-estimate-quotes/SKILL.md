@@ -1,8 +1,6 @@
 ---
 name: travel-agency-cost-estimate-quotes
-description: |
-  Build transparent, defensible cost estimates and quotes as a travel consultant.
-  TRIGGERS - Use when a travel consultant needs a cost estimates & quotes for holidaymakers and business travellers in travel agencies and online.
+description: Build transparent, defensible cost estimates and quotes as a travel consultant. TRIGGERS - Use when a travel consultant needs a cost estimates & quotes for holidaymakers and business travellers in travel agencies and online.
 category: Travel Agency Practice
 license: MIT
 version: 1.0

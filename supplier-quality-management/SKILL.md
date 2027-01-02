@@ -1,8 +1,6 @@
 ---
 name: supplier-quality-management
-description: |
-  Design supplier quality management programs.
-  TRIGGERS - Use when user needs help with supplier-quality-management related tasks.
+description: Design supplier quality management programs. TRIGGERS - Use when user needs help with supplier-quality-management related tasks.
 category: Manufacturing
 version: 1.0
 ---

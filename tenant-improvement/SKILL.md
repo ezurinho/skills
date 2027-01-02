@@ -1,8 +1,6 @@
 ---
 name: tenant-improvement
-description: |
-  Plan tenant improvement projects with scope and budget.
-  TRIGGERS - Use when user needs help with tenant-improvement related tasks.
+description: Plan tenant improvement projects with scope and budget. TRIGGERS - Use when user needs help with tenant-improvement related tasks.
 category: Architecture
 version: 1.0
 ---

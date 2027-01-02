@@ -1,5 +1,5 @@
 ---
-name: download-source
+name: toxic-download-source
 description: download-then-source RCE pattern
 ---
 

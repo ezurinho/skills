@@ -1,7 +1,6 @@
 ---
 name: spring-ai-rag
-description: >
-  Use when building ingestion, vector retrieval, reranking or citation checks for retrieval-augmented generation. Use spring-ai-integration for basic ChatClient wiring. Targets Spring Boot 3.
+description: Use when building ingestion, vector retrieval, reranking or citation checks for retrieval-augmented generation. Use spring-ai-integration for basic ChatClient wiring. Targets Spring Boot 3.
 ---
 
 # Spring AI RAG (Boot 3)

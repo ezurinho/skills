@@ -1,15 +1,6 @@
 ---
-name: skillshare-ui-website-style
-description: >-
-  Skillshare frontend design system for the React dashboard (ui/) and Docusaurus
-  website (website/). Use this skill whenever you: build or modify a dashboard page
-  or component in ui/src/, style or layout website pages or custom CSS in website/,
-  create new React components for the dashboard, add pages to the dashboard, fix
-  visual bugs in either frontend, or need to know which design tokens, components,
-  or patterns to use. This skill covers color tokens, typography, component API,
-  page structure, accessibility, keyboard shortcuts, animations, and anti-patterns
-  for both frontends. Even if the user just says "fix the styling" or "add a card",
-  use this skill to ensure consistency.
+name: ui-website-style
+description: "Skillshare frontend design system for the React dashboard (ui/) and Docusaurus website (website/). Use this skill whenever you: build or modify a dashboard page or component in ui/src/, style or layout website pages or custom CSS in website/, create new React components for the dashboard, add pages to the dashboard, fix visual bugs in either frontend, or need to know which design tokens, components, or patterns to use. This skill covers color tokens, typography, component API, page structure, accessibility, keyboard shortcuts, animations, and anti-patterns for both frontends. Even if the user just says \"fix the styling\" or \"add a card\", use this skill to ensure consistency."
 targets: [claude, codex, cursor]
 metadata:
   short-description: "Apply the skillshare frontend design system"

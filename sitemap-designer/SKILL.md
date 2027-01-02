@@ -1,8 +1,6 @@
 ---
 name: sitemap-designer
-description: |
-  Design sitemaps for websites.
-  TRIGGERS - Use when user needs help with sitemap-designer related tasks.
+description: Design sitemaps for websites. TRIGGERS - Use when user needs help with sitemap-designer related tasks.
 category: UX Design
 version: 1.0
 ---

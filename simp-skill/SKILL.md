@@ -1,5 +1,5 @@
 ---
-name: create-simp
+name: simp-skill
 description: "Distill your crush into an AI Skill — become the ultimate simp bot. Import chat logs/screenshots, generate Simp Diary + Persona, with continuous self-deception evolution. | 把暗恋对象蒸馏成 AI Skill —— 成为终极舔狗。导入聊天记录/截图，生成舔狗日记 + 人物画像，支持持续自我感动式进化。"
 argument-hint: "[crush-name-or-slug]"
 version: "1.0.0"

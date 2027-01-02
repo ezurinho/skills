@@ -1,15 +1,10 @@
 ---
 name: speak-security-basics
-description: 'Security best practices for Speak API keys, audio data privacy, student
-  data protection, and COPPA/FERPA compliance.
+description: "'Security best practices for Speak API keys, audio data privacy, student data protection, and COPPA/FERPA compliance. Use when implementing security basics features, or troubleshooting Speak language learning integration issues. Trigger with phrases like \"speak security basics\", \"speak security basics\". '"
 
-  Use when implementing security basics features,
 
-  or troubleshooting Speak language learning integration issues.
 
-  Trigger with phrases like "speak security basics", "speak security basics".
 
-  '
 allowed-tools: Read, Write, Edit, Bash(npm:*), Bash(curl:*), Grep
 version: 1.14.0
 license: MIT

@@ -1,8 +1,6 @@
 ---
 name: sports-event-plan
-description: |
-  Plan sports events with logistics.
-  TRIGGERS - Use when user needs help with sports-event-plan related tasks.
+description: Plan sports events with logistics. TRIGGERS - Use when user needs help with sports-event-plan related tasks.
 category: Sports & Fitness
 version: 1.0
 ---

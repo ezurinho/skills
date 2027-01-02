@@ -1,8 +1,6 @@
 ---
 name: tech-transfer-protocol
-description: |
-  Write technology transfer protocols.
-  TRIGGERS - Use when user needs help with tech-transfer-protocol related tasks.
+description: Write technology transfer protocols. TRIGGERS - Use when user needs help with tech-transfer-protocol related tasks.
 category: Biotech
 version: 1.0
 ---

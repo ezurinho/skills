@@ -1,8 +1,6 @@
 ---
 name: surfing-trip-planner
-description: |
-  Plan surfing trips.
-  TRIGGERS - Use when user needs help with surfing-trip-planner related tasks.
+description: Plan surfing trips. TRIGGERS - Use when user needs help with surfing-trip-planner related tasks.
 category: Outdoor & Adventure
 version: 1.0
 ---

@@ -1,8 +1,6 @@
 ---
 name: sustainable-logistics
-description: |
-  Design sustainable logistics strategies.
-  TRIGGERS - Use when user needs help with sustainable-logistics related tasks.
+description: Design sustainable logistics strategies. TRIGGERS - Use when user needs help with sustainable-logistics related tasks.
 category: Logistics
 version: 1.0
 ---

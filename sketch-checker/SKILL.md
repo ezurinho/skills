@@ -1,13 +1,6 @@
 ---
 name: sketch-checker
-description: >
-  Use when the user asks to check if a band is sketch, fascist, NSBM, or far-right.
-  Also trigger for: "is [band] sketch?", "is [band] safe?", "sketch check [band]",
-  "check [band] for fascist ties", "is [band] NSBM?", "is [band] fash?",
-  "should I listen to [band]?", "is [band] problematic?", "are [band] nazis?",
-  "RABM check", "band vetting", "is it sketch", "sketch report",
-  "any red flags for [band]", "does [band] have far-right connections",
-  "sketch check", "vet this band", "is [band] safe to support".
+description: "Use when the user asks to check if a band is sketch, fascist, NSBM, or far-right. Also trigger for: \"is [band] sketch?\", \"is [band] safe?\", \"sketch check [band]\", \"check [band] for fascist ties\", \"is [band] NSBM?\", \"is [band] fash?\", \"should I listen to [band]?\", \"is [band] problematic?\", \"are [band] nazis?\", \"RABM check\", \"band vetting\", \"is it sketch\", \"sketch report\", \"any red flags for [band]\", \"does [band] have far-right connections\", \"sketch check\", \"vet this band\", \"is [band] safe to support\"."
 ---
 
 # Sketch Checker: Metal Band Fascist Ties Research

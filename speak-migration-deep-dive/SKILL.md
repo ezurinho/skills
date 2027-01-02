@@ -1,15 +1,10 @@
 ---
 name: speak-migration-deep-dive
-description: 'Migrate between language learning platforms, import student progress,
-  and transition from legacy speech APIs.
+description: "'Migrate between language learning platforms, import student progress, and transition from legacy speech APIs. Use when implementing migration deep dive, or managing Speak language learning platform operations. Trigger with phrases like \"speak migration deep dive\", \"speak migration deep dive\". '"
 
-  Use when implementing migration deep dive,
 
-  or managing Speak language learning platform operations.
 
-  Trigger with phrases like "speak migration deep dive", "speak migration deep dive".
 
-  '
 allowed-tools: Read, Write, Edit, Bash(npm:*), Bash(curl:*), Grep
 version: 1.14.0
 license: MIT

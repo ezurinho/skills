@@ -1,5 +1,5 @@
 ---
-name: bangunai-blog-manager
+name: tulisai
 description: Use when managing BangunAI Blog content, automating blog workflows, and writing MDX articles with BangunAI conventions. Supports Obsidian-like features (callouts, mermaid, LaTeX, wikilinks, backlinks, graph view).
 ---
 

@@ -1,8 +1,6 @@
 ---
 name: technical-interview
-description: |
-  Create technical interview assessments and evaluations.
-  TRIGGERS - Use when user needs help with technical-interview related tasks.
+description: Create technical interview assessments and evaluations. TRIGGERS - Use when user needs help with technical-interview related tasks.
 category: HR & People
 version: 1.0
 ---

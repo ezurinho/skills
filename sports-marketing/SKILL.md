@@ -1,8 +1,6 @@
 ---
 name: sports-marketing
-description: |
-  Create sports marketing plans with fan engagement.
-  TRIGGERS - Use when user needs help with sports-marketing related tasks.
+description: Create sports marketing plans with fan engagement. TRIGGERS - Use when user needs help with sports-marketing related tasks.
 category: Sports & Fitness
 version: 1.0
 ---

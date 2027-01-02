@@ -1,4 +1,5 @@
 ---
+name: tailwind-upgrade
 description: Upgrade Tailwind CSS v3 to v4. Handles config migration from JS to CSS, Vite setup, and Filament integration.
 ---
 

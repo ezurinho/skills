@@ -1,8 +1,6 @@
 ---
 name: transportation-safety
-description: |
-  Create transportation safety programs with compliance.
-  TRIGGERS - Use when user needs help with transportation-safety related tasks.
+description: Create transportation safety programs with compliance. TRIGGERS - Use when user needs help with transportation-safety related tasks.
 category: Transportation
 version: 1.0
 ---

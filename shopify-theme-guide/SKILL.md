@@ -1,8 +1,6 @@
 ---
 name: shopify-theme-guide
-description: |
-  Guide Shopify theme selection and customization.
-  TRIGGERS - Use when user needs help with shopify-theme-guide related tasks.
+description: Guide Shopify theme selection and customization. TRIGGERS - Use when user needs help with shopify-theme-guide related tasks.
 category: Ecommerce
 version: 1.0
 ---

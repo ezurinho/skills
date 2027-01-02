@@ -1,4 +1,5 @@
 ---
+name: toss-miniapp-testing-deploy
 description: "앱인토스 미니앱 개발 시 테스트, 샌드박스 앱 설치/사용, Android/iOS 환경 세팅(에뮬레이터, 시뮬레이터, adb), 토스앱에서의 QR 테스트 및 번들 업로드, React Native/WebView 디버깅, 미니앱 배포/출시/롤백/핫픽스, 앱 내 기능 등록, 정산 및 수수료 구조에 대해 질문할 때 사용하세요."
 ---
 

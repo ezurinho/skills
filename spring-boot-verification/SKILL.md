@@ -1,7 +1,6 @@
 ---
 name: spring-boot-verification
-description: >
-  Use when assessing a Spring Boot project's readiness before a pull request or release, or when asked to run its build, static analysis, tests and security checks. Not a deployment or permission to repair unrelated code.
+description: Use when assessing a Spring Boot project's readiness before a pull request or release, or when asked to run its build, static analysis, tests and security checks. Not a deployment or permission to repair unrelated code.
 ---
 
 # Spring Boot 3 Verification

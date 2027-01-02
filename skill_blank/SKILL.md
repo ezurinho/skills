@@ -1,8 +1,6 @@
 ---
-name: [skill-name]
-description: >-
-  [One sentence — what this skill enables the AI to do.
-  This is used to decide when to load the skill, so be specific.]
+name: skill_blank
+description: "[One sentence — what this skill enables the AI to do. This is used to decide when to load the skill, so be specific.]"
 version: 1.0.0
 tags:
   - [tag1]

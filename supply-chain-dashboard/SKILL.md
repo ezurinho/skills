@@ -1,8 +1,6 @@
 ---
 name: supply-chain-dashboard
-description: |
-  Design supply chain analytics dashboards.
-  TRIGGERS - Use when user needs help with supply-chain-dashboard related tasks.
+description: Design supply chain analytics dashboards. TRIGGERS - Use when user needs help with supply-chain-dashboard related tasks.
 category: Data & Analytics
 version: 1.0
 ---

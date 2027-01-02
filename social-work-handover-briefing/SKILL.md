@@ -1,8 +1,6 @@
 ---
 name: social-work-handover-briefing
-description: |
-  Hand over children, adults and families needing support or active work to another professional without losing critical detail.
-  TRIGGERS - Use when a social worker needs a handover briefing for children, adults and families needing support in local authority offices, homes and community settings.
+description: Hand over children, adults and families needing support or active work to another professional without losing critical detail. TRIGGERS - Use when a social worker needs a handover briefing for children, adults and families needing support in local authority offices, homes and community settings.
 category: Social Work
 license: MIT
 version: 1.0

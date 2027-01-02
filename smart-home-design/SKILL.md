@@ -1,8 +1,6 @@
 ---
 name: smart-home-design
-description: |
-  Design smart home interiors.
-  TRIGGERS - Use when user needs help with smart-home-design related tasks.
+description: Design smart home interiors. TRIGGERS - Use when user needs help with smart-home-design related tasks.
 category: Interior Design
 version: 1.0
 ---

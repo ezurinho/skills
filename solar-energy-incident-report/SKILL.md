@@ -1,8 +1,6 @@
 ---
 name: solar-energy-incident-report
-description: |
-  Respond to, record and learn from incidents involving homeowners, businesses and energy companies in rooftops, solar farms and offices.
-  TRIGGERS - Use when a solar PV engineer needs a incident reporting & response for homeowners, businesses and energy companies in rooftops, solar farms and offices.
+description: Respond to, record and learn from incidents involving homeowners, businesses and energy companies in rooftops, solar farms and offices. TRIGGERS - Use when a solar PV engineer needs a incident reporting & response for homeowners, businesses and energy companies in rooftops, solar farms and offices.
 category: Solar Energy
 license: MIT
 version: 1.0

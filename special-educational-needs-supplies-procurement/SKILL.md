@@ -1,8 +1,6 @@
 ---
 name: special-educational-needs-supplies-procurement
-description: |
-  Specify, source and manage the supplies and materials used in mainstream and specialist school settings.
-  TRIGGERS - Use when a SEN coordinator and specialist teacher needs a supplies & procurement for children and young people with special educational needs, and their families in mainstream and specialist school settings.
+description: Specify, source and manage the supplies and materials used in mainstream and specialist school settings. TRIGGERS - Use when a SEN coordinator and specialist teacher needs a supplies & procurement for children and young people with special educational needs, and their families in mainstream and specialist school settings.
 category: Special Educational Needs
 license: MIT
 version: 1.0

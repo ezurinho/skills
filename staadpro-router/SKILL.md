@@ -1,5 +1,5 @@
 ---
-name: staadpro
+name: staadpro-router
 version: 1.0.5
 display_name: STAADPro
 display_name_en: STAADPro

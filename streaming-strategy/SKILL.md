@@ -1,8 +1,6 @@
 ---
 name: streaming-strategy
-description: |
-  Design streaming platform strategies for growth.
-  TRIGGERS - Use when user needs help with streaming-strategy related tasks.
+description: Design streaming platform strategies for growth. TRIGGERS - Use when user needs help with streaming-strategy related tasks.
 category: Music & Audio
 version: 1.0
 ---

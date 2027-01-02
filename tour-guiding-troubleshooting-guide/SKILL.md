@@ -1,8 +1,6 @@
 ---
 name: tour-guiding-troubleshooting-guide
-description: |
-  Diagnose and resolve common problems a tour guide meets in tourist sites, cities and attractions.
-  TRIGGERS - Use when a tour guide needs a troubleshooting & problem solving for tourists and tour operators in tourist sites, cities and attractions.
+description: Diagnose and resolve common problems a tour guide meets in tourist sites, cities and attractions. TRIGGERS - Use when a tour guide needs a troubleshooting & problem solving for tourists and tour operators in tourist sites, cities and attractions.
 category: Tour Guiding
 license: MIT
 version: 1.0

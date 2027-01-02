@@ -1,5 +1,5 @@
 ---
-name: interester
+name: slisnychyi__interester
 description: Compare interest in topics across Wikipedia language editions (monthly pageviews), check how much to trust a trend, and make a one-page PDF report with a chart. Use when a user asks which topic, course, or language audience is growing, wants to compare interest between languages or topics, or asks for a short report for founders or a product team.
 compatibility: Needs Java 25+ and internet access to wikimedia.org and wikidata.org.
 ---

@@ -1,5 +1,5 @@
 ---
-name: tavily-search
+name: tavily_search_skills
 version: "1.0.0"
 description: "Guides the agent to use the tavily-tool for real-time web search, URL extraction, site crawling, and site mapping. Activates when the user wants current web information, to read a URL, research a topic, or understand a site's structure."
 use_cases:

@@ -1,8 +1,6 @@
 ---
 name: social-work-service-plan
-description: |
-  Design a realistic, measurable service plan for children, adults and families needing support as a social worker.
-  TRIGGERS - Use when a social worker needs a service plan design for children, adults and families needing support in local authority offices, homes and community settings.
+description: Design a realistic, measurable service plan for children, adults and families needing support as a social worker. TRIGGERS - Use when a social worker needs a service plan design for children, adults and families needing support in local authority offices, homes and community settings.
 category: Social Work
 license: MIT
 version: 1.0

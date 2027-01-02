@@ -1,5 +1,5 @@
 ---
-name: family-tree-research
+name: tomerbod__family-tree-research
 description: Builds a deep, verified family tree from records, gravestones, censuses and old newspapers, linking every fact to its source. Use for any genealogy, ancestry, roots or family-tree request.
 ---
 

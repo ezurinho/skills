@@ -1,9 +1,6 @@
 ---
 name: skills-explorer
-description: >-
-  Searches and audits coding agent skills and MCP servers across 6 categories,
-  simulates Antigravity's 20,000-token budget, and emits pinned install commands.
-  Do not use for writing application code or compiling prompts.
+description: Searches and audits coding agent skills and MCP servers across 6 categories, simulates Antigravity's 20,000-token budget, and emits pinned install commands. Do not use for writing application code or compiling prompts.
 ---
 
 # Coding Agent Skills & Plugins Explorer

@@ -1,13 +1,6 @@
 ---
 name: supabase-auth-storage-realtime-core
-description: 'Implement Supabase Auth (signUp, signIn, OAuth, session management),
-  Storage
-  (upload, download, signed URLs, bucket policies), and Realtime (Postgres changes,
-  broadcast, presence). Use when building user auth flows, file upload features,
-  or live-updating UIs with Supabase. Trigger with phrases like "supabase auth",
-  "supabase storage upload", "supabase realtime subscribe", "supabase oauth",
-  "supabase file upload", "supabase presence", "supabase rls storage".
-  '
+description: "'Implement Supabase Auth (signUp, signIn, OAuth, session management), Storage (upload, download, signed URLs, bucket policies), and Realtime (Postgres changes, broadcast, presence). Use when building user auth flows, file upload features, or live-updating UIs with Supabase. Trigger with phrases like \"supabase auth\", \"supabase storage upload\", \"supabase realtime subscribe\", \"supabase oauth\", \"supabase file upload\", \"supabase presence\", \"supabase rls storage\". '"
 allowed-tools: Read, Write, Edit, Bash(npm:*), Bash(supabase:*), Grep
 version: 1.57.0
 license: MIT

@@ -1,10 +1,6 @@
 ---
 name: tao-generate-image-embeddings
-description: >-
-  Run TAO Data Services image embedding to turn a parquet of image filepaths into an embedding parquet
-  using CLIP, SigLIP, or a TAO checkpoint. Use when a workflow needs embeddings before nearest-neighbor
-  or unique-neighbor mining, or when the user asks to "embed images", "compute image embeddings",
-  or "generate SigLIP embeddings".
+description: Run TAO Data Services image embedding to turn a parquet of image filepaths into an embedding parquet using CLIP, SigLIP, or a TAO checkpoint. Use when a workflow needs embeddings before nearest-neighbor or unique-neighbor mining, or when the user asks to "embed images", "compute image embeddings", or "generate SigLIP embeddings".
 license: Apache-2.0 AND CC-BY-4.0
 compatibility: Requires docker, nvidia-container-toolkit, one or more CUDA GPUs, and the TAO data-services container pinned in versions.yaml.
 metadata:

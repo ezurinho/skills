@@ -1,18 +1,9 @@
 ---
 name: tracking-crypto-derivatives
-description: 'Research crypto perpetual swaps, dated futures and options from live public
-  exchange data: funding rates, open interest, basis, liquidations, put/call ratios
-  and max pain. Read-only, no API keys.
+description: "'Research crypto perpetual swaps, dated futures and options from live public exchange data: funding rates, open interest, basis, liquidations, put/call ratios and max pain. Read-only, no API keys. Use when checking funding across exchanges, comparing open interest, reading the futures term structure, reviewing recent liquidations, or summarizing the options market for BTC or ETH. Trigger with phrases like \"funding rate\", \"open interest\", \"perpetual swap\", \"futures basis\", \"liquidations\", \"put call ratio\", \"max pain\", \"derivatives analysis\", or \"BTC perps\". '"
 
-  Use when checking funding across exchanges, comparing open interest, reading the
-  futures term structure, reviewing recent liquidations, or summarizing the options
-  market for BTC or ETH.
 
-  Trigger with phrases like "funding rate", "open interest", "perpetual swap", "futures
-  basis", "liquidations", "put call ratio", "max pain", "derivatives analysis", or
-  "BTC perps".
 
-  '
 allowed-tools: Bash(python3 ${CLAUDE_SKILL_DIR}/scripts/derivatives_tracker.py:*)
 argument-hint: "<funding|oi|basis|liquidations|options|dashboard> <SYMBOL>"
 version: 2.0.0

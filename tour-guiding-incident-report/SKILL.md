@@ -1,8 +1,6 @@
 ---
 name: tour-guiding-incident-report
-description: |
-  Respond to, record and learn from incidents involving tourists and tour operators in tourist sites, cities and attractions.
-  TRIGGERS - Use when a tour guide needs a incident reporting & response for tourists and tour operators in tourist sites, cities and attractions.
+description: Respond to, record and learn from incidents involving tourists and tour operators in tourist sites, cities and attractions. TRIGGERS - Use when a tour guide needs a incident reporting & response for tourists and tour operators in tourist sites, cities and attractions.
 category: Tour Guiding
 license: MIT
 version: 1.0

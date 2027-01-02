@@ -1,8 +1,6 @@
 ---
 name: structural-engineering-session-delivery
-description: |
-  Prepare for and deliver a professional session or appointment for architects, builders and building owners in design offices and construction sites.
-  TRIGGERS - Use when a structural engineer needs a session delivery guide for architects, builders and building owners in design offices and construction sites.
+description: Prepare for and deliver a professional session or appointment for architects, builders and building owners in design offices and construction sites. TRIGGERS - Use when a structural engineer needs a session delivery guide for architects, builders and building owners in design offices and construction sites.
 category: Structural Engineering
 license: MIT
 version: 1.0

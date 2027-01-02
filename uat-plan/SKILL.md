@@ -1,10 +1,6 @@
 ---
 name: uat-plan
-description: >
-  Generate a User Acceptance Testing plan with scenarios and sign-off criteria. Use when the user says
-  "UAT plan", "acceptance testing", "user testing plan", "how do we test this with users",
-  "test scenarios for business validation", "sign-off criteria", "go/no-go for release",
-  "acceptance test cases", "validate with stakeholders" - even if they don't explicitly say "UAT".
+description: Generate a User Acceptance Testing plan with scenarios and sign-off criteria. Use when the user says "UAT plan", "acceptance testing", "user testing plan", "how do we test this with users", "test scenarios for business validation", "sign-off criteria", "go/no-go for release", "acceptance test cases", "validate with stakeholders" - even if they don't explicitly say "UAT".
 ---
 
 ## Overview

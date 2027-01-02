@@ -1,8 +1,6 @@
 ---
 name: speech-therapy-progress-review
-description: |
-  Review progress for children and adults with communication or swallowing difficulties against their plan and adjust it with evidence.
-  TRIGGERS - Use when a speech and language therapist needs a progress review & adjustment for children and adults with communication or swallowing difficulties in clinics, schools, hospital wards and homes.
+description: Review progress for children and adults with communication or swallowing difficulties against their plan and adjust it with evidence. TRIGGERS - Use when a speech and language therapist needs a progress review & adjustment for children and adults with communication or swallowing difficulties in clinics, schools, hospital wards and homes.
 category: Speech & Language Therapy
 license: MIT
 version: 1.0

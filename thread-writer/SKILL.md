@@ -1,8 +1,6 @@
 ---
 name: thread-writer
-description: |
-  Create viral Twitter/X threads with hooks, value delivery, and engagement optimization.
-  TRIGGERS - Use when user wants to write Twitter threads, X threads, or tweet storms.
+description: Create viral Twitter/X threads with hooks, value delivery, and engagement optimization. TRIGGERS - Use when user wants to write Twitter threads, X threads, or tweet storms.
 ---
 
 # Twitter/X Thread Writer

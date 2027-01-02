@@ -1,5 +1,5 @@
 ---
-name: bingx-swap-account
+name: swap-account
 description: Query BingX perpetual swap account data, position share cards/images, and authenticated trading analytics (chart symbols, open interest history, long/short ratio history, liquidation heatmap, liquidation levels, and liquidation statistics). Use when the user asks about BingX account balance, margin info, current positions, PnL, liquidation price, fee rates, income/fund flow records, position share templates/images, open interest history, long/short ratio history, or liquidation heatmaps/levels/statistics.
 ---
 

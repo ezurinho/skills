@@ -1,8 +1,6 @@
 ---
 name: sustainability-management-formal-report-writing
-description: |
-  Write formal reports as a sustainability manager that stand up to scrutiny from any reader.
-  TRIGGERS - Use when a sustainability manager needs a formal report writing for businesses, investors and regulators in organisations across all sectors.
+description: Write formal reports as a sustainability manager that stand up to scrutiny from any reader. TRIGGERS - Use when a sustainability manager needs a formal report writing for businesses, investors and regulators in organisations across all sectors.
 category: Sustainability Management
 license: MIT
 version: 1.0

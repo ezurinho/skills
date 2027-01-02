@@ -1,8 +1,6 @@
 ---
 name: survey-design-consulting
-description: |
-  Design surveys for consulting research.
-  TRIGGERS - Use when user needs help with survey-design-consulting related tasks.
+description: Design surveys for consulting research. TRIGGERS - Use when user needs help with survey-design-consulting related tasks.
 category: Consulting
 version: 1.0
 ---

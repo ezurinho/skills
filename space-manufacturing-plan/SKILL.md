@@ -1,8 +1,6 @@
 ---
 name: space-manufacturing-plan
-description: |
-  Plan space manufacturing.
-  TRIGGERS - Use when user needs help with space-manufacturing-plan related tasks.
+description: Plan space manufacturing. TRIGGERS - Use when user needs help with space-manufacturing-plan related tasks.
 category: Space
 version: 1.0
 ---

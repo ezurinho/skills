@@ -1,8 +1,6 @@
 ---
 name: sports-sponsorship
-description: |
-  Design sports sponsorship proposals and packages.
-  TRIGGERS - Use when user needs help with sports-sponsorship related tasks.
+description: Design sports sponsorship proposals and packages. TRIGGERS - Use when user needs help with sports-sponsorship related tasks.
 category: Sports & Fitness
 version: 1.0
 ---

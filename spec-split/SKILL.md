@@ -1,12 +1,6 @@
 ---
 name: spec-split
-description: >-
-  Split a complex piece of text — a project brief, RFC, email thread, meeting
-  notes, README, epic description, client requirements, or anything else the
-  user pastes or attaches — into an ordered backlog of individual, verifiable
-  tasks under docs/specs/. Do not implement code. Use this
-  whenever the user wants a long or messy description broken into concrete work
-  items, tasks, tickets, or specs — even if they don't say the word "spec".
+description: Split a complex piece of text — a project brief, RFC, email thread, meeting notes, README, epic description, client requirements, or anything else the user pastes or attaches — into an ordered backlog of individual, verifiable tasks under docs/specs/. Do not implement code. Use this whenever the user wants a long or messy description broken into concrete work items, tasks, tickets, or specs — even if they don't say the word "spec".
 disable-model-invocation: true
 ---
 

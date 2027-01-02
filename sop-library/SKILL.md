@@ -1,10 +1,6 @@
 ---
 name: sop-library
-description: |
-  Browse and search the complete SOP library extracted from Lenny's Podcast.
-  Use when: looking for specific frameworks, browsing available SOPs, or
-  needing to find the right framework for a situation. Contains 225 SOPs
-  across 15 domains from 80+ expert sources.
+description: "Browse and search the complete SOP library extracted from Lenny's Podcast. Use when: looking for specific frameworks, browsing available SOPs, or needing to find the right framework for a situation. Contains 225 SOPs across 15 domains from 80+ expert sources."
 ---
 
 # SOP Library

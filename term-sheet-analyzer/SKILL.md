@@ -1,8 +1,6 @@
 ---
 name: term-sheet-analyzer
-description: |
-  Analyze term sheets with negotiation points.
-  TRIGGERS - Use when user needs help with term-sheet-analyzer related tasks.
+description: Analyze term sheets with negotiation points. TRIGGERS - Use when user needs help with term-sheet-analyzer related tasks.
 category: Finance
 version: 1.0
 ---

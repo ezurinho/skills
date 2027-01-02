@@ -1,9 +1,6 @@
 ---
 name: surge-landing
-description: |
-  Use when asked to design growth-optimized landing pages, activation funnel
-  layouts, or experiment-friendly page structures. Examples: "growth-optimized
-  landing", "activation funnel layout", "A/B testable page"
+description: "Use when asked to design growth-optimized landing pages, activation funnel layouts, or experiment-friendly page structures. Examples: \"growth-optimized landing\", \"activation funnel layout\", \"A/B testable page\""
 allowed-tools: Read, Bash, Glob, Grep
 version: 0.6.6
 author: tonone-ai <hello@tonone.ai>

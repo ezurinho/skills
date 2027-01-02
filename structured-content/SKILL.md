@@ -1,5 +1,5 @@
 ---
-name: seo-26-structured-content
+name: structured-content
 description: Structured content (SEO). Use when the request involves: structured content. Not for topics owned by sibling SEO skills or other categories; routed by seo-master.
 ---
 

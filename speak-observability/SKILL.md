@@ -1,15 +1,10 @@
 ---
 name: speak-observability
-description: 'Monitor Speak API health, assessment latency, session metrics, and pronunciation
-  score distributions.
+description: "'Monitor Speak API health, assessment latency, session metrics, and pronunciation score distributions. Use when implementing observability, or managing Speak language learning platform operations. Trigger with phrases like \"speak observability\", \"speak observability\". '"
 
-  Use when implementing observability,
 
-  or managing Speak language learning platform operations.
 
-  Trigger with phrases like "speak observability", "speak observability".
 
-  '
 allowed-tools: Read, Write, Edit, Bash(npm:*), Bash(curl:*), Grep
 version: 1.14.0
 license: MIT

@@ -1,8 +1,6 @@
 ---
 name: urban-planning-compliance-checklist
-description: |
-  Check work in planning departments and consultancy offices against the laws, standards and codes that govern a town planner.
-  TRIGGERS - Use when a town planner needs a compliance & standards checklist for developers, councils and communities in planning departments and consultancy offices.
+description: Check work in planning departments and consultancy offices against the laws, standards and codes that govern a town planner. TRIGGERS - Use when a town planner needs a compliance & standards checklist for developers, councils and communities in planning departments and consultancy offices.
 category: Urban Planning
 license: MIT
 version: 1.0

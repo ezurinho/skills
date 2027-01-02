@@ -1,8 +1,6 @@
 ---
 name: spec-driven-dev
-description: "Spec-driven development pattern for Power Platform. Use when: planning non-trivial
-  projects, writing master specifications, splitting component specs, defining build order,
-  requirements documents, design documents, specification templates."
+description: "\"Spec-driven development pattern for Power Platform. Use when: planning non-trivial projects, writing master specifications, splitting component specs, defining build order, requirements documents, design documents, specification templates.\""
 ---
 
 # Skill: Spec-Driven Development

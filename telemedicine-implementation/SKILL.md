@@ -1,8 +1,6 @@
 ---
 name: telemedicine-implementation
-description: |
-  Implement telemedicine programs.
-  TRIGGERS - Use when user needs help with telemedicine-implementation related tasks.
+description: Implement telemedicine programs. TRIGGERS - Use when user needs help with telemedicine-implementation related tasks.
 category: Healthcare
 version: 1.0
 ---

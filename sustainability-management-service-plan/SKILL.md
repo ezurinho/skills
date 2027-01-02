@@ -1,8 +1,6 @@
 ---
 name: sustainability-management-service-plan
-description: |
-  Design a realistic, measurable service plan for businesses, investors and regulators as a sustainability manager.
-  TRIGGERS - Use when a sustainability manager needs a service plan design for businesses, investors and regulators in organisations across all sectors.
+description: Design a realistic, measurable service plan for businesses, investors and regulators as a sustainability manager. TRIGGERS - Use when a sustainability manager needs a service plan design for businesses, investors and regulators in organisations across all sectors.
 category: Sustainability Management
 license: MIT
 version: 1.0

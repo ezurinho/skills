@@ -1,8 +1,6 @@
 ---
 name: social-work-risk-assessment
-description: |
-  Identify, score and control the risks in work for children, adults and families needing support in local authority offices, homes and community settings.
-  TRIGGERS - Use when a social worker needs a risk assessment for children, adults and families needing support in local authority offices, homes and community settings.
+description: Identify, score and control the risks in work for children, adults and families needing support in local authority offices, homes and community settings. TRIGGERS - Use when a social worker needs a risk assessment for children, adults and families needing support in local authority offices, homes and community settings.
 category: Social Work
 license: MIT
 version: 1.0

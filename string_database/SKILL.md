@@ -1,10 +1,6 @@
 ---
-name: string-database
-description: >
-  Query the STRING database for protein-protein interactions (PPIs), functional
-  enrichment, and homology. Use when the user asks about interactions between
-  specific proteins, interaction evidence, confidence scores, protein
-  interaction partners, or pathway enrichments.
+name: string_database
+description: Query the STRING database for protein-protein interactions (PPIs), functional enrichment, and homology. Use when the user asks about interactions between specific proteins, interaction evidence, confidence scores, protein interaction partners, or pathway enrichments.
 ---
 
 # STRING Database Skill

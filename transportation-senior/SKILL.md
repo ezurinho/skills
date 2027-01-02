@@ -1,8 +1,6 @@
 ---
 name: transportation-senior
-description: |
-  Design transportation solutions for seniors.
-  TRIGGERS - Use when user needs help with transportation-senior related tasks.
+description: Design transportation solutions for seniors. TRIGGERS - Use when user needs help with transportation-senior related tasks.
 category: Senior Care
 version: 1.0
 ---

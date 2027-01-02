@@ -1,15 +1,10 @@
 ---
 name: speak-enterprise-rbac
-description: 'Configure Speak for schools and organizations: SSO, teacher/student
-  roles, class management, and usage reporting.
+description: "'Configure Speak for schools and organizations: SSO, teacher/student roles, class management, and usage reporting. Use when implementing enterprise rbac, or managing Speak language learning platform operations. Trigger with phrases like \"speak enterprise rbac\", \"speak enterprise rbac\". '"
 
-  Use when implementing enterprise rbac,
 
-  or managing Speak language learning platform operations.
 
-  Trigger with phrases like "speak enterprise rbac", "speak enterprise rbac".
 
-  '
 allowed-tools: Read, Write, Edit, Bash(npm:*), Bash(curl:*), Grep
 version: 1.14.0
 license: MIT

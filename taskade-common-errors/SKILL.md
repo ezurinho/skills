@@ -1,7 +1,6 @@
 ---
 name: taskade-common-errors
-description: >-
-  Analyze and fix Taskade API, webhook, and MCP failures from the ok-false error envelope, status codes, and plan refusals. Use when a Taskade call fails. Trigger with "Taskade error", "Taskade 401", or "Taskade FST_ERR_VALIDATION".
+description: Analyze and fix Taskade API, webhook, and MCP failures from the ok-false error envelope, status codes, and plan refusals. Use when a Taskade call fails. Trigger with "Taskade error", "Taskade 401", or "Taskade FST_ERR_VALIDATION".
 argument-hint: "[status-code] [operation]"
 allowed-tools: Read, Glob, Grep, Write, Edit
 version: 1.0.0

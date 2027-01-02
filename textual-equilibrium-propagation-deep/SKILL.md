@@ -1,11 +1,6 @@
 ---
 name: textual-equilibrium-propagation-deep
-description: >
-  Optimize deep multi-step AI pipelines using Textual Equilibrium Propagation (TEP) — a two-phase
-  local-then-nudge strategy that avoids gradient explosion/vanishing in long prompt chains.
-  Use when: "optimize my multi-agent pipeline", "fix my prompt chain that degrades at depth",
-  "improve my compound AI system", "TEP optimization", "local critic refinement for agents",
-  "scale my LLM workflow without losing quality".
+description: "Optimize deep multi-step AI pipelines using Textual Equilibrium Propagation (TEP) — a two-phase local-then-nudge strategy that avoids gradient explosion/vanishing in long prompt chains. Use when: \"optimize my multi-agent pipeline\", \"fix my prompt chain that degrades at depth\", \"improve my compound AI system\", \"TEP optimization\", \"local critic refinement for agents\", \"scale my LLM workflow without losing quality\"."
 ---
 
 # Textual Equilibrium Propagation for Deep Compound AI Systems

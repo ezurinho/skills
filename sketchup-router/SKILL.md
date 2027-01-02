@@ -1,5 +1,5 @@
 ---
-name: sketchup
+name: sketchup-router
 version: 1.0.4
 display_name: SketchUp
 display_name_en: SketchUp

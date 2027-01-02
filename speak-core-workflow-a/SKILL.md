@@ -1,17 +1,11 @@
 ---
 name: speak-core-workflow-a
-description: 'Execute Speak primary workflow: AI Conversation Practice with real-time
-  feedback.
+description: "'Execute Speak primary workflow: AI Conversation Practice with real-time feedback. Use when implementing conversation practice features, building AI tutor interactions, or core language learning dialogue systems. Trigger with phrases like \"speak conversation practice\", \"speak AI tutor\", \"speak dialogue\", \"primary speak workflow\". '"
 
-  Use when implementing conversation practice features, building AI tutor interactions,
 
-  or core language learning dialogue systems.
 
-  Trigger with phrases like "speak conversation practice",
 
-  "speak AI tutor", "speak dialogue", "primary speak workflow".
 
-  '
 allowed-tools: Read, Write, Edit, Bash(npm:*), Grep
 version: 1.14.0
 license: MIT

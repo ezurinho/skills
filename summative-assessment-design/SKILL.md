@@ -1,8 +1,6 @@
 ---
 name: summative-assessment-design
-description: |
-  Design summative assessments with rubrics.
-  TRIGGERS - Use when user needs help with summative-assessment-design related tasks.
+description: Design summative assessments with rubrics. TRIGGERS - Use when user needs help with summative-assessment-design related tasks.
 category: Education
 version: 1.0
 ---

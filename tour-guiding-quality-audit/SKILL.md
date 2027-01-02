@@ -1,8 +1,6 @@
 ---
 name: tour-guiding-quality-audit
-description: |
-  Audit the quality of tour guide work in tourist sites, cities and attractions and drive measurable improvement.
-  TRIGGERS - Use when a tour guide needs a quality audit for tourists and tour operators in tourist sites, cities and attractions.
+description: Audit the quality of tour guide work in tourist sites, cities and attractions and drive measurable improvement. TRIGGERS - Use when a tour guide needs a quality audit for tourists and tour operators in tourist sites, cities and attractions.
 category: Tour Guiding
 license: MIT
 version: 1.0

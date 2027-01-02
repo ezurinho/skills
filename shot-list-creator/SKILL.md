@@ -1,8 +1,6 @@
 ---
 name: shot-list-creator
-description: |
-  Create shot lists for photography sessions.
-  TRIGGERS - Use when user needs help with shot-list-creator related tasks.
+description: Create shot lists for photography sessions. TRIGGERS - Use when user needs help with shot-list-creator related tasks.
 category: Photography
 version: 1.0
 ---

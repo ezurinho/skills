@@ -1,7 +1,6 @@
 ---
 name: task-generator
-description: |
-  Generate structured task lists from specs or requirements. IMPORTANT: After completing ANY spec via ExitSpecMode, ALWAYS ask the user: "Would you like me to generate a task list for this spec?" Use when user confirms or explicitly requests task generation from a plan/spec/PRD.
+description: "Generate structured task lists from specs or requirements. IMPORTANT: After completing ANY spec via ExitSpecMode, ALWAYS ask the user: \"Would you like me to generate a task list for this spec?\" Use when user confirms or explicitly requests task generation from a plan/spec/PRD."
 ---
 
 # Task Generator

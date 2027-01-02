@@ -1,8 +1,6 @@
 ---
 name: single-release-strategy
-description: |
-  Design single release strategies with promotion.
-  TRIGGERS - Use when user needs help with single-release-strategy related tasks.
+description: Design single release strategies with promotion. TRIGGERS - Use when user needs help with single-release-strategy related tasks.
 category: Music & Audio
 version: 1.0
 ---

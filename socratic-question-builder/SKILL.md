@@ -1,5 +1,5 @@
 ---
-name: EDU-012-socratic-question-builder
+name: socratic-question-builder
 description: "Generated Analytical skill for Education. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

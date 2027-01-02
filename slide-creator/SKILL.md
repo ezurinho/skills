@@ -1,10 +1,6 @@
 ---
 name: slide-creator
-description: >
-  Use when the user asks for a PowerPoint deck, a .pptx file, slides for a
-  talk, a conference presentation, or a thesis defense deck. Builds a styled
-  16:9 dark deck from a Python script with python-pptx and a reusable layout
-  toolkit, then renders it for a visual check.
+description: Use when the user asks for a PowerPoint deck, a .pptx file, slides for a talk, a conference presentation, or a thesis defense deck. Builds a styled 16:9 dark deck from a Python script with python-pptx and a reusable layout toolkit, then renders it for a visual check.
 metadata:
   version: 0.1.0
 ---

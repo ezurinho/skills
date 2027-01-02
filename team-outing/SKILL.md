@@ -1,8 +1,6 @@
 ---
 name: team-outing
-description: |
-  Plan team outings with activities and logistics.
-  TRIGGERS - Use when user needs help with team-outing related tasks.
+description: Plan team outings with activities and logistics. TRIGGERS - Use when user needs help with team-outing related tasks.
 category: Hospitality
 version: 1.0
 ---

@@ -1,5 +1,5 @@
 ---
-name: hello-skill
+name: skill-basic
 description: Greets the user by name.
 ---
 

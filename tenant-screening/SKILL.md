@@ -1,8 +1,6 @@
 ---
 name: tenant-screening
-description: |
-  Design tenant screening processes and criteria.
-  TRIGGERS - Use when user needs help with tenant-screening related tasks.
+description: Design tenant screening processes and criteria. TRIGGERS - Use when user needs help with tenant-screening related tasks.
 category: Real Estate
 version: 1.0
 ---

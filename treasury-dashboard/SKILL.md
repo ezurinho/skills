@@ -1,8 +1,6 @@
 ---
 name: treasury-dashboard
-description: |
-  Design treasury management dashboards.
-  TRIGGERS - Use when user needs help with treasury-dashboard related tasks.
+description: Design treasury management dashboards. TRIGGERS - Use when user needs help with treasury-dashboard related tasks.
 category: Finance
 version: 1.0
 ---

@@ -1,8 +1,6 @@
 ---
 name: sommelier-services-professional-development
-description: |
-  Plan and evidence continuing professional development for a practising sommelier.
-  TRIGGERS - Use when a sommelier needs a continuing professional development plan for restaurant guests and hospitality businesses in restaurants and wine merchants.
+description: Plan and evidence continuing professional development for a practising sommelier. TRIGGERS - Use when a sommelier needs a continuing professional development plan for restaurant guests and hospitality businesses in restaurants and wine merchants.
 category: Sommelier Services
 license: MIT
 version: 1.0

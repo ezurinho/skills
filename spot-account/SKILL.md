@@ -1,5 +1,5 @@
 ---
-name: bingx-spot-account
+name: spot-account
 description: BingX spot account management — query account balance, manage assets, and transfer funds between accounts. Use when the user asks about BingX spot account balance, asset overview, asset transfers, or fund account operations.
 ---
 

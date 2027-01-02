@@ -1,8 +1,6 @@
 ---
 name: trade-certification-guide
-description: |
-  Guide trade certifications.
-  TRIGGERS - Use when user needs help with trade-certification-guide related tasks.
+description: Guide trade certifications. TRIGGERS - Use when user needs help with trade-certification-guide related tasks.
 category: Skilled Trades
 version: 1.0
 ---

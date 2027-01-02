@@ -1,9 +1,6 @@
 ---
 name: subtitle-cue-sheet
-description: >-
-  Builds an SRT or WebVTT cue sheet from timed lines the user supplies, and
-  checks order, overlap, and a character budget they set. Use when the user
-  asks for captions or subtitles from a transcript they already timed.
+description: Builds an SRT or WebVTT cue sheet from timed lines the user supplies, and checks order, overlap, and a character budget they set. Use when the user asks for captions or subtitles from a transcript they already timed.
 license: Apache-2.0
 compatibility: >-
   Python 3.10 or newer for scripts/subtitle_cues.py. No network and no extra

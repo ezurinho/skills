@@ -1,8 +1,6 @@
 ---
 name: trade-secret-protection
-description: |
-  Design trade secret protection programs.
-  TRIGGERS - Use when user needs help with trade-secret-protection related tasks.
+description: Design trade secret protection programs. TRIGGERS - Use when user needs help with trade-secret-protection related tasks.
 category: Legal
 version: 1.0
 ---

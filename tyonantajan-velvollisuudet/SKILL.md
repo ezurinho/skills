@@ -1,17 +1,6 @@
 ---
 name: tyonantajan-velvollisuudet
-description: >
-  Työnantajan velvollisuudet ulkomaalaisen työvoiman käytössä Suomessa
-  (ulkomaalaislaki 301/2004, laki työntekijöiden lähettämisestä
-  447/2016). Käytä tätä skilliä, kun työnantaja varmistaa työntekijän
-  työnteko-oikeutta, rakentaa kansainvälisen rekrytoinnin
-  compliance-prosessia, käyttää ulkomaista alihankintaa tai
-  vuokratyövoimaa, vastaanottaa lähetettyjä työntekijöitä, tai on saanut
-  selvityspyynnön tai seuraamusmaksun työnteko-oikeuteen liittyen.
-  Triggeröi sanoista: työnteko-oikeuden varmistaminen, työnantajan
-  velvollisuudet ulkomaalainen, seuraamusmaksu, luvaton työnteko,
-  lähetetty työntekijä, ulkomainen alihankkija, vuokratyö ulkomailta,
-  tilaajavastuu, työsuojeluviranomainen.
+description: "Työnantajan velvollisuudet ulkomaalaisen työvoiman käytössä Suomessa (ulkomaalaislaki 301/2004, laki työntekijöiden lähettämisestä 447/2016). Käytä tätä skilliä, kun työnantaja varmistaa työntekijän työnteko-oikeutta, rakentaa kansainvälisen rekrytoinnin compliance-prosessia, käyttää ulkomaista alihankintaa tai vuokratyövoimaa, vastaanottaa lähetettyjä työntekijöitä, tai on saanut selvityspyynnön tai seuraamusmaksun työnteko-oikeuteen liittyen. Triggeröi sanoista: työnteko-oikeuden varmistaminen, työnantajan velvollisuudet ulkomaalainen, seuraamusmaksu, luvaton työnteko, lähetetty työntekijä, ulkomainen alihankkija, vuokratyö ulkomailta, tilaajavastuu, työsuojeluviranomainen."
 ---
 
 # Työnantajan velvollisuudet — varmistus, compliance ja seuraamukset

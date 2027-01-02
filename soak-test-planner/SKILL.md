@@ -1,14 +1,9 @@
 ---
 name: soak-test-planner
-description: 'Plan soak test planner operations. Auto-activating skill for Performance
-  Testing.
+description: "'Plan soak test planner operations. Auto-activating skill for Performance Testing. Triggers on: soak test planner, soak test planner Part of the Performance Testing skill category. Use when writing or running tests. Trigger with phrases like \"soak test planner\", \"soak planner\", \"soak\". '"
 
-  Triggers on: soak test planner, soak test planner
 
-  Part of the Performance Testing skill category. Use when writing or running tests.
-  Trigger with phrases like "soak test planner", "soak planner", "soak".
 
-  '
 allowed-tools: Read, Write, Edit, Bash(cmd:*)
 version: 1.0.0
 license: MIT

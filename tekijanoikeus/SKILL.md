@@ -1,16 +1,6 @@
 ---
 name: tekijanoikeus
-description: >
-  Tekijänoikeus Suomen oikeuden mukaan (tekijänoikeuslaki 404/1961
-  DSM-uudistuksineen). Käytä tätä skilliä, kun käyttäjä kysyy teoksen,
-  ohjelmiston, kuvan, tekstin, musiikin tai muun sisällön
-  tekijänoikeudesta, oikeuksien omistuksesta työ- tai tilaussuhteessa,
-  lisensoinnista tai oikeuksien siirrosta, sitaattioikeudesta tai muusta
-  luvallisesta käytöstä, tekoälyn ja tekijänoikeuden suhteesta, tai
-  loukkausepäilystä. Triggeröi sanoista: tekijänoikeus, copyright, teos,
-  lisenssi, käyttöoikeus, sitaatti, kuvan käyttö, avoin lähdekoodi, open
-  source, Creative Commons, plagiointi, tekijänoikeusloukkaus, moraaliset
-  oikeudet, Teosto, Kopiosto, tiedonlouhinta.
+description: "Tekijänoikeus Suomen oikeuden mukaan (tekijänoikeuslaki 404/1961 DSM-uudistuksineen). Käytä tätä skilliä, kun käyttäjä kysyy teoksen, ohjelmiston, kuvan, tekstin, musiikin tai muun sisällön tekijänoikeudesta, oikeuksien omistuksesta työ- tai tilaussuhteessa, lisensoinnista tai oikeuksien siirrosta, sitaattioikeudesta tai muusta luvallisesta käytöstä, tekoälyn ja tekijänoikeuden suhteesta, tai loukkausepäilystä. Triggeröi sanoista: tekijänoikeus, copyright, teos, lisenssi, käyttöoikeus, sitaatti, kuvan käyttö, avoin lähdekoodi, open source, Creative Commons, plagiointi, tekijänoikeusloukkaus, moraaliset oikeudet, Teosto, Kopiosto, tiedonlouhinta."
 ---
 
 # Tekijänoikeus — suoja, omistus, lisensointi ja luvallinen käyttö

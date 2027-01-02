@@ -1,5 +1,5 @@
 ---
-name: amazon-kdp-upload-content
+name: upload-content
 description: Uploads interior PDF or cover file to Amazon KDP title-setup content page. Use when replacing manuscript, cover, or updating print files.
 disable-model-invocation: true
 ---

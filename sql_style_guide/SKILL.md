@@ -1,5 +1,5 @@
 ---
-name: sql-style-guide
+name: sql_style_guide
 version: "1.0"
 description: SQL style conventions, approved patterns, and anti-patterns for query generation
 activation_conditions: [sql_builder, validator]

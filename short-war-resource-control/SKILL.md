@@ -1,7 +1,6 @@
 ---
 name: short-war-resource-control
-description: |
-  用于用户的项目、竞争、谈判或冲突已经出现周期拉长、资源消耗、士气下降、机会成本上升时。触发信号包括“兵贵胜不贵久”“这事拖太久了”“还要不要继续烧钱”“久战会不会拖垮我”。不用于鼓励草率速成或违法压迫。
+description: 用于用户的项目、竞争、谈判或冲突已经出现周期拉长、资源消耗、士气下降、机会成本上升时。触发信号包括“兵贵胜不贵久”“这事拖太久了”“还要不要继续烧钱”“久战会不会拖垮我”。不用于鼓励草率速成或违法压迫。
 source_book: 《孙子兵法》
 source_scope: 十三篇原文，规范底稿见 source/sunzi-original.txt
 tags: [sunzi, cost, duration, resources, execution]

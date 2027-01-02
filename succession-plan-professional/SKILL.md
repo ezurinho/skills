@@ -1,8 +1,6 @@
 ---
 name: succession-plan-professional
-description: |
-  Plan firm succession.
-  TRIGGERS - Use when user needs help with succession-plan-professional related tasks.
+description: Plan firm succession. TRIGGERS - Use when user needs help with succession-plan-professional related tasks.
 category: Professional Services
 version: 1.0
 ---

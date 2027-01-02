@@ -1,8 +1,6 @@
 ---
 name: travel-app-design
-description: |
-  Design travel app features and user experience.
-  TRIGGERS - Use when user needs help with travel-app-design related tasks.
+description: Design travel app features and user experience. TRIGGERS - Use when user needs help with travel-app-design related tasks.
 category: Travel
 version: 1.0
 ---

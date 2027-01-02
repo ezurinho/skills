@@ -1,16 +1,6 @@
 ---
-name: mollie-best-practices
-description: >-
-  Guides Mollie payments integration — API selection (Payments API vs Mollie
-  Components vs hosted checkout), iDEAL and credit card flows for EU
-  ecommerce, Medusa v2 custom payment provider implementation, webhook
-  handling, return-URL polling, Components SDK styling pitfalls, and common
-  API rejections (profileId, padding shorthand). Use when building,
-  modifying, or reviewing any Mollie integration — including accepting
-  payments in EU/NL stores, processing iDEAL, integrating Mollie Components
-  for inline card forms, building a custom Medusa payment provider, or
-  migrating from Stripe to Mollie. Captures Mollie-specific gotchas that
-  the Stripe-best-practices skill does not cover.
+name: todaytomorroworg__mollie-best-practices
+description: Guides Mollie payments integration — API selection (Payments API vs Mollie Components vs hosted checkout), iDEAL and credit card flows for EU ecommerce, Medusa v2 custom payment provider implementation, webhook handling, return-URL polling, Components SDK styling pitfalls, and common API rejections (profileId, padding shorthand). Use when building, modifying, or reviewing any Mollie integration — including accepting payments in EU/NL stores, processing iDEAL, integrating Mollie Components for inline card forms, building a custom Medusa payment provider, or migrating from Stripe to Mollie. Captures Mollie-specific gotchas that the Stripe-best-practices skill does not cover.
 
 ---
 

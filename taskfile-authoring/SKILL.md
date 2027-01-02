@@ -1,14 +1,6 @@
 ---
 name: taskfile-authoring
-description: >
-  Use when the user wants to author Taskfile content: creating new Taskfiles, adding new tasks,
-  writing task dependencies/preconditions/variables, or restructuring tasks across files. The user
-  might say "add a [name] task", "set up tasks for", "create a Taskfile", "where should this task
-  go", "convert my Makefile", or simply describe task names and commands they want automated -
-  even without saying "Taskfile" explicitly. Covers all ecosystems (cargo, yarn, wasm-pack, dotnet,
-  cmake) and all scenarios: single projects, monorepos with nested includes, gitignored local
-  overrides vs. shared dist files. Skip for: explaining how existing tasks work, debugging task
-  run failures, or general go-task concept questions.
+description: "Use when the user wants to author Taskfile content: creating new Taskfiles, adding new tasks, writing task dependencies/preconditions/variables, or restructuring tasks across files. The user might say \"add a [name] task\", \"set up tasks for\", \"create a Taskfile\", \"where should this task go\", \"convert my Makefile\", or simply describe task names and commands they want automated - even without saying \"Taskfile\" explicitly. Covers all ecosystems (cargo, yarn, wasm-pack, dotnet, cmake) and all scenarios: single projects, monorepos with nested includes, gitignored local overrides vs. shared dist files. Skip for: explaining how existing tasks work, debugging task run failures, or general go-task concept questions."
 version: 2.2.0
 tags:
   - taskfile

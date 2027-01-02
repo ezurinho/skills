@@ -1,7 +1,6 @@
 ---
 name: technical-flow-review
-description: >-
-  Use when the user asks for document-level review of technical structure, motivation, or reader flow. Do not use for sentence editing, proof review, or notation review.
+description: Use when the user asks for document-level review of technical structure, motivation, or reader flow. Do not use for sentence editing, proof review, or notation review.
 ---
 
 <!-- BEGIN BLUEPRINT INTERFACES -->

@@ -1,17 +1,6 @@
 ---
 name: sysdig-remediate
-description: >
-  Remediate one specific vulnerable container image and deliver the fix as a PR/MR, a
-  tracking ticket, or both — this skill is the sole ticket creator in the Sysdig
-  vulnerability workflow. Deduplicates existing work (job artifacts, Sysdig-created Jira
-  tickets, external tickets and PRs) read-only, fetches Critical/High CVEs from Sysdig,
-  resolves a safe fix version via chain analysis, opens a PR/MR (GitHub/GitLab) or emits
-  a local patch, creates or updates the Jira ticket, records artifacts on the remediation job,
-  and closes the job once the work is filed.
-  Triggers: "fix the nginx image", "patch CVE-2024-1234 in api-server", "remediate
-  quay.io/org/app:tag", "create a ticket for CVE-2024-9999", "file a Jira ticket for this
-  image", "/sysdig-remediate <image>".
-  Not for: discovery, prioritization, or slicing findings — use /sysdig-investigate.
+description: "Remediate one specific vulnerable container image and deliver the fix as a PR/MR, a tracking ticket, or both — this skill is the sole ticket creator in the Sysdig vulnerability workflow. Deduplicates existing work (job artifacts, Sysdig-created Jira tickets, external tickets and PRs) read-only, fetches Critical/High CVEs from Sysdig, resolves a safe fix version via chain analysis, opens a PR/MR (GitHub/GitLab) or emits a local patch, creates or updates the Jira ticket, records artifacts on the remediation job, and closes the job once the work is filed. Triggers: \"fix the nginx image\", \"patch CVE-2024-1234 in api-server\", \"remediate quay.io/org/app:tag\", \"create a ticket for CVE-2024-9999\", \"file a Jira ticket for this image\", \"/sysdig-remediate <image>\". Not for: discovery, prioritization, or slicing findings — use /sysdig-investigate."
 allowed-tools:
   - Read
   - Write

@@ -1,8 +1,6 @@
 ---
 name: town-hall-plan
-description: |
-  Plan town hall meetings with engagement.
-  TRIGGERS - Use when user needs help with town-hall-plan related tasks.
+description: Plan town hall meetings with engagement. TRIGGERS - Use when user needs help with town-hall-plan related tasks.
 category: Operations
 version: 1.0
 ---

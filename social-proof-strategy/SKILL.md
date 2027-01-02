@@ -1,8 +1,6 @@
 ---
 name: social-proof-strategy
-description: |
-  Build social proof strategies using reviews, case studies, logos, and user counts.
-  TRIGGERS - Use when user needs help with social-proof-strategy related tasks.
+description: Build social proof strategies using reviews, case studies, logos, and user counts. TRIGGERS - Use when user needs help with social-proof-strategy related tasks.
 category: Sales & Marketing
 version: 1.0
 ---

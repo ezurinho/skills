@@ -1,8 +1,6 @@
 ---
 name: time-lapse-plan
-description: |
-  Plan time-lapse photography projects with settings.
-  TRIGGERS - Use when user needs help with time-lapse-plan related tasks.
+description: Plan time-lapse photography projects with settings. TRIGGERS - Use when user needs help with time-lapse-plan related tasks.
 category: Photography
 version: 1.0
 ---

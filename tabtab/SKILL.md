@@ -1,17 +1,7 @@
 ---
 name: tabtab
-description: |
-  Use TabTab to run AI-powered tasks in a sandboxed multi-agent environment. Supported capabilities:
-  - General agent: open-ended tasks, writing, research, summarisation
-  - Data analysis: upload CSV / Excel files, run analytics, generate insights
-  - Data collection: web scraping and browser automation to collect structured data
-  - Chart generation: produce charts and visualisations from data
-  - Deep research: long-form research with web search and synthesised reports
-  - Database Q&A: natural-language to SQL queries against connected databases
-  - Slide generation: create PowerPoint presentations
-  - Web / HTML generation: produce web pages or UI prototypes
+description: "Use TabTab to run AI-powered tasks in a sandboxed multi-agent environment. Supported capabilities: - General agent: open-ended tasks, writing, research, summarisation - Data analysis: upload CSV / Excel files, run analytics, generate insights - Data collection: web scraping and browser automation to collect structured data - Chart generation: produce charts and visualisations from data - Deep research: long-form research with web search and synthesised reports - Database Q&A: natural-language to SQL queries against connected databases - Slide generation: create PowerPoint presentations - Web / HTML generation: produce web pages or UI prototypes Interact via REST API: create tasks, poll status, stream event logs, terminate tasks, and download sandbox output."
 
-  Interact via REST API: create tasks, poll status, stream event logs, terminate tasks, and download sandbox output.
 metadata:
   category: integration,automation,api,data-analysis,research,scraping
   required_env: TABTAB_API_KEY

@@ -1,8 +1,6 @@
 ---
 name: sommelier-services-tools-equipment-checklist
-description: |
-  Select, check and maintain the tools and equipment a sommelier relies on.
-  TRIGGERS - Use when a sommelier needs a tools & equipment checklist for restaurant guests and hospitality businesses in restaurants and wine merchants.
+description: Select, check and maintain the tools and equipment a sommelier relies on. TRIGGERS - Use when a sommelier needs a tools & equipment checklist for restaurant guests and hospitality businesses in restaurants and wine merchants.
 category: Sommelier Services
 license: MIT
 version: 1.0

@@ -1,8 +1,6 @@
 ---
 name: site-logistics-plan
-description: |
-  Plan construction site logistics with staging and access.
-  TRIGGERS - Use when user needs help with site-logistics-plan related tasks.
+description: Plan construction site logistics with staging and access. TRIGGERS - Use when user needs help with site-logistics-plan related tasks.
 category: Construction
 version: 1.0
 ---

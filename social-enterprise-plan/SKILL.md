@@ -1,8 +1,6 @@
 ---
 name: social-enterprise-plan
-description: |
-  Plan social enterprises.
-  TRIGGERS - Use when user needs help with social-enterprise-plan related tasks.
+description: Plan social enterprises. TRIGGERS - Use when user needs help with social-enterprise-plan related tasks.
 category: Social Impact
 version: 1.0
 ---

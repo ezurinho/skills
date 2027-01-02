@@ -1,5 +1,5 @@
 ---
-name: MAR-084-snapchat-campaign-brief
+name: snapchat-campaign-brief
 description: "Generated Conversational skill for Marketing. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

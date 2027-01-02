@@ -1,8 +1,6 @@
 ---
 name: space-debris-solution
-description: |
-  Design space debris solutions.
-  TRIGGERS - Use when user needs help with space-debris-solution related tasks.
+description: Design space debris solutions. TRIGGERS - Use when user needs help with space-debris-solution related tasks.
 category: Space
 version: 1.0
 ---

@@ -1,5 +1,5 @@
 ---
-name: design-guide-youtube-shorts
+name: thenextnewthing__design-guide-youtube-shorts
 description: Create, art-direct, and finish high-performing vertical YouTube Shorts for Andrew Warner's The Next New Thing. Use when Codex is asked to design, generate, revise, critique, or select a thumbnail; assemble or revise supplied video clips; clean speech audio; remove dead air; preserve clip order; or place an approved thumbnail as the video's first frame.
 ---
 

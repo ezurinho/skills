@@ -1,8 +1,6 @@
 ---
 name: social-work-emergency-procedure
-description: |
-  Respond to emergencies in local authority offices, homes and community settings calmly, in role and in the right order.
-  TRIGGERS - Use when a social worker needs a emergency response procedure for children, adults and families needing support in local authority offices, homes and community settings.
+description: Respond to emergencies in local authority offices, homes and community settings calmly, in role and in the right order. TRIGGERS - Use when a social worker needs a emergency response procedure for children, adults and families needing support in local authority offices, homes and community settings.
 category: Social Work
 license: MIT
 version: 1.0

@@ -1,7 +1,6 @@
 ---
 name: software-engineering-in-sre
-description: >-
-  Balance software engineering and operations in SRE: project selection, production excellence software, and avoiding pure ticket hell — from Google SRE. Use when planning SRE roadmaps and engineering allocation.
+description: "Balance software engineering and operations in SRE: project selection, production excellence software, and avoiding pure ticket hell — from Google SRE. Use when planning SRE roadmaps and engineering allocation."
 ---
 
 # Software Engineering In SRE

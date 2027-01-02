@@ -1,5 +1,5 @@
 ---
-name: DAT-057-transfer-learning-adapter
+name: transfer-learning-adapter
 description: "Generated Analytical skill for Data Science. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

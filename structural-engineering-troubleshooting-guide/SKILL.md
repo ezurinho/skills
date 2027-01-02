@@ -1,8 +1,6 @@
 ---
 name: structural-engineering-troubleshooting-guide
-description: |
-  Diagnose and resolve common problems a structural engineer meets in design offices and construction sites.
-  TRIGGERS - Use when a structural engineer needs a troubleshooting & problem solving for architects, builders and building owners in design offices and construction sites.
+description: Diagnose and resolve common problems a structural engineer meets in design offices and construction sites. TRIGGERS - Use when a structural engineer needs a troubleshooting & problem solving for architects, builders and building owners in design offices and construction sites.
 category: Structural Engineering
 license: MIT
 version: 1.0

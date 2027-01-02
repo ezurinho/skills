@@ -1,8 +1,6 @@
 ---
 name: special-educational-needs-progress-review
-description: |
-  Review progress for children and young people with special educational needs, and their families against their plan and adjust it with evidence.
-  TRIGGERS - Use when a SEN coordinator and specialist teacher needs a progress review & adjustment for children and young people with special educational needs, and their families in mainstream and specialist school settings.
+description: Review progress for children and young people with special educational needs, and their families against their plan and adjust it with evidence. TRIGGERS - Use when a SEN coordinator and specialist teacher needs a progress review & adjustment for children and young people with special educational needs, and their families in mainstream and specialist school settings.
 category: Special Educational Needs
 license: MIT
 version: 1.0

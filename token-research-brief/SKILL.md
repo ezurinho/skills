@@ -1,9 +1,6 @@
 ---
 name: token-research-brief
-description: >-
-  Briefs a token from sources the user supplies, and keeps claims tied to those
-  sources. Use when the user asks for token research. The skill does not move
-  funds or sign a transaction, and it does not say to buy or sell.
+description: Briefs a token from sources the user supplies, and keeps claims tied to those sources. Use when the user asks for token research. The skill does not move funds or sign a transaction, and it does not say to buy or sell.
 license: Apache-2.0
 metadata:
   category: crypto-onchain

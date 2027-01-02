@@ -1,12 +1,6 @@
 ---
 name: snowflake-failover-readiness-drill
-description: |
-  Analyze Snowflake failover-group RPO/RTO readiness from independently trusted,
-  privacy-preserving live receipts without executing refresh, failover, failback,
-  redirect, cancellation, resume, or session changes. Use when an owner needs a
-  Business Critical disaster-recovery preflight, replication failure diagnosis,
-  dangling-reference check, or operator-executed drill proof. Trigger with "Snowflake
-  failover drill", "replication RPO", "failback proof", or "secondary refresh".
+description: Analyze Snowflake failover-group RPO/RTO readiness from independently trusted, privacy-preserving live receipts without executing refresh, failover, failback, redirect, cancellation, resume, or session changes. Use when an owner needs a Business Critical disaster-recovery preflight, replication failure diagnosis, dangling-reference check, or operator-executed drill proof. Trigger with "Snowflake failover drill", "replication RPO", "failback proof", or "secondary refresh".
 allowed-tools: Read, Bash(python3:*)
 argument-hint: "[schema-2-evidence.json]"
 version: 3.16.0

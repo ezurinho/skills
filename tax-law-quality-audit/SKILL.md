@@ -1,8 +1,6 @@
 ---
 name: tax-law-quality-audit
-description: |
-  Audit the quality of tax solicitor work in a law firm and tax tribunals and drive measurable improvement.
-  TRIGGERS - Use when a tax solicitor needs a quality audit for individuals, businesses and charities with tax questions in a law firm and tax tribunals.
+description: Audit the quality of tax solicitor work in a law firm and tax tribunals and drive measurable improvement. TRIGGERS - Use when a tax solicitor needs a quality audit for individuals, businesses and charities with tax questions in a law firm and tax tribunals.
 category: Tax Law
 license: MIT
 version: 1.0

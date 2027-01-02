@@ -1,5 +1,5 @@
 ---
-name: single-cell-multi-omics-integration
+name: single-multiomics
 title: Single-cell multi-omics integration
 description: Quick-reference sheet for OmicVerse tutorials spanning MOFA, GLUE pairing, SIMBA integration, TOSICA transfer, and StaVIA cartography.
 ---

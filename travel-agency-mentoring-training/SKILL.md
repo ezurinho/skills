@@ -1,8 +1,6 @@
 ---
 name: travel-agency-mentoring-training
-description: |
-  Train and mentor junior colleagues toward competent, safe travel consultant practice.
-  TRIGGERS - Use when a travel consultant needs a mentoring & training junior staff for holidaymakers and business travellers in travel agencies and online.
+description: Train and mentor junior colleagues toward competent, safe travel consultant practice. TRIGGERS - Use when a travel consultant needs a mentoring & training junior staff for holidaymakers and business travellers in travel agencies and online.
 category: Travel Agency Practice
 license: MIT
 version: 1.0

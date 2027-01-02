@@ -1,5 +1,5 @@
 ---
-name: bingx-swap-ws-account
+name: swap-ws-account
 description: Subscribe to BingX USDT-M perpetual swap WebSocket account data streams including balance updates, position changes, order updates, and account config changes. Also manages Listen Key lifecycle (generate, extend, delete). Use when the user asks about real-time swap account updates, live order status, streaming position changes, or WebSocket account subscriptions for perpetual futures.
 ---
 

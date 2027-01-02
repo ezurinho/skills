@@ -1,15 +1,7 @@
 ---
 name: skill-creator-meta
-description: |
-  元生成器 — 生成定制化的 Creator（Skill 生成器）。
-  用户只需描述一个领域的方法论或工作流程，Meta Creator 会通过结构化对话提炼其核心模式，
-  最终生成一个完整的 Creator（含 SKILL.md + references/），
-  该 Creator 具备信息收集、Skill 生成和交付的完整能力。
+description: 元生成器 — 生成定制化的 Creator（Skill 生成器）。 用户只需描述一个领域的方法论或工作流程，Meta Creator 会通过结构化对话提炼其核心模式， 最终生成一个完整的 Creator（含 SKILL.md + references/）， 该 Creator 具备信息收集、Skill 生成和交付的完整能力。 触发场景： - 用户想为某个领域创建 Creator："帮我做一个 XX Creator" - 用户想把自己的方法论/流程编译成 AI Skill："把我的 XX 流程变成 Skill" - 用户想设计一个结构化的 AI 引导流程："我想设计一个 AI 助手来引导 XX"
 
-  触发场景：
-  - 用户想为某个领域创建 Creator："帮我做一个 XX Creator"
-  - 用户想把自己的方法论/流程编译成 AI Skill："把我的 XX 流程变成 Skill"
-  - 用户想设计一个结构化的 AI 引导流程："我想设计一个 AI 助手来引导 XX"
 
 tools: [write, bash]
 generated_by: skill_creator_meta v1.0.0

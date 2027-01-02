@@ -1,5 +1,5 @@
 ---
-name: "texas-insurance-coverage-and-bad-faith"
+name: texas-insurance-coverage-bad-faith-elijah-stone
 description: "Analyzes Texas first-party insurance claims and bad-faith exposure: reads the policy and endorsements, maps covered and excluded causes, runs the claim timeline against the Chapter 541 and 542 deadlines, and handles 542A notice, appraisal, claim-file discovery, removal and remand. Use for a denied or underpaid property, hail, wind, water, fire or business-interruption claim, or any claim against an insurer or adjuster. Does not draft the demand itself; use settlement-demand-package for that."
 license: "cc-by-4.0"
 metadata:

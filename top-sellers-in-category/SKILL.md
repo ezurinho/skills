@@ -1,18 +1,6 @@
 ---
 name: top-sellers-in-category
-description: >
-  Ranks the top sellers in one Mercado Livre (Brasil) category by estimated average monthly
-  revenue via JoomPulse, and returns a downloadable leaderboard — per seller: estimated
-  monthly sales and revenue, 365-day completed sales, cancellation rate, month-over-month
-  sales growth, medal, brands, product counts, international shipping, and listing-type
-  counts.
-  It can also track how the ranking moved: supply a previous-period leaderboard for the same
-  category and it shows each seller's movement (rose / fell / new) plus the biggest movers.
-  Triggers: "top sellers in this category", "biggest stores in a category", "rank sellers by
-  revenue", and the pt-BR "principais vendedores da categoria", "maiores lojas da categoria",
-  "quem mais vende nessa categoria". Sales and revenue are JoomPulse estimates, not real
-  transactions. To monitor one seller over time use the seller-overview-tracker skill; to rank
-  brands use the top-brand-position-tracker skill.
+description: "Ranks the top sellers in one Mercado Livre (Brasil) category by estimated average monthly revenue via JoomPulse, and returns a downloadable leaderboard — per seller: estimated monthly sales and revenue, 365-day completed sales, cancellation rate, month-over-month sales growth, medal, brands, product counts, international shipping, and listing-type counts. It can also track how the ranking moved: supply a previous-period leaderboard for the same category and it shows each seller's movement (rose / fell / new) plus the biggest movers. Triggers: \"top sellers in this category\", \"biggest stores in a category\", \"rank sellers by revenue\", and the pt-BR \"principais vendedores da categoria\", \"maiores lojas da categoria\", \"quem mais vende nessa categoria\". Sales and revenue are JoomPulse estimates, not real transactions. To monitor one seller over time use the seller-overview-tracker skill; to rank brands use the top-brand-position-tracker skill."
 ---
 
 # Top Sellers In Category

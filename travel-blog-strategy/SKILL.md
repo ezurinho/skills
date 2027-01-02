@@ -1,8 +1,6 @@
 ---
 name: travel-blog-strategy
-description: |
-  Create travel blog strategies with SEO and monetization.
-  TRIGGERS - Use when user needs help with travel-blog-strategy related tasks.
+description: Create travel blog strategies with SEO and monetization. TRIGGERS - Use when user needs help with travel-blog-strategy related tasks.
 category: Travel
 version: 1.0
 ---

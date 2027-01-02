@@ -1,10 +1,6 @@
 ---
 name: static-analysis-enforcement
-description: |
-  Configure and run linters, formatters, type checkers, and static analysis tools. Covers ESLint,
-  Pylint, Prettier, Black, mypy, TypeScript strict mode, SonarQube, and Semgrep. Interprets
-  results and generates actionable reports. Use for automated quality checks, pre-commit hooks,
-  CI/CD integration, or manual code analysis.
+description: Configure and run linters, formatters, type checkers, and static analysis tools. Covers ESLint, Pylint, Prettier, Black, mypy, TypeScript strict mode, SonarQube, and Semgrep. Interprets results and generates actionable reports. Use for automated quality checks, pre-commit hooks, CI/CD integration, or manual code analysis.
 ---
 
 # Static Analysis Enforcement

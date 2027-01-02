@@ -1,4 +1,5 @@
 ---
+name: statusline-setup
 description: Install Justin's recommended multi-line Claude Code status line. It shows the model and effort level, a colored context-window budget bar, session cost and time, the cwd and git branch/status, and counts of available plugins, skills, agents, hooks, and MCP servers. Use this when setting up or customizing the Claude Code status line ("footer").
 ---
 

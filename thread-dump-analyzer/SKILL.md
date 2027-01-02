@@ -1,15 +1,9 @@
 ---
 name: thread-dump-analyzer
-description: 'Analyze thread dump analyzer operations. Auto-activating skill for Performance
-  Testing.
+description: "'Analyze thread dump analyzer operations. Auto-activating skill for Performance Testing. Triggers on: thread dump analyzer, thread dump analyzer Part of the Performance Testing skill category. Use when analyzing or auditing thread dump analyzer. Trigger with phrases like \"thread dump analyzer\", \"thread analyzer\", \"analyze thread dump r\". '"
 
-  Triggers on: thread dump analyzer, thread dump analyzer
 
-  Part of the Performance Testing skill category. Use when analyzing or auditing thread
-  dump analyzer. Trigger with phrases like "thread dump analyzer", "thread analyzer",
-  "analyze thread dump r".
 
-  '
 allowed-tools: Read, Write, Edit, Bash(cmd:*)
 version: 1.0.0
 license: MIT

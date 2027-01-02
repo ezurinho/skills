@@ -1,9 +1,6 @@
 ---
 name: tailor-cv
-description: >
-  Tailor a master CV using a previously saved job analysis artifact.
-  Use when the user wants to update a CV from a stored JD analysis instead of
-  re-running job extraction.
+description: Tailor a master CV using a previously saved job analysis artifact. Use when the user wants to update a CV from a stored JD analysis instead of re-running job extraction.
 disable-model-invocation: true
 ---
 

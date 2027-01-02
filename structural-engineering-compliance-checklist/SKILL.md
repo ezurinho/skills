@@ -1,8 +1,6 @@
 ---
 name: structural-engineering-compliance-checklist
-description: |
-  Check work in design offices and construction sites against the laws, standards and codes that govern a structural engineer.
-  TRIGGERS - Use when a structural engineer needs a compliance & standards checklist for architects, builders and building owners in design offices and construction sites.
+description: Check work in design offices and construction sites against the laws, standards and codes that govern a structural engineer. TRIGGERS - Use when a structural engineer needs a compliance & standards checklist for architects, builders and building owners in design offices and construction sites.
 category: Structural Engineering
 license: MIT
 version: 1.0

@@ -1,8 +1,6 @@
 ---
 name: status-page-designer
-description: |
-  Design status pages with component monitoring.
-  TRIGGERS - Use when user needs help with status-page-designer related tasks.
+description: Design status pages with component monitoring. TRIGGERS - Use when user needs help with status-page-designer related tasks.
 category: AI & Automation
 version: 1.0
 ---

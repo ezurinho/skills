@@ -1,8 +1,6 @@
 ---
 name: speech-therapy-cost-estimate-quotes
-description: |
-  Build transparent, defensible cost estimates and quotes as a speech and language therapist.
-  TRIGGERS - Use when a speech and language therapist needs a cost estimates & quotes for children and adults with communication or swallowing difficulties in clinics, schools, hospital wards and homes.
+description: Build transparent, defensible cost estimates and quotes as a speech and language therapist. TRIGGERS - Use when a speech and language therapist needs a cost estimates & quotes for children and adults with communication or swallowing difficulties in clinics, schools, hospital wards and homes.
 category: Speech & Language Therapy
 license: MIT
 version: 1.0

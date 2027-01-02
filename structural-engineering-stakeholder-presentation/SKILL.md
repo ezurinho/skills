@@ -1,8 +1,6 @@
 ---
 name: structural-engineering-stakeholder-presentation
-description: |
-  Present structural engineer findings and proposals to decision-makers and stakeholders.
-  TRIGGERS - Use when a structural engineer needs a stakeholder presentation for architects, builders and building owners in design offices and construction sites.
+description: Present structural engineer findings and proposals to decision-makers and stakeholders. TRIGGERS - Use when a structural engineer needs a stakeholder presentation for architects, builders and building owners in design offices and construction sites.
 category: Structural Engineering
 license: MIT
 version: 1.0

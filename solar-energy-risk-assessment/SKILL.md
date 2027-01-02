@@ -1,8 +1,6 @@
 ---
 name: solar-energy-risk-assessment
-description: |
-  Identify, score and control the risks in work for homeowners, businesses and energy companies in rooftops, solar farms and offices.
-  TRIGGERS - Use when a solar PV engineer needs a risk assessment for homeowners, businesses and energy companies in rooftops, solar farms and offices.
+description: Identify, score and control the risks in work for homeowners, businesses and energy companies in rooftops, solar farms and offices. TRIGGERS - Use when a solar PV engineer needs a risk assessment for homeowners, businesses and energy companies in rooftops, solar farms and offices.
 category: Solar Energy
 license: MIT
 version: 1.0

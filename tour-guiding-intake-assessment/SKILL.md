@@ -1,8 +1,6 @@
 ---
 name: tour-guiding-intake-assessment
-description: |
-  Run a structured intake and initial assessment for tourists and tour operators in tourist sites, cities and attractions.
-  TRIGGERS - Use when a tour guide needs a intake & initial assessment for tourists and tour operators in tourist sites, cities and attractions.
+description: Run a structured intake and initial assessment for tourists and tour operators in tourist sites, cities and attractions. TRIGGERS - Use when a tour guide needs a intake & initial assessment for tourists and tour operators in tourist sites, cities and attractions.
 category: Tour Guiding
 license: MIT
 version: 1.0

@@ -1,8 +1,6 @@
 ---
 name: sommelier-services-feedback-complaints
-description: |
-  Collect feedback from restaurant guests and hospitality businesses and handle complaints fairly and visibly.
-  TRIGGERS - Use when a sommelier needs a feedback & complaints handling for restaurant guests and hospitality businesses in restaurants and wine merchants.
+description: Collect feedback from restaurant guests and hospitality businesses and handle complaints fairly and visibly. TRIGGERS - Use when a sommelier needs a feedback & complaints handling for restaurant guests and hospitality businesses in restaurants and wine merchants.
 category: Sommelier Services
 license: MIT
 version: 1.0

@@ -1,8 +1,6 @@
 ---
 name: stevedoring-specialist
-description: Stevedoring and port cargo-handling safety — loading and unloading ships,
-  container terminals, the wharf. Straddle carriers, reach stackers and quay cranes around
-  pedestrians, lashing at height, twistlocks, ship holds and hatches, bulk and RoRo cargo.
+description: Stevedoring and port cargo-handling safety — loading and unloading ships, container terminals, the wharf. Straddle carriers, reach stackers and quay cranes around pedestrians, lashing at height, twistlocks, ship holds and hatches, bulk and RoRo cargo.
 ---
 
 # Stevedoring Specialist (port cargo-handling SME)

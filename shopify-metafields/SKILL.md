@@ -2,7 +2,7 @@
 name: shopify-metafields
 description: "Store custom data on any Shopify resource — products, orders, customers — using typed metafield definitions accessible from Liquid and the Storefront API"
 category: platform-shopify
-risk: safe
+risk: low
 source: curated
 date_added: "2026-03-12"
 tags: [shopify, metafields, metaobjects, custom-data, liquid, storefront-api, definitions]

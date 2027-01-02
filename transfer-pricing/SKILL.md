@@ -1,8 +1,6 @@
 ---
 name: transfer-pricing
-description: |
-  Design transfer pricing documentation.
-  TRIGGERS - Use when user needs help with transfer-pricing related tasks.
+description: Design transfer pricing documentation. TRIGGERS - Use when user needs help with transfer-pricing related tasks.
 category: Finance
 version: 1.0
 ---

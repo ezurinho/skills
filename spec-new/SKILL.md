@@ -1,8 +1,6 @@
 ---
 name: spec-new
-description: >-
-  Create a new feature spec under docs/specs/ from the user's
-  description. Do not implement code. Use when the user wants a new spec drafted.
+description: Create a new feature spec under docs/specs/ from the user's description. Do not implement code. Use when the user wants a new spec drafted.
 disable-model-invocation: true
 ---
 

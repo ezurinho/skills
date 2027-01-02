@@ -1,8 +1,6 @@
 ---
 name: territory-mapping
-description: |
-  Map sales territories with data.
-  TRIGGERS - Use when user needs help with territory-mapping related tasks.
+description: Map sales territories with data. TRIGGERS - Use when user needs help with territory-mapping related tasks.
 category: Sales & Marketing
 version: 1.0
 ---

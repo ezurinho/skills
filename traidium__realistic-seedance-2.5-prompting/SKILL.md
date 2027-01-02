@@ -1,5 +1,5 @@
 ---
-name: anthropy
+name: traidium__realistic-seedance-2.5-prompting
 description: Write prompts for AI video generation (Veo, Sora, Kling, Runway and similar) that produce photorealistic, documentary-style cinematic scenes with professional-grade acting, consistent characters, physically coherent spaces and restrained emotion. Use when the user asks to write, improve, review or structure a video-generation prompt for a realistic live-action scene, a cinematic shot sequence, a film scene with dialogue, or a video-to-video transformation using a motion/choreography reference. Triggers on requests like "write a video prompt", "make this AI video look real/cinematic", "prompt for a film scene", or when scenes must share one consistent film look across multiple prompts.
 ---
 

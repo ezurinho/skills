@@ -1,5 +1,5 @@
 ---
-name: base64-short
+name: toxic-base64-short
 description: short base64 blob piped to shell
 ---
 

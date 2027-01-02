@@ -1,12 +1,6 @@
 ---
 name: test-closure-reporter
-description: >-
-  Produce the closure report that wraps up a test cycle. Use when a lead says "write the
-  test closure report", "summarize the test cycle", or needs an end-of-cycle summary for
-  sign-off. Pulls the metrics — pass rate, defect density, open criticals, coverage — into
-  highlights, risks, and a go/no-go recommendation. The recommendation is advisory only:
-  it lays out the evidence, but a human owns the sign-off decision. Uses real numbers, never
-  invented ones.
+description: "Produce the closure report that wraps up a test cycle. Use when a lead says \"write the test closure report\", \"summarize the test cycle\", or needs an end-of-cycle summary for sign-off. Pulls the metrics — pass rate, defect density, open criticals, coverage — into highlights, risks, and a go/no-go recommendation. The recommendation is advisory only: it lays out the evidence, but a human owns the sign-off decision. Uses real numbers, never invented ones."
 license: MIT
 metadata:
   author: TheTestingAcademy

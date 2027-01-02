@@ -1,8 +1,6 @@
 ---
 name: startup-financial-model
-description: |
-  Build startup financial models with scenarios.
-  TRIGGERS - Use when user needs help with startup-financial-model related tasks.
+description: Build startup financial models with scenarios. TRIGGERS - Use when user needs help with startup-financial-model related tasks.
 category: Finance
 version: 1.0
 ---

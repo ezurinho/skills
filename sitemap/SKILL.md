@@ -1,5 +1,5 @@
 ---
-name: seo-03-sitemap
+name: sitemap
 description: XML sitemaps (SEO). Use when the request involves: sitemap, xml sitemap, image sitemap, video sitemap, sitemap index. Not for topics owned by sibling SEO skills or other categories; routed by seo-master.
 ---
 

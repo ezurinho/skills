@@ -1,12 +1,6 @@
 ---
 name: tyosopimus
-description: >
-  Työsopimuksen laatiminen ja tarkistus Suomen työoikeuden mukaan (työsopimuslaki
-  55/2001). Käytä tätä skilliä, kun käyttäjä laatii tai tarkistaa työsopimusta,
-  kysyy työsuhteen ehdoista, määräaikaisuudesta, koeajasta, kilpailukiellosta,
-  salassapidosta, työehtosopimuksen (TES) vaikutuksesta, irtisanomisajoista tai
-  työntekijän vähimmäisehdoista. Triggeröi kun mainitaan työsopimus, työsuhde,
-  määräaikainen sopimus, koeaika, kilpailukieltosopimus tai työehtosopimus.
+description: Työsopimuksen laatiminen ja tarkistus Suomen työoikeuden mukaan (työsopimuslaki 55/2001). Käytä tätä skilliä, kun käyttäjä laatii tai tarkistaa työsopimusta, kysyy työsuhteen ehdoista, määräaikaisuudesta, koeajasta, kilpailukiellosta, salassapidosta, työehtosopimuksen (TES) vaikutuksesta, irtisanomisajoista tai työntekijän vähimmäisehdoista. Triggeröi kun mainitaan työsopimus, työsuhde, määräaikainen sopimus, koeaika, kilpailukieltosopimus tai työehtosopimus.
 ---
 
 # Työsopimus — laatiminen ja tarkistus

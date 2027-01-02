@@ -1,8 +1,6 @@
 ---
 name: solar-energy-stakeholder-presentation
-description: |
-  Present solar PV engineer findings and proposals to decision-makers and stakeholders.
-  TRIGGERS - Use when a solar PV engineer needs a stakeholder presentation for homeowners, businesses and energy companies in rooftops, solar farms and offices.
+description: Present solar PV engineer findings and proposals to decision-makers and stakeholders. TRIGGERS - Use when a solar PV engineer needs a stakeholder presentation for homeowners, businesses and energy companies in rooftops, solar farms and offices.
 category: Solar Energy
 license: MIT
 version: 1.0

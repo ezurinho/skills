@@ -1,8 +1,6 @@
 ---
 name: sports-coaching-progress-review
-description: |
-  Review progress for athletes and teams from grassroots to elite against their plan and adjust it with evidence.
-  TRIGGERS - Use when a sports coach needs a progress review & adjustment for athletes and teams from grassroots to elite in clubs, schools and performance centres.
+description: Review progress for athletes and teams from grassroots to elite against their plan and adjust it with evidence. TRIGGERS - Use when a sports coach needs a progress review & adjustment for athletes and teams from grassroots to elite in clubs, schools and performance centres.
 category: Sports Coaching
 license: MIT
 version: 1.0

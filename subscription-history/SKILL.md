@@ -1,17 +1,6 @@
 ---
 name: subscription-history
-description: >
-  Tell the history of a Maestro subscription using the darc CLI's
-  get-subscription-history command. USE FOR: "what happened the last
-  times this subscription ran", "show the trigger history for a
-  subscription", "why did this subscription fail/not update", "did this
-  subscription open a PR recently", inspecting subscription trigger
-  outcomes (Updated, NoUpdate, NotUpdatable, Failure, UserError,
-  HasConflict, Rescheduled), filtering outcomes by build id, date range,
-  outcome type or free-text repo/branch search. DO NOT USE FOR: checking
-  current subscription staleness/health (use flow-analysis or maestro-cli),
-  tracing whether a commit reached a repo (use flow-tracing), CI build
-  failures (use ci-analysis). INVOKES: shell (darc get-subscription-history).
+description: "Tell the history of a Maestro subscription using the darc CLI's get-subscription-history command. USE FOR: \"what happened the last times this subscription ran\", \"show the trigger history for a subscription\", \"why did this subscription fail/not update\", \"did this subscription open a PR recently\", inspecting subscription trigger outcomes (Updated, NoUpdate, NotUpdatable, Failure, UserError, HasConflict, Rescheduled), filtering outcomes by build id, date range, outcome type or free-text repo/branch search. DO NOT USE FOR: checking current subscription staleness/health (use flow-analysis or maestro-cli), tracing whether a commit reached a repo (use flow-tracing), CI build failures (use ci-analysis). INVOKES: shell (darc get-subscription-history)."
 allowed-tools: shell
 ---
 

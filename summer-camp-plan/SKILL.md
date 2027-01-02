@@ -1,8 +1,6 @@
 ---
 name: summer-camp-plan
-description: |
-  Plan summer camp programs with activities and staffing.
-  TRIGGERS - Use when user needs help with summer-camp-plan related tasks.
+description: Plan summer camp programs with activities and staffing. TRIGGERS - Use when user needs help with summer-camp-plan related tasks.
 category: Childcare
 version: 1.0
 ---

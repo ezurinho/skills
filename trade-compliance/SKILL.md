@@ -1,5 +1,5 @@
 ---
-name: tyc-trade-compliance
+name: trade-compliance
 description: 跨境贸易与国际结算场景下的合规准入工具，整合海关信用、经营资质、进出口许可与制裁名单筛查
 category: banking
 version: 1.0

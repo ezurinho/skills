@@ -1,8 +1,6 @@
 ---
 name: social-media-caption-writer
-description: |
-  Write social media captions with engagement.
-  TRIGGERS - Use when user needs help with social-media-caption-writer related tasks.
+description: Write social media captions with engagement. TRIGGERS - Use when user needs help with social-media-caption-writer related tasks.
 category: Content Creation
 version: 1.0
 ---

@@ -1,13 +1,6 @@
 ---
 name: snowflake-cost-leak-hunter
-description: >-
-  Audit and analyze Snowflake warehouse, serverless, Adaptive, storage, transfer, and AI cost
-  evidence with a typed ledger that prevents double counting and exposes freshness,
-  attribution, control, and invoice boundaries. Use when a Snowflake bill increased,
-  a team needs chargeback/showback evidence, credits appear unexplained, or an
-  operator asks which usage merits investigation. Trigger with "Snowflake bill
-  increased", "find idle Snowflake credits", "Snowflake cost attribution", or
-  "untagged Snowflake spend". Do not use to mutate cost controls or claim savings.
+description: Audit and analyze Snowflake warehouse, serverless, Adaptive, storage, transfer, and AI cost evidence with a typed ledger that prevents double counting and exposes freshness, attribution, control, and invoice boundaries. Use when a Snowflake bill increased, a team needs chargeback/showback evidence, credits appear unexplained, or an operator asks which usage merits investigation. Trigger with "Snowflake bill increased", "find idle Snowflake credits", "Snowflake cost attribution", or "untagged Snowflake spend". Do not use to mutate cost controls or claim savings.
 allowed-tools: Read, Write, Bash(python3:*)
 argument-hint: "[evidence-json-or-output-directory]"
 model: inherit

@@ -1,5 +1,5 @@
 ---
-name: seo-10-structured-data
+name: structured-data
 description: Shopify structured data (SEO). Use when the request involves: shopify schema. Not for topics owned by sibling SEO skills or other categories; routed by seo-master.
 ---
 

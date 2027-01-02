@@ -1,8 +1,6 @@
 ---
 name: sports-medicine-protocol
-description: |
-  Design sports medicine protocols.
-  TRIGGERS - Use when user needs help with sports-medicine-protocol related tasks.
+description: Design sports medicine protocols. TRIGGERS - Use when user needs help with sports-medicine-protocol related tasks.
 category: Sports & Fitness
 version: 1.0
 ---

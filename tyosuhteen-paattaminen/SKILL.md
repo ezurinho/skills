@@ -1,12 +1,6 @@
 ---
 name: tyosuhteen-paattaminen
-description: >
-  Työsuhteen päättämisen arviointi Suomen työoikeuden mukaan (työsopimuslaki 55/2001):
-  irtisanominen (henkilöön liittyvä ja tuotannollis-taloudellinen peruste), purkaminen,
-  koeaikapurku, menettely, irtisanomisajat ja riskien luokittelu. Käytä tätä skilliä, kun
-  käyttäjä harkitsee tai arvioi työntekijän irtisanomista, purkamista, lomautusta tai
-  koeaikapurkua, kysyy onko peruste riittävä, mikä on oikea menettely, tai mainitsee
-  irtisanomisen, purkamisen, varoituksen, kuulemisen tai irtisanomisajan.
+description: "Työsuhteen päättämisen arviointi Suomen työoikeuden mukaan (työsopimuslaki 55/2001): irtisanominen (henkilöön liittyvä ja tuotannollis-taloudellinen peruste), purkaminen, koeaikapurku, menettely, irtisanomisajat ja riskien luokittelu. Käytä tätä skilliä, kun käyttäjä harkitsee tai arvioi työntekijän irtisanomista, purkamista, lomautusta tai koeaikapurkua, kysyy onko peruste riittävä, mikä on oikea menettely, tai mainitsee irtisanomisen, purkamisen, varoituksen, kuulemisen tai irtisanomisajan."
 ---
 
 # Työsuhteen päättäminen — perusteen ja menettelyn arviointi

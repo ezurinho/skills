@@ -1,5 +1,5 @@
 ---
-name: taste-style-signal
+name: signal
 description: Use with signal directions in Taste Skill for software marketing, sound and data examples.
 ---
 

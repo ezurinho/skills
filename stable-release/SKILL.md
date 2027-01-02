@@ -1,10 +1,6 @@
 ---
 name: stable-release
-description: >
-  Orchestrates end-to-end stable-branch collection releases. Use this skill
-  when you want to release a collection with stable-X branches by coordinating
-  stable-release-analyze, stable-release-prep, docs-generate, tox-lint, and
-  sanity in sequence.
+description: Orchestrates end-to-end stable-branch collection releases. Use this skill when you want to release a collection with stable-X branches by coordinating stable-release-analyze, stable-release-prep, docs-generate, tox-lint, and sanity in sequence.
 user-invocable: true
 ---
 

@@ -1,9 +1,6 @@
 ---
 name: spring-ai-security
-description: >
-  Use when threat-modeling or hardening a Spring AI RAG, chat, or tool-calling workflow
-  against prompt injection, unauthorized actions, data exposure, or unbounded execution.
-  Ordinary model-provider integration alone does not require this review.
+description: Use when threat-modeling or hardening a Spring AI RAG, chat, or tool-calling workflow against prompt injection, unauthorized actions, data exposure, or unbounded execution. Ordinary model-provider integration alone does not require this review.
 ---
 
 # Spring AI Security

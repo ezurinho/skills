@@ -2,7 +2,7 @@
 name: ugc-campaign-management
 description: "Source, curate, and display user-generated content at scale with rights management, brand safety moderation, and trust-building social proof galleries"
 category: marketing-growth
-risk: safe
+risk: low
 source: curated
 date_added: "2026-03-12"
 tags: [ugc, social-proof, content-marketing]

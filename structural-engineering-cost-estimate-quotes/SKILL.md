@@ -1,8 +1,6 @@
 ---
 name: structural-engineering-cost-estimate-quotes
-description: |
-  Build transparent, defensible cost estimates and quotes as a structural engineer.
-  TRIGGERS - Use when a structural engineer needs a cost estimates & quotes for architects, builders and building owners in design offices and construction sites.
+description: Build transparent, defensible cost estimates and quotes as a structural engineer. TRIGGERS - Use when a structural engineer needs a cost estimates & quotes for architects, builders and building owners in design offices and construction sites.
 category: Structural Engineering
 license: MIT
 version: 1.0

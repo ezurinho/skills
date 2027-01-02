@@ -1,4 +1,5 @@
 ---
+name: toss-miniapp-server-integration
 description: "앱인토스(토스 미니앱) 서버 연동에 관한 질문에 사용하세요. 트리거 상황: API 연동, mTLS 인증서 발급/설정, 방화벽 IP 허용, 서버 간 통신(S2S), rate limit/QPM, Firebase 연동, Sentry 에러 모니터링/소스맵, 토스 인증/본인확인/원터치 인증 계약·개발·테스트, CI/DI, client_id/client_secret, Access Token 발급, 인증 요청/상태조회/결과조회 API"
 ---
 

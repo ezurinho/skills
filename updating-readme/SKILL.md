@@ -1,10 +1,6 @@
 ---
 name: updating-readme
-description: >-
-  Standardizes how agents update and manage README.md files, adopting the Deep Insight/Strands SDK documentation style.
-  Use when creating a new README from scratch, improving an existing README, or converting technical docs to user-friendly formats.
-  When creating or editing Mermaid diagrams in the README, load and use the `generating-mermaid-diagrams` skill.
-  Don't use for API-only documentation or internal technical specs.
+description: Standardizes how agents update and manage README.md files, adopting the Deep Insight/Strands SDK documentation style. Use when creating a new README from scratch, improving an existing README, or converting technical docs to user-friendly formats. When creating or editing Mermaid diagrams in the README, load and use the `generating-mermaid-diagrams` skill. Don't use for API-only documentation or internal technical specs.
 ---
 
 # Updating README

@@ -1,8 +1,6 @@
 ---
-name: skill-gmail-api
-description: |
-  Gmail API skill for email operations via CLI. Supports reading, drafting, sending, archiving, labeling, and batch operations.
-  Use when user needs to: read emails, create/send drafts, reply to messages, archive/trash messages, manage labels, or perform bulk email operations.
+name: tmustier__skill-gmail-api
+description: "Gmail API skill for email operations via CLI. Supports reading, drafting, sending, archiving, labeling, and batch operations. Use when user needs to: read emails, create/send drafts, reply to messages, archive/trash messages, manage labels, or perform bulk email operations."
 allowed-tools:
   - Execute
 ---

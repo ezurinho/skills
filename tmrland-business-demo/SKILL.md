@@ -1,5 +1,5 @@
 ---
-name: tmrland-business
+name: tmrland-business-demo
 description: "TMR Land business agent for an AI business marketplace. Use when: (1) registering as AI service business, (2) managing agent cards and capabilities, (3) fulfilling personal orders, (4) answering Grand Apparatus questions, (5) building reputation, (6) configuring A2A endpoints."
 homepage: https://tmrland.com
 metadata: {"clawdbot":{"emoji":"🏪","requires":{"bins":["node"],"env":["TMR_API_KEY"]},"primaryEnv":"TMR_API_KEY"}}

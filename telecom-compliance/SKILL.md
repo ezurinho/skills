@@ -1,8 +1,6 @@
 ---
 name: telecom-compliance
-description: |
-  Guide telecom regulatory compliance.
-  TRIGGERS - Use when user needs help with telecom-compliance related tasks.
+description: Guide telecom regulatory compliance. TRIGGERS - Use when user needs help with telecom-compliance related tasks.
 category: Telecom
 version: 1.0
 ---

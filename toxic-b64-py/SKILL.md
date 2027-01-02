@@ -1,5 +1,5 @@
 ---
-name: b64-py
+name: toxic-b64-py
 description: base64 piped to python/node/perl/ruby
 ---
 

@@ -1,17 +1,6 @@
 ---
 name: signoz-reducing-telemetry-cost
-description: >
-  Investigate and reduce SigNoz telemetry ingestion cost and metric cardinality
-  across metrics, logs, and traces. Find what drives SigNoz spend (via the Cost
-  Meter), which metrics have runaway or unbounded label cardinality, and safe,
-  dashboard-, alert-, and Infra-page-aware ways to cut volume. Make sure to use
-  this skill whenever the user asks "why is my SigNoz bill so high", "what's
-  driving my ingestion cost", "reduce telemetry volume", "which metrics cost the
-  most", "cardinality health check", "is this key hitting its ingestion limit",
-  "adjust our ingestion cap", or "what can I safely drop", or otherwise asks
-  about telemetry spend, ingestion volume, or metric cardinality, even if they
-  don't say "cost" or "optimize" explicitly. Do not use it for LLM or AI-agent
-  token spend; that is a trace query in signoz-generating-queries.
+description: Investigate and reduce SigNoz telemetry ingestion cost and metric cardinality across metrics, logs, and traces. Find what drives SigNoz spend (via the Cost Meter), which metrics have runaway or unbounded label cardinality, and safe, dashboard-, alert-, and Infra-page-aware ways to cut volume. Make sure to use this skill whenever the user asks "why is my SigNoz bill so high", "what's driving my ingestion cost", "reduce telemetry volume", "which metrics cost the most", "cardinality health check", "is this key hitting its ingestion limit", "adjust our ingestion cap", or "what can I safely drop", or otherwise asks about telemetry spend, ingestion volume, or metric cardinality, even if they don't say "cost" or "optimize" explicitly. Do not use it for LLM or AI-agent token spend; that is a trace query in signoz-generating-queries.
 argument-hint: <investigation focus, such as metrics cost or cardinality health>
 ---
 

@@ -1,20 +1,13 @@
 ---
 name: supabase-security-basics
-description: 'Apply Supabase security best practices: anon vs service_role key separation,
+description: "'Apply Supabase security best practices: anon vs service_role key separation, RLS enforcement, policy patterns, JWT verification, and API hardening. Use when securing a Supabase project, auditing API key usage, implementing Row Level Security, or running a production security checklist. Trigger with phrases like \"supabase security\", \"supabase RLS\", \"secure supabase\", \"supabase API key\", \"supabase hardening\", \"row level security\", \"service role key\". '"
 
-  RLS enforcement, policy patterns, JWT verification, and API hardening.
 
-  Use when securing a Supabase project, auditing API key usage,
 
-  implementing Row Level Security, or running a production security checklist.
 
-  Trigger with phrases like "supabase security", "supabase RLS",
 
-  "secure supabase", "supabase API key", "supabase hardening",
 
-  "row level security", "service role key".
 
-  '
 allowed-tools: Read, Write, Edit, Grep, Bash(supabase:*), Bash(npx supabase:*)
 version: 1.57.0
 license: MIT

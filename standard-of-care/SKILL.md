@@ -1,8 +1,6 @@
 ---
 name: standard-of-care
-description: |
-  Document standards of care with evidence and protocols.
-  TRIGGERS - Use when user needs help with standard-of-care related tasks.
+description: Document standards of care with evidence and protocols. TRIGGERS - Use when user needs help with standard-of-care related tasks.
 category: Healthcare
 version: 1.0
 ---

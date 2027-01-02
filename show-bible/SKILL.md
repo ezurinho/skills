@@ -1,8 +1,6 @@
 ---
 name: show-bible
-description: |
-  Create show bibles with concept, characters, and world.
-  TRIGGERS - Use when user needs help with show-bible related tasks.
+description: Create show bibles with concept, characters, and world. TRIGGERS - Use when user needs help with show-bible related tasks.
 category: Media
 version: 1.0
 ---

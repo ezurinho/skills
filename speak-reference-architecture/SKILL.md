@@ -1,15 +1,10 @@
 ---
 name: speak-reference-architecture
-description: 'Production architecture for Speak language learning apps: client, API
-  gateway, assessment engine, and progress store.
+description: "'Production architecture for Speak language learning apps: client, API gateway, assessment engine, and progress store. Use when implementing reference architecture, or managing Speak language learning platform operations. Trigger with phrases like \"speak reference architecture\", \"speak reference architecture\". '"
 
-  Use when implementing reference architecture,
 
-  or managing Speak language learning platform operations.
 
-  Trigger with phrases like "speak reference architecture", "speak reference architecture".
 
-  '
 allowed-tools: Read, Write, Edit, Bash(npm:*), Bash(curl:*), Grep
 version: 1.14.0
 license: MIT

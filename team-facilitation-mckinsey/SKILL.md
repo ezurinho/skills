@@ -1,5 +1,5 @@
 ---
-name: Team Facilitation and Collaborative Problem-Solving
+name: team-facilitation-mckinsey
 description: Use when forming problem-solving teams for complex issues, facilitating structured brainstorming sessions, or managing tense meetings requiring controlled feedback and psychological safety.
 ---
 

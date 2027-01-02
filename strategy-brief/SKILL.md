@@ -1,15 +1,6 @@
 ---
-name: persona-strategy-brief
-description: >
-  Generate a strategy brief for each persona based on research gathered earlier in the
-  conversation. Use this skill as the third step after niche-user-definer and
-  synthetic-user-interviews have run. Trigger on phrases like "create the strategy brief",
-  "build the brief", "strategy brief", "superniche", "what's the transformation",
-  "define the smallest version", "turn this into a strategy", "what's the MVP for this
-  persona", or any time the user wants to move from research signal to product or
-  marketing direction. Also trigger when someone asks how to position for a specific
-  user type or wants to define what to build or say first. If synthetic-user-interviews
-  just ran, proactively offer to run this skill next.
+name: strategy-brief
+description: Generate a strategy brief for each persona based on research gathered earlier in the conversation. Use this skill as the third step after niche-user-definer and synthetic-user-interviews have run. Trigger on phrases like "create the strategy brief", "build the brief", "strategy brief", "superniche", "what's the transformation", "define the smallest version", "turn this into a strategy", "what's the MVP for this persona", or any time the user wants to move from research signal to product or marketing direction. Also trigger when someone asks how to position for a specific user type or wants to define what to build or say first. If synthetic-user-interviews just ran, proactively offer to run this skill next.
 ---
 
 # Persona Strategy Brief

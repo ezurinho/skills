@@ -1,8 +1,6 @@
 ---
 name: soul-link-dialogue-quest
-description: |
-  当需要为 Soul Link 项目在 Unreal Engine 5 中实现 NPC 对话树、任务系统（主线/支线）、
-  任务日志或对话 UI 时使用此技能。
+description: 当需要为 Soul Link 项目在 Unreal Engine 5 中实现 NPC 对话树、任务系统（主线/支线）、 任务日志或对话 UI 时使用此技能。
 ---
 
 # Soul Link 对话与任务系统

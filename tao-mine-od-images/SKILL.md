@@ -1,9 +1,6 @@
 ---
 name: tao-mine-od-images
-description: >-
-  Run TAO Data Services TMM unique-neighbor matching mining from embedding parquet files for object detection workflows.
-  Use when an object detection workflow needs to mine a bijectively-assigned set of unique source images closest to target samples.
-  Use global allocation when mining without class constraints. Use class_stratified when rare classes are specified.
+description: Run TAO Data Services TMM unique-neighbor matching mining from embedding parquet files for object detection workflows. Use when an object detection workflow needs to mine a bijectively-assigned set of unique source images closest to target samples. Use global allocation when mining without class constraints. Use class_stratified when rare classes are specified.
 license: Apache-2.0 AND CC-BY-4.0
 compatibility: Requires docker, nvidia-container-toolkit, one or more CUDA GPUs, and the TAO data-services container pinned in versions.yaml.
 metadata:

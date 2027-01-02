@@ -1,5 +1,5 @@
 ---
-name: create-tutor
+name: tutor-skill
 description: "Distill a tutor/teacher into an AI Skill. Import chat logs, class notes, and learning materials, generate Teaching Style + Persona, with continuous evolution. | 把家教/老师蒸馏成 AI Skill，导入聊天记录/课堂笔记/学习资料，生成教学风格 + Persona，支持持续进化。"
 argument-hint: "[tutor-name-or-slug]"
 version: "1.0.0"

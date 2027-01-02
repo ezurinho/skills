@@ -1,8 +1,6 @@
 ---
 name: startup-valuation
-description: |
-  Value startups using multiple methodologies and benchmarks.
-  TRIGGERS - Use when user needs help with startup-valuation related tasks.
+description: Value startups using multiple methodologies and benchmarks. TRIGGERS - Use when user needs help with startup-valuation related tasks.
 category: Finance
 version: 1.0
 ---

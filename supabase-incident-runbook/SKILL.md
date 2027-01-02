@@ -1,13 +1,6 @@
 ---
 name: supabase-incident-runbook
-description: >-
-  Execute Supabase incident response: dashboard health checks, connection pool
-  status, pg_stat_activity queries, RLS debugging, Edge Function logs, storage
-  health, and escalation. Use when responding to Supabase outages, investigating
-  production errors, debugging connection issues, or preparing evidence for
-  Supabase support escalation. Trigger with "supabase incident", "supabase
-  outage", "supabase down", "supabase on-call", "supabase emergency", "supabase
-  broken", or "supabase connection issues".
+description: "Execute Supabase incident response: dashboard health checks, connection pool status, pg_stat_activity queries, RLS debugging, Edge Function logs, storage health, and escalation. Use when responding to Supabase outages, investigating production errors, debugging connection issues, or preparing evidence for Supabase support escalation. Trigger with \"supabase incident\", \"supabase outage\", \"supabase down\", \"supabase on-call\", \"supabase emergency\", \"supabase broken\", or \"supabase connection issues\"."
 allowed-tools: Read, Grep, Bash(npx supabase:*), Bash(supabase:*), Bash(curl:*), Bash(psql:*)
 version: 1.57.0
 license: MIT

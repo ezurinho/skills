@@ -1,8 +1,6 @@
 ---
 name: sports-coaching-case-conference-notes
-description: |
-  Prepare for, contribute to and record case conferences and multi-professional meetings.
-  TRIGGERS - Use when a sports coach needs a case conference & meeting notes for athletes and teams from grassroots to elite in clubs, schools and performance centres.
+description: Prepare for, contribute to and record case conferences and multi-professional meetings. TRIGGERS - Use when a sports coach needs a case conference & meeting notes for athletes and teams from grassroots to elite in clubs, schools and performance centres.
 category: Sports Coaching
 license: MIT
 version: 1.0

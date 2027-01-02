@@ -1,8 +1,6 @@
 ---
 name: tiered-pricing-designer
-description: |
-  Design tiered pricing structures.
-  TRIGGERS - Use when user needs help with tiered-pricing-designer related tasks.
+description: Design tiered pricing structures. TRIGGERS - Use when user needs help with tiered-pricing-designer related tasks.
 category: Sales & Marketing
 version: 1.0
 ---

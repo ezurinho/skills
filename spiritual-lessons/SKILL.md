@@ -1,5 +1,5 @@
 ---
-name: coptic-orthodox-spiritual-lessons
+name: spiritual-lessons
 description: Create, revise, or plan Coptic Orthodox adult lessons, feast and fast lessons, saint lessons, ministry articles, teaching notes, series, and short church announcements. Use when the request needs a Christ-centered, patristically grounded Orthodox lesson rather than a generic devotional.
 version: 1.0.0
 license: CC-BY-4.0

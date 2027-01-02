@@ -1,15 +1,9 @@
 ---
 name: torchserve-config-generator
-description: 'Generate torchserve config generator operations. Auto-activating skill
-  for ML Deployment.
+description: "'Generate torchserve config generator operations. Auto-activating skill for ML Deployment. Triggers on: torchserve config generator, torchserve config generator Part of the ML Deployment skill category. Use when configuring systems or services. Trigger with phrases like \"torchserve config generator\", \"torchserve generator\", \"torchserve\". '"
 
-  Triggers on: torchserve config generator, torchserve config generator
 
-  Part of the ML Deployment skill category. Use when configuring systems or services.
-  Trigger with phrases like "torchserve config generator", "torchserve generator",
-  "torchserve".
 
-  '
 allowed-tools: Read, Write, Edit, Bash(cmd:*), Grep
 version: 1.0.0
 license: MIT

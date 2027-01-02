@@ -1,8 +1,6 @@
 ---
 name: tax-law-session-delivery
-description: |
-  Prepare for and deliver a professional session or appointment for individuals, businesses and charities with tax questions in a law firm and tax tribunals.
-  TRIGGERS - Use when a tax solicitor needs a session delivery guide for individuals, businesses and charities with tax questions in a law firm and tax tribunals.
+description: Prepare for and deliver a professional session or appointment for individuals, businesses and charities with tax questions in a law firm and tax tribunals. TRIGGERS - Use when a tax solicitor needs a session delivery guide for individuals, businesses and charities with tax questions in a law firm and tax tribunals.
 category: Tax Law
 license: MIT
 version: 1.0

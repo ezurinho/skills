@@ -1,8 +1,6 @@
 ---
 name: sustainability-management-ethics-standards
-description: |
-  Apply the ethical codes and professional standards that govern a sustainability manager.
-  TRIGGERS - Use when a sustainability manager needs a ethics & professional standards for businesses, investors and regulators in organisations across all sectors.
+description: Apply the ethical codes and professional standards that govern a sustainability manager. TRIGGERS - Use when a sustainability manager needs a ethics & professional standards for businesses, investors and regulators in organisations across all sectors.
 category: Sustainability Management
 license: MIT
 version: 1.0

@@ -1,19 +1,8 @@
 ---
 name: stack-ai-init
-description: >
-  Instala a estrutura minima da stack de IA em um repositorio de destino: AGENTS.md,
-  CLAUDE.md, .agents/skills/ com a skill-creator, o SpecKit completo em .specify/ e as
-  integracoes de Claude Code, GitHub Copilot, OpenCode e VS Code, com documentação
-  inicial de arquitetura, requisitos e operação. Copia os artefatos
-  como estao, preserva permissoes e nao toca no que o destino ja escreveu.
+description: "Instala a estrutura minima da stack de IA em um repositorio de destino: AGENTS.md, CLAUDE.md, .agents/skills/ com a skill-creator, o SpecKit completo em .specify/ e as integracoes de Claude Code, GitHub Copilot, OpenCode e VS Code, com documentação inicial de arquitetura, requisitos e operação. Copia os artefatos como estao, preserva permissoes e nao toca no que o destino ja escreveu. Use quando o pedido for instalar, adicionar, levar, copiar, portar, provisionar ou atualizar a stack de IA, o SpecKit, o AGENTS.md ou as skills em outro repositorio; preparar um projeto para trabalhar com agentes; ou conferir se uma instalacao existente ainda bate com o que a skill distribui. Nao usar para popular o AGENTS.md com conhecimento do projeto, investigar codigo ou criar skill nova: isso e da stack-ai-build-project-context e da skill-creator."
 
-  Use quando o pedido for instalar, adicionar, levar, copiar, portar, provisionar ou
-  atualizar a stack de IA, o SpecKit, o AGENTS.md ou as skills em outro repositorio;
-  preparar um projeto para trabalhar com agentes; ou conferir se uma instalacao
-  existente ainda bate com o que a skill distribui.
 
-  Nao usar para popular o AGENTS.md com conhecimento do projeto, investigar codigo ou
-  criar skill nova: isso e da stack-ai-build-project-context e da skill-creator.
 ---
 
 # stack-ai-init

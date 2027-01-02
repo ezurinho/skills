@@ -1,15 +1,6 @@
 ---
 name: signoz-mcp-setup
-description: >
-  Initialize or repair SigNoz MCP server configuration for Agent Plugins v1,
-  Claude Code, Codex, Cursor, VS Code/GitHub Copilot, Claude Desktop, Gemini
-  CLI, Devin CLI, Grok Build, Windsurf, Zed, Antigravity CLI, OpenCode, or
-  another MCP client. Use this skill before any SigNoz docs, query, dashboard,
-  alert, or view workflow when `signoz_*` tools are unavailable, or when the
-  user says "setup SigNoz MCP", "configure SigNoz plugin", "wrong region",
-  "change SigNoz region", "MCP auth failed", "duplicate SigNoz skills", or asks
-  to connect SigNoz Cloud or a self-hosted MCP endpoint, even if they do not
-  mention the plugin.
+description: Initialize or repair SigNoz MCP server configuration for Agent Plugins v1, Claude Code, Codex, Cursor, VS Code/GitHub Copilot, Claude Desktop, Gemini CLI, Devin CLI, Grok Build, Windsurf, Zed, Antigravity CLI, OpenCode, or another MCP client. Use this skill before any SigNoz docs, query, dashboard, alert, or view workflow when `signoz_*` tools are unavailable, or when the user says "setup SigNoz MCP", "configure SigNoz plugin", "wrong region", "change SigNoz region", "MCP auth failed", "duplicate SigNoz skills", or asks to connect SigNoz Cloud or a self-hosted MCP endpoint, even if they do not mention the plugin.
 argument-hint: <client, SigNoz Cloud region, MCP URL, or self-hosted /mcp URL>
 ---
 

@@ -1,8 +1,6 @@
 ---
 name: space-startup-plan
-description: |
-  Plan space industry startups.
-  TRIGGERS - Use when user needs help with space-startup-plan related tasks.
+description: Plan space industry startups. TRIGGERS - Use when user needs help with space-startup-plan related tasks.
 category: Space
 version: 1.0
 ---

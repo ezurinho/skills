@@ -1,13 +1,6 @@
 ---
 name: skill-forge-benchmark
-description: >
-  Benchmark Claude Code skill performance with variance analysis, tracking pass
-  rate, execution time, and token usage across iterations. Runs multiple trials
-  per eval for statistical reliability, aggregates results into benchmark.json,
-  and generates comparison reports between skill versions. Use when user says
-  "benchmark skill", "measure skill performance", "skill metrics", "compare
-  skill versions", "skill performance", "track skill improvement",
-  "skill regression test", or "skill A/B test".
+description: Benchmark Claude Code skill performance with variance analysis, tracking pass rate, execution time, and token usage across iterations. Runs multiple trials per eval for statistical reliability, aggregates results into benchmark.json, and generates comparison reports between skill versions. Use when user says "benchmark skill", "measure skill performance", "skill metrics", "compare skill versions", "skill performance", "track skill improvement", "skill regression test", or "skill A/B test".
 ---
 
 # Skill Benchmarking & Performance Tracking

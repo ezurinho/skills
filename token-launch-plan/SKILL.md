@@ -1,8 +1,6 @@
 ---
 name: token-launch-plan
-description: |
-  Plan token launches.
-  TRIGGERS - Use when user needs help with token-launch-plan related tasks.
+description: Plan token launches. TRIGGERS - Use when user needs help with token-launch-plan related tasks.
 category: Crypto & Blockchain
 version: 1.0
 ---

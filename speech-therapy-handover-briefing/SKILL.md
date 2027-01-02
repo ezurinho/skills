@@ -1,8 +1,6 @@
 ---
 name: speech-therapy-handover-briefing
-description: |
-  Hand over children and adults with communication or swallowing difficulties or active work to another professional without losing critical detail.
-  TRIGGERS - Use when a speech and language therapist needs a handover briefing for children and adults with communication or swallowing difficulties in clinics, schools, hospital wards and homes.
+description: Hand over children and adults with communication or swallowing difficulties or active work to another professional without losing critical detail. TRIGGERS - Use when a speech and language therapist needs a handover briefing for children and adults with communication or swallowing difficulties in clinics, schools, hospital wards and homes.
 category: Speech & Language Therapy
 license: MIT
 version: 1.0

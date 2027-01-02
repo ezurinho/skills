@@ -1,5 +1,5 @@
 ---
-name: transloadit-transform-describe-image-with-transloadit
+name: transform-describe-image-with-transloadit
 description: One-off image description using the official `@transloadit/node` CLI. Use `image describe --fields labels` for object-style labels, or `image describe --for wordpress` for structured alt text, title, caption, and description JSON.
 ---
 

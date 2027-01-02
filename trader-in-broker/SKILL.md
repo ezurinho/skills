@@ -1,18 +1,6 @@
 ---
 name: trader-in-broker
-description: >-
-  Order Executor for Zerodha (Kite) on the NSE. Sends approved orders to your
-  broker, dry run by default, never without your yes. Shows each order as a
-  plain ticket (a bracket shows its stop-loss, take-profit and the max loss at
-  the stop) plus the exact JSON for the Zerodha MCP's place_order, records your
-  yes word for word, then Claude's own Allow once / Deny card asks again.
-  Builds the sell ticket that closes a day trade by your flat-by time, records
-  fills, and logs each trade's max loss so trader-in-risk can hold the daily
-  limit. Covers connecting the Zerodha Kite connector (login link, no keys in
-  chat) and setting order tools to "Needs approval". Use when the user says
-  "place the order", "buy it", "execute", "send it to Zerodha", "close my
-  position", "flatten", "get me out", "connect Zerodha", "set up Kite", or
-  after /trader-in-risk passes.
+description: Order Executor for Zerodha (Kite) on the NSE. Sends approved orders to your broker, dry run by default, never without your yes. Shows each order as a plain ticket (a bracket shows its stop-loss, take-profit and the max loss at the stop) plus the exact JSON for the Zerodha MCP's place_order, records your yes word for word, then Claude's own Allow once / Deny card asks again. Builds the sell ticket that closes a day trade by your flat-by time, records fills, and logs each trade's max loss so trader-in-risk can hold the daily limit. Covers connecting the Zerodha Kite connector (login link, no keys in chat) and setting order tools to "Needs approval". Use when the user says "place the order", "buy it", "execute", "send it to Zerodha", "close my position", "flatten", "get me out", "connect Zerodha", "set up Kite", or after /trader-in-risk passes.
 argument-hint: "[order number]"
 ---
 

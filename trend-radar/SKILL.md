@@ -1,10 +1,6 @@
 ---
 name: trend-radar
-description: >-
-  Der Trend-Radar. Beobachtet, welche GTA-6-Momente gerade auf TikTok, YouTube Shorts und
-  Reels anziehen, und meldet Kandidaten ohne gefundene Clips, mit Stream-Link und
-  Zeitstempel. Nutze ihn, wenn der Nutzer sagt "was geht gerade", "welcher Moment ist frei",
-  "Trend-Radar", "was hat noch keiner geclippt" oder "wonach suchen die Leute".
+description: Der Trend-Radar. Beobachtet, welche GTA-6-Momente gerade auf TikTok, YouTube Shorts und Reels anziehen, und meldet Kandidaten ohne gefundene Clips, mit Stream-Link und Zeitstempel. Nutze ihn, wenn der Nutzer sagt "was geht gerade", "welcher Moment ist frei", "Trend-Radar", "was hat noch keiner geclippt" oder "wonach suchen die Leute".
 argument-hint: "[Streamer oder Plattform]"
 ---
 

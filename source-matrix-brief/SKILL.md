@@ -1,8 +1,6 @@
 ---
 name: source-matrix-brief
-description: >-
-  Builds a short brief from sources the user already gathered. Use when the user
-  asks for a brief that stays cited.
+description: Builds a short brief from sources the user already gathered. Use when the user asks for a brief that stays cited.
 license: Apache-2.0
 metadata:
   category: web-research

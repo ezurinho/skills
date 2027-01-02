@@ -1,5 +1,5 @@
 ---
-name: SEC-076-tabletop-exercise-designer
+name: tabletop-exercise-designer
 description: "Generated Generative skill for Cybersecurity. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

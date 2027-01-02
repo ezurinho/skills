@@ -1,5 +1,5 @@
 ---
-name: Wrong-Name
+name: skill-gamma
 description: ""
 ---
 # Skill Gamma

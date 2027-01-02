@@ -1,7 +1,6 @@
 ---
 name: terrain-context-diagnosis
-description: |
-  用于用户需要判断策略是否适合当前市场、组织、渠道、资源、地理/场景、深入程度和退路时。触发信号包括“地形怎么用”“九地是什么处境”“这个策略能不能照搬”“现在是争地还是死地”。不用于现实军事行动指导。
+description: 用于用户需要判断策略是否适合当前市场、组织、渠道、资源、地理/场景、深入程度和退路时。触发信号包括“地形怎么用”“九地是什么处境”“这个策略能不能照搬”“现在是争地还是死地”。不用于现实军事行动指导。
 source_book: 《孙子兵法》
 source_scope: 十三篇原文，规范底稿见 source/sunzi-original.txt
 tags: [sunzi, terrain, context, environment, scenario]

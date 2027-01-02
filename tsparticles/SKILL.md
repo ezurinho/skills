@@ -2,7 +2,7 @@
 name: tsparticles
 description: "Lightweight, highly customizable particle animations, interactive canvas backgrounds, confetti, and visual effects with tsParticles. Covers Engine architecture (init, load, presets), interactive modes (hover repulse/grab/bubble, click push), physics trails, polygon masks, confetti bursts, custom shapes, React/Vue integration (@tsparticles/react), and battery/GPU performance optimization."
 category: frontend
-risk: safe
+risk: low
 source: community
 source_repo: "tsparticles/tsparticles"
 author: "tsparticles"

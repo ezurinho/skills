@@ -1,9 +1,6 @@
 ---
-name: systematic-debugging
-description: >-
-  Comprehensive 4-phase debugging methodology for complex bugs.
-  Use for bugs that aren't immediately obvious or have resisted quick fixes.
-  Keywords: bug, error, fix, debug, broken, crash, fail, exception
+name: systematic
+description: "Comprehensive 4-phase debugging methodology for complex bugs. Use for bugs that aren't immediately obvious or have resisted quick fixes. Keywords: bug, error, fix, debug, broken, crash, fail, exception"
 version: 1.0.0
 behaviors: [parse_error, search_code, reason, validate, write_file]
 dependencies: []

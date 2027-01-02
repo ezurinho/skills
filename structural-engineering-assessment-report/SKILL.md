@@ -1,8 +1,6 @@
 ---
 name: structural-engineering-assessment-report
-description: |
-  Assess architects, builders and building owners and write a defensible findings report as a structural engineer.
-  TRIGGERS - Use when a structural engineer needs a assessment & findings report for architects, builders and building owners in design offices and construction sites.
+description: Assess architects, builders and building owners and write a defensible findings report as a structural engineer. TRIGGERS - Use when a structural engineer needs a assessment & findings report for architects, builders and building owners in design offices and construction sites.
 category: Structural Engineering
 license: MIT
 version: 1.0

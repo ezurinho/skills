@@ -1,10 +1,6 @@
 ---
 name: twitter-reader
-description: >-
-  Fetches Twitter/X post and Article content — text, author, engagement metrics and embedded media —
-  downloading images locally and generating complete Markdown with image references. Use when
-  retrieving a tweet's text or an X Article with images, or pulling post metadata for a Markdown/PKM
-  record. Preferred over Jina alone for X Articles with images.
+description: Fetches Twitter/X post and Article content — text, author, engagement metrics and embedded media — downloading images locally and generating complete Markdown with image references. Use when retrieving a tweet's text or an X Article with images, or pulling post metadata for a Markdown/PKM record. Preferred over Jina alone for X Articles with images.
 ---
 
 # Twitter Reader

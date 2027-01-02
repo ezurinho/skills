@@ -1,13 +1,6 @@
 ---
 name: tekoaly-luokittelu
-description: >
-  Tekoälyjärjestelmän riskiluokittelu EU:n tekoälyasetuksen (asetus (EU) 2024/1689,
-  "AI Act") mukaan: kielletty, korkea riski, rajoitettu riski (läpinäkyvyysvelvoitteet)
-  vai minimaalinen riski. Käytä tätä skilliä, kun käyttäjä haluaa selvittää, kuuluuko
-  tekoälyjärjestelmä tekoälyasetuksen soveltamisalaan, mikä sen riskiluokka on, onko
-  se Annex III -korkean riskin järjestelmä, koskeeko sitä kielto (5 art) tai
-  läpinäkyvyysvelvoite (50 art), tai mainitsee tekoälyasetuksen, AI Actin, GPAI:n,
-  tekoälyn riskiluokituksen, biometriikan tai profiloinnin.
+description: "Tekoälyjärjestelmän riskiluokittelu EU:n tekoälyasetuksen (asetus (EU) 2024/1689, \"AI Act\") mukaan: kielletty, korkea riski, rajoitettu riski (läpinäkyvyysvelvoitteet) vai minimaalinen riski. Käytä tätä skilliä, kun käyttäjä haluaa selvittää, kuuluuko tekoälyjärjestelmä tekoälyasetuksen soveltamisalaan, mikä sen riskiluokka on, onko se Annex III -korkean riskin järjestelmä, koskeeko sitä kielto (5 art) tai läpinäkyvyysvelvoite (50 art), tai mainitsee tekoälyasetuksen, AI Actin, GPAI:n, tekoälyn riskiluokituksen, biometriikan tai profiloinnin."
 ---
 
 # Tekoälyjärjestelmän riskiluokittelu (EU AI Act)

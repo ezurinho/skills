@@ -1,8 +1,6 @@
 ---
 name: subscription-ecommerce
-description: |
-  Design subscription ecommerce models.
-  TRIGGERS - Use when user needs help with subscription-ecommerce related tasks.
+description: Design subscription ecommerce models. TRIGGERS - Use when user needs help with subscription-ecommerce related tasks.
 category: Ecommerce
 version: 1.0
 ---

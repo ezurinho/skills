@@ -1,8 +1,6 @@
 ---
 name: sports-coaching-follow-up-maintenance
-description: |
-  Plan follow-up and maintenance so gains for athletes and teams from grassroots to elite are checked and sustained.
-  TRIGGERS - Use when a sports coach needs a follow-up & maintenance schedule for athletes and teams from grassroots to elite in clubs, schools and performance centres.
+description: Plan follow-up and maintenance so gains for athletes and teams from grassroots to elite are checked and sustained. TRIGGERS - Use when a sports coach needs a follow-up & maintenance schedule for athletes and teams from grassroots to elite in clubs, schools and performance centres.
 category: Sports Coaching
 license: MIT
 version: 1.0

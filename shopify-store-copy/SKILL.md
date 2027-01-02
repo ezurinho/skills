@@ -1,8 +1,6 @@
 ---
 name: shopify-store-copy
-description: |
-  Write all copy for Shopify stores including homepage, about, and collection pages.
-  TRIGGERS - Use when user needs help with shopify-store-copy related tasks.
+description: Write all copy for Shopify stores including homepage, about, and collection pages. TRIGGERS - Use when user needs help with shopify-store-copy related tasks.
 category: Sales & Marketing
 version: 1.0
 ---

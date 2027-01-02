@@ -1,18 +1,6 @@
 ---
 name: syyte-ja-vastaus
-description: >
-  Rikosasian tuomioistuinvaihe Suomessa (laki oikeudenkäynnistä
-  rikosasioissa 689/1997): syyteharkinta, haastehakemus, vastaajan vastaus
-  ja puolustuksen jäsennys, todistelu, tuomioesitysmenettely ja
-  pääkäsittely. Käytä tätä skilliä, kun syyte on nostettu tai haaste
-  saatu ja laaditaan vastausta, jäsennetään puolustusta tai todistelua,
-  arvioidaan tuomioesityksen (syyteneuvottelun) edellytyksiä,
-  valmistaudutaan pääkäsittelyyn tai arvioidaan muutoksenhakua
-  rikostuomioon. Käytä myös syyttämättäjättämispäätöksen arviointiin.
-  Triggeröi sanoista: syyte, haastehakemus rikosasiassa, vastaus
-  syytteeseen, puolustus, kirjallinen menettely, tuomioesitys,
-  syyteneuvottelu, pääkäsittely, rangaistusvaatimus, syyttämättä
-  jättäminen, rikostuomio, valitus hovioikeuteen.
+description: "Rikosasian tuomioistuinvaihe Suomessa (laki oikeudenkäynnistä rikosasioissa 689/1997): syyteharkinta, haastehakemus, vastaajan vastaus ja puolustuksen jäsennys, todistelu, tuomioesitysmenettely ja pääkäsittely. Käytä tätä skilliä, kun syyte on nostettu tai haaste saatu ja laaditaan vastausta, jäsennetään puolustusta tai todistelua, arvioidaan tuomioesityksen (syyteneuvottelun) edellytyksiä, valmistaudutaan pääkäsittelyyn tai arvioidaan muutoksenhakua rikostuomioon. Käytä myös syyttämättäjättämispäätöksen arviointiin. Triggeröi sanoista: syyte, haastehakemus rikosasiassa, vastaus syytteeseen, puolustus, kirjallinen menettely, tuomioesitys, syyteneuvottelu, pääkäsittely, rangaistusvaatimus, syyttämättä jättäminen, rikostuomio, valitus hovioikeuteen."
 ---
 
 # Syyte ja vastaus — tuomioistuinvaiheen jäsennys

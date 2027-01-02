@@ -2,7 +2,7 @@
 name: stickman-2d-rigging
 description: "Guide stick-figure rigging, IK limb posing, onion-skinning, and traditional 2D frame animation workflows using open-source tools: Stick, StykAnimate (.piv/.stk), Pencil2D, OpenToonz, and Synfig Studio, with clean MP4/WebM/PNG-sequence export."
 category: media
-risk: safe
+risk: low
 source: local-original
 author: "Vie Agentic Skill contributors"
 license: MIT

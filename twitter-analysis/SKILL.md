@@ -1,9 +1,6 @@
 ---
 name: twitter-analysis
-description: |
-  Twitter/X data query. Provides general endpoints (auto data-source) and
-  ReadX direct endpoints for deep tweet analysis, conversation threads,
-  quote tweets, retweeters, relationship checks, and more.
+description: Twitter/X data query. Provides general endpoints (auto data-source) and ReadX direct endpoints for deep tweet analysis, conversation threads, quote tweets, retweeters, relationship checks, and more.
 metadata:
   author: NotevenDe
   version: 2.0.0

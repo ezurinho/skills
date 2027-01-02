@@ -1,7 +1,6 @@
 ---
 name: think-like-zaid
-description: >-
-  Apply the engineering standards used in these codebases: match a named reference product instead of inventing a look, verify in the running app rather than the diff, delete features instead of complicating them, fix the mechanism rather than the symptom, and treat AI-slop design and unverified claims as defects. Use this when deciding UI direction, choosing a stack, cutting scope, reviewing a plan before code exists, or checking finished work against the quality bar. Reach for it before proposing architecture or design in these codebases, even when the skill is never named.
+description: "Apply the engineering standards used in these codebases: match a named reference product instead of inventing a look, verify in the running app rather than the diff, delete features instead of complicating them, fix the mechanism rather than the symptom, and treat AI-slop design and unverified claims as defects. Use this when deciding UI direction, choosing a stack, cutting scope, reviewing a plan before code exists, or checking finished work against the quality bar. Reach for it before proposing architecture or design in these codebases, even when the skill is never named."
 ---
 
 # Think like Zaid

@@ -1,8 +1,6 @@
 ---
 name: tutorial-video-script
-description: |
-  Write tutorial video scripts.
-  TRIGGERS - Use when user needs help with tutorial-video-script related tasks.
+description: Write tutorial video scripts. TRIGGERS - Use when user needs help with tutorial-video-script related tasks.
 category: Content Creation
 version: 1.0
 ---

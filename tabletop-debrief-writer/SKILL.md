@@ -1,5 +1,5 @@
 ---
-name: SEC-092-tabletop-debrief-writer
+name: tabletop-debrief-writer
 description: "Generated Analytical skill for Cybersecurity. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

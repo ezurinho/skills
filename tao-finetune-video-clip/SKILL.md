@@ -1,11 +1,6 @@
 ---
 name: tao-finetune-video-clip
-description: >-
-  InternVideo2-CLIP L14 (TAO video_clip) for video-text retrieval, zero-shot classification,
-  embedding extraction, LoRA fine-tuning, ONNX export, and TensorRT deployment. Use when
-  the user asks to "fine-tune IV2CLIP", "run video_clip train/evaluate/inference/export",
-  "build a Video-CLIP TensorRT engine", "InternVideo2-CLIP on KPI chunks", or "TAO
-  video_clip on vadr1_chunks JSON".
+description: InternVideo2-CLIP L14 (TAO video_clip) for video-text retrieval, zero-shot classification, embedding extraction, LoRA fine-tuning, ONNX export, and TensorRT deployment. Use when the user asks to "fine-tune IV2CLIP", "run video_clip train/evaluate/inference/export", "build a Video-CLIP TensorRT engine", "InternVideo2-CLIP on KPI chunks", or "TAO video_clip on vadr1_chunks JSON".
 license: Apache-2.0 AND CC-BY-4.0
 compatibility: >-
   Requires docker + nvidia-container-toolkit and the pinned TAO video_clip PyTorch and

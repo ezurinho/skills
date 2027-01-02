@@ -1,5 +1,5 @@
 ---
-name: SEC-001-threat-model-designer
+name: threat-model-designer
 description: "Generated Generative skill for Cybersecurity. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

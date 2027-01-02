@@ -1,8 +1,6 @@
 ---
 name: sustainable-tourism-plan
-description: |
-  Design sustainable tourism.
-  TRIGGERS - Use when user needs help with sustainable-tourism-plan related tasks.
+description: Design sustainable tourism. TRIGGERS - Use when user needs help with sustainable-tourism-plan related tasks.
 category: Travel & Tourism
 version: 1.0
 ---

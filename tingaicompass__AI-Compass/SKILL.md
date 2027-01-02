@@ -1,5 +1,5 @@
 ---
-name: ai-compass
+name: tingaicompass__AI-Compass
 description: Search and answer questions from the local AI-Compass AI knowledge base. Use when the user asks about AI models, tools, agents, RAG, multimodal systems, evaluation, learning paths, project resources, or recent AI developments covered by this repository; distinguish weekly updates from long-term topic knowledge, retrieve only the needed sources, and cite repository paths.
 ---
 

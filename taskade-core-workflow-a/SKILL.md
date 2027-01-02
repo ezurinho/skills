@@ -1,7 +1,6 @@
 ---
 name: taskade-core-workflow-a
-description: >-
-  Create, reconcile, update, and retire Taskade projects, tasks, and custom field values with schema checks and explicit destructive approval. Use when automating project management or task management in Taskade. Trigger with "Taskade task sync", "create Taskade tasks", or "Taskade project API".
+description: Create, reconcile, update, and retire Taskade projects, tasks, and custom field values with schema checks and explicit destructive approval. Use when automating project management or task management in Taskade. Trigger with "Taskade task sync", "create Taskade tasks", or "Taskade project API".
 argument-hint: "[workspace-id] [project-id] [dry-run|apply]"
 allowed-tools: Read, Glob, Grep, Write, Edit
 version: 1.0.0

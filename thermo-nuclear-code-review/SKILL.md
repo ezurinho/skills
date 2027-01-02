@@ -1,9 +1,6 @@
 ---
 name: thermo-nuclear-code-review
-description: >
-  Run an extremely strict structural and architectural quality review on a diff, branch,
-  or file set, hunting for "code judo" moves that dramatically simplify the implementation
-  — not correctness bugs or style nits.
+description: Run an extremely strict structural and architectural quality review on a diff, branch, or file set, hunting for "code judo" moves that dramatically simplify the implementation — not correctness bugs or style nits.
 metadata:
   user-invocable: true
   argument-hint: "[PR URL, branch, or file paths]"

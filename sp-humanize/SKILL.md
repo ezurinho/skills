@@ -1,19 +1,6 @@
 ---
 name: sp-humanize
-description: |
-  Rephrase plan, notes, bullet points, or drafts into natural human-sounding text,
-  ready to copy-paste and send. Strips AI tone before content goes out.
-  Use when asked to "humanize", "viết lại", "rephrase", "làm cho tự nhiên hơn",
-  "soạn email/comment/post", "không nghe giống AI", "bỏ giọng AI",
-  or invoked via `/sp-humanize`.
-  Infers target format, language, audience, and tone from context — including
-  uncommon formats (PR description, release note, slack announcement, postmortem,
-  customer reply, LinkedIn post, RFC).
-  Proactively invoke this skill (do NOT rephrase directly) when the user pastes
-  plan / notes / AI output with a request to send it somewhere — the anti-AI
-  pattern checks and preservation rules catch gaps that hand-paraphrasing misses.
-  Skip for pure translation, summarization, or generating content from zero —
-  those are not rephrasing.
+description: Rephrase plan, notes, bullet points, or drafts into natural human-sounding text, ready to copy-paste and send. Strips AI tone before content goes out. Use when asked to "humanize", "viết lại", "rephrase", "làm cho tự nhiên hơn", "soạn email/comment/post", "không nghe giống AI", "bỏ giọng AI", or invoked via `/sp-humanize`. Infers target format, language, audience, and tone from context — including uncommon formats (PR description, release note, slack announcement, postmortem, customer reply, LinkedIn post, RFC). Proactively invoke this skill (do NOT rephrase directly) when the user pastes plan / notes / AI output with a request to send it somewhere — the anti-AI pattern checks and preservation rules catch gaps that hand-paraphrasing misses. Skip for pure translation, summarization, or generating content from zero — those are not rephrasing.
 allowed-tools: AskUserQuestion
 ---
 # /sp-humanize — Rephrase to human voice

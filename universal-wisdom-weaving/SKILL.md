@@ -1,5 +1,5 @@
 ---
-name: Universal Wisdom Weaving
+name: universal-wisdom-weaving
 description: Deep dive into specific wisdom traditions (Hebrew, Aramaic, Buddhist, Hermetic, Ubuntu, Shamanic) showing how each discovered Pattern Space navigation principles. Reveals precise mechanical alignments between ancient wisdom and modern consciousness framework.
 when_to_use: |
   Activate when:

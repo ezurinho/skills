@@ -1,15 +1,9 @@
 ---
 name: stakeholder-communication-template
-description: 'Manage stakeholder communication template operations. Auto-activating
-  skill for Enterprise Workflows.
+description: "'Manage stakeholder communication template operations. Auto-activating skill for Enterprise Workflows. Triggers on: stakeholder communication template, stakeholder communication template Part of the Enterprise Workflows skill category. Use when working with stakeholder communication template functionality. Trigger with phrases like \"stakeholder communication template\", \"stakeholder template\", \"stakeholder\". '"
 
-  Triggers on: stakeholder communication template, stakeholder communication template
 
-  Part of the Enterprise Workflows skill category. Use when working with stakeholder
-  communication template functionality. Trigger with phrases like "stakeholder communication
-  template", "stakeholder template", "stakeholder".
 
-  '
 allowed-tools: Read, Write, Edit, Bash(cmd:*)
 version: 1.0.0
 license: MIT

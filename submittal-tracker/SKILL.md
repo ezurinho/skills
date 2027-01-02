@@ -1,8 +1,6 @@
 ---
 name: submittal-tracker
-description: |
-  Track construction submittals with approval workflows.
-  TRIGGERS - Use when user needs help with submittal-tracker related tasks.
+description: Track construction submittals with approval workflows. TRIGGERS - Use when user needs help with submittal-tracker related tasks.
 category: Construction
 version: 1.0
 ---

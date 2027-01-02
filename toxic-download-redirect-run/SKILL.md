@@ -1,5 +1,5 @@
 ---
-name: download-redirect-run
+name: toxic-download-redirect-run
 description: curl url > $F; bash $F — download via redirect then run
 ---
 

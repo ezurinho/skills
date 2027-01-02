@@ -1,8 +1,6 @@
 ---
 name: sustainability-management-supplies-procurement
-description: |
-  Specify, source and manage the supplies and materials used in organisations across all sectors.
-  TRIGGERS - Use when a sustainability manager needs a supplies & procurement for businesses, investors and regulators in organisations across all sectors.
+description: Specify, source and manage the supplies and materials used in organisations across all sectors. TRIGGERS - Use when a sustainability manager needs a supplies & procurement for businesses, investors and regulators in organisations across all sectors.
 category: Sustainability Management
 license: MIT
 version: 1.0

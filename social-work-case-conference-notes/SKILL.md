@@ -1,8 +1,6 @@
 ---
 name: social-work-case-conference-notes
-description: |
-  Prepare for, contribute to and record case conferences and multi-professional meetings.
-  TRIGGERS - Use when a social worker needs a case conference & meeting notes for children, adults and families needing support in local authority offices, homes and community settings.
+description: Prepare for, contribute to and record case conferences and multi-professional meetings. TRIGGERS - Use when a social worker needs a case conference & meeting notes for children, adults and families needing support in local authority offices, homes and community settings.
 category: Social Work
 license: MIT
 version: 1.0

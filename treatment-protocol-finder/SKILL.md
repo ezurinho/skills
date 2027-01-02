@@ -1,5 +1,5 @@
 ---
-name: HEA-032-treatment-protocol-finder
+name: treatment-protocol-finder
 description: "Generated Analytical skill for Healthcare. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

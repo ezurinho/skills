@@ -1,10 +1,6 @@
 ---
 name: trakt
-description: >-
-  Discover and compare public Trakt.tv trending, popular, and anticipated movies
-  and shows from the terminal. Do not use this skill for personal history, watchlist,
-  collection, or list management; the bundled CLI has no user-scoped operations.
-  Use `tmdb` for catalog metadata, credits, images, and provider lookups.
+description: Discover and compare public Trakt.tv trending, popular, and anticipated movies and shows from the terminal. Do not use this skill for personal history, watchlist, collection, or list management; the bundled CLI has no user-scoped operations. Use `tmdb` for catalog metadata, credits, images, and provider lookups.
 license: MIT
 compatibility: Requires TRAKT_CLIENT_ID, Python 3.8+, and requests. Public discovery
   reads use an application Client ID; the CLI does not implement OAuth.

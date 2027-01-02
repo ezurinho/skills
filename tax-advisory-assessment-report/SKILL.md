@@ -1,8 +1,6 @@
 ---
 name: tax-advisory-assessment-report
-description: |
-  Assess individuals and businesses planning their tax affairs and write a defensible findings report as a tax adviser.
-  TRIGGERS - Use when a tax adviser needs a assessment & findings report for individuals and businesses planning their tax affairs in an accountancy or advisory firm.
+description: Assess individuals and businesses planning their tax affairs and write a defensible findings report as a tax adviser. TRIGGERS - Use when a tax adviser needs a assessment & findings report for individuals and businesses planning their tax affairs in an accountancy or advisory firm.
 category: Tax Advisory
 license: MIT
 version: 1.0

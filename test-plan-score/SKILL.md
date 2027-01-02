@@ -2,15 +2,8 @@
 name: test-plan-score
 metadata:
   version: "0.7.3"
-description: |
-  Score an OSAC test plan against the 5-dimension rubric (Specificity,
-  Grounding, Scope Fidelity, Actionability, Consistency). Produces
-  structured verdict with per-dimension scores and actionable findings.
-  Grounding checks per-component integration tier, boundary, suite, and
-  real-versus-faked dependencies against OSAC touched-area guidance.
+description: Score an OSAC test plan against the 5-dimension rubric (Specificity, Grounding, Scope Fidelity, Actionability, Consistency). Produces structured verdict with per-dimension scores and actionable findings. Grounding checks per-component integration tier, boundary, suite, and real-versus-faked dependencies against OSAC touched-area guidance. Required on relevant enhancement-proposals PRs that change a test plan, design, or its PRD. Also trigger when the user requests test-plan scoring.
 
-  Required on relevant enhancement-proposals PRs that change a test plan,
-  design, or its PRD. Also trigger when the user requests test-plan scoring.
 ---
 
 # OSAC Test Plan Scorer

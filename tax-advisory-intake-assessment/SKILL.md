@@ -1,8 +1,6 @@
 ---
 name: tax-advisory-intake-assessment
-description: |
-  Run a structured intake and initial assessment for individuals and businesses planning their tax affairs in an accountancy or advisory firm.
-  TRIGGERS - Use when a tax adviser needs a intake & initial assessment for individuals and businesses planning their tax affairs in an accountancy or advisory firm.
+description: Run a structured intake and initial assessment for individuals and businesses planning their tax affairs in an accountancy or advisory firm. TRIGGERS - Use when a tax adviser needs a intake & initial assessment for individuals and businesses planning their tax affairs in an accountancy or advisory firm.
 category: Tax Advisory
 license: MIT
 version: 1.0

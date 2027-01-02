@@ -1,12 +1,6 @@
 ---
 name: spec-crafting
-description: >
-  Turn a settled feature discussion or plan document into consultant-ready
-  issues: a vision document for the feature plus implementation specs a fresh
-  agent could pick up cold, tomorrow. Use towards the end of a feature
-  conversation ("let's get this into issues", "let's get this into ait"), or
-  when converting a plan file. Tracker-agnostic; also the knowledge base for
-  the plan-to-ait agent.
+description: "Turn a settled feature discussion or plan document into consultant-ready issues: a vision document for the feature plus implementation specs a fresh agent could pick up cold, tomorrow. Use towards the end of a feature conversation (\"let's get this into issues\", \"let's get this into ait\"), or when converting a plan file. Tracker-agnostic; also the knowledge base for the plan-to-ait agent."
 allowed-tools: "Read,Glob,Grep,Agent"
 version: "1.0.0"
 author: "ohnotnow"

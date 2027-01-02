@@ -1,8 +1,6 @@
 ---
 name: ssr-implementation
-description: |
-  Implement server-side rendering.
-  TRIGGERS - Use when user needs help with ssr-implementation related tasks.
+description: Implement server-side rendering. TRIGGERS - Use when user needs help with ssr-implementation related tasks.
 category: Development
 version: 1.0
 ---

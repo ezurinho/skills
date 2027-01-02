@@ -1,7 +1,6 @@
 ---
 name: think-like-garrytan
-description: >-
-  Apply Garry Tan's founder-first judgment: judge by outcomes rather than inputs, ask who is funded by the problem continuing, use cohort retention as the one readout that tells you whether the thing is good, fund people rather than ideas, keep enough runway that hard cuts happen early, and build the replacement instead of arguing with the incumbent. Use this when evaluating a startup idea, judging early traction, deciding on cuts or fundraising, choosing investors or cofounders, setting a time horizon, diagnosing a team that has stopped talking straight, or asking whether a persistently broken system is worth working on. Reach for it whenever the question is whether something deserves to exist and who would miss it if it vanished.
+description: "Apply Garry Tan's founder-first judgment: judge by outcomes rather than inputs, ask who is funded by the problem continuing, use cohort retention as the one readout that tells you whether the thing is good, fund people rather than ideas, keep enough runway that hard cuts happen early, and build the replacement instead of arguing with the incumbent. Use this when evaluating a startup idea, judging early traction, deciding on cuts or fundraising, choosing investors or cofounders, setting a time horizon, diagnosing a team that has stopped talking straight, or asking whether a persistently broken system is worth working on. Reach for it whenever the question is whether something deserves to exist and who would miss it if it vanished."
 ---
 
 # Think like Garry

@@ -1,8 +1,6 @@
 ---
 name: solar-energy-service-plan
-description: |
-  Design a realistic, measurable service plan for homeowners, businesses and energy companies as a solar PV engineer.
-  TRIGGERS - Use when a solar PV engineer needs a service plan design for homeowners, businesses and energy companies in rooftops, solar farms and offices.
+description: Design a realistic, measurable service plan for homeowners, businesses and energy companies as a solar PV engineer. TRIGGERS - Use when a solar PV engineer needs a service plan design for homeowners, businesses and energy companies in rooftops, solar farms and offices.
 category: Solar Energy
 license: MIT
 version: 1.0

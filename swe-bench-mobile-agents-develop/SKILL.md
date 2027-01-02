@@ -1,12 +1,6 @@
 ---
 name: swe-bench-mobile-agents-develop
-description: >
-  Apply defensive programming and agent-architecture patterns from SWE-Bench Mobile to tackle
-  production iOS/mobile development tasks. Optimizes how Claude navigates large mixed-language
-  codebases, interprets multi-modal inputs (PRDs + Figma designs), and generates robust patches.
-  Use when: "build this iOS feature from a PRD", "implement this Figma design in Swift",
-  "fix this mobile app issue across multiple files", "generate a patch for this iOS codebase",
-  "help me with production mobile development", "defensive programming for mobile code".
+description: "Apply defensive programming and agent-architecture patterns from SWE-Bench Mobile to tackle production iOS/mobile development tasks. Optimizes how Claude navigates large mixed-language codebases, interprets multi-modal inputs (PRDs + Figma designs), and generates robust patches. Use when: \"build this iOS feature from a PRD\", \"implement this Figma design in Swift\", \"fix this mobile app issue across multiple files\", \"generate a patch for this iOS codebase\", \"help me with production mobile development\", \"defensive programming for mobile code\"."
 ---
 
 # SWE-Bench Mobile: Defensive Agent Strategy for Production Mobile Development

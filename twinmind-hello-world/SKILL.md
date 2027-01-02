@@ -1,16 +1,11 @@
 ---
 name: twinmind-hello-world
-description: 'Create your first TwinMind meeting transcription and AI summary.
+description: "'Create your first TwinMind meeting transcription and AI summary. Use when starting with TwinMind, testing your setup, or learning basic transcription and summary patterns. Trigger with phrases like \"twinmind hello world\", \"first twinmind meeting\", \"twinmind quick start\", \"test twinmind transcription\". '"
 
-  Use when starting with TwinMind, testing your setup,
 
-  or learning basic transcription and summary patterns.
 
-  Trigger with phrases like "twinmind hello world", "first twinmind meeting",
 
-  "twinmind quick start", "test twinmind transcription".
 
-  '
 allowed-tools: Read, Write, Edit
 version: 1.15.0
 license: MIT

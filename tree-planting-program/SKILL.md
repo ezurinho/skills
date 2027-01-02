@@ -1,8 +1,6 @@
 ---
 name: tree-planting-program
-description: |
-  Design tree planting programs.
-  TRIGGERS - Use when user needs help with tree-planting-program related tasks.
+description: Design tree planting programs. TRIGGERS - Use when user needs help with tree-planting-program related tasks.
 category: Environmental
 version: 1.0
 ---

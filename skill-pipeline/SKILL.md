@@ -1,11 +1,6 @@
 ---
 name: skill-pipeline
-description: >
-  Use first for coding tasks, including small bug fixes, failing tests, broken
-  scripts, missing helpers, UI changes, features and refactors, even when another
-  skill matches. Routes implementation through recovery, verification, review
-  and the final evidence check. Also coordinates batch, CI and learning loops.
-  Skip typos, docs-only edits and read-only questions.
+description: Use first for coding tasks, including small bug fixes, failing tests, broken scripts, missing helpers, UI changes, features and refactors, even when another skill matches. Routes implementation through recovery, verification, review and the final evidence check. Also coordinates batch, CI and learning loops. Skip typos, docs-only edits and read-only questions.
 ---
 
 # Skill Pipeline

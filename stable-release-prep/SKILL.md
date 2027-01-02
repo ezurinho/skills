@@ -1,10 +1,6 @@
 ---
 name: stable-release-prep
-description: >
-  Prepares an Ansible collection release on a stable branch. Use this skill when
-  stable-release-analyze has identified a version and you need to create a prep
-  branch, update galaxy.yml, generate changelog entries, and run
-  antsibull-changelog release.
+description: Prepares an Ansible collection release on a stable branch. Use this skill when stable-release-analyze has identified a version and you need to create a prep branch, update galaxy.yml, generate changelog entries, and run antsibull-changelog release.
 user-invocable: false
 ---
 

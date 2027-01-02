@@ -1,8 +1,6 @@
 ---
 name: sustainability-management-tools-equipment-checklist
-description: |
-  Select, check and maintain the tools and equipment a sustainability manager relies on.
-  TRIGGERS - Use when a sustainability manager needs a tools & equipment checklist for businesses, investors and regulators in organisations across all sectors.
+description: Select, check and maintain the tools and equipment a sustainability manager relies on. TRIGGERS - Use when a sustainability manager needs a tools & equipment checklist for businesses, investors and regulators in organisations across all sectors.
 category: Sustainability Management
 license: MIT
 version: 1.0

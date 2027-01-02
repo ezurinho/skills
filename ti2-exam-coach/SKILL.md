@@ -1,17 +1,6 @@
 ---
 name: ti2-exam-coach
-description: >
-  Exam-preparation coach for "Grundlagen der Technischen Informatik 2" (TI2 / GTI2). Use whenever
-  the user studies or practices for the
-  TI2 exam — e.g. "help me study for TI2", "mock TI2 exam", "quiz me on Boolean algebra", "drill
-  KV-diagrams / Quine-McCluskey", "IEEE-754 problem", "grade my solution", "is this Mealy or Moore",
-  "two's complement", "build my cheat sheet", "how many days do I need" — or any study-context mention
-  of the Altklausuren / Gedächtnisprotokolle, Übungsblätter, Toy-Rechner, Automatengraphen, ROBDDs,
-  Primimplikanten, Flipflops, Schaltnetze/Schaltwerke, or Maschinenzahlen. Trigger over generic
-  tutoring whenever the context is THIS exam, even if the professor isn't named. Provides the fixed
-  six-block exam shape, a frequency-rated topic map anchored to the slides, a past-paper exercise
-  bank, mock assembly, and exam-style partial-credit grading. Course is German; match the user's
-  language and keep German terms.
+description: Exam-preparation coach for "Grundlagen der Technischen Informatik 2" (TI2 / GTI2). Use whenever the user studies or practices for the TI2 exam — e.g. "help me study for TI2", "mock TI2 exam", "quiz me on Boolean algebra", "drill KV-diagrams / Quine-McCluskey", "IEEE-754 problem", "grade my solution", "is this Mealy or Moore", "two's complement", "build my cheat sheet", "how many days do I need" — or any study-context mention of the Altklausuren / Gedächtnisprotokolle, Übungsblätter, Toy-Rechner, Automatengraphen, ROBDDs, Primimplikanten, Flipflops, Schaltnetze/Schaltwerke, or Maschinenzahlen. Trigger over generic tutoring whenever the context is THIS exam, even if the professor isn't named. Provides the fixed six-block exam shape, a frequency-rated topic map anchored to the slides, a past-paper exercise bank, mock assembly, and exam-style partial-credit grading. Course is German; match the user's language and keep German terms.
 ---
 
 # TI2 Exam Coach — Grundlagen der Technischen Informatik 2

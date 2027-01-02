@@ -1,5 +1,5 @@
 ---
-name: game-design
+name: studio-game-design
 description: Define the overall design of a game from an approved concept - target player experience using the MDA framework (mechanics, dynamics, aesthetics), core loop and meta loops, player goals, structure, and an early playtest plan. Produces a lightweight game design document. Load when turning a concept into a design, writing or reviewing a design doc, defining the core loop, or planning first playtests.
 category: game-development
 author: SDF-01

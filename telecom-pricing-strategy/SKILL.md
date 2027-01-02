@@ -1,8 +1,6 @@
 ---
 name: telecom-pricing-strategy
-description: |
-  Design telecom pricing strategies with bundles.
-  TRIGGERS - Use when user needs help with telecom-pricing-strategy related tasks.
+description: Design telecom pricing strategies with bundles. TRIGGERS - Use when user needs help with telecom-pricing-strategy related tasks.
 category: Telecom
 version: 1.0
 ---

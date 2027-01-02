@@ -1,8 +1,6 @@
 ---
 name: sli-slo-sla-framework
-description: |
-  Define SLIs, SLOs, and SLAs for services.
-  TRIGGERS - Use when user needs help with sli-slo-sla-framework related tasks.
+description: Define SLIs, SLOs, and SLAs for services. TRIGGERS - Use when user needs help with sli-slo-sla-framework related tasks.
 category: Development
 version: 1.0
 ---

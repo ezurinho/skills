@@ -1,10 +1,6 @@
 ---
 name: territory-segmentation
-description: >-
-  Divides records into geographic or account-ownership territories.
-  Use when the user provides records with location or account data and
-  wants consistent territory assignments with unresolved locations
-  flagged.
+description: Divides records into geographic or account-ownership territories. Use when the user provides records with location or account data and wants consistent territory assignments with unresolved locations flagged.
 license: MIT
 metadata:
   author: ProfileSpider

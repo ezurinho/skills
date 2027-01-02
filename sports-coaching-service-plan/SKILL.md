@@ -1,8 +1,6 @@
 ---
 name: sports-coaching-service-plan
-description: |
-  Design a realistic, measurable service plan for athletes and teams from grassroots to elite as a sports coach.
-  TRIGGERS - Use when a sports coach needs a service plan design for athletes and teams from grassroots to elite in clubs, schools and performance centres.
+description: Design a realistic, measurable service plan for athletes and teams from grassroots to elite as a sports coach. TRIGGERS - Use when a sports coach needs a service plan design for athletes and teams from grassroots to elite in clubs, schools and performance centres.
 category: Sports Coaching
 license: MIT
 version: 1.0

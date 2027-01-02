@@ -1,10 +1,6 @@
 ---
 name: terms-generator
-description: >
-  Draft service-specific terms from confirmed features, business decisions and
-  scoped applicability review, with clear assumptions and a separate review
-  record. Use when preparing or revising website or app terms. Trigger with
-  "terms-generator" or "create terms of service".
+description: Draft service-specific terms from confirmed features, business decisions and scoped applicability review, with clear assumptions and a separate review record. Use when preparing or revising website or app terms. Trigger with "terms-generator" or "create terms of service".
 allowed-tools: Read, Write, Glob, Grep, WebFetch
 version: 1.2.0
 author: Intent Solutions <jeremy@intentsolutions.io>

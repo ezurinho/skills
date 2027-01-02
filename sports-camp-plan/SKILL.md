@@ -1,8 +1,6 @@
 ---
 name: sports-camp-plan
-description: |
-  Plan sports camps with activities.
-  TRIGGERS - Use when user needs help with sports-camp-plan related tasks.
+description: Plan sports camps with activities. TRIGGERS - Use when user needs help with sports-camp-plan related tasks.
 category: Sports & Fitness
 version: 1.0
 ---

@@ -1,8 +1,6 @@
 ---
 name: simulation-based-learning
-description: |
-  Design simulation-based learning experiences.
-  TRIGGERS - Use when user needs help with simulation-based-learning related tasks.
+description: Design simulation-based learning experiences. TRIGGERS - Use when user needs help with simulation-based-learning related tasks.
 category: Education
 version: 1.0
 ---

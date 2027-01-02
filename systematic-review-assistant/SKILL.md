@@ -1,9 +1,6 @@
 ---
 name: systematic-review-assistant
-description: >
-  Assists with systematic review methodology including PICO formulation,
-  search strategy development, study selection, and quality assessment using
-  PRISMA guidelines.
+description: Assists with systematic review methodology including PICO formulation, search strategy development, study selection, and quality assessment using PRISMA guidelines.
 ---
 
 # Systematic Review & Meta-Analysis Assistant

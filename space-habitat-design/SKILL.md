@@ -1,8 +1,6 @@
 ---
 name: space-habitat-design
-description: |
-  Design space habitat concepts.
-  TRIGGERS - Use when user needs help with space-habitat-design related tasks.
+description: Design space habitat concepts. TRIGGERS - Use when user needs help with space-habitat-design related tasks.
 category: Space
 version: 1.0
 ---

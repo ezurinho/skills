@@ -1,8 +1,6 @@
 ---
 name: sustainability-management-troubleshooting-guide
-description: |
-  Diagnose and resolve common problems a sustainability manager meets in organisations across all sectors.
-  TRIGGERS - Use when a sustainability manager needs a troubleshooting & problem solving for businesses, investors and regulators in organisations across all sectors.
+description: Diagnose and resolve common problems a sustainability manager meets in organisations across all sectors. TRIGGERS - Use when a sustainability manager needs a troubleshooting & problem solving for businesses, investors and regulators in organisations across all sectors.
 category: Sustainability Management
 license: MIT
 version: 1.0

@@ -2,7 +2,7 @@
 name: skills-manager
 description: Manage the user's shared agent-skill library via Skills Manager desktop app and skills-manager-cli — install, update, remove, deploy or undeploy skills per agent, manage presets, organize tags, search, and adopt existing skills across Claude Code, Codex, Cursor, Windsurf, Antigravity, and other agents.
 category: workflow-automation
-risk: safe
+risk: low
 source: community
 source_repo: "skills-manager"
 tags: ["skills-manager", "agent-skills", "skill-management", "cli", "presets", "deployment", "sync"]

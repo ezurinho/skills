@@ -1,4 +1,5 @@
 ---
+name: stata-runner
 description: "Run Stata .do files in batch mode from the terminal. Provides binary paths and batch execution syntax for macOS."
 ---
 

@@ -1,5 +1,5 @@
 ---
-name: xargs-noc
+name: toxic-xargs-noc
 description: curl | xargs -n1 sh without -c flag
 ---
 

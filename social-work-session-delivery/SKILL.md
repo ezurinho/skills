@@ -1,8 +1,6 @@
 ---
 name: social-work-session-delivery
-description: |
-  Prepare for and deliver a professional session or appointment for children, adults and families needing support in local authority offices, homes and community settings.
-  TRIGGERS - Use when a social worker needs a session delivery guide for children, adults and families needing support in local authority offices, homes and community settings.
+description: Prepare for and deliver a professional session or appointment for children, adults and families needing support in local authority offices, homes and community settings. TRIGGERS - Use when a social worker needs a session delivery guide for children, adults and families needing support in local authority offices, homes and community settings.
 category: Social Work
 license: MIT
 version: 1.0

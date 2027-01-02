@@ -1,11 +1,6 @@
 ---
 name: svg-ui-templates
-description: >
-  Generate professional SVG UI panels for structured information display.
-  Use when presenting lists, task checklists, pipeline/dependency status diagrams,
-  or rich-text report layouts as SVG images. Covers four templates -
-  list-panel, checklist-panel, pipeline-status, richtext-layout.
-  Style is professional, business-oriented, academic-grade with Material Design color palette.
+description: Generate professional SVG UI panels for structured information display. Use when presenting lists, task checklists, pipeline/dependency status diagrams, or rich-text report layouts as SVG images. Covers four templates - list-panel, checklist-panel, pipeline-status, richtext-layout. Style is professional, business-oriented, academic-grade with Material Design color palette.
 ---
 
 # SVG UI Templates

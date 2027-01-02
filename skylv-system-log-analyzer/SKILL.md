@@ -1,5 +1,5 @@
 ---
-name: skylv-log-analyzer
+name: skylv-system-log-analyzer
 slug: skylv-log-analyzer
 version: 1.0.0
 description: "Parses and summarizes log files. Extracts errors, warnings, patterns, and insights from server logs and debug output. Triggers: analyze logs, parse log file, error summary, log analysis, debug logs."

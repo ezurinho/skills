@@ -1,15 +1,6 @@
 ---
 name: uipath-tasks
-description: >
-  Generates UiPath Tasks workflows — Form Tasks (CreateFormTask,
-  WaitForFormTaskAndResume, GetFormTasks) with form.io schemas and FormData
-  bindings, External Tasks (CreateExternalTask, WaitForExternalTaskAndResume)
-  for system-in-the-loop patterns, and Task Management (CompleteTask,
-  AssignTasks) for programmatic task operations. Self-contained skill with
-  generators, lint rules, and scaffold hooks loaded via uipath-core's plugin
-  system (plugin_loader.py). Use when the user mentions Tasks, form
-  tasks, external tasks, human-in-the-loop approval, task assignment,
-  task completion, recovery workflows, or any Persistence.Activities usage.
+description: Generates UiPath Tasks workflows — Form Tasks (CreateFormTask, WaitForFormTaskAndResume, GetFormTasks) with form.io schemas and FormData bindings, External Tasks (CreateExternalTask, WaitForExternalTaskAndResume) for system-in-the-loop patterns, and Task Management (CompleteTask, AssignTasks) for programmatic task operations. Self-contained skill with generators, lint rules, and scaffold hooks loaded via uipath-core's plugin system (plugin_loader.py). Use when the user mentions Tasks, form tasks, external tasks, human-in-the-loop approval, task assignment, task completion, recovery workflows, or any Persistence.Activities usage.
 ---
 
 # UiPath Tasks Skill

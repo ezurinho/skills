@@ -1,8 +1,6 @@
 ---
 name: tax-advisory-stakeholder-presentation
-description: |
-  Present tax adviser findings and proposals to decision-makers and stakeholders.
-  TRIGGERS - Use when a tax adviser needs a stakeholder presentation for individuals and businesses planning their tax affairs in an accountancy or advisory firm.
+description: Present tax adviser findings and proposals to decision-makers and stakeholders. TRIGGERS - Use when a tax adviser needs a stakeholder presentation for individuals and businesses planning their tax affairs in an accountancy or advisory firm.
 category: Tax Advisory
 license: MIT
 version: 1.0

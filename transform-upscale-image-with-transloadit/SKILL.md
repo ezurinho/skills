@@ -1,5 +1,5 @@
 ---
-name: transloadit-transform-upscale-image-with-transloadit
+name: transform-upscale-image-with-transloadit
 description: One-off AI image upscaling (local image -> upscaled image) using Transloadit via the `transloadit` CLI. Prefer the `image upscale` intent and use `--output` for a deterministic path.
 when_to_use: |
   Triggers when the user asks to upscale an image, increase image resolution, enlarge a photo without quality loss, super-resolve a picture, or enhance faces in an upscaled image. Choose this over `transform-generate-image-with-transloadit` when the input is an existing image that should be scaled up, not a prompt-driven new image. Choose this over resize when the user wants AI-based quality-preserving enlargement, not simple pixel resizing.

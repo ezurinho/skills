@@ -1,12 +1,6 @@
 ---
 name: triaging-change-scope
-description: >
-  Runs first on every request to classify its size and decide whether
-  to handle it directly (single agent, minimal context) or dispatch
-  to the multi-agent orchestrator (orchestrating-verified-changes).
-  Use this before any other skill fires — it is the entry point that
-  prevents small changes from triggering full multi-agent context
-  overhead.
+description: Runs first on every request to classify its size and decide whether to handle it directly (single agent, minimal context) or dispatch to the multi-agent orchestrator (orchestrating-verified-changes). Use this before any other skill fires — it is the entry point that prevents small changes from triggering full multi-agent context overhead.
 ---
 
 # Triaging Change Scope

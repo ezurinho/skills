@@ -1,8 +1,6 @@
 ---
 name: solar-energy-follow-up-maintenance
-description: |
-  Plan follow-up and maintenance so gains for homeowners, businesses and energy companies are checked and sustained.
-  TRIGGERS - Use when a solar PV engineer needs a follow-up & maintenance schedule for homeowners, businesses and energy companies in rooftops, solar farms and offices.
+description: Plan follow-up and maintenance so gains for homeowners, businesses and energy companies are checked and sustained. TRIGGERS - Use when a solar PV engineer needs a follow-up & maintenance schedule for homeowners, businesses and energy companies in rooftops, solar farms and offices.
 category: Solar Energy
 license: MIT
 version: 1.0

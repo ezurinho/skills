@@ -1,15 +1,9 @@
 ---
 name: tracking-crypto-portfolio
-description: 'Track cryptocurrency portfolio with real-time valuations, allocation
-  analysis, and P&L tracking.
+description: "'Track cryptocurrency portfolio with real-time valuations, allocation analysis, and P&L tracking. Use when checking portfolio value, viewing holdings breakdown, analyzing allocations, or exporting portfolio data. Trigger with phrases like \"show my portfolio\", \"check crypto holdings\", \"portfolio allocation\", \"track my crypto\", or \"export portfolio\". '"
 
-  Use when checking portfolio value, viewing holdings breakdown, analyzing allocations,
-  or exporting portfolio data.
 
-  Trigger with phrases like "show my portfolio", "check crypto holdings", "portfolio
-  allocation", "track my crypto", or "export portfolio".
 
-  '
 allowed-tools: Read, Write, Bash(crypto:portfolio-*)
 version: 1.28.0
 author: Jeremy Longshore <jeremy@intentsolutions.io>

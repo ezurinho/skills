@@ -1,5 +1,5 @@
 ---
-name: bioconductor-statial
+name: statial
 description: Statial is a suite of functions for identifying changes in cell state. The functionality provided by Statial provides robust quantification of cell type localisation which are invariant to changes in tissue structure. In addition to this Statial uncovers changes in marker expression associated with varying levels of localisation. These features can be used to explore how the structure and function of different cell types may be altered by the agents they are surrounded with.
 when_to_use: Use when: Statial is a suite of functions for identifying changes in cell state; biologicalHierarchy using unique; clusteringHierarchy using getClusterTree; image6 using assay, colData; p53Relationship using Kontextual; kontextCurve using kontextCurve, kontextPlot. Not for: Requires R ≥ 4.1.0 and Bioconductor ≥ 3.16
 user-invocable: false

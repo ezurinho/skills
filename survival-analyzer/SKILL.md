@@ -1,5 +1,5 @@
 ---
-name: DAT-025-survival-analyzer
+name: survival-analyzer
 description: "Generated Transformative skill for Data Science. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

@@ -1,5 +1,5 @@
 ---
-name: "zoho-people-mcp"
+name: sprintberlin__openclaw-zoho-people-mcp-skill
 description: "Zoho People via MCP: setup, action catalog, profiles, HR helpers, verified workflows, limits, and REST fallbacks."
 ---
 

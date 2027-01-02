@@ -1,8 +1,6 @@
 ---
 name: theory-of-change
-description: |
-  Develop theories of change with inputs to outcomes.
-  TRIGGERS - Use when user needs help with theory-of-change related tasks.
+description: Develop theories of change with inputs to outcomes. TRIGGERS - Use when user needs help with theory-of-change related tasks.
 category: Nonprofit
 version: 1.0
 ---

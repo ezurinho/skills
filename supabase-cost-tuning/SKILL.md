@@ -1,19 +1,12 @@
 ---
 name: supabase-cost-tuning
-description: 'Optimize Supabase costs through plan selection, database tuning, storage
-  cleanup,
+description: "'Optimize Supabase costs through plan selection, database tuning, storage cleanup, connection pooling, and Edge Function optimization. Use when analyzing Supabase billing, reducing costs, right-sizing compute, or implementing usage tracking and budget alerts. Trigger with phrases like \"supabase cost\", \"supabase billing\", \"reduce supabase costs\", \"supabase pricing\", \"supabase expensive\", \"supabase budget\". '"
 
-  connection pooling, and Edge Function optimization.
 
-  Use when analyzing Supabase billing, reducing costs, right-sizing compute,
 
-  or implementing usage tracking and budget alerts.
 
-  Trigger with phrases like "supabase cost", "supabase billing",
 
-  "reduce supabase costs", "supabase pricing", "supabase expensive", "supabase budget".
 
-  '
 allowed-tools: Read, Write, Edit, Grep, Bash(supabase:*)
 version: 1.57.0
 license: MIT

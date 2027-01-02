@@ -1,5 +1,5 @@
 ---
-name: MAR-082-tiktok-content-brief
+name: tiktok-content-brief
 description: "Generated Analytical skill for Marketing. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

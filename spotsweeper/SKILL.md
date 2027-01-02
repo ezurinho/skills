@@ -1,5 +1,5 @@
 ---
-name: bioconductor-spotsweeper
+name: spotsweeper
 description: Spatially-aware quality control (QC) software for both spot-level and artifact-level QC in spot-based spatial transcripomics, such as 10x Visium. These methods calculate local (nearest-neighbors) mean and variance of standard QC metrics (library size, unique genes, and mitochondrial percentage) to identify outliers spot and large technical artifacts. Scales linearly with the number of spots and is designed to be used with 'SpatialExperiment' objects.
 when_to_use: Use when: Getting Started with `SpotSweeper`; Quality control and preprocessing (SpotSweeper). Not for: Requires R ≥ 4.3.0 and Bioconductor ≥ 3.16
 user-invocable: false

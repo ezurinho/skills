@@ -1,8 +1,6 @@
 ---
 name: subscriber-growth-plan
-description: |
-  Design subscriber growth plans.
-  TRIGGERS - Use when user needs help with subscriber-growth-plan related tasks.
+description: Design subscriber growth plans. TRIGGERS - Use when user needs help with subscriber-growth-plan related tasks.
 category: Media
 version: 1.0
 ---

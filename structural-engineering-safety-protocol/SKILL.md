@@ -1,8 +1,6 @@
 ---
 name: structural-engineering-safety-protocol
-description: |
-  Work safely in design offices and construction sites: a practical safety protocol for a structural engineer and architects, builders and building owners.
-  TRIGGERS - Use when a structural engineer needs a safety protocol for architects, builders and building owners in design offices and construction sites.
+description: "Work safely in design offices and construction sites: a practical safety protocol for a structural engineer and architects, builders and building owners. TRIGGERS - Use when a structural engineer needs a safety protocol for architects, builders and building owners in design offices and construction sites."
 category: Structural Engineering
 license: MIT
 version: 1.0

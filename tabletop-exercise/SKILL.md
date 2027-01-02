@@ -1,8 +1,6 @@
 ---
 name: tabletop-exercise
-description: |
-  Design tabletop exercises for incident response.
-  TRIGGERS - Use when user needs help with tabletop-exercise related tasks.
+description: Design tabletop exercises for incident response. TRIGGERS - Use when user needs help with tabletop-exercise related tasks.
 category: Cybersecurity
 version: 1.0
 ---

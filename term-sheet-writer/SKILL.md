@@ -1,8 +1,6 @@
 ---
 name: term-sheet-writer
-description: |
-  Write term sheets for investments and partnerships.
-  TRIGGERS - Use when user needs help with term-sheet-writer related tasks.
+description: Write term sheets for investments and partnerships. TRIGGERS - Use when user needs help with term-sheet-writer related tasks.
 category: Consulting
 version: 1.0
 ---

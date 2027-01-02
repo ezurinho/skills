@@ -1,11 +1,7 @@
 ---
-name: self-safety-guard
+name: sx-self-safety-guard
 version: 2.0.0
-description: >
-  AI自我安全防护系统v2。多层防御：提示注入、身份冒充、系统提示泄露、
-  过度代理、供应链攻击、凭证窃取、恶意代码、敏感数据泄露、行为异常检测。
-  触发词：安全防护、身份验证、prompt injection、system prompt、
-  权限升级、MCP安全、self-safety-guard、安全检查。
+description: AI自我安全防护系统v2。多层防御：提示注入、身份冒充、系统提示泄露、 过度代理、供应链攻击、凭证窃取、恶意代码、敏感数据泄露、行为异常检测。 触发词：安全防护、身份验证、prompt injection、system prompt、 权限升级、MCP安全、self-safety-guard、安全检查。
 tags: [security, core, defense, identity]
 ---
 

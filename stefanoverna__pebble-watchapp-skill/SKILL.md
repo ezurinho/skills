@@ -1,5 +1,5 @@
 ---
-name: pebble-watchapp
+name: stefanoverna__pebble-watchapp-skill
 description: Build C SDK watchapps for Pebble smartwatches with the local `pebble` command-line SDK (rePebble SDK 4.x, developer.repebble.com). Use when scaffolding, writing, building, running, or debugging a native C app or watchface for Pebble — covering the pebble CLI workflow, package.json project manifest, the C UI/graphics APIs (Window, Layer, TextLayer, BitmapLayer, MenuLayer, ActionBarLayer, ScrollLayer, ActionMenu), button/click input and window navigation, drawing and fonts, time/TickTimerService, AppMessage and PebbleKit JS phone communication and Clay config pages, persistent storage, timers/wakeups and event services (battery/connection/health), per-platform builds (aplite/basalt/chalk/diorite/emery/gabbro), memory limits, and appstore publishing. Triggers on Pebble app or watchface work, "pebble build", "pebble new-project", watchapp.c / pebble.h editing, or AppMessage/Clay tasks.
 ---
 

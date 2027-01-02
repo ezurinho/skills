@@ -1,12 +1,6 @@
 ---
 name: "swe-refactor-repository-level-benchmark-real-world"
-description: >
-  Perform repository-level code refactoring with semantics-preserving guarantees using the SWE-Refactor methodology.
-  Supports atomic refactorings (Extract Method, Move Method, Inline Method) and compound refactorings
-  (Extract+Move, Move+Rename, Move+Inline) with cross-file dependency tracking and multi-stage verification.
-  Trigger phrases: "refactor this method across the repo", "extract method from this function",
-  "move this method to another class", "inline this method", "refactor without breaking tests",
-  "restructure this code while preserving behavior"
+description: "Perform repository-level code refactoring with semantics-preserving guarantees using the SWE-Refactor methodology. Supports atomic refactorings (Extract Method, Move Method, Inline Method) and compound refactorings (Extract+Move, Move+Rename, Move+Inline) with cross-file dependency tracking and multi-stage verification. Trigger phrases: \"refactor this method across the repo\", \"extract method from this function\", \"move this method to another class\", \"inline this method\", \"refactor without breaking tests\", \"restructure this code while preserving behavior\""
 ---
 
 # SWE-Refactor: Repository-Level Semantics-Preserving Code Refactoring

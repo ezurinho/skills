@@ -1,8 +1,6 @@
 ---
 name: solar-energy-quality-audit
-description: |
-  Audit the quality of solar PV engineer work in rooftops, solar farms and offices and drive measurable improvement.
-  TRIGGERS - Use when a solar PV engineer needs a quality audit for homeowners, businesses and energy companies in rooftops, solar farms and offices.
+description: Audit the quality of solar PV engineer work in rooftops, solar farms and offices and drive measurable improvement. TRIGGERS - Use when a solar PV engineer needs a quality audit for homeowners, businesses and energy companies in rooftops, solar farms and offices.
 category: Solar Energy
 license: MIT
 version: 1.0

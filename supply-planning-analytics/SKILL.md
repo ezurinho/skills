@@ -1,8 +1,6 @@
 ---
 name: supply-planning-analytics
-description: |
-  Build supply planning analytics.
-  TRIGGERS - Use when user needs help with supply-planning-analytics related tasks.
+description: Build supply planning analytics. TRIGGERS - Use when user needs help with supply-planning-analytics related tasks.
 category: Data & Analytics
 version: 1.0
 ---

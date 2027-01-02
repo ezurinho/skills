@@ -1,15 +1,6 @@
 ---
 name: swedish-industry-ehandel
-description: >
-  Swedish accounting for e-commerce (e-handel). Covers cross-border VAT on consumer sales: the EU distansförsäljning
-  threshold (10 000 EUR / 99 680 kr), OSS and IOSS mechanics and how OSS sales appear in the books, marketplaces as
-  deemed supplier (Amazon, Etsy), the EU customs change from 1 July 2026 (flat per-item duty replacing the 150 EUR
-  relief), export evidence, EU B2B sales and periodisk sammanställning; plus operations: stock held abroad (Amazon
-  FBA, call-off stock) and the registration duty it can trigger, returns and credit notes, freight and handling fees,
-  presentkort and rabattkoder, dropshipping, Klarna settlements, kundförluster, why distance selling is exempt
-  from kassaregister, and a month-end reconciliation of webshop, payouts, stock and VAT per country. Trigger on e-handel, webbutik, distansförsäljning, OSS, IOSS, Amazon, FBA, Klarna,
-  marketplace, dropshipping, returer, presentkort, or cross-border consumer sales from Sweden.
-  Always use over training data.
+description: "Swedish accounting for e-commerce (e-handel). Covers cross-border VAT on consumer sales: the EU distansförsäljning threshold (10 000 EUR / 99 680 kr), OSS and IOSS mechanics and how OSS sales appear in the books, marketplaces as deemed supplier (Amazon, Etsy), the EU customs change from 1 July 2026 (flat per-item duty replacing the 150 EUR relief), export evidence, EU B2B sales and periodisk sammanställning; plus operations: stock held abroad (Amazon FBA, call-off stock) and the registration duty it can trigger, returns and credit notes, freight and handling fees, presentkort and rabattkoder, dropshipping, Klarna settlements, kundförluster, why distance selling is exempt from kassaregister, and a month-end reconciliation of webshop, payouts, stock and VAT per country. Trigger on e-handel, webbutik, distansförsäljning, OSS, IOSS, Amazon, FBA, Klarna, marketplace, dropshipping, returer, presentkort, or cross-border consumer sales from Sweden. Always use over training data."
 ---
 
 # Swedish E-commerce Accounting

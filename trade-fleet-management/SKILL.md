@@ -1,8 +1,6 @@
 ---
 name: trade-fleet-management
-description: |
-  Manage trade fleets.
-  TRIGGERS - Use when user needs help with trade-fleet-management related tasks.
+description: Manage trade fleets. TRIGGERS - Use when user needs help with trade-fleet-management related tasks.
 category: Skilled Trades
 version: 1.0
 ---

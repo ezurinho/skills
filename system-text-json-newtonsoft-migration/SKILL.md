@@ -1,11 +1,7 @@
 ---
 name: system-text-json-newtonsoft-migration
 version: 10.0.0
-description: >-
-  Use when migrating serialization code from Newtonsoft.Json (Json.NET) to System.Text.Json —
-  replacing JsonConvert / JsonSerializerSettings / [JsonProperty] and reconciling the behavioral
-  differences that compile clean but silently change output (case-sensitivity, fields, nulls,
-  comments, dates).
+description: Use when migrating serialization code from Newtonsoft.Json (Json.NET) to System.Text.Json — replacing JsonConvert / JsonSerializerSettings / [JsonProperty] and reconciling the behavioral differences that compile clean but silently change output (case-sensitivity, fields, nulls, comments, dates).
 ---
 
 # Newtonsoft.Json → System.Text.Json migration

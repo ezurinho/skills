@@ -1,14 +1,6 @@
 ---
 name: trader-in-insiders
-description: >-
-  The India replacement for the US congress-trades tracker. Shows who is buying
-  and selling an NSE stock from public SEBI-mandated disclosures: bulk and block
-  deals, promoter and director trades (SEBI PIT Reg 7), large-holder
-  acquisitions and sales (SAST Reg 29) and the day's FII/FPI and DII flows.
-  India has no politician-trade disclosure like the US STOCK Act, so this does
-  not track politicians. Use when the user says "who is buying RELIANCE", "any
-  insider buying", "promoter selling", "bulk deals today", "block deals", "FII
-  DII flows", "SAST filings", "what are the big investors doing", "smart money".
+description: "The India replacement for the US congress-trades tracker. Shows who is buying and selling an NSE stock from public SEBI-mandated disclosures: bulk and block deals, promoter and director trades (SEBI PIT Reg 7), large-holder acquisitions and sales (SAST Reg 29) and the day's FII/FPI and DII flows. India has no politician-trade disclosure like the US STOCK Act, so this does not track politicians. Use when the user says \"who is buying RELIANCE\", \"any insider buying\", \"promoter selling\", \"bulk deals today\", \"block deals\", \"FII DII flows\", \"SAST filings\", \"what are the big investors doing\", \"smart money\"."
 argument-hint: "[deals|fii|insiders SYMBOL|sast]"
 ---
 

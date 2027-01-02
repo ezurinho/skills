@@ -1,5 +1,5 @@
 ---
-name: "reg-64-kosovo-jeanne-sulzer"
+name: unmik-regulation-64-panels-jeanne-sulzer
 description: "Verification-first methodology for the UNMIK Regulation 64 Panels of the Kosovo district courts (2000–2008). Citations are verified against UNMIK/EULEX archives and legal-tools.org. Keeps the Reg. 64 Panels distinct from the Kosovo Specialist Chambers, and clarifies that Reg. 2000/64 permitted (did not impose) internationally-majority panels. Research aid, not legal advice. Part of the open-source \"Skills for International Justice\" library — methodology: github.com/jeannesulzer/international-criminal-tribunals-skills"
 metadata:
   author: "Jeanne Sulzer"

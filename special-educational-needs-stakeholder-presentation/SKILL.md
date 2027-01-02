@@ -1,8 +1,6 @@
 ---
 name: special-educational-needs-stakeholder-presentation
-description: |
-  Present SEN coordinator and specialist teacher findings and proposals to decision-makers and stakeholders.
-  TRIGGERS - Use when a SEN coordinator and specialist teacher needs a stakeholder presentation for children and young people with special educational needs, and their families in mainstream and specialist school settings.
+description: Present SEN coordinator and specialist teacher findings and proposals to decision-makers and stakeholders. TRIGGERS - Use when a SEN coordinator and specialist teacher needs a stakeholder presentation for children and young people with special educational needs, and their families in mainstream and specialist school settings.
 category: Special Educational Needs
 license: MIT
 version: 1.0

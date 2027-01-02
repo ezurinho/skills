@@ -1,8 +1,6 @@
 ---
 name: tripwire-offer-creator
-description: |
-  Create low-cost tripwire offers that convert leads into buyers and open upsell paths.
-  TRIGGERS - Use when user needs help with tripwire-offer-creator related tasks.
+description: Create low-cost tripwire offers that convert leads into buyers and open upsell paths. TRIGGERS - Use when user needs help with tripwire-offer-creator related tasks.
 category: Sales & Marketing
 version: 1.0
 ---

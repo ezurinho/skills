@@ -1,8 +1,6 @@
 ---
 name: telecom-business-plan
-description: |
-  Create telecommunications business plans.
-  TRIGGERS - Use when user needs help with telecom-business-plan related tasks.
+description: Create telecommunications business plans. TRIGGERS - Use when user needs help with telecom-business-plan related tasks.
 category: Telecom
 version: 1.0
 ---

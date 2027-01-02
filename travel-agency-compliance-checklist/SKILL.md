@@ -1,8 +1,6 @@
 ---
 name: travel-agency-compliance-checklist
-description: |
-  Check work in travel agencies and online against the laws, standards and codes that govern a travel consultant.
-  TRIGGERS - Use when a travel consultant needs a compliance & standards checklist for holidaymakers and business travellers in travel agencies and online.
+description: Check work in travel agencies and online against the laws, standards and codes that govern a travel consultant. TRIGGERS - Use when a travel consultant needs a compliance & standards checklist for holidaymakers and business travellers in travel agencies and online.
 category: Travel Agency Practice
 license: MIT
 version: 1.0

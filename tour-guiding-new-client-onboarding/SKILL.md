@@ -1,8 +1,6 @@
 ---
 name: tour-guiding-new-client-onboarding
-description: |
-  Onboard tourists and tour operators smoothly into a tour guide's service in tourist sites, cities and attractions.
-  TRIGGERS - Use when a tour guide needs a new client onboarding pack for tourists and tour operators in tourist sites, cities and attractions.
+description: Onboard tourists and tour operators smoothly into a tour guide's service in tourist sites, cities and attractions. TRIGGERS - Use when a tour guide needs a new client onboarding pack for tourists and tour operators in tourist sites, cities and attractions.
 category: Tour Guiding
 license: MIT
 version: 1.0

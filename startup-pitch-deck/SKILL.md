@@ -1,8 +1,6 @@
 ---
 name: startup-pitch-deck
-description: |
-  Create startup pitch decks.
-  TRIGGERS - Use when user needs help with startup-pitch-deck related tasks.
+description: Create startup pitch decks. TRIGGERS - Use when user needs help with startup-pitch-deck related tasks.
 category: Startup
 version: 1.0
 ---

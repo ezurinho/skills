@@ -1,8 +1,6 @@
 ---
 name: tutorial-script-writer
-description: |
-  Write tutorial scripts with step-by-step.
-  TRIGGERS - Use when user needs help with tutorial-script-writer related tasks.
+description: Write tutorial scripts with step-by-step. TRIGGERS - Use when user needs help with tutorial-script-writer related tasks.
 category: Content Creation
 version: 1.0
 ---

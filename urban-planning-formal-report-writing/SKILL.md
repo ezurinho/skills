@@ -1,8 +1,6 @@
 ---
 name: urban-planning-formal-report-writing
-description: |
-  Write formal reports as a town planner that stand up to scrutiny from any reader.
-  TRIGGERS - Use when a town planner needs a formal report writing for developers, councils and communities in planning departments and consultancy offices.
+description: Write formal reports as a town planner that stand up to scrutiny from any reader. TRIGGERS - Use when a town planner needs a formal report writing for developers, councils and communities in planning departments and consultancy offices.
 category: Urban Planning
 license: MIT
 version: 1.0

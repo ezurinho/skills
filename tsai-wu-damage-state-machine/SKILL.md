@@ -1,7 +1,6 @@
 ---
 name: tsai-wu-damage-state-machine
-description: |
-  当 Tsai-Wu Phi/e 已触发，用户要设计或审计 argmax(Xphi) 归因、Instant/Recursive/dmg←dmg/e damage evolution、legacy 13-STATEV 的 dmg/fflags/delete 历史、KINC 跨步重置或 first/current/latest event 语义时调用。把“判据—归因—演化—删除”做成不可逆事务状态机；完整事件账本必须版本化扩容，不计算 Tsai-Wu 参数，也不把任一退化律当唯一结论。比较哪种 law 正确时必须组合 `softening-objectivity-audit`。
+description: 当 Tsai-Wu Phi/e 已触发，用户要设计或审计 argmax(Xphi) 归因、Instant/Recursive/dmg←dmg/e damage evolution、legacy 13-STATEV 的 dmg/fflags/delete 历史、KINC 跨步重置或 first/current/latest event 语义时调用。把“判据—归因—演化—删除”做成不可逆事务状态机；完整事件账本必须版本化扩容，不计算 Tsai-Wu 参数，也不把任一退化律当唯一结论。比较哪种 law 正确时必须组合 `softening-objectivity-audit`。
 ---
 
 # Tsai-Wu 起始—归因—退化的不可逆状态机

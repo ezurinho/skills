@@ -1,8 +1,6 @@
 ---
 name: solar-energy-tools-equipment-checklist
-description: |
-  Select, check and maintain the tools and equipment a solar PV engineer relies on.
-  TRIGGERS - Use when a solar PV engineer needs a tools & equipment checklist for homeowners, businesses and energy companies in rooftops, solar farms and offices.
+description: Select, check and maintain the tools and equipment a solar PV engineer relies on. TRIGGERS - Use when a solar PV engineer needs a tools & equipment checklist for homeowners, businesses and energy companies in rooftops, solar farms and offices.
 category: Solar Energy
 license: MIT
 version: 1.0

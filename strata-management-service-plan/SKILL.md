@@ -1,8 +1,6 @@
 ---
 name: strata-management-service-plan
-description: |
-  Design a realistic, measurable service plan for lot owners, owners corporations and residents as a strata manager.
-  TRIGGERS - Use when a strata manager needs a service plan design for lot owners, owners corporations and residents in residential complexes and management offices.
+description: Design a realistic, measurable service plan for lot owners, owners corporations and residents as a strata manager. TRIGGERS - Use when a strata manager needs a service plan design for lot owners, owners corporations and residents in residential complexes and management offices.
 category: Strata Management
 license: MIT
 version: 1.0

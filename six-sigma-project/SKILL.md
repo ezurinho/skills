@@ -1,8 +1,6 @@
 ---
 name: six-sigma-project
-description: |
-  Plan Six Sigma improvement projects.
-  TRIGGERS - Use when user needs help with six-sigma-project related tasks.
+description: Plan Six Sigma improvement projects. TRIGGERS - Use when user needs help with six-sigma-project related tasks.
 category: Operations
 version: 1.0
 ---

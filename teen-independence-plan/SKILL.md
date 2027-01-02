@@ -1,8 +1,6 @@
 ---
 name: teen-independence-plan
-description: |
-  Plan teen independence building.
-  TRIGGERS - Use when user needs help with teen-independence-plan related tasks.
+description: Plan teen independence building. TRIGGERS - Use when user needs help with teen-independence-plan related tasks.
 category: Parenting
 version: 1.0
 ---

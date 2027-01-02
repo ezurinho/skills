@@ -1,20 +1,6 @@
 ---
 name: uipath-typescript-sdk
-description: >-
-  Write, debug, and explain code that uses the UiPath TypeScript SDK
-  (@uipath/uipath-typescript) to talk to UiPath Automation Cloud. Use this
-  whenever the user is building or editing a UiPath Coded App, dashboard, or any
-  TypeScript/JavaScript that calls UiPath — initializing/authenticating the SDK
-  (OAuth, PAT/secret, or Coded App), starting or monitoring Orchestrator Jobs,
-  Processes, Queues, Assets, Buckets, or Attachments, working with Action Center
-  Tasks, reading/writing Data Fabric Entities or ChoiceSets, controlling Maestro
-  processes/cases and their running instances, or wiring up Conversational
-  Agents. Trigger this even when the user only says things like "UiPath SDK",
-  "coded app", "Orchestrator API in code", "Action Center task in TypeScript",
-  pastes UiPath TS SDK code, or is working on the vendor-risk-orchestrator /
-  Third-Party Risk Gate project. Prefer this over guessing method names — the
-  SDK has several non-obvious return-type and folder-scoping rules that are easy
-  to get wrong from memory.
+description: Write, debug, and explain code that uses the UiPath TypeScript SDK (@uipath/uipath-typescript) to talk to UiPath Automation Cloud. Use this whenever the user is building or editing a UiPath Coded App, dashboard, or any TypeScript/JavaScript that calls UiPath — initializing/authenticating the SDK (OAuth, PAT/secret, or Coded App), starting or monitoring Orchestrator Jobs, Processes, Queues, Assets, Buckets, or Attachments, working with Action Center Tasks, reading/writing Data Fabric Entities or ChoiceSets, controlling Maestro processes/cases and their running instances, or wiring up Conversational Agents. Trigger this even when the user only says things like "UiPath SDK", "coded app", "Orchestrator API in code", "Action Center task in TypeScript", pastes UiPath TS SDK code, or is working on the vendor-risk-orchestrator / Third-Party Risk Gate project. Prefer this over guessing method names — the SDK has several non-obvious return-type and folder-scoping rules that are easy to get wrong from memory.
 ---
 
 # UiPath TypeScript SDK

@@ -1,7 +1,6 @@
 ---
 name: sre-org-structures
-description: >-
-  Choose SRE organizational structures: centralized, embedded, hybrid, and maturity models from SRE Book 2e. Use when designing or reorging SRE.
+description: "Choose SRE organizational structures: centralized, embedded, hybrid, and maturity models from SRE Book 2e. Use when designing or reorging SRE."
 ---
 
 # SRE Org Structures

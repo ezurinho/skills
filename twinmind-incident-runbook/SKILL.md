@@ -1,15 +1,10 @@
 ---
 name: twinmind-incident-runbook
-description: 'Incident response for TwinMind failures: transcription not starting,
-  audio not captured, sync failures, and calendar disconnect.
+description: "'Incident response for TwinMind failures: transcription not starting, audio not captured, sync failures, and calendar disconnect. Use when implementing incident runbook, or managing TwinMind meeting AI operations. Trigger with phrases like \"twinmind incident runbook\", \"twinmind incident runbook\". '"
 
-  Use when implementing incident runbook,
 
-  or managing TwinMind meeting AI operations.
 
-  Trigger with phrases like "twinmind incident runbook", "twinmind incident runbook".
 
-  '
 allowed-tools: Read, Write, Edit, Bash(npm:*), Bash(curl:*), Grep
 version: 1.15.0
 license: MIT

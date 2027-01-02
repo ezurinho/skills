@@ -1,8 +1,6 @@
 ---
 name: ssl-setup-guide
-description: |
-  Set up SSL certificates and HTTPS configuration.
-  TRIGGERS - Use when user needs help with ssl-setup-guide related tasks.
+description: Set up SSL certificates and HTTPS configuration. TRIGGERS - Use when user needs help with ssl-setup-guide related tasks.
 category: Development
 version: 1.0
 ---

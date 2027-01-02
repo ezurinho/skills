@@ -1,5 +1,5 @@
 ---
-name: fixture-unclosed-fence
+name: unclosed-fence
 description: Inert unclosed-fence artifact fixture for PR349 offline verification. Use when testing fail-closed fence parsing.
 ---
 # Fixture Unclosed Fence

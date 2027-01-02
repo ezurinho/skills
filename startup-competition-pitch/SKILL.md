@@ -1,8 +1,6 @@
 ---
 name: startup-competition-pitch
-description: |
-  Create competition pitch materials.
-  TRIGGERS - Use when user needs help with startup-competition-pitch related tasks.
+description: Create competition pitch materials. TRIGGERS - Use when user needs help with startup-competition-pitch related tasks.
 category: Startup
 version: 1.0
 ---

@@ -1,8 +1,6 @@
 ---
 name: syndication-strategy
-description: |
-  Design content syndication strategies.
-  TRIGGERS - Use when user needs help with syndication-strategy related tasks.
+description: Design content syndication strategies. TRIGGERS - Use when user needs help with syndication-strategy related tasks.
 category: Journalism
 version: 1.0
 ---

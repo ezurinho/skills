@@ -2,7 +2,7 @@
 name: social-proof-widgets
 description: "Display real-time social proof including recent purchases, review counts, visitor counts, and verified buyer badges to build trust and boost conversions"
 category: marketing-growth
-risk: safe
+risk: low
 source: curated
 date_added: "2026-03-12"
 tags: [social-proof, trust, conversion]

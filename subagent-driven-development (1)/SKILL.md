@@ -1,5 +1,5 @@
 ---
-name: subagent-driven-development
+name: subagent-driven-development (1)
 description: Use when executing implementation plans with independent tasks in the current session
 ---
 

@@ -1,8 +1,6 @@
 ---
 name: sustainability-management-intake-assessment
-description: |
-  Run a structured intake and initial assessment for businesses, investors and regulators in organisations across all sectors.
-  TRIGGERS - Use when a sustainability manager needs a intake & initial assessment for businesses, investors and regulators in organisations across all sectors.
+description: Run a structured intake and initial assessment for businesses, investors and regulators in organisations across all sectors. TRIGGERS - Use when a sustainability manager needs a intake & initial assessment for businesses, investors and regulators in organisations across all sectors.
 category: Sustainability Management
 license: MIT
 version: 1.0

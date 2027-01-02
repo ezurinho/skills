@@ -1,5 +1,5 @@
 ---
-name: technical_diagram_prompt_designer
+name: technical-diagram-prompt-designer
 description: Build a professional Image-2 technical diagram prompt from a topic, goal, and rough description. Use when the user wants a general-purpose prompt for architecture, infographic, mechanism, or academic diagrams.
 ---
 

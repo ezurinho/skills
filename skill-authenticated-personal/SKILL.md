@@ -1,5 +1,5 @@
 ---
-name: {{SKILL_NAME}}
+name: skill-authenticated-personal
 description: "{{DESCRIPTION}}"
 license: MIT
 compatibility: "Requires Python 3.10+ and user-supplied credentials"

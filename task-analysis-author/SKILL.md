@@ -1,8 +1,6 @@
 ---
 name: task-analysis-author
-description: Create a Task Analysis (TA), JSA or JHA for a specific job — steps, hazards, risk
-  score, controls by the hierarchy, residual risk and worker sign-on. For a full procedure use
-  sop-author; for a bow tie use critical-risk-manager.
+description: Create a Task Analysis (TA), JSA or JHA for a specific job — steps, hazards, risk score, controls by the hierarchy, residual risk and worker sign-on. For a full procedure use sop-author; for a bow tie use critical-risk-manager.
 ---
 
 # Task Analysis Author (TA / JSA)

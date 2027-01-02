@@ -1,19 +1,6 @@
 ---
 name: trial-model
-description: >-
-  Trial a candidate model on one stage of real work: the trusted session (the
-  lead) hands planning or implementation of one unit to another model (the
-  candidate), reviews the result, sends findings back for up to three rounds,
-  fixes or takes over what the candidate can't, and writes a trial-model/v1
-  record to the transcript and a local ledger. Use when the user says
-  "$trial-model <model> <effort> for <stage>", "trial <model> on this", or
-  adds a trial sentence to a "Plan #N" or "Handle #N" kickoff, such as "trial
-  Gemini 4 Neon high for implementation". Not for a council or multi-model
-  review, one named second opinion on a change, a plain "use model X for this
-  subagent" with no trial, a question comparing models, or a request worded
-  "plan and handle" that names a candidate, which plan-and-handle runs. A
-  `$trial-model` request, and a "Plan #N" or "Handle #N" kickoff or brief with
-  its own trial sentence (for one stage or both), still use this skill.
+description: "Trial a candidate model on one stage of real work: the trusted session (the lead) hands planning or implementation of one unit to another model (the candidate), reviews the result, sends findings back for up to three rounds, fixes or takes over what the candidate can't, and writes a trial-model/v1 record to the transcript and a local ledger. Use when the user says \"$trial-model <model> <effort> for <stage>\", \"trial <model> on this\", or adds a trial sentence to a \"Plan #N\" or \"Handle #N\" kickoff, such as \"trial Gemini 4 Neon high for implementation\". Not for a council or multi-model review, one named second opinion on a change, a plain \"use model X for this subagent\" with no trial, a question comparing models, or a request worded \"plan and handle\" that names a candidate, which plan-and-handle runs. A `$trial-model` request, and a \"Plan #N\" or \"Handle #N\" kickoff or brief with its own trial sentence (for one stage or both), still use this skill."
 ---
 
 # Trial Model

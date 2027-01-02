@@ -1,8 +1,6 @@
 ---
 name: subscription-box-plan
-description: |
-  Plan subscription box businesses with curation, pricing, and fulfillment logistics.
-  TRIGGERS - Use when user needs help with subscription-box-plan related tasks.
+description: Plan subscription box businesses with curation, pricing, and fulfillment logistics. TRIGGERS - Use when user needs help with subscription-box-plan related tasks.
 category: Sales & Marketing
 version: 1.0
 ---

@@ -1,19 +1,6 @@
 ---
 name: top-keywords-in-my-category
-description: >
-  Lists the top trending search keywords for one Mercado Livre (Brasil) category
-  — the real Mercado Livre search-trends ranking of what shoppers look for — with
-  each keyword's rank and how many products compete for it. Use it when a seller
-  wants to know what people search in their niche, which terms to put in titles
-  and ads, or where demand is concentrated. Triggers include: "top keywords in my
-  category", "trending search terms", "what do people search for", "best keywords
-  for my listings", and the pt-BR equivalents "palavras-chave mais buscadas",
-  "termos em alta na categoria", "o que as pessoas pesquisam", "melhores
-  palavras-chave para meus anúncios". The keywords and ranks are real search-trend
-  data, not estimates. Mercado Livre (Brasil) only — Shopee has no search-demand
-  data, so a Shopee request cannot be answered here. For category market size and opportunity, use the
-  category-opportunity-index skill; for ranking the sellers in a category, use the
-  top-sellers-in-category skill.
+description: "Lists the top trending search keywords for one Mercado Livre (Brasil) category — the real Mercado Livre search-trends ranking of what shoppers look for — with each keyword's rank and how many products compete for it. Use it when a seller wants to know what people search in their niche, which terms to put in titles and ads, or where demand is concentrated. Triggers include: \"top keywords in my category\", \"trending search terms\", \"what do people search for\", \"best keywords for my listings\", and the pt-BR equivalents \"palavras-chave mais buscadas\", \"termos em alta na categoria\", \"o que as pessoas pesquisam\", \"melhores palavras-chave para meus anúncios\". The keywords and ranks are real search-trend data, not estimates. Mercado Livre (Brasil) only — Shopee has no search-demand data, so a Shopee request cannot be answered here. For category market size and opportunity, use the category-opportunity-index skill; for ranking the sellers in a category, use the top-sellers-in-category skill."
 ---
 
 # Top Keywords In My Category

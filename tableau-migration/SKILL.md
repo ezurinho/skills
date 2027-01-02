@@ -1,15 +1,6 @@
 ---
 name: tableau-migration
-description: >-
-  Migrate Tableau dashboards/workbooks into Hex by delegating the build to Hex's
-  in-product notebook agent. Use when someone wants to convert, port, rebuild, or
-  migrate Tableau content (.twb / .twbx, Tableau Cloud/Server views) into Hex —
-  this coding agent parses the workbook and writes a precise migration brief, then
-  Hex's notebook agent (which can see the live warehouse schema + workspace
-  context) builds a **generative app** on top of gated SQL cells, and this agent
-  verifies with a SQL-fidelity gate + a visual-QA loop. Triggers: "migrate Tableau
-  to Hex", "port my Tableau dashboards with the Hex agent", "convert a .twb",
-  "Tableau → Hex".
+description: "Migrate Tableau dashboards/workbooks into Hex by delegating the build to Hex's in-product notebook agent. Use when someone wants to convert, port, rebuild, or migrate Tableau content (.twb / .twbx, Tableau Cloud/Server views) into Hex — this coding agent parses the workbook and writes a precise migration brief, then Hex's notebook agent (which can see the live warehouse schema + workspace context) builds a **generative app** on top of gated SQL cells, and this agent verifies with a SQL-fidelity gate + a visual-QA loop. Triggers: \"migrate Tableau to Hex\", \"port my Tableau dashboards with the Hex agent\", \"convert a .twb\", \"Tableau → Hex\"."
 ---
 
 # Tableau → Hex Migration (generative-app build)

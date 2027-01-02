@@ -1,8 +1,6 @@
 ---
 name: solar-energy-assessment-report
-description: |
-  Assess homeowners, businesses and energy companies and write a defensible findings report as a solar PV engineer.
-  TRIGGERS - Use when a solar PV engineer needs a assessment & findings report for homeowners, businesses and energy companies in rooftops, solar farms and offices.
+description: Assess homeowners, businesses and energy companies and write a defensible findings report as a solar PV engineer. TRIGGERS - Use when a solar PV engineer needs a assessment & findings report for homeowners, businesses and energy companies in rooftops, solar farms and offices.
 category: Solar Energy
 license: MIT
 version: 1.0

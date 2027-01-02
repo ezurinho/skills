@@ -1,10 +1,6 @@
 ---
-name: upgrade-browser-sdk-v7
-description: >
-  Upgrade Datadog Browser SDK from v6 to v7. Use when encountering removed options like
-  betaEncodeCookieOptions, allowFallbackToLocalStorage, trackBfcacheViews, usePciIntake,
-  changed APIs like forwardErrorsToLogs, startDurationVital, stopDurationVital,
-  or when a project references datadoghq-browser-agent.com CDN with /v6/ paths.
+name: upgrade-v7
+description: Upgrade Datadog Browser SDK from v6 to v7. Use when encountering removed options like betaEncodeCookieOptions, allowFallbackToLocalStorage, trackBfcacheViews, usePciIntake, changed APIs like forwardErrorsToLogs, startDurationVital, stopDurationVital, or when a project references datadoghq-browser-agent.com CDN with /v6/ paths.
 metadata:
   version: "1.0.0"
   author: datadog-labs

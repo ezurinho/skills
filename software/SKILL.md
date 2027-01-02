@@ -1,7 +1,6 @@
 ---
 name: software
-description: |
-  Research software and APIs with MrScraper: how-to answers from official docs, what changed in a release, upgrade steps, and what a plan costs for the user's size. Use when the user asks how to set something up, what is new in a version, whether an upgrade breaks something, or which tool is cheaper.
+description: "Research software and APIs with MrScraper: how-to answers from official docs, what changed in a release, upgrade steps, and what a plan costs for the user's size. Use when the user asks how to set something up, what is new in a version, whether an upgrade breaks something, or which tool is cheaper."
 ---
 
 # Software Research with MrScraper

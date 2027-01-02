@@ -1,8 +1,6 @@
 ---
 name: sop-author
-description: Write or review a Standard Operating Procedure (SOP), safe system of work or work
-  instruction — scope, roles, step-by-step method with hazards and controls built in,
-  competency sign-off, document control. For a single job's hazards use task-analysis-author.
+description: Write or review a Standard Operating Procedure (SOP), safe system of work or work instruction — scope, roles, step-by-step method with hazards and controls built in, competency sign-off, document control. For a single job's hazards use task-analysis-author.
 ---
 
 # SOP Author (safe systems of work)

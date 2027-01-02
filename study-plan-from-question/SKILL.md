@@ -1,8 +1,6 @@
 ---
 name: study-plan-from-question
-description: >-
-  Drafts a study plan from a research question and constraints the user states.
-  Use when the user asks how to structure a study before data collection.
+description: Drafts a study plan from a research question and constraints the user states. Use when the user asks how to structure a study before data collection.
 license: Apache-2.0
 metadata:
   category: research-methods

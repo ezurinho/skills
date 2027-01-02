@@ -1,8 +1,6 @@
 ---
 name: sustainability-management-mentoring-training
-description: |
-  Train and mentor junior colleagues toward competent, safe sustainability manager practice.
-  TRIGGERS - Use when a sustainability manager needs a mentoring & training junior staff for businesses, investors and regulators in organisations across all sectors.
+description: Train and mentor junior colleagues toward competent, safe sustainability manager practice. TRIGGERS - Use when a sustainability manager needs a mentoring & training junior staff for businesses, investors and regulators in organisations across all sectors.
 category: Sustainability Management
 license: MIT
 version: 1.0

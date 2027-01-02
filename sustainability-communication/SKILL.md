@@ -1,8 +1,6 @@
 ---
 name: sustainability-communication
-description: |
-  Create sustainability communication strategies.
-  TRIGGERS - Use when user needs help with sustainability-communication related tasks.
+description: Create sustainability communication strategies. TRIGGERS - Use when user needs help with sustainability-communication related tasks.
 category: Sustainability
 version: 1.0
 ---

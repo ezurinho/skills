@@ -1,8 +1,6 @@
 ---
 name: sustainability-innovation-hub
-description: |
-  Design sustainability innovation hubs.
-  TRIGGERS - Use when user needs help with sustainability-innovation-hub related tasks.
+description: Design sustainability innovation hubs. TRIGGERS - Use when user needs help with sustainability-innovation-hub related tasks.
 category: Sustainability
 version: 1.0
 ---

@@ -1,5 +1,5 @@
 ---
-name: mc-explainer
+name: tenaxtime__claude-mc-shorts
 description: Makes finished Minecraft explainer Shorts (30-70 s, real gameplay, a narrator) end to end on the user's Mac or Windows PC. Picks a topic players want, checks every fact (and proves the numbers in the game), writes and proofreads the script, then stages, acts and films every scene in Minecraft by itself with the Scene Engine mod and Flashback, places the cameras, and cuts the Short with Minecraft-font captions, whip pans, the real HUD and game sound. Use whenever the user wants a Minecraft Short, an explainer, a "perfect way to", "rarest", "with nothing", trap or escape video, says "/mc-explainer", or asks for topic ideas, a script, a shot list or an edit for a Minecraft video, even if they don't say "skill".
 ---
 

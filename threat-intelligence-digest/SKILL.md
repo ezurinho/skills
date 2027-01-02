@@ -1,5 +1,5 @@
 ---
-name: SEC-059-threat-intelligence-digest
+name: threat-intelligence-digest
 description: "Generated Conversational skill for Cybersecurity. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

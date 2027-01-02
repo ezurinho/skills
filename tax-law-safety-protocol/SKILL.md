@@ -1,8 +1,6 @@
 ---
 name: tax-law-safety-protocol
-description: |
-  Work safely in a law firm and tax tribunals: a practical safety protocol for a tax solicitor and individuals, businesses and charities with tax questions.
-  TRIGGERS - Use when a tax solicitor needs a safety protocol for individuals, businesses and charities with tax questions in a law firm and tax tribunals.
+description: "Work safely in a law firm and tax tribunals: a practical safety protocol for a tax solicitor and individuals, businesses and charities with tax questions. TRIGGERS - Use when a tax solicitor needs a safety protocol for individuals, businesses and charities with tax questions in a law firm and tax tribunals."
 category: Tax Law
 license: MIT
 version: 1.0

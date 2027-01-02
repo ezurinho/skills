@@ -1,8 +1,6 @@
 ---
 name: time-study
-description: |
-  Conduct time studies for process efficiency analysis.
-  TRIGGERS - Use when user needs help with time-study related tasks.
+description: Conduct time studies for process efficiency analysis. TRIGGERS - Use when user needs help with time-study related tasks.
 category: Operations
 version: 1.0
 ---

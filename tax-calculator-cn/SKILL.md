@@ -1,6 +1,6 @@
 ---
 version: "2.0.0"
-name: Tax Calculator Cn
+name: tax-calculator-cn
 description: "Calculate Chinese income tax for salary, bonus, and deductions. Use when tracking tax, comparing offers, summarizing annual tax, budgeting income."
 author: BytesAgain
 homepage: https://bytesagain.com

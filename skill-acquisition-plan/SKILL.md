@@ -1,8 +1,6 @@
 ---
 name: skill-acquisition-plan
-description: |
-  Plan skill acquisition with practice.
-  TRIGGERS - Use when user needs help with skill-acquisition-plan related tasks.
+description: Plan skill acquisition with practice. TRIGGERS - Use when user needs help with skill-acquisition-plan related tasks.
 category: Personal Development
 version: 1.0
 ---

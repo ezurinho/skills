@@ -1,7 +1,6 @@
 ---
 name: task-flow
-description: >-
-  Use when the user asks to work on a task end to end — «возьми задачу», «доведи задачу до PR», "start the task", "continue the task" — or when `flow status` shows an open task. The `flow` CLI keeps the stages in order.
+description: Use when the user asks to work on a task end to end — «возьми задачу», «доведи задачу до PR», "start the task", "continue the task" — or when `flow status` shows an open task. The `flow` CLI keeps the stages in order.
 ---
 
 # Task-flow

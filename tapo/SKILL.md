@@ -1,5 +1,5 @@
 ---
-name: camera-provider-tapo
+name: tapo
 description: "TP-Link Tapo camera integration — RTSP streaming and ONVIF"
 version: 1.0.0
 

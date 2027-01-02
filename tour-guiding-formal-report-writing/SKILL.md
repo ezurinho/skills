@@ -1,8 +1,6 @@
 ---
 name: tour-guiding-formal-report-writing
-description: |
-  Write formal reports as a tour guide that stand up to scrutiny from any reader.
-  TRIGGERS - Use when a tour guide needs a formal report writing for tourists and tour operators in tourist sites, cities and attractions.
+description: Write formal reports as a tour guide that stand up to scrutiny from any reader. TRIGGERS - Use when a tour guide needs a formal report writing for tourists and tour operators in tourist sites, cities and attractions.
 category: Tour Guiding
 license: MIT
 version: 1.0

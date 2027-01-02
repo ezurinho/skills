@@ -1,15 +1,11 @@
 ---
 name: track-application-torlyai
 title: /track-application
-description: '引导用户跟踪已提交的法国申根签证申请 — 在哪查、每个状态什么
+description: "'引导用户跟踪已提交的法国申根签证申请 — 在哪查、每个状态什么 含义、何时担心、各阶段做什么。涵盖 TLScontact 追踪器、 France-Visas 门户状态和典型处理时间。当用户说\"跟踪我的申请\"、 \"这状态什么意思\"、\"什么时候有决定\"，或在 TLS 赴约后等待时使用。 (Schengen-master 技能)'"
 
-  含义、何时担心、各阶段做什么。涵盖 TLScontact 追踪器、
 
-  France-Visas 门户状态和典型处理时间。当用户说"跟踪我的申请"、
 
-  "这状态什么意思"、"什么时候有决定"，或在 TLS 赴约后等待时使用。
 
-  (Schengen-master 技能)'
 author: torlyai
 author_url: https://github.com/torlyai/Schengen-master/tree/main/skills/i18n/zh-CN/track-application
 license: MIT

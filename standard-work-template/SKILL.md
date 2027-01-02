@@ -1,8 +1,6 @@
 ---
 name: standard-work-template
-description: |
-  Create standard work templates for consistent execution.
-  TRIGGERS - Use when user needs help with standard-work-template related tasks.
+description: Create standard work templates for consistent execution. TRIGGERS - Use when user needs help with standard-work-template related tasks.
 category: Operations
 version: 1.0
 ---

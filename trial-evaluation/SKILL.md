@@ -1,15 +1,6 @@
 ---
 name: trial-evaluation
-description: >
-  How to decide whether a robot program works, or whether a change helped, without fooling
-  yourself: choose the trial budget before running, keep held-out trials out of development,
-  report success rates with Wilson intervals, compare program versions on the same trials with
-  a paired test, count unknowns and safety stops, and say what was not verified. Includes a
-  dependency-free script for intervals, paired comparisons and trial budgets. Use this skill
-  whenever someone asks how reliable a robot program, policy or skill is, whether version B is
-  better than A, how many trials to run, or when reporting robot results: "is it better now",
-  "it works 9 out of 10", "run the held-out seeds", "benchmark this", "compare the two
-  policies", "write up the results".
+description: "How to decide whether a robot program works, or whether a change helped, without fooling yourself: choose the trial budget before running, keep held-out trials out of development, report success rates with Wilson intervals, compare program versions on the same trials with a paired test, count unknowns and safety stops, and say what was not verified. Includes a dependency-free script for intervals, paired comparisons and trial budgets. Use this skill whenever someone asks how reliable a robot program, policy or skill is, whether version B is better than A, how many trials to run, or when reporting robot results: \"is it better now\", \"it works 9 out of 10\", \"run the held-out seeds\", \"benchmark this\", \"compare the two policies\", \"write up the results\"."
 ---
 
 # Trial Evaluation

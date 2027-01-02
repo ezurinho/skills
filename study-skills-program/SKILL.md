@@ -1,8 +1,6 @@
 ---
 name: study-skills-program
-description: |
-  Design study skills programs.
-  TRIGGERS - Use when user needs help with study-skills-program related tasks.
+description: Design study skills programs. TRIGGERS - Use when user needs help with study-skills-program related tasks.
 category: Education
 version: 1.0
 ---

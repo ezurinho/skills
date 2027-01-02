@@ -1,5 +1,5 @@
 ---
-name: deploy-service
+name: sqp2_clean
 description: Deploy a service to the staging environment via shell commands
 ---
 

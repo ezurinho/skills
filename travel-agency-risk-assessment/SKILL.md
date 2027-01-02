@@ -1,8 +1,6 @@
 ---
 name: travel-agency-risk-assessment
-description: |
-  Identify, score and control the risks in work for holidaymakers and business travellers in travel agencies and online.
-  TRIGGERS - Use when a travel consultant needs a risk assessment for holidaymakers and business travellers in travel agencies and online.
+description: Identify, score and control the risks in work for holidaymakers and business travellers in travel agencies and online. TRIGGERS - Use when a travel consultant needs a risk assessment for holidaymakers and business travellers in travel agencies and online.
 category: Travel Agency Practice
 license: MIT
 version: 1.0

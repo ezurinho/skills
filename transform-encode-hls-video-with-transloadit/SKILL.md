@@ -1,5 +1,5 @@
 ---
-name: transloadit-transform-encode-hls-video-with-transloadit
+name: transform-encode-hls-video-with-transloadit
 description: One-off HLS encoding (local video -> HLS renditions + playlist) using Transloadit via the `transloadit` CLI. Prefer builtin templates (`builtin/encode-hls-video@latest`) and download outputs locally via `-o`.
 ---
 

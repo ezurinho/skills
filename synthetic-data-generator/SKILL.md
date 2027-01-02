@@ -1,8 +1,6 @@
 ---
 name: synthetic-data-generator
-description: |
-  Generate synthetic data for AI training and testing.
-  TRIGGERS - Use when user needs help with synthetic-data-generator related tasks.
+description: Generate synthetic data for AI training and testing. TRIGGERS - Use when user needs help with synthetic-data-generator related tasks.
 category: AI & Automation
 version: 1.0
 ---

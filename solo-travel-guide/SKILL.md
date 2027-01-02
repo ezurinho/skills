@@ -1,8 +1,6 @@
 ---
 name: solo-travel-guide
-description: |
-  Write solo travel guides with safety and social tips.
-  TRIGGERS - Use when user needs help with solo-travel-guide related tasks.
+description: Write solo travel guides with safety and social tips. TRIGGERS - Use when user needs help with solo-travel-guide related tasks.
 category: Travel & Tourism
 version: 1.0
 ---

@@ -1,8 +1,6 @@
 ---
 name: speech-therapy-risk-assessment
-description: |
-  Identify, score and control the risks in work for children and adults with communication or swallowing difficulties in clinics, schools, hospital wards and homes.
-  TRIGGERS - Use when a speech and language therapist needs a risk assessment for children and adults with communication or swallowing difficulties in clinics, schools, hospital wards and homes.
+description: Identify, score and control the risks in work for children and adults with communication or swallowing difficulties in clinics, schools, hospital wards and homes. TRIGGERS - Use when a speech and language therapist needs a risk assessment for children and adults with communication or swallowing difficulties in clinics, schools, hospital wards and homes.
 category: Speech & Language Therapy
 license: MIT
 version: 1.0

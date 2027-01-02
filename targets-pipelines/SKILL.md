@@ -1,18 +1,6 @@
 ---
 name: targets-pipelines
-description: >
-  Use when writing, changing or debugging a targets pipeline beyond the basics:
-  branching, batching, custom target factories, refactoring without unwanted
-  rebuilds, targets that write files, and reading failures. Symptoms: multiple
-  similar targets, parameter sweeps, method comparisons, simulation studies;
-  "will this change rebuild everything?"; results that moved after a rename;
-  targets that don't rebuild after an edit (S7 method, pkg::fn(), an untracked
-  file) or all rebuild after a package version bump; tar_make() "succeeds" with
-  failed targets; old errors that keep reappearing. Covers: static branching
-  (tar_map/tar_combine), dynamic branching (pattern argument), hybrid patterns,
-  custom target factories, what triggers a rebuild, side effects and failures,
-  S7 and rebuilds, pipeline debugging. Does NOT cover: basic targets usage, HPC
-  deployment, package development workflows (see targetopia-packages.md).
+description: "Use when writing, changing or debugging a targets pipeline beyond the basics: branching, batching, custom target factories, refactoring without unwanted rebuilds, targets that write files, and reading failures. Symptoms: multiple similar targets, parameter sweeps, method comparisons, simulation studies; \"will this change rebuild everything?\"; results that moved after a rename; targets that don't rebuild after an edit (S7 method, pkg::fn(), an untracked file) or all rebuild after a package version bump; tar_make() \"succeeds\" with failed targets; old errors that keep reappearing. Covers: static branching (tar_map/tar_combine), dynamic branching (pattern argument), hybrid patterns, custom target factories, what triggers a rebuild, side effects and failures, S7 and rebuilds, pipeline debugging. Does NOT cover: basic targets usage, HPC deployment, package development workflows (see targetopia-packages.md)."
 compatibility: R>=4.3, targets>=1.9.0, tarchetypes>=0.12.0
 ---
 

@@ -1,5 +1,5 @@
 ---
-name: HEA-096-teleradiology-report-router
+name: teleradiology-report-router
 description: "Generated Generative skill for Healthcare. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

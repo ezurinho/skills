@@ -1,8 +1,6 @@
 ---
 name: tagline-generator
-description: |
-  Generate memorable taglines and slogans for brands and campaigns.
-  TRIGGERS - Use when user needs help with tagline-generator related tasks.
+description: Generate memorable taglines and slogans for brands and campaigns. TRIGGERS - Use when user needs help with tagline-generator related tasks.
 category: Content Creation
 version: 1.0
 ---

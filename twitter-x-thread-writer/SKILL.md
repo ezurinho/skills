@@ -1,5 +1,5 @@
 ---
-name: MAR-080-twitter-x-thread-writer
+name: twitter-x-thread-writer
 description: "Generated Transformative skill for Marketing. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

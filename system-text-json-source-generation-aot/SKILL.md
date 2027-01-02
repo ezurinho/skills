@@ -1,14 +1,7 @@
 ---
 name: system-text-json-source-generation-aot
 version: 10.0.0
-description: >-
-  Use when System.Text.Json runs under Native AOT or trimming (PublishAot / PublishTrimmed), or when
-  you want the faster, reflection-free serialization path — i.e. a JsonSerializerContext with
-  [JsonSerializable]. Reflection-based JsonSerializer compiles but THROWS at run time under AOT; the
-  source generator is the only supported path. Also covers configuring a context with
-  [JsonSourceGenerationOptions] and why naming policy is per-context, not per-model, so one type
-  serialized by two contexts can emit two different spellings, plus word-valued enums that must
-  remain trim/AOT-safe.
+description: Use when System.Text.Json runs under Native AOT or trimming (PublishAot / PublishTrimmed), or when you want the faster, reflection-free serialization path — i.e. a JsonSerializerContext with [JsonSerializable]. Reflection-based JsonSerializer compiles but THROWS at run time under AOT; the source generator is the only supported path. Also covers configuring a context with [JsonSourceGenerationOptions] and why naming policy is per-context, not per-model, so one type serialized by two contexts can emit two different spellings, plus word-valued enums that must remain trim/AOT-safe.
 ---
 
 # Source generation & Native AOT

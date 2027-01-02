@@ -1,8 +1,6 @@
 ---
 name: unmanned-traffic-management
-description: |
-  Design unmanned traffic management systems.
-  TRIGGERS - Use when user needs help with unmanned-traffic-management related tasks.
+description: Design unmanned traffic management systems. TRIGGERS - Use when user needs help with unmanned-traffic-management related tasks.
 category: Aviation
 version: 1.0
 ---

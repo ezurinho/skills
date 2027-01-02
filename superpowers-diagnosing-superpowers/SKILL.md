@@ -1,5 +1,5 @@
 ---
-name: diagnosing-superpowers
+name: superpowers-diagnosing-superpowers
 description: Use when a superpowers session went wrong and your human partner wants to know why — repeated work, ignored plans, stumbles, poor results, a skill that didn't fire, "it took too long", "why is it so
 category: Development & Code Tools
 source: superpowers

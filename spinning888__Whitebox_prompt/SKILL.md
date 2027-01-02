@@ -1,5 +1,5 @@
 ---
-name: whitebox-prompt-skill
+name: spinning888__Whitebox_prompt
 description: Use when writing or auditing model-neutral, shot-by-shot prompts from whitebox, clay, proxy, previs, Blender or Unreal reference videos, including shared prompts for fair video-generation comparisons.
 metadata:
   version: "3.1.0"

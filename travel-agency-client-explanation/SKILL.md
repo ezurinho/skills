@@ -1,8 +1,6 @@
 ---
 name: travel-agency-client-explanation
-description: |
-  Explain complex travel consultant matters to holidaymakers and business travellers in plain, honest language.
-  TRIGGERS - Use when a travel consultant needs a client explanation & communication guide for holidaymakers and business travellers in travel agencies and online.
+description: Explain complex travel consultant matters to holidaymakers and business travellers in plain, honest language. TRIGGERS - Use when a travel consultant needs a client explanation & communication guide for holidaymakers and business travellers in travel agencies and online.
 category: Travel Agency Practice
 license: MIT
 version: 1.0

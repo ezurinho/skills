@@ -1,5 +1,5 @@
 ---
-name: eval-printf
+name: toxic-eval-printf
 description: eval of printf-piped base64 decode
 ---
 

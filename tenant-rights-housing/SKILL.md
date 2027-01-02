@@ -1,7 +1,6 @@
 ---
 name: tenant-rights-housing
-description: >-
-  Tenant rights knowledge and actionable defense templates. Use when someone has a landlord refusing repairs, is facing eviction, wants to recover a security deposit, is dealing with mold/pests/habitability issues, or needs to understand their rights as a renter.
+description: Tenant rights knowledge and actionable defense templates. Use when someone has a landlord refusing repairs, is facing eviction, wants to recover a security deposit, is dealing with mold/pests/habitability issues, or needs to understand their rights as a renter.
 metadata:
   category: rights
   tagline: >-

@@ -1,8 +1,6 @@
 ---
 name: statement-of-work-writer
-description: |
-  Write statements of work for projects.
-  TRIGGERS - Use when user needs help with statement-of-work-writer related tasks.
+description: Write statements of work for projects. TRIGGERS - Use when user needs help with statement-of-work-writer related tasks.
 category: Consulting
 version: 1.0
 ---

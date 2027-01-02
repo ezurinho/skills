@@ -1,11 +1,7 @@
 ---
-name: humanizalo
+name: soyenriquerocha__humanizalo
 version: 1.0.0
-description: |
-  Detects and eliminates 40 AI writing tells across vocabulary, structure,
-  formatting, content inflation, and communication artifacts. Includes
-  personality injection, 6-dimension scoring, and a self-audit loop.
-  Use when editing or reviewing any text to make it sound unmistakably human.
+description: Detects and eliminates 40 AI writing tells across vocabulary, structure, formatting, content inflation, and communication artifacts. Includes personality injection, 6-dimension scoring, and a self-audit loop. Use when editing or reviewing any text to make it sound unmistakably human.
 allowed-tools:
   - Read
   - Write

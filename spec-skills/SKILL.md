@@ -1,13 +1,6 @@
 ---
 name: spec-skills
-description: >
-  A suite of four skills for creating, building, evaluating, and mapping technical
-  specifications. Use this skill whenever the user wants to define a spec, write a spec,
-  review a spec, validate a spec, find gaps in a spec, or understand what technical surfaces
-  a spec implies. Also triggers on phrases like "spec this out", "let's spec", "I need a spec
-  for", "check the spec", "what do I build next after the spec", or any variation of those.
-  This is the entry point — it reads the user's intent and routes to the correct sub-skill.
-  Never answer spec-related requests from memory; always load the relevant sub-skill file first.
+description: A suite of four skills for creating, building, evaluating, and mapping technical specifications. Use this skill whenever the user wants to define a spec, write a spec, review a spec, validate a spec, find gaps in a spec, or understand what technical surfaces a spec implies. Also triggers on phrases like "spec this out", "let's spec", "I need a spec for", "check the spec", "what do I build next after the spec", or any variation of those. This is the entry point — it reads the user's intent and routes to the correct sub-skill. Never answer spec-related requests from memory; always load the relevant sub-skill file first.
 ---
 
 # Spec Skills — Suite Router

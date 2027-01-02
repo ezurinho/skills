@@ -1,5 +1,5 @@
 ---
-name: peoples-post-generator
+name: talsraviv__peoples-post-generator
 description: Use when writing posts for any platform (LinkedIn, Substack, internal team shares, any social network) - whether starting from raw material like transcripts, screenshots, or voice memos, or just a vague idea that needs conversation to flesh out.
 ---
 

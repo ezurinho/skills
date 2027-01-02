@@ -1,7 +1,6 @@
 ---
 name: update-ai-dev-kit
-description: >-
-  Use when the user wants to update ai-dev-kit (rules, kit plugins, workflow dependencies) — «обнови скиллы», «обнови правила», «обнови кит», "update ai-dev-kit".
+description: Use when the user wants to update ai-dev-kit (rules, kit plugins, workflow dependencies) — «обнови скиллы», «обнови правила», «обнови кит», "update ai-dev-kit".
 ---
 
 # Update AI Dev Kit

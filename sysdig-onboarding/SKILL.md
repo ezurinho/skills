@@ -1,14 +1,6 @@
 ---
 name: sysdig-onboarding
-description: >
-  Interactive onboarding assistant for Sysdig Secure. Guides users through
-  connecting AWS, GCP and Azure cloud accounts, Kubernetes clusters
-  (including Windows nodes), and Linux hosts to Sysdig, plus serverless
-  workload scanning (AWS ECS/Fargate, AWS Lambda, GCP Cloud Run).
-  Presents security capabilities in plain language instead of jargon.
-  Supports guided (interview) and autonomous (all-at-once) modes. Generates
-  Terraform configurations for cloud accounts and Helm values for Kubernetes,
-  validates prerequisites, deploys, and verifies connectivity.
+description: Interactive onboarding assistant for Sysdig Secure. Guides users through connecting AWS, GCP and Azure cloud accounts, Kubernetes clusters (including Windows nodes), and Linux hosts to Sysdig, plus serverless workload scanning (AWS ECS/Fargate, AWS Lambda, GCP Cloud Run). Presents security capabilities in plain language instead of jargon. Supports guided (interview) and autonomous (all-at-once) modes. Generates Terraform configurations for cloud accounts and Helm values for Kubernetes, validates prerequisites, deploys, and verifies connectivity.
 allowed-tools:
   - Read
   - Glob

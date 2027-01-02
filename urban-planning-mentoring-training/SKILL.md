@@ -1,8 +1,6 @@
 ---
 name: urban-planning-mentoring-training
-description: |
-  Train and mentor junior colleagues toward competent, safe town planner practice.
-  TRIGGERS - Use when a town planner needs a mentoring & training junior staff for developers, councils and communities in planning departments and consultancy offices.
+description: Train and mentor junior colleagues toward competent, safe town planner practice. TRIGGERS - Use when a town planner needs a mentoring & training junior staff for developers, councils and communities in planning departments and consultancy offices.
 category: Urban Planning
 license: MIT
 version: 1.0

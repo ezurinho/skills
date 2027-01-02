@@ -1,8 +1,6 @@
 ---
 name: town-hall-planner
-description: |
-  Plan town hall events with presentations and interaction.
-  TRIGGERS - Use when user needs help with town-hall-planner related tasks.
+description: Plan town hall events with presentations and interaction. TRIGGERS - Use when user needs help with town-hall-planner related tasks.
 category: Operations
 version: 1.0
 ---

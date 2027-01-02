@@ -1,10 +1,6 @@
 ---
-name: unione
-description: >
-  Send transactional and marketing emails via UniOne Email API.
-  Manage email templates, validate email addresses, check delivery statistics,
-  manage suppression lists, configure webhooks, and handle domain settings.
-  UniOne delivers billions of emails annually with 99.88% deliverability.
+name: unione-api-skill
+description: Send transactional and marketing emails via UniOne Email API. Manage email templates, validate email addresses, check delivery statistics, manage suppression lists, configure webhooks, and handle domain settings. UniOne delivers billions of emails annually with 99.88% deliverability.
 metadata:
   openclaw:
     emoji: "📧"

@@ -1,8 +1,6 @@
 ---
 name: travel-agency-new-client-onboarding
-description: |
-  Onboard holidaymakers and business travellers smoothly into a travel consultant's service in travel agencies and online.
-  TRIGGERS - Use when a travel consultant needs a new client onboarding pack for holidaymakers and business travellers in travel agencies and online.
+description: Onboard holidaymakers and business travellers smoothly into a travel consultant's service in travel agencies and online. TRIGGERS - Use when a travel consultant needs a new client onboarding pack for holidaymakers and business travellers in travel agencies and online.
 category: Travel Agency Practice
 license: MIT
 version: 1.0

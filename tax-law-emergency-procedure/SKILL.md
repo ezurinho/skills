@@ -1,8 +1,6 @@
 ---
 name: tax-law-emergency-procedure
-description: |
-  Respond to emergencies in a law firm and tax tribunals calmly, in role and in the right order.
-  TRIGGERS - Use when a tax solicitor needs a emergency response procedure for individuals, businesses and charities with tax questions in a law firm and tax tribunals.
+description: Respond to emergencies in a law firm and tax tribunals calmly, in role and in the right order. TRIGGERS - Use when a tax solicitor needs a emergency response procedure for individuals, businesses and charities with tax questions in a law firm and tax tribunals.
 category: Tax Law
 license: MIT
 version: 1.0

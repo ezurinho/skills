@@ -1,15 +1,6 @@
 ---
 name: solo-startup
-description: >-
-  Use this skill when a solopreneur or solo startup founder needs to choose,
-  validate, or operate a business within one person's cash, time, and support
-  capacity, including bootstrapped services, products, and AI-assisted businesses.
-  Plan a solo app launch, find a first paying customer without an audience or ad
-  budget, assess a paid pilot or manual rescue, price plugin setup time per sale,
-  or decide whether to maintain a tiny app when users finish a one-time job.
-  Translate customer evidence into a bounded offer and a sustainable operating
-  decision. Do not use for an isolated customer interview, financial calculation,
-  growth analysis, or calendar triage; route those to the corresponding specialist.
+description: Use this skill when a solopreneur or solo startup founder needs to choose, validate, or operate a business within one person's cash, time, and support capacity, including bootstrapped services, products, and AI-assisted businesses. Plan a solo app launch, find a first paying customer without an audience or ad budget, assess a paid pilot or manual rescue, price plugin setup time per sale, or decide whether to maintain a tiny app when users finish a one-time job. Translate customer evidence into a bounded offer and a sustainable operating decision. Do not use for an isolated customer interview, financial calculation, growth analysis, or calendar triage; route those to the corresponding specialist.
 license: MIT
 ---
 

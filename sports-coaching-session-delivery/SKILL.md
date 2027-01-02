@@ -1,8 +1,6 @@
 ---
 name: sports-coaching-session-delivery
-description: |
-  Prepare for and deliver a professional session or appointment for athletes and teams from grassroots to elite in clubs, schools and performance centres.
-  TRIGGERS - Use when a sports coach needs a session delivery guide for athletes and teams from grassroots to elite in clubs, schools and performance centres.
+description: Prepare for and deliver a professional session or appointment for athletes and teams from grassroots to elite in clubs, schools and performance centres. TRIGGERS - Use when a sports coach needs a session delivery guide for athletes and teams from grassroots to elite in clubs, schools and performance centres.
 category: Sports Coaching
 license: MIT
 version: 1.0

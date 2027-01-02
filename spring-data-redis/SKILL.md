@@ -1,8 +1,6 @@
 ---
 name: spring-data-redis
-description: >
-  Use when implementing caching, session storage, rate limiting, or any Redis integration.
-  Covers cache-aside pattern, key naming, TTL strategy, and serialization config.
+description: Use when implementing caching, session storage, rate limiting, or any Redis integration. Covers cache-aside pattern, key naming, TTL strategy, and serialization config.
 ---
 
 # Spring Data Redis

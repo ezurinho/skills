@@ -1,8 +1,6 @@
 ---
 name: special-educational-needs-cost-estimate-quotes
-description: |
-  Build transparent, defensible cost estimates and quotes as a SEN coordinator and specialist teacher.
-  TRIGGERS - Use when a SEN coordinator and specialist teacher needs a cost estimates & quotes for children and young people with special educational needs, and their families in mainstream and specialist school settings.
+description: Build transparent, defensible cost estimates and quotes as a SEN coordinator and specialist teacher. TRIGGERS - Use when a SEN coordinator and specialist teacher needs a cost estimates & quotes for children and young people with special educational needs, and their families in mainstream and specialist school settings.
 category: Special Educational Needs
 license: MIT
 version: 1.0

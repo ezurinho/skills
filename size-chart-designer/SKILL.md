@@ -1,8 +1,6 @@
 ---
 name: size-chart-designer
-description: |
-  Design size charts with measurements and fit.
-  TRIGGERS - Use when user needs help with size-chart-designer related tasks.
+description: Design size charts with measurements and fit. TRIGGERS - Use when user needs help with size-chart-designer related tasks.
 category: Fashion & Retail
 version: 1.0
 ---

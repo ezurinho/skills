@@ -1,15 +1,10 @@
 ---
 name: speak-debug-bundle
-description: 'Collect diagnostic information for Speak API issues: auth verification,
-  audio format validation, session inspection, and network testing.
+description: "'Collect diagnostic information for Speak API issues: auth verification, audio format validation, session inspection, and network testing. Use when implementing debug bundle features, or troubleshooting Speak language learning integration issues. Trigger with phrases like \"speak debug bundle\", \"speak debug bundle\". '"
 
-  Use when implementing debug bundle features,
 
-  or troubleshooting Speak language learning integration issues.
 
-  Trigger with phrases like "speak debug bundle", "speak debug bundle".
 
-  '
 allowed-tools: Read, Write, Edit, Bash(npm:*), Bash(curl:*), Grep
 version: 1.14.0
 license: MIT

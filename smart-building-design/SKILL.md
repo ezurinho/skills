@@ -1,8 +1,6 @@
 ---
 name: smart-building-design
-description: |
-  Design smart building systems with IoT and automation.
-  TRIGGERS - Use when user needs help with smart-building-design related tasks.
+description: Design smart building systems with IoT and automation. TRIGGERS - Use when user needs help with smart-building-design related tasks.
 category: Architecture
 version: 1.0
 ---

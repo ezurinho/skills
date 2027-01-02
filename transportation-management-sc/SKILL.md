@@ -1,8 +1,6 @@
 ---
 name: transportation-management-sc
-description: |
-  Design transportation management.
-  TRIGGERS - Use when user needs help with transportation-management-sc related tasks.
+description: Design transportation management. TRIGGERS - Use when user needs help with transportation-management-sc related tasks.
 category: Supply Chain
 version: 1.0
 ---

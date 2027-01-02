@@ -1,14 +1,6 @@
 ---
 name: specification
-description: >
-  Handles all model specification decisions: variable selection, lag order, prior
-  hyperparameters, identification strategy, and sample period. Combines multiple
-  knowledge sources (literature, parametric knowledge, user expertise, knowledge base,
-  data-driven search) with economic logic checked at every step.
-  Use whenever the orchestrator reaches the specification stage, or when the user asks
-  "which variables should I include", "how many lags", "what prior", "how to identify
-  shocks", or any question about model design. Also triggers when specification
-  revisions are needed after failed sensibility checks.
+description: "Handles all model specification decisions: variable selection, lag order, prior hyperparameters, identification strategy, and sample period. Combines multiple knowledge sources (literature, parametric knowledge, user expertise, knowledge base, data-driven search) with economic logic checked at every step. Use whenever the orchestrator reaches the specification stage, or when the user asks \"which variables should I include\", \"how many lags\", \"what prior\", \"how to identify shocks\", or any question about model design. Also triggers when specification revisions are needed after failed sensibility checks."
 ---
 
 # Specification

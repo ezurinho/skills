@@ -1,8 +1,6 @@
 ---
 name: toil-reduction-plan
-description: |
-  Plan toil reduction initiatives.
-  TRIGGERS - Use when user needs help with toil-reduction-plan related tasks.
+description: Plan toil reduction initiatives. TRIGGERS - Use when user needs help with toil-reduction-plan related tasks.
 category: DevOps
 version: 1.0
 ---

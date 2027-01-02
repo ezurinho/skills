@@ -1,8 +1,6 @@
 ---
 name: tracing-implementation
-description: |
-  Implement distributed tracing systems.
-  TRIGGERS - Use when user needs help with tracing-implementation related tasks.
+description: Implement distributed tracing systems. TRIGGERS - Use when user needs help with tracing-implementation related tasks.
 category: Development
 version: 1.0
 ---

@@ -1,5 +1,5 @@
 ---
-name: bingx-spot-wallet
+name: spot-wallet
 description: Use when the user asks about BingX deposit or withdrawal history, network fees, limits, or deposit addresses. For a withdrawal request, help review the details; only the user submits it in the official console.
 ---
 

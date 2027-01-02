@@ -1,8 +1,6 @@
 ---
 name: social-work-tools-equipment-checklist
-description: |
-  Select, check and maintain the tools and equipment a social worker relies on.
-  TRIGGERS - Use when a social worker needs a tools & equipment checklist for children, adults and families needing support in local authority offices, homes and community settings.
+description: Select, check and maintain the tools and equipment a social worker relies on. TRIGGERS - Use when a social worker needs a tools & equipment checklist for children, adults and families needing support in local authority offices, homes and community settings.
 category: Social Work
 license: MIT
 version: 1.0

@@ -1,13 +1,6 @@
 ---
 name: test-oracle-generator
-description: >
-  Generates automated test oracles to verify correct software behavior. Creates assertion-based
-  oracles (expected values), property-based oracles (invariants), differential oracles (comparing
-  implementations), and metamorphic oracles (input transformations). Use when you need to generate
-  assertions for test cases, identify invariants that should always hold, compare new vs legacy
-  implementations, create metamorphic test relationships, validate function correctness, or improve
-  test coverage with better verification strategies. Supports Python (pytest, unittest, hypothesis)
-  and Java (JUnit, property testing).
+description: Generates automated test oracles to verify correct software behavior. Creates assertion-based oracles (expected values), property-based oracles (invariants), differential oracles (comparing implementations), and metamorphic oracles (input transformations). Use when you need to generate assertions for test cases, identify invariants that should always hold, compare new vs legacy implementations, create metamorphic test relationships, validate function correctness, or improve test coverage with better verification strategies. Supports Python (pytest, unittest, hypothesis) and Java (JUnit, property testing).
 ---
 
 # Test Oracle Generator

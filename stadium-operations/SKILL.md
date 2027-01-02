@@ -1,8 +1,6 @@
 ---
 name: stadium-operations
-description: |
-  Design stadium operations.
-  TRIGGERS - Use when user needs help with stadium-operations related tasks.
+description: Design stadium operations. TRIGGERS - Use when user needs help with stadium-operations related tasks.
 category: Sports Business
 version: 1.0
 ---

@@ -1,5 +1,5 @@
 ---
-name: mission-control
+name: tsu-mission-control
 description: Integrate with Mission Control dashboard to report task progress, publish documents to the Library, request approvals, and submit project requests. Use this skill whenever you start, complete, or fail a task, need human approval, want to publish research/reports/documentation, or need to submit a new project request. This skill provides the HTTP endpoints and event formats for communicating with the Mission Control backend.
 metadata:
   {

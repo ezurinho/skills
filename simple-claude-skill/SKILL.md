@@ -1,5 +1,5 @@
 ---
-name: code-formatter
+name: simple-claude-skill
 description: A simple example skill for demonstration purposes
 subagents:
   - name: reviewer

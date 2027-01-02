@@ -1,8 +1,6 @@
 ---
 name: special-educational-needs-professional-development
-description: |
-  Plan and evidence continuing professional development for a practising SEN coordinator and specialist teacher.
-  TRIGGERS - Use when a SEN coordinator and specialist teacher needs a continuing professional development plan for children and young people with special educational needs, and their families in mainstream and specialist school settings.
+description: Plan and evidence continuing professional development for a practising SEN coordinator and specialist teacher. TRIGGERS - Use when a SEN coordinator and specialist teacher needs a continuing professional development plan for children and young people with special educational needs, and their families in mainstream and specialist school settings.
 category: Special Educational Needs
 license: MIT
 version: 1.0

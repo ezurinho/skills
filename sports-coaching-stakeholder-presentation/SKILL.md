@@ -1,8 +1,6 @@
 ---
 name: sports-coaching-stakeholder-presentation
-description: |
-  Present sports coach findings and proposals to decision-makers and stakeholders.
-  TRIGGERS - Use when a sports coach needs a stakeholder presentation for athletes and teams from grassroots to elite in clubs, schools and performance centres.
+description: Present sports coach findings and proposals to decision-makers and stakeholders. TRIGGERS - Use when a sports coach needs a stakeholder presentation for athletes and teams from grassroots to elite in clubs, schools and performance centres.
 category: Sports Coaching
 license: MIT
 version: 1.0

@@ -1,5 +1,5 @@
 ---
-name: 状态模式
+name: state-pattern
 description: "对象状态变化时改变行为。在需要根据状态改变行为时使用。"
 license: MIT
 ---

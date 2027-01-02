@@ -1,8 +1,6 @@
 ---
 name: startup-marketing-plan
-description: |
-  Create startup marketing plans.
-  TRIGGERS - Use when user needs help with startup-marketing-plan related tasks.
+description: Create startup marketing plans. TRIGGERS - Use when user needs help with startup-marketing-plan related tasks.
 category: Startup
 version: 1.0
 ---

@@ -1,8 +1,6 @@
 ---
 name: sommelier-services-handover-briefing
-description: |
-  Hand over restaurant guests and hospitality businesses or active work to another professional without losing critical detail.
-  TRIGGERS - Use when a sommelier needs a handover briefing for restaurant guests and hospitality businesses in restaurants and wine merchants.
+description: Hand over restaurant guests and hospitality businesses or active work to another professional without losing critical detail. TRIGGERS - Use when a sommelier needs a handover briefing for restaurant guests and hospitality businesses in restaurants and wine merchants.
 category: Sommelier Services
 license: MIT
 version: 1.0

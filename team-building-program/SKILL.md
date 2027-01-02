@@ -1,8 +1,6 @@
 ---
 name: team-building-program
-description: |
-  Design team building programs.
-  TRIGGERS - Use when user needs help with team-building-program related tasks.
+description: Design team building programs. TRIGGERS - Use when user needs help with team-building-program related tasks.
 category: HR & People
 version: 1.0
 ---

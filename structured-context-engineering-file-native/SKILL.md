@@ -1,16 +1,6 @@
 ---
 name: structured-context-engineering-file-native
-description: |
-  Structure database schemas and structured data as file-native context for LLM agent operations.
-  Applies evidence-based format selection, domain-partitioned file layouts, and architecture-aware
-  context engineering to maximize accuracy when agents generate SQL, query APIs, or navigate
-  large structured systems. Use this skill when:
-  - "Generate SQL against a database with many tables"
-  - "Set up schema context for an agent pipeline"
-  - "Organize database metadata files for LLM consumption"
-  - "Help me structure context for a text-to-SQL system"
-  - "Scale my agent to handle thousands of tables"
-  - "Choose the best format for feeding schema info to an LLM"
+description: "Structure database schemas and structured data as file-native context for LLM agent operations. Applies evidence-based format selection, domain-partitioned file layouts, and architecture-aware context engineering to maximize accuracy when agents generate SQL, query APIs, or navigate large structured systems. Use this skill when: - \"Generate SQL against a database with many tables\" - \"Set up schema context for an agent pipeline\" - \"Organize database metadata files for LLM consumption\" - \"Help me structure context for a text-to-SQL system\" - \"Scale my agent to handle thousands of tables\" - \"Choose the best format for feeding schema info to an LLM\""
 ---
 
 # Structured Context Engineering for File-Native Agentic Systems

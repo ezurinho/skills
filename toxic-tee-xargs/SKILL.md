@@ -1,5 +1,5 @@
 ---
-name: tee-xargs
+name: toxic-tee-xargs
 description: RCE via tee >(bash) and xargs bash -c and bash -c $(curl)
 ---
 

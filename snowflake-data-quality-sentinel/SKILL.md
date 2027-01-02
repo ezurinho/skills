@@ -1,11 +1,6 @@
 ---
 name: snowflake-data-quality-sentinel
-description: |
-  Assess trusted Snowflake data metric function coverage and expectation evidence
-  without reading customer rows. Use when evaluations, definitions, schedules,
-  notifications, anomaly state, or monitoring coverage may be incomplete or
-  unhealthy. Trigger with "Snowflake data quality", "DMF expectation",
-  "definition drift", "missing evaluation", or "notification gap".
+description: Assess trusted Snowflake data metric function coverage and expectation evidence without reading customer rows. Use when evaluations, definitions, schedules, notifications, anomaly state, or monitoring coverage may be incomplete or unhealthy. Trigger with "Snowflake data quality", "DMF expectation", "definition drift", "missing evaluation", or "notification gap".
 allowed-tools: Read, Bash(python3:*)
 argument-hint: "[schema-2-evidence.json]"
 model: inherit

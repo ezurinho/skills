@@ -1,16 +1,11 @@
 ---
 name: speak-local-dev-loop
-description: 'Configure Speak local development with mocked tutors and audio testing.
+description: "'Configure Speak local development with mocked tutors and audio testing. Use when setting up a development environment, configuring test workflows, or building language learning features locally. Trigger with phrases like \"speak dev setup\", \"speak local development\", \"speak dev environment\", \"develop with speak\". '"
 
-  Use when setting up a development environment, configuring test workflows,
 
-  or building language learning features locally.
 
-  Trigger with phrases like "speak dev setup", "speak local development",
 
-  "speak dev environment", "develop with speak".
 
-  '
 allowed-tools: Read, Write, Edit, Bash(npm:*), Bash(pnpm:*), Grep
 version: 1.14.0
 license: MIT

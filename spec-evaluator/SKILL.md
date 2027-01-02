@@ -1,13 +1,6 @@
 ---
 name: spec-evaluator
-description: >
-  Activates when a completed spec document is present and needs to be reviewed for correctness,
-  consistency, and completeness. Triggers on: phrases like "evaluate the spec", "review the spec",
-  "check the spec", "validate the spec", "find gaps in the spec", "is the spec complete", or
-  whenever spec-builder emits its recommendation to run spec-evaluator. Also auto-triggers when
-  a spec contains [DEFERRED] placeholders. Run this skill after spec-builder produces a document
-  and before spec-stack-mapper. If gaps are found, this skill re-engages spec-interrogator
-  with a targeted gap list — do not attempt to fill gaps by assumption.
+description: "Activates when a completed spec document is present and needs to be reviewed for correctness, consistency, and completeness. Triggers on: phrases like \"evaluate the spec\", \"review the spec\", \"check the spec\", \"validate the spec\", \"find gaps in the spec\", \"is the spec complete\", or whenever spec-builder emits its recommendation to run spec-evaluator. Also auto-triggers when a spec contains [DEFERRED] placeholders. Run this skill after spec-builder produces a document and before spec-stack-mapper. If gaps are found, this skill re-engages spec-interrogator with a targeted gap list — do not attempt to fill gaps by assumption."
 ---
 
 # Spec Evaluator

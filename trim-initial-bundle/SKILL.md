@@ -1,19 +1,6 @@
 ---
 name: trim-initial-bundle
-description: >-
-  Find and defer vendor libraries that ship in a React + Vite app's initial
-  JavaScript load but are only needed behind lazy routes/components — shrinking
-  first-load size, LCP, and TTI. Works by inspecting the *built* `dist`, never
-  assumptions. Use this whenever the user wants to reduce / shrink / trim bundle
-  or initial-load / first-load size, speed up first load / LCP / TTI / Lighthouse
-  on a Vite app, asks why a specific library is in the main / entry / index chunk,
-  wants to lazy-load or defer a heavy dependency (charts like recharts/chart.js,
-  rich-text or code editors like monaco/codemirror, command palettes like cmdk,
-  form libraries like react-hook-form, terminals like xterm, PDF/markdown/syntax
-  renderers, map or diagram libs), or wants to analyze what's bloating a Vite
-  build. Reach for it even when the user only says "the app loads slowly" or "our
-  JS bundle is too big" and the project uses Vite — the analysis is cheap and
-  reliably finds deferrable weight. Vite/Rollup/Rolldown only (not Webpack/Next).
+description: Find and defer vendor libraries that ship in a React + Vite app's initial JavaScript load but are only needed behind lazy routes/components — shrinking first-load size, LCP, and TTI. Works by inspecting the *built* `dist`, never assumptions. Use this whenever the user wants to reduce / shrink / trim bundle or initial-load / first-load size, speed up first load / LCP / TTI / Lighthouse on a Vite app, asks why a specific library is in the main / entry / index chunk, wants to lazy-load or defer a heavy dependency (charts like recharts/chart.js, rich-text or code editors like monaco/codemirror, command palettes like cmdk, form libraries like react-hook-form, terminals like xterm, PDF/markdown/syntax renderers, map or diagram libs), or wants to analyze what's bloating a Vite build. Reach for it even when the user only says "the app loads slowly" or "our JS bundle is too big" and the project uses Vite — the analysis is cheap and reliably finds deferrable weight. Vite/Rollup/Rolldown only (not Webpack/Next).
 allowed-tools: Bash, Read, Edit, Write, Grep, Glob, WebFetch
 ---
 

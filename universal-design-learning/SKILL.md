@@ -1,8 +1,6 @@
 ---
 name: universal-design-learning
-description: |
-  Apply universal design for learning principles.
-  TRIGGERS - Use when user needs help with universal-design-learning related tasks.
+description: Apply universal design for learning principles. TRIGGERS - Use when user needs help with universal-design-learning related tasks.
 category: Education
 version: 1.0
 ---

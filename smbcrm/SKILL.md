@@ -1,10 +1,6 @@
 ---
-name: smbcrm-advanced-tools
-description: >
-  Use when helping SMBcrm customers with Private Integration Tokens,
-  REST API v2, workflows, custom webhooks, MCP, or Agent Studio API.
-  Use for API troubleshooting, automation design, data sync, AI assistant setup,
-  or any task involving https://services.smbcrm.com endpoints.
+name: smbcrm
+description: Use when helping SMBcrm customers with Private Integration Tokens, REST API v2, workflows, custom webhooks, MCP, or Agent Studio API. Use for API troubleshooting, automation design, data sync, AI assistant setup, or any task involving https://services.smbcrm.com endpoints.
 ---
 
 # SMBcrm Advanced Tools

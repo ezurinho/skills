@@ -1,5 +1,5 @@
 ---
-name: tyc-spend-analysis
+name: spend-analysis
 description: 采购支出分析 — 品类 / 供应商支出分布 + 供应商整合机会 + 价格基准，年度采购战略必备
 category: supply
 version: 1.0

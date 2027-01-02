@@ -1,16 +1,6 @@
 ---
 name: towards-science-collective-ai
-description: >
-  Design, evaluate, and optimize LLM multi-agent systems using the Collaboration Gain (Gamma)
-  framework. Replaces trial-and-error MAS design with rigorous factor attribution so you know
-  whether agents are truly collaborating or just burning tokens.
-  Trigger phrases:
-  - "Design a multi-agent system for..."
-  - "Are my agents actually collaborating or just wasting tokens?"
-  - "Evaluate collaboration gain of this agent swarm"
-  - "Optimize my multi-agent architecture"
-  - "Set up a scientific MAS benchmark"
-  - "Attribute which factors drive my multi-agent performance"
+description: "Design, evaluate, and optimize LLM multi-agent systems using the Collaboration Gain (Gamma) framework. Replaces trial-and-error MAS design with rigorous factor attribution so you know whether agents are truly collaborating or just burning tokens. Trigger phrases: - \"Design a multi-agent system for...\" - \"Are my agents actually collaborating or just wasting tokens?\" - \"Evaluate collaboration gain of this agent swarm\" - \"Optimize my multi-agent architecture\" - \"Set up a scientific MAS benchmark\" - \"Attribute which factors drive my multi-agent performance\""
 ---
 
 # Towards a Science of Collective AI

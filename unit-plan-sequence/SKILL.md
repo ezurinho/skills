@@ -1,8 +1,6 @@
 ---
 name: unit-plan-sequence
-description: >-
-  Sequences a unit plan from objectives and activities the user lists. Use when
-  the user asks for a unit schedule.
+description: Sequences a unit plan from objectives and activities the user lists. Use when the user asks for a unit schedule.
 license: Apache-2.0
 metadata:
   category: curriculum

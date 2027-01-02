@@ -1,5 +1,5 @@
 ---
-name: EDU-022-simulation-exercise-builder
+name: simulation-exercise-builder
 description: "Generated Analytical skill for Education. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

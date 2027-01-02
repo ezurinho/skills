@@ -1,18 +1,6 @@
 ---
 name: subcategory-market-gap-audit
-description: |
-  Build a subcategory-level Amazon growth / keyword-targeting audit for ONE account
-  and deliver it as a formatted Google Sheet. Use when the user asks to "run a
-  subcategory audit", "market gap audit", "keyword targeting audit by subcategory",
-  "build a growth audit for <account/prospect>", "where are the sales coming from and
-  where is the whitespace", "categorize the account and show market cap / share / gap
-  per subcategory", or wants an onboarding pitch deck of "you earn this today, here's
-  the headroom". Produces: README + Summary scorecard + one tab per subcategory, each
-  with market cap, our sales & source (paid vs organic), spend & returns
-  (CTR/CVR/ACoS), share, the search-query gap, competitor top-3 & whether we target
-  them, and suggestions. Read-only analysis; never writes to the ad account. NOT for
-  single-metric lookups (query directly) or campaign execution (use ppc-manager /
-  amazon-ads-os).
+description: "Build a subcategory-level Amazon growth / keyword-targeting audit for ONE account and deliver it as a formatted Google Sheet. Use when the user asks to \"run a subcategory audit\", \"market gap audit\", \"keyword targeting audit by subcategory\", \"build a growth audit for <account/prospect>\", \"where are the sales coming from and where is the whitespace\", \"categorize the account and show market cap / share / gap per subcategory\", or wants an onboarding pitch deck of \"you earn this today, here's the headroom\". Produces: README + Summary scorecard + one tab per subcategory, each with market cap, our sales & source (paid vs organic), spend & returns (CTR/CVR/ACoS), share, the search-query gap, competitor top-3 & whether we target them, and suggestions. Read-only analysis; never writes to the ad account. NOT for single-metric lookups (query directly) or campaign execution (use ppc-manager / amazon-ads-os)."
 ---
 
 # Subcategory Market-Gap Growth Audit

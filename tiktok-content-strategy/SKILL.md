@@ -1,8 +1,6 @@
 ---
 name: tiktok-content-strategy
-description: |
-  Design TikTok content strategies.
-  TRIGGERS - Use when user needs help with tiktok-content-strategy related tasks.
+description: Design TikTok content strategies. TRIGGERS - Use when user needs help with tiktok-content-strategy related tasks.
 category: Content Creation
 version: 1.0
 ---

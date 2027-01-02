@@ -1,8 +1,6 @@
 ---
 name: telecom-sales-training
-description: |
-  Design telecom sales training programs.
-  TRIGGERS - Use when user needs help with telecom-sales-training related tasks.
+description: Design telecom sales training programs. TRIGGERS - Use when user needs help with telecom-sales-training related tasks.
 category: Telecom
 version: 1.0
 ---

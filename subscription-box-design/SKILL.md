@@ -1,8 +1,6 @@
 ---
 name: subscription-box-design
-description: |
-  Design subscription box businesses.
-  TRIGGERS - Use when user needs help with subscription-box-design related tasks.
+description: Design subscription box businesses. TRIGGERS - Use when user needs help with subscription-box-design related tasks.
 category: Ecommerce
 version: 1.0
 ---

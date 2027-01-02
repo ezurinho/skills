@@ -1,12 +1,6 @@
 ---
 name: stable-release-analyze
-description: >-
-  Analyzes an Ansible collection's two most recent stable-X branches
-  (latest and latest-1) to determine pending releases and calculate
-  appropriate SemVer versions. Older stable branches are skipped.
-  Checks for unreleased commits, analyzes changelog fragments, and
-  recommends next version. Use when asked to check which collections
-  need releases or what version to release.
+description: Analyzes an Ansible collection's two most recent stable-X branches (latest and latest-1) to determine pending releases and calculate appropriate SemVer versions. Older stable branches are skipped. Checks for unreleased commits, analyzes changelog fragments, and recommends next version. Use when asked to check which collections need releases or what version to release.
 user-invocable: false
 ---
 

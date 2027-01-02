@@ -1,8 +1,6 @@
 ---
 name: tour-guiding-risk-assessment
-description: |
-  Identify, score and control the risks in work for tourists and tour operators in tourist sites, cities and attractions.
-  TRIGGERS - Use when a tour guide needs a risk assessment for tourists and tour operators in tourist sites, cities and attractions.
+description: Identify, score and control the risks in work for tourists and tour operators in tourist sites, cities and attractions. TRIGGERS - Use when a tour guide needs a risk assessment for tourists and tour operators in tourist sites, cities and attractions.
 category: Tour Guiding
 license: MIT
 version: 1.0

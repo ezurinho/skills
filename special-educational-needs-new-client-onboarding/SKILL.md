@@ -1,8 +1,6 @@
 ---
 name: special-educational-needs-new-client-onboarding
-description: |
-  Onboard children and young people with special educational needs, and their families smoothly into a SEN coordinator and specialist teacher's service in mainstream and specialist school settings.
-  TRIGGERS - Use when a SEN coordinator and specialist teacher needs a new client onboarding pack for children and young people with special educational needs, and their families in mainstream and specialist school settings.
+description: Onboard children and young people with special educational needs, and their families smoothly into a SEN coordinator and specialist teacher's service in mainstream and specialist school settings. TRIGGERS - Use when a SEN coordinator and specialist teacher needs a new client onboarding pack for children and young people with special educational needs, and their families in mainstream and specialist school settings.
 category: Special Educational Needs
 license: MIT
 version: 1.0

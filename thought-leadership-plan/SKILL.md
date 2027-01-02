@@ -1,8 +1,6 @@
 ---
 name: thought-leadership-plan
-description: |
-  Design thought leadership content programs.
-  TRIGGERS - Use when user needs help with thought-leadership-plan related tasks.
+description: Design thought leadership content programs. TRIGGERS - Use when user needs help with thought-leadership-plan related tasks.
 category: Content Creation
 version: 1.0
 ---

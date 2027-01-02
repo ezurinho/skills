@@ -1,8 +1,6 @@
 ---
 name: sustainability-report-env
-description: |
-  Write environmental sustainability reports.
-  TRIGGERS - Use when user needs help with sustainability-report-env related tasks.
+description: Write environmental sustainability reports. TRIGGERS - Use when user needs help with sustainability-report-env related tasks.
 category: Environmental
 version: 1.0
 ---

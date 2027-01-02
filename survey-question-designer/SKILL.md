@@ -1,5 +1,5 @@
 ---
-name: MAR-043-survey-question-designer
+name: survey-question-designer
 description: "Generated Agentic skill for Marketing. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

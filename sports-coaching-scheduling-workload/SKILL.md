@@ -1,8 +1,6 @@
 ---
 name: sports-coaching-scheduling-workload
-description: |
-  Plan schedules, caseloads and turnaround times for a sports coach in clubs, schools and performance centres.
-  TRIGGERS - Use when a sports coach needs a scheduling & workload management for athletes and teams from grassroots to elite in clubs, schools and performance centres.
+description: Plan schedules, caseloads and turnaround times for a sports coach in clubs, schools and performance centres. TRIGGERS - Use when a sports coach needs a scheduling & workload management for athletes and teams from grassroots to elite in clubs, schools and performance centres.
 category: Sports Coaching
 license: MIT
 version: 1.0

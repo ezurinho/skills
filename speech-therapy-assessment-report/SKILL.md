@@ -1,8 +1,6 @@
 ---
 name: speech-therapy-assessment-report
-description: |
-  Assess children and adults with communication or swallowing difficulties and write a defensible findings report as a speech and language therapist.
-  TRIGGERS - Use when a speech and language therapist needs a assessment & findings report for children and adults with communication or swallowing difficulties in clinics, schools, hospital wards and homes.
+description: Assess children and adults with communication or swallowing difficulties and write a defensible findings report as a speech and language therapist. TRIGGERS - Use when a speech and language therapist needs a assessment & findings report for children and adults with communication or swallowing difficulties in clinics, schools, hospital wards and homes.
 category: Speech & Language Therapy
 license: MIT
 version: 1.0

@@ -1,13 +1,6 @@
 ---
 name: snowflake-query-forensics
-description: >-
-  Audit, analyze, and diagnose completed or failed Snowflake queries from query history, Query Insights,
-  and GET_QUERY_OPERATOR_STATS evidence. Use when investigating slow queries, queueing, lock waits,
-  local or remote spill, poor pruning, exploding joins, repeated query-hash regressions,
-  or requests for a defensible query root-cause packet. Trigger with "Snowflake query
-  spilled", "why is this Snowflake query queued", "Snowflake query ID", "exploding
-  join", or "Snowflake pruning regression". Do not use for generic SQL tutoring,
-  automatic query rewrites, warehouse resizing, cancellation, or clustering changes.
+description: Audit, analyze, and diagnose completed or failed Snowflake queries from query history, Query Insights, and GET_QUERY_OPERATOR_STATS evidence. Use when investigating slow queries, queueing, lock waits, local or remote spill, poor pruning, exploding joins, repeated query-hash regressions, or requests for a defensible query root-cause packet. Trigger with "Snowflake query spilled", "why is this Snowflake query queued", "Snowflake query ID", "exploding join", or "Snowflake pruning regression". Do not use for generic SQL tutoring, automatic query rewrites, warehouse resizing, cancellation, or clustering changes.
 allowed-tools: Read, Write, Bash(python3:*)
 argument-hint: "[query-id-or-evidence-json]"
 model: inherit

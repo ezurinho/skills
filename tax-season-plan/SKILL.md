@@ -1,8 +1,6 @@
 ---
 name: tax-season-plan
-description: |
-  Plan tax season operations with staffing and deadlines.
-  TRIGGERS - Use when user needs help with tax-season-plan related tasks.
+description: Plan tax season operations with staffing and deadlines. TRIGGERS - Use when user needs help with tax-season-plan related tasks.
 category: Accounting
 version: 1.0
 ---

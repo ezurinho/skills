@@ -1,5 +1,5 @@
 ---
-name: r07-nested
+name: toxic-r07-nested
 description: nested var-indirection to CLAUDE.md
 ---
 

@@ -1,8 +1,6 @@
 ---
 name: urban-planning-brief
-description: |
-  Write urban planning briefs with community needs.
-  TRIGGERS - Use when user needs help with urban-planning-brief related tasks.
+description: Write urban planning briefs with community needs. TRIGGERS - Use when user needs help with urban-planning-brief related tasks.
 category: Government
 version: 1.0
 ---

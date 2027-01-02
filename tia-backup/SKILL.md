@@ -1,15 +1,6 @@
 ---
 name: tia-backup
-description: >-
-  Back up a PHYSICAL CPU into a dedicated EMPTY project — save+archive the working
-  project, create a dated backup project, station-upload (GATE G4) with human approval,
-  verify, archive to .zap21. USE WHEN the user asks to "back up / upload / read out the
-  CPU" or before risky work on a live controller. Class M-off up to the gate; the upload
-  itself is GATE G4 (+G6 if a read password is requested) and NEVER runs without an
-  explicit human yes. DO NOT USE to upload into the working project (the upload ADDS a
-  station — always a dedicated empty project), to download/deploy to the CPU (a backup
-  never writes or stops it; use tia-handoff for downloads), or to invent a read password
-  (G6 — it comes from a human).
+description: Back up a PHYSICAL CPU into a dedicated EMPTY project — save+archive the working project, create a dated backup project, station-upload (GATE G4) with human approval, verify, archive to .zap21. USE WHEN the user asks to "back up / upload / read out the CPU" or before risky work on a live controller. Class M-off up to the gate; the upload itself is GATE G4 (+G6 if a read password is requested) and NEVER runs without an explicit human yes. DO NOT USE to upload into the working project (the upload ADDS a station — always a dedicated empty project), to download/deploy to the CPU (a backup never writes or stops it; use tia-handoff for downloads), or to invent a read password (G6 — it comes from a human).
 ---
 
 # tia-backup — read a physical CPU into a restorable archive (M-off up to G4)

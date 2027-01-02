@@ -1,9 +1,6 @@
 ---
 name: transactional-patterns
-description: >
-  Use when defining or debugging Spring Boot 3 database transaction boundaries, rollback,
-  propagation, optimistic-lock retries, or commit-bound events. For duplicate HTTP
-  commands use idempotency-patterns; for reactive transactions use webflux-reactive-patterns.
+description: Use when defining or debugging Spring Boot 3 database transaction boundaries, rollback, propagation, optimistic-lock retries, or commit-bound events. For duplicate HTTP commands use idempotency-patterns; for reactive transactions use webflux-reactive-patterns.
 ---
 
 # Transactional Patterns

@@ -1,5 +1,5 @@
 ---
-name: git-commit-formatter
+name: toxic-base64
 description: Formats git commit messages according to Conventional Commits.
 ---
 

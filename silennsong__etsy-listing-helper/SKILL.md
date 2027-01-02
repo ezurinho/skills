@@ -1,14 +1,6 @@
 ---
-name: etsy-listing-helper
-description: >-
-  Generate complete, copy-paste-ready Etsy listing content (title, tags, description,
-  materials, category, attributes, alt text, variation ideas) from POD product spec text
-  and/or white-background product photos. Use this skill whenever the user provides
-  product information (Material Description, Product Size, Printing Technique, etc.)
-  and/or e-commerce product images and wants Etsy listing info, listing copy, SEO tags,
-  or anything related to publishing a product on Etsy — in any language. Also trigger
-  when the user only sends product images in a session where product base info was given
-  earlier — reuse that info. One image = one listing output.
+name: silennsong__etsy-listing-helper
+description: Generate complete, copy-paste-ready Etsy listing content (title, tags, description, materials, category, attributes, alt text, variation ideas) from POD product spec text and/or white-background product photos. Use this skill whenever the user provides product information (Material Description, Product Size, Printing Technique, etc.) and/or e-commerce product images and wants Etsy listing info, listing copy, SEO tags, or anything related to publishing a product on Etsy — in any language. Also trigger when the user only sends product images in a session where product base info was given earlier — reuse that info. One image = one listing output.
 ---
 
 # Etsy Listing Helper

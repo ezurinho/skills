@@ -1,5 +1,5 @@
 ---
-name: "texas-civil-litigation"
+name: texas-civil-litigation-elijah-stone
 description: "Answers Texas state-court civil procedure and evidence questions from the bundled Texas Rules of Civil Procedure and Rules of Evidence, and drafts Plaintiff's Original Petitions and health-care-liability petitions with a pre-suit checklist. Use for any TRCP or Texas evidence question, or pleading, discovery, trial or motion practice in a Texas state court, including medical-malpractice suits under CPRC chapter 74, even when the rulebook is not named. Texas state court only; for federal court in Texas, use texas-federal-civil-litigation."
 license: "cc-by-4.0"
 metadata:

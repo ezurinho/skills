@@ -1,7 +1,6 @@
 ---
 name: think-like-shadcn
-description: >-
-  Apply shadcn's approach to distributing and designing code: ship open code the consumer owns rather than a closed dependency, give great defaults with an escape hatch that goes all the way to zero, push variance into the install step instead of the shared source, treat error messages and schemas as an agent-facing API, and never move a reader against their intent. Use this when designing a component API or design system, deciding library versus copy-in, building a CLI or registry, versioning without breaking anyone, writing for agent consumers, or building chat and streaming interfaces. Reach for it on any distribution, developer experience, or component-architecture decision.
+description: "Apply shadcn's approach to distributing and designing code: ship open code the consumer owns rather than a closed dependency, give great defaults with an escape hatch that goes all the way to zero, push variance into the install step instead of the shared source, treat error messages and schemas as an agent-facing API, and never move a reader against their intent. Use this when designing a component API or design system, deciding library versus copy-in, building a CLI or registry, versioning without breaking anyone, writing for agent consumers, or building chat and streaming interfaces. Reach for it on any distribution, developer experience, or component-architecture decision."
 ---
 
 # Think like shadcn

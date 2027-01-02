@@ -1,8 +1,6 @@
 ---
 name: transformation-roadmap
-description: |
-  Design business transformation roadmaps.
-  TRIGGERS - Use when user needs help with transformation-roadmap related tasks.
+description: Design business transformation roadmaps. TRIGGERS - Use when user needs help with transformation-roadmap related tasks.
 category: Consulting
 version: 1.0
 ---

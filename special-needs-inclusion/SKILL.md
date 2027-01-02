@@ -1,8 +1,6 @@
 ---
 name: special-needs-inclusion
-description: |
-  Guide special needs inclusion in childcare.
-  TRIGGERS - Use when user needs help with special-needs-inclusion related tasks.
+description: Guide special needs inclusion in childcare. TRIGGERS - Use when user needs help with special-needs-inclusion related tasks.
 category: Childcare
 version: 1.0
 ---

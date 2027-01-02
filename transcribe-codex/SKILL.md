@@ -1,5 +1,5 @@
 ---
-name: transcribe
+name: transcribe-codex
 description: Scan Google Drive My Drive/Useful/Research/Recordings for untranscribed audio files, transcribe them verbatim using the OpenAI whisper API, format as a labelled dialogue, and upload the resulting .md files back to the same Drive folder.
 ---
 

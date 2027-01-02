@@ -1,11 +1,7 @@
 ---
 name: system-commandline-beta-to-ga-migration
 version: 2.0.0
-description: >-
-  Use when migrating a .NET CLI from System.CommandLine 2.0.0-beta (beta1–beta4) to the GA / 3.x
-  API, or when you see removed beta symbols (SetHandler, AddOption, AddCommand, AddGlobalOption,
-  BinderBase<T>, IConsole, HelpBuilder, getDefaultValue:, IsRequired, ExistingOnly). beta4 → GA was a
-  breaking redesign of the invocation and binding stack: beta code does NOT compile against GA.
+description: "Use when migrating a .NET CLI from System.CommandLine 2.0.0-beta (beta1–beta4) to the GA / 3.x API, or when you see removed beta symbols (SetHandler, AddOption, AddCommand, AddGlobalOption, BinderBase<T>, IConsole, HelpBuilder, getDefaultValue:, IsRequired, ExistingOnly). beta4 → GA was a breaking redesign of the invocation and binding stack: beta code does NOT compile against GA."
 ---
 
 # System.CommandLine: 2.0.0-beta → GA / 3.x migration

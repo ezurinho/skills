@@ -1,8 +1,6 @@
 ---
 name: space-layout-plan
-description: |
-  Plan space layouts with furniture placement.
-  TRIGGERS - Use when user needs help with space-layout-plan related tasks.
+description: Plan space layouts with furniture placement. TRIGGERS - Use when user needs help with space-layout-plan related tasks.
 category: Interior Design
 version: 1.0
 ---

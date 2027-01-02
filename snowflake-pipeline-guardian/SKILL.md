@@ -1,12 +1,6 @@
 ---
 name: snowflake-pipeline-guardian
-description: |
-  Analyze Snowflake pipelines spanning tasks, streams, dynamic tables, and
-  Snowpipe from bounded read-only evidence. Use when a pipeline is stale,
-  skipped, suspended, lagging, duplicating rows, or missing notifications;
-  trigger with "stream stale", "task suspended", "dynamic table lag", or
-  "Snowpipe not loading". The skill returns evidence gaps, bounded hypotheses,
-  and an ordered recovery plan; it never mutates Snowflake.
+description: Analyze Snowflake pipelines spanning tasks, streams, dynamic tables, and Snowpipe from bounded read-only evidence. Use when a pipeline is stale, skipped, suspended, lagging, duplicating rows, or missing notifications; trigger with "stream stale", "task suspended", "dynamic table lag", or "Snowpipe not loading". The skill returns evidence gaps, bounded hypotheses, and an ordered recovery plan; it never mutates Snowflake.
 allowed-tools: Read, Bash(python3:*)
 argument-hint: "[pipeline-evidence-bundle.json]"
 version: 3.16.0

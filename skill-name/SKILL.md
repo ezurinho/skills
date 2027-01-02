@@ -1,11 +1,8 @@
 ---
-name: [TODO: lowercase-hyphen-case-name]
-description: |
-  [TODO: Write comprehensive description in third-person. Start with "This skill provides..." or "This skill should be used when..."]
+name: skill-name
+description: "[TODO: Write comprehensive description in third-person. Start with \"This skill provides...\" or \"This skill should be used when...\"] [TODO: Add \"Use when\" scenarios - specific situations where Claude should use this skill] [TODO: Add keywords - technologies, use cases, error messages that should trigger this skill]"
 
-  [TODO: Add "Use when" scenarios - specific situations where Claude should use this skill]
 
-  [TODO: Add keywords - technologies, use cases, error messages that should trigger this skill]
 license: MIT
 ---
 

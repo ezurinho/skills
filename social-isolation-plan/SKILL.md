@@ -1,8 +1,6 @@
 ---
 name: social-isolation-plan
-description: |
-  Design programs to combat senior isolation.
-  TRIGGERS - Use when user needs help with social-isolation-plan related tasks.
+description: Design programs to combat senior isolation. TRIGGERS - Use when user needs help with social-isolation-plan related tasks.
 category: Senior Care
 version: 1.0
 ---

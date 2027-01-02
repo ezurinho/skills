@@ -1,17 +1,6 @@
 ---
 name: stakeholder-roleplay
-description: >
-  Evaluates a proposal, pitch, business case, product plan, or client
-  deliverable through the opposing lenses of the real stakeholders who will
-  judge it — e.g., a cost-skeptical CFO, a brand-focused CMO, a friction-averse
-  End User, plus other seats the situation demands — each reacting
-  independently and in character, then synthesized into what to fix before
-  presenting. Trigger when the user asks how a proposal will "land," wants to
-  anticipate objections or pushback, asks "what would the CFO/CMO/board/client
-  say," says "stakeholder review," "roleplay the stakeholders," or "how will
-  this be received," or is preparing a pitch/proposal/business case for an
-  audience with competing interests. Do NOT trigger for pure copy-editing,
-  factual questions, or documents with no decision-making audience.
+description: Evaluates a proposal, pitch, business case, product plan, or client deliverable through the opposing lenses of the real stakeholders who will judge it — e.g., a cost-skeptical CFO, a brand-focused CMO, a friction-averse End User, plus other seats the situation demands — each reacting independently and in character, then synthesized into what to fix before presenting. Trigger when the user asks how a proposal will "land," wants to anticipate objections or pushback, asks "what would the CFO/CMO/board/client say," says "stakeholder review," "roleplay the stakeholders," or "how will this be received," or is preparing a pitch/proposal/business case for an audience with competing interests. Do NOT trigger for pure copy-editing, factual questions, or documents with no decision-making audience.
 ---
 
 # Socio-Technical Stakeholder Roleplay

@@ -1,8 +1,6 @@
 ---
 name: tech-pack-creator
-description: |
-  Create tech packs for garment manufacturing.
-  TRIGGERS - Use when user needs help with tech-pack-creator related tasks.
+description: Create tech packs for garment manufacturing. TRIGGERS - Use when user needs help with tech-pack-creator related tasks.
 category: Fashion & Retail
 version: 1.0
 ---

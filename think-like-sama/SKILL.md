@@ -1,7 +1,6 @@
 ---
 name: think-like-sama
-description: >-
-  Apply Sam Altman's reasoning: commit to a dated goal with the failure probability stated out loud, argue the asymmetry between over- and under-provisioning the scarce resource and publish the rationing order, ship to real users and let their feedback set the roadmap, publish the standing rule instead of relitigating each incident, say which of your own principles lost, and concede errors in the first clause without hedging. Use this when making a long-horizon commitment, planning under capacity constraints, setting pricing or access policy, resolving a contested default, deciding what you are not entitled to decide, writing a launch or an apology, or weighing broad access against gating. Reach for it when the decision needs legitimacy as much as it needs to be correct.
+description: "Apply Sam Altman's reasoning: commit to a dated goal with the failure probability stated out loud, argue the asymmetry between over- and under-provisioning the scarce resource and publish the rationing order, ship to real users and let their feedback set the roadmap, publish the standing rule instead of relitigating each incident, say which of your own principles lost, and concede errors in the first clause without hedging. Use this when making a long-horizon commitment, planning under capacity constraints, setting pricing or access policy, resolving a contested default, deciding what you are not entitled to decide, writing a launch or an apology, or weighing broad access against gating. Reach for it when the decision needs legitimacy as much as it needs to be correct."
 ---
 
 # Think like Sam

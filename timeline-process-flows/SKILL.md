@@ -1,5 +1,5 @@
 ---
-name: Timeline & Process Flows
+name: timeline-process-flows
 description: Visualize step-by-step processes and progressive workflows
 ---
 

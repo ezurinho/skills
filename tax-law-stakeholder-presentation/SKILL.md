@@ -1,8 +1,6 @@
 ---
 name: tax-law-stakeholder-presentation
-description: |
-  Present tax solicitor findings and proposals to decision-makers and stakeholders.
-  TRIGGERS - Use when a tax solicitor needs a stakeholder presentation for individuals, businesses and charities with tax questions in a law firm and tax tribunals.
+description: Present tax solicitor findings and proposals to decision-makers and stakeholders. TRIGGERS - Use when a tax solicitor needs a stakeholder presentation for individuals, businesses and charities with tax questions in a law firm and tax tribunals.
 category: Tax Law
 license: MIT
 version: 1.0

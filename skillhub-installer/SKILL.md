@@ -1,5 +1,5 @@
 ---
-name: deterministic-pixel-art
+name: skillhub-installer
 description: Bilingual installer for Deterministic Pixel Art v1.6.3 (clean rollback of v1.6.2; verified online install with retries or offline local ZIP mode). Installs the deterministic pixel sprite, tile, UI, and lossless PNG editing Skill with SHA-256 verification.
 slug: deterministic-pixel-art
 version: 1.6.3

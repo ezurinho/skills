@@ -1,8 +1,6 @@
 ---
 name: sports-coaching-risk-assessment
-description: |
-  Identify, score and control the risks in work for athletes and teams from grassroots to elite in clubs, schools and performance centres.
-  TRIGGERS - Use when a sports coach needs a risk assessment for athletes and teams from grassroots to elite in clubs, schools and performance centres.
+description: Identify, score and control the risks in work for athletes and teams from grassroots to elite in clubs, schools and performance centres. TRIGGERS - Use when a sports coach needs a risk assessment for athletes and teams from grassroots to elite in clubs, schools and performance centres.
 category: Sports Coaching
 license: MIT
 version: 1.0

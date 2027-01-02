@@ -1,8 +1,6 @@
 ---
 name: sports-sponsorship-proposal
-description: |
-  Write sports sponsorship proposals.
-  TRIGGERS - Use when user needs help with sports-sponsorship-proposal related tasks.
+description: Write sports sponsorship proposals. TRIGGERS - Use when user needs help with sports-sponsorship-proposal related tasks.
 category: Sports & Fitness
 version: 1.0
 ---

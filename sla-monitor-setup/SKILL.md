@@ -1,14 +1,9 @@
 ---
 name: sla-monitor-setup
-description: 'Configure sla monitor setup operations. Auto-activating skill for Enterprise
-  Workflows.
+description: "'Configure sla monitor setup operations. Auto-activating skill for Enterprise Workflows. Triggers on: sla monitor setup, sla monitor setup Part of the Enterprise Workflows skill category. Use when monitoring systems or services. Trigger with phrases like \"sla monitor setup\", \"sla setup\", \"sla\". '"
 
-  Triggers on: sla monitor setup, sla monitor setup
 
-  Part of the Enterprise Workflows skill category. Use when monitoring systems or
-  services. Trigger with phrases like "sla monitor setup", "sla setup", "sla".
 
-  '
 allowed-tools: Read, Write, Edit, Bash(cmd:*)
 version: 1.0.0
 license: MIT

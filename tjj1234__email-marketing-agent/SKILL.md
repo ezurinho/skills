@@ -1,5 +1,5 @@
 ---
-name: email-marketing
+name: tjj1234__email-marketing-agent
 description: 通过自托管的 listmonk + PostgreSQL 做邮件营销——管理订阅者与分群、撰写活动、去 AI 味文案、送达率诊断、预览与种子测试、排期与发送、查看发送状态与撤销、拉回数据并做整体分析。任何发给多人（>1 收件人）的动作必须先产出确认包并取得人工批准，未批准只出草稿。当用户要写 newsletter、营销活动、欢迎/弃购/召回序列、导入订阅者、排查进垃圾箱或打开率下滑、查看活动进度/撤销发送、看数据或复盘效果时使用。想演练/测试完整邮件营销流程、或尚未连接真实 listmonk 时，用本地演练模式（scripts/simulator.py）走全流程，全程不真实发信。
 whenToUse: 邮件营销、EDM、newsletter、群发、订阅者管理、邮件送达率、邮件活动排期、发送状态、撤销发送、邮件数据分析
 ---

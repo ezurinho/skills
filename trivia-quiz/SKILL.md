@@ -1,6 +1,6 @@
 ---
 version: "2.0.0"
-name: Trivia Quiz
+name: trivia-quiz
 description: "Play knowledge quizzes with facts, categories, and daily challenges. Use when learning topics, drilling flashcards, reviewing answers, tracking progress."
 author: BytesAgain
 homepage: https://bytesagain.com

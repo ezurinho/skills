@@ -1,8 +1,6 @@
 ---
 name: sommelier-services-scheduling-workload
-description: |
-  Plan schedules, caseloads and turnaround times for a sommelier in restaurants and wine merchants.
-  TRIGGERS - Use when a sommelier needs a scheduling & workload management for restaurant guests and hospitality businesses in restaurants and wine merchants.
+description: Plan schedules, caseloads and turnaround times for a sommelier in restaurants and wine merchants. TRIGGERS - Use when a sommelier needs a scheduling & workload management for restaurant guests and hospitality businesses in restaurants and wine merchants.
 category: Sommelier Services
 license: MIT
 version: 1.0

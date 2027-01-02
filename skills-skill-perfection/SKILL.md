@@ -1,5 +1,5 @@
 ---
-name: skill-perfection
+name: skills-skill-perfection
 description: "Use this skill when you need to QA audit and fix a plugin skill file. Provides a methodology for verifying skill content against official documentation, fixing issues in-place, and producing verification reports."
 version: 1.1.0
 ---

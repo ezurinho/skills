@@ -1,10 +1,6 @@
 ---
 name: template-based-document-generation
-description: |
-  Fill a Word (.docx) template from structured data and return the finished document with its branding
-  intact. Placeholders, blanks and content controls are replaced with values, optional sections are
-  removed, and table rows repeat per input item. Use when the user supplies a .docx template plus data
-  and asks to fill in, populate or complete it.
+description: Fill a Word (.docx) template from structured data and return the finished document with its branding intact. Placeholders, blanks and content controls are replaced with values, optional sections are removed, and table rows repeat per input item. Use when the user supplies a .docx template plus data and asks to fill in, populate or complete it.
 compatibility: Python 3.10 or later, standard library only, no network. File-based; every path is an argument.
 metadata:
   category: automation

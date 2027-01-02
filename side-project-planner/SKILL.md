@@ -1,8 +1,6 @@
 ---
 name: side-project-planner
-description: |
-  Plan side projects with milestones.
-  TRIGGERS - Use when user needs help with side-project-planner related tasks.
+description: Plan side projects with milestones. TRIGGERS - Use when user needs help with side-project-planner related tasks.
 category: Personal Development
 version: 1.0
 ---

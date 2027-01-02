@@ -1,8 +1,6 @@
 ---
 name: tailscale-client
-description: Install, configure, and troubleshoot the official Tailscale client when
-  connected to a Headscale self-hosted control server. Use when connecting a new device,
-  diagnosing connectivity, checking peer status, or troubleshooting DERP relay issues.
+description: Install, configure, and troubleshoot the official Tailscale client when connected to a Headscale self-hosted control server. Use when connecting a new device, diagnosing connectivity, checking peer status, or troubleshooting DERP relay issues.
 metadata:
   category: devops
 ---

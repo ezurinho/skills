@@ -1,8 +1,6 @@
 ---
 name: terraform-module
-description: |
-  Write Terraform modules for infrastructure as code.
-  TRIGGERS - Use when user needs help with terraform-module related tasks.
+description: Write Terraform modules for infrastructure as code. TRIGGERS - Use when user needs help with terraform-module related tasks.
 category: Development
 version: 1.0
 ---

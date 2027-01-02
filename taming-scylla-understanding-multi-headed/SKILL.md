@@ -1,12 +1,6 @@
 ---
 name: "taming-scylla-understanding-multi-headed"
-description: >
-  Evaluate and optimize agentic coding tool configurations using Scylla's tiered ablation
-  framework and Cost-of-Pass (CoP) metric. Helps decide what level of agent complexity
-  (prompts, skills, tools, multi-agent) a task actually needs, avoiding overengineering.
-  Trigger phrases: "benchmark my agent setup", "evaluate agent complexity",
-  "Cost-of-Pass analysis", "ablation study for agent config", "optimize agent architecture",
-  "is multi-agent overkill for this task"
+description: "Evaluate and optimize agentic coding tool configurations using Scylla's tiered ablation framework and Cost-of-Pass (CoP) metric. Helps decide what level of agent complexity (prompts, skills, tools, multi-agent) a task actually needs, avoiding overengineering. Trigger phrases: \"benchmark my agent setup\", \"evaluate agent complexity\", \"Cost-of-Pass analysis\", \"ablation study for agent config\", \"optimize agent architecture\", \"is multi-agent overkill for this task\""
 ---
 
 # Scylla: Tiered Ablation Framework for Agentic Coding Tools

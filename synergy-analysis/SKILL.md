@@ -1,8 +1,6 @@
 ---
 name: synergy-analysis
-description: |
-  Analyze merger synergies with modeling.
-  TRIGGERS - Use when user needs help with synergy-analysis related tasks.
+description: Analyze merger synergies with modeling. TRIGGERS - Use when user needs help with synergy-analysis related tasks.
 category: Finance
 version: 1.0
 ---

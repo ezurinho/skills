@@ -1,8 +1,6 @@
 ---
 name: startup-partnerships
-description: |
-  Design startup partnership strategies.
-  TRIGGERS - Use when user needs help with startup-partnerships related tasks.
+description: Design startup partnership strategies. TRIGGERS - Use when user needs help with startup-partnerships related tasks.
 category: Startup
 version: 1.0
 ---

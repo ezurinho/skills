@@ -1,16 +1,6 @@
 ---
-name: teleport-docs
-description: >-
-  Authoritative, grounded answers from the official Teleport documentation
-  (goteleport.com/docs). Use whenever a question is about how Teleport works or how to
-  configure it — Machine ID / Workload Identity and `tbot`, RBAC roles and access controls,
-  SSO/auth connectors, database / application / Kubernetes / desktop / server (SSH) access,
-  MCP access and the Agentic Identity Framework, Access Requests, Identity Governance &
-  Security, the Terraform/Kubernetes operators and other infrastructure-as-code, Teleport
-  Connect, or the `tsh`/`tctl`/`tbot` CLIs and `teleport.yaml` config. Reach for this even
-  when the user doesn't say "the docs" — if they're asking what Teleport does or how to set
-  something up in Teleport, ground the answer here instead of relying on memory, because
-  Teleport's behavior and flags change across releases.
+name: so0k__teleport-skill
+description: Authoritative, grounded answers from the official Teleport documentation (goteleport.com/docs). Use whenever a question is about how Teleport works or how to configure it — Machine ID / Workload Identity and `tbot`, RBAC roles and access controls, SSO/auth connectors, database / application / Kubernetes / desktop / server (SSH) access, MCP access and the Agentic Identity Framework, Access Requests, Identity Governance & Security, the Terraform/Kubernetes operators and other infrastructure-as-code, Teleport Connect, or the `tsh`/`tctl`/`tbot` CLIs and `teleport.yaml` config. Reach for this even when the user doesn't say "the docs" — if they're asking what Teleport does or how to set something up in Teleport, ground the answer here instead of relying on memory, because Teleport's behavior and flags change across releases.
 metadata:
   source: https://goteleport.com/docs/llms.txt
   page_endpoints: "https://goteleport.com/docs/<path>.md (clean markdown, token-counted)"

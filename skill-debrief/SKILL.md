@@ -1,19 +1,6 @@
 ---
 name: skill-debrief
-description: >
-  Debrief an AI agent skill (SKILL.md) after using it — capture session
-  feedback or a retrospective and fold it back into the skill. Use whenever
-  the user says: "debrief the X skill", "let's debrief X", "retrospective on
-  X", "feedback on X skill", "improve the X skill", "update the X skill",
-  "let's revise X based on what we just did", "the X skill should also
-  handle Y", "X didn't trigger when it should have", or otherwise wants to
-  capture lessons from a session back into the skill that drove it. Handles
-  in-repo skills (under skills/) by editing the source, committing, and
-  re-installing via `agr upgrade`. Handles remote/upstream skills by
-  offering to fork them in-repo or to file a GitHub issue via `gh`. Do NOT
-  use for greenfield skill authoring (a separate concern — see
-  `anthropics/skills/skill-creator`) or for installing / syncing / removing
-  skills (use the `agr` CLI directly).
+description: "Debrief an AI agent skill (SKILL.md) after using it — capture session feedback or a retrospective and fold it back into the skill. Use whenever the user says: \"debrief the X skill\", \"let's debrief X\", \"retrospective on X\", \"feedback on X skill\", \"improve the X skill\", \"update the X skill\", \"let's revise X based on what we just did\", \"the X skill should also handle Y\", \"X didn't trigger when it should have\", or otherwise wants to capture lessons from a session back into the skill that drove it. Handles in-repo skills (under skills/) by editing the source, committing, and re-installing via `agr upgrade`. Handles remote/upstream skills by offering to fork them in-repo or to file a GitHub issue via `gh`. Do NOT use for greenfield skill authoring (a separate concern — see `anthropics/skills/skill-creator`) or for installing / syncing / removing skills (use the `agr` CLI directly)."
 ---
 
 # Skill Debrief

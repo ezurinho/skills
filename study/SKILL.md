@@ -1,11 +1,6 @@
 ---
 name: study
-description: >
-  Transform source material (PDF textbooks, documentation, mbox archives, codebases, or user notes)
-  into structured study curricula, interactive HTML learning decks with quizzes and progress tracking,
-  or facilitator-ready workshop slide decks. Use when the user wants to learn from a document,
-  build a course, create a training deck, generate chapter slides and quizzes, or produce a
-  self-contained study app with retry logic, final exams, and progress persistence.
+description: Transform source material (PDF textbooks, documentation, mbox archives, codebases, or user notes) into structured study curricula, interactive HTML learning decks with quizzes and progress tracking, or facilitator-ready workshop slide decks. Use when the user wants to learn from a document, build a course, create a training deck, generate chapter slides and quizzes, or produce a self-contained study app with retry logic, final exams, and progress persistence.
 ---
 
 # Study

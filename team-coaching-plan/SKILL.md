@@ -1,8 +1,6 @@
 ---
 name: team-coaching-plan
-description: |
-  Design team coaching plans.
-  TRIGGERS - Use when user needs help with team-coaching-plan related tasks.
+description: Design team coaching plans. TRIGGERS - Use when user needs help with team-coaching-plan related tasks.
 category: Coaching
 version: 1.0
 ---

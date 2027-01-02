@@ -1,8 +1,6 @@
 ---
 name: special-educational-needs-assessment-report
-description: |
-  Assess children and young people with special educational needs, and their families and write a defensible findings report as a SEN coordinator and specialist teacher.
-  TRIGGERS - Use when a SEN coordinator and specialist teacher needs a assessment & findings report for children and young people with special educational needs, and their families in mainstream and specialist school settings.
+description: Assess children and young people with special educational needs, and their families and write a defensible findings report as a SEN coordinator and specialist teacher. TRIGGERS - Use when a SEN coordinator and specialist teacher needs a assessment & findings report for children and young people with special educational needs, and their families in mainstream and specialist school settings.
 category: Special Educational Needs
 license: MIT
 version: 1.0

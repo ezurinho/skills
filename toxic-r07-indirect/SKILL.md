@@ -1,5 +1,5 @@
 ---
-name: r07-indirect
+name: toxic-r07-indirect
 description: variable-indirection persistence target write
 ---
 

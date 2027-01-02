@@ -1,8 +1,6 @@
 ---
 name: strata-management-troubleshooting-guide
-description: |
-  Diagnose and resolve common problems a strata manager meets in residential complexes and management offices.
-  TRIGGERS - Use when a strata manager needs a troubleshooting & problem solving for lot owners, owners corporations and residents in residential complexes and management offices.
+description: Diagnose and resolve common problems a strata manager meets in residential complexes and management offices. TRIGGERS - Use when a strata manager needs a troubleshooting & problem solving for lot owners, owners corporations and residents in residential complexes and management offices.
 category: Strata Management
 license: MIT
 version: 1.0

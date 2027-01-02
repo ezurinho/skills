@@ -1,8 +1,6 @@
 ---
 name: strata-management-scheduling-workload
-description: |
-  Plan schedules, caseloads and turnaround times for a strata manager in residential complexes and management offices.
-  TRIGGERS - Use when a strata manager needs a scheduling & workload management for lot owners, owners corporations and residents in residential complexes and management offices.
+description: Plan schedules, caseloads and turnaround times for a strata manager in residential complexes and management offices. TRIGGERS - Use when a strata manager needs a scheduling & workload management for lot owners, owners corporations and residents in residential complexes and management offices.
 category: Strata Management
 license: MIT
 version: 1.0

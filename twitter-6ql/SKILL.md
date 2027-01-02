@@ -1,5 +1,5 @@
 ---
-name: twitter
+name: twitter-6ql
 description: Use when you need to monitor X (Twitter) trends, search tweets, get user information, or analyze trending topics from Clawdbot.
 ---
 

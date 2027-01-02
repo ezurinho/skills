@@ -3,7 +3,7 @@ name: startup-credits
 description: "Find the startup credits, discounts and free plans a company can get for the tools its project already uses, and say which ones it does not qualify for and why."
 category: business
 technologies: []
-risk: safe
+risk: low
 source: self
 source_type: self
 date_added: "2026-12-24"

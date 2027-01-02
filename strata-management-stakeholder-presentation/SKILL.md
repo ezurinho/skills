@@ -1,8 +1,6 @@
 ---
 name: strata-management-stakeholder-presentation
-description: |
-  Present strata manager findings and proposals to decision-makers and stakeholders.
-  TRIGGERS - Use when a strata manager needs a stakeholder presentation for lot owners, owners corporations and residents in residential complexes and management offices.
+description: Present strata manager findings and proposals to decision-makers and stakeholders. TRIGGERS - Use when a strata manager needs a stakeholder presentation for lot owners, owners corporations and residents in residential complexes and management offices.
 category: Strata Management
 license: MIT
 version: 1.0

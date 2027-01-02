@@ -1,8 +1,6 @@
 ---
 name: social-commerce-strategy
-description: |
-  Design social commerce strategies with shoppable content.
-  TRIGGERS - Use when user needs help with social-commerce-strategy related tasks.
+description: Design social commerce strategies with shoppable content. TRIGGERS - Use when user needs help with social-commerce-strategy related tasks.
 category: Ecommerce
 version: 1.0
 ---

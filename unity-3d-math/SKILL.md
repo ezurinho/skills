@@ -1,9 +1,6 @@
 ---
 name: unity-3d-math
-description: >
-  Unity 3D math correctness patterns. Catches common mistakes with coordinate spaces, Quaternion,
-  Vector3, Plane, Bounds, Transform hierarchies, raycasting projection, and floating-point precision.
-  PATTERN format: WHEN/WRONG/RIGHT/GOTCHA. Based on Unity 6.3 LTS documentation.
+description: "Unity 3D math correctness patterns. Catches common mistakes with coordinate spaces, Quaternion, Vector3, Plane, Bounds, Transform hierarchies, raycasting projection, and floating-point precision. PATTERN format: WHEN/WRONG/RIGHT/GOTCHA. Based on Unity 6.3 LTS documentation."
 globs:
   - "**/*.cs"
 ---

@@ -1,8 +1,6 @@
 ---
 name: supply-chain-resilience-plan
-description: |
-  Design supply chain resilience plans.
-  TRIGGERS - Use when user needs help with supply-chain-resilience-plan related tasks.
+description: Design supply chain resilience plans. TRIGGERS - Use when user needs help with supply-chain-resilience-plan related tasks.
 category: Supply Chain
 version: 1.0
 ---

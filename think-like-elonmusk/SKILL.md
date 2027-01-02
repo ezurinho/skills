@@ -1,7 +1,6 @@
 ---
 name: think-like-elonmusk
-description: >-
-  Apply Elon Musk's engineering reasoning: find the actual limiting factor and solve only that, reduce a system to the one scalar that dominates it and argue in that unit, judge a design by what would make it pointless rather than by current specifications, concede the axis you lose and name the axes you win, gate releases on a named condition instead of a date, and attack the form of a constraint rather than its existence. Use this when cutting cost or mass, questioning a specification, sizing what is physically possible, choosing between architectures, deciding when something is ready to ship, or arguing with a limit that looks arbitrary. Reach for it whenever the stated bottleneck is probably not the real one.
+description: "Apply Elon Musk's engineering reasoning: find the actual limiting factor and solve only that, reduce a system to the one scalar that dominates it and argue in that unit, judge a design by what would make it pointless rather than by current specifications, concede the axis you lose and name the axes you win, gate releases on a named condition instead of a date, and attack the form of a constraint rather than its existence. Use this when cutting cost or mass, questioning a specification, sizing what is physically possible, choosing between architectures, deciding when something is ready to ship, or arguing with a limit that looks arbitrary. Reach for it whenever the stated bottleneck is probably not the real one."
 ---
 
 # Think like Elon

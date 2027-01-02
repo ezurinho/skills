@@ -1,11 +1,6 @@
 ---
 name: showpiece
-description: >-
-  Design or redesign a website, shop or theme so it is outstanding at what it is for: from one open question about the
-  goal, through real reference sites, to a result judged against the best in the world, with the technology chosen to
-  serve it. Use for "beautiful", "next level", "out of the box", "redesign it completely", «خفنش کن», «از نو طراحی کن»,
-  or hours of design iterations with several agents. For pages that prove facts (track records, reports), read
-  form-serves-content too.
+description: "Design or redesign a website, shop or theme so it is outstanding at what it is for: from one open question about the goal, through real reference sites, to a result judged against the best in the world, with the technology chosen to serve it. Use for \"beautiful\", \"next level\", \"out of the box\", \"redesign it completely\", «خفنش کن», «از نو طراحی کن», or hours of design iterations with several agents. For pages that prove facts (track records, reports), read form-serves-content too."
 ---
 
 # Showpiece

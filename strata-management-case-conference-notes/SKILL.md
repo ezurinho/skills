@@ -1,8 +1,6 @@
 ---
 name: strata-management-case-conference-notes
-description: |
-  Prepare for, contribute to and record case conferences and multi-professional meetings.
-  TRIGGERS - Use when a strata manager needs a case conference & meeting notes for lot owners, owners corporations and residents in residential complexes and management offices.
+description: Prepare for, contribute to and record case conferences and multi-professional meetings. TRIGGERS - Use when a strata manager needs a case conference & meeting notes for lot owners, owners corporations and residents in residential complexes and management offices.
 category: Strata Management
 license: MIT
 version: 1.0

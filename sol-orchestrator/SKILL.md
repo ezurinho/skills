@@ -1,10 +1,6 @@
 ---
 name: sol-orchestrator
-description: >-
-  Coordinates local Codex CLI workers from WorkBuddy, Claude Code, or Antigravity CLI.
-  Use for parallel implementation, independent Git review, resuming workers with
-  feedback, or the Antigravity /swarm bridge. If asked to install or use this
-  Skill inside Codex itself, explain the host choice and skip setup.
+description: Coordinates local Codex CLI workers from WorkBuddy, Claude Code, or Antigravity CLI. Use for parallel implementation, independent Git review, resuming workers with feedback, or the Antigravity /swarm bridge. If asked to install or use this Skill inside Codex itself, explain the host choice and skip setup.
 ---
 
 # Sol Orchestrator

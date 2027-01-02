@@ -1,17 +1,6 @@
 ---
 name: slm-agent-optimize
-description: >
-  Optimize the prompt you pass to a ScaleDown SLM (extract, classify, summarize,
-  or compress) and benchmark it against a baseline — the frontier-model output it
-  replaced, or your ground truth — on the user's own data. Collects sample data
-  and a ScaleDown API key; if the user has no samples, walks them through creating
-  and validating a small labeled set first. Clusters the errors (with FP/FN
-  splits and ambiguous-ground-truth flagged separately) and lets the user choose
-  what to prioritize, then iterates on that targeted subset plus a small control
-  sample of good cases — instead of the full dataset every round — so large
-  datasets tune fast. Reports round-by-round progress as it happens, and reserves
-  one full-dataset, noise-quantified run for the final confirmation. General by
-  design: adapts to any use case, with task-specific playbooks.
+description: "Optimize the prompt you pass to a ScaleDown SLM (extract, classify, summarize, or compress) and benchmark it against a baseline — the frontier-model output it replaced, or your ground truth — on the user's own data. Collects sample data and a ScaleDown API key; if the user has no samples, walks them through creating and validating a small labeled set first. Clusters the errors (with FP/FN splits and ambiguous-ground-truth flagged separately) and lets the user choose what to prioritize, then iterates on that targeted subset plus a small control sample of good cases — instead of the full dataset every round — so large datasets tune fast. Reports round-by-round progress as it happens, and reserves one full-dataset, noise-quantified run for the final confirmation. General by design: adapts to any use case, with task-specific playbooks."
 allowed-tools:
   - Bash
   - Read

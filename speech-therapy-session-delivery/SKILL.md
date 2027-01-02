@@ -1,8 +1,6 @@
 ---
 name: speech-therapy-session-delivery
-description: |
-  Prepare for and deliver a professional session or appointment for children and adults with communication or swallowing difficulties in clinics, schools, hospital wards and homes.
-  TRIGGERS - Use when a speech and language therapist needs a session delivery guide for children and adults with communication or swallowing difficulties in clinics, schools, hospital wards and homes.
+description: Prepare for and deliver a professional session or appointment for children and adults with communication or swallowing difficulties in clinics, schools, hospital wards and homes. TRIGGERS - Use when a speech and language therapist needs a session delivery guide for children and adults with communication or swallowing difficulties in clinics, schools, hospital wards and homes.
 category: Speech & Language Therapy
 license: MIT
 version: 1.0

@@ -1,23 +1,9 @@
 ---
-name: skill-expert-skills
-description: |
-  Creates, optimizes, validates, and packages AI Agent Skills (SKILL.md format).
+name: skill-expert-skills-openclaw
+description: "Creates, optimizes, validates, and packages AI Agent Skills (SKILL.md format). Mandatory 6-Phase workflow with quality gates: Phase 0: Task Classification + Hypothesis Generation Phase 1: Deep Requirement Mining + 5 Whys Phase 2: Knowledge Acquisition + Validation Phase 3: Skill Writing + Quality Check Phase 4: Validation + User Confirmation Phase 5: Self-Reflection + Knowledge Precipitation Use when: - Creating a new Skill (writing a SKILL.md) - Optimizing an existing Skill (structure, triggers, portability) - Validating a Skill package - Packaging or distributing a Skill Not for: regular programming or business logic (use domain-specific skills)."
 
-  Mandatory 6-Phase workflow with quality gates:
-  Phase 0: Task Classification + Hypothesis Generation
-  Phase 1: Deep Requirement Mining + 5 Whys
-  Phase 2: Knowledge Acquisition + Validation
-  Phase 3: Skill Writing + Quality Check
-  Phase 4: Validation + User Confirmation
-  Phase 5: Self-Reflection + Knowledge Precipitation
 
-  Use when:
-  - Creating a new Skill (writing a SKILL.md)
-  - Optimizing an existing Skill (structure, triggers, portability)
-  - Validating a Skill package
-  - Packaging or distributing a Skill
 
-  Not for: regular programming or business logic (use domain-specific skills).
 license: Apache-2.0
 compatibility: Python 3.8+ for validation scripts
 allowed-tools: Read Write Bash Grep Glob

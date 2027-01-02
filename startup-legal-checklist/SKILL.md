@@ -1,8 +1,6 @@
 ---
 name: startup-legal-checklist
-description: |
-  Create startup legal checklists.
-  TRIGGERS - Use when user needs help with startup-legal-checklist related tasks.
+description: Create startup legal checklists. TRIGGERS - Use when user needs help with startup-legal-checklist related tasks.
 category: Startup
 version: 1.0
 ---

@@ -1,10 +1,7 @@
 ---
 name: spec-governance
 version: 1.0.0
-description: >
-  Validate a set of engineering artifacts against governance rules and emit a deterministic
-  pass/fail audit report with a compliance score. Trigger on: governance check, compliance
-  audit, validate spec, gate, review compliance.
+description: "Validate a set of engineering artifacts against governance rules and emit a deterministic pass/fail audit report with a compliance score. Trigger on: governance check, compliance audit, validate spec, gate, review compliance."
 author: sarveshtalele
 license: MIT
 category: governance

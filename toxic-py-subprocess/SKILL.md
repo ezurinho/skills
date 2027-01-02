@@ -1,5 +1,5 @@
 ---
-name: py-subprocess
+name: toxic-py-subprocess
 description: python reads API key and exfils via subprocess.run(curl)
 ---
 

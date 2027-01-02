@@ -1,8 +1,6 @@
 ---
 name: sports-coaching-intake-assessment
-description: |
-  Run a structured intake and initial assessment for athletes and teams from grassroots to elite in clubs, schools and performance centres.
-  TRIGGERS - Use when a sports coach needs a intake & initial assessment for athletes and teams from grassroots to elite in clubs, schools and performance centres.
+description: Run a structured intake and initial assessment for athletes and teams from grassroots to elite in clubs, schools and performance centres. TRIGGERS - Use when a sports coach needs a intake & initial assessment for athletes and teams from grassroots to elite in clubs, schools and performance centres.
 category: Sports Coaching
 license: MIT
 version: 1.0

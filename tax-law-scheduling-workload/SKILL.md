@@ -1,8 +1,6 @@
 ---
 name: tax-law-scheduling-workload
-description: |
-  Plan schedules, caseloads and turnaround times for a tax solicitor in a law firm and tax tribunals.
-  TRIGGERS - Use when a tax solicitor needs a scheduling & workload management for individuals, businesses and charities with tax questions in a law firm and tax tribunals.
+description: Plan schedules, caseloads and turnaround times for a tax solicitor in a law firm and tax tribunals. TRIGGERS - Use when a tax solicitor needs a scheduling & workload management for individuals, businesses and charities with tax questions in a law firm and tax tribunals.
 category: Tax Law
 license: MIT
 version: 1.0

@@ -1,7 +1,6 @@
 ---
 name: sre-in-diverse-environments
-description: >-
-  Adapt SRE practices for startups, solo SRE, hybrid/legacy, and constrained orgs — from SRE Book 2e Ch22. Use when classic Google-scale patterns do not fit and you need pragmatic reliability.
+description: Adapt SRE practices for startups, solo SRE, hybrid/legacy, and constrained orgs — from SRE Book 2e Ch22. Use when classic Google-scale patterns do not fit and you need pragmatic reliability.
 ---
 
 # SRE In Diverse Environments

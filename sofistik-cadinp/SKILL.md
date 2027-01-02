@@ -1,15 +1,6 @@
 ---
 name: sofistik-cadinp
-description: >
-  Generate syntactically correct SOFiSTiK structural analysis input files in the
-  CADINP language (.dat files). Covers materials and sections (AQUA), structural
-  modelling and meshing (SOFIMSHC), load definition (SOFILOAD), linear,
-  nonlinear, eigenvalue and dynamic analysis (ASE), superposition and envelopes
-  of load cases (MAXIMA), RC/steel/timber cross-section design (AQB), and member
-  and slab design (DECREATOR, BEAM, COLUMN, BEMESS), and parametric input with
-  LET#/STO# variables, loops and conditions. Use this skill whenever the
-  user asks to create, edit, or review SOFiSTiK input, or mentions .dat files,
-  CADINP, or SOFiSTiK FEA.
+description: Generate syntactically correct SOFiSTiK structural analysis input files in the CADINP language (.dat files). Covers materials and sections (AQUA), structural modelling and meshing (SOFIMSHC), load definition (SOFILOAD), linear, nonlinear, eigenvalue and dynamic analysis (ASE), superposition and envelopes of load cases (MAXIMA), RC/steel/timber cross-section design (AQB), and member and slab design (DECREATOR, BEAM, COLUMN, BEMESS), and parametric input with LET#/STO# variables, loops and conditions. Use this skill whenever the user asks to create, edit, or review SOFiSTiK input, or mentions .dat files, CADINP, or SOFiSTiK FEA.
 ---
 
 # SOFiSTiK CADINP Input File Generation Skill

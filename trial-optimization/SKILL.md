@@ -1,8 +1,6 @@
 ---
 name: trial-optimization
-description: |
-  Optimize free trial experiences for conversion.
-  TRIGGERS - Use when user needs help with trial-optimization related tasks.
+description: Optimize free trial experiences for conversion. TRIGGERS - Use when user needs help with trial-optimization related tasks.
 category: Sales & Marketing
 version: 1.0
 ---

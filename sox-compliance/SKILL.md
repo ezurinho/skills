@@ -1,8 +1,6 @@
 ---
 name: sox-compliance
-description: |
-  Create SOX compliance procedures and documentation.
-  TRIGGERS - Use when user needs help with sox-compliance related tasks.
+description: Create SOX compliance procedures and documentation. TRIGGERS - Use when user needs help with sox-compliance related tasks.
 category: Finance
 version: 1.0
 ---

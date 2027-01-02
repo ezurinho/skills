@@ -1,8 +1,6 @@
 ---
 name: urban-planning-handover-briefing
-description: |
-  Hand over developers, councils and communities or active work to another professional without losing critical detail.
-  TRIGGERS - Use when a town planner needs a handover briefing for developers, councils and communities in planning departments and consultancy offices.
+description: Hand over developers, councils and communities or active work to another professional without losing critical detail. TRIGGERS - Use when a town planner needs a handover briefing for developers, councils and communities in planning departments and consultancy offices.
 category: Urban Planning
 license: MIT
 version: 1.0

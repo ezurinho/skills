@@ -1,5 +1,5 @@
 ---
-name: bingx-spot-ws-account
+name: spot-ws-account
 description: Subscribe to BingX spot WebSocket account data streams including order updates and balance changes. Also manages Listen Key lifecycle (generate, extend, delete). Use when the user asks about real-time spot account updates, live spot order status, streaming spot balance changes, or WebSocket account subscriptions for spot trading.
 ---
 

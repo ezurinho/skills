@@ -1,7 +1,6 @@
 ---
 name: software-company-generator
-description: >
-  The Master Skill that orchestrates the creation of a SaaS company, integrating Marketing, Accounting, Admin, Logistics, and Ethics.
+description: The Master Skill that orchestrates the creation of a SaaS company, integrating Marketing, Accounting, Admin, Logistics, and Ethics.
 metadata:
   version: 1.0.0
   author: SkullRender (USER)

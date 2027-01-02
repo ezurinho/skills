@@ -1,8 +1,6 @@
 ---
 name: special-educational-needs-follow-up-maintenance
-description: |
-  Plan follow-up and maintenance so gains for children and young people with special educational needs, and their families are checked and sustained.
-  TRIGGERS - Use when a SEN coordinator and specialist teacher needs a follow-up & maintenance schedule for children and young people with special educational needs, and their families in mainstream and specialist school settings.
+description: Plan follow-up and maintenance so gains for children and young people with special educational needs, and their families are checked and sustained. TRIGGERS - Use when a SEN coordinator and specialist teacher needs a follow-up & maintenance schedule for children and young people with special educational needs, and their families in mainstream and specialist school settings.
 category: Special Educational Needs
 license: MIT
 version: 1.0

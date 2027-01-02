@@ -1,8 +1,6 @@
 ---
 name: social-work-records-documentation
-description: |
-  Create and maintain accurate, auditable records for work with children, adults and families needing support.
-  TRIGGERS - Use when a social worker needs a records & documentation for children, adults and families needing support in local authority offices, homes and community settings.
+description: Create and maintain accurate, auditable records for work with children, adults and families needing support. TRIGGERS - Use when a social worker needs a records & documentation for children, adults and families needing support in local authority offices, homes and community settings.
 category: Social Work
 license: MIT
 version: 1.0

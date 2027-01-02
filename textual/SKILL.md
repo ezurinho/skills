@@ -1,10 +1,6 @@
 ---
 name: textual
-description: >-
-  Build terminal user interfaces (TUIs) with Textual, a Python framework for
-  creating rich, interactive applications in the terminal. Handles widgets,
-  layouts, CSS styling, events, screens, and async workers. Use when building
-  TUI apps or when the user mentions textual.
+description: Build terminal user interfaces (TUIs) with Textual, a Python framework for creating rich, interactive applications in the terminal. Handles widgets, layouts, CSS styling, events, screens, and async workers. Use when building TUI apps or when the user mentions textual.
 license: MIT
 ---
 

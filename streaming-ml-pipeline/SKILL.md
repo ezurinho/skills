@@ -1,5 +1,5 @@
 ---
-name: DAT-097-streaming-ml-pipeline
+name: streaming-ml-pipeline
 description: "Generated Analytical skill for Data Science. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

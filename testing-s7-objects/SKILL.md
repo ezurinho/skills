@@ -1,9 +1,6 @@
 ---
 name: testing-s7-objects
-description: >
-  Use when writing testthat tests for R S7 classes, validators, or methods,
-  comparing nested S7 objects or targets outputs, or debugging identical(),
-  all.equal(), or expect_equal() after serialization.
+description: Use when writing testthat tests for R S7 classes, validators, or methods, comparing nested S7 objects or targets outputs, or debugging identical(), all.equal(), or expect_equal() after serialization.
 compatibility: R>=4.3, S7>=1.0.0, testthat>=3.0.0
 ---
 

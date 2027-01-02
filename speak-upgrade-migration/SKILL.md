@@ -1,15 +1,10 @@
 ---
 name: speak-upgrade-migration
-description: 'Upgrade Speak SDK versions, migrate between language learning platforms,
-  and handle API version changes.
+description: "'Upgrade Speak SDK versions, migrate between language learning platforms, and handle API version changes. Use when implementing upgrade migration features, or troubleshooting Speak language learning integration issues. Trigger with phrases like \"speak upgrade migration\", \"speak upgrade migration\". '"
 
-  Use when implementing upgrade migration features,
 
-  or troubleshooting Speak language learning integration issues.
 
-  Trigger with phrases like "speak upgrade migration", "speak upgrade migration".
 
-  '
 allowed-tools: Read, Write, Edit, Bash(npm:*), Bash(curl:*), Grep
 version: 1.14.0
 license: MIT

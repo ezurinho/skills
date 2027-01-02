@@ -1,11 +1,6 @@
 ---
 name: update-dependencies
-description: >-
-  Safely update dependencies in any JavaScript/TypeScript project — npm, pnpm, yarn, or bun,
-  single package or monorepo: discover outdated packages, research release notes for breaking
-  changes, migrate code where needed, and verify with a clean rebuild. Use when the user asks
-  to update, upgrade, or bump packages or dependencies, check for outdated modules, or bring
-  the dependency tree up to date.
+description: "Safely update dependencies in any JavaScript/TypeScript project — npm, pnpm, yarn, or bun, single package or monorepo: discover outdated packages, research release notes for breaking changes, migrate code where needed, and verify with a clean rebuild. Use when the user asks to update, upgrade, or bump packages or dependencies, check for outdated modules, or bring the dependency tree up to date."
 argument-hint: "[JIRA-KEY] [package-names...] (both optional)"
 disable-model-invocation: true
 effort: high

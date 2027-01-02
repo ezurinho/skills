@@ -1,10 +1,6 @@
 ---
 name: ts-sdk-transactions
-description:
-  "How to build, sign, submit, and simulate transactions in @aptos-labs/ts-sdk. Covers build.simple(),
-  signAndSubmitTransaction(), waitForTransaction(), simulate, sponsored (fee payer), and multi-agent. Triggers on:
-  'build.simple', 'signAndSubmitTransaction', 'transaction.build', 'waitForTransaction', 'signAsFeePayer', 'SDK
-  transaction', 'sponsored transaction', 'multi-agent transaction'."
+description: "How to build, sign, submit, and simulate transactions in @aptos-labs/ts-sdk. Covers build.simple(), signAndSubmitTransaction(), waitForTransaction(), simulate, sponsored (fee payer), and multi-agent. Triggers on: 'build.simple', 'signAndSubmitTransaction', 'transaction.build', 'waitForTransaction', 'signAsFeePayer', 'SDK transaction', 'sponsored transaction', 'multi-agent transaction'."
 license: MIT
 metadata:
   author: aptos-labs

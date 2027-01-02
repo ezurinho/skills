@@ -1,12 +1,6 @@
 ---
 name: strapi-custom-field
-description: >-
-  Scaffold a Strapi v5 custom field plugin from bundled templates — no CLI or
-  network required. Use when the user wants to create a new Strapi plugin
-  that adds a custom field to content types. Triggers on phrases like "create a
-  custom field plugin", "scaffold a Strapi plugin", "new custom field for Strapi",
-  "build a Strapi custom field", or any request to create a plugin that adds a
-  new field type to Strapi's Content-Type Builder.
+description: Scaffold a Strapi v5 custom field plugin from bundled templates — no CLI or network required. Use when the user wants to create a new Strapi plugin that adds a custom field to content types. Triggers on phrases like "create a custom field plugin", "scaffold a Strapi plugin", "new custom field for Strapi", "build a Strapi custom field", or any request to create a plugin that adds a new field type to Strapi's Content-Type Builder.
 ---
 
 # Strapi Custom Field Plugin Scaffold

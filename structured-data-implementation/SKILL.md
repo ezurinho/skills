@@ -1,8 +1,6 @@
 ---
 name: structured-data-implementation
-description: |
-  Implement structured data.
-  TRIGGERS - Use when user needs help with structured-data-implementation related tasks.
+description: Implement structured data. TRIGGERS - Use when user needs help with structured-data-implementation related tasks.
 category: Development
 version: 1.0
 ---

@@ -1,16 +1,6 @@
 ---
 name: ui-ux-systems-designer
-description: >
-  Design the information architecture and interaction model — how the player
-  reads game state and provides input. The interface between the player's brain
-  and the game's systems. Use this skill when: (1) designing information
-  hierarchy (what the player needs to know, in what order), (2) defining input
-  models (how players express intent), (3) designing feedback language (how the
-  game communicates outcomes), (4) managing cognitive load, (5) planning
-  accessibility features, (6) designing onboarding and tutorial flows,
-  (7) creating player aids for tabletop games. Distinct from aesthetic direction
-  — this is about communication and usability, not sensory identity.
-  Medium-agnostic — works for digital UI, tabletop graphic design, and hybrid.
+description: "Design the information architecture and interaction model — how the player reads game state and provides input. The interface between the player's brain and the game's systems. Use this skill when: (1) designing information hierarchy (what the player needs to know, in what order), (2) defining input models (how players express intent), (3) designing feedback language (how the game communicates outcomes), (4) managing cognitive load, (5) planning accessibility features, (6) designing onboarding and tutorial flows, (7) creating player aids for tabletop games. Distinct from aesthetic direction — this is about communication and usability, not sensory identity. Medium-agnostic — works for digital UI, tabletop graphic design, and hybrid."
 category: game-development
 author: SDF-01
 license: MIT

@@ -1,14 +1,6 @@
 ---
 name: supabase-data-handling
-description: |
-  Implement GDPR/CCPA compliance with Supabase: RLS for data isolation, user
-  deletion via auth.admin.deleteUser(), data export via SQL, PII column
-  management, backup/restore workflows, and retention policies.
-  Use when handling sensitive data, implementing right-to-deletion, configuring
-  data retention, or auditing PII in Supabase database columns.
-  Trigger with: "supabase GDPR", "supabase data handling", "supabase PII",
-  "supabase compliance", "supabase data retention", "supabase delete user",
-  "supabase data export".
+description: "Implement GDPR/CCPA compliance with Supabase: RLS for data isolation, user deletion via auth.admin.deleteUser(), data export via SQL, PII column management, backup/restore workflows, and retention policies. Use when handling sensitive data, implementing right-to-deletion, configuring data retention, or auditing PII in Supabase database columns. Trigger with: \"supabase GDPR\", \"supabase data handling\", \"supabase PII\", \"supabase compliance\", \"supabase data retention\", \"supabase delete user\", \"supabase data export\"."
 allowed-tools: Read, Write, Edit, Bash(npx supabase:*), Bash(supabase:*), Bash(psql:*),
   Grep, Glob
 version: 1.57.0

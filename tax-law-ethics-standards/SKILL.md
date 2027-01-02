@@ -1,8 +1,6 @@
 ---
 name: tax-law-ethics-standards
-description: |
-  Apply the ethical codes and professional standards that govern a tax solicitor.
-  TRIGGERS - Use when a tax solicitor needs a ethics & professional standards for individuals, businesses and charities with tax questions in a law firm and tax tribunals.
+description: Apply the ethical codes and professional standards that govern a tax solicitor. TRIGGERS - Use when a tax solicitor needs a ethics & professional standards for individuals, businesses and charities with tax questions in a law firm and tax tribunals.
 category: Tax Law
 license: MIT
 version: 1.0

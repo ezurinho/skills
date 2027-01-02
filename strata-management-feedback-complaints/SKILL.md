@@ -1,8 +1,6 @@
 ---
 name: strata-management-feedback-complaints
-description: |
-  Collect feedback from lot owners, owners corporations and residents and handle complaints fairly and visibly.
-  TRIGGERS - Use when a strata manager needs a feedback & complaints handling for lot owners, owners corporations and residents in residential complexes and management offices.
+description: Collect feedback from lot owners, owners corporations and residents and handle complaints fairly and visibly. TRIGGERS - Use when a strata manager needs a feedback & complaints handling for lot owners, owners corporations and residents in residential complexes and management offices.
 category: Strata Management
 license: MIT
 version: 1.0

@@ -1,5 +1,5 @@
 ---
-name: WEB-052-type-definition-generator
+name: type-definition-generator
 description: "Generated Analytical skill for Web Development. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

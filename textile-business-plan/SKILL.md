@@ -1,8 +1,6 @@
 ---
 name: textile-business-plan
-description: |
-  Plan textile businesses.
-  TRIGGERS - Use when user needs help with textile-business-plan related tasks.
+description: Plan textile businesses. TRIGGERS - Use when user needs help with textile-business-plan related tasks.
 category: Arts & Crafts
 version: 1.0
 ---

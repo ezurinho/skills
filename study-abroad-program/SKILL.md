@@ -1,8 +1,6 @@
 ---
 name: study-abroad-program
-description: |
-  Design study abroad programs.
-  TRIGGERS - Use when user needs help with study-abroad-program related tasks.
+description: Design study abroad programs. TRIGGERS - Use when user needs help with study-abroad-program related tasks.
 category: Education
 version: 1.0
 ---

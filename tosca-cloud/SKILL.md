@@ -1,9 +1,6 @@
 ---
 name: tosca-cloud
-description: >-
-  Automates Tosca Cloud via toscactl (default) and tn for CLI gaps. Use for Tosca Cloud CLI,
-  toscactl commands, or tn --loop for Builder/DI/mobile gaps. Does NOT cover on-prem Commander
-  (use Tosca.Commander.IDE.integration).
+description: Automates Tosca Cloud via toscactl (default) and tn for CLI gaps. Use for Tosca Cloud CLI, toscactl commands, or tn --loop for Builder/DI/mobile gaps. Does NOT cover on-prem Commander (use Tosca.Commander.IDE.integration).
 metadata:
   version: "1.2.0"
 ---

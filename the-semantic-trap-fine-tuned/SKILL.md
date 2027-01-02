@@ -1,13 +1,6 @@
 ---
 name: "the-semantic-trap-fine-tuned"
-description: >
-  Evaluate code vulnerability detection for semantic traps -- where analysis fixates on
-  functional context (e.g., "this is crypto code, so it's probably vulnerable") instead of
-  reasoning about the actual root cause of a vulnerability. Applies the TrapEval methodology
-  to distinguish genuine vulnerability reasoning from pattern-matching shortcuts.
-  Trigger phrases: "check this code for vulnerabilities", "is this patch secure",
-  "audit this function for security issues", "compare vulnerable vs patched code",
-  "does this fix actually address the vulnerability", "evaluate my vulnerability detector"
+description: "Evaluate code vulnerability detection for semantic traps -- where analysis fixates on functional context (e.g., \"this is crypto code, so it's probably vulnerable\") instead of reasoning about the actual root cause of a vulnerability. Applies the TrapEval methodology to distinguish genuine vulnerability reasoning from pattern-matching shortcuts. Trigger phrases: \"check this code for vulnerabilities\", \"is this patch secure\", \"audit this function for security issues\", \"compare vulnerable vs patched code\", \"does this fix actually address the vulnerability\", \"evaluate my vulnerability detector\""
 ---
 
 # The Semantic Trap: Root-Cause Vulnerability Analysis over Pattern Matching

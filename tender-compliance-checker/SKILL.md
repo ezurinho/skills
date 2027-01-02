@@ -1,11 +1,7 @@
 ---
 disable-model-invocation: true
 name: tender-compliance-checker
-description: >-
-  Check a public or private tender, RFP, RFQ, auction, or bid for eligibility,
-  responsiveness, technical and commercial evidence, forms, securities, portal
-  mechanics, and deadlines. Use to build a bid compliance matrix, run a red-team
-  submission audit, identify exceptions, or make a documented bid/no-bid decision.
+description: Check a public or private tender, RFP, RFQ, auction, or bid for eligibility, responsiveness, technical and commercial evidence, forms, securities, portal mechanics, and deadlines. Use to build a bid compliance matrix, run a red-team submission audit, identify exceptions, or make a documented bid/no-bid decision.
 ---
 
 # Tender Compliance Checker

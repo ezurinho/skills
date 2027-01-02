@@ -1,5 +1,5 @@
 ---
-name: dd-android-sdk-v3-upgrade
+name: upgrade-v3
 description: Upgrade an Android application from Datadog's v2 mobile RUM SDK to the latest stable v3 SDK, including Core, RUM, Logs, Trace, OkHttp, and Session Replay breaking changes.
 metadata:
   version: "1.0.0"

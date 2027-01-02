@@ -1,12 +1,6 @@
 ---
 name: techlead
-description: >-
-  Aciona o TechLead para transformar uma demanda em um plano de tasks pequenas
-  (≤120 linhas), com decisões de arquitetura/tecnologia já tomadas e gates de
-  qualidade (Veracode/Sonar/lint) embutidos. Use quando o usuário pedir para
-  "quebrar uma demanda em tasks", "agir como techlead", "planejar a
-  implementação", "criar as tasks na pasta .github". NÃO escreve código nesta
-  fase — só planeja.
+description: Aciona o TechLead para transformar uma demanda em um plano de tasks pequenas (≤120 linhas), com decisões de arquitetura/tecnologia já tomadas e gates de qualidade (Veracode/Sonar/lint) embutidos. Use quando o usuário pedir para "quebrar uma demanda em tasks", "agir como techlead", "planejar a implementação", "criar as tasks na pasta .github". NÃO escreve código nesta fase — só planeja.
 ---
 
 # Skill: TechLead

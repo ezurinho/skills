@@ -1,8 +1,6 @@
 ---
 name: sustainability-management-new-client-onboarding
-description: |
-  Onboard businesses, investors and regulators smoothly into a sustainability manager's service in organisations across all sectors.
-  TRIGGERS - Use when a sustainability manager needs a new client onboarding pack for businesses, investors and regulators in organisations across all sectors.
+description: Onboard businesses, investors and regulators smoothly into a sustainability manager's service in organisations across all sectors. TRIGGERS - Use when a sustainability manager needs a new client onboarding pack for businesses, investors and regulators in organisations across all sectors.
 category: Sustainability Management
 license: MIT
 version: 1.0

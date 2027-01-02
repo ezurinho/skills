@@ -1,8 +1,6 @@
 ---
 name: tour-guiding-professional-development
-description: |
-  Plan and evidence continuing professional development for a practising tour guide.
-  TRIGGERS - Use when a tour guide needs a continuing professional development plan for tourists and tour operators in tourist sites, cities and attractions.
+description: Plan and evidence continuing professional development for a practising tour guide. TRIGGERS - Use when a tour guide needs a continuing professional development plan for tourists and tour operators in tourist sites, cities and attractions.
 category: Tour Guiding
 license: MIT
 version: 1.0

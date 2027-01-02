@@ -1,9 +1,6 @@
 ---
 name: unity-cinemachine
-description: >
-  Unity 6 Cinemachine camera system guide. Use when working with virtual cameras,
-  camera blending, follow cameras, FreeLook, camera shake, or state-driven cameras.
-  Covers Cinemachine 3.x API. Based on Unity 6.3 LTS documentation.
+description: Unity 6 Cinemachine camera system guide. Use when working with virtual cameras, camera blending, follow cameras, FreeLook, camera shake, or state-driven cameras. Covers Cinemachine 3.x API. Based on Unity 6.3 LTS documentation.
 ---
 
 # Unity Cinemachine (Camera System)

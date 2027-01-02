@@ -1,8 +1,6 @@
 ---
 name: travel-agency-follow-up-maintenance
-description: |
-  Plan follow-up and maintenance so gains for holidaymakers and business travellers are checked and sustained.
-  TRIGGERS - Use when a travel consultant needs a follow-up & maintenance schedule for holidaymakers and business travellers in travel agencies and online.
+description: Plan follow-up and maintenance so gains for holidaymakers and business travellers are checked and sustained. TRIGGERS - Use when a travel consultant needs a follow-up & maintenance schedule for holidaymakers and business travellers in travel agencies and online.
 category: Travel Agency Practice
 license: MIT
 version: 1.0

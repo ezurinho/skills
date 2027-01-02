@@ -1,12 +1,7 @@
 ---
 name: sop-generator
-description: |
-  Create clear, step-by-step Standard Operating Procedures for any business process.
+description: "Create clear, step-by-step Standard Operating Procedures for any business process. TRIGGERS - Use this skill when: - User wants to document a process or create an SOP - User mentions standard operating procedures, process documentation, or playbooks - User wants to create repeatable workflows for their team"
   
-  TRIGGERS - Use this skill when:
-  - User wants to document a process or create an SOP
-  - User mentions standard operating procedures, process documentation, or playbooks
-  - User wants to create repeatable workflows for their team
 ---
 
 # SOP Generator

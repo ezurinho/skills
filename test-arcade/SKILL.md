@@ -1,15 +1,6 @@
 ---
 name: test-arcade
-description: >
-  Build the Arcade SDK from source, configure a local NuGet feed with the artifacts,
-  and validate the build by running a test repository against the locally-built packages.
-  Use when testing local Arcade changes against a consuming repo, validating Arcade SDK
-  changes before merging, or verifying that a repo can build with a new Arcade version.
-  Use when asked "test arcade", "build and test arcade", "validate arcade changes",
-  "try arcade locally", "test arcade SDK", "build arcade packages", or
-  "run a repo against local arcade".
-  DO NOT USE FOR: CI analysis, Helix test investigation, codeflow/dependency-flow issues,
-  or production Arcade SDK publishing.
+description: "Build the Arcade SDK from source, configure a local NuGet feed with the artifacts, and validate the build by running a test repository against the locally-built packages. Use when testing local Arcade changes against a consuming repo, validating Arcade SDK changes before merging, or verifying that a repo can build with a new Arcade version. Use when asked \"test arcade\", \"build and test arcade\", \"validate arcade changes\", \"try arcade locally\", \"test arcade SDK\", \"build arcade packages\", or \"run a repo against local arcade\". DO NOT USE FOR: CI analysis, Helix test investigation, codeflow/dependency-flow issues, or production Arcade SDK publishing."
 ---
 
 # Build and Test Arcade SDK Locally

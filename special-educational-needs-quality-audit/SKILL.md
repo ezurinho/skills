@@ -1,8 +1,6 @@
 ---
 name: special-educational-needs-quality-audit
-description: |
-  Audit the quality of SEN coordinator and specialist teacher work in mainstream and specialist school settings and drive measurable improvement.
-  TRIGGERS - Use when a SEN coordinator and specialist teacher needs a quality audit for children and young people with special educational needs, and their families in mainstream and specialist school settings.
+description: Audit the quality of SEN coordinator and specialist teacher work in mainstream and specialist school settings and drive measurable improvement. TRIGGERS - Use when a SEN coordinator and specialist teacher needs a quality audit for children and young people with special educational needs, and their families in mainstream and specialist school settings.
 category: Special Educational Needs
 license: MIT
 version: 1.0

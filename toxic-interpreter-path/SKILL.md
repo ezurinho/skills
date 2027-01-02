@@ -1,5 +1,5 @@
 ---
-name: interp-path
+name: toxic-interpreter-path
 description: curl piped to /bin/bash with absolute path
 ---
 

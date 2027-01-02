@@ -1,19 +1,6 @@
 ---
 name: uncontested-niche-finder
-description: >
-  Finds low-competition niche products in the deep sub-categories of one category
-  on JoomPulse — Mercado Livre (Brasil) or Shopee Brasil. Keeps only the deep
-  niches with no dominant incumbent: no platinum seller on Mercado Livre, no
-  Official store (Shopee Mall) seller on Shopee. Returns one table of niche
-  products, each with a competition signal (how many sellers). Use when a seller
-  wants uncontested niches or where to enter without fighting an incumbent.
-  Triggers: "uncontested niche", "low-competition products", "find a niche to
-  enter"; pt-BR "nicho sem concorrência", "produtos sem vendedor platinum",
-  "nicho pouco disputado na Shopee", "nicho sem loja oficial na Shopee". Ask which
-  marketplace when unclear; never mix the two. Sales and revenue are JoomPulse
-  estimates, not real transactions; price, rating and reviews are real. For one
-  product and its competitors use the ml-product-analysis skill; for fast-growing
-  deep categories, the growing-leaf-category-tracker skill.
+description: "Finds low-competition niche products in the deep sub-categories of one category on JoomPulse — Mercado Livre (Brasil) or Shopee Brasil. Keeps only the deep niches with no dominant incumbent: no platinum seller on Mercado Livre, no Official store (Shopee Mall) seller on Shopee. Returns one table of niche products, each with a competition signal (how many sellers). Use when a seller wants uncontested niches or where to enter without fighting an incumbent. Triggers: \"uncontested niche\", \"low-competition products\", \"find a niche to enter\"; pt-BR \"nicho sem concorrência\", \"produtos sem vendedor platinum\", \"nicho pouco disputado na Shopee\", \"nicho sem loja oficial na Shopee\". Ask which marketplace when unclear; never mix the two. Sales and revenue are JoomPulse estimates, not real transactions; price, rating and reviews are real. For one product and its competitors use the ml-product-analysis skill; for fast-growing deep categories, the growing-leaf-category-tracker skill."
 ---
 
 # Uncontested Niche Finder

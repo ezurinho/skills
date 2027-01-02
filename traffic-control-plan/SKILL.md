@@ -1,8 +1,6 @@
 ---
 name: traffic-control-plan
-description: |
-  Design traffic control plans for construction zones.
-  TRIGGERS - Use when user needs help with traffic-control-plan related tasks.
+description: Design traffic control plans for construction zones. TRIGGERS - Use when user needs help with traffic-control-plan related tasks.
 category: Construction
 version: 1.0
 ---

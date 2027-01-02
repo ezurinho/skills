@@ -1,8 +1,6 @@
 ---
 name: speech-therapy-referral-coordination
-description: |
-  Refer children and adults with communication or swallowing difficulties onward and coordinate with other professionals and services.
-  TRIGGERS - Use when a speech and language therapist needs a referral & coordination for children and adults with communication or swallowing difficulties in clinics, schools, hospital wards and homes.
+description: Refer children and adults with communication or swallowing difficulties onward and coordinate with other professionals and services. TRIGGERS - Use when a speech and language therapist needs a referral & coordination for children and adults with communication or swallowing difficulties in clinics, schools, hospital wards and homes.
 category: Speech & Language Therapy
 license: MIT
 version: 1.0

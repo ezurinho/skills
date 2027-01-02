@@ -1,5 +1,5 @@
 ---
-name: SSH Microagent
+name: ssh
 description: This microagent provides capabilities for establishing and managing SSH connections to remote machines. 
 category: Development & Code Tools
 source: openhands

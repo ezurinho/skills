@@ -1,11 +1,6 @@
 ---
 name: solid-queue-setup
-description: >-
-  Configures Solid Queue for background jobs in Rails 8. Use when setting up
-  background processing, creating background jobs, configuring job queues,
-  or migrating from Sidekiq to Solid Queue. WHEN NOT: Synchronous in-request
-  processing, real-time WebSocket features (use Action Cable), or simple
-  operations that don't need background execution.
+description: "Configures Solid Queue for background jobs in Rails 8. Use when setting up background processing, creating background jobs, configuring job queues, or migrating from Sidekiq to Solid Queue. WHEN NOT: Synchronous in-request processing, real-time WebSocket features (use Action Cable), or simple operations that don't need background execution."
 paths: "app/jobs/**/*.rb, config/queue.yml, spec/jobs/**/*.rb"
 ---
 

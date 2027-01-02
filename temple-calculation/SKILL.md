@@ -1,7 +1,6 @@
 ---
 name: temple-calculation
-description: |
-  用于用户准备启动一个高代价行动、竞争、项目、谈判或冲突前，需要用《孙子兵法》的“五事七计”做胜算评估。触发信号包括“这事值不值得打”“先算胜算”“用孙子兵法帮我评估竞争”“五事七计怎么用”。不用于现实暴力、违法攻击或替代专业风险评估。
+description: 用于用户准备启动一个高代价行动、竞争、项目、谈判或冲突前，需要用《孙子兵法》的“五事七计”做胜算评估。触发信号包括“这事值不值得打”“先算胜算”“用孙子兵法帮我评估竞争”“五事七计怎么用”。不用于现实暴力、违法攻击或替代专业风险评估。
 source_book: 《孙子兵法》
 source_scope: 十三篇原文，规范底稿见 source/sunzi-original.txt
 tags: [sunzi, strategy, assessment, decision, competition]

@@ -1,8 +1,6 @@
 ---
 name: technical-communication-plan
-description: |
-  Plan technical communications.
-  TRIGGERS - Use when user needs help with technical-communication-plan related tasks.
+description: Plan technical communications. TRIGGERS - Use when user needs help with technical-communication-plan related tasks.
 category: Communications
 version: 1.0
 ---

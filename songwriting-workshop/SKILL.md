@@ -1,8 +1,6 @@
 ---
 name: songwriting-workshop
-description: |
-  Design songwriting workshops with exercises.
-  TRIGGERS - Use when user needs help with songwriting-workshop related tasks.
+description: Design songwriting workshops with exercises. TRIGGERS - Use when user needs help with songwriting-workshop related tasks.
 category: Music & Audio
 version: 1.0
 ---

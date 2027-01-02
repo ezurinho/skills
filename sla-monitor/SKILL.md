@@ -1,8 +1,6 @@
 ---
 name: sla-monitor
-description: |
-  Design SLA monitoring with alerts, dashboards, and reporting.
-  TRIGGERS - Use when user needs help with sla-monitor related tasks.
+description: Design SLA monitoring with alerts, dashboards, and reporting. TRIGGERS - Use when user needs help with sla-monitor related tasks.
 category: AI & Automation
 version: 1.0
 ---

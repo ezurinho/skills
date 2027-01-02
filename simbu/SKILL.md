@@ -1,5 +1,5 @@
 ---
-name: bioconductor-simbu
+name: simbu
 description: SimBu can be used to simulate bulk RNA-seq datasets with known cell type fractions. You can either use your own single-cell study for the simulation or the sfaira database. Different pre-defined simulation scenarios exist, as are options to run custom simulations. Additionally, expression values can be adapted by adding an mRNA bias, which produces more biologically relevant simulations.
 when_to_use: Use when: Getting started; Public Data Integration using Sfaira; Inputs and Outputs; Introducing mRNA bias into simulations with scaling factors; Single-cell RNA-seq analysis (SimBu). Not for: Requires R ≥ 4.0.0 and Bioconductor ≥ 3.16
 user-invocable: false

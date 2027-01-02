@@ -1,8 +1,6 @@
 ---
 name: trade-compliance-program
-description: |
-  Design trade compliance programs.
-  TRIGGERS - Use when user needs help with trade-compliance-program related tasks.
+description: Design trade compliance programs. TRIGGERS - Use when user needs help with trade-compliance-program related tasks.
 category: Supply Chain
 version: 1.0
 ---

@@ -1,5 +1,5 @@
 ---
-name: amazon-kdp-update-metadata
+name: update-metadata
 description: Updates Amazon KDP book listing metadata — keywords, description, title, subtitle, series. Use when pushing metadata changes to KDP, batch updating keywords, or dry-run testing edits.
 disable-model-invocation: true
 ---

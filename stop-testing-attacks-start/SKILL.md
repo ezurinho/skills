@@ -1,11 +1,6 @@
 ---
 name: "stop-testing-attacks-start"
-description: >
-  Diagnose LLM safety defenses using the Four-Checkpoint Framework. Instead of asking "does this
-  jailbreak work?", systematically identify WHERE and WHY safety mechanisms fail across four
-  sequential defensive layers (input-literal, input-intent, output-literal, output-intent).
-  Use when: "audit LLM safety", "diagnose defense gaps", "evaluate safety checkpoints",
-  "red-team with checkpoint analysis", "find where safety breaks", "run four-checkpoint analysis".
+description: "Diagnose LLM safety defenses using the Four-Checkpoint Framework. Instead of asking \"does this jailbreak work?\", systematically identify WHERE and WHY safety mechanisms fail across four sequential defensive layers (input-literal, input-intent, output-literal, output-intent). Use when: \"audit LLM safety\", \"diagnose defense gaps\", \"evaluate safety checkpoints\", \"red-team with checkpoint analysis\", \"find where safety breaks\", \"run four-checkpoint analysis\"."
 ---
 
 # Four-Checkpoint Framework for LLM Safety Diagnosis

@@ -1,8 +1,6 @@
 ---
 name: supplier-evaluation
-description: |
-  Evaluate suppliers with criteria and scorecards.
-  TRIGGERS - Use when user needs help with supplier-evaluation related tasks.
+description: Evaluate suppliers with criteria and scorecards. TRIGGERS - Use when user needs help with supplier-evaluation related tasks.
 category: Ecommerce
 version: 1.0
 ---

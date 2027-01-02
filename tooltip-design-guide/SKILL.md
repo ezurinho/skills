@@ -1,8 +1,6 @@
 ---
 name: tooltip-design-guide
-description: |
-  Design tooltip guidelines.
-  TRIGGERS - Use when user needs help with tooltip-design-guide related tasks.
+description: Design tooltip guidelines. TRIGGERS - Use when user needs help with tooltip-design-guide related tasks.
 category: UX Design
 version: 1.0
 ---

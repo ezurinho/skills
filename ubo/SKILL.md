@@ -1,5 +1,5 @@
 ---
-name: tyc-ubo
+name: ubo
 description: 反洗钱合规场景下的股权多层穿透，识别最终受益所有人 (UBO) 及实际持股比例
 category: banking
 version: 1.0

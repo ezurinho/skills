@@ -1,5 +1,5 @@
 ---
-name: bioconductor-spatialde
+name: spatialde
 description: SpatialDE is a method to find spatially variable genes (SVG) from spatial transcriptomics data. This package provides wrappers to use the Python SpatialDE library in R, using reticulate and basilisk.
 when_to_use: Use when: SpatialDE is a method to find spatially variable genes (SVG) from spatial transcriptomics data; stabilize using stabilize; regres out using regress_out; run using run; model search using model_search; spatial patterns using spatial_patterns. Not for: Requires R ≥ 4.3 and Bioconductor ≥ 3.16
 user-invocable: false

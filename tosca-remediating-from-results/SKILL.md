@@ -1,9 +1,6 @@
 ---
 name: tosca-remediating-from-results
-description: >-
-  Applies fixes to Tosca Cloud test artifacts after failure analysis. Verify via toscactl; mutations
-  via tn (Builder/playlist-item CLI gaps). Requires user approval for destructive changes. Does NOT
-  cover read-only analysis (use tosca-analyzing-execution-results).
+description: Applies fixes to Tosca Cloud test artifacts after failure analysis. Verify via toscactl; mutations via tn (Builder/playlist-item CLI gaps). Requires user approval for destructive changes. Does NOT cover read-only analysis (use tosca-analyzing-execution-results).
 license: Apache-2.0
 metadata:
   author: Tricentis

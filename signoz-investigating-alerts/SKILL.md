@@ -1,14 +1,6 @@
 ---
 name: signoz-investigating-alerts
-description: >
-  Diagnose why a SigNoz alert fired by correlating the alert's own signal with
-  neighbor signals (error rate, latency, throughput, CPU/memory), traces, and
-  logs around the fire window, and rank likely causes. Make sure to use this
-  skill whenever the user asks "why did this alert fire", "what caused alert X",
-  "investigate this alert", "why did this fire without paging", "RCA for the
-  alert that paged me", "what's wrong with [service]" in the context of a recent
-  fire, or otherwise asks for a root-cause analysis of a firing or recently
-  fired alert. Read-only; does not modify any alert or notification.
+description: Diagnose why a SigNoz alert fired by correlating the alert's own signal with neighbor signals (error rate, latency, throughput, CPU/memory), traces, and logs around the fire window, and rank likely causes. Make sure to use this skill whenever the user asks "why did this alert fire", "what caused alert X", "investigate this alert", "why did this fire without paging", "RCA for the alert that paged me", "what's wrong with [service]" in the context of a recent fire, or otherwise asks for a root-cause analysis of a firing or recently fired alert. Read-only; does not modify any alert or notification.
 argument-hint: <alert name or rule id> [time window]
 ---
 

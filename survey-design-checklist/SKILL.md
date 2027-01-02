@@ -1,12 +1,6 @@
 ---
 name: survey-design-checklist
-description: |
-  Use BEFORE writing any survey question or after drafting a survey but before launch.
-  Triggers: "design a survey" / "I'm building a questionnaire" / "what should I check on this survey?" /
-  "review my survey design" / "is this a good survey question?" / "I'm starting a survey study".
-  Not for: pure logistics (which platform to use → use platform-selection); pure launch audits
-  (use pilot-protocol); meta-questions about whether to do a survey at all.
-  Activates when the user is at the design-by-writing-questions stage, not the data-collection stage.
+description: "Use BEFORE writing any survey question or after drafting a survey but before launch. Triggers: \"design a survey\" / \"I'm building a questionnaire\" / \"what should I check on this survey?\" / \"review my survey design\" / \"is this a good survey question?\" / \"I'm starting a survey study\". Not for: pure logistics (which platform to use → use platform-selection); pure launch audits (use pilot-protocol); meta-questions about whether to do a survey at all. Activates when the user is at the design-by-writing-questions stage, not the data-collection stage."
 source_book: "Survey Curious? Start-Up Guide" — Bergman, Chinco, Hartzmark, Sussman (2020)
 source_chapter: §2 (full chapter) + §3.1-3.2
 tags: [survey, questionnaire-design, methodology, umbrella]

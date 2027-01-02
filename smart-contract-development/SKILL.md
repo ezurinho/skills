@@ -1,8 +1,6 @@
 ---
 name: smart-contract-development
-description: |
-  Plan smart contract development.
-  TRIGGERS - Use when user needs help with smart-contract-development related tasks.
+description: Plan smart contract development. TRIGGERS - Use when user needs help with smart-contract-development related tasks.
 category: Crypto & Blockchain
 version: 1.0
 ---

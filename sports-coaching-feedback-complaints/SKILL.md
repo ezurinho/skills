@@ -1,8 +1,6 @@
 ---
 name: sports-coaching-feedback-complaints
-description: |
-  Collect feedback from athletes and teams from grassroots to elite and handle complaints fairly and visibly.
-  TRIGGERS - Use when a sports coach needs a feedback & complaints handling for athletes and teams from grassroots to elite in clubs, schools and performance centres.
+description: Collect feedback from athletes and teams from grassroots to elite and handle complaints fairly and visibly. TRIGGERS - Use when a sports coach needs a feedback & complaints handling for athletes and teams from grassroots to elite in clubs, schools and performance centres.
 category: Sports Coaching
 license: MIT
 version: 1.0

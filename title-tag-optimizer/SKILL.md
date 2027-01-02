@@ -1,8 +1,6 @@
 ---
 name: title-tag-optimizer
-description: |
-  Optimize title tags for SEO rankings and click-through rates.
-  TRIGGERS - Use when user needs help with title-tag-optimizer related tasks.
+description: Optimize title tags for SEO rankings and click-through rates. TRIGGERS - Use when user needs help with title-tag-optimizer related tasks.
 category: Content Creation
 version: 1.0
 ---

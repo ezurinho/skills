@@ -1,11 +1,6 @@
 ---
 name: spec-reviewer
-description: |
-  Quality gate for product specifications before stakeholder review. Use this skill when:
-  - A spec draft is ready and you want to validate it before sending to Engineering, Design, and QA
-  - You want to check a spec against your template's completeness rules
-  - You need to catch vague language, missing sections, or gaps before review
-  - You want a pass/fail scorecard with specific fix suggestions
+description: "Quality gate for product specifications before stakeholder review. Use this skill when: - A spec draft is ready and you want to validate it before sending to Engineering, Design, and QA - You want to check a spec against your template's completeness rules - You need to catch vague language, missing sections, or gaps before review - You want a pass/fail scorecard with specific fix suggestions"
 ---
 
 # Spec Reviewer

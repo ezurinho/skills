@@ -1,13 +1,6 @@
 ---
 name: training-data-annotation
-description: >-
-  Design and improve human annotation programs for machine-learning training,
-  validation, and evaluation data, including task and label schemas, active
-  acquisition, annotator guidance, calibration, disagreement, adjudication,
-  provenance, and cost-quality stopping. Do not use for general statistical
-  inference, data storage pipelines, model training, or annotation-interface
-  implementation; route those concerns to data-scientist, data-engineering,
-  ml-engineering, or product-design-and-ux.
+description: Design and improve human annotation programs for machine-learning training, validation, and evaluation data, including task and label schemas, active acquisition, annotator guidance, calibration, disagreement, adjudication, provenance, and cost-quality stopping. Do not use for general statistical inference, data storage pipelines, model training, or annotation-interface implementation; route those concerns to data-scientist, data-engineering, ml-engineering, or product-design-and-ux.
 license: MIT
 compatibility: Reference-only methodology; no runtime dependency.
 metadata:

@@ -1,8 +1,6 @@
 ---
 name: solar-energy-records-documentation
-description: |
-  Create and maintain accurate, auditable records for work with homeowners, businesses and energy companies.
-  TRIGGERS - Use when a solar PV engineer needs a records & documentation for homeowners, businesses and energy companies in rooftops, solar farms and offices.
+description: Create and maintain accurate, auditable records for work with homeowners, businesses and energy companies. TRIGGERS - Use when a solar PV engineer needs a records & documentation for homeowners, businesses and energy companies in rooftops, solar farms and offices.
 category: Solar Energy
 license: MIT
 version: 1.0

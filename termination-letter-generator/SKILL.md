@@ -1,5 +1,5 @@
 ---
-name: LEG-072-termination-letter-generator
+name: termination-letter-generator
 description: "Generated Analytical skill for Legal. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

@@ -1,8 +1,6 @@
 ---
 name: storytelling-for-data
-description: |
-  Create data storytelling frameworks with visualization.
-  TRIGGERS - Use when user needs help with storytelling-for-data related tasks.
+description: Create data storytelling frameworks with visualization. TRIGGERS - Use when user needs help with storytelling-for-data related tasks.
 category: Content Creation
 version: 1.0
 ---

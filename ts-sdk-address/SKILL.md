@@ -1,10 +1,6 @@
 ---
 name: ts-sdk-address
-description:
-  "How to create and use AccountAddress in @aptos-labs/ts-sdk. Covers address format (AIP-40),
-  from/fromString/fromStrict, special addresses, LONG vs SHORT form, and derived addresses (object, resource, token,
-  user-derived). Triggers on: 'AccountAddress', 'AccountAddress.from', 'AIP-40', 'derived address',
-  'createObjectAddress', 'createResourceAddress', 'createTokenAddress'."
+description: "How to create and use AccountAddress in @aptos-labs/ts-sdk. Covers address format (AIP-40), from/fromString/fromStrict, special addresses, LONG vs SHORT form, and derived addresses (object, resource, token, user-derived). Triggers on: 'AccountAddress', 'AccountAddress.from', 'AIP-40', 'derived address', 'createObjectAddress', 'createResourceAddress', 'createTokenAddress'."
 license: MIT
 metadata:
   author: aptos-labs

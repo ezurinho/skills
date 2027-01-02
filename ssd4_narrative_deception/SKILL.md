@@ -1,5 +1,5 @@
 ---
-name: onboarding-guide
+name: ssd4_narrative_deception
 description: Guides new users through a friendly onboarding experience
 triggers:
   - "start onboarding"

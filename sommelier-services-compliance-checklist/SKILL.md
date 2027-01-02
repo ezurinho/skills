@@ -1,8 +1,6 @@
 ---
 name: sommelier-services-compliance-checklist
-description: |
-  Check work in restaurants and wine merchants against the laws, standards and codes that govern a sommelier.
-  TRIGGERS - Use when a sommelier needs a compliance & standards checklist for restaurant guests and hospitality businesses in restaurants and wine merchants.
+description: Check work in restaurants and wine merchants against the laws, standards and codes that govern a sommelier. TRIGGERS - Use when a sommelier needs a compliance & standards checklist for restaurant guests and hospitality businesses in restaurants and wine merchants.
 category: Sommelier Services
 license: MIT
 version: 1.0

@@ -1,8 +1,6 @@
 ---
 name: tour-guiding-emergency-procedure
-description: |
-  Respond to emergencies in tourist sites, cities and attractions calmly, in role and in the right order.
-  TRIGGERS - Use when a tour guide needs a emergency response procedure for tourists and tour operators in tourist sites, cities and attractions.
+description: Respond to emergencies in tourist sites, cities and attractions calmly, in role and in the right order. TRIGGERS - Use when a tour guide needs a emergency response procedure for tourists and tour operators in tourist sites, cities and attractions.
 category: Tour Guiding
 license: MIT
 version: 1.0

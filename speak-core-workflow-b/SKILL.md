@@ -1,17 +1,11 @@
 ---
 name: speak-core-workflow-b
-description: 'Execute Speak secondary workflow: Pronunciation Training with phoneme-level
-  analysis.
+description: "'Execute Speak secondary workflow: Pronunciation Training with phoneme-level analysis. Use when implementing pronunciation drills, speech scoring, or targeted pronunciation improvement features. Trigger with phrases like \"speak pronunciation training\", \"speak speech scoring\", \"speak phoneme analysis\". '"
 
-  Use when implementing pronunciation drills, speech scoring,
 
-  or targeted pronunciation improvement features.
 
-  Trigger with phrases like "speak pronunciation training",
 
-  "speak speech scoring", "speak phoneme analysis".
 
-  '
 allowed-tools: Read, Write, Edit, Bash(npm:*), Grep
 version: 1.14.0
 license: MIT

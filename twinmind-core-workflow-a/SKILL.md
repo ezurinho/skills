@@ -1,17 +1,11 @@
 ---
 name: twinmind-core-workflow-a
-description: 'Execute TwinMind primary workflow: Meeting transcription and summary
-  generation.
+description: "'Execute TwinMind primary workflow: Meeting transcription and summary generation. Use when implementing meeting capture, building transcription features, or automating meeting documentation. Trigger with phrases like \"twinmind transcription workflow\", \"meeting transcription\", \"capture meeting with twinmind\". '"
 
-  Use when implementing meeting capture, building transcription features,
 
-  or automating meeting documentation.
 
-  Trigger with phrases like "twinmind transcription workflow",
 
-  "meeting transcription", "capture meeting with twinmind".
 
-  '
 allowed-tools: Read, Write, Edit, Bash(npm:*), Grep
 version: 1.15.0
 license: MIT

@@ -1,5 +1,5 @@
 ---
-name: codex-context-window
+name: smartcmd__codex-context-window
 description: Safely inspect and change Codex model context windows, including custom-provider model metadata, effective-window percentage, and automatic-compaction defaults. Use when a user asks to set Codex context to a value such as 372K, change the context window for selected models such as GPT-5.6 Sol/Terra/Luna, diagnose a window that reverts after the first turn, or calculate the effective usable context from a raw window and percentage.
 ---
 

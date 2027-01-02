@@ -1,8 +1,6 @@
 ---
 name: social-media-entertainment
-description: |
-  Create social media strategies for entertainment.
-  TRIGGERS - Use when user needs help with social-media-entertainment related tasks.
+description: Create social media strategies for entertainment. TRIGGERS - Use when user needs help with social-media-entertainment related tasks.
 category: Media
 version: 1.0
 ---

@@ -1,8 +1,6 @@
 ---
 name: tour-guiding-progress-review
-description: |
-  Review progress for tourists and tour operators against their plan and adjust it with evidence.
-  TRIGGERS - Use when a tour guide needs a progress review & adjustment for tourists and tour operators in tourist sites, cities and attractions.
+description: Review progress for tourists and tour operators against their plan and adjust it with evidence. TRIGGERS - Use when a tour guide needs a progress review & adjustment for tourists and tour operators in tourist sites, cities and attractions.
 category: Tour Guiding
 license: MIT
 version: 1.0

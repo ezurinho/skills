@@ -1,8 +1,6 @@
 ---
 name: strata-management-new-client-onboarding
-description: |
-  Onboard lot owners, owners corporations and residents smoothly into a strata manager's service in residential complexes and management offices.
-  TRIGGERS - Use when a strata manager needs a new client onboarding pack for lot owners, owners corporations and residents in residential complexes and management offices.
+description: Onboard lot owners, owners corporations and residents smoothly into a strata manager's service in residential complexes and management offices. TRIGGERS - Use when a strata manager needs a new client onboarding pack for lot owners, owners corporations and residents in residential complexes and management offices.
 category: Strata Management
 license: MIT
 version: 1.0

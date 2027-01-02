@@ -1,8 +1,6 @@
 ---
 name: tax-advisory-scheduling-workload
-description: |
-  Plan schedules, caseloads and turnaround times for a tax adviser in an accountancy or advisory firm.
-  TRIGGERS - Use when a tax adviser needs a scheduling & workload management for individuals and businesses planning their tax affairs in an accountancy or advisory firm.
+description: Plan schedules, caseloads and turnaround times for a tax adviser in an accountancy or advisory firm. TRIGGERS - Use when a tax adviser needs a scheduling & workload management for individuals and businesses planning their tax affairs in an accountancy or advisory firm.
 category: Tax Advisory
 license: MIT
 version: 1.0

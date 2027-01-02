@@ -1,14 +1,6 @@
 ---
 name: technical-spec-writer
-description: >
-  要件定義と実装の間を埋める技術仕様書を体系的に作成するスキル。
-  画面設計、API設計、DB設計、シーケンス図、状態遷移図をMermaid形式で生成し、
-  IEEE 830/ISO 29148準拠の仕様書を出力する。Use when creating functional
-  specifications, API design documents, database design documents, screen design
-  specifications, or sequence/state diagrams from requirements. Triggers:
-  "technical specification", "functional spec", "API design", "database design",
-  "screen design", "画面設計書", "API設計書", "DB設計書", "技術仕様書",
-  "シーケンス図", "状態遷移図"
+description: "要件定義と実装の間を埋める技術仕様書を体系的に作成するスキル。 画面設計、API設計、DB設計、シーケンス図、状態遷移図をMermaid形式で生成し、 IEEE 830/ISO 29148準拠の仕様書を出力する。Use when creating functional specifications, API design documents, database design documents, screen design specifications, or sequence/state diagrams from requirements. Triggers: \"technical specification\", \"functional spec\", \"API design\", \"database design\", \"screen design\", \"画面設計書\", \"API設計書\", \"DB設計書\", \"技術仕様書\", \"シーケンス図\", \"状態遷移図\""
 ---
 
 # Technical Spec Writer（技術仕様書作成）

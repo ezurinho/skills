@@ -1,8 +1,6 @@
 ---
 name: test-plan
-description: |
-  Create comprehensive test plans with coverage and strategy.
-  TRIGGERS - Use when user needs help with test-plan related tasks.
+description: Create comprehensive test plans with coverage and strategy. TRIGGERS - Use when user needs help with test-plan related tasks.
 category: Development
 version: 1.0
 ---

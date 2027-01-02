@@ -1,8 +1,6 @@
 ---
 name: supply-chain-technology-eval
-description: |
-  Evaluate supply chain technology.
-  TRIGGERS - Use when user needs help with supply-chain-technology-eval related tasks.
+description: Evaluate supply chain technology. TRIGGERS - Use when user needs help with supply-chain-technology-eval related tasks.
 category: Supply Chain
 version: 1.0
 ---

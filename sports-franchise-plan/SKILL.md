@@ -1,8 +1,6 @@
 ---
 name: sports-franchise-plan
-description: |
-  Plan sports franchise operations.
-  TRIGGERS - Use when user needs help with sports-franchise-plan related tasks.
+description: Plan sports franchise operations. TRIGGERS - Use when user needs help with sports-franchise-plan related tasks.
 category: Sports Business
 version: 1.0
 ---

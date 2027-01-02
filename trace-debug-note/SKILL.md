@@ -1,9 +1,6 @@
 ---
 name: trace-debug-note
-description: >-
-  Reads a pasted agent trace and names the first step that diverged from the
-  job. Use when the user asks to debug or monitor another agent's run from a
-  log they already captured.
+description: Reads a pasted agent trace and names the first step that diverged from the job. Use when the user asks to debug or monitor another agent's run from a log they already captured.
 license: Apache-2.0
 metadata:
   category: agent-ops

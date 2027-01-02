@@ -1,5 +1,5 @@
 ---
-name: FIN-057-sox-control-tester
+name: sox-control-tester
 description: "Generated Analytical skill for Finance. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

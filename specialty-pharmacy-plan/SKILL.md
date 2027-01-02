@@ -1,8 +1,6 @@
 ---
 name: specialty-pharmacy-plan
-description: |
-  Create specialty pharmacy business plans.
-  TRIGGERS - Use when user needs help with specialty-pharmacy-plan related tasks.
+description: Create specialty pharmacy business plans. TRIGGERS - Use when user needs help with specialty-pharmacy-plan related tasks.
 category: Pharmacy
 version: 1.0
 ---

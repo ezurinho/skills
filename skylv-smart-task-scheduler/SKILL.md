@@ -1,7 +1,7 @@
 ---
 description: Context-aware task scheduling with priority management
 keywords: openclaw, skill, automation, ai-agent
-name: skylv-context-aware-scheduler
+name: skylv-smart-task-scheduler
 triggers: context aware scheduler
 ---
 

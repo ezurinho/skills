@@ -1,16 +1,6 @@
 ---
 name: tia-verify
-description: >-
-  Run the offline VERIFICATION LADDER on an open TIA project (rung 1 compile, only Error blocks;
-  rung 2 consistency + export/COMPARE roundtrip + VCI workspace diff; rung 3 simulation, future) and
-  generate the FAT/SAT I/O list (rung 6, read-only). USE WHEN the user asks to "verify / compile /
-  check the project builds", "diff the project against a VCI workspace", for the "FAT/SAT I/O list",
-  an "IO list" or "which tags sit on which channels", after tia-scaffold or any authoring change, or
-  before tia-handoff (a clean compile is the Gd9 precondition for deploy). Class M-off: compiles via
-  the tia MCP; repairs the known bare-CPU protection errors (RECIPES) and re-compiles; the I/O list
-  only reads. DO NOT USE to download/deploy or go online (that is gated G3/G4 → use tia-handoff), to
-  build a project from a spec (use tia-scaffold), or to "make F-logic compile" (G5 — report and defer
-  to the human).
+description: "Run the offline VERIFICATION LADDER on an open TIA project (rung 1 compile, only Error blocks; rung 2 consistency + export/COMPARE roundtrip + VCI workspace diff; rung 3 simulation, future) and generate the FAT/SAT I/O list (rung 6, read-only). USE WHEN the user asks to \"verify / compile / check the project builds\", \"diff the project against a VCI workspace\", for the \"FAT/SAT I/O list\", an \"IO list\" or \"which tags sit on which channels\", after tia-scaffold or any authoring change, or before tia-handoff (a clean compile is the Gd9 precondition for deploy). Class M-off: compiles via the tia MCP; repairs the known bare-CPU protection errors (RECIPES) and re-compiles; the I/O list only reads. DO NOT USE to download/deploy or go online (that is gated G3/G4 → use tia-handoff), to build a project from a spec (use tia-scaffold), or to \"make F-logic compile\" (G5 — report and defer to the human)."
 ---
 
 # tia-verify — the verification ladder, rungs 0–3, and the FAT/SAT I/O list, rung 6 (class M-off)

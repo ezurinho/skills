@@ -1,8 +1,6 @@
 ---
 name: sop-library-builder
-description: |
-  Build SOP libraries for organizations.
-  TRIGGERS - Use when user needs help with sop-library-builder related tasks.
+description: Build SOP libraries for organizations. TRIGGERS - Use when user needs help with sop-library-builder related tasks.
 category: Operations
 version: 1.0
 ---

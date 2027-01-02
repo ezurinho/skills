@@ -1,5 +1,5 @@
 ---
-name: ms-swift-local-llm
+name: steel-dsh-memory__ms-swift-local-llm
 description: 使用 ms-swift（ModelScope Swift）在本地完成大模型（LLM/多模态）的部署、推理、微调、量化与运维，帮助用户解决实际落地问题。当用户提到 ms-swift、swift sft/train/infer/deploy/export/eval、本地大模型助手、LoRA/QLoRA 微调、模型本地部署、模型量化（AWQ/GPTQ/BNB/FP8）、vLLM/SGLang 推理加速、自定义数据集训练、显存不足 OOM、模型下载失败、Qwen/DeepSeek/GLM 等模型本地运行与微调时使用。适用于 Linux/Windows 单机场景，涵盖环境检查、安装、推理、微调、部署 API、量化导出、评测及常见故障排查。
 ---
 

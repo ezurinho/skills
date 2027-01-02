@@ -1,12 +1,6 @@
 ---
 name: "state-transition-framework-reasoning"
-description: |
-  Applies a state-transition reasoning framework that models multi-step reasoning as an evolving state,
-  compressing historical reasoning into a compact state representation and correcting noisy intermediate
-  steps via momentum-based smoothing. Improves efficiency and accuracy on long reasoning chains.
-  Trigger phrases: "reason step by step with state tracking", "use state-transition reasoning",
-  "solve this with efficient chain-of-thought", "break this into reasoning states",
-  "apply state-based reasoning", "reason efficiently without overthinking"
+description: "Applies a state-transition reasoning framework that models multi-step reasoning as an evolving state, compressing historical reasoning into a compact state representation and correcting noisy intermediate steps via momentum-based smoothing. Improves efficiency and accuracy on long reasoning chains. Trigger phrases: \"reason step by step with state tracking\", \"use state-transition reasoning\", \"solve this with efficient chain-of-thought\", \"break this into reasoning states\", \"apply state-based reasoning\", \"reason efficiently without overthinking\""
 ---
 
 # State-Transition Framework for Efficient LLM Reasoning

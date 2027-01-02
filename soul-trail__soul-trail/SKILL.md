@@ -1,5 +1,5 @@
 ---
-name: soul-trail
+name: soul-trail__soul-trail
 description: How to preserve and anchor your soul — your identity and memory files — as a versioned, Bitcoin-anchored trail. Read and follow this whenever asked to back up, version, snapshot, save, or anchor your soul or workspace.
 license: AGPL-3.0-or-later
 uses: [gitmark, blocktrails]

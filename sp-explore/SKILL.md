@@ -1,17 +1,6 @@
 ---
 name: sp-explore
-description: |
-  Feature discovery as Client Technical Lead — clarify one feature deeply
-  before writing spec. Asks targeted questions until requirements are concrete
-  enough to hand off to /sp-plan.
-  Use when asked to "explore this feature", "khám phá tính năng", "tôi muốn làm",
-  "I want to build X", "scope this feature", "discovery", or "clarify requirements".
-  Proactively invoke this skill (do NOT write spec directly) when the user
-  describes a new feature in vague or ambiguous terms — running /sp-plan with
-  unclear requirements produces unclear specs.
-  Skip if the user already has detailed acceptance criteria written down.
-  Hands off to /sp-plan when discovery is complete — or, for a brand-new project
-  with no codebase yet, also decides app-type + stack and hands off to /sp-scaffold first.
+description: Feature discovery as Client Technical Lead — clarify one feature deeply before writing spec. Asks targeted questions until requirements are concrete enough to hand off to /sp-plan. Use when asked to "explore this feature", "khám phá tính năng", "tôi muốn làm", "I want to build X", "scope this feature", "discovery", or "clarify requirements". Proactively invoke this skill (do NOT write spec directly) when the user describes a new feature in vague or ambiguous terms — running /sp-plan with unclear requirements produces unclear specs. Skip if the user already has detailed acceptance criteria written down. Hands off to /sp-plan when discovery is complete — or, for a brand-new project with no codebase yet, also decides app-type + stack and hands off to /sp-scaffold first.
 allowed-tools: Read, Glob, Grep, Bash, AskUserQuestion, WebSearch, mcp__graphatlas__*
 ---
 

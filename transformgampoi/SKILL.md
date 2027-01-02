@@ -1,5 +1,5 @@
 ---
-name: bioconductor-transformgampoi
+name: transformgampoi
 description: Variance-stabilizing transformations help with the analysis of heteroskedastic data (i.e., data where the variance is not constant, like count data). This package provide two types of variance stabilizing transformations: (1) methods based on the delta method (e.g., 'acosh', 'log(x+1)'), (2) model residual based (Pearson and randomized quantile residuals).
 when_to_use: Use when: glmGamPoi Quickstart; Single-cell RNA-seq analysis (transformGamPoi); Data normalization and preprocessing (transformGamPoi). Not for: Requires raw count data (not normalized values); Requires R ≥ 4.0.0 and Bioconductor ≥ 3.16
 user-invocable: false

@@ -1,5 +1,5 @@
 ---
-name: transloadit-transform-remove-background-with-transloadit
+name: transform-remove-background-with-transloadit
 description: One-off background removal (local image -> transparent PNG) using the official `@transloadit/node` CLI. Use a minimal `/image/bgremove` steps JSON and download the result to an explicit `.png` path via `-o`.
 ---
 

@@ -1,9 +1,6 @@
 ---
 name: source-freshness-check
-description: >-
-  Compares the newest timestamp in an export to warn and error ages the user
-  sets. Use when the user asks whether a source or a model is fresh enough,
-  without querying the warehouse.
+description: Compares the newest timestamp in an export to warn and error ages the user sets. Use when the user asks whether a source or a model is fresh enough, without querying the warehouse.
 license: Apache-2.0
 compatibility: >-
   Python 3.10 or newer for scripts/check_freshness.py. No network and no extra

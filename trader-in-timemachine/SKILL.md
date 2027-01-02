@@ -1,18 +1,6 @@
 ---
 name: trader-in-timemachine
-description: >-
-  Time Machine. Replays every possible outcome of a trade before you risk a
-  rupee: 10,000 simulated sessions plus every past time the setup fired.
-  Takes the plan from trader-in-exit (entry, stop, target), rebuilds the rest of
-  the day 10,000 times from the stock's own 5-minute bars over the last 60
-  days, and re-runs the same rule on every past session. Prints the odds of
-  target first, stop first, or neither by the close, where the price sits at
-  the close, the average R, the history, and one honest verdict, then hands
-  off to /trader-in-budget. Use when the user says "run the time machine",
-  "replay this trade", "what are the odds", "simulate this trade", "monte
-  carlo", "backtest this setup", "how often does this hit the target", "is
-  this a coin flip", or after /trader-in-exit writes a plan, before
-  /trader-in-budget.
+description: "Time Machine. Replays every possible outcome of a trade before you risk a rupee: 10,000 simulated sessions plus every past time the setup fired. Takes the plan from trader-in-exit (entry, stop, target), rebuilds the rest of the day 10,000 times from the stock's own 5-minute bars over the last 60 days, and re-runs the same rule on every past session. Prints the odds of target first, stop first, or neither by the close, where the price sits at the close, the average R, the history, and one honest verdict, then hands off to /trader-in-budget. Use when the user says \"run the time machine\", \"replay this trade\", \"what are the odds\", \"simulate this trade\", \"monte carlo\", \"backtest this setup\", \"how often does this hit the target\", \"is this a coin flip\", or after /trader-in-exit writes a plan, before /trader-in-budget."
 argument-hint: "[path to plan.json, or TICKER]"
 ---
 

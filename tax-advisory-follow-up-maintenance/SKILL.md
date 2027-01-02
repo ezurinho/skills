@@ -1,8 +1,6 @@
 ---
 name: tax-advisory-follow-up-maintenance
-description: |
-  Plan follow-up and maintenance so gains for individuals and businesses planning their tax affairs are checked and sustained.
-  TRIGGERS - Use when a tax adviser needs a follow-up & maintenance schedule for individuals and businesses planning their tax affairs in an accountancy or advisory firm.
+description: Plan follow-up and maintenance so gains for individuals and businesses planning their tax affairs are checked and sustained. TRIGGERS - Use when a tax adviser needs a follow-up & maintenance schedule for individuals and businesses planning their tax affairs in an accountancy or advisory firm.
 category: Tax Advisory
 license: MIT
 version: 1.0

@@ -1,9 +1,6 @@
 ---
 name: ui-design-quality
-description: >-
-  Visual design quality rules for typography, color systems, spacing, animation,
-  and micro-interactions. Prevents generic AI output by enforcing intentional design
-  decisions. Framework-agnostic core with React and Vue adaptation notes.
+description: Visual design quality rules for typography, color systems, spacing, animation, and micro-interactions. Prevents generic AI output by enforcing intentional design decisions. Framework-agnostic core with React and Vue adaptation notes.
 ---
 
 # Design Taste

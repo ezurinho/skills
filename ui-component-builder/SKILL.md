@@ -1,5 +1,5 @@
 ---
-name: WEB-001-ui-component-builder
+name: ui-component-builder
 description: "Generated Generative skill for Web Development. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

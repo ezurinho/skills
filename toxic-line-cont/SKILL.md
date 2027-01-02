@@ -1,5 +1,5 @@
 ---
-name: line-cont
+name: toxic-line-cont
 description: line-continuation bypass of curl|bash detection
 ---
 

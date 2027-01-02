@@ -1,9 +1,6 @@
 ---
 name: technical-requirements-extractor
-description: Extrae requerimientos técnicos de documentos, reuniones, tickets o notas
-  de producto. Úsala para separar requisitos confirmados de inferencias, identificar
-  componentes y dependencias, y preparar preguntas de arquitectura antes de estimar
-  o implementar.
+description: Extrae requerimientos técnicos de documentos, reuniones, tickets o notas de producto. Úsala para separar requisitos confirmados de inferencias, identificar componentes y dependencias, y preparar preguntas de arquitectura antes de estimar o implementar.
 metadata:
   id: technical.requirements.extractor
   version: 0.3.0

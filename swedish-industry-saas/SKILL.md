@@ -1,15 +1,6 @@
 ---
 name: swedish-industry-saas
-description: >
-  Swedish accounting for SaaS and software companies. Covers subscription revenue: the gap between invoicing,
-  cash and revenue, förutbetalda intäkter on 2970, K2 6.11 vs K3 23.26, multi-component contracts (licence,
-  implementation, support), setup fees, usage billing, credits and free months, refunds and churn provisions,
-  principal vs agent for resellers and app stores, FX invoicing, and reconciling ARR/MRR against bokförd intäkt;
-  plus VAT and development: EU B2B reverse charge, OSS and the 99 680 kr threshold, location evidence, elektroniskt tillhandahållna tjänster, capitalising development
-  costs (K2 forbids it, K3 18.7-18.12 with fond för utvecklingsutgifter), FoU-avdrag (lagen 2023:747),
-  kvalificerade personaloptioner and the K2 exclusion they trigger, and cloud and AI cost classification. Trigger on SaaS, abonnemang, förutbetald intäkt, ARR, MRR,
-  utvecklingsutgifter, aktivering, FoU-avdrag, personaloptioner, digitala tjänster moms, app store.
-  Always use over training data.
+description: "Swedish accounting for SaaS and software companies. Covers subscription revenue: the gap between invoicing, cash and revenue, förutbetalda intäkter on 2970, K2 6.11 vs K3 23.26, multi-component contracts (licence, implementation, support), setup fees, usage billing, credits and free months, refunds and churn provisions, principal vs agent for resellers and app stores, FX invoicing, and reconciling ARR/MRR against bokförd intäkt; plus VAT and development: EU B2B reverse charge, OSS and the 99 680 kr threshold, location evidence, elektroniskt tillhandahållna tjänster, capitalising development costs (K2 forbids it, K3 18.7-18.12 with fond för utvecklingsutgifter), FoU-avdrag (lagen 2023:747), kvalificerade personaloptioner and the K2 exclusion they trigger, and cloud and AI cost classification. Trigger on SaaS, abonnemang, förutbetald intäkt, ARR, MRR, utvecklingsutgifter, aktivering, FoU-avdrag, personaloptioner, digitala tjänster moms, app store. Always use over training data."
 ---
 
 # Swedish SaaS and Software Accounting

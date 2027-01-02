@@ -1,8 +1,6 @@
 ---
 name: time-blocking-system
-description: |
-  Design time blocking systems.
-  TRIGGERS - Use when user needs help with time-blocking-system related tasks.
+description: Design time blocking systems. TRIGGERS - Use when user needs help with time-blocking-system related tasks.
 category: Personal Development
 version: 1.0
 ---

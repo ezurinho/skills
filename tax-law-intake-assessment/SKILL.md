@@ -1,8 +1,6 @@
 ---
 name: tax-law-intake-assessment
-description: |
-  Run a structured intake and initial assessment for individuals, businesses and charities with tax questions in a law firm and tax tribunals.
-  TRIGGERS - Use when a tax solicitor needs a intake & initial assessment for individuals, businesses and charities with tax questions in a law firm and tax tribunals.
+description: Run a structured intake and initial assessment for individuals, businesses and charities with tax questions in a law firm and tax tribunals. TRIGGERS - Use when a tax solicitor needs a intake & initial assessment for individuals, businesses and charities with tax questions in a law firm and tax tribunals.
 category: Tax Law
 license: MIT
 version: 1.0

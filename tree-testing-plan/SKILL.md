@@ -1,8 +1,6 @@
 ---
 name: tree-testing-plan
-description: |
-  Plan tree testing studies.
-  TRIGGERS - Use when user needs help with tree-testing-plan related tasks.
+description: Plan tree testing studies. TRIGGERS - Use when user needs help with tree-testing-plan related tasks.
 category: UX Design
 version: 1.0
 ---

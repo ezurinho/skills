@@ -1,19 +1,12 @@
 ---
 name: shopify-prod-checklist
-description: 'Execute Shopify app production deployment checklist covering App Store
-  requirements,
+description: "'Execute Shopify app production deployment checklist covering App Store requirements, mandatory webhooks, API versioning, and rollback procedures. Use when preparing a Shopify app for production launch, submitting to the App Store, or auditing an existing deployment for compliance gaps. Trigger with phrases like \"shopify production\", \"deploy shopify\", \"shopify go-live\", \"shopify launch checklist\", \"shopify app store submit\". '"
 
-  mandatory webhooks, API versioning, and rollback procedures.
 
-  Use when preparing a Shopify app for production launch, submitting to the App Store,
 
-  or auditing an existing deployment for compliance gaps.
 
-  Trigger with phrases like "shopify production", "deploy shopify",
 
-  "shopify go-live", "shopify launch checklist", "shopify app store submit".
 
-  '
 allowed-tools: Read, Bash(curl:*), Grep
 version: 2.7.0
 license: MIT

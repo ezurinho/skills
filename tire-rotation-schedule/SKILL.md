@@ -1,8 +1,6 @@
 ---
 name: tire-rotation-schedule
-description: |
-  Create tire maintenance and rotation schedules.
-  TRIGGERS - Use when user needs help with tire-rotation-schedule related tasks.
+description: Create tire maintenance and rotation schedules. TRIGGERS - Use when user needs help with tire-rotation-schedule related tasks.
 category: Automotive
 version: 1.0
 ---

@@ -1,14 +1,6 @@
 ---
 name: system-one
-description: >-
-  Design, integrate, evaluate, self-host, and troubleshoot typed System One
-  decision models including TypeSafe Jev, Gemini Decision 1, Convai Innovations Laya, CLM, and experimental Strands Decider. Use for
-  Choice/Score/Noul judgments and experimental Jev image/Box queries inside deterministic software, app-control loops,
-  routing, ranking, guardrails, calibration, semantic code linting and
-  post-edit feedback, DevOps decision support, confidence-based escalation, or
-  private open-model inference. Do not use for syntactic/style linting, exact
-  policy or authorization, open-ended generation, or generic LLM serving without
-  a bounded decision contract.
+description: Design, integrate, evaluate, self-host, and troubleshoot typed System One decision models including TypeSafe Jev, Gemini Decision 1, Convai Innovations Laya, CLM, and experimental Strands Decider. Use for Choice/Score/Noul judgments and experimental Jev image/Box queries inside deterministic software, app-control loops, routing, ranking, guardrails, calibration, semantic code linting and post-edit feedback, DevOps decision support, confidence-based escalation, or private open-model inference. Do not use for syntactic/style linting, exact policy or authorization, open-ended generation, or generic LLM serving without a bounded decision contract.
 license: MIT
 compatibility: Current provider/model documentation needs network access; local open-model operation needs a compatible runtime and model-weight storage.
 metadata:

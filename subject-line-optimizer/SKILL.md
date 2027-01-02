@@ -1,8 +1,6 @@
 ---
 name: subject-line-optimizer
-description: |
-  Optimize email subject lines for open rates.
-  TRIGGERS - Use when user needs help with subject-line-optimizer related tasks.
+description: Optimize email subject lines for open rates. TRIGGERS - Use when user needs help with subject-line-optimizer related tasks.
 category: Content Creation
 version: 1.0
 ---

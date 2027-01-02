@@ -1,8 +1,6 @@
 ---
 name: teaming-agreement
-description: |
-  Draft teaming agreement outlines.
-  TRIGGERS - Use when user needs help with teaming-agreement related tasks.
+description: Draft teaming agreement outlines. TRIGGERS - Use when user needs help with teaming-agreement related tasks.
 category: Government
 version: 1.0
 ---

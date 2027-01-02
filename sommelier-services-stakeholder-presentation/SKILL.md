@@ -1,8 +1,6 @@
 ---
 name: sommelier-services-stakeholder-presentation
-description: |
-  Present sommelier findings and proposals to decision-makers and stakeholders.
-  TRIGGERS - Use when a sommelier needs a stakeholder presentation for restaurant guests and hospitality businesses in restaurants and wine merchants.
+description: Present sommelier findings and proposals to decision-makers and stakeholders. TRIGGERS - Use when a sommelier needs a stakeholder presentation for restaurant guests and hospitality businesses in restaurants and wine merchants.
 category: Sommelier Services
 license: MIT
 version: 1.0

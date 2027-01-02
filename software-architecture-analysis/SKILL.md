@@ -1,13 +1,6 @@
 ---
 name: software-architecture-analysis
-description: Use this skill to reverse-engineer an existing software system, map its
-  architecture, data flow, privacy posture, coupling, quality characteristics, and
-  feature surface, then produce an evidence-grounded clean-room design document, PRD,
-  or migration plan under new constraints. Use for codebase archaeology, implicit
-  contract extraction, architecture health assessment, or decomposition-readiness
-  analysis. Do not use for greenfield architecture design, direct code review, bug
-  hunting, security auditing, or implementation of API, data, platform, or migration
-  changes; route those to the relevant neighboring skill.
+description: Use this skill to reverse-engineer an existing software system, map its architecture, data flow, privacy posture, coupling, quality characteristics, and feature surface, then produce an evidence-grounded clean-room design document, PRD, or migration plan under new constraints. Use for codebase archaeology, implicit contract extraction, architecture health assessment, or decomposition-readiness analysis. Do not use for greenfield architecture design, direct code review, bug hunting, security auditing, or implementation of API, data, platform, or migration changes; route those to the relevant neighboring skill.
 license: MIT
 compatibility: Requires git, a programming language runtime matching the target codebase,
   and a markdown editor for output.

@@ -2,7 +2,7 @@
 name: stickman-ai-video
 description: "Orchestrate an open-source Stickman and 2D AI video production workflow (SCRIPT -> STORYBOARD -> RIG/CODE RENDER -> VOICEOVER -> SFX -> FINAL MP4). Routes across 20 open-source stickman, motion-graphics, and 2D animation tools with verified license triage and zero-NPX VAS skill chaining."
 category: video
-risk: safe
+risk: low
 source: local-original
 author: "Vie Agentic Skill contributors"
 license: MIT

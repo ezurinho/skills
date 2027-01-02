@@ -1,5 +1,5 @@
 ---
-name: MAR-054-sponsorship-proposal-writer
+name: sponsorship-proposal-writer
 description: "Generated Conversational skill for Marketing. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

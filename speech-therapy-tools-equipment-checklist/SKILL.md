@@ -1,8 +1,6 @@
 ---
 name: speech-therapy-tools-equipment-checklist
-description: |
-  Select, check and maintain the tools and equipment a speech and language therapist relies on.
-  TRIGGERS - Use when a speech and language therapist needs a tools & equipment checklist for children and adults with communication or swallowing difficulties in clinics, schools, hospital wards and homes.
+description: Select, check and maintain the tools and equipment a speech and language therapist relies on. TRIGGERS - Use when a speech and language therapist needs a tools & equipment checklist for children and adults with communication or swallowing difficulties in clinics, schools, hospital wards and homes.
 category: Speech & Language Therapy
 license: MIT
 version: 1.0

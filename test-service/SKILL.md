@@ -2,10 +2,7 @@
 name: test-service
 type: atomic
 license: MIT
-description: >
-  Use when writing RSpec for a service object under spec/services/.
-  Test the public .call contract. Trigger words: service spec, test service
-  object, spec/services.
+description: "Use when writing RSpec for a service object under spec/services/. Test the public .call contract. Trigger words: service spec, test service object, spec/services."
 metadata:
   version: 1.0.0
   user-invocable: "true"

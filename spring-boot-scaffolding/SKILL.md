@@ -1,7 +1,6 @@
 ---
 name: spring-boot-scaffolding
-description: >
-  Use when creating a new Spring Boot application with a verified build, tests and minimal CI. Select compatible Spring Initializr metadata and the requested build tool; not for migrating or overwriting an existing application.
+description: Use when creating a new Spring Boot application with a verified build, tests and minimal CI. Select compatible Spring Initializr metadata and the requested build tool; not for migrating or overwriting an existing application.
 ---
 
 # Spring Boot 3 Scaffolding

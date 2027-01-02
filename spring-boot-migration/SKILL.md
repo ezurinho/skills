@@ -1,8 +1,6 @@
 ---
 name: spring-boot-migration
-description: >
-  Use when preparing a Spring Boot 3 application for Boot 4, upgrading to Boot 3.5 first,
-  removing deprecated APIs, auditing dependencies, or planning a staged Framework 7 migration.
+description: Use when preparing a Spring Boot 3 application for Boot 4, upgrading to Boot 3.5 first, removing deprecated APIs, auditing dependencies, or planning a staged Framework 7 migration.
 ---
 
 # Spring Boot 3 to 4 Migration

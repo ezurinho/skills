@@ -1,10 +1,6 @@
 ---
 name: triage-display
-description: |
-    Format supplied cluster data as bounded terminal Markdown and parse one
-    review-command string with the triage MCP parser. Use when previewing triage
-    output or validating command syntax without mutating cluster state.
-    Trigger with "format this triage summary" or "parse this review command".
+description: Format supplied cluster data as bounded terminal Markdown and parse one review-command string with the triage MCP parser. Use when previewing triage output or validating command syntax without mutating cluster state. Trigger with "format this triage summary" or "parse this review command".
 allowed-tools: "Read, mcp__triage__parse_review_command"
 version: 0.2.0
 author: Jeremy Longshore <jeremy@intentsolutions.io>

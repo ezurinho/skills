@@ -1,8 +1,6 @@
 ---
 name: travel-insurance-guide
-description: |
-  Create travel insurance comparison guides.
-  TRIGGERS - Use when user needs help with travel-insurance-guide related tasks.
+description: Create travel insurance comparison guides. TRIGGERS - Use when user needs help with travel-insurance-guide related tasks.
 category: Travel
 version: 1.0
 ---

@@ -1,8 +1,6 @@
 ---
 name: trade-apprenticeship-program
-description: |
-  Design apprenticeship programs.
-  TRIGGERS - Use when user needs help with trade-apprenticeship-program related tasks.
+description: Design apprenticeship programs. TRIGGERS - Use when user needs help with trade-apprenticeship-program related tasks.
 category: Skilled Trades
 version: 1.0
 ---

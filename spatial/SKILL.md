@@ -1,9 +1,7 @@
 ---
 id: spatial_skills_index
-name: Spatial Omics Skills Index
-description: |
-  Skills for spatial transcriptomics analysis including single-cell to spatial
-  mapping (MOSCOT), 3D visualization (PyVista), and related spatial workflows.
+name: spatial
+description: Skills for spatial transcriptomics analysis including single-cell to spatial mapping (MOSCOT), 3D visualization (PyVista), and related spatial workflows.
 tags: [spatial, mapping, 3d, visualization, moscot, pyvista]
 ---
 

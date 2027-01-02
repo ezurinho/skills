@@ -1,9 +1,6 @@
 ---
 name: tosca-cloud-basics
-description: >-
-  Explains how to work with Tricentis Tosca Cloud through toscactl: workspaces, assets, playlists,
-  runs, and the core command loop. Use as foundation before other Tosca Cloud skills. Builder/DI/mobile
-  gaps use tn — see runtime-routing.md. Does NOT cover detailed DI orchestration (use tosca-cloud).
+description: "Explains how to work with Tricentis Tosca Cloud through toscactl: workspaces, assets, playlists, runs, and the core command loop. Use as foundation before other Tosca Cloud skills. Builder/DI/mobile gaps use tn — see runtime-routing.md. Does NOT cover detailed DI orchestration (use tosca-cloud)."
 license: Apache-2.0
 metadata:
   author: Tricentis

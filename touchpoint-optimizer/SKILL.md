@@ -1,5 +1,5 @@
 ---
-name: MAR-046-touchpoint-optimizer
+name: touchpoint-optimizer
 description: "Generated Generative skill for Marketing. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

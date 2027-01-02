@@ -1,5 +1,5 @@
 ---
-name: 模板方法模式
+name: template-method-pattern
 description: "在基类中定义算法骨架，由子类实现具体步骤。"
 license: MIT
 ---

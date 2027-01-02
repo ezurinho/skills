@@ -1,8 +1,6 @@
 ---
 name: structural-engineering-new-client-onboarding
-description: |
-  Onboard architects, builders and building owners smoothly into a structural engineer's service in design offices and construction sites.
-  TRIGGERS - Use when a structural engineer needs a new client onboarding pack for architects, builders and building owners in design offices and construction sites.
+description: Onboard architects, builders and building owners smoothly into a structural engineer's service in design offices and construction sites. TRIGGERS - Use when a structural engineer needs a new client onboarding pack for architects, builders and building owners in design offices and construction sites.
 category: Structural Engineering
 license: MIT
 version: 1.0

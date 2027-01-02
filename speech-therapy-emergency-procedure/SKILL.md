@@ -1,8 +1,6 @@
 ---
 name: speech-therapy-emergency-procedure
-description: |
-  Respond to emergencies in clinics, schools, hospital wards and homes calmly, in role and in the right order.
-  TRIGGERS - Use when a speech and language therapist needs a emergency response procedure for children and adults with communication or swallowing difficulties in clinics, schools, hospital wards and homes.
+description: Respond to emergencies in clinics, schools, hospital wards and homes calmly, in role and in the right order. TRIGGERS - Use when a speech and language therapist needs a emergency response procedure for children and adults with communication or swallowing difficulties in clinics, schools, hospital wards and homes.
 category: Speech & Language Therapy
 license: MIT
 version: 1.0

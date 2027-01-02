@@ -1,5 +1,5 @@
 ---
-name: {{SKILL_NAME}}
+name: skill-html-readonly
 description: "{{DESCRIPTION}}"
 license: MIT
 compatibility: "Requires Python 3.10+ and network access for live data"

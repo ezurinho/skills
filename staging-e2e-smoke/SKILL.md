@@ -1,18 +1,6 @@
 ---
 name: staging-e2e-smoke
-description: >
-  Drive end-to-end smoke verification of a feature against the LIVE Leadsales
-  staging environment, and root-cause discrepancies by cross-referencing every
-  layer: staging Postgres (read-only SELECT), kubectl exec (artisan/commands),
-  the staging frontend via Chrome DevTools Protocol (Playwright) — either the
-  DEPLOYED build or, for an unmerged branch, a LOCAL `npm run dev` build proxying to
-  staging backends — bff / internal endpoints with a logged-in Firebase token,
-  client-emitted analytics (PostHog) captured on the wire, and pod logs (trace by
-  correlation id). Use when asked to smoke-test or verify a feature end-to-end on
-  staging, verify an unmerged frontend branch's behavior/instrumentation locally,
-  reproduce a UI+API+DB issue on staging, execute a staging runbook, or
-  confirm "does X actually work in staging". Domain-agnostic: the feature/scenario
-  is supplied per run (e.g. by a runbook); this skill is the executor + method.
+description: "Drive end-to-end smoke verification of a feature against the LIVE Leadsales staging environment, and root-cause discrepancies by cross-referencing every layer: staging Postgres (read-only SELECT), kubectl exec (artisan/commands), the staging frontend via Chrome DevTools Protocol (Playwright) — either the DEPLOYED build or, for an unmerged branch, a LOCAL `npm run dev` build proxying to staging backends — bff / internal endpoints with a logged-in Firebase token, client-emitted analytics (PostHog) captured on the wire, and pod logs (trace by correlation id). Use when asked to smoke-test or verify a feature end-to-end on staging, verify an unmerged frontend branch's behavior/instrumentation locally, reproduce a UI+API+DB issue on staging, execute a staging runbook, or confirm \"does X actually work in staging\". Domain-agnostic: the feature/scenario is supplied per run (e.g. by a runbook); this skill is the executor + method."
 ---
 
 # Staging E2E smoke harness

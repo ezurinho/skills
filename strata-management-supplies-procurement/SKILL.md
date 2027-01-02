@@ -1,8 +1,6 @@
 ---
 name: strata-management-supplies-procurement
-description: |
-  Specify, source and manage the supplies and materials used in residential complexes and management offices.
-  TRIGGERS - Use when a strata manager needs a supplies & procurement for lot owners, owners corporations and residents in residential complexes and management offices.
+description: Specify, source and manage the supplies and materials used in residential complexes and management offices. TRIGGERS - Use when a strata manager needs a supplies & procurement for lot owners, owners corporations and residents in residential complexes and management offices.
 category: Strata Management
 license: MIT
 version: 1.0

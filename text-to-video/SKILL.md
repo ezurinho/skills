@@ -1,12 +1,6 @@
 ---
 name: text-to-video
-description: >
-  Turn a text prompt or script into a finished, multi-shot video with Pexo. Auto-selects the
-  best model across 10+ engines (Seedance, Kling, Veo, Sora), writes the prompts, generates
-  every shot, and returns a publish-ready video with music and subtitles. Use when the user
-  wants a video FROM TEXT: "make a video about X", "turn this script into a video", "text to
-  video", "generate a video from this description". NOT for editing an existing video or
-  turning an image into video (use the image-to-video skill).
+description: "Turn a text prompt or script into a finished, multi-shot video with Pexo. Auto-selects the best model across 10+ engines (Seedance, Kling, Veo, Sora), writes the prompts, generates every shot, and returns a publish-ready video with music and subtitles. Use when the user wants a video FROM TEXT: \"make a video about X\", \"turn this script into a video\", \"text to video\", \"generate a video from this description\". NOT for editing an existing video or turning an image into video (use the image-to-video skill)."
 homepage: https://pexo.ai
 repository: https://github.com/pexoai/pexo-skills
 version: "0.1.0"

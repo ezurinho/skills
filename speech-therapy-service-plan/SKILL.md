@@ -1,8 +1,6 @@
 ---
 name: speech-therapy-service-plan
-description: |
-  Design a realistic, measurable service plan for children and adults with communication or swallowing difficulties as a speech and language therapist.
-  TRIGGERS - Use when a speech and language therapist needs a service plan design for children and adults with communication or swallowing difficulties in clinics, schools, hospital wards and homes.
+description: Design a realistic, measurable service plan for children and adults with communication or swallowing difficulties as a speech and language therapist. TRIGGERS - Use when a speech and language therapist needs a service plan design for children and adults with communication or swallowing difficulties in clinics, schools, hospital wards and homes.
 category: Speech & Language Therapy
 license: MIT
 version: 1.0

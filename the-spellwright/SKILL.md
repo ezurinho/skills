@@ -1,13 +1,6 @@
 ---
 name: the-spellwright
-description: >-
-  Forge a new skill ("spell") from scratch — author a well-formed SKILL.md with
-  discoverable frontmatter, lean progressive-disclosure structure, and optional
-  references/scripts. Use whenever the user wants to create, write, author, draft,
-  or scaffold a new skill or SKILL.md; package a repeatable workflow as a reusable
-  skill; improve a skill's description so an agent reliably triggers it; or learn
-  how skills are structured. The companion to the-grimoire: that one finds
-  existing spells, this one makes new ones.
+description: "Forge a new skill (\"spell\") from scratch — author a well-formed SKILL.md with discoverable frontmatter, lean progressive-disclosure structure, and optional references/scripts. Use whenever the user wants to create, write, author, draft, or scaffold a new skill or SKILL.md; package a repeatable workflow as a reusable skill; improve a skill's description so an agent reliably triggers it; or learn how skills are structured. The companion to the-grimoire: that one finds existing spells, this one makes new ones."
 ---
 
 # 🪶 The Spellwright — How to Forge a Spell

@@ -1,8 +1,6 @@
 ---
 name: stay-interview-guide
-description: |
-  Design stay interview guides.
-  TRIGGERS - Use when user needs help with stay-interview-guide related tasks.
+description: Design stay interview guides. TRIGGERS - Use when user needs help with stay-interview-guide related tasks.
 category: HR & People
 version: 1.0
 ---

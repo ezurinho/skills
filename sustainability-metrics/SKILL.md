@@ -1,8 +1,6 @@
 ---
 name: sustainability-metrics
-description: |
-  Design sustainability metrics and dashboards.
-  TRIGGERS - Use when user needs help with sustainability-metrics related tasks.
+description: Design sustainability metrics and dashboards. TRIGGERS - Use when user needs help with sustainability-metrics related tasks.
 category: Sustainability
 version: 1.0
 ---

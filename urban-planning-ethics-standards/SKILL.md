@@ -1,8 +1,6 @@
 ---
 name: urban-planning-ethics-standards
-description: |
-  Apply the ethical codes and professional standards that govern a town planner.
-  TRIGGERS - Use when a town planner needs a ethics & professional standards for developers, councils and communities in planning departments and consultancy offices.
+description: Apply the ethical codes and professional standards that govern a town planner. TRIGGERS - Use when a town planner needs a ethics & professional standards for developers, councils and communities in planning departments and consultancy offices.
 category: Urban Planning
 license: MIT
 version: 1.0

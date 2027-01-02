@@ -1,8 +1,6 @@
 ---
 name: support-reply-draft
-description: >-
-  Drafts a support reply using only the ticket and the policy the user pasted.
-  Use when the user asks for a reply to send after they have triaged the ticket.
+description: Drafts a support reply using only the ticket and the policy the user pasted. Use when the user asks for a reply to send after they have triaged the ticket.
 license: Apache-2.0
 compatibility: >-
   Python 3.10 or newer for scripts/draft_reply_check.py. No network and no extra packages.

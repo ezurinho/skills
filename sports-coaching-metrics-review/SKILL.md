@@ -1,8 +1,6 @@
 ---
 name: sports-coaching-metrics-review
-description: |
-  Track, interpret and act on the outcome metrics that matter for a sports coach.
-  TRIGGERS - Use when a sports coach needs a metrics & outcomes review for athletes and teams from grassroots to elite in clubs, schools and performance centres.
+description: Track, interpret and act on the outcome metrics that matter for a sports coach. TRIGGERS - Use when a sports coach needs a metrics & outcomes review for athletes and teams from grassroots to elite in clubs, schools and performance centres.
 category: Sports Coaching
 license: MIT
 version: 1.0

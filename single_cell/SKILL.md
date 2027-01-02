@@ -1,10 +1,7 @@
 ---
 id: single_cell_skills_index
-name: Single-Cell Analysis Skills Index
-description: |
-  Core skills for single-cell RNA-seq analysis: quality control, cell type
-  annotation, and trajectory inference. These are high-priority actionable
-  workflows — load them first for common single-cell tasks.
+name: single_cell
+description: "Core skills for single-cell RNA-seq analysis: quality control, cell type annotation, and trajectory inference. These are high-priority actionable workflows — load them first for common single-cell tasks."
 tags: [single-cell, qc, annotation, trajectory, scanpy]
 ---
 

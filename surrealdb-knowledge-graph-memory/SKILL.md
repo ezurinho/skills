@@ -1,5 +1,5 @@
 ---
-name: surrealdb-memory
+name: surrealdb-knowledge-graph-memory
 description: "A comprehensive knowledge graph memory system with semantic search, episodic memory, working memory, automatic context injection, and per-agent isolation."
 version: 2.2.2
 metadata:

@@ -1,12 +1,6 @@
 ---
 name: software-copyright-materials
-description: >
-  Generate guided Chinese software copyright application materials from a real project.
-  Use this skill when the user asks for 软件著作权, 软著申请资料, 软著代码材料,
-  操作手册, 申请表信息, or wants Word/TXT materials for software copyright registration.
-  The workflow analyzes the imported project, extracts real source code, creates Markdown
-  drafts for user confirmation, then uses bundled DOCX tooling to produce final
-  Word documents and TXT.
+description: Generate guided Chinese software copyright application materials from a real project. Use this skill when the user asks for 软件著作权, 软著申请资料, 软著代码材料, 操作手册, 申请表信息, or wants Word/TXT materials for software copyright registration. The workflow analyzes the imported project, extracts real source code, creates Markdown drafts for user confirmation, then uses bundled DOCX tooling to produce final Word documents and TXT.
 user-invocable: true
 compatibility: >
   Requires Python 3.10+ with python-docx (pip install python-docx).

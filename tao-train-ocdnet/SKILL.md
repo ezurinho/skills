@@ -1,9 +1,6 @@
 ---
 name: tao-train-ocdnet
-description: OCDNet for scene text detection. Detects arbitrary-oriented text regions in natural images using a
-  differentiable binarization approach. Use when training, evaluating, exporting, pruning, quantizing, retraining, or running
-  inference for a TAO OCDNet model. Trigger phrases include "train OCDNet", "scene text detection", "arbitrary-oriented text
-  boxes", "differentiable binarization detector".
+description: OCDNet for scene text detection. Detects arbitrary-oriented text regions in natural images using a differentiable binarization approach. Use when training, evaluating, exporting, pruning, quantizing, retraining, or running inference for a TAO OCDNet model. Trigger phrases include "train OCDNet", "scene text detection", "arbitrary-oriented text boxes", "differentiable binarization detector".
 license: Apache-2.0 AND CC-BY-4.0
 compatibility: Requires docker + nvidia-container-toolkit.
 metadata:

@@ -1,8 +1,6 @@
 ---
 name: tax-advisory-referral-coordination
-description: |
-  Refer individuals and businesses planning their tax affairs onward and coordinate with other professionals and services.
-  TRIGGERS - Use when a tax adviser needs a referral & coordination for individuals and businesses planning their tax affairs in an accountancy or advisory firm.
+description: Refer individuals and businesses planning their tax affairs onward and coordinate with other professionals and services. TRIGGERS - Use when a tax adviser needs a referral & coordination for individuals and businesses planning their tax affairs in an accountancy or advisory firm.
 category: Tax Advisory
 license: MIT
 version: 1.0

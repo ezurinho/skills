@@ -1,13 +1,6 @@
 ---
 name: snowflake-strong-auth-migration-pilot
-description: |
-  Pilot a Snowflake authentication modernization without lockouts or credential
-  exposure. Inventory PERSON, SERVICE, and LEGACY_SERVICE users; map named workloads
-  to WIF, key pair, OAuth, or bounded PAT; and audit managed MCP/OAuth session controls.
-  Use when replacing Snowflake passwords, reviewing service identities, planning
-  workload identity federation, or scoping MCP OAuth. Trigger with phrases like
-  "Snowflake auth migration", "service user password", "Snowflake WIF", "key pair
-  rotation", or "MCP OAuth role scope".
+description: Pilot a Snowflake authentication modernization without lockouts or credential exposure. Inventory PERSON, SERVICE, and LEGACY_SERVICE users; map named workloads to WIF, key pair, OAuth, or bounded PAT; and audit managed MCP/OAuth session controls. Use when replacing Snowflake passwords, reviewing service identities, planning workload identity federation, or scoping MCP OAuth. Trigger with phrases like "Snowflake auth migration", "service user password", "Snowflake WIF", "key pair rotation", or "MCP OAuth role scope".
 allowed-tools: Read, Bash(python3:*)
 argument-hint: "[redacted-auth-evidence.json]"
 version: 3.16.0

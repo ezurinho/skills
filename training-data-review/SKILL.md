@@ -1,9 +1,6 @@
 ---
 name: training-data-review
-description: >
-  RU-unique. Review training data на compliance — 152-ФЗ ПДн в training data,
-  авторские права (для generative AI — критично!), public datasets licensing,
-  sensitive content filtering, sanctions-related sources (post-2022).
+description: RU-unique. Review training data на compliance — 152-ФЗ ПДн в training data, авторские права (для generative AI — критично!), public datasets licensing, sensitive content filtering, sanctions-related sources (post-2022).
 argument-hint: "[training data source / описание]"
 user_invocable: true
 ported_at: 2026-05-19

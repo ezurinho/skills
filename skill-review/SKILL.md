@@ -1,9 +1,6 @@
 ---
 name: skill-review
-description: >
-  Review a Claude Code skill against an eight-category quality rubric and emit JSON
-  findings; complements `plugin-dev:skill-reviewer`'s structural checks. Use for
-  "review a skill", "check skill quality", "does this skill need evals".
+description: Review a Claude Code skill against an eight-category quality rubric and emit JSON findings; complements `plugin-dev:skill-reviewer`'s structural checks. Use for "review a skill", "check skill quality", "does this skill need evals".
 version: 0.1.0
 ---
 

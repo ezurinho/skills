@@ -1,5 +1,5 @@
 ---
-name: LEG-064-title-review-checklist
+name: title-review-checklist
 description: "Generated Conversational skill for Legal. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

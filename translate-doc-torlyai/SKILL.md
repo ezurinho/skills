@@ -1,15 +1,11 @@
 ---
 name: translate-doc-torlyai
 title: /translate-doc
-description: '关于法国申根签证申请何时需要"认证翻译"的指引 — 接受哪些语言（英文+
+description: "'关于法国申根签证申请何时需要\"认证翻译\"的指引 — 接受哪些语言（英文+ 法文可直接；其他需认证翻译）、谁能认证（宣誓翻译、ATA 认证、使馆 推荐）、典型费用（每页 £25-60）、如何核实证书。当用户有中文结婚证、 阿拉伯文出生证、印地语银行流水等，需知是否要翻译时使用。 (Schengen-master 技能)'"
 
-  法文可直接；其他需认证翻译）、谁能认证（宣誓翻译、ATA 认证、使馆
 
-  推荐）、典型费用（每页 £25-60）、如何核实证书。当用户有中文结婚证、
 
-  阿拉伯文出生证、印地语银行流水等，需知是否要翻译时使用。
 
-  (Schengen-master 技能)'
 author: torlyai
 author_url: https://github.com/torlyai/Schengen-master/tree/main/skills/i18n/zh-CN/translate-doc
 license: MIT

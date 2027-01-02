@@ -1,8 +1,6 @@
 ---
 name: transportation-management
-description: |
-  Design transportation management systems.
-  TRIGGERS - Use when user needs help with transportation-management related tasks.
+description: Design transportation management systems. TRIGGERS - Use when user needs help with transportation-management related tasks.
 category: Logistics
 version: 1.0
 ---

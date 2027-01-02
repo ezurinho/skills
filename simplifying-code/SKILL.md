@@ -1,11 +1,7 @@
 ---
 name: simplifying-code
 class: discipline
-description: >-
-  Simplifies, polishes, and declutters code without changing behavior. Use when
-  asked to simplify, clean up, refactor, declutter, remove dead code or AI slop,
-  or improve readability, including analysis-only simplification reports and
-  code pasted inline.
+description: Simplifies, polishes, and declutters code without changing behavior. Use when asked to simplify, clean up, refactor, declutter, remove dead code or AI slop, or improve readability, including analysis-only simplification reports and code pasted inline.
 ---
 
 # Simplifying Code

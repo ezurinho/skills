@@ -1,8 +1,6 @@
 ---
 name: spring-cloud-gateway
-description: >
-  Use when building or changing a Spring Cloud Gateway on Spring Boot 3. Covers route design,
-  authentication, header hygiene, rate limiting, retries, timeouts, observability, and testing.
+description: Use when building or changing a Spring Cloud Gateway on Spring Boot 3. Covers route design, authentication, header hygiene, rate limiting, retries, timeouts, observability, and testing.
 ---
 
 # Spring Cloud Gateway

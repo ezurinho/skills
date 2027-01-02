@@ -1,8 +1,6 @@
 ---
 name: stakeholder-capitalism
-description: |
-  Design stakeholder capitalism plans.
-  TRIGGERS - Use when user needs help with stakeholder-capitalism related tasks.
+description: Design stakeholder capitalism plans. TRIGGERS - Use when user needs help with stakeholder-capitalism related tasks.
 category: Social Impact
 version: 1.0
 ---

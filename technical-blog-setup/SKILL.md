@@ -1,8 +1,6 @@
 ---
 name: technical-blog-setup
-description: |
-  Set up technical blogs with SSG and deployment.
-  TRIGGERS - Use when user needs help with technical-blog-setup related tasks.
+description: Set up technical blogs with SSG and deployment. TRIGGERS - Use when user needs help with technical-blog-setup related tasks.
 category: Development
 version: 1.0
 ---

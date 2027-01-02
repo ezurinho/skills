@@ -1,15 +1,10 @@
 ---
 name: twinmind-performance-tuning
-description: 'Optimize TwinMind transcription accuracy and speed with Ear-3 model
-  configuration, audio quality tuning, and caching strategies.
+description: "'Optimize TwinMind transcription accuracy and speed with Ear-3 model configuration, audio quality tuning, and caching strategies. Use when implementing performance tuning, or managing TwinMind meeting AI operations. Trigger with phrases like \"twinmind performance tuning\", \"twinmind performance tuning\". '"
 
-  Use when implementing performance tuning,
 
-  or managing TwinMind meeting AI operations.
 
-  Trigger with phrases like "twinmind performance tuning", "twinmind performance tuning".
 
-  '
 allowed-tools: Read, Write, Edit, Bash(npm:*), Bash(curl:*), Grep
 version: 1.15.0
 license: MIT

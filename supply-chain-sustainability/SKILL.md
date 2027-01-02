@@ -1,8 +1,6 @@
 ---
 name: supply-chain-sustainability
-description: |
-  Assess and improve supply chain sustainability.
-  TRIGGERS - Use when user needs help with supply-chain-sustainability related tasks.
+description: Assess and improve supply chain sustainability. TRIGGERS - Use when user needs help with supply-chain-sustainability related tasks.
 category: Sustainability
 version: 1.0
 ---

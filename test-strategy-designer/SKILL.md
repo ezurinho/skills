@@ -1,12 +1,6 @@
 ---
 name: test-strategy-designer
-description: >-
-  Write a product or release level test strategy covering test levels, test types,
-  environments, tooling, automation approach, risk, entry/exit criteria and roles.
-  Use when a QA lead says "write a test strategy for this product",
-  "define our testing approach for the release",
-  "what should our automation pyramid look like", or describes a product and team.
-  Produces a strategy document draft that stops for human review.
+description: Write a product or release level test strategy covering test levels, test types, environments, tooling, automation approach, risk, entry/exit criteria and roles. Use when a QA lead says "write a test strategy for this product", "define our testing approach for the release", "what should our automation pyramid look like", or describes a product and team. Produces a strategy document draft that stops for human review.
 license: MIT
 metadata:
   author: TheTestingAcademy

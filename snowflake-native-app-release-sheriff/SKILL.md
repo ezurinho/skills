@@ -1,12 +1,6 @@
 ---
 name: snowflake-native-app-release-sheriff
-description: |
-  Preflight Snowflake Native App package releases from trusted, privacy-safe
-  provider evidence without publishing, upgrading, altering, granting, or
-  approving anything. Use when reviewing manifest/setup safety, security-scan gates,
-  version and release-directive validation, App Spec or privilege changes,
-  upgrade-cohort compatibility, and rollback readiness. Trigger with "Native
-  App release", "application package scan", "upgrade cohort", or "App Spec".
+description: Preflight Snowflake Native App package releases from trusted, privacy-safe provider evidence without publishing, upgrading, altering, granting, or approving anything. Use when reviewing manifest/setup safety, security-scan gates, version and release-directive validation, App Spec or privilege changes, upgrade-cohort compatibility, and rollback readiness. Trigger with "Native App release", "application package scan", "upgrade cohort", or "App Spec".
 allowed-tools: Read, Bash(python3:*)
 argument-hint: "[schema-2-native-app-evidence.json]"
 version: 3.16.0

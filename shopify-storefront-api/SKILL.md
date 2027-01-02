@@ -2,7 +2,7 @@
 name: shopify-storefront-api
 description: "Build a headless Shopify frontend using the GraphQL Storefront API for product queries, cart management, and checkout with the Buy SDK"
 category: platform-shopify
-risk: safe
+risk: low
 source: curated
 date_added: "2026-03-12"
 tags: [shopify, storefront-api, headless, graphql, buy-sdk, next-js, hydrogen, cart]

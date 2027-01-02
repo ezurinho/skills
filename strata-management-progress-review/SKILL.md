@@ -1,8 +1,6 @@
 ---
 name: strata-management-progress-review
-description: |
-  Review progress for lot owners, owners corporations and residents against their plan and adjust it with evidence.
-  TRIGGERS - Use when a strata manager needs a progress review & adjustment for lot owners, owners corporations and residents in residential complexes and management offices.
+description: Review progress for lot owners, owners corporations and residents against their plan and adjust it with evidence. TRIGGERS - Use when a strata manager needs a progress review & adjustment for lot owners, owners corporations and residents in residential complexes and management offices.
 category: Strata Management
 license: MIT
 version: 1.0

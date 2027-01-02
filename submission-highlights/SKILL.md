@@ -1,12 +1,6 @@
 ---
 name: submission-highlights
-description: >
-  Write and check the Highlights of a journal submission (Elsevier and similar): 3-5 bullets of at most 85 characters
-  including spaces, each carrying one new method or measured result with its number, novelty wording (new, novel, proposed,
-  improve) that the evidence supports, no unhedged first/only claims, and every copy (LaTeX highlights block, .txt, .docx
-  upload) kept identical. Includes a checker script for count, length, copy sync, and numbers traced to the manuscript. Use
-  when drafting, shortening, or auditing highlights before submission or revision. Kata kunci: highlights, butir highlights,
-  85 karakter, submisi jurnal, Elsevier, kebaruan.
+description: "Write and check the Highlights of a journal submission (Elsevier and similar): 3-5 bullets of at most 85 characters including spaces, each carrying one new method or measured result with its number, novelty wording (new, novel, proposed, improve) that the evidence supports, no unhedged first/only claims, and every copy (LaTeX highlights block, .txt, .docx upload) kept identical. Includes a checker script for count, length, copy sync, and numbers traced to the manuscript. Use when drafting, shortening, or auditing highlights before submission or revision. Kata kunci: highlights, butir highlights, 85 karakter, submisi jurnal, Elsevier, kebaruan."
 license: GPL-3.0
 compatibility: Python 3 (pustaka standar). Membaca naskah PDF butuh pdftotext (poppler-utils).
 metadata:

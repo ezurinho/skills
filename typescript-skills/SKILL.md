@@ -1,10 +1,8 @@
 ---
-name: typescript
+name: typescript-skills
 slug: typescript
 license: MIT
-description: >
-  Provide best-practice coding conventions and generate standards-compliant
-  TypeScript code.
+description: Provide best-practice coding conventions and generate standards-compliant TypeScript code.
 ---
 
 # TypeScript Style Guide Skill

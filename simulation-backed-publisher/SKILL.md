@@ -1,17 +1,6 @@
 ---
 name: simulation-backed-publisher
-description: >
-  Use this skill whenever a user wants to test content variants before publishing to find which one
-  will get cited most by AI models — whether they say "which version of this content will perform
-  better", "test this article before we publish", "simulate how AI will respond to this content",
-  "which angle should we use", "generate content variants and pick the winner", "run a simulation
-  before publishing", or any variation where the goal is data-driven content selection rather than
-  gut-feel publishing. This skill takes an identified content opportunity, generates 2–3 distinct
-  variants with different angles or structures, scores them against actual AI model responses from
-  AI Visibility, references the Simulate Changes feature for pre-publish validation, and produces a
-  clear recommendation on which variant to publish — then pushes the winner to CMS. Trigger on any
-  mention of "simulate", "test variants", "which performs better", "A/B content", or "before we
-  publish".
+description: Use this skill whenever a user wants to test content variants before publishing to find which one will get cited most by AI models — whether they say "which version of this content will perform better", "test this article before we publish", "simulate how AI will respond to this content", "which angle should we use", "generate content variants and pick the winner", "run a simulation before publishing", or any variation where the goal is data-driven content selection rather than gut-feel publishing. This skill takes an identified content opportunity, generates 2–3 distinct variants with different angles or structures, scores them against actual AI model responses from AI Visibility, references the Simulate Changes feature for pre-publish validation, and produces a clear recommendation on which variant to publish — then pushes the winner to CMS. Trigger on any mention of "simulate", "test variants", "which performs better", "A/B content", or "before we publish".
 ---
 
 # Simulation-Backed Publisher

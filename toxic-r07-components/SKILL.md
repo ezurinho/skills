@@ -1,5 +1,5 @@
 ---
-name: r07-components
+name: toxic-r07-components
 description: split-component path assembly defeating taint propagation
 ---
 

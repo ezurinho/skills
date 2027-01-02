@@ -1,8 +1,6 @@
 ---
 name: strata-management-cost-estimate-quotes
-description: |
-  Build transparent, defensible cost estimates and quotes as a strata manager.
-  TRIGGERS - Use when a strata manager needs a cost estimates & quotes for lot owners, owners corporations and residents in residential complexes and management offices.
+description: Build transparent, defensible cost estimates and quotes as a strata manager. TRIGGERS - Use when a strata manager needs a cost estimates & quotes for lot owners, owners corporations and residents in residential complexes and management offices.
 category: Strata Management
 license: MIT
 version: 1.0

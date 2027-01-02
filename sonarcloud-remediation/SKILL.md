@@ -1,10 +1,6 @@
 ---
 name: sonarcloud-remediation
-description: >-
-  Fetch, analyze, and fix SonarCloud issues with end-to-end automation.
-  Supports both project-wide debt reduction and PR-specific quality gates.
-  Phase A analyzes and groups issues by rule and module with priority sorting.
-  Phase B applies fixes with validation gates, batching, and strategic approval checkpoints.
+description: Fetch, analyze, and fix SonarCloud issues with end-to-end automation. Supports both project-wide debt reduction and PR-specific quality gates. Phase A analyzes and groups issues by rule and module with priority sorting. Phase B applies fixes with validation gates, batching, and strategic approval checkpoints.
 user-invocable: true
 ---
 

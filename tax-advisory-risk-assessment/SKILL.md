@@ -1,8 +1,6 @@
 ---
 name: tax-advisory-risk-assessment
-description: |
-  Identify, score and control the risks in work for individuals and businesses planning their tax affairs in an accountancy or advisory firm.
-  TRIGGERS - Use when a tax adviser needs a risk assessment for individuals and businesses planning their tax affairs in an accountancy or advisory firm.
+description: Identify, score and control the risks in work for individuals and businesses planning their tax affairs in an accountancy or advisory firm. TRIGGERS - Use when a tax adviser needs a risk assessment for individuals and businesses planning their tax affairs in an accountancy or advisory firm.
 category: Tax Advisory
 license: MIT
 version: 1.0

@@ -1,10 +1,7 @@
 ---
 name: system-commandline-subcommands-and-help
 version: 2.0.0
-description: >-
-  Use when building a multi-command System.CommandLine app (nested Command hierarchy), sharing options
-  across subcommands with Recursive (global) options, or customizing help output. HelpBuilder and
-  IConsole are gone — custom help is a SynchronousCommandLineAction on the help option.
+description: Use when building a multi-command System.CommandLine app (nested Command hierarchy), sharing options across subcommands with Recursive (global) options, or customizing help output. HelpBuilder and IConsole are gone — custom help is a SynchronousCommandLineAction on the help option.
 ---
 
 # System.CommandLine: subcommands & help

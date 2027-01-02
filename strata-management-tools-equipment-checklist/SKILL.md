@@ -1,8 +1,6 @@
 ---
 name: strata-management-tools-equipment-checklist
-description: |
-  Select, check and maintain the tools and equipment a strata manager relies on.
-  TRIGGERS - Use when a strata manager needs a tools & equipment checklist for lot owners, owners corporations and residents in residential complexes and management offices.
+description: Select, check and maintain the tools and equipment a strata manager relies on. TRIGGERS - Use when a strata manager needs a tools & equipment checklist for lot owners, owners corporations and residents in residential complexes and management offices.
 category: Strata Management
 license: MIT
 version: 1.0

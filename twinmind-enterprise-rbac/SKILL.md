@@ -1,15 +1,10 @@
 ---
 name: twinmind-enterprise-rbac
-description: 'Configure TwinMind Enterprise with on-premise deployment, custom AI
-  models, SSO integration, and team-wide transcript sharing.
+description: "'Configure TwinMind Enterprise with on-premise deployment, custom AI models, SSO integration, and team-wide transcript sharing. Use when implementing enterprise rbac, or managing TwinMind meeting AI operations. Trigger with phrases like \"twinmind enterprise rbac\", \"twinmind enterprise rbac\". '"
 
-  Use when implementing enterprise rbac,
 
-  or managing TwinMind meeting AI operations.
 
-  Trigger with phrases like "twinmind enterprise rbac", "twinmind enterprise rbac".
 
-  '
 allowed-tools: Read, Write, Edit, Bash(npm:*), Bash(curl:*), Grep
 version: 1.15.0
 license: MIT

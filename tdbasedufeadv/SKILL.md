@@ -1,5 +1,5 @@
 ---
-name: bioconductor-tdbasedufeadv
+name: tdbasedufeadv
 description: This is an advanced version of TDbasedUFE, which is a comprehensive package to perform Tensor decomposition based unsupervised feature extraction. In contrast to TDbasedUFE which can perform simple the feature selection and the multiomics analyses, this package can perform more complicated and advanced features, but they are not so popularly required. Only users who require more specific features can make use of its functionality.
 when_to_use: Use when: Enrichment; Explanation of TDbasedUFEadv; How to use TDbasedUFEadv; Single-cell RNA-seq analysis (TDbasedUFEadv). Not for: Requires R ≥ 4.0.0 and Bioconductor ≥ 3.16
 user-invocable: false

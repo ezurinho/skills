@@ -1,10 +1,6 @@
 ---
 name: tosca-cloud-mcp
-description: >-
-  Automates Tosca Cloud via noun MCP tools — modules, test cases, test steps, personal
-  trial runs, playlists, playlist runs, inventory, test sheets (TDM), API messages, API simulation, and Data Integrity. Use for
-  Tosca Cloud automation, /tosca-cloud-mcp, or when Tosca Cloud MCP tools connect. Does NOT
-  cover tester journey workflows (see AGENTS.md journey skills).
+description: Automates Tosca Cloud via noun MCP tools — modules, test cases, test steps, personal trial runs, playlists, playlist runs, inventory, test sheets (TDM), API messages, API simulation, and Data Integrity. Use for Tosca Cloud automation, /tosca-cloud-mcp, or when Tosca Cloud MCP tools connect. Does NOT cover tester journey workflows (see AGENTS.md journey skills).
 license: LicenseRef-Tricentis-Internal
 metadata:
   author: Henry Fieglein | Fractal

@@ -1,8 +1,6 @@
 ---
 name: smart-grid-design
-description: |
-  Design smart grid systems.
-  TRIGGERS - Use when user needs help with smart-grid-design related tasks.
+description: Design smart grid systems. TRIGGERS - Use when user needs help with smart-grid-design related tasks.
 category: Energy
 version: 1.0
 ---

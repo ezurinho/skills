@@ -1,8 +1,6 @@
 ---
 name: sleep-improvement-program
-description: |
-  Design sleep improvement programs.
-  TRIGGERS - Use when user needs help with sleep-improvement-program related tasks.
+description: Design sleep improvement programs. TRIGGERS - Use when user needs help with sleep-improvement-program related tasks.
 category: Wellness
 version: 1.0
 ---

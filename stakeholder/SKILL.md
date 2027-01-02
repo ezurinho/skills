@@ -1,5 +1,5 @@
 ---
-name: ai-council-stakeholder
+name: stakeholder
 description: Stakeholder lens for ai-council—maps who wins and loses, incentives, politics, and second-order effects on people. Use as part of @ai-council or when decisions affect teams, customers, or relationships.
 disable-model-invocation: true
 ---

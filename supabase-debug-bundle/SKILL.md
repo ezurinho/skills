@@ -1,16 +1,11 @@
 ---
 name: supabase-debug-bundle
-description: 'Collect Supabase diagnostic info for troubleshooting and support tickets.
+description: "'Collect Supabase diagnostic info for troubleshooting and support tickets. Use when debugging connection failures, auth issues, Realtime drops, Storage errors, RLS misconfigurations, or preparing a support escalation. Trigger with \"supabase debug\", \"supabase diagnostics\", \"supabase support bundle\", \"collect supabase logs\", \"debug supabase connection\". '"
 
-  Use when debugging connection failures, auth issues, Realtime drops, Storage
 
-  errors, RLS misconfigurations, or preparing a support escalation.
 
-  Trigger with "supabase debug", "supabase diagnostics", "supabase support bundle",
 
-  "collect supabase logs", "debug supabase connection".
 
-  '
 allowed-tools: Read, Grep, Glob, Bash(node --version:*), Bash(npm list:*)
 version: 1.57.0
 license: MIT

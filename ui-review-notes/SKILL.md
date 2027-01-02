@@ -1,9 +1,6 @@
 ---
 name: ui-review-notes
-description: >-
-  Writes review notes for a screen the user describes, tied to the states they
-  named. Use when the user asks for a UI review of a page, a component, or a
-  screenshot description before it is built or merged.
+description: Writes review notes for a screen the user describes, tied to the states they named. Use when the user asks for a UI review of a page, a component, or a screenshot description before it is built or merged.
 license: Apache-2.0
 metadata:
   category: design-frontend

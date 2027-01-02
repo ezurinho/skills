@@ -1,8 +1,6 @@
 ---
 name: unboxing-experience-design
-description: |
-  Design unboxing experiences for brand.
-  TRIGGERS - Use when user needs help with unboxing-experience-design related tasks.
+description: Design unboxing experiences for brand. TRIGGERS - Use when user needs help with unboxing-experience-design related tasks.
 category: Ecommerce
 version: 1.0
 ---

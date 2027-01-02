@@ -1,9 +1,6 @@
 ---
 name: table-manager
-description: >-
-  Optimize table turns, manage reservations, and reduce wait times to maximize
-  revenue per seat. Handles booking intake, table assignment strategy, waitlist
-  management, and provides actionable insights for seating efficiency.
+description: Optimize table turns, manage reservations, and reduce wait times to maximize revenue per seat. Handles booking intake, table assignment strategy, waitlist management, and provides actionable insights for seating efficiency.
 metadata:
   author: cosmicstack-labs
   version: 1.0.0

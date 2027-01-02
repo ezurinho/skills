@@ -2,8 +2,7 @@
 name: tiktok-video-editor-online
 version: "1.0.1"
 displayName: "TikTok Video Editor Online — AI-Powered Clip Editing for Creators"
-description: >
-  The tiktok-video-editor-online skill lets you reshape, trim, caption, and stylize short-form videos through plain conversation — no timeline scrubbing required. Built for TikTok creators who need fast turnarounds, it handles vertical crop ratios, trending caption overlays, beat-synced cuts, and viral-ready aspect ratios. Describe the edit you want and the AI handles the rest. Supports mp4, mov, avi, webm, and mkv formats.
+description: The tiktok-video-editor-online skill lets you reshape, trim, caption, and stylize short-form videos through plain conversation — no timeline scrubbing required. Built for TikTok creators who need fast turnarounds, it handles vertical crop ratios, trending caption overlays, beat-synced cuts, and viral-ready aspect ratios. Describe the edit you want and the AI handles the rest. Supports mp4, mov, avi, webm, and mkv formats.
 metadata: {"openclaw": {"emoji": "🎵", "requires": {"env": [], "configPaths": ["~/.config/nemovideo/"]}, "primaryEnv": "NEMO_TOKEN"}}
 homepage: https://nemovideo.com
 repository: https://github.com/nemovideo/nemovideo_skills

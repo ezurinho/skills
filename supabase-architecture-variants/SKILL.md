@@ -1,13 +1,6 @@
 ---
 name: supabase-architecture-variants
-description: |
-  Use when choosing how to integrate Supabase into a specific stack — setting up
-  Next.js SSR auth flows, wiring an SPA or React Native client, configuring mobile
-  deep links, or designing multi-tenant data isolation. Covers where the client runs
-  (browser vs server) and which key it uses (anon respects RLS, service_role bypasses it).
-  Trigger with phrases like "supabase next.js", "supabase SSR", "supabase react native",
-  "supabase SPA", "supabase serverless", "supabase multi-tenant", "supabase server component",
-  "supabase architecture", "supabase service_role server".
+description: Use when choosing how to integrate Supabase into a specific stack — setting up Next.js SSR auth flows, wiring an SPA or React Native client, configuring mobile deep links, or designing multi-tenant data isolation. Covers where the client runs (browser vs server) and which key it uses (anon respects RLS, service_role bypasses it). Trigger with phrases like "supabase next.js", "supabase SSR", "supabase react native", "supabase SPA", "supabase serverless", "supabase multi-tenant", "supabase server component", "supabase architecture", "supabase service_role server".
 allowed-tools: Read, Write, Edit, Bash(supabase:*), Bash(npx:*), Grep
 version: 1.57.0
 license: MIT

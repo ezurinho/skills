@@ -1,8 +1,6 @@
 ---
 name: social-work-progress-review
-description: |
-  Review progress for children, adults and families needing support against their plan and adjust it with evidence.
-  TRIGGERS - Use when a social worker needs a progress review & adjustment for children, adults and families needing support in local authority offices, homes and community settings.
+description: Review progress for children, adults and families needing support against their plan and adjust it with evidence. TRIGGERS - Use when a social worker needs a progress review & adjustment for children, adults and families needing support in local authority offices, homes and community settings.
 category: Social Work
 license: MIT
 version: 1.0

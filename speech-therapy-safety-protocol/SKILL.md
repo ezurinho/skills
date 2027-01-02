@@ -1,8 +1,6 @@
 ---
 name: speech-therapy-safety-protocol
-description: |
-  Work safely in clinics, schools, hospital wards and homes: a practical safety protocol for a speech and language therapist and children and adults with communication or swallowing difficulties.
-  TRIGGERS - Use when a speech and language therapist needs a safety protocol for children and adults with communication or swallowing difficulties in clinics, schools, hospital wards and homes.
+description: "Work safely in clinics, schools, hospital wards and homes: a practical safety protocol for a speech and language therapist and children and adults with communication or swallowing difficulties. TRIGGERS - Use when a speech and language therapist needs a safety protocol for children and adults with communication or swallowing difficulties in clinics, schools, hospital wards and homes."
 category: Speech & Language Therapy
 license: MIT
 version: 1.0

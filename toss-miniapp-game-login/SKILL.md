@@ -1,4 +1,5 @@
 ---
+name: toss-miniapp-game-login
 description: "게임 로그인 관련 질문에 사용하세요. 다음 상황에서 트리거됩니다: 게임 로그인 소개 또는 기능 설명 요청, getUserKeyForGame 함수 사용법, 게임 유저 식별 방법(hash), 토스 로그인에서 게임 로그인으로 마이그레이션, 게임 카테고리 미니앱 로그인 구현, 서버 없이 유저 식별, 로그인 이탈률 개선, userKey를 hash로 전환, getIsTossLoginIntegratedService 사용, 게임 로그인 개발 가이드"
 ---
 

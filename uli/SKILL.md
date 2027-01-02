@@ -1,11 +1,6 @@
 ---
 name: uli
-description: >-
-  Use when creating or refactoring a Universal Linux Installer (`install.sh`)
-  compatible across Linux distributions, shells/consoles (TTY, curl|sh, CI),
-  init systems (systemd/openrc), and privilege levels (root, sudo, doas, or
-  strictly rootless ~/.local). Do not use for running container tests without
-  authoring or refactoring `install.sh` (use `docker-test-lab` instead).
+description: Use when creating or refactoring a Universal Linux Installer (`install.sh`) compatible across Linux distributions, shells/consoles (TTY, curl|sh, CI), init systems (systemd/openrc), and privilege levels (root, sudo, doas, or strictly rootless ~/.local). Do not use for running container tests without authoring or refactoring `install.sh` (use `docker-test-lab` instead).
 ---
 
 # ULI — Universal Linux Installer

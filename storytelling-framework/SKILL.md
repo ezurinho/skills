@@ -1,8 +1,6 @@
 ---
 name: storytelling-framework
-description: |
-  Structure narratives using storytelling frameworks for maximum impact.
-  TRIGGERS - Use when user needs help with storytelling-framework related tasks.
+description: Structure narratives using storytelling frameworks for maximum impact. TRIGGERS - Use when user needs help with storytelling-framework related tasks.
 category: Content Creation
 version: 1.0
 ---

@@ -1,10 +1,7 @@
 ---
-name: speckit-tasks
+name: tasks
 version: 1.0.0
-description: >
-  Break a technical plan into an ordered, testable task backlog (tasks.md) with
-  IDs, dependencies, and acceptance checks. Trigger on: break into tasks, create
-  backlog, task decomposition, SDD tasks, generate work items.
+description: "Break a technical plan into an ordered, testable task backlog (tasks.md) with IDs, dependencies, and acceptance checks. Trigger on: break into tasks, create backlog, task decomposition, SDD tasks, generate work items."
 author: sarveshtalele
 license: MIT
 category: sdd

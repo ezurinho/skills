@@ -1,8 +1,6 @@
 ---
 name: supply-chain-analytics
-description: |
-  Design supply chain analytics systems.
-  TRIGGERS - Use when user needs help with supply-chain-analytics related tasks.
+description: Design supply chain analytics systems. TRIGGERS - Use when user needs help with supply-chain-analytics related tasks.
 category: Data & Analytics
 version: 1.0
 ---

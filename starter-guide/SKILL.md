@@ -1,9 +1,6 @@
 ---
 name: starter-guide
-description: >
-  AGIラボハッカソン向けの starter plugin。アイデアを 1 行にまとめ、対象ユーザー、
-  トリガー、出力、README の骨子、デモ動画の見せ方を整理するためのたたき台。
-  fork 後はこの Skill を自分の Skill に書き換えて使う。
+description: AGIラボハッカソン向けの starter plugin。アイデアを 1 行にまとめ、対象ユーザー、 トリガー、出力、README の骨子、デモ動画の見せ方を整理するためのたたき台。 fork 後はこの Skill を自分の Skill に書き換えて使う。
 user-invocable: true
 ---
 

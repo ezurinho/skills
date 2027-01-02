@@ -1,8 +1,6 @@
 ---
 name: travel-vlog-strategy
-description: |
-  Create travel vlog strategies with content and growth.
-  TRIGGERS - Use when user needs help with travel-vlog-strategy related tasks.
+description: Create travel vlog strategies with content and growth. TRIGGERS - Use when user needs help with travel-vlog-strategy related tasks.
 category: Travel
 version: 1.0
 ---

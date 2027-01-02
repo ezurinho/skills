@@ -1,13 +1,9 @@
 ---
 name: tracking-regression-tests
-description: 'Track and manage regression test suites across releases.
+description: "'Track and manage regression test suites across releases. Use when performing specialized testing. Trigger with phrases like \"track regressions\", \"manage regression suite\", or \"validate against baseline\". '"
 
-  Use when performing specialized testing.
 
-  Trigger with phrases like "track regressions", "manage regression suite", or "validate
-  against baseline".
 
-  '
 allowed-tools: Read, Write, Edit, Grep, Glob, Bash(test:regression-*)
 version: 1.26.0
 author: Jeremy Longshore <jeremy@intentsolutions.io>

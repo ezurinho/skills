@@ -1,7 +1,6 @@
 ---
-name: typst-cetz
-description: |
-  CeTZ (TikZ-inspired drawing for Typst) patterns for creating diagrams. Use this skill when creating diagrams, flowcharts, graphs, plots, or technical illustrations in Typst documents. Covers coordinate systems, drawing primitives, styling, anchors, marks, trees, and plotting.
+name: statzhero__typst-cetz-skill
+description: CeTZ (TikZ-inspired drawing for Typst) patterns for creating diagrams. Use this skill when creating diagrams, flowcharts, graphs, plots, or technical illustrations in Typst documents. Covers coordinate systems, drawing primitives, styling, anchors, marks, trees, and plotting.
 license: CC-BY-4.0
 metadata:
   author: Ulrich Atz

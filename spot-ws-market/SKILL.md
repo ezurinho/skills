@@ -1,5 +1,5 @@
 ---
-name: bingx-spot-ws-market
+name: spot-ws-market
 description: Subscribe to BingX spot WebSocket market data streams including real-time trades, order book depth, K-lines, 24h ticker, latest price, best bid/ask, and incremental depth. Use when the user asks about real-time spot market data, live spot price feeds, streaming spot order books, or WebSocket subscriptions for spot trading.
 ---
 

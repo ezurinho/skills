@@ -1,5 +1,5 @@
 ---
-name: JavaScript Tooling
+name: tooling
 description: Development tools, linting, and testing for JavaScript projects.
 metadata:
   labels: [tooling, javascript, eslint, prettier, testing]

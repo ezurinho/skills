@@ -1,14 +1,6 @@
 ---
 name: skill-recommender
-description: >
-  Recommends the right skill for any task and tells you exactly how to use it.
-  Use this skill whenever the user asks "what skill should I use for X", "which skill handles Y",
-  "recommend a skill for Z", "is there a skill that does...", "what's the best skill to...",
-  "I want to do X — which skill?", or describes a task and seems unsure which tool or approach
-  to apply. Also trigger when the user is browsing skills, asking about available skills, or wants
-  to understand what capabilities exist. Even trigger when the user just says things like
-  "help me pick a skill", "what can I use for this?", "which one do I need?",
-  or "is there something for [task]?"
+description: Recommends the right skill for any task and tells you exactly how to use it. Use this skill whenever the user asks "what skill should I use for X", "which skill handles Y", "recommend a skill for Z", "is there a skill that does...", "what's the best skill to...", "I want to do X — which skill?", or describes a task and seems unsure which tool or approach to apply. Also trigger when the user is browsing skills, asking about available skills, or wants to understand what capabilities exist. Even trigger when the user just says things like "help me pick a skill", "what can I use for this?", "which one do I need?", or "is there something for [task]?"
 ---
 
 # Skill Recommender

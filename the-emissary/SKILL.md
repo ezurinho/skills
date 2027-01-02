@@ -1,16 +1,6 @@
 ---
 name: the-emissary
-description: >-
-  Find and connect an MCP server — an "Emissary of the Pact" — when the agent
-  needs a tool, service, API, or data source it does not already have. Use when
-  the user asks for an MCP server, to connect to or integrate an external service
-  (Notion, GitHub, Figma, a database, Slack, a SaaS API…), asks "is there an MCP
-  for X", "add an MCP", or sets a task that needs live tools the agent lacks.
-  This rite DISCOVERS a server from the official MCP Registry and reputable
-  directories and PROPOSES its connection config for the user to approve — it
-  NEVER installs, launches, or writes credentials on its own. The companion to
-  the-grimoire: that finds spells (inert skills); this finds Emissaries (live
-  tool-servers).
+description: "Find and connect an MCP server — an \"Emissary of the Pact\" — when the agent needs a tool, service, API, or data source it does not already have. Use when the user asks for an MCP server, to connect to or integrate an external service (Notion, GitHub, Figma, a database, Slack, a SaaS API…), asks \"is there an MCP for X\", \"add an MCP\", or sets a task that needs live tools the agent lacks. This rite DISCOVERS a server from the official MCP Registry and reputable directories and PROPOSES its connection config for the user to approve — it NEVER installs, launches, or writes credentials on its own. The companion to the-grimoire: that finds spells (inert skills); this finds Emissaries (live tool-servers)."
 ---
 
 # 🤝 The Emissary — Summon a Server of the Pact (MCP)

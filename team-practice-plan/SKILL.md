@@ -1,8 +1,6 @@
 ---
 name: team-practice-plan
-description: |
-  Plan team practices with drills and objectives.
-  TRIGGERS - Use when user needs help with team-practice-plan related tasks.
+description: Plan team practices with drills and objectives. TRIGGERS - Use when user needs help with team-practice-plan related tasks.
 category: Sports & Fitness
 version: 1.0
 ---

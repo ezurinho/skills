@@ -1,8 +1,6 @@
 ---
 name: skip-level-meeting
-description: |
-  Design skip-level meeting formats for leadership.
-  TRIGGERS - Use when user needs help with skip-level-meeting related tasks.
+description: Design skip-level meeting formats for leadership. TRIGGERS - Use when user needs help with skip-level-meeting related tasks.
 category: Operations
 version: 1.0
 ---

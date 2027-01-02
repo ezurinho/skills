@@ -1,8 +1,6 @@
 ---
 name: subscription-metrics-dashboard
-description: |
-  Build subscription metrics dashboards.
-  TRIGGERS - Use when user needs help with subscription-metrics-dashboard related tasks.
+description: Build subscription metrics dashboards. TRIGGERS - Use when user needs help with subscription-metrics-dashboard related tasks.
 category: Finance
 version: 1.0
 ---

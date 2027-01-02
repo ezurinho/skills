@@ -1,8 +1,6 @@
 ---
 name: travel-loyalty-guide
-description: |
-  Guide travel loyalty programs and points optimization.
-  TRIGGERS - Use when user needs help with travel-loyalty-guide related tasks.
+description: Guide travel loyalty programs and points optimization. TRIGGERS - Use when user needs help with travel-loyalty-guide related tasks.
 category: Travel & Tourism
 version: 1.0
 ---

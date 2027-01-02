@@ -1,8 +1,6 @@
 ---
 name: special-educational-needs-service-plan
-description: |
-  Design a realistic, measurable service plan for children and young people with special educational needs, and their families as a SEN coordinator and specialist teacher.
-  TRIGGERS - Use when a SEN coordinator and specialist teacher needs a service plan design for children and young people with special educational needs, and their families in mainstream and specialist school settings.
+description: Design a realistic, measurable service plan for children and young people with special educational needs, and their families as a SEN coordinator and specialist teacher. TRIGGERS - Use when a SEN coordinator and specialist teacher needs a service plan design for children and young people with special educational needs, and their families in mainstream and specialist school settings.
 category: Special Educational Needs
 license: MIT
 version: 1.0

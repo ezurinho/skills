@@ -1,8 +1,6 @@
 ---
 name: urban-planning-new-client-onboarding
-description: |
-  Onboard developers, councils and communities smoothly into a town planner's service in planning departments and consultancy offices.
-  TRIGGERS - Use when a town planner needs a new client onboarding pack for developers, councils and communities in planning departments and consultancy offices.
+description: Onboard developers, councils and communities smoothly into a town planner's service in planning departments and consultancy offices. TRIGGERS - Use when a town planner needs a new client onboarding pack for developers, councils and communities in planning departments and consultancy offices.
 category: Urban Planning
 license: MIT
 version: 1.0

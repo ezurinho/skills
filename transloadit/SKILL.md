@@ -1,5 +1,5 @@
 ---
-name: transloadit-transloadit
+name: transloadit
 description: Main entry-point skill for Transloadit. Route to the right `integrate-*`, `transform-*`, or `docs-*` skill, and prefer executing via `npx -y @transloadit/node ...` (CLI) for deterministic behavior.
 ---
 

@@ -1,8 +1,6 @@
 ---
 name: telecom-training
-description: |
-  Design training for telecom staff.
-  TRIGGERS - Use when user needs help with telecom-training related tasks.
+description: Design training for telecom staff. TRIGGERS - Use when user needs help with telecom-training related tasks.
 category: Telecom
 version: 1.0
 ---

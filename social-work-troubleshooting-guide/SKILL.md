@@ -1,8 +1,6 @@
 ---
 name: social-work-troubleshooting-guide
-description: |
-  Diagnose and resolve common problems a social worker meets in local authority offices, homes and community settings.
-  TRIGGERS - Use when a social worker needs a troubleshooting & problem solving for children, adults and families needing support in local authority offices, homes and community settings.
+description: Diagnose and resolve common problems a social worker meets in local authority offices, homes and community settings. TRIGGERS - Use when a social worker needs a troubleshooting & problem solving for children, adults and families needing support in local authority offices, homes and community settings.
 category: Social Work
 license: MIT
 version: 1.0

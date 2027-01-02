@@ -1,12 +1,6 @@
 ---
 name: spec-to-ux-tasks
-description: |
-  Extract UX tasks from a product spec and save as ux-tasks.md in the same spec folder.
-  Use this skill when:
-  - The user wants to generate UX work items from a spec
-  - The user says "UX tasks", "what does UX need to do", "extract UX work", "UX deliverables"
-  - The user wants to hand off a spec to the UX/design team
-  - The user asks "what screens need designing" or "what UX decisions are open"
+description: "Extract UX tasks from a product spec and save as ux-tasks.md in the same spec folder. Use this skill when: - The user wants to generate UX work items from a spec - The user says \"UX tasks\", \"what does UX need to do\", \"extract UX work\", \"UX deliverables\" - The user wants to hand off a spec to the UX/design team - The user asks \"what screens need designing\" or \"what UX decisions are open\""
 ---
 
 # Spec to UX Tasks

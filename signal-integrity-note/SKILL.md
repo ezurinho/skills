@@ -1,8 +1,6 @@
 ---
 name: signal-integrity-note
-description: >-
-  Turns a stated capture and interface into a signal-integrity note. Use when
-  the user supplies edge rates or a scope description and asks what to check.
+description: Turns a stated capture and interface into a signal-integrity note. Use when the user supplies edge rates or a scope description and asks what to check.
 license: Apache-2.0
 metadata:
   category: electronics

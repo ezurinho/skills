@@ -1,11 +1,6 @@
 ---
 name: typeui-bold
-description: >-
-  Dark-surface, heavy-type design system for maximum visual impact: Archivo Black
-  display, near-black #111111 canvas, cerulean/teal accents, stadium-scoreboard
-  energy. Use for marketing sites, product launches, gaming, fitness, media, and
-  any UI where confidence and energy are the message. Adapted from TypeUI Bold
-  (typeui.sh/design-skills/bold) for Agent Dev Ops.
+description: "Dark-surface, heavy-type design system for maximum visual impact: Archivo Black display, near-black #111111 canvas, cerulean/teal accents, stadium-scoreboard energy. Use for marketing sites, product launches, gaming, fitness, media, and any UI where confidence and energy are the message. Adapted from TypeUI Bold (typeui.sh/design-skills/bold) for Agent Dev Ops."
 category: design
 author: SDF-01
 license: MIT

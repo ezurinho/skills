@@ -1,5 +1,5 @@
 ---
-name: WEB-103-speech-recognition-wrapper
+name: speech-recognition-wrapper
 description: "Generated Agentic skill for Web Development. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

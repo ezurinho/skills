@@ -1,8 +1,6 @@
 ---
 name: telehealth-program-design
-description: |
-  Design telehealth programs.
-  TRIGGERS - Use when user needs help with telehealth-program-design related tasks.
+description: Design telehealth programs. TRIGGERS - Use when user needs help with telehealth-program-design related tasks.
 category: Healthcare
 version: 1.0
 ---

@@ -1,8 +1,6 @@
 ---
 name: testing-pyramid
-description: >
-  Use when writing tests of any kind — unit, slice, or integration. Covers test structure,
-  naming conventions, Mockito patterns, @WebMvcTest, @DataJpaTest, and Testcontainers setup.
+description: Use when writing tests of any kind — unit, slice, or integration. Covers test structure, naming conventions, Mockito patterns, @WebMvcTest, @DataJpaTest, and Testcontainers setup.
 ---
 
 # Testing Pyramid

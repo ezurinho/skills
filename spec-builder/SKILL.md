@@ -1,12 +1,6 @@
 ---
 name: spec-builder
-description: >
-  Activates when a completed Q&A context block from spec-interrogator is present and the user
-  wants to produce the final spec document. Triggers on: the [INTERROGATION COMPLETE] signal,
-  phrases like "build the spec", "write the spec now", "generate the spec", "produce the spec
-  document", or after spec-evaluator instructs a patch. Also triggers when the user pastes a
-  raw Q&A block and asks to turn it into a structured spec. Use this skill to assemble or patch
-  the canonical .md spec — never to gather more information (that belongs to spec-interrogator).
+description: "Activates when a completed Q&A context block from spec-interrogator is present and the user wants to produce the final spec document. Triggers on: the [INTERROGATION COMPLETE] signal, phrases like \"build the spec\", \"write the spec now\", \"generate the spec\", \"produce the spec document\", or after spec-evaluator instructs a patch. Also triggers when the user pastes a raw Q&A block and asks to turn it into a structured spec. Use this skill to assemble or patch the canonical .md spec — never to gather more information (that belongs to spec-interrogator)."
 ---
 
 # Spec Builder

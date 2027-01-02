@@ -1,10 +1,6 @@
 ---
 name: skill-forge-publish
-description: >
-  Package and distribute Claude Code skills for sharing via GitHub, Claude.ai
-  uploads, or team deployment. Creates install scripts, documentation, and
-  .skill packages. Use when user says "publish skill", "share skill",
-  "package skill", "distribute skill", or "release skill".
+description: Package and distribute Claude Code skills for sharing via GitHub, Claude.ai uploads, or team deployment. Creates install scripts, documentation, and .skill packages. Use when user says "publish skill", "share skill", "package skill", "distribute skill", or "release skill".
 ---
 
 # Skill Publishing & Distribution

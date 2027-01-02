@@ -1,8 +1,6 @@
 ---
 name: solar-energy-client-explanation
-description: |
-  Explain complex solar PV engineer matters to homeowners, businesses and energy companies in plain, honest language.
-  TRIGGERS - Use when a solar PV engineer needs a client explanation & communication guide for homeowners, businesses and energy companies in rooftops, solar farms and offices.
+description: Explain complex solar PV engineer matters to homeowners, businesses and energy companies in plain, honest language. TRIGGERS - Use when a solar PV engineer needs a client explanation & communication guide for homeowners, businesses and energy companies in rooftops, solar farms and offices.
 category: Solar Energy
 license: MIT
 version: 1.0

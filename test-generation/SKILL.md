@@ -1,5 +1,5 @@
 ---
-name: 测试生成
+name: test-generation
 description: "当生成测试时，分析代码结构，设计测试用例，编写单元测试、集成测试，提高测试覆盖率。验证测试质量，设计测试策略，和最佳实践。"
 license: MIT
 ---

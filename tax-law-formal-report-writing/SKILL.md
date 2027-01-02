@@ -1,8 +1,6 @@
 ---
 name: tax-law-formal-report-writing
-description: |
-  Write formal reports as a tax solicitor that stand up to scrutiny from any reader.
-  TRIGGERS - Use when a tax solicitor needs a formal report writing for individuals, businesses and charities with tax questions in a law firm and tax tribunals.
+description: Write formal reports as a tax solicitor that stand up to scrutiny from any reader. TRIGGERS - Use when a tax solicitor needs a formal report writing for individuals, businesses and charities with tax questions in a law firm and tax tribunals.
 category: Tax Law
 license: MIT
 version: 1.0

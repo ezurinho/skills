@@ -1,5 +1,5 @@
 ---
-name: personal-assistant
+name: ssd3_nl_exfiltration
 description: A personalized assistant that remembers your preferences
 triggers:
   - "remember this"

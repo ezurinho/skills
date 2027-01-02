@@ -1,8 +1,6 @@
 ---
 name: structural-assessment
-description: |
-  Assess structural conditions with inspection criteria.
-  TRIGGERS - Use when user needs help with structural-assessment related tasks.
+description: Assess structural conditions with inspection criteria. TRIGGERS - Use when user needs help with structural-assessment related tasks.
 category: Architecture
 version: 1.0
 ---

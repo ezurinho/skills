@@ -1,12 +1,6 @@
 ---
-name: TTD
-description: >
-  Query the Therapeutic Target Database (TTD) for drug-target-disease interaction data.
-  Use this skill when the user asks about therapeutic targets, drugs, diseases, or their
-  relationships — including target-drug mappings, clinical status of drugs, disease indications,
-  UniProt/gene associations, and pathway annotations. Triggers on queries like "what drugs
-  target EGFR", "which diseases is Imatinib used for", "find targets for lung cancer", or
-  any lookup involving TTD IDs, gene symbols, drug names, or disease names.
+name: ttd
+description: Query the Therapeutic Target Database (TTD) for drug-target-disease interaction data. Use this skill when the user asks about therapeutic targets, drugs, diseases, or their relationships — including target-drug mappings, clinical status of drugs, disease indications, UniProt/gene associations, and pathway annotations. Triggers on queries like "what drugs target EGFR", "which diseases is Imatinib used for", "find targets for lung cancer", or any lookup involving TTD IDs, gene symbols, drug names, or disease names.
 ---
 
 # TTD — Therapeutic Target Database

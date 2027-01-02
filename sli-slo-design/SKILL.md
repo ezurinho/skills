@@ -1,7 +1,6 @@
 ---
 name: sli-slo-design
-description: >-
-  Design customer-centric SLIs and SLOs from critical user journeys using Google SRE guidance: elicit CUJs, define good/total/null events, pick measurement points, set foundational targets, and draft SLO docs. Use when creating or revising SLIs/SLOs, writing SLO docs, or choosing what to measure.
+description: "Design customer-centric SLIs and SLOs from critical user journeys using Google SRE guidance: elicit CUJs, define good/total/null events, pick measurement points, set foundational targets, and draft SLO docs. Use when creating or revising SLIs/SLOs, writing SLO docs, or choosing what to measure."
 ---
 
 # SLI / SLO Design

@@ -1,8 +1,6 @@
 ---
 name: time-blocking
-description: |
-  Create time-blocking schedules for focused work.
-  TRIGGERS - Use when user needs help with time-blocking related tasks.
+description: Create time-blocking schedules for focused work. TRIGGERS - Use when user needs help with time-blocking related tasks.
 category: Personal Development
 version: 1.0
 ---

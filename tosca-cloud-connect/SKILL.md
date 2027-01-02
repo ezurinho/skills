@@ -1,9 +1,6 @@
 ---
 name: tosca-cloud-connect
-description: >-
-  Connects toscactl to Tosca Cloud — login, workspace selection, and connectivity check. Use when
-  setting up toscactl, fixing auth errors, or before any other Tosca Cloud skill. For tn gap
-  workflows only, also run configure_tn_connection.py. Does NOT cover direct IDE MCP.
+description: Connects toscactl to Tosca Cloud — login, workspace selection, and connectivity check. Use when setting up toscactl, fixing auth errors, or before any other Tosca Cloud skill. For tn gap workflows only, also run configure_tn_connection.py. Does NOT cover direct IDE MCP.
 license: LicenseRef-Tricentis-Internal
 metadata:
   author: Tricentis

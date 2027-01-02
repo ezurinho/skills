@@ -1,9 +1,6 @@
 ---
 name: triage-board
-description: >-
-  Batch many user decisions through a local web UI instead of chat tables.
-  Use when the user must choose among a large set of items on any topic,
-  asks for a triage board or decision board, or needs local batched approvals.
+description: Batch many user decisions through a local web UI instead of chat tables. Use when the user must choose among a large set of items on any topic, asks for a triage board or decision board, or needs local batched approvals.
 ---
 
 # Triage Board

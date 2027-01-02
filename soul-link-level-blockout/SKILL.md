@@ -1,8 +1,6 @@
 ---
 name: soul-link-level-blockout
-description: |
-  当需要为 Soul Link 项目在 Unreal Engine 5 中进行关卡粗模/原型制作、放置 BSP 几何体、
-  设置流送体积、触发器体积、碰撞、光照或关卡机制区域时使用此技能。
+description: 当需要为 Soul Link 项目在 Unreal Engine 5 中进行关卡粗模/原型制作、放置 BSP 几何体、 设置流送体积、触发器体积、碰撞、光照或关卡机制区域时使用此技能。
 ---
 
 # Soul Link 关卡粗模

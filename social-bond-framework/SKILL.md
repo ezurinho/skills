@@ -1,8 +1,6 @@
 ---
 name: social-bond-framework
-description: |
-  Design social bond frameworks.
-  TRIGGERS - Use when user needs help with social-bond-framework related tasks.
+description: Design social bond frameworks. TRIGGERS - Use when user needs help with social-bond-framework related tasks.
 category: Social Impact
 version: 1.0
 ---

@@ -1,10 +1,6 @@
 ---
-name: genealogy-research
-description: >
-  Research family history, ancestors, surnames and kinship across languages and historical borders.
-  Use for handwriting, photos, parish and civil registers, censuses, military, repression and migration records,
-  unindexed scans, archive searches and requests, interviews, citations, GEDCOM edits and validation,
-  Obsidian or CSV case files and family reports.
+name: sliday__genealogy-research
+description: Research family history, ancestors, surnames and kinship across languages and historical borders. Use for handwriting, photos, parish and civil registers, censuses, military, repression and migration records, unindexed scans, archive searches and requests, interviews, citations, GEDCOM edits and validation, Obsidian or CSV case files and family reports.
 ---
 
 # Genealogy Research

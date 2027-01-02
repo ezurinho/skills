@@ -1,8 +1,6 @@
 ---
 name: sprint-workshop-plan
-description: |
-  Plan design sprint workshops.
-  TRIGGERS - Use when user needs help with sprint-workshop-plan related tasks.
+description: Plan design sprint workshops. TRIGGERS - Use when user needs help with sprint-workshop-plan related tasks.
 category: Consulting
 version: 1.0
 ---

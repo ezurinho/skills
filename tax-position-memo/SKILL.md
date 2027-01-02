@@ -1,15 +1,6 @@
 ---
 name: tax-position-memo
-description: >
-  Write a technical tax position memo that documents a tax filing position with
-  authorities, facts, analysis, and conclusion. Use when a tax professional says
-  "write a tax memo", "document this tax position", "research memo for the partner",
-  "we need to support this deduction", "document the tax treatment", "write up the
-  authority for this position", "technical memo on [tax issue]", "MLTN analysis",
-  "reasonable basis memo", "document the IRC section that supports this", or needs
-  to formally document a tax conclusion. Also trigger when someone has a tax
-  question that needs a written conclusion backed by legal authority - even if they
-  don't use the words "tax memo" or "tax position".
+description: Write a technical tax position memo that documents a tax filing position with authorities, facts, analysis, and conclusion. Use when a tax professional says "write a tax memo", "document this tax position", "research memo for the partner", "we need to support this deduction", "document the tax treatment", "write up the authority for this position", "technical memo on [tax issue]", "MLTN analysis", "reasonable basis memo", "document the IRC section that supports this", or needs to formally document a tax conclusion. Also trigger when someone has a tax question that needs a written conclusion backed by legal authority - even if they don't use the words "tax memo" or "tax position".
 ---
 
 ## Reference Files

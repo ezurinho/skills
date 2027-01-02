@@ -1,5 +1,5 @@
 ---
-name: SEC-013-soc-alert-triage-engine
+name: soc-alert-triage-engine
 description: "Generated Agentic skill for Cybersecurity. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

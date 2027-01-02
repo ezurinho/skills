@@ -1,8 +1,6 @@
 ---
 name: travel-agency-supplies-procurement
-description: |
-  Specify, source and manage the supplies and materials used in travel agencies and online.
-  TRIGGERS - Use when a travel consultant needs a supplies & procurement for holidaymakers and business travellers in travel agencies and online.
+description: Specify, source and manage the supplies and materials used in travel agencies and online. TRIGGERS - Use when a travel consultant needs a supplies & procurement for holidaymakers and business travellers in travel agencies and online.
 category: Travel Agency Practice
 license: MIT
 version: 1.0

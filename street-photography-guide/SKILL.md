@@ -1,8 +1,6 @@
 ---
 name: street-photography-guide
-description: |
-  Guide street photography practices.
-  TRIGGERS - Use when user needs help with street-photography-guide related tasks.
+description: Guide street photography practices. TRIGGERS - Use when user needs help with street-photography-guide related tasks.
 category: Photography
 version: 1.0
 ---

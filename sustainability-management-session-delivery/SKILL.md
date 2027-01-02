@@ -1,8 +1,6 @@
 ---
 name: sustainability-management-session-delivery
-description: |
-  Prepare for and deliver a professional session or appointment for businesses, investors and regulators in organisations across all sectors.
-  TRIGGERS - Use when a sustainability manager needs a session delivery guide for businesses, investors and regulators in organisations across all sectors.
+description: Prepare for and deliver a professional session or appointment for businesses, investors and regulators in organisations across all sectors. TRIGGERS - Use when a sustainability manager needs a session delivery guide for businesses, investors and regulators in organisations across all sectors.
 category: Sustainability Management
 license: MIT
 version: 1.0

@@ -1,11 +1,7 @@
 ---
 name: text-statistics
 version: 1.0.0
-description: >
-  Compute readability and structural statistics for a block of text: word count,
-  sentence count, character count, average word length, and an approximate
-  Flesch reading-ease score. Trigger when the user asks to analyze text, count
-  words, measure readability, or get text statistics.
+description: "Compute readability and structural statistics for a block of text: word count, sentence count, character count, average word length, and an approximate Flesch reading-ease score. Trigger when the user asks to analyze text, count words, measure readability, or get text statistics."
 author: sarveshtalele
 license: MIT
 category: text-processing

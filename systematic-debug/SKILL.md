@@ -1,11 +1,6 @@
 ---
 name: systematic-debug
-description: >-
-  Diagnose any bug, test failure, or unexpected behavior. Traces to root cause
-  and produces a fix plan without implementing. Trigger on: error messages,
-  stack traces, failing tests, "why is X doing Y", "this isn't working",
-  "help me debug". Also trigger proactively when encountering unexpected behavior
-  during any task.
+description: "Diagnose any bug, test failure, or unexpected behavior. Traces to root cause and produces a fix plan without implementing. Trigger on: error messages, stack traces, failing tests, \"why is X doing Y\", \"this isn't working\", \"help me debug\". Also trigger proactively when encountering unexpected behavior during any task."
 ---
 
 # Systematic Debug

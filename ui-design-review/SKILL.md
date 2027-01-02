@@ -1,5 +1,5 @@
 ---
-name: "UI/UX Design Review"
+name: ui-design-review
 description: "Comprehensive design review for websites and desktop applications with extensive accessibility analysis. Use this skill when users ask you to review UI/UX designs, wireframes, mockups, prototypes, or deployed interfaces for usability, accessibility (WCAG compliance), visual design, interaction patterns, responsive design, and best practices for web and desktop applications."
 ---
 

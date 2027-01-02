@@ -1,9 +1,6 @@
 ---
 name: tag-audit-and-takeoff
-description: >
-  Count-based quantity takeoff and tag completeness auditing for construction
-  drawings. Vision + OCR reconciliation, sheet markup, Excel QTO output.
-  Triggers: 'tag audit', 'quantity takeoff', 'QTO', 'count fixtures'.
+description: "Count-based quantity takeoff and tag completeness auditing for construction drawings. Vision + OCR reconciliation, sheet markup, Excel QTO output. Triggers: 'tag audit', 'quantity takeoff', 'QTO', 'count fixtures'."
 disable-model-invocation: true
 ---
 

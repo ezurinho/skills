@@ -1,5 +1,5 @@
 ---
-name: SQL生成器
+name: sql-generator
 description: "当生成SQL查询、验证SQL、优化查询或调试SQL错误时，在执行到生产数据库之前验证SQL。"
 license: MIT
 ---

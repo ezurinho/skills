@@ -1,26 +1,11 @@
 ---
 name: sp-spec-render
-description: |
-  Render spec markdown (single or multi-spec feature) into a self-contained,
-  scannable HTML file: sidebar TOC with scroll-spy, story cards with P-badges,
-  collapsible Given/When/Then for each AS, constraint callouts, dark/light theme,
-  search filter.
+description: "Render spec markdown (single or multi-spec feature) into a self-contained, scannable HTML file: sidebar TOC with scroll-spy, story cards with P-badges, collapsible Given/When/Then for each AS, constraint callouts, dark/light theme, search filter. Use when asked to \"render spec\", \"xem spec đẹp\", \"spec html\", \"tạo view cho spec\", \"preview spec\", or after /sp-plan finishes writing or updating a spec. This skill is user-invoked, not auto-called. /sp-plan only writes the spec markdown — it suggests this command at the end so the user chooses whether to generate the HTML view. Proactively suggest this skill when the user is reading a long spec markdown in chat (\"hard to scan\", \"lots to read\") or after a Mode C update has made any existing <feature>.html stale. Skip for files that are not specs (investigation, explore doc, RFC, retro, README) — those go to the generic sibling skill [[sp-md-render]] instead. Idempotent: re-rendering overwrites the previous .html. Safe to run anytime."
 
-  Use when asked to "render spec", "xem spec đẹp", "spec html", "tạo view cho spec",
-  "preview spec", or after /sp-plan finishes writing or updating a spec.
 
-  This skill is user-invoked, not auto-called. /sp-plan only writes the spec
-  markdown — it suggests this command at the end so the user chooses whether
-  to generate the HTML view.
 
-  Proactively suggest this skill when the user is reading a long spec markdown
-  in chat ("hard to scan", "lots to read") or after a Mode C update has made
-  any existing <feature>.html stale.
 
-  Skip for files that are not specs (investigation, explore doc, RFC, retro,
-  README) — those go to the generic sibling skill [[sp-md-render]] instead.
 
-  Idempotent: re-rendering overwrites the previous .html. Safe to run anytime.
 allowed-tools: Read, Write, Bash, Glob, Grep
 ---
 

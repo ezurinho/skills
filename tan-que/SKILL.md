@@ -1,9 +1,6 @@
 ---
 name: tan-que
-description: >-
-  Use when the user invokes `/tan-que` or says "tan-que" to enter Q&A mode:
-  the user will ask questions and the agent must not create, edit, or output
-  code until explicitly told to.
+description: "Use when the user invokes `/tan-que` or says \"tan-que\" to enter Q&A mode: the user will ask questions and the agent must not create, edit, or output code until explicitly told to."
 ---
 
 # Tan-Que (Q&A, No Code)

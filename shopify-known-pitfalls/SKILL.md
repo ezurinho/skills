@@ -1,18 +1,11 @@
 ---
 name: shopify-known-pitfalls
-description: 'Identify and avoid Shopify API anti-patterns: ignoring userErrors, wrong
-  API version,
+description: "'Identify and avoid Shopify API anti-patterns: ignoring userErrors, wrong API version, REST instead of GraphQL, missing GDPR webhooks, and webhook timeout issues. Use when reviewing a Shopify codebase, preparing for App Store submission, or debugging mysterious API failures. Trigger with phrases like \"shopify mistakes\", \"shopify anti-patterns\", \"shopify pitfalls\", \"shopify what not to do\", \"shopify code review\". '"
 
-  REST instead of GraphQL, missing GDPR webhooks, and webhook timeout issues.
 
-  Use when reviewing a Shopify codebase, preparing for App Store submission, or debugging
-  mysterious API failures.
 
-  Trigger with phrases like "shopify mistakes", "shopify anti-patterns",
 
-  "shopify pitfalls", "shopify what not to do", "shopify code review".
 
-  '
 allowed-tools: Read, Grep
 version: 2.7.0
 license: MIT

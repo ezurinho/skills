@@ -1,8 +1,6 @@
 ---
 name: special-educational-needs-compliance-checklist
-description: |
-  Check work in mainstream and specialist school settings against the laws, standards and codes that govern a SEN coordinator and specialist teacher.
-  TRIGGERS - Use when a SEN coordinator and specialist teacher needs a compliance & standards checklist for children and young people with special educational needs, and their families in mainstream and specialist school settings.
+description: Check work in mainstream and specialist school settings against the laws, standards and codes that govern a SEN coordinator and specialist teacher. TRIGGERS - Use when a SEN coordinator and specialist teacher needs a compliance & standards checklist for children and young people with special educational needs, and their families in mainstream and specialist school settings.
 category: Special Educational Needs
 license: MIT
 version: 1.0

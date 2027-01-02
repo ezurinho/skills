@@ -1,8 +1,6 @@
 ---
 name: success-story-writer
-description: |
-  Write customer success stories.
-  TRIGGERS - Use when user needs help with success-story-writer related tasks.
+description: Write customer success stories. TRIGGERS - Use when user needs help with success-story-writer related tasks.
 category: Content Creation
 version: 1.0
 ---

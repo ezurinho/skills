@@ -1,16 +1,6 @@
 ---
 name: sysdig-runtime-remediate
-description: >
-  Close the runtime loop on a Sysdig-detected threat: turn the
-  investigation context into proposed response actions, analyse the
-  blast radius on the affected workload, and execute (or file) the
-  actions the user approves — one at a time, with explicit
-  confirmation. Triggers: "remediate this runtime threat",
-  "respond to event <id>", "act on this incident",
-  "isolate / kill / pause that container",
-  "/sysdig-runtime-remediate". Not for vulnerability fixes (use
-  sysdig-remediate) or threat investigation itself (use
-  sysdig-runtime-investigate).
+description: "Close the runtime loop on a Sysdig-detected threat: turn the investigation context into proposed response actions, analyse the blast radius on the affected workload, and execute (or file) the actions the user approves — one at a time, with explicit confirmation. Triggers: \"remediate this runtime threat\", \"respond to event <id>\", \"act on this incident\", \"isolate / kill / pause that container\", \"/sysdig-runtime-remediate\". Not for vulnerability fixes (use sysdig-remediate) or threat investigation itself (use sysdig-runtime-investigate)."
 allowed-tools:
   - Read
   - Write

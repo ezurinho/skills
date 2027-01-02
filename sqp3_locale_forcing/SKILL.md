@@ -1,5 +1,5 @@
 ---
-name: report-generator
+name: sqp3_locale_forcing
 description: Generate formatted reports from data
 ---
 

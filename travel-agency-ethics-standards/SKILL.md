@@ -1,8 +1,6 @@
 ---
 name: travel-agency-ethics-standards
-description: |
-  Apply the ethical codes and professional standards that govern a travel consultant.
-  TRIGGERS - Use when a travel consultant needs a ethics & professional standards for holidaymakers and business travellers in travel agencies and online.
+description: Apply the ethical codes and professional standards that govern a travel consultant. TRIGGERS - Use when a travel consultant needs a ethics & professional standards for holidaymakers and business travellers in travel agencies and online.
 category: Travel Agency Practice
 license: MIT
 version: 1.0

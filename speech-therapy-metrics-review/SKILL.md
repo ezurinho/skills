@@ -1,8 +1,6 @@
 ---
 name: speech-therapy-metrics-review
-description: |
-  Track, interpret and act on the outcome metrics that matter for a speech and language therapist.
-  TRIGGERS - Use when a speech and language therapist needs a metrics & outcomes review for children and adults with communication or swallowing difficulties in clinics, schools, hospital wards and homes.
+description: Track, interpret and act on the outcome metrics that matter for a speech and language therapist. TRIGGERS - Use when a speech and language therapist needs a metrics & outcomes review for children and adults with communication or swallowing difficulties in clinics, schools, hospital wards and homes.
 category: Speech & Language Therapy
 license: MIT
 version: 1.0

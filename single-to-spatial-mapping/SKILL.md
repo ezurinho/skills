@@ -1,5 +1,5 @@
 ---
-name: single2spatial-spatial-mapping
+name: single-to-spatial-mapping
 title: Single2Spatial spatial mapping
 description: Map scRNA-seq atlases onto spatial transcriptomics slides using omicverse's Single2Spatial workflow for deep-forest training, spot-level assessment, and marker visualisation.
 ---

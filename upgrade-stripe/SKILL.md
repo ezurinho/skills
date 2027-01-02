@@ -1,8 +1,6 @@
 ---
 name: upgrade-stripe
-description: >-
-  Guide for upgrading Stripe API versions, webhook endpoints, server-side SDKs,
-  Stripe.js, and mobile SDKs
+description: Guide for upgrading Stripe API versions, webhook endpoints, server-side SDKs, Stripe.js, and mobile SDKs
 
 ---
 

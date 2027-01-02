@@ -1,18 +1,6 @@
 ---
-name: source-locked-verification
-description: >-
-  No Inference / Source-Locked Verification. Forces Claude to answer ONLY from
-  user-provided materials and/or online sources actually accessed — no inference,
-  no assumptions, no gap-filling. Every factual, legal, numerical, or procedural
-  claim must be anchored to a cited source. Use whenever Claude reviews documents,
-  summarises evidence, checks accuracy, drafts submissions, creates timelines,
-  extracts facts, checks citations, analyses rules, prepares legal arguments,
-  compares documents, verifies claims, produces chronologies, works from uploaded
-  materials, performs legal research, checks case status, or does anything where
-  evidential fidelity matters. Also trigger on: 'source-locked', 'no inference',
-  'only from the materials', 'don't assume', 'stick to the evidence', 'verify
-  this', 'check this is right', 'work from the documents'. Overrides Claude's
-  default tendency to fill gaps. If evidential accuracy matters, use this skill.
+name: source-locked-verification-larissa-meredith-flister
+description: "No Inference / Source-Locked Verification. Forces Claude to answer ONLY from user-provided materials and/or online sources actually accessed — no inference, no assumptions, no gap-filling. Every factual, legal, numerical, or procedural claim must be anchored to a cited source. Use whenever Claude reviews documents, summarises evidence, checks accuracy, drafts submissions, creates timelines, extracts facts, checks citations, analyses rules, prepares legal arguments, compares documents, verifies claims, produces chronologies, works from uploaded materials, performs legal research, checks case status, or does anything where evidential fidelity matters. Also trigger on: 'source-locked', 'no inference', 'only from the materials', 'don't assume', 'stick to the evidence', 'verify this', 'check this is right', 'work from the documents'. Overrides Claude's default tendency to fill gaps. If evidential accuracy matters, use this skill."
 metadata:
   author: "Larissa Meredith-Flister"
   license: "agpl-3.0"

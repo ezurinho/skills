@@ -1,8 +1,6 @@
 ---
 name: total-rewards-strategy
-description: |
-  Design total rewards strategies.
-  TRIGGERS - Use when user needs help with total-rewards-strategy related tasks.
+description: Design total rewards strategies. TRIGGERS - Use when user needs help with total-rewards-strategy related tasks.
 category: HR & People
 version: 1.0
 ---

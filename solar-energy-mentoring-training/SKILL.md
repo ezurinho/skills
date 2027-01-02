@@ -1,8 +1,6 @@
 ---
 name: solar-energy-mentoring-training
-description: |
-  Train and mentor junior colleagues toward competent, safe solar PV engineer practice.
-  TRIGGERS - Use when a solar PV engineer needs a mentoring & training junior staff for homeowners, businesses and energy companies in rooftops, solar farms and offices.
+description: Train and mentor junior colleagues toward competent, safe solar PV engineer practice. TRIGGERS - Use when a solar PV engineer needs a mentoring & training junior staff for homeowners, businesses and energy companies in rooftops, solar farms and offices.
 category: Solar Energy
 license: MIT
 version: 1.0

@@ -1,8 +1,6 @@
 ---
 name: supplier-audit
-description: |
-  Design supplier audit checklists and procedures.
-  TRIGGERS - Use when user needs help with supplier-audit related tasks.
+description: Design supplier audit checklists and procedures. TRIGGERS - Use when user needs help with supplier-audit related tasks.
 category: Manufacturing
 version: 1.0
 ---

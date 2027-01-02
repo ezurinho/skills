@@ -1,16 +1,6 @@
 ---
 name: social-strategy
-description: >-
-  Use to set a brand's overall social media strategy — which channels to focus on (and which to
-  ignore), what to achieve, the angle to win, and a realistic operating cadence. The top-level
-  plan that sits above content pillars and the calendar. Run when the user says "social
-  strategy," "social media strategy," "which platforms should I be on," "what's my plan,"
-  "should I be on TikTok/LinkedIn," or is starting or resetting their social presence. Reads
-  brand-profile, audience-research, and content-pillars first. Makes real choices and
-  trade-offs — especially what NOT to do — ties goals to the business not vanity metrics, and
-  measures covered networks with WoopSocial post analytics (TikTok, LinkedIn, Facebook, Instagram, Pinterest, YouTube, and Bluesky) and uses native dashboards otherwise.
-  Produces a social-strategy.md. It names the objective; to turn it into SMART targets, KPIs,
-  and North Star metrics, use goals-and-kpis. Works for any business.
+description: Use to set a brand's overall social media strategy — which channels to focus on (and which to ignore), what to achieve, the angle to win, and a realistic operating cadence. The top-level plan that sits above content pillars and the calendar. Run when the user says "social strategy," "social media strategy," "which platforms should I be on," "what's my plan," "should I be on TikTok/LinkedIn," or is starting or resetting their social presence. Reads brand-profile, audience-research, and content-pillars first. Makes real choices and trade-offs — especially what NOT to do — ties goals to the business not vanity metrics, and measures covered networks with WoopSocial post analytics (TikTok, LinkedIn, Facebook, Instagram, Pinterest, YouTube, and Bluesky) and uses native dashboards otherwise. Produces a social-strategy.md. It names the objective; to turn it into SMART targets, KPIs, and North Star metrics, use goals-and-kpis. Works for any business.
 metadata:
   version: 1.0.0
 license: MIT

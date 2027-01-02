@@ -1,7 +1,6 @@
 ---
 name: taskade-rate-limits
-description: >-
-  Size and monitor Taskade API traffic from the per-IP limit, the RateLimit response headers, and Retry-After on 429. Use when preventing or recovering from Taskade 429 responses. Trigger with "Taskade rate limit", "Taskade 429", or "Taskade API throttling".
+description: Size and monitor Taskade API traffic from the per-IP limit, the RateLimit response headers, and Retry-After on 429. Use when preventing or recovering from Taskade 429 responses. Trigger with "Taskade rate limit", "Taskade 429", or "Taskade API throttling".
 argument-hint: "[traffic-window] [caller-count]"
 allowed-tools: Read, Glob, Grep, Write, Edit
 version: 1.0.0

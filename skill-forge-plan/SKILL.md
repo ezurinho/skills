@@ -1,10 +1,6 @@
 ---
 name: skill-forge-plan
-description: >
-  Architecture and design planning for new Claude Code skills. Guides through
-  use case definition, complexity tier selection, sub-skill decomposition,
-  and file structure planning. Use when user says "plan skill", "design skill",
-  "skill architecture", or "skill planning".
+description: Architecture and design planning for new Claude Code skills. Guides through use case definition, complexity tier selection, sub-skill decomposition, and file structure planning. Use when user says "plan skill", "design skill", "skill architecture", or "skill planning".
 ---
 
 # Skill Architecture & Design Planning

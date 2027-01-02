@@ -1,9 +1,6 @@
 ---
 name: telegram-listen
-description: >
-  启动 Telegram 消息监听循环。当用户说"监听 Telegram"、"开始 Telegram"、
-  "listen telegram"、"启动 bot" 等时触发。
-  调用 start_listening → 进入 wait → 处理任务 → reply 回复 → 继续等待 的循环。
+description: 启动 Telegram 消息监听循环。当用户说"监听 Telegram"、"开始 Telegram"、 "listen telegram"、"启动 bot" 等时触发。 调用 start_listening → 进入 wait → 处理任务 → reply 回复 → 继续等待 的循环。
 ---
 
 # Telegram Listen — 消息监听循环

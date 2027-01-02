@@ -1,8 +1,6 @@
 ---
 name: structural-engineering-emergency-procedure
-description: |
-  Respond to emergencies in design offices and construction sites calmly, in role and in the right order.
-  TRIGGERS - Use when a structural engineer needs a emergency response procedure for architects, builders and building owners in design offices and construction sites.
+description: Respond to emergencies in design offices and construction sites calmly, in role and in the right order. TRIGGERS - Use when a structural engineer needs a emergency response procedure for architects, builders and building owners in design offices and construction sites.
 category: Structural Engineering
 license: MIT
 version: 1.0

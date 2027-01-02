@@ -1,10 +1,6 @@
 ---
-name: am-i-hacked
-description: |
-  我有沒有被駭？— AI 時代的本機安全掃描。
-  不裝任何軟體，用系統內建指令幫你檢查電腦有沒有被植入惡意程式、偷資料的擴充功能、或密碼外露。
-  特別針對 AI 開發者：掃 MCP Server、Claude Code Skills/Hooks、Chrome 擴充、npm/pip 套件。
-  觸發詞：「掃描」「安全檢查」「有沒有被駭」「有沒有惡意程式」「木馬」「malware」「掃毒」「am i hacked」
+name: sstklen__am-i-hacked
+description: 我有沒有被駭？— AI 時代的本機安全掃描。 不裝任何軟體，用系統內建指令幫你檢查電腦有沒有被植入惡意程式、偷資料的擴充功能、或密碼外露。 特別針對 AI 開發者：掃 MCP Server、Claude Code Skills/Hooks、Chrome 擴充、npm/pip 套件。 觸發詞：「掃描」「安全檢查」「有沒有被駭」「有沒有惡意程式」「木馬」「malware」「掃毒」「am i hacked」
 argument-hint: [--deep | --quick | --credentials-only | --mcp-only | --chrome-only]
 version: 1.0.0
 date: 2026-03-21

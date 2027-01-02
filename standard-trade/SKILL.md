@@ -1,5 +1,5 @@
 ---
-name: bingx-standard-trade
+name: standard-trade
 description: Query BingX standard contract positions, historical orders, and account balance. Use when the user asks about BingX standard contract positions, standard futures order history, or standard contract balance.
 ---
 

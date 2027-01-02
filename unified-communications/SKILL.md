@@ -1,8 +1,6 @@
 ---
 name: unified-communications
-description: |
-  Design unified communications strategies.
-  TRIGGERS - Use when user needs help with unified-communications related tasks.
+description: Design unified communications strategies. TRIGGERS - Use when user needs help with unified-communications related tasks.
 category: Telecom
 version: 1.0
 ---

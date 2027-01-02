@@ -1,8 +1,6 @@
 ---
 name: tax-advisory-new-client-onboarding
-description: |
-  Onboard individuals and businesses planning their tax affairs smoothly into a tax adviser's service in an accountancy or advisory firm.
-  TRIGGERS - Use when a tax adviser needs a new client onboarding pack for individuals and businesses planning their tax affairs in an accountancy or advisory firm.
+description: Onboard individuals and businesses planning their tax affairs smoothly into a tax adviser's service in an accountancy or advisory firm. TRIGGERS - Use when a tax adviser needs a new client onboarding pack for individuals and businesses planning their tax affairs in an accountancy or advisory firm.
 category: Tax Advisory
 license: MIT
 version: 1.0

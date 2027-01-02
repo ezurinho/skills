@@ -1,13 +1,6 @@
 ---
 name: signoz-managing-views
-description: >
-  Create, list, inspect, update, rename, or delete a SigNoz saved Explorer view
-  for traces, logs, metrics, Cost Meter, or audit events. Make sure to use this
-  skill whenever the user says "save this query as a view", "save this filter",
-  "bookmark this search", "list my saved views", "rename the X view", "update my
-  saved view to also filter Y", "delete the X view", or wants to share a
-  recurring Explorer query with their team, even if they don't say "view"
-  explicitly.
+description: Create, list, inspect, update, rename, or delete a SigNoz saved Explorer view for traces, logs, metrics, Cost Meter, or audit events. Make sure to use this skill whenever the user says "save this query as a view", "save this filter", "bookmark this search", "list my saved views", "rename the X view", "update my saved view to also filter Y", "delete the X view", or wants to share a recurring Explorer query with their team, even if they don't say "view" explicitly.
 argument-hint: <view name, source (for example traces/logs/metrics/meter/audit), and filter intent>
 ---
 

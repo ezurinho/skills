@@ -1,5 +1,5 @@
 ---
-name: FIN-036-tax-loss-harvester
+name: tax-loss-harvester
 description: "Generated Generative skill for Finance. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

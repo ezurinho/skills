@@ -1,4 +1,5 @@
 ---
+name: ticket-tracker
 description: Tracker adapter for the agentic-coding loop. One set of operations (list candidates, resolve dependencies, claim, transition, comment, assign, tick acceptance criteria, find the PR link) with the concrete implementation for Jira, GitHub Issues and Notion. Use whenever an agent reads or changes ticket state; never call a tracker API without going through these operations.
 ---
 

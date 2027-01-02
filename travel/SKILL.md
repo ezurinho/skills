@@ -1,7 +1,6 @@
 ---
 name: travel
-description: |
-  Answer travel questions with MrScraper: baggage, change, and refund rules of a fare, visa and entry rules, opening hours and ticket prices of sights, and local transport. Use when the user plans a trip or asks what a ticket allows. It does not search live flight fares or hotel rooms by date.
+description: "Answer travel questions with MrScraper: baggage, change, and refund rules of a fare, visa and entry rules, opening hours and ticket prices of sights, and local transport. Use when the user plans a trip or asks what a ticket allows. It does not search live flight fares or hotel rooms by date."
 ---
 
 # Travel Research with MrScraper

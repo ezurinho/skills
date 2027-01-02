@@ -1,8 +1,6 @@
 ---
 name: stormwater-management
-description: |
-  Design stormwater management plans for construction.
-  TRIGGERS - Use when user needs help with stormwater-management related tasks.
+description: Design stormwater management plans for construction. TRIGGERS - Use when user needs help with stormwater-management related tasks.
 category: Construction
 version: 1.0
 ---

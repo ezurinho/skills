@@ -1,7 +1,7 @@
 ---
 description: Intelligent secrets detection and prevention — scan code, configs, and git history for exposed API keys, passwords, tokens, and credentials
 keywords: openclaw, skill, automation, ai-agent, secrets, scanner, security, credential, api-key, token-detection, leak-prevention
-name: smart-secrets-scanner
+name: skylv-smart-secrets-scanner
 triggers: secrets scanner, credential leak, API key detection, token exposure, security scan, secret detection
 ---
 

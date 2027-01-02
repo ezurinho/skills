@@ -1,5 +1,5 @@
 ---
-name: error-explainer
+name: sqp3_plain_english_clean
 description: Explains compiler and runtime errors. Use when the user pastes an error message and asks what it means.
 ---
 

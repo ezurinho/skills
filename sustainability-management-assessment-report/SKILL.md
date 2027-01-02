@@ -1,8 +1,6 @@
 ---
 name: sustainability-management-assessment-report
-description: |
-  Assess businesses, investors and regulators and write a defensible findings report as a sustainability manager.
-  TRIGGERS - Use when a sustainability manager needs a assessment & findings report for businesses, investors and regulators in organisations across all sectors.
+description: Assess businesses, investors and regulators and write a defensible findings report as a sustainability manager. TRIGGERS - Use when a sustainability manager needs a assessment & findings report for businesses, investors and regulators in organisations across all sectors.
 category: Sustainability Management
 license: MIT
 version: 1.0

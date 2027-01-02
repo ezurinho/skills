@@ -1,5 +1,5 @@
 ---
-name: toolbox
+name: toolbox-skill
 description: 命令行工具（CLI）与本机应用定位的统一入口。凡是查找、确认是否已安装、下载、安装、升级、运行或定位任何外部命令行工具，或定位本机桌面应用（如 Photoshop、Spine、CocosDashboard、Chrome、Blender 等），都必须先使用本技能。所有工具与本机应用的路径缓存统一由 toolbox（index.json）管理，不在各工程分散维护 .env.local。CLI 工具规则：先 toolbox list/find/path（缺失时自动回退系统 PATH），仍缺失再 ensure/get；不要先扫项目目录或往临时目录下载。本机应用规则：绝不自动下载，只通过 toolbox app path 校验缓存路径，有效直接返回，失效或未缓存则自动在本机寻找并更新缓存。
 ---
 

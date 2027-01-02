@@ -1,9 +1,6 @@
 ---
 name: target-size-check
-description: >-
-  Compares a control width and height in CSS pixels with a minimum target size
-  the user names. Use when the user asks whether a button, link, or other target
-  meets a size they specify.
+description: Compares a control width and height in CSS pixels with a minimum target size the user names. Use when the user asks whether a button, link, or other target meets a size they specify.
 license: Apache-2.0
 compatibility: >-
   Python 3.10 or newer for scripts/check_target.py. No browser and no network.

@@ -1,8 +1,6 @@
 ---
 name: staking-program-design
-description: |
-  Design staking programs with rewards.
-  TRIGGERS - Use when user needs help with staking-program-design related tasks.
+description: Design staking programs with rewards. TRIGGERS - Use when user needs help with staking-program-design related tasks.
 category: Crypto & Blockchain
 version: 1.0
 ---

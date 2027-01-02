@@ -1,5 +1,5 @@
 ---
-name: Database Query
+name: sql-query-json
 description: Execute read-only SQL queries against SQLite, PostgreSQL, or MySQL databases and return results as JSON.
 script: scripts/main.py
 language: python

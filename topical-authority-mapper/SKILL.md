@@ -1,10 +1,6 @@
 ---
 name: topical-authority-mapper
-description: >
-  Map complete topic clusters for any subject area — hub pages, spoke articles,
-  supporting content, internal linking architecture. Identifies content gaps,
-  priority order, and builds a structured content calendar. Produces topic maps
-  that build genuine topical authority, not random blog posts.
+description: Map complete topic clusters for any subject area — hub pages, spoke articles, supporting content, internal linking architecture. Identifies content gaps, priority order, and builds a structured content calendar. Produces topic maps that build genuine topical authority, not random blog posts.
 tags: [seo]
 ---
 

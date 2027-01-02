@@ -1,14 +1,9 @@
 ---
 name: spike-test-setup
-description: 'Configure spike test setup operations. Auto-activating skill for Performance
-  Testing.
+description: "'Configure spike test setup operations. Auto-activating skill for Performance Testing. Triggers on: spike test setup, spike test setup Part of the Performance Testing skill category. Use when writing or running tests. Trigger with phrases like \"spike test setup\", \"spike setup\", \"spike\". '"
 
-  Triggers on: spike test setup, spike test setup
 
-  Part of the Performance Testing skill category. Use when writing or running tests.
-  Trigger with phrases like "spike test setup", "spike setup", "spike".
 
-  '
 allowed-tools: Read, Write, Edit, Bash(cmd:*)
 version: 1.0.0
 license: MIT

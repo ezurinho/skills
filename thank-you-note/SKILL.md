@@ -1,8 +1,6 @@
 ---
 name: thank-you-note
-description: |
-  Write thoughtful thank you notes for business, interviews, and personal occasions.
-  TRIGGERS - Use when user needs help with thank-you-note related tasks.
+description: Write thoughtful thank you notes for business, interviews, and personal occasions. TRIGGERS - Use when user needs help with thank-you-note related tasks.
 category: Content Creation
 version: 1.0
 ---

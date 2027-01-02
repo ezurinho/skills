@@ -1,21 +1,13 @@
 ---
 name: supabase-performance-tuning
-description: 'Optimize Supabase query performance with indexes, EXPLAIN ANALYZE, connection
-  pooling,
+description: "'Optimize Supabase query performance with indexes, EXPLAIN ANALYZE, connection pooling, column selection, pagination, RPC functions, materialized views, and diagnostics. Use when queries are slow, connections are exhausted, response payloads are bloated, or when preparing a Supabase project for production-scale traffic. Trigger with phrases like \"supabase performance\", \"supabase slow queries\", \"optimize supabase\", \"supabase index\", \"supabase connection pool\", \"supabase pagination\", \"supabase explain analyze\". '"
 
-  column selection, pagination, RPC functions, materialized views, and diagnostics.
 
-  Use when queries are slow, connections are exhausted, response payloads are bloated,
 
-  or when preparing a Supabase project for production-scale traffic.
 
-  Trigger with phrases like "supabase performance", "supabase slow queries",
 
-  "optimize supabase", "supabase index", "supabase connection pool",
 
-  "supabase pagination", "supabase explain analyze".
 
-  '
 allowed-tools: Read, Write, Edit, Bash(npx supabase:*), Bash(supabase:*), Grep
 version: 1.57.0
 license: MIT

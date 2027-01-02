@@ -1,5 +1,5 @@
 ---
-name: SEC-058-soc-shift-handoff-automator
+name: soc-shift-handoff-automator
 description: "Generated Agentic skill for Cybersecurity. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

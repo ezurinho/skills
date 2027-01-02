@@ -1,10 +1,6 @@
 ---
 name: spec-splitter
-description: >
-  Split a bound project manual PDF into individual spec section PDFs and
-  extract searchable text. Triggers: 'split specs', 'break up the project
-  manual', 'separate spec sections', 'extract spec text'. Prerequisite
-  for /submittal-log-generator.
+description: "Split a bound project manual PDF into individual spec section PDFs and extract searchable text. Triggers: 'split specs', 'break up the project manual', 'separate spec sections', 'extract spec text'. Prerequisite for /submittal-log-generator."
 argument-hint: "<project_manual.pdf> [--output-dir <path>]"
 ---
 

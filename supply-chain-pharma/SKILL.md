@@ -1,8 +1,6 @@
 ---
 name: supply-chain-pharma
-description: |
-  Design pharmaceutical supply chains with cold chain.
-  TRIGGERS - Use when user needs help with supply-chain-pharma related tasks.
+description: Design pharmaceutical supply chains with cold chain. TRIGGERS - Use when user needs help with supply-chain-pharma related tasks.
 category: Biotech
 version: 1.0
 ---

@@ -1,5 +1,5 @@
 ---
-name: ip-all-png-template
+name: uncle11__xfc-ip-all-png-template
 description: Generate reusable image prompts for Chinese article illustrations in a fixed Ian-style minimal white-paper hand-drawn sketch style, with only the IP character and color palette left for the user to fill. Use when the user wants article illustrations, PNG prompts, shot lists, knowledge-card illustrations, or wants to turn their own IP role and brand colors into a repeatable simple-line-drawing prompt template.
 ---
 

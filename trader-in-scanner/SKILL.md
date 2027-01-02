@@ -1,15 +1,6 @@
 ---
 name: trader-in-scanner
-description: >-
-  Chart Scanner for the Indian market (NSE). Builds a day-trading list from
-  NSE's EQUITY_L.csv (EQ series, minus ASM/GSM surveillance stocks, MIS-eligible
-  at Zerodha), runs a pre-market scan of daily closes (20-day closing-high
-  breakout, bull flag, reclaimed the 20-day average, oversold, oversold bounce)
-  and an opening-range breakout scan on 5-minute bars from the 9:15 AM IST open,
-  then writes trader/watchlist.json. Free data: Yahoo (.NS), with NSE bhavcopy files and Upstox candles as automatic fallbacks. Use when the user
-  says "scan NSE", "Indian market", "find me setups in India", "Nifty
-  breakouts", "NSE opening range breakouts", "pre-market scan India", "build my
-  NSE watchlist", or at the start of an Indian trading day.
+description: "Chart Scanner for the Indian market (NSE). Builds a day-trading list from NSE's EQUITY_L.csv (EQ series, minus ASM/GSM surveillance stocks, MIS-eligible at Zerodha), runs a pre-market scan of daily closes (20-day closing-high breakout, bull flag, reclaimed the 20-day average, oversold, oversold bounce) and an opening-range breakout scan on 5-minute bars from the 9:15 AM IST open, then writes trader/watchlist.json. Free data: Yahoo (.NS), with NSE bhavcopy files and Upstox candles as automatic fallbacks. Use when the user says \"scan NSE\", \"Indian market\", \"find me setups in India\", \"Nifty breakouts\", \"NSE opening range breakouts\", \"pre-market scan India\", \"build my NSE watchlist\", or at the start of an Indian trading day."
 ---
 
 # trader-in-scanner

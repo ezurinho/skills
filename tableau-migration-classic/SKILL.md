@@ -1,18 +1,6 @@
 ---
 name: tableau-migration-classic
-description: >-
-  Migrate Tableau dashboards/workbooks into Hex as a CLASSIC app — native notebook
-  cells (SQL, input parameters, EXPLORE/METRIC/pivot charts) assembled in an app
-  layout — by delegating the build to Hex's in-product notebook agent. Use when
-  someone wants to convert, port, rebuild, or migrate Tableau content (.twb / .twbx,
-  Tableau Cloud/Server views) into Hex and wants a maintainable native dashboard
-  rather than a generative code app. This coding agent parses the workbook XML as the
-  source of truth, translates the Tableau semantics (calcs, LOD, table calcs, filters,
-  params) and writes a migration brief; Hex's notebook agent builds the native cells +
-  app layout over gated SQL; this agent verifies with a SQL-fidelity gate, a cell-spec
-  diff, and a visual-QA loop. Triggers: "migrate Tableau to Hex as a classic app",
-  "port my Tableau dashboards to native Hex cells", "Tableau → Hex (classic app)".
-  For a generative app, use the sibling `tableau-migration` skill.
+description: "Migrate Tableau dashboards/workbooks into Hex as a CLASSIC app — native notebook cells (SQL, input parameters, EXPLORE/METRIC/pivot charts) assembled in an app layout — by delegating the build to Hex's in-product notebook agent. Use when someone wants to convert, port, rebuild, or migrate Tableau content (.twb / .twbx, Tableau Cloud/Server views) into Hex and wants a maintainable native dashboard rather than a generative code app. This coding agent parses the workbook XML as the source of truth, translates the Tableau semantics (calcs, LOD, table calcs, filters, params) and writes a migration brief; Hex's notebook agent builds the native cells + app layout over gated SQL; this agent verifies with a SQL-fidelity gate, a cell-spec diff, and a visual-QA loop. Triggers: \"migrate Tableau to Hex as a classic app\", \"port my Tableau dashboards to native Hex cells\", \"Tableau → Hex (classic app)\". For a generative app, use the sibling `tableau-migration` skill."
 ---
 
 # Tableau → Hex Migration (classic-app build)

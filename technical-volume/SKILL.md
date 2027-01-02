@@ -1,8 +1,6 @@
 ---
 name: technical-volume
-description: |
-  Write technical volumes for government proposals.
-  TRIGGERS - Use when user needs help with technical-volume related tasks.
+description: Write technical volumes for government proposals. TRIGGERS - Use when user needs help with technical-volume related tasks.
 category: Government
 version: 1.0
 ---

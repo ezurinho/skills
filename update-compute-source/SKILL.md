@@ -1,7 +1,6 @@
 ---
 name: update-compute-source
-description: |-
-  编辑/更新已存在的计算源配置。 触发场景：修改计算源配置 / 更新计算源密码 / 调整计算源参数 / update-compute-source。 UpdateCommand 需要 Id，Type + ConfigList 的 Key 规则与 create-maxcompute-compute-source 完全相同。 触发词：修改计算源、更新计算源、编辑计算源、update-compute-source。
+description: 编辑/更新已存在的计算源配置。 触发场景：修改计算源配置 / 更新计算源密码 / 调整计算源参数 / update-compute-source。 UpdateCommand 需要 Id，Type + ConfigList 的 Key 规则与 create-maxcompute-compute-source 完全相同。 触发词：修改计算源、更新计算源、编辑计算源、update-compute-source。
 ---
 # 编辑计算源 skill
 

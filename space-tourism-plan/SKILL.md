@@ -1,8 +1,6 @@
 ---
 name: space-tourism-plan
-description: |
-  Plan space tourism ventures.
-  TRIGGERS - Use when user needs help with space-tourism-plan related tasks.
+description: Plan space tourism ventures. TRIGGERS - Use when user needs help with space-tourism-plan related tasks.
 category: Space
 version: 1.0
 ---

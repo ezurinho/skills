@@ -1,9 +1,6 @@
 ---
 name: social-media-post
-description: |
-  Create concise social media post drafts from ideas, YouTube videos, research,
-  questions, or rough notes. Content-first — invokes social-media-images
-  only when carousel/image assets are requested.
+description: Create concise social media post drafts from ideas, YouTube videos, research, questions, or rough notes. Content-first — invokes social-media-images only when carousel/image assets are requested.
 ---
 
 # Social Media Post

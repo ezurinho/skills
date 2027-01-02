@@ -1,13 +1,9 @@
 ---
 name: train-test-splitter
-description: 'Test train test splitter operations. Auto-activating skill for ML Training.
+description: "'Test train test splitter operations. Auto-activating skill for ML Training. Triggers on: train test splitter, train test splitter Part of the ML Training skill category. Use when writing or running tests. Trigger with phrases like \"train test splitter\", \"train splitter\", \"train\". '"
 
-  Triggers on: train test splitter, train test splitter
 
-  Part of the ML Training skill category. Use when writing or running tests. Trigger
-  with phrases like "train test splitter", "train splitter", "train".
 
-  '
 allowed-tools: Read, Write, Edit, Bash(python:*), Bash(pip:*)
 version: 1.0.0
 license: MIT

@@ -1,8 +1,6 @@
 ---
 name: staff-development-accounting
-description: |
-  Design staff development for accounting firms.
-  TRIGGERS - Use when user needs help with staff-development-accounting related tasks.
+description: Design staff development for accounting firms. TRIGGERS - Use when user needs help with staff-development-accounting related tasks.
 category: Accounting
 version: 1.0
 ---

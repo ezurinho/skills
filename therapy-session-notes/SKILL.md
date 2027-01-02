@@ -1,8 +1,6 @@
 ---
 name: therapy-session-notes
-description: |
-  Write therapy session notes with SOAP format.
-  TRIGGERS - Use when user needs help with therapy-session-notes related tasks.
+description: Write therapy session notes with SOAP format. TRIGGERS - Use when user needs help with therapy-session-notes related tasks.
 category: Healthcare
 version: 1.0
 ---

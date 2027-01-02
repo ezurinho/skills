@@ -1,8 +1,6 @@
 ---
 name: sports-coaching-formal-report-writing
-description: |
-  Write formal reports as a sports coach that stand up to scrutiny from any reader.
-  TRIGGERS - Use when a sports coach needs a formal report writing for athletes and teams from grassroots to elite in clubs, schools and performance centres.
+description: Write formal reports as a sports coach that stand up to scrutiny from any reader. TRIGGERS - Use when a sports coach needs a formal report writing for athletes and teams from grassroots to elite in clubs, schools and performance centres.
 category: Sports Coaching
 license: MIT
 version: 1.0

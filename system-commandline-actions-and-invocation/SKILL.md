@@ -1,12 +1,7 @@
 ---
 name: system-commandline-actions-and-invocation
 version: 2.0.0
-description: >-
-  Use when the action itself is the hard part — especially a dedicated synchronous/asynchronous
-  action class, Command.Action assignment, shared action bases, dependency-carrying actions,
-  cancellation, Task<int>, exit codes, or splitting Parse(args) from Invoke/InvokeAsync.
-  SetHandler and positional binding are gone. Declaring inputs and rejecting bad ones are separate
-  topics.
+description: Use when the action itself is the hard part — especially a dedicated synchronous/asynchronous action class, Command.Action assignment, shared action bases, dependency-carrying actions, cancellation, Task<int>, exit codes, or splitting Parse(args) from Invoke/InvokeAsync. SetHandler and positional binding are gone. Declaring inputs and rejecting bad ones are separate topics.
 ---
 
 # System.CommandLine: actions & invocation

@@ -1,9 +1,6 @@
 ---
 name: snapshot-strategy-plan
-description: >-
-  Plans a type-2 snapshot with a unique key, a timestamp or check strategy, and
-  a hard-delete rule. Use when the user asks to keep history of a mutable table
-  instead of overwriting the row.
+description: Plans a type-2 snapshot with a unique key, a timestamp or check strategy, and a hard-delete rule. Use when the user asks to keep history of a mutable table instead of overwriting the row.
 license: Apache-2.0
 compatibility: >-
   Python 3.10 or newer for scripts/check_snapshot.py. No network and no extra

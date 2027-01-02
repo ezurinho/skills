@@ -1,5 +1,5 @@
 ---
-name: seo-32-traffic
+name: traffic
 description: Traffic diagnosis (SEO). Use when the request involves: traffic drop, traffic decline. Not for topics owned by sibling SEO skills or other categories; routed by seo-master.
 ---
 

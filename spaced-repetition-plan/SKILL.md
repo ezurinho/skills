@@ -1,8 +1,6 @@
 ---
 name: spaced-repetition-plan
-description: |
-  Design spaced repetition schedules for retention.
-  TRIGGERS - Use when user needs help with spaced-repetition-plan related tasks.
+description: Design spaced repetition schedules for retention. TRIGGERS - Use when user needs help with spaced-repetition-plan related tasks.
 category: Education
 version: 1.0
 ---

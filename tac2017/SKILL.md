@@ -1,10 +1,6 @@
 ---
-name: tac2017-adr
-description: >
-  Query TAC 2017 ADR annotated drug labels for adverse drug reactions.
-  Use whenever the user asks about ADRs extracted from FDA drug labels,
-  MedDRA-normalized adverse reactions, or wants to look up a drug name,
-  ADR string, or MedDRA code in the TAC 2017 ADR corpus.
+name: tac2017
+description: Query TAC 2017 ADR annotated drug labels for adverse drug reactions. Use whenever the user asks about ADRs extracted from FDA drug labels, MedDRA-normalized adverse reactions, or wants to look up a drug name, ADR string, or MedDRA code in the TAC 2017 ADR corpus.
 ---
 
 # TAC 2017 ADR Query Skill

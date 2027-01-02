@@ -1,8 +1,6 @@
 ---
 name: studio-session-plan
-description: |
-  Plan recording studio sessions with scheduling.
-  TRIGGERS - Use when user needs help with studio-session-plan related tasks.
+description: Plan recording studio sessions with scheduling. TRIGGERS - Use when user needs help with studio-session-plan related tasks.
 category: Music Industry
 version: 1.0
 ---

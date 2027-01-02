@@ -1,19 +1,6 @@
 ---
 name: sp-build
-description: |
-  TDD delivery loop — write failing tests from spec, implement story by story,
-  drive to GREEN. One story → red → green → next story. For a multi-story spec,
-  auto-mode orchestrates the whole spec to done by dispatching one subagent per
-  story (keeps context lean, minimal human-in-loop), stopping only on blockers,
-  spec drift, or checkpoint stories.
-  Use when asked to "build this", "implement the spec", "code the feature",
-  "triển khai", "làm tính năng", "code theo spec", "TDD this", "build hết spec",
-  "build all stories", "implement the whole spec", or "build tự động".
-  Proactively invoke this skill (do NOT write code directly) when the user has
-  a spec ready in docs/specs/ and wants it implemented, or asks to start coding
-  a planned feature.
-  Requires a spec from /sp-plan or equivalent — if no spec exists, run /sp-plan
-  first instead of jumping into code.
+description: TDD delivery loop — write failing tests from spec, implement story by story, drive to GREEN. One story → red → green → next story. For a multi-story spec, auto-mode orchestrates the whole spec to done by dispatching one subagent per story (keeps context lean, minimal human-in-loop), stopping only on blockers, spec drift, or checkpoint stories. Use when asked to "build this", "implement the spec", "code the feature", "triển khai", "làm tính năng", "code theo spec", "TDD this", "build hết spec", "build all stories", "implement the whole spec", or "build tự động". Proactively invoke this skill (do NOT write code directly) when the user has a spec ready in docs/specs/ and wants it implemented, or asks to start coding a planned feature. Requires a spec from /sp-plan or equivalent — if no spec exists, run /sp-plan first instead of jumping into code.
 allowed-tools: Read, Write, Edit, Bash, Glob, Grep, AskUserQuestion, Agent, mcp__graphatlas__*
 ---
 TDD delivery loop — write failing tests from spec AS, implement story by story, drive to GREEN.

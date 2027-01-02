@@ -1,8 +1,6 @@
 ---
 name: swot-analyzer
-description: |
-  Create comprehensive SWOT analyses with strategic recommendations.
-  TRIGGERS - Use when user wants a SWOT analysis, strategic assessment, or strengths/weaknesses evaluation.
+description: Create comprehensive SWOT analyses with strategic recommendations. TRIGGERS - Use when user wants a SWOT analysis, strategic assessment, or strengths/weaknesses evaluation.
 ---
 
 # SWOT Analyzer

@@ -1,8 +1,6 @@
 ---
 name: size-guide-optimization
-description: |
-  Optimize size guides for fit accuracy.
-  TRIGGERS - Use when user needs help with size-guide-optimization related tasks.
+description: Optimize size guides for fit accuracy. TRIGGERS - Use when user needs help with size-guide-optimization related tasks.
 category: Ecommerce
 version: 1.0
 ---

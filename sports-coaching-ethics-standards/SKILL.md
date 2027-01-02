@@ -1,8 +1,6 @@
 ---
 name: sports-coaching-ethics-standards
-description: |
-  Apply the ethical codes and professional standards that govern a sports coach.
-  TRIGGERS - Use when a sports coach needs a ethics & professional standards for athletes and teams from grassroots to elite in clubs, schools and performance centres.
+description: Apply the ethical codes and professional standards that govern a sports coach. TRIGGERS - Use when a sports coach needs a ethics & professional standards for athletes and teams from grassroots to elite in clubs, schools and performance centres.
 category: Sports Coaching
 license: MIT
 version: 1.0

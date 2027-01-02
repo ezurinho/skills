@@ -1,18 +1,6 @@
 ---
 name: typed-python
-description: >-
-  Writes readable, composable Python: full type annotations on every public
-  name, precise types (TypeVar generics with bounds, TypedDict, frozen
-  dataclasses, Protocol, Literal, NewType), clean runs of the project's type
-  checker and of ruff, small pure functions composed into larger behavior,
-  mutation kept inside classes, and table-driven tests. Use whenever you
-  write, edit, refactor, or review Python code (.py or .pyi files, packages,
-  scripts, or tests), and whenever the user mentions type hints, type
-  annotations, typing, mypy, pyright, type errors, ruff, linting, lint
-  errors, noqa, Any, TypedDict, dataclass, NamedTuple, TypeVar, generics,
-  Protocol, composable or pure functions, side effects, global state,
-  immutability, pytest parametrize, table tests, or test-driven development
-  in Python.
+description: "Writes readable, composable Python: full type annotations on every public name, precise types (TypeVar generics with bounds, TypedDict, frozen dataclasses, Protocol, Literal, NewType), clean runs of the project's type checker and of ruff, small pure functions composed into larger behavior, mutation kept inside classes, and table-driven tests. Use whenever you write, edit, refactor, or review Python code (.py or .pyi files, packages, scripts, or tests), and whenever the user mentions type hints, type annotations, typing, mypy, pyright, type errors, ruff, linting, lint errors, noqa, Any, TypedDict, dataclass, NamedTuple, TypeVar, generics, Protocol, composable or pure functions, side effects, global state, immutability, pytest parametrize, table tests, or test-driven development in Python."
 license: MPL-2.0
 metadata:
   version: "0.1.0"

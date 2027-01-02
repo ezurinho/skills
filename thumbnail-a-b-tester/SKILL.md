@@ -1,5 +1,5 @@
 ---
-name: MAR-032-thumbnail-a-b-tester
+name: thumbnail-a-b-tester
 description: "Generated Analytical skill for Marketing. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

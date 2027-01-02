@@ -1,8 +1,6 @@
 ---
 name: social-work-stakeholder-presentation
-description: |
-  Present social worker findings and proposals to decision-makers and stakeholders.
-  TRIGGERS - Use when a social worker needs a stakeholder presentation for children, adults and families needing support in local authority offices, homes and community settings.
+description: Present social worker findings and proposals to decision-makers and stakeholders. TRIGGERS - Use when a social worker needs a stakeholder presentation for children, adults and families needing support in local authority offices, homes and community settings.
 category: Social Work
 license: MIT
 version: 1.0

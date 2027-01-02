@@ -1,8 +1,6 @@
 ---
 name: sustainability-management-metrics-review
-description: |
-  Track, interpret and act on the outcome metrics that matter for a sustainability manager.
-  TRIGGERS - Use when a sustainability manager needs a metrics & outcomes review for businesses, investors and regulators in organisations across all sectors.
+description: Track, interpret and act on the outcome metrics that matter for a sustainability manager. TRIGGERS - Use when a sustainability manager needs a metrics & outcomes review for businesses, investors and regulators in organisations across all sectors.
 category: Sustainability Management
 license: MIT
 version: 1.0

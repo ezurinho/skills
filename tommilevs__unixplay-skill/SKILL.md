@@ -1,5 +1,5 @@
 ---
-name: unixplay-app-adapter
+name: tommilevs__unixplay-skill
 description: Use when an LLM must package, port, or adapt an Entware, opkg, Bash, or Keenetic application for the Unixplay catalog and GitHub Release workflow.
 ---
 

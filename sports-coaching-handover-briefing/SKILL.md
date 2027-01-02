@@ -1,8 +1,6 @@
 ---
 name: sports-coaching-handover-briefing
-description: |
-  Hand over athletes and teams from grassroots to elite or active work to another professional without losing critical detail.
-  TRIGGERS - Use when a sports coach needs a handover briefing for athletes and teams from grassroots to elite in clubs, schools and performance centres.
+description: Hand over athletes and teams from grassroots to elite or active work to another professional without losing critical detail. TRIGGERS - Use when a sports coach needs a handover briefing for athletes and teams from grassroots to elite in clubs, schools and performance centres.
 category: Sports Coaching
 license: MIT
 version: 1.0

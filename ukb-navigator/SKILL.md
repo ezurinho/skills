@@ -1,7 +1,6 @@
 ---
 name: ukb-navigator
-description: Semantic search across UK Biobank's 12,000+ data fields and publications — find the right variables for your
-  research question.
+description: Semantic search across UK Biobank's 12,000+ data fields and publications — find the right variables for your research question.
 license: MIT
 metadata:
   version: 0.1.0

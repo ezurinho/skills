@@ -1,13 +1,6 @@
 ---
 name: unity-editor-remote
-description: >-
-  Drive running Unity Editor from shell to verify compiles, playmode, scenes,
-  screenshots. Use when editing C# scripts, scenes, or assets in a Unity project
-  and needing to: (1) check compilation succeeds, (2) read console errors,
-  (3) enter/exit Play mode, (4) capture screenshots or frame recordings,
-  (5) select objects or aim the Scene camera, (6) query editor window layout.
-  Injects a file-polling command bridge (UnityRemote.cs) — prefer this over
-  batchmode (fights the Library lock) or GUI automation.
+description: "Drive running Unity Editor from shell to verify compiles, playmode, scenes, screenshots. Use when editing C# scripts, scenes, or assets in a Unity project and needing to: (1) check compilation succeeds, (2) read console errors, (3) enter/exit Play mode, (4) capture screenshots or frame recordings, (5) select objects or aim the Scene camera, (6) query editor window layout. Injects a file-polling command bridge (UnityRemote.cs) — prefer this over batchmode (fights the Library lock) or GUI automation."
 license: GFDL-1.3-or-later
 metadata:
   author: Jim@ChenJ.im

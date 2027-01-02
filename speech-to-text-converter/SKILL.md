@@ -1,5 +1,5 @@
 ---
-name: DAT-081-speech-to-text-converter
+name: speech-to-text-converter
 description: "Generated Generative skill for Data Science. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

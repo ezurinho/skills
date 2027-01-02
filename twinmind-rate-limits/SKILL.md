@@ -1,9 +1,6 @@
 ---
 name: twinmind-rate-limits
-description: >-
-  Implement TwinMind retries with backoff and jitter, a request queue, adaptive throttling and
-  batching, and monitor remaining quota. Use when TwinMind returns 429 or transcription jobs exceed
-  plan limits. Trigger with "twinmind rate limit", "twinmind 429", "twinmind retry".
+description: Implement TwinMind retries with backoff and jitter, a request queue, adaptive throttling and batching, and monitor remaining quota. Use when TwinMind returns 429 or transcription jobs exceed plan limits. Trigger with "twinmind rate limit", "twinmind 429", "twinmind retry".
 allowed-tools: Read, Write, Edit
 version: 1.15.0
 license: MIT

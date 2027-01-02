@@ -1,5 +1,5 @@
 ---
-name: bingx-swap-market
+name: swap-market
 description: Query BingX perpetual swap market data including ticker prices, order book depth, recent trades, funding rates, klines/candlesticks, open interest, mark price, contract info, and TradFi trading schedules. Use when the user asks about BingX swap or perpetual futures prices, order books, candlestick charts, funding rates, trading sessions, or market statistics.
 ---
 

@@ -1,9 +1,6 @@
 ---
 name: system-architecture-design
-description: |
-  Design system architectures with C4 diagrams, component specifications, and technology selection.
-  Use when designing system architecture, creating architecture diagrams, selecting patterns,
-  defining components, choosing technologies, or evaluating architectural trade-offs.
+description: Design system architectures with C4 diagrams, component specifications, and technology selection. Use when designing system architecture, creating architecture diagrams, selecting patterns, defining components, choosing technologies, or evaluating architectural trade-offs.
 ---
 
 # System Architecture Design

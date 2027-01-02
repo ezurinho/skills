@@ -1,11 +1,6 @@
 ---
 name: tao-finetune-cosmos-reason
-description: >-
-  Shared Cosmos3 frontend that explicitly routes Cosmos Framework and
-  Cosmos-RL, validates runtime model/video-dataset/SLURM inputs, consumes an
-  SQSH or packaged backend image, optionally plans explicit clean
-  source builds, prepares checkpoints, validates the first update in-process,
-  and returns token-weighted losses and task-aware accuracy.
+description: Shared Cosmos3 frontend that explicitly routes Cosmos Framework and Cosmos-RL, validates runtime model/video-dataset/SLURM inputs, consumes an SQSH or packaged backend image, optionally plans explicit clean source builds, prepares checkpoints, validates the first update in-process, and returns token-weighted losses and task-aware accuracy.
 license: Apache-2.0 AND CC-BY-4.0
 compatibility: Requires Python 3.11+ with PyYAML and a supported container execution platform; SLURM runs additionally require SSH, sbatch/srun, Pyxis/Enroot, and shared storage.
 metadata:

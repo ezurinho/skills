@@ -1,7 +1,6 @@
 ---
 name: umat-props-statev-contract
-description: |
-  当用户定义、审计或迁移 User Material 的位置 ABI，出现“NPROPS/NSTATV/Depvar mismatch / PROPS order / STATEV-SDV mapping / restart migration”，尤其涉及 J2 的 13/8/1 槽、相反硬化点顺序或 Tsai-Wu 的精确 23 PROPS/13 STATEV 时调用。先盘点实际读写，再输出版本化逐槽契约、长度/取值守卫和迁移证明；任一目标历史不能唯一重建即拒绝直接 restart。积分器、Voigt 数学映射和损伤演化不由本 skill 决定。
+description: 当用户定义、审计或迁移 User Material 的位置 ABI，出现“NPROPS/NSTATV/Depvar mismatch / PROPS order / STATEV-SDV mapping / restart migration”，尤其涉及 J2 的 13/8/1 槽、相反硬化点顺序或 Tsai-Wu 的精确 23 PROPS/13 STATEV 时调用。先盘点实际读写，再输出版本化逐槽契约、长度/取值守卫和迁移证明；任一目标历史不能唯一重建即拒绝直接 restart。积分器、Voigt 数学映射和损伤演化不由本 skill 决定。
 ---
 
 # PROPS、STATEV 与 SDV 的可审计位置契约

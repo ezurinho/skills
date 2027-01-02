@@ -1,8 +1,6 @@
 ---
 name: sports-coaching-supplies-procurement
-description: |
-  Specify, source and manage the supplies and materials used in clubs, schools and performance centres.
-  TRIGGERS - Use when a sports coach needs a supplies & procurement for athletes and teams from grassroots to elite in clubs, schools and performance centres.
+description: Specify, source and manage the supplies and materials used in clubs, schools and performance centres. TRIGGERS - Use when a sports coach needs a supplies & procurement for athletes and teams from grassroots to elite in clubs, schools and performance centres.
 category: Sports Coaching
 license: MIT
 version: 1.0

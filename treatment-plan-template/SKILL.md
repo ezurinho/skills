@@ -1,8 +1,6 @@
 ---
 name: treatment-plan-template
-description: |
-  Design treatment plan templates with goals and interventions.
-  TRIGGERS - Use when user needs help with treatment-plan-template related tasks.
+description: Design treatment plan templates with goals and interventions. TRIGGERS - Use when user needs help with treatment-plan-template related tasks.
 category: Healthcare
 version: 1.0
 ---

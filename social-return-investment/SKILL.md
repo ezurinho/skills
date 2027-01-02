@@ -1,8 +1,6 @@
 ---
 name: social-return-investment
-description: |
-  Calculate SROI.
-  TRIGGERS - Use when user needs help with social-return-investment related tasks.
+description: Calculate SROI. TRIGGERS - Use when user needs help with social-return-investment related tasks.
 category: Social Impact
 version: 1.0
 ---

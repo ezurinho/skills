@@ -1,5 +1,5 @@
 ---
-name: slack-dm-summary
+name: trusted-example
 description: Summarize a Slack DM thread into a 3-bullet recap.
 version: 1.0.0
 author: AI Build Lab

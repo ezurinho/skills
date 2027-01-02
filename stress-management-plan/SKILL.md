@@ -1,8 +1,6 @@
 ---
 name: stress-management-plan
-description: |
-  Design stress management plans.
-  TRIGGERS - Use when user needs help with stress-management-plan related tasks.
+description: Design stress management plans. TRIGGERS - Use when user needs help with stress-management-plan related tasks.
 category: Personal Development
 version: 1.0
 ---

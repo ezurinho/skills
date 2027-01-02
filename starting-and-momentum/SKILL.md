@@ -1,4 +1,5 @@
 ---
+name: starting-and-momentum
 description: 'Getting started and staying started — the psychological techniques that overcome procrastination and perfectionism in growth work: the dated action plan, the head-start trick, the deliberately weak first draft, the alternative entry point, the "just until" micro-goal, the 60-minute pact, and small compounding steps. Includes how each maps onto the growth experiment cycle and where these techniques are the wrong diagnosis. Use when planned growth work does not start or keeps stalling.'
 ---
 

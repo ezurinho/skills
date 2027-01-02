@@ -1,15 +1,9 @@
 ---
 name: sql-query-optimizer
-description: 'Optimize sql query optimizer operations. Auto-activating skill for Data
-  Analytics.
+description: "'Optimize sql query optimizer operations. Auto-activating skill for Data Analytics. Triggers on: sql query optimizer, sql query optimizer Part of the Data Analytics skill category. Use when working with sql query optimizer functionality. Trigger with phrases like \"sql query optimizer\", \"sql optimizer\", \"sql\". '"
 
-  Triggers on: sql query optimizer, sql query optimizer
 
-  Part of the Data Analytics skill category. Use when working with sql query optimizer
-  functionality. Trigger with phrases like "sql query optimizer", "sql optimizer",
-  "sql".
 
-  '
 allowed-tools: Read, Write, Edit, Bash(cmd:*), Grep
 version: 1.0.0
 license: MIT

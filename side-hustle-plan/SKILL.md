@@ -1,8 +1,6 @@
 ---
 name: side-hustle-plan
-description: |
-  Plan side hustles with validation and launch strategy.
-  TRIGGERS - Use when user needs help with side-hustle-plan related tasks.
+description: Plan side hustles with validation and launch strategy. TRIGGERS - Use when user needs help with side-hustle-plan related tasks.
 category: Personal Development
 version: 1.0
 ---

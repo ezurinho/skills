@@ -1,8 +1,6 @@
 ---
 name: trauma-protocol
-description: |
-  Design trauma care protocols.
-  TRIGGERS - Use when user needs help with trauma-protocol related tasks.
+description: Design trauma care protocols. TRIGGERS - Use when user needs help with trauma-protocol related tasks.
 category: Healthcare
 version: 1.0
 ---

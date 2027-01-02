@@ -1,8 +1,6 @@
 ---
 name: social-work-cost-estimate-quotes
-description: |
-  Build transparent, defensible cost estimates and quotes as a social worker.
-  TRIGGERS - Use when a social worker needs a cost estimates & quotes for children, adults and families needing support in local authority offices, homes and community settings.
+description: Build transparent, defensible cost estimates and quotes as a social worker. TRIGGERS - Use when a social worker needs a cost estimates & quotes for children, adults and families needing support in local authority offices, homes and community settings.
 category: Social Work
 license: MIT
 version: 1.0

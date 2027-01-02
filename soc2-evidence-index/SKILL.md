@@ -1,9 +1,6 @@
 ---
 name: soc2-evidence-index
-description: >-
-  Indexes evidence the user already has against one trust-services category
-  they name. Use when the user asks which document supports a SOC 2 control,
-  including a dependency audit they paste.
+description: Indexes evidence the user already has against one trust-services category they name. Use when the user asks which document supports a SOC 2 control, including a dependency audit they paste.
 license: Apache-2.0
 metadata:
   category: security-compliance

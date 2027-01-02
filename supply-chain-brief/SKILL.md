@@ -1,5 +1,5 @@
 ---
-name: tyc-supply-chain-brief
+name: supply-chain-brief
 description: 供应链周报 / 高管仪表板 — 核心供应商风险摘要 + KPI + 变化信号，采购 / 运营 / 供应链 VP 每周必读
 category: supply
 version: 1.0

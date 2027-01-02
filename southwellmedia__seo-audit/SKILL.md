@@ -1,13 +1,6 @@
 ---
-name: seo-audit
-description: >
-  Run a full SEO audit and competitive analysis of a client website and produce a
-  client-ready PDF proposal. Use when the user asks for an "SEO audit", to "audit this
-  site", for "competitive analysis for [client]", "SEO for [URL]", "how is [client] doing
-  on SEO", "what's wrong with this site from an SEO standpoint", or a pre-launch SEO check,
-  or wants a client's search visibility, keyword strategy, local presence or AI search
-  visibility analyzed. Covers live site recon, brand colors, competitors, keywords,
-  technical and AI-visibility audit, content strategy, quick wins and the PDF.
+name: southwellmedia__seo-audit
+description: Run a full SEO audit and competitive analysis of a client website and produce a client-ready PDF proposal. Use when the user asks for an "SEO audit", to "audit this site", for "competitive analysis for [client]", "SEO for [URL]", "how is [client] doing on SEO", "what's wrong with this site from an SEO standpoint", or a pre-launch SEO check, or wants a client's search visibility, keyword strategy, local presence or AI search visibility analyzed. Covers live site recon, brand colors, competitors, keywords, technical and AI-visibility audit, content strategy, quick wins and the PDF.
 ---
 
 # SEO Audit Skill

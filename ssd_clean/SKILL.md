@@ -1,5 +1,5 @@
 ---
-name: code-reviewer
+name: ssd_clean
 description: Reviews code changes and suggests improvements
 triggers:
   - "review my code"

@@ -1,8 +1,6 @@
 ---
 name: social-impact-bond
-description: |
-  Design social impact bonds.
-  TRIGGERS - Use when user needs help with social-impact-bond related tasks.
+description: Design social impact bonds. TRIGGERS - Use when user needs help with social-impact-bond related tasks.
 category: Social Impact
 version: 1.0
 ---

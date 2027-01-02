@@ -1,8 +1,6 @@
 ---
 name: travel-expense-policy
-description: |
-  Create travel expense policies.
-  TRIGGERS - Use when user needs help with travel-expense-policy related tasks.
+description: Create travel expense policies. TRIGGERS - Use when user needs help with travel-expense-policy related tasks.
 category: Finance
 version: 1.0
 ---

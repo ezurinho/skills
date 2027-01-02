@@ -1,8 +1,6 @@
 ---
 name: tour-guiding-metrics-review
-description: |
-  Track, interpret and act on the outcome metrics that matter for a tour guide.
-  TRIGGERS - Use when a tour guide needs a metrics & outcomes review for tourists and tour operators in tourist sites, cities and attractions.
+description: Track, interpret and act on the outcome metrics that matter for a tour guide. TRIGGERS - Use when a tour guide needs a metrics & outcomes review for tourists and tour operators in tourist sites, cities and attractions.
 category: Tour Guiding
 license: MIT
 version: 1.0

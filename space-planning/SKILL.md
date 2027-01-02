@@ -1,8 +1,6 @@
 ---
 name: space-planning
-description: |
-  Design space plans with flow, function, and efficiency.
-  TRIGGERS - Use when user needs help with space-planning related tasks.
+description: Design space plans with flow, function, and efficiency. TRIGGERS - Use when user needs help with space-planning related tasks.
 category: Architecture
 version: 1.0
 ---

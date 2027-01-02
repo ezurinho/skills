@@ -1,5 +1,5 @@
 ---
-name: EDU-045-thesis-statement-crafter
+name: thesis-statement-crafter
 description: "Generated Transformative skill for Education. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

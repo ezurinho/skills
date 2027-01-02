@@ -1,17 +1,6 @@
 ---
 name: sigma-workbooks
-description: >-
-  Build, edit, and iterate on Sigma workbook specs — the JSON definition you
-  POST to /v2/workbooks (as `contents`), covering pages, layout, controls, charts, KPIs,
-  tables, formulas, and sources. The Sigma OpenAPI is the source of truth for
-  every shape and field; this skill adds navigation, style guidance, and
-  proven recipes for effective dashboards and operational apps. Use when the
-  user wants to construct a dashboard from a spec, generate a Sigma app
-  (planning, approval, allocation, or exception), reproduce a
-  screenshot/mockup/Claude design artifact as a native Sigma app, add or
-  modify pages / elements / controls / formulas, validate a spec before
-  submission, or work through the workbook spec lifecycle programmatically.
-  Requires an SIGMA_API_TOKEN — obtain via the sigma-api skill first.
+description: Build, edit, and iterate on Sigma workbook specs — the JSON definition you POST to /v2/workbooks (as `contents`), covering pages, layout, controls, charts, KPIs, tables, formulas, and sources. The Sigma OpenAPI is the source of truth for every shape and field; this skill adds navigation, style guidance, and proven recipes for effective dashboards and operational apps. Use when the user wants to construct a dashboard from a spec, generate a Sigma app (planning, approval, allocation, or exception), reproduce a screenshot/mockup/Claude design artifact as a native Sigma app, add or modify pages / elements / controls / formulas, validate a spec before submission, or work through the workbook spec lifecycle programmatically. Requires an SIGMA_API_TOKEN — obtain via the sigma-api skill first.
 ---
 
 # Sigma Workbooks (Spec via REST API)

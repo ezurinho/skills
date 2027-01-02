@@ -1,8 +1,6 @@
 ---
 name: strategic-sourcing-plan
-description: |
-  Design strategic sourcing plans.
-  TRIGGERS - Use when user needs help with strategic-sourcing-plan related tasks.
+description: Design strategic sourcing plans. TRIGGERS - Use when user needs help with strategic-sourcing-plan related tasks.
 category: Supply Chain
 version: 1.0
 ---

@@ -1,5 +1,5 @@
 ---
-name: sqlmodel
+name: sqlmodel-orm
 description: Use when writing or reviewing Python code with SQLModel, especially models, sessions, queries, FastAPI integration, relationships, link models, creates, updates, and deletes.
 ---
 

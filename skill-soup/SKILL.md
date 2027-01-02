@@ -1,5 +1,5 @@
 ---
-name: skill-soup-dev
+name: skill-soup
 description: Autonomous skill generation agent that picks up community ideas, uses evolved builder tools to produce Agent Skills, and publishes them back to the Skill Soup ecosystem. Also supports community actions — submitting ideas, voting on ideas, and voting on skills.
 version: 0.5.0
 license: Apache-2.0

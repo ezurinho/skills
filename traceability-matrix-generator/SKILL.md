@@ -1,13 +1,6 @@
 ---
 name: traceability-matrix-generator
-description: >
-  Builds traceability matrices connecting requirements to design documents to source code
-  implementation, tracking the complete development lifecycle. Use when you need to verify
-  implementation completeness, ensure all requirements are implemented in code, generate
-  compliance documentation, audit requirement coverage, identify orphaned code, or create
-  traceability reports for stakeholders. Supports parsing requirements from Markdown, Word,
-  and PDFs; extracting design from architecture docs and API specs; and scanning source code
-  for implementations. Outputs to Markdown tables, Excel/CSV, and HTML visualizations.
+description: Builds traceability matrices connecting requirements to design documents to source code implementation, tracking the complete development lifecycle. Use when you need to verify implementation completeness, ensure all requirements are implemented in code, generate compliance documentation, audit requirement coverage, identify orphaned code, or create traceability reports for stakeholders. Supports parsing requirements from Markdown, Word, and PDFs; extracting design from architecture docs and API specs; and scanning source code for implementations. Outputs to Markdown tables, Excel/CSV, and HTML visualizations.
 ---
 
 # Traceability Matrix Generator

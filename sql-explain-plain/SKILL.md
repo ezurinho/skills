@@ -1,9 +1,6 @@
 ---
 name: sql-explain-plain
-description: >-
-  Explains a SQL query in plain language and names full scans, unbounded joins,
-  and non-deterministic ordering. Use when the user asks what a query does or
-  why it might be slow or surprising.
+description: Explains a SQL query in plain language and names full scans, unbounded joins, and non-deterministic ordering. Use when the user asks what a query does or why it might be slow or surprising.
 license: Apache-2.0
 metadata:
   category: data-analysis

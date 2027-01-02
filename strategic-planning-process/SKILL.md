@@ -1,8 +1,6 @@
 ---
 name: strategic-planning-process
-description: |
-  Design strategic planning processes.
-  TRIGGERS - Use when user needs help with strategic-planning-process related tasks.
+description: Design strategic planning processes. TRIGGERS - Use when user needs help with strategic-planning-process related tasks.
 category: Operations
 version: 1.0
 ---

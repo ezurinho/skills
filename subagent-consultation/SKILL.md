@@ -1,9 +1,6 @@
 ---
 name: subagent-consultation
-description: >-
-  Agentツール（subagent）と相談するスキル。
-  ユーザーが「subagentと相談して」「subagentに聞いて」「subagentにレビューしてもらって」と言った時に使用する。
-  現在の会話コンテキストに基づいてsubagentにプロンプトを送り、結果を要約して報告する。
+description: Agentツール（subagent）と相談するスキル。 ユーザーが「subagentと相談して」「subagentに聞いて」「subagentにレビューしてもらって」と言った時に使用する。 現在の会話コンテキストに基づいてsubagentにプロンプトを送り、結果を要約して報告する。
 ---
 
 # subagent 相談手順書

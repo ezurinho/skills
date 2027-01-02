@@ -1,8 +1,6 @@
 ---
 name: technology-senior
-description: |
-  Guide technology adoption for seniors.
-  TRIGGERS - Use when user needs help with technology-senior related tasks.
+description: Guide technology adoption for seniors. TRIGGERS - Use when user needs help with technology-senior related tasks.
 category: Senior Care
 version: 1.0
 ---

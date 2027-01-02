@@ -1,14 +1,6 @@
 ---
 name: sysdig-sysql
-description: >
-  SysQL query language reference for Sysdig Secure. Use when writing, debugging, or
-  explaining SysQL graph queries against the Sysdig security datastore. Triggers on:
-  SysQL queries, Sysdig inventory/vulnerability/posture/identity/runtime queries,
-  "write a SysQL query", "query sysdig for", "find vulnerable images", "show me
-  workloads", or any task involving MATCH/RETURN syntax against Sysdig entities.
-  Also use when exploring the SysQL schema (entities, fields, relationships).
-  Each query's entities and fields are validated against the live schema before it
-  is shown and run, and the results are presented with follow-up suggestions.
+description: "SysQL query language reference for Sysdig Secure. Use when writing, debugging, or explaining SysQL graph queries against the Sysdig security datastore. Triggers on: SysQL queries, Sysdig inventory/vulnerability/posture/identity/runtime queries, \"write a SysQL query\", \"query sysdig for\", \"find vulnerable images\", \"show me workloads\", or any task involving MATCH/RETURN syntax against Sysdig entities. Also use when exploring the SysQL schema (entities, fields, relationships). Each query's entities and fields are validated against the live schema before it is shown and run, and the results are presented with follow-up suggestions."
 allowed-tools:
   - AskUserQuestion
   - Read

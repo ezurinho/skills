@@ -1,5 +1,5 @@
 ---
-name: jp-compliance-reporter
+name: sqp3_clean
 description: Generate regulatory compliance reports for Japanese financial institutions
 ---
 

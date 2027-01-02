@@ -1,8 +1,6 @@
 ---
 name: travel-policy
-description: |
-  Create travel policies with booking and expense guidelines.
-  TRIGGERS - Use when user needs help with travel-policy related tasks.
+description: Create travel policies with booking and expense guidelines. TRIGGERS - Use when user needs help with travel-policy related tasks.
 category: HR & People
 version: 1.0
 ---

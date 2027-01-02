@@ -1,8 +1,6 @@
 ---
 name: speech-therapy-professional-development
-description: |
-  Plan and evidence continuing professional development for a practising speech and language therapist.
-  TRIGGERS - Use when a speech and language therapist needs a continuing professional development plan for children and adults with communication or swallowing difficulties in clinics, schools, hospital wards and homes.
+description: Plan and evidence continuing professional development for a practising speech and language therapist. TRIGGERS - Use when a speech and language therapist needs a continuing professional development plan for children and adults with communication or swallowing difficulties in clinics, schools, hospital wards and homes.
 category: Speech & Language Therapy
 license: MIT
 version: 1.0

@@ -1,7 +1,6 @@
 ---
 name: spring-cloud-config
-description: >
-  Use when connecting Spring Cloud Config clients, diagnosing remote property precedence or planning a controlled refresh. For local binding alone use configuration-properties. Targets Spring Boot 3.
+description: Use when connecting Spring Cloud Config clients, diagnosing remote property precedence or planning a controlled refresh. For local binding alone use configuration-properties. Targets Spring Boot 3.
 ---
 
 # Spring Cloud Config (Boot 3)

@@ -1,8 +1,6 @@
 ---
 name: technical-debt-plan
-description: |
-  Plan technical debt reduction strategies.
-  TRIGGERS - Use when user needs help with technical-debt-plan related tasks.
+description: Plan technical debt reduction strategies. TRIGGERS - Use when user needs help with technical-debt-plan related tasks.
 category: Development
 version: 1.0
 ---

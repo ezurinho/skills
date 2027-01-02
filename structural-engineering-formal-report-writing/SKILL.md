@@ -1,8 +1,6 @@
 ---
 name: structural-engineering-formal-report-writing
-description: |
-  Write formal reports as a structural engineer that stand up to scrutiny from any reader.
-  TRIGGERS - Use when a structural engineer needs a formal report writing for architects, builders and building owners in design offices and construction sites.
+description: Write formal reports as a structural engineer that stand up to scrutiny from any reader. TRIGGERS - Use when a structural engineer needs a formal report writing for architects, builders and building owners in design offices and construction sites.
 category: Structural Engineering
 license: MIT
 version: 1.0

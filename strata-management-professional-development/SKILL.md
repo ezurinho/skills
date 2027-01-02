@@ -1,8 +1,6 @@
 ---
 name: strata-management-professional-development
-description: |
-  Plan and evidence continuing professional development for a practising strata manager.
-  TRIGGERS - Use when a strata manager needs a continuing professional development plan for lot owners, owners corporations and residents in residential complexes and management offices.
+description: Plan and evidence continuing professional development for a practising strata manager. TRIGGERS - Use when a strata manager needs a continuing professional development plan for lot owners, owners corporations and residents in residential complexes and management offices.
 category: Strata Management
 license: MIT
 version: 1.0

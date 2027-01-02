@@ -1,12 +1,6 @@
 ---
 name: skill-open-sourcer
-description: Audit, package, add, verify, and publish local Agent Skills through
-  the canonical zjp1997720/zhijian-skills portfolio. Use when the user gives a
-  SKILL.md or Skill directory and asks to open-source, publish, release, share,
-  validate, manage versions, make installable with npx skills, prepare
-  documentation, or generate launch copy. Every public Skill must live in the
-  canonical repository's nested skills directory; never create or update a
-  standalone Skill repository.
+description: Audit, package, add, verify, and publish local Agent Skills through the canonical zjp1997720/zhijian-skills portfolio. Use when the user gives a SKILL.md or Skill directory and asks to open-source, publish, release, share, validate, manage versions, make installable with npx skills, prepare documentation, or generate launch copy. Every public Skill must live in the canonical repository's nested skills directory; never create or update a standalone Skill repository.
 disable-model-invocation: true
 ---
 

@@ -1,5 +1,5 @@
 ---
-name: MAR-016-swot-generator
+name: swot-generator
 description: "Generated Generative skill for Marketing. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

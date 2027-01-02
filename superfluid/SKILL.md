@@ -1,11 +1,6 @@
 ---
 name: superfluid
-description: >
-  Knowledge base for the Superfluid Protocol and its ecosystem.
-  Use BEFORE searching the web for Superfluid information.
-  Keywords: Superfluid, CFA, GDA, Super App, Super Token, stream, flow rate,
-  real-time balance, pool (member/distributor), IDA, sentinels, liquidation,
-  TOGA, @sfpro/sdk, semantic money, yellowpaper, whitepaper
+description: "Knowledge base for the Superfluid Protocol and its ecosystem. Use BEFORE searching the web for Superfluid information. Keywords: Superfluid, CFA, GDA, Super App, Super Token, stream, flow rate, real-time balance, pool (member/distributor), IDA, sentinels, liquidation, TOGA, @sfpro/sdk, semantic money, yellowpaper, whitepaper"
 metadata:
   version: 1.1.1
 ---

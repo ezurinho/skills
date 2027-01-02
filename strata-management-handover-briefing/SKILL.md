@@ -1,8 +1,6 @@
 ---
 name: strata-management-handover-briefing
-description: |
-  Hand over lot owners, owners corporations and residents or active work to another professional without losing critical detail.
-  TRIGGERS - Use when a strata manager needs a handover briefing for lot owners, owners corporations and residents in residential complexes and management offices.
+description: Hand over lot owners, owners corporations and residents or active work to another professional without losing critical detail. TRIGGERS - Use when a strata manager needs a handover briefing for lot owners, owners corporations and residents in residential complexes and management offices.
 category: Strata Management
 license: MIT
 version: 1.0

@@ -1,8 +1,6 @@
 ---
 name: sommelier-services-progress-review
-description: |
-  Review progress for restaurant guests and hospitality businesses against their plan and adjust it with evidence.
-  TRIGGERS - Use when a sommelier needs a progress review & adjustment for restaurant guests and hospitality businesses in restaurants and wine merchants.
+description: Review progress for restaurant guests and hospitality businesses against their plan and adjust it with evidence. TRIGGERS - Use when a sommelier needs a progress review & adjustment for restaurant guests and hospitality businesses in restaurants and wine merchants.
 category: Sommelier Services
 license: MIT
 version: 1.0

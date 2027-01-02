@@ -1,9 +1,6 @@
 ---
 name: skills-index-refresh
-description: >-
-  Aktualizuje indeks lokalnych skilli w dokumentacji wskazanej przez
-  `AGENTS.md`. Użyj, gdy lista skilli, ich opisy lub tabela triggerów wymagają
-  odświeżenia.
+description: Aktualizuje indeks lokalnych skilli w dokumentacji wskazanej przez `AGENTS.md`. Użyj, gdy lista skilli, ich opisy lub tabela triggerów wymagają odświeżenia.
 shared_files:
   - _shared/references/runtime-core.md
   - _shared/references/runtime-quality-procedures.md

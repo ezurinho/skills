@@ -1,7 +1,6 @@
 ---
 name: splitting-pr
-description: >-
-  Use when a large uncommitted diff must be split into a chain of small stacked PRs — «разбей PR», «слишком большой PR», "split this PR". Acts only on a diff that already exists.
+description: Use when a large uncommitted diff must be split into a chain of small stacked PRs — «разбей PR», «слишком большой PR», "split this PR". Acts only on a diff that already exists.
 ---
 
 # Splitting PR

@@ -1,8 +1,6 @@
 ---
 name: special-educational-needs-handover-briefing
-description: |
-  Hand over children and young people with special educational needs, and their families or active work to another professional without losing critical detail.
-  TRIGGERS - Use when a SEN coordinator and specialist teacher needs a handover briefing for children and young people with special educational needs, and their families in mainstream and specialist school settings.
+description: Hand over children and young people with special educational needs, and their families or active work to another professional without losing critical detail. TRIGGERS - Use when a SEN coordinator and specialist teacher needs a handover briefing for children and young people with special educational needs, and their families in mainstream and specialist school settings.
 category: Special Educational Needs
 license: MIT
 version: 1.0

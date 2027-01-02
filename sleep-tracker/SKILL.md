@@ -1,6 +1,6 @@
 ---
 version: "2.0.0"
-name: bytesagain-sleep-tracker
+name: sleep-tracker
 description: "睡眠改善工具。睡眠分析、改善建议、作息规划、睡眠环境优化、小睡指南、睡眠日记。Sleep tracker with analysis, improvement tips, schedule planning, environment optimization, nap guide."
 author: BytesAgain
 homepage: https://bytesagain.com

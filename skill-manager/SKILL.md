@@ -1,11 +1,6 @@
 ---
 name: skill-manager
-description: >
-  Reference: detailed uninstall, disable, and re-enable workflows for community
-  skills installed via the legal builder hub. Safe by default — refuses to
-  touch first-party plugin skills, confirms before removing files, and logs
-  every action. Loaded by the /legal-builder-hub:uninstall and
-  /legal-builder-hub:disable skills.
+description: "Reference: detailed uninstall, disable, and re-enable workflows for community skills installed via the legal builder hub. Safe by default — refuses to touch first-party plugin skills, confirms before removing files, and logs every action. Loaded by the /legal-builder-hub:uninstall and /legal-builder-hub:disable skills."
 user-invocable: false
 ---
 

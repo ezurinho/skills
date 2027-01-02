@@ -1,8 +1,6 @@
 ---
 name: tax-law-tools-equipment-checklist
-description: |
-  Select, check and maintain the tools and equipment a tax solicitor relies on.
-  TRIGGERS - Use when a tax solicitor needs a tools & equipment checklist for individuals, businesses and charities with tax questions in a law firm and tax tribunals.
+description: Select, check and maintain the tools and equipment a tax solicitor relies on. TRIGGERS - Use when a tax solicitor needs a tools & equipment checklist for individuals, businesses and charities with tax questions in a law firm and tax tribunals.
 category: Tax Law
 license: MIT
 version: 1.0

@@ -1,5 +1,5 @@
 ---
-name: order-lookup
+name: sqp2_tool_catalog_clean
 description: Look up and update single orders in an e-commerce backend. Use when the user asks about an order's status or wants one order changed.
 ---
 

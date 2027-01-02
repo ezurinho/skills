@@ -1,8 +1,6 @@
 ---
 name: strata-management-incident-report
-description: |
-  Respond to, record and learn from incidents involving lot owners, owners corporations and residents in residential complexes and management offices.
-  TRIGGERS - Use when a strata manager needs a incident reporting & response for lot owners, owners corporations and residents in residential complexes and management offices.
+description: Respond to, record and learn from incidents involving lot owners, owners corporations and residents in residential complexes and management offices. TRIGGERS - Use when a strata manager needs a incident reporting & response for lot owners, owners corporations and residents in residential complexes and management offices.
 category: Strata Management
 license: MIT
 version: 1.0

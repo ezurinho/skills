@@ -1,8 +1,6 @@
 ---
 name: speech-therapy-troubleshooting-guide
-description: |
-  Diagnose and resolve common problems a speech and language therapist meets in clinics, schools, hospital wards and homes.
-  TRIGGERS - Use when a speech and language therapist needs a troubleshooting & problem solving for children and adults with communication or swallowing difficulties in clinics, schools, hospital wards and homes.
+description: Diagnose and resolve common problems a speech and language therapist meets in clinics, schools, hospital wards and homes. TRIGGERS - Use when a speech and language therapist needs a troubleshooting & problem solving for children and adults with communication or swallowing difficulties in clinics, schools, hospital wards and homes.
 category: Speech & Language Therapy
 license: MIT
 version: 1.0

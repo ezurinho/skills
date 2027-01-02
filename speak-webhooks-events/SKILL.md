@@ -1,15 +1,10 @@
 ---
 name: speak-webhooks-events
-description: 'Handle Speak lesson completion events, progress webhooks, and achievement
-  notifications.
+description: "'Handle Speak lesson completion events, progress webhooks, and achievement notifications. Use when implementing webhooks events, or managing Speak language learning platform operations. Trigger with phrases like \"speak webhooks events\", \"speak webhooks events\". '"
 
-  Use when implementing webhooks events,
 
-  or managing Speak language learning platform operations.
 
-  Trigger with phrases like "speak webhooks events", "speak webhooks events".
 
-  '
 allowed-tools: Read, Write, Edit, Bash(npm:*), Bash(curl:*), Grep
 version: 1.14.0
 license: MIT

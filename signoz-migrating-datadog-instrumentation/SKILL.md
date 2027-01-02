@@ -1,14 +1,6 @@
 ---
 name: signoz-migrating-datadog-instrumentation
-description: >
-  Inspects the service repo and migrates Datadog collection to OpenTelemetry and
-  SigNoz. Prepares reversible code, Collector, Agent or deployment changes for
-  traces, metrics, logs and infrastructure. Make sure to use this skill whenever
-  the user says "replace ddtrace", "dual ship Datadog and SigNoz", "move
-  DogStatsD metrics", "replace Datadog OpenMetrics checks", "move our Lambda
-  off the Datadog wrapper", "get our Datadog logs into SigNoz" or "patch our Datadog
-  Helm deployment for a SigNoz canary", even if they do not say "instrumentation".
-  Use signoz-migrating-from-datadog for a whole rollout or cutover.
+description: Inspects the service repo and migrates Datadog collection to OpenTelemetry and SigNoz. Prepares reversible code, Collector, Agent or deployment changes for traces, metrics, logs and infrastructure. Make sure to use this skill whenever the user says "replace ddtrace", "dual ship Datadog and SigNoz", "move DogStatsD metrics", "replace Datadog OpenMetrics checks", "move our Lambda off the Datadog wrapper", "get our Datadog logs into SigNoz" or "patch our Datadog Helm deployment for a SigNoz canary", even if they do not say "instrumentation". Use signoz-migrating-from-datadog for a whole rollout or cutover.
 argument-hint: <repo path, workload, environment, signals and permitted changes>
 ---
 

@@ -1,10 +1,6 @@
 ---
 name: ts-sdk-wallet-adapter
-description:
-  "How to integrate wallet connection in React frontends using @aptos-labs/wallet-adapter-react. Covers
-  AptosWalletAdapterProvider setup, useWallet() hook, frontend transaction submission, and wallet connection UI.
-  Triggers on: 'wallet adapter', 'connect wallet', 'useWallet', 'AptosWalletAdapterProvider', 'wallet-adapter-react',
-  'wallet connection'."
+description: "How to integrate wallet connection in React frontends using @aptos-labs/wallet-adapter-react. Covers AptosWalletAdapterProvider setup, useWallet() hook, frontend transaction submission, and wallet connection UI. Triggers on: 'wallet adapter', 'connect wallet', 'useWallet', 'AptosWalletAdapterProvider', 'wallet-adapter-react', 'wallet connection'."
 license: MIT
 metadata:
   author: aptos-labs

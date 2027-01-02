@@ -1,8 +1,6 @@
 ---
 name: transparency-report
-description: |
-  Write government transparency reports.
-  TRIGGERS - Use when user needs help with transparency-report related tasks.
+description: Write government transparency reports. TRIGGERS - Use when user needs help with transparency-report related tasks.
 category: Government
 version: 1.0
 ---

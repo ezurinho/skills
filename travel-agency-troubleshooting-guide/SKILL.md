@@ -1,8 +1,6 @@
 ---
 name: travel-agency-troubleshooting-guide
-description: |
-  Diagnose and resolve common problems a travel consultant meets in travel agencies and online.
-  TRIGGERS - Use when a travel consultant needs a troubleshooting & problem solving for holidaymakers and business travellers in travel agencies and online.
+description: Diagnose and resolve common problems a travel consultant meets in travel agencies and online. TRIGGERS - Use when a travel consultant needs a troubleshooting & problem solving for holidaymakers and business travellers in travel agencies and online.
 category: Travel Agency Practice
 license: MIT
 version: 1.0

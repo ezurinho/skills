@@ -1,8 +1,6 @@
 ---
 name: urban-planning-metrics-review
-description: |
-  Track, interpret and act on the outcome metrics that matter for a town planner.
-  TRIGGERS - Use when a town planner needs a metrics & outcomes review for developers, councils and communities in planning departments and consultancy offices.
+description: Track, interpret and act on the outcome metrics that matter for a town planner. TRIGGERS - Use when a town planner needs a metrics & outcomes review for developers, councils and communities in planning departments and consultancy offices.
 category: Urban Planning
 license: MIT
 version: 1.0

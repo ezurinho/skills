@@ -1,8 +1,6 @@
 ---
 name: speech-therapy-supplies-procurement
-description: |
-  Specify, source and manage the supplies and materials used in clinics, schools, hospital wards and homes.
-  TRIGGERS - Use when a speech and language therapist needs a supplies & procurement for children and adults with communication or swallowing difficulties in clinics, schools, hospital wards and homes.
+description: Specify, source and manage the supplies and materials used in clinics, schools, hospital wards and homes. TRIGGERS - Use when a speech and language therapist needs a supplies & procurement for children and adults with communication or swallowing difficulties in clinics, schools, hospital wards and homes.
 category: Speech & Language Therapy
 license: MIT
 version: 1.0

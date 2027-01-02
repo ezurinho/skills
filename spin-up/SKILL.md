@@ -1,15 +1,6 @@
 ---
 name: spin-up
-description: >
-  Start-of-session orientation routine that briefs Claude on the current
-  state of a project before work begins. Use this skill when the user
-  says "spin up", "spin it up", "let's go", "start up", "spin
-  up the project", "punch it chewy", or any variant signalling they want a session kickoff
-  briefing. Performs: git status check (unpushed commits, remote
-  divergence), CLAUDE.md and README read, most-recent session log read
-  (focusing on "Where we left off"), PINBOARD.md open items, GLOSSARY.md
-  load, the active output style, and a short synthesis of project state.
-  Ends by asking what to work on today.
+description: "Start-of-session orientation routine that briefs Claude on the current state of a project before work begins. Use this skill when the user says \"spin up\", \"spin it up\", \"let's go\", \"start up\", \"spin up the project\", \"punch it chewy\", or any variant signalling they want a session kickoff briefing. Performs: git status check (unpushed commits, remote divergence), CLAUDE.md and README read, most-recent session log read (focusing on \"Where we left off\"), PINBOARD.md open items, GLOSSARY.md load, the active output style, and a short synthesis of project state. Ends by asking what to work on today."
 ---
 
 # Spin-Up: Start-of-Session Orientation

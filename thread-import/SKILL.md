@@ -1,10 +1,6 @@
 ---
 name: thread-import
-description: >-
-  Find a past T3 Code thread, read it, and extract only the locked decisions,
-  file paths, findings, and snippets into the current thread or repo docs
-  without pulling in full chat bloat. Use when asked to import context, pull
-  decisions, or grab notes from another thread.
+description: Find a past T3 Code thread, read it, and extract only the locked decisions, file paths, findings, and snippets into the current thread or repo docs without pulling in full chat bloat. Use when asked to import context, pull decisions, or grab notes from another thread.
 ---
 
 # Thread Import (Cross-Thread Context Distillation)

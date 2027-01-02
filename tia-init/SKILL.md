@@ -1,14 +1,6 @@
 ---
 name: tia-init
-description: >-
-  Initialize or update the current project's AGENTS.md with the TIA harness operating guide.
-  USE WHEN the user asks to "init / bootstrap / set up the TIA harness", "add the harness
-  guidance to AGENTS.md", or "update the TIA harness section / refresh the harness guide in
-  this project". Idempotent: injects the guide between stable markers and re-running only
-  refreshes that block, never touching the project's own content. Class R (deterministic,
-  file-only, no serve/TIA — may call only the pure tia_guide tool). DO NOT USE to drive TIA Portal or call any tia_* tool (it opens nothing),
-  to build/verify/deploy a project (use tia-scaffold / tia-verify / tia-handoff), or to edit
-  project content outside the harness markers.
+description: "Initialize or update the current project's AGENTS.md with the TIA harness operating guide. USE WHEN the user asks to \"init / bootstrap / set up the TIA harness\", \"add the harness guidance to AGENTS.md\", or \"update the TIA harness section / refresh the harness guide in this project\". Idempotent: injects the guide between stable markers and re-running only refreshes that block, never touching the project's own content. Class R (deterministic, file-only, no serve/TIA — may call only the pure tia_guide tool). DO NOT USE to drive TIA Portal or call any tia_* tool (it opens nothing), to build/verify/deploy a project (use tia-scaffold / tia-verify / tia-handoff), or to edit project content outside the harness markers."
 ---
 
 # tia-init — bootstrap the harness guidance into the project AGENTS.md (class R)

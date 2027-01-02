@@ -1,8 +1,6 @@
 ---
 name: troubleshooting-guide
-description: |
-  Write troubleshooting guides with symptom-based diagnosis and solutions.
-  TRIGGERS - Use when user needs help with troubleshooting-guide related tasks.
+description: Write troubleshooting guides with symptom-based diagnosis and solutions. TRIGGERS - Use when user needs help with troubleshooting-guide related tasks.
 category: Content Creation
 version: 1.0
 ---

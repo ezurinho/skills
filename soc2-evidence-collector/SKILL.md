@@ -1,5 +1,5 @@
 ---
-name: DEV-042-soc2-evidence-collector
+name: soc2-evidence-collector
 description: "Generated Analytical skill for DevOps. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

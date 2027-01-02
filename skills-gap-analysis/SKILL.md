@@ -1,8 +1,6 @@
 ---
 name: skills-gap-analysis
-description: |
-  Conduct skills gap analyses.
-  TRIGGERS - Use when user needs help with skills-gap-analysis related tasks.
+description: Conduct skills gap analyses. TRIGGERS - Use when user needs help with skills-gap-analysis related tasks.
 category: HR & People
 version: 1.0
 ---

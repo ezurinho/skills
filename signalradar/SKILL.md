@@ -1,14 +1,6 @@
 ---
 name: signalradar
-description: >-
-  SignalRadar — Monitor Polymarket prediction markets for probability changes and send alerts when thresholds are crossed.
-  Use when user asks to "add a Polymarket market", "monitor Polymarket",
-  "check prediction markets", "list my monitors", "remove a monitor",
-  "track market probabilities", "run market check", "check schedule status",
-  "change threshold", "change check frequency", "health check",
-  or sends a polymarket.com URL asking to add, check, or learn about a market.
-  When user shares a polymarket.com URL without explicit intent, use `show` to display market info — do NOT auto-add.
-  Do NOT use for stock/crypto trading signals, sports betting, price prediction models, or general financial analysis.
+description: SignalRadar — Monitor Polymarket prediction markets for probability changes and send alerts when thresholds are crossed. Use when user asks to "add a Polymarket market", "monitor Polymarket", "check prediction markets", "list my monitors", "remove a monitor", "track market probabilities", "run market check", "check schedule status", "change threshold", "change check frequency", "health check", or sends a polymarket.com URL asking to add, check, or learn about a market. When user shares a polymarket.com URL without explicit intent, use `show` to display market info — do NOT auto-add. Do NOT use for stock/crypto trading signals, sports betting, price prediction models, or general financial analysis.
 allowed-tools: "Bash(python3:*)"
 license: MIT
 compatibility: Python 3.9+, network access to gamma-api.polymarket.com. No pip dependencies (stdlib only).

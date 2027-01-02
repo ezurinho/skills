@@ -1,8 +1,6 @@
 ---
 name: solar-energy-ethics-standards
-description: |
-  Apply the ethical codes and professional standards that govern a solar PV engineer.
-  TRIGGERS - Use when a solar PV engineer needs a ethics & professional standards for homeowners, businesses and energy companies in rooftops, solar farms and offices.
+description: Apply the ethical codes and professional standards that govern a solar PV engineer. TRIGGERS - Use when a solar PV engineer needs a ethics & professional standards for homeowners, businesses and energy companies in rooftops, solar farms and offices.
 category: Solar Energy
 license: MIT
 version: 1.0

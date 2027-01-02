@@ -1,15 +1,8 @@
 ---
 name: talent-acquisition-specialist
-description: |
-  採用・人材戦略の専門スキル。職務記述書（JD）作成、採用計画策定、コンピテンシーモデル設計、
-  面接評価基準設計、オンボーディング計画をサポート。採用要件の明確化から内定後のフォローまで
-  一貫した人材獲得プロセスを支援。日英両言語のテンプレートを提供し、グローバル採用にも対応。
+description: "採用・人材戦略の専門スキル。職務記述書（JD）作成、採用計画策定、コンピテンシーモデル設計、 面接評価基準設計、オンボーディング計画をサポート。採用要件の明確化から内定後のフォローまで 一貫した人材獲得プロセスを支援。日英両言語のテンプレートを提供し、グローバル採用にも対応。 Use when: creating job descriptions, designing competency models, planning recruitment strategies, developing interview evaluation criteria, or creating onboarding plans. Triggers: \"JD作成\", \"採用計画\", \"面接評価\", \"オンボーディング\", \"コンピテンシー\", \"人材獲得\", \"job description\", \"recruitment plan\", \"interview evaluation\", \"hiring\", \"talent acquisition\""
 
-  Use when: creating job descriptions, designing competency models, planning recruitment strategies,
-  developing interview evaluation criteria, or creating onboarding plans.
 
-  Triggers: "JD作成", "採用計画", "面接評価", "オンボーディング", "コンピテンシー", "人材獲得",
-  "job description", "recruitment plan", "interview evaluation", "hiring", "talent acquisition"
 ---
 
 # Talent Acquisition Specialist

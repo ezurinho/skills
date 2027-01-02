@@ -1,15 +1,6 @@
 ---
 name: submission-assemble
-description: >-
-  Put the checked CSR or 510(k) sections together in template order with a reviewer-facing open-items register,
-  as a draft package for human sign-off. Use when the user asks "assemble the CSR draft", "put the module
-  together for review", "build the review package with the open items on top", "compile the 510(k) sections in
-  order" or "package this up for the submission lead". Do NOT use for assembling an unchecked draft - use
-  consistency-check instead. Do NOT use for loading protocol, SAP or TLF sources - use source-ingest instead.
-  Do NOT use for compiling general documents or slide decks - use the built-in docx or pptx skill instead. Do
-  NOT use for filing or submitting to a regulator - use the sponsor's validated gateway, operated by a human,
-  instead. Guardrail: draft for human approval only (L1); status is draft_clean or draft_open_items, never
-  submitted.
+description: "Put the checked CSR or 510(k) sections together in template order with a reviewer-facing open-items register, as a draft package for human sign-off. Use when the user asks \"assemble the CSR draft\", \"put the module together for review\", \"build the review package with the open items on top\", \"compile the 510(k) sections in order\" or \"package this up for the submission lead\". Do NOT use for assembling an unchecked draft - use consistency-check instead. Do NOT use for loading protocol, SAP or TLF sources - use source-ingest instead. Do NOT use for compiling general documents or slide decks - use the built-in docx or pptx skill instead. Do NOT use for filing or submitting to a regulator - use the sponsor's validated gateway, operated by a human, instead. Guardrail: draft for human approval only (L1); status is draft_clean or draft_open_items, never submitted."
 license: MIT
 metadata: {version: "1.0.3", author: Microsoft Healthcare & Life Sciences Skills, category: writing, domain: "Pharma / MedTech Regulatory & Quality", action_level: L1, icon: DocumentMultiple}
 ---

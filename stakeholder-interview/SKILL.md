@@ -1,8 +1,6 @@
 ---
 name: stakeholder-interview
-description: |
-  Design stakeholder interview guides with questions.
-  TRIGGERS - Use when user needs help with stakeholder-interview related tasks.
+description: Design stakeholder interview guides with questions. TRIGGERS - Use when user needs help with stakeholder-interview related tasks.
 category: Consulting
 version: 1.0
 ---

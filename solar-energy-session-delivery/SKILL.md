@@ -1,8 +1,6 @@
 ---
 name: solar-energy-session-delivery
-description: |
-  Prepare for and deliver a professional session or appointment for homeowners, businesses and energy companies in rooftops, solar farms and offices.
-  TRIGGERS - Use when a solar PV engineer needs a session delivery guide for homeowners, businesses and energy companies in rooftops, solar farms and offices.
+description: Prepare for and deliver a professional session or appointment for homeowners, businesses and energy companies in rooftops, solar farms and offices. TRIGGERS - Use when a solar PV engineer needs a session delivery guide for homeowners, businesses and energy companies in rooftops, solar farms and offices.
 category: Solar Energy
 license: MIT
 version: 1.0

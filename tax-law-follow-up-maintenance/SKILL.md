@@ -1,8 +1,6 @@
 ---
 name: tax-law-follow-up-maintenance
-description: |
-  Plan follow-up and maintenance so gains for individuals, businesses and charities with tax questions are checked and sustained.
-  TRIGGERS - Use when a tax solicitor needs a follow-up & maintenance schedule for individuals, businesses and charities with tax questions in a law firm and tax tribunals.
+description: Plan follow-up and maintenance so gains for individuals, businesses and charities with tax questions are checked and sustained. TRIGGERS - Use when a tax solicitor needs a follow-up & maintenance schedule for individuals, businesses and charities with tax questions in a law firm and tax tribunals.
 category: Tax Law
 license: MIT
 version: 1.0

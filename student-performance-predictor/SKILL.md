@@ -1,5 +1,5 @@
 ---
-name: EDU-030-student-performance-predictor
+name: student-performance-predictor
 description: "Generated Transformative skill for Education. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

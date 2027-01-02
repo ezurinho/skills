@@ -1,8 +1,6 @@
 ---
 name: sports-coaching-professional-development
-description: |
-  Plan and evidence continuing professional development for a practising sports coach.
-  TRIGGERS - Use when a sports coach needs a continuing professional development plan for athletes and teams from grassroots to elite in clubs, schools and performance centres.
+description: Plan and evidence continuing professional development for a practising sports coach. TRIGGERS - Use when a sports coach needs a continuing professional development plan for athletes and teams from grassroots to elite in clubs, schools and performance centres.
 category: Sports Coaching
 license: MIT
 version: 1.0

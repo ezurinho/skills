@@ -1,8 +1,6 @@
 ---
 name: time-series-forecasting
-description: |
-  Build time series forecasting models.
-  TRIGGERS - Use when user needs help with time-series-forecasting related tasks.
+description: Build time series forecasting models. TRIGGERS - Use when user needs help with time-series-forecasting related tasks.
 category: Data & Analytics
 version: 1.0
 ---

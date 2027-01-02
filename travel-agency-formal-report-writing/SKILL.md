@@ -1,8 +1,6 @@
 ---
 name: travel-agency-formal-report-writing
-description: |
-  Write formal reports as a travel consultant that stand up to scrutiny from any reader.
-  TRIGGERS - Use when a travel consultant needs a formal report writing for holidaymakers and business travellers in travel agencies and online.
+description: Write formal reports as a travel consultant that stand up to scrutiny from any reader. TRIGGERS - Use when a travel consultant needs a formal report writing for holidaymakers and business travellers in travel agencies and online.
 category: Travel Agency Practice
 license: MIT
 version: 1.0

@@ -1,8 +1,6 @@
 ---
 name: statute-of-limitations-check
-description: >
-  Quick check срока давности по ст.4.5 КоАП. Истечение срока = mandatory
-  прекращение дела (ст.24.5 ч.1 п.6). Может быть game-changer для defense.
+description: Quick check срока давности по ст.4.5 КоАП. Истечение срока = mandatory прекращение дела (ст.24.5 ч.1 п.6). Может быть game-changer для defense.
 argument-hint: "[статья КоАП + дата совершения]"
 user_invocable: true
 ported_at: 2026-05-19

@@ -1,9 +1,6 @@
 ---
 name: twinmind-prod-checklist
-description: >-
-  Audit a TwinMind integration before launch: check security, privacy, monitoring and load tests,
-  deploy with verification scripts, and plan rollback. Use when taking a TwinMind integration live.
-  Trigger with "twinmind go-live checklist", "deploy twinmind", "twinmind production ready".
+description: "Audit a TwinMind integration before launch: check security, privacy, monitoring and load tests, deploy with verification scripts, and plan rollback. Use when taking a TwinMind integration live. Trigger with \"twinmind go-live checklist\", \"deploy twinmind\", \"twinmind production ready\"."
 allowed-tools: Read, Grep
 version: 1.15.0
 license: MIT

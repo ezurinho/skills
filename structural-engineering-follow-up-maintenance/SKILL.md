@@ -1,8 +1,6 @@
 ---
 name: structural-engineering-follow-up-maintenance
-description: |
-  Plan follow-up and maintenance so gains for architects, builders and building owners are checked and sustained.
-  TRIGGERS - Use when a structural engineer needs a follow-up & maintenance schedule for architects, builders and building owners in design offices and construction sites.
+description: Plan follow-up and maintenance so gains for architects, builders and building owners are checked and sustained. TRIGGERS - Use when a structural engineer needs a follow-up & maintenance schedule for architects, builders and building owners in design offices and construction sites.
 category: Structural Engineering
 license: MIT
 version: 1.0

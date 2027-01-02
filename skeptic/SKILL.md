@@ -1,5 +1,5 @@
 ---
-name: ai-council-skeptic
+name: skeptic
 description: Skeptic lens for ai-council—challenges assumptions, surfaces failure modes, and states what would falsify a conclusion. Use as part of @ai-council or devil's advocate / what could go wrong analysis.
 disable-model-invocation: true
 ---

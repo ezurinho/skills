@@ -1,8 +1,6 @@
 ---
 name: tutoring-program-design
-description: |
-  Design tutoring programs with training.
-  TRIGGERS - Use when user needs help with tutoring-program-design related tasks.
+description: Design tutoring programs with training. TRIGGERS - Use when user needs help with tutoring-program-design related tasks.
 category: Education
 version: 1.0
 ---

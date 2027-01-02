@@ -1,8 +1,6 @@
 ---
 name: sustainability-strategy
-description: |
-  Develop corporate sustainability strategies with goals.
-  TRIGGERS - Use when user needs help with sustainability-strategy related tasks.
+description: Develop corporate sustainability strategies with goals. TRIGGERS - Use when user needs help with sustainability-strategy related tasks.
 category: Sustainability
 version: 1.0
 ---

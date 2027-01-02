@@ -1,14 +1,6 @@
 ---
 name: supabase-migration-deep-dive
-description: |
-  Database migration patterns with the Supabase CLI: npx supabase migration new,
-  zero-downtime migrations, data backfill strategies, schema versioning, rollback
-  strategies, and TypeScript type generation.
-  Use when creating database migrations, performing zero-downtime schema changes,
-  backfilling data in production, managing schema versions, or planning rollback
-  strategies.
-  Trigger with "supabase migration", "supabase schema change", "supabase zero
-  downtime", "supabase rollback", "supabase db push", "supabase migration new".
+description: "Database migration patterns with the Supabase CLI: npx supabase migration new, zero-downtime migrations, data backfill strategies, schema versioning, rollback strategies, and TypeScript type generation. Use when creating database migrations, performing zero-downtime schema changes, backfilling data in production, managing schema versions, or planning rollback strategies. Trigger with \"supabase migration\", \"supabase schema change\", \"supabase zero downtime\", \"supabase rollback\", \"supabase db push\", \"supabase migration new\"."
 allowed-tools: Read, Write, Edit, Bash(npx supabase:*), Bash(supabase:*), Bash(psql:*),
   Grep, Glob
 version: 1.57.0

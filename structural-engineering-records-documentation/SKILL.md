@@ -1,8 +1,6 @@
 ---
 name: structural-engineering-records-documentation
-description: |
-  Create and maintain accurate, auditable records for work with architects, builders and building owners.
-  TRIGGERS - Use when a structural engineer needs a records & documentation for architects, builders and building owners in design offices and construction sites.
+description: Create and maintain accurate, auditable records for work with architects, builders and building owners. TRIGGERS - Use when a structural engineer needs a records & documentation for architects, builders and building owners in design offices and construction sites.
 category: Structural Engineering
 license: MIT
 version: 1.0

@@ -1,9 +1,6 @@
 ---
 name: thumbnail-brief
-description: >-
-  Briefs a thumbnail with the words, the subject, and the crop the user asked
-  for. Use when the user asks for a thumbnail before a video or a social clip
-  is cut.
+description: Briefs a thumbnail with the words, the subject, and the crop the user asked for. Use when the user asks for a thumbnail before a video or a social clip is cut.
 license: Apache-2.0
 metadata:
   category: media-content

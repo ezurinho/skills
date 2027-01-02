@@ -1,11 +1,7 @@
 ---
 id: structural_biology
-name: Protein Structures — AlphaFold & PDB
-description: |
-  Obtain and predict protein 3D structures — fetch AlphaFold predicted
-  models from the AlphaFold DB, experimental structures from the RCSB PDB,
-  or predict a novel sequence with ColabFold — and visualise them in the
-  Mol* LiveView.
+name: structural_biology
+description: Obtain and predict protein 3D structures — fetch AlphaFold predicted models from the AlphaFold DB, experimental structures from the RCSB PDB, or predict a novel sequence with ColabFold — and visualise them in the Mol* LiveView.
 tags: [structural-biology, alphafold, esmfold, protein, structure, pdb, colabfold, plddt, molstar]
 ---
 

@@ -1,8 +1,6 @@
 ---
 name: urban-planning-feedback-complaints
-description: |
-  Collect feedback from developers, councils and communities and handle complaints fairly and visibly.
-  TRIGGERS - Use when a town planner needs a feedback & complaints handling for developers, councils and communities in planning departments and consultancy offices.
+description: Collect feedback from developers, councils and communities and handle complaints fairly and visibly. TRIGGERS - Use when a town planner needs a feedback & complaints handling for developers, councils and communities in planning departments and consultancy offices.
 category: Urban Planning
 license: MIT
 version: 1.0

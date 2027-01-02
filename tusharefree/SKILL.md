@@ -1,5 +1,5 @@
 ---
-name: tushare
+name: tusharefree
 description: Tushare Pro 金融大数据平台 - 提供A股、指数、基金、期货、债券、宏观数据，Token认证方式访问。
 version: 1.2.0
 homepage: https://tushare.pro

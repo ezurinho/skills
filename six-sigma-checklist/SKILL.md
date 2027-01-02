@@ -1,8 +1,6 @@
 ---
 name: six-sigma-checklist
-description: |
-  Apply Six Sigma DMAIC methodology with checklists.
-  TRIGGERS - Use when user needs help with six-sigma-checklist related tasks.
+description: Apply Six Sigma DMAIC methodology with checklists. TRIGGERS - Use when user needs help with six-sigma-checklist related tasks.
 category: Operations
 version: 1.0
 ---

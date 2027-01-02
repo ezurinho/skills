@@ -1,5 +1,5 @@
 ---
-name: <product>-build
+name: skill-build
 description: Use when building applications against IBM <Product name> — connecting, authenticating, using its client libraries or APIs, and following its patterns. Trigger on mentions of <Product name>, its CLI, SDKs, or configuration files.
 ---
 <!-- Copyright contributors to the Agentic AI Labs project -->

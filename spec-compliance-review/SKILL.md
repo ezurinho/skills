@@ -1,11 +1,6 @@
 ---
 name: spec-compliance-review
-description: |
-  This skill should be used after Codex implements a UI change and before
-  visual acceptance review. It audits source code against project-specific
-  visual specs, design tokens, component tree, design-system rules, OpenSpec
-  implementation strategy, UI type, layout paradigm, and asset strategy. It
-  reports violations without redesigning or modifying code.
+description: This skill should be used after Codex implements a UI change and before visual acceptance review. It audits source code against project-specific visual specs, design tokens, component tree, design-system rules, OpenSpec implementation strategy, UI type, layout paradigm, and asset strategy. It reports violations without redesigning or modifying code.
 argument-hint: "[source-code-directory]"
 ---
 

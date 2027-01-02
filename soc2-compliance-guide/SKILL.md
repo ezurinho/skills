@@ -1,8 +1,6 @@
 ---
 name: soc2-compliance-guide
-description: |
-  Guide SOC 2 compliance implementation.
-  TRIGGERS - Use when user needs help with soc2-compliance-guide related tasks.
+description: Guide SOC 2 compliance implementation. TRIGGERS - Use when user needs help with soc2-compliance-guide related tasks.
 category: Cybersecurity
 version: 1.0
 ---

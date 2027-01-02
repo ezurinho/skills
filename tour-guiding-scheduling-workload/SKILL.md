@@ -1,8 +1,6 @@
 ---
 name: tour-guiding-scheduling-workload
-description: |
-  Plan schedules, caseloads and turnaround times for a tour guide in tourist sites, cities and attractions.
-  TRIGGERS - Use when a tour guide needs a scheduling & workload management for tourists and tour operators in tourist sites, cities and attractions.
+description: Plan schedules, caseloads and turnaround times for a tour guide in tourist sites, cities and attractions. TRIGGERS - Use when a tour guide needs a scheduling & workload management for tourists and tour operators in tourist sites, cities and attractions.
 category: Tour Guiding
 license: MIT
 version: 1.0

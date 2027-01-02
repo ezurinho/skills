@@ -1,8 +1,6 @@
 ---
 name: social-work-follow-up-maintenance
-description: |
-  Plan follow-up and maintenance so gains for children, adults and families needing support are checked and sustained.
-  TRIGGERS - Use when a social worker needs a follow-up & maintenance schedule for children, adults and families needing support in local authority offices, homes and community settings.
+description: Plan follow-up and maintenance so gains for children, adults and families needing support are checked and sustained. TRIGGERS - Use when a social worker needs a follow-up & maintenance schedule for children, adults and families needing support in local authority offices, homes and community settings.
 category: Social Work
 license: MIT
 version: 1.0

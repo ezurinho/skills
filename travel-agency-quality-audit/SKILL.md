@@ -1,8 +1,6 @@
 ---
 name: travel-agency-quality-audit
-description: |
-  Audit the quality of travel consultant work in travel agencies and online and drive measurable improvement.
-  TRIGGERS - Use when a travel consultant needs a quality audit for holidaymakers and business travellers in travel agencies and online.
+description: Audit the quality of travel consultant work in travel agencies and online and drive measurable improvement. TRIGGERS - Use when a travel consultant needs a quality audit for holidaymakers and business travellers in travel agencies and online.
 category: Travel Agency Practice
 license: MIT
 version: 1.0

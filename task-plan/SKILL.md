@@ -1,9 +1,6 @@
 ---
 name: task-plan
-description: >-
-  Zamienia issue, plik albo opis użytkownika w kompletny, krytycznie
-  zweryfikowany plan wykonawczy: rozdziela fakty, hipotezy i decyzje. Użyj, gdy
-  potrzebujesz planu wykonawczego przed implementacją.
+description: "Zamienia issue, plik albo opis użytkownika w kompletny, krytycznie zweryfikowany plan wykonawczy: rozdziela fakty, hipotezy i decyzje. Użyj, gdy potrzebujesz planu wykonawczego przed implementacją."
 shared_files:
   - _shared/references/runtime-core.md
   - _shared/references/skill-structure-contract.md

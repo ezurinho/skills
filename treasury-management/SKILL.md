@@ -1,8 +1,6 @@
 ---
 name: treasury-management
-description: |
-  Design treasury management strategies.
-  TRIGGERS - Use when user needs help with treasury-management related tasks.
+description: Design treasury management strategies. TRIGGERS - Use when user needs help with treasury-management related tasks.
 category: Finance
 version: 1.0
 ---

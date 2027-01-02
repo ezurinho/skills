@@ -1,5 +1,5 @@
 ---
-name: bingx-spot-market
+name: spot-market
 description: Query BingX spot market data including ticker prices, order book depth, recent trades, klines/candlesticks, and trading symbol info. Use when the user asks about BingX spot prices, order books, candlestick charts, recent trades, or spot market statistics.
 ---
 

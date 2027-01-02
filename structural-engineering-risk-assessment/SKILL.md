@@ -1,8 +1,6 @@
 ---
 name: structural-engineering-risk-assessment
-description: |
-  Identify, score and control the risks in work for architects, builders and building owners in design offices and construction sites.
-  TRIGGERS - Use when a structural engineer needs a risk assessment for architects, builders and building owners in design offices and construction sites.
+description: Identify, score and control the risks in work for architects, builders and building owners in design offices and construction sites. TRIGGERS - Use when a structural engineer needs a risk assessment for architects, builders and building owners in design offices and construction sites.
 category: Structural Engineering
 license: MIT
 version: 1.0

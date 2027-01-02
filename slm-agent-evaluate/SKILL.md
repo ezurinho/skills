@@ -1,12 +1,6 @@
 ---
 name: slm-agent-evaluate
-description: >
-  Evaluate the current codebase for ScaleDown SLM integration opportunities.
-  Scans all Python and TypeScript/JavaScript files, traces the full purpose of
-  each AI API call (following imports and helper functions across files),
-  classifies each call using your own judgment, scores complexity and suggests
-  decomposition for multi-task calls, generates a structured migration plan,
-  and saves it as scaledown-report.md.
+description: Evaluate the current codebase for ScaleDown SLM integration opportunities. Scans all Python and TypeScript/JavaScript files, traces the full purpose of each AI API call (following imports and helper functions across files), classifies each call using your own judgment, scores complexity and suggests decomposition for multi-task calls, generates a structured migration plan, and saves it as scaledown-report.md.
 allowed-tools:
   - Bash
   - Read

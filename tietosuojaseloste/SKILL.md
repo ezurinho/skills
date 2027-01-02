@@ -1,12 +1,6 @@
 ---
 name: tietosuojaseloste
-description: >
-  Tietosuojaselosteen (informointi rekisteröidylle, GDPR 13–14 art) ja käsittelytoimien
-  selosteen (GDPR 30 art) laatiminen EU:n tietosuoja-asetuksen ja tietosuojalain
-  (1050/2018) mukaan. Käytä tätä skilliä, kun käyttäjä laatii tai päivittää
-  tietosuojaselostetta, privacy policya, informointiasiakirjaa tai seloste
-  käsittelytoimista -dokumenttia, tai kysyy mitä rekisteröidylle on kerrottava
-  henkilötietojen käsittelystä.
+description: Tietosuojaselosteen (informointi rekisteröidylle, GDPR 13–14 art) ja käsittelytoimien selosteen (GDPR 30 art) laatiminen EU:n tietosuoja-asetuksen ja tietosuojalain (1050/2018) mukaan. Käytä tätä skilliä, kun käyttäjä laatii tai päivittää tietosuojaselostetta, privacy policya, informointiasiakirjaa tai seloste käsittelytoimista -dokumenttia, tai kysyy mitä rekisteröidylle on kerrottava henkilötietojen käsittelystä.
 ---
 
 # Tietosuojaseloste ja seloste käsittelytoimista

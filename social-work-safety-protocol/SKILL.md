@@ -1,8 +1,6 @@
 ---
 name: social-work-safety-protocol
-description: |
-  Work safely in local authority offices, homes and community settings: a practical safety protocol for a social worker and children, adults and families needing support.
-  TRIGGERS - Use when a social worker needs a safety protocol for children, adults and families needing support in local authority offices, homes and community settings.
+description: "Work safely in local authority offices, homes and community settings: a practical safety protocol for a social worker and children, adults and families needing support. TRIGGERS - Use when a social worker needs a safety protocol for children, adults and families needing support in local authority offices, homes and community settings."
 category: Social Work
 license: MIT
 version: 1.0

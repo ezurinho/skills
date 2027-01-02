@@ -1,11 +1,6 @@
 ---
 name: strapi-admin-api
-description: >
-  Operate any Strapi 5 instance via the Admin API: put STRAPI_URL, ADMIN_EMAIL,
-  and ADMIN_PASSWORD in .env.local, login, inspect schemas, upload media into
-  folders, and update/publish entries including dynamic-zone image fields. Use
-  when the user mentions Strapi Admin API, content-manager, Media Library
-  folders, placeholder images, admin credentials, or runs /strapi-admin-api.
+description: "Operate any Strapi 5 instance via the Admin API: put STRAPI_URL, ADMIN_EMAIL, and ADMIN_PASSWORD in .env.local, login, inspect schemas, upload media into folders, and update/publish entries including dynamic-zone image fields. Use when the user mentions Strapi Admin API, content-manager, Media Library folders, placeholder images, admin credentials, or runs /strapi-admin-api."
 ---
 
 # Strapi Admin API

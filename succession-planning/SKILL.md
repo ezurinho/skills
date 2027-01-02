@@ -1,8 +1,6 @@
 ---
 name: succession-planning
-description: |
-  Design succession planning processes.
-  TRIGGERS - Use when user needs help with succession-planning related tasks.
+description: Design succession planning processes. TRIGGERS - Use when user needs help with succession-planning related tasks.
 category: HR & People
 version: 1.0
 ---

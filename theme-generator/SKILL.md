@@ -1,5 +1,5 @@
 ---
-name: WEB-089-theme-generator
+name: theme-generator
 description: "Generated Conversational skill for Web Development. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

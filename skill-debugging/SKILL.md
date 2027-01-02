@@ -1,5 +1,5 @@
 ---
-name: Debugging
+name: skill-debugging
 description: Debug production issues, analyze error logs, trace execution flow, identify root causes, create fix strategies
 allowed-tools:
   - debugger

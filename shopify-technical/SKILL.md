@@ -1,5 +1,5 @@
 ---
-name: seo-10-shopify-technical
+name: shopify-technical
 description: Shopify technical (SEO). Use when the request involves: shopify sitemap, shopify robots, shopify speed, shopify duplicate. Not for topics owned by sibling SEO skills or other categories; routed by seo-master.
 ---
 

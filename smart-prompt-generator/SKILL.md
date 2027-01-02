@@ -1,5 +1,5 @@
 ---
-name: prompt-generator
+name: smart-prompt-generator
 description: Generate high-quality, customizable AI prompts for various use cases including creative writing, problem-solving, education, business, programming, Flutter development, and game development. Use when a user asks for help creating prompts, wants to improve their AI interactions, or needs structured prompt templates for specific tasks.
 ---
 

@@ -1,5 +1,5 @@
 ---
-name: Animation Principles - Teaching Others
+name: teaching-others
 description: Use when someone needs to explain animation principles to students, mentees, or team members at various skill levels
 ---
 

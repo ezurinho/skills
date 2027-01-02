@@ -1,8 +1,6 @@
 ---
 name: sports-coaching-emergency-procedure
-description: |
-  Respond to emergencies in clubs, schools and performance centres calmly, in role and in the right order.
-  TRIGGERS - Use when a sports coach needs a emergency response procedure for athletes and teams from grassroots to elite in clubs, schools and performance centres.
+description: Respond to emergencies in clubs, schools and performance centres calmly, in role and in the right order. TRIGGERS - Use when a sports coach needs a emergency response procedure for athletes and teams from grassroots to elite in clubs, schools and performance centres.
 category: Sports Coaching
 license: MIT
 version: 1.0

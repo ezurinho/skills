@@ -1,8 +1,6 @@
 ---
 name: travel-blog-writer
-description: |
-  Write travel blog posts with SEO and storytelling.
-  TRIGGERS - Use when user needs help with travel-blog-writer related tasks.
+description: Write travel blog posts with SEO and storytelling. TRIGGERS - Use when user needs help with travel-blog-writer related tasks.
 category: Travel & Tourism
 version: 1.0
 ---

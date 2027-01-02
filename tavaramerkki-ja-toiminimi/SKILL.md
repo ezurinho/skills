@@ -1,15 +1,6 @@
 ---
 name: tavaramerkki-ja-toiminimi
-description: >
-  Tavaramerkin ja toiminimen suoja Suomen oikeuden mukaan (tavaramerkkilaki
-  544/2019, toiminimilaki 128/1979). Käytä tätä skilliä, kun käyttäjä
-  suunnittelee tuotteen, palvelun tai yrityksen nimeä tai logoa, valmistelee
-  tavaramerkin rekisteröintiä (PRH, EUIPO, Madrid), arvioi erottamiskykyä
-  tai sekaannusvaaraa, käsittelee väite- tai mitätöintiasiaa, epäilee
-  merkkinsä tai nimensä loukkausta tai saa varoituskirjeen. Triggeröi
-  sanoista: tavaramerkki, brändi, logo, tuotenimi, toiminimi, yrityksen
-  nimi, rekisteröinti, sekaannusvaara, erottamiskyky, väite, loukkaus,
-  varoituskirje, EUIPO, PRH, verkkotunnus, domain.
+description: "Tavaramerkin ja toiminimen suoja Suomen oikeuden mukaan (tavaramerkkilaki 544/2019, toiminimilaki 128/1979). Käytä tätä skilliä, kun käyttäjä suunnittelee tuotteen, palvelun tai yrityksen nimeä tai logoa, valmistelee tavaramerkin rekisteröintiä (PRH, EUIPO, Madrid), arvioi erottamiskykyä tai sekaannusvaaraa, käsittelee väite- tai mitätöintiasiaa, epäilee merkkinsä tai nimensä loukkausta tai saa varoituskirjeen. Triggeröi sanoista: tavaramerkki, brändi, logo, tuotenimi, toiminimi, yrityksen nimi, rekisteröinti, sekaannusvaara, erottamiskyky, väite, loukkaus, varoituskirje, EUIPO, PRH, verkkotunnus, domain."
 ---
 
 # Tavaramerkki ja toiminimi — suoja, rekisteröinti ja loukkaukset

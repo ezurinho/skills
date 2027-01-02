@@ -1,8 +1,6 @@
 ---
 name: subscription-model
-description: |
-  Design subscription models with pricing and retention.
-  TRIGGERS - Use when user needs help with subscription-model related tasks.
+description: Design subscription models with pricing and retention. TRIGGERS - Use when user needs help with subscription-model related tasks.
 category: Ecommerce
 version: 1.0
 ---

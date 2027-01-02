@@ -1,17 +1,11 @@
 ---
 name: shopify-local-dev-loop
-description: 'Configure Shopify local development with Shopify CLI, hot reload, and
-  ngrok tunneling.
+description: "'Configure Shopify local development with Shopify CLI, hot reload, and ngrok tunneling. Use when setting up a development environment, configuring test workflows, or establishing a fast iteration cycle with Shopify. Trigger with phrases like \"shopify dev setup\", \"shopify local development\", \"shopify dev environment\", \"develop with shopify\", \"shopify CLI dev\". '"
 
-  Use when setting up a development environment, configuring test workflows,
 
-  or establishing a fast iteration cycle with Shopify.
 
-  Trigger with phrases like "shopify dev setup", "shopify local development",
 
-  "shopify dev environment", "develop with shopify", "shopify CLI dev".
 
-  '
 allowed-tools: Read, Write, Edit, Bash(npm:*), Bash(pnpm:*), Bash(npx:*), Bash(shopify:*),
   Grep
 version: 2.7.0

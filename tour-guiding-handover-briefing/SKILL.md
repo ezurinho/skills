@@ -1,8 +1,6 @@
 ---
 name: tour-guiding-handover-briefing
-description: |
-  Hand over tourists and tour operators or active work to another professional without losing critical detail.
-  TRIGGERS - Use when a tour guide needs a handover briefing for tourists and tour operators in tourist sites, cities and attractions.
+description: Hand over tourists and tour operators or active work to another professional without losing critical detail. TRIGGERS - Use when a tour guide needs a handover briefing for tourists and tour operators in tourist sites, cities and attractions.
 category: Tour Guiding
 license: MIT
 version: 1.0

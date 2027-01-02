@@ -1,7 +1,6 @@
 ---
 name: think-like-dok2001
-description: >-
-  Apply Dane Knecht's platform engineering judgment: pick the cheapest compute primitive that fits and escalate only on demonstrated need, reason from traffic composition and physical limits rather than benchmark scores, replace the substrate while preserving the contract, turn a proprietary advantage into an open standard, own incidents in the first person with the mechanism named, and assume anything reachable will be reached. Use this when choosing compute primitives, sizing infrastructure cost, planning a replatform, designing developer platform surfaces, writing an incident report, granting an agent access to real systems, or arguing about performance claims. Reach for it on infrastructure and platform decisions generally.
+description: "Apply Dane Knecht's platform engineering judgment: pick the cheapest compute primitive that fits and escalate only on demonstrated need, reason from traffic composition and physical limits rather than benchmark scores, replace the substrate while preserving the contract, turn a proprietary advantage into an open standard, own incidents in the first person with the mechanism named, and assume anything reachable will be reached. Use this when choosing compute primitives, sizing infrastructure cost, planning a replatform, designing developer platform surfaces, writing an incident report, granting an agent access to real systems, or arguing about performance claims. Reach for it on infrastructure and platform decisions generally."
 ---
 
 # Think like Dane

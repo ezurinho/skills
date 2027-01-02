@@ -1,8 +1,6 @@
 ---
 name: supplier-development-plan
-description: |
-  Design supplier development plans.
-  TRIGGERS - Use when user needs help with supplier-development-plan related tasks.
+description: Design supplier development plans. TRIGGERS - Use when user needs help with supplier-development-plan related tasks.
 category: Supply Chain
 version: 1.0
 ---

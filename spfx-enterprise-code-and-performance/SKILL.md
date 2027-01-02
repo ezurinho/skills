@@ -1,8 +1,6 @@
 ---
 name: spfx-enterprise-code-and-performance
-description: >-
-  [MM] SPFx web parts/extensions coding, performance, best-practice —
-  data access (REST, Graph, PnPjs), recommended npm packages, sample patterns။
+description: "[MM] SPFx web parts/extensions coding, performance, best-practice — data access (REST, Graph, PnPjs), recommended npm packages, sample patterns။"
 ---
 
 # SPFx Enterprise Code & Performance Guidance

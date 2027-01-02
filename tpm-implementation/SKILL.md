@@ -1,8 +1,6 @@
 ---
 name: tpm-implementation
-description: |
-  Implement total productive maintenance.
-  TRIGGERS - Use when user needs help with tpm-implementation related tasks.
+description: Implement total productive maintenance. TRIGGERS - Use when user needs help with tpm-implementation related tasks.
 category: Manufacturing
 version: 1.0
 ---

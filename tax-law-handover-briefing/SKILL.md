@@ -1,8 +1,6 @@
 ---
 name: tax-law-handover-briefing
-description: |
-  Hand over individuals, businesses and charities with tax questions or active work to another professional without losing critical detail.
-  TRIGGERS - Use when a tax solicitor needs a handover briefing for individuals, businesses and charities with tax questions in a law firm and tax tribunals.
+description: Hand over individuals, businesses and charities with tax questions or active work to another professional without losing critical detail. TRIGGERS - Use when a tax solicitor needs a handover briefing for individuals, businesses and charities with tax questions in a law firm and tax tribunals.
 category: Tax Law
 license: MIT
 version: 1.0

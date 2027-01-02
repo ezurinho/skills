@@ -1,12 +1,6 @@
 ---
 name: spec-coder
-description: >-
-  Structured spec-first development workflow with multi-role expert review gates:
-  clarify requirements, author spec documents (requirements/design/tasks),
-  generate code from spec, verify with real tests, and iterate while keeping
-  spec and code in sync. Use when user wants to build a feature or system with
-  a spec-first approach, mentions "spec coding", "spec-driven development",
-  or asks to write specs before coding.
+description: "Structured spec-first development workflow with multi-role expert review gates: clarify requirements, author spec documents (requirements/design/tasks), generate code from spec, verify with real tests, and iterate while keeping spec and code in sync. Use when user wants to build a feature or system with a spec-first approach, mentions \"spec coding\", \"spec-driven development\", or asks to write specs before coding."
 ---
 
 # Spec Coding Workflow

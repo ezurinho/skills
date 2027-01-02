@@ -2,7 +2,7 @@
 name: uizze-ui-research
 description: "Use when building or reviewing web and iOS product UI and you need real UI references, structured design contracts, or implementation validation through UIZZE MCP."
 category: design
-risk: safe
+risk: low
 source: https://github.com/humaisali
 source_repo: aislon/uizze-mcp
 source_type: official

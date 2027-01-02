@@ -1,8 +1,6 @@
 ---
 name: supplier-evaluation-framework
-description: |
-  Design supplier evaluation frameworks.
-  TRIGGERS - Use when user needs help with supplier-evaluation-framework related tasks.
+description: Design supplier evaluation frameworks. TRIGGERS - Use when user needs help with supplier-evaluation-framework related tasks.
 category: Supply Chain
 version: 1.0
 ---

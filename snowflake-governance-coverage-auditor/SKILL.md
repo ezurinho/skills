@@ -1,11 +1,6 @@
 ---
 name: snowflake-governance-coverage-auditor
-description: |
-  Audit trusted Snowflake classification, tags, masking, row access, projection,
-  join, aggregation, and privacy-policy evidence without reading customer data.
-  Use when governance enforcement may be missing or ambiguous. Trigger with
-  "Snowflake governance coverage", "policy precedence", "tag policy gaps",
-  "classification failure", or "POLICY_CONTEXT verification".
+description: Audit trusted Snowflake classification, tags, masking, row access, projection, join, aggregation, and privacy-policy evidence without reading customer data. Use when governance enforcement may be missing or ambiguous. Trigger with "Snowflake governance coverage", "policy precedence", "tag policy gaps", "classification failure", or "POLICY_CONTEXT verification".
 allowed-tools: Read, Bash(python3:*)
 argument-hint: "[schema-2-evidence.json]"
 model: inherit

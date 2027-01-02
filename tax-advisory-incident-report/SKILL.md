@@ -1,8 +1,6 @@
 ---
 name: tax-advisory-incident-report
-description: |
-  Respond to, record and learn from incidents involving individuals and businesses planning their tax affairs in an accountancy or advisory firm.
-  TRIGGERS - Use when a tax adviser needs a incident reporting & response for individuals and businesses planning their tax affairs in an accountancy or advisory firm.
+description: Respond to, record and learn from incidents involving individuals and businesses planning their tax affairs in an accountancy or advisory firm. TRIGGERS - Use when a tax adviser needs a incident reporting & response for individuals and businesses planning their tax affairs in an accountancy or advisory firm.
 category: Tax Advisory
 license: MIT
 version: 1.0

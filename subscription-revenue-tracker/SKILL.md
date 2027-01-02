@@ -1,14 +1,6 @@
 ---
 name: subscription-revenue-tracker
-description: >
-  SaaS and subscription business revenue intelligence. Track MRR/ARR, calculate churn rate,
-  net revenue retention (NRR), customer lifetime value (LTV), cohort analysis, and payback periods.
-  Connects to Stripe, Chargebee, or CSV exports for automated metric computation.
-  Outputs investor-ready dashboards, board decks, and QBO journal entries for deferred revenue.
-  Use when: building SaaS financial models, calculating subscription KPIs, preparing investor
-  updates, analyzing cohort retention, or booking deferred revenue correctly in the GL.
-  NOT for: one-time transaction businesses, ecommerce without subscriptions, crypto revenue
-  (use defi-position-tracker), QBO data entry (use qbo-automation), or payroll processing.
+description: "SaaS and subscription business revenue intelligence. Track MRR/ARR, calculate churn rate, net revenue retention (NRR), customer lifetime value (LTV), cohort analysis, and payback periods. Connects to Stripe, Chargebee, or CSV exports for automated metric computation. Outputs investor-ready dashboards, board decks, and QBO journal entries for deferred revenue. Use when: building SaaS financial models, calculating subscription KPIs, preparing investor updates, analyzing cohort retention, or booking deferred revenue correctly in the GL. NOT for: one-time transaction businesses, ecommerce without subscriptions, crypto revenue (use defi-position-tracker), QBO data entry (use qbo-automation), or payroll processing."
 metadata:
   category: finance
   tags: [saas, mrr, arr, churn, retention, cohort, stripe, subscription, ltv, revenue]

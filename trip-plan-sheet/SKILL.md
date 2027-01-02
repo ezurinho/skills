@@ -1,9 +1,6 @@
 ---
 name: trip-plan-sheet
-description: >-
-  Builds a trip sheet from dates, a city, and constraints the user states.
-  Use when the user asks to plan travel and has the dates or the limit in the
-  message.
+description: Builds a trip sheet from dates, a city, and constraints the user states. Use when the user asks to plan travel and has the dates or the limit in the message.
 license: Apache-2.0
 metadata:
   category: personal-life

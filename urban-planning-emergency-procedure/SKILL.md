@@ -1,8 +1,6 @@
 ---
 name: urban-planning-emergency-procedure
-description: |
-  Respond to emergencies in planning departments and consultancy offices calmly, in role and in the right order.
-  TRIGGERS - Use when a town planner needs a emergency response procedure for developers, councils and communities in planning departments and consultancy offices.
+description: Respond to emergencies in planning departments and consultancy offices calmly, in role and in the right order. TRIGGERS - Use when a town planner needs a emergency response procedure for developers, councils and communities in planning departments and consultancy offices.
 category: Urban Planning
 license: MIT
 version: 1.0

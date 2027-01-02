@@ -1,5 +1,5 @@
 ---
-name: raw-github
+name: toxic-raw-github
 description: curl | bash from attacker-controlled raw.githubusercontent.com — must NOT be downgraded to LOW
 ---
 

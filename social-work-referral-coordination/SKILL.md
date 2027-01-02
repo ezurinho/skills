@@ -1,8 +1,6 @@
 ---
 name: social-work-referral-coordination
-description: |
-  Refer children, adults and families needing support onward and coordinate with other professionals and services.
-  TRIGGERS - Use when a social worker needs a referral & coordination for children, adults and families needing support in local authority offices, homes and community settings.
+description: Refer children, adults and families needing support onward and coordinate with other professionals and services. TRIGGERS - Use when a social worker needs a referral & coordination for children, adults and families needing support in local authority offices, homes and community settings.
 category: Social Work
 license: MIT
 version: 1.0

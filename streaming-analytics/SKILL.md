@@ -1,8 +1,6 @@
 ---
 name: streaming-analytics
-description: |
-  Design streaming analytics systems.
-  TRIGGERS - Use when user needs help with streaming-analytics related tasks.
+description: Design streaming analytics systems. TRIGGERS - Use when user needs help with streaming-analytics related tasks.
 category: Data & Analytics
 version: 1.0
 ---

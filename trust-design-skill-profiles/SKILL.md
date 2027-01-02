@@ -1,12 +1,6 @@
 ---
 name: "trust-design-skill-profiles"
-description: >
-  Budget-aware LLM model selection using BELLA-style skill profiling. Decomposes tasks into
-  granular skill requirements, builds capability matrices for candidate models, and runs
-  multi-objective optimization to recommend the cheapest model that meets quality constraints.
-  Generates transparent natural-language rationale for every recommendation.
-  Trigger phrases: "which model should I use", "select the cheapest LLM", "LLM routing",
-  "model cost comparison", "skill profile for this task", "budget-efficient model selection"
+description: "Budget-aware LLM model selection using BELLA-style skill profiling. Decomposes tasks into granular skill requirements, builds capability matrices for candidate models, and runs multi-objective optimization to recommend the cheapest model that meets quality constraints. Generates transparent natural-language rationale for every recommendation. Trigger phrases: \"which model should I use\", \"select the cheapest LLM\", \"LLM routing\", \"model cost comparison\", \"skill profile for this task\", \"budget-efficient model selection\""
 ---
 
 # Trust by Design: Skill Profiles for Transparent, Cost-Aware LLM Routing

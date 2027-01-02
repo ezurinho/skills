@@ -1,8 +1,6 @@
 ---
 name: tax-advisory-ethics-standards
-description: |
-  Apply the ethical codes and professional standards that govern a tax adviser.
-  TRIGGERS - Use when a tax adviser needs a ethics & professional standards for individuals and businesses planning their tax affairs in an accountancy or advisory firm.
+description: Apply the ethical codes and professional standards that govern a tax adviser. TRIGGERS - Use when a tax adviser needs a ethics & professional standards for individuals and businesses planning their tax affairs in an accountancy or advisory firm.
 category: Tax Advisory
 license: MIT
 version: 1.0

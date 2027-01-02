@@ -1,8 +1,6 @@
 ---
 name: strategy-patterns
-description: |
-  策略模式与模板 - 常见筛选策略的 JSON 模板和设计模式。
-  包括动量突破、RSI超卖、MACD金叉等经典策略的快速参考。
+description: 策略模式与模板 - 常见筛选策略的 JSON 模板和设计模式。 包括动量突破、RSI超卖、MACD金叉等经典策略的快速参考。
 version: 2.0.0
 author: Quant Team
 ---

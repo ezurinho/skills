@@ -2,7 +2,7 @@
 name: social-commerce
 description: "Sync your catalog to Instagram, TikTok, and Facebook to enable shoppable posts and in-app checkout directly from your social content"
 category: marketing-growth
-risk: safe
+risk: low
 source: curated
 date_added: "2026-03-12"
 tags: [social-commerce, instagram, tiktok, facebook, catalog, shoppable-posts, meta, product-tagging]

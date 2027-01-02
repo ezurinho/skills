@@ -1,8 +1,6 @@
 ---
 name: sustainable-design-checklist
-description: |
-  Create sustainable design checklists with LEED criteria.
-  TRIGGERS - Use when user needs help with sustainable-design-checklist related tasks.
+description: Create sustainable design checklists with LEED criteria. TRIGGERS - Use when user needs help with sustainable-design-checklist related tasks.
 category: Architecture
 version: 1.0
 ---

@@ -1,7 +1,6 @@
 ---
 name: techsmith-cost-tuning
-description: >-
-  Optimize TechSmith desktop automation cost through license assignment, workstation utilization, retention, and measured export capacity. Use when sizing Snagit or Camtasia operations without inventing API usage pricing. Trigger with "TechSmith cost tuning", "Camtasia capacity cost", or "Snagit license optimization".
+description: Optimize TechSmith desktop automation cost through license assignment, workstation utilization, retention, and measured export capacity. Use when sizing Snagit or Camtasia operations without inventing API usage pricing. Trigger with "TechSmith cost tuning", "Camtasia capacity cost", or "Snagit license optimization".
 argument-hint: "[inventory-path] [planning-window]"
 allowed-tools: Read, Glob, Grep, WebFetch, Write, Edit
 version: 1.6.0

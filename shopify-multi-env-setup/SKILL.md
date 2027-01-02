@@ -1,18 +1,12 @@
 ---
 name: shopify-multi-env-setup
-description: 'Configure Shopify apps across development, staging, and production environments
+description: "'Configure Shopify apps across development, staging, and production environments with separate stores, API credentials, and app instances. Use when setting up isolated dev/staging/prod environments for a Shopify app, managing multiple development stores, or configuring per-environment credentials. Trigger with phrases like \"shopify environments\", \"shopify staging\", \"shopify dev vs prod\", \"shopify multi-store\", \"shopify environment setup\". '"
 
-  with separate stores, API credentials, and app instances.
 
-  Use when setting up isolated dev/staging/prod environments for a Shopify app,
 
-  managing multiple development stores, or configuring per-environment credentials.
 
-  Trigger with phrases like "shopify environments", "shopify staging",
 
-  "shopify dev vs prod", "shopify multi-store", "shopify environment setup".
 
-  '
 allowed-tools: Read, Write, Edit, Bash(shopify:*)
 version: 2.7.0
 license: MIT

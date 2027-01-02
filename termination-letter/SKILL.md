@@ -1,8 +1,6 @@
 ---
 name: termination-letter
-description: |
-  Write termination letters with documentation.
-  TRIGGERS - Use when user needs help with termination-letter related tasks.
+description: Write termination letters with documentation. TRIGGERS - Use when user needs help with termination-letter related tasks.
 category: HR & People
 version: 1.0
 ---

@@ -1,10 +1,6 @@
 ---
 name: submittal-review
-description: >
-  Expert PE review of a submittal (shop drawings, product data, samples,
-  equipment brochures) against specs, drawings, code questions and trade
-  coordination. Produces findings with both sources, trade routing and a
-  completeness gate. Triggers: 'review submittal', 'review shop drawings'.
+description: "Expert PE review of a submittal (shop drawings, product data, samples, equipment brochures) against specs, drawings, code questions and trade coordination. Produces findings with both sources, trade routing and a completeness gate. Triggers: 'review submittal', 'review shop drawings'."
 argument-hint: "<submittal.pdf> [--section \"12 35 53\"] [--resubmittal-of <review_id>]"
 disable-model-invocation: true
 ---

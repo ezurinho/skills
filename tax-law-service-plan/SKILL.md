@@ -1,8 +1,6 @@
 ---
 name: tax-law-service-plan
-description: |
-  Design a realistic, measurable service plan for individuals, businesses and charities with tax questions as a tax solicitor.
-  TRIGGERS - Use when a tax solicitor needs a service plan design for individuals, businesses and charities with tax questions in a law firm and tax tribunals.
+description: Design a realistic, measurable service plan for individuals, businesses and charities with tax questions as a tax solicitor. TRIGGERS - Use when a tax solicitor needs a service plan design for individuals, businesses and charities with tax questions in a law firm and tax tribunals.
 category: Tax Law
 license: MIT
 version: 1.0

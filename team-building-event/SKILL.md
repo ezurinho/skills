@@ -1,8 +1,6 @@
 ---
 name: team-building-event
-description: |
-  Plan team building events.
-  TRIGGERS - Use when user needs help with team-building-event related tasks.
+description: Plan team building events. TRIGGERS - Use when user needs help with team-building-event related tasks.
 category: Event Management
 version: 1.0
 ---

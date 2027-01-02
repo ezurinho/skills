@@ -1,19 +1,7 @@
 ---
 name: thesis-tracker
-description: |
-  Keeps every Indian stock or F&O trade idea as a written, falsifiable thesis in one JSON file the
-  trader owns, and walks it through an enforced lifecycle (idea, watching, entry-ready, active,
-  closed, or invalidated / expired) with a dated history. Flags reviews due, kill levels hit from a
-  price file, results and expiry dates ahead, and delivery holdings about to turn long-term (STCG
-  20% to LTCG 12.5%). Closing reviews split outcome from process (right/wrong thesis x good/bad
-  result), stats by source skill and setup, export to the trading-discipline journal. thesis.py,
-  stdlib only, offline.
+description: "Keeps every Indian stock or F&O trade idea as a written, falsifiable thesis in one JSON file the trader owns, and walks it through an enforced lifecycle (idea, watching, entry-ready, active, closed, or invalidated / expired) with a dated history. Flags reviews due, kill levels hit from a price file, results and expiry dates ahead, and delivery holdings about to turn long-term (STCG 20% to LTCG 12.5%). Closing reviews split outcome from process (right/wrong thesis x good/bad result), stats by source skill and setup, export to the trading-discipline journal. thesis.py, stdlib only, offline. Use when the user asks: \"track this idea\", \"add TCS to my watchlist with a reason\", \"what are my open theses\", \"anything due today\", \"did my stop or kill level get hit\", \"is my thesis still valid\", \"close the trade and review it\", \"was I right or just lucky\", \"which source of ideas actually works\", \"write a hypothesis I can test\", or at the start of any session where earlier trade ideas exist."
 
-  Use when the user asks: "track this idea", "add TCS to my watchlist with a reason", "what are my
-  open theses", "anything due today", "did my stop or kill level get hit", "is my thesis still
-  valid", "close the trade and review it", "was I right or just lucky", "which source of ideas
-  actually works", "write a hypothesis I can test", or at the start of any session where earlier
-  trade ideas exist.
 ---
 
 # Thesis Tracker

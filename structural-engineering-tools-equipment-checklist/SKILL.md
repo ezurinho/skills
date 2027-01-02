@@ -1,8 +1,6 @@
 ---
 name: structural-engineering-tools-equipment-checklist
-description: |
-  Select, check and maintain the tools and equipment a structural engineer relies on.
-  TRIGGERS - Use when a structural engineer needs a tools & equipment checklist for architects, builders and building owners in design offices and construction sites.
+description: Select, check and maintain the tools and equipment a structural engineer relies on. TRIGGERS - Use when a structural engineer needs a tools & equipment checklist for architects, builders and building owners in design offices and construction sites.
 category: Structural Engineering
 license: MIT
 version: 1.0

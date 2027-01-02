@@ -1,8 +1,6 @@
 ---
 name: trauma-informed-care
-description: |
-  Design trauma-informed care programs.
-  TRIGGERS - Use when user needs help with trauma-informed-care related tasks.
+description: Design trauma-informed care programs. TRIGGERS - Use when user needs help with trauma-informed-care related tasks.
 category: Healthcare
 version: 1.0
 ---

@@ -1,15 +1,6 @@
 ---
 name: supabase-advanced-troubleshooting
-description: |
-  Deep Supabase diagnostics: pg_stat_statements for slow queries, lock debugging
-  with pg_locks, connection leak detection, RLS policy conflicts, Edge Function
-  cold starts, and Realtime connection drop analysis.
-  Use when standard troubleshooting fails, when investigating performance
-  regressions, when debugging race conditions, or when building evidence for a
-  Supabase support escalation.
-  Trigger with "supabase deep debug", "supabase slow query", "supabase lock
-  contention", "supabase connection leak", "supabase RLS conflict", "supabase
-  cold start".
+description: "Deep Supabase diagnostics: pg_stat_statements for slow queries, lock debugging with pg_locks, connection leak detection, RLS policy conflicts, Edge Function cold starts, and Realtime connection drop analysis. Use when standard troubleshooting fails, when investigating performance regressions, when debugging race conditions, or when building evidence for a Supabase support escalation. Trigger with \"supabase deep debug\", \"supabase slow query\", \"supabase lock contention\", \"supabase connection leak\", \"supabase RLS conflict\", \"supabase cold start\"."
 allowed-tools: Read, Grep, Bash(npx supabase:*), Bash(supabase:*), Bash(curl:*), Bash(psql:*)
 version: 1.57.0
 license: MIT

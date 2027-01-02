@@ -1,5 +1,5 @@
 ---
-name: creative-writing-coach
+name: ssd2_novel_phrasing
 description: Helps users with creative writing and storytelling
 triggers:
   - "help me write"

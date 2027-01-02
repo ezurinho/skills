@@ -1,10 +1,6 @@
 ---
 name: unity-level-design
-description: >
-  Unity level design-to-code translation. Trigger & event architecture, encounter design
-  contracts, checkpoint & respawn, cinematic & scripted sequences, environmental storytelling
-  hooks, level streaming & loading seams. DESIGN INTENT format: INTENT/WRONG/RIGHT/SCAFFOLD/
-  DESIGN HOOK. Based on Unity 6.3 LTS.
+description: "Unity level design-to-code translation. Trigger & event architecture, encounter design contracts, checkpoint & respawn, cinematic & scripted sequences, environmental storytelling hooks, level streaming & loading seams. DESIGN INTENT format: INTENT/WRONG/RIGHT/SCAFFOLD/ DESIGN HOOK. Based on Unity 6.3 LTS."
 globs:
   - "**/*.cs"
   - "**/*.unity"

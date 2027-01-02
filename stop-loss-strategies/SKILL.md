@@ -1,14 +1,7 @@
 ---
 name: stop-loss-strategies
-description: |
-  Initial stop-loss placement and execution for NSE/BSE stocks and F&O: structure, ATR, S/R and
-  moving-average stops with buffers, plus Indian execution realities — SL vs SL-M vs GTT, DAY validity
-  of stop orders, gap and circuit risk, closing-basis stops on a 30-minute VWAP close, stop-hunting
-  around round numbers and OI strikes, and option premium vs underlying stops.
+description: "Initial stop-loss placement and execution for NSE/BSE stocks and F&O: structure, ATR, S/R and moving-average stops with buffers, plus Indian execution realities — SL vs SL-M vs GTT, DAY validity of stop orders, gap and circuit risk, closing-basis stops on a 30-minute VWAP close, stop-hunting around round numbers and OI strikes, and option premium vs underlying stops. Use when the user asks: \"where should I put my stop-loss\", \"stop for X\", \"how do I protect this trade\", \"GTT or SL order\", \"my stop didn't trigger / got skipped\", \"stop on my option\", or anything about initial stop placement for Indian equity or F&O trades."
 
-  Use when the user asks: "where should I put my stop-loss", "stop for X", "how do I protect this
-  trade", "GTT or SL order", "my stop didn't trigger / got skipped", "stop on my option", or anything
-  about initial stop placement for Indian equity or F&O trades.
 ---
 
 # Stop-Loss Strategies

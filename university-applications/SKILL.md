@@ -1,10 +1,6 @@
 ---
-name: hk-university-admissions
-description: >
-  采集香港所有大学（含公立及私立共22所院校）的官方硕士项目招生信息，
-  包括学费、申请时间、截止日期、英语要求、项目详情及官方链接，
-  并输出为 Excel、Word、PDF、HTML 和 Markdown 五种格式。
-  仅使用大学官方数据源，严禁任何第三方信息。
+name: university-applications
+description: 采集香港所有大学（含公立及私立共22所院校）的官方硕士项目招生信息， 包括学费、申请时间、截止日期、英语要求、项目详情及官方链接， 并输出为 Excel、Word、PDF、HTML 和 Markdown 五种格式。 仅使用大学官方数据源，严禁任何第三方信息。
 version: 1.0.0
 type: prompt-based
 implementation: pure-markdown

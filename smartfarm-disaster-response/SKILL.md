@@ -1,13 +1,6 @@
 ---
 name: smartfarm-disaster-response
-description: >
-  FarmGuard 스마트팜 기상재해 대응 파이프라인을 구현할 때 사용하는 스킬.
-  Use when implementing disaster classification, Farm Profile actuator/sensor
-  filtering, KMA weather API (위경도→격자 변환), internal sensor alarm,
-  LLM-as-Judge evaluation, edge-case test dataset, or Streamlit UI assembly.
-  Triggers on: 한파, 폭염, 강풍, 대설, 재해 대응, 기상재해, 기상 알람, 알람 구현,
-  Farm Profile, 장비 필터링, 구동기, 센서, 온습도, KMA API, 기상청 API, 점좌표,
-  LLM-as-Judge, 정량 평가, edge case, FarmGuard, 스마트팜, 파이프라인 구현.
+description: "FarmGuard 스마트팜 기상재해 대응 파이프라인을 구현할 때 사용하는 스킬. Use when implementing disaster classification, Farm Profile actuator/sensor filtering, KMA weather API (위경도→격자 변환), internal sensor alarm, LLM-as-Judge evaluation, edge-case test dataset, or Streamlit UI assembly. Triggers on: 한파, 폭염, 강풍, 대설, 재해 대응, 기상재해, 기상 알람, 알람 구현, Farm Profile, 장비 필터링, 구동기, 센서, 온습도, KMA API, 기상청 API, 점좌표, LLM-as-Judge, 정량 평가, edge case, FarmGuard, 스마트팜, 파이프라인 구현."
 allowed-tools: Read, Write, Bash
 ---
 

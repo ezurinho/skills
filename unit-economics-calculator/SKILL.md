@@ -1,8 +1,6 @@
 ---
 name: unit-economics-calculator
-description: |
-  Calculate unit economics for businesses.
-  TRIGGERS - Use when user needs help with unit-economics-calculator related tasks.
+description: Calculate unit economics for businesses. TRIGGERS - Use when user needs help with unit-economics-calculator related tasks.
 category: Finance
 version: 1.0
 ---

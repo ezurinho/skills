@@ -1,8 +1,6 @@
 ---
 name: static-site-generator
-description: |
-  Set up static site generators.
-  TRIGGERS - Use when user needs help with static-site-generator related tasks.
+description: Set up static site generators. TRIGGERS - Use when user needs help with static-site-generator related tasks.
 category: Development
 version: 1.0
 ---

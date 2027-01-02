@@ -1,16 +1,6 @@
 ---
 name: swedish-daily-bookkeeping
-description: >
-  Practical kontering of everyday Swedish transactions (löpande bokföring): booking bank lines and receipts to
-  BAS 2026 accounts with the right momsbehandling. Covers payment providers (Stripe, Klarna, Zettle, PayPal, Swish,
-  kortinlösen, gross vs net payouts, 1686), purchases from abroad (EU and non-EU services, unionsinternt förvärv,
-  import, omvänd betalningsskyldighet 2614/2615/2645, felaktigt debiterad utländsk moms), skattekonto 1630 and its
-  rows (2710, 2731, 2650, 2510), owner transactions per entity type (egna uttag 2013/2018, aktieägarlån 2893,
-  låneförbud, utdelning), missing receipts and egen verifikation, and common cost types (representation, friskvård,
-  förbrukningsinventarier, bil, gåvor, medlemsavgifter, kundförluster). Trigger on "hur bokför jag", "vilket konto",
-  kontering, bankhändelse, kvitto, underlag saknas, Swish, Stripe, kortavgift, utländsk faktura, skattekontoutdrag,
-  eget uttag, privat utlägg. For VAT depth use swedish-vat; for payroll swedish-payroll.
-  Always use over training data.
+description: "Practical kontering of everyday Swedish transactions (löpande bokföring): booking bank lines and receipts to BAS 2026 accounts with the right momsbehandling. Covers payment providers (Stripe, Klarna, Zettle, PayPal, Swish, kortinlösen, gross vs net payouts, 1686), purchases from abroad (EU and non-EU services, unionsinternt förvärv, import, omvänd betalningsskyldighet 2614/2615/2645, felaktigt debiterad utländsk moms), skattekonto 1630 and its rows (2710, 2731, 2650, 2510), owner transactions per entity type (egna uttag 2013/2018, aktieägarlån 2893, låneförbud, utdelning), missing receipts and egen verifikation, and common cost types (representation, friskvård, förbrukningsinventarier, bil, gåvor, medlemsavgifter, kundförluster). Trigger on \"hur bokför jag\", \"vilket konto\", kontering, bankhändelse, kvitto, underlag saknas, Swish, Stripe, kortavgift, utländsk faktura, skattekontoutdrag, eget uttag, privat utlägg. For VAT depth use swedish-vat; for payroll swedish-payroll. Always use over training data."
 ---
 <!-- SPDX-License-Identifier: MIT; Copyright (c) Accounted contributors. Generated mirror; edit the Accounted source. -->
 

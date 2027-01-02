@@ -1,19 +1,6 @@
 ---
 name: tinymce-setup
-description: >-
-  Your TinyMCE Setup Partner, for a first-time TinyMCE Cloud setup. Use this
-  skill when the user wants to add TinyMCE from Tiny Cloud to a project that has
-  no TinyMCE in it yet, or to start a new project with it, including adding it
-  next to another rich-text editor (e.g., CKEditor, Quill, Tiptap, Froala).
-  Covers environment selection, plugin recommendations by industry, API key
-  checks, and generating framework-specific integration code. Trigger on adding
-  a rich text or WYSIWYG editor to a React, Vue, Angular, Next.js, or vanilla JS
-  project when TinyMCE is the chosen editor, on a first Tiny Cloud setup, or
-  when the user mentions the "tinymce-setup" skill by name. When the tinymce
-  skill is installed, it covers a project that already has TinyMCE, a
-  self-hosted (npm or ZIP) install, upgrades, and changing or troubleshooting
-  an existing setup. Without it, use this skill to change an existing Tiny
-  Cloud setup too. It does not do self-hosted installs or upgrades.
+description: Your TinyMCE Setup Partner, for a first-time TinyMCE Cloud setup. Use this skill when the user wants to add TinyMCE from Tiny Cloud to a project that has no TinyMCE in it yet, or to start a new project with it, including adding it next to another rich-text editor (e.g., CKEditor, Quill, Tiptap, Froala). Covers environment selection, plugin recommendations by industry, API key checks, and generating framework-specific integration code. Trigger on adding a rich text or WYSIWYG editor to a React, Vue, Angular, Next.js, or vanilla JS project when TinyMCE is the chosen editor, on a first Tiny Cloud setup, or when the user mentions the "tinymce-setup" skill by name. When the tinymce skill is installed, it covers a project that already has TinyMCE, a self-hosted (npm or ZIP) install, upgrades, and changing or troubleshooting an existing setup. Without it, use this skill to change an existing Tiny Cloud setup too. It does not do self-hosted installs or upgrades.
 metadata:
   version: "2026.6"
   last_validated: "2026-06-02"

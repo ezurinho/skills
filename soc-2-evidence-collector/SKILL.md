@@ -1,5 +1,5 @@
 ---
-name: SEC-069-soc-2-evidence-collector
+name: soc-2-evidence-collector
 description: "Generated Conversational skill for Cybersecurity. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

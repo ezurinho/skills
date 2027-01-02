@@ -1,14 +1,7 @@
 ---
 name: trading-costs
-description: |
-  Exact trading charges for Indian equity and F&O trades on NSE/BSE: brokerage (Zerodha, Groww,
-  Angel One, Upstox, Dhan or custom), STT, exchange transaction charges, SEBI fee, stamp duty, GST,
-  DP charges and MTF interest, plus breakeven price and cost-as-%-of-profit. Includes a calculator
-  script with current (Oct 2026) rates, including the 1 Apr 2026 F&O STT hike.
+description: "Exact trading charges for Indian equity and F&O trades on NSE/BSE: brokerage (Zerodha, Groww, Angel One, Upstox, Dhan or custom), STT, exchange transaction charges, SEBI fee, stamp duty, GST, DP charges and MTF interest, plus breakeven price and cost-as-%-of-profit. Includes a calculator script with current (Oct 2026) rates, including the 1 Apr 2026 F&O STT hike. Use when the user asks \"what are my charges\", \"brokerage for this trade\", \"breakeven price\", \"which broker is cheapest\", \"how much does STT cost\", \"is scalping worth it after charges\", \"MTF interest\", or when another skill needs cost-adjusted R:R or P&L."
 
-  Use when the user asks "what are my charges", "brokerage for this trade", "breakeven price", "which
-  broker is cheapest", "how much does STT cost", "is scalping worth it after charges", "MTF interest",
-  or when another skill needs cost-adjusted R:R or P&L.
 ---
 
 # Trading Costs (India)

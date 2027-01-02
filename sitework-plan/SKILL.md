@@ -1,8 +1,6 @@
 ---
 name: sitework-plan
-description: |
-  Design sitework plans.
-  TRIGGERS - Use when user needs help with sitework-plan related tasks.
+description: Design sitework plans. TRIGGERS - Use when user needs help with sitework-plan related tasks.
 category: Construction
 version: 1.0
 ---

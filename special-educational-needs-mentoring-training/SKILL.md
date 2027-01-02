@@ -1,8 +1,6 @@
 ---
 name: special-educational-needs-mentoring-training
-description: |
-  Train and mentor junior colleagues toward competent, safe SEN coordinator and specialist teacher practice.
-  TRIGGERS - Use when a SEN coordinator and specialist teacher needs a mentoring & training junior staff for children and young people with special educational needs, and their families in mainstream and specialist school settings.
+description: Train and mentor junior colleagues toward competent, safe SEN coordinator and specialist teacher practice. TRIGGERS - Use when a SEN coordinator and specialist teacher needs a mentoring & training junior staff for children and young people with special educational needs, and their families in mainstream and specialist school settings.
 category: Special Educational Needs
 license: MIT
 version: 1.0

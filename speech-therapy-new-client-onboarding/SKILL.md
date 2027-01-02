@@ -1,8 +1,6 @@
 ---
 name: speech-therapy-new-client-onboarding
-description: |
-  Onboard children and adults with communication or swallowing difficulties smoothly into a speech and language therapist's service in clinics, schools, hospital wards and homes.
-  TRIGGERS - Use when a speech and language therapist needs a new client onboarding pack for children and adults with communication or swallowing difficulties in clinics, schools, hospital wards and homes.
+description: Onboard children and adults with communication or swallowing difficulties smoothly into a speech and language therapist's service in clinics, schools, hospital wards and homes. TRIGGERS - Use when a speech and language therapist needs a new client onboarding pack for children and adults with communication or swallowing difficulties in clinics, schools, hospital wards and homes.
 category: Speech & Language Therapy
 license: MIT
 version: 1.0

@@ -1,8 +1,6 @@
 ---
 name: sports-coaching-new-client-onboarding
-description: |
-  Onboard athletes and teams from grassroots to elite smoothly into a sports coach's service in clubs, schools and performance centres.
-  TRIGGERS - Use when a sports coach needs a new client onboarding pack for athletes and teams from grassroots to elite in clubs, schools and performance centres.
+description: Onboard athletes and teams from grassroots to elite smoothly into a sports coach's service in clubs, schools and performance centres. TRIGGERS - Use when a sports coach needs a new client onboarding pack for athletes and teams from grassroots to elite in clubs, schools and performance centres.
 category: Sports Coaching
 license: MIT
 version: 1.0

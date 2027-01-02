@@ -1,8 +1,6 @@
 ---
 name: twitter-content-strategy
-description: |
-  Design Twitter/X content strategies.
-  TRIGGERS - Use when user needs help with twitter-content-strategy related tasks.
+description: Design Twitter/X content strategies. TRIGGERS - Use when user needs help with twitter-content-strategy related tasks.
 category: Content Creation
 version: 1.0
 ---

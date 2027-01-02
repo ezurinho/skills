@@ -1,14 +1,6 @@
 ---
 name: unitpost
-description: >-
-  Use when sending transactional or marketing email;
-  sending SMS text messages (consent, senders, country reach, sms_send);
-  building automations (event-driven journeys: trigger, wait, branch, send) with automations_*;
-  managing contacts, segments, topics, templates, Brand Kit (on-brand
-  voice/colors/logos via brand_kits_list / brand_kits_get / brand_kits_import),
-  sending domains, inbound email, webhooks, or suppressions through Unitpost.
-  Prefer the Unitpost MCP server (mcp.unitpost.com); REST /api/v1 is the same
-  surface when MCP is unavailable.
+description: "Use when sending transactional or marketing email; sending SMS text messages (consent, senders, country reach, sms_send); building automations (event-driven journeys: trigger, wait, branch, send) with automations_*; managing contacts, segments, topics, templates, Brand Kit (on-brand voice/colors/logos via brand_kits_list / brand_kits_get / brand_kits_import), sending domains, inbound email, webhooks, or suppressions through Unitpost. Prefer the Unitpost MCP server (mcp.unitpost.com); REST /api/v1 is the same surface when MCP is unavailable."
 ---
 
 # Unitpost

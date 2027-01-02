@@ -1,11 +1,6 @@
 ---
 name: test-plan-generator
-description: >-
-  Turn a JIRA ticket into a review-ready test plan. Use when a tester or QA lead
-  says "write a test plan for JIRA-1234", "plan testing for this story", "what
-  should we test here", or pastes an acceptance-criteria / user-story ticket.
-  Fetches the ticket, analyzes it for gaps and ambiguities, fills the standard
-  test-plan template, and stops for human review before anything is treated as final.
+description: Turn a JIRA ticket into a review-ready test plan. Use when a tester or QA lead says "write a test plan for JIRA-1234", "plan testing for this story", "what should we test here", or pastes an acceptance-criteria / user-story ticket. Fetches the ticket, analyzes it for gaps and ambiguities, fills the standard test-plan template, and stops for human review before anything is treated as final.
 license: MIT
 metadata:
   author: TheTestingAcademy

@@ -1,5 +1,5 @@
 ---
-name: storyboard-director
+name: storyboard-scene-pipeline-skill
 description: "Run a prompt-controlled story-to-storyboard workflow: ingest a story idea and optional character/scene references, prepare an approved shot package, generate and register per-shot line art, collect user review in one HTML board, and deliver one ordered aggregate video prompt. Use for complete storyboard runs or for coordinating the included stage skills. Finished colored frames are optional and only run when explicitly requested."
 ---
 

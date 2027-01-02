@@ -1,16 +1,6 @@
 ---
 name: tyoperusteiset-oleskeluluvat
-description: >
-  Työperusteiset oleskeluluvat Suomessa (ulkomaalaislaki 301/2004).
-  Käytä tätä skilliä, kun työnantaja rekrytoi ulkomaalaisen työntekijän
-  EU/ETA-alueen ulkopuolelta tai työntekijälle haetaan lupaa: lupatyypin
-  valinta (työntekijän oleskelulupa, erityisasiantuntija, EU:n sininen
-  kortti, kasvuyrittäjä, kausityö), hakemuksen ja liitteiden jäsennys,
-  jatkolupa, työnteko-oikeuden laajuus tai kielteiseen päätökseen
-  vastaaminen. Triggeröi sanoista: työlupa, oleskelulupa, työntekijän
-  oleskelulupa, erityisasiantuntija, sininen kortti, specialist,
-  saatavuusharkinta, osapäätös, jatkolupa, työnteko-oikeus, Migri,
-  EnterFinland, kansainvälinen rekrytointi.
+description: "Työperusteiset oleskeluluvat Suomessa (ulkomaalaislaki 301/2004). Käytä tätä skilliä, kun työnantaja rekrytoi ulkomaalaisen työntekijän EU/ETA-alueen ulkopuolelta tai työntekijälle haetaan lupaa: lupatyypin valinta (työntekijän oleskelulupa, erityisasiantuntija, EU:n sininen kortti, kasvuyrittäjä, kausityö), hakemuksen ja liitteiden jäsennys, jatkolupa, työnteko-oikeuden laajuus tai kielteiseen päätökseen vastaaminen. Triggeröi sanoista: työlupa, oleskelulupa, työntekijän oleskelulupa, erityisasiantuntija, sininen kortti, specialist, saatavuusharkinta, osapäätös, jatkolupa, työnteko-oikeus, Migri, EnterFinland, kansainvälinen rekrytointi."
 ---
 
 # Työperusteiset oleskeluluvat — lupatyyppi, hakemus ja jatkuvuus

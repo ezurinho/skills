@@ -1,8 +1,6 @@
 ---
 name: three-statement-model
-description: |
-  Build linked income statement, balance sheet, and cash flow models.
-  TRIGGERS - Use when user needs help with three-statement-model related tasks.
+description: Build linked income statement, balance sheet, and cash flow models. TRIGGERS - Use when user needs help with three-statement-model related tasks.
 category: Finance
 version: 1.0
 ---

@@ -1,8 +1,6 @@
 ---
 name: tour-guiding-referral-coordination
-description: |
-  Refer tourists and tour operators onward and coordinate with other professionals and services.
-  TRIGGERS - Use when a tour guide needs a referral & coordination for tourists and tour operators in tourist sites, cities and attractions.
+description: Refer tourists and tour operators onward and coordinate with other professionals and services. TRIGGERS - Use when a tour guide needs a referral & coordination for tourists and tour operators in tourist sites, cities and attractions.
 category: Tour Guiding
 license: MIT
 version: 1.0

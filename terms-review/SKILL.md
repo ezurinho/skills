@@ -1,10 +1,6 @@
 ---
 name: terms-review
-description: >
-  RU-unique. Review Условий использования (Terms of Service) / EULA / Public
-  Offer для consumer products. РФ specifics: публичная оферта (ст.437 ГК),
-  consumer-friendly clauses (ЗЗПП ст.16 — недействительность ущемляющих),
-  152-ФЗ ПДн, ст.426 публичный договор обязательные условия.
+description: "RU-unique. Review Условий использования (Terms of Service) / EULA / Public Offer для consumer products. РФ specifics: публичная оферта (ст.437 ГК), consumer-friendly clauses (ЗЗПП ст.16 — недействительность ущемляющих), 152-ФЗ ПДн, ст.426 публичный договор обязательные условия."
 argument-hint: "[path к draft Terms]"
 user_invocable: true
 ported_at: 2026-05-20

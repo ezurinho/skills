@@ -1,8 +1,6 @@
 ---
-name: doris-debug-tablet
-description: >
-  Use for Doris tablet/replica health, version skew, clone backlog, disk balance,
-  and tablet repair. Commands: SHOW PROC tablet_health, SHOW TABLET, ADMIN REPAIR.
+name: tablet
+description: "Use for Doris tablet/replica health, version skew, clone backlog, disk balance, and tablet repair. Commands: SHOW PROC tablet_health, SHOW TABLET, ADMIN REPAIR."
 version: 0.2.0
 category: tablet
 ---

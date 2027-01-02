@@ -1,8 +1,6 @@
 ---
 name: supply-chain-risk-assessment
-description: |
-  Assess supply chain risks.
-  TRIGGERS - Use when user needs help with supply-chain-risk-assessment related tasks.
+description: Assess supply chain risks. TRIGGERS - Use when user needs help with supply-chain-risk-assessment related tasks.
 category: Supply Chain
 version: 1.0
 ---

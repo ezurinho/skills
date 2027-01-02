@@ -1,8 +1,6 @@
 ---
 name: sustainable-fashion-guide
-description: |
-  Guide sustainable fashion practices and materials.
-  TRIGGERS - Use when user needs help with sustainable-fashion-guide related tasks.
+description: Guide sustainable fashion practices and materials. TRIGGERS - Use when user needs help with sustainable-fashion-guide related tasks.
 category: Fashion
 version: 1.0
 ---

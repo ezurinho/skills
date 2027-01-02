@@ -1,8 +1,6 @@
 ---
 name: tax-advisory-feedback-complaints
-description: |
-  Collect feedback from individuals and businesses planning their tax affairs and handle complaints fairly and visibly.
-  TRIGGERS - Use when a tax adviser needs a feedback & complaints handling for individuals and businesses planning their tax affairs in an accountancy or advisory firm.
+description: Collect feedback from individuals and businesses planning their tax affairs and handle complaints fairly and visibly. TRIGGERS - Use when a tax adviser needs a feedback & complaints handling for individuals and businesses planning their tax affairs in an accountancy or advisory firm.
 category: Tax Advisory
 license: MIT
 version: 1.0

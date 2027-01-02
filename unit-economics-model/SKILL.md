@@ -1,8 +1,6 @@
 ---
 name: unit-economics-model
-description: |
-  Build unit economics models with LTV/CAC.
-  TRIGGERS - Use when user needs help with unit-economics-model related tasks.
+description: Build unit economics models with LTV/CAC. TRIGGERS - Use when user needs help with unit-economics-model related tasks.
 category: Finance
 version: 1.0
 ---

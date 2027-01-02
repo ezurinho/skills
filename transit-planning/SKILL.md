@@ -1,8 +1,6 @@
 ---
 name: transit-planning
-description: |
-  Plan public transit systems.
-  TRIGGERS - Use when user needs help with transit-planning related tasks.
+description: Plan public transit systems. TRIGGERS - Use when user needs help with transit-planning related tasks.
 category: Transportation
 version: 1.0
 ---

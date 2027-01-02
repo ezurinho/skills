@@ -1,7 +1,6 @@
 ---
 name: taskade-core-workflow-b
-description: >-
-  Create and prompt Taskade AI agents, manage their knowledge, run and inspect automations, and edit Taskade Genesis apps through the API and the hosted Taskade MCP server. Use when automating agents or workflow automation in Taskade. Trigger with "Taskade AI agent", "run a Taskade automation", or "Taskade Genesis app".
+description: Create and prompt Taskade AI agents, manage their knowledge, run and inspect automations, and edit Taskade Genesis apps through the API and the hosted Taskade MCP server. Use when automating agents or workflow automation in Taskade. Trigger with "Taskade AI agent", "run a Taskade automation", or "Taskade Genesis app".
 argument-hint: "[workspace-id] [agent|automation|app] [plan|apply]"
 allowed-tools: Read, Glob, Grep, Write, Edit
 version: 1.0.0

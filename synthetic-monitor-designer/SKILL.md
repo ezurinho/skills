@@ -1,5 +1,5 @@
 ---
-name: DEV-076-synthetic-monitor-designer
+name: synthetic-monitor-designer
 description: "Generated Generative skill for DevOps. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

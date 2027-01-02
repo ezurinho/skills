@@ -1,8 +1,6 @@
 ---
 name: support-tier-structure
-description: |
-  Design support tier structures.
-  TRIGGERS - Use when user needs help with support-tier-structure related tasks.
+description: Design support tier structures. TRIGGERS - Use when user needs help with support-tier-structure related tasks.
 category: Operations
 version: 1.0
 ---

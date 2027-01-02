@@ -1,10 +1,6 @@
 ---
 name: tao-analyze-gaps-od-map
-description: >-
-  Run TAO Data Services object-detection gap analysis from ground-truth and inference annotations.
-  Use when an object detection workflow needs to identify weak images by comparing model predictions
-  against ground truth using per-class recall, precision, and AP50 thresholds.
-  Use when the user asks to "analyze OD gaps", "find weak OD images", or "run mAP gap analysis".
+description: Run TAO Data Services object-detection gap analysis from ground-truth and inference annotations. Use when an object detection workflow needs to identify weak images by comparing model predictions against ground truth using per-class recall, precision, and AP50 thresholds. Use when the user asks to "analyze OD gaps", "find weak OD images", or "run mAP gap analysis".
 license: Apache-2.0 AND CC-BY-4.0
 compatibility: Requires docker, nvidia-container-toolkit, and the TAO data-services container pinned in versions.yaml.
 metadata:

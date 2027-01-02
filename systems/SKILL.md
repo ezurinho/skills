@@ -1,5 +1,5 @@
 ---
-name: ai-council-systems
+name: systems
 description: Systems lens for ai-council—traces dependencies, feedback loops, bottlenecks, and long-term drift. Use as part of @ai-council or when choices interact with complex workflows or infrastructure.
 disable-model-invocation: true
 ---

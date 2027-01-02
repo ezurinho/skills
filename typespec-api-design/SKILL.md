@@ -1,12 +1,6 @@
 ---
 name: typespec-api-design
-description: >-
-  Design new API-first, contract-first contracts with TypeSpec, OpenAPI/swagger
-  output, Azure data-plane and ARM patterns, versioning, pagination, LROs, CI
-  validation, and agent-ready API boundaries. WHEN: create API spec, API-first
-  design, contract-first, scaffold TypeSpec project, generate OpenAPI or swagger,
-  define REST contract, add API versioning, define LRO, migrate OpenAPI to
-  TypeSpec, Azure API review, SpecKit API.
+description: "Design new API-first, contract-first contracts with TypeSpec, OpenAPI/swagger output, Azure data-plane and ARM patterns, versioning, pagination, LROs, CI validation, and agent-ready API boundaries. WHEN: create API spec, API-first design, contract-first, scaffold TypeSpec project, generate OpenAPI or swagger, define REST contract, add API versioning, define LRO, migrate OpenAPI to TypeSpec, Azure API review, SpecKit API."
 license: MIT
 metadata:
   last_verified: "2026-08-26"

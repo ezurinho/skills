@@ -1,8 +1,6 @@
 ---
 name: sustainability-governance
-description: |
-  Design sustainability governance.
-  TRIGGERS - Use when user needs help with sustainability-governance related tasks.
+description: Design sustainability governance. TRIGGERS - Use when user needs help with sustainability-governance related tasks.
 category: Sustainability
 version: 1.0
 ---

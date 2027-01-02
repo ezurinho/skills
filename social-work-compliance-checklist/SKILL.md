@@ -1,8 +1,6 @@
 ---
 name: social-work-compliance-checklist
-description: |
-  Check work in local authority offices, homes and community settings against the laws, standards and codes that govern a social worker.
-  TRIGGERS - Use when a social worker needs a compliance & standards checklist for children, adults and families needing support in local authority offices, homes and community settings.
+description: Check work in local authority offices, homes and community settings against the laws, standards and codes that govern a social worker. TRIGGERS - Use when a social worker needs a compliance & standards checklist for children, adults and families needing support in local authority offices, homes and community settings.
 category: Social Work
 license: MIT
 version: 1.0

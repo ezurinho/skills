@@ -1,13 +1,9 @@
 ---
 name: tx-title-analysis
-description: |
-  Texas title examination for residential and commercial real estate. Analyzes commitments, recorded instruments, surveys, HOA docs, and searches. Outputs DRAFT title opinion letters, requirements checklists, and exception cures for attorney review.
+description: "Texas title examination for residential and commercial real estate. Analyzes commitments, recorded instruments, surveys, HOA docs, and searches. Outputs DRAFT title opinion letters, requirements checklists, and exception cures for attorney review. TRIGGERS: Title commitment uploads, title report analysis, Schedule B exceptions, title opinion requests, Texas homestead/community property/mineral questions, clearing title for closing, title insurance documents. Use this skill whenever someone uploads a title commitment PDF, asks about Schedule B exceptions, wants a title opinion drafted, asks about Texas homestead or community property rules, needs help clearing title for a closing, or asks questions like \"what does exception #3 mean?\" or \"I just got a commitment from [title company], can you look at it?\" or \"review this title package.\" Also trigger on any mention of Texas title insurance forms (T-1, T-7, T-19, T-47), lender endorsements, or clearing title requirements. COVERS: Residential, commercial, minerals/royalties, TX title forms (T-1, T-7, T-19), lender endorsements."
 
-  TRIGGERS: Title commitment uploads, title report analysis, Schedule B exceptions, title opinion requests, Texas homestead/community property/mineral questions, clearing title for closing, title insurance documents.
 
-  Use this skill whenever someone uploads a title commitment PDF, asks about Schedule B exceptions, wants a title opinion drafted, asks about Texas homestead or community property rules, needs help clearing title for a closing, or asks questions like "what does exception #3 mean?" or "I just got a commitment from [title company], can you look at it?" or "review this title package." Also trigger on any mention of Texas title insurance forms (T-1, T-7, T-19, T-47), lender endorsements, or clearing title requirements.
 
-  COVERS: Residential, commercial, minerals/royalties, TX title forms (T-1, T-7, T-19), lender endorsements.
 ---
 
 # Texas Title Analysis Skill

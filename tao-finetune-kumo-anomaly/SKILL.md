@@ -1,13 +1,6 @@
 ---
 name: tao-finetune-kumo-anomaly
-description: >-
-  Kumo-Anomaly — diffusion-based anomaly detection and fine-tuning
-  for multivariate time series. Use when the user asks to "fine-tune Kumo-Anomaly",
-  "run Kumo-Anomaly inference", "detect anomalies with diffusion", "time series
-  anomaly detection", "finetune Kumo-Anomaly", "use perform_anomaly_analysis_with_diffusion",
-  "automl Kumo-Anomaly", "hyperparameter search Kumo-Anomaly", "hyperparameter optimization"
-  or mentions "curriculum_medium.yaml", "final_model.pth",
-  "kumo-anomaly", "sdk/anomaly_analysis", or "TSDiffuser_Generic".
+description: Kumo-Anomaly — diffusion-based anomaly detection and fine-tuning for multivariate time series. Use when the user asks to "fine-tune Kumo-Anomaly", "run Kumo-Anomaly inference", "detect anomalies with diffusion", "time series anomaly detection", "finetune Kumo-Anomaly", "use perform_anomaly_analysis_with_diffusion", "automl Kumo-Anomaly", "hyperparameter search Kumo-Anomaly", "hyperparameter optimization" or mentions "curriculum_medium.yaml", "final_model.pth", "kumo-anomaly", "sdk/anomaly_analysis", or "TSDiffuser_Generic".
 license: Apache-2.0 AND CC-BY-4.0
 compatibility: Requires Python 3.12+ and uv. CUDA GPU recommended; CPU-only supported.
 metadata:

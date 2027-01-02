@@ -1,8 +1,6 @@
 ---
 name: special-educational-needs-case-conference-notes
-description: |
-  Prepare for, contribute to and record case conferences and multi-professional meetings.
-  TRIGGERS - Use when a SEN coordinator and specialist teacher needs a case conference & meeting notes for children and young people with special educational needs, and their families in mainstream and specialist school settings.
+description: Prepare for, contribute to and record case conferences and multi-professional meetings. TRIGGERS - Use when a SEN coordinator and specialist teacher needs a case conference & meeting notes for children and young people with special educational needs, and their families in mainstream and specialist school settings.
 category: Special Educational Needs
 license: MIT
 version: 1.0

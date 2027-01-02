@@ -1,8 +1,6 @@
 ---
 name: tiktok-shop-strategy
-description: |
-  Design TikTok Shop strategies.
-  TRIGGERS - Use when user needs help with tiktok-shop-strategy related tasks.
+description: Design TikTok Shop strategies. TRIGGERS - Use when user needs help with tiktok-shop-strategy related tasks.
 category: Ecommerce
 version: 1.0
 ---

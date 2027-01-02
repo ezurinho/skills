@@ -1,5 +1,5 @@
 ---
-name: EDU-075-synchronous-session-planner
+name: synchronous-session-planner
 description: "Generated Transformative skill for Education. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

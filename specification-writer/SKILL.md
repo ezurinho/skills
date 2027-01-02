@@ -1,8 +1,6 @@
 ---
 name: specification-writer
-description: |
-  Write architectural specifications.
-  TRIGGERS - Use when user needs help with specification-writer related tasks.
+description: Write architectural specifications. TRIGGERS - Use when user needs help with specification-writer related tasks.
 category: Architecture
 version: 1.0
 ---

@@ -1,5 +1,5 @@
 ---
-name: drawio-reconstruction
+name: sxy1499894281__drawio-reconstruction-skill
 description: Reconstruct high-fidelity diagrams from one or more reference images into editable Draw.io files, using native Draw.io elements for text and structure, SVG only for simple icons that can match the reference shape and style, and cropped/transparent PNGs for complex or style-specific visuals. Use when the user wants to turn a diagram image, slide image, research figure, architecture diagram, UI screenshot, or folder of images into `.drawio` XML and rendered previews. For each image with icons, use a clean Icon Producer and a different read-only Icon Reviewer before reconstruction continues. Use a Reconstruction Producer and a different read-only Reconstruction Reviewer for the complete exported diagram. For two or more images, create the batch manifest first, then queue per-image jobs within available agent slots. Also supports explicitly requested agent-assisted conversion of current Draw.io files to editable PPTX, either after all reconstruction reviews or as a later standalone request.
 ---
 

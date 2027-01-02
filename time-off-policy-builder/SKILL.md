@@ -1,5 +1,5 @@
 ---
-name: HR-051-time-off-policy-builder
+name: time-off-policy-builder
 description: "Generated Generative skill for Human Resources. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

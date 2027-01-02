@@ -1,13 +1,6 @@
 ---
 name: ssh-remote-pc
-description: >
-  This skill should be used when the user asks Claude to check on, control,
-  or run something on "my PC", "my computer", "my desktop", or a specific
-  home/personal machine over SSH -- for example "check my PC's CPU usage",
-  "is my computer still on", "restart the Plex service on my PC", "run this
-  command on my desktop", "what processes are eating memory on my machine",
-  or "is my SSH server set up yet". Also use it when the user wants help
-  setting up SSH access to a personal Windows PC for the first time.
+description: This skill should be used when the user asks Claude to check on, control, or run something on "my PC", "my computer", "my desktop", or a specific home/personal machine over SSH -- for example "check my PC's CPU usage", "is my computer still on", "restart the Plex service on my PC", "run this command on my desktop", "what processes are eating memory on my machine", or "is my SSH server set up yet". Also use it when the user wants help setting up SSH access to a personal Windows PC for the first time.
 ---
 
 # SSH Remote PC Control

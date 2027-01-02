@@ -1,8 +1,6 @@
 ---
 name: strata-management-quality-audit
-description: |
-  Audit the quality of strata manager work in residential complexes and management offices and drive measurable improvement.
-  TRIGGERS - Use when a strata manager needs a quality audit for lot owners, owners corporations and residents in residential complexes and management offices.
+description: Audit the quality of strata manager work in residential complexes and management offices and drive measurable improvement. TRIGGERS - Use when a strata manager needs a quality audit for lot owners, owners corporations and residents in residential complexes and management offices.
 category: Strata Management
 license: MIT
 version: 1.0

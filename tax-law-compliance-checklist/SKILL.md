@@ -1,8 +1,6 @@
 ---
 name: tax-law-compliance-checklist
-description: |
-  Check work in a law firm and tax tribunals against the laws, standards and codes that govern a tax solicitor.
-  TRIGGERS - Use when a tax solicitor needs a compliance & standards checklist for individuals, businesses and charities with tax questions in a law firm and tax tribunals.
+description: Check work in a law firm and tax tribunals against the laws, standards and codes that govern a tax solicitor. TRIGGERS - Use when a tax solicitor needs a compliance & standards checklist for individuals, businesses and charities with tax questions in a law firm and tax tribunals.
 category: Tax Law
 license: MIT
 version: 1.0

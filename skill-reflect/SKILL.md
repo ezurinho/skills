@@ -1,12 +1,6 @@
 ---
 name: skill-reflect
-description: >
-  Use this skill to reflect on the skills I used this session, review this session for
-  skill feedback, how did the skills perform, improve the skills I just used, capture
-  skill friction from this session, check which skills had problems, give feedback on
-  the skills I used, review skill performance, surface skill issues from today's work.
-  Do not use for static SKILL.md audits, code/PR/CI/architecture reviews, or pre-use
-  eval authoring.
+description: Use this skill to reflect on the skills I used this session, review this session for skill feedback, how did the skills perform, improve the skills I just used, capture skill friction from this session, check which skills had problems, give feedback on the skills I used, review skill performance, surface skill issues from today's work. Do not use for static SKILL.md audits, code/PR/CI/architecture reviews, or pre-use eval authoring.
 license: MIT
 ---
 

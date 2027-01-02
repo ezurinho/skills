@@ -1,5 +1,5 @@
 ---
-name: DEV-015-slo-sla-definer
+name: slo-sla-definer
 description: "Generated Transformative skill for DevOps. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

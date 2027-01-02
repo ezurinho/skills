@@ -1,8 +1,6 @@
 ---
 name: sustainable-agriculture-tech
-description: |
-  Design sustainable agriculture technology.
-  TRIGGERS - Use when user needs help with sustainable-agriculture-tech related tasks.
+description: Design sustainable agriculture technology. TRIGGERS - Use when user needs help with sustainable-agriculture-tech related tasks.
 category: Climate Tech
 version: 1.0
 ---

@@ -1,5 +1,5 @@
 ---
-name: bioconductor-treekor
+name: treekor
 description: treekoR is a novel framework that aims to utilise the hierarchical nature of single cell cytometry data to find robust and interpretable associations between cell subsets and patient clinical end points. These associations are aimed to recapitulate the nested proportions prevalent in workflows inovlving manual gating, which are often overlooked in workflows using automatic clustering to identify cell populations. We developed treekoR to: Derive a hierarchical tree structure of cell clusters; qua
 when_to_use: Use when: vignette; Differential expression analysis (treekoR); Single-cell RNA-seq analysis (treekoR); Flow cytometry analysis (treekoR). Not for: Requires R ≥ 4.1 and Bioconductor ≥ 3.16
 user-invocable: false

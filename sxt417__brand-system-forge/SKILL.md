@@ -1,5 +1,5 @@
 ---
-name: brand-system-forge
+name: sxt417__brand-system-forge
 description: Brand System Forge 根据用户提供的 Logo 建立有证据、可追溯、经过质量门禁的品牌标识与视觉系统规范。适用于 Brand System Forge、VI 设计、品牌手册、品牌规范、VI 手册、品牌视觉识别系统，以及 PNG、JPG、SVG、PDF、AI Logo 的分析、清理、证据标注、HTML/PDF 生成与验收。强制验证品牌名、行业、Logo 最终版状态和 Logo Quality Score；所有规范数据必须标记 source/confidence，证据不足时动态删页并禁止虚构摄影、包装、空间或复杂插画系统。必须同时输出经过 fail-closed QA 的 16:9 HTML 与 PDF，且严格排除品牌视觉应用、应用场景、物料模型和落地效果图。
 ---
 

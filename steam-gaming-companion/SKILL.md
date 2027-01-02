@@ -1,9 +1,6 @@
 ---
 name: steam-gaming-companion
-description: >
-  Steam & PC Gaming Companion — full Steam Web API integration for library management,
-  play recommendations, wishlist sale monitoring, achievement tracking, and game info lookup.
-  The first real Steam API skill on ClawHub.
+description: Steam & PC Gaming Companion — full Steam Web API integration for library management, play recommendations, wishlist sale monitoring, achievement tracking, and game info lookup. The first real Steam API skill on ClawHub.
 version: 1.0.0
 tags:
   - gaming

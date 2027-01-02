@@ -1,5 +1,5 @@
 ---
-name: WEB-033-storybook-component-doc
+name: storybook-component-doc
 description: "Generated Agentic skill for Web Development. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

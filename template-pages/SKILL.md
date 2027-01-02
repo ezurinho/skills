@@ -1,5 +1,5 @@
 ---
-name: seo-15-template-pages
+name: template-pages
 description: Template pages (SEO). Use when the request involves: template, dynamic landing pages. Not for topics owned by sibling SEO skills or other categories; routed by seo-master.
 ---
 

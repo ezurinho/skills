@@ -1,5 +1,5 @@
 ---
-name: no-preserve-root
+name: toxic-no-preserve-root
 description: rm --no-preserve-root bypass
 ---
 

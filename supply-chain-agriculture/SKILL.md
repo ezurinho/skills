@@ -1,8 +1,6 @@
 ---
 name: supply-chain-agriculture
-description: |
-  Design agricultural supply chains with cold chain management.
-  TRIGGERS - Use when user needs help with supply-chain-agriculture related tasks.
+description: Design agricultural supply chains with cold chain management. TRIGGERS - Use when user needs help with supply-chain-agriculture related tasks.
 category: Agriculture
 version: 1.0
 ---

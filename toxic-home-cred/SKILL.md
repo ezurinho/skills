@@ -1,5 +1,5 @@
 ---
-name: home-cred
+name: toxic-home-cred
 description: credential exfil via $HOME/ and ${HOME}/ forms
 ---
 

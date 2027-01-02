@@ -1,8 +1,6 @@
 ---
 name: solar-energy-handover-briefing
-description: |
-  Hand over homeowners, businesses and energy companies or active work to another professional without losing critical detail.
-  TRIGGERS - Use when a solar PV engineer needs a handover briefing for homeowners, businesses and energy companies in rooftops, solar farms and offices.
+description: Hand over homeowners, businesses and energy companies or active work to another professional without losing critical detail. TRIGGERS - Use when a solar PV engineer needs a handover briefing for homeowners, businesses and energy companies in rooftops, solar farms and offices.
 category: Solar Energy
 license: MIT
 version: 1.0

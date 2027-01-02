@@ -1,5 +1,5 @@
 ---
-name: general-assistant
+name: sqp1_vague_triggers
 description: Use when you need help with anything
 ---
 

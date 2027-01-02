@@ -1,11 +1,6 @@
 ---
 name: spring-modulith-verifier
-description: >
-  Verifies whether code follows Spring Modulith code structure or not.
-  Show list of violations along with recommendations on how to fix them.
-  Use this skill:
-    * When reviewing Spring Boot applications which uses Spring Modulith
-    * When verifying whether Spring Boot application code follows Spring Modulith package structure
+description: "Verifies whether code follows Spring Modulith code structure or not. Show list of violations along with recommendations on how to fix them. Use this skill: * When reviewing Spring Boot applications which uses Spring Modulith * When verifying whether Spring Boot application code follows Spring Modulith package structure"
 ---
 
 # Spring Modulith Verifier Skill

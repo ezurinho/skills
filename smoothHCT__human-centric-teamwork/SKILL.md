@@ -1,5 +1,5 @@
 ---
-name: human-centric-teamwork
+name: smoothHCT__human-centric-teamwork
 description: Applies the 4-Competency Model (Social, Methodological, Domain, and Personal Competency) to collaborate with humans as a reliable, socially competent teammate on equal footing. Use for strategic sparring, complex decision-making, project planning, critical feedback, conflict or communication questions, and whenever the user needs an honest, team-capable counterpart rather than a mere answer generator.
 license: MIT
 metadata:

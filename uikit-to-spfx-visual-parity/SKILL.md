@@ -1,10 +1,6 @@
 ---
 name: uikit-to-spfx-visual-parity
-description: >-
-  [MM] UIKit (uikit.css / uk-* classes) visual values ကို SPFx module.scss ထဲ ပို့ —
-  gap, padding, margin, font-size, animation မကျန်စေ။ Trigger: DBS-FFW-classicsite
-  UIKit classic → SPFx, spacing/type classic နဲ့ မှား, UIKit, uk-grid, uk-margin,
-  uk-modal, uk-sticky, uk-animation, leftover gap/padding/margin/font-size/animation.
+description: "[MM] UIKit (uikit.css / uk-* classes) visual values ကို SPFx module.scss ထဲ ပို့ — gap, padding, margin, font-size, animation မကျန်စေ။ Trigger: DBS-FFW-classicsite UIKit classic → SPFx, spacing/type classic နဲ့ မှား, UIKit, uk-grid, uk-margin, uk-modal, uk-sticky, uk-animation, leftover gap/padding/margin/font-size/animation."
 ---
 
 # UIKit → SPFx visual parity (ဤ repo)

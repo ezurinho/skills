@@ -1,12 +1,6 @@
 ---
 name: threejs-quirks
-description: >
-  Hard-won three.js and WebGL failure modes, verified in real sessions:
-  shaders quietly recompiling, one NaN pixel blacking out a bloomed screen,
-  colours converted twice, shader errors hiding from the console, and GPU
-  timings that lie. Load it whenever you build, debug or tune a three.js
-  scene: before trusting a frame time or a colour, and whenever one machine
-  stutters where another doesn't.
+description: "Hard-won three.js and WebGL failure modes, verified in real sessions: shaders quietly recompiling, one NaN pixel blacking out a bloomed screen, colours converted twice, shader errors hiding from the console, and GPU timings that lie. Load it whenever you build, debug or tune a three.js scene: before trusting a frame time or a colour, and whenever one machine stutters where another doesn't."
 allowed-tools: "Read,Bash,Glob,Grep"
 version: "0.1.0"
 author: "ohnotnow <https://github.com/ohnotnow>"

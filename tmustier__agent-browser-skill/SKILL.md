@@ -1,5 +1,5 @@
 ---
-name: agent-browser
+name: tmustier__agent-browser-skill
 description: Headless browser automation via the agent-browser CLI (Playwright). Use when you need deterministic navigation, DOM interaction, form filling, screenshots/PDFs, or accessibility snapshots with refs for AI-driven selection, especially on JS-heavy pages or scripted browser flows.
 ---
 

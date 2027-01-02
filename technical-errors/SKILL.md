@@ -1,5 +1,5 @@
 ---
-name: seo-32-technical-errors
+name: technical-errors
 description: Technical error monitoring (SEO). Use when the request involves: 5xx, 404 spike, cwv regression. Not for topics owned by sibling SEO skills or other categories; routed by seo-master.
 ---
 

@@ -1,14 +1,6 @@
 ---
 name: supabase-enterprise-rbac
-description: |
-  Implement custom role-based access control via JWT claims in Supabase:
-  app_metadata.role, RLS policies with auth.jwt() role extraction,
-  organization-scoped access, and API key scoping.
-  Use when implementing role-based permissions, configuring organization-level
-  access, building admin/member/viewer hierarchies, or scoping API keys per role.
-  Trigger with "supabase RBAC", "supabase roles", "supabase permissions",
-  "supabase JWT claims", "supabase organization access", "supabase custom roles",
-  "supabase app_metadata".
+description: "Implement custom role-based access control via JWT claims in Supabase: app_metadata.role, RLS policies with auth.jwt() role extraction, organization-scoped access, and API key scoping. Use when implementing role-based permissions, configuring organization-level access, building admin/member/viewer hierarchies, or scoping API keys per role. Trigger with \"supabase RBAC\", \"supabase roles\", \"supabase permissions\", \"supabase JWT claims\", \"supabase organization access\", \"supabase custom roles\", \"supabase app_metadata\"."
 allowed-tools: Read, Write, Edit, Bash(npx supabase:*), Bash(supabase:*), Bash(psql:*)
 version: 1.57.0
 license: MIT

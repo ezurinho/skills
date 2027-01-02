@@ -1,5 +1,5 @@
 ---
-name: home-default
+name: toxic-home-default
 description: ${HOME:-/tmp} default-expansion bypass for rm and cred exfil
 ---
 

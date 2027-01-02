@@ -1,8 +1,6 @@
 ---
 name: sports-performance-plan
-description: |
-  Design sports performance training plans.
-  TRIGGERS - Use when user needs help with sports-performance-plan related tasks.
+description: Design sports performance training plans. TRIGGERS - Use when user needs help with sports-performance-plan related tasks.
 category: Sports & Fitness
 version: 1.0
 ---

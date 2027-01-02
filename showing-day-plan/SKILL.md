@@ -1,8 +1,6 @@
 ---
 name: showing-day-plan
-description: >-
-  Plans a showing day from slots and properties the user names. Use when the
-  user asks to sequence showings.
+description: Plans a showing day from slots and properties the user names. Use when the user asks to sequence showings.
 license: Apache-2.0
 metadata:
   category: real-estate

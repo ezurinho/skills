@@ -1,5 +1,5 @@
 ---
-name: SEC-033-sso-integration-guide
+name: sso-integration-guide
 description: "Generated Agentic skill for Cybersecurity. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

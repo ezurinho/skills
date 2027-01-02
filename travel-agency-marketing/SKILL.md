@@ -1,8 +1,6 @@
 ---
 name: travel-agency-marketing
-description: |
-  Create marketing plans for travel agencies.
-  TRIGGERS - Use when user needs help with travel-agency-marketing related tasks.
+description: Create marketing plans for travel agencies. TRIGGERS - Use when user needs help with travel-agency-marketing related tasks.
 category: Travel & Tourism
 version: 1.0
 ---

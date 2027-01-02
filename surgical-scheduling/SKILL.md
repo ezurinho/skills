@@ -1,8 +1,6 @@
 ---
 name: surgical-scheduling
-description: |
-  Optimize surgical scheduling systems.
-  TRIGGERS - Use when user needs help with surgical-scheduling related tasks.
+description: Optimize surgical scheduling systems. TRIGGERS - Use when user needs help with surgical-scheduling related tasks.
 category: Healthcare
 version: 1.0
 ---

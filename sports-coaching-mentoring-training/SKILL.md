@@ -1,8 +1,6 @@
 ---
 name: sports-coaching-mentoring-training
-description: |
-  Train and mentor junior colleagues toward competent, safe sports coach practice.
-  TRIGGERS - Use when a sports coach needs a mentoring & training junior staff for athletes and teams from grassroots to elite in clubs, schools and performance centres.
+description: Train and mentor junior colleagues toward competent, safe sports coach practice. TRIGGERS - Use when a sports coach needs a mentoring & training junior staff for athletes and teams from grassroots to elite in clubs, schools and performance centres.
 category: Sports Coaching
 license: MIT
 version: 1.0

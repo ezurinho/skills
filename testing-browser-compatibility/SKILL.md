@@ -1,14 +1,9 @@
 ---
 name: testing-browser-compatibility
-description: 'Test across multiple browsers and devices for cross-browser compatibility.
+description: "'Test across multiple browsers and devices for cross-browser compatibility. Use when ensuring cross-browser or device compatibility with BrowserStack, Sauce Labs, LambdaTest, or Kobiton. Trigger with phrases like \"test browser compatibility\", \"check cross-browser\", \"validate on browsers\", \"test on real devices\", \"kobiton test\". '"
 
-  Use when ensuring cross-browser or device compatibility with BrowserStack, Sauce
-  Labs, LambdaTest, or Kobiton.
 
-  Trigger with phrases like "test browser compatibility", "check cross-browser", "validate
-  on browsers", "test on real devices", "kobiton test".
 
-  '
 allowed-tools: Read, Write, Edit, Grep, Glob, Bash(npx playwright:*), Bash(npm:*),
   Bash(curl:*)
 version: 2.20.0

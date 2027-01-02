@@ -1,8 +1,6 @@
 ---
 name: solar-energy-progress-review
-description: |
-  Review progress for homeowners, businesses and energy companies against their plan and adjust it with evidence.
-  TRIGGERS - Use when a solar PV engineer needs a progress review & adjustment for homeowners, businesses and energy companies in rooftops, solar farms and offices.
+description: Review progress for homeowners, businesses and energy companies against their plan and adjust it with evidence. TRIGGERS - Use when a solar PV engineer needs a progress review & adjustment for homeowners, businesses and energy companies in rooftops, solar farms and offices.
 category: Solar Energy
 license: MIT
 version: 1.0

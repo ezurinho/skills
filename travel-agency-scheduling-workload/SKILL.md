@@ -1,8 +1,6 @@
 ---
 name: travel-agency-scheduling-workload
-description: |
-  Plan schedules, caseloads and turnaround times for a travel consultant in travel agencies and online.
-  TRIGGERS - Use when a travel consultant needs a scheduling & workload management for holidaymakers and business travellers in travel agencies and online.
+description: Plan schedules, caseloads and turnaround times for a travel consultant in travel agencies and online. TRIGGERS - Use when a travel consultant needs a scheduling & workload management for holidaymakers and business travellers in travel agencies and online.
 category: Travel Agency Practice
 license: MIT
 version: 1.0

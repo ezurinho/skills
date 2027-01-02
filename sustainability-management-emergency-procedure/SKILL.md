@@ -1,8 +1,6 @@
 ---
 name: sustainability-management-emergency-procedure
-description: |
-  Respond to emergencies in organisations across all sectors calmly, in role and in the right order.
-  TRIGGERS - Use when a sustainability manager needs a emergency response procedure for businesses, investors and regulators in organisations across all sectors.
+description: Respond to emergencies in organisations across all sectors calmly, in role and in the right order. TRIGGERS - Use when a sustainability manager needs a emergency response procedure for businesses, investors and regulators in organisations across all sectors.
 category: Sustainability Management
 license: MIT
 version: 1.0

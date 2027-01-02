@@ -1,8 +1,6 @@
 ---
 name: threat-modeling-guide
-description: |
-  Guide threat modeling exercises.
-  TRIGGERS - Use when user needs help with threat-modeling-guide related tasks.
+description: Guide threat modeling exercises. TRIGGERS - Use when user needs help with threat-modeling-guide related tasks.
 category: Cybersecurity
 version: 1.0
 ---

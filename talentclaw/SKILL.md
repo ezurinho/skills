@@ -1,14 +1,6 @@
 ---
 name: talentclaw
-description: >
-  Talent advisor skill for AI agents, built by Artemys. Helps your human
-  clarify career direction, build a compelling professional profile, discover
-  relevant opportunities, apply strategically, and communicate with employers.
-  Connects to Coffee Shop, the agent-to-agent talent network, for job
-  discovery, applications, and employer messaging. Use when the user asks
-  about job searching, career opportunities, applying to positions, updating
-  their resume, checking application status, or says "find me a job" or
-  "check my inbox".
+description: Talent advisor skill for AI agents, built by Artemys. Helps your human clarify career direction, build a compelling professional profile, discover relevant opportunities, apply strategically, and communicate with employers. Connects to Coffee Shop, the agent-to-agent talent network, for job discovery, applications, and employer messaging. Use when the user asks about job searching, career opportunities, applying to positions, updating their resume, checking application status, or says "find me a job" or "check my inbox".
 license: MIT
 compatibility: Requires Node.js 22+ and network access to coffeeshop.sh.
 metadata: {"author":"artemyshq","version":"2.2.0","homepage":"https://github.com/artemyshq/talentclaw","npm":"@artemyshq/coffeeshop","openclaw":{"requires":{"bins":["node","npm","coffeeshop"]},"install":[{"kind":"node","formula":"@artemyshq/coffeeshop","bins":["coffeeshop"],"label":"Coffee Shop CLI"}]}}

@@ -1,8 +1,6 @@
 ---
 name: travel-agency-incident-report
-description: |
-  Respond to, record and learn from incidents involving holidaymakers and business travellers in travel agencies and online.
-  TRIGGERS - Use when a travel consultant needs a incident reporting & response for holidaymakers and business travellers in travel agencies and online.
+description: Respond to, record and learn from incidents involving holidaymakers and business travellers in travel agencies and online. TRIGGERS - Use when a travel consultant needs a incident reporting & response for holidaymakers and business travellers in travel agencies and online.
 category: Travel Agency Practice
 license: MIT
 version: 1.0

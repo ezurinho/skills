@@ -1,9 +1,6 @@
 ---
 name: spfx-enterprise-ux-hub
-description: >-
-  [MM] Generic (non-clone) SPFx UX skills index။ DBS-FFW-classicsite classic →
-  SPFx page clones အတွက် ပထမ skill မဟုတ် — classic-to-spfx-migration,
-  classic-visual-parity, uikit-to-spfx-visual-parity သုံး။
+description: "[MM] Generic (non-clone) SPFx UX skills index။ DBS-FFW-classicsite classic → SPFx page clones အတွက် ပထမ skill မဟုတ် — classic-to-spfx-migration, classic-visual-parity, uikit-to-spfx-visual-parity သုံး။"
 ---
 
 # SPFx Enterprise UX Hub

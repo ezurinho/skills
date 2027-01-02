@@ -1,8 +1,6 @@
 ---
 name: transportation-technology-plan
-description: |
-  Plan transportation technology.
-  TRIGGERS - Use when user needs help with transportation-technology-plan related tasks.
+description: Plan transportation technology. TRIGGERS - Use when user needs help with transportation-technology-plan related tasks.
 category: Transportation
 version: 1.0
 ---

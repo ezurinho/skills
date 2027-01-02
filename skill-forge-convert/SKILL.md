@@ -1,14 +1,6 @@
 ---
 name: skill-forge-convert
-description: >
-  Convert Claude Code skills to work on OpenAI Codex, Google Gemini CLI, Google
-  Antigravity, and Cursor. Analyzes platform-specific features, generates target
-  files (openai.yaml, AGENTS.md, GEMINI.md, .mdc rules), adapts frontmatter,
-  converts MCP config, and produces compatibility reports. Use when user says
-  "convert skill", "port skill", "multi-platform", "skill for codex",
-  "skill for gemini", "skill for antigravity", "skill for cursor",
-  "cross-platform skill", "convert to codex", "convert to gemini",
-  "convert to antigravity", or "convert to cursor".
+description: Convert Claude Code skills to work on OpenAI Codex, Google Gemini CLI, Google Antigravity, and Cursor. Analyzes platform-specific features, generates target files (openai.yaml, AGENTS.md, GEMINI.md, .mdc rules), adapts frontmatter, converts MCP config, and produces compatibility reports. Use when user says "convert skill", "port skill", "multi-platform", "skill for codex", "skill for gemini", "skill for antigravity", "skill for cursor", "cross-platform skill", "convert to codex", "convert to gemini", "convert to antigravity", or "convert to cursor".
 ---
 
 # Skill Conversion — Multi-Platform

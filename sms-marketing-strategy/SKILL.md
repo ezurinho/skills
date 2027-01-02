@@ -1,8 +1,6 @@
 ---
 name: sms-marketing-strategy
-description: |
-  Design SMS marketing strategies with compliance.
-  TRIGGERS - Use when user needs help with sms-marketing-strategy related tasks.
+description: Design SMS marketing strategies with compliance. TRIGGERS - Use when user needs help with sms-marketing-strategy related tasks.
 category: Sales & Marketing
 version: 1.0
 ---

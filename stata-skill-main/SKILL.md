@@ -1,5 +1,5 @@
 ---
-name: stata
+name: stata-skill-main
 description: Use when writing, running, or debugging Stata code, do files, ado files, packages, or Mata programs in this environment. Use when loading Stata datasets, running regressions, managing data, developing Stata commands or packages, or working with Stata/Mata syntax.
 ---
 

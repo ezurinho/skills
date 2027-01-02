@@ -1,10 +1,6 @@
 ---
 name: sidebar-polish
-description: >-
-  Polish and align app sidebars using a parametric token system (5 base knobs,
-  derived spine alignment math, shared header/top-bar rhythm, touching rows, and
-  crisp section-fold motion). Use when building, auditing, or fixing misaligned
-  sidebars, dashboards, or navigation panels.
+description: Polish and align app sidebars using a parametric token system (5 base knobs, derived spine alignment math, shared header/top-bar rhythm, touching rows, and crisp section-fold motion). Use when building, auditing, or fixing misaligned sidebars, dashboards, or navigation panels.
 category: design
 author: julianromli
 license: see-upstream

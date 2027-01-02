@@ -1,18 +1,6 @@
 ---
 name: taulukkokatsaus
-description: >
-  Monen asiakirjan rinnakkaisvertailu tai yhden asiakirjan rakenteinen
-  taulukointi niin, että jokainen solu on lähteistetty asiakirjan kohtaan.
-  Käytä tätä skilliä, kun samantyyppisiä asiakirjoja pitää verrata taulukkona
-  (rivi per asiakirja, sarake per vertailukohta) — esimerkiksi sopimussalkku,
-  vuokrasopimusten ehdot, työsopimusten kilpailukiellot, due diligence
-  -aineisto, hallintopäätösten erä — tai kun yhdestä asiakirjasta poimitaan
-  rakenteinen taulukko (maksuaikataulu, omistustaulukko, vuokra-abstrakti,
-  liiteluettelo). Jokainen solu saa lähdeviittauksen ja luottamustason; puuttuva
-  tieto merkitään "ei mainittu", ei tyhjäksi. Triggeröi sanoista: taulukoi,
-  taulukkokatsaus, vertaile sopimukset, monta sopimusta, rivi per asiakirja,
-  sopimussalkku, sopimusvertailu, vuokra-abstrakti, maksuaikataulu, abstrakti,
-  due diligence, vertaileva katsaus, poimi taulukko, asiakirjaerä, .xlsx.
+description: "Monen asiakirjan rinnakkaisvertailu tai yhden asiakirjan rakenteinen taulukointi niin, että jokainen solu on lähteistetty asiakirjan kohtaan. Käytä tätä skilliä, kun samantyyppisiä asiakirjoja pitää verrata taulukkona (rivi per asiakirja, sarake per vertailukohta) — esimerkiksi sopimussalkku, vuokrasopimusten ehdot, työsopimusten kilpailukiellot, due diligence -aineisto, hallintopäätösten erä — tai kun yhdestä asiakirjasta poimitaan rakenteinen taulukko (maksuaikataulu, omistustaulukko, vuokra-abstrakti, liiteluettelo). Jokainen solu saa lähdeviittauksen ja luottamustason; puuttuva tieto merkitään \"ei mainittu\", ei tyhjäksi. Triggeröi sanoista: taulukoi, taulukkokatsaus, vertaile sopimukset, monta sopimusta, rivi per asiakirja, sopimussalkku, sopimusvertailu, vuokra-abstrakti, maksuaikataulu, abstrakti, due diligence, vertaileva katsaus, poimi taulukko, asiakirjaerä, .xlsx."
 ---
 
 # Taulukkokatsaus — monidokumenttivertailu ja rakenteinen poiminta, solu kerrallaan lähteistettynä

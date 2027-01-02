@@ -1,15 +1,6 @@
 ---
 name: technical-design-bridge
-description: >
-  Translate game design into implementation requirements without prescribing
-  engineering solutions. The bridge between "what the designer wants" and "what
-  gets built." Use this skill when: (1) translating formalized rules into
-  systems specifications, (2) identifying data structure requirements from game
-  state, (3) flagging performance-critical systems, (4) assessing platform
-  constraints and their design impact, (5) defining aesthetic implementation
-  requirements (shader complexity, audio channels, print specs), (6) creating
-  component design specs for tabletop manufacturing. Medium-agnostic — works
-  for digital engines, tabletop manufacturing, and hybrid platforms.
+description: "Translate game design into implementation requirements without prescribing engineering solutions. The bridge between \"what the designer wants\" and \"what gets built.\" Use this skill when: (1) translating formalized rules into systems specifications, (2) identifying data structure requirements from game state, (3) flagging performance-critical systems, (4) assessing platform constraints and their design impact, (5) defining aesthetic implementation requirements (shader complexity, audio channels, print specs), (6) creating component design specs for tabletop manufacturing. Medium-agnostic — works for digital engines, tabletop manufacturing, and hybrid platforms."
 category: game-development
 author: SDF-01
 license: MIT

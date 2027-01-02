@@ -1,8 +1,6 @@
 ---
 name: upsell-strategy
-description: |
-  Design upsell, cross-sell, and expansion revenue strategies.
-  TRIGGERS - Use when user wants to increase average order value, create upsells, or design expansion revenue.
+description: Design upsell, cross-sell, and expansion revenue strategies. TRIGGERS - Use when user wants to increase average order value, create upsells, or design expansion revenue.
 ---
 
 # Upsell Strategy Designer

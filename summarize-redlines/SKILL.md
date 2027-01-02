@@ -1,15 +1,6 @@
 ---
 name: summarize-redlines
-description: >-
-  Summarises the tracked changes in one or more redlined legal documents into a
-  topic-grouped table giving each change, its practical or legal impact, the party
-  that benefits, and a clause locator in the redlined source. Use when the user
-  asks to "summarise the redlines in this contract", "what changed in the other
-  side's markup?", "explain the tracked changes in this version", "who benefits
-  from these amendments?", "give me a summary of the counterparty's edits", or
-  "what did they change since the last draft?". Do NOT use for making or
-  proposing edits — use edit-contract instead; for a document against
-  legislation or policy use identify-regulatory-gaps.
+description: Summarises the tracked changes in one or more redlined legal documents into a topic-grouped table giving each change, its practical or legal impact, the party that benefits, and a clause locator in the redlined source. Use when the user asks to "summarise the redlines in this contract", "what changed in the other side's markup?", "explain the tracked changes in this version", "who benefits from these amendments?", "give me a summary of the counterparty's edits", or "what did they change since the last draft?". Do NOT use for making or proposing edits — use edit-contract instead; for a document against legislation or policy use identify-regulatory-gaps.
 metadata:
   displayName: Summarize redlines
   category: analysis

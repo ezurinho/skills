@@ -1,9 +1,6 @@
 ---
 name: submittal-log-generator
-description: >
-  Extract all submittal requirements from specification sections and generate
-  a comprehensive submittal register in Excel. Triggers: 'submittal log',
-  'extract submittals', 'submittal register'. Requires /spec-splitter output.
+description: "Extract all submittal requirements from specification sections and generate a comprehensive submittal register in Excel. Triggers: 'submittal log', 'extract submittals', 'submittal register'. Requires /spec-splitter output."
 argument-hint: "[spec_range: all|div_08|div_09]"
 disable-model-invocation: true
 ---

@@ -1,7 +1,6 @@
 ---
 name: synthetic-user-skill-public
-description: >-
-  Build grounded synthetic users from your research repository: reusable customer profiles derived from real interview evidence, with every attribute cited to a session and every gap flagged. Optionally have a profile react to an artifact (PRD, design, concept, survey question). Use for "build synthetic users", "synthetic personas", "simulate a user", "what would our customers say about this PRD", or to pressure-test an artifact before going to real people.
+description: "Build grounded synthetic users from your research repository: reusable customer profiles derived from real interview evidence, with every attribute cited to a session and every gap flagged. Optionally have a profile react to an artifact (PRD, design, concept, survey question). Use for \"build synthetic users\", \"synthetic personas\", \"simulate a user\", \"what would our customers say about this PRD\", or to pressure-test an artifact before going to real people."
 ---
 
 # Synthetic user

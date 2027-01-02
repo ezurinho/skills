@@ -1,10 +1,6 @@
 ---
 name: skills-search
-description: >-
-  Runtime Tool-Search-Tool for local cold/hot Skills and configured local repositories
-  before searching CCPM. Use BEFORE improvising whenever a task needs an external service,
-  platform workflow, media/doc tool, or domain SOP not covered by preloaded Skills/Routers,
-  and when discovering, inspecting, or managing Skills/plugins.
+description: Runtime Tool-Search-Tool for local cold/hot Skills and configured local repositories before searching CCPM. Use BEFORE improvising whenever a task needs an external service, platform workflow, media/doc tool, or domain SOP not covered by preloaded Skills/Routers, and when discovering, inspecting, or managing Skills/plugins.
 allowed-tools: Bash, Read
 ---
 

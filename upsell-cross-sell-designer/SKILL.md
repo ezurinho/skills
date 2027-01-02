@@ -1,5 +1,5 @@
 ---
-name: MAR-070-upsell-cross-sell-designer
+name: upsell-cross-sell-designer
 description: "Generated Transformative skill for Marketing. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

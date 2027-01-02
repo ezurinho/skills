@@ -1,8 +1,6 @@
 ---
 name: tax-advisory-service-plan
-description: |
-  Design a realistic, measurable service plan for individuals and businesses planning their tax affairs as a tax adviser.
-  TRIGGERS - Use when a tax adviser needs a service plan design for individuals and businesses planning their tax affairs in an accountancy or advisory firm.
+description: Design a realistic, measurable service plan for individuals and businesses planning their tax affairs as a tax adviser. TRIGGERS - Use when a tax adviser needs a service plan design for individuals and businesses planning their tax affairs in an accountancy or advisory firm.
 category: Tax Advisory
 license: MIT
 version: 1.0

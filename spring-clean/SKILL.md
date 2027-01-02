@@ -1,10 +1,6 @@
 ---
 name: spring-clean
-description: >-
-  Deep-clean a whole repo and leave guardrails: delete dead surfaces, relocate dev docs, split
-  oversized files, unify duplication, draw boundaries, clean-code pass, architecture tests.
-  Triggers: "clean up", "simplify the repo", «خونه تکونی», «تمیزکاری», «کلین کد». Repo-scale, not
-  one diff.
+description: "Deep-clean a whole repo and leave guardrails: delete dead surfaces, relocate dev docs, split oversized files, unify duplication, draw boundaries, clean-code pass, architecture tests. Triggers: \"clean up\", \"simplify the repo\", «خونه تکونی», «تمیزکاری», «کلین کد». Repo-scale, not one diff."
 ---
 
 Spring-clean a repository the way خونه تکونی cleans a house before the new year: everything comes out, only what belongs goes back, and the house gets rules that keep it clean. The pass is behaviour-preserving, and it is not a deletion contest. The one real pass on record was net **+5,185 lines**, and its single most valuable outcome was writing the first tests a security file ever had.

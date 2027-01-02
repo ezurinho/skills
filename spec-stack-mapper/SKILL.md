@@ -1,13 +1,6 @@
 ---
 name: spec-stack-mapper
-description: >
-  Activates after a spec has been finalized and evaluated, to map it to the technical surfaces
-  that need definition documents next. Triggers on: the spec-evaluator "ready for spec-stack-mapper"
-  signal, or phrases like "what do I need to define next", "what stacks does this touch",
-  "what should I document after the spec", "map the tech surfaces", "what areas need design docs".
-  Use this skill to help the developer understand which technical domains (backend, data layer,
-  infra, observability, etc.) require further definition work — and which ones don't apply.
-  Always justify omissions. Never output a generic checklist; derive surfaces from the spec content.
+description: "Activates after a spec has been finalized and evaluated, to map it to the technical surfaces that need definition documents next. Triggers on: the spec-evaluator \"ready for spec-stack-mapper\" signal, or phrases like \"what do I need to define next\", \"what stacks does this touch\", \"what should I document after the spec\", \"map the tech surfaces\", \"what areas need design docs\". Use this skill to help the developer understand which technical domains (backend, data layer, infra, observability, etc.) require further definition work — and which ones don't apply. Always justify omissions. Never output a generic checklist; derive surfaces from the spec content."
 ---
 
 # Spec Stack Mapper

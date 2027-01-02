@@ -1,15 +1,10 @@
 ---
 name: speak-sdk-patterns
-description: 'Production patterns for Speak language learning API: conversation sessions,
-  pronunciation assessment, audio preprocessing, and batch operations.
+description: "'Production patterns for Speak language learning API: conversation sessions, pronunciation assessment, audio preprocessing, and batch operations. Use when implementing sdk patterns features, or troubleshooting Speak language learning integration issues. Trigger with phrases like \"speak sdk patterns\", \"speak sdk patterns\". '"
 
-  Use when implementing sdk patterns features,
 
-  or troubleshooting Speak language learning integration issues.
 
-  Trigger with phrases like "speak sdk patterns", "speak sdk patterns".
 
-  '
 allowed-tools: Read, Write, Edit, Bash(npm:*), Bash(curl:*), Grep
 version: 1.14.0
 license: MIT

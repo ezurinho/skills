@@ -1,12 +1,6 @@
 ---
 name: strategic-brief
-description: >-
-  Strategic analysis and executive brief production skill. Use when the user asks for a
-  build-vs-buy evaluation, competitive landscape analysis, technology assessment, architecture
-  decision record, or executive brief for any project or tool. Also trigger when the user asks
-  to evaluate whether a tool should exist, whether to rebuild it, or whether alternatives are
-  better. Produces layered documents: executive summary for board audiences, full technical
-  analysis for engineering and security teams.
+description: "Strategic analysis and executive brief production skill. Use when the user asks for a build-vs-buy evaluation, competitive landscape analysis, technology assessment, architecture decision record, or executive brief for any project or tool. Also trigger when the user asks to evaluate whether a tool should exist, whether to rebuild it, or whether alternatives are better. Produces layered documents: executive summary for board audiences, full technical analysis for engineering and security teams."
 ---
 
 # Strategic Brief Skill

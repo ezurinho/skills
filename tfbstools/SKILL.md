@@ -1,5 +1,5 @@
 ---
-name: bioconductor-tfbstools
+name: tfbstools
 description: TFBSTools is a package for the analysis and manipulation of transcription factor binding sites. It includes matrices conversion between Position Frequency Matirx (PFM), Position Weight Matirx (PWM) and Information Content Matrix (ICM). It c
 when_to_use: "Use when: Matrix Conversion: Converting Position Frequency Matrices (PFMs) to Position Weight Matrices (PWMs) or Information Content Matrices (ICMs) using toPWM and toICM.; Motif Scanning: Scanning nucleotide sequences or pairwise alignments for transcription factor binding sites using searchSeq or searchAln.; Database Querying: Querying and retrieving matrix data from the JASPAR database using getMatrixSet. Not for: For high-throughput scanning of thousands of large genomic regions, use motifmatchr instead, because searchSeq is optimized for targeted DNAString or DNAStringSet objects rather than massive GRanges peak sets.; For de novo motif discovery without ext"
 user-invocable: false

@@ -1,5 +1,5 @@
 ---
-name: 堆栈跟踪分析器
+name: stack-trace-analyzer
 description: "当用户遇到堆栈跟踪、错误日志、崩溃报告或异常消息时，分析堆栈跟踪并提供调试指导。"
 license: MIT
 ---

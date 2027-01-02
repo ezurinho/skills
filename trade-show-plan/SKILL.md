@@ -1,8 +1,6 @@
 ---
 name: trade-show-plan
-description: |
-  Plan trade shows.
-  TRIGGERS - Use when user needs help with trade-show-plan related tasks.
+description: Plan trade shows. TRIGGERS - Use when user needs help with trade-show-plan related tasks.
 category: Event Management
 version: 1.0
 ---

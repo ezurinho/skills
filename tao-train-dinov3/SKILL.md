@@ -1,10 +1,6 @@
 ---
 name: tao-train-dinov3
-description: DINOv3 continual self-supervised pre-training. Domain-adapts public DINOv3 ViT backbones
-  on unlabeled images via teacher-student self-distillation (DINO + iBOT + KoLeo, optional Gram anchoring)
-  and converts the EMA teacher into a timm-format backbone for downstream tasks. Trigger phrases include
-  "train DINOv3", "DINOv3 SSL", "domain-adapt a foundation backbone", "continual pretraining", "self-supervised
-  finetune DINOv3".
+description: DINOv3 continual self-supervised pre-training. Domain-adapts public DINOv3 ViT backbones on unlabeled images via teacher-student self-distillation (DINO + iBOT + KoLeo, optional Gram anchoring) and converts the EMA teacher into a timm-format backbone for downstream tasks. Trigger phrases include "train DINOv3", "DINOv3 SSL", "domain-adapt a foundation backbone", "continual pretraining", "self-supervised finetune DINOv3".
 license: Apache-2.0 AND CC-BY-4.0
 compatibility: Requires docker + nvidia-container-toolkit.
 metadata:

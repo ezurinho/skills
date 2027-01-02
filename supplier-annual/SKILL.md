@@ -1,5 +1,5 @@
 ---
-name: tyc-supplier-annual
+name: supplier-annual
 description: 供应商年度评审的标准化核查工具，输出经营/资质/信用变更结构化报告
 category: supply
 version: 1.0

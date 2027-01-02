@@ -1,10 +1,6 @@
 ---
 name: twinmind-local-dev-loop
-description: |
-  Build and test a tool on TwinMind meeting notes locally, using TwinMind's read-only MCP server
-  and saved, invented fixtures instead of live meetings. Use when starting a TwinMind integration,
-  testing offline, or replacing code written for a TwinMind REST API that is not public.
-  Trigger with "twinmind dev setup", "twinmind local development", "build with twinmind".
+description: Build and test a tool on TwinMind meeting notes locally, using TwinMind's read-only MCP server and saved, invented fixtures instead of live meetings. Use when starting a TwinMind integration, testing offline, or replacing code written for a TwinMind REST API that is not public. Trigger with "twinmind dev setup", "twinmind local development", "build with twinmind".
 allowed-tools: Read, Write, Bash(claude:*), Bash(node:*), mcp__twinmind__search, mcp__twinmind__summary_search, mcp__twinmind__fetch, mcp__twinmind__todo_search
 version: 1.15.0
 license: MIT

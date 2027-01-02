@@ -1,8 +1,6 @@
 ---
 name: startup-remote-ops
-description: |
-  Design startup remote operations.
-  TRIGGERS - Use when user needs help with startup-remote-ops related tasks.
+description: Design startup remote operations. TRIGGERS - Use when user needs help with startup-remote-ops related tasks.
 category: Startup
 version: 1.0
 ---

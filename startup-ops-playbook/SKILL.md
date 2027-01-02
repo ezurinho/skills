@@ -1,8 +1,6 @@
 ---
 name: startup-ops-playbook
-description: |
-  Create startup operations playbooks.
-  TRIGGERS - Use when user needs help with startup-ops-playbook related tasks.
+description: Create startup operations playbooks. TRIGGERS - Use when user needs help with startup-ops-playbook related tasks.
 category: Startup
 version: 1.0
 ---

@@ -1,5 +1,5 @@
 ---
-name: console-agent
+name: skills-3
 description: Build AI agents with console.agent() - the jQuery of AI Agents. Drop console.agent(...) anywhere in your code for agentic workflows with the simplicity of console.log(). Use when adding AI agent capabilities, debugging with AI, security auditing, intelligent logging, or runtime analysis.
 license: MIT
 metadata:

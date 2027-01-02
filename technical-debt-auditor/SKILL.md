@@ -1,16 +1,6 @@
 ---
 name: technical-debt-auditor
-description: >
-  Scans a codebase and produces a quantified technical debt report with a prioritized remediation
-  plan. Analyzes dead code, TODO/FIXME/HACK markers, dependency staleness, complexity hotspots,
-  code duplication signals, test coverage gaps, unused exports, and outdated patterns. Use this
-  skill when the user asks to audit their codebase for tech debt, wants a health check of their
-  code quality, says things like "where should I focus refactoring", "find code smells", "audit
-  my codebase", "what technical debt do we have", "prioritize cleanup work", or asks about code
-  quality metrics. Also trigger when the user mentions "code rot", "legacy cleanup", "refactoring
-  priorities", or wants to understand the overall health of a project before a major effort.
-  Trigger even if the user doesn't say "technical debt" explicitly — any request to systematically
-  assess code quality and identify improvement priorities belongs here.
+description: Scans a codebase and produces a quantified technical debt report with a prioritized remediation plan. Analyzes dead code, TODO/FIXME/HACK markers, dependency staleness, complexity hotspots, code duplication signals, test coverage gaps, unused exports, and outdated patterns. Use this skill when the user asks to audit their codebase for tech debt, wants a health check of their code quality, says things like "where should I focus refactoring", "find code smells", "audit my codebase", "what technical debt do we have", "prioritize cleanup work", or asks about code quality metrics. Also trigger when the user mentions "code rot", "legacy cleanup", "refactoring priorities", or wants to understand the overall health of a project before a major effort. Trigger even if the user doesn't say "technical debt" explicitly — any request to systematically assess code quality and identify improvement priorities belongs here.
 category: development
 author: Daniel (San) Ávila
 license: MIT

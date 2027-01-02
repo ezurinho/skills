@@ -1,8 +1,6 @@
 ---
 name: solar-energy-emergency-procedure
-description: |
-  Respond to emergencies in rooftops, solar farms and offices calmly, in role and in the right order.
-  TRIGGERS - Use when a solar PV engineer needs a emergency response procedure for homeowners, businesses and energy companies in rooftops, solar farms and offices.
+description: Respond to emergencies in rooftops, solar farms and offices calmly, in role and in the right order. TRIGGERS - Use when a solar PV engineer needs a emergency response procedure for homeowners, businesses and energy companies in rooftops, solar farms and offices.
 category: Solar Energy
 license: MIT
 version: 1.0

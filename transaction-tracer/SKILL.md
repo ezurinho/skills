@@ -1,10 +1,7 @@
 ---
 disable-model-invocation: true
 name: transaction-tracer
-description: >-
-  Reconstruct flows of funds across bank accounts, ledgers, entities,
-  instruments, currencies, and blockchains. Use for asset tracing, fraud,
-  insolvency, sanctions, AML, disputes, or source-linked transaction paths.
+description: Reconstruct flows of funds across bank accounts, ledgers, entities, instruments, currencies, and blockchains. Use for asset tracing, fraud, insolvency, sanctions, AML, disputes, or source-linked transaction paths.
 ---
 
 # Transaction Tracer

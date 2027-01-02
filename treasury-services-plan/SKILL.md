@@ -1,8 +1,6 @@
 ---
 name: treasury-services-plan
-description: |
-  Design treasury services.
-  TRIGGERS - Use when user needs help with treasury-services-plan related tasks.
+description: Design treasury services. TRIGGERS - Use when user needs help with treasury-services-plan related tasks.
 category: Banking
 version: 1.0
 ---

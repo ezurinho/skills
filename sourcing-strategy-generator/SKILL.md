@@ -1,10 +1,6 @@
 ---
 name: sourcing-strategy-generator
-description: >-
-  Generates multi-step sourcing strategies with Boolean search strings, Google X-ray
-  searches, community suggestions, and a full channel checklist. Starts narrow and
-  expands progressively. Use when the user asks "where do I find candidates",
-  "generate search strings", "sourcing strategy", or "how do I get more candidates".
+description: Generates multi-step sourcing strategies with Boolean search strings, Google X-ray searches, community suggestions, and a full channel checklist. Starts narrow and expands progressively. Use when the user asks "where do I find candidates", "generate search strings", "sourcing strategy", or "how do I get more candidates".
 ---
 
 # Sourcing Strategy Generator

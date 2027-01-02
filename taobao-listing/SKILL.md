@@ -1,6 +1,6 @@
 ---
 version: "2.0.0"
-name: Taobao Listing
+name: taobao-listing
 description: "Generate Taobao product titles, detail copy, and keywords. Use when drafting titles, outlining pages, optimizing SEO, scheduling promos."
 author: BytesAgain
 homepage: https://bytesagain.com

@@ -1,10 +1,7 @@
 ---
 name: system-text-json-converters-and-polymorphism
 version: 10.0.0
-description: >-
-  Use when System.Text.Json needs custom value handling — a JsonConverter<T> for a type STJ can't
-  round-trip out of the box (custom dates, value objects, unions), string enums, or polymorphic
-  (base/derived) serialization with a type discriminator.
+description: Use when System.Text.Json needs custom value handling — a JsonConverter<T> for a type STJ can't round-trip out of the box (custom dates, value objects, unions), string enums, or polymorphic (base/derived) serialization with a type discriminator.
 ---
 
 # Custom converters & polymorphism

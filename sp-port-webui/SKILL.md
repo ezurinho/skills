@@ -1,21 +1,6 @@
 ---
 name: sp-port-webui
-description: |
-  Pixel-faithful web-UI port — rebuild a design surface (HTML prototype OR Figma) in the
-  project's real components, then PROVE the match with measured computed-style diffs instead
-  of eyeballing. A committed engine renders both the design and the built component, walks the
-  whole subtree (container → deepest child), reads every node's full computed style, and prints
-  a numeric Δ table + structural diff + token-fix per failing row. You apply the suggested
-  tokens and loop until fidelity is 100% with zero missing nodes.
-  Use when asked to "port this to shadcn/the design system", "make it match the prototype",
-  "match Figma 1:1", "pixel-perfect this", "port UI", "port the design", "khớp prototype",
-  "port từ Figma", "dựng UI đúng thiết kế", "pixel-to-pixel", or invoked via /sp-port-webui.
-  Proactively invoke (do NOT hand-port from a screenshot or prose) when a canonical design
-  source exists (a prototype HTML file, or a Figma URL/node) and the built UI must match it.
-  Web/DOM stacks only (React/Vue/Svelte/HTML) — the engine reads getComputedStyle, which
-  native mobile (Flutter/Kotlin/Swift) has no equivalent for; that is a separate skill.
-  Data missing from the backend is NOT invented — it is reported as a data-gap and handed to
-  /sp-plan → /sp-build. Skip for behaviour-only work (use /sp-build) or non-visual changes.
+description: Pixel-faithful web-UI port — rebuild a design surface (HTML prototype OR Figma) in the project's real components, then PROVE the match with measured computed-style diffs instead of eyeballing. A committed engine renders both the design and the built component, walks the whole subtree (container → deepest child), reads every node's full computed style, and prints a numeric Δ table + structural diff + token-fix per failing row. You apply the suggested tokens and loop until fidelity is 100% with zero missing nodes. Use when asked to "port this to shadcn/the design system", "make it match the prototype", "match Figma 1:1", "pixel-perfect this", "port UI", "port the design", "khớp prototype", "port từ Figma", "dựng UI đúng thiết kế", "pixel-to-pixel", or invoked via /sp-port-webui. Proactively invoke (do NOT hand-port from a screenshot or prose) when a canonical design source exists (a prototype HTML file, or a Figma URL/node) and the built UI must match it. Web/DOM stacks only (React/Vue/Svelte/HTML) — the engine reads getComputedStyle, which native mobile (Flutter/Kotlin/Swift) has no equivalent for; that is a separate skill. Data missing from the backend is NOT invented — it is reported as a data-gap and handed to /sp-plan → /sp-build. Skip for behaviour-only work (use /sp-build) or non-visual changes.
 allowed-tools: Read, Write, Edit, Bash, Glob, Grep, AskUserQuestion, Agent, WebSearch, mcp__figma-console__*
 ---
 Pixel-faithful web-UI port — measured, not eyeballed. Rebuild a design surface in the project's real components and drive it to a **100%-fidelity** report against the design source of truth.

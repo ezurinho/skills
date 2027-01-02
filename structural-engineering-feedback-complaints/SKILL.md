@@ -1,8 +1,6 @@
 ---
 name: structural-engineering-feedback-complaints
-description: |
-  Collect feedback from architects, builders and building owners and handle complaints fairly and visibly.
-  TRIGGERS - Use when a structural engineer needs a feedback & complaints handling for architects, builders and building owners in design offices and construction sites.
+description: Collect feedback from architects, builders and building owners and handle complaints fairly and visibly. TRIGGERS - Use when a structural engineer needs a feedback & complaints handling for architects, builders and building owners in design offices and construction sites.
 category: Structural Engineering
 license: MIT
 version: 1.0

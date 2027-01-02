@@ -2,7 +2,7 @@
 name: unit-economics-tracking
 description: "Track customer acquisition cost, lifetime value, payback period, and contribution margin by cohort and channel with profitability benchmarks and trend analysis"
 category: data-analytics
-risk: safe
+risk: low
 source: curated
 date_added: "2026-03-12"
 tags: [unit-economics, cac, ltv, payback-period]

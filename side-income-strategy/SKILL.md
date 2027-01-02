@@ -1,8 +1,6 @@
 ---
 name: side-income-strategy
-description: |
-  Design side income strategies.
-  TRIGGERS - Use when user needs help with side-income-strategy related tasks.
+description: Design side income strategies. TRIGGERS - Use when user needs help with side-income-strategy related tasks.
 category: Personal Finance
 version: 1.0
 ---

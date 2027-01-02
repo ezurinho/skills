@@ -1,8 +1,6 @@
 ---
 name: tech-stack-advisor
-description: |
-  Recommend technology stacks and tools for specific business needs.
-  TRIGGERS - Use when user wants tech recommendations, tool comparisons, or stack architecture.
+description: Recommend technology stacks and tools for specific business needs. TRIGGERS - Use when user wants tech recommendations, tool comparisons, or stack architecture.
 ---
 
 # Tech Stack Advisor

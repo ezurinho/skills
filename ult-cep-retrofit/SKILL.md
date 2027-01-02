@@ -1,5 +1,5 @@
 ---
-name: cep-retrofit
+name: ult-cep-retrofit
 description: Point at an existing skill library, inventory it format-agnostically, and (with human confirmation at every step) insert pointers to CEP's existing CONSUMING-*.md contracts into the skills that should consume them. Do NOT use to write new CONSUMING-*.md contracts, validate that a retrofit works at runtime, or edit a library's own logic beyond the inserted pointer.
 namespace: ult
 version: 0.1.0

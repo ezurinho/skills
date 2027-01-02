@@ -1,8 +1,6 @@
 ---
 name: slogan-creator
-description: |
-  Create catchy slogans for products, campaigns, and brand identity.
-  TRIGGERS - Use when user needs help with slogan-creator related tasks.
+description: Create catchy slogans for products, campaigns, and brand identity. TRIGGERS - Use when user needs help with slogan-creator related tasks.
 category: Content Creation
 version: 1.0
 ---

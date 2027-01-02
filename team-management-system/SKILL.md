@@ -1,8 +1,6 @@
 ---
 name: team-management-system
-description: |
-  Design sports team management systems.
-  TRIGGERS - Use when user needs help with team-management-system related tasks.
+description: Design sports team management systems. TRIGGERS - Use when user needs help with team-management-system related tasks.
 category: Sports & Fitness
 version: 1.0
 ---

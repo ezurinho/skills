@@ -1,8 +1,6 @@
 ---
 name: space-education-program
-description: |
-  Design space education programs.
-  TRIGGERS - Use when user needs help with space-education-program related tasks.
+description: Design space education programs. TRIGGERS - Use when user needs help with space-education-program related tasks.
 category: Space
 version: 1.0
 ---

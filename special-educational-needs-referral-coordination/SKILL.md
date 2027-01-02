@@ -1,8 +1,6 @@
 ---
 name: special-educational-needs-referral-coordination
-description: |
-  Refer children and young people with special educational needs, and their families onward and coordinate with other professionals and services.
-  TRIGGERS - Use when a SEN coordinator and specialist teacher needs a referral & coordination for children and young people with special educational needs, and their families in mainstream and specialist school settings.
+description: Refer children and young people with special educational needs, and their families onward and coordinate with other professionals and services. TRIGGERS - Use when a SEN coordinator and specialist teacher needs a referral & coordination for children and young people with special educational needs, and their families in mainstream and specialist school settings.
 category: Special Educational Needs
 license: MIT
 version: 1.0

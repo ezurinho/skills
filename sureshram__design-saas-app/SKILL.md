@@ -1,5 +1,5 @@
 ---
-name: design-saas-app
+name: sureshram__design-saas-app
 description: Design UI/UX for SaaS software products — from wireframes to polished interactive prototypes. Use this skill whenever the user wants to design, prototype, or mock up a SaaS application interface, including dashboards, onboarding flows, settings pages, pricing pages, admin panels, or any multi-page web app. Trigger this skill for requests involving "SaaS design", "app UI", "dashboard layout", "design a web app", "wireframe", "prototype", "user flow", "landing page for my SaaS", "design system", or any request to visually design or prototype a software product interface — even if they just say "design my app" or "what should my app look like". Also trigger when users share a product idea and want to see what the UI could look like, or when they want to improve an existing SaaS interface. Do NOT trigger for marketing-only landing pages with no product UI, static graphic design (logos, icons), or native mobile app design.
 ---
 

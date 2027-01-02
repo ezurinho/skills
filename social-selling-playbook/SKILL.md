@@ -1,8 +1,6 @@
 ---
 name: social-selling-playbook
-description: |
-  Create social selling playbooks with tactics.
-  TRIGGERS - Use when user needs help with social-selling-playbook related tasks.
+description: Create social selling playbooks with tactics. TRIGGERS - Use when user needs help with social-selling-playbook related tasks.
 category: Sales & Marketing
 version: 1.0
 ---

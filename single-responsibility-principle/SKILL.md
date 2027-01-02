@@ -1,5 +1,5 @@
 ---
-name: 单一职责原则
+name: single-responsibility-principle
 description: "一个类应该只有一个职责，只有一个改变的理由。通过聚焦单一职责，提高代码的可维护性和复用性。"
 license: MIT
 ---

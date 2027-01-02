@@ -1,5 +1,5 @@
 ---
-name: bio-expression-matrix-sparse-handling
+name: sparse-handling
 description: Work with sparse matrices for memory-efficient storage of count data. Use when dealing with single-cell data or large bulk RNA-seq datasets where most values are zero.
 tool_type: python
 primary_tool: scipy.sparse

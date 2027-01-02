@@ -1,8 +1,6 @@
 ---
 name: smart-meter-deployment
-description: |
-  Plan smart meter deployment with customer communication.
-  TRIGGERS - Use when user needs help with smart-meter-deployment related tasks.
+description: Plan smart meter deployment with customer communication. TRIGGERS - Use when user needs help with smart-meter-deployment related tasks.
 category: Energy
 version: 1.0
 ---

@@ -1,8 +1,6 @@
 ---
 name: tool-misses
-description: >
-  Resolve local missing CLI tools and BSD/GNU incompatibilities on macOS when the
-  user invokes /tool-misses (scan | on | off | status).
+description: Resolve local missing CLI tools and BSD/GNU incompatibilities on macOS when the user invokes /tool-misses (scan | on | off | status).
 disable-model-invocation: true
 metadata:
   keywords:

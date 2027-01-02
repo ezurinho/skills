@@ -1,8 +1,6 @@
 ---
 name: unboxing-experience-ecom
-description: |
-  Design ecommerce unboxing experiences.
-  TRIGGERS - Use when user needs help with unboxing-experience-ecom related tasks.
+description: Design ecommerce unboxing experiences. TRIGGERS - Use when user needs help with unboxing-experience-ecom related tasks.
 category: Ecommerce
 version: 1.0
 ---

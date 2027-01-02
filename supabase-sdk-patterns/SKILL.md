@@ -1,12 +1,6 @@
 ---
 name: supabase-sdk-patterns
-description: |
-  Use when implementing Supabase queries, auth, realtime, storage, or RPC calls
-  with @supabase/supabase-js or supabase-py and you need production-ready,
-  type-safe patterns that check each service's documented error contract.
-  Trigger with phrases like "supabase SDK patterns", "supabase query",
-  "supabase typescript", "supabase python", "supabase client setup",
-  "supabase realtime", "supabase auth", "supabase storage".
+description: Use when implementing Supabase queries, auth, realtime, storage, or RPC calls with @supabase/supabase-js or supabase-py and you need production-ready, type-safe patterns that check each service's documented error contract. Trigger with phrases like "supabase SDK patterns", "supabase query", "supabase typescript", "supabase python", "supabase client setup", "supabase realtime", "supabase auth", "supabase storage".
 allowed-tools: Read, Write, Edit, Grep
 version: 1.57.0
 license: MIT

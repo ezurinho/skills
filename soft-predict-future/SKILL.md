@@ -1,13 +1,6 @@
 ---
 name: soft-predict-future
-description: >
-  Activate this skill for ANY future-oriented question. Triggers include: "Will [X]?",
-  "Who will win [X]?", "What happens to [X]?", "Can [X] succeed?", "What's the future of X?",
-  foresight analysis, scenario planning, STEEEP analysis, futures cone, prediction requests,
-  or any question about a future outcome. Year is NOT required — the engine infers the horizon.
-  Also activate when the user says "predict", "forecast", "what are the odds", "scenario analysis",
-  or asks about competitive races, technology adoption, geopolitical shifts, or market dominance.
-  REQUIRES web search to be enabled — if web search is unavailable, tell the user before proceeding.
+description: "Activate this skill for ANY future-oriented question. Triggers include: \"Will [X]?\", \"Who will win [X]?\", \"What happens to [X]?\", \"Can [X] succeed?\", \"What's the future of X?\", foresight analysis, scenario planning, STEEEP analysis, futures cone, prediction requests, or any question about a future outcome. Year is NOT required — the engine infers the horizon. Also activate when the user says \"predict\", \"forecast\", \"what are the odds\", \"scenario analysis\", or asks about competitive races, technology adoption, geopolitical shifts, or market dominance. REQUIRES web search to be enabled — if web search is unavailable, tell the user before proceeding."
 ---
 
 # Soft Predict Future — Foresight Engine

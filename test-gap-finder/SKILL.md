@@ -1,9 +1,6 @@
 ---
 name: test-gap-finder
-description: >-
-  Maps a code change to existing tests and lists behaviors that nothing covers.
-  Use when the user asks which tests are missing, what to test next, or where a
-  diff is untested.
+description: Maps a code change to existing tests and lists behaviors that nothing covers. Use when the user asks which tests are missing, what to test next, or where a diff is untested.
 license: Apache-2.0
 metadata:
   category: dev-tools

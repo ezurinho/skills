@@ -1,16 +1,6 @@
 ---
 name: top5-framing
-description: >
-  Diagnose and raise the general-interest ceiling of an academic economics or
-  finance paper so it reads like a top-5 (or top-3 finance) submission. Use
-  this skill whenever the user asks to review, reframe, or strengthen a paper
-  draft, abstract, introduction, or pitch for a top journal — including
-  requests like "make this more general interest", "why would the JF/QJE
-  care", "punch up my intro", "is this framing ambitious enough", or when
-  evaluating which of several papers or framings has the higher ceiling. Also
-  use when advising on how to position a result relative to competing papers
-  on the same question — even if the user doesn't mention framing or top-5
-  journals explicitly.
+description: Diagnose and raise the general-interest ceiling of an academic economics or finance paper so it reads like a top-5 (or top-3 finance) submission. Use this skill whenever the user asks to review, reframe, or strengthen a paper draft, abstract, introduction, or pitch for a top journal — including requests like "make this more general interest", "why would the JF/QJE care", "punch up my intro", "is this framing ambitious enough", or when evaluating which of several papers or framings has the higher ceiling. Also use when advising on how to position a result relative to competing papers on the same question — even if the user doesn't mention framing or top-5 journals explicitly.
 ---
 
 # Top-5 Framing

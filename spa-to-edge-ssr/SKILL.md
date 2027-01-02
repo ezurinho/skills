@@ -1,12 +1,6 @@
 ---
 name: spa-to-edge-ssr
-description: >-
-  Migrates public read-heavy SPAs (Vite/CRA/Lovable + Supabase/REST) to
-  Cloudflare Workers Edge SSR + Static Assets, keeping DB/Auth untouched. Use
-  for slow cold opens, no-cache HTML, spinners, soft-404s, duplicate canonicals,
-  blank #root/OG, or SPA 边缘 SSR、白屏转圈、Lovable 迁移 Workers. Not for auth-only
-  dashboards, Next/Astro/SvelteKit, Wrangler (cloudflare/skills), SSL/DNS
-  (cloudflare-troubleshooting), or SEO-only audits.
+description: "Migrates public read-heavy SPAs (Vite/CRA/Lovable + Supabase/REST) to Cloudflare Workers Edge SSR + Static Assets, keeping DB/Auth untouched. Use for slow cold opens, no-cache HTML, spinners, soft-404s, duplicate canonicals, blank #root/OG, or SPA 边缘 SSR、白屏转圈、Lovable 迁移 Workers. Not for auth-only dashboards, Next/Astro/SvelteKit, Wrangler (cloudflare/skills), SSL/DNS (cloudflare-troubleshooting), or SEO-only audits."
 ---
 
 # SPA to Edge SSR

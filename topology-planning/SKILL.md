@@ -1,10 +1,7 @@
 ---
 name: topology-planning
 version: 1.0.0
-description: >
-  Generate a target architecture and migration plan from a discovery summary. Produces a
-  migration_plan.md with target topology, ADRs, phased strategy, and risks. Trigger on: target
-  architecture, migration plan, topology, modernization plan.
+description: "Generate a target architecture and migration plan from a discovery summary. Produces a migration_plan.md with target topology, ADRs, phased strategy, and risks. Trigger on: target architecture, migration plan, topology, modernization plan."
 author: sarveshtalele
 license: MIT
 category: modernization

@@ -1,14 +1,6 @@
 ---
 name: submission-graphical-abstract
-description: >
-  Design, generate, and check a graphical abstract for a journal submission (Elsevier and similar): reading size 13 x 5 cm
-  (1328 x 531 template, at least 1328 px wide, landscape, TIFF/EPS/PDF/Office), one message, an incumbent -> proposal ->
-  result layout with the gap stated and every number labelled with its task and traced to the abstract, text of at least
-  7 pt at reading size, contrast of at least 4.5:1, embedded fonts, no logos and no generative-AI artwork. Includes a
-  matplotlib generator that refuses to save on overflow, small text, low contrast, or numbers missing from the abstract,
-  a checker for finished files from any tool, and observations from 10 recent graphical abstracts in Computer Standards &
-  Interfaces. Use when making, redesigning, or auditing a graphical abstract. Kata kunci: graphical abstract, abstrak
-  grafis, GA, submisi jurnal, Elsevier, 1328 px.
+description: "Design, generate, and check a graphical abstract for a journal submission (Elsevier and similar): reading size 13 x 5 cm (1328 x 531 template, at least 1328 px wide, landscape, TIFF/EPS/PDF/Office), one message, an incumbent -> proposal -> result layout with the gap stated and every number labelled with its task and traced to the abstract, text of at least 7 pt at reading size, contrast of at least 4.5:1, embedded fonts, no logos and no generative-AI artwork. Includes a matplotlib generator that refuses to save on overflow, small text, low contrast, or numbers missing from the abstract, a checker for finished files from any tool, and observations from 10 recent graphical abstracts in Computer Standards & Interfaces. Use when making, redesigning, or auditing a graphical abstract. Kata kunci: graphical abstract, abstrak grafis, GA, submisi jurnal, Elsevier, 1328 px."
 license: GPL-3.0
 compatibility: >
   cek_ga.py: Python 3 pustaka standar + poppler-utils (pdftotext, pdffonts, pdfinfo). ga_template.py: matplotlib (metadata

@@ -1,8 +1,6 @@
 ---
 name: sustainability-management-risk-assessment
-description: |
-  Identify, score and control the risks in work for businesses, investors and regulators in organisations across all sectors.
-  TRIGGERS - Use when a sustainability manager needs a risk assessment for businesses, investors and regulators in organisations across all sectors.
+description: Identify, score and control the risks in work for businesses, investors and regulators in organisations across all sectors. TRIGGERS - Use when a sustainability manager needs a risk assessment for businesses, investors and regulators in organisations across all sectors.
 category: Sustainability Management
 license: MIT
 version: 1.0

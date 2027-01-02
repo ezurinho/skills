@@ -1,8 +1,6 @@
 ---
 name: testimonial-video-script
-description: |
-  Write testimonial video scripts.
-  TRIGGERS - Use when user needs help with testimonial-video-script related tasks.
+description: Write testimonial video scripts. TRIGGERS - Use when user needs help with testimonial-video-script related tasks.
 category: Content Creation
 version: 1.0
 ---

@@ -1,8 +1,6 @@
 ---
 name: trade-in-evaluation
-description: |
-  Design trade-in evaluation processes for dealerships.
-  TRIGGERS - Use when user needs help with trade-in-evaluation related tasks.
+description: Design trade-in evaluation processes for dealerships. TRIGGERS - Use when user needs help with trade-in-evaluation related tasks.
 category: Automotive
 version: 1.0
 ---

@@ -1,8 +1,6 @@
 ---
 name: sox-compliance-program
-description: |
-  Design SOX compliance programs.
-  TRIGGERS - Use when user needs help with sox-compliance-program related tasks.
+description: Design SOX compliance programs. TRIGGERS - Use when user needs help with sox-compliance-program related tasks.
 category: Legal
 version: 1.0
 ---

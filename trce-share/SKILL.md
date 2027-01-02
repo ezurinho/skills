@@ -1,4 +1,5 @@
 ---
+name: trce-share
 description: Share the current Claude Code session with trce after an explicit user request.
 argument-hint: "[live]"
 ---

@@ -1,5 +1,5 @@
 ---
-name: job-application-tracker
+name: swapnil-salunke__job-application-tracker
 description: Track a job seeker's applications from their email inbox. Finds every application (company career sites/ATS, LinkedIn Easy Apply, Naukri/Indeed/other boards, referrals, recruiters), works out each status, keeps a single-list tracker page with candidate-portal links, detects status changes (rejections, interview invites, assessments, offers) and reminds the user about pending actions before and after their deadlines. Use when the user asks to list, track, refresh or check job applications, statuses or candidate portals; to set up a daily application check; or when a scheduled run says to run the job application tracker.
 ---
 

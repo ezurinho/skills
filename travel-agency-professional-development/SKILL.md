@@ -1,8 +1,6 @@
 ---
 name: travel-agency-professional-development
-description: |
-  Plan and evidence continuing professional development for a practising travel consultant.
-  TRIGGERS - Use when a travel consultant needs a continuing professional development plan for holidaymakers and business travellers in travel agencies and online.
+description: Plan and evidence continuing professional development for a practising travel consultant. TRIGGERS - Use when a travel consultant needs a continuing professional development plan for holidaymakers and business travellers in travel agencies and online.
 category: Travel Agency Practice
 license: MIT
 version: 1.0

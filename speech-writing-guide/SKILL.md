@@ -1,8 +1,6 @@
 ---
 name: speech-writing-guide
-description: |
-  Guide speech writing.
-  TRIGGERS - Use when user needs help with speech-writing-guide related tasks.
+description: Guide speech writing. TRIGGERS - Use when user needs help with speech-writing-guide related tasks.
 category: Communications
 version: 1.0
 ---

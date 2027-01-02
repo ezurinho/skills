@@ -1,8 +1,6 @@
 ---
 name: technical-assessment-design
-description: |
-  Design technical assessments for hiring.
-  TRIGGERS - Use when user needs help with technical-assessment-design related tasks.
+description: Design technical assessments for hiring. TRIGGERS - Use when user needs help with technical-assessment-design related tasks.
 category: HR & People
 version: 1.0
 ---

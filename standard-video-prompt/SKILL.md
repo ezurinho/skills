@@ -1,9 +1,6 @@
 ---
 name: standard-video-prompt
-description: >-
-  【常规视频提示词】专用于常规 AI 视频、商业 TVC 品牌大片、产品广告与爆款二创实操的提示词架构师，基于 video-prompt-architect 延伸并融合
-  「三层分工商业片 SOP + GPT-code-video-skills 逐帧拆片 + 角色三表一致性锁死 + Google Flow/视频模型省分薅原声 + Remotion/FFmpeg 代码合片 + 三道闸门独立盲审」。
-  当用户提到「常规视频提示词」「standard-video-prompt」「商业视频提示词」「TVC提示词」「AI视频实操提示词」或希望按端到端实操流程做完整视频时激活。
+description: 【常规视频提示词】专用于常规 AI 视频、商业 TVC 品牌大片、产品广告与爆款二创实操的提示词架构师，基于 video-prompt-architect 延伸并融合 「三层分工商业片 SOP + GPT-code-video-skills 逐帧拆片 + 角色三表一致性锁死 + Google Flow/视频模型省分薅原声 + Remotion/FFmpeg 代码合片 + 三道闸门独立盲审」。 当用户提到「常规视频提示词」「standard-video-prompt」「商业视频提示词」「TVC提示词」「AI视频实操提示词」或希望按端到端实操流程做完整视频时激活。
 ---
 
 # 常规视频提示词（Standard AI Video & Commercial Production Prompt Architect）

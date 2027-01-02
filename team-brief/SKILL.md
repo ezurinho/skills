@@ -1,10 +1,6 @@
 ---
 name: team-brief
-description: >
-  Write an empowered team brief. Use when the user says "team brief", "product brief",
-  "give the team a problem", "empowered team", "how do I brief engineering",
-  "delegate to the team", "product mission", or wants to give a team clear goals
-  without dictating the solution - even if they don't say "team brief".
+description: Write an empowered team brief. Use when the user says "team brief", "product brief", "give the team a problem", "empowered team", "how do I brief engineering", "delegate to the team", "product mission", or wants to give a team clear goals without dictating the solution - even if they don't say "team brief".
 ---
 
 ## Overview

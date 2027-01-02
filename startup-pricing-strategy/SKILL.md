@@ -1,8 +1,6 @@
 ---
 name: startup-pricing-strategy
-description: |
-  Design startup pricing strategies.
-  TRIGGERS - Use when user needs help with startup-pricing-strategy related tasks.
+description: Design startup pricing strategies. TRIGGERS - Use when user needs help with startup-pricing-strategy related tasks.
 category: Startup
 version: 1.0
 ---

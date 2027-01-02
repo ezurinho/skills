@@ -1,5 +1,5 @@
 ---
-name: EDU-055-spaced-repetition-designer
+name: spaced-repetition-designer
 description: "Generated Transformative skill for Education. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

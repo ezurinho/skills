@@ -1,8 +1,6 @@
 ---
 name: sublease-agreement
-description: |
-  Draft sublease agreement outlines with terms.
-  TRIGGERS - Use when user needs help with sublease-agreement related tasks.
+description: Draft sublease agreement outlines with terms. TRIGGERS - Use when user needs help with sublease-agreement related tasks.
 category: Legal
 version: 1.0
 ---

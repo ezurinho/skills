@@ -2,7 +2,7 @@
 name: sms-marketing
 description: "Launch SMS marketing campaigns with opt-in flows, audience segmentation, and full TCPA/GDPR compliance to drive revenue through text messaging"
 category: marketing-growth
-risk: safe
+risk: low
 source: curated
 date_added: "2026-03-12"
 tags: [sms, twilio, tcpa, gdpr, compliance, opt-in, segmentation, mobile-marketing, text-marketing]

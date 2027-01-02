@@ -1,8 +1,6 @@
 ---
 name: treatment-protocol
-description: |
-  Create treatment protocols for beauty and wellness services.
-  TRIGGERS - Use when user needs help with treatment-protocol related tasks.
+description: Create treatment protocols for beauty and wellness services. TRIGGERS - Use when user needs help with treatment-protocol related tasks.
 category: Beauty & Wellness
 version: 1.0
 ---

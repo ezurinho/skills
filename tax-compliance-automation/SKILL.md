@@ -2,7 +2,7 @@
 name: tax-compliance-automation
 description: "Automate multi-jurisdiction sales tax, VAT, and GST compliance with nexus tracking, exemption certificates, filing automation, and audit-ready reports"
 category: payments-checkout
-risk: safe
+risk: low
 source: curated
 date_added: "2026-03-12"
 tags: [tax-compliance, sales-tax, vat, gst, nexus, exemption-certificates, filing, avalara, taxjar, avalara-certcapture]

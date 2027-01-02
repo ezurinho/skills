@@ -1,8 +1,6 @@
 ---
 name: sustainability-management-incident-report
-description: |
-  Respond to, record and learn from incidents involving businesses, investors and regulators in organisations across all sectors.
-  TRIGGERS - Use when a sustainability manager needs a incident reporting & response for businesses, investors and regulators in organisations across all sectors.
+description: Respond to, record and learn from incidents involving businesses, investors and regulators in organisations across all sectors. TRIGGERS - Use when a sustainability manager needs a incident reporting & response for businesses, investors and regulators in organisations across all sectors.
 category: Sustainability Management
 license: MIT
 version: 1.0

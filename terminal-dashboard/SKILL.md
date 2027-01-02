@@ -1,6 +1,6 @@
 ---
 version: "1.0.0"
-name: Sampler
+name: terminal-dashboard
 description: "Tool for shell commands execution, visualization and alerting. Configured with a simple YAML file. terminal-dashboard, go, alerting, charts, cmd."
 ---
 

@@ -1,8 +1,6 @@
 ---
 name: tax-law-case-conference-notes
-description: |
-  Prepare for, contribute to and record case conferences and multi-professional meetings.
-  TRIGGERS - Use when a tax solicitor needs a case conference & meeting notes for individuals, businesses and charities with tax questions in a law firm and tax tribunals.
+description: Prepare for, contribute to and record case conferences and multi-professional meetings. TRIGGERS - Use when a tax solicitor needs a case conference & meeting notes for individuals, businesses and charities with tax questions in a law firm and tax tribunals.
 category: Tax Law
 license: MIT
 version: 1.0

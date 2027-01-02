@@ -1,8 +1,6 @@
 ---
 name: tax-law-referral-coordination
-description: |
-  Refer individuals, businesses and charities with tax questions onward and coordinate with other professionals and services.
-  TRIGGERS - Use when a tax solicitor needs a referral & coordination for individuals, businesses and charities with tax questions in a law firm and tax tribunals.
+description: Refer individuals, businesses and charities with tax questions onward and coordinate with other professionals and services. TRIGGERS - Use when a tax solicitor needs a referral & coordination for individuals, businesses and charities with tax questions in a law firm and tax tribunals.
 category: Tax Law
 license: MIT
 version: 1.0

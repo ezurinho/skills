@@ -1,5 +1,5 @@
 ---
-name: ux-designer
+name: szilu__ux-designer-skill
 description: UX/UI design guidance for building, reviewing, and critiquing interfaces and frontend code. Use when designing screens or components, auditing usability or accessibility (WCAG 2.2, EAA), writing microcopy, or designing forms, navigation, search, tables, dashboards, onboarding, notifications, real-time collaboration, canvas/whiteboard apps, AI/chat interfaces, i18n/RTL, voice, design systems, barcode/QR scanning and display, or CLI/TUI and terminal apps.
 ---
 

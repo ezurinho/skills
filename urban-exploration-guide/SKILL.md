@@ -1,8 +1,6 @@
 ---
 name: urban-exploration-guide
-description: |
-  Design urban exploration guides.
-  TRIGGERS - Use when user needs help with urban-exploration-guide related tasks.
+description: Design urban exploration guides. TRIGGERS - Use when user needs help with urban-exploration-guide related tasks.
 category: Travel & Tourism
 version: 1.0
 ---

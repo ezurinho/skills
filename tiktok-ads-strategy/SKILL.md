@@ -1,8 +1,6 @@
 ---
 name: tiktok-ads-strategy
-description: |
-  Design TikTok advertising strategies.
-  TRIGGERS - Use when user needs help with tiktok-ads-strategy related tasks.
+description: Design TikTok advertising strategies. TRIGGERS - Use when user needs help with tiktok-ads-strategy related tasks.
 category: Sales & Marketing
 version: 1.0
 ---

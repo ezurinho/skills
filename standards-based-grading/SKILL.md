@@ -1,8 +1,6 @@
 ---
 name: standards-based-grading
-description: |
-  Implement standards-based grading systems.
-  TRIGGERS - Use when user needs help with standards-based-grading related tasks.
+description: Implement standards-based grading systems. TRIGGERS - Use when user needs help with standards-based-grading related tasks.
 category: Education
 version: 1.0
 ---

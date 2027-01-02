@@ -1,22 +1,6 @@
 ---
 name: update-skills-doc
-description: >-
-  Reconcile this project's config.json/data.json skills catalog against every
-  skill that actually exists on disk — searching far and wide for IDE
-  built-in skills, plugin/marketplace skills, and repo-committed skills
-  anywhere in the user's workspace, not just the categories/locations
-  config.json already knows about — then edit data.json (and config.json
-  when a whole category or scan location is missing) to fix drift: skills
-  missing from the catalog, entries no longer on disk, stale status/PR
-  badges, description drift, and repo-based skills lumped into the wrong
-  category (every repo gets its own category, never a shared "project"
-  catch-all). Surfaces one grouped review so you approve each change
-  (except auto-adding a freshly built skill). Use whenever the
-  user asks to update the skill catalog, sync data.json, regenerate/refresh
-  the skills reference, catalog every AI skill available on their device, or
-  check whether it's out of date, and as the final registration step after
-  another skill-authoring workflow builds a new skill — even if the user
-  doesn't name data.json explicitly.
+description: "Reconcile this project's config.json/data.json skills catalog against every skill that actually exists on disk — searching far and wide for IDE built-in skills, plugin/marketplace skills, and repo-committed skills anywhere in the user's workspace, not just the categories/locations config.json already knows about — then edit data.json (and config.json when a whole category or scan location is missing) to fix drift: skills missing from the catalog, entries no longer on disk, stale status/PR badges, description drift, and repo-based skills lumped into the wrong category (every repo gets its own category, never a shared \"project\" catch-all). Surfaces one grouped review so you approve each change (except auto-adding a freshly built skill). Use whenever the user asks to update the skill catalog, sync data.json, regenerate/refresh the skills reference, catalog every AI skill available on their device, or check whether it's out of date, and as the final registration step after another skill-authoring workflow builds a new skill — even if the user doesn't name data.json explicitly."
 ---
 
 # Update Skills Doc

@@ -1,5 +1,5 @@
 ---
-name: <product>-ops
+name: skill-ops
 description: Use when deploying, configuring, upgrading, monitoring, or troubleshooting IBM <Product name> — installation, day-1 configuration, and day-2 operations. Trigger on mentions of installing or operating <Product name>, its installer, upgrade, backup, or must-gather.
 ---
 <!-- Copyright contributors to the Agentic AI Labs project -->

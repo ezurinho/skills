@@ -1,12 +1,6 @@
 ---
 name: test-technique-designer
-description: >-
-  Apply black-box test design techniques (equivalence partitioning, boundary value
-  analysis, decision tables, state transition, pairwise) to a field or business rule and
-  show the derived cases. Use when a tester says "apply BVA to this field",
-  "build a decision table for this rule", "how many cases do I need for this form", or
-  pastes a validation rule. Produces technique tables plus derived cases, as a reviewable
-  draft.
+description: Apply black-box test design techniques (equivalence partitioning, boundary value analysis, decision tables, state transition, pairwise) to a field or business rule and show the derived cases. Use when a tester says "apply BVA to this field", "build a decision table for this rule", "how many cases do I need for this form", or pastes a validation rule. Produces technique tables plus derived cases, as a reviewable draft.
 license: MIT
 metadata:
   author: TheTestingAcademy

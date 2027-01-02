@@ -1,5 +1,5 @@
 ---
-name: FIN-039-startup-valuation-estimator
+name: startup-valuation-estimator
 description: "Generated Conversational skill for Finance. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

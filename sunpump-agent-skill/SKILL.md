@@ -1,5 +1,5 @@
 ---
-name: SunPump Meme Token Toolkit
+name: sunpump-agent-skill
 description: Create meme tokens on SunPump (`sun sunpump launch`), trade them — both pre-launch (bonding curve via `sun sunpump buy/sell`) and post-launch (SunSwap via `sun swap`) — and query token info, rankings, holders, portfolios, and trade history.
 version: 3.1.0
 dependencies:

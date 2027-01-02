@@ -1,10 +1,6 @@
 ---
 name: skill-forge-build
-description: >
-  Scaffold and build Claude Code skills from plans or descriptions. Generates
-  SKILL.md files, sub-skills, scripts, references, agents, and templates
-  following the Agent Skills standard. Use when user says "build skill",
-  "scaffold skill", "generate skill", "create SKILL.md", or "implement skill".
+description: Scaffold and build Claude Code skills from plans or descriptions. Generates SKILL.md files, sub-skills, scripts, references, agents, and templates following the Agent Skills standard. Use when user says "build skill", "scaffold skill", "generate skill", "create SKILL.md", or "implement skill".
 ---
 
 # Skill Builder — Scaffold & Generate

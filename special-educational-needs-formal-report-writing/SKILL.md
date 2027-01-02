@@ -1,8 +1,6 @@
 ---
 name: special-educational-needs-formal-report-writing
-description: |
-  Write formal reports as a SEN coordinator and specialist teacher that stand up to scrutiny from any reader.
-  TRIGGERS - Use when a SEN coordinator and specialist teacher needs a formal report writing for children and young people with special educational needs, and their families in mainstream and specialist school settings.
+description: Write formal reports as a SEN coordinator and specialist teacher that stand up to scrutiny from any reader. TRIGGERS - Use when a SEN coordinator and specialist teacher needs a formal report writing for children and young people with special educational needs, and their families in mainstream and specialist school settings.
 category: Special Educational Needs
 license: MIT
 version: 1.0

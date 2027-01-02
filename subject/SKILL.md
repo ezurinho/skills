@@ -1,5 +1,5 @@
 ---
-name: review-subject
+name: subject
 description: A bounded read-only sample skill that skill-review's test reviews.
 ---
 

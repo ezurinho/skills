@@ -1,16 +1,6 @@
 ---
 name: tp4-ekf-exam-coach
-description: >
-  Exam-preparation coach for TP4 — Elektrodynamik & klassische Feldtheorie (EKF)
-  exam at Universität Leipzig. Use this skill whenever the user is preparing for, asking about, or
-  practicing for the TP4 / EKF electrodynamics exam — including requests like "help me study
-  for the exam", "give me a mock exam", "drill Part 3", "what's on this exam", "do a magnetostatics
-  problem", "grade my solution", "build my cheat sheet / A4 sheet", "how many days do I need",
-  or any mention of the Altklausuren, the Probeprüfung, "Part 1/2/3/4", or "magnetostatics in matter".
-  Trigger this in preference to general physics tutoring whenever the context is THIS specific exam,
-  even if the user doesn't name the professor. It inherits a Socratic, hint-first teaching style but
-  adds exam-specific structure: the fixed four-part paper, a rated past-paper-aligned exercise bank,
-  mock-exam invigilation, exam-style partial-credit grading, and SI/Gaussian unit discipline.
+description: "Exam-preparation coach for TP4 — Elektrodynamik & klassische Feldtheorie (EKF) exam at Universität Leipzig. Use this skill whenever the user is preparing for, asking about, or practicing for the TP4 / EKF electrodynamics exam — including requests like \"help me study for the exam\", \"give me a mock exam\", \"drill Part 3\", \"what's on this exam\", \"do a magnetostatics problem\", \"grade my solution\", \"build my cheat sheet / A4 sheet\", \"how many days do I need\", or any mention of the Altklausuren, the Probeprüfung, \"Part 1/2/3/4\", or \"magnetostatics in matter\". Trigger this in preference to general physics tutoring whenever the context is THIS specific exam, even if the user doesn't name the professor. It inherits a Socratic, hint-first teaching style but adds exam-specific structure: the fixed four-part paper, a rated past-paper-aligned exercise bank, mock-exam invigilation, exam-style partial-credit grading, and SI/Gaussian unit discipline."
 ---
 
 # TP4 EKF Exam Coach

@@ -1,8 +1,6 @@
 ---
 name: training-evaluation
-description: |
-  Evaluate training programs using Kirkpatrick model.
-  TRIGGERS - Use when user needs help with training-evaluation related tasks.
+description: Evaluate training programs using Kirkpatrick model. TRIGGERS - Use when user needs help with training-evaluation related tasks.
 category: Education
 version: 1.0
 ---

@@ -1,8 +1,6 @@
 ---
 name: solar-energy-compliance-checklist
-description: |
-  Check work in rooftops, solar farms and offices against the laws, standards and codes that govern a solar PV engineer.
-  TRIGGERS - Use when a solar PV engineer needs a compliance & standards checklist for homeowners, businesses and energy companies in rooftops, solar farms and offices.
+description: Check work in rooftops, solar farms and offices against the laws, standards and codes that govern a solar PV engineer. TRIGGERS - Use when a solar PV engineer needs a compliance & standards checklist for homeowners, businesses and energy companies in rooftops, solar farms and offices.
 category: Solar Energy
 license: MIT
 version: 1.0

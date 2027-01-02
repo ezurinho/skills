@@ -1,8 +1,6 @@
 ---
 name: speech-therapy-case-conference-notes
-description: |
-  Prepare for, contribute to and record case conferences and multi-professional meetings.
-  TRIGGERS - Use when a speech and language therapist needs a case conference & meeting notes for children and adults with communication or swallowing difficulties in clinics, schools, hospital wards and homes.
+description: Prepare for, contribute to and record case conferences and multi-professional meetings. TRIGGERS - Use when a speech and language therapist needs a case conference & meeting notes for children and adults with communication or swallowing difficulties in clinics, schools, hospital wards and homes.
 category: Speech & Language Therapy
 license: MIT
 version: 1.0

@@ -1,8 +1,6 @@
 ---
 name: travel-agency-session-delivery
-description: |
-  Prepare for and deliver a professional session or appointment for holidaymakers and business travellers in travel agencies and online.
-  TRIGGERS - Use when a travel consultant needs a session delivery guide for holidaymakers and business travellers in travel agencies and online.
+description: Prepare for and deliver a professional session or appointment for holidaymakers and business travellers in travel agencies and online. TRIGGERS - Use when a travel consultant needs a session delivery guide for holidaymakers and business travellers in travel agencies and online.
 category: Travel Agency Practice
 license: MIT
 version: 1.0

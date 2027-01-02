@@ -1,8 +1,6 @@
 ---
 name: succession-plan
-description: |
-  Build succession plans for key roles.
-  TRIGGERS - Use when user needs help with succession-plan related tasks.
+description: Build succession plans for key roles. TRIGGERS - Use when user needs help with succession-plan related tasks.
 category: HR & People
 version: 1.0
 ---

@@ -1,5 +1,5 @@
 ---
-name: level-design
+name: studio-level-design
 description: Design levels, maps, encounters, and puzzles that deliver the intended pacing - layout flow, teaching moments, landmarks and guidance, encounter composition, set pieces, and greybox (blockout) iteration. Load when planning a level or map, building a blockout, designing an encounter or puzzle, teaching a mechanic in space, or reviewing level readability.
 category: game-development
 author: SDF-01

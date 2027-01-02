@@ -1,7 +1,6 @@
 ---
 name: taskade-webhooks-events
-description: >-
-  Register, verify, process, and reconcile signed Taskade webhooks, and start Taskade automations from inbound webhooks. Use when building event-driven Taskade integrations. Trigger with "Taskade webhook", "verify X-Taskade-Signature-V2", or "Taskade events".
+description: Register, verify, process, and reconcile signed Taskade webhooks, and start Taskade automations from inbound webhooks. Use when building event-driven Taskade integrations. Trigger with "Taskade webhook", "verify X-Taskade-Signature-V2", or "Taskade events".
 argument-hint: "[endpoint-url] [event-list] [plan|apply]"
 allowed-tools: Read, Glob, Grep, Write, Edit
 version: 1.0.0

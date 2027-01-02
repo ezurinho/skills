@@ -1,5 +1,5 @@
 ---
-name: "zoho-recruit-mcp"
+name: sprintberlin__openclaw-zoho-recruit-mcp-skill
 description: "Zoho Recruit MCP endpoint setup, live tool discovery, documented API catalog lookup, least-privilege profiles, and safe applicant-tracking workflows."
 ---
 

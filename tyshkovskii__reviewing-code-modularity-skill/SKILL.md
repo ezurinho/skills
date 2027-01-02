@@ -1,5 +1,5 @@
 ---
-name: reviewing-code-modularity-skill
+name: tyshkovskii__reviewing-code-modularity-skill
 description: Review module boundaries, coupling, public APIs, and refactors for concrete complexity and unnecessary abstraction. Use for structural reviews or requests such as "this file does too much", "hard to test", "split this file", or "the same change touches many places". Exclude ordinary bug fixes, formatting, and naming-only edits that do not affect structure.
 ---
 

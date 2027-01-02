@@ -1,16 +1,11 @@
 ---
 name: supabase-install-auth
-description: 'Install and configure Supabase SDK, CLI, and project authentication.
+description: "'Install and configure Supabase SDK, CLI, and project authentication. Use when setting up a new Supabase project, installing @supabase/supabase-js, configuring environment variables, or initializing the Supabase client. Trigger with \"install supabase\", \"setup supabase\", \"supabase auth config\", \"configure supabase\", \"supabase init\", \"add supabase to project\". '"
 
-  Use when setting up a new Supabase project, installing @supabase/supabase-js,
 
-  configuring environment variables, or initializing the Supabase client.
 
-  Trigger with "install supabase", "setup supabase", "supabase auth config",
 
-  "configure supabase", "supabase init", "add supabase to project".
 
-  '
 allowed-tools: Read, Write, Edit, Bash(npm:*), Bash(npx:*), Bash(pnpm:*), Bash(pip:*),
   Bash(supabase:*), Grep, Glob
 version: 1.57.0

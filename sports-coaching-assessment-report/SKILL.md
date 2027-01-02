@@ -1,8 +1,6 @@
 ---
 name: sports-coaching-assessment-report
-description: |
-  Assess athletes and teams from grassroots to elite and write a defensible findings report as a sports coach.
-  TRIGGERS - Use when a sports coach needs a assessment & findings report for athletes and teams from grassroots to elite in clubs, schools and performance centres.
+description: Assess athletes and teams from grassroots to elite and write a defensible findings report as a sports coach. TRIGGERS - Use when a sports coach needs a assessment & findings report for athletes and teams from grassroots to elite in clubs, schools and performance centres.
 category: Sports Coaching
 license: MIT
 version: 1.0

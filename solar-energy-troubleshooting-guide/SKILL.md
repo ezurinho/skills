@@ -1,8 +1,6 @@
 ---
 name: solar-energy-troubleshooting-guide
-description: |
-  Diagnose and resolve common problems a solar PV engineer meets in rooftops, solar farms and offices.
-  TRIGGERS - Use when a solar PV engineer needs a troubleshooting & problem solving for homeowners, businesses and energy companies in rooftops, solar farms and offices.
+description: Diagnose and resolve common problems a solar PV engineer meets in rooftops, solar farms and offices. TRIGGERS - Use when a solar PV engineer needs a troubleshooting & problem solving for homeowners, businesses and energy companies in rooftops, solar farms and offices.
 category: Solar Energy
 license: MIT
 version: 1.0

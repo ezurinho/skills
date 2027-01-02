@@ -1,8 +1,6 @@
 ---
 name: speaker-bio-writer
-description: |
-  Write speaker bios for conferences, events, and media appearances.
-  TRIGGERS - Use when user needs help with speaker-bio-writer related tasks.
+description: Write speaker bios for conferences, events, and media appearances. TRIGGERS - Use when user needs help with speaker-bio-writer related tasks.
 category: Content Creation
 version: 1.0
 ---

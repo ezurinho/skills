@@ -1,8 +1,6 @@
 ---
 name: tourism-impact-assessment
-description: |
-  Assess tourism impacts on communities and environment.
-  TRIGGERS - Use when user needs help with tourism-impact-assessment related tasks.
+description: Assess tourism impacts on communities and environment. TRIGGERS - Use when user needs help with tourism-impact-assessment related tasks.
 category: Travel
 version: 1.0
 ---

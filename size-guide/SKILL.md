@@ -1,8 +1,6 @@
 ---
 name: size-guide
-description: |
-  Create size guides with measurements and fit advice.
-  TRIGGERS - Use when user needs help with size-guide related tasks.
+description: Create size guides with measurements and fit advice. TRIGGERS - Use when user needs help with size-guide related tasks.
 category: Ecommerce
 version: 1.0
 ---

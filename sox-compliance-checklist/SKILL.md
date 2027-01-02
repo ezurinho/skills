@@ -1,8 +1,6 @@
 ---
 name: sox-compliance-checklist
-description: |
-  Create SOX compliance checklists.
-  TRIGGERS - Use when user needs help with sox-compliance-checklist related tasks.
+description: Create SOX compliance checklists. TRIGGERS - Use when user needs help with sox-compliance-checklist related tasks.
 category: Finance
 version: 1.0
 ---

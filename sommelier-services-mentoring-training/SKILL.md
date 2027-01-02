@@ -1,8 +1,6 @@
 ---
 name: sommelier-services-mentoring-training
-description: |
-  Train and mentor junior colleagues toward competent, safe sommelier practice.
-  TRIGGERS - Use when a sommelier needs a mentoring & training junior staff for restaurant guests and hospitality businesses in restaurants and wine merchants.
+description: Train and mentor junior colleagues toward competent, safe sommelier practice. TRIGGERS - Use when a sommelier needs a mentoring & training junior staff for restaurant guests and hospitality businesses in restaurants and wine merchants.
 category: Sommelier Services
 license: MIT
 version: 1.0

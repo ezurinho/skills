@@ -1,8 +1,6 @@
 ---
 name: stability-study-protocol
-description: |
-  Write drug stability study protocols.
-  TRIGGERS - Use when user needs help with stability-study-protocol related tasks.
+description: Write drug stability study protocols. TRIGGERS - Use when user needs help with stability-study-protocol related tasks.
 category: Biotech
 version: 1.0
 ---

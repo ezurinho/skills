@@ -1,12 +1,6 @@
 ---
 name: simple-modern-uv
-description: >-
-  Start, selectively modernize, fully migrate, or update Python projects using
-  simple-modern-uv practices: uv, ruff, BasedPyright, pytest, GitHub Actions CI, and
-  tag-driven PyPI publishing. Use when creating a Python project; adding selected
-  tooling or repository practices to an existing project; migrating from Poetry,
-  setuptools, pip, requirements.txt, PDM, or hatch; or updating a project already
-  managed by the simple-modern-uv Copier template.
+description: "Start, selectively modernize, fully migrate, or update Python projects using simple-modern-uv practices: uv, ruff, BasedPyright, pytest, GitHub Actions CI, and tag-driven PyPI publishing. Use when creating a Python project; adding selected tooling or repository practices to an existing project; migrating from Poetry, setuptools, pip, requirements.txt, PDM, or hatch; or updating a project already managed by the simple-modern-uv Copier template."
 license: MIT
 compatibility: Requires git and uv (https://docs.astral.sh/uv/); network access to GitHub
 metadata:

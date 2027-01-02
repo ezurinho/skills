@@ -1,8 +1,6 @@
 ---
 name: trade-show-roi-tracker
-description: |
-  Track trade show ROI with lead attribution.
-  TRIGGERS - Use when user needs help with trade-show-roi-tracker related tasks.
+description: Track trade show ROI with lead attribution. TRIGGERS - Use when user needs help with trade-show-roi-tracker related tasks.
 category: Sales & Marketing
 version: 1.0
 ---

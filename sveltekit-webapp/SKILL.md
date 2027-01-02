@@ -1,13 +1,7 @@
 ---
 name: sveltekit-webapp
 version: 1.1.1
-description: |
-  Scaffold and configure a production-ready SvelteKit PWA with opinionated defaults.
-  Use when: creating a new web application, setting up a SvelteKit project, building a PWA,
-  or when a user asks to "build me an app/site/webapp". Handles full setup including TypeScript,
-  Tailwind, Skeleton + Bits UI components, testing, linting, and Vercel deployment.
-  Generates a PRD with user stories for review, then upon user approval, builds through
-  development, staging, and production with user approval at each stage.
+description: "Scaffold and configure a production-ready SvelteKit PWA with opinionated defaults. Use when: creating a new web application, setting up a SvelteKit project, building a PWA, or when a user asks to \"build me an app/site/webapp\". Handles full setup including TypeScript, Tailwind, Skeleton + Bits UI components, testing, linting, and Vercel deployment. Generates a PRD with user stories for review, then upon user approval, builds through development, staging, and production with user approval at each stage."
 requires_tools: [exec, Write, Edit, browser]
 safety_notes: |
   This skill executes shell commands to scaffold and deploy web applications.

@@ -1,8 +1,6 @@
 ---
 name: telematics-guide
-description: |
-  Guide telematics implementation for fleet tracking.
-  TRIGGERS - Use when user needs help with telematics-guide related tasks.
+description: Guide telematics implementation for fleet tracking. TRIGGERS - Use when user needs help with telematics-guide related tasks.
 category: Automotive
 version: 1.0
 ---

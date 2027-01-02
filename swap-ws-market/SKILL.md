@@ -1,5 +1,5 @@
 ---
-name: bingx-swap-ws-market
+name: swap-ws-market
 description: Subscribe to BingX USDT-M perpetual swap WebSocket market data streams including real-time trades, order book depth, K-lines, 24h ticker, latest price, mark price, best bid/ask, and incremental depth. Use when the user asks about real-time swap market data, live price feeds, streaming order books, or WebSocket subscriptions for perpetual futures.
 ---
 

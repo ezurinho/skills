@@ -1,8 +1,6 @@
 ---
 name: summer-program-design
-description: |
-  Design summer programs.
-  TRIGGERS - Use when user needs help with summer-program-design related tasks.
+description: Design summer programs. TRIGGERS - Use when user needs help with summer-program-design related tasks.
 category: Education
 version: 1.0
 ---

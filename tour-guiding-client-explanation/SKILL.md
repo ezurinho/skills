@@ -1,8 +1,6 @@
 ---
 name: tour-guiding-client-explanation
-description: |
-  Explain complex tour guide matters to tourists and tour operators in plain, honest language.
-  TRIGGERS - Use when a tour guide needs a client explanation & communication guide for tourists and tour operators in tourist sites, cities and attractions.
+description: Explain complex tour guide matters to tourists and tour operators in plain, honest language. TRIGGERS - Use when a tour guide needs a client explanation & communication guide for tourists and tour operators in tourist sites, cities and attractions.
 category: Tour Guiding
 license: MIT
 version: 1.0

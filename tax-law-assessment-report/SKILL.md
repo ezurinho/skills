@@ -1,8 +1,6 @@
 ---
 name: tax-law-assessment-report
-description: |
-  Assess individuals, businesses and charities with tax questions and write a defensible findings report as a tax solicitor.
-  TRIGGERS - Use when a tax solicitor needs a assessment & findings report for individuals, businesses and charities with tax questions in a law firm and tax tribunals.
+description: Assess individuals, businesses and charities with tax questions and write a defensible findings report as a tax solicitor. TRIGGERS - Use when a tax solicitor needs a assessment & findings report for individuals, businesses and charities with tax questions in a law firm and tax tribunals.
 category: Tax Law
 license: MIT
 version: 1.0

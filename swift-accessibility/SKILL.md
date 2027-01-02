@@ -1,11 +1,6 @@
 ---
 name: swift-accessibility
-description: >
-  Automatically applies accessibility best practices to Swift projects
-  (SwiftUI and UIKit). Use when working on iOS/macOS projects that need
-  VoiceOver support, Dynamic Type, WCAG compliance, or accessibility audits.
-  Triggers on Swift accessibility tasks, a11y improvements, or when the user
-  mentions accessibility, VoiceOver, or Dynamic Type.
+description: Automatically applies accessibility best practices to Swift projects (SwiftUI and UIKit). Use when working on iOS/macOS projects that need VoiceOver support, Dynamic Type, WCAG compliance, or accessibility audits. Triggers on Swift accessibility tasks, a11y improvements, or when the user mentions accessibility, VoiceOver, or Dynamic Type.
 license: MIT
 metadata:
   author: madebyecho

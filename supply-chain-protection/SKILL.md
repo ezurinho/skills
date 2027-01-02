@@ -1,13 +1,6 @@
 ---
 name: supply-chain-protection
-description: >
-  One-time setup of supply-chain protections for a project. Detects the package manager
-  (npm, pnpm, Yarn, Bun), installs Socket Firewall (sfw), configures a 48-hour minimum
-  package release age, and writes persistent dependency rules to CLAUDE.md.
-  Use when the user mentions supply chain protection, dependency security, securing
-  packages, malicious dependencies, typosquatting defense, "setup sfw", Socket Firewall,
-  package release age, or wants to harden their project against compromised npm/pnpm/yarn/bun
-  packages — even if they don't use these exact terms.
+description: One-time setup of supply-chain protections for a project. Detects the package manager (npm, pnpm, Yarn, Bun), installs Socket Firewall (sfw), configures a 48-hour minimum package release age, and writes persistent dependency rules to CLAUDE.md. Use when the user mentions supply chain protection, dependency security, securing packages, malicious dependencies, typosquatting defense, "setup sfw", Socket Firewall, package release age, or wants to harden their project against compromised npm/pnpm/yarn/bun packages — even if they don't use these exact terms.
 allowed-tools:
   - Read
   - Write

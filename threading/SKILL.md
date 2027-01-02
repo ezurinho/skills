@@ -1,5 +1,5 @@
 ---
-name: pyqt-threading
+name: threading
 description: Use when handling PyQt/PySide6 threading - QThread patterns, QThreadPool/QRunnable, thread safety rules, moveToThread, Qt Concurrent, QTimer, testing threaded code, lifecycle management
 metadata:
   author: mte90

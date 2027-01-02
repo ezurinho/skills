@@ -1,8 +1,6 @@
 ---
 name: soul-link-ue5-impl
-description: |
-  当 execution-plan.json 中的某个任务已准备好进行 Soul Link 项目的 UE5 C++ 实现时，
-  或者编写必须遵循 Soul Link 项目架构、类层次结构和编码约定的新 Unreal Engine 5 C++ 代码时使用此技能。
+description: 当 execution-plan.json 中的某个任务已准备好进行 Soul Link 项目的 UE5 C++ 实现时， 或者编写必须遵循 Soul Link 项目架构、类层次结构和编码约定的新 Unreal Engine 5 C++ 代码时使用此技能。
 ---
 
 # Soul Link UE5 实现

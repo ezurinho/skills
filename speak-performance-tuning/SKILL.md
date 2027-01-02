@@ -1,15 +1,10 @@
 ---
 name: speak-performance-tuning
-description: 'Optimize Speak API latency with audio preprocessing, response caching,
-  and connection pooling.
+description: "'Optimize Speak API latency with audio preprocessing, response caching, and connection pooling. Use when implementing performance tuning, or managing Speak language learning platform operations. Trigger with phrases like \"speak performance tuning\", \"speak performance tuning\". '"
 
-  Use when implementing performance tuning,
 
-  or managing Speak language learning platform operations.
 
-  Trigger with phrases like "speak performance tuning", "speak performance tuning".
 
-  '
 allowed-tools: Read, Write, Edit, Bash(npm:*), Bash(curl:*), Grep
 version: 1.14.0
 license: MIT

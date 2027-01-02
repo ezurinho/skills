@@ -1,16 +1,6 @@
 ---
 name: trader-in-analyst
-description: >-
-  The Earnings Analyst for NSE stocks. Reads a company's reported quarterly
-  numbers straight from the exchange's own result filings (NSE's financial
-  results list and the Ind-AS XBRL file behind each one) and sums up what
-  changed: revenue, net profit, margins and diluted EPS, quarter by quarter,
-  each against the same quarter a year earlier. Flags a stale feed, and EPS
-  that moved because a bonus or split changed the share count. Reads an
-  earnings call transcript when you paste one. Use when the user says "how did
-  Reliance's results look", "analyze the results", "what changed this
-  quarter", "is revenue growing", "compare margins", "sum up the call", "when
-  does it report", or before trading a stock around its results.
+description: "The Earnings Analyst for NSE stocks. Reads a company's reported quarterly numbers straight from the exchange's own result filings (NSE's financial results list and the Ind-AS XBRL file behind each one) and sums up what changed: revenue, net profit, margins and diluted EPS, quarter by quarter, each against the same quarter a year earlier. Flags a stale feed, and EPS that moved because a bonus or split changed the share count. Reads an earnings call transcript when you paste one. Use when the user says \"how did Reliance's results look\", \"analyze the results\", \"what changed this quarter\", \"is revenue growing\", \"compare margins\", \"sum up the call\", \"when does it report\", or before trading a stock around its results."
 argument-hint: "[symbols]"
 ---
 

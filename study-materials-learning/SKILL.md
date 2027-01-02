@@ -1,7 +1,6 @@
 ---
 name: study-materials-learning
-description: >-
-  Improves palm cards and study materials for learners without losing content. Preserves all details, examples (e.g. algorithm names like SHA-1 and MD5, bit sizes, concrete terms). Use when editing flash cards, palm cards, or study notes for a course or learner. Do not use for code refactoring or architectural design.
+description: Improves palm cards and study materials for learners without losing content. Preserves all details, examples (e.g. algorithm names like SHA-1 and MD5, bit sizes, concrete terms). Use when editing flash cards, palm cards, or study notes for a course or learner. Do not use for code refactoring or architectural design.
 ---
 
 # Study materials and palm cards (learning)

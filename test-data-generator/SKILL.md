@@ -1,11 +1,6 @@
 ---
 name: test-data-generator
-description: >-
-  Produce the data sets a scenario or test case needs to run. Use when a tester says
-  "generate test data", "give me boundary values for this field", or needs valid,
-  invalid, boundary, and synthetic records to drive cases. Returns labeled data sets —
-  valid, invalid, boundary, and faker-style synthetic — each tied to the field or
-  scenario it exercises, with a note on which are safe to use in which environment.
+description: Produce the data sets a scenario or test case needs to run. Use when a tester says "generate test data", "give me boundary values for this field", or needs valid, invalid, boundary, and synthetic records to drive cases. Returns labeled data sets — valid, invalid, boundary, and faker-style synthetic — each tied to the field or scenario it exercises, with a note on which are safe to use in which environment.
 license: MIT
 metadata:
   author: TheTestingAcademy

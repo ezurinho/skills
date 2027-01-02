@@ -1,8 +1,6 @@
 ---
 name: side-income-planner
-description: |
-  Plan side income streams.
-  TRIGGERS - Use when user needs help with side-income-planner related tasks.
+description: Plan side income streams. TRIGGERS - Use when user needs help with side-income-planner related tasks.
 category: Personal Finance
 version: 1.0
 ---

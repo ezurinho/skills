@@ -1,8 +1,6 @@
 ---
 name: social-impact-measurement
-description: |
-  Measure social impact.
-  TRIGGERS - Use when user needs help with social-impact-measurement related tasks.
+description: Measure social impact. TRIGGERS - Use when user needs help with social-impact-measurement related tasks.
 category: Social Impact
 version: 1.0
 ---

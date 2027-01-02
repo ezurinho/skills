@@ -1,11 +1,6 @@
 ---
 name: study-design
-description: >
-  Design a research study. Use when the user says "study design", "design my research",
-  "what research method should I use", "how do I test this hypothesis", "research plan",
-  "methodology section", "experimental design", "survey design", "qualitative study design",
-  "how to structure my study", "sample size", "data collection plan", or needs to
-  plan how to test a research question or hypothesis - even if they don't explicitly say "study design".
+description: Design a research study. Use when the user says "study design", "design my research", "what research method should I use", "how do I test this hypothesis", "research plan", "methodology section", "experimental design", "survey design", "qualitative study design", "how to structure my study", "sample size", "data collection plan", or needs to plan how to test a research question or hypothesis - even if they don't explicitly say "study design".
 ---
 
 ## Overview

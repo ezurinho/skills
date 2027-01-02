@@ -1,9 +1,6 @@
 ---
 name: staff-scheduler
-description: >-
-  Build optimized staff schedules that match coverage to demand while respecting
-  labor budgets, employee availability, and local labor laws. Handles shift
-  swaps, time-off requests, and identifies over/under-staffing before it happens.
+description: Build optimized staff schedules that match coverage to demand while respecting labor budgets, employee availability, and local labor laws. Handles shift swaps, time-off requests, and identifies over/under-staffing before it happens.
 metadata:
   author: cosmicstack-labs
   version: 1.0.0

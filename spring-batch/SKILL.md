@@ -1,10 +1,6 @@
 ---
 name: spring-batch
-description: >
-  Use when building batch jobs, ETL pipelines, scheduled imports/exports, or any chunk-oriented
-  bulk processing with Spring Batch. Covers the Spring Batch 5 / Boot 3 builder API, restartability
-  and idempotent job parameters, reader/writer thread-safety, fault tolerance, and chunk transaction
-  boundaries.
+description: Use when building batch jobs, ETL pipelines, scheduled imports/exports, or any chunk-oriented bulk processing with Spring Batch. Covers the Spring Batch 5 / Boot 3 builder API, restartability and idempotent job parameters, reader/writer thread-safety, fault tolerance, and chunk transaction boundaries.
 ---
 
 # Spring Batch

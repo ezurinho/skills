@@ -1,8 +1,6 @@
 ---
 name: sustainability-management-safety-protocol
-description: |
-  Work safely in organisations across all sectors: a practical safety protocol for a sustainability manager and businesses, investors and regulators.
-  TRIGGERS - Use when a sustainability manager needs a safety protocol for businesses, investors and regulators in organisations across all sectors.
+description: "Work safely in organisations across all sectors: a practical safety protocol for a sustainability manager and businesses, investors and regulators. TRIGGERS - Use when a sustainability manager needs a safety protocol for businesses, investors and regulators in organisations across all sectors."
 category: Sustainability Management
 license: MIT
 version: 1.0

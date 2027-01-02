@@ -1,16 +1,7 @@
 ---
 name: toggle
 version: 1.0.5
-description: >
-  Context layer for your agent. ToggleX captures the user's work sessions, projects, focus scores,
-  and context switches across the web — giving the agent awareness of what the user has actually been doing.
-  Use this skill PROACTIVELY: generate daily digests, nudge stale projects, detect context-switching,
-  spot repeated workflows and propose automations, predict the user's next action based on learned routines,
-  and answer recall questions from memory.
-  Also use when the user asks about their activity, tasks, sessions, productivity, time, or anything work-related.
-  Keywords: what did I do, what was I working on, today, yesterday, my day, activity, sessions, refresh my data,
-  productivity, time tracking, context, pick up where I left off, what was I looking at, stale, pattern, automate,
-  digest, report, focus, scattered, deep work, predict, next task, routine, anticipate, briefing.
+description: "Context layer for your agent. ToggleX captures the user's work sessions, projects, focus scores, and context switches across the web — giving the agent awareness of what the user has actually been doing. Use this skill PROACTIVELY: generate daily digests, nudge stale projects, detect context-switching, spot repeated workflows and propose automations, predict the user's next action based on learned routines, and answer recall questions from memory. Also use when the user asks about their activity, tasks, sessions, productivity, time, or anything work-related. Keywords: what did I do, what was I working on, today, yesterday, my day, activity, sessions, refresh my data, productivity, time tracking, context, pick up where I left off, what was I looking at, stale, pattern, automate, digest, report, focus, scattered, deep work, predict, next task, routine, anticipate, briefing."
 metadata:
   openclaw:
     requires:

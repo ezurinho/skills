@@ -1,9 +1,6 @@
 ---
 name: tender-eligibility-check
-description: >
-  Quick eligibility check для тендера — проверка соответствия compания
-  требованиям ст.31 ФЗ-44 / ФЗ-223. Output: yes/no + missing documents +
-  remediation timeline. До bid submission.
+description: "Quick eligibility check для тендера — проверка соответствия compания требованиям ст.31 ФЗ-44 / ФЗ-223. Output: yes/no + missing documents + remediation timeline. До bid submission."
 argument-hint: "[номер закупки или path к requirements]"
 user_invocable: true
 ported_at: 2026-05-19

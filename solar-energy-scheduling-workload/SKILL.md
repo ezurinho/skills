@@ -1,8 +1,6 @@
 ---
 name: solar-energy-scheduling-workload
-description: |
-  Plan schedules, caseloads and turnaround times for a solar PV engineer in rooftops, solar farms and offices.
-  TRIGGERS - Use when a solar PV engineer needs a scheduling & workload management for homeowners, businesses and energy companies in rooftops, solar farms and offices.
+description: Plan schedules, caseloads and turnaround times for a solar PV engineer in rooftops, solar farms and offices. TRIGGERS - Use when a solar PV engineer needs a scheduling & workload management for homeowners, businesses and energy companies in rooftops, solar farms and offices.
 category: Solar Energy
 license: MIT
 version: 1.0

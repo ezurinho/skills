@@ -1,8 +1,6 @@
 ---
 name: triage-guide
-description: |
-  Design triage guides with assessment criteria.
-  TRIGGERS - Use when user needs help with triage-guide related tasks.
+description: Design triage guides with assessment criteria. TRIGGERS - Use when user needs help with triage-guide related tasks.
 category: Healthcare
 version: 1.0
 ---

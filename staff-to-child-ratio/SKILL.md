@@ -1,8 +1,6 @@
 ---
 name: staff-to-child-ratio
-description: |
-  Guide staff-to-child ratio compliance.
-  TRIGGERS - Use when user needs help with staff-to-child-ratio related tasks.
+description: Guide staff-to-child ratio compliance. TRIGGERS - Use when user needs help with staff-to-child-ratio related tasks.
 category: Childcare
 version: 1.0
 ---

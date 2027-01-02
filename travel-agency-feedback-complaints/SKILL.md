@@ -1,8 +1,6 @@
 ---
 name: travel-agency-feedback-complaints
-description: |
-  Collect feedback from holidaymakers and business travellers and handle complaints fairly and visibly.
-  TRIGGERS - Use when a travel consultant needs a feedback & complaints handling for holidaymakers and business travellers in travel agencies and online.
+description: Collect feedback from holidaymakers and business travellers and handle complaints fairly and visibly. TRIGGERS - Use when a travel consultant needs a feedback & complaints handling for holidaymakers and business travellers in travel agencies and online.
 category: Travel Agency Practice
 license: MIT
 version: 1.0

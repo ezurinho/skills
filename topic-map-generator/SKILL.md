@@ -1,7 +1,6 @@
 ---
 name: topic-map-generator
-description: |
-  PMF-led SEO/GEO Topical Map generator. Consumes pre-built Brand Knowledge Base and Competitor Research documents as upstream inputs (rather than generating them inside this skill). Supports two distinct execution modes: (1) Full-Site Planning Mode (全站规划模式) for 0-to-1 site architecture, ICP prioritization, phased roadmap, and Batch-1 execution queue; and (2) Scenario Mode (指定场景模式) for strictly scoped, deep full-funnel topic expansion under locked Who / Where / Do What variables without scope drift.
+description: "PMF-led SEO/GEO Topical Map generator. Consumes pre-built Brand Knowledge Base and Competitor Research documents as upstream inputs (rather than generating them inside this skill). Supports two distinct execution modes: (1) Full-Site Planning Mode (全站规划模式) for 0-to-1 site architecture, ICP prioritization, phased roadmap, and Batch-1 execution queue; and (2) Scenario Mode (指定场景模式) for strictly scoped, deep full-funnel topic expansion under locked Who / Where / Do What variables without scope drift."
 ---
 
 # Topic Map Generator v2.0 (PMF-led SEO / GEO)

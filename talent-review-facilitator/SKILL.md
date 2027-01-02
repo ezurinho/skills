@@ -1,5 +1,5 @@
 ---
-name: HR-020-talent-review-facilitator
+name: talent-review-facilitator
 description: "Generated Transformative skill for Human Resources. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

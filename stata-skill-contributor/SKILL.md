@@ -1,11 +1,6 @@
 ---
 name: stata-skill-contributor
-description: >
-  Guide for contributing to the stata-skill project. Use when the user wants to
-  run the eval pipeline, analyze test results, improve reference docs, add new
-  package documentation, or work on roadmap items. Covers the testing
-  infrastructure, multi-agent analysis workflow, cost estimates, and links to
-  prior eval results and improvement history.
+description: Guide for contributing to the stata-skill project. Use when the user wants to run the eval pipeline, analyze test results, improve reference docs, add new package documentation, or work on roadmap items. Covers the testing infrastructure, multi-agent analysis workflow, cost estimates, and links to prior eval results and improvement history.
 ---
 
 # Stata Skill Contributor Guide

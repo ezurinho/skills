@@ -1,8 +1,6 @@
 ---
 name: tosca-authoring-automated-testcase
-description: >-
-  Creates an automated test case in Tosca Cloud from a description, reusing modules. Module discovery
-  via toscactl; scaffold via tn (CLI gap). Does NOT cover manual-only tests or UI module scanning.
+description: Creates an automated test case in Tosca Cloud from a description, reusing modules. Module discovery via toscactl; scaffold via tn (CLI gap). Does NOT cover manual-only tests or UI module scanning.
 license: Apache-2.0
 metadata:
   author: Tricentis

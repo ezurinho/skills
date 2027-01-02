@@ -1,8 +1,6 @@
 ---
 name: strata-management-referral-coordination
-description: |
-  Refer lot owners, owners corporations and residents onward and coordinate with other professionals and services.
-  TRIGGERS - Use when a strata manager needs a referral & coordination for lot owners, owners corporations and residents in residential complexes and management offices.
+description: Refer lot owners, owners corporations and residents onward and coordinate with other professionals and services. TRIGGERS - Use when a strata manager needs a referral & coordination for lot owners, owners corporations and residents in residential complexes and management offices.
 category: Strata Management
 license: MIT
 version: 1.0

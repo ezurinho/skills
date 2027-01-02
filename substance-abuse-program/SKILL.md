@@ -1,8 +1,6 @@
 ---
 name: substance-abuse-program
-description: |
-  Design substance abuse treatment programs.
-  TRIGGERS - Use when user needs help with substance-abuse-program related tasks.
+description: Design substance abuse treatment programs. TRIGGERS - Use when user needs help with substance-abuse-program related tasks.
 category: Healthcare
 version: 1.0
 ---

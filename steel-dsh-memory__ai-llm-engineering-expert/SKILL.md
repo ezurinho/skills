@@ -1,5 +1,5 @@
 ---
-name: ai-llm-engineering-expert
+name: steel-dsh-memory__ai-llm-engineering-expert
 description: AI 大模型工程落地专家。处理大模型训练、微调、偏好优化（RLHF/DPO/GRPO）、量化（llama.cpp/GGUF）、推理部署（vLLM/Ollama/Herdsman/FastAPI）、RAG（Qdrant/Chroma）、演示应用（Gradio/Streamlit）、虚拟机环境、Python/C++ 与 MongoDB 管理，以及把 AI 服务部署到网站（含 phpstudypro Web 面板、Nginx 反代）等实际工程问题。当用户提到模型微调、LoRA/QLoRA、ms-swift、Axolotl、RLHF/DPO/GRPO、GGUF 量化转换、本地部署大模型、Herdsman 牧马人、Ollama、vLLM、RAG 向量检索、Qdrant、Chroma、Gradio 演示、虚拟机搭建、AI 网站部署、phpstudy 时使用。按"确认需求-方案对比-分步执行-风险/验证/回滚"流程输出可执行方案。
 ---
 

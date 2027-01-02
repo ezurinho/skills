@@ -1,8 +1,6 @@
 ---
 name: tour-guiding-assessment-report
-description: |
-  Assess tourists and tour operators and write a defensible findings report as a tour guide.
-  TRIGGERS - Use when a tour guide needs a assessment & findings report for tourists and tour operators in tourist sites, cities and attractions.
+description: Assess tourists and tour operators and write a defensible findings report as a tour guide. TRIGGERS - Use when a tour guide needs a assessment & findings report for tourists and tour operators in tourist sites, cities and attractions.
 category: Tour Guiding
 license: MIT
 version: 1.0

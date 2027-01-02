@@ -1,8 +1,6 @@
 ---
 name: structural-engineering-service-plan
-description: |
-  Design a realistic, measurable service plan for architects, builders and building owners as a structural engineer.
-  TRIGGERS - Use when a structural engineer needs a service plan design for architects, builders and building owners in design offices and construction sites.
+description: Design a realistic, measurable service plan for architects, builders and building owners as a structural engineer. TRIGGERS - Use when a structural engineer needs a service plan design for architects, builders and building owners in design offices and construction sites.
 category: Structural Engineering
 license: MIT
 version: 1.0

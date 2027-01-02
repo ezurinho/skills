@@ -1,16 +1,6 @@
 ---
 name: source-outranker
-description: >
-  Use this skill whenever a user wants to understand which external sources are being cited by AI
-  models on topics relevant to their brand, and wants to create content that will outrank those
-  sources — whether they say "what sources are AI models citing", "why is [third-party site] being
-  cited instead of us", "we want to be the definitive source on X", "build something that gets cited
-  more than G2 or TechRadar", "create an authoritative asset", or any variation where the goal is
-  producing a new reference asset (definition page, benchmark, methodology, glossary, comparison hub)
-  designed to beat existing top-cited sources. This skill analyzes AI Visibility source data,
-  reverse-engineers what makes top-cited pages authoritative, and produces a superior source asset —
-  then pushes it to CMS as a draft. Trigger on any mention of "sources", "third-party citations",
-  "authoritative content", "definitional pages", or "outrank".
+description: Use this skill whenever a user wants to understand which external sources are being cited by AI models on topics relevant to their brand, and wants to create content that will outrank those sources — whether they say "what sources are AI models citing", "why is [third-party site] being cited instead of us", "we want to be the definitive source on X", "build something that gets cited more than G2 or TechRadar", "create an authoritative asset", or any variation where the goal is producing a new reference asset (definition page, benchmark, methodology, glossary, comparison hub) designed to beat existing top-cited sources. This skill analyzes AI Visibility source data, reverse-engineers what makes top-cited pages authoritative, and produces a superior source asset — then pushes it to CMS as a draft. Trigger on any mention of "sources", "third-party citations", "authoritative content", "definitional pages", or "outrank".
 ---
 
 # Source Outranker

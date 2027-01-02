@@ -1,8 +1,6 @@
 ---
 name: travel-agency-handover-briefing
-description: |
-  Hand over holidaymakers and business travellers or active work to another professional without losing critical detail.
-  TRIGGERS - Use when a travel consultant needs a handover briefing for holidaymakers and business travellers in travel agencies and online.
+description: Hand over holidaymakers and business travellers or active work to another professional without losing critical detail. TRIGGERS - Use when a travel consultant needs a handover briefing for holidaymakers and business travellers in travel agencies and online.
 category: Travel Agency Practice
 license: MIT
 version: 1.0

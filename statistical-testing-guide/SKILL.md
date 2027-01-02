@@ -1,8 +1,6 @@
 ---
 name: statistical-testing-guide
-description: |
-  Guide statistical testing for business decisions.
-  TRIGGERS - Use when user needs help with statistical-testing-guide related tasks.
+description: Guide statistical testing for business decisions. TRIGGERS - Use when user needs help with statistical-testing-guide related tasks.
 category: Data & Analytics
 version: 1.0
 ---

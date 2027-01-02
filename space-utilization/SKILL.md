@@ -1,8 +1,6 @@
 ---
 name: space-utilization
-description: |
-  Analyze and optimize space utilization.
-  TRIGGERS - Use when user needs help with space-utilization related tasks.
+description: Analyze and optimize space utilization. TRIGGERS - Use when user needs help with space-utilization related tasks.
 category: Operations
 version: 1.0
 ---

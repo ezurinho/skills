@@ -1,9 +1,6 @@
 ---
 name: subscription-renewal-watch
-description: >-
-  Projects the next date and an annualized amount for repeated charges in a
-  CSV the user exported. Use when the user asks which subscriptions renew. A
-  projected date is not a bill, and the skill does not contact a bank.
+description: Projects the next date and an annualized amount for repeated charges in a CSV the user exported. Use when the user asks which subscriptions renew. A projected date is not a bill, and the skill does not contact a bank.
 license: Apache-2.0
 compatibility: >-
   Python 3.10 or newer for scripts/renewal_watch.py. No network and no extra

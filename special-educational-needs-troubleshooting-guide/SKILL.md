@@ -1,8 +1,6 @@
 ---
 name: special-educational-needs-troubleshooting-guide
-description: |
-  Diagnose and resolve common problems a SEN coordinator and specialist teacher meets in mainstream and specialist school settings.
-  TRIGGERS - Use when a SEN coordinator and specialist teacher needs a troubleshooting & problem solving for children and young people with special educational needs, and their families in mainstream and specialist school settings.
+description: Diagnose and resolve common problems a SEN coordinator and specialist teacher meets in mainstream and specialist school settings. TRIGGERS - Use when a SEN coordinator and specialist teacher needs a troubleshooting & problem solving for children and young people with special educational needs, and their families in mainstream and specialist school settings.
 category: Special Educational Needs
 license: MIT
 version: 1.0

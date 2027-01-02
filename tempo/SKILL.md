@@ -1,11 +1,7 @@
 ---
 name: tempo
 version: 1.0.0
-description: >
-  Grafana Tempo distributed tracing reference. Covers TraceQL
-  query language, structural queries, OTLP/Jaeger/Zipkin
-  protocols, Helm deployment, OpenTelemetry SDK instrumentation
-  for Python/Node.js, and Grafana datasource setup with Loki.
+description: Grafana Tempo distributed tracing reference. Covers TraceQL query language, structural queries, OTLP/Jaeger/Zipkin protocols, Helm deployment, OpenTelemetry SDK instrumentation for Python/Node.js, and Grafana datasource setup with Loki.
 author: BytesAgain
 homepage: https://bytesagain.com
 source: https://github.com/bytesagain/ai-skills

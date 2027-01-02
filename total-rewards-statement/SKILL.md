@@ -1,8 +1,6 @@
 ---
 name: total-rewards-statement
-description: |
-  Create total rewards statements showing full compensation.
-  TRIGGERS - Use when user needs help with total-rewards-statement related tasks.
+description: Create total rewards statements showing full compensation. TRIGGERS - Use when user needs help with total-rewards-statement related tasks.
 category: HR & People
 version: 1.0
 ---

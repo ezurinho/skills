@@ -1,8 +1,6 @@
 ---
 name: telecom-customer-analytics
-description: |
-  Design telecom customer analytics.
-  TRIGGERS - Use when user needs help with telecom-customer-analytics related tasks.
+description: Design telecom customer analytics. TRIGGERS - Use when user needs help with telecom-customer-analytics related tasks.
 category: Telecom
 version: 1.0
 ---

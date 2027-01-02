@@ -1,5 +1,5 @@
 ---
-name: bingx-swap-trade
+name: swap-trade
 description: BingX perpetual swap trading — place/cancel orders, manage positions, set leverage, and configure margin settings. Use when the user asks about BingX swap trading, order placement, cancellation, position management, leverage, or margin type settings.
 ---
 

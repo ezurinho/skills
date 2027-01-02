@@ -1,5 +1,5 @@
 ---
-name: MAR-089-sms-campaign-builder
+name: sms-campaign-builder
 description: "Generated Conversational skill for Marketing. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

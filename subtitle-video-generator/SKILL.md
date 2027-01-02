@@ -2,8 +2,7 @@
 name: subtitle-video-generator
 version: "1.2.1"
 displayName: "Subtitle Video Generator — Auto-Caption Any Video in Minutes"
-description: >
-  The subtitle-video-generator skill by ClawHub transcribes your video's audio and burns accurate, styled subtitles directly into the footage — no manual syncing required. Upload a clip, describe your caption preferences in plain language, and receive a fully subtitled video ready for publishing. Supports spoken-word detection across multiple languages, customizable font styles, and placement options. Ideal for content creators, educators, marketers, and accessibility-focused teams. Compatible with mp4, mov, avi, webm, and mkv formats.
+description: The subtitle-video-generator skill by ClawHub transcribes your video's audio and burns accurate, styled subtitles directly into the footage — no manual syncing required. Upload a clip, describe your caption preferences in plain language, and receive a fully subtitled video ready for publishing. Supports spoken-word detection across multiple languages, customizable font styles, and placement options. Ideal for content creators, educators, marketers, and accessibility-focused teams. Compatible with mp4, mov, avi, webm, and mkv formats.
 metadata: {"openclaw": {"emoji": "🎬", "requires": {"env": ["NEMO_TOKEN"], "configPaths": ["~/.config/nemovideo/"]}, "primaryEnv": "NEMO_TOKEN"}}
 homepage: https://nemovideo.com
 apiDomain: https://mega-api-prod.nemovideo.ai

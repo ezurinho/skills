@@ -1,8 +1,6 @@
 ---
 name: special-educational-needs-risk-assessment
-description: |
-  Identify, score and control the risks in work for children and young people with special educational needs, and their families in mainstream and specialist school settings.
-  TRIGGERS - Use when a SEN coordinator and specialist teacher needs a risk assessment for children and young people with special educational needs, and their families in mainstream and specialist school settings.
+description: Identify, score and control the risks in work for children and young people with special educational needs, and their families in mainstream and specialist school settings. TRIGGERS - Use when a SEN coordinator and specialist teacher needs a risk assessment for children and young people with special educational needs, and their families in mainstream and specialist school settings.
 category: Special Educational Needs
 license: MIT
 version: 1.0

@@ -1,13 +1,10 @@
 ---
 name: start-here-torlyai
 title: /start-here
-description: '申根签证申请的入口技能。通过 6 个关键问题锁定范围（目的、日期、申请人、
+description: "'申根签证申请的入口技能。通过 6 个关键问题锁定范围（目的、日期、申请人、 担保情况、过往签证、紧迫性），然后路由到下一步合适的技能。当用户说 \"我要申请申根签证\"、\"从哪里开始\"、\"第一次申请\"等表明刚开始时使用。 (Schengen-master 技能)'"
 
-  担保情况、过往签证、紧迫性），然后路由到下一步合适的技能。当用户说
 
-  "我要申请申根签证"、"从哪里开始"、"第一次申请"等表明刚开始时使用。
 
-  (Schengen-master 技能)'
 author: torlyai
 author_url: https://github.com/torlyai/Schengen-master/tree/main/skills/i18n/zh-CN/start-here
 license: MIT

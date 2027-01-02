@@ -1,8 +1,6 @@
 ---
 name: steel-erection-plan
-description: |
-  Design steel erection plans.
-  TRIGGERS - Use when user needs help with steel-erection-plan related tasks.
+description: Design steel erection plans. TRIGGERS - Use when user needs help with steel-erection-plan related tasks.
 category: Construction
 version: 1.0
 ---

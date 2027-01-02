@@ -1,8 +1,6 @@
 ---
 name: trust-template
-description: |
-  Draft trust document outlines with terms.
-  TRIGGERS - Use when user needs help with trust-template related tasks.
+description: Draft trust document outlines with terms. TRIGGERS - Use when user needs help with trust-template related tasks.
 category: Legal
 version: 1.0
 ---

@@ -1,8 +1,6 @@
 ---
 name: structural-engineering-metrics-review
-description: |
-  Track, interpret and act on the outcome metrics that matter for a structural engineer.
-  TRIGGERS - Use when a structural engineer needs a metrics & outcomes review for architects, builders and building owners in design offices and construction sites.
+description: Track, interpret and act on the outcome metrics that matter for a structural engineer. TRIGGERS - Use when a structural engineer needs a metrics & outcomes review for architects, builders and building owners in design offices and construction sites.
 category: Structural Engineering
 license: MIT
 version: 1.0

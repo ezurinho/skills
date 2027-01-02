@@ -1,8 +1,6 @@
 ---
 name: speaker-management
-description: |
-  Design speaker management processes and communications.
-  TRIGGERS - Use when user needs help with speaker-management related tasks.
+description: Design speaker management processes and communications. TRIGGERS - Use when user needs help with speaker-management related tasks.
 category: Hospitality
 version: 1.0
 ---

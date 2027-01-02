@@ -1,8 +1,6 @@
 ---
 name: sommelier-services-case-conference-notes
-description: |
-  Prepare for, contribute to and record case conferences and multi-professional meetings.
-  TRIGGERS - Use when a sommelier needs a case conference & meeting notes for restaurant guests and hospitality businesses in restaurants and wine merchants.
+description: Prepare for, contribute to and record case conferences and multi-professional meetings. TRIGGERS - Use when a sommelier needs a case conference & meeting notes for restaurant guests and hospitality businesses in restaurants and wine merchants.
 category: Sommelier Services
 license: MIT
 version: 1.0

@@ -1,13 +1,6 @@
 ---
 name: tao-finetune-kumo-forecast
-description: >-
-  Kumo-Forecast — transformer-based multivariate time series forecasting
-  with DARR (context-enhanced kNN retrieval), interpretability, and fine-tuning.
-  Use when the user asks to "forecast with Kumo-Forecast", "run forecasting inference",
-  "use perform_forecasting", "DARR mode", "context-enhanced forecasting",
-  "lag horizon attribution", "interpretability", "fine-tune forecasting",
-  "fine-tune forecasting with automl", "hyper-parameter optimization with forecasting", or
-  mentions "kumo-forecast", "moment_head_512_6hr", or "run8_best_model_cr".
+description: Kumo-Forecast — transformer-based multivariate time series forecasting with DARR (context-enhanced kNN retrieval), interpretability, and fine-tuning. Use when the user asks to "forecast with Kumo-Forecast", "run forecasting inference", "use perform_forecasting", "DARR mode", "context-enhanced forecasting", "lag horizon attribution", "interpretability", "fine-tune forecasting", "fine-tune forecasting with automl", "hyper-parameter optimization with forecasting", or mentions "kumo-forecast", "moment_head_512_6hr", or "run8_best_model_cr".
 license: Apache-2.0 AND CC-BY-4.0
 compatibility: Requires Python 3.10+ and uv. CUDA GPU recommended; Apple Silicon (MPS) and CPU supported.
 metadata:

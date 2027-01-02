@@ -1,5 +1,5 @@
 ---
-name: seo-30-technical-audit
+name: technical-audit
 description: Technical audit (SEO). Use when the request involves: technical audit, site health, crawl audit. Not for topics owned by sibling SEO skills or other categories; routed by seo-master.
 ---
 

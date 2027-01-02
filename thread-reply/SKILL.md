@@ -1,10 +1,6 @@
 ---
 name: thread-reply
-description: |
-  Draft a genuine, helpful reply to a Reddit or LinkedIn thread in BOUCH voice.
-  Use when Paul wants to respond to a post where someone is describing a problem
-  he can actually help with. Produces a reply that adds real value first,
-  and mentions BOUCH only if it fits naturally.
+description: Draft a genuine, helpful reply to a Reddit or LinkedIn thread in BOUCH voice. Use when Paul wants to respond to a post where someone is describing a problem he can actually help with. Produces a reply that adds real value first, and mentions BOUCH only if it fits naturally.
 ---
 
 # Thread Reply Drafter

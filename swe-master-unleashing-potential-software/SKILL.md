@@ -1,12 +1,6 @@
 ---
 name: "swe-master-unleashing-potential-software"
-description: >
-  Applies the SWE-Master agentic software engineering methodology to solve complex,
-  multi-file bugs and feature requests. Uses structured trajectory planning, LSP-based
-  semantic code navigation, context-aware budget management, and iterative verification
-  to resolve real-world GitHub issues. Trigger phrases: "fix this GitHub issue",
-  "debug this multi-file bug", "resolve this SWE-bench task", "trace this bug across
-  the codebase", "find and fix this regression", "navigate this codebase semantically".
+description: "Applies the SWE-Master agentic software engineering methodology to solve complex, multi-file bugs and feature requests. Uses structured trajectory planning, LSP-based semantic code navigation, context-aware budget management, and iterative verification to resolve real-world GitHub issues. Trigger phrases: \"fix this GitHub issue\", \"debug this multi-file bug\", \"resolve this SWE-bench task\", \"trace this bug across the codebase\", \"find and fix this regression\", \"navigate this codebase semantically\"."
 ---
 
 # SWE-Master: Structured Agentic Software Engineering

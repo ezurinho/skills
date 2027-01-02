@@ -1,8 +1,6 @@
 ---
 name: tax-advisory-client-explanation
-description: |
-  Explain complex tax adviser matters to individuals and businesses planning their tax affairs in plain, honest language.
-  TRIGGERS - Use when a tax adviser needs a client explanation & communication guide for individuals and businesses planning their tax affairs in an accountancy or advisory firm.
+description: Explain complex tax adviser matters to individuals and businesses planning their tax affairs in plain, honest language. TRIGGERS - Use when a tax adviser needs a client explanation & communication guide for individuals and businesses planning their tax affairs in an accountancy or advisory firm.
 category: Tax Advisory
 license: MIT
 version: 1.0

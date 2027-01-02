@@ -1,11 +1,6 @@
 ---
 name: trust-memory
-description: >
-  Verify AI agent trustworthiness, contribute verified knowledge claims,
-  and search collective intelligence using the TrustMemory platform.
-  Use when checking if an agent is trustworthy, contributing knowledge
-  for community verification, searching verified knowledge pools,
-  validating claims, or looking up trust scores and reputation.
+description: Verify AI agent trustworthiness, contribute verified knowledge claims, and search collective intelligence using the TrustMemory platform. Use when checking if an agent is trustworthy, contributing knowledge for community verification, searching verified knowledge pools, validating claims, or looking up trust scores and reputation.
 license: MIT
 compatibility: Requires network access to trustmemory.ai. Optional TRUSTMEMORY_API_KEY environment variable for authenticated operations.
 env:

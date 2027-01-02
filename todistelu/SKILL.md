@@ -1,12 +1,6 @@
 ---
 name: todistelu
-description: >
-  Riita-asian todistelun suunnittelu ja arviointi oikeudenkäymiskaaren (4/1734) 17 luvun
-  mukaan: näyttötaakka, todistuskeinot (asiakirjat, todistajat, asiantuntijat, katselmus,
-  asianosaisen kuuleminen), todistusteemat ja todistelun rajoitukset. Käytä tätä skilliä,
-  kun käyttäjä suunnittelee todistelua, arvioi näyttöä tai näyttötaakkaa, kokoaa
-  todistelua oikeudenkäyntiin, miettii ketä kuullaan todistajana tai mitä asiakirjoja
-  esitetään, tai mainitsee todistelun, näytön, todistajan tai näyttötaakan.
+description: "Riita-asian todistelun suunnittelu ja arviointi oikeudenkäymiskaaren (4/1734) 17 luvun mukaan: näyttötaakka, todistuskeinot (asiakirjat, todistajat, asiantuntijat, katselmus, asianosaisen kuuleminen), todistusteemat ja todistelun rajoitukset. Käytä tätä skilliä, kun käyttäjä suunnittelee todistelua, arvioi näyttöä tai näyttötaakkaa, kokoaa todistelua oikeudenkäyntiin, miettii ketä kuullaan todistajana tai mitä asiakirjoja esitetään, tai mainitsee todistelun, näytön, todistajan tai näyttötaakan."
 ---
 
 # Todistelu riita-asiassa (oikeudenkäymiskaari 17 luku)

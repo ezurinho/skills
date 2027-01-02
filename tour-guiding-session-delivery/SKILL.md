@@ -1,8 +1,6 @@
 ---
 name: tour-guiding-session-delivery
-description: |
-  Prepare for and deliver a professional session or appointment for tourists and tour operators in tourist sites, cities and attractions.
-  TRIGGERS - Use when a tour guide needs a session delivery guide for tourists and tour operators in tourist sites, cities and attractions.
+description: Prepare for and deliver a professional session or appointment for tourists and tour operators in tourist sites, cities and attractions. TRIGGERS - Use when a tour guide needs a session delivery guide for tourists and tour operators in tourist sites, cities and attractions.
 category: Tour Guiding
 license: MIT
 version: 1.0

@@ -1,8 +1,6 @@
 ---
 name: tour-guiding-stakeholder-presentation
-description: |
-  Present tour guide findings and proposals to decision-makers and stakeholders.
-  TRIGGERS - Use when a tour guide needs a stakeholder presentation for tourists and tour operators in tourist sites, cities and attractions.
+description: Present tour guide findings and proposals to decision-makers and stakeholders. TRIGGERS - Use when a tour guide needs a stakeholder presentation for tourists and tour operators in tourist sites, cities and attractions.
 category: Tour Guiding
 license: MIT
 version: 1.0

@@ -1,8 +1,6 @@
 ---
 name: systems-thinking-analysis
-description: |
-  Apply systems thinking.
-  TRIGGERS - Use when user needs help with systems-thinking-analysis related tasks.
+description: Apply systems thinking. TRIGGERS - Use when user needs help with systems-thinking-analysis related tasks.
 category: Mental Models
 version: 1.0
 ---

@@ -1,19 +1,6 @@
 ---
 name: signoz-setting-up-observability
-description: >
-  Run the end-to-end observability setup for a service whose telemetry already
-  flows into SigNoz: capture the SLI/SLO, explore the data (RED/USE), then build
-  focused dashboards, saved Explorer views, and burn-rate and absent-data alerts,
-  with a tuning loop. Make sure to use this skill whenever the user says "set up
-  observability after ingestion", "now that data is flowing, give me dashboards
-  and alerts", "onboard this service to SigNoz end-to-end", "I want the full
-  monitoring setup for X", or asks to go from raw telemetry to a complete
-  dashboard + alerts + views package, even if they don't say "observability"
-  explicitly. Also use it for SLO, burn-rate, or error-budget alerts, even with
-  no dashboard. For any other single artifact (just a dashboard, one threshold
-  alert, a saved view, or a one-off query) use signoz-creating-dashboards,
-  signoz-creating-alerts, signoz-managing-views, or signoz-generating-queries
-  directly.
+description: "Run the end-to-end observability setup for a service whose telemetry already flows into SigNoz: capture the SLI/SLO, explore the data (RED/USE), then build focused dashboards, saved Explorer views, and burn-rate and absent-data alerts, with a tuning loop. Make sure to use this skill whenever the user says \"set up observability after ingestion\", \"now that data is flowing, give me dashboards and alerts\", \"onboard this service to SigNoz end-to-end\", \"I want the full monitoring setup for X\", or asks to go from raw telemetry to a complete dashboard + alerts + views package, even if they don't say \"observability\" explicitly. Also use it for SLO, burn-rate, or error-budget alerts, even with no dashboard. For any other single artifact (just a dashboard, one threshold alert, a saved view, or a one-off query) use signoz-creating-dashboards, signoz-creating-alerts, signoz-managing-views, or signoz-generating-queries directly."
 argument-hint: <service name + what to set up (dashboard / alerts / views)>
 ---
 

@@ -1,18 +1,12 @@
 ---
 name: shopify-reliability-patterns
-description: 'Implement reliability patterns for Shopify apps including circuit breakers
+description: "'Implement reliability patterns for Shopify apps including circuit breakers for API outages, webhook retry handling, and graceful degradation. Use when building fault-tolerant Shopify integrations, handling webhook retry storms, or adding resilience to API calls. Trigger with phrases like \"shopify reliability\", \"shopify circuit breaker\", \"shopify resilience\", \"shopify fallback\", \"shopify retry webhook\". '"
 
-  for API outages, webhook retry handling, and graceful degradation.
 
-  Use when building fault-tolerant Shopify integrations, handling webhook retry storms,
 
-  or adding resilience to API calls.
 
-  Trigger with phrases like "shopify reliability", "shopify circuit breaker",
 
-  "shopify resilience", "shopify fallback", "shopify retry webhook".
 
-  '
 allowed-tools: Read, Write, Edit
 version: 2.7.0
 license: MIT

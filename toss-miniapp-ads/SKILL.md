@@ -1,4 +1,5 @@
 ---
+name: toss-miniapp-ads
 description: "토스 미니앱의 인앱 광고 관련 질문에 사용하세요. 다음 키워드가 포함된 질문에 트리거됩니다: 인앱 광고, 광고 연동, IntegratedAd, 전면 광고, 보상형 광고, 리워드 광고, 배너 광고, AdMob, 토스 애즈, Toss Ads, 광고 그룹, eCPM, ARPDAU, LTV, 광고 SDK, 광고 정책, 광고 테스트, 광고 수익, 광고 정산, 광고 콘솔, 미디에이션, BannerAd, RN-BannerAd, loadAppsInTossAdMob"
 ---
 

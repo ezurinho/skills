@@ -1,8 +1,6 @@
 ---
 name: social-emotional-learning
-description: |
-  Design SEL programs with activities.
-  TRIGGERS - Use when user needs help with social-emotional-learning related tasks.
+description: Design SEL programs with activities. TRIGGERS - Use when user needs help with social-emotional-learning related tasks.
 category: Education
 version: 1.0
 ---

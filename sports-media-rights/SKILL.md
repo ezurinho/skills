@@ -1,8 +1,6 @@
 ---
 name: sports-media-rights
-description: |
-  Negotiate sports media rights.
-  TRIGGERS - Use when user needs help with sports-media-rights related tasks.
+description: Negotiate sports media rights. TRIGGERS - Use when user needs help with sports-media-rights related tasks.
 category: Sports Business
 version: 1.0
 ---

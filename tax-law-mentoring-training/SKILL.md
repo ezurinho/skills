@@ -1,8 +1,6 @@
 ---
 name: tax-law-mentoring-training
-description: |
-  Train and mentor junior colleagues toward competent, safe tax solicitor practice.
-  TRIGGERS - Use when a tax solicitor needs a mentoring & training junior staff for individuals, businesses and charities with tax questions in a law firm and tax tribunals.
+description: Train and mentor junior colleagues toward competent, safe tax solicitor practice. TRIGGERS - Use when a tax solicitor needs a mentoring & training junior staff for individuals, businesses and charities with tax questions in a law firm and tax tribunals.
 category: Tax Law
 license: MIT
 version: 1.0

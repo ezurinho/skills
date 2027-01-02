@@ -1,8 +1,6 @@
 ---
 name: sustainable-mobility-tech
-description: |
-  Design sustainable mobility technology.
-  TRIGGERS - Use when user needs help with sustainable-mobility-tech related tasks.
+description: Design sustainable mobility technology. TRIGGERS - Use when user needs help with sustainable-mobility-tech related tasks.
 category: Climate Tech
 version: 1.0
 ---

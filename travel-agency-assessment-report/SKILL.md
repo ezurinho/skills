@@ -1,8 +1,6 @@
 ---
 name: travel-agency-assessment-report
-description: |
-  Assess holidaymakers and business travellers and write a defensible findings report as a travel consultant.
-  TRIGGERS - Use when a travel consultant needs a assessment & findings report for holidaymakers and business travellers in travel agencies and online.
+description: Assess holidaymakers and business travellers and write a defensible findings report as a travel consultant. TRIGGERS - Use when a travel consultant needs a assessment & findings report for holidaymakers and business travellers in travel agencies and online.
 category: Travel Agency Practice
 license: MIT
 version: 1.0

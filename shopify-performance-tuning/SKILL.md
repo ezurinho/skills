@@ -1,19 +1,12 @@
 ---
 name: shopify-performance-tuning
-description: 'Optimize Shopify API performance with GraphQL query cost reduction,
-  bulk operations,
+description: "'Optimize Shopify API performance with GraphQL query cost reduction, bulk operations, caching strategies, and Storefront API for high-traffic storefronts. Use when queries are slow or hitting THROTTLED errors, exporting large datasets, or optimizing API throughput for a high-traffic storefront. Trigger with phrases like \"shopify performance\", \"optimize shopify\", \"shopify slow\", \"shopify caching\", \"shopify bulk operation\", \"shopify query cost\". '"
 
-  caching strategies, and Storefront API for high-traffic storefronts.
 
-  Use when queries are slow or hitting THROTTLED errors, exporting large datasets,
 
-  or optimizing API throughput for a high-traffic storefront.
 
-  Trigger with phrases like "shopify performance", "optimize shopify",
 
-  "shopify slow", "shopify caching", "shopify bulk operation", "shopify query cost".
 
-  '
 allowed-tools: Read, Write, Edit
 version: 2.7.0
 license: MIT

@@ -1,8 +1,6 @@
 ---
 name: travel-agency-records-documentation
-description: |
-  Create and maintain accurate, auditable records for work with holidaymakers and business travellers.
-  TRIGGERS - Use when a travel consultant needs a records & documentation for holidaymakers and business travellers in travel agencies and online.
+description: Create and maintain accurate, auditable records for work with holidaymakers and business travellers. TRIGGERS - Use when a travel consultant needs a records & documentation for holidaymakers and business travellers in travel agencies and online.
 category: Travel Agency Practice
 license: MIT
 version: 1.0

@@ -1,8 +1,6 @@
 ---
 name: trunk-show-planner
-description: |
-  Plan trunk shows for fashion brands.
-  TRIGGERS - Use when user needs help with trunk-show-planner related tasks.
+description: Plan trunk shows for fashion brands. TRIGGERS - Use when user needs help with trunk-show-planner related tasks.
 category: Fashion & Retail
 version: 1.0
 ---

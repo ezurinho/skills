@@ -1,5 +1,5 @@
 ---
-name: deterministic-pixel-art
+name: skill-content
 license: MIT
 description: Create or edit deterministic pixel-art PNG sprites, icons, tiles, UI components and named atlases from editable JSON/PDL specs, integer draw commands or Python masks. Includes atomic scoped patching, boundary verification, text/visual QA, lossless PNG import and optional Minecraft styling. Use vector tools for SVG systems and image generation for photorealistic art.
 ---

@@ -1,8 +1,6 @@
 ---
 name: special-educational-needs-scheduling-workload
-description: |
-  Plan schedules, caseloads and turnaround times for a SEN coordinator and specialist teacher in mainstream and specialist school settings.
-  TRIGGERS - Use when a SEN coordinator and specialist teacher needs a scheduling & workload management for children and young people with special educational needs, and their families in mainstream and specialist school settings.
+description: Plan schedules, caseloads and turnaround times for a SEN coordinator and specialist teacher in mainstream and specialist school settings. TRIGGERS - Use when a SEN coordinator and specialist teacher needs a scheduling & workload management for children and young people with special educational needs, and their families in mainstream and specialist school settings.
 category: Special Educational Needs
 license: MIT
 version: 1.0

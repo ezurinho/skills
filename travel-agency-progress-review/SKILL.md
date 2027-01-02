@@ -1,8 +1,6 @@
 ---
 name: travel-agency-progress-review
-description: |
-  Review progress for holidaymakers and business travellers against their plan and adjust it with evidence.
-  TRIGGERS - Use when a travel consultant needs a progress review & adjustment for holidaymakers and business travellers in travel agencies and online.
+description: Review progress for holidaymakers and business travellers against their plan and adjust it with evidence. TRIGGERS - Use when a travel consultant needs a progress review & adjustment for holidaymakers and business travellers in travel agencies and online.
 category: Travel Agency Practice
 license: MIT
 version: 1.0

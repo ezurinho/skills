@@ -1,15 +1,6 @@
 ---
 name: tao-run-deft-object-detection
-description: >
-  Run the full DEFT smart-data-augmentation loop for NVIDIA TAO Grounding DINO object detection:
-  zero-shot baseline inference, KPI analysis, per-class gap analysis, SigLIP embedding of weak images,
-  unique-neighbor mining against a source pool, ODVG dataset staging, and retraining — repeated for a
-  fixed number of iterations. Also prepares the source pool the loop mines from, as a separate run:
-  Co-DETR pseudo-labeling, folding to the target classes, KITTI→COCO→ODVG conversion, and embedding.
-  Use for prompts like "run the DEFT OD loop", "run smart data augmentation for grounding dino",
-  "mine and retrain my detection model", "improve OD mAP with gap analysis and mining", "prep the
-  source pool", or "pseudo-label my unlabeled images for mining"; do not use for standalone TAO
-  training, one-off inference, or gap analysis alone.
+description: "Run the full DEFT smart-data-augmentation loop for NVIDIA TAO Grounding DINO object detection: zero-shot baseline inference, KPI analysis, per-class gap analysis, SigLIP embedding of weak images, unique-neighbor mining against a source pool, ODVG dataset staging, and retraining — repeated for a fixed number of iterations. Also prepares the source pool the loop mines from, as a separate run: Co-DETR pseudo-labeling, folding to the target classes, KITTI→COCO→ODVG conversion, and embedding. Use for prompts like \"run the DEFT OD loop\", \"run smart data augmentation for grounding dino\", \"mine and retrain my detection model\", \"improve OD mAP with gap analysis and mining\", \"prep the source pool\", or \"pseudo-label my unlabeled images for mining\"; do not use for standalone TAO training, one-off inference, or gap analysis alone."
 license: Apache-2.0 AND CC-BY-4.0
 compatibility: Requires docker + nvidia-container-toolkit and one or more CUDA GPUs. Workflows declare additional requirements.
 metadata:

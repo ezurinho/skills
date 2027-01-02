@@ -1,8 +1,6 @@
 ---
 name: spa-operations-manual
-description: |
-  Write spa operations manuals.
-  TRIGGERS - Use when user needs help with spa-operations-manual related tasks.
+description: Write spa operations manuals. TRIGGERS - Use when user needs help with spa-operations-manual related tasks.
 category: Hospitality
 version: 1.0
 ---

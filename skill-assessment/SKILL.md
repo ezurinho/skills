@@ -1,8 +1,6 @@
 ---
 name: skill-assessment
-description: |
-  Design skill assessments for competency evaluation.
-  TRIGGERS - Use when user needs help with skill-assessment related tasks.
+description: Design skill assessments for competency evaluation. TRIGGERS - Use when user needs help with skill-assessment related tasks.
 category: Education
 version: 1.0
 ---

@@ -1,11 +1,7 @@
 ---
 disable-model-invocation: true
 name: time-narrative-drafter
-description: >-
-  Convert contemporaneous legal work records into accurate, specific,
-  privilege-aware time-entry narratives. Use for billing review, matter coding,
-  invoice preparation, outside-counsel guidelines, fee applications, or audits
-  where task, purpose, stage, value, and time must be defensible.
+description: Convert contemporaneous legal work records into accurate, specific, privilege-aware time-entry narratives. Use for billing review, matter coding, invoice preparation, outside-counsel guidelines, fee applications, or audits where task, purpose, stage, value, and time must be defensible.
 ---
 
 # Time Narrative Drafter

@@ -1,7 +1,6 @@
 ---
 name: ui-testing
-description: >-
-  Playwright-сессии и браузерные UI-тесты веб-клиента 1С; нативный UI остаётся в codex-test-bridge.
+description: Playwright-сессии и браузерные UI-тесты веб-клиента 1С; нативный UI остаётся в codex-test-bridge.
 allowed-tools:
   - Read
   - Glob

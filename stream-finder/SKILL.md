@@ -1,9 +1,6 @@
 ---
 name: stream-finder
-description: >-
-  Der Stream-Finder. Findet, welche großen Streamer GTA 6 gerade live oder als VOD haben
-  (Twitch, YouTube, Kick), mit Link. Nutze ihn, wenn der Nutzer sagt "wer streamt GTA 6",
-  "welche VODs gibt es", "Stream finden", "wer ist live" oder "was kann ich clippen".
+description: Der Stream-Finder. Findet, welche großen Streamer GTA 6 gerade live oder als VOD haben (Twitch, YouTube, Kick), mit Link. Nutze ihn, wenn der Nutzer sagt "wer streamt GTA 6", "welche VODs gibt es", "Stream finden", "wer ist live" oder "was kann ich clippen".
 argument-hint: "[Streamer oder Plattform]"
 ---
 

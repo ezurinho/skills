@@ -1,8 +1,6 @@
 ---
 name: stroke-protocol
-description: |
-  Design stroke recognition and treatment protocols.
-  TRIGGERS - Use when user needs help with stroke-protocol related tasks.
+description: Design stroke recognition and treatment protocols. TRIGGERS - Use when user needs help with stroke-protocol related tasks.
 category: Healthcare
 version: 1.0
 ---

@@ -1,8 +1,6 @@
 ---
 name: special-educational-needs-client-explanation
-description: |
-  Explain complex SEN coordinator and specialist teacher matters to children and young people with special educational needs, and their families in plain, honest language.
-  TRIGGERS - Use when a SEN coordinator and specialist teacher needs a client explanation & communication guide for children and young people with special educational needs, and their families in mainstream and specialist school settings.
+description: Explain complex SEN coordinator and specialist teacher matters to children and young people with special educational needs, and their families in plain, honest language. TRIGGERS - Use when a SEN coordinator and specialist teacher needs a client explanation & communication guide for children and young people with special educational needs, and their families in mainstream and specialist school settings.
 category: Special Educational Needs
 license: MIT
 version: 1.0

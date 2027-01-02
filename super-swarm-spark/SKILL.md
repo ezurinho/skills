@@ -1,7 +1,6 @@
 ---
 name: super-swarm-spark
-description: >
-  Only to be triggered by explicit super-swarm-spark commands. 
+description: Only to be triggered by explicit super-swarm-spark commands.
 ---
 
 # Parallel Task Executor (Sparky Rolling 12-Agent Pool)

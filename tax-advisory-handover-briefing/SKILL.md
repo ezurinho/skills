@@ -1,8 +1,6 @@
 ---
 name: tax-advisory-handover-briefing
-description: |
-  Hand over individuals and businesses planning their tax affairs or active work to another professional without losing critical detail.
-  TRIGGERS - Use when a tax adviser needs a handover briefing for individuals and businesses planning their tax affairs in an accountancy or advisory firm.
+description: Hand over individuals and businesses planning their tax affairs or active work to another professional without losing critical detail. TRIGGERS - Use when a tax adviser needs a handover briefing for individuals and businesses planning their tax affairs in an accountancy or advisory firm.
 category: Tax Advisory
 license: MIT
 version: 1.0

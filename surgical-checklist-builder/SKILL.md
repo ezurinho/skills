@@ -1,5 +1,5 @@
 ---
-name: HEA-049-surgical-checklist-builder
+name: surgical-checklist-builder
 description: "Generated Conversational skill for Healthcare. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

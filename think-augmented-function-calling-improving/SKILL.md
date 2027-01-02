@@ -1,13 +1,6 @@
 ---
 name: "think-augmented-function-calling-improving"
-description: |
-  Improve LLM function/tool calling accuracy by injecting explicit "think" reasoning parameters into function schemas before the model generates arguments. Based on the TAFC framework (arXiv:2601.18282). Use this skill when:
-  - "Add reasoning to my tool definitions"
-  - "My agent is passing wrong parameters to functions"
-  - "Improve function calling accuracy for complex APIs"
-  - "Debug why my LLM agent picks incorrect argument values"
-  - "Make my tool calls more reliable with chain-of-thought"
-  - "Augment my OpenAI function schemas with reasoning"
+description: "Improve LLM function/tool calling accuracy by injecting explicit \"think\" reasoning parameters into function schemas before the model generates arguments. Based on the TAFC framework (arXiv:2601.18282). Use this skill when: - \"Add reasoning to my tool definitions\" - \"My agent is passing wrong parameters to functions\" - \"Improve function calling accuracy for complex APIs\" - \"Debug why my LLM agent picks incorrect argument values\" - \"Make my tool calls more reliable with chain-of-thought\" - \"Augment my OpenAI function schemas with reasoning\""
 ---
 
 # Think-Augmented Function Calling (TAFC)

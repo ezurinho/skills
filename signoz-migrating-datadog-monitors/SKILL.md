@@ -1,15 +1,6 @@
 ---
 name: signoz-migrating-datadog-monitors
-description: >
-  Recreates a Datadog monitor as a SigNoz alert rule. Translates its query,
-  groups, thresholds, timing, no-data behavior, recovery, message and routing,
-  reports unsupported options and dry-runs the rule. Standalone creates
-  default to enabled. Coordinated migrations start in preview. Make sure to
-  use this skill whenever the user says "migrate this Datadog monitor",
-  "convert my DD alert to SigNoz", "carry over this monitor's downtime",
-  or "recreate this monitor as a SigNoz alert", pastes a monitor JSON,
-  URL or id, or asks how a Datadog monitor
-  type or option maps to SigNoz, even if they do not say "migrate".
+description: Recreates a Datadog monitor as a SigNoz alert rule. Translates its query, groups, thresholds, timing, no-data behavior, recovery, message and routing, reports unsupported options and dry-runs the rule. Standalone creates default to enabled. Coordinated migrations start in preview. Make sure to use this skill whenever the user says "migrate this Datadog monitor", "convert my DD alert to SigNoz", "carry over this monitor's downtime", or "recreate this monitor as a SigNoz alert", pastes a monitor JSON, URL or id, or asks how a Datadog monitor type or option maps to SigNoz, even if they do not say "migrate".
 argument-hint: <Datadog monitor JSON file, monitor id, or URL>
 ---
 

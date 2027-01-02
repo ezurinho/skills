@@ -1,17 +1,6 @@
 ---
 name: trader-in-budget
-description: >-
-  Budget Manager for the Indian market (NSE, rupees). Sizes every position to your budget and your max loss per
-  trade. Reads the trade plan from trader-in-exit (entry, stop, target), finds
-  the whole shares that fit inside four limits (max loss per trade, position
-  cap, max order, cash after your buffer), says which limit decided it, and
-  writes ONE bracket order (entry, stop-loss, take-profit) to
-  trader/orders.json as a bracket proposal (trader-in-broker splits it into a Kite entry order and an SL order). A stop
-  too far away for your max loss is a plain refusal, not a smaller order.
-  Nothing is placed. Use when the user says "how many shares", "size this
-  trade", "how much should I buy", "I have Rs 1,00,000", "I only want to risk Rs 500
-  a trade", "set my rules", "keep 10% in cash", or after /trader-in-exit writes
-  a plan.
+description: Budget Manager for the Indian market (NSE, rupees). Sizes every position to your budget and your max loss per trade. Reads the trade plan from trader-in-exit (entry, stop, target), finds the whole shares that fit inside four limits (max loss per trade, position cap, max order, cash after your buffer), says which limit decided it, and writes ONE bracket order (entry, stop-loss, take-profit) to trader/orders.json as a bracket proposal (trader-in-broker splits it into a Kite entry order and an SL order). A stop too far away for your max loss is a plain refusal, not a smaller order. Nothing is placed. Use when the user says "how many shares", "size this trade", "how much should I buy", "I have Rs 1,00,000", "I only want to risk Rs 500 a trade", "set my rules", "keep 10% in cash", or after /trader-in-exit writes a plan.
 argument-hint: "[budget in rupees]"
 ---
 

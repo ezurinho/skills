@@ -1,8 +1,6 @@
 ---
 name: tour-guiding-safety-protocol
-description: |
-  Work safely in tourist sites, cities and attractions: a practical safety protocol for a tour guide and tourists and tour operators.
-  TRIGGERS - Use when a tour guide needs a safety protocol for tourists and tour operators in tourist sites, cities and attractions.
+description: "Work safely in tourist sites, cities and attractions: a practical safety protocol for a tour guide and tourists and tour operators. TRIGGERS - Use when a tour guide needs a safety protocol for tourists and tour operators in tourist sites, cities and attractions."
 category: Tour Guiding
 license: MIT
 version: 1.0

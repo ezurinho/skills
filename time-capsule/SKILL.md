@@ -1,12 +1,7 @@
 ---
 name: time-capsule
 version: 1.0.0
-description: >
-  Write messages to your future self — or your future team — that unlock
-  when specific code conditions are met. "Dear future me: if you're reading
-  this, someone finally tried to refactor the billing module. Here's what
-  you need to know..." Encodes institutional knowledge into the codebase
-  itself, triggered exactly when it's needed.
+description: "Write messages to your future self — or your future team — that unlock when specific code conditions are met. \"Dear future me: if you're reading this, someone finally tried to refactor the billing module. Here's what you need to know...\" Encodes institutional knowledge into the codebase itself, triggered exactly when it's needed."
 author: J. DeVere Cooley
 category: fun-tools
 tags:

@@ -1,8 +1,6 @@
 ---
 name: urban-mobility-plan
-description: |
-  Plan urban mobility solutions.
-  TRIGGERS - Use when user needs help with urban-mobility-plan related tasks.
+description: Plan urban mobility solutions. TRIGGERS - Use when user needs help with urban-mobility-plan related tasks.
 category: Transportation
 version: 1.0
 ---

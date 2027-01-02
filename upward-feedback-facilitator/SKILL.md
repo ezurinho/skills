@@ -1,5 +1,5 @@
 ---
-name: HR-026-upward-feedback-facilitator
+name: upward-feedback-facilitator
 description: "Generated Generative skill for Human Resources. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

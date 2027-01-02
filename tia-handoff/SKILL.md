@@ -1,15 +1,6 @@
 ---
 name: tia-handoff
-description: >-
-  Prepare a human-approval envelope for a GATED operation — download / CPU-STOP (G3),
-  go-online (G4), network scan (G7), credentials (G6: master secret, UMAC, upload / block /
-  certificate passwords, password policy), safety/F (G5). USE WHEN the user wants to
-  "download / deploy / go online / commission", or after tia-verify is clean and the next
-  step touches the physical controller, the network, secrets, or safety. Class
-  GATE: this skill NEVER performs the gated action — it produces the plan + planHash + exactly
-  what the human must approve, and the precise resume call. DO NOT USE to actually perform the
-  download/online/scan (the AI never approves, never invents a secret, never deploys F
-  autonomously), to build a project (use tia-scaffold), or to compile/verify (use tia-verify).
+description: "Prepare a human-approval envelope for a GATED operation — download / CPU-STOP (G3), go-online (G4), network scan (G7), credentials (G6: master secret, UMAC, upload / block / certificate passwords, password policy), safety/F (G5). USE WHEN the user wants to \"download / deploy / go online / commission\", or after tia-verify is clean and the next step touches the physical controller, the network, secrets, or safety. Class GATE: this skill NEVER performs the gated action — it produces the plan + planHash + exactly what the human must approve, and the precise resume call. DO NOT USE to actually perform the download/online/scan (the AI never approves, never invents a secret, never deploys F autonomously), to build a project (use tia-scaffold), or to compile/verify (use tia-verify)."
 ---
 
 # tia-handoff — prepare the gate, let a human act (class GATE)

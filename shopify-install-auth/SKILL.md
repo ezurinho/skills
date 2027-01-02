@@ -1,17 +1,11 @@
 ---
 name: shopify-install-auth
-description: 'Install and configure Shopify app authentication with OAuth, session
-  tokens, and the @shopify/shopify-api SDK.
+description: "'Install and configure Shopify app authentication with OAuth, session tokens, and the @shopify/shopify-api SDK. Use when setting up a new Shopify app, configuring API credentials, or initializing authentication for Admin or Storefront API access. Trigger with phrases like \"install shopify\", \"setup shopify\", \"shopify auth\", \"shopify OAuth\", \"configure shopify API\". '"
 
-  Use when setting up a new Shopify app, configuring API credentials,
 
-  or initializing authentication for Admin or Storefront API access.
 
-  Trigger with phrases like "install shopify", "setup shopify",
 
-  "shopify auth", "shopify OAuth", "configure shopify API".
 
-  '
 allowed-tools: Read, Write, Edit, Bash(npm:*), Bash(pnpm:*), Bash(npx:*), Grep
 version: 2.7.0
 license: MIT

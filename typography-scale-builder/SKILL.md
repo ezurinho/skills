@@ -1,7 +1,13 @@
 ---
 name: typography-scale-builder
 description: Build a complete typographic system -- modular or fluid type scale, line-height and tracking per size, weight roles, and vertical rhythm -- exported as tokens, Tailwind config, and CSS. Pairs with font-pairing-suggester (which picks the fonts; this builds the system they live in).
-tools: Read, Glob, Grep, Write, Edit, Bash
+tools:
+- Read
+- Glob
+- Grep
+- Write
+- Edit
+- Bash
 model: inherit
 ---
 

@@ -1,10 +1,6 @@
 ---
 name: unity-cli-contract
-description: >
-  Use when a unity command fails with exit 2 or "unknown option"; when a subcommand's help prints
-  the root help instead of its own; when the CLI hangs on a pager or a first-run prompt; when a
-  flag documented in the skill does not exist on the installed binary; before parsing or scripting
-  any unity output; when the unity-cli skill is not installed.
+description: Use when a unity command fails with exit 2 or "unknown option"; when a subcommand's help prints the root help instead of its own; when the CLI hangs on a pager or a first-run prompt; when a flag documented in the skill does not exist on the installed binary; before parsing or scripting any unity output; when the unity-cli skill is not installed.
 ---
 
 # Unity CLI contract

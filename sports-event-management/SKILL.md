@@ -1,8 +1,6 @@
 ---
 name: sports-event-management
-description: |
-  Manage sports events.
-  TRIGGERS - Use when user needs help with sports-event-management related tasks.
+description: Manage sports events. TRIGGERS - Use when user needs help with sports-event-management related tasks.
 category: Sports Business
 version: 1.0
 ---

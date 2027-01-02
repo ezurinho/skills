@@ -1,18 +1,7 @@
 ---
 name: theboardroom
 category: business-productivity
-description: >
-  Convene an AI executive board of directors (CEO, CFO, COO, CLO, CISO sub-agent
-  personas) to vet a business idea, product concept, new service offering, M&A
-  target, or operational initiative — and deliver an integrated board memo with a
-  Go/No-Go recommendation. Use this skill whenever the user wants an idea vetted,
-  stress-tested, or reviewed from multiple executive perspectives; asks to
-  "present this to the board," "run this by the boardroom," "vet this idea,"
-  "poke holes in this plan," or "prep me for a board meeting"; or shares a
-  business plan, pitch, proposal, or initiative document and asks for structured
-  executive feedback. Also trigger when the user asks for a Go/No-Go decision,
-  risk review across finance/legal/security/operations, or preparation for
-  presenting an initiative to real leadership.
+description: Convene an AI executive board of directors (CEO, CFO, COO, CLO, CISO sub-agent personas) to vet a business idea, product concept, new service offering, M&A target, or operational initiative — and deliver an integrated board memo with a Go/No-Go recommendation. Use this skill whenever the user wants an idea vetted, stress-tested, or reviewed from multiple executive perspectives; asks to "present this to the board," "run this by the boardroom," "vet this idea," "poke holes in this plan," or "prep me for a board meeting"; or shares a business plan, pitch, proposal, or initiative document and asks for structured executive feedback. Also trigger when the user asks for a Go/No-Go decision, risk review across finance/legal/security/operations, or preparation for presenting an initiative to real leadership.
 ---
 
 # TheBoardroom — AI Executive Board Review

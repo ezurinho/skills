@@ -1,13 +1,6 @@
 ---
 name: sopimuksen-tarkistus
-description: >
-  Sopimuksen lausekekohtainen riskiarvio Suomen oikeuden mukaan ja luokittelu
-  (VIHREÄ / KELTAINEN / PUNAINEN). Käytä tätä skilliä, kun käyttäjä haluaa tarkistaa,
-  arvioida tai kommentoida saamaansa tai laatimaansa sopimusta, etsiä siitä riskejä,
-  yksipuolisia tai kohtuuttomia ehtoja, vastuunrajoituksia, salassapito-, irtisanomis-
-  tai immateriaalioikeusehtojen ongelmia, tai päättää voiko sopimuksen allekirjoittaa.
-  Triggeröi kun käyttäjä pyytää arvioimaan sopimusehtoja tai kysyy "voiko tämän
-  allekirjoittaa" tai "mitä riskejä tässä sopimuksessa on".
+description: Sopimuksen lausekekohtainen riskiarvio Suomen oikeuden mukaan ja luokittelu (VIHREÄ / KELTAINEN / PUNAINEN). Käytä tätä skilliä, kun käyttäjä haluaa tarkistaa, arvioida tai kommentoida saamaansa tai laatimaansa sopimusta, etsiä siitä riskejä, yksipuolisia tai kohtuuttomia ehtoja, vastuunrajoituksia, salassapito-, irtisanomis- tai immateriaalioikeusehtojen ongelmia, tai päättää voiko sopimuksen allekirjoittaa. Triggeröi kun käyttäjä pyytää arvioimaan sopimusehtoja tai kysyy "voiko tämän allekirjoittaa" tai "mitä riskejä tässä sopimuksessa on".
 ---
 
 # Sopimuksen tarkistus — lausekekohtainen riskiarvio

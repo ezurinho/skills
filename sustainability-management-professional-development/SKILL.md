@@ -1,8 +1,6 @@
 ---
 name: sustainability-management-professional-development
-description: |
-  Plan and evidence continuing professional development for a practising sustainability manager.
-  TRIGGERS - Use when a sustainability manager needs a continuing professional development plan for businesses, investors and regulators in organisations across all sectors.
+description: Plan and evidence continuing professional development for a practising sustainability manager. TRIGGERS - Use when a sustainability manager needs a continuing professional development plan for businesses, investors and regulators in organisations across all sectors.
 category: Sustainability Management
 license: MIT
 version: 1.0

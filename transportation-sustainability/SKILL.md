@@ -1,8 +1,6 @@
 ---
 name: transportation-sustainability
-description: |
-  Design sustainable transportation.
-  TRIGGERS - Use when user needs help with transportation-sustainability related tasks.
+description: Design sustainable transportation. TRIGGERS - Use when user needs help with transportation-sustainability related tasks.
 category: Transportation
 version: 1.0
 ---

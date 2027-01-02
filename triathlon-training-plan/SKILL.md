@@ -1,8 +1,6 @@
 ---
 name: triathlon-training-plan
-description: |
-  Design triathlon training.
-  TRIGGERS - Use when user needs help with triathlon-training-plan related tasks.
+description: Design triathlon training. TRIGGERS - Use when user needs help with triathlon-training-plan related tasks.
 category: Fitness & Nutrition
 version: 1.0
 ---

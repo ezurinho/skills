@@ -1,5 +1,5 @@
 ---
-name: SQLCipher Encrypted Database Expert
+name: sqlcipher
 risk_level: HIGH
 description: Expert in SQLCipher encrypted database development with focus on encryption key management, key rotation, secure data handling, and cryptographic best practices
 version: 1.0.0

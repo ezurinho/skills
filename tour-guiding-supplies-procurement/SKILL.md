@@ -1,8 +1,6 @@
 ---
 name: tour-guiding-supplies-procurement
-description: |
-  Specify, source and manage the supplies and materials used in tourist sites, cities and attractions.
-  TRIGGERS - Use when a tour guide needs a supplies & procurement for tourists and tour operators in tourist sites, cities and attractions.
+description: Specify, source and manage the supplies and materials used in tourist sites, cities and attractions. TRIGGERS - Use when a tour guide needs a supplies & procurement for tourists and tour operators in tourist sites, cities and attractions.
 category: Tour Guiding
 license: MIT
 version: 1.0

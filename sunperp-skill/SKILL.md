@@ -1,5 +1,5 @@
 ---
-name: SunPerp Perpetual Futures Trading
+name: sunperp-skill
 description: Trade USDT-margined perpetual futures on SunPerp (TRON) — place orders, manage positions, query market data, and manage account via REST API.
 version: 3.1.0
 dependencies:

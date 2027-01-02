@@ -1,8 +1,6 @@
 ---
 name: tech-pack-writer
-description: |
-  Create tech packs with specifications for manufacturing.
-  TRIGGERS - Use when user needs help with tech-pack-writer related tasks.
+description: Create tech packs with specifications for manufacturing. TRIGGERS - Use when user needs help with tech-pack-writer related tasks.
 category: Fashion
 version: 1.0
 ---

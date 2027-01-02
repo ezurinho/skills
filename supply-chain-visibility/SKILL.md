@@ -1,8 +1,6 @@
 ---
 name: supply-chain-visibility
-description: |
-  Design supply chain visibility platforms.
-  TRIGGERS - Use when user needs help with supply-chain-visibility related tasks.
+description: Design supply chain visibility platforms. TRIGGERS - Use when user needs help with supply-chain-visibility related tasks.
 category: Transportation
 version: 1.0
 ---

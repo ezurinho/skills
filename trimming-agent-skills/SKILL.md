@@ -1,11 +1,6 @@
 ---
 name: trimming-agent-skills
-description: >
-  Use when shortening an existing agent skill (`SKILL.md` and its `references/`)
-  without losing any rule, condition or precision: "trim this skill", "reduce
-  this skill", "this skill is too long". Proposes a diff plus a rule-coverage
-  check; never edits. [DO NOT] trigger for writing a new skill (use
-  writing-agent-skills), summarizing text, or editing non-skill prose.
+description: "Use when shortening an existing agent skill (`SKILL.md` and its `references/`) without losing any rule, condition or precision: \"trim this skill\", \"reduce this skill\", \"this skill is too long\". Proposes a diff plus a rule-coverage check; never edits. [DO NOT] trigger for writing a new skill (use writing-agent-skills), summarizing text, or editing non-skill prose."
 ---
 
 # Trimming Agent Skills

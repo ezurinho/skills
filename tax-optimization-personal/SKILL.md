@@ -1,8 +1,6 @@
 ---
 name: tax-optimization-personal
-description: |
-  Optimize personal taxes.
-  TRIGGERS - Use when user needs help with tax-optimization-personal related tasks.
+description: Optimize personal taxes. TRIGGERS - Use when user needs help with tax-optimization-personal related tasks.
 category: Personal Finance
 version: 1.0
 ---

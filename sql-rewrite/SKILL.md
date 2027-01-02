@@ -1,6 +1,6 @@
 ---
 id: sql-rewrite
-name: SQL 改写
+name: sql-rewrite
 description: 把给定 SQL 改写为更高效 / 兼容目标引擎的版本，含优化说明
 icon: ♻️
 placeholder: 贴上要改写的 SQL，并说明目标（例如：改成 Trino、去除 BIGINT 整除、加 dt 分区过滤）

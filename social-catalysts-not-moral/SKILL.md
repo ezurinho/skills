@@ -1,12 +1,6 @@
 ---
 name: social-catalysts-not-moral
-description: >
-  Design and audit multi-agent LLM systems for genuine cooperation vs. surface compliance.
-  Implements Anchoring Agent injection, cognitive decomposition (belief error + strategic deviation),
-  and transfer testing from the "Social Catalysts, Not Moral Agents" framework.
-  Use when: "test if my agents truly cooperate", "audit multi-agent alignment",
-  "detect chameleon behavior in LLM agents", "design a public goods game for agents",
-  "check if agent cooperation is real or strategic", "add anchoring agents to my system".
+description: "Design and audit multi-agent LLM systems for genuine cooperation vs. surface compliance. Implements Anchoring Agent injection, cognitive decomposition (belief error + strategic deviation), and transfer testing from the \"Social Catalysts, Not Moral Agents\" framework. Use when: \"test if my agents truly cooperate\", \"audit multi-agent alignment\", \"detect chameleon behavior in LLM agents\", \"design a public goods game for agents\", \"check if agent cooperation is real or strategic\", \"add anchoring agents to my system\"."
 ---
 
 # Social Catalysts, Not Moral Agents

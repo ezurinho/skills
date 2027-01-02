@@ -1,17 +1,6 @@
 ---
 name: "toward-universal-transferable-jailbreak"
-description: >
-  Defend vision-language models (VLMs) against universal and transferable adversarial image attacks
-  using techniques from UltraBreak (ICLR 2026). Helps build robust VLM pipelines by implementing
-  adversarial robustness evaluations, input sanitization, and detection mechanisms grounded in
-  the vision-space regularisation and semantic loss landscape insights from Cui et al.
-  Trigger phrases:
-  - "harden my VLM against adversarial images"
-  - "evaluate VLM robustness to image-based jailbreaks"
-  - "add adversarial image detection to my multimodal pipeline"
-  - "build a red-team evaluation for my vision-language model"
-  - "implement input sanitization for VLM image inputs"
-  - "test if my VLM is vulnerable to transfer attacks"
+description: "Defend vision-language models (VLMs) against universal and transferable adversarial image attacks using techniques from UltraBreak (ICLR 2026). Helps build robust VLM pipelines by implementing adversarial robustness evaluations, input sanitization, and detection mechanisms grounded in the vision-space regularisation and semantic loss landscape insights from Cui et al. Trigger phrases: - \"harden my VLM against adversarial images\" - \"evaluate VLM robustness to image-based jailbreaks\" - \"add adversarial image detection to my multimodal pipeline\" - \"build a red-team evaluation for my vision-language model\" - \"implement input sanitization for VLM image inputs\" - \"test if my VLM is vulnerable to transfer attacks\""
 ---
 
 # Defending Vision-Language Models Against Universal Transferable Adversarial Attacks

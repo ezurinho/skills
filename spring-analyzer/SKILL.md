@@ -1,5 +1,5 @@
 ---
-name: Spring框架分析器
+name: spring-analyzer
 description: "当分析Spring框架应用时，检查Bean配置，优化性能，审查安全设置。验证Spring Boot配置，分析依赖注入，和最佳实践。"
 license: MIT
 ---

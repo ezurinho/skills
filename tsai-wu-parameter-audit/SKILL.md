@@ -1,7 +1,6 @@
 ---
 name: tsai-wu-parameter-audit
-description: |
-  当用户实现/复核 Tsai-Wu failure index，遇到 23-PROPS 顺序、正幅值拉压强度、Fij/interaction coefficient、Phi/e 阈值、未初始化 e 或第三方向压缩错槽时调用；涉及强度、Fij、阈值或 23-PROPS 时由本 skill 主责，并按需组合张量适配。若问题仅是材料轴、12/13/23 槽位或工程剪切因子 2，则由 `abaqus-tensor-voigt-adapter` 主责。不负责触发后的 damage evolution，也不把 e 当塑性残差。
+description: 当用户实现/复核 Tsai-Wu failure index，遇到 23-PROPS 顺序、正幅值拉压强度、Fij/interaction coefficient、Phi/e 阈值、未初始化 e 或第三方向压缩错槽时调用；涉及强度、Fij、阈值或 23-PROPS 时由本 skill 主责，并按需组合张量适配。若问题仅是材料轴、12/13/23 槽位或工程剪切因子 2，则由 `abaqus-tensor-voigt-adapter` 主责。不负责触发后的 damage evolution，也不把 e 当塑性残差。
 ---
 
 # Tsai-Wu 判据参数、单位与材料坐标审计

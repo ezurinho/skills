@@ -1,20 +1,13 @@
 ---
 name: supabase-deploy-integration
-description: 'Deploy and manage Supabase projects in production. Covers database migrations,
+description: "'Deploy and manage Supabase projects in production. Covers database migrations, Edge Functions deployment, secrets management, zero-downtime rollouts, blue/green branching, rollback procedures, and post-deploy health checks. Use when deploying Supabase to production, running migrations, deploying Edge Functions, managing secrets, or implementing zero-downtime deployments. Trigger: \"deploy supabase\", \"supabase migration push\", \"deploy edge function\", \"supabase rollback\", \"supabase blue green\", \"supabase health check\". '"
 
-  Edge Functions deployment, secrets management, zero-downtime rollouts,
 
-  blue/green branching, rollback procedures, and post-deploy health checks.
 
-  Use when deploying Supabase to production, running migrations, deploying
 
-  Edge Functions, managing secrets, or implementing zero-downtime deployments.
 
-  Trigger: "deploy supabase", "supabase migration push", "deploy edge function",
 
-  "supabase rollback", "supabase blue green", "supabase health check".
 
-  '
 allowed-tools: Read, Write, Edit, Bash(npx supabase:*), Bash(supabase:*), Bash(curl:*)
 version: 1.57.0
 license: MIT

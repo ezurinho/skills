@@ -1,13 +1,6 @@
 ---
 name: touch-pointer
-description: >
-  Load this skill when implementing or reviewing pointer and touch
-  interactions, including buttons, links, drag-and-drop, sliders,
-  carousels, and custom gestures. Prefer interactive targets of at
-  least 44 by 44 CSS pixels where appropriate, while satisfying
-  WCAG 2.2 AA target-size requirements and respecting the defined
-  exceptions at each conformance level. Load the keyboard skill
-  for complementary interaction requirements.
+description: Load this skill when implementing or reviewing pointer and touch interactions, including buttons, links, drag-and-drop, sliders, carousels, and custom gestures. Prefer interactive targets of at least 44 by 44 CSS pixels where appropriate, while satisfying WCAG 2.2 AA target-size requirements and respecting the defined exceptions at each conformance level. Load the keyboard skill for complementary interaction requirements.
 ---
 
 # Touch and Pointer Accessibility Skill

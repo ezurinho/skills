@@ -1,11 +1,6 @@
 ---
 name: tune-skill
-description: >-
-  Cut what a skill costs to run — tool calls, tokens, minutes — by measuring a
-  past run, rewriting the document, moving its plumbing into one command, and
-  field-testing it with a subagent whose friction log drives the fixes. Use it
-  when a skill takes too many iterations to be worth running, or before
-  publishing a new skill that agents will run unattended.
+description: Cut what a skill costs to run — tool calls, tokens, minutes — by measuring a past run, rewriting the document, moving its plumbing into one command, and field-testing it with a subagent whose friction log drives the fixes. Use it when a skill takes too many iterations to be worth running, or before publishing a new skill that agents will run unattended.
 ---
 
 # Tune a skill

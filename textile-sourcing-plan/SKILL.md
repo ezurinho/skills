@@ -1,8 +1,6 @@
 ---
 name: textile-sourcing-plan
-description: |
-  Plan textile sourcing with quality and sustainability.
-  TRIGGERS - Use when user needs help with textile-sourcing-plan related tasks.
+description: Plan textile sourcing with quality and sustainability. TRIGGERS - Use when user needs help with textile-sourcing-plan related tasks.
 category: Fashion
 version: 1.0
 ---

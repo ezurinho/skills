@@ -1,8 +1,6 @@
 ---
 name: structural-engineering-client-explanation
-description: |
-  Explain complex structural engineer matters to architects, builders and building owners in plain, honest language.
-  TRIGGERS - Use when a structural engineer needs a client explanation & communication guide for architects, builders and building owners in design offices and construction sites.
+description: Explain complex structural engineer matters to architects, builders and building owners in plain, honest language. TRIGGERS - Use when a structural engineer needs a client explanation & communication guide for architects, builders and building owners in design offices and construction sites.
 category: Structural Engineering
 license: MIT
 version: 1.0

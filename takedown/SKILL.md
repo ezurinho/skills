@@ -1,11 +1,6 @@
 ---
 name: takedown
-description: >
-  Draft a DMCA takedown notice, triage one you received, or draft a §512(g)
-  counter-notice. Use when asserting copyright through a §512(c)(3) takedown
-  with the fair-use and perjury gates, when an incoming takedown needs triage
-  into comply / counter / engage / ignore options, or when drafting a
-  §512(g)(3) counter-notice with the consent-to-federal-jurisdiction gate.
+description: Draft a DMCA takedown notice, triage one you received, or draft a §512(g) counter-notice. Use when asserting copyright through a §512(c)(3) takedown with the fair-use and perjury gates, when an incoming takedown needs triage into comply / counter / engage / ignore options, or when drafting a §512(g)(3) counter-notice with the consent-to-federal-jurisdiction gate.
 argument-hint: "<--send | --respond | --counter> [context or path to incoming notice]"
 ---
 

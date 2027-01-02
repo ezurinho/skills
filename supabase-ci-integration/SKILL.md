@@ -1,15 +1,8 @@
 ---
 name: supabase-ci-integration
-description: |
-  Configure Supabase continuous-integration and deployment pipelines with
-  GitHub Actions: link projects, push migrations, deploy Edge Functions,
-  generate types, and run tests against local Supabase instances.
+description: "Configure Supabase continuous-integration and deployment pipelines with GitHub Actions: link projects, push migrations, deploy Edge Functions, generate types, and run tests against local Supabase instances. Use when setting up CI pipelines for Supabase, automating database migrations, deploying Edge Functions in CI, or running integration tests. Trigger with phrases like \"supabase CI\", \"supabase GitHub Actions\", \"supabase deploy pipeline\", \"CI supabase migrations\", \"supabase preview branches\"."
 
-  Use when setting up CI pipelines for Supabase, automating database
-  migrations, deploying Edge Functions in CI, or running integration tests.
 
-  Trigger with phrases like "supabase CI", "supabase GitHub Actions",
-  "supabase deploy pipeline", "CI supabase migrations", "supabase preview branches".
 allowed-tools: Write, Bash(npx:*), Bash(gh:*)
 version: 1.57.0
 license: MIT

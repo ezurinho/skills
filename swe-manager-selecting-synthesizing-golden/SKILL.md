@@ -1,12 +1,6 @@
 ---
 name: "swe-manager-selecting-synthesizing-golden"
-description: >
-  Select and synthesize a golden proposal from multiple candidate fix strategies before writing code.
-  Mirrors how technical managers deliberate on competing proposals by weighing scope, impact, risk,
-  and each candidate's strengths and weaknesses. Use when: "compare these fix approaches", "which
-  solution should we pick", "evaluate these proposals for the bug", "help me choose between these
-  implementation strategies", "synthesize the best approach from these options", "review competing
-  fixes before coding".
+description: "Select and synthesize a golden proposal from multiple candidate fix strategies before writing code. Mirrors how technical managers deliberate on competing proposals by weighing scope, impact, risk, and each candidate's strengths and weaknesses. Use when: \"compare these fix approaches\", \"which solution should we pick\", \"evaluate these proposals for the bug\", \"help me choose between these implementation strategies\", \"synthesize the best approach from these options\", \"review competing fixes before coding\"."
 ---
 
 # SWE-Manager: Selecting and Synthesizing Golden Proposals Before Coding

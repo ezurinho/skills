@@ -1,11 +1,6 @@
 ---
 name: slopmop
-description: >-
-  Trigger when you would normally reach for pytest, gh, mypy, black, or other
-  raw repo tooling. Redirect to `sm swab`, `sm scour`, `sm buff`, `sm sail`,
-  `sm refit`, or `sm doctor` so remediation follows the established rails.
-  Also trigger when filing issues about slop-mop friction — use
-  `sm barnacle file` / `/slopmop:sm-barnacle`, never `gh issue create`.
+description: Trigger when you would normally reach for pytest, gh, mypy, black, or other raw repo tooling. Redirect to `sm swab`, `sm scour`, `sm buff`, `sm sail`, `sm refit`, or `sm doctor` so remediation follows the established rails. Also trigger when filing issues about slop-mop friction — use `sm barnacle file` / `/slopmop:sm-barnacle`, never `gh issue create`.
 ---
 
 # Slop-mop skill

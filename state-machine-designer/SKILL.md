@@ -1,5 +1,5 @@
 ---
-name: WEB-086-state-machine-designer
+name: state-machine-designer
 description: "Generated Generative skill for Web Development. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

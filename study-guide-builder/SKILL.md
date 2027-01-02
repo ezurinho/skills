@@ -1,5 +1,5 @@
 ---
-name: EDU-008-study-guide-builder
+name: study-guide-builder
 description: "Generated Agentic skill for Education. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

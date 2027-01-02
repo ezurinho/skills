@@ -1,8 +1,6 @@
 ---
 name: spac-analysis
-description: |
-  Analyze SPAC opportunities with due diligence.
-  TRIGGERS - Use when user needs help with spac-analysis related tasks.
+description: Analyze SPAC opportunities with due diligence. TRIGGERS - Use when user needs help with spac-analysis related tasks.
 category: Finance
 version: 1.0
 ---

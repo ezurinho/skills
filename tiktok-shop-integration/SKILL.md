@@ -2,7 +2,7 @@
 name: tiktok-shop-integration
 description: "Sync your product catalog to TikTok Shop, manage orders and inventory, and enable shoppable content with live shopping and affiliate creator programs"
 category: marketing-growth
-risk: safe
+risk: low
 source: curated
 date_added: "2026-03-12"
 tags: [tiktok-shop, social-commerce, live-shopping]

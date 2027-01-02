@@ -1,8 +1,6 @@
 ---
 name: sustainability-management-case-conference-notes
-description: |
-  Prepare for, contribute to and record case conferences and multi-professional meetings.
-  TRIGGERS - Use when a sustainability manager needs a case conference & meeting notes for businesses, investors and regulators in organisations across all sectors.
+description: Prepare for, contribute to and record case conferences and multi-professional meetings. TRIGGERS - Use when a sustainability manager needs a case conference & meeting notes for businesses, investors and regulators in organisations across all sectors.
 category: Sustainability Management
 license: MIT
 version: 1.0

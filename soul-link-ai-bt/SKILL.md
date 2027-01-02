@@ -1,8 +1,6 @@
 ---
 name: soul-link-ai-bt
-description: |
-  当需要为 Soul Link 项目在 Unreal Engine 5 中实现敌方 AI 行为树、Blackboard 键、
-  AI 控制器或感知系统时使用此技能。
+description: 当需要为 Soul Link 项目在 Unreal Engine 5 中实现敌方 AI 行为树、Blackboard 键、 AI 控制器或感知系统时使用此技能。
 ---
 
 # Soul Link AI 行为树

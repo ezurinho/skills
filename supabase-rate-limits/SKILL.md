@@ -1,12 +1,6 @@
 ---
 name: supabase-rate-limits
-description: |
-  Manage Supabase rate limits and quotas across all plan tiers.
-  Use when hitting 429 errors, configuring connection pooling, optimizing
-  API throughput, or understanding tier-specific quotas for Auth, Storage,
-  Realtime, and Edge Functions.
-  Trigger with "supabase rate limit", "supabase 429", "supabase throttle",
-  "supabase quota", "supabase connection pool", "supabase too many requests".
+description: Manage Supabase rate limits and quotas across all plan tiers. Use when hitting 429 errors, configuring connection pooling, optimizing API throughput, or understanding tier-specific quotas for Auth, Storage, Realtime, and Edge Functions. Trigger with "supabase rate limit", "supabase 429", "supabase throttle", "supabase quota", "supabase connection pool", "supabase too many requests".
 allowed-tools: Read, Write, Edit, Bash(supabase:*), Bash(node:*), Bash(npx:*), Grep
 version: 1.57.0
 license: MIT

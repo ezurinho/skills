@@ -1,19 +1,6 @@
 ---
 name: term-sheet-builder
-description: >
-  Assembles a complete draft term sheet and financing recommendation from a
-  selected lender quote for a multifamily or mixed-use CRE acquisition. Produces
-  a term sheet covering loan structure, rate terms, amortization, prepayment,
-  reserves, recourse, guarantor requirements, closing costs, conditions
-  precedent, and timeline, plus a financing recommendation with deal metrics
-  recalculated at the exact terms, sources and uses, cash flow summary, exit
-  analysis, risk assessment, and a legal review handoff. Use after selecting a
-  preferred lender from a quote comparison and need to formalize the financing
-  into a structured document for legal review and lender engagement. Triggers
-  include "build the term sheet," "formalize the financing," "prepare the loan
-  package," "draft the term sheet for legal," or any attachment of a selected
-  lender quote with deal terms. Default to this skill for any term sheet
-  assembly or financing formalization request even if the user does not name it.
+description: Assembles a complete draft term sheet and financing recommendation from a selected lender quote for a multifamily or mixed-use CRE acquisition. Produces a term sheet covering loan structure, rate terms, amortization, prepayment, reserves, recourse, guarantor requirements, closing costs, conditions precedent, and timeline, plus a financing recommendation with deal metrics recalculated at the exact terms, sources and uses, cash flow summary, exit analysis, risk assessment, and a legal review handoff. Use after selecting a preferred lender from a quote comparison and need to formalize the financing into a structured document for legal review and lender engagement. Triggers include "build the term sheet," "formalize the financing," "prepare the loan package," "draft the term sheet for legal," or any attachment of a selected lender quote with deal terms. Default to this skill for any term sheet assembly or financing formalization request even if the user does not name it.
 ---
 
 # Term sheet builder

@@ -1,8 +1,6 @@
 ---
 name: solar-energy-metrics-review
-description: |
-  Track, interpret and act on the outcome metrics that matter for a solar PV engineer.
-  TRIGGERS - Use when a solar PV engineer needs a metrics & outcomes review for homeowners, businesses and energy companies in rooftops, solar farms and offices.
+description: Track, interpret and act on the outcome metrics that matter for a solar PV engineer. TRIGGERS - Use when a solar PV engineer needs a metrics & outcomes review for homeowners, businesses and energy companies in rooftops, solar farms and offices.
 category: Solar Energy
 license: MIT
 version: 1.0

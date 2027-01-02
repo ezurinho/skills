@@ -1,8 +1,6 @@
 ---
 name: travel-agency-service-plan
-description: |
-  Design a realistic, measurable service plan for holidaymakers and business travellers as a travel consultant.
-  TRIGGERS - Use when a travel consultant needs a service plan design for holidaymakers and business travellers in travel agencies and online.
+description: Design a realistic, measurable service plan for holidaymakers and business travellers as a travel consultant. TRIGGERS - Use when a travel consultant needs a service plan design for holidaymakers and business travellers in travel agencies and online.
 category: Travel Agency Practice
 license: MIT
 version: 1.0

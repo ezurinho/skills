@@ -1,7 +1,6 @@
 ---
 name: spec-engineer
-description: >
-  Erarbeitet mit dem User eine Spezifikation bevor Code geschrieben oder an CC/Sonnet delegiert wird. Prueft Kontext, Ziel, Abnahmekriterien, Constraints. Erzeugt SPEC.md oder CC-Prompt mit Self-Fix-Protokoll. Triggern bei: Spec, Spezifikation, SPEC.md, CC-Prompt, Sonnet-Prompt, "delegate an CC", "was brauchst du noch", "plan das erstmal", "bevor du loslegst", groessere Features, mehrstufige Aufgaben, unklare Abnahmekriterien. Im Zweifel User fragen. Ersetzt cc-prompt-builder.
+description: "Erarbeitet mit dem User eine Spezifikation bevor Code geschrieben oder an CC/Sonnet delegiert wird. Prueft Kontext, Ziel, Abnahmekriterien, Constraints. Erzeugt SPEC.md oder CC-Prompt mit Self-Fix-Protokoll. Triggern bei: Spec, Spezifikation, SPEC.md, CC-Prompt, Sonnet-Prompt, \"delegate an CC\", \"was brauchst du noch\", \"plan das erstmal\", \"bevor du loslegst\", groessere Features, mehrstufige Aufgaben, unklare Abnahmekriterien. Im Zweifel User fragen. Ersetzt cc-prompt-builder."
 ---
 
 # Specification Engineer

@@ -1,8 +1,6 @@
 ---
 name: staff-training-cleaning
-description: |
-  Design training programs for cleaning staff.
-  TRIGGERS - Use when user needs help with staff-training-cleaning related tasks.
+description: Design training programs for cleaning staff. TRIGGERS - Use when user needs help with staff-training-cleaning related tasks.
 category: Cleaning
 version: 1.0
 ---

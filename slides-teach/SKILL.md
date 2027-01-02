@@ -1,20 +1,6 @@
 ---
 name: slides-teach
-description: >-
-  Build a full study course from static source material — slide decks (PDF,
-  PPTX), documents (DOCX, PDF), or spreadsheets (XLSX) — laid out as one
-  workspace: one git repo, one `uv` project, one folder per course unit
-  (`unitN_<slug>/`) holding the original source, extracted page captures with
-  an authoritative pages/README.md index (plus extracted speaker notes when
-  the format has them), resource snapshots, marimo notebooks, and teach-skill
-  lessons authored into an mdBook at the repo root. Use when the user asks to
-  "build a course from these slides", "turn this deck/document into lessons",
-  "make a course from this PDF/textbook chapter", or otherwise wants the
-  slides→index→lessons→resources→notebooks pipeline over static files — no
-  audio/video, hence no download or transcription step. Pairs with `teach`
-  (pedagogy, workspace layout, lessons, resources, verification gates),
-  `teach-marimo` (companion notebooks), and `mdbook-authoring` (book
-  mechanics); the sibling for lecture-video sources is `video-teach`.
+description: "Build a full study course from static source material — slide decks (PDF, PPTX), documents (DOCX, PDF), or spreadsheets (XLSX) — laid out as one workspace: one git repo, one `uv` project, one folder per course unit (`unitN_<slug>/`) holding the original source, extracted page captures with an authoritative pages/README.md index (plus extracted speaker notes when the format has them), resource snapshots, marimo notebooks, and teach-skill lessons authored into an mdBook at the repo root. Use when the user asks to \"build a course from these slides\", \"turn this deck/document into lessons\", \"make a course from this PDF/textbook chapter\", or otherwise wants the slides→index→lessons→resources→notebooks pipeline over static files — no audio/video, hence no download or transcription step. Pairs with `teach` (pedagogy, workspace layout, lessons, resources, verification gates), `teach-marimo` (companion notebooks), and `mdbook-authoring` (book mechanics); the sibling for lecture-video sources is `video-teach`."
 version: 1.1.0
 ---
 

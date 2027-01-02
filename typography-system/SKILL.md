@@ -1,8 +1,6 @@
 ---
 name: typography-system
-description: |
-  Design typography systems.
-  TRIGGERS - Use when user needs help with typography-system related tasks.
+description: Design typography systems. TRIGGERS - Use when user needs help with typography-system related tasks.
 category: UX Design
 version: 1.0
 ---

@@ -1,8 +1,6 @@
 ---
 name: trademark-filing-guide
-description: |
-  Guide trademark filing processes.
-  TRIGGERS - Use when user needs help with trademark-filing-guide related tasks.
+description: Guide trademark filing processes. TRIGGERS - Use when user needs help with trademark-filing-guide related tasks.
 category: Legal
 version: 1.0
 ---

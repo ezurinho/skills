@@ -1,9 +1,6 @@
 ---
 name: supermemory
-description: >
-  Long-term memory for AI agents via Supermemory's knowledge graph API. Primary
-  CLI is `npx supermemory`; companion script covers conversation ingestion and
-  memory listing not yet in the official CLI.
+description: Long-term memory for AI agents via Supermemory's knowledge graph API. Primary CLI is `npx supermemory`; companion script covers conversation ingestion and memory listing not yet in the official CLI.
 compatibility: Any machine with Node.js (npx) and SUPERMEMORY_API_KEY
 metadata:
   author: skeletorjs

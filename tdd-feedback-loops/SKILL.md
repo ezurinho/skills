@@ -1,10 +1,6 @@
 ---
 name: tdd-feedback-loops
-description: >-
-  Enforces small verified steps where feedback rate is the speed limit: failing
-  test, pass, refactor; types, lint, and browser checks as needed. Use when
-  implementing features, fixing bugs, expanding scope, or when the user mentions
-  TDD, feedback loops, outrunning headlights, or unverified large edits.
+description: "Enforces small verified steps where feedback rate is the speed limit: failing test, pass, refactor; types, lint, and browser checks as needed. Use when implementing features, fixing bugs, expanding scope, or when the user mentions TDD, feedback loops, outrunning headlights, or unverified large edits."
 ---
 
 # TDD and feedback loops

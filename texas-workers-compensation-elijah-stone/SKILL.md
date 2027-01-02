@@ -1,5 +1,5 @@
 ---
-name: "texas-workers-compensation"
+name: texas-workers-compensation-elijah-stone
 description: "Answers Texas workers' compensation questions from the bundled Labor Code Title 5 and Division of Workers' Compensation rules: notice and claim deadlines, benefits, dispute resolution, subscriber and nonsubscriber employers, and the exclusive-remedy bar. Use for any Texas workers' comp or on-the-job injury question, even when the Act is not named. Texas only; does not cover federal programs such as FECA or the Longshore Act."
 license: "cc-by-4.0"
 metadata:

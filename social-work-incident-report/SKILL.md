@@ -1,8 +1,6 @@
 ---
 name: social-work-incident-report
-description: |
-  Respond to, record and learn from incidents involving children, adults and families needing support in local authority offices, homes and community settings.
-  TRIGGERS - Use when a social worker needs a incident reporting & response for children, adults and families needing support in local authority offices, homes and community settings.
+description: Respond to, record and learn from incidents involving children, adults and families needing support in local authority offices, homes and community settings. TRIGGERS - Use when a social worker needs a incident reporting & response for children, adults and families needing support in local authority offices, homes and community settings.
 category: Social Work
 license: MIT
 version: 1.0

@@ -1,16 +1,6 @@
 ---
 name: systems-interaction-mapper
-description: >
-  Map how all game systems affect each other. Identify feedback loops, emergent
-  behaviors, and potential degenerate strategies before they ship. Use this skill
-  when: (1) designing a game with multiple interacting systems, (2) diagnosing
-  unexpected emergent behavior or exploit paths, (3) evaluating whether adding a
-  new system creates healthy or degenerate interactions, (4) identifying which
-  systems are too tightly or loosely coupled, (5) mapping feedback loops
-  (reinforcing, balancing, broken), (6) predicting where player-discovered
-  strategies will emerge, (7) understanding why a balance change in one system
-  cascades unexpectedly. Medium-agnostic — works for digital, tabletop, and
-  hybrid games.
+description: "Map how all game systems affect each other. Identify feedback loops, emergent behaviors, and potential degenerate strategies before they ship. Use this skill when: (1) designing a game with multiple interacting systems, (2) diagnosing unexpected emergent behavior or exploit paths, (3) evaluating whether adding a new system creates healthy or degenerate interactions, (4) identifying which systems are too tightly or loosely coupled, (5) mapping feedback loops (reinforcing, balancing, broken), (6) predicting where player-discovered strategies will emerge, (7) understanding why a balance change in one system cascades unexpectedly. Medium-agnostic — works for digital, tabletop, and hybrid games."
 category: game-development
 author: SDF-01
 license: MIT

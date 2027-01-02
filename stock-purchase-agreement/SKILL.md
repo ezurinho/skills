@@ -1,8 +1,6 @@
 ---
 name: stock-purchase-agreement
-description: |
-  Draft stock purchase agreement outlines.
-  TRIGGERS - Use when user needs help with stock-purchase-agreement related tasks.
+description: Draft stock purchase agreement outlines. TRIGGERS - Use when user needs help with stock-purchase-agreement related tasks.
 category: Legal
 version: 1.0
 ---

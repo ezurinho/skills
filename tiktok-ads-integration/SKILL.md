@@ -2,7 +2,7 @@
 name: tiktok-ads-integration
 description: "Launch TikTok ad campaigns for ecommerce with Events API server-side tracking, Spark Ads, catalog sync, and shopping ads for product discovery"
 category: marketing-growth
-risk: safe
+risk: low
 source: curated
 date_added: "2026-03-12"
 tags: [tiktok, tiktok-ads, spark-ads, social-advertising]

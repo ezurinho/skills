@@ -1,8 +1,6 @@
 ---
 name: supplier-audit-biotech
-description: |
-  Conduct supplier audits.
-  TRIGGERS - Use when user needs help with supplier-audit-biotech related tasks.
+description: Conduct supplier audits. TRIGGERS - Use when user needs help with supplier-audit-biotech related tasks.
 category: Biotech
 version: 1.0
 ---

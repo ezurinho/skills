@@ -1,9 +1,6 @@
 ---
 name: spring-security-jwt
-description: >
-  Use when an application issues and validates its own first-party JWT access and refresh tokens,
-  including authentication filters, password encoding, RBAC, and method security. For JWTs issued
-  by Keycloak, Auth0, Okta, Cognito, or another authorization server, use oauth2-resource-server.
+description: Use when an application issues and validates its own first-party JWT access and refresh tokens, including authentication filters, password encoding, RBAC, and method security. For JWTs issued by Keycloak, Auth0, Okta, Cognito, or another authorization server, use oauth2-resource-server.
 ---
 
 # Spring Security — JWT

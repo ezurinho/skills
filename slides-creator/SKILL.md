@@ -1,9 +1,6 @@
 ---
 name: slides-creator
-description: >-
-  Deprecated slide-creation entry retained as a compatibility notice. Use to check
-  the retirement status of slides-creator or identify a legacy installation.
-  This package does not generate slides or delegate presentation creation.
+description: Deprecated slide-creation entry retained as a compatibility notice. Use to check the retirement status of slides-creator or identify a legacy installation. This package does not generate slides or delegate presentation creation.
 ---
 
 # Slides Creator — Compatibility Notice

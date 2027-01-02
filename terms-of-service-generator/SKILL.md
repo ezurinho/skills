@@ -1,8 +1,6 @@
 ---
 name: terms-of-service-generator
-description: |
-  Generate terms of service documents.
-  TRIGGERS - Use when user needs help with terms-of-service-generator related tasks.
+description: Generate terms of service documents. TRIGGERS - Use when user needs help with terms-of-service-generator related tasks.
 category: Legal
 version: 1.0
 ---

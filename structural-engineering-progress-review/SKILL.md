@@ -1,8 +1,6 @@
 ---
 name: structural-engineering-progress-review
-description: |
-  Review progress for architects, builders and building owners against their plan and adjust it with evidence.
-  TRIGGERS - Use when a structural engineer needs a progress review & adjustment for architects, builders and building owners in design offices and construction sites.
+description: Review progress for architects, builders and building owners against their plan and adjust it with evidence. TRIGGERS - Use when a structural engineer needs a progress review & adjustment for architects, builders and building owners in design offices and construction sites.
 category: Structural Engineering
 license: MIT
 version: 1.0

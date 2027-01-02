@@ -1,8 +1,6 @@
 ---
 name: telecom-partnership-plan
-description: |
-  Design telecom partnership and MVNO strategies.
-  TRIGGERS - Use when user needs help with telecom-partnership-plan related tasks.
+description: Design telecom partnership and MVNO strategies. TRIGGERS - Use when user needs help with telecom-partnership-plan related tasks.
 category: Telecom
 version: 1.0
 ---

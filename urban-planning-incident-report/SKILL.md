@@ -1,8 +1,6 @@
 ---
 name: urban-planning-incident-report
-description: |
-  Respond to, record and learn from incidents involving developers, councils and communities in planning departments and consultancy offices.
-  TRIGGERS - Use when a town planner needs a incident reporting & response for developers, councils and communities in planning departments and consultancy offices.
+description: Respond to, record and learn from incidents involving developers, councils and communities in planning departments and consultancy offices. TRIGGERS - Use when a town planner needs a incident reporting & response for developers, councils and communities in planning departments and consultancy offices.
 category: Urban Planning
 license: MIT
 version: 1.0

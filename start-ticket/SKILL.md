@@ -1,16 +1,6 @@
 ---
 name: start-ticket
-description: >-
-  Start work on a Jira ticket: read the ticket's summary and type through Composio, take the base
-  branch from the repository's CLAUDE.md, and create the branch `<prefix>/<KEY>-<short summary>`
-  with the Jira key right after one letters-only prefix, where the repositories' commit hooks and
-  the Jira LOC Sync app read it. The branch goes in the current checkout or in a new git worktree
-  under `<repo folder>.worktrees/<KEY>`, with dependencies installed and the session moved into
-  it. Use it when the user wants to begin a Jira ticket: "/start-ticket STF-1234", "start
-  STF-1234", "start work on STF-1234", "create the branch for STF-1234", "set up a worktree for
-  this ticket". It never pushes, commits or changes the ticket. Do NOT use it to remove branches or
-  worktrees (session-cleanup), for the branch question inside an /execute-change run, or to create
-  a branch that has no Jira key ("create a branch called x"), which is a plain git command.
+description: "Start work on a Jira ticket: read the ticket's summary and type through Composio, take the base branch from the repository's CLAUDE.md, and create the branch `<prefix>/<KEY>-<short summary>` with the Jira key right after one letters-only prefix, where the repositories' commit hooks and the Jira LOC Sync app read it. The branch goes in the current checkout or in a new git worktree under `<repo folder>.worktrees/<KEY>`, with dependencies installed and the session moved into it. Use it when the user wants to begin a Jira ticket: \"/start-ticket STF-1234\", \"start STF-1234\", \"start work on STF-1234\", \"create the branch for STF-1234\", \"set up a worktree for this ticket\". It never pushes, commits or changes the ticket. Do NOT use it to remove branches or worktrees (session-cleanup), for the branch question inside an /execute-change run, or to create a branch that has no Jira key (\"create a branch called x\"), which is a plain git command."
 argument-hint: "<JIRA-KEY>"
 disallowed-tools: Edit, Write, NotebookEdit
 ---

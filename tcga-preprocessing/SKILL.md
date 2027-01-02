@@ -1,5 +1,5 @@
 ---
-name: tcga-bulk-data-preprocessing-with-omicverse
+name: tcga-preprocessing
 title: TCGA bulk data preprocessing with omicverse
 description: Guide Claude through ingesting TCGA sample sheets, expression archives, and clinical carts into omicverse, initialising survival metadata, and exporting annotated AnnData files.
 ---

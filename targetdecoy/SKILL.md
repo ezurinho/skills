@@ -1,5 +1,5 @@
 ---
-name: bioconductor-targetdecoy
+name: targetdecoy
 description: A first step in the data analysis of Mass Spectrometry (MS) based proteomics data is to identify peptides and proteins. With this respect the huge number of experimental mass spectra typically have to be assigned to theoretical peptides derived from a sequence database. Search engines are used for this purpose. These tools compare each of the observed spectra to all candidate theoretical spectra derived from the sequence data base and calculate a score for each comparison. The observed spectrum
 when_to_use: Use when: Introduction to TargetDecoy; Proteomics quantification (TargetDecoy); Quality control and preprocessing (TargetDecoy). Not for: Requires R ≥ 4.1 and Bioconductor ≥ 3.16
 user-invocable: false

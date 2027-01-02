@@ -1,5 +1,5 @@
 ---
-name: bioconductor-splicewiz
+name: splicewiz
 description: The analysis and visualization of alternative splicing (AS) events from RNA sequencing data remains challenging. SpliceWiz is a user-friendly and performance-optimized R package for AS analysis, by processing alignment BAM files to quantify read counts across splice junctions, IRFinder-based intron retention quantitation, and supports novel splicing event identification. We introduce a novel visualization for AS using normalized coverage, thereby allowing visualization of differential AS across
 when_to_use: Use when: SpliceWiz: the cookbook; SpliceWiz: Quick Start; Differential expression analysis (SpliceWiz). Not for: Requires R ≥ 3.5.0 and Bioconductor ≥ 3.16
 user-invocable: false

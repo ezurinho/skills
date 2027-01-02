@@ -1,5 +1,5 @@
 ---
-name: SmartHome Video Anomaly Benchmark
+name: smarthome-bench
 description: VLM evaluation suite for video anomaly detection in smart home camera footage
 version: 1.0.0
 category: analysis

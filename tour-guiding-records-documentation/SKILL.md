@@ -1,8 +1,6 @@
 ---
 name: tour-guiding-records-documentation
-description: |
-  Create and maintain accurate, auditable records for work with tourists and tour operators.
-  TRIGGERS - Use when a tour guide needs a records & documentation for tourists and tour operators in tourist sites, cities and attractions.
+description: Create and maintain accurate, auditable records for work with tourists and tour operators. TRIGGERS - Use when a tour guide needs a records & documentation for tourists and tour operators in tourist sites, cities and attractions.
 category: Tour Guiding
 license: MIT
 version: 1.0

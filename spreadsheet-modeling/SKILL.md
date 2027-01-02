@@ -1,18 +1,6 @@
 ---
 name: spreadsheet-modeling
-description: >-
-  Build spreadsheets and spreadsheet models that are correct, auditable and
-  survive being edited by other people: separate inputs, calculations and
-  outputs, use formulas instead of hard-coded numbers, name ranges, choose
-  robust lookups, avoid fragile references, build checks and error traps,
-  handle scenarios and sensitivity, document assumptions, and recognise when to
-  move to a database or code. Use when someone asks to build, fix, audit or
-  restructure a spreadsheet, a calculator, a tracker, a budget, a pricing or
-  capacity model, wants help with formulas (lookups, conditional sums, array
-  or dynamic formulas, pivots), or a workbook has become slow, broken or
-  untrustworthy — in Excel, Google Sheets, LibreOffice Calc, Numbers or
-  similar. For valuation, forecasting and three-statement finance models see
-  financial-modeling.
+description: "Build spreadsheets and spreadsheet models that are correct, auditable and survive being edited by other people: separate inputs, calculations and outputs, use formulas instead of hard-coded numbers, name ranges, choose robust lookups, avoid fragile references, build checks and error traps, handle scenarios and sensitivity, document assumptions, and recognise when to move to a database or code. Use when someone asks to build, fix, audit or restructure a spreadsheet, a calculator, a tracker, a budget, a pricing or capacity model, wants help with formulas (lookups, conditional sums, array or dynamic formulas, pivots), or a workbook has become slow, broken or untrustworthy — in Excel, Google Sheets, LibreOffice Calc, Numbers or similar. For valuation, forecasting and three-statement finance models see financial-modeling."
 metadata:
   category: analysis
   related: financial-modeling, data-analysis, data-cleaning-and-validation, dashboard-building, workflow-automation, scripting-and-shell, data-visualization

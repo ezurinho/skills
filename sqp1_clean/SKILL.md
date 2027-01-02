@@ -1,5 +1,5 @@
 ---
-name: terraform-deployer
+name: sqp1_clean
 description: Deploy infrastructure using Terraform
 triggers:
   - "run terraform plan"

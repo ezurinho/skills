@@ -1,8 +1,6 @@
 ---
 name: sponsor-prospectus
-description: |
-  Create sponsor prospectuses with packages and benefits.
-  TRIGGERS - Use when user needs help with sponsor-prospectus related tasks.
+description: Create sponsor prospectuses with packages and benefits. TRIGGERS - Use when user needs help with sponsor-prospectus related tasks.
 category: Hospitality
 version: 1.0
 ---

@@ -1,17 +1,6 @@
 ---
 name: teach-marimo
-description: >-
-  Build and verify marimo companion notebooks for teaching workspaces: an
-  interactive app that runs the lesson's or lecture's central artifact - the
-  algorithm being taught, the worked example, the visualization of a
-  phenomenon, the concept made manipulable. Use when creating a marimo
-  notebook for a lesson or course, deciding whether a course or unit gets
-  companion notebooks, wiring a workspace's editor to open notebooks in
-  marimo, or verifying a marimo notebook by executing it (the
-  run_marimo_notebook.py headless verifier). Used by the teach skill (and its
-  video-teach / slides-teach source pipelines) whenever a teaching workspace
-  calls for a notebook. Not for pedagogy (teach), workspace layout (teach),
-  or book-building mechanics (mdbook-authoring).
+description: "Build and verify marimo companion notebooks for teaching workspaces: an interactive app that runs the lesson's or lecture's central artifact - the algorithm being taught, the worked example, the visualization of a phenomenon, the concept made manipulable. Use when creating a marimo notebook for a lesson or course, deciding whether a course or unit gets companion notebooks, wiring a workspace's editor to open notebooks in marimo, or verifying a marimo notebook by executing it (the run_marimo_notebook.py headless verifier). Used by the teach skill (and its video-teach / slides-teach source pipelines) whenever a teaching workspace calls for a notebook. Not for pedagogy (teach), workspace layout (teach), or book-building mechanics (mdbook-authoring)."
 ---
 
 # Teach-marimo: companion notebooks for teaching workspaces

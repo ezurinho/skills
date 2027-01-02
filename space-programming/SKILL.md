@@ -1,8 +1,6 @@
 ---
 name: space-programming
-description: |
-  Write space programming documents.
-  TRIGGERS - Use when user needs help with space-programming related tasks.
+description: Write space programming documents. TRIGGERS - Use when user needs help with space-programming related tasks.
 category: Architecture
 version: 1.0
 ---

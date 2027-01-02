@@ -1,17 +1,6 @@
 ---
 name: trader-in-news
-description: >-
-  News Monitor for the Indian market (NSE). Tracks news on every stock you
-  watch: Google News headlines per symbol (India edition), NSE corporate
-  announcements (results, board-meeting outcomes, resignations, acquisitions,
-  insider and SAST filings, credit ratings), the next 7 days of results and
-  board-meeting dates from NSE's event calendar, and how far each stock is from
-  yesterday's close. Shows only what is new since the last check, newest first,
-  in IST, tags each item and never repeats one. Use when the user says "any news
-  on RELIANCE", "why is this moving", "what's the news on my NSE watchlist",
-  "morning briefing India", "pre-open news", "monitor the news", "did anything
-  break", "check the announcements", "when are results", or after
-  /trader-in-scanner finds setups.
+description: "News Monitor for the Indian market (NSE). Tracks news on every stock you watch: Google News headlines per symbol (India edition), NSE corporate announcements (results, board-meeting outcomes, resignations, acquisitions, insider and SAST filings, credit ratings), the next 7 days of results and board-meeting dates from NSE's event calendar, and how far each stock is from yesterday's close. Shows only what is new since the last check, newest first, in IST, tags each item and never repeats one. Use when the user says \"any news on RELIANCE\", \"why is this moving\", \"what's the news on my NSE watchlist\", \"morning briefing India\", \"pre-open news\", \"monitor the news\", \"did anything break\", \"check the announcements\", \"when are results\", or after /trader-in-scanner finds setups."
 argument-hint: "[symbols]"
 ---
 

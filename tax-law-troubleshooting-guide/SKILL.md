@@ -1,8 +1,6 @@
 ---
 name: tax-law-troubleshooting-guide
-description: |
-  Diagnose and resolve common problems a tax solicitor meets in a law firm and tax tribunals.
-  TRIGGERS - Use when a tax solicitor needs a troubleshooting & problem solving for individuals, businesses and charities with tax questions in a law firm and tax tribunals.
+description: Diagnose and resolve common problems a tax solicitor meets in a law firm and tax tribunals. TRIGGERS - Use when a tax solicitor needs a troubleshooting & problem solving for individuals, businesses and charities with tax questions in a law firm and tax tribunals.
 category: Tax Law
 license: MIT
 version: 1.0

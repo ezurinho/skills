@@ -1,11 +1,7 @@
 ---
 name: system-commandline-net-3x-additions
 version: 3.0.0
-description: >-
-  Use when targeting System.CommandLine 3.x specifically — the members added over 2.x GA
-  (Argument<T>.CaptureRemainingTokens, the AcceptOnlyFromAmong(StringComparer,...) overload,
-  RootCommand.HelpName) and the current TFM targeting (net10.0 + netstandard2.0, no in-box net8.0).
-  3.x is additive over 2.x: existing 2.x code compiles unchanged.
+description: "Use when targeting System.CommandLine 3.x specifically — the members added over 2.x GA (Argument<T>.CaptureRemainingTokens, the AcceptOnlyFromAmong(StringComparer,...) overload, RootCommand.HelpName) and the current TFM targeting (net10.0 + netstandard2.0, no in-box net8.0). 3.x is additive over 2.x: existing 2.x code compiles unchanged."
 ---
 
 # System.CommandLine: 3.x additions over 2.x

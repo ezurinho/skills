@@ -1,8 +1,6 @@
 ---
 name: substack-strategy
-description: |
-  Design Substack strategies.
-  TRIGGERS - Use when user needs help with substack-strategy related tasks.
+description: Design Substack strategies. TRIGGERS - Use when user needs help with substack-strategy related tasks.
 category: Creator Economy
 version: 1.0
 ---

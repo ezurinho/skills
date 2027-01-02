@@ -1,10 +1,6 @@
 ---
 name: skill-create
-description: >
-  Create or improve a portable Agent Skill (SKILL.md, trigger description,
-  references, scripts, agents/openai.yaml) for Claude Code, Codex, OpenCode
-  and Antigravity. Use when asked to make, restructure, trim or validate a
-  skill.
+description: Create or improve a portable Agent Skill (SKILL.md, trigger description, references, scripts, agents/openai.yaml) for Claude Code, Codex, OpenCode and Antigravity. Use when asked to make, restructure, trim or validate a skill.
 ---
 
 # Skill Create

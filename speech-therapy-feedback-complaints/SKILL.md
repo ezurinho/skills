@@ -1,8 +1,6 @@
 ---
 name: speech-therapy-feedback-complaints
-description: |
-  Collect feedback from children and adults with communication or swallowing difficulties and handle complaints fairly and visibly.
-  TRIGGERS - Use when a speech and language therapist needs a feedback & complaints handling for children and adults with communication or swallowing difficulties in clinics, schools, hospital wards and homes.
+description: Collect feedback from children and adults with communication or swallowing difficulties and handle complaints fairly and visibly. TRIGGERS - Use when a speech and language therapist needs a feedback & complaints handling for children and adults with communication or swallowing difficulties in clinics, schools, hospital wards and homes.
 category: Speech & Language Therapy
 license: MIT
 version: 1.0

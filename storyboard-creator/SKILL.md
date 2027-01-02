@@ -1,8 +1,6 @@
 ---
 name: storyboard-creator
-description: |
-  Create storyboards for video and film productions.
-  TRIGGERS - Use when user needs help with storyboard-creator related tasks.
+description: Create storyboards for video and film productions. TRIGGERS - Use when user needs help with storyboard-creator related tasks.
 category: Photography
 version: 1.0
 ---

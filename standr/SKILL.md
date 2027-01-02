@@ -1,5 +1,5 @@
 ---
-name: bioconductor-standr
+name: standr
 description: standR is an user-friendly R package providing functions to assist conducting good-practice analysis of Nanostring's GeoMX DSP data. All functions in the package are built based on the SpatialExperiment object, allowing integration into various spatial transcriptomics-related packages from Bioconductor. standR allows data inspection, quality control, normalization, batch correction and evaluation with informative visualizations.
 when_to_use: Use when: standR_introduction; Differential expression analysis (standR); Data normalization and preprocessing (standR); Quality control and preprocessing (standR). Not for: Requires R ≥ 4.1 and Bioconductor ≥ 3.16
 user-invocable: false

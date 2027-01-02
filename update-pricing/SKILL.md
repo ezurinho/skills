@@ -1,5 +1,5 @@
 ---
-name: amazon-kdp-update-pricing
+name: update-pricing
 description: Updates Amazon KDP book pricing — list price, territory prices, KDP Select enrollment, royalty plan. Use when changing book prices or Kindle Unlimited enrollment.
 disable-model-invocation: true
 ---

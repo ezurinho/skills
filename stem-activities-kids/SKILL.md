@@ -1,8 +1,6 @@
 ---
 name: stem-activities-kids
-description: |
-  Design STEM activities for children.
-  TRIGGERS - Use when user needs help with stem-activities-kids related tasks.
+description: Design STEM activities for children. TRIGGERS - Use when user needs help with stem-activities-kids related tasks.
 category: Childcare
 version: 1.0
 ---

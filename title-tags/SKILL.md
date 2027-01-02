@@ -1,5 +1,5 @@
 ---
-name: seo-04-title-tags
+name: title-tags
 description: Title tags (SEO). Use when the request involves: title tag, seo title. Not for topics owned by sibling SEO skills or other categories; routed by seo-master.
 ---
 

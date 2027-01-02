@@ -1,8 +1,6 @@
 ---
 name: subscription-strategy
-description: |
-  Design subscription strategies for publications.
-  TRIGGERS - Use when user needs help with subscription-strategy related tasks.
+description: Design subscription strategies for publications. TRIGGERS - Use when user needs help with subscription-strategy related tasks.
 category: Journalism
 version: 1.0
 ---

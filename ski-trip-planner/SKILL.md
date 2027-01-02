@@ -1,8 +1,6 @@
 ---
 name: ski-trip-planner
-description: |
-  Plan ski trips.
-  TRIGGERS - Use when user needs help with ski-trip-planner related tasks.
+description: Plan ski trips. TRIGGERS - Use when user needs help with ski-trip-planner related tasks.
 category: Outdoor & Adventure
 version: 1.0
 ---

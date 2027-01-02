@@ -1,5 +1,5 @@
 ---
-name: HR-015-skills-gap-analyzer
+name: skills-gap-analyzer
 description: "Generated Transformative skill for Human Resources. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

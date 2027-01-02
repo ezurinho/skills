@@ -1,8 +1,6 @@
 ---
 name: sustainability-training
-description: |
-  Design sustainability training programs.
-  TRIGGERS - Use when user needs help with sustainability-training related tasks.
+description: Design sustainability training programs. TRIGGERS - Use when user needs help with sustainability-training related tasks.
 category: Sustainability
 version: 1.0
 ---

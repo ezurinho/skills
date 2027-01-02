@@ -1,8 +1,6 @@
 ---
 name: tour-guiding-tools-equipment-checklist
-description: |
-  Select, check and maintain the tools and equipment a tour guide relies on.
-  TRIGGERS - Use when a tour guide needs a tools & equipment checklist for tourists and tour operators in tourist sites, cities and attractions.
+description: Select, check and maintain the tools and equipment a tour guide relies on. TRIGGERS - Use when a tour guide needs a tools & equipment checklist for tourists and tour operators in tourist sites, cities and attractions.
 category: Tour Guiding
 license: MIT
 version: 1.0

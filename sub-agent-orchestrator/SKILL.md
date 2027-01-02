@@ -1,7 +1,11 @@
 ---
 name: sub-agent-orchestrator
 description: Manages parent/child agent relationships with task delegation and result aggregation. Supports sequential chains, parallel fans, conditional routing, retry logic, timeout handling, and YAML-based visual workflow definition.
-tools: Read, Write, Agent, Bash
+tools:
+- Read
+- Write
+- Agent
+- Bash
 user_invocable: true
 ---
 

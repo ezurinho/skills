@@ -1,12 +1,6 @@
 ---
 name: test-environment-planner
-description: >-
-  Plan test environments and test data needs: environment matrix, browsers and devices,
-  integrations, stubs, data refresh, access and a booking schedule. Use when a QA lead
-  says "plan our test environments", "what environments and data do we need",
-  "set up the env matrix for this release", or describes a system and its integrations.
-  Produces an environment plan with risks and open questions, as a draft that stops for
-  review.
+description: "Plan test environments and test data needs: environment matrix, browsers and devices, integrations, stubs, data refresh, access and a booking schedule. Use when a QA lead says \"plan our test environments\", \"what environments and data do we need\", \"set up the env matrix for this release\", or describes a system and its integrations. Produces an environment plan with risks and open questions, as a draft that stops for review."
 license: MIT
 metadata:
   author: TheTestingAcademy

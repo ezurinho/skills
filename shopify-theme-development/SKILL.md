@@ -2,7 +2,7 @@
 name: shopify-theme-development
 description: "Build and customize Shopify themes using Liquid templating, JSON sections, dynamic blocks, and theme app extensions for added functionality"
 category: platform-shopify
-risk: safe
+risk: low
 source: curated
 date_added: "2026-03-12"
 tags: [shopify, liquid, theme, sections, blocks, dawn, theme-app-extensions]

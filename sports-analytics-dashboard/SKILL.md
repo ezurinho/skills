@@ -1,8 +1,6 @@
 ---
 name: sports-analytics-dashboard
-description: |
-  Design sports analytics dashboards.
-  TRIGGERS - Use when user needs help with sports-analytics-dashboard related tasks.
+description: Design sports analytics dashboards. TRIGGERS - Use when user needs help with sports-analytics-dashboard related tasks.
 category: Sports & Fitness
 version: 1.0
 ---

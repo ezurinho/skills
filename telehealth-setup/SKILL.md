@@ -1,8 +1,6 @@
 ---
 name: telehealth-setup
-description: |
-  Guide telehealth setup with technology and workflows.
-  TRIGGERS - Use when user needs help with telehealth-setup related tasks.
+description: Guide telehealth setup with technology and workflows. TRIGGERS - Use when user needs help with telehealth-setup related tasks.
 category: Healthcare
 version: 1.0
 ---

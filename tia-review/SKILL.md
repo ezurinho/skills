@@ -1,17 +1,6 @@
 ---
 name: tia-review
-description: >-
-  Audit an EXISTING / open TIA project against the engineering baseline (optimized access,
-  symbolic addressing, FB + instance-DB, UDT typing, per-task language, versioned library
-  TYPEs, PLCopen naming) and the
-  verification-ladder posture. USE when the user asks to "review / audit / lint my TIA
-  project", check best-practices / code health / maintainability, or before a handoff.
-  Output: findings by rule + severity + location + concrete fix (recommendation only), plus a
-  separate informational list of unused-object candidates from the cross-references.
-  Do NOT use to validate a project-spec offline (use spec-validate), to plan a build
-  (use spec-plan), to run the compile/consistency ladder (use tia-verify), or to fix/
-  mutate anything. Requires a connected project. Class R (READ-ONLY): reads via the `tia`
-  MCP; never mutates.
+description: "Audit an EXISTING / open TIA project against the engineering baseline (optimized access, symbolic addressing, FB + instance-DB, UDT typing, per-task language, versioned library TYPEs, PLCopen naming) and the verification-ladder posture. USE when the user asks to \"review / audit / lint my TIA project\", check best-practices / code health / maintainability, or before a handoff. Output: findings by rule + severity + location + concrete fix (recommendation only), plus a separate informational list of unused-object candidates from the cross-references. Do NOT use to validate a project-spec offline (use spec-validate), to plan a build (use spec-plan), to run the compile/consistency ladder (use tia-verify), or to fix/ mutate anything. Requires a connected project. Class R (READ-ONLY): reads via the `tia` MCP; never mutates."
 ---
 
 # tia-review — audit an existing project vs the baseline (class R, read-only)

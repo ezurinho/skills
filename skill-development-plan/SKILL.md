@@ -1,8 +1,6 @@
 ---
 name: skill-development-plan
-description: |
-  Design skill development plans.
-  TRIGGERS - Use when user needs help with skill-development-plan related tasks.
+description: Design skill development plans. TRIGGERS - Use when user needs help with skill-development-plan related tasks.
 category: Personal Development
 version: 1.0
 ---

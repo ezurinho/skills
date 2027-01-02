@@ -1,13 +1,6 @@
 ---
 name: snowflake-access-guardian
-description: |
-  Audit Snowflake effective access and produce a safe least-privilege change packet.
-  Trace account-role inheritance, primary and secondary roles, managed-access
-  schemas, ownership, direct-to-user/PUBLIC grants, orphaned principals, and
-  existing-versus-future-grant conflicts. Use when access is unexpectedly broad or
-  denied, a role graph needs review, or an authorization cleanup needs evidence.
-  Trigger with phrases like "Snowflake access audit", "trace Snowflake grants",
-  "why can this user read", "Snowflake RBAC drift", or "future grants conflict".
+description: Audit Snowflake effective access and produce a safe least-privilege change packet. Trace account-role inheritance, primary and secondary roles, managed-access schemas, ownership, direct-to-user/PUBLIC grants, orphaned principals, and existing-versus-future-grant conflicts. Use when access is unexpectedly broad or denied, a role graph needs review, or an authorization cleanup needs evidence. Trigger with phrases like "Snowflake access audit", "trace Snowflake grants", "why can this user read", "Snowflake RBAC drift", or "future grants conflict".
 allowed-tools: Read, Write, Bash(python3:*)
 argument-hint: "[redacted-access-evidence.json]"
 version: 3.16.0

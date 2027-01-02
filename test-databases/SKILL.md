@@ -1,10 +1,6 @@
 ---
 name: test-databases
-description: >-
-  Единственный источник параметров подключения к информационным базам 1С.
-  Используй всегда, когда нужна база для Designer, ibcmd, web-publication:publish, database:repository-update,
-  database:dump-xml, database:load-xml, codex-test-bridge или любых других операций с ИБ.
-  Запрещено подключаться к базам вне реестра test-databases.json.
+description: Единственный источник параметров подключения к информационным базам 1С. Используй всегда, когда нужна база для Designer, ibcmd, web-publication:publish, database:repository-update, database:dump-xml, database:load-xml, codex-test-bridge или любых других операций с ИБ. Запрещено подключаться к базам вне реестра test-databases.json.
 allowed-tools:
   - Read
   - Glob

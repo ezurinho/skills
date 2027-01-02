@@ -1,8 +1,6 @@
 ---
 name: tax-advisory-tools-equipment-checklist
-description: |
-  Select, check and maintain the tools and equipment a tax adviser relies on.
-  TRIGGERS - Use when a tax adviser needs a tools & equipment checklist for individuals and businesses planning their tax affairs in an accountancy or advisory firm.
+description: Select, check and maintain the tools and equipment a tax adviser relies on. TRIGGERS - Use when a tax adviser needs a tools & equipment checklist for individuals and businesses planning their tax affairs in an accountancy or advisory firm.
 category: Tax Advisory
 license: MIT
 version: 1.0

@@ -1,8 +1,6 @@
 ---
 name: site-reliability-plan
-description: |
-  Design SRE practices.
-  TRIGGERS - Use when user needs help with site-reliability-plan related tasks.
+description: Design SRE practices. TRIGGERS - Use when user needs help with site-reliability-plan related tasks.
 category: DevOps
 version: 1.0
 ---

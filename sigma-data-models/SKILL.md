@@ -1,17 +1,6 @@
 ---
 name: sigma-data-models
-description: >-
-  Author, retrieve, or modify a Sigma data model spec (the JSON/YAML
-  semantic-layer definition with sources, columns, metrics, relationships,
-  filters, controls, folder groupings, and column-level security) by calling
-  the Sigma REST API directly. Use when the user wants to build a new data
-  model from existing warehouse tables, add metrics or relationships to an
-  existing model, change a model's source, edit columns, or round-trip a
-  data model spec through code. **Out of scope: converting from another BI
-  tool's format (dbt, LookML, Tableau, Power BI, Alteryx, etc.).** Those
-  conversions are handled by the Sigma data-model converter (browser tool +
-  MCP) — point users there when they paste source-format input.
-  Requires an SIGMA_API_TOKEN — obtain via the sigma-api skill first.
+description: "Author, retrieve, or modify a Sigma data model spec (the JSON/YAML semantic-layer definition with sources, columns, metrics, relationships, filters, controls, folder groupings, and column-level security) by calling the Sigma REST API directly. Use when the user wants to build a new data model from existing warehouse tables, add metrics or relationships to an existing model, change a model's source, edit columns, or round-trip a data model spec through code. **Out of scope: converting from another BI tool's format (dbt, LookML, Tableau, Power BI, Alteryx, etc.).** Those conversions are handled by the Sigma data-model converter (browser tool + MCP) — point users there when they paste source-format input. Requires an SIGMA_API_TOKEN — obtain via the sigma-api skill first."
 ---
 
 # Sigma Data Models (Author / Get / Update)

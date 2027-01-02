@@ -1,7 +1,6 @@
 ---
 name: umat-semantic-debugging
-description: |
-  当继承/OCR/文档抽取的 UMAT/VUMAT Fortran 需要 source integrity、fixed/free form、array bounds、host I/O 或 dependency preflight，或代码能编译却出现“STRESS/STRESST、F/dF/dG wrong argument、DDSDDE/stateNew unassigned、silent Fortran bug、breakpoint trace”时调用。先做静态宿主数据流门，再用最小复现定位首个语义偏差。CPA 方程问题先用 CPA；仅复杂边值异常时先分层隔离。
+description: 当继承/OCR/文档抽取的 UMAT/VUMAT Fortran 需要 source integrity、fixed/free form、array bounds、host I/O 或 dependency preflight，或代码能编译却出现“STRESS/STRESST、F/dF/dG wrong argument、DDSDDE/stateNew unassigned、silent Fortran bug、breakpoint trace”时调用。先做静态宿主数据流门，再用最小复现定位首个语义偏差。CPA 方程问题先用 CPA；仅复杂边值异常时先分层隔离。
 ---
 
 # UMAT 候选态—提交态—返回量的语义调试

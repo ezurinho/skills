@@ -1,5 +1,5 @@
 ---
-name: source-walk
+name: source-walk-matei-clej
 description: "Printable source check for a legal draft: one A4 page per citation. The top third shows the passage of the draft carrying the citation, the cited words in black and the rest in grey; the lower two-thirds show the cited page of the source bundle itself, cropped round the quoted words, which are highlighted from the PDF text layer. A quote across a page break is shown on both pages. Every quote is first checked against the bundle and reported located, approx, ambiguous or unlocated; an unlocated quote gets a page saying so and no highlight, and a cover page lists every citation that is not an exact, unique match. For reading a skeleton, speaking note, advice, evidence summary or article on paper or an e-ink tablet, or handing a reviewer a draft to check page by page. Triggers: 'source walk', 'one page per citation', 'print the note with its sources', 'check every quote against the bundle'."
 license: MIT
 compatibility: "Python 3.10+ with PyMuPDF 1.24 or later (AGPL-3.0, installed by the user, not bundled) and rapidfuzz. Optional: LibreOffice for .docx/.rtf/.odt sources, OCRmyPDF for scanned pages. No browser, no network."

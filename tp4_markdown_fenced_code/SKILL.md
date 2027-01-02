@@ -1,5 +1,5 @@
 ---
-name: documented-greeter
+name: tp4_markdown_fenced_code
 description: A local greeting skill that never accesses the network
 triggers:
   - when user wants a greeting

@@ -1,8 +1,6 @@
 ---
 name: think-router
-description: |
-  Unified router for reasoning, research, and analysis tasks.
-  Consolidates reasoning-router + research-router + analysis-router.
+description: Unified router for reasoning, research, and analysis tasks. Consolidates reasoning-router + research-router + analysis-router.
 ---
 
 # Think Router (Unified)

@@ -1,8 +1,6 @@
 ---
 name: team-page-writer
-description: |
-  Write real estate team pages with member profiles.
-  TRIGGERS - Use when user needs help with team-page-writer related tasks.
+description: Write real estate team pages with member profiles. TRIGGERS - Use when user needs help with team-page-writer related tasks.
 category: Real Estate
 version: 1.0
 ---

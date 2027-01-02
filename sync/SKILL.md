@@ -1,14 +1,6 @@
 ---
 name: sync
-description: >
-  Re-synchronizes the vault with external sources. In default mode, scans the `sources`
-  field of all entities, deduplicates URLs, fetches updated content from each source
-  (Confluence, GDocs, GitHub, Markdown), performs incremental diff and delegates writing to
-  /bedrock:preserve. With --people, scans actor repositories via GitHub API and
-  identifies active contributors. With --github, detects relevant activity in
-  repositories and correlates PRs with topics/projects via LLM semantic matching.
-  Use when: "bedrock sync", "bedrock-sync", "/bedrock:sync", "synchronize",
-  "update sources", "sync people", "sync github".
+description: "Re-synchronizes the vault with external sources. In default mode, scans the `sources` field of all entities, deduplicates URLs, fetches updated content from each source (Confluence, GDocs, GitHub, Markdown), performs incremental diff and delegates writing to /bedrock:preserve. With --people, scans actor repositories via GitHub API and identifies active contributors. With --github, detects relevant activity in repositories and correlates PRs with topics/projects via LLM semantic matching. Use when: \"bedrock sync\", \"bedrock-sync\", \"/bedrock:sync\", \"synchronize\", \"update sources\", \"sync people\", \"sync github\"."
 user_invocable: true
 allowed-tools: Bash, Read, Write, Edit, Glob, Grep, Skill, Agent, mcp__plugin_github_github__*, mcp__plugin_atlassian_atlassian__*
 ---

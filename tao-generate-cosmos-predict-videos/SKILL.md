@@ -1,7 +1,6 @@
 ---
 name: tao-generate-cosmos-predict-videos
-description: >-
-  Prepare and run PAIDF Cosmos Predict video generation for DEFT media samples.
+description: Prepare and run PAIDF Cosmos Predict video generation for DEFT media samples.
 license: Apache-2.0 AND CC-BY-4.0
 compatibility: Requires docker + nvidia-container-toolkit, a reachable OpenAI-compatible VLM captioning endpoint, and access to the PAIDF augmentation image.
 metadata:

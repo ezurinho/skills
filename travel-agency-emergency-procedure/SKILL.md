@@ -1,8 +1,6 @@
 ---
 name: travel-agency-emergency-procedure
-description: |
-  Respond to emergencies in travel agencies and online calmly, in role and in the right order.
-  TRIGGERS - Use when a travel consultant needs a emergency response procedure for holidaymakers and business travellers in travel agencies and online.
+description: Respond to emergencies in travel agencies and online calmly, in role and in the right order. TRIGGERS - Use when a travel consultant needs a emergency response procedure for holidaymakers and business travellers in travel agencies and online.
 category: Travel Agency Practice
 license: MIT
 version: 1.0

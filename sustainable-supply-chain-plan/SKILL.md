@@ -1,8 +1,6 @@
 ---
 name: sustainable-supply-chain-plan
-description: |
-  Design sustainable supply chains.
-  TRIGGERS - Use when user needs help with sustainable-supply-chain-plan related tasks.
+description: Design sustainable supply chains. TRIGGERS - Use when user needs help with sustainable-supply-chain-plan related tasks.
 category: Supply Chain
 version: 1.0
 ---

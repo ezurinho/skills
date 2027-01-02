@@ -1,8 +1,6 @@
 ---
 name: special-educational-needs-tools-equipment-checklist
-description: |
-  Select, check and maintain the tools and equipment a SEN coordinator and specialist teacher relies on.
-  TRIGGERS - Use when a SEN coordinator and specialist teacher needs a tools & equipment checklist for children and young people with special educational needs, and their families in mainstream and specialist school settings.
+description: Select, check and maintain the tools and equipment a SEN coordinator and specialist teacher relies on. TRIGGERS - Use when a SEN coordinator and specialist teacher needs a tools & equipment checklist for children and young people with special educational needs, and their families in mainstream and specialist school settings.
 category: Special Educational Needs
 license: MIT
 version: 1.0

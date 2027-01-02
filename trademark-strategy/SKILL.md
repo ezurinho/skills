@@ -1,8 +1,6 @@
 ---
 name: trademark-strategy
-description: |
-  Design trademark protection strategies.
-  TRIGGERS - Use when user needs help with trademark-strategy related tasks.
+description: Design trademark protection strategies. TRIGGERS - Use when user needs help with trademark-strategy related tasks.
 category: Legal
 version: 1.0
 ---

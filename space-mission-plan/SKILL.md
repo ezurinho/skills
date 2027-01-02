@@ -1,8 +1,6 @@
 ---
 name: space-mission-plan
-description: |
-  Plan space mission operations with milestones.
-  TRIGGERS - Use when user needs help with space-mission-plan related tasks.
+description: Plan space mission operations with milestones. TRIGGERS - Use when user needs help with space-mission-plan related tasks.
 category: Aviation
 version: 1.0
 ---

@@ -1,7 +1,6 @@
 ---
 name: techsmith-common-errors
-description: >-
-  Analyze and classify Snagit COM, Camtasia recorder, project-storage, export, installation, and activation failures from redacted evidence. Use when TechSmith automation fails or behaves differently after an upgrade. Trigger with "TechSmith error", "Snagit COM failure", or "Camtasia export problem".
+description: Analyze and classify Snagit COM, Camtasia recorder, project-storage, export, installation, and activation failures from redacted evidence. Use when TechSmith automation fails or behaves differently after an upgrade. Trigger with "TechSmith error", "Snagit COM failure", or "Camtasia export problem".
 argument-hint: "[product] [failure-symptom]"
 allowed-tools: Read, Glob, Grep, WebFetch, Write, Edit
 version: 1.6.0

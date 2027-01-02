@@ -1,8 +1,6 @@
 ---
 name: third-party-risk-cyber
-description: |
-  Assess third-party cybersecurity risks.
-  TRIGGERS - Use when user needs help with third-party-risk-cyber related tasks.
+description: Assess third-party cybersecurity risks. TRIGGERS - Use when user needs help with third-party-risk-cyber related tasks.
 category: Cybersecurity
 version: 1.0
 ---

@@ -1,5 +1,5 @@
 ---
-name: "ios"
+name: swift__ios
 description: "- Building iOS, iPadOS, or macOS apps with SwiftUI"
 ---
 

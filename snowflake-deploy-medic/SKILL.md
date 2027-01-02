@@ -1,18 +1,6 @@
 ---
 name: snowflake-deploy-medic
-description: |
-  Review and safely diagnose Snowflake infrastructure and database deployments
-  across the snowflakedb/snowflake Terraform 2.x provider, grants/state/imports,
-  schemachange versioned and repeatable migrations, Snowflake CLI/drivers, and
-  behavior-change releases. Use before a production deploy, when a plan wants
-  to replace or revoke grants, state is unreadable, a migration checksum drifts,
-  or a CLI/driver upgrade changes behavior. Produces a zero-change/plan verdict,
-  ordered remediation, and tested rollback requirements. It never applies,
-  destroys, deploys, runs mutating SQL, or edits state/history automatically.
-  Trigger with "Snowflake Terraform plan", "grant import", "terraform state",
-  "schemachange checksum", "repeatable migration", "Snowflake CLI upgrade",
-  "driver BCR", or "rollback Snowflake deploy". Use when a production change
-  needs a current plan, migration-integrity, toolchain, or rollback gate.
+description: Review and safely diagnose Snowflake infrastructure and database deployments across the snowflakedb/snowflake Terraform 2.x provider, grants/state/imports, schemachange versioned and repeatable migrations, Snowflake CLI/drivers, and behavior-change releases. Use before a production deploy, when a plan wants to replace or revoke grants, state is unreadable, a migration checksum drifts, or a CLI/driver upgrade changes behavior. Produces a zero-change/plan verdict, ordered remediation, and tested rollback requirements. It never applies, destroys, deploys, runs mutating SQL, or edits state/history automatically. Trigger with "Snowflake Terraform plan", "grant import", "terraform state", "schemachange checksum", "repeatable migration", "Snowflake CLI upgrade", "driver BCR", or "rollback Snowflake deploy". Use when a production change needs a current plan, migration-integrity, toolchain, or rollback gate.
 allowed-tools: Read
 argument-hint: "[redacted-deploy-evidence.json]"
 version: 3.16.0

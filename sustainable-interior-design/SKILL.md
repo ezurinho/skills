@@ -1,8 +1,6 @@
 ---
 name: sustainable-interior-design
-description: |
-  Design sustainable interiors.
-  TRIGGERS - Use when user needs help with sustainable-interior-design related tasks.
+description: Design sustainable interiors. TRIGGERS - Use when user needs help with sustainable-interior-design related tasks.
 category: Interior Design
 version: 1.0
 ---

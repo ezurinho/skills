@@ -1,8 +1,6 @@
 ---
 name: travel-agency-safety-protocol
-description: |
-  Work safely in travel agencies and online: a practical safety protocol for a travel consultant and holidaymakers and business travellers.
-  TRIGGERS - Use when a travel consultant needs a safety protocol for holidaymakers and business travellers in travel agencies and online.
+description: "Work safely in travel agencies and online: a practical safety protocol for a travel consultant and holidaymakers and business travellers. TRIGGERS - Use when a travel consultant needs a safety protocol for holidaymakers and business travellers in travel agencies and online."
 category: Travel Agency Practice
 license: MIT
 version: 1.0

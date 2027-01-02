@@ -1,8 +1,6 @@
 ---
 name: team-culture-plan
-description: |
-  Build team culture with values and traditions.
-  TRIGGERS - Use when user needs help with team-culture-plan related tasks.
+description: Build team culture with values and traditions. TRIGGERS - Use when user needs help with team-culture-plan related tasks.
 category: Sports & Fitness
 version: 1.0
 ---

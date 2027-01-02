@@ -1,8 +1,6 @@
 ---
 name: travel-vlog-script
-description: |
-  Write travel vlog scripts with storytelling hooks.
-  TRIGGERS - Use when user needs help with travel-vlog-script related tasks.
+description: Write travel vlog scripts with storytelling hooks. TRIGGERS - Use when user needs help with travel-vlog-script related tasks.
 category: Travel & Tourism
 version: 1.0
 ---

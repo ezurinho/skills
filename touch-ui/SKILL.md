@@ -1,9 +1,6 @@
 ---
 name: touch-ui
-description: |
-  Use when asked about mobile UI guidelines, touch targets, platform-specific UI
-  rules, or mobile interaction patterns. Examples: "iOS touch targets", "Android
-  UI guidelines", "mobile form design"
+description: "Use when asked about mobile UI guidelines, touch targets, platform-specific UI rules, or mobile interaction patterns. Examples: \"iOS touch targets\", \"Android UI guidelines\", \"mobile form design\""
 allowed-tools: Read, Bash, Glob, Grep
 version: 0.6.6
 author: tonone-ai <hello@tonone.ai>

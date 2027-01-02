@@ -1,8 +1,6 @@
 ---
 name: solar-energy-safety-protocol
-description: |
-  Work safely in rooftops, solar farms and offices: a practical safety protocol for a solar PV engineer and homeowners, businesses and energy companies.
-  TRIGGERS - Use when a solar PV engineer needs a safety protocol for homeowners, businesses and energy companies in rooftops, solar farms and offices.
+description: "Work safely in rooftops, solar farms and offices: a practical safety protocol for a solar PV engineer and homeowners, businesses and energy companies. TRIGGERS - Use when a solar PV engineer needs a safety protocol for homeowners, businesses and energy companies in rooftops, solar farms and offices."
 category: Solar Energy
 license: MIT
 version: 1.0

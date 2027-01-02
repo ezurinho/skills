@@ -1,7 +1,6 @@
 ---
 name: umat-update-mechanism-router
-description: |
-  当用户要选择、替换或耦合 UMAT 更新机制，混淆 J2/Hill48 屈服、AFR/non-AFR 流动、标量硬化、Tsai-Wu 失效、损伤、客观率，或问“replace J2 with Hill48 / reuse radial return / yield vs failure criterion / mechanism routing”时调用。先按机制角色隔离，再检查模型替换是否需要全算子重推。纯弹性热膨胀 alpha、仅修 Voigt/槽位，或分支已冻结后只实现专用算法时不调用。
+description: 当用户要选择、替换或耦合 UMAT 更新机制，混淆 J2/Hill48 屈服、AFR/non-AFR 流动、标量硬化、Tsai-Wu 失效、损伤、客观率，或问“replace J2 with Hill48 / reuse radial return / yield vs failure criterion / mechanism routing”时调用。先按机制角色隔离，再检查模型替换是否需要全算子重推。纯弹性热膨胀 alpha、仅修 Voigt/槽位，或分支已冻结后只实现专用算法时不调用。
 ---
 
 # UMAT 更新机制路由：角色隔离与全算子闭包

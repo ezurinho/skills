@@ -1,8 +1,6 @@
 ---
 name: travel-photography-guide
-description: |
-  Create travel photography guides with composition.
-  TRIGGERS - Use when user needs help with travel-photography-guide related tasks.
+description: Create travel photography guides with composition. TRIGGERS - Use when user needs help with travel-photography-guide related tasks.
 category: Travel
 version: 1.0
 ---

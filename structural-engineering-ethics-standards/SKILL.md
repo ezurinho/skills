@@ -1,8 +1,6 @@
 ---
 name: structural-engineering-ethics-standards
-description: |
-  Apply the ethical codes and professional standards that govern a structural engineer.
-  TRIGGERS - Use when a structural engineer needs a ethics & professional standards for architects, builders and building owners in design offices and construction sites.
+description: Apply the ethical codes and professional standards that govern a structural engineer. TRIGGERS - Use when a structural engineer needs a ethics & professional standards for architects, builders and building owners in design offices and construction sites.
 category: Structural Engineering
 license: MIT
 version: 1.0

@@ -1,16 +1,6 @@
 ---
 name: smoke-plan
-description: >
-  Author an AGENT-EXECUTABLE, multi-layer E2E smoke spec (a staging runbook) for a
-  feature or set of PRs — scenarios with preconditions, [RO]/[EXEC] steps, and
-  per-layer checkpoints (DB SELECT / bff+internal API / UI via CDP / RabbitMQ events
-  / logs) and PASS-FAIL verdicts, in the exact shape the `staging-e2e-smoke` skill
-  executes. Use when asked to create a staging smoke plan/runbook for a feature or
-  PRs, or to turn ACs/PRs into an executable E2E smoke spec. Self-contained: does its
-  own PR/ticket analysis. Distinct from `qa-plan` (which authors a frontend-only human
-  QA checklist) — this authors a multi-layer agent smoke spec. Does NOT execute the
-  plan (that's `staging-e2e-smoke`), write automated tests, generate ACs (`ac`), or
-  review code.
+description: "Author an AGENT-EXECUTABLE, multi-layer E2E smoke spec (a staging runbook) for a feature or set of PRs — scenarios with preconditions, [RO]/[EXEC] steps, and per-layer checkpoints (DB SELECT / bff+internal API / UI via CDP / RabbitMQ events / logs) and PASS-FAIL verdicts, in the exact shape the `staging-e2e-smoke` skill executes. Use when asked to create a staging smoke plan/runbook for a feature or PRs, or to turn ACs/PRs into an executable E2E smoke spec. Self-contained: does its own PR/ticket analysis. Distinct from `qa-plan` (which authors a frontend-only human QA checklist) — this authors a multi-layer agent smoke spec. Does NOT execute the plan (that's `staging-e2e-smoke`), write automated tests, generate ACs (`ac`), or review code."
 ---
 
 # smoke-plan — author an executable multi-layer smoke spec

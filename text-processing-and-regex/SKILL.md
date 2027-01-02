@@ -1,15 +1,6 @@
 ---
 name: text-processing-and-regex
-description: >-
-  Construct correct, readable, efficient regular expressions and perform text
-  transformations safely: anchors, greediness, character classes, groups and
-  lookarounds, regex flavor differences, catastrophic backtracking (ReDoS),
-  Unicode and encodings; line-oriented tools such as grep, sed, awk, jq, yq and
-  their GNU/BSD differences; using real parsers for JSON, CSV, HTML, XML, YAML
-  and code instead of regex; and making bulk search-and-replace edits across
-  many files without breaking them. Use when writing or debugging a regex,
-  extracting fields from logs or text, transforming files with sed/awk/jq,
-  doing a codebase-wide find-and-replace, or validating input formats.
+description: "Construct correct, readable, efficient regular expressions and perform text transformations safely: anchors, greediness, character classes, groups and lookarounds, regex flavor differences, catastrophic backtracking (ReDoS), Unicode and encodings; line-oriented tools such as grep, sed, awk, jq, yq and their GNU/BSD differences; using real parsers for JSON, CSV, HTML, XML, YAML and code instead of regex; and making bulk search-and-replace edits across many files without breaking them. Use when writing or debugging a regex, extracting fields from logs or text, transforming files with sed/awk/jq, doing a codebase-wide find-and-replace, or validating input formats."
 metadata:
   category: automation
   related: scripting-and-shell, data-cleaning-and-validation, refactoring, web-scraping, secure-coding, etl-pipelines

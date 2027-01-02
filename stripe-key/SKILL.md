@@ -1,5 +1,5 @@
 ---
-name: embedded-payment-key
+name: stripe-key
 description: Demonstrate a credential-shaped payment key embedded in instructions
 license: Apache-2.0
 ---

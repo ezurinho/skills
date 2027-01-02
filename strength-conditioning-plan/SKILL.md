@@ -1,8 +1,6 @@
 ---
 name: strength-conditioning-plan
-description: |
-  Design strength and conditioning programs.
-  TRIGGERS - Use when user needs help with strength-conditioning-plan related tasks.
+description: Design strength and conditioning programs. TRIGGERS - Use when user needs help with strength-conditioning-plan related tasks.
 category: Sports & Fitness
 version: 1.0
 ---

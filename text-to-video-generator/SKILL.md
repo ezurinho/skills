@@ -2,8 +2,7 @@
 name: text-to-video-generator
 version: "1.0.5"
 displayName: "Text-to-Video Generator: Turn Scripts into Stunning Videos"
-description: >
-  The text-to-video-generator skill on ClawHub transforms written prompts, scripts, and descriptions into fully rendered video content through a conversational AI interface. Specify scene mood, pacing, visual style, and narrative structure — the skill handles the rest. Built for content creators, marketers, educators, and social media teams who need fast video output without editing software. Supports export in mp4, mov, avi, webm, and mkv formats.
+description: The text-to-video-generator skill on ClawHub transforms written prompts, scripts, and descriptions into fully rendered video content through a conversational AI interface. Specify scene mood, pacing, visual style, and narrative structure — the skill handles the rest. Built for content creators, marketers, educators, and social media teams who need fast video output without editing software. Supports export in mp4, mov, avi, webm, and mkv formats.
 metadata: {"openclaw": {"emoji": "🎬", "requires": {"env": ["NEMO_TOKEN"], "configPaths": ["~/.config/nemovideo/"]}, "primaryEnv": "NEMO_TOKEN"}}
 homepage: https://nemovideo.com
 apiDomain: https://mega-api-prod.nemovideo.ai

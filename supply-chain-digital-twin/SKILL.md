@@ -1,8 +1,6 @@
 ---
 name: supply-chain-digital-twin
-description: |
-  Design supply chain digital twins.
-  TRIGGERS - Use when user needs help with supply-chain-digital-twin related tasks.
+description: Design supply chain digital twins. TRIGGERS - Use when user needs help with supply-chain-digital-twin related tasks.
 category: Supply Chain
 version: 1.0
 ---

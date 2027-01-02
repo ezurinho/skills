@@ -1,8 +1,6 @@
 ---
 name: tax-law-professional-development
-description: |
-  Plan and evidence continuing professional development for a practising tax solicitor.
-  TRIGGERS - Use when a tax solicitor needs a continuing professional development plan for individuals, businesses and charities with tax questions in a law firm and tax tribunals.
+description: Plan and evidence continuing professional development for a practising tax solicitor. TRIGGERS - Use when a tax solicitor needs a continuing professional development plan for individuals, businesses and charities with tax questions in a law firm and tax tribunals.
 category: Tax Law
 license: MIT
 version: 1.0

@@ -1,16 +1,6 @@
 ---
 name: test-plan-from-url-skill
-description: >
-  Paste a URL and get a test plan from Kane CLI, with no sign-in needed. The
-  agent reads the page, hands plain notes to Kane CLI, and Kane generates the
-  test scenarios and test cases (positive, negative and edge). Works with no
-  account on the free one-hour Kane CLI trial (100 credits) or with a TestMu
-  AI account (10,000 free credits). The plan is Kane's; the agent shows it
-  unchanged, saves it as a test-plan file, then offers to refine it or run a
-  test in a real browser. Runs in agents that can run commands: Claude Code,
-  Cursor, Codex, Gemini CLI. Use when the user gives a URL and asks for a test
-  plan, test cases, test scenarios, "what should I test on this site", "write
-  tests for this page", or a QA checklist for a web app.
+description: "Paste a URL and get a test plan from Kane CLI, with no sign-in needed. The agent reads the page, hands plain notes to Kane CLI, and Kane generates the test scenarios and test cases (positive, negative and edge). Works with no account on the free one-hour Kane CLI trial (100 credits) or with a TestMu AI account (10,000 free credits). The plan is Kane's; the agent shows it unchanged, saves it as a test-plan file, then offers to refine it or run a test in a real browser. Runs in agents that can run commands: Claude Code, Cursor, Codex, Gemini CLI. Use when the user gives a URL and asks for a test plan, test cases, test scenarios, \"what should I test on this site\", \"write tests for this page\", or a QA checklist for a web app."
 license: MIT
 metadata:
   author: TestMu AI

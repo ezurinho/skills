@@ -1,5 +1,5 @@
 ---
-name: "GitLab Stack Creator"
+name: stack-creator
 description: "Create new GitLab stack projects from templates with proper directory structure, git configuration, validation hooks, and documentation. Use when initializing new Docker stack projects that follow GitLab stack patterns."
 ---
 

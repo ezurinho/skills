@@ -1,8 +1,6 @@
 ---
 name: subcontractor-agreement
-description: |
-  Draft subcontractor agreement outlines with scope.
-  TRIGGERS - Use when user needs help with subcontractor-agreement related tasks.
+description: Draft subcontractor agreement outlines with scope. TRIGGERS - Use when user needs help with subcontractor-agreement related tasks.
 category: Construction
 version: 1.0
 ---

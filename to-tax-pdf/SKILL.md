@@ -1,11 +1,6 @@
 ---
 name: to-tax-pdf
-description: |
-  Converts a Markdown document (typically produced by to-tax-deduction or to-tax-minimal)
-  into a print-ready, Orange-branded PDF. Renders Mermaid diagrams, tables, and code blocks,
-  and applies Orange corporate branding (logo block, orange accents, Helvetica styling).
-  Use when the user wants to generate, export, or produce a PDF from a tax-deduction
-  or technical handoff markdown file.
+description: Converts a Markdown document (typically produced by to-tax-deduction or to-tax-minimal) into a print-ready, Orange-branded PDF. Renders Mermaid diagrams, tables, and code blocks, and applies Orange corporate branding (logo block, orange accents, Helvetica styling). Use when the user wants to generate, export, or produce a PDF from a tax-deduction or technical handoff markdown file.
 
 ---
 

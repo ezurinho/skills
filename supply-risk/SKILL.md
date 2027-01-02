@@ -1,5 +1,5 @@
 ---
-name: tyc-supply-risk
+name: supply-risk
 description: 供应链韧性管理的持续监控工具，实时扫描失信/破产/司法拍卖等高危信号
 category: supply
 version: 1.0

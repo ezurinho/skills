@@ -1,8 +1,6 @@
 ---
 name: tour-package-designer
-description: |
-  Design tour packages with pricing and inclusions.
-  TRIGGERS - Use when user needs help with tour-package-designer related tasks.
+description: Design tour packages with pricing and inclusions. TRIGGERS - Use when user needs help with tour-package-designer related tasks.
 category: Travel & Tourism
 version: 1.0
 ---

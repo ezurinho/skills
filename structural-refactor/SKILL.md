@@ -1,36 +1,13 @@
 ---
 name: structural-refactor
-description: >
-  Use this skill for any structural code search or replacement task — it is the right choice
-  whenever grep/sed would feel clunky or risky. Trigger on ANY of these patterns:
+description: "Use this skill for any structural code search or replacement task — it is the right choice whenever grep/sed would feel clunky or risky. Trigger on ANY of these patterns: **Structural find-and-replace across a codebase:** \"replace all fetch(url, options) calls with the new fetchWithRetry signature\", \"rename the first argument of every logger.log call from msg to message\", \"swap the argument order of this helper across all files\" **Cross-language or multi-format refactoring:** \"update this API pattern in all .js and .ts files\", \"change all SQL SELECT * to SELECT col1, col2 in our query templates\", \"modernize these HTML button attributes\" **Code migration / deprecated API patterns:** \"migrate all createStore() calls to configureStore()\", \"update all axios.get(url) to the new axios({url, method}) form\", \"Python 2 print statements to Python 3 print() functions across the whole project\", \"modernize old Python 2 idioms to Python 3\" **Safe multi-file replacements that regex would botch:** multiline expressions, nested parentheses, string literals that contain the search term, balanced brackets **Extracting structural patterns with JSON output for scripting:** \"find all function calls that pass a hardcoded string as the first argument\", \"list every TODO comment with its location\" Trigger keywords: structural replace, comby, code migration, refactor pattern, swap arguments, rename parameter, update API calls, deprecated pattern, multi-file replace, across all files, Python 2 to 3, 2to3, pyupgrade, modernize Python. Do NOT trigger for: pure text/string searches (use grep), AST-level semantic analysis like dead code or circular imports (use ast-code-graph), single-file edits you can just read and edit directly."
 
-  **Structural find-and-replace across a codebase:** "replace all fetch(url, options) calls
-  with the new fetchWithRetry signature", "rename the first argument of every logger.log
-  call from msg to message", "swap the argument order of this helper across all files"
 
-  **Cross-language or multi-format refactoring:** "update this API pattern in all .js and
-  .ts files", "change all SQL SELECT * to SELECT col1, col2 in our query templates",
-  "modernize these HTML button attributes"
 
-  **Code migration / deprecated API patterns:** "migrate all createStore() calls to
-  configureStore()", "update all axios.get(url) to the new axios({url, method}) form",
-  "Python 2 print statements to Python 3 print() functions across the whole project",
-  "modernize old Python 2 idioms to Python 3"
 
-  **Safe multi-file replacements that regex would botch:** multiline expressions, nested
-  parentheses, string literals that contain the search term, balanced brackets
 
-  **Extracting structural patterns with JSON output for scripting:** "find all function
-  calls that pass a hardcoded string as the first argument", "list every TODO comment with
-  its location"
 
-  Trigger keywords: structural replace, comby, code migration, refactor pattern, swap
-  arguments, rename parameter, update API calls, deprecated pattern, multi-file replace,
-  across all files, Python 2 to 3, 2to3, pyupgrade, modernize Python.
 
-  Do NOT trigger for: pure text/string searches (use grep), AST-level semantic analysis
-  like dead code or circular imports (use ast-code-graph), single-file edits you can just
-  read and edit directly.
 ---
 
 # Structural Code Refactoring

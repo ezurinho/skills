@@ -1,8 +1,6 @@
 ---
 name: tax-law-metrics-review
-description: |
-  Track, interpret and act on the outcome metrics that matter for a tax solicitor.
-  TRIGGERS - Use when a tax solicitor needs a metrics & outcomes review for individuals, businesses and charities with tax questions in a law firm and tax tribunals.
+description: Track, interpret and act on the outcome metrics that matter for a tax solicitor. TRIGGERS - Use when a tax solicitor needs a metrics & outcomes review for individuals, businesses and charities with tax questions in a law firm and tax tribunals.
 category: Tax Law
 license: MIT
 version: 1.0

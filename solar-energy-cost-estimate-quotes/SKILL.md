@@ -1,8 +1,6 @@
 ---
 name: solar-energy-cost-estimate-quotes
-description: |
-  Build transparent, defensible cost estimates and quotes as a solar PV engineer.
-  TRIGGERS - Use when a solar PV engineer needs a cost estimates & quotes for homeowners, businesses and energy companies in rooftops, solar farms and offices.
+description: Build transparent, defensible cost estimates and quotes as a solar PV engineer. TRIGGERS - Use when a solar PV engineer needs a cost estimates & quotes for homeowners, businesses and energy companies in rooftops, solar farms and offices.
 category: Solar Energy
 license: MIT
 version: 1.0

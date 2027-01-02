@@ -1,5 +1,5 @@
 ---
-name: travel_subsidy
+name: travel-subsidy
 description: When the user uploads 发票.zip and 火车票.zip, use the included data tables to calculate eligible business-trip subsidy records, split related vs remaining files, create output workbooks, package two result zips, and report progress at every key step.
 user-invocable: true
 metadata: {"openclaw":{"os":["linux"]}}

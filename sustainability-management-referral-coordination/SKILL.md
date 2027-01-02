@@ -1,8 +1,6 @@
 ---
 name: sustainability-management-referral-coordination
-description: |
-  Refer businesses, investors and regulators onward and coordinate with other professionals and services.
-  TRIGGERS - Use when a sustainability manager needs a referral & coordination for businesses, investors and regulators in organisations across all sectors.
+description: Refer businesses, investors and regulators onward and coordinate with other professionals and services. TRIGGERS - Use when a sustainability manager needs a referral & coordination for businesses, investors and regulators in organisations across all sectors.
 category: Sustainability Management
 license: MIT
 version: 1.0

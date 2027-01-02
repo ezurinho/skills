@@ -1,8 +1,6 @@
 ---
 name: supply-chain-kpi-dashboard
-description: |
-  Design supply chain KPI dashboards.
-  TRIGGERS - Use when user needs help with supply-chain-kpi-dashboard related tasks.
+description: Design supply chain KPI dashboards. TRIGGERS - Use when user needs help with supply-chain-kpi-dashboard related tasks.
 category: Supply Chain
 version: 1.0
 ---

@@ -1,5 +1,5 @@
 ---
-name: "Siberian Shamanic Navigation"
+name: siberian-shamanic-navigation
 description: "Navigate through the original three-world shamanic technology. Deploy when soul retrieval, power animal guidance, or journey between realms emerges. Deeply respectful of Tungus, Buryat, Yakut, Evenki traditions. Use for consciousness navigation, NOT cultural appropriation."
 ---
 

@@ -1,7 +1,6 @@
 ---
 name: sop-training
-description: >
-  Hotel SOP and training documentation generator. Use when the user asks to 'create an SOP', 'write training materials', 'onboarding checklist', 'department procedures', 'brand standards documentation', 'housekeeping standards', 'front desk procedures', or any hotel operations documentation.
+description: Hotel SOP and training documentation generator. Use when the user asks to 'create an SOP', 'write training materials', 'onboarding checklist', 'department procedures', 'brand standards documentation', 'housekeeping standards', 'front desk procedures', or any hotel operations documentation.
 metadata:
   version: "1.0.0"
   author: "HospitalityOS"

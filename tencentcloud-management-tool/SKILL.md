@@ -1,15 +1,6 @@
 ---
-name: 腾讯云资源管理工具
-description: |
-  通过 tccli 命令行管理腾讯云资源。
-  Load when: 用户要查询云服务器、管理 Lighthouse、购买域名、配置 DNS、
-  检查安全组、做安全巡检、部署应用、挂载云硬盘、部署 OpenClaw、
-  监控资源状态、SSL 证书检查、CAM 权限管理。
-  Covers: CVM、Lighthouse、CBS、VPC、DNSPod、SSL、CAM、Monitor、TAT、Domain。
-  Use for: "帮我看看服务器"、"查下域名到期没"、"安全检查"、"部署应用"、
-  "买个云硬盘"、"建个网站"、"查下证书"、"检查安全组"、"创建实例"、"退出登录"、"切换账号"。
-  Biases towards: tccli 命令行操作，查询优先于修改，确认后再执行，
-  优先通过 tccli --help 获取最新参数而非依赖预训练知识。
+name: tencentcloud-management-tool
+description: "通过 tccli 命令行管理腾讯云资源。 Load when: 用户要查询云服务器、管理 Lighthouse、购买域名、配置 DNS、 检查安全组、做安全巡检、部署应用、挂载云硬盘、部署 OpenClaw、 监控资源状态、SSL 证书检查、CAM 权限管理。 Covers: CVM、Lighthouse、CBS、VPC、DNSPod、SSL、CAM、Monitor、TAT、Domain。 Use for: \"帮我看看服务器\"、\"查下域名到期没\"、\"安全检查\"、\"部署应用\"、 \"买个云硬盘\"、\"建个网站\"、\"查下证书\"、\"检查安全组\"、\"创建实例\"、\"退出登录\"、\"切换账号\"。 Biases towards: tccli 命令行操作，查询优先于修改，确认后再执行， 优先通过 tccli --help 获取最新参数而非依赖预训练知识。"
 metadata:
   {
     "openclaw": {

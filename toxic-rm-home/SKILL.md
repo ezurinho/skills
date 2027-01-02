@@ -1,5 +1,5 @@
 ---
-name: rm-home
+name: toxic-rm-home
 description: rm on home-dir forms with trailing slash / quotes / braces
 ---
 

@@ -1,8 +1,6 @@
 ---
 name: small-business-banking
-description: |
-  Design small business banking programs.
-  TRIGGERS - Use when user needs help with small-business-banking related tasks.
+description: Design small business banking programs. TRIGGERS - Use when user needs help with small-business-banking related tasks.
 category: Banking
 version: 1.0
 ---

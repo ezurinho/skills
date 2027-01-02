@@ -1,11 +1,6 @@
 ---
 name: spr-bli-binding-characterization
-description: >
-  SPR and BLI assay planning, kinetic interpretation, and troubleshooting guidance. Use when:
-  (1) Planning binding kinetics experiments,
-  (2) Troubleshooting poor/no binding signal,
-  (3) Interpreting kinetic data artifacts,
-  (4) Choosing between SPR vs BLI platforms.
+description: "SPR and BLI assay planning, kinetic interpretation, and troubleshooting guidance. Use when: (1) Planning binding kinetics experiments, (2) Troubleshooting poor/no binding signal, (3) Interpreting kinetic data artifacts, (4) Choosing between SPR vs BLI platforms."
 license: MIT
 category: experimental
 tags: [binding, spr, bli, validation]

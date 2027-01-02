@@ -1,8 +1,6 @@
 ---
 name: tokenomics-design
-description: |
-  Design tokenomics models with supply and distribution.
-  TRIGGERS - Use when user needs help with tokenomics-design related tasks.
+description: Design tokenomics models with supply and distribution. TRIGGERS - Use when user needs help with tokenomics-design related tasks.
 category: Crypto & Blockchain
 version: 1.0
 ---

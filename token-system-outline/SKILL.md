@@ -1,8 +1,6 @@
 ---
 name: token-system-outline
-description: >-
-  Outlines a design-token system from colors, type, and spacing the user names.
-  Use when the user asks for a token map before implementation.
+description: Outlines a design-token system from colors, type, and spacing the user names. Use when the user asks for a token map before implementation.
 license: Apache-2.0
 metadata:
   category: visual-design

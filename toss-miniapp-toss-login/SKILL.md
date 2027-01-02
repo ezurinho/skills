@@ -1,4 +1,5 @@
 ---
+name: toss-miniapp-toss-login
 description: "토스 로그인(토스 미니앱 로그인 연동) 관련 질문에 답변할 때 사용하세요. 다음 키워드가 포함된 질문에 트리거됩니다: 토스 로그인, appLogin, OAuth2, 인가 코드, authorizationCode, 액세스 토큰, accessToken, 리프레시 토큰, refreshToken, userKey, 사용자 정보 복호화, 개인정보 복호화, AES/GCM, 로그인 연동 해제, 연결 끊기, 콜백, referrer, UNLINK, WITHDRAWAL_TERMS, WITHDRAWAL_TOSS, 동의 항목, 약관 등록, scope, CI, DI, 토스 로그인 설정, 복호화 키, 토스 로그인 콘솔, 토스 로그인 개발, 토스 로그인 QA, generate-token, refresh-token, login-me, remove-by-access-token, remove-by-user-key"
 ---
 

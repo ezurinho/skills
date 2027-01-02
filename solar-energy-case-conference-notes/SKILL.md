@@ -1,8 +1,6 @@
 ---
 name: solar-energy-case-conference-notes
-description: |
-  Prepare for, contribute to and record case conferences and multi-professional meetings.
-  TRIGGERS - Use when a solar PV engineer needs a case conference & meeting notes for homeowners, businesses and energy companies in rooftops, solar farms and offices.
+description: Prepare for, contribute to and record case conferences and multi-professional meetings. TRIGGERS - Use when a solar PV engineer needs a case conference & meeting notes for homeowners, businesses and energy companies in rooftops, solar farms and offices.
 category: Solar Energy
 license: MIT
 version: 1.0

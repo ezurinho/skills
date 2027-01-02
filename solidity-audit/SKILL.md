@@ -1,11 +1,6 @@
 ---
 name: solidity-audit
-description: >
-  Solidity smart contract security audit assistant following EEA EthTrust V3 specification.
-  Performs structured audit workflow: vulnerability scanning, security analysis, audit reports.
-  Detects reentrancy, integer overflow, access control issues, and more.
-  Supports Slither/Aderyn static analysis and Foundry testing.
-  Triggers: smart contract audit, solidity audit, security review, vulnerability assessment.
+description: "Solidity smart contract security audit assistant following EEA EthTrust V3 specification. Performs structured audit workflow: vulnerability scanning, security analysis, audit reports. Detects reentrancy, integer overflow, access control issues, and more. Supports Slither/Aderyn static analysis and Foundry testing. Triggers: smart contract audit, solidity audit, security review, vulnerability assessment."
 ---
 
 # Solidity Smart Contract Audit Assistant

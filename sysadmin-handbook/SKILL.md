@@ -1,6 +1,6 @@
 ---
 version: "1.0.0"
-name: The Book Of Secret Knowledge
+name: sysadmin-handbook
 description: "A collection of inspiring lists, manuals, cheatsheets, blogs, hacks, one-liners, cli/web tools and m the book of secret knowledge, python, awesome."
 ---
 

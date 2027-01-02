@@ -1,8 +1,6 @@
 ---
 name: training-program
-description: |
-  Design athletic training programs with periodization.
-  TRIGGERS - Use when user needs help with training-program related tasks.
+description: Design athletic training programs with periodization. TRIGGERS - Use when user needs help with training-program related tasks.
 category: Sports & Fitness
 version: 1.0
 ---

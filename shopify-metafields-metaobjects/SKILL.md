@@ -1,17 +1,11 @@
 ---
 name: shopify-metafields-metaobjects
-description: 'Model custom data with Shopify metafields and metaobjects via the GraphQL
-  Admin API.
+description: "'Model custom data with Shopify metafields and metaobjects via the GraphQL Admin API. Use when adding custom fields to products/orders, creating custom content types, or building structured data models beyond Shopify''s default schema. Trigger with phrases like \"shopify metafields\", \"shopify metaobjects\", \"custom data shopify\", \"shopify custom fields\", \"metafield definition\". '"
 
-  Use when adding custom fields to products/orders, creating custom content types,
 
-  or building structured data models beyond Shopify''s default schema.
 
-  Trigger with phrases like "shopify metafields", "shopify metaobjects",
 
-  "custom data shopify", "shopify custom fields", "metafield definition".
 
-  '
 allowed-tools: Read, Write, Edit, Bash(npm:*), Grep
 version: 2.7.0
 license: MIT

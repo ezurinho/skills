@@ -1,8 +1,6 @@
 ---
 name: tax-advisory-records-documentation
-description: |
-  Create and maintain accurate, auditable records for work with individuals and businesses planning their tax affairs.
-  TRIGGERS - Use when a tax adviser needs a records & documentation for individuals and businesses planning their tax affairs in an accountancy or advisory firm.
+description: Create and maintain accurate, auditable records for work with individuals and businesses planning their tax affairs. TRIGGERS - Use when a tax adviser needs a records & documentation for individuals and businesses planning their tax affairs in an accountancy or advisory firm.
 category: Tax Advisory
 license: MIT
 version: 1.0

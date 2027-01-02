@@ -1,8 +1,6 @@
 ---
 name: stress-reduction-program
-description: |
-  Design stress reduction programs.
-  TRIGGERS - Use when user needs help with stress-reduction-program related tasks.
+description: Design stress reduction programs. TRIGGERS - Use when user needs help with stress-reduction-program related tasks.
 category: Wellness
 version: 1.0
 ---

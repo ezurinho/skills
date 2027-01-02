@@ -1,8 +1,6 @@
 ---
 name: startup-board-management
-description: |
-  Manage startup board relationships.
-  TRIGGERS - Use when user needs help with startup-board-management related tasks.
+description: Manage startup board relationships. TRIGGERS - Use when user needs help with startup-board-management related tasks.
 category: Startup
 version: 1.0
 ---

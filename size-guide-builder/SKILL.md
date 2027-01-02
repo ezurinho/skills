@@ -1,8 +1,6 @@
 ---
 name: size-guide-builder
-description: |
-  Build size guides for apparel ecommerce.
-  TRIGGERS - Use when user needs help with size-guide-builder related tasks.
+description: Build size guides for apparel ecommerce. TRIGGERS - Use when user needs help with size-guide-builder related tasks.
 category: Ecommerce
 version: 1.0
 ---

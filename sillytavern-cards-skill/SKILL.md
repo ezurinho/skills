@@ -1,5 +1,5 @@
 ---
-name: sillytavern-cards
+name: sillytavern-cards-skill
 description: Import and roleplay with SillyTavern-compatible character cards (TavernAI V2/V3 PNG format)
 version: 0.1.0
 user-invocable: true

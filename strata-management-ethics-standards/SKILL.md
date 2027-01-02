@@ -1,8 +1,6 @@
 ---
 name: strata-management-ethics-standards
-description: |
-  Apply the ethical codes and professional standards that govern a strata manager.
-  TRIGGERS - Use when a strata manager needs a ethics & professional standards for lot owners, owners corporations and residents in residential complexes and management offices.
+description: Apply the ethical codes and professional standards that govern a strata manager. TRIGGERS - Use when a strata manager needs a ethics & professional standards for lot owners, owners corporations and residents in residential complexes and management offices.
 category: Strata Management
 license: MIT
 version: 1.0

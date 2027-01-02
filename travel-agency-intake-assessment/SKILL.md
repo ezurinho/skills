@@ -1,8 +1,6 @@
 ---
 name: travel-agency-intake-assessment
-description: |
-  Run a structured intake and initial assessment for holidaymakers and business travellers in travel agencies and online.
-  TRIGGERS - Use when a travel consultant needs a intake & initial assessment for holidaymakers and business travellers in travel agencies and online.
+description: Run a structured intake and initial assessment for holidaymakers and business travellers in travel agencies and online. TRIGGERS - Use when a travel consultant needs a intake & initial assessment for holidaymakers and business travellers in travel agencies and online.
 category: Travel Agency Practice
 license: MIT
 version: 1.0

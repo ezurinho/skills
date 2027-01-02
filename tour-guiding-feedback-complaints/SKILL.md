@@ -1,8 +1,6 @@
 ---
 name: tour-guiding-feedback-complaints
-description: |
-  Collect feedback from tourists and tour operators and handle complaints fairly and visibly.
-  TRIGGERS - Use when a tour guide needs a feedback & complaints handling for tourists and tour operators in tourist sites, cities and attractions.
+description: Collect feedback from tourists and tour operators and handle complaints fairly and visibly. TRIGGERS - Use when a tour guide needs a feedback & complaints handling for tourists and tour operators in tourist sites, cities and attractions.
 category: Tour Guiding
 license: MIT
 version: 1.0

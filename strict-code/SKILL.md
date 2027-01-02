@@ -1,10 +1,6 @@
 ---
 name: strict-code
-description: >-
-  Use when the user activates strict no-code mode (e.g., "strict-code",
-  "estrict-code", "no crees codigo sin que te lo indique") or asks to unlock it
-  ("unlock-code"). Prohibits creating, editing, or outputting implementation code
-  until explicitly unlocked.
+description: Use when the user activates strict no-code mode (e.g., "strict-code", "estrict-code", "no crees codigo sin que te lo indique") or asks to unlock it ("unlock-code"). Prohibits creating, editing, or outputting implementation code until explicitly unlocked.
 ---
 
 # Strict Code Mode

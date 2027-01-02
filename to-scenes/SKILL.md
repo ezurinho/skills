@@ -1,8 +1,6 @@
 ---
 name: to-scenes
-description:
-  Use when turning video beats and narration into finished, playable HyperFrames
-  scenes, or revising scene content, design, or local timing before assembly.
+description: Use when turning video beats and narration into finished, playable HyperFrames scenes, or revising scene content, design, or local timing before assembly.
 ---
 
 # To scenes

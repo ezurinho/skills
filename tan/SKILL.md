@@ -1,9 +1,6 @@
 ---
 name: tan
-description: >-
-  Use when the user asks to take a note of proposed changes for a future code
-  edit without modifying files or generating code yet (e.g., "tan", "take a
-  note", "anota esto", "guarda esta nota para despues").
+description: Use when the user asks to take a note of proposed changes for a future code edit without modifying files or generating code yet (e.g., "tan", "take a note", "anota esto", "guarda esta nota para despues").
 ---
 
 # Take a Note (`tan`)

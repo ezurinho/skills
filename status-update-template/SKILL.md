@@ -1,8 +1,6 @@
 ---
 name: status-update-template
-description: |
-  Create status update templates with progress and risks.
-  TRIGGERS - Use when user needs help with status-update-template related tasks.
+description: Create status update templates with progress and risks. TRIGGERS - Use when user needs help with status-update-template related tasks.
 category: Operations
 version: 1.0
 ---

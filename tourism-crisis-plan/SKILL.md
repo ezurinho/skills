@@ -1,8 +1,6 @@
 ---
 name: tourism-crisis-plan
-description: |
-  Design tourism crisis management plans.
-  TRIGGERS - Use when user needs help with tourism-crisis-plan related tasks.
+description: Design tourism crisis management plans. TRIGGERS - Use when user needs help with tourism-crisis-plan related tasks.
 category: Travel
 version: 1.0
 ---

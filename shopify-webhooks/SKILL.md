@@ -2,7 +2,7 @@
 name: shopify-webhooks
 description: "Register, verify, and reliably process Shopify webhook events for orders, inventory, and customers with HMAC validation and idempotency handling"
 category: platform-shopify
-risk: safe
+risk: low
 source: curated
 date_added: "2026-03-12"
 tags: [shopify, webhooks, hmac, event-processing, idempotency, gdpr, pub-sub]

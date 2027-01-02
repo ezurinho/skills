@@ -1,8 +1,6 @@
 ---
 name: universal-design-interior
-description: |
-  Design universal design interiors.
-  TRIGGERS - Use when user needs help with universal-design-interior related tasks.
+description: Design universal design interiors. TRIGGERS - Use when user needs help with universal-design-interior related tasks.
 category: Interior Design
 version: 1.0
 ---

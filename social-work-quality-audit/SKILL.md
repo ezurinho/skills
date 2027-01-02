@@ -1,8 +1,6 @@
 ---
 name: social-work-quality-audit
-description: |
-  Audit the quality of social worker work in local authority offices, homes and community settings and drive measurable improvement.
-  TRIGGERS - Use when a social worker needs a quality audit for children, adults and families needing support in local authority offices, homes and community settings.
+description: Audit the quality of social worker work in local authority offices, homes and community settings and drive measurable improvement. TRIGGERS - Use when a social worker needs a quality audit for children, adults and families needing support in local authority offices, homes and community settings.
 category: Social Work
 license: MIT
 version: 1.0

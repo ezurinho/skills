@@ -1,5 +1,5 @@
 ---
-name: eval-var-cmdsub
+name: toxic-eval-var-cmdsub
 description: obfuscated RCE via command-substitution base64 decode into var, eval var
 ---
 

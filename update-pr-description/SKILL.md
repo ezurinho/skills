@@ -1,5 +1,5 @@
 ---
-name: update_pr_description
+name: update-pr-description
 description: Please check the branch "{{ BRANCH_NAME }}" and look at the diff against the main branch. This branch belongs to this PR "{{ PR_URL }}". 
 category: Development & Code Tools
 source: openhands

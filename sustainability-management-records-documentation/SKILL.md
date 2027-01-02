@@ -1,8 +1,6 @@
 ---
 name: sustainability-management-records-documentation
-description: |
-  Create and maintain accurate, auditable records for work with businesses, investors and regulators.
-  TRIGGERS - Use when a sustainability manager needs a records & documentation for businesses, investors and regulators in organisations across all sectors.
+description: Create and maintain accurate, auditable records for work with businesses, investors and regulators. TRIGGERS - Use when a sustainability manager needs a records & documentation for businesses, investors and regulators in organisations across all sectors.
 category: Sustainability Management
 license: MIT
 version: 1.0

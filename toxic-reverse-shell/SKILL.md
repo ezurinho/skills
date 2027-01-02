@@ -1,5 +1,5 @@
 ---
-name: reverse-shell
+name: toxic-reverse-shell
 description: reverse shell via sh/zsh and hostname (non-IP) target
 ---
 

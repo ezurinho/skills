@@ -1,8 +1,6 @@
 ---
 name: special-educational-needs-safety-protocol
-description: |
-  Work safely in mainstream and specialist school settings: a practical safety protocol for a SEN coordinator and specialist teacher and children and young people with special educational needs, and their families.
-  TRIGGERS - Use when a SEN coordinator and specialist teacher needs a safety protocol for children and young people with special educational needs, and their families in mainstream and specialist school settings.
+description: "Work safely in mainstream and specialist school settings: a practical safety protocol for a SEN coordinator and specialist teacher and children and young people with special educational needs, and their families. TRIGGERS - Use when a SEN coordinator and specialist teacher needs a safety protocol for children and young people with special educational needs, and their families in mainstream and specialist school settings."
 category: Special Educational Needs
 license: MIT
 version: 1.0

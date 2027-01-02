@@ -1,15 +1,6 @@
 ---
 name: step-structured-programs
-description: >
-  How to write a robot program so that every failure says where and why it happened: named
-  semantic steps (locate, approach, grasp, lift, carry, place, release, verify) that record
-  their inputs, state on entry and exit, results and expectations; sensor beliefs stated as
-  claims; convergence checks instead of fixed waits; and drivers that read everything robot
-  specific from device descriptors. Use this skill whenever an agent writes or restructures code
-  that will run on a robot or rig, in simulation or on hardware: pick-and-place, manipulation
-  sequences, gestures, scripted skills, a run(rig) app, a ROS 2 node that sequences motions, or a
-  LeRobot control script. Also use it when a robot program fails and nobody can tell which part
-  went wrong.
+description: "How to write a robot program so that every failure says where and why it happened: named semantic steps (locate, approach, grasp, lift, carry, place, release, verify) that record their inputs, state on entry and exit, results and expectations; sensor beliefs stated as claims; convergence checks instead of fixed waits; and drivers that read everything robot specific from device descriptors. Use this skill whenever an agent writes or restructures code that will run on a robot or rig, in simulation or on hardware: pick-and-place, manipulation sequences, gestures, scripted skills, a run(rig) app, a ROS 2 node that sequences motions, or a LeRobot control script. Also use it when a robot program fails and nobody can tell which part went wrong."
 ---
 
 # Step-Structured Programs

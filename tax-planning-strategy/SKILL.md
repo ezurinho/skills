@@ -1,8 +1,6 @@
 ---
 name: tax-planning-strategy
-description: |
-  Design tax planning strategies.
-  TRIGGERS - Use when user needs help with tax-planning-strategy related tasks.
+description: Design tax planning strategies. TRIGGERS - Use when user needs help with tax-planning-strategy related tasks.
 category: Finance
 version: 1.0
 ---

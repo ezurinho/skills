@@ -1,8 +1,6 @@
 ---
 name: telecom-m-and-a-plan
-description: |
-  Plan telecom M&A activities.
-  TRIGGERS - Use when user needs help with telecom-m-and-a-plan related tasks.
+description: Plan telecom M&A activities. TRIGGERS - Use when user needs help with telecom-m-and-a-plan related tasks.
 category: Telecom
 version: 1.0
 ---

@@ -1,8 +1,6 @@
 ---
 name: special-educational-needs-feedback-complaints
-description: |
-  Collect feedback from children and young people with special educational needs, and their families and handle complaints fairly and visibly.
-  TRIGGERS - Use when a SEN coordinator and specialist teacher needs a feedback & complaints handling for children and young people with special educational needs, and their families in mainstream and specialist school settings.
+description: Collect feedback from children and young people with special educational needs, and their families and handle complaints fairly and visibly. TRIGGERS - Use when a SEN coordinator and specialist teacher needs a feedback & complaints handling for children and young people with special educational needs, and their families in mainstream and specialist school settings.
 category: Special Educational Needs
 license: MIT
 version: 1.0

@@ -1,15 +1,10 @@
 ---
 name: speak-data-handling
-description: 'Handle student audio data, assessment records, and learning progress
-  with GDPR/COPPA compliance.
+description: "'Handle student audio data, assessment records, and learning progress with GDPR/COPPA compliance. Use when implementing data handling, or managing Speak language learning platform operations. Trigger with phrases like \"speak data handling\", \"speak data handling\". '"
 
-  Use when implementing data handling,
 
-  or managing Speak language learning platform operations.
 
-  Trigger with phrases like "speak data handling", "speak data handling".
 
-  '
 allowed-tools: Read, Write, Edit, Bash(npm:*), Bash(curl:*), Grep
 version: 1.14.0
 license: MIT

@@ -1,15 +1,6 @@
 ---
 name: supabase-known-pitfalls
-description: |
-  Use when reviewing Supabase code, onboarding developers, auditing an existing
-  project, or debugging unexpected behavior — catches the twelve most common
-  Supabase mistakes: exposing the service_role key in client bundles, forgetting
-  to enable RLS, skipping connection pooling in serverless, .single() throwing on
-  empty results, missing .select() after insert/update, ignoring { data, error },
-  creating multiple client instances, and not using generated types.
-  Trigger with phrases like "supabase mistakes", "supabase anti-patterns",
-  "supabase pitfalls", "supabase code review", "supabase gotchas",
-  "supabase debugging", "what not to do supabase", "supabase common errors".
+description: "Use when reviewing Supabase code, onboarding developers, auditing an existing project, or debugging unexpected behavior — catches the twelve most common Supabase mistakes: exposing the service_role key in client bundles, forgetting to enable RLS, skipping connection pooling in serverless, .single() throwing on empty results, missing .select() after insert/update, ignoring { data, error }, creating multiple client instances, and not using generated types. Trigger with phrases like \"supabase mistakes\", \"supabase anti-patterns\", \"supabase pitfalls\", \"supabase code review\", \"supabase gotchas\", \"supabase debugging\", \"what not to do supabase\", \"supabase common errors\"."
 allowed-tools: Read, Grep
 version: 1.57.0
 license: MIT

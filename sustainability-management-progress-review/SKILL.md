@@ -1,8 +1,6 @@
 ---
 name: sustainability-management-progress-review
-description: |
-  Review progress for businesses, investors and regulators against their plan and adjust it with evidence.
-  TRIGGERS - Use when a sustainability manager needs a progress review & adjustment for businesses, investors and regulators in organisations across all sectors.
+description: Review progress for businesses, investors and regulators against their plan and adjust it with evidence. TRIGGERS - Use when a sustainability manager needs a progress review & adjustment for businesses, investors and regulators in organisations across all sectors.
 category: Sustainability Management
 license: MIT
 version: 1.0

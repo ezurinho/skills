@@ -1,5 +1,5 @@
 ---
-name: DAT-082-text-to-speech-generator
+name: text-to-speech-generator
 description: "Generated Analytical skill for Data Science. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

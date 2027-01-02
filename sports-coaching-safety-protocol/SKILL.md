@@ -1,8 +1,6 @@
 ---
 name: sports-coaching-safety-protocol
-description: |
-  Work safely in clubs, schools and performance centres: a practical safety protocol for a sports coach and athletes and teams from grassroots to elite.
-  TRIGGERS - Use when a sports coach needs a safety protocol for athletes and teams from grassroots to elite in clubs, schools and performance centres.
+description: "Work safely in clubs, schools and performance centres: a practical safety protocol for a sports coach and athletes and teams from grassroots to elite. TRIGGERS - Use when a sports coach needs a safety protocol for athletes and teams from grassroots to elite in clubs, schools and performance centres."
 category: Sports Coaching
 license: MIT
 version: 1.0

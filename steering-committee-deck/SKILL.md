@@ -1,8 +1,6 @@
 ---
 name: steering-committee-deck
-description: |
-  Create steering committee presentation decks.
-  TRIGGERS - Use when user needs help with steering-committee-deck related tasks.
+description: Create steering committee presentation decks. TRIGGERS - Use when user needs help with steering-committee-deck related tasks.
 category: Consulting
 version: 1.0
 ---

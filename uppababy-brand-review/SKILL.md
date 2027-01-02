@@ -1,12 +1,6 @@
 ---
 name: uppababy-brand-review
-description: >
-  Review any content file (image, Word doc, Excel, PowerPoint, PDF, etc.) for compliance with UPPAbaby brand guidelines.
-  Produces a detailed scorecard and prioritized list of actionable remediation steps. Use this skill whenever someone
-  asks to review, audit, check, or evaluate content against UPPAbaby brand standards — including marketing materials,
-  social posts, presentations, emails, product pages, retailer assets, or any creative deliverable. Also trigger when
-  someone mentions "brand compliance", "brand review", "brand check", "on-brand", or "brand audit" in the context of
-  UPPAbaby content. Even partial reviews (e.g., "does this headline sound like UPPAbaby?") should use this skill.
+description: Review any content file (image, Word doc, Excel, PowerPoint, PDF, etc.) for compliance with UPPAbaby brand guidelines. Produces a detailed scorecard and prioritized list of actionable remediation steps. Use this skill whenever someone asks to review, audit, check, or evaluate content against UPPAbaby brand standards — including marketing materials, social posts, presentations, emails, product pages, retailer assets, or any creative deliverable. Also trigger when someone mentions "brand compliance", "brand review", "brand check", "on-brand", or "brand audit" in the context of UPPAbaby content. Even partial reviews (e.g., "does this headline sound like UPPAbaby?") should use this skill.
 ---
 
 # UPPAbaby Brand Compliance Review

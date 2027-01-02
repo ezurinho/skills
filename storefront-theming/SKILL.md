@@ -2,7 +2,7 @@
 name: storefront-theming
 description: "Build a themeable storefront with design tokens and CSS custom properties that supports white-labeling, multi-brand variants, and dark mode"
 category: storefront-ui
-risk: safe
+risk: low
 source: curated
 date_added: "2026-03-12"
 tags: [theming, design-tokens, css-custom-properties, white-label, multi-brand, dark-mode, tokens]

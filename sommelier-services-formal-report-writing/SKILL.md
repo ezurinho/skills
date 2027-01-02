@@ -1,8 +1,6 @@
 ---
 name: sommelier-services-formal-report-writing
-description: |
-  Write formal reports as a sommelier that stand up to scrutiny from any reader.
-  TRIGGERS - Use when a sommelier needs a formal report writing for restaurant guests and hospitality businesses in restaurants and wine merchants.
+description: Write formal reports as a sommelier that stand up to scrutiny from any reader. TRIGGERS - Use when a sommelier needs a formal report writing for restaurant guests and hospitality businesses in restaurants and wine merchants.
 category: Sommelier Services
 license: MIT
 version: 1.0

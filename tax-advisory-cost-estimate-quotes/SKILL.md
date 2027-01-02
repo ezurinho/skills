@@ -1,8 +1,6 @@
 ---
 name: tax-advisory-cost-estimate-quotes
-description: |
-  Build transparent, defensible cost estimates and quotes as a tax adviser.
-  TRIGGERS - Use when a tax adviser needs a cost estimates & quotes for individuals and businesses planning their tax affairs in an accountancy or advisory firm.
+description: Build transparent, defensible cost estimates and quotes as a tax adviser. TRIGGERS - Use when a tax adviser needs a cost estimates & quotes for individuals and businesses planning their tax affairs in an accountancy or advisory firm.
 category: Tax Advisory
 license: MIT
 version: 1.0

@@ -1,8 +1,6 @@
 ---
 name: supplement-guide
-description: |
-  Create supplement guides with evidence-based recommendations.
-  TRIGGERS - Use when user needs help with supplement-guide related tasks.
+description: Create supplement guides with evidence-based recommendations. TRIGGERS - Use when user needs help with supplement-guide related tasks.
 category: Sports & Fitness
 version: 1.0
 ---

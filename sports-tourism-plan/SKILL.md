@@ -1,8 +1,6 @@
 ---
 name: sports-tourism-plan
-description: |
-  Design sports tourism events.
-  TRIGGERS - Use when user needs help with sports-tourism-plan related tasks.
+description: Design sports tourism events. TRIGGERS - Use when user needs help with sports-tourism-plan related tasks.
 category: Travel & Tourism
 version: 1.0
 ---

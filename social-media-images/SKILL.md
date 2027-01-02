@@ -1,9 +1,6 @@
 ---
 name: social-media-images
-description: |
-  Create consistent social media images and carousel assets for posts.
-  Use when the user asks to create, plan, or generate images for LinkedIn or other social platforms.
-  Supports reusable visual themes and an optional template/reference-image workflow for consistency.
+description: Create consistent social media images and carousel assets for posts. Use when the user asks to create, plan, or generate images for LinkedIn or other social platforms. Supports reusable visual themes and an optional template/reference-image workflow for consistency.
 compatibility: Uses the generate-image skill and Replicate. Requires REPLICATE_API_TOKEN when generating images.
 ---
 

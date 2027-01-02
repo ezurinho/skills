@@ -1,7 +1,6 @@
 ---
 name: sidecar-implement
-description: >-
-  Use to delegate implementation of an already-approved plan to a sidecar agent session (it never touches git). Invoke as `/sidecar-implement <plan-path>`.
+description: Use to delegate implementation of an already-approved plan to a sidecar agent session (it never touches git). Invoke as `/sidecar-implement <plan-path>`.
 ---
 
 # Sidecar Implement

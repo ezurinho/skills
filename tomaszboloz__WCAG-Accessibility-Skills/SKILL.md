@@ -1,5 +1,5 @@
 ---
-name: wcag-accessibility-skills
+name: tomaszboloz__WCAG-Accessibility-Skills
 description: Audit HTML, local pages, or approved public URLs against WCAG 2.1 and 2.2. Use for /wcag-audit, criterion checks, repair proposals, accessibility reports, and delegation. Preserve manual review; never treat a clean static scan as a conformance or legal claim.
 metadata:
   short-description: WCAG audit and manual-review skill

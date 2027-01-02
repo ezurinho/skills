@@ -1,8 +1,6 @@
 ---
 name: sustainability-management-quality-audit
-description: |
-  Audit the quality of sustainability manager work in organisations across all sectors and drive measurable improvement.
-  TRIGGERS - Use when a sustainability manager needs a quality audit for businesses, investors and regulators in organisations across all sectors.
+description: Audit the quality of sustainability manager work in organisations across all sectors and drive measurable improvement. TRIGGERS - Use when a sustainability manager needs a quality audit for businesses, investors and regulators in organisations across all sectors.
 category: Sustainability Management
 license: MIT
 version: 1.0

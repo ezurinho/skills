@@ -1,8 +1,6 @@
 ---
 name: speech-therapy-stakeholder-presentation
-description: |
-  Present speech and language therapist findings and proposals to decision-makers and stakeholders.
-  TRIGGERS - Use when a speech and language therapist needs a stakeholder presentation for children and adults with communication or swallowing difficulties in clinics, schools, hospital wards and homes.
+description: Present speech and language therapist findings and proposals to decision-makers and stakeholders. TRIGGERS - Use when a speech and language therapist needs a stakeholder presentation for children and adults with communication or swallowing difficulties in clinics, schools, hospital wards and homes.
 category: Speech & Language Therapy
 license: MIT
 version: 1.0

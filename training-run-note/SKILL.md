@@ -1,8 +1,6 @@
 ---
 name: training-run-note
-description: >-
-  Writes a training run note from config and metrics the user already measured.
-  Use when the user asks to record a training experiment.
+description: Writes a training run note from config and metrics the user already measured. Use when the user asks to record a training experiment.
 license: Apache-2.0
 metadata:
   category: data-science-ml

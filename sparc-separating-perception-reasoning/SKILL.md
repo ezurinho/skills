@@ -1,17 +1,6 @@
 ---
 name: "sparc-separating-perception-reasoning"
-description: |
-  Decouple visual perception from reasoning when building VLM pipelines, image analysis agents,
-  or multi-modal workflows. Implements the SPARC two-stage pattern: first localize question-relevant
-  regions via visual search, then condition reasoning only on those regions. Dramatically reduces
-  token budgets and improves accuracy on visually complex tasks.
-  Trigger phrases:
-  - "Build an image QA pipeline that scales at test time"
-  - "Analyze this high-resolution image efficiently with a VLM"
-  - "Separate perception from reasoning in my vision pipeline"
-  - "Reduce token cost for visual reasoning tasks"
-  - "Implement a two-stage visual search and answer system"
-  - "Scale VLM inference with asymmetric compute allocation"
+description: "Decouple visual perception from reasoning when building VLM pipelines, image analysis agents, or multi-modal workflows. Implements the SPARC two-stage pattern: first localize question-relevant regions via visual search, then condition reasoning only on those regions. Dramatically reduces token budgets and improves accuracy on visually complex tasks. Trigger phrases: - \"Build an image QA pipeline that scales at test time\" - \"Analyze this high-resolution image efficiently with a VLM\" - \"Separate perception from reasoning in my vision pipeline\" - \"Reduce token cost for visual reasoning tasks\" - \"Implement a two-stage visual search and answer system\" - \"Scale VLM inference with asymmetric compute allocation\""
 ---
 
 # SPARC: Separating Perception and Reasoning Circuits

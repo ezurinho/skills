@@ -1,12 +1,6 @@
 ---
 name: "testexplora-benchmarking-proactive-bug"
-description: >
-  Proactive bug discovery through documentation-driven test generation. Generates tests
-  that find latent bugs by comparing code implementations against documentation-derived
-  intent, rather than treating existing code as ground truth. Use when:
-  "find bugs in this codebase", "write tests that catch real defects",
-  "proactive testing against the docs", "generate bug-finding tests",
-  "test this repo for hidden bugs", "audit code against its specification"
+description: "Proactive bug discovery through documentation-driven test generation. Generates tests that find latent bugs by comparing code implementations against documentation-derived intent, rather than treating existing code as ground truth. Use when: \"find bugs in this codebase\", \"write tests that catch real defects\", \"proactive testing against the docs\", \"generate bug-finding tests\", \"test this repo for hidden bugs\", \"audit code against its specification\""
 ---
 
 # Proactive Bug Discovery via Documentation-Driven Test Generation

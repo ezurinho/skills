@@ -1,8 +1,6 @@
 ---
 name: solar-energy-professional-development
-description: |
-  Plan and evidence continuing professional development for a practising solar PV engineer.
-  TRIGGERS - Use when a solar PV engineer needs a continuing professional development plan for homeowners, businesses and energy companies in rooftops, solar farms and offices.
+description: Plan and evidence continuing professional development for a practising solar PV engineer. TRIGGERS - Use when a solar PV engineer needs a continuing professional development plan for homeowners, businesses and energy companies in rooftops, solar farms and offices.
 category: Solar Energy
 license: MIT
 version: 1.0

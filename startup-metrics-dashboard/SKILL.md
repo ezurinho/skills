@@ -1,8 +1,6 @@
 ---
 name: startup-metrics-dashboard
-description: |
-  Build startup metrics dashboards.
-  TRIGGERS - Use when user needs help with startup-metrics-dashboard related tasks.
+description: Build startup metrics dashboards. TRIGGERS - Use when user needs help with startup-metrics-dashboard related tasks.
 category: Startup
 version: 1.0
 ---

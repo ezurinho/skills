@@ -1,13 +1,6 @@
 ---
 name: stock-research-pipeline
-description: >
-  End-to-end equity research pipeline that downloads concalls and investor presentations from screener.in,
-  uploads them to Google NotebookLM, dynamically generates analysis queries tailored to the specific company
-  and sector, and produces a professional PDF equity deep-dive report. Use when user asks to "research [company]",
-  "deep dive on [stock]", "analyze [symbol]", "equity report for [company]", "stock research pipeline for [symbol]",
-  "concall to report for [company]", or any request for comprehensive stock analysis that should combine
-  concall data with NotebookLM-powered research and a final PDF output. Also trigger when user says
-  "run the pipeline on [symbol]", "full analysis of [stock]", or "/stock-research-pipeline [SYMBOL]".
+description: End-to-end equity research pipeline that downloads concalls and investor presentations from screener.in, uploads them to Google NotebookLM, dynamically generates analysis queries tailored to the specific company and sector, and produces a professional PDF equity deep-dive report. Use when user asks to "research [company]", "deep dive on [stock]", "analyze [symbol]", "equity report for [company]", "stock research pipeline for [symbol]", "concall to report for [company]", or any request for comprehensive stock analysis that should combine concall data with NotebookLM-powered research and a final PDF output. Also trigger when user says "run the pipeline on [symbol]", "full analysis of [stock]", or "/stock-research-pipeline [SYMBOL]".
 ---
 
 # Stock Research Pipeline

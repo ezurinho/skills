@@ -1,8 +1,6 @@
 ---
 name: twitter-bio-writer
-description: |
-  Craft Twitter/X bios that attract followers and communicate expertise.
-  TRIGGERS - Use when user needs help with twitter-bio-writer related tasks.
+description: Craft Twitter/X bios that attract followers and communicate expertise. TRIGGERS - Use when user needs help with twitter-bio-writer related tasks.
 category: Content Creation
 version: 1.0
 ---

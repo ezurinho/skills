@@ -1,15 +1,10 @@
 ---
 name: speak-common-errors
-description: 'Diagnose and fix common Speak API errors: authentication failures, audio
-  format issues, rate limits, and session management problems.
+description: "'Diagnose and fix common Speak API errors: authentication failures, audio format issues, rate limits, and session management problems. Use when implementing common errors features, or troubleshooting Speak language learning integration issues. Trigger with phrases like \"speak common errors\", \"speak common errors\". '"
 
-  Use when implementing common errors features,
 
-  or troubleshooting Speak language learning integration issues.
 
-  Trigger with phrases like "speak common errors", "speak common errors".
 
-  '
 allowed-tools: Read, Write, Edit, Bash(npm:*), Bash(curl:*), Grep
 version: 1.14.0
 license: MIT

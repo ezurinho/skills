@@ -1,8 +1,6 @@
 ---
 name: spaced-repetition-system
-description: |
-  Design spaced repetition learning systems.
-  TRIGGERS - Use when user needs help with spaced-repetition-system related tasks.
+description: Design spaced repetition learning systems. TRIGGERS - Use when user needs help with spaced-repetition-system related tasks.
 category: Education
 version: 1.0
 ---

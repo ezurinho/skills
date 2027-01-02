@@ -1,8 +1,6 @@
 ---
 name: template-creator
-description: |
-  Create templates for download and leads.
-  TRIGGERS - Use when user needs help with template-creator related tasks.
+description: Create templates for download and leads. TRIGGERS - Use when user needs help with template-creator related tasks.
 category: Content Creation
 version: 1.0
 ---

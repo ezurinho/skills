@@ -1,8 +1,6 @@
 ---
 name: store-setup-guide
-description: |
-  Guide ecommerce store setup with platform configuration.
-  TRIGGERS - Use when user needs help with store-setup-guide related tasks.
+description: Guide ecommerce store setup with platform configuration. TRIGGERS - Use when user needs help with store-setup-guide related tasks.
 category: Ecommerce
 version: 1.0
 ---

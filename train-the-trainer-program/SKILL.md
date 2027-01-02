@@ -1,8 +1,6 @@
 ---
 name: train-the-trainer-program
-description: |
-  Design train-the-trainer programs.
-  TRIGGERS - Use when user needs help with train-the-trainer-program related tasks.
+description: Design train-the-trainer programs. TRIGGERS - Use when user needs help with train-the-trainer-program related tasks.
 category: Coaching
 version: 1.0
 ---

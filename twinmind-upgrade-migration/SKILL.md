@@ -1,9 +1,6 @@
 ---
 name: twinmind-upgrade-migration
-description: >-
-  Audit TwinMind usage, move to Pro or Enterprise, export and import settings, and validate the new
-  plan features. Use when changing plan tiers or copying config from dev to prod. Trigger with
-  "upgrade twinmind", "twinmind pro vs enterprise", "migrate twinmind config".
+description: Audit TwinMind usage, move to Pro or Enterprise, export and import settings, and validate the new plan features. Use when changing plan tiers or copying config from dev to prod. Trigger with "upgrade twinmind", "twinmind pro vs enterprise", "migrate twinmind config".
 allowed-tools: Read, Write, Edit, Bash(curl:*)
 version: 1.15.0
 license: MIT

@@ -1,8 +1,6 @@
 ---
 name: uptime-monitor
-description: |
-  Design uptime monitoring with checks, alerts, and reporting.
-  TRIGGERS - Use when user needs help with uptime-monitor related tasks.
+description: Design uptime monitoring with checks, alerts, and reporting. TRIGGERS - Use when user needs help with uptime-monitor related tasks.
 category: AI & Automation
 version: 1.0
 ---

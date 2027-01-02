@@ -1,5 +1,5 @@
 ---
-name: ui-ux-designer
+name: ui ix
 description: Create interface designs, wireframes, and design systems. Masters user research, accessibility standards, and modern design tools.
 risk: unknown
 source: community

@@ -1,5 +1,5 @@
 ---
-name: DEV-005-terraform-module-writer
+name: terraform-module-writer
 description: "Generated Transformative skill for DevOps. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

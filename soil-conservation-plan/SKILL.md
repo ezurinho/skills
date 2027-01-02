@@ -1,8 +1,6 @@
 ---
 name: soil-conservation-plan
-description: |
-  Design soil conservation plans.
-  TRIGGERS - Use when user needs help with soil-conservation-plan related tasks.
+description: Design soil conservation plans. TRIGGERS - Use when user needs help with soil-conservation-plan related tasks.
 category: Agriculture
 version: 1.0
 ---

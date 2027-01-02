@@ -1,12 +1,6 @@
 ---
 name: tabpfn
-description: >-
-  Operate and evaluate TabPFN for local tabular classification, regression and
-  dataset-specific fine-tuning: checkpoint selection, weight licensing, environment
-  setup, training-context leakage, calibration, resource budgeting and reproducible
-  inference artifacts. Use for TabPFN package or checkpoint workflows. Do not use
-  for generic model selection, operating TabICL, or language-model fine-tuning;
-  use ml-engineering, the selected tool, or unsloth respectively.
+description: "Operate and evaluate TabPFN for local tabular classification, regression and dataset-specific fine-tuning: checkpoint selection, weight licensing, environment setup, training-context leakage, calibration, resource budgeting and reproducible inference artifacts. Use for TabPFN package or checkpoint workflows. Do not use for generic model selection, operating TabICL, or language-model fine-tuning; use ml-engineering, the selected tool, or unsloth respectively."
 license: MIT
 metadata:
   research-date: "2026-10-13"

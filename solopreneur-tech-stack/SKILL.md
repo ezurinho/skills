@@ -1,8 +1,6 @@
 ---
 name: solopreneur-tech-stack
-description: |
-  Design solopreneur technology stacks for efficiency.
-  TRIGGERS - Use when user needs help with solopreneur-tech-stack related tasks.
+description: Design solopreneur technology stacks for efficiency. TRIGGERS - Use when user needs help with solopreneur-tech-stack related tasks.
 category: Freelance
 version: 1.0
 ---

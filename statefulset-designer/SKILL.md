@@ -1,5 +1,5 @@
 ---
-name: DEV-068-statefulset-designer
+name: statefulset-designer
 description: "Generated Agentic skill for DevOps. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

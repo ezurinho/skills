@@ -1,7 +1,6 @@
 ---
 name: sre-culture
-description: >-
-  Build generative reliability culture: psychological safety, learning, Westrum typology, and DORA-aligned practices from SRE Book 2e. Use when culture blocks SRE adoption or blameless learning.
+description: "Build generative reliability culture: psychological safety, learning, Westrum typology, and DORA-aligned practices from SRE Book 2e. Use when culture blocks SRE adoption or blameless learning."
 ---
 
 # SRE Culture

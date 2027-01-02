@@ -1,5 +1,5 @@
 ---
-name: bioconductor-simpleseg
+name: simpleseg
 description: Image segmentation is the process of identifying the borders of individual objects (in this case cells) within an image. This allows for the features of cells such as marker expression and morphology to be extracted, stored and analysed. simpleSeg provides functionality for user friendly, watershed based segmentation on multiplexed cellular images in R based on the intensity of user specified protein marker channels. simpleSeg can also be used for the normalization of single cell data obtained f
 when_to_use: Use when: "Introduction to simpleSeg"; Single-cell RNA-seq analysis (simpleSeg); Data normalization and preprocessing (simpleSeg). Not for: Requires R ≥ 3.5.0 and Bioconductor ≥ 3.16
 user-invocable: false

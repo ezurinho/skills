@@ -1,5 +1,5 @@
 ---
-name: SURGE OpenClaw (Dev)
+name: sur-pub
 description: "Create and trade tokens on SURGE via API (DEV). Full lifecycle — wallet setup, one-time free funding, token launch, and trading (pre-DEX + post-DEX). Base URL: back.surgedevs.xyz."
 author: SURGE
 version: 6.0.0

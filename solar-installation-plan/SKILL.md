@@ -1,8 +1,6 @@
 ---
 name: solar-installation-plan
-description: |
-  Plan solar installation projects with ROI analysis.
-  TRIGGERS - Use when user needs help with solar-installation-plan related tasks.
+description: Plan solar installation projects with ROI analysis. TRIGGERS - Use when user needs help with solar-installation-plan related tasks.
 category: Energy
 version: 1.0
 ---

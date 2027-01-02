@@ -1,8 +1,6 @@
 ---
 name: solar-energy-intake-assessment
-description: |
-  Run a structured intake and initial assessment for homeowners, businesses and energy companies in rooftops, solar farms and offices.
-  TRIGGERS - Use when a solar PV engineer needs a intake & initial assessment for homeowners, businesses and energy companies in rooftops, solar farms and offices.
+description: Run a structured intake and initial assessment for homeowners, businesses and energy companies in rooftops, solar farms and offices. TRIGGERS - Use when a solar PV engineer needs a intake & initial assessment for homeowners, businesses and energy companies in rooftops, solar farms and offices.
 category: Solar Energy
 license: MIT
 version: 1.0

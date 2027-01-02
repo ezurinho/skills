@@ -1,7 +1,6 @@
 ---
 name: taskade-hello-world
-description: >-
-  Prove the smallest safe Taskade API connection by listing the workspaces of a token without creating work. Use when you validate a new Taskade credential. Trigger with "Taskade hello world", "test Taskade token", or "first Taskade API call".
+description: Prove the smallest safe Taskade API connection by listing the workspaces of a token without creating work. Use when you validate a new Taskade credential. Trigger with "Taskade hello world", "test Taskade token", or "first Taskade API call".
 argument-hint: "[token|oauth] [expected-workspace-id]"
 allowed-tools: Read, Glob, Grep, Write, Edit
 version: 1.0.0

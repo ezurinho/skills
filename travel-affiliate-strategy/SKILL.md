@@ -1,8 +1,6 @@
 ---
 name: travel-affiliate-strategy
-description: |
-  Create travel affiliate marketing strategies.
-  TRIGGERS - Use when user needs help with travel-affiliate-strategy related tasks.
+description: Create travel affiliate marketing strategies. TRIGGERS - Use when user needs help with travel-affiliate-strategy related tasks.
 category: Travel
 version: 1.0
 ---

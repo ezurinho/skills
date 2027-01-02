@@ -1,5 +1,5 @@
 ---
-name: unit-testing-test-generate
+name: unit-test-generation
 description: Generate comprehensive, maintainable unit tests across languages with strong coverage and edge case focus.
 ---
 

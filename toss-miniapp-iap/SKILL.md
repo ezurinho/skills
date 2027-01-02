@@ -1,4 +1,5 @@
 ---
+name: toss-miniapp-iap
 description: "앱인토스 인앱 결제(IAP) 관련 질문에 사용하세요. 트리거 키워드: 인앱 결제, IAP, in-app purchase, 소모성 상품, 비소모성 상품, 소모품, 비소모품, 인앱결제 연동, 인앱결제 개발, getProductItemList, createOneTimePurchaseOrder, completeProductGrant, getPendingOrders, getCompletedOrRefundedOrders, 주문 상태 조회, 주문 복원, 결제 성공 콜백, 샌드박스 테스트, 인앱결제 수수료, 인앱결제 환불, 상품 등록, 공급가, 판매가, 인앱결제 QA, 정산 정보 등록, PURCHASED, PAYMENT_COMPLETED, PRODUCT_NOT_GRANTED_BY_PARTNER"
 ---
 

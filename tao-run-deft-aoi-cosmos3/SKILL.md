@@ -1,18 +1,6 @@
 ---
 name: tao-run-deft-aoi-cosmos3
-description: >
-  Run the disk-backed DEFT AOI improvement loop for NVIDIA Cosmos Reason 3 /
-  Cosmos3 models, using Nano by default and Edge or Super when explicitly
-  requested: evaluate the base model on Proxy and frozen Benchmark splits,
-  mine real image pairs from Proxy gaps, generate AnomalyGen synthetic NG
-  pairs, assemble a per-iteration Train JSON from both producers, train with
-  Cosmos Framework LoRA SFT, and repeat
-  through the selected platform's submit/status/logs/cancel contract.
-  This migration supports bare labels only: the assistant response must be
-  exactly OK or NG. Use for "run Cosmos3 DEFT AOI", "CR3 AOI loop", or
-  "improve Cosmos3 PCB inspection with bare OK/NG"; do not use for
-  rich/reasoning annotation, one-off Cosmos training, or generic anomaly
-  generation.
+description: "Run the disk-backed DEFT AOI improvement loop for NVIDIA Cosmos Reason 3 / Cosmos3 models, using Nano by default and Edge or Super when explicitly requested: evaluate the base model on Proxy and frozen Benchmark splits, mine real image pairs from Proxy gaps, generate AnomalyGen synthetic NG pairs, assemble a per-iteration Train JSON from both producers, train with Cosmos Framework LoRA SFT, and repeat through the selected platform's submit/status/logs/cancel contract. This migration supports bare labels only: the assistant response must be exactly OK or NG. Use for \"run Cosmos3 DEFT AOI\", \"CR3 AOI loop\", or \"improve Cosmos3 PCB inspection with bare OK/NG\"; do not use for rich/reasoning annotation, one-off Cosmos training, or generic anomaly generation."
 license: Apache-2.0 AND CC-BY-4.0
 compatibility: Requires the companion TAO skills, which ship in the same plugin, host Python with `pyarrow`, `yaml`, and either Python 3.11+ `tomllib` or Python 3.10 with the `tomli` fallback used by the shared `cosmos_workflow.py` planner, the selected platform's native CLI, and PR 230 model helper `--backend`.
 metadata:

@@ -1,27 +1,10 @@
 ---
 name: sp-md-render
-description: |
-  Render any markdown file into a self-contained, scannable HTML view:
-  sidebar TOC with scroll-spy, anchored headings, code copy buttons,
-  Mermaid diagrams, callouts (note/warn/danger/tip), step cards,
-  comparison cards, collapsible long sections, light/dark theme, TOC search.
+description: "Render any markdown file into a self-contained, scannable HTML view: sidebar TOC with scroll-spy, anchored headings, code copy buttons, Mermaid diagrams, callouts (note/warn/danger/tip), step cards, comparison cards, collapsible long sections, light/dark theme, TOC search. Use when asked to \"render markdown\", \"md sang html\", \"xem md đẹp\", \"preview this doc\", \"make this readable\", \"md2html\", or for any long-form markdown that is not a /sp-plan spec (investigation reports, explore docs, design notes, retros, READMEs, RFCs, meeting notes). Proactively suggest when the user is reading a long .md in chat (\"hard to scan\", \"lots to read\", \"tl;dr this\") or after a skill that writes a long markdown artefact finishes (e.g. /sp-investigate, /sp-explore, /retro). For /sp-plan spec files (structured stories + acceptance scenarios), use [[sp-spec-render]] instead — it understands S-NNN / AS-NNN / C-NNN / P-badges. This skill is the generic counterpart for arbitrary markdown without a fixed schema. Idempotent: re-rendering overwrites the previous .html. Safe anytime."
 
-  Use when asked to "render markdown", "md sang html", "xem md đẹp",
-  "preview this doc", "make this readable", "md2html", or for any
-  long-form markdown that is not a /sp-plan spec (investigation reports,
-  explore docs, design notes, retros, READMEs, RFCs, meeting notes).
 
-  Proactively suggest when the user is reading a long .md in chat
-  ("hard to scan", "lots to read", "tl;dr this") or after a skill that
-  writes a long markdown artefact finishes (e.g. /sp-investigate,
-  /sp-explore, /retro).
 
-  For /sp-plan spec files (structured stories + acceptance scenarios),
-  use [[sp-spec-render]] instead — it understands S-NNN / AS-NNN /
-  C-NNN / P-badges. This skill is the generic counterpart for arbitrary
-  markdown without a fixed schema.
 
-  Idempotent: re-rendering overwrites the previous .html. Safe anytime.
 allowed-tools: Read, Write, Bash, Glob, Grep
 ---
 

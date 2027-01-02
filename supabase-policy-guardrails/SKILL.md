@@ -1,27 +1,16 @@
 ---
 name: supabase-policy-guardrails
-description: 'Enforce organizational governance for Supabase projects: shared RLS
-  policy
+description: "'Enforce organizational governance for Supabase projects: shared RLS policy library with reusable templates, table and column naming conventions, migration review process with CI checks, cost alert thresholds, and security audit scripts scanning for common misconfigurations. Use when establishing Supabase standards across teams, creating RLS policy templates, setting up migration review workflows, or auditing existing projects for security and cost issues. Trigger with phrases like \"supabase governance\", \"supabase policy library\", \"supabase naming convention\", \"supabase migration review\", \"supabase cost alert\", \"supabase security audit\", \"supabase RLS template\". '"
 
-  library with reusable templates, table and column naming conventions,
 
-  migration review process with CI checks, cost alert thresholds,
 
-  and security audit scripts scanning for common misconfigurations.
 
-  Use when establishing Supabase standards across teams, creating RLS
 
-  policy templates, setting up migration review workflows, or auditing
 
-  existing projects for security and cost issues.
 
-  Trigger with phrases like "supabase governance", "supabase policy library",
 
-  "supabase naming convention", "supabase migration review",
 
-  "supabase cost alert", "supabase security audit", "supabase RLS template".
 
-  '
 allowed-tools: Read, Write, Edit, Bash(supabase:*), Bash(psql:*), Bash(npx:*), Grep
 version: 1.57.0
 license: MIT

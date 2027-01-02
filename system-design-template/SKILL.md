@@ -1,8 +1,6 @@
 ---
 name: system-design-template
-description: |
-  Create system design documentation templates.
-  TRIGGERS - Use when user needs help with system-design-template related tasks.
+description: Create system design documentation templates. TRIGGERS - Use when user needs help with system-design-template related tasks.
 category: Development
 version: 1.0
 ---

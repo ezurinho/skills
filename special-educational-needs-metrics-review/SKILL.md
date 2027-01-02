@@ -1,8 +1,6 @@
 ---
 name: special-educational-needs-metrics-review
-description: |
-  Track, interpret and act on the outcome metrics that matter for a SEN coordinator and specialist teacher.
-  TRIGGERS - Use when a SEN coordinator and specialist teacher needs a metrics & outcomes review for children and young people with special educational needs, and their families in mainstream and specialist school settings.
+description: Track, interpret and act on the outcome metrics that matter for a SEN coordinator and specialist teacher. TRIGGERS - Use when a SEN coordinator and specialist teacher needs a metrics & outcomes review for children and young people with special educational needs, and their families in mainstream and specialist school settings.
 category: Special Educational Needs
 license: MIT
 version: 1.0

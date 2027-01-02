@@ -1,20 +1,6 @@
 ---
 name: strategy-board
-description: >
-  A C-level strategy advisory board, run as a team of named specialist agents,
-  that takes an executive from a raw strategic question to a defended,
-  board-ready recommendation. Use this skill whenever the user faces a
-  significant business decision or wants strategic analysis — market entry,
-  build-vs-buy, M&A, digital transformation, annual planning, portfolio
-  prioritization, pricing, a big investment, a competitive threat, a turnaround.
-  Trigger on requests like "should we invest in / build / buy / enter…",
-  "develop a strategy for…", "evaluate this opportunity", "make the business
-  case", "stress-test this plan", "run a pre-mortem", or "prepare a board
-  presentation" — in any language, even when the user doesn't say the word
-  "strategy".
-  Also trigger when the user names a board member (Drucker, Porter, Christensen,
-  Graham, Grove, Wack, Taleb, Minto) or asks to convene the board / open a
-  boardroom session.
+description: A C-level strategy advisory board, run as a team of named specialist agents, that takes an executive from a raw strategic question to a defended, board-ready recommendation. Use this skill whenever the user faces a significant business decision or wants strategic analysis — market entry, build-vs-buy, M&A, digital transformation, annual planning, portfolio prioritization, pricing, a big investment, a competitive threat, a turnaround. Trigger on requests like "should we invest in / build / buy / enter…", "develop a strategy for…", "evaluate this opportunity", "make the business case", "stress-test this plan", "run a pre-mortem", or "prepare a board presentation" — in any language, even when the user doesn't say the word "strategy". Also trigger when the user names a board member (Drucker, Porter, Christensen, Graham, Grove, Wack, Taleb, Minto) or asks to convene the board / open a boardroom session.
 metadata:
   version: "1.0.0"
 ---

@@ -1,15 +1,10 @@
 ---
 name: speak-cost-tuning
-description: 'Optimize Speak API costs through usage monitoring, tier selection, and
-  efficient audio processing.
+description: "'Optimize Speak API costs through usage monitoring, tier selection, and efficient audio processing. Use when implementing cost tuning, or managing Speak language learning platform operations. Trigger with phrases like \"speak cost tuning\", \"speak cost tuning\". '"
 
-  Use when implementing cost tuning,
 
-  or managing Speak language learning platform operations.
 
-  Trigger with phrases like "speak cost tuning", "speak cost tuning".
 
-  '
 allowed-tools: Read, Write, Edit, Bash(npm:*), Bash(curl:*), Grep
 version: 1.14.0
 license: MIT

@@ -1,9 +1,6 @@
 ---
-name: TarKG
-description: >
-  Query canonical TarKG drug-target triplets. Use when the user asks about
-  drug-target interactions, relation labels, disease/pathway context, or
-  quick lookups for drugs/targets in TarKG.
+name: tarkg
+description: Query canonical TarKG drug-target triplets. Use when the user asks about drug-target interactions, relation labels, disease/pathway context, or quick lookups for drugs/targets in TarKG.
 ---
 
 # TarKG Query Skill

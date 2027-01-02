@@ -1,8 +1,6 @@
 ---
 name: staff-training-beauty
-description: |
-  Design training programs for beauty professionals.
-  TRIGGERS - Use when user needs help with staff-training-beauty related tasks.
+description: Design training programs for beauty professionals. TRIGGERS - Use when user needs help with staff-training-beauty related tasks.
 category: Beauty & Wellness
 version: 1.0
 ---

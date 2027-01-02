@@ -1,5 +1,5 @@
 ---
-name: HR-037-stay-interview-script
+name: stay-interview-script
 description: "Generated Analytical skill for Human Resources. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

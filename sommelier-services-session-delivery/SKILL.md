@@ -1,8 +1,6 @@
 ---
 name: sommelier-services-session-delivery
-description: |
-  Prepare for and deliver a professional session or appointment for restaurant guests and hospitality businesses in restaurants and wine merchants.
-  TRIGGERS - Use when a sommelier needs a session delivery guide for restaurant guests and hospitality businesses in restaurants and wine merchants.
+description: Prepare for and deliver a professional session or appointment for restaurant guests and hospitality businesses in restaurants and wine merchants. TRIGGERS - Use when a sommelier needs a session delivery guide for restaurant guests and hospitality businesses in restaurants and wine merchants.
 category: Sommelier Services
 license: MIT
 version: 1.0

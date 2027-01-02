@@ -1,8 +1,6 @@
 ---
 name: strata-management-emergency-procedure
-description: |
-  Respond to emergencies in residential complexes and management offices calmly, in role and in the right order.
-  TRIGGERS - Use when a strata manager needs a emergency response procedure for lot owners, owners corporations and residents in residential complexes and management offices.
+description: Respond to emergencies in residential complexes and management offices calmly, in role and in the right order. TRIGGERS - Use when a strata manager needs a emergency response procedure for lot owners, owners corporations and residents in residential complexes and management offices.
 category: Strata Management
 license: MIT
 version: 1.0

@@ -1,5 +1,5 @@
 ---
-name: bio-spatial-transcriptomics-spatial-multiomics
+name: spatial-multiomics
 description: Analyze high-resolution spatial platforms like Slide-seq, Stereo-seq, and Visium HD. Use when working with subcellular resolution or high-density spatial data.
 tool_type: python
 primary_tool: squidpy

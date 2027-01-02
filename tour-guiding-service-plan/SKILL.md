@@ -1,8 +1,6 @@
 ---
 name: tour-guiding-service-plan
-description: |
-  Design a realistic, measurable service plan for tourists and tour operators as a tour guide.
-  TRIGGERS - Use when a tour guide needs a service plan design for tourists and tour operators in tourist sites, cities and attractions.
+description: Design a realistic, measurable service plan for tourists and tour operators as a tour guide. TRIGGERS - Use when a tour guide needs a service plan design for tourists and tour operators in tourist sites, cities and attractions.
 category: Tour Guiding
 license: MIT
 version: 1.0

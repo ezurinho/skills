@@ -1,16 +1,11 @@
 ---
 name: speak-hello-world
-description: 'Create your first Speak AI tutoring session with pronunciation feedback.
+description: "'Create your first Speak AI tutoring session with pronunciation feedback. Use when starting a new Speak integration, testing your setup, or learning basic language learning API patterns. Trigger with phrases like \"speak hello world\", \"speak example\", \"speak quick start\", \"first speak lesson\". '"
 
-  Use when starting a new Speak integration, testing your setup,
 
-  or learning basic language learning API patterns.
 
-  Trigger with phrases like "speak hello world", "speak example",
 
-  "speak quick start", "first speak lesson".
 
-  '
 allowed-tools: Read, Write, Edit, Bash(npm:*), Bash(node:*)
 version: 1.14.0
 license: MIT

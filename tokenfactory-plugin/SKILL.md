@@ -1,5 +1,5 @@
 ---
-name: openclaw-nebius
+name: tokenfactory-plugin
 description: Nebius Token Factory provider plugin — adds 44+ open-source models (Qwen, DeepSeek, Llama, Gemma, GLM, FLUX, and more) to OpenClaw via a single OpenAI-compatible endpoint
 version: 1.3.1
 homepage: https://github.com/opencolin/openclaw-nebius/tree/main/tokenfactory-plugin

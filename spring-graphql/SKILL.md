@@ -1,7 +1,6 @@
 ---
 name: spring-graphql
-description: >
-  Use when adding schema-first queries, mutations, field resolvers or DataLoader batching to a Spring GraphQL API. Not for REST pagination alone. Targets Spring Boot 3.
+description: Use when adding schema-first queries, mutations, field resolvers or DataLoader batching to a Spring GraphQL API. Not for REST pagination alone. Targets Spring Boot 3.
 ---
 
 # Spring GraphQL (Boot 3)

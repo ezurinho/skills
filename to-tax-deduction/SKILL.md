@@ -1,11 +1,6 @@
 ---
 name: to-tax-deduction
-description: |
-  Generates formal R&D / tax reduction documentation in Polish or English based on project context,
-  markdown files, implementation details, architecture, commits, and user conversation.
-  Produces technical descriptions, innovation explanations, implementation details,
-  problem analysis, architecture documentation, and engineering narratives suitable
-  for Polish R&D tax relief documentation.
+description: Generates formal R&D / tax reduction documentation in Polish or English based on project context, markdown files, implementation details, architecture, commits, and user conversation. Produces technical descriptions, innovation explanations, implementation details, problem analysis, architecture documentation, and engineering narratives suitable for Polish R&D tax relief documentation.
 
 ---
 

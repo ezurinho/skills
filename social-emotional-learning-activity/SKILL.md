@@ -1,5 +1,5 @@
 ---
-name: EDU-062-social-emotional-learning-activity
+name: social-emotional-learning-activity
 description: "Generated Analytical skill for Education. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

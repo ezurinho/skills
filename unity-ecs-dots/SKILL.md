@@ -1,10 +1,6 @@
 ---
 name: unity-ecs-dots
-description: >
-  Unity 6 ECS/DOTS development guide. Use when working with Entity Component System,
-  data-oriented design, Jobs system, or Burst Compiler.
-  Covers Entities, IComponentData, ISystem, EntityManager, baking, Jobs, and Burst.
-  Based on Unity 6.3 LTS documentation.
+description: Unity 6 ECS/DOTS development guide. Use when working with Entity Component System, data-oriented design, Jobs system, or Burst Compiler. Covers Entities, IComponentData, ISystem, EntityManager, baking, Jobs, and Burst. Based on Unity 6.3 LTS documentation.
 ---
 
 # Unity ECS / DOTS (Data-Oriented Technology Stack)

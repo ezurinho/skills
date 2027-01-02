@@ -1,7 +1,6 @@
 ---
 name: taskade-deploy-integration
-description: >-
-  Deploy a Taskade API or webhook integration with server-side secrets, a read-only health probe, Retry-After handling, and a rollback path. Use when shipping a Taskade integration to production. Trigger with "deploy Taskade integration", "Taskade production rollout", or "Taskade webhook deploy".
+description: Deploy a Taskade API or webhook integration with server-side secrets, a read-only health probe, Retry-After handling, and a rollback path. Use when shipping a Taskade integration to production. Trigger with "deploy Taskade integration", "Taskade production rollout", or "Taskade webhook deploy".
 argument-hint: "[environment] [canary|full]"
 allowed-tools: Read, Glob, Grep, Write, Edit
 version: 1.0.0

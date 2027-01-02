@@ -1,13 +1,6 @@
 ---
 name: signoz-verifying-datadog-migration
-description: >
-  Checks the result of a Datadog to SigNoz migration against the original
-  requirements and reports proven conversion defects. Make sure to use this
-  skill before finishing a migration, even after a failed rollout or a fix.
-  Use it for "does this migrated dashboard match?", "check our converted
-  monitor", "did the saved search keep its filters?", "verify the new
-  telemetry path" or "can on-call switch?", even if the user does not say
-  "verify" explicitly. Leave new conversions and repairs to the migrator.
+description: Checks the result of a Datadog to SigNoz migration against the original requirements and reports proven conversion defects. Make sure to use this skill before finishing a migration, even after a failed rollout or a fix. Use it for "does this migrated dashboard match?", "check our converted monitor", "did the saved search keep its filters?", "verify the new telemetry path" or "can on-call switch?", even if the user does not say "verify" explicitly. Leave new conversions and repairs to the migrator.
 ---
 
 # Verify a Datadog migration

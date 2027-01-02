@@ -1,8 +1,6 @@
 ---
 name: synchronous-learning-plan
-description: |
-  Plan synchronous online learning sessions.
-  TRIGGERS - Use when user needs help with synchronous-learning-plan related tasks.
+description: Plan synchronous online learning sessions. TRIGGERS - Use when user needs help with synchronous-learning-plan related tasks.
 category: Education
 version: 1.0
 ---

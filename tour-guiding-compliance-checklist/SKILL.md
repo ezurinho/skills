@@ -1,8 +1,6 @@
 ---
 name: tour-guiding-compliance-checklist
-description: |
-  Check work in tourist sites, cities and attractions against the laws, standards and codes that govern a tour guide.
-  TRIGGERS - Use when a tour guide needs a compliance & standards checklist for tourists and tour operators in tourist sites, cities and attractions.
+description: Check work in tourist sites, cities and attractions against the laws, standards and codes that govern a tour guide. TRIGGERS - Use when a tour guide needs a compliance & standards checklist for tourists and tour operators in tourist sites, cities and attractions.
 category: Tour Guiding
 license: MIT
 version: 1.0

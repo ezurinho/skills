@@ -1,5 +1,5 @@
 ---
-name: tyc-supply-chain-risk-fs
+name: supply-chain-risk-fs
 description: 供应链风险评估（投资视角短链）— 从投资人视角评估目标公司上下游集中度与韧性，5 步短链
 category: invest
 version: 1.0

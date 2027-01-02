@@ -1,7 +1,11 @@
 ---
 name: sow-generator
 description: Generates professional Statements of Work from a project brief. Use when a user needs to create an SOW, scope a project, define deliverables and milestones, or produce a consulting engagement document.
-tools: Read, Write, Bash, WebSearch
+tools:
+- Read
+- Write
+- Bash
+- WebSearch
 model: inherit
 ---
 

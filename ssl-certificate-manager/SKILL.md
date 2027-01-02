@@ -1,5 +1,5 @@
 ---
-name: WEB-028-ssl-certificate-manager
+name: ssl-certificate-manager
 description: "Generated Agentic skill for Web Development. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

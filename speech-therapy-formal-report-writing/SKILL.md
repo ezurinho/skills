@@ -1,8 +1,6 @@
 ---
 name: speech-therapy-formal-report-writing
-description: |
-  Write formal reports as a speech and language therapist that stand up to scrutiny from any reader.
-  TRIGGERS - Use when a speech and language therapist needs a formal report writing for children and adults with communication or swallowing difficulties in clinics, schools, hospital wards and homes.
+description: Write formal reports as a speech and language therapist that stand up to scrutiny from any reader. TRIGGERS - Use when a speech and language therapist needs a formal report writing for children and adults with communication or swallowing difficulties in clinics, schools, hospital wards and homes.
 category: Speech & Language Therapy
 license: MIT
 version: 1.0

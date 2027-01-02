@@ -1,8 +1,6 @@
 ---
 name: social-procurement-policy
-description: |
-  Design social procurement.
-  TRIGGERS - Use when user needs help with social-procurement-policy related tasks.
+description: Design social procurement. TRIGGERS - Use when user needs help with social-procurement-policy related tasks.
 category: Social Impact
 version: 1.0
 ---

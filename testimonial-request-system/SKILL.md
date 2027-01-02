@@ -1,8 +1,6 @@
 ---
 name: testimonial-request-system
-description: |
-  Design testimonial request systems for freelancers.
-  TRIGGERS - Use when user needs help with testimonial-request-system related tasks.
+description: Design testimonial request systems for freelancers. TRIGGERS - Use when user needs help with testimonial-request-system related tasks.
 category: Freelance
 version: 1.0
 ---

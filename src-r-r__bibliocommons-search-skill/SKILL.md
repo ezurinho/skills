@@ -1,5 +1,5 @@
 ---
-name: bibliocommons-catalog
+name: src-r-r__bibliocommons-search-skill
 description: Search any BiblioCore-powered public library catalog (Seattle, Austin, Boston, San José, Multnomah County, ...), check per-branch availability, look up single titles, and discover facet values — via the gateway's public JSON API. Use when the user asks to find a book at a BiblioCore/BiblioCore-based public library, check availability at any branch, look up a record by metadataId, or work with a library slug on gateway.bibliocommons.com.
 ---
 

@@ -1,8 +1,6 @@
 ---
 name: structural-engineering-incident-report
-description: |
-  Respond to, record and learn from incidents involving architects, builders and building owners in design offices and construction sites.
-  TRIGGERS - Use when a structural engineer needs a incident reporting & response for architects, builders and building owners in design offices and construction sites.
+description: Respond to, record and learn from incidents involving architects, builders and building owners in design offices and construction sites. TRIGGERS - Use when a structural engineer needs a incident reporting & response for architects, builders and building owners in design offices and construction sites.
 category: Structural Engineering
 license: MIT
 version: 1.0

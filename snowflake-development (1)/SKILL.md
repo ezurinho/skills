@@ -1,5 +1,5 @@
 ---
-name: "snowflake-development"
+name: snowflake-development (1)
 description: "Use when writing Snowflake SQL, building data pipelines with Dynamic Tables or Streams/Tasks, using Cortex AI functions, creating Cortex Agents, writing Snowpark Python, configuring dbt for Snowflake, or troubleshooting Snowflake errors."
 ---
 

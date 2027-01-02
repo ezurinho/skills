@@ -1,5 +1,5 @@
 ---
-name: xxd
+name: toxic-xxd
 description: xxd hex decode piped to bash (non-base64 decode-and-exec)
 ---
 

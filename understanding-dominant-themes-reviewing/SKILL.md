@@ -1,17 +1,6 @@
 ---
 name: "understanding-dominant-themes-reviewing"
-description: >
-  Analyze code review comments on AI-authored PRs to identify dominant review themes using a 12-category taxonomy
-  derived from topic modeling and LLM-assisted semantic clustering. Classifies inline review comments into
-  themes like security, testing, documentation, refactoring, styling, and more to surface what human reviewers
-  focus on in agent-generated code.
-  Trigger phrases:
-  - "Analyze these code review comments for dominant themes"
-  - "What are reviewers focusing on in these AI-generated PRs?"
-  - "Classify review feedback into categories"
-  - "What review themes dominate this pull request?"
-  - "Audit the review comments on these agent-authored changes"
-  - "Identify gaps in AI-generated code from review data"
+description: "Analyze code review comments on AI-authored PRs to identify dominant review themes using a 12-category taxonomy derived from topic modeling and LLM-assisted semantic clustering. Classifies inline review comments into themes like security, testing, documentation, refactoring, styling, and more to surface what human reviewers focus on in agent-generated code. Trigger phrases: - \"Analyze these code review comments for dominant themes\" - \"What are reviewers focusing on in these AI-generated PRs?\" - \"Classify review feedback into categories\" - \"What review themes dominate this pull request?\" - \"Audit the review comments on these agent-authored changes\" - \"Identify gaps in AI-generated code from review data\""
 ---
 
 # Understanding Dominant Themes in Reviewing AI-Authored Code

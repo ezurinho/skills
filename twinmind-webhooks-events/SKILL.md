@@ -1,15 +1,10 @@
 ---
 name: twinmind-webhooks-events
-description: 'Handle TwinMind meeting events including transcription completion, action
-  item extraction, and calendar sync notifications.
+description: "'Handle TwinMind meeting events including transcription completion, action item extraction, and calendar sync notifications. Use when implementing webhooks events, or managing TwinMind meeting AI operations. Trigger with phrases like \"twinmind webhooks events\", \"twinmind webhooks events\". '"
 
-  Use when implementing webhooks events,
 
-  or managing TwinMind meeting AI operations.
 
-  Trigger with phrases like "twinmind webhooks events", "twinmind webhooks events".
 
-  '
 allowed-tools: Read, Write, Edit, Bash(npm:*), Bash(curl:*), Grep
 version: 1.15.0
 license: MIT

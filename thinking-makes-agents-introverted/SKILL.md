@@ -1,12 +1,6 @@
 ---
 name: thinking-makes-agents-introverted
-description: >
-  Prevents the "introverted agent" problem where extended reasoning causes agents to give shorter,
-  less informative responses in interactive/user-engaged tasks. Applies information disclosure (InfoDis)
-  prompting to ensure agents proactively share state, enumerate options, and maintain transparency
-  during multi-turn interactions. Use when: "help me build a customer service agent", "make my chatbot
-  more helpful", "the agent isn't sharing enough information", "improve agent transparency",
-  "fix terse agent responses", "design a user-facing assistant".
+description: "Prevents the \"introverted agent\" problem where extended reasoning causes agents to give shorter, less informative responses in interactive/user-engaged tasks. Applies information disclosure (InfoDis) prompting to ensure agents proactively share state, enumerate options, and maintain transparency during multi-turn interactions. Use when: \"help me build a customer service agent\", \"make my chatbot more helpful\", \"the agent isn't sharing enough information\", \"improve agent transparency\", \"fix terse agent responses\", \"design a user-facing assistant\"."
 ---
 
 # Thinking Makes Agents Introverted: Information Disclosure Prompting

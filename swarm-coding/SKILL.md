@@ -1,13 +1,6 @@
 ---
 name: swarm-coding
-description: >
-  Orchestrates multi-agent hierarchical swarms using a divide-and-conquer
-  architecture for complex, multi-system, or orthogonal engineering initiatives
-  (e.g., concurrent backend, frontend, database, QA). Manages hierarchical Lead
-  Agents and Specialists, disjoint work allocations, and strict parent-child
-  communication. Activate whenever the user mentions 'swarm', requests
-  multi-agent team coordination, or needs context isolation across multiple
-  technical domains.
+description: Orchestrates multi-agent hierarchical swarms using a divide-and-conquer architecture for complex, multi-system, or orthogonal engineering initiatives (e.g., concurrent backend, frontend, database, QA). Manages hierarchical Lead Agents and Specialists, disjoint work allocations, and strict parent-child communication. Activate whenever the user mentions 'swarm', requests multi-agent team coordination, or needs context isolation across multiple technical domains.
 license: Apache-2.0
 compatibility:
   agents:

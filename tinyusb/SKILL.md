@@ -1,11 +1,6 @@
 ---
-name: tinyusb-skill
-description: >-
-  AI Skill for TinyUSB USB Host/Device stack development. Used when users need to create, modify,
-  or debug TinyUSB device or host firmware, including CDC virtual serial, HID, MSC mass storage,
-  Audio/MIDI, DFU, vendor class, descriptors, tusb_config.h, and board bring-up across 50+ MCU
-  families (Espressif ESP32-S2/S3/C3/C6/P4, STM32, RP2040, nRF, etc.).
-  Trigger words: "TinyUSB", "tinyusb", "tud_task", "tuh_task", "tusb_config", "CDC", "HID", "MSC", "USB device", "USB host", "usb_descriptors", "ESP32", "USB协议栈", "虚拟串口", "U盘"
+name: tinyusb
+description: "AI Skill for TinyUSB USB Host/Device stack development. Used when users need to create, modify, or debug TinyUSB device or host firmware, including CDC virtual serial, HID, MSC mass storage, Audio/MIDI, DFU, vendor class, descriptors, tusb_config.h, and board bring-up across 50+ MCU families (Espressif ESP32-S2/S3/C3/C6/P4, STM32, RP2040, nRF, etc.). Trigger words: \"TinyUSB\", \"tinyusb\", \"tud_task\", \"tuh_task\", \"tusb_config\", \"CDC\", \"HID\", \"MSC\", \"USB device\", \"USB host\", \"usb_descriptors\", \"ESP32\", \"USB协议栈\", \"虚拟串口\", \"U盘\""
 license: MIT
 metadata:
   author: Community

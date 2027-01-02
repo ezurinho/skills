@@ -1,8 +1,6 @@
 ---
 name: structural-engineering-scheduling-workload
-description: |
-  Plan schedules, caseloads and turnaround times for a structural engineer in design offices and construction sites.
-  TRIGGERS - Use when a structural engineer needs a scheduling & workload management for architects, builders and building owners in design offices and construction sites.
+description: Plan schedules, caseloads and turnaround times for a structural engineer in design offices and construction sites. TRIGGERS - Use when a structural engineer needs a scheduling & workload management for architects, builders and building owners in design offices and construction sites.
 category: Structural Engineering
 license: MIT
 version: 1.0

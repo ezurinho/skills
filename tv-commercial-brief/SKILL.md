@@ -1,5 +1,5 @@
 ---
-name: MAR-087-tv-commercial-brief
+name: tv-commercial-brief
 description: "Generated Analytical skill for Marketing. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

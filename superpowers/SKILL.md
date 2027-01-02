@@ -1,9 +1,6 @@
 ---
 name: superpowers
-description: >-
-  The master orchestrator for Jesse Vincent's Superpowers software development methodology.
-  Coordinates the complete engineering lifecycle across composable skills: brainstorming intent,
-  test-driven development (TDD), systematic debugging, subagent-driven development, and plan execution.
+description: "The master orchestrator for Jesse Vincent's Superpowers software development methodology. Coordinates the complete engineering lifecycle across composable skills: brainstorming intent, test-driven development (TDD), systematic debugging, subagent-driven development, and plan execution."
 version: 7.0.2
 category: workflow
 author: Jesse Vincent (obra)

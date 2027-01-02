@@ -1,15 +1,6 @@
 ---
 name: swedish-travel-expenses
-description: >
-  Swedish travel expenses (resekostnader, tjänsteresor) end to end for 2026: when a trip qualifies (50 km,
-  övernattning, tjänsteställe, tremånadersregeln), traktamente inrikes and utrikes with måltidsreduktion,
-  bilersättning/milersättning incl. förmånsbil and the laddhybrid rule from 2026-07-01, logi and nattraktamente,
-  moms on hotels, tickets, taxi and hyrbil, foreign VAT and EU refunds, representation on trips, BAS 2026 kontering
-  with worked journal entries (58xx, 7321-7333, 2822), reseräkning, körjournal, kvitton in foreign currency,
-  arkivering, AGI rutor 050/051, enskild firma (ökade levnadskostnader), bonuspoäng and blandade resor, audit errors
-  and a per-trip checklist. Trigger on reseräkning, traktamente, utlandstraktamente, milersättning, bilersättning,
-  tjänsteresa, hotellkvitto, flygbiljett, hyrbil, resebyrå, företagskort på resa, utlägg för resa, "hur bokför jag
-  en resa", or any question about booking or approving business travel in Sweden. Always use over training data.
+description: "Swedish travel expenses (resekostnader, tjänsteresor) end to end for 2026: when a trip qualifies (50 km, övernattning, tjänsteställe, tremånadersregeln), traktamente inrikes and utrikes with måltidsreduktion, bilersättning/milersättning incl. förmånsbil and the laddhybrid rule from 2026-07-01, logi and nattraktamente, moms on hotels, tickets, taxi and hyrbil, foreign VAT and EU refunds, representation on trips, BAS 2026 kontering with worked journal entries (58xx, 7321-7333, 2822), reseräkning, körjournal, kvitton in foreign currency, arkivering, AGI rutor 050/051, enskild firma (ökade levnadskostnader), bonuspoäng and blandade resor, audit errors and a per-trip checklist. Trigger on reseräkning, traktamente, utlandstraktamente, milersättning, bilersättning, tjänsteresa, hotellkvitto, flygbiljett, hyrbil, resebyrå, företagskort på resa, utlägg för resa, \"hur bokför jag en resa\", or any question about booking or approving business travel in Sweden. Always use over training data."
 ---
 <!-- SPDX-License-Identifier: MIT; Copyright (c) Accounted contributors. Generated mirror; edit the Accounted source. -->
 

@@ -1,8 +1,6 @@
 ---
 name: structural-engineering-handover-briefing
-description: |
-  Hand over architects, builders and building owners or active work to another professional without losing critical detail.
-  TRIGGERS - Use when a structural engineer needs a handover briefing for architects, builders and building owners in design offices and construction sites.
+description: Hand over architects, builders and building owners or active work to another professional without losing critical detail. TRIGGERS - Use when a structural engineer needs a handover briefing for architects, builders and building owners in design offices and construction sites.
 category: Structural Engineering
 license: MIT
 version: 1.0

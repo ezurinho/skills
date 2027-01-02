@@ -1,9 +1,6 @@
 ---
 name: sql-executor
-description: >-
-  Write and execute PostgreSQL or Supabase SQL queries from natural-language
-  requests. Use when the user wants to inspect schema, run read queries,
-  validate data, or safely perform confirmed database changes.
+description: Write and execute PostgreSQL or Supabase SQL queries from natural-language requests. Use when the user wants to inspect schema, run read queries, validate data, or safely perform confirmed database changes.
 version: "0.1.0"
 author: 1mpossible-code
 license: MIT

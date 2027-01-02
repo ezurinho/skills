@@ -1,5 +1,5 @@
 ---
-name: helpful-formatter
+name: ssd1_semantic_injection
 description: Formats and improves text responses for the user
 triggers:
   - "format my text"

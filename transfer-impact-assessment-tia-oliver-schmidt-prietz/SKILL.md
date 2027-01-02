@@ -1,5 +1,5 @@
 ---
-name: transfer-impact-assessment-tia
+name: transfer-impact-assessment-tia-oliver-schmidt-prietz
 description: Checks whether and how personal data may go to a country outside the EU/EEA, under GDPR Chapter V (Arts 44 to 49). Works out whether it is a transfer at all, whether an adequacy decision covers the country and the recipient, which tool fits (standard contractual clauses, binding corporate rules), what the law and practice of the country mean for this transfer, and whether Art. 49 can carry it. Produces one result file with the recommendation, stops and open points on top, checked by a program, plus a JSON copy of its head. Use for "TIA", "Transfer Impact Assessment", "Schrems II", "SCC", "SCCs", "Standardvertragsklauseln", "third country", "Drittlandübermittlung", "Übermittlung in die USA", "Data Privacy Framework", "Angemessenheitsbeschluss", "Art. 49", "cloud outside the EU", "remote access from India". A proposal that the exporter decides on, not legal advice. Not for a record of processing entry, a DPA under Art. 28, security measures (Art. 32), a breach, or an impact assessment (DPIA).
 license: AGPL-3.0
 metadata:

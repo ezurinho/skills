@@ -1,8 +1,6 @@
 ---
 name: sports-coaching-cost-estimate-quotes
-description: |
-  Build transparent, defensible cost estimates and quotes as a sports coach.
-  TRIGGERS - Use when a sports coach needs a cost estimates & quotes for athletes and teams from grassroots to elite in clubs, schools and performance centres.
+description: Build transparent, defensible cost estimates and quotes as a sports coach. TRIGGERS - Use when a sports coach needs a cost estimates & quotes for athletes and teams from grassroots to elite in clubs, schools and performance centres.
 category: Sports Coaching
 license: MIT
 version: 1.0

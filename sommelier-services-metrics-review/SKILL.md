@@ -1,8 +1,6 @@
 ---
 name: sommelier-services-metrics-review
-description: |
-  Track, interpret and act on the outcome metrics that matter for a sommelier.
-  TRIGGERS - Use when a sommelier needs a metrics & outcomes review for restaurant guests and hospitality businesses in restaurants and wine merchants.
+description: Track, interpret and act on the outcome metrics that matter for a sommelier. TRIGGERS - Use when a sommelier needs a metrics & outcomes review for restaurant guests and hospitality businesses in restaurants and wine merchants.
 category: Sommelier Services
 license: MIT
 version: 1.0

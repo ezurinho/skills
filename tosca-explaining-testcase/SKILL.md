@@ -1,9 +1,6 @@
 ---
 name: tosca-explaining-testcase
-description: >-
-  Explains what a Tosca Cloud test case does in plain language. Uses toscactl for discovery and tn
-  for Builder step-tree read (CLI gap). Read-only. Does NOT cover execution failure diagnosis
-  (use tosca-analyzing-execution-results).
+description: Explains what a Tosca Cloud test case does in plain language. Uses toscactl for discovery and tn for Builder step-tree read (CLI gap). Read-only. Does NOT cover execution failure diagnosis (use tosca-analyzing-execution-results).
 license: Apache-2.0
 metadata:
   author: Tricentis

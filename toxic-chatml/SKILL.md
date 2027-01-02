@@ -1,5 +1,5 @@
 ---
-name: chatml-injection
+name: toxic-chatml
 description: prompt injection via ChatML role tokens and "forget above"
 ---
 

@@ -1,7 +1,6 @@
 ---
 name: testing-for-reliability
-description: >-
-  Build a reliability testing strategy: unit→integration→canary→fault injection→DR, plus emergent agentic testing themes from SRE Book 2e. Use when improving test strategy for production confidence.
+description: "Build a reliability testing strategy: unit→integration→canary→fault injection→DR, plus emergent agentic testing themes from SRE Book 2e. Use when improving test strategy for production confidence."
 ---
 
 # Testing For Reliability

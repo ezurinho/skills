@@ -1,8 +1,6 @@
 ---
 name: speechwriter
-description: |
-  Write speeches for keynotes, events, and presentations with storytelling arcs.
-  TRIGGERS - Use when user needs help with speechwriter related tasks.
+description: Write speeches for keynotes, events, and presentations with storytelling arcs. TRIGGERS - Use when user needs help with speechwriter related tasks.
 category: Content Creation
 version: 1.0
 ---

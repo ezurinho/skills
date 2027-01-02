@@ -1,5 +1,5 @@
 ---
-name: "zoho-crm-mcp"
+name: sprintberlin__openclaw-zoho-crm-mcp-skill
 description: "Use Zoho CRM via MCP; run safe record workflows, COQL, select Actions, and report reproducible skill defects to GitHub."
 ---
 

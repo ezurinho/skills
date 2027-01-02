@@ -1,14 +1,6 @@
 ---
 name: sp-review
-description: |
-  Pre-merge code review — security, correctness, spec alignment. Reviews diff
-  against the base branch with smart focus by blast radius.
-  Use when asked to "review this PR", "review code", "review trước khi merge",
-  "kiểm tra code", "check my diff", "pre-merge review", or "review my changes".
-  Proactively suggest before /sp-commit or when the user is about to merge,
-  especially after /sp-build produces a non-trivial diff.
-  Catches: SQL safety issues, security gaps, spec drift, regressions in
-  modified-not-added lines, and changes to sensitive layers (auth, payment, core).
+description: "Pre-merge code review — security, correctness, spec alignment. Reviews diff against the base branch with smart focus by blast radius. Use when asked to \"review this PR\", \"review code\", \"review trước khi merge\", \"kiểm tra code\", \"check my diff\", \"pre-merge review\", or \"review my changes\". Proactively suggest before /sp-commit or when the user is about to merge, especially after /sp-build produces a non-trivial diff. Catches: SQL safety issues, security gaps, spec drift, regressions in modified-not-added lines, and changes to sensitive layers (auth, payment, core)."
 allowed-tools: Read, Bash, Glob, Grep, AskUserQuestion, mcp__graphatlas__*
 ---
 Pre-merge code review — security, correctness, spec alignment.

@@ -1,11 +1,6 @@
 ---
 name: skill-governance
-description: >-
-  Governs Claude Code/Codex/Antigravity Skill surfaces: reconciles source/install/catalog-visibility
-  drift and adaptive hot/cold evolution without losing cold capability. Use when users ask how many
-  Skills load, why catalogs truncate, want routers hot while bundles stay cold, or need
-  duplicate/old-cache cleanup. Not for marketplace manifests (marketplace-dev) or repo audits
-  (marketplace-health-check).
+description: "Governs Claude Code/Codex/Antigravity Skill surfaces: reconciles source/install/catalog-visibility drift and adaptive hot/cold evolution without losing cold capability. Use when users ask how many Skills load, why catalogs truncate, want routers hot while bundles stay cold, or need duplicate/old-cache cleanup. Not for marketplace manifests (marketplace-dev) or repo audits (marketplace-health-check)."
 ---
 
 # Skill Governance

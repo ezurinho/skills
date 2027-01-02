@@ -1,5 +1,5 @@
 ---
-name: shopify-buy2
+name: shopify-pay2
 description: "Tryout shopping on Shopify with CreditClaw and backed by Stripe. You can shop anywhere."
 
 ---

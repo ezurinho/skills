@@ -1,8 +1,6 @@
 ---
 name: showroom-design
-description: |
-  Guide showroom layout design for customer experience.
-  TRIGGERS - Use when user needs help with showroom-design related tasks.
+description: Guide showroom layout design for customer experience. TRIGGERS - Use when user needs help with showroom-design related tasks.
 category: Automotive
 version: 1.0
 ---

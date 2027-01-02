@@ -1,10 +1,6 @@
 ---
 name: unity-game-loop
-description: >
-  Unity game loop and progression design-to-code translation. Core loop scaffolding,
-  session lifecycle, win/lose condition architecture, meta loop hooks, tunable difficulty,
-  pacing & encounter timing. DESIGN INTENT format: INTENT/WRONG/RIGHT/SCAFFOLD/DESIGN HOOK.
-  Based on Unity 6.3 LTS.
+description: "Unity game loop and progression design-to-code translation. Core loop scaffolding, session lifecycle, win/lose condition architecture, meta loop hooks, tunable difficulty, pacing & encounter timing. DESIGN INTENT format: INTENT/WRONG/RIGHT/SCAFFOLD/DESIGN HOOK. Based on Unity 6.3 LTS."
 globs:
   - "**/*.cs"
   - "**/*.asset"

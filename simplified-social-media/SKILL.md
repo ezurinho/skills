@@ -1,5 +1,5 @@
 ---
-name: simplified-social
+name: simplified-social-media
 description: Manage your entire social media from AI — post, schedule, and analyze across Facebook, Instagram, TikTok, YouTube, LinkedIn, Pinterest, Threads, Bluesky and Google Business
 version: 1.2.2
 homepage: https://simplified.com

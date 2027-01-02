@@ -1,5 +1,5 @@
 ---
-name: torch-domain-auction-bot
+name: torchdomainauctionbot
 version: "2.0.1"
 description: Domain lending protocol on Solana. Domains become tokens. Tokens become collateral. Top holder controls the domain. Borrow SOL against your position -- but get liquidated and you lose the domain. Built on torchsdk v3.7.23 and the Torch Market protocol.
 license: MIT

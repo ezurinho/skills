@@ -1,13 +1,9 @@
 ---
 name: stub-creator
-description: 'Create stub creator operations. Auto-activating skill for Test Automation.
+description: "'Create stub creator operations. Auto-activating skill for Test Automation. Triggers on: stub creator, stub creator Part of the Test Automation skill category. Use when working with stub creator functionality. Trigger with phrases like \"stub creator\", \"stub creator\", \"stub\". '"
 
-  Triggers on: stub creator, stub creator
 
-  Part of the Test Automation skill category. Use when working with stub creator functionality.
-  Trigger with phrases like "stub creator", "stub creator", "stub".
 
-  '
 allowed-tools: Read, Write, Edit, Bash(cmd:*), Grep
 version: 1.0.0
 license: MIT

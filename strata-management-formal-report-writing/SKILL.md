@@ -1,8 +1,6 @@
 ---
 name: strata-management-formal-report-writing
-description: |
-  Write formal reports as a strata manager that stand up to scrutiny from any reader.
-  TRIGGERS - Use when a strata manager needs a formal report writing for lot owners, owners corporations and residents in residential complexes and management offices.
+description: Write formal reports as a strata manager that stand up to scrutiny from any reader. TRIGGERS - Use when a strata manager needs a formal report writing for lot owners, owners corporations and residents in residential complexes and management offices.
 category: Strata Management
 license: MIT
 version: 1.0

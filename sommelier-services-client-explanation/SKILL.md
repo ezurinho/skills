@@ -1,8 +1,6 @@
 ---
 name: sommelier-services-client-explanation
-description: |
-  Explain complex sommelier matters to restaurant guests and hospitality businesses in plain, honest language.
-  TRIGGERS - Use when a sommelier needs a client explanation & communication guide for restaurant guests and hospitality businesses in restaurants and wine merchants.
+description: Explain complex sommelier matters to restaurant guests and hospitality businesses in plain, honest language. TRIGGERS - Use when a sommelier needs a client explanation & communication guide for restaurant guests and hospitality businesses in restaurants and wine merchants.
 category: Sommelier Services
 license: MIT
 version: 1.0

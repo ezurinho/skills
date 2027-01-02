@@ -1,13 +1,6 @@
 ---
 name: supabase-reference-architecture
-description: "Implement enterprise Supabase reference architectures \u2014 monorepo\
-  \ layout, multi-tenant RLS,\nmicroservices with cross-project access, framework\
-  \ integration, edge functions, caching,\nqueue patterns, and audit logging.\nUse\
-  \ when designing a new Supabase project from scratch, reviewing project structure\
-  \ for\nproduction readiness, planning multi-tenant isolation, or establishing team\
-  \ architecture standards.\nTrigger with phrases like \"supabase architecture\",\
-  \ \"supabase project structure\",\n\"supabase monorepo\", \"supabase multi-tenant\"\
-  , \"supabase reference design\",\n\"how to organize supabase at scale\".\n"
+description: "\"Implement enterprise Supabase reference architectures \\u2014 monorepo\\ \\ layout, multi-tenant RLS,\\nmicroservices with cross-project access, framework\\ \\ integration, edge functions, caching,\\nqueue patterns, and audit logging.\\nUse\\ \\ when designing a new Supabase project from scratch, reviewing project structure\\ \\ for\\nproduction readiness, planning multi-tenant isolation, or establishing team\\ \\ architecture standards.\\nTrigger with phrases like \\\"supabase architecture\\\",\\ \\ \\\"supabase project structure\\\",\\n\\\"supabase monorepo\\\", \\\"supabase multi-tenant\\\"\\ , \\\"supabase reference design\\\",\\n\\\"how to organize supabase at scale\\\".\\n\""
 allowed-tools: Read, Write, Edit, Bash(npm:*), Bash(npx:*), Bash(supabase:*), Grep,
   Glob
 version: 1.57.0

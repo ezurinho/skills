@@ -1,8 +1,6 @@
 ---
 name: special-education-plan
-description: |
-  Design special education programs.
-  TRIGGERS - Use when user needs help with special-education-plan related tasks.
+description: Design special education programs. TRIGGERS - Use when user needs help with special-education-plan related tasks.
 category: Education
 version: 1.0
 ---

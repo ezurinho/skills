@@ -1,14 +1,6 @@
 ---
 name: sigma-reports
-description: >-
-  Build, validate, retrieve, and safely update Sigma report code
-  representations through /v2/reports (contents). Use for fixed-layout or
-  pixel-perfect reports, executive board packets, wide operational tables,
-  invoices, statements, regulatory documents, PDF delivery, and bursting one
-  copy per store/account/recipient. Covers reusable report scaffolds, report pages, absolute pixel layout,
-  header/footer panels, common elements, verification, full-document
-  replacement, and workbook conversion to reports. Do not use for responsive dashboards; use
-  sigma-workbooks instead. Requires SIGMA_API_TOKEN from the sigma-api skill.
+description: Build, validate, retrieve, and safely update Sigma report code representations through /v2/reports (contents). Use for fixed-layout or pixel-perfect reports, executive board packets, wide operational tables, invoices, statements, regulatory documents, PDF delivery, and bursting one copy per store/account/recipient. Covers reusable report scaffolds, report pages, absolute pixel layout, header/footer panels, common elements, verification, full-document replacement, and workbook conversion to reports. Do not use for responsive dashboards; use sigma-workbooks instead. Requires SIGMA_API_TOKEN from the sigma-api skill.
 ---
 
 # Sigma Reports (Code Representation via REST API)

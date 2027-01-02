@@ -1,5 +1,5 @@
 ---
-name: SEC-003-stride-analysis-runner
+name: stride-analysis-runner
 description: "Generated Agentic skill for Cybersecurity. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

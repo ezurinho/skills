@@ -1,8 +1,6 @@
 ---
 name: structural-engineering-case-conference-notes
-description: |
-  Prepare for, contribute to and record case conferences and multi-professional meetings.
-  TRIGGERS - Use when a structural engineer needs a case conference & meeting notes for architects, builders and building owners in design offices and construction sites.
+description: Prepare for, contribute to and record case conferences and multi-professional meetings. TRIGGERS - Use when a structural engineer needs a case conference & meeting notes for architects, builders and building owners in design offices and construction sites.
 category: Structural Engineering
 license: MIT
 version: 1.0

@@ -1,10 +1,6 @@
 ---
 name: swiper-to-spfx-carousel
-description: >-
-  [MM] Classic Swiper carousels (winner-slider, gallery-slider) ကို SPFx React 17
-  ထဲ classic config parity, scoped navigation, module.scss nav styles ဖြင့် wire —
-  vendor CSS bundles မဟုတ်။ Trigger: Swiper, carousel, slider, gallery slider,
-  winner-slider, swiper-button, slidesPerView, SPFx မှာ gallery/winner swipe မရ။
+description: "[MM] Classic Swiper carousels (winner-slider, gallery-slider) ကို SPFx React 17 ထဲ classic config parity, scoped navigation, module.scss nav styles ဖြင့် wire — vendor CSS bundles မဟုတ်။ Trigger: Swiper, carousel, slider, gallery slider, winner-slider, swiper-button, slidesPerView, SPFx မှာ gallery/winner swipe မရ။"
 ---
 
 # Swiper → SPFx carousel (DBS-FFW)

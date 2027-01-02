@@ -1,8 +1,6 @@
 ---
 name: structural-engineering-mentoring-training
-description: |
-  Train and mentor junior colleagues toward competent, safe structural engineer practice.
-  TRIGGERS - Use when a structural engineer needs a mentoring & training junior staff for architects, builders and building owners in design offices and construction sites.
+description: Train and mentor junior colleagues toward competent, safe structural engineer practice. TRIGGERS - Use when a structural engineer needs a mentoring & training junior staff for architects, builders and building owners in design offices and construction sites.
 category: Structural Engineering
 license: MIT
 version: 1.0

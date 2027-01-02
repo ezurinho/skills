@@ -1,5 +1,5 @@
 ---
-name: amazon-kdp-sync-metadata
+name: sync-metadata
 description: Syncs Amazon KDP book metadata from Bookshelf — title, subtitle, description, keywords, categories, pricing, ASIN. Use when pulling all book listings, reading backend keywords, caching metadata, or fetching one book's details.
 disable-model-invocation: true
 ---

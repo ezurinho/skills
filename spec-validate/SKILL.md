@@ -1,15 +1,6 @@
 ---
 name: spec-validate
-description: >-
-  Validate a TIA project-spec against the JSON Schema AND the deterministic
-  cross-field engineering rules (same-subnet, unique names, OrderNumber:{MLFB}/V{fw}
-  format, module limits, language-by-family, and the G5 safety rule). USE when the
-  user provides or edits a project-spec, asks to "validate / check / lint my spec", or
-  before scaffolding a project from a spec — it is rung 0 of the verification ladder,
-  fully offline. Do NOT use to RECOMMEND a CPU (use cpu-select), to produce a build plan
-  (use spec-plan), to audit an already-open TIA project (use tia-review), or when no
-  project-spec is involved. Class R (deterministic, read-only, no serve or TIA Portal; its
-  only tool is the pure tia_spec_validate).
+description: Validate a TIA project-spec against the JSON Schema AND the deterministic cross-field engineering rules (same-subnet, unique names, OrderNumber:{MLFB}/V{fw} format, module limits, language-by-family, and the G5 safety rule). USE when the user provides or edits a project-spec, asks to "validate / check / lint my spec", or before scaffolding a project from a spec — it is rung 0 of the verification ladder, fully offline. Do NOT use to RECOMMEND a CPU (use cpu-select), to produce a build plan (use spec-plan), to audit an already-open TIA project (use tia-review), or when no project-spec is involved. Class R (deterministic, read-only, no serve or TIA Portal; its only tool is the pure tia_spec_validate).
 ---
 
 # spec-validate — deterministic project-spec validation (class R, rung 0)

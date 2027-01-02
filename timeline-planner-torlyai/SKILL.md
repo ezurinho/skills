@@ -1,17 +1,12 @@
 ---
 name: timeline-planner-torlyai
 title: /timeline-planner
-description: '从用户最早出行日倒推签证申请时间表。计算关键路径截止：出行日
+description: "'从用户最早出行日倒推签证申请时间表。计算关键路径截止：出行日 减去领取窗口、减去领事处理窗口、减去 TLS 预约缓冲、减去文件准备 时间 = 今日的\"做/不做\"。标记危险紧张的时间表、建议修复（提前申请、 换 TLS 中心、申请加急），并产生一份可贴在桌前的打印时间表。 当用户说\"还来得及吗\"、\"什么时候要开始\"、\"我 N 周后出行\"或\"每步 的截止是什么\"时使用。(Schengen-master 技能)'"
 
-  减去领取窗口、减去领事处理窗口、减去 TLS 预约缓冲、减去文件准备
 
-  时间 = 今日的"做/不做"。标记危险紧张的时间表、建议修复（提前申请、
 
-  换 TLS 中心、申请加急），并产生一份可贴在桌前的打印时间表。
 
-  当用户说"还来得及吗"、"什么时候要开始"、"我 N 周后出行"或"每步
 
-  的截止是什么"时使用。(Schengen-master 技能)'
 author: torlyai
 author_url: https://github.com/torlyai/Schengen-master/tree/main/skills/i18n/zh-CN/timeline-planner
 license: MIT

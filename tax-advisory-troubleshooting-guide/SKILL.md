@@ -1,8 +1,6 @@
 ---
 name: tax-advisory-troubleshooting-guide
-description: |
-  Diagnose and resolve common problems a tax adviser meets in an accountancy or advisory firm.
-  TRIGGERS - Use when a tax adviser needs a troubleshooting & problem solving for individuals and businesses planning their tax affairs in an accountancy or advisory firm.
+description: Diagnose and resolve common problems a tax adviser meets in an accountancy or advisory firm. TRIGGERS - Use when a tax adviser needs a troubleshooting & problem solving for individuals and businesses planning their tax affairs in an accountancy or advisory firm.
 category: Tax Advisory
 license: MIT
 version: 1.0

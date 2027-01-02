@@ -1,8 +1,6 @@
 ---
 name: stage-plot
-description: |
-  Create stage plots for live performances.
-  TRIGGERS - Use when user needs help with stage-plot related tasks.
+description: Create stage plots for live performances. TRIGGERS - Use when user needs help with stage-plot related tasks.
 category: Music & Audio
 version: 1.0
 ---

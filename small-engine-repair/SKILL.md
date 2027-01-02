@@ -1,7 +1,6 @@
 ---
 name: small-engine-repair
-description: >-
-  Diagnosis and repair of common small engine problems. Use when a lawnmower won't start, a generator is sputtering, a chainsaw won't idle, or any small gas engine needs troubleshooting.
+description: Diagnosis and repair of common small engine problems. Use when a lawnmower won't start, a generator is sputtering, a chainsaw won't idle, or any small gas engine needs troubleshooting.
 metadata:
   category: skills
   tagline: >-

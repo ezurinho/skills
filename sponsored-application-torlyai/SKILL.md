@@ -1,25 +1,16 @@
 ---
 name: sponsored-application-torlyai
 title: /sponsored-application
-description: 'Handles France Schengen visa applications where a third party
+description: "'Handles France Schengen visa applications where a third party sponsors the applicant''s trip. Branches by sponsor type: spouse (most common), parent, friend, or employer (business trip). For each, identifies the specific document requirements: marriage certificate / birth certificate / relationship proof, sponsor''s passport copy, sponsor''s bank statements, sponsor''s employment letter, and a signed support letter. Use when the user says \"my spouse is paying\", \"sponsored by my parent\", \"employer is covering\", or the funding model is anything other than self-funded. (Schengen-master skills)'"
 
-  sponsors the applicant''s trip. Branches by sponsor type:
 
-  spouse (most common), parent, friend, or employer (business
 
-  trip). For each, identifies the specific document requirements:
 
-  marriage certificate / birth certificate / relationship proof,
 
-  sponsor''s passport copy, sponsor''s bank statements, sponsor''s
 
-  employment letter, and a signed support letter. Use when the
 
-  user says "my spouse is paying", "sponsored by my parent",
 
-  "employer is covering", or the funding model is anything other
 
-  than self-funded. (Schengen-master skills)'
 author: torlyai
 author_url: https://github.com/torlyai/Schengen-master/tree/main/skills/sponsored-application
 license: MIT

@@ -1,9 +1,6 @@
 ---
 name: unity-data-driven
-description: >
-  Unity data-driven design architecture. ScriptableObject config hierarchies, JSON data pipelines,
-  designer handoff workflows, data versioning and migration, Inspector attributes for self-documenting
-  configs. DECISION format: WHEN/DECISION/SCAFFOLD/GOTCHA. Based on Unity 6.3 LTS.
+description: "Unity data-driven design architecture. ScriptableObject config hierarchies, JSON data pipelines, designer handoff workflows, data versioning and migration, Inspector attributes for self-documenting configs. DECISION format: WHEN/DECISION/SCAFFOLD/GOTCHA. Based on Unity 6.3 LTS."
 globs:
   - "**/*.cs"
   - "**/*.asset"

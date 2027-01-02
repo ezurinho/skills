@@ -1,7 +1,6 @@
 ---
 name: sre-hiring-training
-description: >-
-  Hire and train SREs using Google-inspired attributes, antipatterns, and career paths from SRE Book 2e and classic onboarding chapters. Use for hiring loops, ramp plans, and career frameworks.
+description: Hire and train SREs using Google-inspired attributes, antipatterns, and career paths from SRE Book 2e and classic onboarding chapters. Use for hiring loops, ramp plans, and career frameworks.
 ---
 
 # SRE Hiring Training

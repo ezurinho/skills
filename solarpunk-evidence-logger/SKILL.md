@@ -1,5 +1,5 @@
 ---
-name: skill-creator
+name: solarpunk-evidence-logger
 description: Create or update AgentSkills. Use when designing, structuring, or packaging skills with scripts, references, and assets.
 ---
 

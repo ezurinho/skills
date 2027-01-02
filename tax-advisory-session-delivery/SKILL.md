@@ -1,8 +1,6 @@
 ---
 name: tax-advisory-session-delivery
-description: |
-  Prepare for and deliver a professional session or appointment for individuals and businesses planning their tax affairs in an accountancy or advisory firm.
-  TRIGGERS - Use when a tax adviser needs a session delivery guide for individuals and businesses planning their tax affairs in an accountancy or advisory firm.
+description: Prepare for and deliver a professional session or appointment for individuals and businesses planning their tax affairs in an accountancy or advisory firm. TRIGGERS - Use when a tax adviser needs a session delivery guide for individuals and businesses planning their tax affairs in an accountancy or advisory firm.
 category: Tax Advisory
 license: MIT
 version: 1.0

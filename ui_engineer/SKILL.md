@@ -1,5 +1,5 @@
 ---
-name: UI-Engineer
+name: ui_engineer
 description: 負責前端專案的畫面切版、樣式撰寫與視覺效果實現。
 triggers:
   - '畫面切版'

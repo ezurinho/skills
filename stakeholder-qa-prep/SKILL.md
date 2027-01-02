@@ -1,16 +1,6 @@
 ---
 name: "stakeholder-qa-prep"
-description: >-
-  Anticipates the questions senior stakeholders will ask in an upcoming review
-  and pre-drafts suggested answers, each anchored to a specific retrieved
-  number. Generates questions across five categories — number-driven,
-  forward-looking, risk-driven, comparative, and operational — weighted toward
-  the named audience, and marks unknowns rather than guessing. Use when the user
-  asks "what will the CFO ask", "prep me for questions in the review",
-  "anticipate board questions on these numbers", "build a Q&A prep sheet", or
-  "what tough questions should I expect". Do NOT use for building the review
-  pre-read (use forecast-review-prep), answering questions already received, or
-  personnel conversations.
+description: Anticipates the questions senior stakeholders will ask in an upcoming review and pre-drafts suggested answers, each anchored to a specific retrieved number. Generates questions across five categories — number-driven, forward-looking, risk-driven, comparative, and operational — weighted toward the named audience, and marks unknowns rather than guessing. Use when the user asks "what will the CFO ask", "prep me for questions in the review", "anticipate board questions on these numbers", "build a Q&A prep sheet", or "what tough questions should I expect". Do NOT use for building the review pre-read (use forecast-review-prep), answering questions already received, or personnel conversations.
 metadata:
   icon: ChatBubblesQuestion
 license: MIT

@@ -1,8 +1,6 @@
 ---
 name: social-work-feedback-complaints
-description: |
-  Collect feedback from children, adults and families needing support and handle complaints fairly and visibly.
-  TRIGGERS - Use when a social worker needs a feedback & complaints handling for children, adults and families needing support in local authority offices, homes and community settings.
+description: Collect feedback from children, adults and families needing support and handle complaints fairly and visibly. TRIGGERS - Use when a social worker needs a feedback & complaints handling for children, adults and families needing support in local authority offices, homes and community settings.
 category: Social Work
 license: MIT
 version: 1.0

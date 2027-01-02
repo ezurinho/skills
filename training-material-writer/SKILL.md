@@ -1,8 +1,6 @@
 ---
 name: training-material-writer
-description: |
-  Write training materials with exercises.
-  TRIGGERS - Use when user needs help with training-material-writer related tasks.
+description: Write training materials with exercises. TRIGGERS - Use when user needs help with training-material-writer related tasks.
 category: Content Creation
 version: 1.0
 ---

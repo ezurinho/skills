@@ -1,9 +1,6 @@
 ---
 name: testing-baseline
-description: >-
-  Adds a testing baseline to XingAI Next.js and FastAPI projects. Use when
-  setting up tests for the first time, adding Vitest to a Next.js app, adding
-  pytest to a FastAPI backend, or writing tests for the worker/cache boundary.
+description: Adds a testing baseline to XingAI Next.js and FastAPI projects. Use when setting up tests for the first time, adding Vitest to a Next.js app, adding pytest to a FastAPI backend, or writing tests for the worker/cache boundary.
 ---
 
 # Testing Baseline

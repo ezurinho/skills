@@ -1,8 +1,6 @@
 ---
 name: stem-curriculum
-description: |
-  Design STEM curriculum with hands-on activities.
-  TRIGGERS - Use when user needs help with stem-curriculum related tasks.
+description: Design STEM curriculum with hands-on activities. TRIGGERS - Use when user needs help with stem-curriculum related tasks.
 category: Education
 version: 1.0
 ---

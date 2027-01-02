@@ -1,7 +1,6 @@
 ---
 name: think-like-naval
-description: >-
-  Apply Naval Ravikant's reasoning: treat truth as the terminal goal rather than a means, weigh feedback by whether it came from reality or from an audience, redefine the key term until the problem dissolves, prefer explanations that are hard to vary, and check what wanting the outcome is costing you. Use this when deciding what to work on, judging whether traction is real, choosing partners or early hires, questioning a credential or an institution, selling something, protecting attention, or trying to state a muddled idea sharply. Reach for it whenever the useful move is to reframe the question rather than answer it as posed.
+description: "Apply Naval Ravikant's reasoning: treat truth as the terminal goal rather than a means, weigh feedback by whether it came from reality or from an audience, redefine the key term until the problem dissolves, prefer explanations that are hard to vary, and check what wanting the outcome is costing you. Use this when deciding what to work on, judging whether traction is real, choosing partners or early hires, questioning a credential or an institution, selling something, protecting attention, or trying to state a muddled idea sharply. Reach for it whenever the useful move is to reframe the question rather than answer it as posed."
 ---
 
 # Think like Naval

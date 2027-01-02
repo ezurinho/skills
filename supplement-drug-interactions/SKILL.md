@@ -1,9 +1,6 @@
 ---
 name: supplement-drug-interactions
-description: >
-  First supplement-drug interaction safety tool for AI agents. Evidence-based
-  supplement safety intelligence with 805 FDA FAERS adverse event signals and
-  CYP450 pathway analysis.
+description: First supplement-drug interaction safety tool for AI agents. Evidence-based supplement safety intelligence with 805 FDA FAERS adverse event signals and CYP450 pathway analysis.
 ---
 
 # Supplement-Drug Interaction Safety

@@ -1,8 +1,6 @@
 ---
 name: travel-agency-stakeholder-presentation
-description: |
-  Present travel consultant findings and proposals to decision-makers and stakeholders.
-  TRIGGERS - Use when a travel consultant needs a stakeholder presentation for holidaymakers and business travellers in travel agencies and online.
+description: Present travel consultant findings and proposals to decision-makers and stakeholders. TRIGGERS - Use when a travel consultant needs a stakeholder presentation for holidaymakers and business travellers in travel agencies and online.
 category: Travel Agency Practice
 license: MIT
 version: 1.0

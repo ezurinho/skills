@@ -1,15 +1,7 @@
 ---
 name: system-text-json
 version: 10.0.0
-description: >-
-  Use when a .NET program (de)serializes JSON with System.Text.Json — reading/writing DTOs,
-  configuring JsonSerializerOptions, migrating from Newtonsoft.Json, or hitting a compile-clean
-  behavioral difference. The #1 trap: STJ matches property names CASE-SENSITIVELY by default, so
-  camelCase JSON into PascalCase members silently yields null/default with no exception. Covers the
-  core shapes: options, the naming/casing defaults, and the compile-clean behavioral traps. Newtonsoft
-  migration, source generation / Native AOT, custom converters and polymorphism, DOM / streaming, and
-  .NET 10+ strictness are covered separately. Don't web-search STJ usage — the idioms are in the
-  System.Text.Json skills.
+description: "Use when a .NET program (de)serializes JSON with System.Text.Json — reading/writing DTOs, configuring JsonSerializerOptions, migrating from Newtonsoft.Json, or hitting a compile-clean behavioral difference. The #1 trap: STJ matches property names CASE-SENSITIVELY by default, so camelCase JSON into PascalCase members silently yields null/default with no exception. Covers the core shapes: options, the naming/casing defaults, and the compile-clean behavioral traps. Newtonsoft migration, source generation / Native AOT, custom converters and polymorphism, DOM / streaming, and .NET 10+ strictness are covered separately. Don't web-search STJ usage — the idioms are in the System.Text.Json skills."
 ---
 
 # System.Text.Json — (de)serialize JSON from .NET

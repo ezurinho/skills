@@ -1,7 +1,6 @@
 ---
 name: think-like-rauchg
-description: >-
-  Apply Guillermo Rauch's engineering judgment: count the round trips and delete one, put the compute next to the data, never show a spinner where a skeleton or an optimistic update belongs, migrate one route at a time while measuring field data, design the limits in from the start, and attach a measured number to every claim. Use this when designing web architecture, cutting latency, planning a migration, building developer experience or CLIs, deciding what to open source, setting pricing, naming a product, or launching technical work. Reach for it on any web performance or developer-facing product decision, even when he is never mentioned.
+description: "Apply Guillermo Rauch's engineering judgment: count the round trips and delete one, put the compute next to the data, never show a spinner where a skeleton or an optimistic update belongs, migrate one route at a time while measuring field data, design the limits in from the start, and attach a measured number to every claim. Use this when designing web architecture, cutting latency, planning a migration, building developer experience or CLIs, deciding what to open source, setting pricing, naming a product, or launching technical work. Reach for it on any web performance or developer-facing product decision, even when he is never mentioned."
 ---
 
 # Think like Rauch

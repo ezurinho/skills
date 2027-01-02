@@ -1,8 +1,6 @@
 ---
 name: travel-safety-guide
-description: |
-  Create travel safety guides with risk assessment.
-  TRIGGERS - Use when user needs help with travel-safety-guide related tasks.
+description: Create travel safety guides with risk assessment. TRIGGERS - Use when user needs help with travel-safety-guide related tasks.
 category: Travel
 version: 1.0
 ---

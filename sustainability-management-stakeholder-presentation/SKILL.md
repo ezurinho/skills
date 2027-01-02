@@ -1,8 +1,6 @@
 ---
 name: sustainability-management-stakeholder-presentation
-description: |
-  Present sustainability manager findings and proposals to decision-makers and stakeholders.
-  TRIGGERS - Use when a sustainability manager needs a stakeholder presentation for businesses, investors and regulators in organisations across all sectors.
+description: Present sustainability manager findings and proposals to decision-makers and stakeholders. TRIGGERS - Use when a sustainability manager needs a stakeholder presentation for businesses, investors and regulators in organisations across all sectors.
 category: Sustainability Management
 license: MIT
 version: 1.0

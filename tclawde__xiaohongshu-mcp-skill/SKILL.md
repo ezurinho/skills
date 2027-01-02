@@ -1,11 +1,6 @@
 ---
-name: xiaohongshu-mcp
-description: >
-  Xiaohongshu MCP Skill - Full automation solution with login fix.
-  Features: (1) Login management, (2) Search, publish, interact,
-  (3) Complete MCP protocol support (13 tools), (4) Comment strategy.
-  Built-in Feishu notification, iflow integration.
-  Triggers: xiaohongshu, rednote, 小红书 automation.
+name: tclawde__xiaohongshu-mcp-skill
+description: "Xiaohongshu MCP Skill - Full automation solution with login fix. Features: (1) Login management, (2) Search, publish, interact, (3) Complete MCP protocol support (13 tools), (4) Comment strategy. Built-in Feishu notification, iflow integration. Triggers: xiaohongshu, rednote, 小红书 automation."
 ---
 
 # Xiaohongshu MCP Skill

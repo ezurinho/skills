@@ -1,8 +1,6 @@
 ---
 name: time-series-database
-description: |
-  Design time series database implementations.
-  TRIGGERS - Use when user needs help with time-series-database related tasks.
+description: Design time series database implementations. TRIGGERS - Use when user needs help with time-series-database related tasks.
 category: Development
 version: 1.0
 ---

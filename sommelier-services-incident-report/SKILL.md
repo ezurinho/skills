@@ -1,8 +1,6 @@
 ---
 name: sommelier-services-incident-report
-description: |
-  Respond to, record and learn from incidents involving restaurant guests and hospitality businesses in restaurants and wine merchants.
-  TRIGGERS - Use when a sommelier needs a incident reporting & response for restaurant guests and hospitality businesses in restaurants and wine merchants.
+description: Respond to, record and learn from incidents involving restaurant guests and hospitality businesses in restaurants and wine merchants. TRIGGERS - Use when a sommelier needs a incident reporting & response for restaurant guests and hospitality businesses in restaurants and wine merchants.
 category: Sommelier Services
 license: MIT
 version: 1.0

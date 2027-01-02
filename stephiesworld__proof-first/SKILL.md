@@ -1,5 +1,5 @@
 ---
-name: proof-first
+name: stephiesworld__proof-first
 description: Complete non-trivial coding tasks with evidence-backed investigation, minimal implementation, real-behavior verification, and explicit safety gates. Use for bug fixes, features, refactors, performance work, code review, or autonomous coding where reliable completion matters; skip for tiny edits and casual explanation.
 ---
 

@@ -1,7 +1,6 @@
 ---
 name: testing-setup
-description: >-
-  Analyze and create a testing strategy for Android apps - install testing libraries, set up test infrastructure, create harnesses for unit tests, UI tests, screenshot tests, and end-to-end tests.
+description: Analyze and create a testing strategy for Android apps - install testing libraries, set up test infrastructure, create harnesses for unit tests, UI tests, screenshot tests, and end-to-end tests.
 license: Apache-2.0
 metadata:
   author: Google LLC

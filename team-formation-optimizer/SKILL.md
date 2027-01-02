@@ -1,5 +1,5 @@
 ---
-name: EDU-040-team-formation-optimizer
+name: team-formation-optimizer
 description: "Generated Transformative skill for Education. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

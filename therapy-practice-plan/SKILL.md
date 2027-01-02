@@ -1,8 +1,6 @@
 ---
 name: therapy-practice-plan
-description: |
-  Plan therapy practices.
-  TRIGGERS - Use when user needs help with therapy-practice-plan related tasks.
+description: Plan therapy practices. TRIGGERS - Use when user needs help with therapy-practice-plan related tasks.
 category: Wellness
 version: 1.0
 ---

@@ -1,8 +1,6 @@
 ---
 name: tax-law-risk-assessment
-description: |
-  Identify, score and control the risks in work for individuals, businesses and charities with tax questions in a law firm and tax tribunals.
-  TRIGGERS - Use when a tax solicitor needs a risk assessment for individuals, businesses and charities with tax questions in a law firm and tax tribunals.
+description: Identify, score and control the risks in work for individuals, businesses and charities with tax questions in a law firm and tax tribunals. TRIGGERS - Use when a tax solicitor needs a risk assessment for individuals, businesses and charities with tax questions in a law firm and tax tribunals.
 category: Tax Law
 license: MIT
 version: 1.0

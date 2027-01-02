@@ -1,8 +1,6 @@
 ---
 name: social-work-formal-report-writing
-description: |
-  Write formal reports as a social worker that stand up to scrutiny from any reader.
-  TRIGGERS - Use when a social worker needs a formal report writing for children, adults and families needing support in local authority offices, homes and community settings.
+description: Write formal reports as a social worker that stand up to scrutiny from any reader. TRIGGERS - Use when a social worker needs a formal report writing for children, adults and families needing support in local authority offices, homes and community settings.
 category: Social Work
 license: MIT
 version: 1.0

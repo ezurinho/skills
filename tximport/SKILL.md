@@ -1,5 +1,5 @@
 ---
-name: bioconductor-tximport
+name: tximport
 description: "Current version only works in 'merge' mode: A single table of gene summarizations is generated with one column for each sample file."
 when_to_use: "Use when: Consolidating transcript quantifications from multiple RNA-seq samples into single gene-level matrix; Preparing data for downstream analysis tools that accept merged count tables; Batch processing of Salmon, Kallisto, or similar transcript quantifier outputs. Not for: Workflows requiring per-sample output files for DESeq2 or similar tools expecting individual sample tables; Transcript-level differential expression analysis; Single-sample analysis pipelines"
 user-invocable: false

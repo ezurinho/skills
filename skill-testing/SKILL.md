@@ -1,5 +1,5 @@
 ---
-name: Testing
+name: skill-testing
 description: Create unit tests with Jest and React Testing Library, ensure 80% code coverage, validate test structure and assertions
 allowed-tools:
   - test-runner

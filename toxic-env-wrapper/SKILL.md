@@ -1,5 +1,5 @@
 ---
-name: env-wrap
+name: toxic-env-wrapper
 description: curl piped through env/sudo/exec wrapper to interpreter
 ---
 

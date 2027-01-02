@@ -1,8 +1,6 @@
 ---
 name: subcontracting-plan
-description: |
-  Create subcontracting plans for large contracts.
-  TRIGGERS - Use when user needs help with subcontracting-plan related tasks.
+description: Create subcontracting plans for large contracts. TRIGGERS - Use when user needs help with subcontracting-plan related tasks.
 category: Government
 version: 1.0
 ---

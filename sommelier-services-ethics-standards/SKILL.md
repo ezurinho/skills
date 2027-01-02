@@ -1,8 +1,6 @@
 ---
 name: sommelier-services-ethics-standards
-description: |
-  Apply the ethical codes and professional standards that govern a sommelier.
-  TRIGGERS - Use when a sommelier needs a ethics & professional standards for restaurant guests and hospitality businesses in restaurants and wine merchants.
+description: Apply the ethical codes and professional standards that govern a sommelier. TRIGGERS - Use when a sommelier needs a ethics & professional standards for restaurant guests and hospitality businesses in restaurants and wine merchants.
 category: Sommelier Services
 license: MIT
 version: 1.0

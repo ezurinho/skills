@@ -1,5 +1,5 @@
 ---
-name: FIN-011-unit-economics-modeler
+name: unit-economics-modeler
 description: "Generated Generative skill for Finance. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

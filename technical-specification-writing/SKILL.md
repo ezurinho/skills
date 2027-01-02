@@ -1,9 +1,6 @@
 ---
 name: technical-specification-writing
-description: |
-  Create comprehensive technical specifications with system boundaries, data models, API contracts,
-  and integration points. Use when writing technical specs, design documents, system specifications,
-  or documenting technical requirements with data models and API contracts.
+description: Create comprehensive technical specifications with system boundaries, data models, API contracts, and integration points. Use when writing technical specs, design documents, system specifications, or documenting technical requirements with data models and API contracts.
 ---
 
 # Technical Specification Writing

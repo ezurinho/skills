@@ -1,5 +1,5 @@
 ---
-name: HR-073-team-retrospective-facilitator
+name: team-retrospective-facilitator
 description: "Generated Agentic skill for Human Resources. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

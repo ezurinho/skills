@@ -1,11 +1,6 @@
 ---
 name: transcript-fixer
-description: >-
-  Corrects ASR/STT transcription errors — homophones, garbled terms, person-name errors, mixed
-  Chinese/English — with dictionary rules plus Claude's built-in AI, no external API key required.
-  Use to clean meeting notes, lecture transcripts, interviews or speech-recognition text, even when
-  the user only says "fix this transcript". On request, prepare a reading copy to remove filler
-  (口水话、重复起句). For structured meeting minutes, use meeting-minutes-taker.
+description: Corrects ASR/STT transcription errors — homophones, garbled terms, person-name errors, mixed Chinese/English — with dictionary rules plus Claude's built-in AI, no external API key required. Use to clean meeting notes, lecture transcripts, interviews or speech-recognition text, even when the user only says "fix this transcript". On request, prepare a reading copy to remove filler (口水话、重复起句). For structured meeting minutes, use meeting-minutes-taker.
 ---
 
 # Transcript Fixer

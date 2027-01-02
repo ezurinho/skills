@@ -1,8 +1,6 @@
 ---
 name: ugc-campaign-planner
-description: |
-  Plan user-generated content campaigns with prompts, curation, and rights management.
-  TRIGGERS - Use when user needs help with ugc-campaign-planner related tasks.
+description: Plan user-generated content campaigns with prompts, curation, and rights management. TRIGGERS - Use when user needs help with ugc-campaign-planner related tasks.
 category: Sales & Marketing
 version: 1.0
 ---

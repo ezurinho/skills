@@ -1,5 +1,5 @@
 ---
-name: "zoho-expense-mcp"
+name: sprintberlin__openclaw-zoho-expense-mcp-skill
 description: "Zoho Expense MCP endpoint setup, multi-account routing, organization selection, action profiles, helper CLIs, and safe expense and reimbursement workflows."
 ---
 

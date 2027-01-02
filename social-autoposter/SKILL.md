@@ -1,12 +1,6 @@
 ---
-name: s4l-plugin
-description: >
-  Use when the user wants to find relevant Twitter/X conversations and write
-  thoughtful replies they review before posting. Triggers on "find tweets about
-  X", "who's talking about Y", "draft a reply to this thread", "help me reply on
-  Twitter", "is this thread worth replying to". Finds threads, reads the full
-  context, drafts a reply in the user's own voice, and posts it through the
-  user's own logged-in browser only after they approve the exact text.
+name: social-autoposter
+description: Use when the user wants to find relevant Twitter/X conversations and write thoughtful replies they review before posting. Triggers on "find tweets about X", "who's talking about Y", "draft a reply to this thread", "help me reply on Twitter", "is this thread worth replying to". Finds threads, reads the full context, drafts a reply in the user's own voice, and posts it through the user's own logged-in browser only after they approve the exact text.
 ---
 
 # Twitter/X reply co-pilot

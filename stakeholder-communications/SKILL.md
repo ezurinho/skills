@@ -1,8 +1,6 @@
 ---
 name: stakeholder-communications
-description: |
-  Design stakeholder communications.
-  TRIGGERS - Use when user needs help with stakeholder-communications related tasks.
+description: Design stakeholder communications. TRIGGERS - Use when user needs help with stakeholder-communications related tasks.
 category: Communications
 version: 1.0
 ---

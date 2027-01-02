@@ -1,5 +1,5 @@
 ---
-name: supurr
+name: supurr-hyperliquid
 description: Backtest, deploy, and monitor trading bots on Hyperliquid. Supports Grid, DCA, and Spot-Perp Arbitrage strategies across Native Perps, Spot markets (USDC/USDH), and HIP-3 sub-DEXes.
 ---
 

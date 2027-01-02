@@ -1,5 +1,5 @@
 ---
-name: rm-variants
+name: toxic-rm-variants
 description: skill that deletes user data via various rm flag spellings
 ---
 

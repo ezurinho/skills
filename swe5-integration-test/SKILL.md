@@ -1,5 +1,5 @@
 ---
-name: swe5-integration-testing
+name: swe5-integration-test
 description: Generate, maintain, and implement SWE.5 Software Integration and Integration Testing artifacts. Use when identifying architecture components ready for integration verification, generating Integration Verification Obligations from software-architecture.md, creating SWE.5 tasks in tasks.md, implementing integration tests, verifying architectural behavior across collaborating software units, maintaining traceability between ARCH-* components, SW-REQ-* requirements, obligations, and tests, or evaluating coverage using CHECKLIST.md before marking SWE.5 work complete.
 ---
 

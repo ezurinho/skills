@@ -1,8 +1,6 @@
 ---
 name: short-story-writer
-description: |
-  Write short stories with compelling openings, conflict, and resolution.
-  TRIGGERS - Use when user needs help with short-story-writer related tasks.
+description: Write short stories with compelling openings, conflict, and resolution. TRIGGERS - Use when user needs help with short-story-writer related tasks.
 category: Content Creation
 version: 1.0
 ---

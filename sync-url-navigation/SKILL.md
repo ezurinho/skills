@@ -1,11 +1,6 @@
 ---
 name: sync-url-navigation
-description: >-
-  Syncs URL query parameters with app navigation, tabs, and filter state so views
-  are bookmarkable and shareable. Use when building or changing frontend routing,
-  filters, tabs, modals, deep links, browser back/forward, or when the user asks
-  to remember navigation in the URL, sync state to query params, or make screens
-  linkable.
+description: Syncs URL query parameters with app navigation, tabs, and filter state so views are bookmarkable and shareable. Use when building or changing frontend routing, filters, tabs, modals, deep links, browser back/forward, or when the user asks to remember navigation in the URL, sync state to query params, or make screens linkable.
 ---
 
 # Sync URL to navigation and filter state

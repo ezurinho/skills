@@ -1,8 +1,6 @@
 ---
 name: upwork-profile-optimizer
-description: |
-  Optimize Upwork profiles for visibility and wins.
-  TRIGGERS - Use when user needs help with upwork-profile-optimizer related tasks.
+description: Optimize Upwork profiles for visibility and wins. TRIGGERS - Use when user needs help with upwork-profile-optimizer related tasks.
 category: Freelance
 version: 1.0
 ---

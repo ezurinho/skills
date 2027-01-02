@@ -1,16 +1,6 @@
 ---
 name: sysdig-account-setup
-description: >
-  Baseline account setup for Sysdig Secure after a tenant is connected. Guided,
-  interactive, modular setup via the Sysdig MCP server: (1) access baseline —
-  teams, users, and roles; (2) vulnerability management policy baseline —
-  Pipeline vs runtime, one policy or split; (3) compliance standards — assign
-  posture policies (CIS, PCI, NIST, …) to zones; (4) runtime threat-detection —
-  enable/disable the recommended managed detection policies. Reviews current
-  state, proposes a structure, and applies changes idempotently with explicit
-  confirmation before anything that mutates the tenant. Use right after onboarding
-  to leave an account usable out of the box. Fine-grained policy tuning is out of
-  scope.
+description: "Baseline account setup for Sysdig Secure after a tenant is connected. Guided, interactive, modular setup via the Sysdig MCP server: (1) access baseline — teams, users, and roles; (2) vulnerability management policy baseline — Pipeline vs runtime, one policy or split; (3) compliance standards — assign posture policies (CIS, PCI, NIST, …) to zones; (4) runtime threat-detection — enable/disable the recommended managed detection policies. Reviews current state, proposes a structure, and applies changes idempotently with explicit confirmation before anything that mutates the tenant. Use right after onboarding to leave an account usable out of the box. Fine-grained policy tuning is out of scope."
 allowed-tools:
   - Read
   - Write

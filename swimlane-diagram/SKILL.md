@@ -1,8 +1,6 @@
 ---
 name: swimlane-diagram
-description: |
-  Design swimlane diagrams showing cross-functional processes.
-  TRIGGERS - Use when user needs help with swimlane-diagram related tasks.
+description: Design swimlane diagrams showing cross-functional processes. TRIGGERS - Use when user needs help with swimlane-diagram related tasks.
 category: Operations
 version: 1.0
 ---

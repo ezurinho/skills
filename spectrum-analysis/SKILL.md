@@ -1,8 +1,6 @@
 ---
 name: spectrum-analysis
-description: |
-  Conduct spectrum analysis for wireless planning.
-  TRIGGERS - Use when user needs help with spectrum-analysis related tasks.
+description: Conduct spectrum analysis for wireless planning. TRIGGERS - Use when user needs help with spectrum-analysis related tasks.
 category: Telecom
 version: 1.0
 ---

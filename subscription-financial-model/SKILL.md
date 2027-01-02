@@ -1,8 +1,6 @@
 ---
 name: subscription-financial-model
-description: |
-  Build subscription business financial models.
-  TRIGGERS - Use when user needs help with subscription-financial-model related tasks.
+description: Build subscription business financial models. TRIGGERS - Use when user needs help with subscription-financial-model related tasks.
 category: Finance
 version: 1.0
 ---
