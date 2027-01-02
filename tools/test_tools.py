@@ -19,6 +19,7 @@ import check_skills  # noqa: E402
 import find_skill  # noqa: E402
 import list_by_tag  # noqa: E402
 import skill_meta  # noqa: E402
+import sync_skills  # noqa: E402
 
 
 def write_skill(root, folder, text):
@@ -12224,6 +12225,100 @@ class AgentTests(TempRootCase):
         health = agent.memory_health(memory_file)
         self.assertFalse(health["ok"])
         self.assertTrue(any("streak" in issue for issue in health["issues"]))
+
+
+class SyncTests(TempRootCase):
+    def setUp(self):
+        super().setUp()
+        self.source = os.path.join(self.root, "source")
+        self.repo = os.path.join(self.root, "repo")
+        os.makedirs(self.source)
+        os.makedirs(self.repo)
+
+    def test_copies_missing_skill_and_only_skill_md(self):
+        write_skill(self.source, "alpha", skill_text("alpha"))
+        write_file(self.source, "alpha/notes.txt", "extra")
+        result = sync_skills.sync_skills(self.source, self.repo)
+        self.assertEqual(result["missing"], 1)
+        self.assertEqual(result["copied"], ["alpha"])
+        self.assertEqual(result["remaining"], 0)
+        self.assertTrue(os.path.isfile(os.path.join(self.repo, "alpha", "SKILL.md")))
+        self.assertEqual(os.listdir(os.path.join(self.repo, "alpha")), ["SKILL.md"])
+        with open(os.path.join(self.repo, "alpha", "SKILL.md"), encoding="utf-8") as handle:
+            self.assertIn("name: alpha", handle.read())
+
+    def test_keeps_existing_skill(self):
+        write_skill(self.repo, "alpha", skill_text("alpha", description="Old text."))
+        write_skill(self.source, "alpha", skill_text("alpha", description="New text."))
+        result = sync_skills.sync_skills(self.source, self.repo)
+        self.assertEqual(result["missing"], 0)
+        self.assertEqual(result["copied_count"], 0)
+        with open(os.path.join(self.repo, "alpha", "SKILL.md"), encoding="utf-8") as handle:
+            self.assertIn("Old text.", handle.read())
+
+    def test_ignores_case_and_folders_without_skill_md(self):
+        write_skill(self.repo, "Alpha", skill_text("Alpha"))
+        write_skill(self.source, "alpha", skill_text("alpha"))
+        os.makedirs(os.path.join(self.source, "empty-folder"))
+        write_file(self.source, "notes/readme.txt", "no skill here")
+        result = sync_skills.sync_skills(self.source, self.repo)
+        self.assertEqual(result["missing"], 0)
+        self.assertEqual(result["copied"], [])
+
+    def test_limit_copies_a_batch(self):
+        for name in ("one", "two", "three"):
+            write_skill(self.source, name, skill_text(name))
+        result = sync_skills.sync_skills(self.source, self.repo, limit=2)
+        self.assertEqual(result["missing"], 3)
+        self.assertEqual(result["copied"], ["one", "three"])
+        self.assertEqual(result["copied_count"], 2)
+        self.assertEqual(result["remaining"], 1)
+        self.assertTrue(os.path.isfile(os.path.join(self.repo, "one", "SKILL.md")))
+        self.assertFalse(os.path.exists(os.path.join(self.repo, "two")))
+
+    def test_dry_run_writes_nothing(self):
+        write_skill(self.source, "alpha", skill_text("alpha"))
+        result = sync_skills.sync_skills(self.source, self.repo, dry_run=True)
+        self.assertEqual(result["copied_count"], 1)
+        self.assertTrue(result["dry_run"])
+        self.assertEqual(os.listdir(self.repo), [])
+
+    def test_main_json_and_text(self):
+        write_skill(self.source, "alpha", skill_text("alpha"))
+        out = io.StringIO()
+        with mock.patch("sys.stdout", out):
+            code = sync_skills.main(["--source", self.source, "--root", self.repo, "--json"])
+        self.assertEqual(code, 0)
+        data = json.loads(out.getvalue())
+        self.assertEqual(data["missing"], 1)
+        self.assertEqual(data["copied_count"], 1)
+        self.assertEqual(data["remaining"], 0)
+        self.assertFalse(data["dry_run"])
+        write_skill(self.source, "beta", skill_text("beta"))
+        out = io.StringIO()
+        with mock.patch("sys.stdout", out):
+            code = sync_skills.main(["--source", self.source, "--root", self.repo, "--dry-run"])
+        self.assertEqual(code, 0)
+        self.assertIn("Missing: 1", out.getvalue())
+        self.assertIn("would copy: 1", out.getvalue())
+        self.assertIn("left: 0", out.getvalue())
+
+    def test_missing_source_folder(self):
+        err = io.StringIO()
+        with mock.patch("sys.stderr", err):
+            code = sync_skills.main(
+                ["--source", os.path.join(self.root, "nope"), "--root", self.repo]
+            )
+        self.assertEqual(code, 2)
+        self.assertIn("Not a folder", err.getvalue())
+
+    def test_error_when_copy_fails(self):
+        write_skill(self.source, "alpha", skill_text("alpha"))
+        with mock.patch("shutil.copyfile", side_effect=OSError("disk full")):
+            result = sync_skills.sync_skills(self.source, self.repo)
+        self.assertEqual(result["copied_count"], 0)
+        self.assertEqual(result["errors"][0]["name"], "alpha")
+        self.assertEqual(result["remaining"], 1)
 
 
 if __name__ == "__main__":

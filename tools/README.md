@@ -11,6 +11,7 @@ the front matter.
 | `find_skill.py` | Search skills with filters and missing fields, and count skills by risk and tag. |
 | `list_by_tag.py` | List tags with counts, or list skills with a tag, with filters, missing field and sort. |
 | `check_skills.py` | Check every `SKILL.md`, fix safe issues and print a report. |
+| `sync_skills.py` | Copy skills missing in the library from another skills folder. |
 | `skill_meta.py` | Read front matter. Used by the other tools. |
 | `test_tools.py` | Tests for all tools. |
 
@@ -332,6 +333,34 @@ python tools/check_skills.py --csv report.csv
 With no file name, the CSV goes to stdout and nothing else is printed. With a
 file name, the normal summary prints too and the CSV goes to that file. In
 fix mode the CSV also has `fix` rows.
+
+## Sync missing skills
+
+`sync_skills.py` copies skills from a source folder, for example a local
+skills folder, into the library. A skill is missing when its folder is not
+in the library. It copies only the `SKILL.md` file, never copies other
+files and never overwrites a skill that is already in the library. Names
+are compared without case.
+
+```bash
+python tools/sync_skills.py --source path/to/skills
+python tools/sync_skills.py --source path/to/skills --dry-run
+python tools/sync_skills.py --source path/to/skills --limit 20000
+python tools/sync_skills.py --source path/to/skills --json
+```
+
+| Flag | What it does |
+| --- | --- |
+| `--source DIR` | Skills folder to copy missing skills from. Required. |
+| `--root DIR` | Library folder. Default is the repo root. |
+| `--limit N` | Copy at most N missing skills. Default is 0, all of them. |
+| `--dry-run` | Show what would be copied and write nothing. |
+| `--json` | Print JSON instead of text. |
+
+Text output shows the missing count, the copied count and how many are
+left. JSON output has `missing`, `copied_count`, `remaining`, `errors`
+and `dry_run`. It exits with code 1 when a copy fails and 2 when a folder
+is missing.
 
 ## Repo agent
 

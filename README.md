@@ -1,6 +1,6 @@
 # Skills
 
-Agent skills collected by the Capy crew. One folder per skill, with a
+Agent skills collected by ezurinho. One folder per skill, with a
 `SKILL.md` inside. 16,220 skills in total.
 
 Current version: 1.54.0
@@ -224,6 +224,25 @@ To run the tests:
 ```bash
 python tools/test_tools.py
 ```
+
+## Add missing skills
+
+Use `tools/sync_skills.py` to copy skills from another folder, for example
+your local skills folder, into this library. It copies only the `SKILL.md`
+file and never overwrites a skill that is already here:
+
+```bash
+python tools/sync_skills.py --source path/to/skills
+python tools/sync_skills.py --source path/to/skills --dry-run
+python tools/sync_skills.py --source path/to/skills --limit 20000
+python tools/sync_skills.py --source path/to/skills --json
+```
+
+A skill is missing when its folder is not in the library. Names are
+compared without case. Text output shows the missing count, the copied
+count and how many are left. JSON output has `missing`, `copied_count`,
+`remaining`, `errors` and `dry_run`. It exits with code 1 when a copy
+fails and 2 when a folder is missing. See `tools/README.md` for all flags.
 
 ## Repo agent
 
