@@ -1,8 +1,6 @@
 ---
 name: ai-entity-extractor
-description: |
-  Build entity extraction systems for structured data from text.
-  TRIGGERS - Use when user needs help with ai-entity-extractor related tasks.
+description: Build entity extraction systems for structured data from text. TRIGGERS - Use when user needs help with ai-entity-extractor related tasks.
 category: AI & Automation
 version: 1.0
 ---

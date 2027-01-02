@@ -1,8 +1,6 @@
 ---
 name: ai-bias-auditor
-description: |
-  Audit AI systems for bias with testing frameworks and mitigation strategies.
-  TRIGGERS - Use when user needs help with ai-bias-auditor related tasks.
+description: Audit AI systems for bias with testing frameworks and mitigation strategies. TRIGGERS - Use when user needs help with ai-bias-auditor related tasks.
 category: AI & Automation
 version: 1.0
 ---

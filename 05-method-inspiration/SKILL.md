@@ -1,5 +1,5 @@
 ---
-name: paper-reading-method-inspiration
+name: 05-method-inspiration
 description: Use when the user has a rough problem and reads papers to collect transferable modeling ideas, architectures, training flows, optimization objectives, agent pipelines, or data construction methods.
 ---
 

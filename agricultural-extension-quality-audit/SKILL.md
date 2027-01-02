@@ -1,8 +1,6 @@
 ---
 name: agricultural-extension-quality-audit
-description: |
-  Audit the quality of agricultural extension officer work in farms and community venues and drive measurable improvement.
-  TRIGGERS - Use when a agricultural extension officer needs a quality audit for farmers and rural communities in farms and community venues.
+description: Audit the quality of agricultural extension officer work in farms and community venues and drive measurable improvement. TRIGGERS - Use when a agricultural extension officer needs a quality audit for farmers and rural communities in farms and community venues.
 category: Agricultural Extension
 license: MIT
 version: 1.0

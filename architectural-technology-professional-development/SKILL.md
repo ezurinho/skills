@@ -1,8 +1,6 @@
 ---
 name: architectural-technology-professional-development
-description: |
-  Plan and evidence continuing professional development for a practising architectural technologist.
-  TRIGGERS - Use when a architectural technologist needs a continuing professional development plan for architects, developers and homeowners in design studios and construction sites.
+description: Plan and evidence continuing professional development for a practising architectural technologist. TRIGGERS - Use when a architectural technologist needs a continuing professional development plan for architects, developers and homeowners in design studios and construction sites.
 category: Architectural Technology
 license: MIT
 version: 1.0

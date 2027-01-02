@@ -1,8 +1,6 @@
 ---
 name: ai-patent-analyzer
-description: |
-  Build AI patent analysis systems.
-  TRIGGERS - Use when user needs help with ai-patent-analyzer related tasks.
+description: Build AI patent analysis systems. TRIGGERS - Use when user needs help with ai-patent-analyzer related tasks.
 category: AI & Automation
 version: 1.0
 ---

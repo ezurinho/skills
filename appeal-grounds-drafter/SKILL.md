@@ -1,10 +1,7 @@
 ---
 disable-model-invocation: true
 name: appeal-grounds-drafter
-description: >-
-  Draft and review grounds of appeal tied to challenged findings, preserved
-  errors, the applicable standard of review, the record, prejudice, and relief.
-  Use for civil, commercial, administrative, tribunal, or other appellate matters.
+description: Draft and review grounds of appeal tied to challenged findings, preserved errors, the applicable standard of review, the record, prejudice, and relief. Use for civil, commercial, administrative, tribunal, or other appellate matters.
 ---
 
 # Appeal Grounds Drafter

@@ -1,8 +1,6 @@
 ---
 name: adventure-tourism-strategy
-description: |
-  Design adventure tourism.
-  TRIGGERS - Use when user needs help with adventure-tourism-strategy related tasks.
+description: Design adventure tourism. TRIGGERS - Use when user needs help with adventure-tourism-strategy related tasks.
 category: Travel & Tourism
 version: 1.0
 ---

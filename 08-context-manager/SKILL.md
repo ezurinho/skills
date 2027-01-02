@@ -1,8 +1,6 @@
 ---
-name: context-manager
-description: |
-  Organiza contexto, tarefas e handoff entre sessoes.
-  Trigger em: "criar tarefa", "lista de tarefas", "status", "progresso", "trocar foco", "resetar contexto", "o que falta", "proxima tarefa", "historico", "pipeline de tarefas".
+name: 08-context-manager
+description: "Organiza contexto, tarefas e handoff entre sessoes. Trigger em: \"criar tarefa\", \"lista de tarefas\", \"status\", \"progresso\", \"trocar foco\", \"resetar contexto\", \"o que falta\", \"proxima tarefa\", \"historico\", \"pipeline de tarefas\"."
 ---
 
 # Context Manager - Gerenciamento de Contexto e Tarefas

@@ -1,8 +1,6 @@
 ---
 name: abandoned-cart-series
-description: |
-  Write abandoned cart email series.
-  TRIGGERS - Use when user needs help with abandoned-cart-series related tasks.
+description: Write abandoned cart email series. TRIGGERS - Use when user needs help with abandoned-cart-series related tasks.
 category: Content Creation
 version: 1.0
 ---

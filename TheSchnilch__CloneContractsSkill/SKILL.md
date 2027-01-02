@@ -1,5 +1,5 @@
 ---
-name: clone-contracts
+name: TheSchnilch__CloneContractsSkill
 description: Clone verified source code for external contracts this project integrates with. Use when auditing an external integration, tracing a cross-contract call, or when you need the source of a contract that is not in the main codebase.
 ---
 

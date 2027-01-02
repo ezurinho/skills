@@ -1,10 +1,18 @@
 ---
-name: Cloud Security & Container Hardening
+name: 10-cloud-security
 description: AWS/Azure/GCP security auditing, container hardening, IaC scanning, and Kubernetes security
 version: 1.0.0
 author: Masriyan
 tags:
-  [cybersecurity, cloud, aws, azure, gcp, kubernetes, docker, container, iac]
+- "[cybersecurity"
+- cloud
+- aws
+- azure
+- gcp
+- kubernetes
+- docker
+- container
+- iac]
 ---
 
 # ☁️ Cloud Security & Container Hardening

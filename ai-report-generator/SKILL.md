@@ -1,8 +1,6 @@
 ---
 name: ai-report-generator
-description: |
-  Build AI report generation systems.
-  TRIGGERS - Use when user needs help with ai-report-generator related tasks.
+description: Build AI report generation systems. TRIGGERS - Use when user needs help with ai-report-generator related tasks.
 category: AI & Automation
 version: 1.0
 ---

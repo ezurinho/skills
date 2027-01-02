@@ -1,8 +1,6 @@
 ---
 name: ai-webhook-system
-description: |
-  Build webhook systems for AI event notifications.
-  TRIGGERS - Use when user needs help with ai-webhook-system related tasks.
+description: Build webhook systems for AI event notifications. TRIGGERS - Use when user needs help with ai-webhook-system related tasks.
 category: AI & Automation
 version: 1.0
 ---

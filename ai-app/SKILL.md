@@ -1,9 +1,6 @@
 ---
 name: ai-app
-description: >-
-  Builds full-stack Next.js AI applications with the AI SDK and the shadcn/ui
-  AI Elements patterns.
-  Use when creating a chatbot, agent dashboard or custom AI application.
+description: Builds full-stack Next.js AI applications with the AI SDK and the shadcn/ui AI Elements patterns. Use when creating a chatbot, agent dashboard or custom AI application.
 ---
 
 # AI application setup

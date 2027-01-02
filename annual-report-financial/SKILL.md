@@ -1,8 +1,6 @@
 ---
 name: annual-report-financial
-description: |
-  Write financial annual reports.
-  TRIGGERS - Use when user needs help with annual-report-financial related tasks.
+description: Write financial annual reports. TRIGGERS - Use when user needs help with annual-report-financial related tasks.
 category: Finance
 version: 1.0
 ---

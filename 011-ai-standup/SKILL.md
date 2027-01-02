@@ -1,7 +1,6 @@
 ---
-name: ai-standup
-description: >
-  Facilitates a structured daily standup with a solopreneur or founder, conducting a voice-first step-by-step conversation to align goals, identify blockers, and maximize daily productivity. Use this skill whenever the user mentions "standup", "daily standup", "today's standup", "let's start the standup", "let's do the standup", or uploads a Trello screenshot, a task list, or any document representing the day's activities. Also trigger this skill if the user simply says "let's start" or "I'm ready" after uploading an image with tasks.
+name: 011-ai-standup
+description: Facilitates a structured daily standup with a solopreneur or founder, conducting a voice-first step-by-step conversation to align goals, identify blockers, and maximize daily productivity. Use this skill whenever the user mentions "standup", "daily standup", "today's standup", "let's start the standup", "let's do the standup", or uploads a Trello screenshot, a task list, or any document representing the day's activities. Also trigger this skill if the user simply says "let's start" or "I'm ready" after uploading an image with tasks.
 ---
 
 # AI Standup Cofounder

@@ -1,5 +1,5 @@
 ---
-name: Journal Style Adapter
+name: S22-journal-style-adapter
 description: 按目标期刊语言与版式风格润色整稿。 Use when: 目标期刊已锁定. Do not use when: manuscript_journalized.md 已存在.
 version: 2.0.0
 ---

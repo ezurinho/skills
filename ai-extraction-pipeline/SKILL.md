@@ -1,8 +1,6 @@
 ---
 name: ai-extraction-pipeline
-description: |
-  Build AI data extraction pipelines.
-  TRIGGERS - Use when user needs help with ai-extraction-pipeline related tasks.
+description: Build AI data extraction pipelines. TRIGGERS - Use when user needs help with ai-extraction-pipeline related tasks.
 category: AI & Automation
 version: 1.0
 ---

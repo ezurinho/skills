@@ -1,8 +1,6 @@
 ---
 name: appliance-repair-troubleshooting-guide
-description: |
-  Diagnose and resolve common problems a appliance repair technician meets in customers' homes and workshops.
-  TRIGGERS - Use when a appliance repair technician needs a troubleshooting & problem solving for homeowners, landlords and retailers in customers' homes and workshops.
+description: Diagnose and resolve common problems a appliance repair technician meets in customers' homes and workshops. TRIGGERS - Use when a appliance repair technician needs a troubleshooting & problem solving for homeowners, landlords and retailers in customers' homes and workshops.
 category: Appliance Repair
 license: MIT
 version: 1.0

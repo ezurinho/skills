@@ -1,8 +1,6 @@
 ---
 name: aircraft-maintenance-feedback-complaints
-description: |
-  Collect feedback from airlines, operators and passengers (indirectly) and handle complaints fairly and visibly.
-  TRIGGERS - Use when a aircraft maintenance engineer needs a feedback & complaints handling for airlines, operators and passengers (indirectly) in hangars and line stations.
+description: Collect feedback from airlines, operators and passengers (indirectly) and handle complaints fairly and visibly. TRIGGERS - Use when a aircraft maintenance engineer needs a feedback & complaints handling for airlines, operators and passengers (indirectly) in hangars and line stations.
 category: Aircraft Maintenance
 license: MIT
 version: 1.0

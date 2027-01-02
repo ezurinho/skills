@@ -1,8 +1,6 @@
 ---
 name: art-curriculum-kids
-description: |
-  Design art curricula for young children.
-  TRIGGERS - Use when user needs help with art-curriculum-kids related tasks.
+description: Design art curricula for young children. TRIGGERS - Use when user needs help with art-curriculum-kids related tasks.
 category: Childcare
 version: 1.0
 ---

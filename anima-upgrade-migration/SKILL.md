@@ -1,14 +1,10 @@
 ---
 name: anima-upgrade-migration
-description: 'Analyze and execute @animaapp/anima-sdk upgrades with rollback evidence.
+description: "'Analyze and execute @animaapp/anima-sdk upgrades with rollback evidence. Use when upgrading SDK versions, migrating from the Figma plugin workflow to SDK-based automation, or adapting to new Anima API features. Trigger with: \"anima upgrade\", \"anima migration\", \"anima SDK update\". '"
 
-  Use when upgrading SDK versions, migrating from the Figma plugin workflow
 
-  to SDK-based automation, or adapting to new Anima API features.
 
-  Trigger with: "anima upgrade", "anima migration", "anima SDK update".
 
-  '
 allowed-tools: Read, Write, Edit, Bash(npm:*), Grep
 version: 2.0.0
 argument-hint: "[target-sdk-version]"

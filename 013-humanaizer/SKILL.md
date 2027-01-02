@@ -1,5 +1,5 @@
 ---
-name: humanAIzer
+name: 013-humanaizer
 description: Rewrites AI-generated text to sound like it was written by a real human being. Use this skill every time the user provides a text and asks to humanize it, remove AI tells, make it sound more natural, less robotic, or more authentic. Trigger on phrases like "humanize this", "make this sound human", "remove AI writing patterns", "this sounds too AI", "rewrite this in my voice", "de-AI this", "make this less robotic", or whenever the user pastes text and asks for it to sound more like a real person wrote it. If the user also provides a sample of their own writing, use it for voice calibration before rewriting.
 ---
 

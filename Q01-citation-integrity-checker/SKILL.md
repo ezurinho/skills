@@ -1,5 +1,5 @@
 ---
-name: Citation Integrity Checker
+name: Q01-citation-integrity-checker
 description: 检查文中引文锚点、文后条目、citation_map 一致性。 Use when: 涉及引用合并或投稿包生成. Do not use when: 本轮无新增引用.
 version: 2.0.0
 ---

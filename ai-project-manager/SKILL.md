@@ -1,8 +1,6 @@
 ---
 name: ai-project-manager
-description: |
-  Design AI project management assistants.
-  TRIGGERS - Use when user needs help with ai-project-manager related tasks.
+description: Design AI project management assistants. TRIGGERS - Use when user needs help with ai-project-manager related tasks.
 category: AI & Automation
 version: 1.0
 ---

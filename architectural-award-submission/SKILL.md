@@ -1,8 +1,6 @@
 ---
 name: architectural-award-submission
-description: |
-  Write architecture award submissions.
-  TRIGGERS - Use when user needs help with architectural-award-submission related tasks.
+description: Write architecture award submissions. TRIGGERS - Use when user needs help with architectural-award-submission related tasks.
 category: Architecture
 version: 1.0
 ---

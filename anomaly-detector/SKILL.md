@@ -1,8 +1,6 @@
 ---
 name: anomaly-detector
-description: |
-  Design anomaly detection systems for metrics, transactions, and behavior.
-  TRIGGERS - Use when user needs help with anomaly-detector related tasks.
+description: Design anomaly detection systems for metrics, transactions, and behavior. TRIGGERS - Use when user needs help with anomaly-detector related tasks.
 category: Data & Analytics
 version: 1.0
 ---

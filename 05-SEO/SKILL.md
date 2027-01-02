@@ -1,5 +1,5 @@
 ---
-name: master-05-seo
+name: 05-SEO
 description: 05-SEO domain of the master skills library (all SEO, GEO and AEO work). Use when the task needs any search-visibility work (always via seo-master) and no more specific installed skill matches. Not when the work is paid advertising or non-search marketing.
 ---
 

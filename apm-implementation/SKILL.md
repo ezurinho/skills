@@ -1,8 +1,6 @@
 ---
 name: apm-implementation
-description: |
-  Implement APM solutions.
-  TRIGGERS - Use when user needs help with apm-implementation related tasks.
+description: Implement APM solutions. TRIGGERS - Use when user needs help with apm-implementation related tasks.
 category: DevOps
 version: 1.0
 ---

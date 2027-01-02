@@ -1,22 +1,6 @@
 ---
-name: talking-head-video
-description: >-
-  Turn a raw 口播 / talking-head selfie video plus its script into a finished
-  explainer, vertical 9:16 or landscape 横屏 16:9 — synced burned-in subtitles,
-  animated knowledge graphics in three selectable styles (darkcard 深色科技卡
-  default, watercolor 纸上水彩, inkline 白纸简笔; both style and orientation are
-  confirmed with the user first), and a circular picture-in-picture avatar that
-  shrinks the speaker to the top-left while a graphic or B-roll fills the screen
-  during explanations. THE pipeline whenever someone has a clip of a person
-  talking to camera and wants it "剪成成片", subtitles auto-added from a
-  逐字稿/脚本, the 画面 to "切成图/弹图表/做大数字特效" on key points while the
-  "人脸/人头缩小、放到角落、变成圆形头像/画中画/小圈圈", or Remotion/ffmpeg
-  动态讲解图 cut into a 口播/讲解/知识科普短视频 for 视频号/抖音/B站/Shorts. Also
-  covers standalone 知识卡/概念卡/章节卡 in any of the three styles (水彩/简笔画/
-  深色卡) without a source video. Partial asks count: "帮我剪口播",
-  "自动加字幕配动态图", "源视频和脚本都有帮我合成成片". NOT for: writing a 口播脚本,
-  数字人/AI 主播 reading a script, multi-cam cutting, PPT→video, video
-  compression, audio→text transcription, or subtitling an unrelated movie clip.
+name: Vibetool__talking-head-video
+description: "Turn a raw 口播 / talking-head selfie video plus its script into a finished explainer, vertical 9:16 or landscape 横屏 16:9 — synced burned-in subtitles, animated knowledge graphics in three selectable styles (darkcard 深色科技卡 default, watercolor 纸上水彩, inkline 白纸简笔; both style and orientation are confirmed with the user first), and a circular picture-in-picture avatar that shrinks the speaker to the top-left while a graphic or B-roll fills the screen during explanations. THE pipeline whenever someone has a clip of a person talking to camera and wants it \"剪成成片\", subtitles auto-added from a 逐字稿/脚本, the 画面 to \"切成图/弹图表/做大数字特效\" on key points while the \"人脸/人头缩小、放到角落、变成圆形头像/画中画/小圈圈\", or Remotion/ffmpeg 动态讲解图 cut into a 口播/讲解/知识科普短视频 for 视频号/抖音/B站/Shorts. Also covers standalone 知识卡/概念卡/章节卡 in any of the three styles (水彩/简笔画/ 深色卡) without a source video. Partial asks count: \"帮我剪口播\", \"自动加字幕配动态图\", \"源视频和脚本都有帮我合成成片\". NOT for: writing a 口播脚本, 数字人/AI 主播 reading a script, multi-cam cutting, PPT→video, video compression, audio→text transcription, or subtitling an unrelated movie clip."
 ---
 
 # Talking-Head Explainer Video

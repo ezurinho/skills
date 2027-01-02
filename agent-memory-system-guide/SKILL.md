@@ -1,5 +1,5 @@
 ---
-name: Agent Memory System Guide
+name: agent-memory-system-guide
 description: An agent memory workflow guide for OpenClaw and Codex with MEMORY.md, daily notes, SESSION-STATE, working-buffer, Obsidian archiving, and optional OpenViking support.
 ---
 

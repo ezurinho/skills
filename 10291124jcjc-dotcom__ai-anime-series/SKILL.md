@@ -1,5 +1,5 @@
 ---
-name: ai-anime-series
+name: 10291124jcjc-dotcom__ai-anime-series
 description: 创作可连载的原创动画短剧。适用于一句话扩写剧本、换角色或改故事、角色三视图和表情、空景道具、宫格故事板、逐镜引用与对白、分段生成和原声拼接。支持 ImageGen 出图、即梦画布、Renoise MCP、Seedance、MiniMax 海螺、MAGI-2、OpenRouter 视频与独立配音。Use for recurring animated stories, storyboards, multi-shot prompts, silent comedies and timed dubbing.
 ---
 

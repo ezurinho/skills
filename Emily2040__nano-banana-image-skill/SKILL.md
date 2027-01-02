@@ -1,5 +1,5 @@
 ---
-name: nano-banana-image-skill
+name: Emily2040__nano-banana-image-skill
 description: "Model-aware image prompting for Nano Banana Pro and Nano Banana 2. Covers generation, editing, continuity, text-in-image, style routing, and structured JSON output."
 license: Apache-2.0
 metadata:

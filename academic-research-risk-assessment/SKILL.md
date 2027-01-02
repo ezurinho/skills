@@ -1,8 +1,6 @@
 ---
 name: academic-research-risk-assessment
-description: |
-  Identify, score and control the risks in work for funders, collaborators and the wider research community in a university or research institute.
-  TRIGGERS - Use when a academic researcher needs a risk assessment for funders, collaborators and the wider research community in a university or research institute.
+description: Identify, score and control the risks in work for funders, collaborators and the wider research community in a university or research institute. TRIGGERS - Use when a academic researcher needs a risk assessment for funders, collaborators and the wider research community in a university or research institute.
 category: Academic Research
 license: MIT
 version: 1.0

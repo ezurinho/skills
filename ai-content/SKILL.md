@@ -1,5 +1,5 @@
 ---
-name: seo-19-ai-content
+name: ai-content
 description: AI-ready content (SEO). Use when the request involves: ai readable content, machine readable. Not for topics owned by sibling SEO skills or other categories; routed by seo-master.
 ---
 

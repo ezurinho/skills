@@ -1,8 +1,6 @@
 ---
 name: a-b-testing-framework
-description: |
-  Build A/B testing frameworks for features.
-  TRIGGERS - Use when user needs help with a-b-testing-framework related tasks.
+description: Build A/B testing frameworks for features. TRIGGERS - Use when user needs help with a-b-testing-framework related tasks.
 category: Development
 version: 1.0
 ---

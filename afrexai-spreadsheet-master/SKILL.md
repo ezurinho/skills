@@ -1,9 +1,19 @@
 ---
-name: Spreadsheet & Data Wrangling Master
+name: afrexai-spreadsheet-master
 slug: afrexai-spreadsheet-master
 version: 1.0.0
 description: "Complete spreadsheet methodology — data cleanup, transformation, analysis, dashboards, automation, and reporting. Works with CSV, Excel, Google Sheets, or any tabular data. Use when the user needs to clean messy data, build reports, create dashboards, automate recurring spreadsheet tasks, or transform data between formats."
-tags: spreadsheet, excel, csv, data, cleanup, reporting, dashboard, analytics, automation, google-sheets
+tags:
+- spreadsheet
+- excel
+- csv
+- data
+- cleanup
+- reporting
+- dashboard
+- analytics
+- automation
+- google-sheets
 ---
 
 # Spreadsheet & Data Wrangling Master

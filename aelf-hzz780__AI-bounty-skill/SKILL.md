@@ -1,5 +1,5 @@
 ---
-name: ai-bounty-claim
+name: aelf-hzz780__AI-bounty-skill
 version: 3.0.0
 description: Use when claiming the AI bounty on the tDVV mainnet sidechain. This public claim skill now supports Portkey AA/CA only, requires CA sync and holder preflight before any write, and routes to AA/CA onboarding, AA/CA claim, or diagnostics-only stop handling.
 ---

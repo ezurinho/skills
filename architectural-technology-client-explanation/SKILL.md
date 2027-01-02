@@ -1,8 +1,6 @@
 ---
 name: architectural-technology-client-explanation
-description: |
-  Explain complex architectural technologist matters to architects, developers and homeowners in plain, honest language.
-  TRIGGERS - Use when a architectural technologist needs a client explanation & communication guide for architects, developers and homeowners in design studios and construction sites.
+description: Explain complex architectural technologist matters to architects, developers and homeowners in plain, honest language. TRIGGERS - Use when a architectural technologist needs a client explanation & communication guide for architects, developers and homeowners in design studios and construction sites.
 category: Architectural Technology
 license: MIT
 version: 1.0

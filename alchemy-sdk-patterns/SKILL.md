@@ -1,7 +1,6 @@
 ---
 name: alchemy-sdk-patterns
-description: >-
-  Route Alchemy work to viem, direct Data APIs, Wallet APIs v5, or Solana Web3.js without reviving the archived SDK. Use when designing shared clients and adapters. Trigger with "Alchemy SDK pattern", "replace alchemy-sdk", or "choose an Alchemy client".
+description: Route Alchemy work to viem, direct Data APIs, Wallet APIs v5, or Solana Web3.js without reviving the archived SDK. Use when designing shared clients and adapters. Trigger with "Alchemy SDK pattern", "replace alchemy-sdk", or "choose an Alchemy client".
 allowed-tools: Read,Glob,Grep,Write,Edit
 argument-hint: "<capability> <runtime> <chain-set>"
 version: 2.0.0

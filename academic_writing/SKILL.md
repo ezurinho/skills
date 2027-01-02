@@ -1,5 +1,5 @@
 ---
-name: academic-writing
+name: academic_writing
 description: Activate when the user is drafting any academic economics content from scratch (e.g., outlines, abstracts, introductions, data/methods/identification sections, results narratives, conclusions, referee responses, table/figure captions) and needs economics-specific structure, phrasing options, and quality checks to produce publication-ready prose.
 ---
 

@@ -1,8 +1,6 @@
 ---
 name: ai-reranking-system
-description: |
-  Build reranking systems for search results.
-  TRIGGERS - Use when user needs help with ai-reranking-system related tasks.
+description: Build reranking systems for search results. TRIGGERS - Use when user needs help with ai-reranking-system related tasks.
 category: AI & Automation
 version: 1.0
 ---

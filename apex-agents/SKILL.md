@@ -1,18 +1,7 @@
 ---
 name: "apex-agents"
-description: |
-  Design and execute long-horizon, cross-application agent workflows for professional knowledge work
-  (finance, consulting, legal). Applies the APEX-Agents benchmark methodology to structure multi-step
-  tasks that span files, spreadsheets, documents, email, calendars, and code execution within realistic
-  work environments.
+description: "Design and execute long-horizon, cross-application agent workflows for professional knowledge work (finance, consulting, legal). Applies the APEX-Agents benchmark methodology to structure multi-step tasks that span files, spreadsheets, documents, email, calendars, and code execution within realistic work environments. Trigger phrases: - \"Build an agent workflow for this banking/consulting/legal task\" - \"Create a cross-application task pipeline\" - \"Design a multi-step professional workflow with rubric evaluation\" - \"Set up an Archipelago-style sandboxed agent environment\" - \"Evaluate agent performance on a long-horizon task\" - \"Break this professional task into rubric-graded criteria\""
 
-  Trigger phrases:
-  - "Build an agent workflow for this banking/consulting/legal task"
-  - "Create a cross-application task pipeline"
-  - "Design a multi-step professional workflow with rubric evaluation"
-  - "Set up an Archipelago-style sandboxed agent environment"
-  - "Evaluate agent performance on a long-horizon task"
-  - "Break this professional task into rubric-graded criteria"
 ---
 
 # APEX-Agents: Long-Horizon Cross-Application Agent Workflows

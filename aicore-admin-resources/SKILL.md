@@ -1,11 +1,6 @@
 ---
 name: aicore-admin-resources
-description: >
-  Verify and configure SAP AI Core credentials, retrieve auth tokens, and manage resource groups.
-  WHEN: user wants to check if AI Core is set up, configure credentials, get a Bearer token,
-  fix authentication errors, run a setup health check, or list, create, update, or delete
-  resource groups.
-  DO NOT USE FOR: managing deployments — use `aicore-lifecycle-management`; listing foundation models — use `genai-hub-foundation-models`.
+description: "Verify and configure SAP AI Core credentials, retrieve auth tokens, and manage resource groups. WHEN: user wants to check if AI Core is set up, configure credentials, get a Bearer token, fix authentication errors, run a setup health check, or list, create, update, or delete resource groups. DO NOT USE FOR: managing deployments — use `aicore-lifecycle-management`; listing foundation models — use `genai-hub-foundation-models`."
 compatibility: Requires Python 3.11+, uv, and sap-ai-sdk-core.
 allowed-tools: Bash, Read
 ---

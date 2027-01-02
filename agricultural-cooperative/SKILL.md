@@ -1,8 +1,6 @@
 ---
 name: agricultural-cooperative
-description: |
-  Design agricultural cooperatives.
-  TRIGGERS - Use when user needs help with agricultural-cooperative related tasks.
+description: Design agricultural cooperatives. TRIGGERS - Use when user needs help with agricultural-cooperative related tasks.
 category: Agriculture
 version: 1.0
 ---

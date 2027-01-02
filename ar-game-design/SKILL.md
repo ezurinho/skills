@@ -1,8 +1,6 @@
 ---
 name: ar-game-design
-description: |
-  Design AR game experiences.
-  TRIGGERS - Use when user needs help with ar-game-design related tasks.
+description: Design AR game experiences. TRIGGERS - Use when user needs help with ar-game-design related tasks.
 category: Gaming
 version: 1.0
 ---

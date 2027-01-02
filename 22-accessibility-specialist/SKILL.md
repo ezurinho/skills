@@ -1,9 +1,6 @@
 ---
-name: accessibility-specialist
-description: |
-  Skill dedicada a acessibilidade digital. Trigger em: "acessibilidade", "accessibility", "a11y",
-  "WCAG", "screen reader", "navegacao por teclado", "contraste de cor", "ARIA", "semantica HTML",
-  "motion reduction", "leitor de tela", "audit de acessibilidade".
+name: 22-accessibility-specialist
+description: "Skill dedicada a acessibilidade digital. Trigger em: \"acessibilidade\", \"accessibility\", \"a11y\", \"WCAG\", \"screen reader\", \"navegacao por teclado\", \"contraste de cor\", \"ARIA\", \"semantica HTML\", \"motion reduction\", \"leitor de tela\", \"audit de acessibilidade\"."
 ---
 
 # Accessibility Specialist

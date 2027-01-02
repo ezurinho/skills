@@ -1,5 +1,5 @@
 ---
-name: poggioai-msc-claude
+name: PoggioAI__PoggioAI_MSc-claude
 description: "pAI/MSc research pipeline: hypothesis to paper in ≤10 steers. Runs persona debate, adversarial lit review, parallel theory+experiment tracks, and editorial quality gates."
 user-invocable: true
 ---

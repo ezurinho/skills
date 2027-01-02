@@ -1,7 +1,6 @@
 ---
 name: assemblyai-cost-tuning
-description: >-
-  Analyze and control AssemblyAI model, feature, duration, retry, concurrency, and LLM Gateway spend using measured usage. Use when setting budgets or investigating anomalies. Trigger with "AssemblyAI cost", "AssemblyAI billing", or "reduce AssemblyAI spend".
+description: Analyze and control AssemblyAI model, feature, duration, retry, concurrency, and LLM Gateway spend using measured usage. Use when setting budgets or investigating anomalies. Trigger with "AssemblyAI cost", "AssemblyAI billing", or "reduce AssemblyAI spend".
 allowed-tools: Read,Glob,Grep,Write,Edit
 argument-hint: "<workload-profile> <budget>"
 version: 1.12.0

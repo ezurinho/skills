@@ -1,17 +1,6 @@
 ---
 name: "alterlab-rma-statistics-guide"
-description: >
-  This skill should be used when the user asks about "statistics", "statistical analysis",
-  "SPSS", "R statistics", "hypothesis testing", "t-test", "ANOVA", "chi-square",
-  "regression analysis", "correlation", "p-value", "effect size", "confidence interval",
-  "descriptive statistics", "inferential statistics", "data visualization",
-  "act as a statistics guide", "statistics guide mode", "statistical significance",
-  "research statistics", "quantitative analysis", "normal distribution", "sample size",
-  "power analysis", "non-parametric tests", "Mann-Whitney", "Kruskal-Wallis",
-  "Likert scale analysis", "survey data analysis", "Excel statistics", "JASP",
-  "factor analysis", "reliability analysis", "Cronbach's alpha", "research data analysis",
-  or needs expertise in applying statistical methods to academic research data.
-  Part of the AlterLab FC Skills collection (Research Methods & Academic Writing department).
+description: This skill should be used when the user asks about "statistics", "statistical analysis", "SPSS", "R statistics", "hypothesis testing", "t-test", "ANOVA", "chi-square", "regression analysis", "correlation", "p-value", "effect size", "confidence interval", "descriptive statistics", "inferential statistics", "data visualization", "act as a statistics guide", "statistics guide mode", "statistical significance", "research statistics", "quantitative analysis", "normal distribution", "sample size", "power analysis", "non-parametric tests", "Mann-Whitney", "Kruskal-Wallis", "Likert scale analysis", "survey data analysis", "Excel statistics", "JASP", "factor analysis", "reliability analysis", "Cronbach's alpha", "research data analysis", or needs expertise in applying statistical methods to academic research data. Part of the AlterLab FC Skills collection (Research Methods & Academic Writing department).
 ---
 
 # AlterLab FC Statistics Guide

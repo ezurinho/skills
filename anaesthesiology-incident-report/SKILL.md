@@ -1,8 +1,6 @@
 ---
 name: anaesthesiology-incident-report
-description: |
-  Respond to, record and learn from incidents involving patients undergoing surgery or painful procedures in operating theatres and recovery units.
-  TRIGGERS - Use when a anaesthetist needs a incident reporting & response for patients undergoing surgery or painful procedures in operating theatres and recovery units.
+description: Respond to, record and learn from incidents involving patients undergoing surgery or painful procedures in operating theatres and recovery units. TRIGGERS - Use when a anaesthetist needs a incident reporting & response for patients undergoing surgery or painful procedures in operating theatres and recovery units.
 category: Anaesthesiology
 license: MIT
 version: 1.0

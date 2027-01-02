@@ -1,5 +1,5 @@
 ---
-name: ssti
+name: 16-ssti
 description: Hunt Server-Side Template Injection (SSTI) in Jinja2, Twig, Freemarker, Velocity, Smarty, ERB, Handlebars, Mustache, and Spring (SpEL). Use when input is reflected in a way that suggests template rendering — error pages, email templates, PDF generators, dynamic content systems.
 metadata:
   type: skill

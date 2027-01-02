@@ -2,10 +2,7 @@
 name: apply-stack-conventions
 type: atomic
 license: MIT
-description: >
-  Use when writing new Rails code for the PostgreSQL + Hotwire + Tailwind stack.
-  Not for general architecture review. Trigger words: stack conventions,
-  PostgreSQL, Hotwire, Tailwind, Turbo, Stimulus.
+description: "Use when writing new Rails code for the PostgreSQL + Hotwire + Tailwind stack. Not for general architecture review. Trigger words: stack conventions, PostgreSQL, Hotwire, Tailwind, Turbo, Stimulus."
 metadata:
   version: 1.0.0
   user-invocable: "true"

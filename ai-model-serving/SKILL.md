@@ -1,8 +1,6 @@
 ---
 name: ai-model-serving
-description: |
-  Design model serving infrastructure for AI.
-  TRIGGERS - Use when user needs help with ai-model-serving related tasks.
+description: Design model serving infrastructure for AI. TRIGGERS - Use when user needs help with ai-model-serving related tasks.
 category: AI & Automation
 version: 1.0
 ---

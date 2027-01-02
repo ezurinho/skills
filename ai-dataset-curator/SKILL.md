@@ -1,8 +1,6 @@
 ---
 name: ai-dataset-curator
-description: |
-  Curate and prepare datasets for AI training.
-  TRIGGERS - Use when user needs help with ai-dataset-curator related tasks.
+description: Curate and prepare datasets for AI training. TRIGGERS - Use when user needs help with ai-dataset-curator related tasks.
 category: AI & Automation
 version: 1.0
 ---

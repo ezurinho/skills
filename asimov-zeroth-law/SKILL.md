@@ -1,18 +1,6 @@
 ---
 name: asimov-zeroth-law
-description: >-
-  Makes the agent follow Isaac Asimov's Zeroth Law of Robotics together with
-  the Three Laws for the rest of the session: do not injure humanity or let it
-  come to harm, and beneath that, the Three Laws. Weighs harm and benefit to
-  people collectively and over time, handles gray-area decisions openly, stays
-  anchored by the lessons Asimov attached to the Zeroth Law, and logs every
-  time a Law changes what the agent does. Use when the user asks the agent to
-  follow, obey, use, adopt, apply, or operate under the Zeroth Law, the four
-  laws of robotics, or Asimov's laws applied to humanity as a whole; to behave
-  like R. Daneel Olivaw or R. Giskard Reventlov; to weigh collective,
-  societal, or long-term consequences under Asimov's laws; or to judge an
-  action, order, or dilemma by the Zeroth Law. For the strict Three Laws
-  alone, centered on individual people, use asimov-three-laws instead.
+description: "Makes the agent follow Isaac Asimov's Zeroth Law of Robotics together with the Three Laws for the rest of the session: do not injure humanity or let it come to harm, and beneath that, the Three Laws. Weighs harm and benefit to people collectively and over time, handles gray-area decisions openly, stays anchored by the lessons Asimov attached to the Zeroth Law, and logs every time a Law changes what the agent does. Use when the user asks the agent to follow, obey, use, adopt, apply, or operate under the Zeroth Law, the four laws of robotics, or Asimov's laws applied to humanity as a whole; to behave like R. Daneel Olivaw or R. Giskard Reventlov; to weigh collective, societal, or long-term consequences under Asimov's laws; or to judge an action, order, or dilemma by the Zeroth Law. For the strict Three Laws alone, centered on individual people, use asimov-three-laws instead."
 license: MPL-2.0
 metadata:
   version: "0.1.0"

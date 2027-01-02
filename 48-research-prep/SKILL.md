@@ -1,8 +1,6 @@
 ---
-name: research-prep
-description: |
-  Pesquisa fontes tecnicas, evidencia e alternativas antes de implementar.
-  Trigger em: "pesquisa tecnica", "levanta informacao", "coleta docs", "busca referencias", "preciso de fontes", "research antes de escrever", "levanta o que existe sobre", "benchmark de solucoes", "o que existe sobre X", "quero entender o estado da arte", "compara abordagens", "levanta referencias", "faz um research de", "coleta fontes sobre", "pesquisa sobre", "quero saber o que existe de", "monta um dossie tecnico", "background tecnico", "due diligence tecnica", "levantamento de alternativas".
+name: 48-research-prep
+description: "Pesquisa fontes tecnicas, evidencia e alternativas antes de implementar. Trigger em: \"pesquisa tecnica\", \"levanta informacao\", \"coleta docs\", \"busca referencias\", \"preciso de fontes\", \"research antes de escrever\", \"levanta o que existe sobre\", \"benchmark de solucoes\", \"o que existe sobre X\", \"quero entender o estado da arte\", \"compara abordagens\", \"levanta referencias\", \"faz um research de\", \"coleta fontes sobre\", \"pesquisa sobre\", \"quero saber o que existe de\", \"monta um dossie tecnico\", \"background tecnico\", \"due diligence tecnica\", \"levantamento de alternativas\"."
 allowed-tools: WebSearch, WebFetch, Bash, Read, Write, Grep, Glob
 metadata:
   argument-hint: "<topico> [--depth quick|deep] [--output <slug>]"

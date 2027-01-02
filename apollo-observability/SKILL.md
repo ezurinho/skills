@@ -1,16 +1,11 @@
 ---
 name: apollo-observability
-description: 'Set up Apollo.io monitoring and observability.
+description: "'Set up Apollo.io monitoring and observability. Use when implementing logging, metrics, tracing, and alerting for Apollo integrations. Trigger with phrases like \"apollo monitoring\", \"apollo metrics\", \"apollo observability\", \"apollo logging\", \"apollo alerts\". '"
 
-  Use when implementing logging, metrics, tracing, and alerting
 
-  for Apollo integrations.
 
-  Trigger with phrases like "apollo monitoring", "apollo metrics",
 
-  "apollo observability", "apollo logging", "apollo alerts".
 
-  '
 allowed-tools: Read, Write, Edit, Bash(kubectl:*), Bash(curl:*)
 version: 1.14.0
 license: MIT

@@ -1,15 +1,9 @@
 ---
 name: asana-task-creator
-description: 'Create asana task creator operations. Auto-activating skill for Enterprise
-  Workflows.
+description: "'Create asana task creator operations. Auto-activating skill for Enterprise Workflows. Triggers on: asana task creator, asana task creator Part of the Enterprise Workflows skill category. Use when working with asana task creator functionality. Trigger with phrases like \"asana task creator\", \"asana creator\", \"asana\". '"
 
-  Triggers on: asana task creator, asana task creator
 
-  Part of the Enterprise Workflows skill category. Use when working with asana task
-  creator functionality. Trigger with phrases like "asana task creator", "asana creator",
-  "asana".
 
-  '
 allowed-tools: Read, Write, Edit, Bash(cmd:*)
 version: 1.0.0
 license: MIT

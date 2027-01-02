@@ -1,8 +1,6 @@
 ---
 name: airport-planning
-description: |
-  Plan airport developments.
-  TRIGGERS - Use when user needs help with airport-planning related tasks.
+description: Plan airport developments. TRIGGERS - Use when user needs help with airport-planning related tasks.
 category: Aviation
 version: 1.0
 ---

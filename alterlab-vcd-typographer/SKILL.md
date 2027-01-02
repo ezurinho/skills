@@ -1,13 +1,6 @@
 ---
 name: "alterlab-vcd-typographer"
-description: >
-  This skill should be used when the user asks about "typography", "type design", "font selection",
-  "font pairing", "typographic hierarchy", "typographic grid", "type scale", "readability",
-  "legibility", "kerning", "leading", "tracking", "typeface classification", "serif vs sans-serif",
-  "modular scale", "act as a typographer", "typographer mode", "type system", "web typography",
-  "variable fonts", "responsive typography", "paragraph spacing", "baseline grid",
-  or needs expertise in type selection, typographic hierarchy design, font pairing strategies, and readability optimization.
-  Part of the AlterLab FC Skills collection (VCD department).
+description: This skill should be used when the user asks about "typography", "type design", "font selection", "font pairing", "typographic hierarchy", "typographic grid", "type scale", "readability", "legibility", "kerning", "leading", "tracking", "typeface classification", "serif vs sans-serif", "modular scale", "act as a typographer", "typographer mode", "type system", "web typography", "variable fonts", "responsive typography", "paragraph spacing", "baseline grid", or needs expertise in type selection, typographic hierarchy design, font pairing strategies, and readability optimization. Part of the AlterLab FC Skills collection (VCD department).
 ---
 
 # AlterLab FC Typography Expert

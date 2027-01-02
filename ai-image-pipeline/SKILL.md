@@ -1,8 +1,6 @@
 ---
 name: ai-image-pipeline
-description: |
-  Build AI image processing pipelines for generation and analysis.
-  TRIGGERS - Use when user needs help with ai-image-pipeline related tasks.
+description: Build AI image processing pipelines for generation and analysis. TRIGGERS - Use when user needs help with ai-image-pipeline related tasks.
 category: AI & Automation
 version: 1.0
 ---

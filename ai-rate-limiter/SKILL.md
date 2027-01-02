@@ -1,8 +1,6 @@
 ---
 name: ai-rate-limiter
-description: |
-  Build rate limiting for AI API services.
-  TRIGGERS - Use when user needs help with ai-rate-limiter related tasks.
+description: Build rate limiting for AI API services. TRIGGERS - Use when user needs help with ai-rate-limiter related tasks.
 category: AI & Automation
 version: 1.0
 ---

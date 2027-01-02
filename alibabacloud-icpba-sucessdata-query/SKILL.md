@@ -1,8 +1,6 @@
 ---
 name: alibabacloud-icpba-sucessdata-query
-description: |
-  Alibaba Cloud ICP Filing Success Data Query Skill. Use for querying ICP filing success information including entity, website, app details and risk alerts after successful filing.
-  Triggers: "ICP filing query", "beian query", "filing information", "filing risk", "query filing success", "备案查询", "备案信息", "备案风险".
+description: "Alibaba Cloud ICP Filing Success Data Query Skill. Use for querying ICP filing success information including entity, website, app details and risk alerts after successful filing. Triggers: \"ICP filing query\", \"beian query\", \"filing information\", \"filing risk\", \"query filing success\", \"备案查询\", \"备案信息\", \"备案风险\"."
 ---
 
 # Alibaba Cloud ICP Filing Success Data Query

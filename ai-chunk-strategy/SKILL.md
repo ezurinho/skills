@@ -1,8 +1,6 @@
 ---
 name: ai-chunk-strategy
-description: |
-  Design document chunking strategies for RAG.
-  TRIGGERS - Use when user needs help with ai-chunk-strategy related tasks.
+description: Design document chunking strategies for RAG. TRIGGERS - Use when user needs help with ai-chunk-strategy related tasks.
 category: AI & Automation
 version: 1.0
 ---

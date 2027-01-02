@@ -1,8 +1,6 @@
 ---
-name: program-router
-description: |
-  Seleciona a composicao minima de skills e plugins para uma tarefa.
-  Trigger em: "qual skill", "qual plugin", "qual program", "qual workflow", "roteie essa task", "auto orchestrate", "feature grande", "build app", "review PR", "discovery", "legacy", "greenfield".
+name: 39-program-router
+description: "Seleciona a composicao minima de skills e plugins para uma tarefa. Trigger em: \"qual skill\", \"qual plugin\", \"qual program\", \"qual workflow\", \"roteie essa task\", \"auto orchestrate\", \"feature grande\", \"build app\", \"review PR\", \"discovery\", \"legacy\", \"greenfield\"."
 allowed-tools: Read, Glob, AskUserQuestion, Bash(node scripts/route-task.mjs *), Bash(node scripts/run-program.mjs *)
 ---
 

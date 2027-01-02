@@ -1,7 +1,6 @@
 ---
 name: alchemy-install-auth
-description: >-
-  Select and prove the current Alchemy client, key type, network, and authentication boundary before integration work. Use when creating or repairing Alchemy connectivity. Trigger with "set up Alchemy", "configure an Alchemy API key", or "choose viem or Wallet APIs".
+description: Select and prove the current Alchemy client, key type, network, and authentication boundary before integration work. Use when creating or repairing Alchemy connectivity. Trigger with "set up Alchemy", "configure an Alchemy API key", or "choose viem or Wallet APIs".
 allowed-tools: Read,Glob,Grep,Write,Edit
 argument-hint: "<product-api> <chain> <environment>"
 version: 2.0.0

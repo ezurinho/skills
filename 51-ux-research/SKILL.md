@@ -1,8 +1,6 @@
 ---
-name: ux-research
-description: |
-  Planeja pesquisa de usuarios, jornadas e testes de usabilidade.
-  Trigger em: "pesquisa com usuário", "user research", "UX research", "discovery", "entrevista com usuário", "entrevista em profundidade", "persona", "criar persona", "mapa de jornada", "journey map", "mapa de empatia", "teste de usabilidade", "usability testing", "validar problema", "arquitetura de informação", "card sorting", "taxonomia", "proposição de valor", "produto que ninguém usa", "começar pelo usuário", "focus group".
+name: 51-ux-research
+description: "Planeja pesquisa de usuarios, jornadas e testes de usabilidade. Trigger em: \"pesquisa com usuário\", \"user research\", \"UX research\", \"discovery\", \"entrevista com usuário\", \"entrevista em profundidade\", \"persona\", \"criar persona\", \"mapa de jornada\", \"journey map\", \"mapa de empatia\", \"teste de usabilidade\", \"usability testing\", \"validar problema\", \"arquitetura de informação\", \"card sorting\", \"taxonomia\", \"proposição de valor\", \"produto que ninguém usa\", \"começar pelo usuário\", \"focus group\"."
 allowed-tools: Read, Grep, Glob, Write, Edit
 metadata:
   argument-hint: "[entregavel: entrevista|persona|jornada|teste-usabilidade|AI|validacao] [produto] [publico-alvo]"

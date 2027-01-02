@@ -1,8 +1,6 @@
 ---
 name: ai-inventory-predictor
-description: |
-  Build AI inventory prediction.
-  TRIGGERS - Use when user needs help with ai-inventory-predictor related tasks.
+description: Build AI inventory prediction. TRIGGERS - Use when user needs help with ai-inventory-predictor related tasks.
 category: AI & Automation
 version: 1.0
 ---

@@ -1,5 +1,5 @@
 ---
-name: seo-09
+name: 09-woocommerce-seo
 description: 09. WooCommerce SEO (SEO). Use when the request involves: woocommerce seo, woo product not indexed, shop page, product attributes, variable product, cart noindex. Not for topics owned by sibling SEO skills or other categories; routed by seo-master.
 ---
 

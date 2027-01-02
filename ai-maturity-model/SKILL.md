@@ -1,8 +1,6 @@
 ---
 name: ai-maturity-model
-description: |
-  Assess organizational AI maturity.
-  TRIGGERS - Use when user needs help with ai-maturity-model related tasks.
+description: Assess organizational AI maturity. TRIGGERS - Use when user needs help with ai-maturity-model related tasks.
 category: AI & Automation
 version: 1.0
 ---

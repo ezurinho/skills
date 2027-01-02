@@ -1,5 +1,5 @@
 ---
-name: seo-02
+name: 02-google-seo
 description: 02. Google SEO (SEO). Use when the request involves: google search, search console, gsc, google indexing, core update, discover, serp features, manual action. Not for topics owned by sibling SEO skills or other categories; routed by seo-master.
 ---
 

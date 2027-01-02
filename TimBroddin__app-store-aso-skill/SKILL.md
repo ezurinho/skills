@@ -1,5 +1,5 @@
 ---
-name: app-store-aso
+name: TimBroddin__app-store-aso-skill
 description: Generate optimized Apple App Store metadata recommendations with ASO best practices. Use this skill when analyzing app listings, optimizing metadata (title, subtitle, description, keywords), performing competitive analysis, or validating App Store listing requirements. Triggers on queries about App Store optimization, metadata review, or screenshot strategy.
 ---
 

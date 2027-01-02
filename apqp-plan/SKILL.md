@@ -1,8 +1,6 @@
 ---
 name: apqp-plan
-description: |
-  Design APQP plans for product quality.
-  TRIGGERS - Use when user needs help with apqp-plan related tasks.
+description: Design APQP plans for product quality. TRIGGERS - Use when user needs help with apqp-plan related tasks.
 category: Manufacturing
 version: 1.0
 ---

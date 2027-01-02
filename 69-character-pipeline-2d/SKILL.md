@@ -1,10 +1,6 @@
 ---
-name: character-pipeline-2d
-description: |
-  Skill de pipeline 2D de personagem e orquestracao geral do pipeline character-to-runtime.
-  Trigger em: "pipeline de personagem 2D", "spritesheet", "MotionPlan", "Qwen-Image-Layered",
-  "occlusion completion", "DWPose", "CanonicalPoseSequence", "Wan-Animate", "ComfyUI headless",
-  "rig 2D esqueletal", "Spine CLI", "assetctl".
+name: 69-character-pipeline-2d
+description: "Skill de pipeline 2D de personagem e orquestracao geral do pipeline character-to-runtime. Trigger em: \"pipeline de personagem 2D\", \"spritesheet\", \"MotionPlan\", \"Qwen-Image-Layered\", \"occlusion completion\", \"DWPose\", \"CanonicalPoseSequence\", \"Wan-Animate\", \"ComfyUI headless\", \"rig 2D esqueletal\", \"Spine CLI\", \"assetctl\"."
 ---
 
 # Character Pipeline 2D — Derivacao, Geracao 2D Nativa e Orquestracao

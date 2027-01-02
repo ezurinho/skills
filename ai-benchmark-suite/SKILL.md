@@ -1,8 +1,6 @@
 ---
 name: ai-benchmark-suite
-description: |
-  Create benchmark suites for AI model comparison.
-  TRIGGERS - Use when user needs help with ai-benchmark-suite related tasks.
+description: Create benchmark suites for AI model comparison. TRIGGERS - Use when user needs help with ai-benchmark-suite related tasks.
 category: AI & Automation
 version: 1.0
 ---

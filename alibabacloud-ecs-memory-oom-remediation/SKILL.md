@@ -1,12 +1,6 @@
 ---
 name: alibabacloud-ecs-memory-oom-remediation
-description: |
-  Diagnose and relieve ECS Linux memory pressure: OOM kills, hangs/freezes on a small spec (2 vCPU 2 GiB) deploying software or AI agents, swap-induced IOPS, SSH login failure, which process used memory.
-  Use when (customer wording): out of memory; the OOM killer killed my process; my instance hangs; 2C2G runs out of memory deploying Docker; disk IOPS is maxed out; I cannot SSH into my ECS instance; can I add swap to a small ECS instance.
-  Load even for plan-only requests; give the plan without executing.
-  Cloud reads are Describe-class only; Swap changes only after the customer confirms that exact change this turn, else guided. No reboot or spec change.
-  Do NOT use for: Windows or non-ECS resources, CPU saturation without memory evidence, deep heap-leak analysis.
-  Triggers: "out of memory", "the OOM killer killed my process", "disk IOPS is maxed out", "I cannot SSH into my ECS instance", "can I add swap to a small ECS instance".
+description: "Diagnose and relieve ECS Linux memory pressure: OOM kills, hangs/freezes on a small spec (2 vCPU 2 GiB) deploying software or AI agents, swap-induced IOPS, SSH login failure, which process used memory. Use when (customer wording): out of memory; the OOM killer killed my process; my instance hangs; 2C2G runs out of memory deploying Docker; disk IOPS is maxed out; I cannot SSH into my ECS instance; can I add swap to a small ECS instance. Load even for plan-only requests; give the plan without executing. Cloud reads are Describe-class only; Swap changes only after the customer confirms that exact change this turn, else guided. No reboot or spec change. Do NOT use for: Windows or non-ECS resources, CPU saturation without memory evidence, deep heap-leak analysis. Triggers: \"out of memory\", \"the OOM killer killed my process\", \"disk IOPS is maxed out\", \"I cannot SSH into my ECS instance\", \"can I add swap to a small ECS instance\"."
 ---
 
 # alibabacloud-ecs-memory-oom-remediation

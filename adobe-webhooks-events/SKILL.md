@@ -1,7 +1,6 @@
 ---
 name: adobe-webhooks-events
-description: >-
-  Implement Adobe I/O Events registration, challenge validation, authentic delivery, idempotent enqueue, replay operations, and disablement recovery. Use when the task requires adobe i/o events authentic delivery. Trigger with "Adobe webhook", "Adobe I/O Events", or "verify Adobe event".
+description: Implement Adobe I/O Events registration, challenge validation, authentic delivery, idempotent enqueue, replay operations, and disablement recovery. Use when the task requires adobe i/o events authentic delivery. Trigger with "Adobe webhook", "Adobe I/O Events", or "verify Adobe event".
 allowed-tools: Read,Glob,Grep,Write,Edit
 argument-hint: "<event-provider> <registration> <consumer>"
 version: 1.8.0

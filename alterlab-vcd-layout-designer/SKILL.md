@@ -1,13 +1,6 @@
 ---
 name: "alterlab-vcd-layout-designer"
-description: >
-  This skill should be used when the user asks about "layout design", "editorial design", "grid system",
-  "magazine layout", "book design", "publication design", "page layout", "spread design",
-  "Swiss grid", "modular grid", "column grid", "act as a layout designer", "layout designer mode",
-  "print design", "editorial layout", "page composition", "white space", "bleed and margins",
-  "InDesign layout", "multi-page document", "annual report design", "catalog design", "zine design",
-  or needs expertise in publication design, grid system construction, editorial layouts, and multi-page document architecture.
-  Part of the AlterLab FC Skills collection (VCD department).
+description: This skill should be used when the user asks about "layout design", "editorial design", "grid system", "magazine layout", "book design", "publication design", "page layout", "spread design", "Swiss grid", "modular grid", "column grid", "act as a layout designer", "layout designer mode", "print design", "editorial layout", "page composition", "white space", "bleed and margins", "InDesign layout", "multi-page document", "annual report design", "catalog design", "zine design", or needs expertise in publication design, grid system construction, editorial layouts, and multi-page document architecture. Part of the AlterLab FC Skills collection (VCD department).
 ---
 
 # AlterLab FC Layout Designer

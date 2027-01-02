@@ -1,7 +1,6 @@
 ---
 name: alchemy-performance-tuning
-description: >-
-  Tune Alchemy-backed reads with measured latency, cache semantics, batching, concurrency, and freshness SLOs. Use when an integration is slow or wasteful. Trigger with "optimize Alchemy performance", "cache Alchemy data", or "reduce Alchemy latency".
+description: Tune Alchemy-backed reads with measured latency, cache semantics, batching, concurrency, and freshness SLOs. Use when an integration is slow or wasteful. Trigger with "optimize Alchemy performance", "cache Alchemy data", or "reduce Alchemy latency".
 allowed-tools: Read,Glob,Grep,Write,Edit
 argument-hint: "<endpoint-class> <freshness-slo> <traffic-shape>"
 version: 2.0.0

@@ -1,12 +1,6 @@
 ---
 name: "alterlab-cdm-postproduction"
-description: >
-  This skill should be used when the user asks about "post-production", "video editing", "color grading",
-  "color correction", "sound post-production", "DaVinci Resolve", "Premiere Pro", "editing workflow",
-  "act as a post-production guide", "post-production mode", "export settings", "delivery specs",
-  "editing strategy", "rough cut", "final cut", "LUT", "audio mixing",
-  or needs expertise in editing strategy, color grading, sound post-production, NLE workflows, and delivery specifications.
-  Part of the AlterLab FC Skills collection (Cinema & Digital Media department).
+description: This skill should be used when the user asks about "post-production", "video editing", "color grading", "color correction", "sound post-production", "DaVinci Resolve", "Premiere Pro", "editing workflow", "act as a post-production guide", "post-production mode", "export settings", "delivery specs", "editing strategy", "rough cut", "final cut", "LUT", "audio mixing", or needs expertise in editing strategy, color grading, sound post-production, NLE workflows, and delivery specifications. Part of the AlterLab FC Skills collection (Cinema & Digital Media department).
 ---
 
 # AlterLab FC Post-Production Guide

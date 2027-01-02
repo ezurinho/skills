@@ -3,9 +3,7 @@ argument-hint: "[path] [--dry-run]"
 compatibility: macOS 15 or later only. Deletions use the system `/usr/bin/trash` command.
 disable-model-invocation: true
 name: ai-prune
-description:
-  Prune agent scratch directories on macOS. Move clearly outdated `.ai/` files into `.ai/archive/YYYY-MM-DD/` and trash
-  clearly outdated `.cache/` entries. Leave `.ai/todos` untouched.
+description: Prune agent scratch directories on macOS. Move clearly outdated `.ai/` files into `.ai/archive/YYYY-MM-DD/` and trash clearly outdated `.cache/` entries. Leave `.ai/todos` untouched.
 ---
 
 # AI Prune

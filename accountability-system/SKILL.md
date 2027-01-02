@@ -1,8 +1,6 @@
 ---
 name: accountability-system
-description: |
-  Design accountability systems.
-  TRIGGERS - Use when user needs help with accountability-system related tasks.
+description: Design accountability systems. TRIGGERS - Use when user needs help with accountability-system related tasks.
 category: Personal Development
 version: 1.0
 ---

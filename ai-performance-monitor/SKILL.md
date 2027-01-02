@@ -1,8 +1,6 @@
 ---
 name: ai-performance-monitor
-description: |
-  Build AI performance monitoring.
-  TRIGGERS - Use when user needs help with ai-performance-monitor related tasks.
+description: Build AI performance monitoring. TRIGGERS - Use when user needs help with ai-performance-monitor related tasks.
 category: AI & Automation
 version: 1.0
 ---

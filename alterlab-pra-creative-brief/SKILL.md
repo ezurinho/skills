@@ -1,12 +1,6 @@
 ---
 name: "alterlab-pra-creative-brief"
-description: >
-  This skill should be used when the user asks about "creative brief", "communication brief",
-  "single-minded proposition", "SMP", "one-page brief", "briefing the creative team",
-  "writing a brief", "agency brief", "campaign brief", "act as a brief writer",
-  "creative brief mode", "strategic brief", "key message development", "target audience brief",
-  or needs expertise in writing concise, inspiring creative briefs that direct campaign development.
-  Part of the AlterLab FC Skills collection (Public Relations & Advertising department).
+description: This skill should be used when the user asks about "creative brief", "communication brief", "single-minded proposition", "SMP", "one-page brief", "briefing the creative team", "writing a brief", "agency brief", "campaign brief", "act as a brief writer", "creative brief mode", "strategic brief", "key message development", "target audience brief", or needs expertise in writing concise, inspiring creative briefs that direct campaign development. Part of the AlterLab FC Skills collection (Public Relations & Advertising department).
 ---
 
 # AlterLab FC Creative Brief Writer

@@ -1,9 +1,6 @@
 ---
 name: anti-seo-researcher
-description: >
-  Anti-SEO deep consumer research tool. When a user wants to buy a product or make a consumer decision,
-  use this Skill. Automatically detects user language and adapts to regional platforms and search strategies.
-  Works with or without web_search — gracefully degrades to built-in Bing scraping when web_search is unavailable.
+description: Anti-SEO deep consumer research tool. When a user wants to buy a product or make a consumer decision, use this Skill. Automatically detects user language and adapts to regional platforms and search strategies. Works with or without web_search — gracefully degrades to built-in Bing scraping when web_search is unavailable.
 allowed-tools:
   - execute_command
   - read_file

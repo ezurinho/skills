@@ -1,8 +1,6 @@
 ---
 name: annual-report-nonprofit
-description: |
-  Create nonprofit annual reports with impact data.
-  TRIGGERS - Use when user needs help with annual-report-nonprofit related tasks.
+description: Create nonprofit annual reports with impact data. TRIGGERS - Use when user needs help with annual-report-nonprofit related tasks.
 category: Nonprofit
 version: 1.0
 ---

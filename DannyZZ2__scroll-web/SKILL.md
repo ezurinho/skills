@@ -1,5 +1,5 @@
 ---
-name: scroll-web
+name: DannyZZ2__scroll-web
 description: Use when turning a brand URL, approved brand kit, product story, or value chain into a scroll-controlled video webpage.
 ---
 

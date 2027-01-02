@@ -1,5 +1,5 @@
 ---
-name: persona-extractor
+name: Bella-h12__persona-extractor-skill
 description: 从真实聊天记录萃取 AI 人设卡。用户提供某个真人（朋友/家人/自己）的真实对话样本，产出结构化人设卡（人设定位/立场铁律/说话风格/真实语录库/对话示范/防穿帮规则），可直接用作 AI 产品的 system prompt 组件。触发词：人设卡、build 人设、从对话学风格、真人感、像某某一样说话、persona。验证案例：tasuanlaoji「姐妹」人设。
 ---
 

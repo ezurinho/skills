@@ -1,9 +1,6 @@
 ---
 name: add-addons-existing-app
-description: >
-  Apply integrations to existing projects with tanstack add, including
-  add-on id resolution, dependency chains, option prompts, and .cta.json
-  project metadata preconditions.
+description: Apply integrations to existing projects with tanstack add, including add-on id resolution, dependency chains, option prompts, and .cta.json project metadata preconditions.
 metadata:
   type: core
   library: tanstack-cli

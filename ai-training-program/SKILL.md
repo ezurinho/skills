@@ -1,8 +1,6 @@
 ---
 name: ai-training-program
-description: |
-  Design AI training programs for employees.
-  TRIGGERS - Use when user needs help with ai-training-program related tasks.
+description: Design AI training programs for employees. TRIGGERS - Use when user needs help with ai-training-program related tasks.
 category: AI & Automation
 version: 1.0
 ---

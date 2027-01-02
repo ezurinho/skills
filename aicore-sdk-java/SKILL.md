@@ -1,16 +1,6 @@
 ---
 name: aicore-sdk-java
-description: >
-  Generate working Java boilerplate for SAP GenAI Hub using the SAP AI SDK for Java
-  (com.sap.ai.sdk). Covers chat completion, streaming, multi-turn conversations,
-  prompt templates, content filtering, data masking, embeddings, RAG/grounding,
-  prompt registry, and Spring Boot streaming.
-  WHEN: user asks for Java or Kotlin code that calls a GenAI Hub model, wants a Java
-  starter project, asks how to use com.sap.ai.sdk in their app, or asks how to
-  integrate AI Core into a Spring Boot or plain Java application.
-  DO NOT USE FOR: JavaScript/TypeScript code — use `ai-core-sdk-js`; Python code —
-  use `ai-core-sdk-python`; managing deployments — use `aicore-lifecycle-management`;
-  credential setup — use `aicore-admin-resources`.
+description: "Generate working Java boilerplate for SAP GenAI Hub using the SAP AI SDK for Java (com.sap.ai.sdk). Covers chat completion, streaming, multi-turn conversations, prompt templates, content filtering, data masking, embeddings, RAG/grounding, prompt registry, and Spring Boot streaming. WHEN: user asks for Java or Kotlin code that calls a GenAI Hub model, wants a Java starter project, asks how to use com.sap.ai.sdk in their app, or asks how to integrate AI Core into a Spring Boot or plain Java application. DO NOT USE FOR: JavaScript/TypeScript code — use `ai-core-sdk-js`; Python code — use `ai-core-sdk-python`; managing deployments — use `aicore-lifecycle-management`; credential setup — use `aicore-admin-resources`."
 compatibility: Requires Java 17+ and Maven or Gradle. Supports SAP AI SDK for Java v1.x and v2.x (v2.0.0+). Assets are v2 code. v1 patterns are in references/SDK_JAVA.md. Migration guide at references/MIGRATION.md.
 ---
 

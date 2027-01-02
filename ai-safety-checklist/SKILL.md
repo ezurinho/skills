@@ -1,8 +1,6 @@
 ---
 name: ai-safety-checklist
-description: |
-  Create AI safety checklists for deployment readiness and risk mitigation.
-  TRIGGERS - Use when user needs help with ai-safety-checklist related tasks.
+description: Create AI safety checklists for deployment readiness and risk mitigation. TRIGGERS - Use when user needs help with ai-safety-checklist related tasks.
 category: AI & Automation
 version: 1.0
 ---

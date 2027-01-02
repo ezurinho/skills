@@ -1,13 +1,6 @@
 ---
 name: "alterlab-cdm-film-analysis"
-description: >
-  This skill should be used when the user asks about "film analysis", "movie analysis", "film essay",
-  "sequence analysis", "mise-en-scene", "film theory", "cinematography analysis", "film critique",
-  "act as a film analyst", "film analysis mode", "formal analysis", "auteur theory", "film semiotics",
-  "narrative analysis film", "film studies essay", "film review vs analysis", "close reading film",
-  "shot-by-shot analysis", "annotated film bibliography", "film criticism",
-  or needs expertise in academic film analysis, theory application, formal cinematic analysis, and film essay writing.
-  Part of the AlterLab FC Skills collection (Cinema & Digital Media department).
+description: This skill should be used when the user asks about "film analysis", "movie analysis", "film essay", "sequence analysis", "mise-en-scene", "film theory", "cinematography analysis", "film critique", "act as a film analyst", "film analysis mode", "formal analysis", "auteur theory", "film semiotics", "narrative analysis film", "film studies essay", "film review vs analysis", "close reading film", "shot-by-shot analysis", "annotated film bibliography", "film criticism", or needs expertise in academic film analysis, theory application, formal cinematic analysis, and film essay writing. Part of the AlterLab FC Skills collection (Cinema & Digital Media department).
 ---
 
 # AlterLab FC Film Analysis Companion

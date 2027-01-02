@@ -1,5 +1,5 @@
 ---
-name: talktrack-parser
+name: CharlieWinters__talktrack-parser
 description: "Use this skill whenever the user uploads a video file (.webm, .mp4, .mov) that is or appears to be a Miro Talktrack — a recording of someone narrating over a Miro board. Triggers include phrases like 'parse this talktrack', 'extract intent from this recording', 'here's the talktrack for my board', 'what does this video say I should do with this Miro board', or simply uploading a video alongside a Miro board URL. The skill uses ffmpeg to extract keyframes and audio from the recording, optionally pairs the result with the Miro board's structured content via the Miro MCP, and surfaces the user's intent. Do NOT use this skill if no video has been uploaded, or for general video processing unrelated to Miro / Talktrack."
 ---
 

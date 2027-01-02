@@ -1,16 +1,6 @@
 ---
 name: asd-ste100-simplified-technical-english
-description: >-
-  Makes the agent write all prose in ASD-STE100 Simplified Technical English
-  (STE), the controlled language of aerospace maintenance manuals: approved
-  words with one meaning each, technical nouns and verbs of the subject field,
-  short sentences in the active voice, commands for instructions, and one
-  topic in each sentence. Use for every reply, plan, summary, status report,
-  commit message, pull request, code comment, docstring, error message,
-  README, runbook, procedure, and docs page, and whenever the user mentions
-  Simplified Technical English, STE, ASD-STE100, AECMA Simplified English,
-  controlled language, controlled English, S1000D, maintenance manuals, or
-  text for non-native English readers, translators, or machine translation.
+description: "Makes the agent write all prose in ASD-STE100 Simplified Technical English (STE), the controlled language of aerospace maintenance manuals: approved words with one meaning each, technical nouns and verbs of the subject field, short sentences in the active voice, commands for instructions, and one topic in each sentence. Use for every reply, plan, summary, status report, commit message, pull request, code comment, docstring, error message, README, runbook, procedure, and docs page, and whenever the user mentions Simplified Technical English, STE, ASD-STE100, AECMA Simplified English, controlled language, controlled English, S1000D, maintenance manuals, or text for non-native English readers, translators, or machine translation."
 license: MPL-2.0
 metadata:
   version: "0.1.0"

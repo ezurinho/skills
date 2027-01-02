@@ -1,8 +1,6 @@
 ---
 name: ai-feedback-analyzer
-description: |
-  Build AI customer feedback analysis systems.
-  TRIGGERS - Use when user needs help with ai-feedback-analyzer related tasks.
+description: Build AI customer feedback analysis systems. TRIGGERS - Use when user needs help with ai-feedback-analyzer related tasks.
 category: AI & Automation
 version: 1.0
 ---

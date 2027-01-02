@@ -1,8 +1,6 @@
 ---
 name: alibabacloud-tablestore-ops
-description: |
-  Alibaba Cloud Tablestore (OTS) Read-Only Operations Skill. Use for querying Tablestore instances and data tables via Aliyun CLI.
-  Triggers: "tablestore", "ots", "表格存储", "list instance", "describe instance", "list table", "describe table", "aliyun otsutil"
+description: "Alibaba Cloud Tablestore (OTS) Read-Only Operations Skill. Use for querying Tablestore instances and data tables via Aliyun CLI. Triggers: \"tablestore\", \"ots\", \"表格存储\", \"list instance\", \"describe instance\", \"list table\", \"describe table\", \"aliyun otsutil\""
 ---
 
 # Tablestore Read-Only Operations

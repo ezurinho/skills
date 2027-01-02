@@ -1,17 +1,6 @@
 ---
 name: "alterlab-rma-research-designer"
-description: >
-  This skill should be used when the user asks about "research design", "methodology selection",
-  "qualitative research", "quantitative research", "mixed methods", "research question",
-  "hypothesis formulation", "variable operationalization", "sampling strategy",
-  "act as a research designer", "research designer mode", "research methodology",
-  "validity", "reliability", "internal validity", "external validity",
-  "experimental design", "quasi-experimental", "case study design", "grounded theory",
-  "phenomenology", "ethnography", "survey research design", "correlational study",
-  "dependent variable", "independent variable", "confounding variable", "control group",
-  "random sampling", "stratified sampling", "purposive sampling", "sample size calculation",
-  or needs expertise in designing rigorous research studies and selecting appropriate methodologies.
-  Part of the AlterLab FC Skills collection (Research Methods & Academic Writing department).
+description: This skill should be used when the user asks about "research design", "methodology selection", "qualitative research", "quantitative research", "mixed methods", "research question", "hypothesis formulation", "variable operationalization", "sampling strategy", "act as a research designer", "research designer mode", "research methodology", "validity", "reliability", "internal validity", "external validity", "experimental design", "quasi-experimental", "case study design", "grounded theory", "phenomenology", "ethnography", "survey research design", "correlational study", "dependent variable", "independent variable", "confounding variable", "control group", "random sampling", "stratified sampling", "purposive sampling", "sample size calculation", or needs expertise in designing rigorous research studies and selecting appropriate methodologies. Part of the AlterLab FC Skills collection (Research Methods & Academic Writing department).
 ---
 
 # AlterLab FC Research Designer

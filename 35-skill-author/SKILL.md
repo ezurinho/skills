@@ -1,10 +1,6 @@
 ---
-name: skill-author
-description: |
-  Meta-skill para criar, editar, avaliar e otimizar skills do kit. Use quando adicionar nova skill,
-  refatorar skill existente, ou medir qualidade de descoberta de skill (description triggering).
-  Trigger em: "criar nova skill", "nova capacidade", "skill author", "skill creator", "editar skill",
-  "avaliar skill", "skill eval", "otimizar description", "meta-skill", "kit governance".
+name: 35-skill-author
+description: "Meta-skill para criar, editar, avaliar e otimizar skills do kit. Use quando adicionar nova skill, refatorar skill existente, ou medir qualidade de descoberta de skill (description triggering). Trigger em: \"criar nova skill\", \"nova capacidade\", \"skill author\", \"skill creator\", \"editar skill\", \"avaliar skill\", \"skill eval\", \"otimizar description\", \"meta-skill\", \"kit governance\"."
 allowed-tools: Read, Grep, Glob, Bash, Edit, Write
 metadata:
   argument-hint: "[--action=create|edit|eval|optimize] [--skill=name] [--target=skills/NN-name/]"

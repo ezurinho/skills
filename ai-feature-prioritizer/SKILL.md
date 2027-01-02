@@ -1,16 +1,6 @@
 ---
 name: ai-feature-prioritizer
-description: >
-  Ranks a backlog of AI feature ideas using a scoring model built for AI's
-  realities — value and reach like classic RICE, but with AI-specific axes:
-  technical feasibility with current models, data availability, error
-  tolerance of the use case, and eval-ability — separating what to build now,
-  what to prototype, and what's a demo-well-ship-never trap. Trigger when the
-  user asks to "prioritize AI features/ideas/backlog," "which AI feature
-  should we build first," "rank these AI use cases," "roadmap for our AI
-  features," or presents multiple candidate AI features and needs an order.
-  Do NOT trigger for prioritizing non-AI backlogs (plain RICE serves those)
-  or for deciding how to build a single already-chosen feature.
+description: "Ranks a backlog of AI feature ideas using a scoring model built for AI's realities — value and reach like classic RICE, but with AI-specific axes: technical feasibility with current models, data availability, error tolerance of the use case, and eval-ability — separating what to build now, what to prototype, and what's a demo-well-ship-never trap. Trigger when the user asks to \"prioritize AI features/ideas/backlog,\" \"which AI feature should we build first,\" \"rank these AI use cases,\" \"roadmap for our AI features,\" or presents multiple candidate AI features and needs an order. Do NOT trigger for prioritizing non-AI backlogs (plain RICE serves those) or for deciding how to build a single already-chosen feature."
 ---
 
 # AI Feature Prioritizer

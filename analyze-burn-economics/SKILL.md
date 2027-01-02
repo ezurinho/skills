@@ -1,11 +1,6 @@
 ---
 name: analyze-burn-economics
-description: >-
-  Comprehensive analysis of Uniswap Firepit burn economics: historical burn P&L,
-  accumulation trends, fee source breakdown, competitive dynamics, and
-  profitability projections. Governance-grade research report. Use when user asks
-  "What's the burn economics?", "History of protocol fee burns", or "Average
-  profit per burn."
+description: "Comprehensive analysis of Uniswap Firepit burn economics: historical burn P&L, accumulation trends, fee source breakdown, competitive dynamics, and profitability projections. Governance-grade research report. Use when user asks \"What's the burn economics?\", \"History of protocol fee burns\", or \"Average profit per burn.\""
 model: opus
 allowed-tools:
   - Task(subagent_type:protocol-fee-seeker)

@@ -1,9 +1,6 @@
 ---
-name: hud-local-pov-04-run-traffic
-description: >-
-  Step 4 (phase X4) of the hud-local-pov skill: run the plan's one timed phase, about two
-  minutes of the PR's mapped requests, with the bundled driver. Run it from
-  hud-local-pov's SKILL.md, not on its own.
+name: 04-run-traffic
+description: "Step 4 (phase X4) of the hud-local-pov skill: run the plan's one timed phase, about two minutes of the PR's mapped requests, with the bundled driver. Run it from hud-local-pov's SKILL.md, not on its own."
 ---
 
 # Step 4 (X4) — Run it

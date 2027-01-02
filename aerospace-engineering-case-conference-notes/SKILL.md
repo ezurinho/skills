@@ -1,8 +1,6 @@
 ---
 name: aerospace-engineering-case-conference-notes
-description: |
-  Prepare for, contribute to and record case conferences and multi-professional meetings.
-  TRIGGERS - Use when a aerospace engineer needs a case conference & meeting notes for aircraft manufacturers, airlines and space agencies in design offices, test facilities and hangars.
+description: Prepare for, contribute to and record case conferences and multi-professional meetings. TRIGGERS - Use when a aerospace engineer needs a case conference & meeting notes for aircraft manufacturers, airlines and space agencies in design offices, test facilities and hangars.
 category: Aerospace Engineering
 license: MIT
 version: 1.0

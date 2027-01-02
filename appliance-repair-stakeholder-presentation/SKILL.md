@@ -1,8 +1,6 @@
 ---
 name: appliance-repair-stakeholder-presentation
-description: |
-  Present appliance repair technician findings and proposals to decision-makers and stakeholders.
-  TRIGGERS - Use when a appliance repair technician needs a stakeholder presentation for homeowners, landlords and retailers in customers' homes and workshops.
+description: Present appliance repair technician findings and proposals to decision-makers and stakeholders. TRIGGERS - Use when a appliance repair technician needs a stakeholder presentation for homeowners, landlords and retailers in customers' homes and workshops.
 category: Appliance Repair
 license: MIT
 version: 1.0

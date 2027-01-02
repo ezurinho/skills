@@ -1,5 +1,5 @@
 ---
-name: seo-03
+name: 03-technical-seo
 description: 03. Technical SEO (SEO). Use when the request involves: technical seo, crawl, index, robots, canonical, sitemap, redirect, javascript seo, core web vitals, lcp, inp, cls, page speed, https, mobile, site architecture, seo technical audit. Not for topics owned by sibling SEO skills or other categories; routed by seo-master.
 ---
 

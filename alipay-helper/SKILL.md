@@ -1,6 +1,6 @@
 ---
 version: "2.0.0"
-name: Payment Integration
+name: alipay-helper
 description: "Integrate WeChat Pay and Alipay with refund handling and callbacks. Use when adding payment flows, debugging webhooks, or testing sandbox."
 author: BytesAgain
 homepage: https://bytesagain.com

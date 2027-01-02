@@ -1,17 +1,6 @@
 ---
 name: alibabacloud-bailian-managed-agent
-description: Alibaba Cloud Bailian Managed Agent (CMA / ManagedAgents) guide for product questions, offline examples and live operations.
-  Look up API fields, errors, versioned User-Agent, sandbox persistence/cost, token accounting,
-  model/tool settings, approvals and CLI cleanup.
-  Covers Bailian Managed Agent product selection, sales pitches, customer solutions, hands-on PoCs,
-  scheduled report agents, managed environments, knowledge retrieval, built-in/Bailian memory,
-  Python/Java backend integration, workspace/Agent/Session usage summaries and trends,
-  and sessionId-based event diagnosis and optimization.
-  To diagnose, clarify quality/latency/cost/reliability goals, deliver concise findings,
-  validate isolated candidates in fresh sessions and apply verified changes within scope.
-  CLI for quick trials and resource provisioning. HTTP API or verified SDKs for customer system integration.
-  API fallback when CLI capability remains unavailable after an update attempt.
-  Excludes generic agents and other sandboxes. v20261115.
+description: Alibaba Cloud Bailian Managed Agent (CMA / ManagedAgents) guide for product questions, offline examples and live operations. Look up API fields, errors, versioned User-Agent, sandbox persistence/cost, token accounting, model/tool settings, approvals and CLI cleanup. Covers Bailian Managed Agent product selection, sales pitches, customer solutions, hands-on PoCs, scheduled report agents, managed environments, knowledge retrieval, built-in/Bailian memory, Python/Java backend integration, workspace/Agent/Session usage summaries and trends, and sessionId-based event diagnosis and optimization. To diagnose, clarify quality/latency/cost/reliability goals, deliver concise findings, validate isolated candidates in fresh sessions and apply verified changes within scope. CLI for quick trials and resource provisioning. HTTP API or verified SDKs for customer system integration. API fallback when CLI capability remains unavailable after an update attempt. Excludes generic agents and other sandboxes. v20261115.
 ---
 
 # Bailian Managed Agent Assistant (know the product / recommend / hands-on / deliver / integrate / optimize)

@@ -1,8 +1,6 @@
 ---
 name: agency-business-plan
-description: |
-  Plan agency businesses.
-  TRIGGERS - Use when user needs help with agency-business-plan related tasks.
+description: Plan agency businesses. TRIGGERS - Use when user needs help with agency-business-plan related tasks.
 category: Agency
 version: 1.0
 ---

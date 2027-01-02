@@ -1,5 +1,5 @@
 ---
-name: Agent Memory Architecture
+name: afrexai-agent-memory
 description: Complete zero-dependency memory system for AI agents — file-based architecture, daily notes, long-term curation, context management, heartbeat integration, and memory hygiene. No APIs, no databases, no external tools. Works with any agent framework.
 metadata:
   category: agent

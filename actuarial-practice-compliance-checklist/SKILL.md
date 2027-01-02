@@ -1,8 +1,6 @@
 ---
 name: actuarial-practice-compliance-checklist
-description: |
-  Check work in insurance and pensions offices against the laws, standards and codes that govern a actuary.
-  TRIGGERS - Use when a actuary needs a compliance & standards checklist for insurers, pension schemes and regulators in insurance and pensions offices.
+description: Check work in insurance and pensions offices against the laws, standards and codes that govern a actuary. TRIGGERS - Use when a actuary needs a compliance & standards checklist for insurers, pension schemes and regulators in insurance and pensions offices.
 category: Actuarial Practice
 license: MIT
 version: 1.0

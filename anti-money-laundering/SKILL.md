@@ -1,8 +1,6 @@
 ---
 name: anti-money-laundering
-description: |
-  Design AML compliance programs with monitoring.
-  TRIGGERS - Use when user needs help with anti-money-laundering related tasks.
+description: Design AML compliance programs with monitoring. TRIGGERS - Use when user needs help with anti-money-laundering related tasks.
 category: Banking
 version: 1.0
 ---

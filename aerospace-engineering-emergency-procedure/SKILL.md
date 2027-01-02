@@ -1,8 +1,6 @@
 ---
 name: aerospace-engineering-emergency-procedure
-description: |
-  Respond to emergencies in design offices, test facilities and hangars calmly, in role and in the right order.
-  TRIGGERS - Use when a aerospace engineer needs a emergency response procedure for aircraft manufacturers, airlines and space agencies in design offices, test facilities and hangars.
+description: Respond to emergencies in design offices, test facilities and hangars calmly, in role and in the right order. TRIGGERS - Use when a aerospace engineer needs a emergency response procedure for aircraft manufacturers, airlines and space agencies in design offices, test facilities and hangars.
 category: Aerospace Engineering
 license: MIT
 version: 1.0

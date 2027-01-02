@@ -1,9 +1,6 @@
 ---
 name: antithesis-review-inputs
-description: >
-  Review a workload's input generation for state space exploration: how well
-  it uses randomness to drive the system under test into diverse regions of
-  behavior.
+description: "Review a workload's input generation for state space exploration: how well it uses randomness to drive the system under test into diverse regions of behavior."
 metadata:
   version: "2026-11-12 6ba10e2"
 ---

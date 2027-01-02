@@ -1,8 +1,6 @@
 ---
 name: alibabacloud-video-translation
-description: |
-  Alibaba Cloud IMS (Intelligent Media Services) based video translation Skill. Supports subtitle extraction (ASR/OCR), translation, and speech synthesis translation modes.
-  Trigger words: "视频翻译", "translate video", "翻译视频", "字幕翻译", "video translation"
+description: "Alibaba Cloud IMS (Intelligent Media Services) based video translation Skill. Supports subtitle extraction (ASR/OCR), translation, and speech synthesis translation modes. Trigger words: \"视频翻译\", \"translate video\", \"翻译视频\", \"字幕翻译\", \"video translation\""
 ---
 
 # Video Translation Skill

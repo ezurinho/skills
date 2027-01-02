@@ -1,8 +1,6 @@
 ---
 name: academic-research-tools-equipment-checklist
-description: |
-  Select, check and maintain the tools and equipment a academic researcher relies on.
-  TRIGGERS - Use when a academic researcher needs a tools & equipment checklist for funders, collaborators and the wider research community in a university or research institute.
+description: Select, check and maintain the tools and equipment a academic researcher relies on. TRIGGERS - Use when a academic researcher needs a tools & equipment checklist for funders, collaborators and the wider research community in a university or research institute.
 category: Academic Research
 license: MIT
 version: 1.0

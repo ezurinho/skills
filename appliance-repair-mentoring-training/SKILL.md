@@ -1,8 +1,6 @@
 ---
 name: appliance-repair-mentoring-training
-description: |
-  Train and mentor junior colleagues toward competent, safe appliance repair technician practice.
-  TRIGGERS - Use when a appliance repair technician needs a mentoring & training junior staff for homeowners, landlords and retailers in customers' homes and workshops.
+description: Train and mentor junior colleagues toward competent, safe appliance repair technician practice. TRIGGERS - Use when a appliance repair technician needs a mentoring & training junior staff for homeowners, landlords and retailers in customers' homes and workshops.
 category: Appliance Repair
 license: MIT
 version: 1.0

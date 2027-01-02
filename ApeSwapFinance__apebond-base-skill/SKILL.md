@@ -1,9 +1,6 @@
 ---
-name: apebond-base
-description: >-
-  Buy, claim, and manage ApeBond vesting bonds on Base (8453) via Base MCP
-  send_calls. Use when the user mentions ApeBond, bonds on Base, or buying a
-  bond with Base Account.
+name: ApeSwapFinance__apebond-base-skill
+description: Buy, claim, and manage ApeBond vesting bonds on Base (8453) via Base MCP send_calls. Use when the user mentions ApeBond, bonds on Base, or buying a bond with Base Account.
 ---
 
 # ApeBond Base Skill

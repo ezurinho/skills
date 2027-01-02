@@ -1,18 +1,6 @@
 ---
 name: artifact-migration
-description: >-
-  Migrate Claude Artifacts (claude.ai HTML/React pages — dashboards, trackers,
-  calculators, prototypes) into Hex by delegating the build to Hex's in-product
-  notebook agent. Use when someone wants to convert, port, productionize, rebuild
-  or migrate a Claude artifact into Hex — "turn this artifact into a real
-  dashboard", "productionize my Claude prototype", "Claude artifact → Hex". This
-  coding agent reads the artifact's source (HTML/JS, published files, asset store
-  and artifact-database rows) as the source of truth, runs a **data-grounding
-  gate** that maps every number onto a real warehouse column — mock data never
-  ships — and writes a migration brief. Then Hex's notebook agent (which can see
-  the live warehouse schema + workspace context) builds a generative app on top
-  of gated SQL cells, and this agent verifies with a SQL-fidelity gate + a
-  visual-QA loop.
+description: Migrate Claude Artifacts (claude.ai HTML/React pages — dashboards, trackers, calculators, prototypes) into Hex by delegating the build to Hex's in-product notebook agent. Use when someone wants to convert, port, productionize, rebuild or migrate a Claude artifact into Hex — "turn this artifact into a real dashboard", "productionize my Claude prototype", "Claude artifact → Hex". This coding agent reads the artifact's source (HTML/JS, published files, asset store and artifact-database rows) as the source of truth, runs a **data-grounding gate** that maps every number onto a real warehouse column — mock data never ships — and writes a migration brief. Then Hex's notebook agent (which can see the live warehouse schema + workspace context) builds a generative app on top of gated SQL cells, and this agent verifies with a SQL-fidelity gate + a visual-QA loop.
 ---
 
 # Claude Artifact → Hex Migration (generative-app build)

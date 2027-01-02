@@ -1,8 +1,6 @@
 ---
 name: album-liner-notes
-description: |
-  Write album liner notes with credits and stories.
-  TRIGGERS - Use when user needs help with album-liner-notes related tasks.
+description: Write album liner notes with credits and stories. TRIGGERS - Use when user needs help with album-liner-notes related tasks.
 category: Media
 version: 1.0
 ---

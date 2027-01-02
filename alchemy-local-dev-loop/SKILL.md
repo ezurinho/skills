@@ -1,7 +1,6 @@
 ---
 name: alchemy-local-dev-loop
-description: >-
-  Establish a deterministic local EVM development loop with pinned forks, synthetic fixtures, and bounded Alchemy usage. Use when adding local chain tests or repairing flaky fork-based development. Trigger with "Alchemy local dev", "Hardhat fork with Alchemy", or "pin a mainnet fork".
+description: Establish a deterministic local EVM development loop with pinned forks, synthetic fixtures, and bounded Alchemy usage. Use when adding local chain tests or repairing flaky fork-based development. Trigger with "Alchemy local dev", "Hardhat fork with Alchemy", or "pin a mainnet fork".
 allowed-tools: Read,Glob,Grep,Write,Edit
 argument-hint: "<framework> <chain> <fork-block>"
 version: 2.0.0

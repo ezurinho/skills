@@ -1,5 +1,5 @@
 ---
-name: 1688 Sourcing Agent
+name: 1688-sourcing-agent
 description: Your intelligent companion for mastering 1688.com procurement. This skill empowers international buyers with step-by-step guidance on supplier verification, product selection, price negotiation, and logistics planning—teaching you to source confidently from China's largest wholesale marketplace while knowing exactly when to call in expert help.
 ---
 

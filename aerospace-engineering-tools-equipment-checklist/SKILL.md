@@ -1,8 +1,6 @@
 ---
 name: aerospace-engineering-tools-equipment-checklist
-description: |
-  Select, check and maintain the tools and equipment a aerospace engineer relies on.
-  TRIGGERS - Use when a aerospace engineer needs a tools & equipment checklist for aircraft manufacturers, airlines and space agencies in design offices, test facilities and hangars.
+description: Select, check and maintain the tools and equipment a aerospace engineer relies on. TRIGGERS - Use when a aerospace engineer needs a tools & equipment checklist for aircraft manufacturers, airlines and space agencies in design offices, test facilities and hangars.
 category: Aerospace Engineering
 license: MIT
 version: 1.0

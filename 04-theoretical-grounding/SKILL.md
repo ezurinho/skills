@@ -1,5 +1,5 @@
 ---
-name: paper-reading-theoretical-grounding
+name: 04-theoretical-grounding
 description: Use when the user has a research problem but needs theoretical foundations, conceptual lineage, or research traditions that support the problem framing.
 ---
 

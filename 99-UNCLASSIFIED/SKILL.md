@@ -1,5 +1,5 @@
 ---
-name: master-99-unclassified
+name: 99-UNCLASSIFIED
 description: 99-UNCLASSIFIED domain of the master skills library (skills without a clear domain yet). Use when the task needs no other domain fits and the registry search found nothing better and no more specific installed skill matches. Not when a classified domain skill matches.
 ---
 

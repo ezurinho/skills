@@ -1,10 +1,6 @@
 ---
 name: api-performance-test-planner
-description: >-
-  Create a review-ready API performance plan and optional k6 or JMeter draft. Use
-  when asked to plan load, stress, spike, soak, throughput, concurrency, or latency
-  testing for APIs. Produce an evidence-based workload, thresholds, monitoring needs,
-  and abort conditions without inventing an SLA or starting load automatically.
+description: Create a review-ready API performance plan and optional k6 or JMeter draft. Use when asked to plan load, stress, spike, soak, throughput, concurrency, or latency testing for APIs. Produce an evidence-based workload, thresholds, monitoring needs, and abort conditions without inventing an SLA or starting load automatically.
 license: MIT
 metadata:
   author: TheTestingAcademy

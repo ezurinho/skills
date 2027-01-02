@@ -1,5 +1,5 @@
 ---
-name: Animation Principles - Absolute Beginner
+name: absolute-beginner
 description: Use when someone has never heard of animation principles, needs the simplest explanation possible, or is a complete newcomer to animation
 ---
 

@@ -1,8 +1,6 @@
 ---
-name: mobile-ux-foundations
-description: |
-  Aplica fundamentos de UX mobile, navegacao e estados.
-  Trigger em: "thumb zone", "zona do polegar", "navegacao inferior", "bottom nav", "dark mode", "modo escuro", "tema escuro", "OLED", "skeleton", "spinner", "loading", "tempo de carregamento", "app parece lento", "passkey", "passwordless", "login sem senha", "webauthn", "biometria", "onboarding", "tutorial inicial", "pedir permissao", "permission priming", "haptic", "feedback tatil", "dynamic type", "escala de fonte", "texto ampliado", "momento aha", "ativacao do usuario", "product tour", "checklist de onboarding", "tela de boas-vindas".
+name: 57-mobile-ux-foundations
+description: "Aplica fundamentos de UX mobile, navegacao e estados. Trigger em: \"thumb zone\", \"zona do polegar\", \"navegacao inferior\", \"bottom nav\", \"dark mode\", \"modo escuro\", \"tema escuro\", \"OLED\", \"skeleton\", \"spinner\", \"loading\", \"tempo de carregamento\", \"app parece lento\", \"passkey\", \"passwordless\", \"login sem senha\", \"webauthn\", \"biometria\", \"onboarding\", \"tutorial inicial\", \"pedir permissao\", \"permission priming\", \"haptic\", \"feedback tatil\", \"dynamic type\", \"escala de fonte\", \"texto ampliado\", \"momento aha\", \"ativacao do usuario\", \"product tour\", \"checklist de onboarding\", \"tela de boas-vindas\"."
 allowed-tools: Read, Grep, Glob, Bash, Edit, Write
 metadata:
   argument-hint: "[--focus=ergonomics|dark-mode|perceived-perf|auth|onboarding]"

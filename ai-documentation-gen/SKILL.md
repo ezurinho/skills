@@ -1,8 +1,6 @@
 ---
 name: ai-documentation-gen
-description: |
-  Build AI documentation generation systems.
-  TRIGGERS - Use when user needs help with ai-documentation-gen related tasks.
+description: Build AI documentation generation systems. TRIGGERS - Use when user needs help with ai-documentation-gen related tasks.
 category: AI & Automation
 version: 1.0
 ---

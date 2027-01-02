@@ -1,16 +1,11 @@
 ---
 name: anima-reference-architecture
-description: 'Implement reference architecture for Anima design-to-code automation.
+description: "'Implement reference architecture for Anima design-to-code automation. Use when designing a design system automation pipeline, structuring a Figma-to-React project, or planning team-scale design handoff. Trigger with: \"anima architecture\", \"design-to-code architecture\", \"anima project structure\", \"figma automation architecture\". '"
 
-  Use when designing a design system automation pipeline, structuring
 
-  a Figma-to-React project, or planning team-scale design handoff.
 
-  Trigger with: "anima architecture", "design-to-code architecture",
 
-  "anima project structure", "figma automation architecture".
 
-  '
 allowed-tools: Read, Write, Edit
 version: 2.0.0
 argument-hint: "[repository-or-service]"

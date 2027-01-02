@@ -1,8 +1,6 @@
 ---
-name: web-asset-generator
-description: |
-  Cria e adapta assets para interfaces web.
-  Trigger em: "favicon", "favicons", "PWA icon", "manifest", "Open Graph image", "OG image", "social meta", "twitter card", "apple-touch-icon", "imagem de compartilhamento", "share image".
+name: 36-web-asset-generator
+description: "Cria e adapta assets para interfaces web. Trigger em: \"favicon\", \"favicons\", \"PWA icon\", \"manifest\", \"Open Graph image\", \"OG image\", \"social meta\", \"twitter card\", \"apple-touch-icon\", \"imagem de compartilhamento\", \"share image\"."
 allowed-tools: Read, Write, Bash(npx *), Bash(magick *), Bash(convert *), Bash(node *)
 metadata:
   argument-hint: "[--input=path/to/logo.png] [--brand-name=X] [--brand-color=#hex] [--output-dir=public/]"

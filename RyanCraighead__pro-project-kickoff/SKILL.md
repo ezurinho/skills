@@ -1,5 +1,5 @@
 ---
-name: pro-project-kickoff
+name: RyanCraighead__pro-project-kickoff
 description: "Use when Codex should ask ChatGPT Pro or Extended Pro in Chrome for project-start or project-continuation guidance, especially at the beginning of a coding project, before a major implementation pass, or when the user requests saved Pro-model planning/reference text files. The skill gathers two responses: best way to start/continue the exact user task, then fastest compliant way to do it without reducing scope."
 ---
 

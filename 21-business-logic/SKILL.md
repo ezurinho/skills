@@ -1,5 +1,5 @@
 ---
-name: business-logic
+name: 21-business-logic
 description: Hunt business logic flaws — race conditions, workflow state bypass, parameter pollution affecting logic, coupon/discount abuse, refund logic, multi-step process bypass, integer overflow, negative quantities, double-spend. Use when looking for non-CVE bugs that require understanding the app's intended workflow.
 metadata:
   type: skill

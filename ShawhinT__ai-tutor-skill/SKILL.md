@@ -1,5 +1,5 @@
 ---
-name: ai-tutor
+name: ShawhinT__ai-tutor-skill
 description: Use when user asks to explain, break down, or help understand technical concepts (AI, ML, or other technical topics). Makes complex ideas accessible through plain English and narrative structure.
 ---
 

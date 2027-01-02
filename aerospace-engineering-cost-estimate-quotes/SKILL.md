@@ -1,8 +1,6 @@
 ---
 name: aerospace-engineering-cost-estimate-quotes
-description: |
-  Build transparent, defensible cost estimates and quotes as a aerospace engineer.
-  TRIGGERS - Use when a aerospace engineer needs a cost estimates & quotes for aircraft manufacturers, airlines and space agencies in design offices, test facilities and hangars.
+description: Build transparent, defensible cost estimates and quotes as a aerospace engineer. TRIGGERS - Use when a aerospace engineer needs a cost estimates & quotes for aircraft manufacturers, airlines and space agencies in design offices, test facilities and hangars.
 category: Aerospace Engineering
 license: MIT
 version: 1.0

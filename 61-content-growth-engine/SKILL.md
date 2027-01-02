@@ -1,8 +1,6 @@
 ---
-name: content-growth-engine
-description: |
-  Planeja estrategia, producao e distribuicao de conteudo para crescimento.
-  Trigger em: "plano de conteudo", "estrategia de conteudo", "content marketing", "growth de conteudo", "pauta", "calendario editorial", "organizar o blog em clusters", "cluster de conteudo", "topic cluster", "intencao de busca", "intencao comercial", "fundo de funil", "pagina de servico", "pagina de precos", "comparativo X vs Y", "estudo de caso", "link interno", "linkagem interna", "atualizar conteudo antigo", "content refresh", "share of voice", "citacao em IA", "o chatgpt cita os concorrentes", "como medir se a marca aparece nas respostas de IA", "chatgpt recomenda", "lead magnet", "trafego nao converte", "objecoes de venda", "crescimento organico", "growth sem ads", "crescer sem anuncio", "agente recomendar o app", "pagina for-ai", "swarm de paginas", "qr code de divulgacao", "build in public", "apostas de distribuicao".
+name: 61-content-growth-engine
+description: "Planeja estrategia, producao e distribuicao de conteudo para crescimento. Trigger em: \"plano de conteudo\", \"estrategia de conteudo\", \"content marketing\", \"growth de conteudo\", \"pauta\", \"calendario editorial\", \"organizar o blog em clusters\", \"cluster de conteudo\", \"topic cluster\", \"intencao de busca\", \"intencao comercial\", \"fundo de funil\", \"pagina de servico\", \"pagina de precos\", \"comparativo X vs Y\", \"estudo de caso\", \"link interno\", \"linkagem interna\", \"atualizar conteudo antigo\", \"content refresh\", \"share of voice\", \"citacao em IA\", \"o chatgpt cita os concorrentes\", \"como medir se a marca aparece nas respostas de IA\", \"chatgpt recomenda\", \"lead magnet\", \"trafego nao converte\", \"objecoes de venda\", \"crescimento organico\", \"growth sem ads\", \"crescer sem anuncio\", \"agente recomendar o app\", \"pagina for-ai\", \"swarm de paginas\", \"qr code de divulgacao\", \"build in public\", \"apostas de distribuicao\"."
 allowed-tools: Read, Grep, Glob, Write, Edit, WebSearch, WebFetch
 metadata:
   argument-hint: "[--fase=descobrir|criar|otimizar|medir] [--icp=<segmento>]"

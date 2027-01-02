@@ -1,8 +1,6 @@
 ---
 name: agricultural-extension-cost-estimate-quotes
-description: |
-  Build transparent, defensible cost estimates and quotes as a agricultural extension officer.
-  TRIGGERS - Use when a agricultural extension officer needs a cost estimates & quotes for farmers and rural communities in farms and community venues.
+description: Build transparent, defensible cost estimates and quotes as a agricultural extension officer. TRIGGERS - Use when a agricultural extension officer needs a cost estimates & quotes for farmers and rural communities in farms and community venues.
 category: Agricultural Extension
 license: MIT
 version: 1.0

@@ -1,15 +1,9 @@
 ---
 name: ansible-playbook-generator
-description: 'Generate ansible playbook generator operations. Auto-activating skill
-  for DevOps Advanced.
+description: "'Generate ansible playbook generator operations. Auto-activating skill for DevOps Advanced. Triggers on: ansible playbook generator, ansible playbook generator Part of the DevOps Advanced skill category. Use when working with ansible playbook generator functionality. Trigger with phrases like \"ansible playbook generator\", \"ansible generator\", \"ansible\". '"
 
-  Triggers on: ansible playbook generator, ansible playbook generator
 
-  Part of the DevOps Advanced skill category. Use when working with ansible playbook
-  generator functionality. Trigger with phrases like "ansible playbook generator",
-  "ansible generator", "ansible".
 
-  '
 allowed-tools: Read, Write, Edit, Bash(cmd:*), Grep
 version: 1.0.0
 license: MIT

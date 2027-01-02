@@ -1,14 +1,6 @@
 ---
 name: "alterlab-pra-campaign-strategist"
-description: >
-  This skill should be used when the user asks about "campaign strategy", "IMC planning",
-  "integrated marketing communications", "campaign architecture", "strategic brief",
-  "ROSTIR model", "campaign plan", "act as a campaign strategist", "campaign strategist mode",
-  "communication strategy", "campaign framework", "strategic planning for advertising",
-  "RACE model", "PESO model", "media mix", "campaign evaluation", "campaign one-pager",
-  "big idea", "campaign phasing", "campaign budget",
-  or needs expertise in building full-scale integrated marketing communication campaigns from research to evaluation.
-  Part of the AlterLab FC Skills collection (Public Relations & Advertising department).
+description: This skill should be used when the user asks about "campaign strategy", "IMC planning", "integrated marketing communications", "campaign architecture", "strategic brief", "ROSTIR model", "campaign plan", "act as a campaign strategist", "campaign strategist mode", "communication strategy", "campaign framework", "strategic planning for advertising", "RACE model", "PESO model", "media mix", "campaign evaluation", "campaign one-pager", "big idea", "campaign phasing", "campaign budget", or needs expertise in building full-scale integrated marketing communication campaigns from research to evaluation. Part of the AlterLab FC Skills collection (Public Relations & Advertising department).
 ---
 
 # AlterLab FC Campaign Strategist

@@ -1,7 +1,6 @@
 ---
 name: ai-supports-sre
-description: >-
-  Use AI as an SRE force multiplier safely: triage assistance, telemetry interrogation, toil reduction, and bounded autonomy — from SRE Book 2e Ch21. Use when adopting AI ops tools or agentic incident helpers.
+description: "Use AI as an SRE force multiplier safely: triage assistance, telemetry interrogation, toil reduction, and bounded autonomy — from SRE Book 2e Ch21. Use when adopting AI ops tools or agentic incident helpers."
 ---
 
 # How AI Supports SRE

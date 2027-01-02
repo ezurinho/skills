@@ -1,5 +1,5 @@
 ---
-name: proposal-contract-generator
+name: 07-proposal-contract-generator
 description: Generate professional project proposals, scope of work documents, payment terms, timelines, and simple contract templates that make software tailors look established even on their first client.
 ---
 

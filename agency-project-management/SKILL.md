@@ -1,8 +1,6 @@
 ---
 name: agency-project-management
-description: |
-  Design agency project management.
-  TRIGGERS - Use when user needs help with agency-project-management related tasks.
+description: Design agency project management. TRIGGERS - Use when user needs help with agency-project-management related tasks.
 category: Agency
 version: 1.0
 ---

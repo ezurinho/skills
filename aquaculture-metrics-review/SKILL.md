@@ -1,8 +1,6 @@
 ---
 name: aquaculture-metrics-review
-description: |
-  Track, interpret and act on the outcome metrics that matter for a fish farm manager.
-  TRIGGERS - Use when a fish farm manager needs a metrics & outcomes review for seafood buyers and processors in lakes, coastal sites and fish farms.
+description: Track, interpret and act on the outcome metrics that matter for a fish farm manager. TRIGGERS - Use when a fish farm manager needs a metrics & outcomes review for seafood buyers and processors in lakes, coastal sites and fish farms.
 category: Aquaculture
 license: MIT
 version: 1.0

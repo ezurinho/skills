@@ -1,8 +1,6 @@
 ---
 name: actuarial-practice-stakeholder-presentation
-description: |
-  Present actuary findings and proposals to decision-makers and stakeholders.
-  TRIGGERS - Use when a actuary needs a stakeholder presentation for insurers, pension schemes and regulators in insurance and pensions offices.
+description: Present actuary findings and proposals to decision-makers and stakeholders. TRIGGERS - Use when a actuary needs a stakeholder presentation for insurers, pension schemes and regulators in insurance and pensions offices.
 category: Actuarial Practice
 license: MIT
 version: 1.0

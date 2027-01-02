@@ -1,8 +1,6 @@
 ---
 name: anaesthesiology-new-client-onboarding
-description: |
-  Onboard patients undergoing surgery or painful procedures smoothly into a anaesthetist's service in operating theatres and recovery units.
-  TRIGGERS - Use when a anaesthetist needs a new client onboarding pack for patients undergoing surgery or painful procedures in operating theatres and recovery units.
+description: Onboard patients undergoing surgery or painful procedures smoothly into a anaesthetist's service in operating theatres and recovery units. TRIGGERS - Use when a anaesthetist needs a new client onboarding pack for patients undergoing surgery or painful procedures in operating theatres and recovery units.
 category: Anaesthesiology
 license: MIT
 version: 1.0

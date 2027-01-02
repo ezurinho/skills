@@ -1,5 +1,5 @@
 ---
-name: address_pr_comments
+name: address-pr-comments
 description: First, check the branch {{ BRANCH_NAME }} and read the diff against the main branch to understand the purpose. 
 category: Development & Code Tools
 source: openhands

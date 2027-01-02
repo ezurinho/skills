@@ -1,5 +1,5 @@
 ---
-name: aidd-dev:06:refactor
+name: 06-refactor
 description: Optimize code for performance and fix security vulnerabilities following OWASP guidelines.
 ---
 

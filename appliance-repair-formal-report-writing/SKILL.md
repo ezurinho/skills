@@ -1,8 +1,6 @@
 ---
 name: appliance-repair-formal-report-writing
-description: |
-  Write formal reports as a appliance repair technician that stand up to scrutiny from any reader.
-  TRIGGERS - Use when a appliance repair technician needs a formal report writing for homeowners, landlords and retailers in customers' homes and workshops.
+description: Write formal reports as a appliance repair technician that stand up to scrutiny from any reader. TRIGGERS - Use when a appliance repair technician needs a formal report writing for homeowners, landlords and retailers in customers' homes and workshops.
 category: Appliance Repair
 license: MIT
 version: 1.0

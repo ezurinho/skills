@@ -1,5 +1,5 @@
 ---
-name: android-compose-design
+name: NI3singh__android-compose-design-skill
 description: Create distinctive, production-grade Android UI in Jetpack Compose that escapes generic "AI default" aesthetics (one accent color on everything, Roboto, uniform rounded cards, flat symmetric grids). Use this skill whenever the user is building or restyling an Android app's interface in Kotlin/Compose — designing or redesigning screens, writing composables, setting up a Material 3 theme (color, typography, shape), building components, dashboards, lists, settings, or onboarding, or whenever they ask to make an Android app look better, more polished, more branded, or "less generic." Prefer this skill over web design skills (frontend-design, etc.) whenever the target is native Android — Compose, Material 3, Kotlin — even if the user does not say "Compose" explicitly.
 ---
 

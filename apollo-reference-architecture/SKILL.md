@@ -1,16 +1,11 @@
 ---
 name: apollo-reference-architecture
-description: 'Implement Apollo.io reference architecture.
+description: "'Implement Apollo.io reference architecture. Use when designing Apollo integrations, establishing patterns, or building production-grade sales intelligence systems. Trigger with phrases like \"apollo architecture\", \"apollo system design\", \"apollo integration patterns\", \"apollo best practices architecture\". '"
 
-  Use when designing Apollo integrations, establishing patterns,
 
-  or building production-grade sales intelligence systems.
 
-  Trigger with phrases like "apollo architecture", "apollo system design",
 
-  "apollo integration patterns", "apollo best practices architecture".
 
-  '
 allowed-tools: Read, Write, Edit, Bash(gh:*), Bash(curl:*)
 version: 1.14.0
 license: MIT

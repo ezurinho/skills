@@ -1,12 +1,6 @@
 ---
 name: apollo-ios
-description: >
-  Guide for building Apple-platform applications with Apollo iOS, the strongly-typed GraphQL client for Swift. Use this skill when:
-  (1) adding Apollo iOS to a Swift Package Manager or Xcode project,
-  (2) configuring `apollo-codegen-config.json` and running code generation,
-  (3) configuring an `ApolloClient` with auth, interceptors, and caching,
-  (4) writing queries, mutations, or subscriptions from SwiftUI views,
-  (5) writing tests against generated operation mocks.
+description: "Guide for building Apple-platform applications with Apollo iOS, the strongly-typed GraphQL client for Swift. Use this skill when: (1) adding Apollo iOS to a Swift Package Manager or Xcode project, (2) configuring `apollo-codegen-config.json` and running code generation, (3) configuring an `ApolloClient` with auth, interceptors, and caching, (4) writing queries, mutations, or subscriptions from SwiftUI views, (5) writing tests against generated operation mocks."
 license: MIT
 compatibility: iOS 15+, macOS 12+, tvOS 15+, watchOS 8+, visionOS 1+. Swift 6.1+, Xcode 16+. SwiftUI apps using Swift Concurrency.
 metadata:

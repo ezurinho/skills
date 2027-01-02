@@ -1,8 +1,6 @@
 ---
 name: ai-embedding-optimizer
-description: |
-  Optimize embedding strategies for AI retrieval.
-  TRIGGERS - Use when user needs help with ai-embedding-optimizer related tasks.
+description: Optimize embedding strategies for AI retrieval. TRIGGERS - Use when user needs help with ai-embedding-optimizer related tasks.
 category: AI & Automation
 version: 1.0
 ---

@@ -1,5 +1,5 @@
 ---
-name: instagram-thread-carousel
+name: Samin12__instagram-thread-carousel
 description: Use when the user wants to turn a text thread into an Instagram carousel that looks like tweet/X post screenshots. Generates slide images with profile pic, name, verified badge, handle, and tweet text. Supports embedded images and combining short tweets on one slide.
 ---
 

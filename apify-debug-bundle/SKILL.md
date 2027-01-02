@@ -1,12 +1,6 @@
 ---
 name: apify-debug-bundle
-description: |
-  Collect Apify debug evidence for support tickets and troubleshooting.
-  Use when an Actor run has failed, is stuck, or produced empty output and
-  you need to gather run metadata, logs, dataset samples, and environment
-  info before opening a support ticket.
-  Trigger with "apify debug", "apify support bundle", "collect apify logs",
-  "apify diagnostic", "apify run failed why".
+description: Collect Apify debug evidence for support tickets and troubleshooting. Use when an Actor run has failed, is stuck, or produced empty output and you need to gather run metadata, logs, dataset samples, and environment info before opening a support ticket. Trigger with "apify debug", "apify support bundle", "collect apify logs", "apify diagnostic", "apify run failed why".
 allowed-tools: Read, Bash(curl:*), Bash(npm:*), Bash(node:*), Bash(tar:*), Bash(apify:*),
   Grep
 version: 1.5.0

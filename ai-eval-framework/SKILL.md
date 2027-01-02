@@ -1,8 +1,6 @@
 ---
 name: ai-eval-framework
-description: |
-  Design AI evaluation frameworks with benchmarks.
-  TRIGGERS - Use when user needs help with ai-eval-framework related tasks.
+description: Design AI evaluation frameworks with benchmarks. TRIGGERS - Use when user needs help with ai-eval-framework related tasks.
 category: AI & Automation
 version: 1.0
 ---

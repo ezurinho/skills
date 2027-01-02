@@ -1,5 +1,5 @@
 ---
-name: DEV-034-artifact-repository-config
+name: artifact-repository-config
 description: "Generated Conversational skill for DevOps. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

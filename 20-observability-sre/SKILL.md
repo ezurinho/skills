@@ -1,8 +1,6 @@
 ---
-name: observability-sre
-description: |
-  Melhora observabilidade, confiabilidade e resposta a incidentes.
-  Trigger em: "observabilidade", "observability", "SRE", "logs estruturados", "metricas", "tracing distribuido", "health check", "readiness probe", "error budget", "SLO", "alertas", "rollback seguro", "runbook operacional".
+name: 20-observability-sre
+description: "Melhora observabilidade, confiabilidade e resposta a incidentes. Trigger em: \"observabilidade\", \"observability\", \"SRE\", \"logs estruturados\", \"metricas\", \"tracing distribuido\", \"health check\", \"readiness probe\", \"error budget\", \"SLO\", \"alertas\", \"rollback seguro\", \"runbook operacional\"."
 ---
 
 # Observability SRE

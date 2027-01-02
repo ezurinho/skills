@@ -1,5 +1,5 @@
 ---
-name: seo-24
+name: 24-gemini-seo
 description: 24. Gemini SEO (SEO). Use when the request involves: gemini seo, google ai ecosystem, gemini visibility. Not for topics owned by sibling SEO skills or other categories; routed by seo-master.
 ---
 

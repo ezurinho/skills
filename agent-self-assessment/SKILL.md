@@ -1,14 +1,7 @@
 ---
-name: Agent Compliance & Security Assessment
+name: agent-self-assessment
 version: 2.3.0
-description: >
-  Comprehensive compliance and security self-assessment for AI agents.
-  14-check framework producing a structured threat model + compliance report
-  with RED/AMBER/GREEN ratings across security, governance, EU AI Act
-  readiness, oversight quality, and NIST alignment domains. Includes
-  automation bias detection, audit trail reasoning checks, extraterritorial
-  scope assessment, and Zero Trust posture evaluation.
-  Designed for the August 2026 EU AI Act deadline.
+description: Comprehensive compliance and security self-assessment for AI agents. 14-check framework producing a structured threat model + compliance report with RED/AMBER/GREEN ratings across security, governance, EU AI Act readiness, oversight quality, and NIST alignment domains. Includes automation bias detection, audit trail reasoning checks, extraterritorial scope assessment, and Zero Trust posture evaluation. Designed for the August 2026 EU AI Act deadline.
 author:
   name: Justin Roosch
   url: https://github.com/roosch269

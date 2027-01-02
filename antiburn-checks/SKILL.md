@@ -1,9 +1,6 @@
 ---
 name: antiburn-checks
-description: >-
-  Walk a user through writing, reviewing, or fixing Antiburn Burn Check .yml
-  and .yaml definitions. Use for trigger and evidence selection, local status
-  rules, typed model questions, input fitting, validation, and safe installation.
+description: Walk a user through writing, reviewing, or fixing Antiburn Burn Check .yml and .yaml definitions. Use for trigger and evidence selection, local status rules, typed model questions, input fitting, validation, and safe installation.
 ---
 
 # Author Burn Checks

@@ -1,9 +1,6 @@
 ---
 name: add-cursor-rule
-description: >
-  Add a Cursor project rule as a .mdc file under .cursor/rules with the
-  correct activation type. Use when the user wants a new rule, /create-rule,
-  or runs /add-cursor-rule.
+description: Add a Cursor project rule as a .mdc file under .cursor/rules with the correct activation type. Use when the user wants a new rule, /create-rule, or runs /add-cursor-rule.
 ---
 
 # Add a project rule

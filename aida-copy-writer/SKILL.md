@@ -1,8 +1,6 @@
 ---
 name: aida-copy-writer
-description: |
-  Write copy using the AIDA framework: Attention, Interest, Desire, Action.
-  TRIGGERS - Use when user needs help with aida-copy-writer related tasks.
+description: "Write copy using the AIDA framework: Attention, Interest, Desire, Action. TRIGGERS - Use when user needs help with aida-copy-writer related tasks."
 category: Content Creation
 version: 1.0
 ---

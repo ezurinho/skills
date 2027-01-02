@@ -1,8 +1,6 @@
 ---
 name: ai-personalization-engine
-description: |
-  Design AI personalization engines for content.
-  TRIGGERS - Use when user needs help with ai-personalization-engine related tasks.
+description: Design AI personalization engines for content. TRIGGERS - Use when user needs help with ai-personalization-engine related tasks.
 category: AI & Automation
 version: 1.0
 ---

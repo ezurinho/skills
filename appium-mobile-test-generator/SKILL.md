@@ -1,12 +1,6 @@
 ---
 name: appium-mobile-test-generator
-description: >-
-  Generates Appium mobile test drafts (WebdriverIO or Java) with accessibility-id
-  locators, Android and iOS capabilities, and explicit waits. Use when an SDET says
-  "write an Appium test for this screen", "automate this mobile flow", "set up Appium
-  capabilities for Android and iOS", or pastes a screen description, page source, or
-  manual test case. Produces capabilities and test code a mobile engineer must run on a
-  real device or emulator.
+description: Generates Appium mobile test drafts (WebdriverIO or Java) with accessibility-id locators, Android and iOS capabilities, and explicit waits. Use when an SDET says "write an Appium test for this screen", "automate this mobile flow", "set up Appium capabilities for Android and iOS", or pastes a screen description, page source, or manual test case. Produces capabilities and test code a mobile engineer must run on a real device or emulator.
 license: MIT
 metadata:
   author: TheTestingAcademy

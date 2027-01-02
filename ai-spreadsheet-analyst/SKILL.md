@@ -1,8 +1,6 @@
 ---
 name: ai-spreadsheet-analyst
-description: |
-  Build AI spreadsheet analysis systems.
-  TRIGGERS - Use when user needs help with ai-spreadsheet-analyst related tasks.
+description: Build AI spreadsheet analysis systems. TRIGGERS - Use when user needs help with ai-spreadsheet-analyst related tasks.
 category: AI & Automation
 version: 1.0
 ---

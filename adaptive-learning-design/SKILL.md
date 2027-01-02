@@ -1,8 +1,6 @@
 ---
 name: adaptive-learning-design
-description: |
-  Design adaptive learning systems.
-  TRIGGERS - Use when user needs help with adaptive-learning-design related tasks.
+description: Design adaptive learning systems. TRIGGERS - Use when user needs help with adaptive-learning-design related tasks.
 category: Education
 version: 1.0
 ---

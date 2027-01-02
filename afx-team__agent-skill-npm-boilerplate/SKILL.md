@@ -1,5 +1,5 @@
 ---
-name: your-skill-name
+name: afx-team__agent-skill-npm-boilerplate
 description: A clear description of what this skill does and when to use it. Include specific keywords that users would naturally say. Use when [specific scenarios].
 allowed-tools: Read, Bash
 ---

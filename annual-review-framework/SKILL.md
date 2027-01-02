@@ -1,8 +1,6 @@
 ---
 name: annual-review-framework
-description: |
-  Design annual review frameworks.
-  TRIGGERS - Use when user needs help with annual-review-framework related tasks.
+description: Design annual review frameworks. TRIGGERS - Use when user needs help with annual-review-framework related tasks.
 category: Personal Development
 version: 1.0
 ---

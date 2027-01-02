@@ -1,8 +1,6 @@
 ---
 name: actuarial-practice-quality-audit
-description: |
-  Audit the quality of actuary work in insurance and pensions offices and drive measurable improvement.
-  TRIGGERS - Use when a actuary needs a quality audit for insurers, pension schemes and regulators in insurance and pensions offices.
+description: Audit the quality of actuary work in insurance and pensions offices and drive measurable improvement. TRIGGERS - Use when a actuary needs a quality audit for insurers, pension schemes and regulators in insurance and pensions offices.
 category: Actuarial Practice
 license: MIT
 version: 1.0

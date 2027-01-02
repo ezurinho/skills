@@ -1,5 +1,5 @@
 ---
-name: code-quality-reviewer
+name: agent-judge-criteria
 description: Reviews code and provides detailed quality assessment
 version: 1.0.0
 ---

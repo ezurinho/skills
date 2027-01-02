@@ -1,8 +1,6 @@
 ---
 name: acceptable-use-policy
-description: |
-  Create acceptable use policies.
-  TRIGGERS - Use when user needs help with acceptable-use-policy related tasks.
+description: Create acceptable use policies. TRIGGERS - Use when user needs help with acceptable-use-policy related tasks.
 category: Legal
 version: 1.0
 ---

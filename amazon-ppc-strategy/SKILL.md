@@ -1,8 +1,6 @@
 ---
 name: amazon-ppc-strategy
-description: |
-  Create Amazon PPC advertising strategies.
-  TRIGGERS - Use when user needs help with amazon-ppc-strategy related tasks.
+description: Create Amazon PPC advertising strategies. TRIGGERS - Use when user needs help with amazon-ppc-strategy related tasks.
 category: Ecommerce
 version: 1.0
 ---

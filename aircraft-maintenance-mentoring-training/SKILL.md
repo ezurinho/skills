@@ -1,8 +1,6 @@
 ---
 name: aircraft-maintenance-mentoring-training
-description: |
-  Train and mentor junior colleagues toward competent, safe aircraft maintenance engineer practice.
-  TRIGGERS - Use when a aircraft maintenance engineer needs a mentoring & training junior staff for airlines, operators and passengers (indirectly) in hangars and line stations.
+description: Train and mentor junior colleagues toward competent, safe aircraft maintenance engineer practice. TRIGGERS - Use when a aircraft maintenance engineer needs a mentoring & training junior staff for airlines, operators and passengers (indirectly) in hangars and line stations.
 category: Aircraft Maintenance
 license: MIT
 version: 1.0

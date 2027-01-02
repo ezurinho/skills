@@ -1,8 +1,6 @@
 ---
 name: ai-email-writer-system
-description: |
-  Build AI email writing systems.
-  TRIGGERS - Use when user needs help with ai-email-writer-system related tasks.
+description: Build AI email writing systems. TRIGGERS - Use when user needs help with ai-email-writer-system related tasks.
 category: AI & Automation
 version: 1.0
 ---

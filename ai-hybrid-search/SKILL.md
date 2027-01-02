@@ -1,8 +1,6 @@
 ---
 name: ai-hybrid-search
-description: |
-  Build hybrid search systems combining semantic and keyword.
-  TRIGGERS - Use when user needs help with ai-hybrid-search related tasks.
+description: Build hybrid search systems combining semantic and keyword. TRIGGERS - Use when user needs help with ai-hybrid-search related tasks.
 category: AI & Automation
 version: 1.0
 ---

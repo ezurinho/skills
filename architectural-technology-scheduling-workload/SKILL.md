@@ -1,8 +1,6 @@
 ---
 name: architectural-technology-scheduling-workload
-description: |
-  Plan schedules, caseloads and turnaround times for a architectural technologist in design studios and construction sites.
-  TRIGGERS - Use when a architectural technologist needs a scheduling & workload management for architects, developers and homeowners in design studios and construction sites.
+description: Plan schedules, caseloads and turnaround times for a architectural technologist in design studios and construction sites. TRIGGERS - Use when a architectural technologist needs a scheduling & workload management for architects, developers and homeowners in design studios and construction sites.
 category: Architectural Technology
 license: MIT
 version: 1.0

@@ -1,8 +1,6 @@
 ---
 name: ai-performance-reviewer
-description: |
-  Build AI performance review assistance systems.
-  TRIGGERS - Use when user needs help with ai-performance-reviewer related tasks.
+description: Build AI performance review assistance systems. TRIGGERS - Use when user needs help with ai-performance-reviewer related tasks.
 category: AI & Automation
 version: 1.0
 ---

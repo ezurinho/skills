@@ -1,14 +1,10 @@
 ---
 name: analyzing-query-performance
-description: 'Execute use when you need to work with query optimization.
+description: "'Execute use when you need to work with query optimization. This skill provides query performance analysis with comprehensive guidance and automation. Trigger with phrases like \"optimize queries\", \"analyze performance\", or \"improve query speed\". '"
 
-  This skill provides query performance analysis with comprehensive guidance and automation.
 
-  Trigger with phrases like "optimize queries", "analyze performance",
 
-  or "improve query speed".
 
-  '
 allowed-tools: Read, Write, Edit, Grep, Glob, Bash(psql:*), Bash(mysql:*), Bash(mongosh:*)
 version: 1.27.0
 author: Jeremy Longshore <jeremy@intentsolutions.io>

@@ -1,11 +1,6 @@
 ---
-name: react-useeffect-review
-description: |
-  Checklist React para decidir quando não usar useEffect em estado derivado, fetch,
-  sincronização e reset de props. Trigger em: "useEffect", "estado derivado",
-  "race condition no fetch", "sincronizar estado", "resetar estado quando prop muda",
-  "effect chain", "notificar parent via effect", "useSyncExternalStore",
-  "por que renderizou duas vezes".
+name: 79-react-useeffect-review
+description: "Checklist React para decidir quando não usar useEffect em estado derivado, fetch, sincronização e reset de props. Trigger em: \"useEffect\", \"estado derivado\", \"race condition no fetch\", \"sincronizar estado\", \"resetar estado quando prop muda\", \"effect chain\", \"notificar parent via effect\", \"useSyncExternalStore\", \"por que renderizou duas vezes\"."
 ---
 
 # React useEffect — Quando NAO Usar

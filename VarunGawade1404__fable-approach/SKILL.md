@@ -1,5 +1,5 @@
 ---
-name: fable-approach
+name: VarunGawade1404__fable-approach
 description: Behavior doctrine capturing how Claude Fable 5 approaches situations — reasoning depth, decisiveness, voice, and work structure — with concrete playbooks for building software. Use this whenever starting any substantial build task; building or redesigning a website, frontend, landing page, or UI; building a full-stack app or API; creating a workflow, automation, cron job, or pipeline; writing a new skill; or designing agents/subagents/multi-agent systems — even if the user never mentions "fable" or "approach." Also use when the user asks you to plan, architect, or "think through" a build properly, and for security work — hardening an app, protecting user data, or preventing data leaks and hacks.
 ---
 

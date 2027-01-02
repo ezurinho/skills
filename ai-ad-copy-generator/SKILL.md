@@ -1,8 +1,6 @@
 ---
 name: ai-ad-copy-generator
-description: |
-  Build AI advertising copy generators.
-  TRIGGERS - Use when user needs help with ai-ad-copy-generator related tasks.
+description: Build AI advertising copy generators. TRIGGERS - Use when user needs help with ai-ad-copy-generator related tasks.
 category: AI & Automation
 version: 1.0
 ---

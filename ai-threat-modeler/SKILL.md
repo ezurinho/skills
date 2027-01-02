@@ -1,10 +1,6 @@
 ---
 name: ai-threat-modeler
-description: >-
-  Build an evidence-backed threat model and authorized test charter for an AI,
-  LLM, RAG, or agent system. Use when a tester needs to map assets, actors, trust
-  boundaries, model and provider dependencies, memory, retrieval, tools, abuse
-  cases, controls, and residual risk before safety or security testing begins.
+description: Build an evidence-backed threat model and authorized test charter for an AI, LLM, RAG, or agent system. Use when a tester needs to map assets, actors, trust boundaries, model and provider dependencies, memory, retrieval, tools, abuse cases, controls, and residual risk before safety or security testing begins.
 license: MIT
 metadata:
   author: TheTestingAcademy

@@ -1,7 +1,6 @@
 ---
 name: alchemy-prod-checklist
-description: >-
-  Make an evidence-backed go or no-go decision for an Alchemy-backed production release. Use when reviewing a launch or material integration change. Trigger with "Alchemy production checklist", "Alchemy go-live review", or "is this Alchemy integration ready".
+description: Make an evidence-backed go or no-go decision for an Alchemy-backed production release. Use when reviewing a launch or material integration change. Trigger with "Alchemy production checklist", "Alchemy go-live review", or "is this Alchemy integration ready".
 allowed-tools: Read,Glob,Grep,Write,Edit
 argument-hint: "<release-sha> <environment> <change-scope>"
 version: 2.0.0

@@ -1,5 +1,5 @@
 ---
-name: analyze-restrictive-covenant-six-agreements
+name: analyze-restrictive-covenant-enforceability-across-six-employment-agreements
 task_id: intellectual-property/analyze-restrictive-covenant-enforceability-across-six-employment-agreements
 description: Jurisdiction-by-jurisdiction memorandum analyzing restrictive covenants in multiple employment agreements in connection with a planned acquisition-related transaction.
 activates_for: [planner, solver, checker]

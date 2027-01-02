@@ -1,8 +1,6 @@
 ---
 name: archives-management-plan
-description: |
-  Plan archives management.
-  TRIGGERS - Use when user needs help with archives-management-plan related tasks.
+description: Plan archives management. TRIGGERS - Use when user needs help with archives-management-plan related tasks.
 category: Library
 version: 1.0
 ---

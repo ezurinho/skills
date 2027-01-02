@@ -1,15 +1,9 @@
 ---
 name: apify-performance-tuning
-description: 'Optimize Apify Actor performance: crawl speed, memory usage, concurrency,
-  and proxy rotation.
+description: "'Optimize Apify Actor performance: crawl speed, memory usage, concurrency, and proxy rotation. Use when Actors are slow, consuming too much memory, or being blocked by target sites, or when a crawl is too expensive per run. Trigger with \"apify performance\", \"optimize apify actor\", \"apify slow\", \"crawlee concurrency\", \"apify memory tuning\", \"scraper performance\". '"
 
-  Use when Actors are slow, consuming too much memory, or being blocked by target
-  sites, or when a crawl is too expensive per run.
 
-  Trigger with "apify performance", "optimize apify actor", "apify slow", "crawlee
-  concurrency", "apify memory tuning", "scraper performance".
 
-  '
 allowed-tools: Read, Write, Edit
 version: 1.5.0
 license: MIT

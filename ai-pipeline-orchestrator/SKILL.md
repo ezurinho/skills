@@ -1,8 +1,6 @@
 ---
 name: ai-pipeline-orchestrator
-description: |
-  Build ML pipeline orchestration systems.
-  TRIGGERS - Use when user needs help with ai-pipeline-orchestrator related tasks.
+description: Build ML pipeline orchestration systems. TRIGGERS - Use when user needs help with ai-pipeline-orchestrator related tasks.
 category: AI & Automation
 version: 1.0
 ---

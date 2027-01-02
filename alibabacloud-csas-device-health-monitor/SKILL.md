@@ -1,13 +1,6 @@
 ---
 name: alibabacloud-csas-device-health-monitor
-description: >
-  Read-only health and risk monitoring for endpoint devices enrolled in Alibaba Cloud SASE (CSAS).
-  Diagnose a device or scan a fleet for CPU or memory pressure, battery health, disk saturation, and online
-  status. Use when users report a slow, hot, laggy, or draining endpoint, or ask about sustained CPU or memory
-  use, battery health, disk capacity, online status, or devices
-  with recent performance risks. It does not count inventory, assess idle devices, check client versions, or
-  lock, recall, delete, or otherwise modify devices. Triggers: "CSAS device health", "slow endpoint", "CPU or memory pressure",
-  "battery health", "disk saturation", "endpoint online status".
+description: "Read-only health and risk monitoring for endpoint devices enrolled in Alibaba Cloud SASE (CSAS). Diagnose a device or scan a fleet for CPU or memory pressure, battery health, disk saturation, and online status. Use when users report a slow, hot, laggy, or draining endpoint, or ask about sustained CPU or memory use, battery health, disk capacity, online status, or devices with recent performance risks. It does not count inventory, assess idle devices, check client versions, or lock, recall, delete, or otherwise modify devices. Triggers: \"CSAS device health\", \"slow endpoint\", \"CPU or memory pressure\", \"battery health\", \"disk saturation\", \"endpoint online status\"."
 ---
 
 # CSAS Device Health Monitor

@@ -1,5 +1,5 @@
 ---
-name: MAR-049-affiliate-program-manager
+name: affiliate-program-manager
 description: "Generated Conversational skill for Marketing. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

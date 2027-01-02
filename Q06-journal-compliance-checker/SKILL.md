@@ -1,5 +1,5 @@
 ---
-name: Journal Compliance Checker
+name: Q06-journal-compliance-checker
 description: 检查期刊格式、字数、摘要结构、材料齐套性。 Use when: 选刊后、投稿包前、返修包前. Do not use when: 尚未锁定期刊.
 version: 2.0.0
 ---

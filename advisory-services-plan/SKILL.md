@@ -1,8 +1,6 @@
 ---
 name: advisory-services-plan
-description: |
-  Plan advisory services for accounting firms.
-  TRIGGERS - Use when user needs help with advisory-services-plan related tasks.
+description: Plan advisory services for accounting firms. TRIGGERS - Use when user needs help with advisory-services-plan related tasks.
 category: Accounting
 version: 1.0
 ---

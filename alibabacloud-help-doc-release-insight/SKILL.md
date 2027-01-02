@@ -1,15 +1,6 @@
 ---
 name: alibabacloud-help-doc-release-insight
-description: >
-  跟踪与分析阿里云产品发布动态和帮助中心文档更新。维护产品 watchlist（如 ECS、ALB、VPC、SLS），
-  一条命令拉取最近 N 天或自上次检查以来的新功能、功能优化、新地域、价格调整、下线/停售公告，
-  输出结构化 digest 并标记不兼容变更等需关注条目；也可按类别/产品查询近几个月哪些帮助文档有更新，
-  或列出全部可跟踪的产品目录。
-  当用户提到阿里云发布动态、产品更新、release notes、新功能发布、下线公告、停售、价格调整、
-  发布雷达、订阅产品动态、最近有什么更新、网络/数据库等产品文档是否有更新、
-  数据源接口契约自检/API 契约回归时使用此 Skill，
-  即使用户没有明确说"发布"二字（如"ALB 最近出了什么新能力""ECS 有没有要停售的东西"）。
-  不用于部署资源、排查运行时报错或撰写内部代码的 release notes。
+description: 跟踪与分析阿里云产品发布动态和帮助中心文档更新。维护产品 watchlist（如 ECS、ALB、VPC、SLS）， 一条命令拉取最近 N 天或自上次检查以来的新功能、功能优化、新地域、价格调整、下线/停售公告， 输出结构化 digest 并标记不兼容变更等需关注条目；也可按类别/产品查询近几个月哪些帮助文档有更新， 或列出全部可跟踪的产品目录。 当用户提到阿里云发布动态、产品更新、release notes、新功能发布、下线公告、停售、价格调整、 发布雷达、订阅产品动态、最近有什么更新、网络/数据库等产品文档是否有更新、 数据源接口契约自检/API 契约回归时使用此 Skill， 即使用户没有明确说"发布"二字（如"ALB 最近出了什么新能力""ECS 有没有要停售的东西"）。 不用于部署资源、排查运行时报错或撰写内部代码的 release notes。
 license: Apache-2.0
 compatibility: >
   Python 3.9+ (standard library only). Requires public HTTPS access to yunzhi.aliyun.com

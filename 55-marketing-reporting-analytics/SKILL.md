@@ -1,9 +1,6 @@
 ---
-name: marketing-reporting-analytics
-description: |
-  Analisa e reporta desempenho, infraestrutura e metricas de marketing.
-  Cobre conversoes ausentes ou duplicadas, Firebase, campanhas de app e auditoria de lances.
-  Trigger em: "relatorio de ads", "relatorio de campanha", "relatorio de performance", "relatorio mensal", "performance report", "Google Ads report", "Google Ads", "GA4", "setup GA4", "GTM", "Google Tag Manager", "Universal Analytics", "auditoria de dados de marketing", "auditar dados de marketing", "data audit", "pixel do Meta", "Meta Ads", "CAC payback", "payback period", "ROI de marketing", "ROI de", "ROAS", "calculadora de ROI", "cost per acquisition", "customer acquisition cost".
+name: 55-marketing-reporting-analytics
+description: "Analisa e reporta desempenho, infraestrutura e metricas de marketing. Cobre conversoes ausentes ou duplicadas, Firebase, campanhas de app e auditoria de lances. Trigger em: \"relatorio de ads\", \"relatorio de campanha\", \"relatorio de performance\", \"relatorio mensal\", \"performance report\", \"Google Ads report\", \"Google Ads\", \"GA4\", \"setup GA4\", \"GTM\", \"Google Tag Manager\", \"Universal Analytics\", \"auditoria de dados de marketing\", \"auditar dados de marketing\", \"data audit\", \"pixel do Meta\", \"Meta Ads\", \"CAC payback\", \"payback period\", \"ROI de marketing\", \"ROI de\", \"ROAS\", \"calculadora de ROI\", \"cost per acquisition\", \"customer acquisition cost\"."
 ---
 
 # Marketing Reporting & Analytics Ops

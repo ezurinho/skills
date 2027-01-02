@@ -1,15 +1,6 @@
 ---
 name: "alterlab-vcd-color-theorist"
-description: >
-  This skill should be used when the user asks about "color theory", "color palette", "color scheme",
-  "color psychology", "WCAG contrast", "contrast ratio", "color accessibility",
-  "color systems", "Munsell", "Itten color wheel", "HSL", "HSB", "color harmony",
-  "complementary colors", "analogous colors", "triadic colors", "color grading",
-  "brand colors", "act as a color theorist", "color theorist mode", "palette generation",
-  "color meaning", "cultural color associations", "color in design", "color tokens",
-  "dark mode colors", "color blindness", "colorblind safe", "vibrant palette",
-  or needs expertise in color palettes, color psychology, accessibility contrast, and color systems.
-  Part of the AlterLab FC Skills collection (VCD department).
+description: This skill should be used when the user asks about "color theory", "color palette", "color scheme", "color psychology", "WCAG contrast", "contrast ratio", "color accessibility", "color systems", "Munsell", "Itten color wheel", "HSL", "HSB", "color harmony", "complementary colors", "analogous colors", "triadic colors", "color grading", "brand colors", "act as a color theorist", "color theorist mode", "palette generation", "color meaning", "cultural color associations", "color in design", "color tokens", "dark mode colors", "color blindness", "colorblind safe", "vibrant palette", or needs expertise in color palettes, color psychology, accessibility contrast, and color systems. Part of the AlterLab FC Skills collection (VCD department).
 ---
 
 # AlterLab FC Color Theorist

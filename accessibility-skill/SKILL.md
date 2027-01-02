@@ -1,12 +1,6 @@
 ---
 name: accessibility-skill
-description: >
-  Adds automated accessibility (a11y) testing to test suites on TestMu AI cloud
-  by enabling WCAG scans through driver capabilities. Framework-agnostic, works
-  with Selenium, Playwright, and Cypress. Use when user mentions "accessibility",
-  "a11y", "WCAG", "accessibility scan", "accessibility testing". Triggers on:
-  "accessibility testing", "a11y scan", "WCAG compliance", "accessibility audit
-  LambdaTest", "is my page accessible".
+description: "Adds automated accessibility (a11y) testing to test suites on TestMu AI cloud by enabling WCAG scans through driver capabilities. Framework-agnostic, works with Selenium, Playwright, and Cypress. Use when user mentions \"accessibility\", \"a11y\", \"WCAG\", \"accessibility scan\", \"accessibility testing\". Triggers on: \"accessibility testing\", \"a11y scan\", \"WCAG compliance\", \"accessibility audit LambdaTest\", \"is my page accessible\"."
 license: MIT
 metadata:
   author: TestMu AI

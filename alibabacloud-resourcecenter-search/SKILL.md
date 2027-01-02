@@ -1,10 +1,6 @@
 ---
 name: alibabacloud-resourcecenter-search
-description: |
-  Alibaba Cloud Resource Center - Global Resource Inventory, Search & Statistics Skill.
-  Provides cross-region, cross-product, and cross-account resource inventory, search, and statistical analysis capabilities.
-  Also supports enabling and disabling Resource Center service.
-  Triggers: "resource center", "resource search", "resource inventory", "resource statistics", "cross-account resource", "global resource", "resource count".
+description: "Alibaba Cloud Resource Center - Global Resource Inventory, Search & Statistics Skill. Provides cross-region, cross-product, and cross-account resource inventory, search, and statistical analysis capabilities. Also supports enabling and disabling Resource Center service. Triggers: \"resource center\", \"resource search\", \"resource inventory\", \"resource statistics\", \"cross-account resource\", \"global resource\", \"resource count\"."
 ---
 
 

@@ -1,8 +1,6 @@
 ---
 name: agricultural-extension-supplies-procurement
-description: |
-  Specify, source and manage the supplies and materials used in farms and community venues.
-  TRIGGERS - Use when a agricultural extension officer needs a supplies & procurement for farmers and rural communities in farms and community venues.
+description: Specify, source and manage the supplies and materials used in farms and community venues. TRIGGERS - Use when a agricultural extension officer needs a supplies & procurement for farmers and rural communities in farms and community venues.
 category: Agricultural Extension
 license: MIT
 version: 1.0

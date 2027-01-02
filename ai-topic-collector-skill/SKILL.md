@@ -1,5 +1,5 @@
 ---
-name: topic-collector
+name: ai-topic-collector-skill
 description: 采集并整理过去 24 小时的 AI 热点，聚焦模型更新、AI 产品和开发工具。当用户要求采集热点、查看今日 AI 动态或只查看某一分类时使用。
 ---
 

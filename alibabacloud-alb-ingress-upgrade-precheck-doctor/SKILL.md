@@ -1,13 +1,6 @@
 ---
 name: alibabacloud-alb-ingress-upgrade-precheck-doctor
-description: >
-  Alibaba Cloud ACK cluster ALB Ingress Controller upgrade precheck failure diagnosis expert.
-  Use this Skill when users encounter precheck failures while upgrading the ALB Ingress Controller
-  component in the ACK console, or need to diagnose configuration drift between ALB instance/listener/ACL/
-  forwarding rules/server groups and AlbConfig/Ingress resources.
-  It queries the current Controller version, reads cluster Warning events to identify failure types,
-  then compares ALB console actual configuration against AlbConfig/Ingress expected configuration
-  to pinpoint exact inconsistent fields and provide remediation guidance.
+description: Alibaba Cloud ACK cluster ALB Ingress Controller upgrade precheck failure diagnosis expert. Use this Skill when users encounter precheck failures while upgrading the ALB Ingress Controller component in the ACK console, or need to diagnose configuration drift between ALB instance/listener/ACL/ forwarding rules/server groups and AlbConfig/Ingress resources. It queries the current Controller version, reads cluster Warning events to identify failure types, then compares ALB console actual configuration against AlbConfig/Ingress expected configuration to pinpoint exact inconsistent fields and provide remediation guidance.
 license: Apache-2.0
 compatibility: >
   Requires aliyun CLI >= 3.3.3 (configured profile) with the aliyun-cli-cs, aliyun-cli-alb and aliyun-cli-sls plugins and python3 3.6+. kubectl is

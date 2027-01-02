@@ -1,5 +1,5 @@
 ---
-name: cold-outreach-generator
+name: 11-cold-outreach-generator
 description: Generate cold email templates, LinkedIn messages, follow-up sequences, and value propositions tailored to specific industries that actually get responses and book discovery calls.
 ---
 

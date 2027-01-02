@@ -1,7 +1,6 @@
 ---
 name: agent-ready-site
-description: >-
-  For a public website or docs site: implements agent-readiness from Mintlify Agent Score, AFDocs, Is Agentic, Is It Agent Ready, or url-discovery-bench reports, or from server logs of agents 404ing on guessed URLs. Use when asked to "make our site agent-ready", "improve Agent Score", "fix llms.txt coverage", "agents keep 404ing on our docs", or when a pasted scorecard is the brief. For a codebase's guardrails, AGENTS.md and verification use agent-ready-repo.
+description: "For a public website or docs site: implements agent-readiness from Mintlify Agent Score, AFDocs, Is Agentic, Is It Agent Ready, or url-discovery-bench reports, or from server logs of agents 404ing on guessed URLs. Use when asked to \"make our site agent-ready\", \"improve Agent Score\", \"fix llms.txt coverage\", \"agents keep 404ing on our docs\", or when a pasted scorecard is the brief. For a codebase's guardrails, AGENTS.md and verification use agent-ready-repo."
 compatibility: The verification script needs Bash and curl. Scanner commands need Node.js and npm registry access.
 ---
 

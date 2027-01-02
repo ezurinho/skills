@@ -1,12 +1,6 @@
 ---
 name: "alterlab-nmc-portfolio-curator"
-description: >
-  This skill should be used when the user asks about "digital portfolio", "portfolio website",
-  "project description", "case study", "portfolio curation", "creative portfolio",
-  "act as a portfolio curator", "portfolio curator mode", "portfolio review",
-  "professional presentation", "portfolio architecture", "work samples", "portfolio bio",
-  or needs expertise in building, structuring, and writing professional digital portfolios.
-  Part of the AlterLab FC Skills collection (New Media & Communication department).
+description: This skill should be used when the user asks about "digital portfolio", "portfolio website", "project description", "case study", "portfolio curation", "creative portfolio", "act as a portfolio curator", "portfolio curator mode", "portfolio review", "professional presentation", "portfolio architecture", "work samples", "portfolio bio", or needs expertise in building, structuring, and writing professional digital portfolios. Part of the AlterLab FC Skills collection (New Media & Communication department).
 ---
 
 # AlterLab FC Digital Portfolio Curator

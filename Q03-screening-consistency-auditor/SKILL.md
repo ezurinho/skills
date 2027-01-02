@@ -1,5 +1,5 @@
 ---
-name: Screening Consistency Auditor
+name: Q03-screening-consistency-auditor
 description: 检查检索去重与纳排规则是否一致。 Use when: 初筛包生成后. Do not use when: screening 阶段未开始.
 version: 2.0.0
 ---

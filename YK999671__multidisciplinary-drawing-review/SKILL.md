@@ -1,5 +1,5 @@
 ---
-name: multidisciplinary-drawing-review
+name: YK999671__multidisciplinary-drawing-review
 description: 根据本地图纸或项目资料路径，开展整套建筑工程多专业施工图会审预审；可由总审按专业调用多个智能体隔离并行，再统一校验、合并和复核。统筹建筑、结构、给排水、暖通、电气、智能化、精装及适用专项的专业内部检查、系统追踪和跨专业接口，输出有效版本基线、证据化问题及分层覆盖报告。用于全专业图纸审核、开工前综合会审和变更复审；单独精装审核仍使用 interior-fitout-drawing-review，仅读图定位使用 cad-spatial-analysis。
 metadata:
   short-description: 多智能体全专业施工图预审、接口检查、证据及覆盖闭环

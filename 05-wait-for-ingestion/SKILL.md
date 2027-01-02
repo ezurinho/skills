@@ -1,9 +1,6 @@
 ---
-name: hud-local-pov-05-wait-for-ingestion
-description: >-
-  Step 5 (phase X5) of the hud-local-pov skill: wait until Hud has ingested the timed
-  run's metrics, then hand off to the report. Run it from hud-local-pov's SKILL.md, not
-  on its own.
+name: 05-wait-for-ingestion
+description: "Step 5 (phase X5) of the hud-local-pov skill: wait until Hud has ingested the timed run's metrics, then hand off to the report. Run it from hud-local-pov's SKILL.md, not on its own."
 ---
 
 # Step 5 (X5) — Wait for Hud ingestion

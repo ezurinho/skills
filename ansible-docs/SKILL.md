@@ -1,16 +1,6 @@
 ---
 name: ansible-docs
-description: >-
-  Answer Ansible questions and review Ansible code using official
-  documentation from the Ansible ecosystem. Covers ansible-core,
-  ansible-lint, ansible-navigator, ansible-builder, ansible-creator,
-  and molecule. Use when the user asks about Ansible concepts, syntax,
-  best practices, deprecations, or wants Ansible code reviewed against
-  official docs. Use when user says "check my playbook against docs",
-  "what does Ansible say about X", "how do I use module Y", or
-  "review my role". Do NOT use for CoP good practices review (use
-  ansible-good-practices instead). Do NOT use for general Python
-  or YAML questions unrelated to Ansible.
+description: Answer Ansible questions and review Ansible code using official documentation from the Ansible ecosystem. Covers ansible-core, ansible-lint, ansible-navigator, ansible-builder, ansible-creator, and molecule. Use when the user asks about Ansible concepts, syntax, best practices, deprecations, or wants Ansible code reviewed against official docs. Use when user says "check my playbook against docs", "what does Ansible say about X", "how do I use module Y", or "review my role". Do NOT use for CoP good practices review (use ansible-good-practices instead). Do NOT use for general Python or YAML questions unrelated to Ansible.
 license: GPL-3.0-or-later
 argument-hint: "[question or code path]"
 user-invocable: true

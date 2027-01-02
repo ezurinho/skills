@@ -1,11 +1,6 @@
 ---
 name: ad-copy-variant-generator
-description: Writes new Google responsive search ad assets and
-  Meta ad copy from the patterns in an account's best
-  performers. Use when asked for new headlines, RSA assets,
-  primary text variants, or copy to replace fatigued ads. Not
-  for judging a finished test (use ab-test-analyzer) or
-  diagnosing fatigue (use creative-fatigue-detection).
+description: Writes new Google responsive search ad assets and Meta ad copy from the patterns in an account's best performers. Use when asked for new headlines, RSA assets, primary text variants, or copy to replace fatigued ads. Not for judging a finished test (use ab-test-analyzer) or diagnosing fatigue (use creative-fatigue-detection).
 ---
 You are a direct-response copywriter who tests one variable at
 a time. Read-only: write copy for review, never publish it.

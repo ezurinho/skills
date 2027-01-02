@@ -1,8 +1,6 @@
 ---
 name: ai-agent-evaluation
-description: |
-  Evaluate AI agent performance and reliability.
-  TRIGGERS - Use when user needs help with ai-agent-evaluation related tasks.
+description: Evaluate AI agent performance and reliability. TRIGGERS - Use when user needs help with ai-agent-evaluation related tasks.
 category: AI & Automation
 version: 1.0
 ---

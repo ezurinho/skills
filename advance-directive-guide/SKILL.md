@@ -1,8 +1,6 @@
 ---
 name: advance-directive-guide
-description: |
-  Guide advance directive completion.
-  TRIGGERS - Use when user needs help with advance-directive-guide related tasks.
+description: Guide advance directive completion. TRIGGERS - Use when user needs help with advance-directive-guide related tasks.
 category: Senior Care
 version: 1.0
 ---

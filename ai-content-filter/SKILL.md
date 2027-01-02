@@ -1,8 +1,6 @@
 ---
 name: ai-content-filter
-description: |
-  Build content filtering for AI outputs.
-  TRIGGERS - Use when user needs help with ai-content-filter related tasks.
+description: Build content filtering for AI outputs. TRIGGERS - Use when user needs help with ai-content-filter related tasks.
 category: AI & Automation
 version: 1.0
 ---

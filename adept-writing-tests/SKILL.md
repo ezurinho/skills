@@ -1,4 +1,5 @@
 ---
+name: adept-writing-tests
 id: adept-writing-tests
 description: "How to write tests in the adept Go codebase — table-driven tests with testify, golden fixtures under testdata/, the cmd/adept e2e harness, temp-dir/HOME isolation, and coverage gates. Apply when adding or changing Go tests here. (matches: **/*_test.go)"
 activation: agent

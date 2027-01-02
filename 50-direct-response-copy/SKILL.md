@@ -1,8 +1,6 @@
 ---
-name: direct-response-copy
-description: |
-  Cria copy de resposta direta para anuncios e vendas.
-  Trigger em: "direct response", "copy de anuncio", "copy de venda", "headline", "gatilho mental", "criativo de ads", "email de venda", "legenda", "instagram", "caption", "copy predadora", "VSL", "pagina de vendas", "lancamento digital", "infoproduto", "lead magnet", "anuncio", "prova social".
+name: 50-direct-response-copy
+description: "Cria copy de resposta direta para anuncios e vendas. Trigger em: \"direct response\", \"copy de anuncio\", \"copy de venda\", \"headline\", \"gatilho mental\", \"criativo de ads\", \"email de venda\", \"legenda\", \"instagram\", \"caption\", \"copy predadora\", \"VSL\", \"pagina de vendas\", \"lancamento digital\", \"infoproduto\", \"lead magnet\", \"anuncio\", \"prova social\"."
 allowed-tools: Read, Grep, Glob, Write, Edit
 metadata:
   argument-hint: "[peça: headline|anuncio|email|legenda|pagina-de-vendas] [avatar] [oferta]"

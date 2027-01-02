@@ -1,4 +1,5 @@
 ---
+name: agent-docs-page
 description: "A documentation page for people and agents that explains a website's agent access: question-style sections, a four-step quickstart, a real response example, which access to choose (MCP, HTTP search plus Markdown, WebMCP, index, HTML), copyable curl examples with copy buttons, an errors and limits table, discovery files and usage terms, plus accessible tables that stack on phones. Use when writing or reviewing an API or developer page for agents, or when reviewers say the docs lack a quickstart, examples, fallbacks or error cases."
 ---
 

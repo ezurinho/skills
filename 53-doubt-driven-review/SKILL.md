@@ -1,8 +1,6 @@
 ---
-name: doubt-driven-review
-description: |
-  Revisa afirmacoes e decisoes com duvida sistematica e evidencias.
-  Trigger em: "tem certeza disso", "migration nao vai quebrar", "duvida isso", "decisao de arquitetura antes de eu commitar", "revisa antes de eu commitar", "revisa isso adversarialmente", "isso ta certo mesmo", "questiona essa suposicao", "declarar isso seguro", "refuta essa claim", "decisao", "adversarial review", "doubt driven", "segunda opiniao antes de seguir", "acho que ta certo mas".
+name: 53-doubt-driven-review
+description: "Revisa afirmacoes e decisoes com duvida sistematica e evidencias. Trigger em: \"tem certeza disso\", \"migration nao vai quebrar\", \"duvida isso\", \"decisao de arquitetura antes de eu commitar\", \"revisa antes de eu commitar\", \"revisa isso adversarialmente\", \"isso ta certo mesmo\", \"questiona essa suposicao\", \"declarar isso seguro\", \"refuta essa claim\", \"decisao\", \"adversarial review\", \"doubt driven\", \"segunda opiniao antes de seguir\", \"acho que ta certo mas\"."
 ---
 
 # Doubt-Driven Review - Revisão Adversarial em Tempo Real

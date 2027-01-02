@@ -1,5 +1,5 @@
 ---
-name: subdomain-enum
+name: 04-subdomain-enum
 description: Enumerate subdomains using passive and active techniques (subfinder, amass, chaos, assetfinder, crtsh, DNS brute force). Use when the user has a root domain in scope and needs the full subdomain list before probing.
 metadata:
   type: skill

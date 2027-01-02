@@ -1,12 +1,6 @@
 ---
 name: advisor-protocol
-description: >
-  Model-agnostic escalation protocol for complex mathematical reasoning, derivation
-  verification, and theoretical validation. Use when the executing agent encounters
-  dense mathematical content from a paper, unfamiliar identification schemes, non-standard
-  prior derivations, or any situation where the agent's confidence in correctly translating
-  mathematics to code is low. This skill routes the query to a more capable reasoning
-  model; the specific provider and model are configurable and not hardcoded.
+description: Model-agnostic escalation protocol for complex mathematical reasoning, derivation verification, and theoretical validation. Use when the executing agent encounters dense mathematical content from a paper, unfamiliar identification schemes, non-standard prior derivations, or any situation where the agent's confidence in correctly translating mathematics to code is low. This skill routes the query to a more capable reasoning model; the specific provider and model are configurable and not hardcoded.
 ---
 
 # Advisor protocol

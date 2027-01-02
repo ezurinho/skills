@@ -1,5 +1,5 @@
 ---
-name: seo-33
+name: 33-seo-automation
 description: 33. SEO Automation (SEO). Use when the request involves: automate seo, automated audit, automated reporting, seo workflow, seo agent, bulk metadata. Not for topics owned by sibling SEO skills or other categories; routed by seo-master.
 ---
 

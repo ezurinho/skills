@@ -1,8 +1,6 @@
 ---
 name: agricultural-extension-ethics-standards
-description: |
-  Apply the ethical codes and professional standards that govern a agricultural extension officer.
-  TRIGGERS - Use when a agricultural extension officer needs a ethics & professional standards for farmers and rural communities in farms and community venues.
+description: Apply the ethical codes and professional standards that govern a agricultural extension officer. TRIGGERS - Use when a agricultural extension officer needs a ethics & professional standards for farmers and rural communities in farms and community venues.
 category: Agricultural Extension
 license: MIT
 version: 1.0

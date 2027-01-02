@@ -1,5 +1,5 @@
 ---
-name: master-01-development
+name: 01-DEVELOPMENT
 description: 01-DEVELOPMENT domain of the master skills library (software, web, frontend, backend, fullstack, mobile, API, architecture and code review). Use when the task needs architecture, API, backend or implementation guidance beyond a specific installed skill and no more specific installed skill matches. Not when a framework-specific installed skill (react-expert, nextjs-developer, flutter-expert...) already matches.
 ---
 

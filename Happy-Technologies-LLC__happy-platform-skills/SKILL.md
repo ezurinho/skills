@@ -1,5 +1,5 @@
 ---
-name: happy-platform-skills
+name: Happy-Technologies-LLC__happy-platform-skills
 version: 2.6.1
 author: Happy Technologies LLC
 description: Reusable enterprise platform instructions - 184 skills across 23 categories with a versioned Happy Platform MCP 7.x contract

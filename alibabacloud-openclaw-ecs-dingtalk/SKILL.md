@@ -1,8 +1,6 @@
 ---
 name: alibabacloud-openclaw-ecs-dingtalk
-description: |
-  Deploy OpenClaw AI agent platform on Alibaba Cloud ECS and integrate with DingTalk bot. OpenClaw (formerly Clawdbot/Moltbot, 中文名"龙虾") is an open-source AI assistant and automation platform supporting natural language-driven task automation with multi-channel chat integration. This Skill covers the full workflow from ECS instance creation, public network configuration, base environment setup, one-click OpenClaw deployment to DingTalk bot verification. End users can chat with the AI assistant by @mentioning the bot in a DingTalk group.
-  Triggers: "OpenClaw", "龙虾", "Clawdbot", "Moltbot", "DingTalk bot", "DingTalk AI", "deploy OpenClaw on ECS", "AI agent platform", "DingTalk integration", "openclaw dingtalk", "openclaw deploy", "DingTalk AI employee", "Alibaba Cloud OpenClaw", "Bailian + DingTalk", "DingTalk group AI", "DingTalk smart assistant", "部署龙虾", "龙虾机器人", "龙虾钉钉"
+description: "Deploy OpenClaw AI agent platform on Alibaba Cloud ECS and integrate with DingTalk bot. OpenClaw (formerly Clawdbot/Moltbot, 中文名\"龙虾\") is an open-source AI assistant and automation platform supporting natural language-driven task automation with multi-channel chat integration. This Skill covers the full workflow from ECS instance creation, public network configuration, base environment setup, one-click OpenClaw deployment to DingTalk bot verification. End users can chat with the AI assistant by @mentioning the bot in a DingTalk group. Triggers: \"OpenClaw\", \"龙虾\", \"Clawdbot\", \"Moltbot\", \"DingTalk bot\", \"DingTalk AI\", \"deploy OpenClaw on ECS\", \"AI agent platform\", \"DingTalk integration\", \"openclaw dingtalk\", \"openclaw deploy\", \"DingTalk AI employee\", \"Alibaba Cloud OpenClaw\", \"Bailian + DingTalk\", \"DingTalk group AI\", \"DingTalk smart assistant\", \"部署龙虾\", \"龙虾机器人\", \"龙虾钉钉\""
 ---
 
 # Deploy OpenClaw on ECS with DingTalk Integration

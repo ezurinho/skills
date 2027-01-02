@@ -1,8 +1,6 @@
 ---
 name: ai-guardrails-system
-description: |
-  Build AI guardrails with input/output validation.
-  TRIGGERS - Use when user needs help with ai-guardrails-system related tasks.
+description: Build AI guardrails with input/output validation. TRIGGERS - Use when user needs help with ai-guardrails-system related tasks.
 category: AI & Automation
 version: 1.0
 ---

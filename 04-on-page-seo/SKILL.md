@@ -1,5 +1,5 @@
 ---
-name: seo-04
+name: 04-on-page-seo
 description: 04. On-Page SEO (SEO). Use when the request involves: on-page seo, title tag, meta description, h1, headings, url slug, internal links, content optimization, ctr, entity optimization. Not for topics owned by sibling SEO skills or other categories; routed by seo-master.
 ---
 

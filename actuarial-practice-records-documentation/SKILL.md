@@ -1,8 +1,6 @@
 ---
 name: actuarial-practice-records-documentation
-description: |
-  Create and maintain accurate, auditable records for work with insurers, pension schemes and regulators.
-  TRIGGERS - Use when a actuary needs a records & documentation for insurers, pension schemes and regulators in insurance and pensions offices.
+description: Create and maintain accurate, auditable records for work with insurers, pension schemes and regulators. TRIGGERS - Use when a actuary needs a records & documentation for insurers, pension schemes and regulators in insurance and pensions offices.
 category: Actuarial Practice
 license: MIT
 version: 1.0

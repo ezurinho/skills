@@ -1,10 +1,6 @@
 ---
 name: acceptance-criteria-writer
-description: >
-  Write measurable acceptance criteria for requirements or user stories. Use when the user says
-  "write acceptance criteria", "definition of done", "how do we test this", "fit criteria",
-  "given when then", "Gherkin scenarios", "what does done look like", "testable conditions",
-  "how will we know this works" - even if they don't explicitly say "acceptance criteria".
+description: Write measurable acceptance criteria for requirements or user stories. Use when the user says "write acceptance criteria", "definition of done", "how do we test this", "fit criteria", "given when then", "Gherkin scenarios", "what does done look like", "testable conditions", "how will we know this works" - even if they don't explicitly say "acceptance criteria".
 ---
 
 ## Overview

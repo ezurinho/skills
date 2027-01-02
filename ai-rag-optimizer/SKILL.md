@@ -1,8 +1,6 @@
 ---
 name: ai-rag-optimizer
-description: |
-  Optimize RAG systems for accuracy and relevance.
-  TRIGGERS - Use when user needs help with ai-rag-optimizer related tasks.
+description: Optimize RAG systems for accuracy and relevance. TRIGGERS - Use when user needs help with ai-rag-optimizer related tasks.
 category: AI & Automation
 version: 1.0
 ---

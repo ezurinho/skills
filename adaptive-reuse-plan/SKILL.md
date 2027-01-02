@@ -1,8 +1,6 @@
 ---
 name: adaptive-reuse-plan
-description: |
-  Plan adaptive reuse projects.
-  TRIGGERS - Use when user needs help with adaptive-reuse-plan related tasks.
+description: Plan adaptive reuse projects. TRIGGERS - Use when user needs help with adaptive-reuse-plan related tasks.
 category: Architecture
 version: 1.0
 ---

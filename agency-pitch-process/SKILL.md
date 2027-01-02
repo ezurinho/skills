@@ -1,8 +1,6 @@
 ---
 name: agency-pitch-process
-description: |
-  Design agency pitch processes.
-  TRIGGERS - Use when user needs help with agency-pitch-process related tasks.
+description: Design agency pitch processes. TRIGGERS - Use when user needs help with agency-pitch-process related tasks.
 category: Agency
 version: 1.0
 ---

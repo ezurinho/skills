@@ -1,8 +1,6 @@
 ---
 name: actuarial-practice-safety-protocol
-description: |
-  Work safely in insurance and pensions offices: a practical safety protocol for a actuary and insurers, pension schemes and regulators.
-  TRIGGERS - Use when a actuary needs a safety protocol for insurers, pension schemes and regulators in insurance and pensions offices.
+description: "Work safely in insurance and pensions offices: a practical safety protocol for a actuary and insurers, pension schemes and regulators. TRIGGERS - Use when a actuary needs a safety protocol for insurers, pension schemes and regulators in insurance and pensions offices."
 category: Actuarial Practice
 license: MIT
 version: 1.0

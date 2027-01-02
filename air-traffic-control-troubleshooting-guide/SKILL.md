@@ -1,8 +1,6 @@
 ---
 name: air-traffic-control-troubleshooting-guide
-description: |
-  Diagnose and resolve common problems a air traffic controller meets in control towers and radar centres.
-  TRIGGERS - Use when a air traffic controller needs a troubleshooting & problem solving for pilots, airlines and airport operators in control towers and radar centres.
+description: Diagnose and resolve common problems a air traffic controller meets in control towers and radar centres. TRIGGERS - Use when a air traffic controller needs a troubleshooting & problem solving for pilots, airlines and airport operators in control towers and radar centres.
 category: Air Traffic Control
 license: MIT
 version: 1.0

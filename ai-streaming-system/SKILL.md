@@ -1,8 +1,6 @@
 ---
 name: ai-streaming-system
-description: |
-  Design AI streaming response systems.
-  TRIGGERS - Use when user needs help with ai-streaming-system related tasks.
+description: Design AI streaming response systems. TRIGGERS - Use when user needs help with ai-streaming-system related tasks.
 category: AI & Automation
 version: 1.0
 ---

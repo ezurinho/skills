@@ -1,12 +1,6 @@
 ---
 name: apify-local-dev-loop
-description: |
-  Set up local Apify Actor development with the Apify CLI and Crawlee.
-  Use when creating Actors locally, testing with the apify run command,
-  inspecting local storage, or establishing a fast develop-test-deploy cycle
-  before pushing to the platform.
-  Trigger with "apify dev setup", "apify local development", "develop actor
-  locally", "apify run local".
+description: Set up local Apify Actor development with the Apify CLI and Crawlee. Use when creating Actors locally, testing with the apify run command, inspecting local storage, or establishing a fast develop-test-deploy cycle before pushing to the platform. Trigger with "apify dev setup", "apify local development", "develop actor locally", "apify run local".
 allowed-tools: Read, Write, Edit, Bash(npm:*), Bash(npx:*), Bash(apify:*)
 version: 1.5.0
 license: MIT

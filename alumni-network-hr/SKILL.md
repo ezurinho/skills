@@ -1,8 +1,6 @@
 ---
 name: alumni-network-hr
-description: |
-  Design corporate alumni networks.
-  TRIGGERS - Use when user needs help with alumni-network-hr related tasks.
+description: Design corporate alumni networks. TRIGGERS - Use when user needs help with alumni-network-hr related tasks.
 category: HR & People
 version: 1.0
 ---

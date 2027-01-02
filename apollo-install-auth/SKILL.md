@@ -1,10 +1,6 @@
 ---
 name: apollo-install-auth
-description: |
-  Create an Apollo.io API client in TypeScript or Python with x-api-key authentication, then check
-  it against the health endpoint.
-  Use when adding Apollo to a project or fixing a 401 or 403 key error.
-  Trigger with "set up apollo api", "apollo api key", "apollo 401".
+description: Create an Apollo.io API client in TypeScript or Python with x-api-key authentication, then check it against the health endpoint. Use when adding Apollo to a project or fixing a 401 or 403 key error. Trigger with "set up apollo api", "apollo api key", "apollo 401".
 allowed-tools: Read, Write, Edit, Bash(npm:*), Bash(pip:*), Grep
 version: 1.14.0
 license: MIT

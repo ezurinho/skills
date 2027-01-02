@@ -1,10 +1,6 @@
 ---
-name: template-local-setup
-description: >-
-  Bootstraps template-platform and template-services on macOS: clone, existing local MongoDB or Atlas,
-  env, npm, localhost :3000/:3001, smoke tests, builds, and dependency audits.
-  Use for first-time template setup, local development, or validating a fresh
-  clone before handoff.
+name: JoseAngelChepo__template-local-setup
+description: "Bootstraps template-platform and template-services on macOS: clone, existing local MongoDB or Atlas, env, npm, localhost :3000/:3001, smoke tests, builds, and dependency audits. Use for first-time template setup, local development, or validating a fresh clone before handoff."
 ---
 
 # Template monorepo — local setup (macOS)

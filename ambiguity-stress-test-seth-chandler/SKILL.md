@@ -1,19 +1,6 @@
 ---
-name: ambiguity-stress-test
-description: >-
-  Adversarially stress-tests a legal text — a contract, statute, regulation, or
-  judicial opinion — for interpretive ambiguity: it finds the seams where the
-  people governed by it will later disagree about what it means and turns each
-  into a concrete dispute scenario with both sides' arguments, the likely
-  outcome, and a fix. Use it whenever someone wants to pressure-test, red-team,
-  audit, or find weak spots, loopholes, gaps, ambiguities, or drafting problems
-  in a legal document; whenever a drafter wants to tighten a contract, statute,
-  regulation, or opinion before it issues; whenever a litigator wants to mine an
-  opinion or contract for arguments; or whenever someone hands over a legal text
-  and asks where it will be fought over or for issue-spotting. Trigger it for
-  contract review, statutory-ambiguity analysis, judicial-opinion scope
-  analysis, and drafting QA — even if the user never says "stress-test" or
-  "ambiguity."
+name: ambiguity-stress-test-seth-chandler
+description: "Adversarially stress-tests a legal text — a contract, statute, regulation, or judicial opinion — for interpretive ambiguity: it finds the seams where the people governed by it will later disagree about what it means and turns each into a concrete dispute scenario with both sides' arguments, the likely outcome, and a fix. Use it whenever someone wants to pressure-test, red-team, audit, or find weak spots, loopholes, gaps, ambiguities, or drafting problems in a legal document; whenever a drafter wants to tighten a contract, statute, regulation, or opinion before it issues; whenever a litigator wants to mine an opinion or contract for arguments; or whenever someone hands over a legal text and asks where it will be fought over or for issue-spotting. Trigger it for contract review, statutory-ambiguity analysis, judicial-opinion scope analysis, and drafting QA — even if the user never says \"stress-test\" or \"ambiguity.\""
 metadata:
   author: "Seth J. Chandler"
   author_link: "https://legaled.ai"

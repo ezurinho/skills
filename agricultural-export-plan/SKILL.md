@@ -1,8 +1,6 @@
 ---
 name: agricultural-export-plan
-description: |
-  Plan agricultural exports.
-  TRIGGERS - Use when user needs help with agricultural-export-plan related tasks.
+description: Plan agricultural exports. TRIGGERS - Use when user needs help with agricultural-export-plan related tasks.
 category: Agriculture
 version: 1.0
 ---

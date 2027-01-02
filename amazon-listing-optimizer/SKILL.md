@@ -1,8 +1,6 @@
 ---
 name: amazon-listing-optimizer
-description: |
-  Optimize Amazon product listings with titles, bullets, descriptions, and keywords.
-  TRIGGERS - Use when user needs help with amazon-listing-optimizer related tasks.
+description: Optimize Amazon product listings with titles, bullets, descriptions, and keywords. TRIGGERS - Use when user needs help with amazon-listing-optimizer related tasks.
 category: Sales & Marketing
 version: 1.0
 ---

@@ -1,8 +1,6 @@
 ---
 name: agricultural-extension-session-delivery
-description: |
-  Prepare for and deliver a professional session or appointment for farmers and rural communities in farms and community venues.
-  TRIGGERS - Use when a agricultural extension officer needs a session delivery guide for farmers and rural communities in farms and community venues.
+description: Prepare for and deliver a professional session or appointment for farmers and rural communities in farms and community venues. TRIGGERS - Use when a agricultural extension officer needs a session delivery guide for farmers and rural communities in farms and community venues.
 category: Agricultural Extension
 license: MIT
 version: 1.0

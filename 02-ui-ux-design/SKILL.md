@@ -1,8 +1,6 @@
 ---
-name: ui-ux-design
-description: |
-  Projeta telas, fluxos e design systems; audita UX, acessibilidade e corrige achados focados. Facelift amplo vai para `89-ui-facelift`.
-  Trigger em: "design system", "wireframe", "aesthetic anchor", "responsiva em telas", "protótipo no Figma", "paleta", "WCAG", "componente visual", "mobile first", "decisão de UX", "auditar essa tela", "design dessa interface".
+name: 02-ui-ux-design
+description: "Projeta telas, fluxos e design systems; audita UX, acessibilidade e corrige achados focados. Facelift amplo vai para `89-ui-facelift`. Trigger em: \"design system\", \"wireframe\", \"aesthetic anchor\", \"responsiva em telas\", \"protótipo no Figma\", \"paleta\", \"WCAG\", \"componente visual\", \"mobile first\", \"decisão de UX\", \"auditar essa tela\", \"design dessa interface\"."
 ---
 
 # UI/UX Designer - Interface e Usabilidade

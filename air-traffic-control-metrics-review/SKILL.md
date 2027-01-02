@@ -1,8 +1,6 @@
 ---
 name: air-traffic-control-metrics-review
-description: |
-  Track, interpret and act on the outcome metrics that matter for a air traffic controller.
-  TRIGGERS - Use when a air traffic controller needs a metrics & outcomes review for pilots, airlines and airport operators in control towers and radar centres.
+description: Track, interpret and act on the outcome metrics that matter for a air traffic controller. TRIGGERS - Use when a air traffic controller needs a metrics & outcomes review for pilots, airlines and airport operators in control towers and radar centres.
 category: Air Traffic Control
 license: MIT
 version: 1.0

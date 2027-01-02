@@ -1,8 +1,6 @@
 ---
 name: agricultural-data-analytics
-description: |
-  Design agricultural data analytics.
-  TRIGGERS - Use when user needs help with agricultural-data-analytics related tasks.
+description: Design agricultural data analytics. TRIGGERS - Use when user needs help with agricultural-data-analytics related tasks.
 category: Agriculture
 version: 1.0
 ---

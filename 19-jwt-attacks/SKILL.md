@@ -1,5 +1,5 @@
 ---
-name: jwt-attacks
+name: 19-jwt-attacks
 description: Hunt JSON Web Token (JWT) vulnerabilities — alg=none bypass, RS256→HS256 key confusion, weak HMAC secret cracking, kid path traversal, JWKS injection, jku/x5u header attacks, embedded JWK confusion, expired-token acceptance, claim mutability, and token replay. Use when an app uses JWT for authentication or stateless sessions.
 metadata:
   type: skill

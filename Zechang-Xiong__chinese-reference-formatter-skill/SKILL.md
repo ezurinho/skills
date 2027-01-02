@@ -1,5 +1,5 @@
 ---
-name: chinese-reference-formatter-skill
+name: Zechang-Xiong__chinese-reference-formatter-skill
 description: 根据中英文文献题名核验公开元数据，生成通用中文参考文献和 BibTeX。Use for Chinese academic references, GB/T 7714-style bibliography formatting, and citation completion from literature titles.
 license: MIT
 compatibility: Requires an agent with web search, file access, and Python execution. The offline formatter uses Python 3.9+ standard library only.

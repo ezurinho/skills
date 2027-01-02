@@ -1,5 +1,5 @@
 ---
-name: tech-illustration
+name: Nayuta403__tech-illustration
 description: Generate multi-style technical illustrations (blueprint, clean, dynamic, bold) for articles, slides, and docs using Google's Gemini 3.1 Flash Image model. Use when the user asks to create a tech diagram, infographic, architecture illustration, or article cover image.
 ---
 

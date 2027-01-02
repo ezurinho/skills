@@ -1,8 +1,6 @@
 ---
 name: architectural-technology-supplies-procurement
-description: |
-  Specify, source and manage the supplies and materials used in design studios and construction sites.
-  TRIGGERS - Use when a architectural technologist needs a supplies & procurement for architects, developers and homeowners in design studios and construction sites.
+description: Specify, source and manage the supplies and materials used in design studios and construction sites. TRIGGERS - Use when a architectural technologist needs a supplies & procurement for architects, developers and homeowners in design studios and construction sites.
 category: Architectural Technology
 license: MIT
 version: 1.0

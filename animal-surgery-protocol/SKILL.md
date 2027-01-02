@@ -1,8 +1,6 @@
 ---
 name: animal-surgery-protocol
-description: |
-  Create animal surgery protocols with safety.
-  TRIGGERS - Use when user needs help with animal-surgery-protocol related tasks.
+description: Create animal surgery protocols with safety. TRIGGERS - Use when user needs help with animal-surgery-protocol related tasks.
 category: Veterinary
 version: 1.0
 ---

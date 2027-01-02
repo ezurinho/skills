@@ -1,8 +1,6 @@
 ---
 name: ai-audio-processor
-description: |
-  Build AI audio processing pipelines.
-  TRIGGERS - Use when user needs help with ai-audio-processor related tasks.
+description: Build AI audio processing pipelines. TRIGGERS - Use when user needs help with ai-audio-processor related tasks.
 category: AI & Automation
 version: 1.0
 ---

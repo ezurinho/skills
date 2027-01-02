@@ -1,8 +1,6 @@
 ---
 name: ai-model-card-writer
-description: |
-  Write model cards documenting AI capabilities.
-  TRIGGERS - Use when user needs help with ai-model-card-writer related tasks.
+description: Write model cards documenting AI capabilities. TRIGGERS - Use when user needs help with ai-model-card-writer related tasks.
 category: AI & Automation
 version: 1.0
 ---

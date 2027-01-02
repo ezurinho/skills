@@ -1,9 +1,6 @@
 ---
 name: account-prioritization
-description: >-
-  Ranks companies or accounts by strategic relevance and opportunity.
-  Use when the user provides accounts and wants a priority score,
-  tier, rationale, risks, and next action.
+description: Ranks companies or accounts by strategic relevance and opportunity. Use when the user provides accounts and wants a priority score, tier, rationale, risks, and next action.
 license: MIT
 metadata:
   author: ProfileSpider

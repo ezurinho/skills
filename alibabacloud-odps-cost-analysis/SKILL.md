@@ -1,8 +1,6 @@
 ---
 name: alibabacloud-odps-cost-analysis
-description: |
-  Alibaba Cloud MaxCompute Cost Analysis Skill. Analyze MaxCompute pay-as-you-go costs including billing, storage metrics, and compute metrics.
-  Triggers: "maxcompute cost", "odps cost", "maxcompute billing", "maxcompute费用", "成本分析", "费用分析", "存储用量", "计算用量", "费用突增", "SQL签名", "SQL signature", "重复SQL", "扫描量最大", "daily billing details", "每日账单明细", "按计费项", "billing by fee item".
+description: "Alibaba Cloud MaxCompute Cost Analysis Skill. Analyze MaxCompute pay-as-you-go costs including billing, storage metrics, and compute metrics. Triggers: \"maxcompute cost\", \"odps cost\", \"maxcompute billing\", \"maxcompute费用\", \"成本分析\", \"费用分析\", \"存储用量\", \"计算用量\", \"费用突增\", \"SQL签名\", \"SQL signature\", \"重复SQL\", \"扫描量最大\", \"daily billing details\", \"每日账单明细\", \"按计费项\", \"billing by fee item\"."
 ---
 
 # MaxCompute Cost Analysis

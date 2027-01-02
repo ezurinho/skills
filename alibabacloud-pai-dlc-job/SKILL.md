@@ -1,7 +1,6 @@
 ---
 name: alibabacloud-pai-dlc-job
-description: |
-  Alibaba Cloud PAI-DLC (Deep Learning Containers) job management skill. Covers: distributed training job CRUD, monitoring (logs and events), and  GPU sanity check. Triggers: "DLC", "PAI-DLC", "create-job", "list-jobs", "get-job", "stop-job", "update-job", "get-pod-logs", "get-job-events", "get-pod-events", "list-job-sanity-check-results".
+description: "Alibaba Cloud PAI-DLC (Deep Learning Containers) job management skill. Covers: distributed training job CRUD, monitoring (logs and events), and GPU sanity check. Triggers: \"DLC\", \"PAI-DLC\", \"create-job\", \"list-jobs\", \"get-job\", \"stop-job\", \"update-job\", \"get-pod-logs\", \"get-job-events\", \"get-pod-events\", \"list-job-sanity-check-results\"."
 ---
 
 # PAI-DLC Deep Learning Job Management

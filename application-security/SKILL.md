@@ -1,8 +1,6 @@
 ---
 name: application-security
-description: |
-  Design application security programs with SAST/DAST.
-  TRIGGERS - Use when user needs help with application-security related tasks.
+description: Design application security programs with SAST/DAST. TRIGGERS - Use when user needs help with application-security related tasks.
 category: Cybersecurity
 version: 1.0
 ---

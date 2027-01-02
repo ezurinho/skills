@@ -1,8 +1,6 @@
 ---
 name: aircraft-maintenance-client-explanation
-description: |
-  Explain complex aircraft maintenance engineer matters to airlines, operators and passengers (indirectly) in plain, honest language.
-  TRIGGERS - Use when a aircraft maintenance engineer needs a client explanation & communication guide for airlines, operators and passengers (indirectly) in hangars and line stations.
+description: Explain complex aircraft maintenance engineer matters to airlines, operators and passengers (indirectly) in plain, honest language. TRIGGERS - Use when a aircraft maintenance engineer needs a client explanation & communication guide for airlines, operators and passengers (indirectly) in hangars and line stations.
 category: Aircraft Maintenance
 license: MIT
 version: 1.0

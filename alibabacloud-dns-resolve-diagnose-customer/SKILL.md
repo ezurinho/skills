@@ -1,11 +1,6 @@
 ---
 name: alibabacloud-dns-resolve-diagnose-customer
-description: |
-  Alicloud DNS Diagnostic Skill (Read-Only). Diagnostic tool for domain unreachable, DNS resolution failure, DNS record not taking effect, NXDOMAIN, unknownhost, and other DNS-layer issues.
-  Automatically performs WHOIS lookup, recursive tracing, OpenAPI config verification, and nationwide probing via boce to generate diagnostic reports.
-  Covers Alibaba Cloud DNS, GTM, PrivateZone, and third-party DNS.
-  This skill is read-only and will NOT execute any Create, Update, Delete, or other write operations.
-  Triggers: "DNS resolution failed", "domain unreachable", "DNS not working", "NXDOMAIN", "domain ping failed", "DNS diagnose", "quick check", "快速检查", "DNS record check", "记录解析", "DNS resolution status", "解析状态", "check A/CNAME/MX/TXT record"
+description: "Alicloud DNS Diagnostic Skill (Read-Only). Diagnostic tool for domain unreachable, DNS resolution failure, DNS record not taking effect, NXDOMAIN, unknownhost, and other DNS-layer issues. Automatically performs WHOIS lookup, recursive tracing, OpenAPI config verification, and nationwide probing via boce to generate diagnostic reports. Covers Alibaba Cloud DNS, GTM, PrivateZone, and third-party DNS. This skill is read-only and will NOT execute any Create, Update, Delete, or other write operations. Triggers: \"DNS resolution failed\", \"domain unreachable\", \"DNS not working\", \"NXDOMAIN\", \"domain ping failed\", \"DNS diagnose\", \"quick check\", \"快速检查\", \"DNS record check\", \"记录解析\", \"DNS resolution status\", \"解析状态\", \"check A/CNAME/MX/TXT record\""
 ---
 
 # Alibaba Cloud DNS Resolution Diagnosis (Customer Self-Service Read-Only Edition)

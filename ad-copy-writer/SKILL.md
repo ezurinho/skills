@@ -1,5 +1,5 @@
 ---
-name: MAR-007-ad-copy-writer
+name: ad-copy-writer
 description: "Generated Analytical skill for Marketing. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

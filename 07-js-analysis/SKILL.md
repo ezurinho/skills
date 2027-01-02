@@ -1,5 +1,5 @@
 ---
-name: js-analysis
+name: 07-js-analysis
 description: Extract endpoints, secrets, and hidden routes from JavaScript files using LinkFinder, SecretFinder, JSluice, and source-map analysis. Use when the user has live hosts and needs to mine the JS for attack surface that's not visible in the UI.
 metadata:
   type: skill

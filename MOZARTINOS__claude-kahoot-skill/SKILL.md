@@ -1,5 +1,5 @@
 ---
-name: kahoot-quiz-creator
+name: MOZARTINOS__claude-kahoot-skill
 description: Design high-quality Kahoot quizzes and, when the user explicitly asks for it, enter them into the Kahoot web editor with browser automation. Use when the user asks to create Kahoot content, classroom or training trivia, an interactive multiple-choice quiz, or to put existing questions into Kahoot. Default to producing a reviewable quiz document; only modify the user's Kahoot account after explicit confirmation.
 ---
 

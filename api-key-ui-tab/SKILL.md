@@ -1,5 +1,5 @@
 ---
-name: apikeys-ui
+name: api-key-ui-tab
 description: "Vault-backed API Keys management for OpenClaw. Secure file-based secret storage with one-click migration from plaintext config, dynamic key discovery, vault key selector for skills, manual secret creation, and plugin-registered settings tab."
 version: 3.0.0
 author: OpenClaw Community

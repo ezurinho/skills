@@ -1,5 +1,5 @@
 ---
-name: pig-skill
+name: Neko-Suwako__pig-skill
 description: "Distill a QQ group friend into an AI Skill. Import QQ group chat records, generate Persona, with continuous evolution. | 把QQ群友蒸馏成 AI Skill，导入QQ群聊天记录，生成性格画像，支持持续进化。"
 argument-hint: "[group-friend-name-or-slug]"
 version: "1.0.0"

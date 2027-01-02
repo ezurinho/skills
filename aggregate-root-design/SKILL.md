@@ -1,5 +1,5 @@
 ---
-name: 聚合根设计
+name: aggregate-root-design
 description: "聚合的入口点，外部只能通过聚合根访问聚合内部对象，保证数据一致性和业务不变量。"
 ---
 

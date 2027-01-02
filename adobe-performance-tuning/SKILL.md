@@ -1,7 +1,6 @@
 ---
 name: adobe-performance-tuning
-description: >-
-  Improve Adobe integration latency and throughput from measurements while preserving correctness, policy, and spend boundaries. Use when the task requires adobe measured performance tuning. Trigger with "tune Adobe performance", "reduce Firefly latency", or "optimize PDF jobs".
+description: Improve Adobe integration latency and throughput from measurements while preserving correctness, policy, and spend boundaries. Use when the task requires adobe measured performance tuning. Trigger with "tune Adobe performance", "reduce Firefly latency", or "optimize PDF jobs".
 allowed-tools: Read,Glob,Grep,Write,Edit
 argument-hint: "<service-operation> <measurement-window> <objective>"
 version: 1.8.0

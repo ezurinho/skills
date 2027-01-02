@@ -1,16 +1,6 @@
 ---
 name: analytics-measurement
-description: >
-  Analytics & Measurement — checks that the numbers are right before anyone explains them, then explains them.
-  Audits GA4/GTM setups from exports or screenshots (no live access needed), writes tracking plans and event
-  dictionaries, finds duplicate or missing purchase events and currency, timezone and revenue-definition
-  problems, reconciles ad platform vs store vs analytics as far as join keys allow, explains attribution
-  differences and shows the unexplained part, decomposes a metric change into traffic, conversion, AOV and
-  delivery, builds cohort retention tables and a one-page weekly report. Built for MENA stores (COD,
-  placed vs delivered) and SaaS or agencies. Triggers: GA4 audit, GTM, tracking plan,
-  event dictionary, duplicate purchases, reconcile, attribution, why did sales drop, decompose, cohort,
-  retention, weekly report, numbers don't match, راجع التتبع, خطة تتبع, المشتريات متكررة, الأرقام مش راكبة,
-  الإعلانات بتقول رقم والمتجر رقم, المبيعات نزلت ليه, تقرير أسبوعي, كوهورت, الاحتفاظ بالعملاء
+description: "Analytics & Measurement — checks that the numbers are right before anyone explains them, then explains them. Audits GA4/GTM setups from exports or screenshots (no live access needed), writes tracking plans and event dictionaries, finds duplicate or missing purchase events and currency, timezone and revenue-definition problems, reconciles ad platform vs store vs analytics as far as join keys allow, explains attribution differences and shows the unexplained part, decomposes a metric change into traffic, conversion, AOV and delivery, builds cohort retention tables and a one-page weekly report. Built for MENA stores (COD, placed vs delivered) and SaaS or agencies. Triggers: GA4 audit, GTM, tracking plan, event dictionary, duplicate purchases, reconcile, attribution, why did sales drop, decompose, cohort, retention, weekly report, numbers don't match, راجع التتبع, خطة تتبع, المشتريات متكررة, الأرقام مش راكبة, الإعلانات بتقول رقم والمتجر رقم, المبيعات نزلت ليه, تقرير أسبوعي, كوهورت, الاحتفاظ بالعملاء"
 license: MIT
 metadata:
   author: "Mahmoud Omar — https://mahmoudomar.com"

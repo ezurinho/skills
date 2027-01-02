@@ -1,17 +1,6 @@
 ---
 name: 10x-bootstrapper
-description: >
-  Scaffold a project into the current working directory after the tech stack
-  has been picked. Reads context/foundation/tech-stack.md (the hand-off written
-  by /10x-tech-stack-selector), looks up the chosen card in the starter
-  registry, and runs its CLI through one of three cwd strategies
-  (subdir-then-move, native-cwd, git-clone) with a strict conflict policy that
-  always preserves context/. Two verification slots flank the scaffold: a
-  light pre-scaffold recency check and a deeper post-scaffold audit. Writes a
-  verification log to context/changes/bootstrap-verification/verification.md.
-  Use when the user says "bootstrap the project", "scaffold the app", "set up
-  the codebase", "let's start the project", or naturally follows
-  /10x-tech-stack-selector. Use AFTER /10x-tech-stack-selector.
+description: "Scaffold a project into the current working directory after the tech stack has been picked. Reads context/foundation/tech-stack.md (the hand-off written by /10x-tech-stack-selector), looks up the chosen card in the starter registry, and runs its CLI through one of three cwd strategies (subdir-then-move, native-cwd, git-clone) with a strict conflict policy that always preserves context/. Two verification slots flank the scaffold: a light pre-scaffold recency check and a deeper post-scaffold audit. Writes a verification log to context/changes/bootstrap-verification/verification.md. Use when the user says \"bootstrap the project\", \"scaffold the app\", \"set up the codebase\", \"let's start the project\", or naturally follows /10x-tech-stack-selector. Use AFTER /10x-tech-stack-selector."
 ---
 
 # Bootstrapper: From Tech Stack to Scaffolded Project

@@ -1,5 +1,5 @@
 ---
-name: ssrf
+name: 15-ssrf
 description: Hunt Server-Side Request Forgery (SSRF) — internal network access, cloud metadata exploitation, gopher/file/dict protocol abuse, and 11 IP-filter bypass techniques. Use when an endpoint accepts a URL, hostname, or file path as input.
 metadata:
   type: skill

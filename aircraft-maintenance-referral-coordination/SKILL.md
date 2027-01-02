@@ -1,8 +1,6 @@
 ---
 name: aircraft-maintenance-referral-coordination
-description: |
-  Refer airlines, operators and passengers (indirectly) onward and coordinate with other professionals and services.
-  TRIGGERS - Use when a aircraft maintenance engineer needs a referral & coordination for airlines, operators and passengers (indirectly) in hangars and line stations.
+description: Refer airlines, operators and passengers (indirectly) onward and coordinate with other professionals and services. TRIGGERS - Use when a aircraft maintenance engineer needs a referral & coordination for airlines, operators and passengers (indirectly) in hangars and line stations.
 category: Aircraft Maintenance
 license: MIT
 version: 1.0

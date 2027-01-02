@@ -1,8 +1,6 @@
 ---
 name: adult-learning-design
-description: |
-  Design learning for adults using andragogy principles.
-  TRIGGERS - Use when user needs help with adult-learning-design related tasks.
+description: Design learning for adults using andragogy principles. TRIGGERS - Use when user needs help with adult-learning-design related tasks.
 category: Education
 version: 1.0
 ---

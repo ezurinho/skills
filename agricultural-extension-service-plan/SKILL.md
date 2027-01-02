@@ -1,8 +1,6 @@
 ---
 name: agricultural-extension-service-plan
-description: |
-  Design a realistic, measurable service plan for farmers and rural communities as a agricultural extension officer.
-  TRIGGERS - Use when a agricultural extension officer needs a service plan design for farmers and rural communities in farms and community venues.
+description: Design a realistic, measurable service plan for farmers and rural communities as a agricultural extension officer. TRIGGERS - Use when a agricultural extension officer needs a service plan design for farmers and rural communities in farms and community venues.
 category: Agricultural Extension
 license: MIT
 version: 1.0

@@ -1,8 +1,6 @@
 ---
 name: ai-poc-framework
-description: |
-  Design proof-of-concept frameworks for AI projects.
-  TRIGGERS - Use when user needs help with ai-poc-framework related tasks.
+description: Design proof-of-concept frameworks for AI projects. TRIGGERS - Use when user needs help with ai-poc-framework related tasks.
 category: AI & Automation
 version: 1.0
 ---

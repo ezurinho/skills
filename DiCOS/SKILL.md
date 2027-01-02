@@ -1,5 +1,5 @@
 ---
-name: dicos
+name: DiCOS
 description: Run work on the DiCOS / NSTCCore (ASGC, twgrid) Slurm cluster through the `ssh dicos` alias — check the 2FA-authenticated connection, choose between home and group storage, sync code and data, pick a GPU or CPU partition, write and submit sbatch jobs, build conda environments, and monitor or debug jobs; also launch, drive and delete DiCOSApp browser sessions (JupyterLab on RTX 4090, L40S, A100) through a browser tool. Runs the same way in Claude Code, Codex, opencode, and pi. Use when the user mentions DiCOS, NSTCCore, twgrid, ASGC, `ssh dicos`, slurm-ui, /ceph/work, or says "丟到 DiCOS", "上 DiCOS 跑", "DiCOS 訓練", "送 slurm", "交 job", "群組空間", "submit a job on DiCOS", "train on the cluster", DiCOSApp, DiCOS-app, "DiCOS Apps", dockerapps, "Jupyter Lab GPU rtx4090", "用 4090 跑", "開 Jupyter session".
 ---
 

@@ -1,14 +1,9 @@
 ---
 name: alertmanager-rules-config
-description: 'Manage alertmanager rules config operations. Auto-activating skill for
-  DevOps Advanced.
+description: "'Manage alertmanager rules config operations. Auto-activating skill for DevOps Advanced. Triggers on: alertmanager rules config, alertmanager rules config Part of the DevOps Advanced skill category. Use when configuring systems or services. Trigger with phrases like \"alertmanager rules config\", \"alertmanager config\", \"alertmanager\". '"
 
-  Triggers on: alertmanager rules config, alertmanager rules config
 
-  Part of the DevOps Advanced skill category. Use when configuring systems or services.
-  Trigger with phrases like "alertmanager rules config", "alertmanager config", "alertmanager".
 
-  '
 allowed-tools: Read, Write, Edit, Bash(cmd:*), Grep
 version: 1.0.0
 license: MIT

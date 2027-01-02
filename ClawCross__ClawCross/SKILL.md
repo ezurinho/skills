@@ -1,5 +1,5 @@
 ---
-name: clawcross
+name: ClawCross__ClawCross
 description: Complete operator manual for installing, configuring, starting, debugging, and troubleshooting Clawcross across Linux, macOS, Windows, OpenClaw integration, ACP tools, and runtime operations.
 metadata:
   short-description: Install, run, and troubleshoot Clawcross

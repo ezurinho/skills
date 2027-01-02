@@ -1,17 +1,7 @@
 ---
 name: "aligncoder-aligning-retrieval-target"
-description: |
-  Repository-level code completion using AlignCoder's query enhancement and aligned retrieval technique.
-  Generates candidate completions to build an enhanced query that bridges the semantic gap between
-  unfinished code and the target completion, then retrieves precisely relevant cross-file context.
+description: "Repository-level code completion using AlignCoder's query enhancement and aligned retrieval technique. Generates candidate completions to build an enhanced query that bridges the semantic gap between unfinished code and the target completion, then retrieves precisely relevant cross-file context. Use this skill when the user says: - \"Complete this code using context from other files in the repo\" - \"Help me finish this function using the rest of the codebase\" - \"Use cross-file context to complete this code\" - \"I need repo-aware code completion for this partial implementation\" - \"Retrieve relevant code from the repository to help complete this\" - \"What would go here based on how similar code works in this project?\""
 
-  Use this skill when the user says:
-  - "Complete this code using context from other files in the repo"
-  - "Help me finish this function using the rest of the codebase"
-  - "Use cross-file context to complete this code"
-  - "I need repo-aware code completion for this partial implementation"
-  - "Retrieve relevant code from the repository to help complete this"
-  - "What would go here based on how similar code works in this project?"
 ---
 
 # AlignCoder: Aligned Retrieval for Repository-Level Code Completion

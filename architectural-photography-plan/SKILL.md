@@ -1,8 +1,6 @@
 ---
 name: architectural-photography-plan
-description: |
-  Plan architectural photography.
-  TRIGGERS - Use when user needs help with architectural-photography-plan related tasks.
+description: Plan architectural photography. TRIGGERS - Use when user needs help with architectural-photography-plan related tasks.
 category: Photography
 version: 1.0
 ---

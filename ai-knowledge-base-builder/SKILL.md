@@ -1,8 +1,6 @@
 ---
 name: ai-knowledge-base-builder
-description: |
-  Build AI knowledge base creation systems.
-  TRIGGERS - Use when user needs help with ai-knowledge-base-builder related tasks.
+description: Build AI knowledge base creation systems. TRIGGERS - Use when user needs help with ai-knowledge-base-builder related tasks.
 category: AI & Automation
 version: 1.0
 ---

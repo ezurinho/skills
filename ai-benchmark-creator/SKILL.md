@@ -1,8 +1,6 @@
 ---
 name: ai-benchmark-creator
-description: |
-  Design AI benchmarks for comparing models and tracking improvement.
-  TRIGGERS - Use when user needs help with ai-benchmark-creator related tasks.
+description: Design AI benchmarks for comparing models and tracking improvement. TRIGGERS - Use when user needs help with ai-benchmark-creator related tasks.
 category: AI & Automation
 version: 1.0
 ---

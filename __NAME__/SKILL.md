@@ -1,5 +1,5 @@
 ---
-name: {{name}}
+name: __NAME__
 description: "{{description}}. Use when <trigger>. Not for <non-trigger>."
 ---
 

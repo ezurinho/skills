@@ -1,16 +1,6 @@
 ---
 name: apify-search-demand-validation
-description: >
-  Check whether search demand for a term is real and rising, then measure the video supply already
-  competing for it, using two Apify Actors: leekung125/google-trends-scraper for interest over time,
-  interest by region and rising related queries, and leekung125/youtube-search-scraper for the ranked
-  YouTube results the term returns today (rank held, views, duration, channel). Use when the user says
-  "is <term> trending", "validate demand before I stock this", "is this keyword rising or just
-  seasonal", "search demand for X vs Y", "which US states search for X", "rising related searches for
-  X", "what content already exists for this keyword", "how saturated is this YouTube niche", "should I
-  make a video about X", or "demand and competition check". No Google or YouTube API key is needed.
-  Out of scope: absolute monthly search volumes (Google Trends publishes relative 0-100 values, not
-  counts), ad keyword bids, YouTube transcripts, and video publish dates.
+description: "Check whether search demand for a term is real and rising, then measure the video supply already competing for it, using two Apify Actors: leekung125/google-trends-scraper for interest over time, interest by region and rising related queries, and leekung125/youtube-search-scraper for the ranked YouTube results the term returns today (rank held, views, duration, channel). Use when the user says \"is <term> trending\", \"validate demand before I stock this\", \"is this keyword rising or just seasonal\", \"search demand for X vs Y\", \"which US states search for X\", \"rising related searches for X\", \"what content already exists for this keyword\", \"how saturated is this YouTube niche\", \"should I make a video about X\", or \"demand and competition check\". No Google or YouTube API key is needed. Out of scope: absolute monthly search volumes (Google Trends publishes relative 0-100 values, not counts), ad keyword bids, YouTube transcripts, and video publish dates."
 author: Lee (leekung125)
 author_url: https://apify.com/leekung125
 metadata:

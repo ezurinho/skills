@@ -1,5 +1,5 @@
 ---
-name: FIN-070-aml-transaction-monitor
+name: aml-transaction-monitor
 description: "Generated Transformative skill for Finance. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

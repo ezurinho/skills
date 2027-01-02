@@ -1,8 +1,6 @@
 ---
 name: activity-based-costing
-description: |
-  Implement activity-based costing systems.
-  TRIGGERS - Use when user needs help with activity-based-costing related tasks.
+description: Implement activity-based costing systems. TRIGGERS - Use when user needs help with activity-based-costing related tasks.
 category: Finance
 version: 1.0
 ---

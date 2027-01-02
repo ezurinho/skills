@@ -1,8 +1,6 @@
 ---
-name: parallel-dispatcher
-description: |
-  Divide trabalho independente e orienta sua execucao paralela.
-  Trigger em: "paralelize", "N slices", "dispatch paralelo", "worktree paralelo", "5 workers", "dispatch em paralelo", "fan-out", "scatter-gather", "comprehensive review", "multi-agent parallel", "reviewers discordam", "achados divergentes", "arbitragem entre agentes", "quem decide quando os agentes discordam".
+name: 40-parallel-dispatcher
+description: "Divide trabalho independente e orienta sua execucao paralela. Trigger em: \"paralelize\", \"N slices\", \"dispatch paralelo\", \"worktree paralelo\", \"5 workers\", \"dispatch em paralelo\", \"fan-out\", \"scatter-gather\", \"comprehensive review\", \"multi-agent parallel\", \"reviewers discordam\", \"achados divergentes\", \"arbitragem entre agentes\", \"quem decide quando os agentes discordam\"."
 ---
 
 # Parallel Dispatcher — Como Paralelizar sem Quebrar (SKILL 40)

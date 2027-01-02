@@ -1,10 +1,6 @@
 ---
 name: aca-mcp-ops
-description: >-
-  Operating guide for agents using the ACA connector. Use when connecting to or
-  operating ACA through MCP for contacts, lead lists, sequences, campaigns,
-  replies, content, and lead magnets, or when unsure which ACA tool to call or
-  what needs the ACA app.
+description: Operating guide for agents using the ACA connector. Use when connecting to or operating ACA through MCP for contacts, lead lists, sequences, campaigns, replies, content, and lead magnets, or when unsure which ACA tool to call or what needs the ACA app.
 license: MIT
 compatibility: Requires the ACA connector (OAuth sign-in, no API key).
 metadata:

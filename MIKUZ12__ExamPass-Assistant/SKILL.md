@@ -1,6 +1,6 @@
 ---
 
-name: exampass
+name: MIKUZ12__ExamPass-Assistant
 description: 将课程资料（PPT/Word/PDF/截图）按章节生成深度知识清单、教授式详细讲解和交互式章节测试，帮助学生高效期末复习。
 ---
 

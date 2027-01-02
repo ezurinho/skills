@@ -1,8 +1,6 @@
 ---
 name: aircraft-maintenance-metrics-review
-description: |
-  Track, interpret and act on the outcome metrics that matter for a aircraft maintenance engineer.
-  TRIGGERS - Use when a aircraft maintenance engineer needs a metrics & outcomes review for airlines, operators and passengers (indirectly) in hangars and line stations.
+description: Track, interpret and act on the outcome metrics that matter for a aircraft maintenance engineer. TRIGGERS - Use when a aircraft maintenance engineer needs a metrics & outcomes review for airlines, operators and passengers (indirectly) in hangars and line stations.
 category: Aircraft Maintenance
 license: MIT
 version: 1.0

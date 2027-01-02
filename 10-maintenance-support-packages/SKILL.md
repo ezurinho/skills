@@ -1,5 +1,5 @@
 ---
-name: maintenance-support-packages
+name: 10-maintenance-support-packages
 description: Build recurring revenue by creating monthly maintenance packages with support SLAs, feature request quotas, and tiered options that turn one-time $15K projects into $15K + $1K/month recurring income.
 ---
 

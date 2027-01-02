@@ -1,15 +1,6 @@
 ---
 name: android-autopilot
-description: >-
-  Start the day's Android work with one command: a supervisor in the background
-  keeps every open PR of the developer watched, starts a review tab for each PR
-  that asks for their review (at most autopilot.max_reviews at once) and, while
-  fewer than autopilot.max_in_progress tickets are being built, asks next-work
-  for the next ticket and starts /android-workflow for it in its own tab. Every
-  tab runs the agent that started the autopilot (Claude Code or Codex). Use when
-  the user types /android-autopilot, or asks to start, check, pause or stop the
-  autopilot ("start the autopilot", "inicia o autopilot", "liga o piloto
-  automático", "autopilot status", "para o autopilot").
+description: "Start the day's Android work with one command: a supervisor in the background keeps every open PR of the developer watched, starts a review tab for each PR that asks for their review (at most autopilot.max_reviews at once) and, while fewer than autopilot.max_in_progress tickets are being built, asks next-work for the next ticket and starts /android-workflow for it in its own tab. Every tab runs the agent that started the autopilot (Claude Code or Codex). Use when the user types /android-autopilot, or asks to start, check, pause or stop the autopilot (\"start the autopilot\", \"inicia o autopilot\", \"liga o piloto automático\", \"autopilot status\", \"para o autopilot\")."
 ---
 
 # Android Autopilot

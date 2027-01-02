@@ -1,5 +1,5 @@
 ---
-name: gc-minimal-zine-poster-v0-3
+name: LiamGvchi__gc-minimal-zine-poster
 description: Generate or analyze poetic paper-texture minimal zine posters with large negative space, a small editorial collage or focal element, experimental typography, and one clear color accent. Use when the user gives a theme, sentence, article, mood, object, photo, content brief, reference images, or an image folder and wants a final poster image, a production-ready image prompt, reusable style rules, or varied layouts that stay in one visual family.
 ---
 

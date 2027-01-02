@@ -1,16 +1,11 @@
 ---
 name: anima-core-workflow-a
-description: 'Build automated Figma-to-React pipeline with the Anima SDK.
+description: "'Build automated Figma-to-React pipeline with the Anima SDK. Use when automating design handoff, building CI/CD design-to-code workflows, or creating a design system code generator from Figma components. Trigger with: \"anima design pipeline\", \"figma to react pipeline\", \"automated design handoff\", \"anima component generator\". '"
 
-  Use when automating design handoff, building CI/CD design-to-code workflows,
 
-  or creating a design system code generator from Figma components.
 
-  Trigger with: "anima design pipeline", "figma to react pipeline",
 
-  "automated design handoff", "anima component generator".
 
-  '
 allowed-tools: Read, Write, Edit, Bash(npm:*), Grep
 version: 2.0.0
 argument-hint: "[figma-file-key] [node-id]"

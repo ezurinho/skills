@@ -1,7 +1,6 @@
 ---
 name: alchemy-core-workflow-b
-description: >-
-  Build an NFT discovery workflow with Alchemy NFT API v3 and isolate typed on-chain reads through viem. Use when creating collection explorers or ownership checks. Trigger with "Alchemy NFT API", "NFT collection explorer", or "read an NFT contract".
+description: Build an NFT discovery workflow with Alchemy NFT API v3 and isolate typed on-chain reads through viem. Use when creating collection explorers or ownership checks. Trigger with "Alchemy NFT API", "NFT collection explorer", or "read an NFT contract".
 allowed-tools: Read,Glob,Grep,Write,Edit
 argument-hint: "<owner-or-contract> <network> <query-purpose>"
 version: 2.0.0

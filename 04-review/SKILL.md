@@ -1,5 +1,5 @@
 ---
-name: aidd-dev:04:review
+name: 04-review
 description: Review code quality against project rules and validate feature behavior against plan specifications.
 ---
 

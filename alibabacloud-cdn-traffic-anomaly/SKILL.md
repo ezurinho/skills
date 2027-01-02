@@ -1,17 +1,6 @@
 ---
 name: alibabacloud-cdn-traffic-anomaly
-description: |
-  Read-only diagnostics for Alibaba Cloud CDN traffic and bandwidth anomalies.
-  Use when CDN traffic or bandwidth suddenly spikes, the CDN bill jumps
-  unexpectedly, traffic theft or hotlink abuse is suspected, or bps/flow/QPS
-  trends need baseline comparison to locate anomalous time windows. Pulls usage
-  data via aliyun CLI to locate anomalous windows, then forensically analyzes
-  CDN offline access logs (four-dimension Top statistics, 13 theft rules,
-  T1~T6 classification) and outputs an analysis report; never stops domains
-  or changes any configuration.
-  Triggers: "traffic spike", "bandwidth anomaly", "traffic theft",
-  "unusual CDN traffic", "hotlink abuse", "CDN bill surge",
-  "traffic suddenly increased", "bandwidth spike analysis".
+description: "Read-only diagnostics for Alibaba Cloud CDN traffic and bandwidth anomalies. Use when CDN traffic or bandwidth suddenly spikes, the CDN bill jumps unexpectedly, traffic theft or hotlink abuse is suspected, or bps/flow/QPS trends need baseline comparison to locate anomalous time windows. Pulls usage data via aliyun CLI to locate anomalous windows, then forensically analyzes CDN offline access logs (four-dimension Top statistics, 13 theft rules, T1~T6 classification) and outputs an analysis report; never stops domains or changes any configuration. Triggers: \"traffic spike\", \"bandwidth anomaly\", \"traffic theft\", \"unusual CDN traffic\", \"hotlink abuse\", \"CDN bill surge\", \"traffic suddenly increased\", \"bandwidth spike analysis\"."
 ---
 
 # CDN Traffic Anomaly Diagnosis

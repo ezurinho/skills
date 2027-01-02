@@ -1,5 +1,5 @@
 ---
-name: openclaw-consensus
+name: MICONNM__openclaw-skill
 description: Use this skill when the user wants to reduce LLM hallucinations, cross-check a critical answer with multiple models, get a calibrated disagreement score before acting on an LLM output, or pick the cheapest LLM that meets a target quality bar. Triggers include phrases like "is this answer correct?", "verify with multiple models", "consensus", "hallucination check", "cheapest model that works", "second opinion", "code review with multiple LLMs", or any high-stakes single-shot LLM call (medical, legal, financial, security, translation accuracy). Routes through the OpenClaw 9-LLM consensus API exposed as an MCP server.
 ---
 

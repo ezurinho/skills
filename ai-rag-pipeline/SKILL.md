@@ -1,8 +1,6 @@
 ---
 name: ai-rag-pipeline
-description: |
-  Build RAG pipelines with chunking, embedding, and retrieval.
-  TRIGGERS - Use when user needs help with ai-rag-pipeline related tasks.
+description: Build RAG pipelines with chunking, embedding, and retrieval. TRIGGERS - Use when user needs help with ai-rag-pipeline related tasks.
 category: AI & Automation
 version: 1.0
 ---

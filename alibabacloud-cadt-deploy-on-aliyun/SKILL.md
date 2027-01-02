@@ -1,8 +1,6 @@
 ---
 name: alibabacloud-cadt-deploy-on-aliyun
-description: >
-  Build and deploy applications to Alibaba Cloud ECS — Local build + script injection + InstallApplication async deployment.
-  Triggers: build, deploy, CI/CD, compile & package, publish to Alibaba Cloud, diagnose, troubleshoot, root cause, 502, 503, service not started, deployment failed.
+description: "Build and deploy applications to Alibaba Cloud ECS — Local build + script injection + InstallApplication async deployment. Triggers: build, deploy, CI/CD, compile & package, publish to Alibaba Cloud, diagnose, troubleshoot, root cause, 502, 503, service not started, deployment failed."
 license: Apache-2.0
 ---
 

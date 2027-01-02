@@ -1,14 +1,10 @@
 ---
 name: anima-debug-bundle
-description: 'Collect Anima SDK debug evidence for support tickets and troubleshooting.
+description: "'Collect Anima SDK debug evidence for support tickets and troubleshooting. Use when filing Anima support requests, debugging code generation issues, or collecting diagnostic data for the Anima team. Trigger with: \"anima debug bundle\", \"anima support ticket\", \"anima diagnostics\". '"
 
-  Use when filing Anima support requests, debugging code generation issues,
 
-  or collecting diagnostic data for the Anima team.
 
-  Trigger with: "anima debug bundle", "anima support ticket", "anima diagnostics".
 
-  '
 allowed-tools: Read, Write, Edit, Bash(curl:*), Bash(node:*), Grep
 version: 2.0.0
 argument-hint: "[failed-job-or-symptom]"

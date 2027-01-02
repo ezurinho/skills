@@ -1,7 +1,6 @@
 ---
 name: api-scaffolder
-description: >
-  Trigger when the user wants to scaffold REST or GraphQL API endpoints, route handlers, controllers, or middleware. Also trigger for adding validation, error handling, authentication guards, or OpenAPI/Swagger docs to existing endpoints.
+description: Trigger when the user wants to scaffold REST or GraphQL API endpoints, route handlers, controllers, or middleware. Also trigger for adding validation, error handling, authentication guards, or OpenAPI/Swagger docs to existing endpoints.
 source:
   repository: armaneker/claude-code-skills
   original_path: saas-builder-kit/skills/api-scaffolder

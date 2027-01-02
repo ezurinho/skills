@@ -1,5 +1,5 @@
 ---
-name: replicate-video-ad
+name: Jingyi-Wu-Richael__replicate-video-ad
 description: Analyze a reference video frame by frame and turn its visual grammar, story beats, dialogue, product reveal, proof sequence, and conversion structure into a production-ready ecommerce story-ad replication prompt. Use for 视频复刻、逐帧拆解、广告拉片、带货剧情广告、短视频模仿、镜头提示词、故事板提取, or when a user provides an MP4/MOV/WebM file or video URL and asks to recreate its structure for another product.
 ---
 

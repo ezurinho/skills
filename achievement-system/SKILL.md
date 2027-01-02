@@ -1,8 +1,6 @@
 ---
 name: achievement-system
-description: |
-  Design achievement and trophy systems for games.
-  TRIGGERS - Use when user needs help with achievement-system related tasks.
+description: Design achievement and trophy systems for games. TRIGGERS - Use when user needs help with achievement-system related tasks.
 category: Gaming
 version: 1.0
 ---

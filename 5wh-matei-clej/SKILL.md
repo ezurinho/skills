@@ -1,5 +1,5 @@
 ---
-name: 5wh
+name: 5wh-matei-clej
 description: "5WH reference gate for pleadings and other court documents. WHO, WHAT, WHEN, WHERE, WHY and HOW must be clear on every line, either in that sentence or from an earlier passage of the same document. Nothing may depend on material outside the document that the reader is expected to have read, and a later definition does not cure an earlier use. A standard-library Python locator flags unanchored first mentions of listed events and documents, capitalised terms used before definition, pronoun openers, 'the said / the above', relative time with no date, passives with no agent, knowledge with no source, characterisations with no reason or authority, and reliance on outside material. The agent then reads every paragraph, fills gaps only from the documents supplied, and leaves a visible marker where they are silent. Use after drafting a skeleton argument, statement of case, grounds, defence statement, submissions or application, or when the user says '5WH' or 'is every reference clear'."
 license: CC-BY-4.0
 compatibility: "Python 3.9+ (standard library only). .docx, .md and .txt read everywhere; .pdf needs pdftotext (poppler); .rtf/.doc need macOS textutil."

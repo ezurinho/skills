@@ -1,5 +1,5 @@
 ---
-name: claude-design-principles
+name: Jane-xiaoer__claude-design-principles
 description: Distilled design judgment from Claude Design's system prompt. Use BEFORE any HTML/UI/slide/prototype/poster/deck task to gather context, avoid AI slop, and produce multiple grounded variations instead of a single guessed "perfect" version. Triggers on design, UI, prototype, slide deck, poster, landing page, wireframe, mockup work.
 version: 1.2.0
 author: Jane-xiaoer

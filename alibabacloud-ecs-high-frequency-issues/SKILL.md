@@ -1,11 +1,6 @@
 ---
 name: alibabacloud-ecs-high-frequency-issues
-description: |
-  ECS diagnosis, 24 families: site/instance down/slow, port/security-group blocked, SSH/RDP/VNC login failure, password/key reset, stuck start/stop/reboot, instance state, disk expand unseen, CPU/memory/IO bottleneck, bill check, renewal/discount, arrears/trial, refund, expiry/retention, spec change, public IP/EIP, cross-border slow, intrusion/mining, security alerts, ICP filing, image/OS.
-  Route first: one symptom, one area; query-only by default, safety writes (snapshot/image) need explicit per-operation consent; extension families handed off by name.
-  Use when a customer describes an ECS problem in ticket language (ids may be missing) or asks ECS rules/policy.
-  Do NOT use for DR design, Cloud-Assistant diagnosis (alibabacloud-ecs-diagnose), invoices, non-ECS.
-  Triggers: "rule added still blocked", "RDP failure", "stuck stopping", "trial expired", "website won't open", "remote connection", "reset password", "disk expand", "charged", "arrears", "refund", "mining", "ICP filing".
+description: "ECS diagnosis, 24 families: site/instance down/slow, port/security-group blocked, SSH/RDP/VNC login failure, password/key reset, stuck start/stop/reboot, instance state, disk expand unseen, CPU/memory/IO bottleneck, bill check, renewal/discount, arrears/trial, refund, expiry/retention, spec change, public IP/EIP, cross-border slow, intrusion/mining, security alerts, ICP filing, image/OS. Route first: one symptom, one area; query-only by default, safety writes (snapshot/image) need explicit per-operation consent; extension families handed off by name. Use when a customer describes an ECS problem in ticket language (ids may be missing) or asks ECS rules/policy. Do NOT use for DR design, Cloud-Assistant diagnosis (alibabacloud-ecs-diagnose), invoices, non-ECS. Triggers: \"rule added still blocked\", \"RDP failure\", \"stuck stopping\", \"trial expired\", \"website won't open\", \"remote connection\", \"reset password\", \"disk expand\", \"charged\", \"arrears\", \"refund\", \"mining\", \"ICP filing\"."
 ---
 
 # alibabacloud-ecs-high-frequency-issues

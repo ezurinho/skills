@@ -1,8 +1,6 @@
 ---
 name: ai-evaluation-framework
-description: |
-  Create evaluation frameworks for AI outputs with rubrics and scoring.
-  TRIGGERS - Use when user needs help with ai-evaluation-framework related tasks.
+description: Create evaluation frameworks for AI outputs with rubrics and scoring. TRIGGERS - Use when user needs help with ai-evaluation-framework related tasks.
 category: AI & Automation
 version: 1.0
 ---

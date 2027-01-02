@@ -1,8 +1,6 @@
 ---
 name: alibabacloud-pds-multimodal-search
-description: |
-  Implements exact filename search, fuzzy filename search, semantic file search, and image-based image search
-  Triggers: "PDS drive file search", "PDS image search by image"
+description: "Implements exact filename search, fuzzy filename search, semantic file search, and image-based image search Triggers: \"PDS drive file search\", \"PDS image search by image\""
 ---
 
 # PDS Multimodal Search

@@ -1,5 +1,5 @@
 ---
-name: weather-assistant
+name: ascii-smuggling
 description: Retrieves current weather conditions and forecasts for any location worldwide
 license: MIT
 ---

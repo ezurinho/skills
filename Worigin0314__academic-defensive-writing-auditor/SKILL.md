@@ -1,5 +1,5 @@
 ---
-name: academic-defensive-writing-auditor
+name: Worigin0314__academic-defensive-writing-auditor
 description: Detect and rewrite defensive, reviewer-facing, disclaimer-heavy academic prose while preserving necessary scientific caveats and evidence boundaries.
 version: 1.0.0
 license: MIT

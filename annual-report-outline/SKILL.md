@@ -1,8 +1,6 @@
 ---
 name: annual-report-outline
-description: |
-  Outline annual reports with financials and outlook.
-  TRIGGERS - Use when user needs help with annual-report-outline related tasks.
+description: Outline annual reports with financials and outlook. TRIGGERS - Use when user needs help with annual-report-outline related tasks.
 category: Operations
 version: 1.0
 ---

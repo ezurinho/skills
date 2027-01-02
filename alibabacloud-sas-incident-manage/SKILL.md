@@ -1,8 +1,6 @@
 ---
 name: alibabacloud-sas-incident-manage
-description: |
-  Alibaba Cloud Security Center incident management skill. Query security incidents, threat trends, and incident details.
-  Triggers: "云安全中心", "安全事件", "事件查询", "安全态势", "威胁事件", "cloud-siem", "Agentic-soc".
+description: "Alibaba Cloud Security Center incident management skill. Query security incidents, threat trends, and incident details. Triggers: \"云安全中心\", \"安全事件\", \"事件查询\", \"安全态势\", \"威胁事件\", \"cloud-siem\", \"Agentic-soc\"."
 ---
 
 # Alibaba Cloud Security Center - Incident Management

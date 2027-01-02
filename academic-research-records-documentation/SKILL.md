@@ -1,8 +1,6 @@
 ---
 name: academic-research-records-documentation
-description: |
-  Create and maintain accurate, auditable records for work with funders, collaborators and the wider research community.
-  TRIGGERS - Use when a academic researcher needs a records & documentation for funders, collaborators and the wider research community in a university or research institute.
+description: Create and maintain accurate, auditable records for work with funders, collaborators and the wider research community. TRIGGERS - Use when a academic researcher needs a records & documentation for funders, collaborators and the wider research community in a university or research institute.
 category: Academic Research
 license: MIT
 version: 1.0

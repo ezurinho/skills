@@ -1,8 +1,6 @@
 ---
 name: actuarial-practice-service-plan
-description: |
-  Design a realistic, measurable service plan for insurers, pension schemes and regulators as a actuary.
-  TRIGGERS - Use when a actuary needs a service plan design for insurers, pension schemes and regulators in insurance and pensions offices.
+description: Design a realistic, measurable service plan for insurers, pension schemes and regulators as a actuary. TRIGGERS - Use when a actuary needs a service plan design for insurers, pension schemes and regulators in insurance and pensions offices.
 category: Actuarial Practice
 license: MIT
 version: 1.0

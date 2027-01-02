@@ -1,5 +1,5 @@
 ---
-name: n8n-workflow-builder
+name: SameerD2logix__claude-skill-n8n-workflow-builder
 description: Design and generate importable n8n workflow JSON (triggers, HTTP calls, AI nodes, IF/Switch branches, schedules), then validate it before handing it over. Use when the user asks to build, fix or explain an n8n workflow or automation, or pastes n8n JSON.
 ---
 

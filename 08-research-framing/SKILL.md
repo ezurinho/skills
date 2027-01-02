@@ -1,5 +1,5 @@
 ---
-name: paper-reading-research-framing
+name: 08-research-framing
 description: Use when one research source chain is stable enough to turn into paper framing or a provisional framing sketch by comparing closest related works, checking claim-level citation support, clarifying positioning and differentiation, and producing a writing blueprint.
 ---
 

@@ -1,8 +1,6 @@
 ---
 name: appliance-repair-cost-estimate-quotes
-description: |
-  Build transparent, defensible cost estimates and quotes as a appliance repair technician.
-  TRIGGERS - Use when a appliance repair technician needs a cost estimates & quotes for homeowners, landlords and retailers in customers' homes and workshops.
+description: Build transparent, defensible cost estimates and quotes as a appliance repair technician. TRIGGERS - Use when a appliance repair technician needs a cost estimates & quotes for homeowners, landlords and retailers in customers' homes and workshops.
 category: Appliance Repair
 license: MIT
 version: 1.0

@@ -1,8 +1,6 @@
 ---
 name: anaesthesiology-stakeholder-presentation
-description: |
-  Present anaesthetist findings and proposals to decision-makers and stakeholders.
-  TRIGGERS - Use when a anaesthetist needs a stakeholder presentation for patients undergoing surgery or painful procedures in operating theatres and recovery units.
+description: Present anaesthetist findings and proposals to decision-makers and stakeholders. TRIGGERS - Use when a anaesthetist needs a stakeholder presentation for patients undergoing surgery or painful procedures in operating theatres and recovery units.
 category: Anaesthesiology
 license: MIT
 version: 1.0

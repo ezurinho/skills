@@ -1,8 +1,6 @@
 ---
 name: academic-research-metrics-review
-description: |
-  Track, interpret and act on the outcome metrics that matter for a academic researcher.
-  TRIGGERS - Use when a academic researcher needs a metrics & outcomes review for funders, collaborators and the wider research community in a university or research institute.
+description: Track, interpret and act on the outcome metrics that matter for a academic researcher. TRIGGERS - Use when a academic researcher needs a metrics & outcomes review for funders, collaborators and the wider research community in a university or research institute.
 category: Academic Research
 license: MIT
 version: 1.0

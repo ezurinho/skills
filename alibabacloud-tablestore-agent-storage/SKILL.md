@@ -1,8 +1,6 @@
 ---
 name: alibabacloud-tablestore-agent-storage
-description: |
-  Alibaba Cloud Tablestore Agent Storage Skill. Use for building and managing Tablestore-based knowledge bases with the `tablestore-agent-storage` Python SDK.
-  Triggers: "知识库", "tablestore", "ots", "表格存储", "agent storage", "knowledge base", "向量检索", "文档上传", "文档导入", "知识库同步", "tablestore-agent-storage", "AgentStorageClient"
+description: "Alibaba Cloud Tablestore Agent Storage Skill. Use for building and managing Tablestore-based knowledge bases with the `tablestore-agent-storage` Python SDK. Triggers: \"知识库\", \"tablestore\", \"ots\", \"表格存储\", \"agent storage\", \"knowledge base\", \"向量检索\", \"文档上传\", \"文档导入\", \"知识库同步\", \"tablestore-agent-storage\", \"AgentStorageClient\""
 compatibility:
   - Install and configure the `tablestore-agent-storage` SDK
   - Create, describe and list knowledge bases (with subspace and custom metadata support)

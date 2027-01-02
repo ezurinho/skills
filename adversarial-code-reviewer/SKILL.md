@@ -1,17 +1,6 @@
 ---
 name: adversarial-code-reviewer
-description: >
-  Reviews code, diffs, and pull requests as a hostile, independent reviewer
-  whose only job is to find bugs, security vulnerabilities, performance
-  bottlenecks, and broken edge cases — never to praise, restyle, or rubber-stamp.
-  Deliberately reviews as if a DIFFERENT engineer wrote the code, breaking the
-  "author reviews own work" blind spot. Trigger when the user shares a PR,
-  diff, patch, commit, or code and asks for review ("review this," "find bugs,"
-  "is this safe to merge," "tear this apart," "adversarial review," "red-team
-  this code"), when they ask for a security or performance audit of code, or
-  when code Claude itself just wrote needs a second-pass review before shipping.
-  Do NOT trigger for style-only feedback requests, explaining code, or writing
-  new code.
+description: Reviews code, diffs, and pull requests as a hostile, independent reviewer whose only job is to find bugs, security vulnerabilities, performance bottlenecks, and broken edge cases — never to praise, restyle, or rubber-stamp. Deliberately reviews as if a DIFFERENT engineer wrote the code, breaking the "author reviews own work" blind spot. Trigger when the user shares a PR, diff, patch, commit, or code and asks for review ("review this," "find bugs," "is this safe to merge," "tear this apart," "adversarial review," "red-team this code"), when they ask for a security or performance audit of code, or when code Claude itself just wrote needs a second-pass review before shipping. Do NOT trigger for style-only feedback requests, explaining code, or writing new code.
 ---
 
 # Adversarial Code Reviewer

@@ -1,20 +1,6 @@
 ---
 name: alibabacloud-oss-event-notification-diagnosis
-description: |
-  Read-only OSS event notification and upload callback diagnostics. Use
-  when event notifications do not trigger (rule configuration check,
-  dependent service activation, event type matching) or upload callbacks
-  fail (CallbackFailed, callback 502, 5-second response limit, certificate
-  and network issues), plus configuration-correctness advice. Triggers:
-  "event notification not triggering", "upload callback failed",
-  "CallbackFailed error", "callback 502", "callback timeout 5 seconds",
-  "OSS event to MNS", "x-oss-event-status". Only checks and advises;
-  never creates or modifies notification rules. Do NOT use for
-  access-log tracing (use
-  alibabacloud-oss-access-log-trace-diagnosis), error codes (use
-  alibabacloud-oss-transfer-error-code-diagnosis), endpoint issues (use
-  alibabacloud-oss-endpoint-internal-diagnosis), or billing (use
-  alibabacloud-oss-billing-diagnosis).
+description: "Read-only OSS event notification and upload callback diagnostics. Use when event notifications do not trigger (rule configuration check, dependent service activation, event type matching) or upload callbacks fail (CallbackFailed, callback 502, 5-second response limit, certificate and network issues), plus configuration-correctness advice. Triggers: \"event notification not triggering\", \"upload callback failed\", \"CallbackFailed error\", \"callback 502\", \"callback timeout 5 seconds\", \"OSS event to MNS\", \"x-oss-event-status\". Only checks and advises; never creates or modifies notification rules. Do NOT use for access-log tracing (use alibabacloud-oss-access-log-trace-diagnosis), error codes (use alibabacloud-oss-transfer-error-code-diagnosis), endpoint issues (use alibabacloud-oss-endpoint-internal-diagnosis), or billing (use alibabacloud-oss-billing-diagnosis)."
 ---
 
 # OSS Event Notification & Upload Callback Diagnosis

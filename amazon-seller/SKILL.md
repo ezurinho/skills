@@ -1,5 +1,5 @@
 ---
-name: Amazon Seller
+name: amazon-seller
 description: Automate Amazon seller operations including inventory, orders, pricing, and advertising management
 version: 1.0.0
 author: Claude Office Skills

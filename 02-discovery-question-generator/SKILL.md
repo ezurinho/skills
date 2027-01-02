@@ -1,5 +1,5 @@
 ---
-name: discovery-question-generator
+name: 02-discovery-question-generator
 description: Generate 30-50 deep discovery questions for any business type to uncover hidden pain points, workflow bottlenecks, and $15K+ software opportunities during client conversations.
 ---
 

@@ -1,5 +1,5 @@
 ---
-name: Conflict Consensus Mapper
+name: S12-conflict-consensus-mapper
 description: 梳理证据共识、冲突与不确定性簇。 Use when: bias_assessment 已完成. Do not use when: consensus_map.md 已存在.
 version: 2.0.0
 ---

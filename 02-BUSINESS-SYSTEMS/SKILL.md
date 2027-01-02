@@ -1,5 +1,5 @@
 ---
-name: master-02-business-systems
+name: 02-BUSINESS-SYSTEMS
 description: 02-BUSINESS-SYSTEMS domain of the master skills library (SaaS, ERP, POS, CRM, accounting, HR, e-commerce, WordPress/WooCommerce/Shopify and business automation). Use when the task needs business-system design, module logic, billing, CRM or HR workflows and no more specific installed skill matches. Not when the task is analytics dashboards (erp-saas-analytics-visualization) or SEO (seo-master).
 ---
 

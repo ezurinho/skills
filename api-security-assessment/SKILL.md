@@ -1,8 +1,6 @@
 ---
 name: api-security-assessment
-description: |
-  Assess API security with testing and controls.
-  TRIGGERS - Use when user needs help with api-security-assessment related tasks.
+description: Assess API security with testing and controls. TRIGGERS - Use when user needs help with api-security-assessment related tasks.
 category: Cybersecurity
 version: 1.0
 ---

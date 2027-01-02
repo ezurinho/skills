@@ -1,10 +1,6 @@
 ---
 name: alibabacloud-aes-ack-pod-performance-profiling
-description: |
-  Perform SysOM performance profiling on ACK cluster Pods to identify root causes of
-  Pod-level performance issues (CPU throttling, OOM, memory distribution, network jitter, IO latency, etc.).
-  Use when users report ACK Pod performance problems or need kernel-level container
-  profiling.
+description: Perform SysOM performance profiling on ACK cluster Pods to identify root causes of Pod-level performance issues (CPU throttling, OOM, memory distribution, network jitter, IO latency, etc.). Use when users report ACK Pod performance problems or need kernel-level container profiling.
 ---
 
 # alibabacloud-aes-ack-pod-performance-profiling

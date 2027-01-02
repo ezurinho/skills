@@ -1,8 +1,6 @@
 ---
 name: appliance-repair-records-documentation
-description: |
-  Create and maintain accurate, auditable records for work with homeowners, landlords and retailers.
-  TRIGGERS - Use when a appliance repair technician needs a records & documentation for homeowners, landlords and retailers in customers' homes and workshops.
+description: Create and maintain accurate, auditable records for work with homeowners, landlords and retailers. TRIGGERS - Use when a appliance repair technician needs a records & documentation for homeowners, landlords and retailers in customers' homes and workshops.
 category: Appliance Repair
 license: MIT
 version: 1.0

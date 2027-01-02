@@ -1,8 +1,6 @@
 ---
 name: ai-pricing-optimizer
-description: |
-  Build AI pricing optimization.
-  TRIGGERS - Use when user needs help with ai-pricing-optimizer related tasks.
+description: Build AI pricing optimization. TRIGGERS - Use when user needs help with ai-pricing-optimizer related tasks.
 category: AI & Automation
 version: 1.0
 ---

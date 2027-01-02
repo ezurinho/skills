@@ -1,5 +1,5 @@
 ---
-name: claude-opus-5-5-new
+name: GODGOD126__opus-5-5-86-styles-in-motion
 description: 从选题或已有口播制作讲解视频：内置 86 种 Futurepedia 风格及“口播类”“Vibe 知识讲解”扩展，支持精剪、人物画中画、真实资料与同步动效。推荐风格或沿用用户指定风格，约20秒HTML样片确认后扩展全片。
 ---
 

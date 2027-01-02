@@ -1,5 +1,5 @@
 ---
-name: bio-epidemiological-genomics-amr-surveillance
+name: amr-surveillance
 description: Detect and track antimicrobial resistance genes using AMRFinderPlus and ResFinder with epidemiological context. Monitor resistance trends and identify emerging resistance patterns. Use when screening genomes for AMR genes or tracking resistance in surveillance programs.
 tool_type: cli
 primary_tool: AMRFinderPlus

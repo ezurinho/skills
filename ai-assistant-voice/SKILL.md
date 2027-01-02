@@ -1,10 +1,6 @@
 ---
 name: ai-assistant-voice
-description: >-
-  CMS and merchant App assistant voice: hold-to-talk, streaming, wake listen,
-  TTS barge-in, and status text. Use when changing assistant microphone,
-  wake word, stream conversation, read-aloud interrupt, or voice composer UI.
-  App currently does not listen for a wake word; CMS still does.
+description: "CMS and merchant App assistant voice: hold-to-talk, streaming, wake listen, TTS barge-in, and status text. Use when changing assistant microphone, wake word, stream conversation, read-aloud interrupt, or voice composer UI. App currently does not listen for a wake word; CMS still does."
 ---
 
 # 助理语音

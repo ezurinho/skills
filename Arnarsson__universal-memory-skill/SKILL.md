@@ -1,5 +1,5 @@
 ---
-name: UniversalMemorySkill
+name: Arnarsson__universal-memory-skill
 description: "Interface to the Universal Memory MCP — allows the agent to read and write persistent memory via HTTP."
 ---
 

@@ -1,5 +1,5 @@
 ---
-name: niche-opportunity-finder
+name: 04-niche-opportunity-finder
 description: Discover untapped B2B software opportunities by analyzing specific industries for boring business problems, pain points, willingness to pay, competition levels, and where to find these businesses.
 ---
 

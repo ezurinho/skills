@@ -1,8 +1,6 @@
 ---
 name: anaesthesiology-compliance-checklist
-description: |
-  Check work in operating theatres and recovery units against the laws, standards and codes that govern a anaesthetist.
-  TRIGGERS - Use when a anaesthetist needs a compliance & standards checklist for patients undergoing surgery or painful procedures in operating theatres and recovery units.
+description: Check work in operating theatres and recovery units against the laws, standards and codes that govern a anaesthetist. TRIGGERS - Use when a anaesthetist needs a compliance & standards checklist for patients undergoing surgery or painful procedures in operating theatres and recovery units.
 category: Anaesthesiology
 license: MIT
 version: 1.0

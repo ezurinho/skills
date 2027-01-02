@@ -1,8 +1,6 @@
 ---
-name: closed-loop-revenue
-description: |
-  Conecta campanhas, eventos e receita em um ciclo mensuravel.
-  Trigger em: "GCLID", "UTM", "conversao offline", "enhanced conversions", "measurement plan", "plano de medicao", "reconciliacao", "analytics nao bate", "receita nao bate", "duplicou conversao", "margem de contribuicao", "break-even ROAS", "ROAS de equilibrio", "value-based bidding", "smart bidding", "target ROAS", "qualidade de lead", "lead nao vira venda", "consent mode", "closed loop", "atribuicao".
+name: 59-closed-loop-revenue
+description: "Conecta campanhas, eventos e receita em um ciclo mensuravel. Trigger em: \"GCLID\", \"UTM\", \"conversao offline\", \"enhanced conversions\", \"measurement plan\", \"plano de medicao\", \"reconciliacao\", \"analytics nao bate\", \"receita nao bate\", \"duplicou conversao\", \"margem de contribuicao\", \"break-even ROAS\", \"ROAS de equilibrio\", \"value-based bidding\", \"smart bidding\", \"target ROAS\", \"qualidade de lead\", \"lead nao vira venda\", \"consent mode\", \"closed loop\", \"atribuicao\"."
 allowed-tools: Read, Grep, Glob, Bash, Edit, Write
 metadata:
   argument-hint: "[--audit] [--funnel=ecommerce|leadgen]"

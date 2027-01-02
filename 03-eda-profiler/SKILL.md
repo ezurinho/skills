@@ -1,5 +1,5 @@
 ---
-name: eda-profiler
+name: 03-eda-profiler
 description: Profile a dataset and explore relationships with the target using plots and summary statistics computed on training data only. Use after loading and splitting, to understand the data before choosing features or models.
 ---
 

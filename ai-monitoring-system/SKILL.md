@@ -1,8 +1,6 @@
 ---
 name: ai-monitoring-system
-description: |
-  Build AI monitoring systems with drift detection.
-  TRIGGERS - Use when user needs help with ai-monitoring-system related tasks.
+description: Build AI monitoring systems with drift detection. TRIGGERS - Use when user needs help with ai-monitoring-system related tasks.
 category: AI & Automation
 version: 1.0
 ---

@@ -1,7 +1,13 @@
 ---
 name: agent-eval-harness
 description: Use to test whether an AI agent, prompt, or skill actually works before or after it ships — build a small eval set, score runs, and catch regressions when the prompt or model changes. Trigger when the user asks whether a prompt is good, wants to compare models or versions, sees inconsistent agent output, or is about to put an agent in front of customers.
-tools: Read, Write, Edit, Bash, Glob, Grep
+tools:
+- Read
+- Write
+- Edit
+- Bash
+- Glob
+- Grep
 ---
 
 # Agent Eval Harness

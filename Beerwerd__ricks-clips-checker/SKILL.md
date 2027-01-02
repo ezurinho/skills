@@ -1,5 +1,5 @@
 ---
-name: ricks-clips-check
+name: Beerwerd__ricks-clips-checker
 description: Judge how close a video is to the Rick's Clips Shorts style and say, in plain words, how good it is and what differs most from the originals. It measures the video with the same tools the Rick's Clips reverse engineering used (shot length, dissolves, camera motion, light, colour, detail, held frames, loudness, narration pace) and compares every number with the ten reference Shorts. It also checks the research's 183 style patterns: some by measure, the rest by looking at stills and frame strips and reading the transcript. Use it whenever someone asks how close, similar or faithful their video, short, draft or render is to Rick's Clips (Ricks Clips, ricksclips), what differs from the original or the references, whether a shot is too dark, too green, too static or too fast, or asks to gauge, evaluate, score, judge or check a video against that style, even if they don't name this skill.
 ---
 

@@ -1,8 +1,6 @@
 ---
-name: frontend-integration
-description: |
-  Implementa interfaces e integra o frontend com APIs e estados.
-  Trigger em: "React", "Next.js", "componente", "página", "Zustand", "React Query", "TanStack Query", "skeleton", "loading", "hook", "frontend", "integração", "mobile responsive", "Tailwind", "formulário", "roteamento", "HTML", "CSS", "JavaScript no navegador", "API do browser".
+name: 04-frontend-integration
+description: "Implementa interfaces e integra o frontend com APIs e estados. Trigger em: \"React\", \"Next.js\", \"componente\", \"página\", \"Zustand\", \"React Query\", \"TanStack Query\", \"skeleton\", \"loading\", \"hook\", \"frontend\", \"integração\", \"mobile responsive\", \"Tailwind\", \"formulário\", \"roteamento\", \"HTML\", \"CSS\", \"JavaScript no navegador\", \"API do browser\"."
 ---
 
 # Frontend Developer - React/Next.js + Zustand + React Query

@@ -1,8 +1,6 @@
 ---
 name: apm-setup
-description: |
-  Set up application performance monitoring tools.
-  TRIGGERS - Use when user needs help with apm-setup related tasks.
+description: Set up application performance monitoring tools. TRIGGERS - Use when user needs help with apm-setup related tasks.
 category: Development
 version: 1.0
 ---

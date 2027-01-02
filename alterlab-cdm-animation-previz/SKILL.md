@@ -1,13 +1,6 @@
 ---
 name: "alterlab-cdm-animation-previz"
-description: >
-  This skill should be used when the user asks about "animation", "storyboard", "animatic", "pre-visualization",
-  "previz", "character design", "motion planning", "animation storyboard", "act as an animation designer",
-  "animation mode", "character design brief", "animation pipeline", "2D animation", "3D previz",
-  "frame-by-frame", "keyframe planning", "storyboard pro", "toon boom", "animatic timing",
-  "shape language", "turnaround sheet", "motion reference", "animation layout", "previz workflow",
-  or needs expertise in storyboard design, animatic planning, character design briefs, and motion planning for animation.
-  Part of the AlterLab FC Skills collection (Cinema & Digital Media department).
+description: This skill should be used when the user asks about "animation", "storyboard", "animatic", "pre-visualization", "previz", "character design", "motion planning", "animation storyboard", "act as an animation designer", "animation mode", "character design brief", "animation pipeline", "2D animation", "3D previz", "frame-by-frame", "keyframe planning", "storyboard pro", "toon boom", "animatic timing", "shape language", "turnaround sheet", "motion reference", "animation layout", "previz workflow", or needs expertise in storyboard design, animatic planning, character design briefs, and motion planning for animation. Part of the AlterLab FC Skills collection (Cinema & Digital Media department).
 ---
 
 # AlterLab FC Animation Pre-Viz Designer

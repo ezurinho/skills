@@ -1,8 +1,6 @@
 ---
 name: actuarial-practice-emergency-procedure
-description: |
-  Respond to emergencies in insurance and pensions offices calmly, in role and in the right order.
-  TRIGGERS - Use when a actuary needs a emergency response procedure for insurers, pension schemes and regulators in insurance and pensions offices.
+description: Respond to emergencies in insurance and pensions offices calmly, in role and in the right order. TRIGGERS - Use when a actuary needs a emergency response procedure for insurers, pension schemes and regulators in insurance and pensions offices.
 category: Actuarial Practice
 license: MIT
 version: 1.0

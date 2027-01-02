@@ -1,5 +1,5 @@
 ---
-name: master-03-ai
+name: 03-AI
 description: 03-AI domain of the master skills library (LLM apps, agents, MCP, RAG, prompt/context engineering, ML and evaluation). Use when the task needs AI/ML application design, evaluation or tooling and no more specific installed skill matches. Not when a specific installed ML/LLM skill matches.
 ---
 

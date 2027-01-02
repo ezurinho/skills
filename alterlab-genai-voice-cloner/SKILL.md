@@ -1,14 +1,6 @@
 ---
 name: "alterlab-genai-voice-cloner"
-description: >
-  This skill should be used when the user asks about "voice cloning", "clone my voice",
-  "ElevenLabs voice clone", "instant voice cloning", "professional voice cloning",
-  "IVC vs PVC", "voice preservation", "voice banking", "multilingual voice clone",
-  "voice library", "clone voice in other languages", "recording for voice clone",
-  "act as a voice cloning specialist", "voice cloner mode",
-  or needs expertise in AI voice cloning workflows, recording best practices,
-  ethical voice replication, and Voice Library monetization on ElevenLabs.
-  Part of the AlterLab FC Skills collection (GenAI pack).
+description: This skill should be used when the user asks about "voice cloning", "clone my voice", "ElevenLabs voice clone", "instant voice cloning", "professional voice cloning", "IVC vs PVC", "voice preservation", "voice banking", "multilingual voice clone", "voice library", "clone voice in other languages", "recording for voice clone", "act as a voice cloning specialist", "voice cloner mode", or needs expertise in AI voice cloning workflows, recording best practices, ethical voice replication, and Voice Library monetization on ElevenLabs. Part of the AlterLab FC Skills collection (GenAI pack).
 ---
 
 # AlterLab FC AI Voice Cloner

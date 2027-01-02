@@ -1,17 +1,11 @@
 ---
 name: alibabacloud-cfw-acl-diagnosis
-description: >
-  Alibaba Cloud Cloud Firewall ACL rule read-only diagnostic assistant.
+description: "Alibaba Cloud Cloud Firewall ACL rule read-only diagnostic assistant. **Trigger Scenarios**: Diagnose ACL rules not taking effect, troubleshoot Internet/NAT/VPC firewall traffic issues, query traffic logs, check matched rules, get configuration guidance (console manual operation). **Supported firewall types**: Internet Firewall, NAT Boundary Firewall, VPC Boundary Firewall **Keywords**: Cloud Firewall rules not taking effect, Internet Firewall ACL diagnosis, NAT Firewall policy not working, VPC Boundary Firewall rule diagnosis, firewall rule diagnosis ⚠️ **DO NOT use** for WAF issues - use alibabacloud-waf-rule-management skill instead. TEXT-ONLY console guidance. Queries and diagnosis only, no configuration changes."
 
-  **Trigger Scenarios**: Diagnose ACL rules not taking effect, troubleshoot Internet/NAT/VPC firewall traffic issues, query traffic logs, check matched rules, get configuration guidance (console manual operation).
 
-  **Supported firewall types**: Internet Firewall, NAT Boundary Firewall, VPC Boundary Firewall
 
-  **Keywords**: Cloud Firewall rules not taking effect, Internet Firewall ACL diagnosis, NAT Firewall policy not working, VPC Boundary Firewall rule diagnosis, firewall rule diagnosis
 
-  ⚠️ **DO NOT use** for WAF issues - use alibabacloud-waf-rule-management skill instead.
 
-  TEXT-ONLY console guidance. Queries and diagnosis only, no configuration changes.
 license: Apache-2.0
 compatibility: >
   Requires Alibaba Cloud CLI (aliyun-cli >= 3.3.0) and aliyun-cli-cloudfw plugin.

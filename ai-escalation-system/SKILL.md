@@ -1,8 +1,6 @@
 ---
 name: ai-escalation-system
-description: |
-  Design AI-to-human escalation systems.
-  TRIGGERS - Use when user needs help with ai-escalation-system related tasks.
+description: Design AI-to-human escalation systems. TRIGGERS - Use when user needs help with ai-escalation-system related tasks.
 category: AI & Automation
 version: 1.0
 ---

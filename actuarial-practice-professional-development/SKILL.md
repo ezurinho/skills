@@ -1,8 +1,6 @@
 ---
 name: actuarial-practice-professional-development
-description: |
-  Plan and evidence continuing professional development for a practising actuary.
-  TRIGGERS - Use when a actuary needs a continuing professional development plan for insurers, pension schemes and regulators in insurance and pensions offices.
+description: Plan and evidence continuing professional development for a practising actuary. TRIGGERS - Use when a actuary needs a continuing professional development plan for insurers, pension schemes and regulators in insurance and pensions offices.
 category: Actuarial Practice
 license: MIT
 version: 1.0

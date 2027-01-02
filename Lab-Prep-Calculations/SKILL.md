@@ -1,5 +1,5 @@
 ---
-name: lab-prep-calculations
+name: Lab-Prep-Calculations
 description: Perform pre-experiment calculations and generate step-by-step preparation protocols for dilutions, solution preparation, dissolution, and % concentrations when planning formulations and lab prep workflows.
 license: MIT
 author: AIPOCH

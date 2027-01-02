@@ -1,5 +1,5 @@
 ---
-name: LEG-026-acceptable-use-policy-writer
+name: acceptable-use-policy-writer
 description: "Generated Generative skill for Legal. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

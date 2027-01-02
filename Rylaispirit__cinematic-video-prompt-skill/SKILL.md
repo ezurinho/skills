@@ -1,5 +1,5 @@
 ---
-name: cinematic-video-prompt
+name: Rylaispirit__cinematic-video-prompt-skill
 description: Dùng khi viết hoặc sửa prompt tạo video/ảnh AI (Veo 3, Google Flow, Kling, Runway, Sora, Midjourney, Hailuo, Luma): từ vựng chuẩn về góc máy, chuyển động camera, ánh sáng, bố cục, phong cách, màu, cảm xúc công thức ghép prompt, và bài học thực chiến về lỗi model AI hay gặp. Use when writing or fixing AI video/image prompts — cinematic camera angles, camera movement, lighting, composition, style, color grading, mood, a prompt formula, and real-world lessons on common AI video model failures.
 ---
 

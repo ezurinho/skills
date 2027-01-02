@@ -1,8 +1,6 @@
 ---
 name: ai-retrieval-evaluator
-description: |
-  Evaluate retrieval quality in RAG systems.
-  TRIGGERS - Use when user needs help with ai-retrieval-evaluator related tasks.
+description: Evaluate retrieval quality in RAG systems. TRIGGERS - Use when user needs help with ai-retrieval-evaluator related tasks.
 category: AI & Automation
 version: 1.0
 ---

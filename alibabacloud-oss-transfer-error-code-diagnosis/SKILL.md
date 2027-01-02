@@ -1,17 +1,6 @@
 ---
 name: alibabacloud-oss-transfer-error-code-diagnosis
-description: |
-  Zero-cloud-API routing of OSS upload/download error codes to root
-  causes. Do NOT use for: endpoint (alibabacloud-oss-endpoint-internal-diagnosis),
-  billing (alibabacloud-oss-billing-diagnosis), multipart
-  (alibabacloud-oss-multipart-upload-diagnosis), presigned URL
-  (alibabacloud-oss-presigned-url-v4-diagnosis), image processing
-  (alibabacloud-oss-image-processing-diagnosis), deletion/residue
-  (alibabacloud-oss-deletion-recovery-diagnosis), forensics
-  (alibabacloud-oss-security-incident-forensics), client tools
-  (alibabacloud-oss-client-tools-diagnosis), throttling
-  (alibabacloud-oss-quota-throttling-diagnosis). Triggers: "403 AccessDenied during OSS upload", "SignatureDoesNotMatch", "OSS RequestTimeout", "OSS upload timeout", "EntityTooLarge", "SlowDown", "InvalidAccessKeyId", "SecurityTokenExpired", "OSS download fails with 403", "OSS upload failed", "409 BucketAlreadyExists". Skip non-OSS errors (SSH/MySQL/CDN).
-  中文触发：上传报错、下载失败、403、签名错误、超时、中断。
+description: "Zero-cloud-API routing of OSS upload/download error codes to root causes. Do NOT use for: endpoint (alibabacloud-oss-endpoint-internal-diagnosis), billing (alibabacloud-oss-billing-diagnosis), multipart (alibabacloud-oss-multipart-upload-diagnosis), presigned URL (alibabacloud-oss-presigned-url-v4-diagnosis), image processing (alibabacloud-oss-image-processing-diagnosis), deletion/residue (alibabacloud-oss-deletion-recovery-diagnosis), forensics (alibabacloud-oss-security-incident-forensics), client tools (alibabacloud-oss-client-tools-diagnosis), throttling (alibabacloud-oss-quota-throttling-diagnosis). Triggers: \"403 AccessDenied during OSS upload\", \"SignatureDoesNotMatch\", \"OSS RequestTimeout\", \"OSS upload timeout\", \"EntityTooLarge\", \"SlowDown\", \"InvalidAccessKeyId\", \"SecurityTokenExpired\", \"OSS download fails with 403\", \"OSS upload failed\", \"409 BucketAlreadyExists\". Skip non-OSS errors (SSH/MySQL/CDN). 中文触发：上传报错、下载失败、403、签名错误、超时、中断。"
 ---
 
 # OSS Transfer Error Code Diagnosis

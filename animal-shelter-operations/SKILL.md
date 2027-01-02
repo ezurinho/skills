@@ -1,8 +1,6 @@
 ---
 name: animal-shelter-operations
-description: |
-  Design animal shelter operational procedures.
-  TRIGGERS - Use when user needs help with animal-shelter-operations related tasks.
+description: Design animal shelter operational procedures. TRIGGERS - Use when user needs help with animal-shelter-operations related tasks.
 category: Pet & Veterinary
 version: 1.0
 ---

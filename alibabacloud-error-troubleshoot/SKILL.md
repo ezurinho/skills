@@ -1,12 +1,6 @@
 ---
 name: alibabacloud-error-troubleshoot
-description: |
-  Alibaba Cloud OpenAPI troubleshooting skill. Use this skill when the user needs to diagnose API call failures
-  using Request ID, error codes, or error messages — via Aliyun CLI `openapiexplorer` plugin commands.
-  Triggers: "RequestId 排查", "Request ID 诊断", "错误码解决方案", "API 调用失败", "get-request-log",
-  "get-own-request-log", "get-error-code-solutions", "OpenAPI 故障排查", "API troubleshoot",
-  "diagnose OpenAPI", "diagnose OpenAPI error codes", "diagnose OpenAPI error messages",
-  "Diagnose OpenAPI API call failures using Request ID".
+description: "Alibaba Cloud OpenAPI troubleshooting skill. Use this skill when the user needs to diagnose API call failures using Request ID, error codes, or error messages — via Aliyun CLI `openapiexplorer` plugin commands. Triggers: \"RequestId 排查\", \"Request ID 诊断\", \"错误码解决方案\", \"API 调用失败\", \"get-request-log\", \"get-own-request-log\", \"get-error-code-solutions\", \"OpenAPI 故障排查\", \"API troubleshoot\", \"diagnose OpenAPI\", \"diagnose OpenAPI error codes\", \"diagnose OpenAPI error messages\", \"Diagnose OpenAPI API call failures using Request ID\"."
 ---
 
 # Alibaba Cloud OpenAPI Troubleshoot

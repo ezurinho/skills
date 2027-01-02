@@ -1,8 +1,6 @@
 ---
 name: anaesthesiology-assessment-report
-description: |
-  Assess patients undergoing surgery or painful procedures and write a defensible findings report as a anaesthetist.
-  TRIGGERS - Use when a anaesthetist needs a assessment & findings report for patients undergoing surgery or painful procedures in operating theatres and recovery units.
+description: Assess patients undergoing surgery or painful procedures and write a defensible findings report as a anaesthetist. TRIGGERS - Use when a anaesthetist needs a assessment & findings report for patients undergoing surgery or painful procedures in operating theatres and recovery units.
 category: Anaesthesiology
 license: MIT
 version: 1.0

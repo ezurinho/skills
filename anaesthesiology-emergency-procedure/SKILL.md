@@ -1,8 +1,6 @@
 ---
 name: anaesthesiology-emergency-procedure
-description: |
-  Respond to emergencies in operating theatres and recovery units calmly, in role and in the right order.
-  TRIGGERS - Use when a anaesthetist needs a emergency response procedure for patients undergoing surgery or painful procedures in operating theatres and recovery units.
+description: Respond to emergencies in operating theatres and recovery units calmly, in role and in the right order. TRIGGERS - Use when a anaesthetist needs a emergency response procedure for patients undergoing surgery or painful procedures in operating theatres and recovery units.
 category: Anaesthesiology
 license: MIT
 version: 1.0

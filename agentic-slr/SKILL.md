@@ -1,7 +1,6 @@
 ---
 name: agentic-slr
-description: >
-  Systematic literature review (PRISMA) pipelines built with LLMs, on top of agentic-systems: protocol fixed before screening, human gate for every include/exclude decision, two-layer screening, reproducible runs, deduplication by DOI, PRISMA counts. Use when building or running an LLM-assisted SLR. Kata kunci: SLR, tinjauan pustaka sistematis, PRISMA, screening.
+description: "Systematic literature review (PRISMA) pipelines built with LLMs, on top of agentic-systems: protocol fixed before screening, human gate for every include/exclude decision, two-layer screening, reproducible runs, deduplication by DOI, PRISMA counts. Use when building or running an LLM-assisted SLR. Kata kunci: SLR, tinjauan pustaka sistematis, PRISMA, screening."
 license: GPL-3.0
 ---
 

@@ -1,8 +1,6 @@
 ---
 name: actuarial-practice-supplies-procurement
-description: |
-  Specify, source and manage the supplies and materials used in insurance and pensions offices.
-  TRIGGERS - Use when a actuary needs a supplies & procurement for insurers, pension schemes and regulators in insurance and pensions offices.
+description: Specify, source and manage the supplies and materials used in insurance and pensions offices. TRIGGERS - Use when a actuary needs a supplies & procurement for insurers, pension schemes and regulators in insurance and pensions offices.
 category: Actuarial Practice
 license: MIT
 version: 1.0

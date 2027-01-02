@@ -1,5 +1,5 @@
 ---
-name: linkedin-ads-outbound-sync
+name: ads-outbound-sync
 description: Synchronize LinkedIn Ads engagement with outbound sales for coordinated ABM plays. Use when the user asks about aligning LinkedIn ads with sales outreach, using ad engagement as sales triggers, ABM sales coordination, multi-channel ABM plays, or combining ads with email/calling sequences. Triggers on "ads outbound sync", "ABM sales alignment", "ad engagement triggers", "ads + outbound", "coordinate ads sales", "multi-channel ABM". Do NOT use for targeting setup (use audiences) or campaign structure (use campaign-setup).
 ---
 

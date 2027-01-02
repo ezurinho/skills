@@ -1,8 +1,6 @@
 ---
 name: aquaculture-client-explanation
-description: |
-  Explain complex fish farm manager matters to seafood buyers and processors in plain, honest language.
-  TRIGGERS - Use when a fish farm manager needs a client explanation & communication guide for seafood buyers and processors in lakes, coastal sites and fish farms.
+description: Explain complex fish farm manager matters to seafood buyers and processors in plain, honest language. TRIGGERS - Use when a fish farm manager needs a client explanation & communication guide for seafood buyers and processors in lakes, coastal sites and fish farms.
 category: Aquaculture
 license: MIT
 version: 1.0

@@ -1,12 +1,6 @@
 ---
 name: aria-live-regions
-description: >
-  Load this skill whenever the project contains dynamic content updates,
-  status messages, alerts, notifications, loading indicators, or any use of
-  aria-live, role="status", role="alert", or role="log". Under no circumstances
-  add or modify live-region markup without applying these rules. Prioritize
-  correct politeness levels and avoid redundant announcements. Never use a
-  fixed-delay clear-and-reinsert workaround — no standard guarantees it works.
+description: Load this skill whenever the project contains dynamic content updates, status messages, alerts, notifications, loading indicators, or any use of aria-live, role="status", role="alert", or role="log". Under no circumstances add or modify live-region markup without applying these rules. Prioritize correct politeness levels and avoid redundant announcements. Never use a fixed-delay clear-and-reinsert workaround — no standard guarantees it works.
 ---
 
 # ARIA Live Regions Accessibility Skill

@@ -1,21 +1,6 @@
 ---
-name: plaid
-description: |
-  Product Led AI Development — guides founders from idea to launched product.
-  Six capabilities: Idea (discover a product idea), Validate (pressure-test
-  the idea against fatal flaws, problem reality, competition, and 2-week MVP
-  feasibility), Plan (vision intake + document generation), Design (translate
-  image references into a design.md spec), Launch (go-to-market strategy),
-  and Build (roadmap execution). Use when someone says "PLAID", "plaid idea",
-  "help me find an idea", "product idea", "idea from my business",
-  "idea from my expertise", "plaid validate", "validate my idea",
-  "pressure-test", "is this idea good", "find fatal flaws",
-  "validate the problem", "plan a product", "define my vision",
-  "generate a PRD", "product strategy", "plaid design", "design from image",
-  "translate image to design", "create design.md", "extract design tokens",
-  "plaid launch", "go-to-market", "launch plan", "GTM strategy",
-  "launch playbook", "plaid build", "build the app", "start building",
-  or "execute the roadmap".
+name: BuildGreatProducts__plaid
+description: "Product Led AI Development — guides founders from idea to launched product. Six capabilities: Idea (discover a product idea), Validate (pressure-test the idea against fatal flaws, problem reality, competition, and 2-week MVP feasibility), Plan (vision intake + document generation), Design (translate image references into a design.md spec), Launch (go-to-market strategy), and Build (roadmap execution). Use when someone says \"PLAID\", \"plaid idea\", \"help me find an idea\", \"product idea\", \"idea from my business\", \"idea from my expertise\", \"plaid validate\", \"validate my idea\", \"pressure-test\", \"is this idea good\", \"find fatal flaws\", \"validate the problem\", \"plan a product\", \"define my vision\", \"generate a PRD\", \"product strategy\", \"plaid design\", \"design from image\", \"translate image to design\", \"create design.md\", \"extract design tokens\", \"plaid launch\", \"go-to-market\", \"launch plan\", \"GTM strategy\", \"launch playbook\", \"plaid build\", \"build the app\", \"start building\", or \"execute the roadmap\"."
 license: MIT
 metadata:
   author: plaid-dev

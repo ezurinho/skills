@@ -1,7 +1,6 @@
 ---
 name: adobe-reliability-patterns
-description: >-
-  Analyze and design idempotency, bounded polling, per-service circuits, durable queues, DLQ/replay, degradation, and reconciliation for Adobe workloads. Use when the task requires adobe async reliability controls. Trigger with "Adobe reliability", "Firefly retry design", or "PDF job recovery".
+description: Analyze and design idempotency, bounded polling, per-service circuits, durable queues, DLQ/replay, degradation, and reconciliation for Adobe workloads. Use when the task requires adobe async reliability controls. Trigger with "Adobe reliability", "Firefly retry design", or "PDF job recovery".
 allowed-tools: Read,Glob,Grep,Write,Edit
 argument-hint: "<services> <failure-model> <recovery-objectives>"
 version: 1.8.0

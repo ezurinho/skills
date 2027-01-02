@@ -1,17 +1,16 @@
 ---
-name: Threat Hunting & IOC Analysis
+name: 06-threat-hunting
 description: IOC extraction, threat intelligence correlation, MITRE ATT&CK mapping, and hunt hypothesis generation
 version: 1.0.0
 author: Masriyan
 tags:
-  [
-    cybersecurity,
-    threat-hunting,
-    ioc,
-    mitre-attack,
-    threat-intelligence,
-    detection,
-  ]
+- "[ cybersecurity"
+- threat-hunting
+- ioc
+- mitre-attack
+- threat-intelligence
+- detection
+- "]"
 ---
 
 # 🎯 Threat Hunting & IOC Analysis

@@ -1,14 +1,9 @@
 ---
 name: apify-sdk-patterns
-description: 'Production-ready patterns for Apify SDK and apify-client in TypeScript.
+description: "'Production-ready patterns for Apify SDK and apify-client in TypeScript. Use when building Actors with Crawlee, managing datasets/KV stores, or implementing robust client wrappers with retry and validation. Trigger with \"apify SDK patterns\", \"apify best practices\", \"apify client wrapper\", \"crawlee patterns\", \"idiomatic apify\". '"
 
-  Use when building Actors with Crawlee, managing datasets/KV stores,
-  or implementing robust client wrappers with retry and validation.
 
-  Trigger with "apify SDK patterns", "apify best practices",
-  "apify client wrapper", "crawlee patterns", "idiomatic apify".
 
-  '
 allowed-tools: Read, Write, Edit
 version: 1.5.0
 license: MIT

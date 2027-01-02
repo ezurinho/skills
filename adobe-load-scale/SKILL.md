@@ -1,7 +1,6 @@
 ---
 name: adobe-load-scale
-description: >-
-  Derive a safe Adobe workload envelope from synthetic load, queue/backpressure behavior, current service constraints, spend, and output correctness. Use when the task requires adobe capacity and load envelope. Trigger with "load test Adobe", "scale Firefly jobs", or "Adobe capacity plan".
+description: Derive a safe Adobe workload envelope from synthetic load, queue/backpressure behavior, current service constraints, spend, and output correctness. Use when the task requires adobe capacity and load envelope. Trigger with "load test Adobe", "scale Firefly jobs", or "Adobe capacity plan".
 allowed-tools: Read,Glob,Grep,Write,Edit
 argument-hint: "<workload> <target-volume> <sandbox>"
 version: 1.8.0

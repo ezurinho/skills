@@ -1,8 +1,6 @@
 ---
 name: ai-invoice-processor
-description: |
-  Build AI invoice processing systems.
-  TRIGGERS - Use when user needs help with ai-invoice-processor related tasks.
+description: Build AI invoice processing systems. TRIGGERS - Use when user needs help with ai-invoice-processor related tasks.
 category: AI & Automation
 version: 1.0
 ---

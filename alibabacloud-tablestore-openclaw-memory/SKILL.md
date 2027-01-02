@@ -1,10 +1,6 @@
 ---
 name: alibabacloud-tablestore-openclaw-memory
-description: |
-  This skill installs and configures the **Tablestore Mem0** plugin for OpenClaw.
-  Tablestore Mem0 uses Alibaba Cloud Tablestore as the vector store backend for mem0, providing persistent long-term memory for AI agents.
-  Use this skill when the user wants OpenClaw to persist or manage long-term memory using Alibaba Cloud Tablestore as the backend.
-  Triggers: "set up tablestore memory", "install tablestore mem0 plugin", "configure long-term memory with tablestore", "remember this".
+description: "This skill installs and configures the **Tablestore Mem0** plugin for OpenClaw. Tablestore Mem0 uses Alibaba Cloud Tablestore as the vector store backend for mem0, providing persistent long-term memory for AI agents. Use this skill when the user wants OpenClaw to persist or manage long-term memory using Alibaba Cloud Tablestore as the backend. Triggers: \"set up tablestore memory\", \"install tablestore mem0 plugin\", \"configure long-term memory with tablestore\", \"remember this\"."
 ---
 
 ## Prerequisites

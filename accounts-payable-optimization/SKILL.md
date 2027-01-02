@@ -1,8 +1,6 @@
 ---
 name: accounts-payable-optimization
-description: |
-  Optimize accounts payable processes.
-  TRIGGERS - Use when user needs help with accounts-payable-optimization related tasks.
+description: Optimize accounts payable processes. TRIGGERS - Use when user needs help with accounts-payable-optimization related tasks.
 category: Finance
 version: 1.0
 ---

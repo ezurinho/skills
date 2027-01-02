@@ -1,4 +1,5 @@
 ---
+name: agent-discovery
 description: "Discovery files that let agents, registries and scanners find a site's agent access without reading docs: MCP server card (/.well-known/mcp.json), Agentic Resource Discovery manifest (/.well-known/ard.json with representativeQueries), RFC 9727 API catalog (/.well-known/api-catalog as application/linkset+json), the WebMCP well-known path, robots.txt lines (Agentmap, no block on /api/, AI crawler policy), link rel and Link headers, content types with charset and open CORS. Use when wiring up or auditing how agents discover MCP, WebMCP, OpenAPI and search endpoints, or when a scanner reports missing discovery files."
 ---
 

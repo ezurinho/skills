@@ -1,8 +1,6 @@
 ---
 name: ai-center-of-excellence
-description: |
-  Build AI centers of excellence.
-  TRIGGERS - Use when user needs help with ai-center-of-excellence related tasks.
+description: Build AI centers of excellence. TRIGGERS - Use when user needs help with ai-center-of-excellence related tasks.
 category: AI & Automation
 version: 1.0
 ---

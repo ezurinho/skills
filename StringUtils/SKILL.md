@@ -1,5 +1,5 @@
 ---
-name: Zakira.Imprint.Sample - String Utilities Library
+name: StringUtils
 description: Comprehensive guide for AI assistants on using the StringExtensions and StringHelper APIs
 version: 1.0.0
 author: Imprint

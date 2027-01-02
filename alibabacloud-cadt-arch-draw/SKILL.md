@@ -1,9 +1,6 @@
 ---
 name: alibabacloud-cadt-arch-draw
-description: |
-  Draw cloud architecture diagrams via CADT AI agent.
-  Submit a product/resource description, the backend creates the architecture and returns a summary.
-  Triggers: "画架构图", "架构绘图", "CADT 绘图", "draw architecture".
+description: "Draw cloud architecture diagrams via CADT AI agent. Submit a product/resource description, the backend creates the architecture and returns a summary. Triggers: \"画架构图\", \"架构绘图\", \"CADT 绘图\", \"draw architecture\"."
 ---
 
 # CADT Architecture Diagram Drawing

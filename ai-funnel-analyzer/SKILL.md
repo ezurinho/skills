@@ -1,8 +1,6 @@
 ---
 name: ai-funnel-analyzer
-description: |
-  Build AI funnel analysis systems.
-  TRIGGERS - Use when user needs help with ai-funnel-analyzer related tasks.
+description: Build AI funnel analysis systems. TRIGGERS - Use when user needs help with ai-funnel-analyzer related tasks.
 category: AI & Automation
 version: 1.0
 ---

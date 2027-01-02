@@ -1,8 +1,6 @@
 ---
-name: blog-publisher
-description: |
-  Prepara e publica artigos de blog com assets e verificacoes.
-  Trigger em: "post no blog", "publicar post", "escrever post", "blog post", "publish blog", "gera post", "criar post", "novo post no meu blog".
+name: 41-blog-publisher
+description: "Prepara e publica artigos de blog com assets e verificacoes. Trigger em: \"post no blog\", \"publicar post\", \"escrever post\", \"blog post\", \"publish blog\", \"gera post\", \"criar post\", \"novo post no meu blog\"."
 allowed-tools: Read, Write, Edit, Bash, Skill, mcp__plugin_playwright_playwright__browser_navigate, mcp__plugin_playwright_playwright__browser_take_screenshot, mcp__plugin_playwright_playwright__browser_resize
 metadata:
   argument-hint: "[assunto ou texto do post]"

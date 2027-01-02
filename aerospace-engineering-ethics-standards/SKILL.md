@@ -1,8 +1,6 @@
 ---
 name: aerospace-engineering-ethics-standards
-description: |
-  Apply the ethical codes and professional standards that govern a aerospace engineer.
-  TRIGGERS - Use when a aerospace engineer needs a ethics & professional standards for aircraft manufacturers, airlines and space agencies in design offices, test facilities and hangars.
+description: Apply the ethical codes and professional standards that govern a aerospace engineer. TRIGGERS - Use when a aerospace engineer needs a ethics & professional standards for aircraft manufacturers, airlines and space agencies in design offices, test facilities and hangars.
 category: Aerospace Engineering
 license: MIT
 version: 1.0

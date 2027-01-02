@@ -1,5 +1,5 @@
 ---
-name: Intro Background Writer
+name: S16-intro-background-writer
 description: 撰写引言与背景章节。 Use when: outline 已批准. Do not use when: 01_introduction.md 已存在.
 version: 2.0.0
 ---

@@ -1,8 +1,6 @@
 ---
 name: ai-cohort-analyzer
-description: |
-  Build AI cohort analysis systems.
-  TRIGGERS - Use when user needs help with ai-cohort-analyzer related tasks.
+description: Build AI cohort analysis systems. TRIGGERS - Use when user needs help with ai-cohort-analyzer related tasks.
 category: AI & Automation
 version: 1.0
 ---

@@ -1,5 +1,5 @@
 ---
-name: d-molecule-ray-tracer
+name: 3d-molecule-ray-tracer
 description: "Generate photorealistic rendering scripts for PyMOL and UCSF ChimeraX."
 license: MIT
 author: AIPOCH

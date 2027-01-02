@@ -1,5 +1,5 @@
 ---
-name: agentic-loop-upgrade
+name: agent-mode-upgrades
 description: "Enhanced agentic loop with planning, parallel execution, confidence gates, semantic error recovery, and observable state machine. Includes Mode dashboard UI for easy configuration."
 ---
 

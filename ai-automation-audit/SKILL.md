@@ -1,8 +1,6 @@
 ---
 name: ai-automation-audit
-description: |
-  Audit existing processes for AI automation.
-  TRIGGERS - Use when user needs help with ai-automation-audit related tasks.
+description: Audit existing processes for AI automation. TRIGGERS - Use when user needs help with ai-automation-audit related tasks.
 category: AI & Automation
 version: 1.0
 ---

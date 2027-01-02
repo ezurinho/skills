@@ -1,8 +1,6 @@
 ---
 name: air-traffic-control-ethics-standards
-description: |
-  Apply the ethical codes and professional standards that govern a air traffic controller.
-  TRIGGERS - Use when a air traffic controller needs a ethics & professional standards for pilots, airlines and airport operators in control towers and radar centres.
+description: Apply the ethical codes and professional standards that govern a air traffic controller. TRIGGERS - Use when a air traffic controller needs a ethics & professional standards for pilots, airlines and airport operators in control towers and radar centres.
 category: Air Traffic Control
 license: MIT
 version: 1.0

@@ -1,5 +1,5 @@
 ---
-name: beamer-ppt
+name: Beamer_PPT
 description: A conversational assistant skill for creating professional LaTeX Beamer presentations through natural dialogue. Users create slides page-by-page with flexible layouts and instant PDF preview. Supports both Chinese (ctex) and English typesetting with multi-project management and undo/redo capabilities.
 ---
 

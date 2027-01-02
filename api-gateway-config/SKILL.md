@@ -1,14 +1,9 @@
 ---
 name: api-gateway-config
-description: 'Configure api gateway config operations. Auto-activating skill for AWS
-  Skills.
+description: "'Configure api gateway config operations. Auto-activating skill for AWS Skills. Triggers on: api gateway config, api gateway config Part of the AWS Skills skill category. Use when working with APIs or building integrations. Trigger with phrases like \"api gateway config\", \"api config\", \"api\". '"
 
-  Triggers on: api gateway config, api gateway config
 
-  Part of the AWS Skills skill category. Use when working with APIs or building integrations.
-  Trigger with phrases like "api gateway config", "api config", "api".
 
-  '
 allowed-tools: Read, Write, Edit, Bash(aws:*)
 version: 1.0.0
 license: MIT

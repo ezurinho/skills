@@ -1,5 +1,5 @@
 ---
-name: B2B Cold Email Sequence Builder
+name: 09-b2b-cold-email-sequence-builder
 version: 1.0.0
 description: Write high-converting B2B cold email sequences that get replies. Research-backed templates, personalization frameworks, and A/B testing plans included.
 author: yundu-ai

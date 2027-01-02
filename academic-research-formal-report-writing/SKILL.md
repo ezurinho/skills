@@ -1,8 +1,6 @@
 ---
 name: academic-research-formal-report-writing
-description: |
-  Write formal reports as a academic researcher that stand up to scrutiny from any reader.
-  TRIGGERS - Use when a academic researcher needs a formal report writing for funders, collaborators and the wider research community in a university or research institute.
+description: Write formal reports as a academic researcher that stand up to scrutiny from any reader. TRIGGERS - Use when a academic researcher needs a formal report writing for funders, collaborators and the wider research community in a university or research institute.
 category: Academic Research
 license: MIT
 version: 1.0

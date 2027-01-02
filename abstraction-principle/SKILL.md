@@ -1,5 +1,5 @@
 ---
-name: 抽象原则
+name: abstraction-principle
 description: "提取事物的本质特征，忽略非本质细节，通过抽象层简化复杂系统的理解和使用。"
 license: MIT
 ---

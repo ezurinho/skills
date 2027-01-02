@@ -1,5 +1,5 @@
 ---
-name: seo-25
+name: 25-perplexity-seo
 description: 25. Perplexity SEO (SEO). Use when the request involves: perplexity seo, perplexity citations. Not for topics owned by sibling SEO skills or other categories; routed by seo-master.
 ---
 

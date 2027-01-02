@@ -1,9 +1,6 @@
 ---
 name: alibabacloud-waf-checkresponse-intercept-query
-description: |
-  Diagnose why a request was blocked by Alibaba Cloud WAF. Retrieves block logs, identifies the triggering rule, and provides remediation guidance. Supports disabling problematic rules and managing WAF log collection settings.
-  Use when users report being blocked by WAF, encounter 405/block error pages, see "Your request has been blocked" messages, or need to investigate and fix WAF interception issues.
-  Trigger words: "WAF block query", "blocked by WAF", "405 troubleshooting", "request blocked", "checkresponse", "intercept query", "WAF拦截", "被WAF拦截", "disable WAF rule", "enable WAF log"
+description: "Diagnose why a request was blocked by Alibaba Cloud WAF. Retrieves block logs, identifies the triggering rule, and provides remediation guidance. Supports disabling problematic rules and managing WAF log collection settings. Use when users report being blocked by WAF, encounter 405/block error pages, see \"Your request has been blocked\" messages, or need to investigate and fix WAF interception issues. Trigger words: \"WAF block query\", \"blocked by WAF\", \"405 troubleshooting\", \"request blocked\", \"checkresponse\", \"intercept query\", \"WAF拦截\", \"被WAF拦截\", \"disable WAF rule\", \"enable WAF log\""
 ---
 
 # WAF CheckResponse Intercept Query

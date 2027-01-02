@@ -1,8 +1,6 @@
 ---
 name: ai-review-responder
-description: |
-  Build AI review response systems.
-  TRIGGERS - Use when user needs help with ai-review-responder related tasks.
+description: Build AI review response systems. TRIGGERS - Use when user needs help with ai-review-responder related tasks.
 category: AI & Automation
 version: 1.0
 ---

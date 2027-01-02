@@ -1,19 +1,6 @@
 ---
 name: 05-signal-builder
-description: >
-  Rank a prospect's outbound signals and pick the campaign approach (Pain-led /
-  Value-led / Segment fallback) - the judgment layer (step 05) of the API-first
-  GTM chain. Takes scraped website markdown (03-firecrawl-research), vendor
-  signals like funding / headcount / recent hires (04-crustdata-signals), or
-  just a URL or pasted content, and emits ranked provenance-backed signals: the
-  exact quotable sentence, source URL, 1-10 score, and recommended approach.
-  Use whenever the user wants to score, rank, or prioritize prospects or
-  accounts, decide outreach angles, or asks "which of these should we email
-  first", "what's the angle for this account", "rank these signals", or "turn
-  this scrape into campaign angles" - and whenever a records.jsonl or
-  enrichment output is ready for judgment before writing copy. Scoring lives
-  here; scraping belongs to firecrawl-research, vendor pulls to
-  crustdata-signals, email finding to resolution.
+description: "Rank a prospect's outbound signals and pick the campaign approach (Pain-led / Value-led / Segment fallback) - the judgment layer (step 05) of the API-first GTM chain. Takes scraped website markdown (03-firecrawl-research), vendor signals like funding / headcount / recent hires (04-crustdata-signals), or just a URL or pasted content, and emits ranked provenance-backed signals: the exact quotable sentence, source URL, 1-10 score, and recommended approach. Use whenever the user wants to score, rank, or prioritize prospects or accounts, decide outreach angles, or asks \"which of these should we email first\", \"what's the angle for this account\", \"rank these signals\", or \"turn this scrape into campaign angles\" - and whenever a records.jsonl or enrichment output is ready for judgment before writing copy. Scoring lives here; scraping belongs to firecrawl-research, vendor pulls to crustdata-signals, email finding to resolution."
 ---
 
 # Signal Builder - the judgment layer (05)

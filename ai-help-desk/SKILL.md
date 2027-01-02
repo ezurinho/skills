@@ -1,8 +1,6 @@
 ---
 name: ai-help-desk
-description: |
-  Build AI help desk automation systems.
-  TRIGGERS - Use when user needs help with ai-help-desk related tasks.
+description: Build AI help desk automation systems. TRIGGERS - Use when user needs help with ai-help-desk related tasks.
 category: AI & Automation
 version: 1.0
 ---

@@ -1,17 +1,9 @@
 ---
-name: "money-atlas-intelligence-os"
+name: ElmatadorZ__Money-Atlas-Intelligence-OS
 version: "2.4"
 author: "Money Atlas — Bunyawat Dechanon"
 license: "Apache-2.0"
-description: |
-  Financial-market and macro reasoning for BTC, crypto, gold, oil, stocks, forex,
-  bonds, rates, Fed policy, inflation, market structure, trading setups, portfolio
-  or asset allocation, and "should I buy/sell/hold [asset]" questions. Builds
-  scenarios with triggers and invalidation from first principles, system thinking
-  and the SMC layer model, never invents a price or data print, and sizes the
-  answer to the question: a concept question gets a plain answer. When Genesis
-  Protocol (the router skill) is installed, it decides when this runs. For
-  non-market strategy, use genesis-mind-strategic-intelligence instead.
+description: "Financial-market and macro reasoning for BTC, crypto, gold, oil, stocks, forex, bonds, rates, Fed policy, inflation, market structure, trading setups, portfolio or asset allocation, and \"should I buy/sell/hold [asset]\" questions. Builds scenarios with triggers and invalidation from first principles, system thinking and the SMC layer model, never invents a price or data print, and sizes the answer to the question: a concept question gets a plain answer. When Genesis Protocol (the router skill) is installed, it decides when this runs. For non-market strategy, use genesis-mind-strategic-intelligence instead."
 metadata:
   category: "finance"
   compatibility: "Any instruction-following model. Reasoning is model-independent — the

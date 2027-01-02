@@ -1,8 +1,6 @@
 ---
 name: architecture-marketing
-description: |
-  Create marketing plans for architecture firms.
-  TRIGGERS - Use when user needs help with architecture-marketing related tasks.
+description: Create marketing plans for architecture firms. TRIGGERS - Use when user needs help with architecture-marketing related tasks.
 category: Architecture
 version: 1.0
 ---

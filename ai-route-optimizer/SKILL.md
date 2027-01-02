@@ -1,8 +1,6 @@
 ---
 name: ai-route-optimizer
-description: |
-  Build AI route optimization systems.
-  TRIGGERS - Use when user needs help with ai-route-optimizer related tasks.
+description: Build AI route optimization systems. TRIGGERS - Use when user needs help with ai-route-optimizer related tasks.
 category: AI & Automation
 version: 1.0
 ---

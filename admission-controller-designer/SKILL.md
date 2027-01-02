@@ -1,5 +1,5 @@
 ---
-name: DEV-062-admission-controller-designer
+name: admission-controller-designer
 description: "Generated Analytical skill for DevOps. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

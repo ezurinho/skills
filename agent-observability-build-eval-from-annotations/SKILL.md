@@ -1,15 +1,6 @@
 ---
 name: agent-observability-build-eval-from-annotations
-description: >-
-  Fit a Datadog LLM-Obs evaluator to human labels in an annotation queue. Find where the labelled
-  property lives in the trace, draft an LLM judge, score it against labelled rows using a metric
-  agreed with the user, and iteratively improve it by inspecting errors and keeping changes only
-  when they beat the best. Publish the winner as a DISABLED evaluator (`enabled: false`), not a
-  draft. Use when the user says "build an eval from my annotations", "build an evaluator from the
-  annotation queue", "turn my annotations into an evaluator", "learn an evaluator from my labels",
-  "fit a judge to the annotation queue", "auto-label", "auto labelling", "automate this annotation
-  queue", or "scale up my human labels", or wants the rest of a queue graded like its human-labelled
-  rows. Requires at least two classes in the human labels (e.g. true and false for a boolean).
+description: "Fit a Datadog LLM-Obs evaluator to human labels in an annotation queue. Find where the labelled property lives in the trace, draft an LLM judge, score it against labelled rows using a metric agreed with the user, and iteratively improve it by inspecting errors and keeping changes only when they beat the best. Publish the winner as a DISABLED evaluator (`enabled: false`), not a draft. Use when the user says \"build an eval from my annotations\", \"build an evaluator from the annotation queue\", \"turn my annotations into an evaluator\", \"learn an evaluator from my labels\", \"fit a judge to the annotation queue\", \"auto-label\", \"auto labelling\", \"automate this annotation queue\", or \"scale up my human labels\", or wants the rest of a queue graded like its human-labelled rows. Requires at least two classes in the human labels (e.g. true and false for a boolean)."
 arguments: [annotation-queue-id]
 ---
 

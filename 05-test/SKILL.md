@@ -1,5 +1,5 @@
 ---
-name: aidd-dev:05:test
+name: 05-test
 description: Write and iterate on tests until they pass, and validate user journeys end-to-end in the browser.
 ---
 

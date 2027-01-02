@@ -1,5 +1,5 @@
 ---
-name: lark-codex-goal
+name: Larkspur-Wang__lark-codex-goal
 description: Use when the user writes /goal, goal, 长期目标, 持续推进, 反复迭代, 成熟产品, 完整走查, or asks Codex to keep working until a large objective is complete. Compile vague goals into measurable goal packets, acceptance checklists, eval loops, tracking docs, and a final /goal-ready execution prompt before implementation.
 metadata:
   short-description: Compile rough goals into measurable Codex goal packets

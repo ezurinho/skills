@@ -1,8 +1,6 @@
 ---
 name: apprenticeship-program
-description: |
-  Design apprenticeship programs.
-  TRIGGERS - Use when user needs help with apprenticeship-program related tasks.
+description: Design apprenticeship programs. TRIGGERS - Use when user needs help with apprenticeship-program related tasks.
 category: HR & People
 version: 1.0
 ---

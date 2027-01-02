@@ -1,15 +1,10 @@
 ---
 name: anima-cost-tuning
-description: 'Optimize Anima API costs through caching, incremental generation, and
-  tier selection.
+description: "'Optimize Anima API costs through caching, incremental generation, and tier selection. Use when managing Anima API usage, reducing unnecessary code generations, or right-sizing your Anima plan for team size. Trigger with: \"anima cost\", \"anima pricing\", \"anima budget\", \"anima API usage\". '"
 
-  Use when managing Anima API usage, reducing unnecessary code generations,
 
-  or right-sizing your Anima plan for team size.
 
-  Trigger with: "anima cost", "anima pricing", "anima budget", "anima API usage".
 
-  '
 allowed-tools: Read, Write, Edit, Bash(npm:*)
 version: 2.0.0
 argument-hint: "[usage-report-or-policy]"

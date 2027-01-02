@@ -1,5 +1,5 @@
 ---
-name: gti-java-engineering
+name: aduramomi__skills.sh
 description: Provides engineering guidance for developing, maintaining, testing, securing, and deploying enterprise Java and Spring Boot applications.
 ---
 

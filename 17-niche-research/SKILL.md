@@ -1,5 +1,5 @@
 ---
-name: niche-research
+name: 17-niche-research
 description: Deep market analysis that downloads an entire industry into your brain. Searches forums, Reddit, industry sites, events, and platforms to uncover pain points, language, opportunities, and the perfect software solution to sell them.
 ---
 

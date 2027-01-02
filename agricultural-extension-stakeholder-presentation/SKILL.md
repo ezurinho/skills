@@ -1,8 +1,6 @@
 ---
 name: agricultural-extension-stakeholder-presentation
-description: |
-  Present agricultural extension officer findings and proposals to decision-makers and stakeholders.
-  TRIGGERS - Use when a agricultural extension officer needs a stakeholder presentation for farmers and rural communities in farms and community venues.
+description: Present agricultural extension officer findings and proposals to decision-makers and stakeholders. TRIGGERS - Use when a agricultural extension officer needs a stakeholder presentation for farmers and rural communities in farms and community venues.
 category: Agricultural Extension
 license: MIT
 version: 1.0

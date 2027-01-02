@@ -1,5 +1,5 @@
 ---
-name: guiji-marble-video
+name: 10291124jcjc-dotcom__guiji-marble-video
 description: 把音频或有声视频做成竖屏 3D 弹珠卡点短片。适用于弹珠沿金属轨道下落、敲琴键、铜铃、木音条或鼓面，配合旋律做解压、听歌猜曲或音乐可视化。
 ---
 

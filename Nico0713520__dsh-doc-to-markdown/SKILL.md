@@ -1,5 +1,5 @@
 ---
-name: doc-to-markdown
+name: Nico0713520__dsh-doc-to-markdown
 description: Convert PDF and Word (DOCX) documents to clean Markdown. Use when the user asks to convert PDF/Word to Markdown, extract document text/structure, 提取 PDF/Word 内容, 转 Markdown, or prepare documents for editing/RAG. Handles Chinese documents and Windows paths well.
 version: 0.1.0
 ---

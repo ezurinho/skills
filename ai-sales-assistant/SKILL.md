@@ -1,8 +1,6 @@
 ---
 name: ai-sales-assistant
-description: |
-  Build AI sales assistants with qualification.
-  TRIGGERS - Use when user needs help with ai-sales-assistant related tasks.
+description: Build AI sales assistants with qualification. TRIGGERS - Use when user needs help with ai-sales-assistant related tasks.
 category: AI & Automation
 version: 1.0
 ---

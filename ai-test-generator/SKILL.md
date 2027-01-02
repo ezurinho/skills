@@ -1,8 +1,6 @@
 ---
 name: ai-test-generator
-description: |
-  Build AI test case generation systems.
-  TRIGGERS - Use when user needs help with ai-test-generator related tasks.
+description: Build AI test case generation systems. TRIGGERS - Use when user needs help with ai-test-generator related tasks.
 category: AI & Automation
 version: 1.0
 ---

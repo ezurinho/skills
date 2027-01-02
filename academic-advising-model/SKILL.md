@@ -1,8 +1,6 @@
 ---
 name: academic-advising-model
-description: |
-  Design academic advising models.
-  TRIGGERS - Use when user needs help with academic-advising-model related tasks.
+description: Design academic advising models. TRIGGERS - Use when user needs help with academic-advising-model related tasks.
 category: Education
 version: 1.0
 ---

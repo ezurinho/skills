@@ -1,12 +1,6 @@
 ---
 name: "alterlab-cdm-preproduction"
-description: >
-  This skill should be used when the user asks about "pre-production", "shot list", "storyboard",
-  "shooting schedule", "call sheet", "script breakdown", "scene breakdown", "production planning",
-  "act as a pre-production planner", "pre-production mode", "location scouting", "crew planning",
-  "shooting day schedule", "camera setup list",
-  or needs expertise in pre-production planning, shot design, script breakdowns, and shooting logistics.
-  Part of the AlterLab FC Skills collection (Cinema & Digital Media department).
+description: This skill should be used when the user asks about "pre-production", "shot list", "storyboard", "shooting schedule", "call sheet", "script breakdown", "scene breakdown", "production planning", "act as a pre-production planner", "pre-production mode", "location scouting", "crew planning", "shooting day schedule", "camera setup list", or needs expertise in pre-production planning, shot design, script breakdowns, and shooting logistics. Part of the AlterLab FC Skills collection (Cinema & Digital Media department).
 ---
 
 # AlterLab FC Pre-Production Planner

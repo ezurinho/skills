@@ -1,14 +1,6 @@
 ---
 name: alibabacloud-ddos-security-monitor
-description: |
-  [user] Perform security inspection and monitoring for Alibaba Cloud DDoS security products,
-  covering DDoS Basic Protection, DDoS Native Protection, and DDoS Anti-DDoS Pro/Premium.
-  Supports querying blackhole/scrubbing events, QPS spikes/drops, L4 traffic anomalies,
-  HTTP status code (4xx/5xx) period-over-period surges, origin status code anomalies,
-  and instance asset inventory. Use this Skill when users need security inspection,
-  DDoS protection status checks, attack event queries, traffic anomaly investigation,
-  or to confirm whether DDoS security products are provisioned.
-  Triggers: "DDoS inspection", "security check", "DDoS protection check", "attack event query", "traffic anomaly"
+description: "[user] Perform security inspection and monitoring for Alibaba Cloud DDoS security products, covering DDoS Basic Protection, DDoS Native Protection, and DDoS Anti-DDoS Pro/Premium. Supports querying blackhole/scrubbing events, QPS spikes/drops, L4 traffic anomalies, HTTP status code (4xx/5xx) period-over-period surges, origin status code anomalies, and instance asset inventory. Use this Skill when users need security inspection, DDoS protection status checks, attack event queries, traffic anomaly investigation, or to confirm whether DDoS security products are provisioned. Triggers: \"DDoS inspection\", \"security check\", \"DDoS protection check\", \"attack event query\", \"traffic anomaly\""
 ---
 
 # DDoS Security Product Inspection & Monitoring

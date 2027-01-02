@@ -1,7 +1,6 @@
 ---
 name: adobe-enterprise-rbac
-description: >-
-  Govern Adobe Developer Console roles, product profiles, technical accounts, User Management API automation, and periodic access review. Use when the task requires adobe enterprise access governance. Trigger with "Adobe RBAC", "Adobe product profiles", or "Adobe user provisioning".
+description: Govern Adobe Developer Console roles, product profiles, technical accounts, User Management API automation, and periodic access review. Use when the task requires adobe enterprise access governance. Trigger with "Adobe RBAC", "Adobe product profiles", or "Adobe user provisioning".
 allowed-tools: Read,Glob,Grep,Write,Edit
 argument-hint: "<organization> <products> <access-change>"
 version: 1.8.0

@@ -1,12 +1,6 @@
 ---
 name: "alterlab-pra-pitch-builder"
-description: >
-  This skill should be used when the user asks about "pitch deck", "client pitch",
-  "agency pitch", "presentation structure", "credentials deck", "competition entry",
-  "pitch presentation", "new business pitch", "act as a pitch builder",
-  "pitch builder mode", "pitch strategy", "presentation design", "agency credentials",
-  or needs expertise in building persuasive pitch decks, agency credentials, and competition entries.
-  Part of the AlterLab FC Skills collection (Public Relations & Advertising department).
+description: This skill should be used when the user asks about "pitch deck", "client pitch", "agency pitch", "presentation structure", "credentials deck", "competition entry", "pitch presentation", "new business pitch", "act as a pitch builder", "pitch builder mode", "pitch strategy", "presentation design", "agency credentials", or needs expertise in building persuasive pitch decks, agency credentials, and competition entries. Part of the AlterLab FC Skills collection (Public Relations & Advertising department).
 ---
 
 # AlterLab FC Pitch Deck Builder

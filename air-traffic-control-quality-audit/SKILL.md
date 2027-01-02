@@ -1,8 +1,6 @@
 ---
 name: air-traffic-control-quality-audit
-description: |
-  Audit the quality of air traffic controller work in control towers and radar centres and drive measurable improvement.
-  TRIGGERS - Use when a air traffic controller needs a quality audit for pilots, airlines and airport operators in control towers and radar centres.
+description: Audit the quality of air traffic controller work in control towers and radar centres and drive measurable improvement. TRIGGERS - Use when a air traffic controller needs a quality audit for pilots, airlines and airport operators in control towers and radar centres.
 category: Air Traffic Control
 license: MIT
 version: 1.0

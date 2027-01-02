@@ -1,8 +1,6 @@
 ---
 name: architecture-firm-plan
-description: |
-  Create architecture firm business plans.
-  TRIGGERS - Use when user needs help with architecture-firm-plan related tasks.
+description: Create architecture firm business plans. TRIGGERS - Use when user needs help with architecture-firm-plan related tasks.
 category: Architecture
 version: 1.0
 ---

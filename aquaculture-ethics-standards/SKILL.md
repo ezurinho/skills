@@ -1,8 +1,6 @@
 ---
 name: aquaculture-ethics-standards
-description: |
-  Apply the ethical codes and professional standards that govern a fish farm manager.
-  TRIGGERS - Use when a fish farm manager needs a ethics & professional standards for seafood buyers and processors in lakes, coastal sites and fish farms.
+description: Apply the ethical codes and professional standards that govern a fish farm manager. TRIGGERS - Use when a fish farm manager needs a ethics & professional standards for seafood buyers and processors in lakes, coastal sites and fish farms.
 category: Aquaculture
 license: MIT
 version: 1.0

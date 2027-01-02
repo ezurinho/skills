@@ -1,13 +1,6 @@
 ---
 name: "ai-agent-systems-supply"
-description: >
-  Build LLM-based multi-agent systems for supply chain inventory management using
-  structured decision prompts and memory-retrieval (AIM-RM). Implements the beer game
-  multi-echelon supply chain simulation with per-stage agents that use stepwise ordering
-  prompts, safety-stock calculations, and Euclidean-distance memory retrieval of similar
-  historical episodes. Use when asked to: "build a supply chain agent", "implement inventory
-  management with LLMs", "create a beer game simulation with AI agents", "multi-agent
-  ordering system", "AIM-RM memory retrieval agent", "supply chain decision prompt design".
+description: "Build LLM-based multi-agent systems for supply chain inventory management using structured decision prompts and memory-retrieval (AIM-RM). Implements the beer game multi-echelon supply chain simulation with per-stage agents that use stepwise ordering prompts, safety-stock calculations, and Euclidean-distance memory retrieval of similar historical episodes. Use when asked to: \"build a supply chain agent\", \"implement inventory management with LLMs\", \"create a beer game simulation with AI agents\", \"multi-agent ordering system\", \"AIM-RM memory retrieval agent\", \"supply chain decision prompt design\"."
 ---
 
 # AI Agent Systems for Supply Chain Inventory Management

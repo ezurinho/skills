@@ -1,4 +1,5 @@
 ---
+name: agent-search-api
 description: "Site search that agents can call over plain HTTP GET and that answers natural-language questions: endpoint shape (q, facet, limit), JSON response with total, partial flag, hits with page and Markdown URLs, snippet and relative score, 400 errors with a next step, CORS and caching, plus ranking for agent queries (field weights, whole-word versus inside-word matches, title-start bonus, stopwords per language, partial matches for long questions, diacritic folding). Use when agents cannot add an MCP connector, when question-style queries return nothing, or when ranking or relevance scores are requested."
 ---
 

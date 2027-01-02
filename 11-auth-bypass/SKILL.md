@@ -1,5 +1,5 @@
 ---
-name: auth-bypass
+name: 11-auth-bypass
 description: Hunt authentication and authorization bypasses — forced browsing, path traversal in auth, header injection, JWT downgrade, OAuth state confusion, role manipulation. Use when an endpoint returns 401/403 but appears reachable.
 metadata:
   type: skill

@@ -1,7 +1,6 @@
 ---
 name: adobe-hello-world
-description: >-
-  Prove one Adobe API connection with a current, read-only or synthetic operation and a content-safe receipt. Use during onboarding before any production workflow. Use when the task requires adobe minimal access proof. Trigger with "Adobe hello world", "test Adobe connection", or "verify Adobe entitlement".
+description: Prove one Adobe API connection with a current, read-only or synthetic operation and a content-safe receipt. Use during onboarding before any production workflow. Use when the task requires adobe minimal access proof. Trigger with "Adobe hello world", "test Adobe connection", or "verify Adobe entitlement".
 allowed-tools: Read,Glob,Grep,Write,Edit
 argument-hint: "<product-api> <sandbox> <proof-operation>"
 version: 1.8.0

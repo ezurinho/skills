@@ -1,8 +1,6 @@
 ---
 name: ai-social-media-manager
-description: |
-  Manage social media with AI.
-  TRIGGERS - Use when user needs help with ai-social-media-manager related tasks.
+description: Manage social media with AI. TRIGGERS - Use when user needs help with ai-social-media-manager related tasks.
 category: AI & Automation
 version: 1.0
 ---

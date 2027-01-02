@@ -1,5 +1,5 @@
 ---
-name: Animation Principles - Advanced
+name: advanced
 description: Use when someone has strong command of animation principles and seeks deeper understanding of subtle applications, edge cases, and stylistic variations
 ---
 

@@ -1,5 +1,5 @@
 ---
-name: Figure/Table Planner
+name: S15-figure-table-planner
 description: 规划图表系统、三线表与视觉论证路径。 Use when: outline_graph 已完成. Do not use when: figure_table_plan.xlsx 已存在.
 version: 2.0.0
 ---

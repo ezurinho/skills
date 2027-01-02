@@ -1,8 +1,6 @@
 ---
 name: analytics-engineering
-description: |
-  Design analytics engineering practices with dbt.
-  TRIGGERS - Use when user needs help with analytics-engineering related tasks.
+description: Design analytics engineering practices with dbt. TRIGGERS - Use when user needs help with analytics-engineering related tasks.
 category: Data & Analytics
 version: 1.0
 ---

@@ -1,10 +1,6 @@
 ---
 name: ai-policy
-description: |
-  Generate an AI acceptable use policy for a UK business. Covers shadow AI,
-  data protection, approved tools, staff responsibilities, and GDPR basics.
-  Use when someone asks about AI policy, shadow AI, "what rules should we
-  have for AI", acceptable use, or GDPR and AI tools in the workplace.
+description: Generate an AI acceptable use policy for a UK business. Covers shadow AI, data protection, approved tools, staff responsibilities, and GDPR basics. Use when someone asks about AI policy, shadow AI, "what rules should we have for AI", acceptable use, or GDPR and AI tools in the workplace.
 ---
 
 # AI Policy Generator

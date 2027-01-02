@@ -1,9 +1,6 @@
 ---
 name: asr-transcript-cleaner
-description: >
-  触发词「ASR清洗」「转录清洗」「去字间空格」「加标点」「转录格式化」。
-  清洗中文 ASR 转录文本：去除字间空格、保守插入标点、按句末标点换行、输出 Markdown 格式、无损校验。
-  内置确定性脚本 asr-cleaner.cjs，保证 100% 字符保真。支持单文件和批量目录处理。
+description: 触发词「ASR清洗」「转录清洗」「去字间空格」「加标点」「转录格式化」。 清洗中文 ASR 转录文本：去除字间空格、保守插入标点、按句末标点换行、输出 Markdown 格式、无损校验。 内置确定性脚本 asr-cleaner.cjs，保证 100% 字符保真。支持单文件和批量目录处理。
 metadata:
   craft:
     type: skill

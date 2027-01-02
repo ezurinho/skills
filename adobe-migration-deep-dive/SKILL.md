@@ -1,7 +1,6 @@
 ---
 name: adobe-migration-deep-dive
-description: >-
-  Analyze and execute a multi-workload migration into or across Adobe services with contract evidence, dependency waves, dual-run reconciliation, cost controls, and rollback. Use when the task requires adobe platform migration program. Trigger with "Adobe migration plan", "move workflow to Adobe", or "Adobe platform consolidation".
+description: Analyze and execute a multi-workload migration into or across Adobe services with contract evidence, dependency waves, dual-run reconciliation, cost controls, and rollback. Use when the task requires adobe platform migration program. Trigger with "Adobe migration plan", "move workflow to Adobe", or "Adobe platform consolidation".
 allowed-tools: Read,Glob,Grep,Write,Edit
 argument-hint: "<source-platform> <target-services> <migration-scope>"
 version: 1.8.0

@@ -1,5 +1,5 @@
 ---
-name: Data Pipeline Architect
+name: 13-data-pipeline-architect
 version: 1.0.0
 description: Design and implement robust data pipelines — ETL/ELT, streaming, batch processing. From architecture to code with Airflow, dbt, Kafka, and modern data stack.
 author: yundu-ai

@@ -1,5 +1,5 @@
 ---
-name: st-twincat
+name: ST
 description: Structured Text according to IEC 61131-3 with Beckhoff TwinCAT 3 conventions — covering naming, architecture, lifecycle, error handling, determinism, and strict review rules.
 ---
 

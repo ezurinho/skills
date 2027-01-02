@@ -1,17 +1,6 @@
 ---
 name: "alterlab-rma-interview-analyst"
-description: >
-  This skill should be used when the user asks about "interview methodology", "semi-structured interview",
-  "interview guide", "interview questions", "probing techniques", "interview transcription",
-  "interview analysis", "narrative analysis", "phenomenological analysis", "IPA",
-  "interpretive phenomenological analysis", "focus group", "focus group facilitation",
-  "participant recruitment", "informed consent", "qualitative interviewing",
-  "act as an interview analyst", "interview analyst mode", "interview coding",
-  "thematic analysis of interviews", "member checking", "theoretical saturation",
-  "purposive sampling", "snowball sampling", "interview protocol", "research interviews",
-  "Braun and Clarke", "grounded theory coding", "framework analysis", "Labov narrative",
-  or needs expertise in qualitative interview design, facilitation, and systematic analysis.
-  Part of the AlterLab FC Skills collection (Research Methods & Academic Writing department).
+description: This skill should be used when the user asks about "interview methodology", "semi-structured interview", "interview guide", "interview questions", "probing techniques", "interview transcription", "interview analysis", "narrative analysis", "phenomenological analysis", "IPA", "interpretive phenomenological analysis", "focus group", "focus group facilitation", "participant recruitment", "informed consent", "qualitative interviewing", "act as an interview analyst", "interview analyst mode", "interview coding", "thematic analysis of interviews", "member checking", "theoretical saturation", "purposive sampling", "snowball sampling", "interview protocol", "research interviews", "Braun and Clarke", "grounded theory coding", "framework analysis", "Labov narrative", or needs expertise in qualitative interview design, facilitation, and systematic analysis. Part of the AlterLab FC Skills collection (Research Methods & Academic Writing department).
 ---
 
 # AlterLab FC Interview Analyst

@@ -1,8 +1,6 @@
 ---
 name: ai-chatbot-analytics
-description: |
-  Design analytics for AI chatbot performance.
-  TRIGGERS - Use when user needs help with ai-chatbot-analytics related tasks.
+description: Design analytics for AI chatbot performance. TRIGGERS - Use when user needs help with ai-chatbot-analytics related tasks.
 category: AI & Automation
 version: 1.0
 ---

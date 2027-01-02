@@ -1,5 +1,5 @@
 ---
-name: browser-file-upload
+name: Andrew-Aparche__browser-file-upload
 description: Upload a local file to a web page through Chrome browser automation WITHOUT opening the OS file picker — locate the page's hidden <input type="file"> element and inject the file straight into it. Use this whenever a browser task involves attaching, uploading, or posting a file, image, or video to a website (Instagram, Notion, Google Drive, Gmail, admin panels, job boards, any "Choose file" / "컴퓨터에서 선택" button or drag-and-drop dropzone), and especially the moment a click on an upload button leaves the session stuck behind a native dialog.
 ---
 

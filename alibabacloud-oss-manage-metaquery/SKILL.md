@@ -1,9 +1,7 @@
 ---
 
 name: alibabacloud-oss-manage-metaquery
-description: |
-  Alicloud OSS AI Content Awareness Skill. Use for enabling and querying OSS semantic search with AI-powered content understanding.
-  Triggers: "OSS AI Content Awareness", "OSS semantic search", "OSS vector search", "search by text", "text-to-image search", "text-to-video search", "OSS MetaQuery", "OSS data index", "OSS AI内容感知", "OSS语义检索", "OSS向量检索", "以文搜图", "以文搜视频", "OSS数据索引"
+description: "Alicloud OSS AI Content Awareness Skill. Use for enabling and querying OSS semantic search with AI-powered content understanding. Triggers: \"OSS AI Content Awareness\", \"OSS semantic search\", \"OSS vector search\", \"search by text\", \"text-to-image search\", \"text-to-video search\", \"OSS MetaQuery\", \"OSS data index\", \"OSS AI内容感知\", \"OSS语义检索\", \"OSS向量检索\", \"以文搜图\", \"以文搜视频\", \"OSS数据索引\""
 
 ---
 

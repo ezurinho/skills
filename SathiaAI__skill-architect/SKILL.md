@@ -1,5 +1,5 @@
 ---
-name: skill-architect
+name: SathiaAI__skill-architect
 description: Use when designing a new LLM skill (Claude, GPT, Gemini, Llama, or any other), drafting a skill spec from an intent, or auditing an existing skill for hygiene. Triggers on requests like "design a skill that…", "spec out a skill for…", "write a skill that…", "audit this skill", "review my skill", "design a prompt for…". Produces a complete validated skill spec with strict input/output schemas, action class assignment, tier recommendation, declared failure modes, and a five-pattern anti-pattern check. Platform-agnostic — works with any LLM that can read a system prompt.
 ---
 

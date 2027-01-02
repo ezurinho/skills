@@ -1,8 +1,6 @@
 ---
 name: ai-presentation-maker
-description: |
-  Build AI presentation generation systems.
-  TRIGGERS - Use when user needs help with ai-presentation-maker related tasks.
+description: Build AI presentation generation systems. TRIGGERS - Use when user needs help with ai-presentation-maker related tasks.
 category: AI & Automation
 version: 1.0
 ---

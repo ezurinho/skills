@@ -1,8 +1,6 @@
 ---
 name: ai-integration-hub
-description: |
-  Build integration hubs connecting AI services.
-  TRIGGERS - Use when user needs help with ai-integration-hub related tasks.
+description: Build integration hubs connecting AI services. TRIGGERS - Use when user needs help with ai-integration-hub related tasks.
 category: AI & Automation
 version: 1.0
 ---

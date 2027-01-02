@@ -1,5 +1,5 @@
 ---
-name: Freelance Empire
+name: afrexai-freelance-empire
 slug: afrexai-freelance-empire
 description: Complete freelance business operating system — from first client to six-figure solo business. Covers positioning, pricing, proposals, client management, finances, scaling, and the transition from side-hustle to full-time. Use when starting freelancing, raising rates, managing clients, building recurring revenue, or scaling beyond trading hours for dollars.
 triggers:

@@ -1,9 +1,6 @@
 ---
 name: algorithm-step-visualizer
-description: Turn algorithms from course materials, notes, code, or direct requests
-  into accurate, interactive, instruction-by-instruction learning visualizations.
-  Use when a learner needs to understand how an algorithm executes, how code changes
-  state, or how multiple algorithms differ.
+description: Turn algorithms from course materials, notes, code, or direct requests into accurate, interactive, instruction-by-instruction learning visualizations. Use when a learner needs to understand how an algorithm executes, how code changes state, or how multiple algorithms differ.
 ---
 
 Algorithm Step Visualizer

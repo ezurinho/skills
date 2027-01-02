@@ -1,5 +1,5 @@
 ---
-name: roman-urdu-writer
+name: SameerD2logix__claude-skill-roman-urdu-writer
 description: Write, translate and proofread content in Roman Urdu (Urdu in Latin letters) with one consistent spelling style. Use when the user asks for Roman Urdu, "Urdu in English letters", Pakistani social media captions, WhatsApp messages, or wants English/Urdu-script text converted to Roman Urdu.
 ---
 

@@ -1,10 +1,6 @@
 ---
-name: wch-dev-skill
-description: >-
-  Use for WCH / Nanjing Qinheng MCU firmware work, including CH32, CH57, CH58,
-  CH59, CH56, CH561/CH563, CH32H, CH32X, and CH5xx devices. Routes development
-  to local chip-family recipes, headers, API references, and EVT examples for
-  RISC-V, ARM Cortex-M, ARM7TDMI, and 8051 WCH projects.
+name: JasonYANG170__wch-dev-skill
+description: Use for WCH / Nanjing Qinheng MCU firmware work, including CH32, CH57, CH58, CH59, CH56, CH561/CH563, CH32H, CH32X, and CH5xx devices. Routes development to local chip-family recipes, headers, API references, and EVT examples for RISC-V, ARM Cortex-M, ARM7TDMI, and 8051 WCH projects.
 license: MIT
 metadata:
   author: Community

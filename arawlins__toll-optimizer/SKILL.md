@@ -1,5 +1,5 @@
 ---
-name: toll-optimizer
+name: arawlins__toll-optimizer
 description: Analyze 407 ETR toll statements to find savings through time-shifting or route adjustments, and check live pricing. Use when analyzing monthly CSV statements or planning trips with live pricing information.
 ---
 

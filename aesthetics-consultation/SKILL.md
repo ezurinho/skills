@@ -1,8 +1,6 @@
 ---
 name: aesthetics-consultation
-description: |
-  Design aesthetics consultation processes.
-  TRIGGERS - Use when user needs help with aesthetics-consultation related tasks.
+description: Design aesthetics consultation processes. TRIGGERS - Use when user needs help with aesthetics-consultation related tasks.
 category: Beauty & Wellness
 version: 1.0
 ---

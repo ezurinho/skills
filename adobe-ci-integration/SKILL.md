@@ -1,7 +1,6 @@
 ---
 name: adobe-ci-integration
-description: >-
-  Build deterministic CI gates for Adobe adapters without giving fork jobs credentials or spending against live creative/document APIs. Use when testing integration changes. Trigger with "test Adobe in CI", "Adobe contract tests", or "gate Adobe deploy".
+description: Build deterministic CI gates for Adobe adapters without giving fork jobs credentials or spending against live creative/document APIs. Use when testing integration changes. Trigger with "test Adobe in CI", "Adobe contract tests", or "gate Adobe deploy".
 allowed-tools: Read,Glob,Grep,Write,Edit
 argument-hint: "<repository> <services> <trusted-lane>"
 version: 1.8.0

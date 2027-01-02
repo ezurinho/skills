@@ -1,5 +1,5 @@
 ---
-name: yandex-market-api
+name: MissiaL__yandex-market-api
 description: 'Use for seller integrations with Yandex Market (Яндекс Маркет): catalog, prices, stocks, orders, warehouses, returns, reports, and buyer communication. Triggers include "Yandex Market API", "API Яндекс Маркета", "остатки на Маркете", businessId, campaignId, and api.partner.market.yandex.ru.'
 ---
 

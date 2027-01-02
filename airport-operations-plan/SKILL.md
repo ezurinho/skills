@@ -1,8 +1,6 @@
 ---
 name: airport-operations-plan
-description: |
-  Design airport operations plans with procedures.
-  TRIGGERS - Use when user needs help with airport-operations-plan related tasks.
+description: Design airport operations plans with procedures. TRIGGERS - Use when user needs help with airport-operations-plan related tasks.
 category: Aviation
 version: 1.0
 ---

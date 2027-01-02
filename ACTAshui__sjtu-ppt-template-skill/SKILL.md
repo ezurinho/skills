@@ -1,5 +1,5 @@
 ---
-name: sjtu-ppt-template
+name: ACTAshui__sjtu-ppt-template-skill
 description: Create Shanghai Jiao Tong University style editable PowerPoint decks from DOCX, notes, outlines, reports, papers, datasets, course materials, project summaries, web sources, or draft slides. Use when the user asks for 上海交通大学, 上海交大, 上交, SJTU, school-branded PPT, academic report slides, 论文全文汇报, 科研组会, seminar decks, thesis defense slides, group meeting slides, course presentation decks, template selection, speaker notes, 逐页讲稿, 演讲稿, 备注, data visualization, scientific charts, Nature-like plotting, editable flowcharts, structure diagrams, visual QA, web text/image acquisition, or converting Chinese research writing into a polished editable SJTU-style presentation.
 ---
 

@@ -1,8 +1,6 @@
 ---
 name: architectural-technology-follow-up-maintenance
-description: |
-  Plan follow-up and maintenance so gains for architects, developers and homeowners are checked and sustained.
-  TRIGGERS - Use when a architectural technologist needs a follow-up & maintenance schedule for architects, developers and homeowners in design studios and construction sites.
+description: Plan follow-up and maintenance so gains for architects, developers and homeowners are checked and sustained. TRIGGERS - Use when a architectural technologist needs a follow-up & maintenance schedule for architects, developers and homeowners in design studios and construction sites.
 category: Architectural Technology
 license: MIT
 version: 1.0

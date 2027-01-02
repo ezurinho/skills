@@ -1,8 +1,6 @@
 ---
 name: aircraft-maintenance-stakeholder-presentation
-description: |
-  Present aircraft maintenance engineer findings and proposals to decision-makers and stakeholders.
-  TRIGGERS - Use when a aircraft maintenance engineer needs a stakeholder presentation for airlines, operators and passengers (indirectly) in hangars and line stations.
+description: Present aircraft maintenance engineer findings and proposals to decision-makers and stakeholders. TRIGGERS - Use when a aircraft maintenance engineer needs a stakeholder presentation for airlines, operators and passengers (indirectly) in hangars and line stations.
 category: Aircraft Maintenance
 license: MIT
 version: 1.0

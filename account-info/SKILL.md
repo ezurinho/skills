@@ -1,5 +1,5 @@
 ---
-name: amazon-kdp-account-info
+name: account-info
 description: Reads Amazon KDP account info and reports catalog (titles, ASINs, authors). Use when checking catalog size, vendor code, account creation date, or listing all published titles from kdpreports.
 disable-model-invocation: true
 ---

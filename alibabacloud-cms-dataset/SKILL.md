@@ -1,11 +1,6 @@
 ---
 name: alibabacloud-cms-dataset
-description: |
-  Alicloud CMS Dataset lifecycle management and querying skill.
-  Covers listing, inspecting, creating, updating, deleting datasets and executing dataset queries
-  via the aliyun CLI (CMS API version 2024-03-30).
-  Triggers: "CMS dataset", "数据集", "创建数据集", "查询数据集", "dataset 查询",
-  "ExecuteQuery", "CreateDataset", "GetDataset", "ListDatasets", "UpdateDataset", "DeleteDataset".
+description: "Alicloud CMS Dataset lifecycle management and querying skill. Covers listing, inspecting, creating, updating, deleting datasets and executing dataset queries via the aliyun CLI (CMS API version 2024-03-30). Triggers: \"CMS dataset\", \"数据集\", \"创建数据集\", \"查询数据集\", \"dataset 查询\", \"ExecuteQuery\", \"CreateDataset\", \"GetDataset\", \"ListDatasets\", \"UpdateDataset\", \"DeleteDataset\"."
 ---
 
 # CMS Dataset Lifecycle Management and Querying

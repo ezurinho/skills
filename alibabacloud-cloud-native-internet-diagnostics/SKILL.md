@@ -1,19 +1,6 @@
 ---
 name: alibabacloud-cloud-native-internet-diagnostics
-description: |
-  Read-only diagnostics for the public internet egress capability of Alibaba
-  Cloud cloud-native products: cloud-native gateway (MSE), cloud-native API
-  gateway, AI gateway, Serverless App Engine (SAE), and Function Compute (FC).
-  Use when the user asks whether such an instance can access the public
-  internet, reports outbound connectivity failure, or wants to check a fixed
-  public egress IP. Resolves the VPC/vSwitch bound to the instance, then
-  verifies NAT gateway SNAT egress for that vSwitch; produces a diagnosis
-  report. Read-only: never creates, modifies, or deletes any resource.
-  Triggers: "cloud-native gateway public internet", "MSE gateway outbound",
-  "APIG outbound connectivity", "AI gateway public network",
-  "SAE public internet", "SAE outbound connectivity", "FC fixed public IP",
-  "FC function outbound", "cloud-native internet diagnostics",
-  "vSwitch NAT SNAT egress".
+description: "Read-only diagnostics for the public internet egress capability of Alibaba Cloud cloud-native products: cloud-native gateway (MSE), cloud-native API gateway, AI gateway, Serverless App Engine (SAE), and Function Compute (FC). Use when the user asks whether such an instance can access the public internet, reports outbound connectivity failure, or wants to check a fixed public egress IP. Resolves the VPC/vSwitch bound to the instance, then verifies NAT gateway SNAT egress for that vSwitch; produces a diagnosis report. Read-only: never creates, modifies, or deletes any resource. Triggers: \"cloud-native gateway public internet\", \"MSE gateway outbound\", \"APIG outbound connectivity\", \"AI gateway public network\", \"SAE public internet\", \"SAE outbound connectivity\", \"FC fixed public IP\", \"FC function outbound\", \"cloud-native internet diagnostics\", \"vSwitch NAT SNAT egress\"."
 ---
 
 # Cloud-Native Product Public Internet Egress Diagnostics

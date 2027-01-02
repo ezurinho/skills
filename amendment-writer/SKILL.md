@@ -1,8 +1,6 @@
 ---
 name: amendment-writer
-description: |
-  Write contract amendments with change documentation.
-  TRIGGERS - Use when user needs help with amendment-writer related tasks.
+description: Write contract amendments with change documentation. TRIGGERS - Use when user needs help with amendment-writer related tasks.
 category: Legal
 version: 1.0
 ---

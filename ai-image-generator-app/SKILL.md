@@ -1,8 +1,6 @@
 ---
 name: ai-image-generator-app
-description: |
-  Build AI image generation applications.
-  TRIGGERS - Use when user needs help with ai-image-generator-app related tasks.
+description: Build AI image generation applications. TRIGGERS - Use when user needs help with ai-image-generator-app related tasks.
 category: AI & Automation
 version: 1.0
 ---

@@ -1,8 +1,6 @@
 ---
 name: ai-education-tutor
-description: |
-  Build AI tutoring systems with adaptive learning.
-  TRIGGERS - Use when user needs help with ai-education-tutor related tasks.
+description: Build AI tutoring systems with adaptive learning. TRIGGERS - Use when user needs help with ai-education-tutor related tasks.
 category: AI & Automation
 version: 1.0
 ---

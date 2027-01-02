@@ -2,7 +2,7 @@
 name: ace-step-music-gen
 description: "Generate local full-length music and instrumental backing tracks from prompts and lyrics using ACE-Step 1.5 (MIT). Covers uv setup, VRAM tiering (2B vs XL 4B DiT), Gradio UI/API launch, plus selection guidance for YuE (Apache-2.0) and Sonic Pi."
 category: media
-risk: safe
+risk: low
 source: local-original
 author: "Vie Agentic Skill contributors"
 license: MIT

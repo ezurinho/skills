@@ -1,7 +1,6 @@
 ---
 name: assemblyai-common-errors
-description: >-
-  Analyze and triage AssemblyAI REST, transcript, Streaming v3, webhook, and LLM Gateway failures without leaking customer content. Use when an integration errors or stalls. Trigger with "AssemblyAI error" or "failed transcript".
+description: Analyze and triage AssemblyAI REST, transcript, Streaming v3, webhook, and LLM Gateway failures without leaking customer content. Use when an integration errors or stalls. Trigger with "AssemblyAI error" or "failed transcript".
 allowed-tools: Read,Glob,Grep,Write,Edit
 argument-hint: "<request-or-transcript-id> <environment>"
 version: 1.12.0

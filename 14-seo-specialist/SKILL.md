@@ -1,9 +1,6 @@
 ---
-name: seo-specialist
-description: |
-  Audita e melhora SEO tecnico, conteudo e descoberta em busca e IA.
-  Inclui ASO e auditoria de ficha Google Play ou App Store.
-  Trigger em: "SEO", "auditoria SEO", "meta tags", "Open Graph metadata", "sitemap", "schema markup", "Core Web Vitals", "performance", "LCP", "INP", "CLS", "ranking", "canonical", "robots.txt", "GEO", "AEO", "Answer Engine", "LLM citation", "AI Overview", "llms.txt", "keyword research", "pesquisa de palavra-chave", "palavra-chave", "keyword", "cauda longa", "long tail", "search intent", "volume de busca", "KEI", "link building", "backlink", "off-page", "guest posting", "autoridade de domínio", "anchor text", "nofollow", "SEO local", "Google Business Profile", "Merchant Center", "hreflang", "SEO ecommerce", "SEO drift", "SEO agentic", "Google-Extended", "FAQPage".
+name: 14-seo-specialist
+description: "Audita e melhora SEO tecnico, conteudo e descoberta em busca e IA. Inclui ASO e auditoria de ficha Google Play ou App Store. Trigger em: \"SEO\", \"auditoria SEO\", \"meta tags\", \"Open Graph metadata\", \"sitemap\", \"schema markup\", \"Core Web Vitals\", \"performance\", \"LCP\", \"INP\", \"CLS\", \"ranking\", \"canonical\", \"robots.txt\", \"GEO\", \"AEO\", \"Answer Engine\", \"LLM citation\", \"AI Overview\", \"llms.txt\", \"keyword research\", \"pesquisa de palavra-chave\", \"palavra-chave\", \"keyword\", \"cauda longa\", \"long tail\", \"search intent\", \"volume de busca\", \"KEI\", \"link building\", \"backlink\", \"off-page\", \"guest posting\", \"autoridade de domínio\", \"anchor text\", \"nofollow\", \"SEO local\", \"Google Business Profile\", \"Merchant Center\", \"hreflang\", \"SEO ecommerce\", \"SEO drift\", \"SEO agentic\", \"Google-Extended\", \"FAQPage\"."
 ---
 
 # SEO Specialist - Otimização para Motores de Busca

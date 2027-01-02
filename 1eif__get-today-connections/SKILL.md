@@ -1,5 +1,5 @@
 ---
-name: get-today-connections
+name: 1eif__get-today-connections
 description: Fetch today's NYT Connections puzzle answers and hints. Trigger this skill when the user asks for "today's Connections answers", "today's connections hints", "NYT Connections today", or similar questions.
 ---
 

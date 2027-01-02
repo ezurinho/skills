@@ -1,16 +1,6 @@
 ---
 name: ai-eval-design
-description: >
-  Designs the complete evaluation system for an AI feature or model-powered
-  product: golden datasets, grading methods (programmatic, rubric, LLM-judge
-  with calibration), quality dimensions, regression gates, and online
-  measurement — turning "the AI seems good" into numbers a team can ship
-  against. Trigger when the user asks "how do we evaluate/test our AI/LLM
-  feature," "design evals for," "how do we know if the model is good enough,"
-  "our prompt changes keep breaking things," "build a golden set," "LLM as
-  judge," or needs quality measurement for anything AI-generated. Do NOT
-  trigger for conventional software testing (unit/integration tests of
-  deterministic code) or for model training itself.
+description: "Designs the complete evaluation system for an AI feature or model-powered product: golden datasets, grading methods (programmatic, rubric, LLM-judge with calibration), quality dimensions, regression gates, and online measurement — turning \"the AI seems good\" into numbers a team can ship against. Trigger when the user asks \"how do we evaluate/test our AI/LLM feature,\" \"design evals for,\" \"how do we know if the model is good enough,\" \"our prompt changes keep breaking things,\" \"build a golden set,\" \"LLM as judge,\" or needs quality measurement for anything AI-generated. Do NOT trigger for conventional software testing (unit/integration tests of deterministic code) or for model training itself."
 ---
 
 # AI Eval Design

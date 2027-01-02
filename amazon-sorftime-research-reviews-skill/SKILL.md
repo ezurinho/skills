@@ -1,5 +1,5 @@
 ---
-name: "review-analysis"
+name: amazon-sorftime-research-reviews-skill
 description: "对亚马逊商品评论进行深度分析，自动识别产品痛点、分析退货原因，生成改进建议和客服回复模板。Invoke when user uses /review-analysis command with a product ASIN."
 ---
 

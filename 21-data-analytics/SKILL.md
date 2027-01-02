@@ -1,8 +1,6 @@
 ---
-name: data-analytics
-description: |
-  Define eventos, metricas e analises de produto.
-  Trigger em: "tracking", "analytics", "eventos de produto", "funil de conversao", "instrumentar evento", "metrica de produto", "ativacao", "retencao", "naming de evento", "tracking plan", "data analytics", "PostHog", "Amplitude", "Mixpanel".
+name: 21-data-analytics
+description: "Define eventos, metricas e analises de produto. Trigger em: \"tracking\", \"analytics\", \"eventos de produto\", \"funil de conversao\", \"instrumentar evento\", \"metrica de produto\", \"ativacao\", \"retencao\", \"naming de evento\", \"tracking plan\", \"data analytics\", \"PostHog\", \"Amplitude\", \"Mixpanel\"."
 ---
 
 # Data Analytics

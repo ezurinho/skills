@@ -1,8 +1,6 @@
 ---
 name: aircraft-maintenance-assessment-report
-description: |
-  Assess airlines, operators and passengers (indirectly) and write a defensible findings report as a aircraft maintenance engineer.
-  TRIGGERS - Use when a aircraft maintenance engineer needs a assessment & findings report for airlines, operators and passengers (indirectly) in hangars and line stations.
+description: Assess airlines, operators and passengers (indirectly) and write a defensible findings report as a aircraft maintenance engineer. TRIGGERS - Use when a aircraft maintenance engineer needs a assessment & findings report for airlines, operators and passengers (indirectly) in hangars and line stations.
 category: Aircraft Maintenance
 license: MIT
 version: 1.0

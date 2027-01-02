@@ -1,13 +1,6 @@
 ---
 name: "agentdog-diagnostic-guardrail-framework"
-description: >
-  Implement diagnostic safety guardrails for AI agent systems using the AgentDoG
-  three-dimensional taxonomy (risk source, failure mode, real-world harm). Monitors
-  agent trajectories, diagnoses root causes of unsafe actions, and provides fine-grained
-  risk labels beyond binary safe/unsafe classification.
-  Trigger phrases: "add safety guardrails to my agent", "diagnose agent risks",
-  "monitor agent trajectory safety", "implement agentic guardrail",
-  "classify agent risk behavior", "audit agent tool use safety"
+description: "Implement diagnostic safety guardrails for AI agent systems using the AgentDoG three-dimensional taxonomy (risk source, failure mode, real-world harm). Monitors agent trajectories, diagnoses root causes of unsafe actions, and provides fine-grained risk labels beyond binary safe/unsafe classification. Trigger phrases: \"add safety guardrails to my agent\", \"diagnose agent risks\", \"monitor agent trajectory safety\", \"implement agentic guardrail\", \"classify agent risk behavior\", \"audit agent tool use safety\""
 ---
 
 # AgentDoG: Diagnostic Guardrail Framework for AI Agent Safety

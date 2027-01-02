@@ -1,14 +1,10 @@
 ---
 name: apify-install-auth
-description: 'Install and configure Apify SDK, CLI, and API client authentication.
+description: "'Install and configure Apify SDK, CLI, and API client authentication. Use when setting up a new Apify project, configuring API tokens, or initializing apify-client / Apify SDK in your codebase. Trigger with \"install apify\", \"setup apify\", \"apify auth\", \"configure apify token\". '"
 
-  Use when setting up a new Apify project, configuring API tokens,
 
-  or initializing apify-client / Apify SDK in your codebase.
 
-  Trigger with "install apify", "setup apify", "apify auth", "configure apify token".
 
-  '
 allowed-tools: Read, Write, Bash(npm:*), Bash(npx:*), Bash(apify:*)
 version: 1.5.0
 license: MIT

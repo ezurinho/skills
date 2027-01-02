@@ -1,5 +1,5 @@
 ---
-name: sqli
+name: 14-sqli
 description: Hunt SQL injection in REST/GraphQL/SOAP/raw parameters using sqlmap, ghauri, manual UNION/Time/Boolean techniques, and custom WAF-bypass tamper scripts. Use when an input flows into a database query or when the user has identified a parameter that might be vulnerable.
 metadata:
   type: skill

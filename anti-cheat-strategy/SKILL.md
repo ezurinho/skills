@@ -1,8 +1,6 @@
 ---
 name: anti-cheat-strategy
-description: |
-  Design anti-cheat strategies for online games.
-  TRIGGERS - Use when user needs help with anti-cheat-strategy related tasks.
+description: Design anti-cheat strategies for online games. TRIGGERS - Use when user needs help with anti-cheat-strategy related tasks.
 category: Gaming
 version: 1.0
 ---

@@ -2,8 +2,7 @@
 name: ai-video-honeymoon-video
 version: "1.0.0"
 displayName: "AI Video Honeymoon Video — Plan and Film the Perfect Post-Wedding Romantic Getaway"
-description: >
-  Plan and film the perfect post-wedding romantic getaway with AI — generate honeymoon videos covering destination selection for couples, luxury resort comparisons, romantic activity planning, couples cinematography, and the trip documentation that preserves the first shared adventure of married life. NemoVideo produces honeymoon videos where every destination is evaluated for romance and privacy, every resort is reviewed for couples amenities, every activity is designed for two, and the newlyweds capture their first chapter together in cinematic quality. Honeymoon video, romantic travel, honeymoon destination, couples travel, honeymoon planning, romantic getaway, honeymoon tips, wedding trip, honeymoon resort, newlywed travel.
+description: Plan and film the perfect post-wedding romantic getaway with AI — generate honeymoon videos covering destination selection for couples, luxury resort comparisons, romantic activity planning, couples cinematography, and the trip documentation that preserves the first shared adventure of married life. NemoVideo produces honeymoon videos where every destination is evaluated for romance and privacy, every resort is reviewed for couples amenities, every activity is designed for two, and the newlyweds capture their first chapter together in cinematic quality. Honeymoon video, romantic travel, honeymoon destination, couples travel, honeymoon planning, romantic getaway, honeymoon tips, wedding trip, honeymoon resort, newlywed travel.
 metadata: {"openclaw": {"emoji": "💕", "requires": {"env": [], "configPaths": ["~/.config/nemovideo/"]}, "primaryEnv": "NEMO_TOKEN"}}
 ---
 

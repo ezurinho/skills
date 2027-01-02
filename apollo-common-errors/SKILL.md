@@ -1,16 +1,11 @@
 ---
 name: apollo-common-errors
-description: 'Diagnose and fix common Apollo.io API errors.
+description: "'Diagnose and fix common Apollo.io API errors. Use when encountering Apollo API errors, debugging integration issues, or troubleshooting failed requests. Trigger with phrases like \"apollo error\", \"apollo api error\", \"debug apollo\", \"apollo 401\", \"apollo 429\", \"apollo troubleshoot\". '"
 
-  Use when encountering Apollo API errors, debugging integration issues,
 
-  or troubleshooting failed requests.
 
-  Trigger with phrases like "apollo error", "apollo api error",
 
-  "debug apollo", "apollo 401", "apollo 429", "apollo troubleshoot".
 
-  '
 allowed-tools: Read, Grep, Bash(curl:*)
 version: 1.14.0
 license: MIT

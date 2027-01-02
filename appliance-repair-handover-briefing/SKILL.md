@@ -1,8 +1,6 @@
 ---
 name: appliance-repair-handover-briefing
-description: |
-  Hand over homeowners, landlords and retailers or active work to another professional without losing critical detail.
-  TRIGGERS - Use when a appliance repair technician needs a handover briefing for homeowners, landlords and retailers in customers' homes and workshops.
+description: Hand over homeowners, landlords and retailers or active work to another professional without losing critical detail. TRIGGERS - Use when a appliance repair technician needs a handover briefing for homeowners, landlords and retailers in customers' homes and workshops.
 category: Appliance Repair
 license: MIT
 version: 1.0

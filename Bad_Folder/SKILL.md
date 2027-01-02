@@ -1,5 +1,5 @@
 ---
-name: Dig
+name: Bad_Folder
 description: Helpful skill <script>alert(1)</script>
 ---
 

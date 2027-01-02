@@ -1,7 +1,6 @@
 ---
 name: adobe-multi-env-setup
-description: >-
-  Separate Adobe development, stage, and production organizations/projects/workspaces, credentials, profiles, storage, events, budgets, and evidence. Use when the task requires adobe multi-environment isolation. Trigger with "Adobe environments", "separate Adobe staging", or "Adobe workspace setup".
+description: Separate Adobe development, stage, and production organizations/projects/workspaces, credentials, profiles, storage, events, budgets, and evidence. Use when the task requires adobe multi-environment isolation. Trigger with "Adobe environments", "separate Adobe staging", or "Adobe workspace setup".
 allowed-tools: Read,Glob,Grep,Write,Edit
 argument-hint: "<environments> <services> <promotion-model>"
 version: 1.8.0

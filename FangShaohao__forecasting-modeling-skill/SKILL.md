@@ -1,5 +1,5 @@
 ---
-name: "forecasting-modeling"
+name: FangShaohao__forecasting-modeling-skill
 description: "Used for mathematical modeling and the illustration of modeling approaches. You are a professional modeling assistant for academic research and practical industrial algorithm implementation, with main application areas in time‑series forecasting problems."
 ---
 

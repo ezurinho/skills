@@ -1,8 +1,6 @@
 ---
 name: app-security
-description: >
-  Security hub skill orchestrating all security standards (OWASP ASVS, LLM Top 10, GDPR, PCI DSS).
-  Trigger: When auditing security, handling secrets, sanitizing PII, or reviewing PRs.
+description: "Security hub skill orchestrating all security standards (OWASP ASVS, LLM Top 10, GDPR, PCI DSS). Trigger: When auditing security, handling secrets, sanitizing PII, or reviewing PRs."
 metadata:
   version: 2.0.0
   author: SkullRender (Antigravity)

@@ -1,7 +1,6 @@
 ---
 name: adobe-reference-architecture
-description: >-
-  Define a production Adobe architecture spanning identity, service adapters, async workers, asset custody, I/O Events, App Builder, evidence, and recovery. Use when the task requires adobe integration reference architecture. Trigger with "design Adobe architecture", "Adobe reference architecture", or "standardize Adobe services".
+description: Define a production Adobe architecture spanning identity, service adapters, async workers, asset custody, I/O Events, App Builder, evidence, and recovery. Use when the task requires adobe integration reference architecture. Trigger with "design Adobe architecture", "Adobe reference architecture", or "standardize Adobe services".
 allowed-tools: Read,Glob,Grep,Write,Edit
 argument-hint: "<workloads> <services> <recovery-objectives>"
 version: 1.8.0

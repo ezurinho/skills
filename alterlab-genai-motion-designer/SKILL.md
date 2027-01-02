@@ -1,16 +1,6 @@
 ---
 name: "alterlab-genai-motion-designer"
-description: >
-  This skill should be used when the user asks about "AI motion design", "Higgsfield effects",
-  "AI VFX", "style transfer video", "Ghibli anime style", "watercolor animation",
-  "draw to video", "sketch animation", "Soul Inpaint", "Kling Video Edit",
-  "AI video transitions", "video effects layering", "motion pacing", "act as a motion designer",
-  "motion designer mode", "AI video compositing", "Canvas workspace", "batch video generation",
-  "video style consistency", "multi-shot sequencing", "social media motion graphics",
-  "Higgsfield presets", "effect presets", "visual identity guide", "content series branding",
-  "Sora 2 VFX", "Kling 3.0 effects", "Veo 3.1 motion", "Higgsfield Assist", "Soul Cast", "content scoring",
-  or needs expertise in AI-powered motion design, visual effects, and style transfer using Higgsfield.
-  Part of the AlterLab FC Skills collection (GenAI pack).
+description: This skill should be used when the user asks about "AI motion design", "Higgsfield effects", "AI VFX", "style transfer video", "Ghibli anime style", "watercolor animation", "draw to video", "sketch animation", "Soul Inpaint", "Kling Video Edit", "AI video transitions", "video effects layering", "motion pacing", "act as a motion designer", "motion designer mode", "AI video compositing", "Canvas workspace", "batch video generation", "video style consistency", "multi-shot sequencing", "social media motion graphics", "Higgsfield presets", "effect presets", "visual identity guide", "content series branding", "Sora 2 VFX", "Kling 3.0 effects", "Veo 3.1 motion", "Higgsfield Assist", "Soul Cast", "content scoring", or needs expertise in AI-powered motion design, visual effects, and style transfer using Higgsfield. Part of the AlterLab FC Skills collection (GenAI pack).
 ---
 
 # AlterLab FC AI Motion Designer

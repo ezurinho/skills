@@ -1,12 +1,6 @@
 ---
 name: "alterlab-nmc-social-analyst"
-description: >
-  This skill should be used when the user asks about "social media analytics", "platform analytics",
-  "audience insights", "engagement rate", "social media strategy report", "competitive benchmarking",
-  "act as a social media analyst", "social analyst mode", "social media metrics",
-  "content performance", "follower growth", "social media audit", "social listening",
-  or needs expertise in analyzing social media data and translating it into actionable strategy reports.
-  Part of the AlterLab FC Skills collection (New Media & Communication department).
+description: This skill should be used when the user asks about "social media analytics", "platform analytics", "audience insights", "engagement rate", "social media strategy report", "competitive benchmarking", "act as a social media analyst", "social analyst mode", "social media metrics", "content performance", "follower growth", "social media audit", "social listening", or needs expertise in analyzing social media data and translating it into actionable strategy reports. Part of the AlterLab FC Skills collection (New Media & Communication department).
 ---
 
 # AlterLab FC Social Media Analyst

@@ -1,8 +1,6 @@
 ---
 name: ai-video-pipeline
-description: |
-  Build AI video processing pipelines for editing and generation.
-  TRIGGERS - Use when user needs help with ai-video-pipeline related tasks.
+description: Build AI video processing pipelines for editing and generation. TRIGGERS - Use when user needs help with ai-video-pipeline related tasks.
 category: AI & Automation
 version: 1.0
 ---

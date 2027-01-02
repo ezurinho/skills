@@ -1,12 +1,6 @@
 ---
 name: apify-prod-checklist
-description: |
-  Production readiness checklist for Apify Actor deployments.
-  Use when deploying an Actor to production, preparing for launch, or
-  validating Actor configuration, scheduling, monitoring, and rollback
-  before going live.
-  Trigger with "apify production", "deploy actor to prod", "apify go-live",
-  "apify launch checklist", "actor production ready".
+description: Production readiness checklist for Apify Actor deployments. Use when deploying an Actor to production, preparing for launch, or validating Actor configuration, scheduling, monitoring, and rollback before going live. Trigger with "apify production", "deploy actor to prod", "apify go-live", "apify launch checklist", "actor production ready".
 allowed-tools: Read, Bash(apify:*), Bash(curl:*), Bash(npm:*)
 version: 1.5.0
 license: MIT

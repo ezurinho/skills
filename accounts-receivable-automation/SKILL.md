@@ -2,7 +2,7 @@
 name: accounts-receivable-automation
 description: "Automate B2B accounts receivable with invoice generation, payment tracking, dunning sequences for past-due invoices, and aging analysis dashboards"
 category: payments-checkout
-risk: safe
+risk: low
 source: curated
 date_added: "2026-03-12"
 tags: [accounts-receivable, invoicing, b2b-payments]

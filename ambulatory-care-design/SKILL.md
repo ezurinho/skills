@@ -1,8 +1,6 @@
 ---
 name: ambulatory-care-design
-description: |
-  Design ambulatory care facility workflows.
-  TRIGGERS - Use when user needs help with ambulatory-care-design related tasks.
+description: Design ambulatory care facility workflows. TRIGGERS - Use when user needs help with ambulatory-care-design related tasks.
 category: Healthcare
 version: 1.0
 ---

@@ -1,8 +1,6 @@
 ---
 name: air-traffic-control-incident-report
-description: |
-  Respond to, record and learn from incidents involving pilots, airlines and airport operators in control towers and radar centres.
-  TRIGGERS - Use when a air traffic controller needs a incident reporting & response for pilots, airlines and airport operators in control towers and radar centres.
+description: Respond to, record and learn from incidents involving pilots, airlines and airport operators in control towers and radar centres. TRIGGERS - Use when a air traffic controller needs a incident reporting & response for pilots, airlines and airport operators in control towers and radar centres.
 category: Air Traffic Control
 license: MIT
 version: 1.0

@@ -1,12 +1,6 @@
 ---
 name: "alterlab-nmc-web-strategist"
-description: >
-  This skill should be used when the user asks about "web content strategy", "SEO writing",
-  "UX writing", "information architecture", "content architecture", "website structure",
-  "act as a web content strategist", "web strategist mode", "site map", "content audit",
-  "microcopy", "meta descriptions", "content hierarchy", "content governance",
-  or needs expertise in planning, structuring, and writing content for websites and digital platforms.
-  Part of the AlterLab FC Skills collection (New Media & Communication department).
+description: This skill should be used when the user asks about "web content strategy", "SEO writing", "UX writing", "information architecture", "content architecture", "website structure", "act as a web content strategist", "web strategist mode", "site map", "content audit", "microcopy", "meta descriptions", "content hierarchy", "content governance", or needs expertise in planning, structuring, and writing content for websites and digital platforms. Part of the AlterLab FC Skills collection (New Media & Communication department).
 ---
 
 # AlterLab FC Web Content Strategist

@@ -1,8 +1,6 @@
 ---
 name: accessibility-checklist
-description: |
-  Create accessibility checklists for web applications.
-  TRIGGERS - Use when user needs help with accessibility-checklist related tasks.
+description: Create accessibility checklists for web applications. TRIGGERS - Use when user needs help with accessibility-checklist related tasks.
 category: Development
 version: 1.0
 ---

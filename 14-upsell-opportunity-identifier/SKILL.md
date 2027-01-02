@@ -1,5 +1,5 @@
 ---
-name: upsell-opportunity-identifier
+name: 14-upsell-opportunity-identifier
 description: Identify natural upsell opportunities in existing client projects, suggest additional features clients likely need, price add-ons, and provide pitch scripts to turn $15K clients into $30K+ clients.
 ---
 

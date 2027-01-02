@@ -1,8 +1,6 @@
 ---
 name: after-school-program-design
-description: |
-  Design after-school programs.
-  TRIGGERS - Use when user needs help with after-school-program-design related tasks.
+description: Design after-school programs. TRIGGERS - Use when user needs help with after-school-program-design related tasks.
 category: Education
 version: 1.0
 ---

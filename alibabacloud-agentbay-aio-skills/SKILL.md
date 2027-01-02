@@ -1,10 +1,6 @@
 ---
 name: alibabacloud-agentbay-aio-skills
-description: >
-  Execute code in a secure cloud sandbox via AgentBay SDK. Use this skill whenever users
-  request to run, execute, or evaluate code (Python, JavaScript, R, Java), including
-  plotting charts, running scripts, or viewing code output. Covers requests like
-  "run this code", "execute script", "plot with Python", "run data analysis".
+description: Execute code in a secure cloud sandbox via AgentBay SDK. Use this skill whenever users request to run, execute, or evaluate code (Python, JavaScript, R, Java), including plotting charts, running scripts, or viewing code output. Covers requests like "run this code", "execute script", "plot with Python", "run data analysis".
 ---
 
 # AgentBay AIO Skill

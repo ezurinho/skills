@@ -1,8 +1,6 @@
 ---
 name: ai-context-window-manager
-description: |
-  Manage AI context windows with compression.
-  TRIGGERS - Use when user needs help with ai-context-window-manager related tasks.
+description: Manage AI context windows with compression. TRIGGERS - Use when user needs help with ai-context-window-manager related tasks.
 category: AI & Automation
 version: 1.0
 ---

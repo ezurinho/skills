@@ -1,8 +1,6 @@
 ---
 name: agricultural-extension-emergency-procedure
-description: |
-  Respond to emergencies in farms and community venues calmly, in role and in the right order.
-  TRIGGERS - Use when a agricultural extension officer needs a emergency response procedure for farmers and rural communities in farms and community venues.
+description: Respond to emergencies in farms and community venues calmly, in role and in the right order. TRIGGERS - Use when a agricultural extension officer needs a emergency response procedure for farmers and rural communities in farms and community venues.
 category: Agricultural Extension
 license: MIT
 version: 1.0

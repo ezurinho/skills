@@ -1,7 +1,6 @@
 ---
 name: alchemy-common-errors
-description: >-
-  Classify Alchemy authentication, JSON-RPC, Data API, throughput, and partial-response failures before applying bounded recovery. Use when an Alchemy integration fails or degrades. Trigger with "Alchemy error", "Alchemy 429", or "debug an Alchemy request".
+description: Classify Alchemy authentication, JSON-RPC, Data API, throughput, and partial-response failures before applying bounded recovery. Use when an Alchemy integration fails or degrades. Trigger with "Alchemy error", "Alchemy 429", or "debug an Alchemy request".
 allowed-tools: Read,Glob,Grep,Write,Edit
 argument-hint: "<sanitized-request-id> <endpoint-class> <symptom>"
 version: 2.0.0

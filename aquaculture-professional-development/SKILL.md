@@ -1,8 +1,6 @@
 ---
 name: aquaculture-professional-development
-description: |
-  Plan and evidence continuing professional development for a practising fish farm manager.
-  TRIGGERS - Use when a fish farm manager needs a continuing professional development plan for seafood buyers and processors in lakes, coastal sites and fish farms.
+description: Plan and evidence continuing professional development for a practising fish farm manager. TRIGGERS - Use when a fish farm manager needs a continuing professional development plan for seafood buyers and processors in lakes, coastal sites and fish farms.
 category: Aquaculture
 license: MIT
 version: 1.0

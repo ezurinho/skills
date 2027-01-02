@@ -1,8 +1,6 @@
 ---
 name: architectural-technology-metrics-review
-description: |
-  Track, interpret and act on the outcome metrics that matter for a architectural technologist.
-  TRIGGERS - Use when a architectural technologist needs a metrics & outcomes review for architects, developers and homeowners in design studios and construction sites.
+description: Track, interpret and act on the outcome metrics that matter for a architectural technologist. TRIGGERS - Use when a architectural technologist needs a metrics & outcomes review for architects, developers and homeowners in design studios and construction sites.
 category: Architectural Technology
 license: MIT
 version: 1.0

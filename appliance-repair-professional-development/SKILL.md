@@ -1,8 +1,6 @@
 ---
 name: appliance-repair-professional-development
-description: |
-  Plan and evidence continuing professional development for a practising appliance repair technician.
-  TRIGGERS - Use when a appliance repair technician needs a continuing professional development plan for homeowners, landlords and retailers in customers' homes and workshops.
+description: Plan and evidence continuing professional development for a practising appliance repair technician. TRIGGERS - Use when a appliance repair technician needs a continuing professional development plan for homeowners, landlords and retailers in customers' homes and workshops.
 category: Appliance Repair
 license: MIT
 version: 1.0

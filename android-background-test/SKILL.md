@@ -1,11 +1,6 @@
 ---
 name: android-background-test
-description: >
-  在 ADB 连接的 Android 真机上测试或操作 App：启动、截图、读控件树、按元素或坐标点击、滑动、按键、输入中文、
-  按步骤跑用例（Journeys）。全程在用户看不到的后台屏进行，用户可以照常用手机。用户提到“用手机/真机测一下”
-  “adb 截图/点击”“dump UI 树/找到某个按钮点一下”“Android UI 自动化”“真机复现 bug”“看看 App 在手机上的效果”
-  时使用；优先于直接用 adb shell input/screencap/uiautomator 操作主屏。Use when testing or driving an Android
-  app on a real device over ADB (screenshot, UI tree, tap by element, type text) without taking over the screen.
+description: 在 ADB 连接的 Android 真机上测试或操作 App：启动、截图、读控件树、按元素或坐标点击、滑动、按键、输入中文、 按步骤跑用例（Journeys）。全程在用户看不到的后台屏进行，用户可以照常用手机。用户提到“用手机/真机测一下” “adb 截图/点击”“dump UI 树/找到某个按钮点一下”“Android UI 自动化”“真机复现 bug”“看看 App 在手机上的效果” 时使用；优先于直接用 adb shell input/screencap/uiautomator 操作主屏。Use when testing or driving an Android app on a real device over ADB (screenshot, UI tree, tap by element, type text) without taking over the screen.
 ---
 
 # Android 后台测试

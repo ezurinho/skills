@@ -1,12 +1,6 @@
 ---
 name: ai-llm-integration-security
-description: >
-  Use when building or reviewing WordPress plugin or theme features that call an LLM or AI
-  provider: chatbots, content generation, summarization, AI search/RAG over site content,
-  agents that call tools, Abilities API abilities, or MCP exposure. Treats model output and
-  all context as untrusted, binds every tool action to the human user's capabilities,
-  confirms destructive actions server-side, keeps provider keys server-side, limits
-  retrieval to what the user can read, and caps operator-paid spend.
+description: "Use when building or reviewing WordPress plugin or theme features that call an LLM or AI provider: chatbots, content generation, summarization, AI search/RAG over site content, agents that call tools, Abilities API abilities, or MCP exposure. Treats model output and all context as untrusted, binds every tool action to the human user's capabilities, confirms destructive actions server-side, keeps provider keys server-side, limits retrieval to what the user can read, and caps operator-paid spend."
 compatibility: "Examples generally use PHP 7.4 syntax. The Abilities API requires WordPress 6.9 or later (wp_register_ability() on wp_abilities_api_init, categories on wp_abilities_api_categories_init). Provider SDKs and the MCP adapter change quickly; check their current documentation."
 license: MIT
 metadata:

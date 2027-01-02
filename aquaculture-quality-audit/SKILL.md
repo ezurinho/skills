@@ -1,8 +1,6 @@
 ---
 name: aquaculture-quality-audit
-description: |
-  Audit the quality of fish farm manager work in lakes, coastal sites and fish farms and drive measurable improvement.
-  TRIGGERS - Use when a fish farm manager needs a quality audit for seafood buyers and processors in lakes, coastal sites and fish farms.
+description: Audit the quality of fish farm manager work in lakes, coastal sites and fish farms and drive measurable improvement. TRIGGERS - Use when a fish farm manager needs a quality audit for seafood buyers and processors in lakes, coastal sites and fish farms.
 category: Aquaculture
 license: MIT
 version: 1.0

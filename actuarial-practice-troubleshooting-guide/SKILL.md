@@ -1,8 +1,6 @@
 ---
 name: actuarial-practice-troubleshooting-guide
-description: |
-  Diagnose and resolve common problems a actuary meets in insurance and pensions offices.
-  TRIGGERS - Use when a actuary needs a troubleshooting & problem solving for insurers, pension schemes and regulators in insurance and pensions offices.
+description: Diagnose and resolve common problems a actuary meets in insurance and pensions offices. TRIGGERS - Use when a actuary needs a troubleshooting & problem solving for insurers, pension schemes and regulators in insurance and pensions offices.
 category: Actuarial Practice
 license: MIT
 version: 1.0

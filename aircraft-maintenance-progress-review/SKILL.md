@@ -1,8 +1,6 @@
 ---
 name: aircraft-maintenance-progress-review
-description: |
-  Review progress for airlines, operators and passengers (indirectly) against their plan and adjust it with evidence.
-  TRIGGERS - Use when a aircraft maintenance engineer needs a progress review & adjustment for airlines, operators and passengers (indirectly) in hangars and line stations.
+description: Review progress for airlines, operators and passengers (indirectly) against their plan and adjust it with evidence. TRIGGERS - Use when a aircraft maintenance engineer needs a progress review & adjustment for airlines, operators and passengers (indirectly) in hangars and line stations.
 category: Aircraft Maintenance
 license: MIT
 version: 1.0

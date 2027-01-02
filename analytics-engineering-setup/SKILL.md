@@ -1,8 +1,6 @@
 ---
 name: analytics-engineering-setup
-description: |
-  Set up analytics engineering practices.
-  TRIGGERS - Use when user needs help with analytics-engineering-setup related tasks.
+description: Set up analytics engineering practices. TRIGGERS - Use when user needs help with analytics-engineering-setup related tasks.
 category: Data & Analytics
 version: 1.0
 ---

@@ -1,8 +1,6 @@
 ---
 name: annual-content-strategy
-description: |
-  Plan annual content strategies with themes and goals.
-  TRIGGERS - Use when user needs help with annual-content-strategy related tasks.
+description: Plan annual content strategies with themes and goals. TRIGGERS - Use when user needs help with annual-content-strategy related tasks.
 category: Content Creation
 version: 1.0
 ---

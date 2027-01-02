@@ -1,8 +1,6 @@
 ---
 name: architectural-photography-brief
-description: |
-  Write architecture photography briefs.
-  TRIGGERS - Use when user needs help with architectural-photography-brief related tasks.
+description: Write architecture photography briefs. TRIGGERS - Use when user needs help with architectural-photography-brief related tasks.
 category: Architecture
 version: 1.0
 ---

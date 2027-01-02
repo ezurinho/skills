@@ -1,5 +1,5 @@
 ---
-name: abaqus
+name: abaqus-router
 version: 1.0.5
 display_name: Abaqus
 display_name_en: Abaqus

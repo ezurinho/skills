@@ -1,15 +1,6 @@
 ---
 name: "alterlab-genai-voice-designer"
-description: >
-  This skill should be used when the user asks about "AI voice design", "ElevenLabs",
-  "voice cloning", "text to speech", "AI narration", "voice over AI",
-  "Eleven v3", "audio tags", "voice library", "voice design from description",
-  "speech to speech", "voice changer", "AI dialogue", "voice acting AI",
-  "stability slider", "similarity slider", "style slider", "act as a voice designer",
-  "voice designer mode", "AI voice direction", "emotional voice generation",
-  "podcast voice", "audiobook narration", "multilingual TTS", "voice performance",
-  or needs expertise in designing and directing AI voice performances using ElevenLabs.
-  Part of the AlterLab FC Skills collection (GenAI pack).
+description: This skill should be used when the user asks about "AI voice design", "ElevenLabs", "voice cloning", "text to speech", "AI narration", "voice over AI", "Eleven v3", "audio tags", "voice library", "voice design from description", "speech to speech", "voice changer", "AI dialogue", "voice acting AI", "stability slider", "similarity slider", "style slider", "act as a voice designer", "voice designer mode", "AI voice direction", "emotional voice generation", "podcast voice", "audiobook narration", "multilingual TTS", "voice performance", or needs expertise in designing and directing AI voice performances using ElevenLabs. Part of the AlterLab FC Skills collection (GenAI pack).
 ---
 
 # AlterLab FC AI Voice Designer

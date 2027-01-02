@@ -1,8 +1,6 @@
 ---
 name: aerospace-engineering-supplies-procurement
-description: |
-  Specify, source and manage the supplies and materials used in design offices, test facilities and hangars.
-  TRIGGERS - Use when a aerospace engineer needs a supplies & procurement for aircraft manufacturers, airlines and space agencies in design offices, test facilities and hangars.
+description: Specify, source and manage the supplies and materials used in design offices, test facilities and hangars. TRIGGERS - Use when a aerospace engineer needs a supplies & procurement for aircraft manufacturers, airlines and space agencies in design offices, test facilities and hangars.
 category: Aerospace Engineering
 license: MIT
 version: 1.0

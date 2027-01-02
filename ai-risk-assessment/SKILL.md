@@ -1,8 +1,6 @@
 ---
 name: ai-risk-assessment
-description: |
-  Assess AI risks including bias, security, privacy, and reliability.
-  TRIGGERS - Use when user needs help with ai-risk-assessment related tasks.
+description: Assess AI risks including bias, security, privacy, and reliability. TRIGGERS - Use when user needs help with ai-risk-assessment related tasks.
 category: AI & Automation
 version: 1.0
 ---

@@ -1,5 +1,5 @@
 ---
-name: evaluation-validation
+name: 07-evaluation-validation
 description: Evaluate a frozen model once on the honest hold-out with multiple metrics, calibration, fairness slices, and uncertainty intervals. Use at the end of a run, after model selection is complete and cannot change.
 ---
 

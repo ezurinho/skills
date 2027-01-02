@@ -1,5 +1,5 @@
 ---
-name: Cursor Workflow Optimizer
+name: 15-cursor-workflow-optimizer
 version: 1.0.0
 description: Master Cursor IDE with optimal configurations, custom rules, MCP integrations, and workflow patterns that 10x developer productivity.
 author: yundu-ai

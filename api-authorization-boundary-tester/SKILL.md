@@ -1,10 +1,6 @@
 ---
 name: api-authorization-boundary-tester
-description: >-
-  Design safe API authorization-boundary tests across roles, scopes, tenants, and
-  object ownership. Use when asked to test BOLA or IDOR risks, tenant isolation,
-  cross-user access, privilege boundaries, or whether a principal may act on a resource.
-  Produce a policy-backed access matrix using controlled synthetic fixtures.
+description: Design safe API authorization-boundary tests across roles, scopes, tenants, and object ownership. Use when asked to test BOLA or IDOR risks, tenant isolation, cross-user access, privilege boundaries, or whether a principal may act on a resource. Produce a policy-backed access matrix using controlled synthetic fixtures.
 license: MIT
 metadata:
   author: TheTestingAcademy

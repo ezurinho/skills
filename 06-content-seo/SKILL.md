@@ -1,5 +1,5 @@
 ---
-name: seo-06
+name: 06-content-seo
 description: 06. Content SEO (SEO). Use when the request involves: content seo, content strategy, topic cluster, pillar page, content gap, seo copywriting, content refresh, content audit, thin content, cannibalization. Not for topics owned by sibling SEO skills or other categories; routed by seo-master.
 ---
 

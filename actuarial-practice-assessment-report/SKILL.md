@@ -1,8 +1,6 @@
 ---
 name: actuarial-practice-assessment-report
-description: |
-  Assess insurers, pension schemes and regulators and write a defensible findings report as a actuary.
-  TRIGGERS - Use when a actuary needs a assessment & findings report for insurers, pension schemes and regulators in insurance and pensions offices.
+description: Assess insurers, pension schemes and regulators and write a defensible findings report as a actuary. TRIGGERS - Use when a actuary needs a assessment & findings report for insurers, pension schemes and regulators in insurance and pensions offices.
 category: Actuarial Practice
 license: MIT
 version: 1.0

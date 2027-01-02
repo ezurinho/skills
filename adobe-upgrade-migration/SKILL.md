@@ -1,7 +1,6 @@
 ---
 name: adobe-upgrade-migration
-description: >-
-  Migrate Adobe integrations away from Service Account JWT, Photoshop v1, retired Lightroom Firefly Services, or drifting SDK/API contracts with canaries and rollback. Use when the task requires adobe end-of-life and contract migration. Trigger with "upgrade Adobe integration", "migrate Adobe JWT", or "Photoshop v2 migration".
+description: Migrate Adobe integrations away from Service Account JWT, Photoshop v1, retired Lightroom Firefly Services, or drifting SDK/API contracts with canaries and rollback. Use when the task requires adobe end-of-life and contract migration. Trigger with "upgrade Adobe integration", "migrate Adobe JWT", or "Photoshop v2 migration".
 allowed-tools: Read,Glob,Grep,Write,Edit
 argument-hint: "<current-contract> <target-contract> <cutover-window>"
 version: 1.8.0

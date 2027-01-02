@@ -1,17 +1,6 @@
 ---
 name: alibabacloud-das-agent
-description: >
-  Diagnose and manage Alibaba Cloud databases through natural language. Use when
-  users need to troubleshoot database performance issues (high CPU, slow queries,
-  abnormal connections, lock waits), check instance status, analyze disk space,
-  optimize SQL, run health inspections, or detect security baseline violations.
-  Supports RDS (MySQL/PostgreSQL/SQL Server), PolarDB, MongoDB, Redis (Tair),
-  and Lindorm. Trigger this skill even for casual descriptions like "my database
-  is slow", "can't connect to the database", "help me check this SQL", or
-  "database disk is almost full". Also suitable for consulting Alibaba Cloud-specific
-  database features (e.g., PolarDB Serverless, DAS autonomy capabilities) and
-  comparing product differences (RDS vs PolarDB). Do NOT use this skill for
-  general SQL tutorials, non-Alibaba Cloud databases, or local database administration.
+description: Diagnose and manage Alibaba Cloud databases through natural language. Use when users need to troubleshoot database performance issues (high CPU, slow queries, abnormal connections, lock waits), check instance status, analyze disk space, optimize SQL, run health inspections, or detect security baseline violations. Supports RDS (MySQL/PostgreSQL/SQL Server), PolarDB, MongoDB, Redis (Tair), and Lindorm. Trigger this skill even for casual descriptions like "my database is slow", "can't connect to the database", "help me check this SQL", or "database disk is almost full". Also suitable for consulting Alibaba Cloud-specific database features (e.g., PolarDB Serverless, DAS autonomy capabilities) and comparing product differences (RDS vs PolarDB). Do NOT use this skill for general SQL tutorials, non-Alibaba Cloud databases, or local database administration.
 license: Apache-2.0
 compatibility: >
   Requires uv (Python package manager) and HTTPS access to das.cn-shanghai.aliyuncs.com.

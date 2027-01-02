@@ -1,11 +1,6 @@
 ---
 name: ai-prompt-skills-router
-description: >
-  Quick reference guide to route between NPR's two AI prompt-writing skills.
-  Use this MD to understand which skill to invoke based on project type, 
-  project stage, and precision requirements. Routes between:
-  (1) ai-video-prompt-writer — Design Sheets + Storyboards
-  (2) cinematic-shot-blueprint — Shot-level precision + continuity lock
+description: "Quick reference guide to route between NPR's two AI prompt-writing skills. Use this MD to understand which skill to invoke based on project type, project stage, and precision requirements. Routes between: (1) ai-video-prompt-writer — Design Sheets + Storyboards (2) cinematic-shot-blueprint — Shot-level precision + continuity lock"
 ---
 
 # AI Prompt Skills Router

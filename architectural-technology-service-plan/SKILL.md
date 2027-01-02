@@ -1,8 +1,6 @@
 ---
 name: architectural-technology-service-plan
-description: |
-  Design a realistic, measurable service plan for architects, developers and homeowners as a architectural technologist.
-  TRIGGERS - Use when a architectural technologist needs a service plan design for architects, developers and homeowners in design studios and construction sites.
+description: Design a realistic, measurable service plan for architects, developers and homeowners as a architectural technologist. TRIGGERS - Use when a architectural technologist needs a service plan design for architects, developers and homeowners in design studios and construction sites.
 category: Architectural Technology
 license: MIT
 version: 1.0

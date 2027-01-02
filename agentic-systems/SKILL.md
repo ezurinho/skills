@@ -1,7 +1,6 @@
 ---
 name: agentic-systems
-description: >
-  Building LLM-based agentic systems: human-in-the-loop, explainability, neuro-symbolic and multi-tenant invariants, reproducible LLM errors, UX for long AI operations, stable pipeline protocols, state-first debugging, deploy verification, and a testing model. Use when designing or debugging an AI agent or multi-step LLM pipeline. Kata kunci: sistem agentic, agen AI, pipeline LLM, HITL.
+description: "Building LLM-based agentic systems: human-in-the-loop, explainability, neuro-symbolic and multi-tenant invariants, reproducible LLM errors, UX for long AI operations, stable pipeline protocols, state-first debugging, deploy verification, and a testing model. Use when designing or debugging an AI agent or multi-step LLM pipeline. Kata kunci: sistem agentic, agen AI, pipeline LLM, HITL."
 license: GPL-3.0
 ---
 

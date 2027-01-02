@@ -1,8 +1,6 @@
 ---
 name: ai-jailbreak-defense
-description: |
-  Build defenses against AI jailbreak attempts.
-  TRIGGERS - Use when user needs help with ai-jailbreak-defense related tasks.
+description: Build defenses against AI jailbreak attempts. TRIGGERS - Use when user needs help with ai-jailbreak-defense related tasks.
 category: AI & Automation
 version: 1.0
 ---

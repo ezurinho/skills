@@ -1,14 +1,6 @@
 ---
 name: action-items-todo
-description: >-
-  Use this skill whenever the user asks to monitor, capture, or track action
-  items directed at them across Microsoft Teams chats, meeting transcripts, and
-  Outlook mail, and record them as Microsoft To Do tasks — e.g. "set up action
-  item tracking", "monitor my action items", "capture asks into To Do", "scan
-  for action items now", "what did people ask me to do". Run the SETUP wizard
-  first when no config exists; it asks for the To Do list, scan frequency, and
-  schedule, then creates the recurring automation. Also handles the follow-up
-  commands "scan now", "status", "pause", "resume", and "reconfigure".
+description: Use this skill whenever the user asks to monitor, capture, or track action items directed at them across Microsoft Teams chats, meeting transcripts, and Outlook mail, and record them as Microsoft To Do tasks — e.g. "set up action item tracking", "monitor my action items", "capture asks into To Do", "scan for action items now", "what did people ask me to do". Run the SETUP wizard first when no config exists; it asks for the To Do list, scan frequency, and schedule, then creates the recurring automation. Also handles the follow-up commands "scan now", "status", "pause", "resume", and "reconfigure".
 ---
 
 :: ACTION ITEMS TO MICROSOFT TO DO ::

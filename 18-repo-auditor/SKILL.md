@@ -1,8 +1,6 @@
 ---
-name: repo-auditor
-description: |
-  Audita o repositorio e registra sua stack, riscos e convencoes.
-  Trigger em: "repo audit", "auditar repositorio", "mapear stack do projeto", "harnessability score", "repo-audit", "auditoria de repo", "fotografia do repo", "current.md", "mapear convencoes do projeto", "inventariar o codebase".
+name: 18-repo-auditor
+description: "Audita o repositorio e registra sua stack, riscos e convencoes. Trigger em: \"repo audit\", \"auditar repositorio\", \"mapear stack do projeto\", \"harnessability score\", \"repo-audit\", \"auditoria de repo\", \"fotografia do repo\", \"current.md\", \"mapear convencoes do projeto\", \"inventariar o codebase\"."
 allowed-tools: Read, Grep, Glob, Bash(git *), Bash(ls *), Bash(wc *), Bash(find *)
 metadata:
   argument-hint: "[caminho-do-repo]"

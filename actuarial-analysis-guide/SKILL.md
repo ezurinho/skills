@@ -1,8 +1,6 @@
 ---
 name: actuarial-analysis-guide
-description: |
-  Guide basic actuarial analysis for rate setting.
-  TRIGGERS - Use when user needs help with actuarial-analysis-guide related tasks.
+description: Guide basic actuarial analysis for rate setting. TRIGGERS - Use when user needs help with actuarial-analysis-guide related tasks.
 category: Insurance
 version: 1.0
 ---

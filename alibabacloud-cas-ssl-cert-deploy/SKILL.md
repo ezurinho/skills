@@ -1,11 +1,6 @@
 ---
 name: alibabacloud-cas-ssl-cert-deploy
-description: >
-  Deploy SSL certificates to Alibaba Cloud products (CDN/SLB/WAF/ALB/NLB/OSS/ESA, etc.).
-  One-click or batch deployment via CAS DeploymentJob API, with progress tracking, failure diagnosis,
-  rollback, and HTTPS verification. Activate when user says "deploy certificate to CDN", "deploy to SLB",
-  "one-click deploy certificate", "push certificate to cloud",
-  "部署证书到 CDN", "部署到 SLB", "一键部署证书", "证书推送到云产品".
+description: Deploy SSL certificates to Alibaba Cloud products (CDN/SLB/WAF/ALB/NLB/OSS/ESA, etc.). One-click or batch deployment via CAS DeploymentJob API, with progress tracking, failure diagnosis, rollback, and HTTPS verification. Activate when user says "deploy certificate to CDN", "deploy to SLB", "one-click deploy certificate", "push certificate to cloud", "部署证书到 CDN", "部署到 SLB", "一键部署证书", "证书推送到云产品".
 ---
 
 # Deploy Certificate to Alibaba Cloud Products (SSL-4a)

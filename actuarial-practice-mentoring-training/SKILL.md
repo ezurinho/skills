@@ -1,8 +1,6 @@
 ---
 name: actuarial-practice-mentoring-training
-description: |
-  Train and mentor junior colleagues toward competent, safe actuary practice.
-  TRIGGERS - Use when a actuary needs a mentoring & training junior staff for insurers, pension schemes and regulators in insurance and pensions offices.
+description: Train and mentor junior colleagues toward competent, safe actuary practice. TRIGGERS - Use when a actuary needs a mentoring & training junior staff for insurers, pension schemes and regulators in insurance and pensions offices.
 category: Actuarial Practice
 license: MIT
 version: 1.0

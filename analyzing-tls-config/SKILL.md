@@ -1,15 +1,6 @@
 ---
 name: analyzing-tls-config
-description: |
-  Analyze a target's TLS configuration — negotiated protocol version, cipher
-  suite, certificate chain, expiry, and downgrade vectors.
-  Use when: SOC2 auditor flagged your endpoint for "weak TLS" but you don't
-  know which control failed (TSC CC6.7 transmission integrity vs CC6.6
-  encryption) or which cipher is the problem.
-  Threshold: any negotiated TLSv1.0 or TLSv1.1, OR a cipher with RC4 / 3DES /
-  null / EXPORT, OR a cert with under 30 days to expiry, OR a chain that fails
-  hostname verification.
-  Trigger with: "audit tls", "check ssl config", "weak tls", "analyze tls".
+description: "Analyze a target's TLS configuration — negotiated protocol version, cipher suite, certificate chain, expiry, and downgrade vectors. Use when: SOC2 auditor flagged your endpoint for \"weak TLS\" but you don't know which control failed (TSC CC6.7 transmission integrity vs CC6.6 encryption) or which cipher is the problem. Threshold: any negotiated TLSv1.0 or TLSv1.1, OR a cipher with RC4 / 3DES / null / EXPORT, OR a cert with under 30 days to expiry, OR a chain that fails hostname verification. Trigger with: \"audit tls\", \"check ssl config\", \"weak tls\", \"analyze tls\"."
 allowed-tools:
   - Read
   - Bash(python3:*)

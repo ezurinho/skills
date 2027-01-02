@@ -1,5 +1,5 @@
 ---
-name: 垂域概念关系提炼与知识图谱生成专家
+name: DomainSpecificConceptMining
 description: 从检索失败 Badcase 中提炼垂域概念关系，输出可直接界面展示的数据结果，并将结构化数据与知识图谱分别落盘到指定目录，支持后续查询与复用。
 version: 2.0.0
 allowed-tools: 

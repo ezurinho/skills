@@ -1,8 +1,6 @@
 ---
 name: advisory-board-design
-description: |
-  Design advisory boards.
-  TRIGGERS - Use when user needs help with advisory-board-design related tasks.
+description: Design advisory boards. TRIGGERS - Use when user needs help with advisory-board-design related tasks.
 category: Consulting
 version: 1.0
 ---

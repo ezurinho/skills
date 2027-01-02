@@ -1,8 +1,6 @@
 ---
 name: ai-accessibility-checker
-description: |
-  Build AI accessibility checking.
-  TRIGGERS - Use when user needs help with ai-accessibility-checker related tasks.
+description: Build AI accessibility checking. TRIGGERS - Use when user needs help with ai-accessibility-checker related tasks.
 category: AI & Automation
 version: 1.0
 ---

@@ -1,8 +1,6 @@
 ---
 name: aircraft-maintenance-cost-estimate-quotes
-description: |
-  Build transparent, defensible cost estimates and quotes as a aircraft maintenance engineer.
-  TRIGGERS - Use when a aircraft maintenance engineer needs a cost estimates & quotes for airlines, operators and passengers (indirectly) in hangars and line stations.
+description: Build transparent, defensible cost estimates and quotes as a aircraft maintenance engineer. TRIGGERS - Use when a aircraft maintenance engineer needs a cost estimates & quotes for airlines, operators and passengers (indirectly) in hangars and line stations.
 category: Aircraft Maintenance
 license: MIT
 version: 1.0

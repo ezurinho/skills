@@ -1,8 +1,6 @@
 ---
 name: ai-vendor-evaluation
-description: |
-  Evaluate AI vendors and platforms.
-  TRIGGERS - Use when user needs help with ai-vendor-evaluation related tasks.
+description: Evaluate AI vendors and platforms. TRIGGERS - Use when user needs help with ai-vendor-evaluation related tasks.
 category: AI & Automation
 version: 1.0
 ---

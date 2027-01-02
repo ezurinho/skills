@@ -1,5 +1,5 @@
 ---
-name: cleaning-feature-engineering
+name: 05-cleaning-feature-engineering
 description: Build cleaning and feature engineering as fitted pipeline steps that learn only from training data. Use when raw columns need imputation, encoding, scaling, or derived features before modeling.
 ---
 

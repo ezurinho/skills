@@ -1,8 +1,6 @@
 ---
 name: ai-product-describer
-description: |
-  Build AI product description generators.
-  TRIGGERS - Use when user needs help with ai-product-describer related tasks.
+description: Build AI product description generators. TRIGGERS - Use when user needs help with ai-product-describer related tasks.
 category: AI & Automation
 version: 1.0
 ---

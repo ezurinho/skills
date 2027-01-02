@@ -1,8 +1,6 @@
 ---
 name: architectural-technology-progress-review
-description: |
-  Review progress for architects, developers and homeowners against their plan and adjust it with evidence.
-  TRIGGERS - Use when a architectural technologist needs a progress review & adjustment for architects, developers and homeowners in design studios and construction sites.
+description: Review progress for architects, developers and homeowners against their plan and adjust it with evidence. TRIGGERS - Use when a architectural technologist needs a progress review & adjustment for architects, developers and homeowners in design studios and construction sites.
 category: Architectural Technology
 license: MIT
 version: 1.0

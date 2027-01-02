@@ -1,5 +1,5 @@
 ---
-name: DEV-027-api-gateway-setup
+name: api-gateway-setup
 description: "Generated Analytical skill for DevOps. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

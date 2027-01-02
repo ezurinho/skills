@@ -1,11 +1,6 @@
 ---
 name: ancestry-risk-profiler
-description: >-
-  Infers genetic super-population ancestry from a 23andMe/AncestryDNA file and
-  computes ancestry-stratified odds ratios with an exploratory Ancestry Elevation
-  Score (AES) showing where ancestry-specific GWAS effect sizes diverge from
-  European reference estimates. The bundled demo panel requires user-supplied
-  ancestry because high-Fst AIM coverage is below the automatic-inference floor.
+description: Infers genetic super-population ancestry from a 23andMe/AncestryDNA file and computes ancestry-stratified odds ratios with an exploratory Ancestry Elevation Score (AES) showing where ancestry-specific GWAS effect sizes diverge from European reference estimates. The bundled demo panel requires user-supplied ancestry because high-Fst AIM coverage is below the automatic-inference floor.
 license: MIT
 metadata:
   version: "1.4.0"

@@ -1,8 +1,6 @@
 ---
 name: accelerator-application
-description: |
-  Write accelerator applications.
-  TRIGGERS - Use when user needs help with accelerator-application related tasks.
+description: Write accelerator applications. TRIGGERS - Use when user needs help with accelerator-application related tasks.
 category: Startup
 version: 1.0
 ---

@@ -1,11 +1,7 @@
 ---
 name: aimpact-flipped-roadmap
 # A portable Agent Skill for interactive AI-transformation roadmaps.
-description: >-
-  Develop company-specific AI transformation roadmaps through adaptive executive
-  interviews using the seven AIMPACT stages. Use for organizational AI portfolios,
-  tool shortlists and procurement, or internal AI delivery and cost decisions within
-  a transformation roadmap.
+description: Develop company-specific AI transformation roadmaps through adaptive executive interviews using the seven AIMPACT stages. Use for organizational AI portfolios, tool shortlists and procurement, or internal AI delivery and cost decisions within a transformation roadmap.
 ---
 
 # AIMPACT | Flipped-Interaction AI Transformation Architect

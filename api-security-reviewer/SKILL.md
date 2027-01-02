@@ -1,5 +1,5 @@
 ---
-name: SEC-098-api-security-reviewer
+name: api-security-reviewer
 description: "Generated Agentic skill for Cybersecurity. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

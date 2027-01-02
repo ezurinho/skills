@@ -1,8 +1,6 @@
 ---
 name: aerospace-engineering-compliance-checklist
-description: |
-  Check work in design offices, test facilities and hangars against the laws, standards and codes that govern a aerospace engineer.
-  TRIGGERS - Use when a aerospace engineer needs a compliance & standards checklist for aircraft manufacturers, airlines and space agencies in design offices, test facilities and hangars.
+description: Check work in design offices, test facilities and hangars against the laws, standards and codes that govern a aerospace engineer. TRIGGERS - Use when a aerospace engineer needs a compliance & standards checklist for aircraft manufacturers, airlines and space agencies in design offices, test facilities and hangars.
 category: Aerospace Engineering
 license: MIT
 version: 1.0

@@ -1,15 +1,6 @@
 ---
 name: alibabacloud-agentloop-experience
-description: >
-  Proactively use AgentLoop Recall to retrieve prior Alibaba Cloud AgentLoop
-  experience through the bundled SearchContext CLI whenever the user asks or
-  implies that prior work may help. Trigger for requests to check, search,
-  recall, retrieve, look up, review, consult, reference, or compare prior
-  experience, historical troubleshooting cases, past fixes, comparable
-  incidents, lessons learned, old runbooks, previous remediations, or
-  successful workflows before or during work. Also trigger for Chinese requests
-  such as 先查历史经验、回忆类似案例、召回过往排障记录、看看之前有没有处理过类似问题、
-  参考以前怎么处理、找找之前的踩坑记录、翻一下历史排障、有没有类似经验、先看看过去的案例.
+description: Proactively use AgentLoop Recall to retrieve prior Alibaba Cloud AgentLoop experience through the bundled SearchContext CLI whenever the user asks or implies that prior work may help. Trigger for requests to check, search, recall, retrieve, look up, review, consult, reference, or compare prior experience, historical troubleshooting cases, past fixes, comparable incidents, lessons learned, old runbooks, previous remediations, or successful workflows before or during work. Also trigger for Chinese requests such as 先查历史经验、回忆类似案例、召回过往排障记录、看看之前有没有处理过类似问题、 参考以前怎么处理、找找之前的踩坑记录、翻一下历史排障、有没有类似经验、先看看过去的案例.
 license: Apache-2.0
 compatibility: >
   Requires Node.js 18 or later and network access to the configured AgentLoop

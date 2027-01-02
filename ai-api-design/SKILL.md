@@ -1,8 +1,6 @@
 ---
 name: ai-api-design
-description: |
-  Design APIs for AI services.
-  TRIGGERS - Use when user needs help with ai-api-design related tasks.
+description: Design APIs for AI services. TRIGGERS - Use when user needs help with ai-api-design related tasks.
 category: AI & Automation
 version: 1.0
 ---

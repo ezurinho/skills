@@ -1,8 +1,6 @@
 ---
 name: airport-transfer-plan
-description: |
-  Plan airport transfers with timing and options.
-  TRIGGERS - Use when user needs help with airport-transfer-plan related tasks.
+description: Plan airport transfers with timing and options. TRIGGERS - Use when user needs help with airport-transfer-plan related tasks.
 category: Travel & Tourism
 version: 1.0
 ---

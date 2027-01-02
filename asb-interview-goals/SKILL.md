@@ -1,9 +1,6 @@
 ---
 name: asb-interview-goals
-description: >-
-  Writes numbered customer-interview goal questions (G1, G2, and so on) that a
-  later hypothesis can answer. Use when the user is deciding what a customer
-  interview must learn before anyone writes the questions.
+description: Writes numbered customer-interview goal questions (G1, G2, and so on) that a later hypothesis can answer. Use when the user is deciding what a customer interview must learn before anyone writes the questions.
 license: CC-BY-4.0
 metadata:
   category: people

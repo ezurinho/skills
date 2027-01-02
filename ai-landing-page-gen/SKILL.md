@@ -1,8 +1,6 @@
 ---
 name: ai-landing-page-gen
-description: |
-  Generate landing pages with AI.
-  TRIGGERS - Use when user needs help with ai-landing-page-gen related tasks.
+description: Generate landing pages with AI. TRIGGERS - Use when user needs help with ai-landing-page-gen related tasks.
 category: AI & Automation
 version: 1.0
 ---

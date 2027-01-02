@@ -1,6 +1,6 @@
 ---
 version: "2.0.1"
-name: Claude Code
+name: ai-code-helper
 description: "Review, validate, and generate code with AI-powered linting. Use when fixing bugs, generating boilerplate, formatting, or running analysis."
 author: BytesAgain
 homepage: https://bytesagain.com

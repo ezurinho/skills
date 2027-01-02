@@ -1,5 +1,5 @@
 ---
-name: Reference Consistency Assembler
+name: S20-reference-consistency-assembler
 description: 合并整稿并建立 citation_map。 Use when: 章节草稿齐备. Do not use when: manuscript_full.md 已存在.
 version: 2.0.0
 ---

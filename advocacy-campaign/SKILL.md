@@ -1,8 +1,6 @@
 ---
 name: advocacy-campaign
-description: |
-  Design advocacy campaigns with messaging and actions.
-  TRIGGERS - Use when user needs help with advocacy-campaign related tasks.
+description: Design advocacy campaigns with messaging and actions. TRIGGERS - Use when user needs help with advocacy-campaign related tasks.
 category: Nonprofit
 version: 1.0
 ---

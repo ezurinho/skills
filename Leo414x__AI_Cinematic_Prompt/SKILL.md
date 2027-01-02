@@ -1,10 +1,6 @@
 ---
-name: cinematic-prompt-engine
-description: >
-  面向 Agent 的电影级画面 Prompt 生成 Skill，专注生成 HBO / 好莱坞质感的
-  生图提示词与 LOOK 迁移方案。Use this skill when the user wants cinematic
-  image prompts, prestige-TV / Hollywood-grade visual style, DP-inspired looks,
-  LOOK cards, or transferring an existing cinematographic look onto a new scene.
+name: Leo414x__AI_Cinematic_Prompt
+description: 面向 Agent 的电影级画面 Prompt 生成 Skill，专注生成 HBO / 好莱坞质感的 生图提示词与 LOOK 迁移方案。Use this skill when the user wants cinematic image prompts, prestige-TV / Hollywood-grade visual style, DP-inspired looks, LOOK cards, or transferring an existing cinematographic look onto a new scene.
 metadata:
   version: 0.3.0
 ---

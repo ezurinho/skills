@@ -1,5 +1,5 @@
 ---
-name: seo-21-answer-optimization
+name: answer-optimization
 description: Answer optimization (SEO). Use when the request involves: direct answer, answer-first. Not for topics owned by sibling SEO skills or other categories; routed by seo-master.
 ---
 

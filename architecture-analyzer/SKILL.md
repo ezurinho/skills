@@ -1,5 +1,5 @@
 ---
-name: 架构分析器
+name: architecture-analyzer
 description: "当分析系统架构时，理解设计模式，检查架构问题，或规划重构。分析和改进系统架构和设计质量。"
 license: MIT
 ---

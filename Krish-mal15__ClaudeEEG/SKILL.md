@@ -1,5 +1,5 @@
 ---
-name: ClaudeEEG
+name: Krish-mal15__ClaudeEEG
 description: Expert EEG/MEG analysis, BCI development, and neuroscience signal processing — from raw recordings to production-grade models. Covers theory, preprocessing pipelines, ML/DL modeling, real-time classification, statistical analysis, and data ingestion.
 trigger: TRIGGER when the user's request involves EEG, MEG, electrophysiology, brain-computer interfaces, ICA, ERPs, epochs, artifact removal, EEGLAB, MNE-Python, braindecode, neural decoding, oscillations, frequency bands, power spectral density, source localization, motor imagery, P300, SSVEP, neurofeedback, or any brain-data analysis task.
 ---

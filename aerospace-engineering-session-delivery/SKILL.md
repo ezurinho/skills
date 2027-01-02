@@ -1,8 +1,6 @@
 ---
 name: aerospace-engineering-session-delivery
-description: |
-  Prepare for and deliver a professional session or appointment for aircraft manufacturers, airlines and space agencies in design offices, test facilities and hangars.
-  TRIGGERS - Use when a aerospace engineer needs a session delivery guide for aircraft manufacturers, airlines and space agencies in design offices, test facilities and hangars.
+description: Prepare for and deliver a professional session or appointment for aircraft manufacturers, airlines and space agencies in design offices, test facilities and hangars. TRIGGERS - Use when a aerospace engineer needs a session delivery guide for aircraft manufacturers, airlines and space agencies in design offices, test facilities and hangars.
 category: Aerospace Engineering
 license: MIT
 version: 1.0

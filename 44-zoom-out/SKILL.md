@@ -1,8 +1,6 @@
 ---
-name: zoom-out
-description: |
-  Mapeia modulos, chamadas e relacoes para entender o sistema.
-  Trigger em: "zoom out", "mapa de modulos", "mapa dos modulos", "estou perdido", "perdido nesse codigo", "como isso encaixa", "como se conecta", "callers principais", "visao geral", "big picture", "neighborhood", "broader context", "higher level perspective".
+name: 44-zoom-out
+description: "Mapeia modulos, chamadas e relacoes para entender o sistema. Trigger em: \"zoom out\", \"mapa de modulos\", \"mapa dos modulos\", \"estou perdido\", \"perdido nesse codigo\", \"como isso encaixa\", \"como se conecta\", \"callers principais\", \"visao geral\", \"big picture\", \"neighborhood\", \"broader context\", \"higher level perspective\"."
 allowed-tools: Read, Grep, Glob, Bash
 metadata:
   argument-hint: "[caminho-alvo] [--depth=2]"

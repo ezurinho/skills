@@ -1,5 +1,5 @@
 ---
-name: Advanced Reconnaissance
+name: advanced_recon
 description: Elite methodology for discovering maximum attack surface with minimal detection (5-Layer Approach).
 author: 1ikeadragon
 license: GPLv3

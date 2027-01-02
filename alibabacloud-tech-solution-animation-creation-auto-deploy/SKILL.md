@@ -1,9 +1,6 @@
 ---
 name: alibabacloud-tech-solution-animation-creation-auto-deploy
-description: |
-  Alicloud Service Scenario-Based Skill. Use for auto-deploying the "Build AI Animation Story Creation App" solution.
-  Automatically creates OSS Bucket, deploys FC application via Devs template, and stops at the experience page.
-  Triggers: "AI动画创作", "animation creation", "动画故事部署", "deploy animation story app".
+description: "Alicloud Service Scenario-Based Skill. Use for auto-deploying the \"Build AI Animation Story Creation App\" solution. Automatically creates OSS Bucket, deploys FC application via Devs template, and stops at the experience page. Triggers: \"AI动画创作\", \"animation creation\", \"动画故事部署\", \"deploy animation story app\"."
 ---
 
 # Build AI Animation Story Creation App — Auto Deploy

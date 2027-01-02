@@ -1,17 +1,6 @@
 ---
 name: ai-safety-and-guardrails
-description: >-
-  Threat-model and harden LLM applications and agents against misuse and
-  failure: direct and indirect prompt injection, jailbreaks, system prompt and
-  data leakage, PII handling, insecure output handling, excessive agency,
-  moderation of inputs and outputs, output validation, least-privilege tool
-  access, human confirmation for consequential actions, rate limiting and
-  abuse prevention, red-teaming, and incident response for AI features. Use
-  when shipping a chatbot, agent, RAG system, or any feature that sends user
-  or third-party content to a model; when asked to add guardrails, content
-  filters, or safety checks; when reviewing an AI feature's security; or after
-  a model said or did something it should not have. For general application
-  security use secure-coding; for audits of non-AI systems use security-audit.
+description: "Threat-model and harden LLM applications and agents against misuse and failure: direct and indirect prompt injection, jailbreaks, system prompt and data leakage, PII handling, insecure output handling, excessive agency, moderation of inputs and outputs, output validation, least-privilege tool access, human confirmation for consequential actions, rate limiting and abuse prevention, red-teaming, and incident response for AI features. Use when shipping a chatbot, agent, RAG system, or any feature that sends user or third-party content to a model; when asked to add guardrails, content filters, or safety checks; when reviewing an AI feature's security; or after a model said or did something it should not have. For general application security use secure-coding; for audits of non-AI systems use security-audit."
 metadata:
   category: ai-ml
   related: llm-application-development, ai-agents-and-tool-use, mcp-server-development, rag-systems, prompt-engineering, llm-evaluation, secure-coding, security-audit, authentication-and-authorization, incident-response

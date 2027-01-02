@@ -1,8 +1,6 @@
 ---
 name: appliance-repair-referral-coordination
-description: |
-  Refer homeowners, landlords and retailers onward and coordinate with other professionals and services.
-  TRIGGERS - Use when a appliance repair technician needs a referral & coordination for homeowners, landlords and retailers in customers' homes and workshops.
+description: Refer homeowners, landlords and retailers onward and coordinate with other professionals and services. TRIGGERS - Use when a appliance repair technician needs a referral & coordination for homeowners, landlords and retailers in customers' homes and workshops.
 category: Appliance Repair
 license: MIT
 version: 1.0

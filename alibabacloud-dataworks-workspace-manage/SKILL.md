@@ -1,8 +1,6 @@
 ---
 name: alibabacloud-dataworks-workspace-manage
-description: |
-  DataWorks Workspace Lifecycle Management Skill. Used for creating workspaces, querying workspace information, and adding workspace members with role authorization.
-  Triggers: "DataWorks", "workspace management", "workspace", "member authorization", "role assignment"
+description: "DataWorks Workspace Lifecycle Management Skill. Used for creating workspaces, querying workspace information, and adding workspace members with role authorization. Triggers: \"DataWorks\", \"workspace management\", \"workspace\", \"member authorization\", \"role assignment\""
 ---
 
 # DataWorks Workspace Lifecycle Management

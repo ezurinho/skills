@@ -1,11 +1,6 @@
 ---
 name: 03-firecrawl-research
-description: >
-  Scrapes a company website into clean, page-typed markdown using Firecrawl
-  map + scrape + extract. Triggers on: "scrape this company", "read their
-  website", "extract pages from", "research this domain", "fetch their
-  careers page", or any URL + "scrape/extract/read". Covers single domain,
-  batch processing, structured LLM extraction, and Google Sheets output.
+description: "Scrapes a company website into clean, page-typed markdown using Firecrawl map + scrape + extract. Triggers on: \"scrape this company\", \"read their website\", \"extract pages from\", \"research this domain\", \"fetch their careers page\", or any URL + \"scrape/extract/read\". Covers single domain, batch processing, structured LLM extraction, and Google Sheets output."
 ---
 
 # Firecrawl Research

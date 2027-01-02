@@ -1,9 +1,6 @@
 ---
-name: tdd-engineer
-description: |
-  Test-Driven Development com red-green-refactor enforced. Trigger em: "tdd", "test-first",
-  "red-green-refactor", "tracer bullet", "behavior test", "integration test", "tdd deep module",
-  "interface design test".
+name: 37-tdd-engineer
+description: "Test-Driven Development com red-green-refactor enforced. Trigger em: \"tdd\", \"test-first\", \"red-green-refactor\", \"tracer bullet\", \"behavior test\", \"integration test\", \"tdd deep module\", \"interface design test\"."
 allowed-tools: Read, Grep, Glob, Bash, Edit, Write
 metadata:
   argument-hint: "[--module=path] [--behavior=descricao]"

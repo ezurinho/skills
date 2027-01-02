@@ -1,5 +1,5 @@
 ---
-name: amazon-pr
+name: amazon-style-pr
 description: "Write Amazon-style Working Backwards press releases as polished Word documents. Use this skill whenever the user wants to write a press release for a new product, feature, or service using Amazon's Working Backwards methodology. Also trigger when the user mentions: 'PR/FAQ', 'working backwards', 'internal press release', 'Amazon-style PR', 'product press release', 'mock press release', 'launch announcement draft', or wants to articulate a product vision before building it. Even if the user just says 'I have a product idea' or 'help me think through this feature', this skill can help them crystallize it into a compelling press release. This skill produces a .docx file."
 ---
 

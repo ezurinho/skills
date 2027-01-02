@@ -1,8 +1,6 @@
 ---
 name: actuarial-practice-scheduling-workload
-description: |
-  Plan schedules, caseloads and turnaround times for a actuary in insurance and pensions offices.
-  TRIGGERS - Use when a actuary needs a scheduling & workload management for insurers, pension schemes and regulators in insurance and pensions offices.
+description: Plan schedules, caseloads and turnaround times for a actuary in insurance and pensions offices. TRIGGERS - Use when a actuary needs a scheduling & workload management for insurers, pension schemes and regulators in insurance and pensions offices.
 category: Actuarial Practice
 license: MIT
 version: 1.0

@@ -1,18 +1,6 @@
 ---
 name: architecture-council
-description: >
-  Acts as an AI Design Authority: runs a high-level feature request or system
-  design through a council of engineering role personas — Platform Engineer,
-  Security CISO, QA Lead, Data/DB Architect, SRE/Operations — who independently
-  assess it, debate the conflicts, and converge on an architecture decision
-  record with explicit trade-offs. Trigger when the user asks "how should we
-  architect/design/build" a system, feature, pipeline, or integration; asks to
-  evaluate a proposed architecture or infrastructure choice ("Kafka vs SQS,"
-  "monolith vs microservices," "should we self-host"); says "architecture
-  council," "design review," or "run this by the architects"; or presents a
-  significant technical design where a single unexamined answer risks baking
-  in costly mistakes. Do NOT trigger for small implementation questions,
-  bug fixes, or code-level reviews.
+description: "Acts as an AI Design Authority: runs a high-level feature request or system design through a council of engineering role personas — Platform Engineer, Security CISO, QA Lead, Data/DB Architect, SRE/Operations — who independently assess it, debate the conflicts, and converge on an architecture decision record with explicit trade-offs. Trigger when the user asks \"how should we architect/design/build\" a system, feature, pipeline, or integration; asks to evaluate a proposed architecture or infrastructure choice (\"Kafka vs SQS,\" \"monolith vs microservices,\" \"should we self-host\"); says \"architecture council,\" \"design review,\" or \"run this by the architects\"; or presents a significant technical design where a single unexamined answer risks baking in costly mistakes. Do NOT trigger for small implementation questions, bug fixes, or code-level reviews."
 ---
 
 # Architecture Council

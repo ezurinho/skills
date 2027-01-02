@@ -1,5 +1,5 @@
 ---
-name: Blue Team Defense & Hardening
+name: 15-blue-team-defense
 description: System hardening, detection engineering, baseline monitoring, and patch management
 version: 1.0.0
 author: Masriyan

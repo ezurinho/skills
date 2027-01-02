@@ -1,8 +1,6 @@
 ---
 name: aquaculture-progress-review
-description: |
-  Review progress for seafood buyers and processors against their plan and adjust it with evidence.
-  TRIGGERS - Use when a fish farm manager needs a progress review & adjustment for seafood buyers and processors in lakes, coastal sites and fish farms.
+description: Review progress for seafood buyers and processors against their plan and adjust it with evidence. TRIGGERS - Use when a fish farm manager needs a progress review & adjustment for seafood buyers and processors in lakes, coastal sites and fish farms.
 category: Aquaculture
 license: MIT
 version: 1.0

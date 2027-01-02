@@ -1,5 +1,5 @@
 ---
-name: seo-22
+name: 22-chatgpt-seo
 description: 22. ChatGPT SEO (SEO). Use when the request involves: chatgpt seo, chatgpt search, chatgpt citations, openai search, chatgpt referral. Not for topics owned by sibling SEO skills or other categories; routed by seo-master.
 ---
 

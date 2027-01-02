@@ -1,13 +1,7 @@
 ---
-name: apiclaw-analysis
+name: amazon-analyzer-skill
 version: 1.1.3
-description: >
-  Find winning Amazon products with 14 battle-tested selection strategies
-  & 6-dimension risk assessment. Backed by 200M+ product database.
-  Use when user asks about: product selection, finding products to sell, ASIN lookup,
-  BSR analysis, competitor lookup, market opportunity, risk assessment, category research,
-  pricing strategy, review analysis, listing optimization, or any Amazon seller data needs.
-  Powered by APIClaw API (requires APICLAW_API_KEY).
+description: "Find winning Amazon products with 14 battle-tested selection strategies & 6-dimension risk assessment. Backed by 200M+ product database. Use when user asks about: product selection, finding products to sell, ASIN lookup, BSR analysis, competitor lookup, market opportunity, risk assessment, category research, pricing strategy, review analysis, listing optimization, or any Amazon seller data needs. Powered by APIClaw API (requires APICLAW_API_KEY)."
 author: SerendipityOneInc
 homepage: https://github.com/SerendipityOneInc/Amazon-analysis-skill
 metadata: {"openclaw": {"requires": {"env": ["APICLAW_API_KEY"]}, "primaryEnv": "APICLAW_API_KEY"}}

@@ -1,5 +1,5 @@
 ---
-name: linkedin-connection-request
+name: 27-linkedin-connection-request
 description: Generates a single LinkedIn connection request message using Jay Abraham's Preeminence approach. Lead with their work, peer-to-peer tone, no pitch, under 300 characters.
 categories: [linkedin, outreach, sales, prospecting]
 ---

@@ -1,5 +1,5 @@
 ---
-name: master-11-design
+name: 11-DESIGN
 description: 11-DESIGN domain of the master skills library (UI, UX, accessibility, design systems, graphics and branding). Use when the task needs interface, visual or brand design work and no more specific installed skill matches. Not when the task is backend logic.
 ---
 

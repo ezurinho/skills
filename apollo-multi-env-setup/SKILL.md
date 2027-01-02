@@ -1,16 +1,11 @@
 ---
 name: apollo-multi-env-setup
-description: 'Configure Apollo.io multi-environment setup.
+description: "'Configure Apollo.io multi-environment setup. Use when setting up development, staging, and production environments, or managing multiple Apollo configurations. Trigger with phrases like \"apollo environments\", \"apollo staging\", \"apollo dev prod\", \"apollo multi-tenant\", \"apollo env config\". '"
 
-  Use when setting up development, staging, and production environments,
 
-  or managing multiple Apollo configurations.
 
-  Trigger with phrases like "apollo environments", "apollo staging",
 
-  "apollo dev prod", "apollo multi-tenant", "apollo env config".
 
-  '
 allowed-tools: Read, Write, Edit, Bash(kubectl:*), Bash(curl:*)
 version: 1.14.0
 license: MIT

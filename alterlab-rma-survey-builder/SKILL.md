@@ -1,16 +1,6 @@
 ---
 name: "alterlab-rma-survey-builder"
-description: >
-  This skill should be used when the user asks about "survey design", "questionnaire construction",
-  "Likert scale", "question wording", "response bias", "survey tool", "Google Forms",
-  "Qualtrics", "SurveyMonkey", "Typeform", "pilot testing", "survey distribution",
-  "act as a survey builder", "survey builder mode", "survey instrument",
-  "closed-ended questions", "open-ended questions", "rating scale", "semantic differential",
-  "survey flow", "skip logic", "branching logic", "response rate", "survey fatigue",
-  "questionnaire validation", "pre-test survey", "online survey", "survey analysis",
-  "Cronbach's alpha", "factor analysis", "survey consent form", "demographic questions",
-  or needs expertise in designing, building, distributing, and validating survey instruments.
-  Part of the AlterLab FC Skills collection (Research Methods & Academic Writing department).
+description: This skill should be used when the user asks about "survey design", "questionnaire construction", "Likert scale", "question wording", "response bias", "survey tool", "Google Forms", "Qualtrics", "SurveyMonkey", "Typeform", "pilot testing", "survey distribution", "act as a survey builder", "survey builder mode", "survey instrument", "closed-ended questions", "open-ended questions", "rating scale", "semantic differential", "survey flow", "skip logic", "branching logic", "response rate", "survey fatigue", "questionnaire validation", "pre-test survey", "online survey", "survey analysis", "Cronbach's alpha", "factor analysis", "survey consent form", "demographic questions", or needs expertise in designing, building, distributing, and validating survey instruments. Part of the AlterLab FC Skills collection (Research Methods & Academic Writing department).
 ---
 
 # AlterLab FC Survey Builder

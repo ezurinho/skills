@@ -1,8 +1,6 @@
 ---
 name: agricultural-extension-troubleshooting-guide
-description: |
-  Diagnose and resolve common problems a agricultural extension officer meets in farms and community venues.
-  TRIGGERS - Use when a agricultural extension officer needs a troubleshooting & problem solving for farmers and rural communities in farms and community venues.
+description: Diagnose and resolve common problems a agricultural extension officer meets in farms and community venues. TRIGGERS - Use when a agricultural extension officer needs a troubleshooting & problem solving for farmers and rural communities in farms and community venues.
 category: Agricultural Extension
 license: MIT
 version: 1.0

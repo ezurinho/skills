@@ -1,13 +1,6 @@
 ---
 name: 01-prospeo-lookalike
-description: >
-  Seed-based B2B company discovery via the Prospeo company-lookalike API. Use when the
-  user has example companies and wants more like them - "find companies similar to X",
-  "companies like Stripe and HubSpot", "lookalikes of these domains", "we closed these
-  20 logos, find more", "expand this seed list", or hands over closed-won accounts / a
-  competitor / a customer list and wants similar firmographic matches. Turns seed domains
-  or an ICP description into a ranked list of similar companies, and can also hand a
-  pattern-built ICP to prospeo-discover for a broader search.
+description: Seed-based B2B company discovery via the Prospeo company-lookalike API. Use when the user has example companies and wants more like them - "find companies similar to X", "companies like Stripe and HubSpot", "lookalikes of these domains", "we closed these 20 logos, find more", "expand this seed list", or hands over closed-won accounts / a competitor / a customer list and wants similar firmographic matches. Turns seed domains or an ICP description into a ranked list of similar companies, and can also hand a pattern-built ICP to prospeo-discover for a broader search.
 ---
 
 # Prospeo Lookalike - Seed-Based Company Discovery

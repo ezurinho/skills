@@ -1,5 +1,5 @@
 ---
-name: paper-reading-research-question
+name: 02-research-question
 description: Use when the user knows the broad field and reads papers to find concrete, researchable, experimentally testable gaps or research questions.
 ---
 

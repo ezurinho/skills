@@ -1,8 +1,6 @@
 ---
 name: aquaculture-referral-coordination
-description: |
-  Refer seafood buyers and processors onward and coordinate with other professionals and services.
-  TRIGGERS - Use when a fish farm manager needs a referral & coordination for seafood buyers and processors in lakes, coastal sites and fish farms.
+description: Refer seafood buyers and processors onward and coordinate with other professionals and services. TRIGGERS - Use when a fish farm manager needs a referral & coordination for seafood buyers and processors in lakes, coastal sites and fish farms.
 category: Aquaculture
 license: MIT
 version: 1.0

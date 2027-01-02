@@ -1,8 +1,6 @@
 ---
 name: architectural-technology-referral-coordination
-description: |
-  Refer architects, developers and homeowners onward and coordinate with other professionals and services.
-  TRIGGERS - Use when a architectural technologist needs a referral & coordination for architects, developers and homeowners in design studios and construction sites.
+description: Refer architects, developers and homeowners onward and coordinate with other professionals and services. TRIGGERS - Use when a architectural technologist needs a referral & coordination for architects, developers and homeowners in design studios and construction sites.
 category: Architectural Technology
 license: MIT
 version: 1.0

@@ -1,8 +1,6 @@
 ---
 name: academic-research-referral-coordination
-description: |
-  Refer funders, collaborators and the wider research community onward and coordinate with other professionals and services.
-  TRIGGERS - Use when a academic researcher needs a referral & coordination for funders, collaborators and the wider research community in a university or research institute.
+description: Refer funders, collaborators and the wider research community onward and coordinate with other professionals and services. TRIGGERS - Use when a academic researcher needs a referral & coordination for funders, collaborators and the wider research community in a university or research institute.
 category: Academic Research
 license: MIT
 version: 1.0

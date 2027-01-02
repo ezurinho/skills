@@ -1,11 +1,6 @@
 ---
-name: claude-md-generator
-description: |
-  Gera CLAUDE.md inteligente para projetos consumidores. Consome output do Repo Auditor,
-  faz entrevista guiada com o dev e produz um CLAUDE.md especifico, conciso e acionavel.
-  Use apos o Repo Auditor (18) ter mapeado o repositorio.
-  Trigger em: "gerar claude.md", "criar claude.md", "onboarding", "setup claude md",
-  "contexto do projeto", "documentar projeto para agente".
+name: 28-claude-md-generator
+description: "Gera CLAUDE.md inteligente para projetos consumidores. Consome output do Repo Auditor, faz entrevista guiada com o dev e produz um CLAUDE.md especifico, conciso e acionavel. Use apos o Repo Auditor (18) ter mapeado o repositorio. Trigger em: \"gerar claude.md\", \"criar claude.md\", \"onboarding\", \"setup claude md\", \"contexto do projeto\", \"documentar projeto para agente\"."
 allowed-tools: Read, Grep, Glob, Edit, Write
 metadata:
   argument-hint: "[caminho-do-projeto]"

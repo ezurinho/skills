@@ -1,5 +1,5 @@
 ---
-name: seo-23
+name: 23-claude-seo
 description: 23. Claude SEO (SEO). Use when the request involves: claude seo, claude visibility, anthropic search. Not for topics owned by sibling SEO skills or other categories; routed by seo-master.
 ---
 

@@ -1,8 +1,6 @@
 ---
 name: agentic-project-factory
-description: >
-  Design project-specific AI agents and durable automations using skills first, bounded MCP tools,
-  single-orchestrator workflows, and fail-closed human gates. Use when building project agents.
+description: Design project-specific AI agents and durable automations using skills first, bounded MCP tools, single-orchestrator workflows, and fail-closed human gates. Use when building project agents.
 license: MIT
 compatibility: Agent Skills portable standard (Claude Code, Codex, Antigravity, Gemini CLI, Cursor, OpenCode)
 metadata:

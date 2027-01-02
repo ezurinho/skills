@@ -1,14 +1,6 @@
 ---
-name: humanizer
-description: >
-  Humanize AI-generated text by detecting and removing patterns typical of LLM
-  output. Rewrites text to sound natural, specific, and human. Uses 24 pattern
-  detectors, 500+ AI vocabulary terms across 3 tiers, and statistical analysis
-  (burstiness, type-token ratio, readability) for comprehensive detection.
-  Use when asked to humanize text, de-AI writing, make content sound more
-  natural/human, review writing for AI patterns, score text for AI detection,
-  or improve AI-generated drafts. Covers content, language, style,
-  communication, and filler categories.
+name: ai-humanizer
+description: Humanize AI-generated text by detecting and removing patterns typical of LLM output. Rewrites text to sound natural, specific, and human. Uses 24 pattern detectors, 500+ AI vocabulary terms across 3 tiers, and statistical analysis (burstiness, type-token ratio, readability) for comprehensive detection. Use when asked to humanize text, de-AI writing, make content sound more natural/human, review writing for AI patterns, score text for AI detection, or improve AI-generated drafts. Covers content, language, style, communication, and filler categories.
 ---
 
 # Humanizer: remove AI writing patterns

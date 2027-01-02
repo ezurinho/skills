@@ -1,4 +1,5 @@
 ---
+name: a11y-testing
 description: Accessibility testing — WCAG compliance, axe-core, keyboard navigation, ARIA patterns, screen reader testing, and audit checklist. Use when testing, reviewing or fixing the accessibility of a web UI.
 ---
 

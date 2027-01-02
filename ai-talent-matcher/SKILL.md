@@ -1,8 +1,6 @@
 ---
 name: ai-talent-matcher
-description: |
-  Build AI talent matching systems.
-  TRIGGERS - Use when user needs help with ai-talent-matcher related tasks.
+description: Build AI talent matching systems. TRIGGERS - Use when user needs help with ai-talent-matcher related tasks.
 category: AI & Automation
 version: 1.0
 ---

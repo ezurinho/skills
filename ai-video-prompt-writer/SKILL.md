@@ -1,14 +1,6 @@
 ---
 name: ai-video-prompt-writer
-description: >
-  Use this skill whenever a user wants to create AI-generated video content through a
-  two-stage prompt pipeline: (1) a Design Concept Sheet prompt and (2) a Storyboard prompt.
-  Trigger this skill when the user mentions: AI video, design sheet, storyboard prompts,
-  GPT Image, Seedance, AI film, character design, cinematic prompts, campaign board,
-  production design sheet, or asks you to write prompts for AI image/video generation.
-  Also trigger when a user uploads a design sheet image and wants storyboard prompts written.
-  This skill covers both Stage 1 (Design Sheet prompt generation) and Stage 2 (Storyboard
-  prompt generation), as well as modifications to either stage.
+description: "Use this skill whenever a user wants to create AI-generated video content through a two-stage prompt pipeline: (1) a Design Concept Sheet prompt and (2) a Storyboard prompt. Trigger this skill when the user mentions: AI video, design sheet, storyboard prompts, GPT Image, Seedance, AI film, character design, cinematic prompts, campaign board, production design sheet, or asks you to write prompts for AI image/video generation. Also trigger when a user uploads a design sheet image and wants storyboard prompts written. This skill covers both Stage 1 (Design Sheet prompt generation) and Stage 2 (Storyboard prompt generation), as well as modifications to either stage."
 ---
 
 # AI Video Prompt Writer

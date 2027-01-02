@@ -1,18 +1,6 @@
 ---
-name: airflow-to-zenml-migration
-description: >-
-  Migrate Apache Airflow DAGs, operators, and workflows to idiomatic ZenML
-  pipelines. Handles concept mapping (DAG→pipeline, operator→step, XCom→artifact),
-  code translation, scheduling, retry config, Docker settings, and flags
-  unsupported patterns (trigger rules, sensors, dynamic task mapping) for human
-  review. Use this skill whenever the user mentions Airflow migration, converting
-  Airflow DAGs, porting workflows from Airflow, replacing Airflow with ZenML, or
-  asks how an Airflow concept maps to ZenML — even if they don't explicitly say
-  "migrate". Also use when they paste Airflow code and ask to make it work with
-  ZenML, or when they describe a workflow using Airflow terminology (DAG, operator,
-  XCom, sensor, task group) in a ZenML context. If the user just asks a quick
-  conceptual question ("what's the ZenML equivalent of XCom?"), answer it directly
-  from the concept map — no need to run the full migration workflow.
+name: airflow-migration
+description: Migrate Apache Airflow DAGs, operators, and workflows to idiomatic ZenML pipelines. Handles concept mapping (DAG→pipeline, operator→step, XCom→artifact), code translation, scheduling, retry config, Docker settings, and flags unsupported patterns (trigger rules, sensors, dynamic task mapping) for human review. Use this skill whenever the user mentions Airflow migration, converting Airflow DAGs, porting workflows from Airflow, replacing Airflow with ZenML, or asks how an Airflow concept maps to ZenML — even if they don't explicitly say "migrate". Also use when they paste Airflow code and ask to make it work with ZenML, or when they describe a workflow using Airflow terminology (DAG, operator, XCom, sensor, task group) in a ZenML context. If the user just asks a quick conceptual question ("what's the ZenML equivalent of XCom?"), answer it directly from the concept map — no need to run the full migration workflow.
 ---
 
 # Migrate Airflow to ZenML

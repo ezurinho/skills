@@ -1,8 +1,6 @@
 ---
 name: academic-research-quality-audit
-description: |
-  Audit the quality of academic researcher work in a university or research institute and drive measurable improvement.
-  TRIGGERS - Use when a academic researcher needs a quality audit for funders, collaborators and the wider research community in a university or research institute.
+description: Audit the quality of academic researcher work in a university or research institute and drive measurable improvement. TRIGGERS - Use when a academic researcher needs a quality audit for funders, collaborators and the wider research community in a university or research institute.
 category: Academic Research
 license: MIT
 version: 1.0

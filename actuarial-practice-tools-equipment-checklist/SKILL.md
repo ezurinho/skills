@@ -1,8 +1,6 @@
 ---
 name: actuarial-practice-tools-equipment-checklist
-description: |
-  Select, check and maintain the tools and equipment a actuary relies on.
-  TRIGGERS - Use when a actuary needs a tools & equipment checklist for insurers, pension schemes and regulators in insurance and pensions offices.
+description: Select, check and maintain the tools and equipment a actuary relies on. TRIGGERS - Use when a actuary needs a tools & equipment checklist for insurers, pension schemes and regulators in insurance and pensions offices.
 category: Actuarial Practice
 license: MIT
 version: 1.0

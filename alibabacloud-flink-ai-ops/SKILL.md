@@ -1,16 +1,6 @@
 ---
 name: alibabacloud-flink-ai-ops
-description: >
-  Use when users of Alibaba Cloud Realtime Compute for Apache Flink (阿里云实时计算Flink版)
-  want to use the cloud AI assistant (云端AI智能助手) for Q&A (问答), intelligent
-  job diagnosis (智能诊断), multi-turn conversation (多轮会话), or responding to
-  pending approvals (审批续接). Also use to query and modify scheduled patrol
-  configuration (定时巡检配置), manually trigger a patrol (手动触发巡检), list and
-  query patrol reports (查询巡检报告), wait for and interpret patrol reports
-  (等待并解读巡检报告), or validate assistant and patrol inputs locally.
-  Out of scope are regular or strictly read-only job diagnosis, SQL, job and
-  session cluster operations, instance management, AI service enablement and
-  disablement, IM channels, cloud-side skill management, and other cloud products.
+description: Use when users of Alibaba Cloud Realtime Compute for Apache Flink (阿里云实时计算Flink版) want to use the cloud AI assistant (云端AI智能助手) for Q&A (问答), intelligent job diagnosis (智能诊断), multi-turn conversation (多轮会话), or responding to pending approvals (审批续接). Also use to query and modify scheduled patrol configuration (定时巡检配置), manually trigger a patrol (手动触发巡检), list and query patrol reports (查询巡检报告), wait for and interpret patrol reports (等待并解读巡检报告), or validate assistant and patrol inputs locally. Out of scope are regular or strictly read-only job diagnosis, SQL, job and session cluster operations, instance management, AI service enablement and disablement, IM channels, cloud-side skill management, and other cloud products.
 license: Apache-2.0
 metadata:
   domain: aiops

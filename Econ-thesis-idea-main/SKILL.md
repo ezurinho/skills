@@ -1,5 +1,5 @@
 ---
-name: thesis-idea
+name: Econ-thesis-idea-main
 description: "Use when a graduate student, early-stage researcher, or thesis writer needs help with an economics thesis or paper idea, including Chinese requests about 毕业论文 idea 打磨器, 毕业论文选题, 硕士论文 idea, 研究生开题, 老师给的题目, or 经济学研究设计. Start from raw interests, advisor directions, policies, variables, phenomena, or vague intuitions; route the idea as empirical causal, measurement/facts, theory, structural/quantitative, policy report, or mixed; run an IRIS-style ideation loop with multi-dimensional scoring, refinement actions, lightweight MCTS/UCT branch exploration, and cognitive transfer search when useful; then route through literature crowding, type-specific gates, data feasibility, identification or model diagnosis, and thesis blueprint. For crowded topics such as digitalization, common prosperity, digital finance, green finance, ESG, smart cities, or pilot policies, search Chinese and English literature before narrowing the title; stop, park, or pivot if prior papers already exhaust the idea."
 ---
 

@@ -1,15 +1,6 @@
 ---
 name: api-integrations-and-webhooks
-description: >-
-  Integrate with third-party APIs and receive webhooks reliably and securely:
-  reading API docs critically, choosing and implementing auth (API keys, OAuth
-  2.0 flows, signed requests), rate limits, timeouts, retries with exponential
-  backoff and jitter, pagination, idempotency keys, webhook signature
-  verification, deduplication, replay and reconciliation, sandbox vs
-  production, versioning, and secret storage. Use when asked to connect to,
-  sync with, or call an external service's API, build a client or SDK wrapper,
-  receive or debug webhooks, handle OAuth, or fix an integration that drops,
-  duplicates, or gets rate-limited.
+description: "Integrate with third-party APIs and receive webhooks reliably and securely: reading API docs critically, choosing and implementing auth (API keys, OAuth 2.0 flows, signed requests), rate limits, timeouts, retries with exponential backoff and jitter, pagination, idempotency keys, webhook signature verification, deduplication, replay and reconciliation, sandbox vs production, versioning, and secret storage. Use when asked to connect to, sync with, or call an external service's API, build a client or SDK wrapper, receive or debug webhooks, handle OAuth, or fix an integration that drops, duplicates, or gets rate-limited."
 metadata:
   category: automation
   related: api-design, authentication-and-authorization, error-handling, secure-coding, workflow-automation, etl-pipelines, observability, backend-development

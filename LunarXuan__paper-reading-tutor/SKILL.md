@@ -1,5 +1,5 @@
 ---
-name: paper-reading-tutor
+name: LunarXuan__paper-reading-tutor
 description: 辅助用户检索、获取、翻译和详细深入研读单篇学术论文。适用于用户上传论文 PDF，或仅提供题名、DOI、arXiv 编号、论文链接，并希望获得简体中文译稿、论文总览、结构梳理、动机/方法/实验/结果/结论讲解，以及图表或公式解读的场景。
 ---
 

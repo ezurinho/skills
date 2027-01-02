@@ -1,16 +1,6 @@
 ---
 name: alibabacloud-ebs-disk-snapshot-management
-description: >
-  This skill should be used when the user asks about Alibaba Cloud ECS disk snapshots,
-  including creating snapshots, listing snapshots, deleting snapshots, rolling back disks,
-  configuring auto snapshot policies, calculating snapshot costs, managing snapshot lifecycle,
-  or using snapshot consistency groups for crash-consistent backup of an entire instance.
-  Triggers on phrases like "create ECS snapshot",
-  "query snapshot list", "delete snapshot", "rollback disk", "auto snapshot policy", "snapshot cost", "snapshot consistency group",
-  "crash-consistent backup", "consistency backup",
-  or Chinese equivalents "创建快照", "查询快照列表", "删除快照", "回滚云盘", "自动快照策略", "快照费用", "快照一致性组",
-  "一致性备份", "整机备份", "崩溃一致性备份", "整机崩溃一致性备份",
-  and broader ECS disk maintenance intents such as "帮我处理一下 ECS 实例", "给云盘做备份", "ECS 云盘运维".
+description: This skill should be used when the user asks about Alibaba Cloud ECS disk snapshots, including creating snapshots, listing snapshots, deleting snapshots, rolling back disks, configuring auto snapshot policies, calculating snapshot costs, managing snapshot lifecycle, or using snapshot consistency groups for crash-consistent backup of an entire instance. Triggers on phrases like "create ECS snapshot", "query snapshot list", "delete snapshot", "rollback disk", "auto snapshot policy", "snapshot cost", "snapshot consistency group", "crash-consistent backup", "consistency backup", or Chinese equivalents "创建快照", "查询快照列表", "删除快照", "回滚云盘", "自动快照策略", "快照费用", "快照一致性组", "一致性备份", "整机备份", "崩溃一致性备份", "整机崩溃一致性备份", and broader ECS disk maintenance intents such as "帮我处理一下 ECS 实例", "给云盘做备份", "ECS 云盘运维".
 ---
 
 # Alibaba Cloud ECS Disk Snapshot Management

@@ -1,8 +1,6 @@
 ---
 name: aquaculture-feedback-complaints
-description: |
-  Collect feedback from seafood buyers and processors and handle complaints fairly and visibly.
-  TRIGGERS - Use when a fish farm manager needs a feedback & complaints handling for seafood buyers and processors in lakes, coastal sites and fish farms.
+description: Collect feedback from seafood buyers and processors and handle complaints fairly and visibly. TRIGGERS - Use when a fish farm manager needs a feedback & complaints handling for seafood buyers and processors in lakes, coastal sites and fish farms.
 category: Aquaculture
 license: MIT
 version: 1.0

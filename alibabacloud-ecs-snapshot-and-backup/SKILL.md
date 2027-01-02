@@ -1,10 +1,6 @@
 ---
 name: alibabacloud-ecs-snapshot-and-backup
-description: |
-  Diagnose ECS snapshot and backup state: snapshot policies, IO impact, consistency groups, rollback flow, backup strategy design and HBR integration.
-  Use when (customer wording): automatic snapshot policy keeps consistency; consistency group entry missing; create a group automatically; implicitdeny on describesnapshots; multi-disk snapshot same time point; nopermission; nopermission or implicitdeny on describesnapshots; snapshot consistency group; snapshot stuck creating, uploading to oss; stop the instance to roll back.
-  Do NOT use for symptoms covered by alibabacloud-ecs-ticket-support (it routes first); non-ECS products.
-  Triggers: "snapshot stuck creating, uploading to oss", "consistency group entry missing", "multi-disk snapshot same time point", "nopermission on describesnapshots", "stop the instance to roll back".
+description: "Diagnose ECS snapshot and backup state: snapshot policies, IO impact, consistency groups, rollback flow, backup strategy design and HBR integration. Use when (customer wording): automatic snapshot policy keeps consistency; consistency group entry missing; create a group automatically; implicitdeny on describesnapshots; multi-disk snapshot same time point; nopermission; nopermission or implicitdeny on describesnapshots; snapshot consistency group; snapshot stuck creating, uploading to oss; stop the instance to roll back. Do NOT use for symptoms covered by alibabacloud-ecs-ticket-support (it routes first); non-ECS products. Triggers: \"snapshot stuck creating, uploading to oss\", \"consistency group entry missing\", \"multi-disk snapshot same time point\", \"nopermission on describesnapshots\", \"stop the instance to roll back\"."
 ---
 
 # alibabacloud-ecs-snapshot-and-backup

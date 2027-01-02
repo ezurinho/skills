@@ -1,5 +1,5 @@
 ---
-name: tyc-ad-compliance
+name: ad-compliance
 description: 广告投放前的合规风险排查工具，核验广告主资质与潜在违规风险
 category: legal
 version: 1.0

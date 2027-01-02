@@ -1,8 +1,6 @@
 ---
 name: alternative-to-content
-description: |
-  Write alternative-to comparison pages.
-  TRIGGERS - Use when user needs help with alternative-to-content related tasks.
+description: Write alternative-to comparison pages. TRIGGERS - Use when user needs help with alternative-to-content related tasks.
 category: Content Creation
 version: 1.0
 ---

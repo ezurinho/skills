@@ -1,12 +1,6 @@
 ---
 name: adaptbpe-general-purpose-specialized
-description: >
-  Adapt general-purpose BPE tokenizers into domain- or language-specialized tokenizers
-  using the AdaptBPE post-training strategy. Replaces low-utility tokens with high-frequency
-  domain-specific tokens to improve tokenization efficiency without retraining from scratch.
-  Trigger phrases: "adapt tokenizer to domain", "specialize BPE for medical text",
-  "optimize tokenizer for French", "reduce token fertility for code",
-  "adapt vocabulary for legal documents", "domain-specific tokenizer"
+description: "Adapt general-purpose BPE tokenizers into domain- or language-specialized tokenizers using the AdaptBPE post-training strategy. Replaces low-utility tokens with high-frequency domain-specific tokens to improve tokenization efficiency without retraining from scratch. Trigger phrases: \"adapt tokenizer to domain\", \"specialize BPE for medical text\", \"optimize tokenizer for French\", \"reduce token fertility for code\", \"adapt vocabulary for legal documents\", \"domain-specific tokenizer\""
 ---
 
 # AdaptBPE: Adapting General-Purpose BPE Tokenizers to Specialized Domains and Languages

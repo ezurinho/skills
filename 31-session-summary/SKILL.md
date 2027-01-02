@@ -1,10 +1,6 @@
 ---
-name: session-summary
-description: |
-  Skill de resumo de sessao para handoff entre sessoes. Consolida o que foi feito, decisoes tomadas,
-  artefatos produzidos, pendencias e proximos passos. Facilita continuidade sem perder contexto.
-  Trigger em: "resumo", "summary", "o que foi feito", "handoff retrospectivo", "encerrar sessao",
-  "salvar sessao", "continuar depois", "recap".
+name: 31-session-summary
+description: "Skill de resumo de sessao para handoff entre sessoes. Consolida o que foi feito, decisoes tomadas, artefatos produzidos, pendencias e proximos passos. Facilita continuidade sem perder contexto. Trigger em: \"resumo\", \"summary\", \"o que foi feito\", \"handoff retrospectivo\", \"encerrar sessao\", \"salvar sessao\", \"continuar depois\", \"recap\"."
 allowed-tools: Read, Write, Glob, Grep
 metadata:
   argument-hint: "[--save | --show]"

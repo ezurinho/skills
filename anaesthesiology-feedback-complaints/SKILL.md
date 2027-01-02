@@ -1,8 +1,6 @@
 ---
 name: anaesthesiology-feedback-complaints
-description: |
-  Collect feedback from patients undergoing surgery or painful procedures and handle complaints fairly and visibly.
-  TRIGGERS - Use when a anaesthetist needs a feedback & complaints handling for patients undergoing surgery or painful procedures in operating theatres and recovery units.
+description: Collect feedback from patients undergoing surgery or painful procedures and handle complaints fairly and visibly. TRIGGERS - Use when a anaesthetist needs a feedback & complaints handling for patients undergoing surgery or painful procedures in operating theatres and recovery units.
 category: Anaesthesiology
 license: MIT
 version: 1.0

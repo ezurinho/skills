@@ -1,8 +1,6 @@
 ---
 name: ai-legal-assistant
-description: |
-  Design AI legal assistants with document review.
-  TRIGGERS - Use when user needs help with ai-legal-assistant related tasks.
+description: Design AI legal assistants with document review. TRIGGERS - Use when user needs help with ai-legal-assistant related tasks.
 category: AI & Automation
 version: 1.0
 ---

@@ -1,8 +1,6 @@
 ---
 name: ai-data-cleaner
-description: |
-  Build AI data cleaning systems.
-  TRIGGERS - Use when user needs help with ai-data-cleaner related tasks.
+description: Build AI data cleaning systems. TRIGGERS - Use when user needs help with ai-data-cleaner related tasks.
 category: AI & Automation
 version: 1.0
 ---

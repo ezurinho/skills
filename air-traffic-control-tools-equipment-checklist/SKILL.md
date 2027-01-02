@@ -1,8 +1,6 @@
 ---
 name: air-traffic-control-tools-equipment-checklist
-description: |
-  Select, check and maintain the tools and equipment a air traffic controller relies on.
-  TRIGGERS - Use when a air traffic controller needs a tools & equipment checklist for pilots, airlines and airport operators in control towers and radar centres.
+description: Select, check and maintain the tools and equipment a air traffic controller relies on. TRIGGERS - Use when a air traffic controller needs a tools & equipment checklist for pilots, airlines and airport operators in control towers and radar centres.
 category: Air Traffic Control
 license: MIT
 version: 1.0

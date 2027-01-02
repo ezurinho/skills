@@ -1,8 +1,6 @@
 ---
-name: asset-librarian
-description: |
-  Inventaria e organiza assets e identidade visual do projeto.
-  Trigger em: "asset librarian", "inventariar assets", "inventario de assets", "mapear assets", "organizar assets", "design tokens", "biblioteca de assets", "auditar assets visuais", "catalogar logos", "incoerencia visual".
+name: 19-asset-librarian
+description: "Inventaria e organiza assets e identidade visual do projeto. Trigger em: \"asset librarian\", \"inventariar assets\", \"inventario de assets\", \"mapear assets\", \"organizar assets\", \"design tokens\", \"biblioteca de assets\", \"auditar assets visuais\", \"catalogar logos\", \"incoerencia visual\"."
 ---
 
 # Asset Librarian

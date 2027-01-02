@@ -1,5 +1,5 @@
 ---
-name: character-sheet-animator
+name: 2026-05-03-hatch-pet-character-animation-skill
 description: Create character model sheets, turnaround sheets, pose sheets, expression sheets, animation sheets, sprite sheets, and frame grids for any character from text or reference images. Use when the user wants consistent character design across front, side, back, three-quarter views, expressions, props, or animation frames for games, video, comics, apps, or AI video workflows. Delegates visual generation to $imagegen and uses deterministic tooling only for layout, validation, alpha cleanup, manifests, contact sheets, and packaging.
 ---
 

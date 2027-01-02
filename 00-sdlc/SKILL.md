@@ -1,5 +1,5 @@
 ---
-name: aidd-dev:00:sdlc
+name: 00-sdlc
 description: Pure orchestrator for the full AIDD development flow. Use when a human (or Gardener) needs to take a free-form request from idea to shipped code, end-to-end. Coordinates spec generation, planning, implementation, and review by composing other skills and agents. Holds no business logic of its own — every step is delegated.
 ---
 

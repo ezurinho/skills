@@ -1,7 +1,6 @@
 ---
 name: alibabacloud-domain
-description: >
-  Manage Alibaba Cloud domains, ICP filing, and Wan Xiao Zhi websites through DomainCLI. Triggers: "Alibaba Cloud domain management"; "ICP filing for Alibaba Cloud domains"; "Wan Xiao Zhi website building and management". Use for domain lifecycle and DNS tasks, ICP filing workflows, Wan Xiao Zhi website projects and deployment, or safe no-cloud-call decisions from supplied DomainCLI failures or pending and empty results. Do not use for production incident diagnosis, registry operations, competitor pricing, or unrelated code and shell tasks.
+description: "Manage Alibaba Cloud domains, ICP filing, and Wan Xiao Zhi websites through DomainCLI. Triggers: \"Alibaba Cloud domain management\"; \"ICP filing for Alibaba Cloud domains\"; \"Wan Xiao Zhi website building and management\". Use for domain lifecycle and DNS tasks, ICP filing workflows, Wan Xiao Zhi website projects and deployment, or safe no-cloud-call decisions from supplied DomainCLI failures or pending and empty results. Do not use for production incident diagnosis, registry operations, competitor pricing, or unrelated code and shell tasks."
 license: Apache-2.0
 metadata:
   domain: aiops

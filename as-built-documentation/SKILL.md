@@ -1,8 +1,6 @@
 ---
 name: as-built-documentation
-description: |
-  Guide as-built documentation for completed construction.
-  TRIGGERS - Use when user needs help with as-built-documentation related tasks.
+description: Guide as-built documentation for completed construction. TRIGGERS - Use when user needs help with as-built-documentation related tasks.
 category: Construction
 version: 1.0
 ---

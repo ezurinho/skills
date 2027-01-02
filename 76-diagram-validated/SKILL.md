@@ -1,8 +1,6 @@
 ---
-name: diagram-validated
-description: |
-  Cria diagramas tecnicos e valida sua sintaxe e coerencia.
-  Trigger em: "diagrama de arquitetura", "diagrama de classe", "diagrama de sequência", "UML", "diagrama de deployment", "diagrama ER", "state machine diagram", "gerar diagrama técnico", "diagrama com validação", "SVG determinístico", "diagrama fica desalinhado", "roteamento ortogonal", "geometry-safe diagram", "diagrama de componentes".
+name: 76-diagram-validated
+description: "Cria diagramas tecnicos e valida sua sintaxe e coerencia. Trigger em: \"diagrama de arquitetura\", \"diagrama de classe\", \"diagrama de sequência\", \"UML\", \"diagrama de deployment\", \"diagrama ER\", \"state machine diagram\", \"gerar diagrama técnico\", \"diagrama com validação\", \"SVG determinístico\", \"diagrama fica desalinhado\", \"roteamento ortogonal\", \"geometry-safe diagram\", \"diagrama de componentes\"."
 allowed-tools: Read, Grep, Glob, Write, Bash(python *), Bash(python3 *), Bash(magick *)
 metadata:
   argument-hint: "<tipo-de-diagrama> <contrato.json> [--style N]"

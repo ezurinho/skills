@@ -1,8 +1,6 @@
 ---
 name: accessible-video-production
-description: |
-  Produce accessible videos.
-  TRIGGERS - Use when user needs help with accessible-video-production related tasks.
+description: Produce accessible videos. TRIGGERS - Use when user needs help with accessible-video-production related tasks.
 category: Accessibility
 version: 1.0
 ---

@@ -1,12 +1,6 @@
 ---
 name: alibabacloud-pts-task
-description: |
-  Alibaba Cloud PTS task CRUD worker skill — executes concrete PTS scenario operations
-  (create / query / start / stop / report / delete) for both PTS native HTTP/HTTPS and
-  JMeter-based stress testing. This is a WORKER skill, typically delegated from the
-  `alibabacloud-pts-pilot` router. Do NOT use this skill for tuning advice or general PTS Q&A.
-  Triggers: "创建压测场景", "启动压测", "停止压测", "查看压测报告", "删除压测场景",
-  "上传JMeter脚本", "执行JMeter压测", "list PTS scenes", "start PTS scene",
+description: "Alibaba Cloud PTS task CRUD worker skill — executes concrete PTS scenario operations (create / query / start / stop / report / delete) for both PTS native HTTP/HTTPS and JMeter-based stress testing. This is a WORKER skill, typically delegated from the `alibabacloud-pts-pilot` router. Do NOT use this skill for tuning advice or general PTS Q&A. Triggers: \"创建压测场景\", \"启动压测\", \"停止压测\", \"查看压测报告\", \"删除压测场景\", \"上传JMeter脚本\", \"执行JMeter压测\", \"list PTS scenes\", \"start PTS scene\","
 required_permissions:
   - pts:CreatePtsScene
   - pts:SavePtsScene

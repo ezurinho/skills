@@ -1,8 +1,6 @@
 ---
 name: ai-use-case-finder
-description: |
-  Identify and prioritize AI use cases based on impact, feasibility, and data readiness.
-  TRIGGERS - Use when user needs help with ai-use-case-finder related tasks.
+description: Identify and prioritize AI use cases based on impact, feasibility, and data readiness. TRIGGERS - Use when user needs help with ai-use-case-finder related tasks.
 category: AI & Automation
 version: 1.0
 ---

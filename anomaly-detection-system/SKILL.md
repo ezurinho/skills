@@ -1,8 +1,6 @@
 ---
 name: anomaly-detection-system
-description: |
-  Build anomaly detection systems.
-  TRIGGERS - Use when user needs help with anomaly-detection-system related tasks.
+description: Build anomaly detection systems. TRIGGERS - Use when user needs help with anomaly-detection-system related tasks.
 category: Data & Analytics
 version: 1.0
 ---

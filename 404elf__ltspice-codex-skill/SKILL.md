@@ -1,5 +1,5 @@
 ---
-name: ltspice-sim-v2
+name: 404elf__ltspice-codex-skill
 description: Design and verify electronic circuits and deliver editable LTspice schematics. Use for circuit diagram / 电路图 / 原理图 requests, implementing a transfer function or circuit from an image, and LTspice/SPICE design, edits, simulation, or troubleshooting. Short follow-ups such as 给我电路图 or 画出来 inherit the electronic-circuit context; an LTspice keyword is not required. Exclude theory-only explanations, non-electrical block/flow/decorative diagrams, and work explicitly targeting another EDA tool.
 ---
 

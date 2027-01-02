@@ -1,8 +1,6 @@
 ---
 name: ai-scheduling-optimizer
-description: |
-  Build AI scheduling optimization.
-  TRIGGERS - Use when user needs help with ai-scheduling-optimizer related tasks.
+description: Build AI scheduling optimization. TRIGGERS - Use when user needs help with ai-scheduling-optimizer related tasks.
 category: AI & Automation
 version: 1.0
 ---

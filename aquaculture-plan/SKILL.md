@@ -1,8 +1,6 @@
 ---
 name: aquaculture-plan
-description: |
-  Plan aquaculture operations with species, systems, and markets.
-  TRIGGERS - Use when user needs help with aquaculture-plan related tasks.
+description: Plan aquaculture operations with species, systems, and markets. TRIGGERS - Use when user needs help with aquaculture-plan related tasks.
 category: Agriculture
 version: 1.0
 ---

@@ -1,8 +1,6 @@
 ---
 name: agency-positioning-strategy
-description: |
-  Design agency positioning.
-  TRIGGERS - Use when user needs help with agency-positioning-strategy related tasks.
+description: Design agency positioning. TRIGGERS - Use when user needs help with agency-positioning-strategy related tasks.
 category: Agency
 version: 1.0
 ---

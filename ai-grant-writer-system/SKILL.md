@@ -1,8 +1,6 @@
 ---
 name: ai-grant-writer-system
-description: |
-  Build AI grant writing assistance systems.
-  TRIGGERS - Use when user needs help with ai-grant-writer-system related tasks.
+description: Build AI grant writing assistance systems. TRIGGERS - Use when user needs help with ai-grant-writer-system related tasks.
 category: AI & Automation
 version: 1.0
 ---

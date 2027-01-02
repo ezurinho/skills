@@ -1,5 +1,5 @@
 ---
-name: algorithmic-art
+name: Pardesco__algorithmic-art-skill
 description: Create algorithmic/generative art as code — interactive 2D canvas pieces, multi-pen SVG for AxiDraw, NextDraw and other pen plotters, laser vectors, three.js/WebGL and shader sketches, audio-reactive visuals, perfect animation loops rendered to video via ffmpeg, and high-end Blender renders. Use when the user asks for generative art, algorithmic art, creative coding, flow fields, particle systems, strange attractors, art loops or reels, plotter/laser/CNC art, audio-reactive visuals, art tool setup, or "make art with code".
 ---
 

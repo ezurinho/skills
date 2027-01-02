@@ -1,8 +1,6 @@
 ---
 name: aerospace-engineering-feedback-complaints
-description: |
-  Collect feedback from aircraft manufacturers, airlines and space agencies and handle complaints fairly and visibly.
-  TRIGGERS - Use when a aerospace engineer needs a feedback & complaints handling for aircraft manufacturers, airlines and space agencies in design offices, test facilities and hangars.
+description: Collect feedback from aircraft manufacturers, airlines and space agencies and handle complaints fairly and visibly. TRIGGERS - Use when a aerospace engineer needs a feedback & complaints handling for aircraft manufacturers, airlines and space agencies in design offices, test facilities and hangars.
 category: Aerospace Engineering
 license: MIT
 version: 1.0

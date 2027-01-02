@@ -1,11 +1,6 @@
 ---
 name: alibabacloud-emr-spark-manage
-description: >
-  Manage the full lifecycle of Alibaba Cloud EMR Serverless Spark workspaces—create workspaces, submit jobs, Kyuubi interactive queries, resource queue scaling, and status queries.
-  Use this Skill when users want to create Spark workspaces, submit Spark jobs, view job status and logs, execute SQL via Kyuubi,
-  scale resource queues, or view workspace status.
-  Also applicable when users say "create a Spark workspace", "submit Spark job", "run PySpark",
-  "execute SQL via Kyuubi", "scale resource queue", "view job logs", etc.
+description: Manage the full lifecycle of Alibaba Cloud EMR Serverless Spark workspaces—create workspaces, submit jobs, Kyuubi interactive queries, resource queue scaling, and status queries. Use this Skill when users want to create Spark workspaces, submit Spark jobs, view job status and logs, execute SQL via Kyuubi, scale resource queues, or view workspace status. Also applicable when users say "create a Spark workspace", "submit Spark job", "run PySpark", "execute SQL via Kyuubi", "scale resource queue", "view job logs", etc.
 license: MIT
 compatibility: >
   Requires Alibaba Cloud CLI (aliyun >= 3.3.3) or Python SDK,

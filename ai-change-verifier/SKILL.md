@@ -1,9 +1,6 @@
 ---
 name: ai-change-verifier
-description: >
-  Use this after an AI coding agent has modified a Python or TypeScript codebase.
-  It audits the diff, runs deterministic security and quality gates, detects AI slop,
-  checks edge cases, and produces a human approval packet before git push or merge.
+description: Use this after an AI coding agent has modified a Python or TypeScript codebase. It audits the diff, runs deterministic security and quality gates, detects AI slop, checks edge cases, and produces a human approval packet before git push or merge.
 version: 0.1.0
 tags: [verification, security, code-review, ai-safety, diff-audit, anti-slop, python, typescript]
 ---

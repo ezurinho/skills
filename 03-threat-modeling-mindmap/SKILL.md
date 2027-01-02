@@ -1,5 +1,5 @@
 ---
-name: threat-modeling-mindmap
+name: 03-threat-modeling-mindmap
 description: Build a mental and visual map of the target application before hunting — entry points, trust boundaries, data flows, and high-value functionality. Use when user has scope parsed and wants to plan WHERE to hunt rather than diving into recon.
 metadata:
   type: skill

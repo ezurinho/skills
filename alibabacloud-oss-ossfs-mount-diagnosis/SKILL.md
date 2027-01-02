@@ -1,21 +1,6 @@
 ---
 name: alibabacloud-oss-ossfs-mount-diagnosis
-description: |
-  Read-only diagnostics for ossfs and container OSS mounts. Use when an
-  ossfs mount fails, a mounted directory disappears, an ACK/ACS storage
-  volume mount returns 403, or reading archive objects through a mount
-  returns 403. Attributes causes (credential file, endpoint region, RAM
-  permission, FUSE dependency) and checks bucket region/storage class
-  read-only for the archive direct-read judgment; never executes mounts,
-  never changes anything. Triggers: "ossfs mount failed",
-  "mount directory disappeared", "mount OSS in container",
-  "storage volume mount 403", "ossfs archive read 403".
-  Do NOT use for endpoint selection
-  (use alibabacloud-oss-endpoint-internal-diagnosis), authorization
-  config (use alibabacloud-oss-cross-account-auth-diagnosis), archive
-  restore or lifecycle (use
-  alibabacloud-oss-lifecycle-runtime-diagnosis), or transfer acceleration
-  error codes (use alibabacloud-oss-transfer-error-code-diagnosis).
+description: "Read-only diagnostics for ossfs and container OSS mounts. Use when an ossfs mount fails, a mounted directory disappears, an ACK/ACS storage volume mount returns 403, or reading archive objects through a mount returns 403. Attributes causes (credential file, endpoint region, RAM permission, FUSE dependency) and checks bucket region/storage class read-only for the archive direct-read judgment; never executes mounts, never changes anything. Triggers: \"ossfs mount failed\", \"mount directory disappeared\", \"mount OSS in container\", \"storage volume mount 403\", \"ossfs archive read 403\". Do NOT use for endpoint selection (use alibabacloud-oss-endpoint-internal-diagnosis), authorization config (use alibabacloud-oss-cross-account-auth-diagnosis), archive restore or lifecycle (use alibabacloud-oss-lifecycle-runtime-diagnosis), or transfer acceleration error codes (use alibabacloud-oss-transfer-error-code-diagnosis)."
 ---
 
 # OSS ossfs & Container Mount Diagnosis

@@ -1,5 +1,5 @@
 ---
-name: Dedup & Screening Prep
+name: S05-dedup-screening-prep
 description: 完成去重、标准化与初筛包生成。 Use when: raw_exports 已到位. Do not use when: screening_pack.csv 已存在.
 version: 2.0.0
 ---

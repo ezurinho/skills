@@ -1,5 +1,5 @@
 ---
-name: swiftlys2-toolkit
+name: 2oaJ__SwiftlyS2-Toolkit
 description: 'Plan, implement, audit, and review C#/.NET SwiftlyS2 plugins. Use when working with Commands, Core Events, Game Events, GameHooks Pre/Post, raw native hooks, Modules, Workers, Services, high-frequency runtime loops, NetMessages, Schema access, entity handling, thread safety, performance, or IPlayer lifecycle behavior.'
 ---
 

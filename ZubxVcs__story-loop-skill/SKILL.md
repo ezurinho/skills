@@ -1,5 +1,5 @@
 ---
-name: story-loop
+name: ZubxVcs__story-loop-skill
 description: "Use when writing, auditing, or rewriting short-form scripts, hooks, captions, threads, or video intros. Applies the four-beat dopamine loop (stakes, big question, head fake, re-hook) and marks the exact lines where a viewer will skip."
 version: 1.0.0
 author: ZubxVcs

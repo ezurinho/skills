@@ -1,10 +1,7 @@
 ---
-name: xuansto-skill
+name: 1-xuansto-skill
 version: 1.0.0
-description: |
-  Xuansto Skill - 多Agent自主开发编排器
-  基于SDD+TDD融合的智能开发协调系统，支持多Agent协作、质量门禁、自主迭代与持续演化
-  触发词：xuansto、多Agent开发、SDD、TDD、测试驱动开发、规格驱动开发、自主开发、质量门禁、Agent协作、multi-agent、orchestration
+description: Xuansto Skill - 多Agent自主开发编排器 基于SDD+TDD融合的智能开发协调系统，支持多Agent协作、质量门禁、自主迭代与持续演化 触发词：xuansto、多Agent开发、SDD、TDD、测试驱动开发、规格驱动开发、自主开发、质量门禁、Agent协作、multi-agent、orchestration
 author: skiller-team
 tags:
   - xuansto

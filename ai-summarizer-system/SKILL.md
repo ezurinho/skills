@@ -1,8 +1,6 @@
 ---
 name: ai-summarizer-system
-description: |
-  Build AI document summarization systems.
-  TRIGGERS - Use when user needs help with ai-summarizer-system related tasks.
+description: Build AI document summarization systems. TRIGGERS - Use when user needs help with ai-summarizer-system related tasks.
 category: AI & Automation
 version: 1.0
 ---

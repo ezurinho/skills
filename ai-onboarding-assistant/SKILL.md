@@ -1,8 +1,6 @@
 ---
 name: ai-onboarding-assistant
-description: |
-  Build AI employee onboarding assistants.
-  TRIGGERS - Use when user needs help with ai-onboarding-assistant related tasks.
+description: Build AI employee onboarding assistants. TRIGGERS - Use when user needs help with ai-onboarding-assistant related tasks.
 category: AI & Automation
 version: 1.0
 ---

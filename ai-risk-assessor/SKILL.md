@@ -1,8 +1,6 @@
 ---
 name: ai-risk-assessor
-description: |
-  Build AI risk assessment systems.
-  TRIGGERS - Use when user needs help with ai-risk-assessor related tasks.
+description: Build AI risk assessment systems. TRIGGERS - Use when user needs help with ai-risk-assessor related tasks.
 category: AI & Automation
 version: 1.0
 ---

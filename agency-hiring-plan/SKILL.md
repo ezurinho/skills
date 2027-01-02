@@ -1,8 +1,6 @@
 ---
 name: agency-hiring-plan
-description: |
-  Plan agency hiring.
-  TRIGGERS - Use when user needs help with agency-hiring-plan related tasks.
+description: Plan agency hiring. TRIGGERS - Use when user needs help with agency-hiring-plan related tasks.
 category: Agency
 version: 1.0
 ---

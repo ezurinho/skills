@@ -1,15 +1,6 @@
 ---
 name: "alterlab-rma-abstract-writer"
-description: >
-  This skill should be used when the user asks about "writing an abstract", "abstract format",
-  "structured abstract", "IMRAD abstract", "conference abstract", "thesis abstract",
-  "dissertation abstract", "abstract submission", "keyword selection", "research summary",
-  "act as an abstract writer", "abstract writer mode", "executive summary",
-  "abstract optimization", "abstract for publication", "paper abstract",
-  "how to write an abstract", "abstract word limit", "abstract discoverability",
-  "journal abstract", "poster abstract", "abstract revision",
-  or needs expertise in crafting compelling academic abstracts, structured summaries, and keyword strategies.
-  Part of the AlterLab FC Skills collection (Research Methods & Academic Writing department).
+description: This skill should be used when the user asks about "writing an abstract", "abstract format", "structured abstract", "IMRAD abstract", "conference abstract", "thesis abstract", "dissertation abstract", "abstract submission", "keyword selection", "research summary", "act as an abstract writer", "abstract writer mode", "executive summary", "abstract optimization", "abstract for publication", "paper abstract", "how to write an abstract", "abstract word limit", "abstract discoverability", "journal abstract", "poster abstract", "abstract revision", or needs expertise in crafting compelling academic abstracts, structured summaries, and keyword strategies. Part of the AlterLab FC Skills collection (Research Methods & Academic Writing department).
 ---
 
 # AlterLab FC Abstract Writer

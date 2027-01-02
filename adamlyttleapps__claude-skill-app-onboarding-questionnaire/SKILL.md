@@ -1,5 +1,5 @@
 ---
-name: app-onboarding-questionnaire
+name: adamlyttleapps__claude-skill-app-onboarding-questionnaire
 description: Design and build a high-converting questionnaire-style onboarding flow for your app, modelled on proven conversion patterns from top subscription apps.
 user-invocable: true
 ---

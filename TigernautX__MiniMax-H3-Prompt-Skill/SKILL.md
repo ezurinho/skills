@@ -1,5 +1,5 @@
 ---
-name: minimax-h3-prompt-writer
+name: TigernautX__MiniMax-H3-Prompt-Skill
 description: Convert rough video ideas and multimodal references into precise MiniMax H3 prompts. Supports T2VA, I2VA, FL2VA, L2VA, full-reference generation, video editing, video continuation, audio reuse/reference, and optional MiniMax-H3 API JSON.
 version: 1.0.0
 language: English

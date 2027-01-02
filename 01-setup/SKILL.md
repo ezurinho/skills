@@ -1,5 +1,5 @@
 ---
-name: aidd-async-dev:01:setup
+name: 01-setup
 description: Installs and configures the aidd-async-dev plugin in a target repo. Use when the user runs "/setup async dev", "configure async dev", "install async-dev plugin", or asks to set up Claude auto-implementation on issues. Do NOT use for running the async pipeline (use `aidd-async-dev:02:run`) or handling PR review loops (use `aidd-async-dev:03:review`).
 ---
 

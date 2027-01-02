@@ -1,8 +1,6 @@
 ---
 name: architectural-technology-tools-equipment-checklist
-description: |
-  Select, check and maintain the tools and equipment a architectural technologist relies on.
-  TRIGGERS - Use when a architectural technologist needs a tools & equipment checklist for architects, developers and homeowners in design studios and construction sites.
+description: Select, check and maintain the tools and equipment a architectural technologist relies on. TRIGGERS - Use when a architectural technologist needs a tools & equipment checklist for architects, developers and homeowners in design studios and construction sites.
 category: Architectural Technology
 license: MIT
 version: 1.0

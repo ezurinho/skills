@@ -1,8 +1,6 @@
 ---
 name: ai-classification-system
-description: |
-  Build text and data classification systems with training and evaluation.
-  TRIGGERS - Use when user needs help with ai-classification-system related tasks.
+description: Build text and data classification systems with training and evaluation. TRIGGERS - Use when user needs help with ai-classification-system related tasks.
 category: AI & Automation
 version: 1.0
 ---

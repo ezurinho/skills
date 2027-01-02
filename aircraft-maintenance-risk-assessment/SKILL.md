@@ -1,8 +1,6 @@
 ---
 name: aircraft-maintenance-risk-assessment
-description: |
-  Identify, score and control the risks in work for airlines, operators and passengers (indirectly) in hangars and line stations.
-  TRIGGERS - Use when a aircraft maintenance engineer needs a risk assessment for airlines, operators and passengers (indirectly) in hangars and line stations.
+description: Identify, score and control the risks in work for airlines, operators and passengers (indirectly) in hangars and line stations. TRIGGERS - Use when a aircraft maintenance engineer needs a risk assessment for airlines, operators and passengers (indirectly) in hangars and line stations.
 category: Aircraft Maintenance
 license: MIT
 version: 1.0

@@ -1,7 +1,14 @@
 ---
 name: ai-readiness-assessment
 description: Assesses how ready a business is for AI adoption across six dimensions. Evaluates data maturity, tech stack, team skills, process documentation, budget, and culture. Generates a comprehensive ai-readiness-report.md with scores, gap analysis, and recommended starting points. Aligned with OneWave AI's audit methodology.
-tools: Read, Write, Glob, Grep, Bash, WebSearch, WebFetch
+tools:
+- Read
+- Write
+- Glob
+- Grep
+- Bash
+- WebSearch
+- WebFetch
 model: inherit
 ---
 

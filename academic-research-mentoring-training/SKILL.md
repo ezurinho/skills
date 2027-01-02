@@ -1,8 +1,6 @@
 ---
 name: academic-research-mentoring-training
-description: |
-  Train and mentor junior colleagues toward competent, safe academic researcher practice.
-  TRIGGERS - Use when a academic researcher needs a mentoring & training junior staff for funders, collaborators and the wider research community in a university or research institute.
+description: Train and mentor junior colleagues toward competent, safe academic researcher practice. TRIGGERS - Use when a academic researcher needs a mentoring & training junior staff for funders, collaborators and the wider research community in a university or research institute.
 category: Academic Research
 license: MIT
 version: 1.0

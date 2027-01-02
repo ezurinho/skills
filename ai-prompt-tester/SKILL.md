@@ -1,8 +1,6 @@
 ---
 name: ai-prompt-tester
-description: |
-  Design prompt testing frameworks with evaluation criteria and A/B testing.
-  TRIGGERS - Use when user needs help with ai-prompt-tester related tasks.
+description: Design prompt testing frameworks with evaluation criteria and A/B testing. TRIGGERS - Use when user needs help with ai-prompt-tester related tasks.
 category: AI & Automation
 version: 1.0
 ---

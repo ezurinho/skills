@@ -1,5 +1,5 @@
 ---
-name: openclaw-security-hardening
+name: agent-runtime-security
 description: Complete OpenClaw Agent Security Hardening - Protects against data leaks (storage security) and prompt injection (runtime security). Use for initial setup, security audits, and ongoing maintenance. Covers file permissions, sensitive data isolation, Git protection, and command execution safety.
 ---
 

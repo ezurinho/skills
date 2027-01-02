@@ -1,9 +1,6 @@
 ---
 name: armature-authoring
-description: >
-  Create, patch, preflight and run ARMATURE Studio workcells and scripted tasks
-  from JSON with rah author. Use for agent-driven scene composition, repairing
-  a Studio project or reproducing an authored task headlessly.
+description: Create, patch, preflight and run ARMATURE Studio workcells and scripted tasks from JSON with rah author. Use for agent-driven scene composition, repairing a Studio project or reproducing an authored task headlessly.
 ---
 
 # ARMATURE Studio authoring

@@ -1,5 +1,5 @@
 ---
-name: ai-ready-playbook-check
+name: ai-ready-playbook-check-wordsmith-ai
 description: Checks whether a contract negotiation playbook or negotiation guide is ready to be used by an AI contract review tool or AI assistant, and lists specific changes to make it clearer, more consistent and harder for the AI to misread. Tests the playbook against three principles (one playbook per contract type; complete structure for each clause; specific and consistent wording) and returns two prioritised findings tables. Works with playbooks in any format (table, list, prose or annotated template) and for both your own paper and counterparty paper. Use when someone shares a playbook and asks "is my playbook AI-ready?", "will the AI understand my playbook?", or how to improve a playbook before using it with AI. Does not review a contract, write a new playbook or judge whether the playbook covers the right clauses.
 license: Proprietary. See the licence shown on the Lawve listing.
 metadata:

@@ -1,8 +1,6 @@
 ---
 name: appliance-repair-emergency-procedure
-description: |
-  Respond to emergencies in customers' homes and workshops calmly, in role and in the right order.
-  TRIGGERS - Use when a appliance repair technician needs a emergency response procedure for homeowners, landlords and retailers in customers' homes and workshops.
+description: Respond to emergencies in customers' homes and workshops calmly, in role and in the right order. TRIGGERS - Use when a appliance repair technician needs a emergency response procedure for homeowners, landlords and retailers in customers' homes and workshops.
 category: Appliance Repair
 license: MIT
 version: 1.0

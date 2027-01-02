@@ -1,7 +1,6 @@
 ---
 name: alchemy-cost-tuning
-description: >-
-  Govern Alchemy compute usage and spend with current account evidence, workload attribution, budgets, and reversible optimizations. Use when forecasting or reducing Alchemy cost. Trigger with "Alchemy cost", "Alchemy compute units", or "reduce Alchemy spend".
+description: Govern Alchemy compute usage and spend with current account evidence, workload attribution, budgets, and reversible optimizations. Use when forecasting or reducing Alchemy cost. Trigger with "Alchemy cost", "Alchemy compute units", or "reduce Alchemy spend".
 allowed-tools: Read,Glob,Grep,Write,Edit
 argument-hint: "<account> <billing-window> <budget>"
 version: 2.0.0

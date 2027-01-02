@@ -1,16 +1,6 @@
 ---
 name: ai-metrics-tree
-description: >
-  Designs the measurement framework for an AI product or feature: a north-star
-  metric decomposed into a driver tree, paired with the AI-specific layers —
-  quality metrics, trust/adoption dynamics, cost-to-serve, and guardrail
-  metrics that must never degrade — plus instrumentation and review cadence.
-  Trigger when the user asks "what metrics should we track for our AI
-  feature/product," "how do we measure success of the copilot/chatbot/agent,"
-  "define a north star for," "KPIs for our AI product," "is our AI feature
-  actually working," or has shipped an AI feature and can't tell if it's
-  succeeding. Do NOT trigger for offline model evaluation design (that's
-  eval design) or for general business dashboards unrelated to an AI product.
+description: "Designs the measurement framework for an AI product or feature: a north-star metric decomposed into a driver tree, paired with the AI-specific layers — quality metrics, trust/adoption dynamics, cost-to-serve, and guardrail metrics that must never degrade — plus instrumentation and review cadence. Trigger when the user asks \"what metrics should we track for our AI feature/product,\" \"how do we measure success of the copilot/chatbot/agent,\" \"define a north star for,\" \"KPIs for our AI product,\" \"is our AI feature actually working,\" or has shipped an AI feature and can't tell if it's succeeding. Do NOT trigger for offline model evaluation design (that's eval design) or for general business dashboards unrelated to an AI product."
 ---
 
 # AI Metrics Tree

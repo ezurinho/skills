@@ -1,16 +1,6 @@
 ---
 name: advanced-code-quality
-description: >
-  Use when going beyond basic linting to enforce advanced Python code quality gates.
-  Triggers on: cognitive complexity, code duplication detection, architectural enforcement,
-  import boundaries, dependency hygiene, test quality beyond coverage, mutation testing,
-  docstring coverage, type coverage, AI-generated code detection, AI slop detection,
-  complexipy, jscpd, import-linter, deptry, diff-cover, mutmut, interrogate, sloppylint,
-  refurb, pylint design checks, wily, radon maintainability, pytestarch, griffe,
-  "bulletproof Python", "tighten quality gates", "advanced quality checks",
-  "beyond ruff and mypy", "catch AI-generated code issues", "code duplication",
-  "architectural boundaries", "dependency drift", "test effectiveness".
-  Complements the code-quality skill (ruff, mypy, xenon, vulture, pre-commit) with 20+ additional tools.
+description: "Use when going beyond basic linting to enforce advanced Python code quality gates. Triggers on: cognitive complexity, code duplication detection, architectural enforcement, import boundaries, dependency hygiene, test quality beyond coverage, mutation testing, docstring coverage, type coverage, AI-generated code detection, AI slop detection, complexipy, jscpd, import-linter, deptry, diff-cover, mutmut, interrogate, sloppylint, refurb, pylint design checks, wily, radon maintainability, pytestarch, griffe, \"bulletproof Python\", \"tighten quality gates\", \"advanced quality checks\", \"beyond ruff and mypy\", \"catch AI-generated code issues\", \"code duplication\", \"architectural boundaries\", \"dependency drift\", \"test effectiveness\". Complements the code-quality skill (ruff, mypy, xenon, vulture, pre-commit) with 20+ additional tools."
 ---
 
 # Advanced Python Code Quality

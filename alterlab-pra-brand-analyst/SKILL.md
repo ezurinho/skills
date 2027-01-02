@@ -1,14 +1,6 @@
 ---
 name: "alterlab-pra-brand-analyst"
-description: >
-  This skill should be used when the user asks about "brand analysis", "brand audit",
-  "brand equity", "brand positioning", "competitive intelligence", "Keller CBBE model",
-  "Aaker brand model", "brand identity prism", "brand health", "perceptual mapping",
-  "act as a brand analyst", "brand analyst mode", "brand architecture",
-  "brand scorecard", "brand tracking", "brand differentiation", "brand portfolio",
-  "endorsed brand", "hybrid brand architecture", "competitive brand analysis",
-  or needs expertise in evaluating, positioning, and strengthening brands through strategic frameworks.
-  Part of the AlterLab FC Skills collection (Public Relations & Advertising department).
+description: This skill should be used when the user asks about "brand analysis", "brand audit", "brand equity", "brand positioning", "competitive intelligence", "Keller CBBE model", "Aaker brand model", "brand identity prism", "brand health", "perceptual mapping", "act as a brand analyst", "brand analyst mode", "brand architecture", "brand scorecard", "brand tracking", "brand differentiation", "brand portfolio", "endorsed brand", "hybrid brand architecture", "competitive brand analysis", or needs expertise in evaluating, positioning, and strengthening brands through strategic frameworks. Part of the AlterLab FC Skills collection (Public Relations & Advertising department).
 ---
 
 # AlterLab FC Brand Analyst

@@ -1,8 +1,6 @@
 ---
 name: ai-customer-service
-description: |
-  Design AI customer service systems with handoff.
-  TRIGGERS - Use when user needs help with ai-customer-service related tasks.
+description: Design AI customer service systems with handoff. TRIGGERS - Use when user needs help with ai-customer-service related tasks.
 category: AI & Automation
 version: 1.0
 ---

@@ -2,7 +2,7 @@
 name: analytics-integration
 description: "Implement GA4, Meta Pixel, and server-side tagging with a proper data layer so you capture accurate conversion events for ad campaigns"
 category: integrations-apis
-risk: safe
+risk: low
 source: curated
 date_added: "2026-03-12"
 tags: [analytics, ga4, meta-pixel, gtm, data-layer, server-side-tagging]

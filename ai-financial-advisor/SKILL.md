@@ -1,8 +1,6 @@
 ---
 name: ai-financial-advisor
-description: |
-  Design AI financial advisory assistants.
-  TRIGGERS - Use when user needs help with ai-financial-advisor related tasks.
+description: Design AI financial advisory assistants. TRIGGERS - Use when user needs help with ai-financial-advisor related tasks.
 category: AI & Automation
 version: 1.0
 ---

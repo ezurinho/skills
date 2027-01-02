@@ -1,14 +1,10 @@
 ---
 name: anima-deploy-integration
-description: 'Deploy Anima design-to-code service as a backend API endpoint.
+description: "'Deploy Anima design-to-code service as a backend API endpoint. Use when building a design-to-code microservice, deploying Anima SDK as a serverless function, or creating an internal design tool API. Trigger with: \"deploy anima\", \"anima service deploy\", \"anima serverless\". '"
 
-  Use when building a design-to-code microservice, deploying Anima SDK
 
-  as a serverless function, or creating an internal design tool API.
 
-  Trigger with: "deploy anima", "anima service deploy", "anima serverless".
 
-  '
 allowed-tools: Read, Write, Edit, Bash(vercel:*), Bash(gcloud:*), Bash(docker:*)
 version: 2.0.0
 argument-hint: "[deployment-target]"

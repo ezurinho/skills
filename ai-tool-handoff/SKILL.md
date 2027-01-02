@@ -1,11 +1,6 @@
 ---
 name: ai-tool-handoff
-description: >
-  Detects when Luminance, Kira, or a similar bulk-review tool is in use,
-  hands off the high-volume clause extraction to it, and QAs its output
-  per the trust level in `~/.claude/plugins/config/claude-for-legal/corporate-legal/CLAUDE.md`. Use when user says "send to Luminance",
-  "bulk review", "AI extraction", or when diligence-issue-extraction hits
-  a high-volume category.
+description: Detects when Luminance, Kira, or a similar bulk-review tool is in use, hands off the high-volume clause extraction to it, and QAs its output per the trust level in `~/.claude/plugins/config/claude-for-legal/corporate-legal/CLAUDE.md`. Use when user says "send to Luminance", "bulk review", "AI extraction", or when diligence-issue-extraction hits a high-volume category.
 ---
 
 # AI Tool Handoff

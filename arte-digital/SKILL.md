@@ -1,8 +1,6 @@
 ---
 name: arte-digital
-description: >
-  Feedback artístico, teoría del color, composición y flujo de trabajo para ilustración y diseño digital.
-  Trigger: Cuando hables de dibujo, pinceles, capas, color, anatomía o feedback visual.
+description: "Feedback artístico, teoría del color, composición y flujo de trabajo para ilustración y diseño digital. Trigger: Cuando hables de dibujo, pinceles, capas, color, anatomía o feedback visual."
 metadata:
   author: SkullRender
   version: "1.0"

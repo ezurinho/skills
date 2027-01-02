@@ -1,8 +1,6 @@
 ---
-name: video-analysis
-description: |
-  Analisa videos, transcricoes e quadros para responder sobre seu conteudo.
-  Trigger em: "transcrever video", "transcrever esse video", "baixar video do youtube", "extrair frames do video", "extrair frames desse video", "legenda automatica", "resumir video", "resumir esse video", "analisar video", "analisar o conteudo desse video", "o que acontece nesse video", "whisper", "yt-dlp", "transcription video", "extract frames from this video".
+name: 54-video-analysis
+description: "Analisa videos, transcricoes e quadros para responder sobre seu conteudo. Trigger em: \"transcrever video\", \"transcrever esse video\", \"baixar video do youtube\", \"extrair frames do video\", \"extrair frames desse video\", \"legenda automatica\", \"resumir video\", \"resumir esse video\", \"analisar video\", \"analisar o conteudo desse video\", \"o que acontece nesse video\", \"whisper\", \"yt-dlp\", \"transcription video\", \"extract frames from this video\"."
 allowed-tools: Read, Write, Bash(node *), Bash(python *), Bash(ffmpeg *), Bash(yt-dlp *)
 metadata:
   argument-hint: "[url ou caminho do video] [pergunta opcional]"

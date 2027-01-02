@@ -1,8 +1,6 @@
 ---
 name: annual-fund-campaign
-description: |
-  Plan annual fund campaigns.
-  TRIGGERS - Use when user needs help with annual-fund-campaign related tasks.
+description: Plan annual fund campaigns. TRIGGERS - Use when user needs help with annual-fund-campaign related tasks.
 category: Nonprofit
 version: 1.0
 ---

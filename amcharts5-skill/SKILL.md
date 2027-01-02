@@ -1,18 +1,6 @@
 ---
-name: amcharts5
-description: >
-  Build any chart with the amCharts 5 JavaScript library — XY (line, area, bar,
-  column, candlestick, scatter), pie, donut, funnel, pyramid, geographic maps,
-  hierarchy (treemap, sunburst, force-directed), flow (Sankey, chord, arc), radar,
-  gauge, stock/financial, word cloud, Venn, Gantt, and timeline charts. Use this
-  skill whenever the user mentions amCharts, asks for amCharts 5 code, needs a
-  JavaScript chart built with amCharts, wants to create any data visualization
-  using the amCharts library, is migrating from amCharts v4 to v5, or needs help
-  with amCharts configuration, theming, exporting, tooltips, legends, or axis
-  setup, including amCharts in React, Next.js, Vue, Nuxt, Angular, Svelte,
-  React Native or Streamlit (Python) apps. Also use when the user mentions chart types that amCharts supports, even
-  if they don't say "amCharts" explicitly, if amCharts is already present in the
-  project or was discussed in the conversation.
+name: amcharts5-skill
+description: Build any chart with the amCharts 5 JavaScript library — XY (line, area, bar, column, candlestick, scatter), pie, donut, funnel, pyramid, geographic maps, hierarchy (treemap, sunburst, force-directed), flow (Sankey, chord, arc), radar, gauge, stock/financial, word cloud, Venn, Gantt, and timeline charts. Use this skill whenever the user mentions amCharts, asks for amCharts 5 code, needs a JavaScript chart built with amCharts, wants to create any data visualization using the amCharts library, is migrating from amCharts v4 to v5, or needs help with amCharts configuration, theming, exporting, tooltips, legends, or axis setup, including amCharts in React, Next.js, Vue, Nuxt, Angular, Svelte, React Native or Streamlit (Python) apps. Also use when the user mentions chart types that amCharts supports, even if they don't say "amCharts" explicitly, if amCharts is already present in the project or was discussed in the conversation.
 metadata:
   author: amCharts
   version: 1.0.0

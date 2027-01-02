@@ -1,8 +1,6 @@
 ---
 name: aircraft-acquisition-guide
-description: |
-  Guide aircraft acquisitions.
-  TRIGGERS - Use when user needs help with aircraft-acquisition-guide related tasks.
+description: Guide aircraft acquisitions. TRIGGERS - Use when user needs help with aircraft-acquisition-guide related tasks.
 category: Aviation
 version: 1.0
 ---

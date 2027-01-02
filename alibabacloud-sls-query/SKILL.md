@@ -1,8 +1,6 @@
 ---
 name: alibabacloud-sls-query
-description: |
-  Alibaba Cloud SLS (Simple Log Service) log query & analysis skill. Use this skill to help users write, explain, optimize, execute, or troubleshoot SLS index search, SQL analytics, and SPL scan/pipeline statements through the aliyun CLI.
-  Triggers: "SLS 查询", "SLS 分析", "日志查询", "日志分析", "log query", "analyze sls logs", "aliyun log query".
+description: "Alibaba Cloud SLS (Simple Log Service) log query & analysis skill. Use this skill to help users write, explain, optimize, execute, or troubleshoot SLS index search, SQL analytics, and SPL scan/pipeline statements through the aliyun CLI. Triggers: \"SLS 查询\", \"SLS 分析\", \"日志查询\", \"日志分析\", \"log query\", \"analyze sls logs\", \"aliyun log query\"."
 ---
 
 # Alibaba Cloud SLS Query & Analysis

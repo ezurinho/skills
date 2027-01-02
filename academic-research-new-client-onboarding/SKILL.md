@@ -1,8 +1,6 @@
 ---
 name: academic-research-new-client-onboarding
-description: |
-  Onboard funders, collaborators and the wider research community smoothly into a academic researcher's service in a university or research institute.
-  TRIGGERS - Use when a academic researcher needs a new client onboarding pack for funders, collaborators and the wider research community in a university or research institute.
+description: Onboard funders, collaborators and the wider research community smoothly into a academic researcher's service in a university or research institute. TRIGGERS - Use when a academic researcher needs a new client onboarding pack for funders, collaborators and the wider research community in a university or research institute.
 category: Academic Research
 license: MIT
 version: 1.0

@@ -1,10 +1,6 @@
 ---
 name: app-ux-paradigms
-description: >-
-  Apply conventional interaction behavior for keyboard shortcuts, focus,
-  dialogs, overlays, menus, forms, and asynchronous controls. Use when those
-  interaction mechanics are being built or reviewed; do not use for general
-  page aesthetics, information architecture, or visualization quality.
+description: Apply conventional interaction behavior for keyboard shortcuts, focus, dialogs, overlays, menus, forms, and asynchronous controls. Use when those interaction mechanics are being built or reviewed; do not use for general page aesthetics, information architecture, or visualization quality.
 ---
 
 # App UX: keyboard shortcuts and common paradigms

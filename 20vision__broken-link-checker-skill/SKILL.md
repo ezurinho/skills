@@ -1,5 +1,5 @@
 ---
-name: broken-link-checker
+name: 20vision__broken-link-checker-skill
 description: Click through a website in a real browser and get a list of every link that errors or shows an empty page, with the page it is on. Use when someone wants their site checked for broken links.
 ---
 

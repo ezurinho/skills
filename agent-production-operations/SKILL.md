@@ -1,12 +1,6 @@
 ---
 name: agent-production-operations
-description: >-
-  Operate an evaluated agent with tools and authority in production through a
-  runtime control plane covering versioning, staged rollout, fallback, cost and
-  latency budgets, tool health, human escalation, disablement, and trace-to-eval
-  feedback. Do not use for building agents, designing evals, or general release,
-  SRE, security, or platform engineering — those methods stay with their
-  specialist skills.
+description: Operate an evaluated agent with tools and authority in production through a runtime control plane covering versioning, staged rollout, fallback, cost and latency budgets, tool health, human escalation, disablement, and trace-to-eval feedback. Do not use for building agents, designing evals, or general release, SRE, security, or platform engineering — those methods stay with their specialist skills.
 license: MIT
 compatibility: Agent harness with file read/write and terminal access. No network or runtime dependency required by the bundle itself.
 metadata:

@@ -1,8 +1,6 @@
 ---
 name: actuarial-practice-handover-briefing
-description: |
-  Hand over insurers, pension schemes and regulators or active work to another professional without losing critical detail.
-  TRIGGERS - Use when a actuary needs a handover briefing for insurers, pension schemes and regulators in insurance and pensions offices.
+description: Hand over insurers, pension schemes and regulators or active work to another professional without losing critical detail. TRIGGERS - Use when a actuary needs a handover briefing for insurers, pension schemes and regulators in insurance and pensions offices.
 category: Actuarial Practice
 license: MIT
 version: 1.0

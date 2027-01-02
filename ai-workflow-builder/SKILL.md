@@ -1,14 +1,7 @@
 ---
 name: ai-workflow-builder
-description: |
-  Design AI automation workflows with clear inputs, outputs, tools, and implementation steps.
+description: "Design AI automation workflows with clear inputs, outputs, tools, and implementation steps. TRIGGERS - Use this skill when: - User wants to design an AI automation workflow - User mentions automating a business process with AI - User wants to map out an AI-powered system - User asks how to automate something using AI tools - User mentions n8n, Make, Zapier, or any automation platform"
   
-  TRIGGERS - Use this skill when:
-  - User wants to design an AI automation workflow
-  - User mentions automating a business process with AI
-  - User wants to map out an AI-powered system
-  - User asks how to automate something using AI tools
-  - User mentions n8n, Make, Zapier, or any automation platform
 ---
 
 # AI Workflow Builder

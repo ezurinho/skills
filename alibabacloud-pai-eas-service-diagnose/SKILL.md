@@ -1,19 +1,8 @@
 ---
 name: alibabacloud-pai-eas-service-diagnose
-description: |
-  PAI-EAS service diagnosis and troubleshooting. Diagnose startup failures, error logs,
-  slow responses, instance restarts, OOMKilled, ImagePullBackOff, CrashLoopBackOff,
-  GPU errors, health check failures, liveness probe issues, service inaccessible.
+description: "PAI-EAS service diagnosis and troubleshooting. Diagnose startup failures, error logs, slow responses, instance restarts, OOMKilled, ImagePullBackOff, CrashLoopBackOff, GPU errors, health check failures, liveness probe issues, service inaccessible. When to use: Diagnose EAS service issues - startup failures, logs, slow responses, restarts, OOMKilled, ImagePullBackOff, CrashLoopBackOff, GPU errors, health checks, service inaccessible, gateway issues, liveness probe failed. Triggers: \"服务启动失败\", \"服务Failed\", \"看日志\", \"实例重启\", \"响应慢\", \"OOMKilled\", \"ImagePullBackOff\", \"CrashLoopBackOff\", \"CUDA out of memory\", \"GPU内存不足\", \"liveness probe\", \"服务访问不了\". Not for: deploying (use service-deploy), managing create/update/delete/stop/restart/scale (use service-manage), listing services (use service-manage), DLC/DSW, non-EAS products."
   
-  When to use: Diagnose EAS service issues - startup failures, logs, slow responses,
-  restarts, OOMKilled, ImagePullBackOff, CrashLoopBackOff, GPU errors, health checks,
-  service inaccessible, gateway issues, liveness probe failed.
-  Triggers: "服务启动失败", "服务Failed", "看日志", "实例重启", "响应慢",
-  "OOMKilled", "ImagePullBackOff", "CrashLoopBackOff", "CUDA out of memory",
-  "GPU内存不足", "liveness probe", "服务访问不了".
   
-  Not for: deploying (use service-deploy), managing create/update/delete/stop/restart/scale
-  (use service-manage), listing services (use service-manage), DLC/DSW, non-EAS products.
 license: Apache-2.0
 metadata:
   version: "1.0.0"

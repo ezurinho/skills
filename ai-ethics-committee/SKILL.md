@@ -1,8 +1,6 @@
 ---
 name: ai-ethics-committee
-description: |
-  Establish AI ethics committees.
-  TRIGGERS - Use when user needs help with ai-ethics-committee related tasks.
+description: Establish AI ethics committees. TRIGGERS - Use when user needs help with ai-ethics-committee related tasks.
 category: AI & Automation
 version: 1.0
 ---

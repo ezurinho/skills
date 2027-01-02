@@ -1,4 +1,5 @@
 ---
+name: analyse-review-consolidate
 description: Process for general analysis. Use when investigating any mystery, whether a problem with a system or a question of theology.
 user-invocable: true
 ---

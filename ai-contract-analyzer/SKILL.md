@@ -1,8 +1,6 @@
 ---
 name: ai-contract-analyzer
-description: |
-  Build AI contract analysis systems.
-  TRIGGERS - Use when user needs help with ai-contract-analyzer related tasks.
+description: Build AI contract analysis systems. TRIGGERS - Use when user needs help with ai-contract-analyzer related tasks.
 category: AI & Automation
 version: 1.0
 ---

@@ -1,8 +1,6 @@
 ---
 name: ai-code-review-system
-description: |
-  Design AI-powered code review systems.
-  TRIGGERS - Use when user needs help with ai-code-review-system related tasks.
+description: Design AI-powered code review systems. TRIGGERS - Use when user needs help with ai-code-review-system related tasks.
 category: AI & Automation
 version: 1.0
 ---

@@ -1,8 +1,6 @@
 ---
 name: ai-demand-forecaster
-description: |
-  Build AI demand forecasting systems.
-  TRIGGERS - Use when user needs help with ai-demand-forecaster related tasks.
+description: Build AI demand forecasting systems. TRIGGERS - Use when user needs help with ai-demand-forecaster related tasks.
 category: AI & Automation
 version: 1.0
 ---

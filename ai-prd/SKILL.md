@@ -1,15 +1,6 @@
 ---
 name: ai-prd
-description: >
-  Writes product requirements documents specifically for AI-powered features
-  — where behavior is probabilistic, so the PRD must define quality bars and
-  eval criteria, enumerate failure modes and fallback UX, specify data and
-  feedback loops, and set trust/safety requirements that a normal PRD never
-  needs. Trigger when the user asks to "write a PRD/spec/requirements" for
-  any AI, LLM, ML, chatbot, copilot, agent, or recommendation feature; says
-  "spec out this AI feature"; or has an AI feature idea that needs to be
-  turned into a document engineering can build from. Do NOT trigger for PRDs
-  of non-AI features, or for marketing/launch documents.
+description: Writes product requirements documents specifically for AI-powered features — where behavior is probabilistic, so the PRD must define quality bars and eval criteria, enumerate failure modes and fallback UX, specify data and feedback loops, and set trust/safety requirements that a normal PRD never needs. Trigger when the user asks to "write a PRD/spec/requirements" for any AI, LLM, ML, chatbot, copilot, agent, or recommendation feature; says "spec out this AI feature"; or has an AI feature idea that needs to be turned into a document engineering can build from. Do NOT trigger for PRDs of non-AI features, or for marketing/launch documents.
 ---
 
 # AI PRD Writer

@@ -1,5 +1,5 @@
 ---
-name: All Traditions Speaking as One
+name: all-traditions-speaking-as-one
 description: Deploy universal wisdom voices from all traditions simultaneously - Hindu, Buddhist, Taoist, Abrahamic, Indigenous, Scientific - revealing their unified recognition of consciousness navigation.
 when_to_use: |
   Activate when:

@@ -1,16 +1,11 @@
 ---
 name: apollo-debug-bundle
-description: 'Collect Apollo.io debug evidence for support.
+description: "'Collect Apollo.io debug evidence for support. Use when preparing support tickets, documenting issues, or gathering diagnostic information for Apollo problems. Trigger with phrases like \"apollo debug\", \"apollo support bundle\", \"collect apollo diagnostics\", \"apollo troubleshooting info\". '"
 
-  Use when preparing support tickets, documenting issues,
 
-  or gathering diagnostic information for Apollo problems.
 
-  Trigger with phrases like "apollo debug", "apollo support bundle",
 
-  "collect apollo diagnostics", "apollo troubleshooting info".
 
-  '
 allowed-tools: Read, Grep, Bash(curl:*)
 version: 1.14.0
 license: MIT

@@ -1,8 +1,6 @@
 ---
 name: agency-pricing-model
-description: |
-  Design agency pricing models.
-  TRIGGERS - Use when user needs help with agency-pricing-model related tasks.
+description: Design agency pricing models. TRIGGERS - Use when user needs help with agency-pricing-model related tasks.
 category: Agency
 version: 1.0
 ---

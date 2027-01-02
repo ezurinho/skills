@@ -1,8 +1,6 @@
 ---
 name: angel-investor-pitch
-description: |
-  Create angel investor pitches.
-  TRIGGERS - Use when user needs help with angel-investor-pitch related tasks.
+description: Create angel investor pitches. TRIGGERS - Use when user needs help with angel-investor-pitch related tasks.
 category: Startup
 version: 1.0
 ---

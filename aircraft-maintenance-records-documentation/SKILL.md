@@ -1,8 +1,6 @@
 ---
 name: aircraft-maintenance-records-documentation
-description: |
-  Create and maintain accurate, auditable records for work with airlines, operators and passengers (indirectly).
-  TRIGGERS - Use when a aircraft maintenance engineer needs a records & documentation for airlines, operators and passengers (indirectly) in hangars and line stations.
+description: Create and maintain accurate, auditable records for work with airlines, operators and passengers (indirectly). TRIGGERS - Use when a aircraft maintenance engineer needs a records & documentation for airlines, operators and passengers (indirectly) in hangars and line stations.
 category: Aircraft Maintenance
 license: MIT
 version: 1.0

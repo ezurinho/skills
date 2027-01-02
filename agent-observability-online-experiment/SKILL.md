@@ -1,14 +1,6 @@
 ---
 name: agent-observability-online-experiment
-description: >-
-  Load this skill when the user wants to run an online experiment (live-traffic A/B test) on an
-  LLM application instrumented with Agent Observability: compare two versions of a prompt, model,
-  or behavior using a Datadog feature flag, score metrics from evaluations, and cost and token
-  metrics. Covers creating or reusing the flag, wiring the app, creating the experiment, attaching
-  metrics, setting the traffic split, and starting it, including managed prompts and taking the
-  change tested in an offline experiment onto live traffic. Triggers: online experiment, A/B test
-  an LLM app, test a prompt change on live traffic, experiment with feature flag and evaluation
-  score, start an online experiment from a managed prompt or offline experiment.
+description: "Load this skill when the user wants to run an online experiment (live-traffic A/B test) on an LLM application instrumented with Agent Observability: compare two versions of a prompt, model, or behavior using a Datadog feature flag, score metrics from evaluations, and cost and token metrics. Covers creating or reusing the flag, wiring the app, creating the experiment, attaching metrics, setting the traffic split, and starting it, including managed prompts and taking the change tested in an offline experiment onto live traffic. Triggers: online experiment, A/B test an LLM app, test a prompt change on live traffic, experiment with feature flag and evaluation score, start an online experiment from a managed prompt or offline experiment."
 arguments: ["ML_APP?"]
 ---
 

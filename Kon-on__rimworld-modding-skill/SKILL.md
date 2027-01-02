@@ -1,16 +1,12 @@
 ---
-name: rimworld-modding
+name: Kon-on__rimworld-modding-skill
 license: MIT
 compatibility: RimWorld 1.7（实测 1.7.4981 rev136；引擎已换成 Waylith、目标框架 net10.0、Unity 不再需要）。核对 Def 需要可读的原版文件（游戏目录 Data/Core/Defs）或 RimSage MCP；两者都没有时只能产出「待验证草稿」。维护脚本需 Node 18+。
 metadata:
   version: "1.2.0"
   repository: https://github.com/Kon-on/rimworld-modding-skill
-description: |
-  当用户制作 RimWorld（环世界）1.7 的 mod 时使用——新建 mod 项目、写 XML Def（武器／建筑／
-  物品／服装／植物等）、C# 与 Harmony 补丁、编译 DLL、排查红字与崩溃、发布 Steam 创意工坊。
+description: 当用户制作 RimWorld（环世界）1.7 的 mod 时使用——新建 mod 项目、写 XML Def（武器／建筑／ 物品／服装／植物等）、C# 与 Harmony 补丁、编译 DLL、排查红字与崩溃、发布 Steam 创意工坊。 触发词：RimWorld、环世界、rimworld、RW、mod、模组、Def、XML、ThingDef、Harmony、Patch、补丁、 武器、建筑、物品、生物、植物、派系、事件、创意工坊、Workshop、C#、DLL、编译。
   
-  触发词：RimWorld、环世界、rimworld、RW、mod、模组、Def、XML、ThingDef、Harmony、Patch、补丁、
-  武器、建筑、物品、生物、植物、派系、事件、创意工坊、Workshop、C#、DLL、编译。
 ---
 
 # RimWorld Mod 制作指南

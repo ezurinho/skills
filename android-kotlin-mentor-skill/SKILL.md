@@ -1,5 +1,5 @@
 ---
-name: android-kotlin-mentor
+name: android-kotlin-mentor-skill
 description: Android Kotlin development mentor for learning best practices, architecture, and Jetpack usage
 ---
 

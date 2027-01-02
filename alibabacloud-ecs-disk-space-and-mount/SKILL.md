@@ -1,10 +1,6 @@
 ---
 name: alibabacloud-ecs-disk-space-and-mount
-description: |
-  Resolve ECS disk space and mount problems: capacity cleanup, disk init, local-disk risk, RAID/LVM layout, shared-disk mounting.
-  Use when (customer wording): cannot write to disk; data disk capacity exhausted; disk is full; file count limit reached; inode exhausted; system disk out of space; too many small files; a data disk is not mounted after a reset; a new data disk is not visible in the os.
-  Do NOT use for symptoms covered by alibabacloud-ecs-high-frequency-issues (it routes first); kernel disk-full error first response stays with the core pack, this pack takes the deeper capacity/init/mount work after handoff; non-ECS products.
-  Triggers: "cannot write to disk", "disk is full", "inode exhausted", "a new data disk is not visible in the os".
+description: "Resolve ECS disk space and mount problems: capacity cleanup, disk init, local-disk risk, RAID/LVM layout, shared-disk mounting. Use when (customer wording): cannot write to disk; data disk capacity exhausted; disk is full; file count limit reached; inode exhausted; system disk out of space; too many small files; a data disk is not mounted after a reset; a new data disk is not visible in the os. Do NOT use for symptoms covered by alibabacloud-ecs-high-frequency-issues (it routes first); kernel disk-full error first response stays with the core pack, this pack takes the deeper capacity/init/mount work after handoff; non-ECS products. Triggers: \"cannot write to disk\", \"disk is full\", \"inode exhausted\", \"a new data disk is not visible in the os\"."
 ---
 
 # alibabacloud-ecs-disk-space-and-mount

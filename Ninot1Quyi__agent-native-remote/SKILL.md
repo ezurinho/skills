@@ -1,5 +1,5 @@
 ---
-name: agent-native-remote
+name: Ninot1Quyi__agent-native-remote
 description: Use when an AI coding agent must directly operate a remote computer through a local Router and structured MCP tools, including an existing HTTP(S) MCP endpoint or a managed self-hosted Linux server reached over SSH.
 ---
 

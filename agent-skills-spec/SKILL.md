@@ -1,17 +1,14 @@
 ---
 name: agent-skills-spec
 category: workflow
-risk: safe
+risk: low
 tags:
   - agentskills
   - specification
   - standard
   - skill-creator
   - validation
-description: >-
-  Official Agent Skills format specification, authoring doctrine, and validation standards
-  from the open Agent Skills standard (agentskills.io). Use when creating, structuring,
-  evaluating, or validating skills for Google Antigravity, Claude, or other agent systems.
+description: Official Agent Skills format specification, authoring doctrine, and validation standards from the open Agent Skills standard (agentskills.io). Use when creating, structuring, evaluating, or validating skills for Google Antigravity, Claude, or other agent systems.
 ---
 
 # Agent Skills Format Specification & Authoring Standard

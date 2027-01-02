@@ -1,18 +1,6 @@
 ---
 name: acroform-writer
-description: >-
-  Use this skill whenever the user wants values written INTO an existing PDF
-  form that lives in the connected SharePoint knowledge source — filling out,
-  completing, populating, or submitting a fillable PDF (application, intake
-  sheet, contract, government form) from data they supply, a spreadsheet row,
-  or the conversation. Triggers include "fill out the job application form",
-  "complete the intake form for [person]", "populate our standard NDA
-  template", and "make this ready to send / non-editable" (flatten). The
-  source form should be found via knowledge search; only ask the user to upload
-  it if knowledge search turns up nothing plausible.
-  different task), and do NOT use it on scanned/image-only PDFs that have no
-  real fillable fields — those need OCR or manual overlay instead, which this
-  skill explicitly detects and reports rather than silently failing.
+description: Use this skill whenever the user wants values written INTO an existing PDF form that lives in the connected SharePoint knowledge source — filling out, completing, populating, or submitting a fillable PDF (application, intake sheet, contract, government form) from data they supply, a spreadsheet row, or the conversation. Triggers include "fill out the job application form", "complete the intake form for [person]", "populate our standard NDA template", and "make this ready to send / non-editable" (flatten). The source form should be found via knowledge search; only ask the user to upload it if knowledge search turns up nothing plausible. different task), and do NOT use it on scanned/image-only PDFs that have no real fillable fields — those need OCR or manual overlay instead, which this skill explicitly detects and reports rather than silently failing.
 ---
 
 Fill an existing PDF's real AcroForm fields with supplied data, and

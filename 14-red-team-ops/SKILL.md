@@ -1,5 +1,5 @@
 ---
-name: Red Team Operations & C2 Framework
+name: 14-red-team-ops
 description: Red team engagement planning, C2 infrastructure setup, lateral movement, persistence, and social engineering
 version: 1.0.0
 author: Masriyan

@@ -1,5 +1,5 @@
 ---
-name: blender-claymation
+name: angrypenguinpng__blender-claymation-skill
 description: Make stop-motion claymation videos in Blender from a one-line idea. Builds a miniature clay set and puppet in Python, animates it "on twos" at 12 fps with hand-made boil, renders with Cycles, encodes an mp4, and presents it in a video player. Use when the user asks for a claymation, stop-motion, plasticine or clay animation, a clay character or short film made in Blender, or "an animation that looks like a real studio made it".
 ---
 

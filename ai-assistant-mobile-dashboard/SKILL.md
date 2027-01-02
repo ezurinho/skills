@@ -1,11 +1,6 @@
 ---
 name: ai-assistant-mobile-dashboard
-description: |
-  AI 助理 / 智能管家 类**手机 App** 的 Dashboard 形态骨架。区别于传统 chatbot
-  形式——以信息聚合卡片 + 命令面板入口为主，对话只是底层能力之一。
-  覆盖场景：个人助理 / AI 秘书 / 智能管家 / 日程管家 / 信息聚合 App / Copilot-style 助手。
-  调用本 skill 时 agent 必须 clone example.html 作起点（**不允许从空白写**），
-  并按当前项目的 design-system token 替换 + 改写文案。
+description: AI 助理 / 智能管家 类**手机 App** 的 Dashboard 形态骨架。区别于传统 chatbot 形式——以信息聚合卡片 + 命令面板入口为主，对话只是底层能力之一。 覆盖场景：个人助理 / AI 秘书 / 智能管家 / 日程管家 / 信息聚合 App / Copilot-style 助手。 调用本 skill 时 agent 必须 clone example.html 作起点（**不允许从空白写**）， 并按当前项目的 design-system token 替换 + 改写文案。
 triggers:
   - "ai 助理"
   - "智能管家"

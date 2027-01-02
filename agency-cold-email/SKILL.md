@@ -1,11 +1,6 @@
 ---
 name: agency-cold-email
-description: >
-  Use this skill when writing or reviewing cold outreach emails for white-label
-  backend and AI systems consulting work. Targets agency founders, RevOps leads,
-  CRM implementers, AI automation shops, and technical consultancies. Produces
-  concise, first-person outbound emails — one initial email and exactly one
-  follow-up by default.
+description: Use this skill when writing or reviewing cold outreach emails for white-label backend and AI systems consulting work. Targets agency founders, RevOps leads, CRM implementers, AI automation shops, and technical consultancies. Produces concise, first-person outbound emails — one initial email and exactly one follow-up by default.
 version: 1.0.0
 tags: [outreach, cold-email, b2b, freelance, white-label, ai, backend]
 ---

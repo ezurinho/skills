@@ -1,8 +1,6 @@
 ---
 name: actuarial-practice-progress-review
-description: |
-  Review progress for insurers, pension schemes and regulators against their plan and adjust it with evidence.
-  TRIGGERS - Use when a actuary needs a progress review & adjustment for insurers, pension schemes and regulators in insurance and pensions offices.
+description: Review progress for insurers, pension schemes and regulators against their plan and adjust it with evidence. TRIGGERS - Use when a actuary needs a progress review & adjustment for insurers, pension schemes and regulators in insurance and pensions offices.
 category: Actuarial Practice
 license: MIT
 version: 1.0

@@ -1,5 +1,5 @@
 ---
-name: substack-note-generator
+name: 002-substack-note-generator
 description: Generate optimized Substack Notes starting from long-form content.
 ---
  

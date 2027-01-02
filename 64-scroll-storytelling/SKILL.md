@@ -1,8 +1,6 @@
 ---
-name: scroll-storytelling
-description: |
-  Projeta narrativas interativas acionadas por rolagem.
-  Trigger em: "scrollytelling", "scroll storytelling", "scroll animation site", "scroll-driven", "Apple-style landing page", "scroll experience", "rola como um filme", "video que roda com o scroll", "parece um template", "3D scroll world", "interactive landing page", "landing page cinematografica".
+name: 64-scroll-storytelling
+description: "Projeta narrativas interativas acionadas por rolagem. Trigger em: \"scrollytelling\", \"scroll storytelling\", \"scroll animation site\", \"scroll-driven\", \"Apple-style landing page\", \"scroll experience\", \"rola como um filme\", \"video que roda com o scroll\", \"parece um template\", \"3D scroll world\", \"interactive landing page\", \"landing page cinematografica\"."
 ---
 
 # Scroll Storytelling — Arquitetura de Scrollytelling

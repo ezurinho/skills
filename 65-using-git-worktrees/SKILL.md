@@ -1,8 +1,6 @@
 ---
-name: using-git-worktrees
-description: |
-  Isola trabalho em Git worktrees com verificacoes de seguranca.
-  Trigger em: "worktree", "isolar workspace", "trabalhar isolado", "workspace isolado", "criar worktree", "ja estou num worktree", "aninhar worktree", "worktree dentro de worktree", "baseline de testes", "verificar baseline limpa", "detectar isolamento", "git worktree add", "ferramenta nativa de worktree", "EnterWorktree", "plano de implementacao isolado", "trabalho paralelo sem afetar o branch atual".
+name: 65-using-git-worktrees
+description: "Isola trabalho em Git worktrees com verificacoes de seguranca. Trigger em: \"worktree\", \"isolar workspace\", \"trabalhar isolado\", \"workspace isolado\", \"criar worktree\", \"ja estou num worktree\", \"aninhar worktree\", \"worktree dentro de worktree\", \"baseline de testes\", \"verificar baseline limpa\", \"detectar isolamento\", \"git worktree add\", \"ferramenta nativa de worktree\", \"EnterWorktree\", \"plano de implementacao isolado\", \"trabalho paralelo sem afetar o branch atual\"."
 ---
 
 # Using Git Worktrees — Protocolo Completo de Isolamento

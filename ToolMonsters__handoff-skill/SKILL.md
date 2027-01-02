@@ -1,5 +1,5 @@
 ---
-name: handoff
+name: ToolMonsters__handoff-skill
 description: Generate a complete handoff document of the current conversation so another LLM (ChatGPT, a fresh Claude, Gemini...) can pick up exactly where this one left off. Use when the user types "handoff", says the session is almost full, mentions hitting the context/usage limit, or wants to continue this conversation in another AI.
 ---
 

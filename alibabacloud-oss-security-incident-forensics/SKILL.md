@@ -1,16 +1,6 @@
 ---
 name: alibabacloud-oss-security-incident-forensics
-description: |
-  Read-only forensics for OSS traffic abuse and security incidents
-  (overnight traffic spikes, suspected AK leak, hotlinking). Audits
-  exposure (ACL, policy, public-access block, Referer), runs the 6-step
-  SLS log query sequence, routes root causes, outputs containment
-  checklists. Triggers: "OSS traffic spike overnight", "traffic abuse", "strange files in my bucket", "suspected AK leak on OSS", "hotlinking abuse", "unexpected outbound traffic", "unauthorized downloads from my bucket".
-  Do NOT use: for transfer error codes use alibabacloud-oss-transfer-error-code-diagnosis;
-  for billing use alibabacloud-oss-billing-diagnosis; for endpoint choice use alibabacloud-oss-endpoint-internal-diagnosis;
-  for signed-URL use alibabacloud-oss-presigned-url-v4-diagnosis; for access-log tracing use alibabacloud-oss-access-log-trace-diagnosis;
-  for direct-link issues use alibabacloud-oss-direct-access-link-diagnosis.
-  中文触发：流量暴涨、被刷、盗链、陌生文件、疑似 AK 泄露、桶公网可读。
+description: "Read-only forensics for OSS traffic abuse and security incidents (overnight traffic spikes, suspected AK leak, hotlinking). Audits exposure (ACL, policy, public-access block, Referer), runs the 6-step SLS log query sequence, routes root causes, outputs containment checklists. Triggers: \"OSS traffic spike overnight\", \"traffic abuse\", \"strange files in my bucket\", \"suspected AK leak on OSS\", \"hotlinking abuse\", \"unexpected outbound traffic\", \"unauthorized downloads from my bucket\". Do NOT use: for transfer error codes use alibabacloud-oss-transfer-error-code-diagnosis; for billing use alibabacloud-oss-billing-diagnosis; for endpoint choice use alibabacloud-oss-endpoint-internal-diagnosis; for signed-URL use alibabacloud-oss-presigned-url-v4-diagnosis; for access-log tracing use alibabacloud-oss-access-log-trace-diagnosis; for direct-link issues use alibabacloud-oss-direct-access-link-diagnosis. 中文触发：流量暴涨、被刷、盗链、陌生文件、疑似 AK 泄露、桶公网可读。"
 ---
 
 # OSS Traffic Abuse & Security Incident Forensics

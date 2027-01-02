@@ -1,8 +1,6 @@
 ---
 name: aerospace-engineering-progress-review
-description: |
-  Review progress for aircraft manufacturers, airlines and space agencies against their plan and adjust it with evidence.
-  TRIGGERS - Use when a aerospace engineer needs a progress review & adjustment for aircraft manufacturers, airlines and space agencies in design offices, test facilities and hangars.
+description: Review progress for aircraft manufacturers, airlines and space agencies against their plan and adjust it with evidence. TRIGGERS - Use when a aerospace engineer needs a progress review & adjustment for aircraft manufacturers, airlines and space agencies in design offices, test facilities and hangars.
 category: Aerospace Engineering
 license: MIT
 version: 1.0

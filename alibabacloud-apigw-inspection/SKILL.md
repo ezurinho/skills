@@ -1,8 +1,6 @@
 ---
 name: alibabacloud-apigw-inspection
-description: |
-  Perform instance inspection on Alibaba Cloud Cloud-Native API Gateway, AI Gateway, and API Gateway, and query Cloud Monitor metric data. Use when the user needs to view monitoring metrics of gateway instances (such as CPU usage, memory usage, connections, network IO, bandwidth, rate limiting, etc.), obtain metric data for a specific point in time or time range, or evaluate resource utilization.
-  Trigger scenarios include: "check if the Cloud-Native API Gateway has enough resources", "view monitoring data of the AI Gateway instance", "inspect this API Gateway instance", "how is the gateway performing", "check if the gateway has any anomalies", "check gateway health status", etc.
+description: "Perform instance inspection on Alibaba Cloud Cloud-Native API Gateway, AI Gateway, and API Gateway, and query Cloud Monitor metric data. Use when the user needs to view monitoring metrics of gateway instances (such as CPU usage, memory usage, connections, network IO, bandwidth, rate limiting, etc.), obtain metric data for a specific point in time or time range, or evaluate resource utilization. Trigger scenarios include: \"check if the Cloud-Native API Gateway has enough resources\", \"view monitoring data of the AI Gateway instance\", \"inspect this API Gateway instance\", \"how is the gateway performing\", \"check if the gateway has any anomalies\", \"check gateway health status\", etc."
 ---
 
 # Cloud-Native API Gateway / AI Gateway / API Gateway Instance Inspection

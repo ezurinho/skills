@@ -1,8 +1,6 @@
 ---
 name: air-traffic-control-handover-briefing
-description: |
-  Hand over pilots, airlines and airport operators or active work to another professional without losing critical detail.
-  TRIGGERS - Use when a air traffic controller needs a handover briefing for pilots, airlines and airport operators in control towers and radar centres.
+description: Hand over pilots, airlines and airport operators or active work to another professional without losing critical detail. TRIGGERS - Use when a air traffic controller needs a handover briefing for pilots, airlines and airport operators in control towers and radar centres.
 category: Air Traffic Control
 license: MIT
 version: 1.0

@@ -1,14 +1,6 @@
 ---
 name: "3-statements"
-description: >-
-  Completes existing income statement, balance sheet and cash flow templates
-  while preserving layout, grounding historical inputs and linking forecast
-  formulas with reconciliation checks. Use for "fill in a 3-statement
-  template", "complete an IS/BS/CF framework", "populate my integrated
-  financial model", "link statements in this template", or "finish the
-  forecasts in my three-statement workbook". Do NOT use for blank-slate models
-  or general workbook edits (use xlsx), DCF valuation (use dcf-valuation), or
-  buyout modeling (use lbo-model).
+description: Completes existing income statement, balance sheet and cash flow templates while preserving layout, grounding historical inputs and linking forecast formulas with reconciliation checks. Use for "fill in a 3-statement template", "complete an IS/BS/CF framework", "populate my integrated financial model", "link statements in this template", or "finish the forecasts in my three-statement workbook". Do NOT use for blank-slate models or general workbook edits (use xlsx), DCF valuation (use dcf-valuation), or buyout modeling (use lbo-model).
 metadata:
   icon: Table
 license: MIT

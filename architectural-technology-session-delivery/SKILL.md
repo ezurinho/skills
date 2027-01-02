@@ -1,8 +1,6 @@
 ---
 name: architectural-technology-session-delivery
-description: |
-  Prepare for and deliver a professional session or appointment for architects, developers and homeowners in design studios and construction sites.
-  TRIGGERS - Use when a architectural technologist needs a session delivery guide for architects, developers and homeowners in design studios and construction sites.
+description: Prepare for and deliver a professional session or appointment for architects, developers and homeowners in design studios and construction sites. TRIGGERS - Use when a architectural technologist needs a session delivery guide for architects, developers and homeowners in design studios and construction sites.
 category: Architectural Technology
 license: MIT
 version: 1.0

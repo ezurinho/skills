@@ -1,5 +1,5 @@
 ---
-name: product-page-cloner
+name: anhnguyendj__product-page-cloner
 description: "Rebuild a reference product page (any Shopify store or Shoplazza-style platform) on the user's OWN Shopify store, pixel-faithful: gallery + buy box copied from the rendered page into a Shadow-DOM section, variants, mix & match quantity tiers, slide-in cart drawer, automatic quantity discounts, per-product shipping, optional insurance, sticky add-to-cart bar, real Shop Pay, related products, real-data social proof. Never the reference brand; the user picks reused vs own photos/copy; edits a duplicated theme, the user publishes. LITE mode for chat-only agents without Admin access: one Custom Liquid block to paste. Use when the user says: \"clone this store/shop <url>\", \"clone this product page\", \"make my product page look like <url>\", \"copy the buy box / cart drawer of this store\", \"HTML block like <url> to paste into my store\". Stages 0-10: measure -> product -> extract -> images+fonts -> build -> theme -> discounts -> cart -> shipping -> insurance -> acceptance. Self-improving via LEARNINGS/CASES/CHECKS.md."
 ---
 

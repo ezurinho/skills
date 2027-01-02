@@ -1,8 +1,6 @@
 ---
-name: character-animation-3d
-description: |
-  Produz personagens e animacoes 3D para uso em runtime.
-  Trigger em: "AccuRIG", "rig de personagem 3D", "retargeting de animacao", "script bpy que roda headless com blender --background --python", "deform bones vs pose bones", "root motion que ta duplicando o deslocamento", "armature.data.bones e armature.pose.bones", "semantic bone mapping pra desacoplar do nome CC_Base_L_Upperarm", "text-to-motion", "MDM ou MoMask pra gerar animacao", "bake de constraints e IK antes de exportar FBX pro Unity", "Blender instalado", "Maya instalado", "ZBrush instalado", "sculpt", "retopologia", "XGen groom", "mayapy", "ZScript", "GoZ", "polypaint".
+name: 68-character-animation-3d
+description: "Produz personagens e animacoes 3D para uso em runtime. Trigger em: \"AccuRIG\", \"rig de personagem 3D\", \"retargeting de animacao\", \"script bpy que roda headless com blender --background --python\", \"deform bones vs pose bones\", \"root motion que ta duplicando o deslocamento\", \"armature.data.bones e armature.pose.bones\", \"semantic bone mapping pra desacoplar do nome CC_Base_L_Upperarm\", \"text-to-motion\", \"MDM ou MoMask pra gerar animacao\", \"bake de constraints e IK antes de exportar FBX pro Unity\", \"Blender instalado\", \"Maya instalado\", \"ZBrush instalado\", \"sculpt\", \"retopologia\", \"XGen groom\", \"mayapy\", \"ZScript\", \"GoZ\", \"polypaint\"."
 ---
 
 # Character Animation 3D — AccuRIG, Blender Headless e IA de Motion

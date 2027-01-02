@@ -1,8 +1,6 @@
 ---
 name: aerospace-engineering-metrics-review
-description: |
-  Track, interpret and act on the outcome metrics that matter for a aerospace engineer.
-  TRIGGERS - Use when a aerospace engineer needs a metrics & outcomes review for aircraft manufacturers, airlines and space agencies in design offices, test facilities and hangars.
+description: Track, interpret and act on the outcome metrics that matter for a aerospace engineer. TRIGGERS - Use when a aerospace engineer needs a metrics & outcomes review for aircraft manufacturers, airlines and space agencies in design offices, test facilities and hangars.
 category: Aerospace Engineering
 license: MIT
 version: 1.0

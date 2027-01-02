@@ -1,8 +1,6 @@
 ---
 name: academic-research-safety-protocol
-description: |
-  Work safely in a university or research institute: a practical safety protocol for a academic researcher and funders, collaborators and the wider research community.
-  TRIGGERS - Use when a academic researcher needs a safety protocol for funders, collaborators and the wider research community in a university or research institute.
+description: "Work safely in a university or research institute: a practical safety protocol for a academic researcher and funders, collaborators and the wider research community. TRIGGERS - Use when a academic researcher needs a safety protocol for funders, collaborators and the wider research community in a university or research institute."
 category: Academic Research
 license: MIT
 version: 1.0

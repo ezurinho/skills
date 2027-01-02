@@ -1,9 +1,6 @@
 ---
 name: alibabacloud-pts-ops
-description: |
-  Alibaba Cloud PTS (Performance Testing Service) scenario-based skill for creating and managing stress testing scenarios.
-  Supports both PTS native HTTP/HTTPS stress testing and JMeter-based stress testing.
-  Triggers: "PTS", "压测", "性能测试", "stress testing", "performance testing", "JMeter", "load testing", "创建压测场景"
+description: "Alibaba Cloud PTS (Performance Testing Service) scenario-based skill for creating and managing stress testing scenarios. Supports both PTS native HTTP/HTTPS stress testing and JMeter-based stress testing. Triggers: \"PTS\", \"压测\", \"性能测试\", \"stress testing\", \"performance testing\", \"JMeter\", \"load testing\", \"创建压测场景\""
 required_permissions:
   - pts:CreatePtsScene
   - pts:GetPtsScene

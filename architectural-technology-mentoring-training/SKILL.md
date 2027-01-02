@@ -1,8 +1,6 @@
 ---
 name: architectural-technology-mentoring-training
-description: |
-  Train and mentor junior colleagues toward competent, safe architectural technologist practice.
-  TRIGGERS - Use when a architectural technologist needs a mentoring & training junior staff for architects, developers and homeowners in design studios and construction sites.
+description: Train and mentor junior colleagues toward competent, safe architectural technologist practice. TRIGGERS - Use when a architectural technologist needs a mentoring & training junior staff for architects, developers and homeowners in design studios and construction sites.
 category: Architectural Technology
 license: MIT
 version: 1.0

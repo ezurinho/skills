@@ -1,10 +1,6 @@
 ---
 name: alibabacloud-ecs-api-integration-troubleshooting
-description: |
-  Triage ECS integration and orchestration errors: OpenAPI/CLI error codes when other products appear next to ECS (OSS mount, cross-region RDS, CDN origin), instance tag / resource-group / IMDS metadata questions, Terraform/ROS issues.
-  Use when (customer wording): accesskey leaked in public code; cannot reach the rds internal address cross-region; cdn origin 5xx, certificate, www cname; import a server image, copy an image cross-region; my api call fails with a requestid; notenoughbalance on api create but console works; oss internal endpoint times out.
-  Do NOT use for symptoms covered by alibabacloud-ecs-high-frequency-issues (it routes first); non-ECS products.
-  Triggers: "my api call fails with a requestid", "notenoughbalance on api create but console works", "oss internal endpoint times out", "cannot reach the rds internal address cross-region", "cdn origin 5xx".
+description: "Triage ECS integration and orchestration errors: OpenAPI/CLI error codes when other products appear next to ECS (OSS mount, cross-region RDS, CDN origin), instance tag / resource-group / IMDS metadata questions, Terraform/ROS issues. Use when (customer wording): accesskey leaked in public code; cannot reach the rds internal address cross-region; cdn origin 5xx, certificate, www cname; import a server image, copy an image cross-region; my api call fails with a requestid; notenoughbalance on api create but console works; oss internal endpoint times out. Do NOT use for symptoms covered by alibabacloud-ecs-high-frequency-issues (it routes first); non-ECS products. Triggers: \"my api call fails with a requestid\", \"notenoughbalance on api create but console works\", \"oss internal endpoint times out\", \"cannot reach the rds internal address cross-region\", \"cdn origin 5xx\"."
 ---
 
 # alibabacloud-ecs-api-integration-troubleshooting

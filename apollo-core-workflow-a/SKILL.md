@@ -1,16 +1,11 @@
 ---
 name: apollo-core-workflow-a
-description: 'Implement Apollo.io lead search and enrichment workflow.
+description: "'Implement Apollo.io lead search and enrichment workflow. Use when building lead generation features, searching for contacts, or enriching prospect data from Apollo. Trigger with phrases like \"apollo lead search\", \"search apollo contacts\", \"find leads in apollo\", \"apollo people search\", \"enrich contacts apollo\". '"
 
-  Use when building lead generation features, searching for contacts,
 
-  or enriching prospect data from Apollo.
 
-  Trigger with phrases like "apollo lead search", "search apollo contacts",
 
-  "find leads in apollo", "apollo people search", "enrich contacts apollo".
 
-  '
 allowed-tools: Read, Write, Edit, Bash(npm:*), Bash(pip:*), Grep
 version: 1.14.0
 license: MIT

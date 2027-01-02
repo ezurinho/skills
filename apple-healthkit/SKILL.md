@@ -1,5 +1,5 @@
 ---
-name: "apple_healthkit"
+name: apple-healthkit
 title: "Apple Health"
 description: "The user's synced Apple Health (HealthKit) data: daily metrics (steps, distance, calories, heart rate, HRV, VO2max), sleep sessions (stages, quality, efficiency), and workouts."
 metadata: { "includeInPrompt": true }

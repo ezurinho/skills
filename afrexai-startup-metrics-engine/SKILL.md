@@ -2,10 +2,7 @@
 name: afrexai-startup-metrics-engine
 model: default
 version: 1.0.0
-description: >
-  Complete startup metrics command center — from raw data to investor-ready dashboards.
-  Covers every stage (pre-seed to Series B+), every model (SaaS, marketplace, consumer, 
-  hardware), with diagnostic frameworks, benchmark databases, and board-ready reporting.
+description: Complete startup metrics command center — from raw data to investor-ready dashboards. Covers every stage (pre-seed to Series B+), every model (SaaS, marketplace, consumer, hardware), with diagnostic frameworks, benchmark databases, and board-ready reporting.
 tags: [startup, metrics, saas, kpis, unit-economics, growth, fundraising, investor, dashboard, arr, mrr, churn, ltv, cac]
 ---
 

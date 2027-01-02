@@ -1,5 +1,5 @@
 ---
-name: seo-17
+name: 17-video-seo
 description: 17. Video SEO (SEO). Use when the request involves: video seo, youtube seo, video schema, video sitemap, transcript, thumbnail. Not for topics owned by sibling SEO skills or other categories; routed by seo-master.
 ---
 

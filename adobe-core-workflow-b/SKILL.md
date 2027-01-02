@@ -1,7 +1,6 @@
 ---
 name: adobe-core-workflow-b
-description: >-
-  Execute an Adobe PDF Services operation through explicit asset custody, asynchronous status, output verification, and cleanup. Use for approved document conversion, extraction, or generation. Use when the task requires pdf services controlled document job. Trigger with "process PDF with Adobe", "PDF Services job", or "Adobe document automation".
+description: Execute an Adobe PDF Services operation through explicit asset custody, asynchronous status, output verification, and cleanup. Use for approved document conversion, extraction, or generation. Use when the task requires pdf services controlled document job. Trigger with "process PDF with Adobe", "PDF Services job", or "Adobe document automation".
 allowed-tools: Read,Glob,Grep,Write,Edit
 argument-hint: "<operation> <input-classification> <output-destination>"
 version: 1.8.0

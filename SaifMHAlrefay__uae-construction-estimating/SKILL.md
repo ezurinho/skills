@@ -1,5 +1,5 @@
 ---
-name: uae-construction-estimating
+name: SaifMHAlrefay__uae-construction-estimating
 description: Quantity take-off, cost estimating and procurement for construction in the UAE (Dubai, Abu Dhabi, Sharjah) — reading drawings, measurement standards (POMI, NRM2, CESMM4), BOQs, unit-rate build-up, waste factors, material price risk, RFQs, bid tabulation and supplier selection, LPOs, payment terms, FIDIC contracts, decennial liability, Dubai Building Code, Civil Defence fire code, Al Sa'fat green rules, ECAS conformity, VAT and corporate tax, and how to use AI safely for take-offs. Use when the user is estimating, pricing, ordering materials, comparing supplier quotes, drafting an RFQ or LPO, reviewing a construction contract clause, or building an estimating/procurement tool.
 ---
 

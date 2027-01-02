@@ -1,5 +1,5 @@
 ---
-name: finetuning
+name: AliciaFrame__foundry-finetuning-skill
 description: "Fine-tune models on Azure AI Foundry using SFT (supervised), DPO (preference), or RFT (reinforcement with graders). Covers dataset preparation, the Foundry Data Generation API (file/openapi/traces sources), training submission, deployment, evaluation via azure-ai-evaluation, and an auto-tune fine-tuning autopilot with iteration diagnosis. USE FOR: fine-tune, SFT, DPO, RFT, training data, grader, distillation, fine-tuned model, training job, large file upload, calibrate grader, deploy fine-tuned model, evaluate fine-tuned model, auto-tune fine-tuning, fine-tune autopilot, Foundry Data Generation, generate training data, traces to dataset, iteration diagnosis. DO NOT USE FOR: general model deployment without fine-tuning (use deploy-model), agent creation (use agents), prompt optimization without training (use prompt-optimizer)."
 license: MIT
 metadata:

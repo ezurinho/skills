@@ -1,8 +1,6 @@
 ---
 name: aquaculture-mentoring-training
-description: |
-  Train and mentor junior colleagues toward competent, safe fish farm manager practice.
-  TRIGGERS - Use when a fish farm manager needs a mentoring & training junior staff for seafood buyers and processors in lakes, coastal sites and fish farms.
+description: Train and mentor junior colleagues toward competent, safe fish farm manager practice. TRIGGERS - Use when a fish farm manager needs a mentoring & training junior staff for seafood buyers and processors in lakes, coastal sites and fish farms.
 category: Aquaculture
 license: MIT
 version: 1.0

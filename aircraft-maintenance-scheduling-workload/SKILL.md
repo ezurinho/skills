@@ -1,8 +1,6 @@
 ---
 name: aircraft-maintenance-scheduling-workload
-description: |
-  Plan schedules, caseloads and turnaround times for a aircraft maintenance engineer in hangars and line stations.
-  TRIGGERS - Use when a aircraft maintenance engineer needs a scheduling & workload management for airlines, operators and passengers (indirectly) in hangars and line stations.
+description: Plan schedules, caseloads and turnaround times for a aircraft maintenance engineer in hangars and line stations. TRIGGERS - Use when a aircraft maintenance engineer needs a scheduling & workload management for airlines, operators and passengers (indirectly) in hangars and line stations.
 category: Aircraft Maintenance
 license: MIT
 version: 1.0

@@ -1,8 +1,6 @@
 ---
 name: air-quality-plan
-description: |
-  Create air quality management plans.
-  TRIGGERS - Use when user needs help with air-quality-plan related tasks.
+description: Create air quality management plans. TRIGGERS - Use when user needs help with air-quality-plan related tasks.
 category: Environmental
 version: 1.0
 ---

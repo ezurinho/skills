@@ -1,11 +1,6 @@
 ---
-name: ADReCS-query
-description: >
-  Query the ADReCS (Adverse Drug Reaction Classification System) v3.3 database.
-  Use whenever the user asks about adverse drug reactions, drug safety profiles,
-  ADR classification, ADR severity/frequency, or wants to look up any entity
-  (drug name, BADD Drug ID, DrugBank ID, ATC code, CAS RN, PubChem CID, KEGG ID,
-  ADR term, ADReCS ID, MedDRA code, MeSH ID) in ADReCS.
+name: adrecs
+description: Query the ADReCS (Adverse Drug Reaction Classification System) v3.3 database. Use whenever the user asks about adverse drug reactions, drug safety profiles, ADR classification, ADR severity/frequency, or wants to look up any entity (drug name, BADD Drug ID, DrugBank ID, ATC code, CAS RN, PubChem CID, KEGG ID, ADR term, ADReCS ID, MedDRA code, MeSH ID) in ADReCS.
 ---
 
 # ADReCS Query Skill

@@ -1,8 +1,6 @@
 ---
 name: appliance-repair-compliance-checklist
-description: |
-  Check work in customers' homes and workshops against the laws, standards and codes that govern a appliance repair technician.
-  TRIGGERS - Use when a appliance repair technician needs a compliance & standards checklist for homeowners, landlords and retailers in customers' homes and workshops.
+description: Check work in customers' homes and workshops against the laws, standards and codes that govern a appliance repair technician. TRIGGERS - Use when a appliance repair technician needs a compliance & standards checklist for homeowners, landlords and retailers in customers' homes and workshops.
 category: Appliance Repair
 license: MIT
 version: 1.0

@@ -1,8 +1,6 @@
 ---
 name: architectural-technology-cost-estimate-quotes
-description: |
-  Build transparent, defensible cost estimates and quotes as a architectural technologist.
-  TRIGGERS - Use when a architectural technologist needs a cost estimates & quotes for architects, developers and homeowners in design studios and construction sites.
+description: Build transparent, defensible cost estimates and quotes as a architectural technologist. TRIGGERS - Use when a architectural technologist needs a cost estimates & quotes for architects, developers and homeowners in design studios and construction sites.
 category: Architectural Technology
 license: MIT
 version: 1.0

@@ -1,5 +1,5 @@
 ---
-name: collaborating-with-claude-code
+name: ZhenHuangLab__collaborating-with-claude-code
 description: "Delegate code implementation/review/debugging/alternatives to Claude Code via a JSON bridge script. Multi-turn via SESSION_ID."
 metadata:
   short-description: Use Claude Code as a collaborator

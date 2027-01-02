@@ -1,8 +1,6 @@
 ---
 name: architecture-firm-growth
-description: |
-  Grow architecture firms.
-  TRIGGERS - Use when user needs help with architecture-firm-growth related tasks.
+description: Grow architecture firms. TRIGGERS - Use when user needs help with architecture-firm-growth related tasks.
 category: Professional Services
 version: 1.0
 ---

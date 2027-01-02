@@ -1,7 +1,6 @@
 ---
 name: alchemy-debug-bundle
-description: >-
-  Collect a deterministic, secret-safe Alchemy diagnostic bundle for triage and escalation. Use when a provider issue needs reproducible evidence. Trigger with "Alchemy debug bundle", "collect Alchemy diagnostics", or "prepare an Alchemy support case".
+description: Collect a deterministic, secret-safe Alchemy diagnostic bundle for triage and escalation. Use when a provider issue needs reproducible evidence. Trigger with "Alchemy debug bundle", "collect Alchemy diagnostics", or "prepare an Alchemy support case".
 allowed-tools: Read,Glob,Grep,Write,Edit
 argument-hint: "<incident-id> <time-window> <endpoint-class>"
 version: 2.0.0

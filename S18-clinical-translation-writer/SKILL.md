@@ -1,5 +1,5 @@
 ---
-name: Clinical Translation Writer
+name: S18-clinical-translation-writer
 description: 撰写临床转化、应用与启示章节。 Use when: 转化章节需要展开. Do not use when: 04_translation.md 已存在.
 version: 2.0.0
 ---

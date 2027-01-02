@@ -1,8 +1,6 @@
 ---
 name: ai-feature-store
-description: |
-  Design feature stores for ML systems.
-  TRIGGERS - Use when user needs help with ai-feature-store related tasks.
+description: Design feature stores for ML systems. TRIGGERS - Use when user needs help with ai-feature-store related tasks.
 category: AI & Automation
 version: 1.0
 ---

@@ -1,8 +1,6 @@
 ---
 name: anti-corruption-policy
-description: |
-  Design anti-corruption policies.
-  TRIGGERS - Use when user needs help with anti-corruption-policy related tasks.
+description: Design anti-corruption policies. TRIGGERS - Use when user needs help with anti-corruption-policy related tasks.
 category: Legal
 version: 1.0
 ---

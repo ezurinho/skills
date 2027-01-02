@@ -1,14 +1,6 @@
 ---
 name: asd-ste100
-description:
-  Write, rewrite, and audit technical procedures and descriptions with
-  ASD-STE100 Simplified Technical English. Use for maintenance, operating,
-  installation, inspection, troubleshooting, safety, software, API,
-  specification, terminology, controlled-language, translation-source,
-  vocabulary, and STE compliance-review tasks. Supports baseline, hybrid, and
-  strict review modes; formal compliance requires the applicable official
-  ASD-STE100 issue, official dictionary, project termbase, publication rules,
-  and technical review.
+description: Write, rewrite, and audit technical procedures and descriptions with ASD-STE100 Simplified Technical English. Use for maintenance, operating, installation, inspection, troubleshooting, safety, software, API, specification, terminology, controlled-language, translation-source, vocabulary, and STE compliance-review tasks. Supports baseline, hybrid, and strict review modes; formal compliance requires the applicable official ASD-STE100 issue, official dictionary, project termbase, publication rules, and technical review.
 ---
 
 # ASD-STE100 Simplified Technical English

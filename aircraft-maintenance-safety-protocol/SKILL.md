@@ -1,8 +1,6 @@
 ---
 name: aircraft-maintenance-safety-protocol
-description: |
-  Work safely in hangars and line stations: a practical safety protocol for a aircraft maintenance engineer and airlines, operators and passengers (indirectly).
-  TRIGGERS - Use when a aircraft maintenance engineer needs a safety protocol for airlines, operators and passengers (indirectly) in hangars and line stations.
+description: "Work safely in hangars and line stations: a practical safety protocol for a aircraft maintenance engineer and airlines, operators and passengers (indirectly). TRIGGERS - Use when a aircraft maintenance engineer needs a safety protocol for airlines, operators and passengers (indirectly) in hangars and line stations."
 category: Aircraft Maintenance
 license: MIT
 version: 1.0

@@ -1,5 +1,5 @@
 ---
-name: prompt-engineering-review
+name: Prompt engineering
 description: Use this skill whenever the user asks to write, review, refine, debug, or optimize a prompt or system prompt — for any LLM, any task (classification, generation, agents, chatbots, etc.). Trigger on requests like "improve this prompt," "why isn't this prompt working," "write a system prompt for X," "make this prompt more reliable," or when the user pastes a prompt and asks for feedback. Also use when the user asks about prompting techniques, best practices, or common mistakes in prompt design.
 ---
 

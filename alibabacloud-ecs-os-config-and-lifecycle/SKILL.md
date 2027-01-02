@@ -1,10 +1,6 @@
 ---
 name: alibabacloud-ecs-os-config-and-lifecycle
-description: |
-  ECS operating-system configuration and lifecycle: OS end-of-life guidance, Windows activation components, OS replacement risk check, basic OS configuration audit.
-  Use when (customer wording): alibaba cloud linux 2 eol successor; can i upgrade centos 7 to centos 8; centos 7 end of support; change windows to linux without losing data; console os differs from uname -r; docker-ce repo 404; ubuntu 16.04 eol; windows server 2012 not supported; - cannot install .net framework 3.5; - kms activation error / product key not accepted.
-  Do NOT use for symptoms covered by alibabacloud-ecs-high-frequency-issues (it routes first); non-ECS products.
-  Triggers: "alibaba cloud linux 2 eol successor", "centos 7 end of support", "change windows to linux without losing data", "docker-ce repo 404", "kms activation error / product key not accepted".
+description: "ECS operating-system configuration and lifecycle: OS end-of-life guidance, Windows activation components, OS replacement risk check, basic OS configuration audit. Use when (customer wording): alibaba cloud linux 2 eol successor; can i upgrade centos 7 to centos 8; centos 7 end of support; change windows to linux without losing data; console os differs from uname -r; docker-ce repo 404; ubuntu 16.04 eol; windows server 2012 not supported; - cannot install .net framework 3.5; - kms activation error / product key not accepted. Do NOT use for symptoms covered by alibabacloud-ecs-high-frequency-issues (it routes first); non-ECS products. Triggers: \"alibaba cloud linux 2 eol successor\", \"centos 7 end of support\", \"change windows to linux without losing data\", \"docker-ce repo 404\", \"kms activation error / product key not accepted\"."
 ---
 
 # alibabacloud-ecs-os-config-and-lifecycle

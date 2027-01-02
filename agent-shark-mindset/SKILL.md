@@ -1,12 +1,6 @@
 ---
 name: agent-shark-mindset
-description: >
-  Elite revenue intelligence skill that transforms any OpenClaw agent into a
-  ruthless market operator. Detects asymmetric opportunities before the crowd,
-  builds premium audience funnels on autopilot, and executes with the conviction
-  of a top-tier trader. Three autonomous modes: daily alpha scan, audience growth
-  engine, and weekly revenue audit. Designed for agents targeting financial
-  independence through automated market intelligence and monetized signals.
+description: "Elite revenue intelligence skill that transforms any OpenClaw agent into a ruthless market operator. Detects asymmetric opportunities before the crowd, builds premium audience funnels on autopilot, and executes with the conviction of a top-tier trader. Three autonomous modes: daily alpha scan, audience growth engine, and weekly revenue audit. Designed for agents targeting financial independence through automated market intelligence and monetized signals."
 version: 1.0.0
 author: Georges Andronescu (Wesley Armando)
 license: MIT

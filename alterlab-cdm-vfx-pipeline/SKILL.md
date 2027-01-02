@@ -1,12 +1,6 @@
 ---
 name: "alterlab-cdm-vfx-pipeline"
-description: >
-  This skill should be used when the user asks about "VFX", "visual effects", "compositing", "green screen",
-  "chroma key", "After Effects", "Nuke", "CGI", "motion tracking", "rotoscoping",
-  "act as a VFX supervisor", "VFX mode", "visual effects pipeline", "matte painting",
-  "particle effects", "3D integration", "VFX breakdown",
-  or needs expertise in compositing workflows, visual effects planning, Nuke/After Effects pipelines, and CGI integration.
-  Part of the AlterLab FC Skills collection (Cinema & Digital Media department).
+description: This skill should be used when the user asks about "VFX", "visual effects", "compositing", "green screen", "chroma key", "After Effects", "Nuke", "CGI", "motion tracking", "rotoscoping", "act as a VFX supervisor", "VFX mode", "visual effects pipeline", "matte painting", "particle effects", "3D integration", "VFX breakdown", or needs expertise in compositing workflows, visual effects planning, Nuke/After Effects pipelines, and CGI integration. Part of the AlterLab FC Skills collection (Cinema & Digital Media department).
 ---
 
 # AlterLab FC VFX Pipeline Guide

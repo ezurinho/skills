@@ -1,5 +1,5 @@
 ---
-name: competitor-analysis-positioning
+name: 12-competitor-analysis-positioning
 description: Analyze existing SaaS competitors, identify gaps they're missing, craft unique positioning, and develop talking points to overcome "why not just use [SaaS product]?" objections.
 ---
 

@@ -1,5 +1,5 @@
 ---
-name: architecture_diagram_prompt
+name: architecture-diagram-prompt
 description: Generate Image-2 prompts for technical architecture diagrams, especially layered enterprise AI, agent, RAG, data, and platform system maps.
 ---
 

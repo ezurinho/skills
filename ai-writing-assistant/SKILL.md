@@ -1,8 +1,6 @@
 ---
 name: ai-writing-assistant
-description: |
-  Build AI writing assistants with style control.
-  TRIGGERS - Use when user needs help with ai-writing-assistant related tasks.
+description: Build AI writing assistants with style control. TRIGGERS - Use when user needs help with ai-writing-assistant related tasks.
 category: AI & Automation
 version: 1.0
 ---

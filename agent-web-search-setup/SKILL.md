@@ -1,11 +1,6 @@
 ---
 name: agent-web-search-setup
-description: >-
-  Fixes web search on an agent whose model backend can't run it: a relay/reseller proxying Claude or
-  Codex returns empty instead of failing. Use when web search returns nothing, a model insists a
-  shipped product doesn't exist, someone wants to give an agent internet access, or the user is on a
-  third-party base URL, relay, or 中转站. Diagnoses which built-in tools are dead, removes them, and
-  installs a working replacement.
+description: "Fixes web search on an agent whose model backend can't run it: a relay/reseller proxying Claude or Codex returns empty instead of failing. Use when web search returns nothing, a model insists a shipped product doesn't exist, someone wants to give an agent internet access, or the user is on a third-party base URL, relay, or 中转站. Diagnoses which built-in tools are dead, removes them, and installs a working replacement."
 ---
 
 # Agent Web Search Setup

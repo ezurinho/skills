@@ -1,5 +1,5 @@
 ---
-name: seo-07
+name: 07-local-seo
 description: 07. Local SEO (SEO). Use when the request involves: local seo, google business profile, gbp, map pack, nap, citations, reviews, location page, service area. Not for topics owned by sibling SEO skills or other categories; routed by seo-master.
 ---
 

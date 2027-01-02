@@ -1,8 +1,6 @@
 ---
 name: 30-60-90-plan
-description: |
-  Create 30-60-90 day plans for new hires.
-  TRIGGERS - Use when user needs help with 30-60-90-plan related tasks.
+description: Create 30-60-90 day plans for new hires. TRIGGERS - Use when user needs help with 30-60-90-plan related tasks.
 category: HR & People
 version: 1.0
 ---

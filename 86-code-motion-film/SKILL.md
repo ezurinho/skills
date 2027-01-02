@@ -1,8 +1,6 @@
 ---
-name: code-motion-film
-description: |
-  Cria filmes de motion design programaticos e renderizaveis.
-  Trigger em: "filme de motion", "motion design com código", "vídeo em código", "seek(t)", "showreel", "vídeo de lançamento", "launch video", "vídeo de produto em código", "mola fechada", "renderizar html em mp4", "playwright ffmpeg vídeo", "trilha sintetizada", "animação determinística", "critique loop de vídeo", "motion reel", "film from code", "code-rendered video", "prompt-motion", "brief de diretor", "reproduzir vídeo de motion", "padrão de brief de motion", "verificar determinismo do filme", "bpm da música", "cortar trilha no compasso", "drop da música", "revisores de vídeo".
+name: 86-code-motion-film
+description: "Cria filmes de motion design programaticos e renderizaveis. Trigger em: \"filme de motion\", \"motion design com código\", \"vídeo em código\", \"seek(t)\", \"showreel\", \"vídeo de lançamento\", \"launch video\", \"vídeo de produto em código\", \"mola fechada\", \"renderizar html em mp4\", \"playwright ffmpeg vídeo\", \"trilha sintetizada\", \"animação determinística\", \"critique loop de vídeo\", \"motion reel\", \"film from code\", \"code-rendered video\", \"prompt-motion\", \"brief de diretor\", \"reproduzir vídeo de motion\", \"padrão de brief de motion\", \"verificar determinismo do filme\", \"bpm da música\", \"cortar trilha no compasso\", \"drop da música\", \"revisores de vídeo\"."
 allowed-tools: Read, Grep, Glob, Write, Edit, Bash(node *), Bash(ffmpeg *), Bash(ffprobe *)
 metadata:
   argument-hint: "<ideia ou URL do produto> [duração] [formato 16:9|9:16|1:1] [referência]"

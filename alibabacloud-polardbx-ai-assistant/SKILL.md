@@ -1,13 +1,6 @@
 ---
 name: alibabacloud-polardbx-ai-assistant
-description: |
-  Alibaba Cloud PolarDB-X Distributed Database AI Assistant. Use for PolarDB-X cluster management,
-  topology inspection, performance diagnostics, SQL optimization, data distribution analysis,
-  elastic scaling diagnostics, connection/session analysis, security audit, backup/restore,
-  parameter tuning, and other O&M operations.
-  Triggers: "PolarDB-X", "distributed database", "pxc-", "DN/CN nodes", "data sharding",
-  "PolarDB-X diagnostics", "PolarDB-X performance", "PolarDB-X slow SQL", "YaoChi Agent",
-  "PolarDB-X topology", "PolarDB-X backup", "PolarDB-X security audit", "PolarDB-X scaling"
+description: "Alibaba Cloud PolarDB-X Distributed Database AI Assistant. Use for PolarDB-X cluster management, topology inspection, performance diagnostics, SQL optimization, data distribution analysis, elastic scaling diagnostics, connection/session analysis, security audit, backup/restore, parameter tuning, and other O&M operations. Triggers: \"PolarDB-X\", \"distributed database\", \"pxc-\", \"DN/CN nodes\", \"data sharding\", \"PolarDB-X diagnostics\", \"PolarDB-X performance\", \"PolarDB-X slow SQL\", \"YaoChi Agent\", \"PolarDB-X topology\", \"PolarDB-X backup\", \"PolarDB-X security audit\", \"PolarDB-X scaling\""
 ---
 
 # PolarDB-X Distributed Database AI Assistant

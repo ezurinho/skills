@@ -1,5 +1,5 @@
 ---
-name: AR/VR Web Experience
+name: arvr-web-experience
 skill_id: WEB-071
 domain: Web Development
 version: 1.0.0

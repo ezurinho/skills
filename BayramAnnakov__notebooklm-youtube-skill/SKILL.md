@@ -1,5 +1,5 @@
 ---
-name: notebooklm-video-research
+name: BayramAnnakov__notebooklm-youtube-skill
 description: Automate NotebookLM notebook creation from YouTube videos. Given a YouTube video URL, extract information about people featured in the video, research them online, create a new NotebookLM notebook with the video and research as sources, and generate an audio overview. Uses screenshot-first automation to reliably target UI elements.
 ---
 

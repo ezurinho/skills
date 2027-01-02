@@ -1,5 +1,5 @@
 ---
-name: skill-coach
+name: after
 description: "Guides creation of high-quality Agent Skills with domain expertise, anti-pattern detection, and progressive disclosure best practices. Use when creating skills, reviewing existing skills, or when users mention improving skill quality, encoding expertise, or avoiding common AI tooling mistakes. Activate on keywords: create skill, review skill, skill quality, skill best practices, skill anti-patterns. NOT for general coding advice or non-skill Claude Code features."
 allowed-tools: Read,Write,Bash,Glob,Grep,Edit
 ---

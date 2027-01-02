@@ -1,5 +1,5 @@
 ---
-name: cities-skylines1-agent-skill
+name: Sunwood-ai-labs__cities-skylines1-agent-skill
 description: "Operate Cities: Skylines 1 through the Skylines Agent Bridge mod and localhost API. Use when Codex needs to build, inspect, repair, resume, save, or continue a CS1 city using focused API calls rather than screenshot recognition, including road connectivity, service infrastructure, zoning, facilities, problem icons, and save verification."
 ---
 

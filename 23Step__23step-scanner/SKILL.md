@@ -1,5 +1,5 @@
 ---
-name: 23step-scanner
+name: 23Step__23step-scanner
 description: Pre-install deterministic security scanner for MCP servers, SKILL.md agent skills, repository rule files (AGENTS.md, CLAUDE.md, GEMINI.md, .cursorrules), lifecycle hook configs, and MCP tool schemas. Run before installing, enabling, copying, or trusting any third-party MCP server, skill, repo instruction file, or tool definition.
 ---
 

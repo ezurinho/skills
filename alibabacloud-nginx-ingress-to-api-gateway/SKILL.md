@@ -1,10 +1,6 @@
 ---
 name: alibabacloud-nginx-ingress-to-api-gateway
-description: |
-  Alibaba Cloud APIG Migration Skill. Migrate Kubernetes nginx Ingress resources to Alibaba Cloud API Gateway (APIG, ingressClass: apig).
-  Users provide Ingress YAML (paste, file, or directory) — no cluster access required for analysis.
-  Covers annotation compatibility classification, Higress native mapping, built-in plugin selection, custom WasmPlugin development, migrated Ingress YAML generation, and migration report with deployment guide.
-  Triggers: "nginx ingress migration", "APIG compatibility", "gateway migration", "ingress-nginx to APIG", "nginx迁移", "网关迁移", "Ingress兼容性分析", "APIG迁移", "迁移评估", "annotation兼容性", "WasmPlugin开发".
+description: "Alibaba Cloud APIG Migration Skill. Migrate Kubernetes nginx Ingress resources to Alibaba Cloud API Gateway (APIG, ingressClass: apig). Users provide Ingress YAML (paste, file, or directory) — no cluster access required for analysis. Covers annotation compatibility classification, Higress native mapping, built-in plugin selection, custom WasmPlugin development, migrated Ingress YAML generation, and migration report with deployment guide. Triggers: \"nginx ingress migration\", \"APIG compatibility\", \"gateway migration\", \"ingress-nginx to APIG\", \"nginx迁移\", \"网关迁移\", \"Ingress兼容性分析\", \"APIG迁移\", \"迁移评估\", \"annotation兼容性\", \"WasmPlugin开发\"."
 ---
 
 # Nginx Ingress to APIG Migration

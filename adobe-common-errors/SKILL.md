@@ -1,7 +1,6 @@
 ---
 name: adobe-common-errors
-description: >-
-  Classify Adobe failures from redacted response evidence and select the smallest bounded recovery. Use across auth, Firefly, Photoshop, PDF Services, Events, and App Builder. Use when the task requires adobe response-led error triage. Trigger with "fix Adobe error", "Adobe 403", or "Adobe API failed".
+description: Classify Adobe failures from redacted response evidence and select the smallest bounded recovery. Use across auth, Firefly, Photoshop, PDF Services, Events, and App Builder. Use when the task requires adobe response-led error triage. Trigger with "fix Adobe error", "Adobe 403", or "Adobe API failed".
 allowed-tools: Read,Glob,Grep,Write,Edit
 argument-hint: "<service> <operation> <status-or-error>"
 version: 1.8.0

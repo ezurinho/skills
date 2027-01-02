@@ -1,5 +1,5 @@
 ---
-name: youtube-videos-to-notes
+name: 20vision__youtube-videos-to-notes-skill
 description: Turn YouTube videos into notes with key points and timestamps, read from each video's transcript. Use when someone wants the key points of videos without watching them.
 ---
 

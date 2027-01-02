@@ -1,8 +1,6 @@
 ---
 name: air-traffic-control-cost-estimate-quotes
-description: |
-  Build transparent, defensible cost estimates and quotes as a air traffic controller.
-  TRIGGERS - Use when a air traffic controller needs a cost estimates & quotes for pilots, airlines and airport operators in control towers and radar centres.
+description: Build transparent, defensible cost estimates and quotes as a air traffic controller. TRIGGERS - Use when a air traffic controller needs a cost estimates & quotes for pilots, airlines and airport operators in control towers and radar centres.
 category: Air Traffic Control
 license: MIT
 version: 1.0

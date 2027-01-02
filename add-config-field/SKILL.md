@@ -1,9 +1,6 @@
 ---
 name: add-config-field
-description: >-
-  Adds a new environment variable or configuration field with validation, defaults, tests, and
-  docs kept in sync. Use when a change needs a new setting, env var, or changes the meaning or
-  default of an existing one.
+description: Adds a new environment variable or configuration field with validation, defaults, tests, and docs kept in sync. Use when a change needs a new setting, env var, or changes the meaning or default of an existing one.
 ---
 
 # Add a config field

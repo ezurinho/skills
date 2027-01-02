@@ -1,8 +1,6 @@
 ---
 name: architectural-technology-records-documentation
-description: |
-  Create and maintain accurate, auditable records for work with architects, developers and homeowners.
-  TRIGGERS - Use when a architectural technologist needs a records & documentation for architects, developers and homeowners in design studios and construction sites.
+description: Create and maintain accurate, auditable records for work with architects, developers and homeowners. TRIGGERS - Use when a architectural technologist needs a records & documentation for architects, developers and homeowners in design studios and construction sites.
 category: Architectural Technology
 license: MIT
 version: 1.0

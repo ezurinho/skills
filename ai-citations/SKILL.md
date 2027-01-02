@@ -1,5 +1,5 @@
 ---
-name: seo-19-ai-citations
+name: ai-citations
 description: AI citations (SEO). Use when the request involves: ai citation, citability, source selection. Not for topics owned by sibling SEO skills or other categories; routed by seo-master.
 ---
 

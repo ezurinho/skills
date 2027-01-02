@@ -1,8 +1,6 @@
 ---
-name: ffmpeg-media
-description: |
-  Edita, converte e inspeciona audio e video com FFmpeg.
-  Trigger em: "segundos desse video", "cortar esse video", "juntar clipes", "clipes num video so", "queimar essa legenda", "legenda .srt no video", "normaliza esse audio", "-14 LUFS", "loudness", "remove os trechos de silencio", "detecta silencio", "muda esse video de 16:9 pra 9:16", "aspect ratio sem esticar", "borra o rosto", "borrar rosto no video", "sincroniza esse audio", "audio separado com o video", "extrai os metadados desse", "metadados desse arquivo de video", "exporta esse video no formato", "formato certo pro TikTok", "ffmpeg", "editar video local sem re-encodar".
+name: 75-ffmpeg-media
+description: "Edita, converte e inspeciona audio e video com FFmpeg. Trigger em: \"segundos desse video\", \"cortar esse video\", \"juntar clipes\", \"clipes num video so\", \"queimar essa legenda\", \"legenda .srt no video\", \"normaliza esse audio\", \"-14 LUFS\", \"loudness\", \"remove os trechos de silencio\", \"detecta silencio\", \"muda esse video de 16:9 pra 9:16\", \"aspect ratio sem esticar\", \"borra o rosto\", \"borrar rosto no video\", \"sincroniza esse audio\", \"audio separado com o video\", \"extrai os metadados desse\", \"metadados desse arquivo de video\", \"exporta esse video no formato\", \"formato certo pro TikTok\", \"ffmpeg\", \"editar video local sem re-encodar\"."
 allowed-tools: Read, Grep, Glob, Bash(ffmpeg *), Bash(ffprobe *), Bash(python *), Bash(python3 *)
 metadata:
   argument-hint: "<operação> <arquivo(s)> [--dry-run] [--json]"

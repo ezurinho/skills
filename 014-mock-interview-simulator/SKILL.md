@@ -1,5 +1,5 @@
 ---
-name: mock-interview-simulator
+name: 014-mock-interview-simulator
 description: Activates a rigorous, role-specific mock interview simulation that adapts to your target job, company, and experience level. Use this skill every time the user wants to practice for a job interview, simulate a hiring conversation, stress-test their answers, or get feedback on how they present themselves. Trigger on phrases like "prepare me for an interview", "run a mock interview", "let's practice for my interview", "simulate a hiring manager", "ask me interview questions", "help me prep for [company/role]", "I have an interview coming up", or any mention of interview anxiety, preparation, or a specific role the user is applying for. Also trigger when the user pastes a job description and asks what to expect. Do NOT use for general career advice or resume reviews — use a dedicated skill for those.
 ---
 

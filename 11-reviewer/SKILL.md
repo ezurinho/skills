@@ -1,8 +1,6 @@
 ---
-name: reviewer
-description: |
-  Revisa a entrega e valida criterios antes de liberar.
-  Trigger em: "review final", "reviewer", "aprovação", "rejeição", "validação final", "gate de deploy", "checklist final", "aprovar deploy", "pode deployar", "pronto pra produção", "validar entrega", "review completo", "última verificação".
+name: 11-reviewer
+description: "Revisa a entrega e valida criterios antes de liberar. Trigger em: \"review final\", \"reviewer\", \"aprovação\", \"rejeição\", \"validação final\", \"gate de deploy\", \"checklist final\", \"aprovar deploy\", \"pode deployar\", \"pronto pra produção\", \"validar entrega\", \"review completo\", \"última verificação\"."
 ---
 
 # Reviewer Final - Gate de Deploy (SKILL)

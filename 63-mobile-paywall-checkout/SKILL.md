@@ -1,8 +1,6 @@
 ---
-name: mobile-paywall-checkout
-description: |
-  Projeta paywalls e checkout mobile com foco em clareza e conversao.
-  Trigger em: "paywall", "tela de assinatura", "checkout de assinatura", "seleção de plano", "plan card", "checkout de pagamento mobile", "google play billing", "in-app purchase", "iap", "purchase sheet", "campo de cupão", "3ds", "3d secure", "payment sheet", "google pay no checkout", "mercado pago mobile", "preço anual vs mensal", "billing period selector", "plano recomendado", "fluxo de assinatura android", "tela de preços do app".
+name: 63-mobile-paywall-checkout
+description: "Projeta paywalls e checkout mobile com foco em clareza e conversao. Trigger em: \"paywall\", \"tela de assinatura\", \"checkout de assinatura\", \"seleção de plano\", \"plan card\", \"checkout de pagamento mobile\", \"google play billing\", \"in-app purchase\", \"iap\", \"purchase sheet\", \"campo de cupão\", \"3ds\", \"3d secure\", \"payment sheet\", \"google pay no checkout\", \"mercado pago mobile\", \"preço anual vs mensal\", \"billing period selector\", \"plano recomendado\", \"fluxo de assinatura android\", \"tela de preços do app\"."
 metadata:
   argument-hint: "[--foco=billing-decision|plan-selection|coupon|payment-states|accessibility|experimentation]"
 ---

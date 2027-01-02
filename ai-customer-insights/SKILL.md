@@ -1,8 +1,6 @@
 ---
 name: ai-customer-insights
-description: |
-  Extract AI customer insights.
-  TRIGGERS - Use when user needs help with ai-customer-insights related tasks.
+description: Extract AI customer insights. TRIGGERS - Use when user needs help with ai-customer-insights related tasks.
 category: AI & Automation
 version: 1.0
 ---

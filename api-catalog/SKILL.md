@@ -1,13 +1,6 @@
 ---
-name: API Catalog
-description: >
-  Reference guide for connecting popular APIs to Home Assistant via Node-RED, YAML, or custom
-  integrations. Covers authentication, endpoints, and complete working examples for:
-  energy APIs (Tibber, Nordpool), weather (SMHI, OpenWeatherMap, yr.no), transport
-  (SL, Trafikverket, Resrobot), smart home clouds (Shelly, Tuya, Philips Hue, IKEA),
-  and global APIs (OpenAI, Spotify, Google Calendar, Telegram, GitHub).
-  Use this skill whenever the user mentions a specific external service, API, or data source
-  they want to connect to Home Assistant - even if they don't say "API".
+name: api-catalog
+description: "Reference guide for connecting popular APIs to Home Assistant via Node-RED, YAML, or custom integrations. Covers authentication, endpoints, and complete working examples for: energy APIs (Tibber, Nordpool), weather (SMHI, OpenWeatherMap, yr.no), transport (SL, Trafikverket, Resrobot), smart home clouds (Shelly, Tuya, Philips Hue, IKEA), and global APIs (OpenAI, Spotify, Google Calendar, Telegram, GitHub). Use this skill whenever the user mentions a specific external service, API, or data source they want to connect to Home Assistant - even if they don't say \"API\"."
 source: https://github.com/tonylofgren/aurora-smart-home
 ---
 

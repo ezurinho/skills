@@ -1,12 +1,8 @@
 ---
 name: agent-context-loader
-description: 'Execute proactive auto-loading: automatically detects and loads agents.md
-  files.
+description: "'Execute proactive auto-loading: automatically detects and loads agents.md files. Use when appropriate context detected. Trigger with relevant phrases based on skill purpose. '"
 
-  Use when appropriate context detected. Trigger with relevant phrases based on skill
-  purpose.
 
-  '
 allowed-tools: Read, Write, Edit, Grep, Glob, Bash(general:*), Bash(util:*)
 version: 1.24.0
 author: Jeremy Longshore <jeremy@intentsolutions.io>

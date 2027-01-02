@@ -1,18 +1,6 @@
 ---
 name: alibabacloud-lb-healthcheck
-description: |
-  Read-only health-check diagnostics for Alibaba Cloud load balancers
-  (CLB/ALB/NLB). Collects listener health-check configuration, forwarding
-  rules, server groups and backend server probe status, and produces a
-  structured diagnosis report; never changes any configuration.
-  Use when health checks fail, backend servers are marked unhealthy, or
-  the customer asks about load balancer health-check configuration.
-  Triggers: "health check failed", "unhealthy backend server",
-  "backend probe abnormal", "backend server unhealthy",
-  "SLB health check diagnosis", "CLB health check diagnosis",
-  "ALB health check diagnosis", "NLB health check diagnosis",
-  "listener health check configuration query",
-  "server group probe status".
+description: "Read-only health-check diagnostics for Alibaba Cloud load balancers (CLB/ALB/NLB). Collects listener health-check configuration, forwarding rules, server groups and backend server probe status, and produces a structured diagnosis report; never changes any configuration. Use when health checks fail, backend servers are marked unhealthy, or the customer asks about load balancer health-check configuration. Triggers: \"health check failed\", \"unhealthy backend server\", \"backend probe abnormal\", \"backend server unhealthy\", \"SLB health check diagnosis\", \"CLB health check diagnosis\", \"ALB health check diagnosis\", \"NLB health check diagnosis\", \"listener health check configuration query\", \"server group probe status\"."
 ---
 
 # Load Balancer Health-Check Diagnostics

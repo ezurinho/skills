@@ -1,15 +1,6 @@
 ---
 name: 1688-xuanpin-sourcing
-description: |
-  亚马逊×1688 跨境选品寻源编排技能。用卖家精灵 MCP（v2）做市场调研（核心词趋势/ASIN 商品池/头部评论），
-  四维度看词（流量等级/蓝海度/ABA前三垄断度/相关性），本地算账（毛利率/保本ACoS/CPC上限），
-  再编排本机已装的 1688 技能族：product-find 找货（文字搜/图搜）、source-suppliers 找工厂、
-  sourcing-inquiry 批量询盘，最后出图案设计简报。对应「查词→看词→算利润→找货→询盘→出图→下单」全链路，
-  下单/付钱等资金动作由人拍板。
-  触发词：选品调研、市场调研、查词、看词、蓝海、垄断度、ABA、算利润、保本ACoS、跨境选品、亚马逊选品、
-  卖家精灵、1688找货、找工厂、询盘询价、设计简报、全链路选品。
-  不触发场景：单纯搜商品浏览 → 1688-product-find；单纯找供应商 → 1688-source-suppliers；
-  购物车/下单支付 → 1688-utp-shopping；线下采购单管理 → 1688-88syt。
+description: 亚马逊×1688 跨境选品寻源编排技能。用卖家精灵 MCP（v2）做市场调研（核心词趋势/ASIN 商品池/头部评论）， 四维度看词（流量等级/蓝海度/ABA前三垄断度/相关性），本地算账（毛利率/保本ACoS/CPC上限）， 再编排本机已装的 1688 技能族：product-find 找货（文字搜/图搜）、source-suppliers 找工厂、 sourcing-inquiry 批量询盘，最后出图案设计简报。对应「查词→看词→算利润→找货→询盘→出图→下单」全链路， 下单/付钱等资金动作由人拍板。 触发词：选品调研、市场调研、查词、看词、蓝海、垄断度、ABA、算利润、保本ACoS、跨境选品、亚马逊选品、 卖家精灵、1688找货、找工厂、询盘询价、设计简报、全链路选品。 不触发场景：单纯搜商品浏览 → 1688-product-find；单纯找供应商 → 1688-source-suppliers； 购物车/下单支付 → 1688-utp-shopping；线下采购单管理 → 1688-88syt。
 metadata: {"openclaw": {"emoji": "🧭", "requires": {"bins": ["python3"], "pythonPackages": ["requests>=2.28.0"]}, "primaryEnv": "SELLERSPRITE_SECRET_KEY", "dependencies": {"required": ["1688-product-find", "1688-source-suppliers", "1688-sourcing-inquiry"], "optional": [], "note": "三个必需依赖均为 1688 技能族成员，须与本技能装在同一 .agents/skills/ 目录下（兄弟目录），安装指引见 README.md 与 references/install-guide.md；另需卖家精灵 MCP 密钥（primaryEnv）与本机已装依赖技能各自完成 AK 配置"}}}
 ---
 

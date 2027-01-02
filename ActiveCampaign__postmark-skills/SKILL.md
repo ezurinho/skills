@@ -1,5 +1,5 @@
 ---
-name: postmark
+name: ActiveCampaign__postmark-skills
 description: Use when working with Postmark email platform - routes to specific sub-skills for sending emails, processing inbound email, managing templates, or configuring webhooks.
 license: MIT
 metadata:

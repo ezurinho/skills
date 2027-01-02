@@ -1,5 +1,5 @@
 ---
-name: seo-10
+name: 10-shopify-seo
 description: 10. Shopify SEO (SEO). Use when the request involves: shopify seo, collection, liquid, shopify canonical, shopify app conflict, robots.txt.liquid. Not for topics owned by sibling SEO skills or other categories; routed by seo-master.
 ---
 

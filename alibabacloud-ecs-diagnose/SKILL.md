@@ -1,13 +1,6 @@
 ---
 name: alibabacloud-ecs-diagnose
-description: |
-  Comprehensive Alibaba Cloud ECS instance diagnostics skill. Performs systematic troubleshooting
-  including cloud platform status checks and GuestOS internal diagnostics via Cloud Assistant.
-  Use when users report server connectivity issues, SSH timeout, instance lag, website unavailability,
-  disk full, CPU/memory alerts, system event notifications, or abnormal instance status.
-  Triggers: "ECS", "instance", "server", "cannot connect", "SSH", "timeout", "slow", "disk full",
-  "network", "CPU high", "memory high", "status check", "system event", "diagnose", "troubleshoot",
-  "disk performance", "disk IO slow", "IOPS", "IO latency"
+description: "Comprehensive Alibaba Cloud ECS instance diagnostics skill. Performs systematic troubleshooting including cloud platform status checks and GuestOS internal diagnostics via Cloud Assistant. Use when users report server connectivity issues, SSH timeout, instance lag, website unavailability, disk full, CPU/memory alerts, system event notifications, or abnormal instance status. Triggers: \"ECS\", \"instance\", \"server\", \"cannot connect\", \"SSH\", \"timeout\", \"slow\", \"disk full\", \"network\", \"CPU high\", \"memory high\", \"status check\", \"system event\", \"diagnose\", \"troubleshoot\", \"disk performance\", \"disk IO slow\", \"IOPS\", \"IO latency\""
 ---
 
 # ECS Instance Diagnostics Skill

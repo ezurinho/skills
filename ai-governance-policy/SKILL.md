@@ -1,8 +1,6 @@
 ---
 name: ai-governance-policy
-description: |
-  Create AI governance policies for responsible development and deployment.
-  TRIGGERS - Use when user needs help with ai-governance-policy related tasks.
+description: Create AI governance policies for responsible development and deployment. TRIGGERS - Use when user needs help with ai-governance-policy related tasks.
 category: AI & Automation
 version: 1.0
 ---

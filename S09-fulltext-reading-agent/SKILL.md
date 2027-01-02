@@ -1,5 +1,5 @@
 ---
-name: Full-text Reading Agent
+name: S09-fulltext-reading-agent
 description: 对纳入文献进行全文精读并产出 study cards。 Use when: 全文 PDF 可获取. Do not use when: study_cards 已达到阈值.
 version: 2.0.0
 ---

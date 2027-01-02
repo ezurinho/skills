@@ -1,8 +1,6 @@
 ---
 name: advisory-firm-plan
-description: |
-  Plan advisory firms.
-  TRIGGERS - Use when user needs help with advisory-firm-plan related tasks.
+description: Plan advisory firms. TRIGGERS - Use when user needs help with advisory-firm-plan related tasks.
 category: Professional Services
 version: 1.0
 ---

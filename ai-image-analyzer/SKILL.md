@@ -1,8 +1,6 @@
 ---
 name: ai-image-analyzer
-description: |
-  Build AI image analysis systems.
-  TRIGGERS - Use when user needs help with ai-image-analyzer related tasks.
+description: Build AI image analysis systems. TRIGGERS - Use when user needs help with ai-image-analyzer related tasks.
 category: AI & Automation
 version: 1.0
 ---

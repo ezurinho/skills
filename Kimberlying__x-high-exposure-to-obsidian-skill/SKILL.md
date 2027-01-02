@@ -1,5 +1,5 @@
 ---
-name: x-high-exposure-to-obsidian
+name: Kimberlying__x-high-exposure-to-obsidian-skill
 description: Use when the agent needs to batch collect high-view X/Twitter posts and X Articles from creator accounts and save them into an Obsidian vault (default "High-Exposure" folder) via the official Obsidian Web Clipper. Triggers on requests like "save viral tweets to obsidian", "archive top X posts", "clip high-exposure tweets to Obsidian", "抓取/扒取 X 推文到 Obsidian", "按浏览量筛选博主推文", "保存高曝光推文", or "归档对标博主爆款推文". Requires macOS, Chrome/Dia logged into X, and the Obsidian Web Clipper extension.
 ---
 

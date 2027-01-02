@@ -1,5 +1,5 @@
 ---
-name: Another Skill B
+name: another-skill
 description: Another test skill in pkg-b
 ---
 

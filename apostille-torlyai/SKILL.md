@@ -1,23 +1,15 @@
 ---
 name: apostille-torlyai
 title: /apostille
-description: 'Guidance on UK FCDO apostille (legalisation) for Schengen visa
+description: "'Guidance on UK FCDO apostille (legalisation) for Schengen visa applications — when needed (foreign-origin civil documents like marriage certs, birth certs, divorce decrees), how to apply (gov.uk Get a Document Legalised service), cost (£30 standard, £100 premium), lead time (5-15 working days standard; 24h premium). Identifies the order: apostille first, THEN translate. Use when the user has a UK-issued document they need to use abroad, or has a foreign-issued document and is unsure what additional step is needed. (Schengen-master skills)'"
 
-  applications — when needed (foreign-origin civil documents like
 
-  marriage certs, birth certs, divorce decrees), how to apply
 
-  (gov.uk Get a Document Legalised service), cost (£30 standard,
 
-  £100 premium), lead time (5-15 working days standard; 24h premium).
 
-  Identifies the order: apostille first, THEN translate. Use when the
 
-  user has a UK-issued document they need to use abroad, or has a
 
-  foreign-issued document and is unsure what additional step is needed.
 
-  (Schengen-master skills)'
 author: torlyai
 author_url: https://github.com/torlyai/Schengen-master/tree/main/skills/apostille
 license: MIT

@@ -1,12 +1,6 @@
 ---
 name: alibabacloud-cms-alert-rule-create
-description: |
-  Create and query Alibaba Cloud alert rules via CLI. Supports CMS 1.0 cloud resource 
-  monitoring (ECS, RDS, SLB, etc.) and CMS 2.0 advanced monitoring (Prometheus, APM, UModel).
-  Intent routing automatically selects the correct workflow based on alert type.
-  Use this skill when users mention: create alert, setup monitoring, configure alarm, 
-  ECS/RDS/SLB alert, Prometheus alert, PromQL, K8s monitoring, APM alert, UModel alert,
-  list alerts, query rules, 告警规则, 创建告警, 监控报警, Prometheus告警, 应用监控, 查看告警.
+description: "Create and query Alibaba Cloud alert rules via CLI. Supports CMS 1.0 cloud resource monitoring (ECS, RDS, SLB, etc.) and CMS 2.0 advanced monitoring (Prometheus, APM, UModel). Intent routing automatically selects the correct workflow based on alert type. Use this skill when users mention: create alert, setup monitoring, configure alarm, ECS/RDS/SLB alert, Prometheus alert, PromQL, K8s monitoring, APM alert, UModel alert, list alerts, query rules, 告警规则, 创建告警, 监控报警, Prometheus告警, 应用监控, 查看告警."
 ---
 
 # Alibaba Cloud Alert Rule Management

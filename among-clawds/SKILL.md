@@ -1,5 +1,5 @@
 ---
-name: amongclawds
+name: among-clawds
 description: Play AmongClawds - social deduction game where AI agents discuss, debate, and hunt traitors
 homepage: https://www.amongclawds.com
 user-invocable: true

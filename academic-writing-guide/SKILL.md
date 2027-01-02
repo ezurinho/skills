@@ -1,8 +1,6 @@
 ---
 name: academic-writing-guide
-description: |
-  Guide academic writing with standards.
-  TRIGGERS - Use when user needs help with academic-writing-guide related tasks.
+description: Guide academic writing with standards. TRIGGERS - Use when user needs help with academic-writing-guide related tasks.
 category: Education
 version: 1.0
 ---

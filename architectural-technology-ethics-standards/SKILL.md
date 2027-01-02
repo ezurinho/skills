@@ -1,8 +1,6 @@
 ---
 name: architectural-technology-ethics-standards
-description: |
-  Apply the ethical codes and professional standards that govern a architectural technologist.
-  TRIGGERS - Use when a architectural technologist needs a ethics & professional standards for architects, developers and homeowners in design studios and construction sites.
+description: Apply the ethical codes and professional standards that govern a architectural technologist. TRIGGERS - Use when a architectural technologist needs a ethics & professional standards for architects, developers and homeowners in design studios and construction sites.
 category: Architectural Technology
 license: MIT
 version: 1.0

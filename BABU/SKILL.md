@@ -1,5 +1,5 @@
 ---
-name: babu
+name: BABU
 description: "Use for communication coaching, executive presence, speaking-pattern feedback, and progress reports from meeting transcripts."
 license: MIT
 ---

@@ -1,17 +1,6 @@
 ---
 name: alibabacloud-support
-description: |
-  Manage Alibaba Cloud (Aliyun) after-sales support tickets, and only those: resolve the real product
-  and category, build a redacted draft, then create, view, reply to, close, list and rate them. A
-  matching self-service check may be offered on an A/B card; on A it runs. Use when a customer asks to
-  open, follow up on, reply to, close or rate an Alibaba Cloud ticket, or asks for the ticket list.
-  Triggers: "submit a ticket", "list my tickets", "view ticket status", "reply to the engineer",
-  "close the ticket", "rate the ticket", "transfer to human support". Out of scope however it is
-  phrased: any product that is not an Alibaba Cloud service - a smart speaker, robot vacuum, router or
-  watch, Taobao, Tmall or Aliyun Drive, and any third-party app - plus product knowledge,
-  troubleshooting, pricing and quota questions with no ticket intent - a fault, breach or data loss
-  stated without asking for a ticket is not ticket intent. Never file before the customer confirms the
-  preview.
+description: "Manage Alibaba Cloud (Aliyun) after-sales support tickets, and only those: resolve the real product and category, build a redacted draft, then create, view, reply to, close, list and rate them. A matching self-service check may be offered on an A/B card; on A it runs. Use when a customer asks to open, follow up on, reply to, close or rate an Alibaba Cloud ticket, or asks for the ticket list. Triggers: \"submit a ticket\", \"list my tickets\", \"view ticket status\", \"reply to the engineer\", \"close the ticket\", \"rate the ticket\", \"transfer to human support\". Out of scope however it is phrased: any product that is not an Alibaba Cloud service - a smart speaker, robot vacuum, router or watch, Taobao, Tmall or Aliyun Drive, and any third-party app - plus product knowledge, troubleshooting, pricing and quota questions with no ticket intent - a fault, breach or data loss stated without asking for a ticket is not ticket intent. Never file before the customer confirms the preview."
 compatibility: Requires Python 3.9+ and aliyun CLI >= 3.3.3 (verified 3.4.5 + plugin 0.9.0); install via brew or the setup script. Catalog, ticket and doctor calls use the CLI; `rules status`, `match --local-only`, `draft` and every `advisor` verb run locally. Product rules ship in the package and are never fetched at runtime. The single runtime download is a missing self-service skill from its pinned catalog coordinates, verified file by file. Credentials use the CLI default chain.
 metadata:
   version: "1.9.0"

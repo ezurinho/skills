@@ -1,8 +1,6 @@
 ---
 name: amazon-brand-store
-description: |
-  Design Amazon Brand Store layouts and content.
-  TRIGGERS - Use when user needs help with amazon-brand-store related tasks.
+description: Design Amazon Brand Store layouts and content. TRIGGERS - Use when user needs help with amazon-brand-store related tasks.
 category: Ecommerce
 version: 1.0
 ---

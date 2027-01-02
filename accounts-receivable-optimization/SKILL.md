@@ -1,8 +1,6 @@
 ---
 name: accounts-receivable-optimization
-description: |
-  Optimize accounts receivable processes.
-  TRIGGERS - Use when user needs help with accounts-receivable-optimization related tasks.
+description: Optimize accounts receivable processes. TRIGGERS - Use when user needs help with accounts-receivable-optimization related tasks.
 category: Finance
 version: 1.0
 ---

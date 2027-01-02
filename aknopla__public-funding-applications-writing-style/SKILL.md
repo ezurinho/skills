@@ -1,5 +1,5 @@
 ---
-name: public-funding-applications
+name: aknopla__public-funding-applications-writing-style
 description: Writes, rewrites and compliance-checks applications for public or publicly-accountable funding — government departments, statutory bodies, and the quasi-government intermediaries that administer public money (science parks, productivity councils, incubators, R&D centres, trade and development bodies, industry associations, arts and film councils, public trusts and corporate foundations). Use whenever the user is drafting or revising any part of a grant application, funding proposal, tender narrative or programme submission; when they mention a funding guideline, vetting committee, assessment panel, secretariat or assessment criteria; when they need technical content to score well with non-technical reviewers; or when they want a draft audited against a guideline. Use it even when the user never names the scheme or the body.
 ---
 

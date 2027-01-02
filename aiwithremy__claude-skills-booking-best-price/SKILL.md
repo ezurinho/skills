@@ -1,12 +1,6 @@
 ---
-name: booking-best-price
-description: >
-  Use when the user pastes a holiday-rental or hotel listing link (Airbnb,
-  Stayz, Vrbo, Expedia, Booking.com, HomeToGo, or similar) and wants to identify
-  the actual property, find it listed on other sites, compare prices to book it
-  cheaper, or track down the property manager / owner contact to book direct.
-  Requires the Firecrawl MCP server. This skill verifies Firecrawl is installed
-  and walks the user through setup first if it is not.
+name: aiwithremy__claude-skills-booking-best-price
+description: Use when the user pastes a holiday-rental or hotel listing link (Airbnb, Stayz, Vrbo, Expedia, Booking.com, HomeToGo, or similar) and wants to identify the actual property, find it listed on other sites, compare prices to book it cheaper, or track down the property manager / owner contact to book direct. Requires the Firecrawl MCP server. This skill verifies Firecrawl is installed and walks the user through setup first if it is not.
 ---
 
 # Booking Best Price

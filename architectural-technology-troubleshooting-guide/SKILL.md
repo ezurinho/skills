@@ -1,8 +1,6 @@
 ---
 name: architectural-technology-troubleshooting-guide
-description: |
-  Diagnose and resolve common problems a architectural technologist meets in design studios and construction sites.
-  TRIGGERS - Use when a architectural technologist needs a troubleshooting & problem solving for architects, developers and homeowners in design studios and construction sites.
+description: Diagnose and resolve common problems a architectural technologist meets in design studios and construction sites. TRIGGERS - Use when a architectural technologist needs a troubleshooting & problem solving for architects, developers and homeowners in design studios and construction sites.
 category: Architectural Technology
 license: MIT
 version: 1.0

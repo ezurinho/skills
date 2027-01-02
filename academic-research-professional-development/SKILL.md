@@ -1,8 +1,6 @@
 ---
 name: academic-research-professional-development
-description: |
-  Plan and evidence continuing professional development for a practising academic researcher.
-  TRIGGERS - Use when a academic researcher needs a continuing professional development plan for funders, collaborators and the wider research community in a university or research institute.
+description: Plan and evidence continuing professional development for a practising academic researcher. TRIGGERS - Use when a academic researcher needs a continuing professional development plan for funders, collaborators and the wider research community in a university or research institute.
 category: Academic Research
 license: MIT
 version: 1.0

@@ -1,8 +1,6 @@
 ---
 name: ai-data-pipeline
-description: |
-  Build data pipelines for AI model training.
-  TRIGGERS - Use when user needs help with ai-data-pipeline related tasks.
+description: Build data pipelines for AI model training. TRIGGERS - Use when user needs help with ai-data-pipeline related tasks.
 category: AI & Automation
 version: 1.0
 ---

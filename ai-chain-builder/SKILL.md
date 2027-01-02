@@ -1,8 +1,6 @@
 ---
 name: ai-chain-builder
-description: |
-  Build AI prompt chains and multi-step workflows for complex tasks.
-  TRIGGERS - Use when user needs help with ai-chain-builder related tasks.
+description: Build AI prompt chains and multi-step workflows for complex tasks. TRIGGERS - Use when user needs help with ai-chain-builder related tasks.
 category: AI & Automation
 version: 1.0
 ---

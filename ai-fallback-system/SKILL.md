@@ -1,8 +1,6 @@
 ---
 name: ai-fallback-system
-description: |
-  Build AI fallback systems with model routing.
-  TRIGGERS - Use when user needs help with ai-fallback-system related tasks.
+description: Build AI fallback systems with model routing. TRIGGERS - Use when user needs help with ai-fallback-system related tasks.
 category: AI & Automation
 version: 1.0
 ---

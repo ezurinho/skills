@@ -1,8 +1,6 @@
 ---
 name: academic-research-feedback-complaints
-description: |
-  Collect feedback from funders, collaborators and the wider research community and handle complaints fairly and visibly.
-  TRIGGERS - Use when a academic researcher needs a feedback & complaints handling for funders, collaborators and the wider research community in a university or research institute.
+description: Collect feedback from funders, collaborators and the wider research community and handle complaints fairly and visibly. TRIGGERS - Use when a academic researcher needs a feedback & complaints handling for funders, collaborators and the wider research community in a university or research institute.
 category: Academic Research
 license: MIT
 version: 1.0

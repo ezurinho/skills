@@ -1,5 +1,5 @@
 ---
-name: seo-26-agent-discoverability
+name: agent-discoverability
 description: Agent discoverability (SEO). Use when the request involves: agent discoverability, llms.txt. Not for topics owned by sibling SEO skills or other categories; routed by seo-master.
 ---
 

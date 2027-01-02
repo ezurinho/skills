@@ -1,8 +1,6 @@
 ---
 name: academic-research-emergency-procedure
-description: |
-  Respond to emergencies in a university or research institute calmly, in role and in the right order.
-  TRIGGERS - Use when a academic researcher needs a emergency response procedure for funders, collaborators and the wider research community in a university or research institute.
+description: Respond to emergencies in a university or research institute calmly, in role and in the right order. TRIGGERS - Use when a academic researcher needs a emergency response procedure for funders, collaborators and the wider research community in a university or research institute.
 category: Academic Research
 license: MIT
 version: 1.0

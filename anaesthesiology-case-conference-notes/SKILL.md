@@ -1,8 +1,6 @@
 ---
 name: anaesthesiology-case-conference-notes
-description: |
-  Prepare for, contribute to and record case conferences and multi-professional meetings.
-  TRIGGERS - Use when a anaesthetist needs a case conference & meeting notes for patients undergoing surgery or painful procedures in operating theatres and recovery units.
+description: Prepare for, contribute to and record case conferences and multi-professional meetings. TRIGGERS - Use when a anaesthetist needs a case conference & meeting notes for patients undergoing surgery or painful procedures in operating theatres and recovery units.
 category: Anaesthesiology
 license: MIT
 version: 1.0

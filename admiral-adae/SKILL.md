@@ -1,12 +1,6 @@
 ---
 name: admiral-adae
-description: >
-  Derives an ADaM Adverse Events Analysis Dataset (ADAE) using the {admiral}
-  R package and pharmaverse ecosystem. Use when a user needs to create ADAE
-  from SDTM AE and supporting domains, derive standard adverse event analysis
-  variables (severity, seriousness, treatment-emergent flags, study day
-  variables, baseline flags), or generate QC-ready R code following CDISC
-  ADaM conventions. Requires SDTM input data, ADSL, and an ADaM spec.
+description: Derives an ADaM Adverse Events Analysis Dataset (ADAE) using the {admiral} R package and pharmaverse ecosystem. Use when a user needs to create ADAE from SDTM AE and supporting domains, derive standard adverse event analysis variables (severity, seriousness, treatment-emergent flags, study day variables, baseline flags), or generate QC-ready R code following CDISC ADaM conventions. Requires SDTM input data, ADSL, and an ADaM spec.
 license: MIT
 metadata:
   author: Navitas Data Sciences

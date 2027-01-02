@@ -1,8 +1,6 @@
 ---
 name: architectural-technology-safety-protocol
-description: |
-  Work safely in design studios and construction sites: a practical safety protocol for a architectural technologist and architects, developers and homeowners.
-  TRIGGERS - Use when a architectural technologist needs a safety protocol for architects, developers and homeowners in design studios and construction sites.
+description: "Work safely in design studios and construction sites: a practical safety protocol for a architectural technologist and architects, developers and homeowners. TRIGGERS - Use when a architectural technologist needs a safety protocol for architects, developers and homeowners in design studios and construction sites."
 category: Architectural Technology
 license: MIT
 version: 1.0

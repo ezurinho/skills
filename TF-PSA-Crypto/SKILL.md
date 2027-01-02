@@ -1,14 +1,6 @@
 ---
-name: tf-psa-crypto-skill
-description: >-
-  AI Skill for the TF-PSA-Crypto library — the reference implementation of the
-  PSA Cryptography API (v1.2). Used when users need to create, modify, or debug
-  applications that use PSA Crypto (psa_*) APIs for hashing, MAC, symmetric/AEAD
-  cipher, asymmetric signatures, key agreement, key derivation, key management,
-  build configuration (crypto_config.h), or PSA driver integration.
-  Trigger words: "PSA Crypto", "PSA Cryptography", "TF-PSA-Crypto", "psa_crypto",
-  "psa/crypto.h", "psa_sign", "psa_aead", "psa_key_derivation", "Mbed TLS crypto",
-  "PSA加密", "PSA密码学", "密钥派生", "AEAD", "HMAC", "ECDSA", "RSA-PSS", "crypto_config.h"
+name: TF-PSA-Crypto
+description: "AI Skill for the TF-PSA-Crypto library — the reference implementation of the PSA Cryptography API (v1.2). Used when users need to create, modify, or debug applications that use PSA Crypto (psa_*) APIs for hashing, MAC, symmetric/AEAD cipher, asymmetric signatures, key agreement, key derivation, key management, build configuration (crypto_config.h), or PSA driver integration. Trigger words: \"PSA Crypto\", \"PSA Cryptography\", \"TF-PSA-Crypto\", \"psa_crypto\", \"psa/crypto.h\", \"psa_sign\", \"psa_aead\", \"psa_key_derivation\", \"Mbed TLS crypto\", \"PSA加密\", \"PSA密码学\", \"密钥派生\", \"AEAD\", \"HMAC\", \"ECDSA\", \"RSA-PSS\", \"crypto_config.h\""
 license: Apache-2.0 OR GPL-2.0-or-later
 metadata:
   author: Community

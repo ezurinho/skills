@@ -1,5 +1,5 @@
 ---
-name: master-14-documentation
+name: 14-DOCUMENTATION
 description: 14-DOCUMENTATION domain of the master skills library (documentation, README, API docs, reports and meeting notes). Use when the task needs writing or restructuring documentation and no more specific installed skill matches. Not when the task is project planning docs for a build (universal-development-planner).
 ---
 

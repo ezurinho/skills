@@ -2,9 +2,7 @@
 compatibility: Requires macOS and Apple's Xcode MCP device-interaction tools.
 coordination: exempt
 name: apple-device-integration
-description:
-  Use for device or simulator UI verification through Apple's Xcode MCP after UI changes or an explicit device check.
-  Inspect screenshots and UI hierarchies, exercise controls, and report functional or visual defects.
+description: Use for device or simulator UI verification through Apple's Xcode MCP after UI changes or an explicit device check. Inspect screenshots and UI hierarchies, exercise controls, and report functional or visual defects.
 ---
 
 # Apple Device Integration

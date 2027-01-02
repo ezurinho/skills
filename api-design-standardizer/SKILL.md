@@ -1,9 +1,6 @@
 ---
 name: api-design-standardizer
-description: >
-  Scaffold and audit RESTful API designs against enterprise standards. Use when 
-  the user needs to design endpoints, generate OpenAPI/Swagger schemas, or 
-  ensure naming consistency (kebab-case, resource-nesting).
+description: Scaffold and audit RESTful API designs against enterprise standards. Use when the user needs to design endpoints, generate OpenAPI/Swagger schemas, or ensure naming consistency (kebab-case, resource-nesting).
 version: "1.1"
 tags: [api, architecture, openapi, backend, standards]
 context_priority: high

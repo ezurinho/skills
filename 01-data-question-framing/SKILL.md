@@ -1,5 +1,5 @@
 ---
-name: data-question-framing
+name: 01-data-question-framing
 description: Turn a vague data science ask into a measurable question with a defined target, unit of analysis, decision use, and success metric. Use at the start of any modeling or analysis task, before loading data.
 ---
 

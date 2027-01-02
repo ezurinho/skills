@@ -1,5 +1,5 @@
 ---
-name: seedance-testimonial-story
+name: 08-testimonial-story
 description: Generate customer testimonial and social proof video prompts for Seedance 2.0 on Higgsfield. Use for customer stories, case study videos, review showcases, social proof content, success story videos, or any content featuring customer results and experiences. Triggers on testimonial, review, case study, social proof, customer story, success story, results, feedback, client.
 ---
 

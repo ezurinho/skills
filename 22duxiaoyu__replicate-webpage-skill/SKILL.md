@@ -1,5 +1,5 @@
 ---
-name: replicate-webpage
+name: 22duxiaoyu__replicate-webpage-skill
 description: Rebuild a webpage from a user-provided URL with high visual and behavioral fidelity, then customize its text, names, images, colors, or branding. Use when the user asks to “replicate this webpage,” “clone this website,” “复刻这个网页,” recreate a reference site, or reproduce a page’s observable layout, responsive behavior, animations, and interactions in a local codebase.
 ---
 

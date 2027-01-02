@@ -1,7 +1,6 @@
 ---
-name: content-mine
-description: >
-  Interactive interview that extracts content ideas from a professional's real work week. Through a structured but natural conversation, Claude helps the user discover insights, stories, and angles from their daily work that can become high-value personal brand content (LinkedIn posts, newsletters, talks, etc.). Use this skill whenever someone wants to find content ideas from their work, mentions "what should I post about", "I don't know what to write", "help me find content", "content from my week", "personal brand content", "weekly content review", or anything about mining their professional experience for things worth sharing. Also trigger when someone says they have nothing interesting to say or post — that's exactly who this is for.
+name: 007-content-mine
+description: Interactive interview that extracts content ideas from a professional's real work week. Through a structured but natural conversation, Claude helps the user discover insights, stories, and angles from their daily work that can become high-value personal brand content (LinkedIn posts, newsletters, talks, etc.). Use this skill whenever someone wants to find content ideas from their work, mentions "what should I post about", "I don't know what to write", "help me find content", "content from my week", "personal brand content", "weekly content review", or anything about mining their professional experience for things worth sharing. Also trigger when someone says they have nothing interesting to say or post — that's exactly who this is for.
 ---
 
 # Content Mine — Weekly Content Extraction Interview

@@ -1,18 +1,6 @@
 ---
 name: alibabacloud-idaas-idp-im
-description: >
-  IDaaS administrator-side assistant for onboarding identity providers (IDPs) in both
-  directions - inbound (pull, syncing DingTalk / WeCom / Feishu (Lark) contacts into IDaaS)
-  and outbound (push, IDaaS organizations/accounts into their address books). Use whenever the
-  user mentions configuring an IDP, binding DingTalk/WeCom/Feishu as an identity source,
-  syncing the address book into IDaaS, pushing IDaaS accounts to these platforms, enabling QR
-  code logon, or automating IDP setup via CLI. Supported IDP types: DingTalk / WeCom / Feishu
-  (Lark) only - OIDC, SAML, AD and LDAP are out of scope (onboarding, changing, verifying,
-  even reading); decline and redirect to official IDaaS docs. Covers sync and authentication -
-  per-type prerequisites (trusted domains, egress IPs), field mapping and match keys, sync
-  deletion risks. Dual execution mode - cli (executes on the user's behalf, writes confirmed
-  first) or manual (console steps). Credentials never pass through the conversation (never
-  requested, echoed, or stored).
+description: "IDaaS administrator-side assistant for onboarding identity providers (IDPs) in both directions - inbound (pull, syncing DingTalk / WeCom / Feishu (Lark) contacts into IDaaS) and outbound (push, IDaaS organizations/accounts into their address books). Use whenever the user mentions configuring an IDP, binding DingTalk/WeCom/Feishu as an identity source, syncing the address book into IDaaS, pushing IDaaS accounts to these platforms, enabling QR code logon, or automating IDP setup via CLI. Supported IDP types: DingTalk / WeCom / Feishu (Lark) only - OIDC, SAML, AD and LDAP are out of scope (onboarding, changing, verifying, even reading); decline and redirect to official IDaaS docs. Covers sync and authentication - per-type prerequisites (trusted domains, egress IPs), field mapping and match keys, sync deletion risks. Dual execution mode - cli (executes on the user's behalf, writes confirmed first) or manual (console steps). Credentials never pass through the conversation (never requested, echoed, or stored)."
 metadata:
   domain: aiops
   owner: cloud-idaas

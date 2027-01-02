@@ -1,8 +1,6 @@
 ---
 name: activation-metric-design
-description: |
-  Design activation metrics.
-  TRIGGERS - Use when user needs help with activation-metric-design related tasks.
+description: Design activation metrics. TRIGGERS - Use when user needs help with activation-metric-design related tasks.
 category: Product Management
 version: 1.0
 ---

@@ -1,8 +1,6 @@
 ---
 name: ai-social-listener
-description: |
-  Build AI social media listening systems.
-  TRIGGERS - Use when user needs help with ai-social-listener related tasks.
+description: Build AI social media listening systems. TRIGGERS - Use when user needs help with ai-social-listener related tasks.
 category: AI & Automation
 version: 1.0
 ---

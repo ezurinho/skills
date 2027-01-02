@@ -1,8 +1,6 @@
 ---
 name: aquaculture-handover-briefing
-description: |
-  Hand over seafood buyers and processors or active work to another professional without losing critical detail.
-  TRIGGERS - Use when a fish farm manager needs a handover briefing for seafood buyers and processors in lakes, coastal sites and fish farms.
+description: Hand over seafood buyers and processors or active work to another professional without losing critical detail. TRIGGERS - Use when a fish farm manager needs a handover briefing for seafood buyers and processors in lakes, coastal sites and fish farms.
 category: Aquaculture
 license: MIT
 version: 1.0

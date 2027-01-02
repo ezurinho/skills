@@ -1,8 +1,6 @@
 ---
 name: ai-migration-plan
-description: |
-  Plan AI platform migrations between providers.
-  TRIGGERS - Use when user needs help with ai-migration-plan related tasks.
+description: Plan AI platform migrations between providers. TRIGGERS - Use when user needs help with ai-migration-plan related tasks.
 category: AI & Automation
 version: 1.0
 ---

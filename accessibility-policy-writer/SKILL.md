@@ -1,8 +1,6 @@
 ---
 name: accessibility-policy-writer
-description: |
-  Write accessibility policies.
-  TRIGGERS - Use when user needs help with accessibility-policy-writer related tasks.
+description: Write accessibility policies. TRIGGERS - Use when user needs help with accessibility-policy-writer related tasks.
 category: Accessibility
 version: 1.0
 ---

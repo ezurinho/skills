@@ -1,16 +1,6 @@
 ---
-name: revenue-tracker
-description: >
-  Live revenue tracking system for autonomous agents. Tracks MRR, assets,
-  trades, acquisition channels, and learning metrics in real time. Generates
-  visual ASCII dashboards, progress charts, and an auto-refreshing HTML
-  dashboard. After every revenue event, outputs structured instructions for
-  the agent to update Google Sheets (via gog), Notion (via virtual-desktop),
-  or falls back to local HTML. The agent sends Telegram alerts on milestones
-  and anomalies via its own Telegram integration.
-  Use when the agent needs to record revenue events, track progress toward
-  financial goals, generate visual reports, or monitor all income streams
-  simultaneously.
+name: agent-revenue-tracker
+description: Live revenue tracking system for autonomous agents. Tracks MRR, assets, trades, acquisition channels, and learning metrics in real time. Generates visual ASCII dashboards, progress charts, and an auto-refreshing HTML dashboard. After every revenue event, outputs structured instructions for the agent to update Google Sheets (via gog), Notion (via virtual-desktop), or falls back to local HTML. The agent sends Telegram alerts on milestones and anomalies via its own Telegram integration. Use when the agent needs to record revenue events, track progress toward financial goals, generate visual reports, or monitor all income streams simultaneously.
 version: 1.1.0
 author: Wesley Armando (Georges Andronescu)
 license: MIT

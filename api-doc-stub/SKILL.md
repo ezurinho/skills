@@ -1,9 +1,6 @@
 ---
 name: api-doc-stub
-description: >-
-  Documents one HTTP endpoint from its handler: method, path, parameters, status
-  codes, and an example call. Use when the user asks for API docs for a route or
-  a handler.
+description: "Documents one HTTP endpoint from its handler: method, path, parameters, status codes, and an example call. Use when the user asks for API docs for a route or a handler."
 license: Apache-2.0
 compatibility: >-
   Python 3.10 or newer for scripts/check_api_stub.py. No network and no extra packages.

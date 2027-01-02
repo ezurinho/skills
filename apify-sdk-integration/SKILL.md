@@ -1,5 +1,5 @@
 ---
-name: apify-apify-sdk-integration
+name: apify-sdk-integration
 description: Integrate Apify into an existing JavaScript/TypeScript or Python application using the apify-client package. Use when adding web scraping, automation, or data extraction capabilities to an existing app via the Apify API.
 ---
 

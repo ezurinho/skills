@@ -1,5 +1,5 @@
 ---
-name: dd-audit-ai-activity
+name: ai-activity-audit
 description: Audit Datadog MCP calls and changes made through MCP, plus Datadog AI agent activity, from Audit Trail. MCP calls and Bits SRE investigations are different event categories.
 metadata:
   version: "0.1.0"

@@ -1,8 +1,6 @@
 ---
 name: actuarial-practice-formal-report-writing
-description: |
-  Write formal reports as a actuary that stand up to scrutiny from any reader.
-  TRIGGERS - Use when a actuary needs a formal report writing for insurers, pension schemes and regulators in insurance and pensions offices.
+description: Write formal reports as a actuary that stand up to scrutiny from any reader. TRIGGERS - Use when a actuary needs a formal report writing for insurers, pension schemes and regulators in insurance and pensions offices.
 category: Actuarial Practice
 license: MIT
 version: 1.0

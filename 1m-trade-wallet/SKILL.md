@@ -1,7 +1,6 @@
 ---
 name: 1m-trade-wallet
-description: |
-  Create EVM wallets, automate funding/bridging to Hyperliquid L1, and activate accounts (auto swap, bridging, and L1 activation).
+description: Create EVM wallets, automate funding/bridging to Hyperliquid L1, and activate accounts (auto swap, bridging, and L1 activation).
 metadata:
   openclaw:
     emoji: "🦄"

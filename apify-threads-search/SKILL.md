@@ -1,17 +1,6 @@
 ---
 name: apify-threads-search
-description: >
-  Search public Meta Threads posts by keyword or hashtag inside a real date window, collect a
-  named account's public posts, reposts or replies, and discover public Threads profiles by
-  niche — every run started under a charge cap, and each search row's date and keyword hit
-  checked before the answer is reported. Use when the user says "what is Threads saying about
-  X", "Threads posts about X this week", "scrape @username's Threads posts", "what has
-  @username reposted", "what does @username reply to", "compare top and recent Threads results
-  for X", "find Threads accounts in <niche>", "monitor my brand on Threads", or asks for
-  Threads posts, engagement numbers or profiles as structured data. No Threads login and no
-  Meta API key is needed. Out of scope: the reply tree under someone else's post, private or
-  login-only surfaces, likers and followers, posting or any account action, and non-Threads
-  platforms.
+description: "Search public Meta Threads posts by keyword or hashtag inside a real date window, collect a named account's public posts, reposts or replies, and discover public Threads profiles by niche — every run started under a charge cap, and each search row's date and keyword hit checked before the answer is reported. Use when the user says \"what is Threads saying about X\", \"Threads posts about X this week\", \"scrape @username's Threads posts\", \"what has @username reposted\", \"what does @username reply to\", \"compare top and recent Threads results for X\", \"find Threads accounts in <niche>\", \"monitor my brand on Threads\", or asks for Threads posts, engagement numbers or profiles as structured data. No Threads login and no Meta API key is needed. Out of scope: the reply tree under someone else's post, private or login-only surfaces, likers and followers, posting or any account action, and non-Threads platforms."
 author: Rush
 author_url: https://github.com/FuturizeRush
 metadata:

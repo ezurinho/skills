@@ -1,11 +1,6 @@
 ---
 name: alibabacloud-milvus-manage
-description: >
-  Alibaba Cloud Milvus full-stack Skill for two planes: control-plane instance management via aliyun CLI,
-  and data-plane Milvus operations via pymilvus. Use when users want to create, inspect, scale, configure,
-  network-enable, or whitelist Alibaba Cloud Milvus instances; or connect to Milvus and perform
-  collection management, vector insert/search, hybrid search, full-text search, index management,
-  partition/database management, or RBAC with Python.
+description: "Alibaba Cloud Milvus full-stack Skill for two planes: control-plane instance management via aliyun CLI, and data-plane Milvus operations via pymilvus. Use when users want to create, inspect, scale, configure, network-enable, or whitelist Alibaba Cloud Milvus instances; or connect to Milvus and perform collection management, vector insert/search, hybrid search, full-text search, index management, partition/database management, or RBAC with Python."
 license: MIT AND Apache-2.0
 compatibility: >
   Control-plane requires Alibaba Cloud CLI (`aliyun` >= 3.3.3) with valid credentials; every aliyun CLI call must include

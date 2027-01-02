@@ -1,8 +1,6 @@
 ---
 name: alibabacloud-cfw-status-overview
-description: |
-  Alibaba Cloud Firewall Status Overview Skill. One-click query of overall cloud firewall status including asset management, border firewall switch status, and traffic overview.
-  Triggers: "cloud firewall status", "firewall overview", "firewall status overview", "asset management", "protection coverage", "what is the overall cloud firewall status", "how many assets are not managed", "what is the protection coverage for each boundary", "CFW status", "cloud firewall overview"
+description: "Alibaba Cloud Firewall Status Overview Skill. One-click query of overall cloud firewall status including asset management, border firewall switch status, and traffic overview. Triggers: \"cloud firewall status\", \"firewall overview\", \"firewall status overview\", \"asset management\", \"protection coverage\", \"what is the overall cloud firewall status\", \"how many assets are not managed\", \"what is the protection coverage for each boundary\", \"CFW status\", \"cloud firewall overview\""
 ---
 
 # Cloud Firewall Status Overview

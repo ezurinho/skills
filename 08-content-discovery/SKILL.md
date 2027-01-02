@@ -1,5 +1,5 @@
 ---
-name: content-discovery
+name: 08-content-discovery
 description: Fuzz directories, files, and parameters using ffuf, feroxbuster, arjun, paramspider, and x8. Use when the user has live hosts and needs to find hidden routes, backup files, exposed configs, and untracked URL parameters.
 metadata:
   type: skill

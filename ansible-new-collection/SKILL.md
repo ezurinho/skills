@@ -1,14 +1,6 @@
 ---
 name: ansible-new-collection
-description: >-
-  Create a new Ansible content collection following all Red Hat CoP good
-  practices. Optionally uses ansible-know MCP tools to discover existing
-  collections on Galaxy and inspect reference collections before
-  scaffolding. Use when the user wants to create, generate, or bootstrap
-  a new Ansible collection. Use when user says "create a collection",
-  "new collection", "scaffold collection", or "init collection".
-  Leverages ansible-creator when available. Do NOT use for reviewing
-  existing collections (use ansible-good-practices instead).
+description: Create a new Ansible content collection following all Red Hat CoP good practices. Optionally uses ansible-know MCP tools to discover existing collections on Galaxy and inspect reference collections before scaffolding. Use when the user wants to create, generate, or bootstrap a new Ansible collection. Use when user says "create a collection", "new collection", "scaffold collection", or "init collection". Leverages ansible-creator when available. Do NOT use for reviewing existing collections (use ansible-good-practices instead).
 license: GPL-3.0-or-later
 argument-hint: "[namespace.name]"
 user-invocable: true

@@ -1,10 +1,6 @@
 ---
 name: alibabacloud-ecs-boot-and-login-repair
-description: |
-  Repair ECS boot and login configuration: key pair setup, Linux file permissions blocking login, boot-failure repair, system-event notifications.
-  Use when (customer wording): - authorized_keys lost; - bound a key pair but it does not take effect; - cannot connect using a temporary ssh key; - reset the instance password, create key pair failed; - unprotected private key file, bad .pem permissions; - windows logon 0xd07, account locked out; changed on its own; cannot escalate privileges; cannot su to root; - stuck in grub rescue / emergency mode after reboot.
-  Do NOT use for symptoms covered by alibabacloud-ecs-high-frequency-issues (it routes first); SSH publickey-denial first response stays with the core pack, this pack takes the deeper keypair/boot repair after handoff; non-ECS products.
-  Triggers: "authorized_keys lost", "bound a key pair but it does not take effect", "unprotected private key file, bad .pem permissions", "windows logon 0xd07, account locked out", "grub rescue".
+description: "Repair ECS boot and login configuration: key pair setup, Linux file permissions blocking login, boot-failure repair, system-event notifications. Use when (customer wording): - authorized_keys lost; - bound a key pair but it does not take effect; - cannot connect using a temporary ssh key; - reset the instance password, create key pair failed; - unprotected private key file, bad .pem permissions; - windows logon 0xd07, account locked out; changed on its own; cannot escalate privileges; cannot su to root; - stuck in grub rescue / emergency mode after reboot. Do NOT use for symptoms covered by alibabacloud-ecs-high-frequency-issues (it routes first); SSH publickey-denial first response stays with the core pack, this pack takes the deeper keypair/boot repair after handoff; non-ECS products. Triggers: \"authorized_keys lost\", \"bound a key pair but it does not take effect\", \"unprotected private key file, bad .pem permissions\", \"windows logon 0xd07, account locked out\", \"grub rescue\"."
 ---
 
 # alibabacloud-ecs-boot-and-login-repair

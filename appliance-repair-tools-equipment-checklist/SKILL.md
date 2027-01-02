@@ -1,8 +1,6 @@
 ---
 name: appliance-repair-tools-equipment-checklist
-description: |
-  Select, check and maintain the tools and equipment a appliance repair technician relies on.
-  TRIGGERS - Use when a appliance repair technician needs a tools & equipment checklist for homeowners, landlords and retailers in customers' homes and workshops.
+description: Select, check and maintain the tools and equipment a appliance repair technician relies on. TRIGGERS - Use when a appliance repair technician needs a tools & equipment checklist for homeowners, landlords and retailers in customers' homes and workshops.
 category: Appliance Repair
 license: MIT
 version: 1.0

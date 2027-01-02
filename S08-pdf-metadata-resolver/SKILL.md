@@ -1,5 +1,5 @@
 ---
-name: PDF Metadata Resolver
+name: S08-pdf-metadata-resolver
 description: 对附件 PDF 做元数据补全与父条目修复。 Use when: 存在孤立 PDF 或元数据缺失条目. Do not use when: 附件元数据完整且可解析.
 version: 2.0.0
 ---

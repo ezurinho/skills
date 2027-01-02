@@ -1,8 +1,6 @@
 ---
 name: 5g-use-case-analysis
-description: |
-  Analyze 5G use cases.
-  TRIGGERS - Use when user needs help with 5g-use-case-analysis related tasks.
+description: Analyze 5G use cases. TRIGGERS - Use when user needs help with 5g-use-case-analysis related tasks.
 category: Telecom
 version: 1.0
 ---

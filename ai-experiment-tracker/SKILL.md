@@ -1,8 +1,6 @@
 ---
 name: ai-experiment-tracker
-description: |
-  Build experiment tracking systems for AI.
-  TRIGGERS - Use when user needs help with ai-experiment-tracker related tasks.
+description: Build experiment tracking systems for AI. TRIGGERS - Use when user needs help with ai-experiment-tracker related tasks.
 category: AI & Automation
 version: 1.0
 ---

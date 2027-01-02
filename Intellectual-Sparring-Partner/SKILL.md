@@ -1,9 +1,6 @@
 ---
-name: collaborative-technical-peer-review
-description: >
-  Orchestration d'une revue technique collaborative multi-étapes destinée
-  à transformer une analyse initiale en un artefact technique robuste
-  (documentation, article, dépôt GitHub, spécification ou rapport).
+name: Intellectual-Sparring-Partner
+description: Orchestration d'une revue technique collaborative multi-étapes destinée à transformer une analyse initiale en un artefact technique robuste (documentation, article, dépôt GitHub, spécification ou rapport).
 version: 1.0.0
 author: Valorisa
 license: MIT

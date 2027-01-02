@@ -1,5 +1,5 @@
 ---
-name: software-demonstration-script
+name: 09-software-demonstration-script
 description: Generate compelling demo walkthrough scripts that highlight key features, create "wow moments", handle objections, and transition smoothly to closing the $15K+ sale.
 ---
 

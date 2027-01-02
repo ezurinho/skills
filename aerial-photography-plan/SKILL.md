@@ -1,8 +1,6 @@
 ---
 name: aerial-photography-plan
-description: |
-  Plan aerial photography with permits and safety.
-  TRIGGERS - Use when user needs help with aerial-photography-plan related tasks.
+description: Plan aerial photography with permits and safety. TRIGGERS - Use when user needs help with aerial-photography-plan related tasks.
 category: Photography
 version: 1.0
 ---

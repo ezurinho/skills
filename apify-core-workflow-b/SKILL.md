@@ -1,16 +1,8 @@
 ---
 name: apify-core-workflow-b
-description: |
-  Manage Apify datasets, key-value stores, and request queues programmatically,
-  and orchestrate multi-Actor pipelines.
+description: Manage Apify datasets, key-value stores, and request queues programmatically, and orchestrate multi-Actor pipelines. Use when you need to read or write Apify datasets, export scraped data to CSV/JSON/XLSX, store config or binary artifacts in a key-value store, manage a resumable request queue, chain Actors into a scrape → transform → export pipeline, or monitor Actor run status and cost. Trigger with "apify dataset", "apify key-value store", "apify storage", "export apify data", "apify pipeline", "apify request queue".
 
-  Use when you need to read or write Apify datasets, export scraped data to
-  CSV/JSON/XLSX, store config or binary artifacts in a key-value store, manage a
-  resumable request queue, chain Actors into a scrape → transform → export
-  pipeline, or monitor Actor run status and cost.
 
-  Trigger with "apify dataset", "apify key-value store", "apify storage",
-  "export apify data", "apify pipeline", "apify request queue".
 allowed-tools: Read, Write, Edit, Bash(npm:*), Bash(npx:*), Grep
 version: 1.5.0
 license: MIT

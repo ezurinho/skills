@@ -1,9 +1,6 @@
 ---
 name: alibabacloud-opensearch-app-manage
-description: |
-  Alibaba Cloud OpenSearch instance management skill. Create and query OpenSearch instances.
-  Note: OpenSearch instance and OpenSearch app group are synonymous terms.
-  Triggers: "opensearch", "search instance", "create search instance", "app group", "instance management", "create instance", "query instance", "list instances"
+description: "Alibaba Cloud OpenSearch instance management skill. Create and query OpenSearch instances. Note: OpenSearch instance and OpenSearch app group are synonymous terms. Triggers: \"opensearch\", \"search instance\", \"create search instance\", \"app group\", \"instance management\", \"create instance\", \"query instance\", \"list instances\""
 ---
 
 # OpenSearch Instance Management

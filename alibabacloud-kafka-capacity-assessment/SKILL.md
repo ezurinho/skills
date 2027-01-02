@@ -1,10 +1,6 @@
 ---
 name: alibabacloud-kafka-capacity-assessment
-description: |
-  Performs capacity assessment on Alibaba Cloud Kafka instances to determine whether throttling is occurring and recommends instance upgrades when capacity is running high.
-  Triggers when users describe issues such as consumer lag buildup, producer send failures, throughput throttling, or connection anomalies on a Kafka instance.
-  Trigger phrases: "kafka capacity assessment", "kafka throttling", "kafka consumer lag", "kafka performance bottleneck", "kafka throughput insufficient", "kafka connection limit", "kafka disk full", "kafka anomaly".
-  Do NOT use for: Kafka instance creation, Topic/partition management and configuration, message send/receive code debugging, or fault diagnosis unrelated to capacity.
+description: "Performs capacity assessment on Alibaba Cloud Kafka instances to determine whether throttling is occurring and recommends instance upgrades when capacity is running high. Triggers when users describe issues such as consumer lag buildup, producer send failures, throughput throttling, or connection anomalies on a Kafka instance. Trigger phrases: \"kafka capacity assessment\", \"kafka throttling\", \"kafka consumer lag\", \"kafka performance bottleneck\", \"kafka throughput insufficient\", \"kafka connection limit\", \"kafka disk full\", \"kafka anomaly\". Do NOT use for: Kafka instance creation, Topic/partition management and configuration, message send/receive code debugging, or fault diagnosis unrelated to capacity."
 ---
 
 # Kafka Instance Capacity Assessment

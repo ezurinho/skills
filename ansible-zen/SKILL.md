@@ -1,12 +1,6 @@
 ---
 name: ansible-zen
-description: >-
-  Display the Zen of Ansible principles and review Ansible code against them.
-  Use when the user wants to see the Zen of Ansible, get philosophical
-  guidance on their automation approach, or review code for simplicity,
-  readability, and clarity. Use when user says "zen of ansible", "simplify
-  my playbook", "is this too complex", or "clean code review". Do NOT use
-  for strict rule compliance (use ansible-cop-review instead).
+description: Display the Zen of Ansible principles and review Ansible code against them. Use when the user wants to see the Zen of Ansible, get philosophical guidance on their automation approach, or review code for simplicity, readability, and clarity. Use when user says "zen of ansible", "simplify my playbook", "is this too complex", or "clean code review". Do NOT use for strict rule compliance (use ansible-cop-review instead).
 argument-hint: "[path or files]"
 user-invocable: true
 metadata:

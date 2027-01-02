@@ -1,13 +1,6 @@
 ---
 name: agent-governance-toolkit
-description: >-
-    Use for runtime policy enforcement and governance of AI agents with Microsoft's Agent
-    Governance Toolkit (AGT). Best for production tool-call policy gates, approval gates,
-    tool allowlists and deny rules, guardrails on what agents can do, policy modes
-    (evaluate-only/enforce), audit trails and evidence, kill switches, cost guards, trust
-    scoring, sandboxing, and MCP security scanning. Also use when asked to make an agent
-    "safe", "governed", or "compliant" at action level. Do not use for pre-production
-    evaluation or spec-to-test generation; route those to agenteval or assert-evaluation.
+description: Use for runtime policy enforcement and governance of AI agents with Microsoft's Agent Governance Toolkit (AGT). Best for production tool-call policy gates, approval gates, tool allowlists and deny rules, guardrails on what agents can do, policy modes (evaluate-only/enforce), audit trails and evidence, kill switches, cost guards, trust scoring, sandboxing, and MCP security scanning. Also use when asked to make an agent "safe", "governed", or "compliant" at action level. Do not use for pre-production evaluation or spec-to-test generation; route those to agenteval or assert-evaluation.
 license: MIT
 cowork:
     category: automation

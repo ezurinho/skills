@@ -1,8 +1,6 @@
 ---
 name: academic-research-follow-up-maintenance
-description: |
-  Plan follow-up and maintenance so gains for funders, collaborators and the wider research community are checked and sustained.
-  TRIGGERS - Use when a academic researcher needs a follow-up & maintenance schedule for funders, collaborators and the wider research community in a university or research institute.
+description: Plan follow-up and maintenance so gains for funders, collaborators and the wider research community are checked and sustained. TRIGGERS - Use when a academic researcher needs a follow-up & maintenance schedule for funders, collaborators and the wider research community in a university or research institute.
 category: Academic Research
 license: MIT
 version: 1.0

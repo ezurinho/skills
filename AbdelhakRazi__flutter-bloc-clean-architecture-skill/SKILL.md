@@ -1,5 +1,5 @@
 ---
-name: flutter-bloc-development
+name: AbdelhakRazi__flutter-bloc-clean-architecture-skill
 description: Build Flutter features using BLoC state management, clean architecture layers, and the project's design system. Apply when creating screens, widgets, or data integrations.
 license: Complete terms in LICENSE.txt
 ---

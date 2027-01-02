@@ -1,8 +1,6 @@
 ---
 name: 3pl-evaluation
-description: |
-  Evaluate third-party logistics providers.
-  TRIGGERS - Use when user needs help with 3pl-evaluation related tasks.
+description: Evaluate third-party logistics providers. TRIGGERS - Use when user needs help with 3pl-evaluation related tasks.
 category: Logistics
 version: 1.0
 ---

@@ -1,12 +1,6 @@
 ---
 name: add-domain
-description: |
-  Create a new business domain module skeleton in the CloudWeGo RPC service (Model→DAL→Converter→Logic→Wire).
-  Use this skill whenever the user wants to add a new domain, create a new business module, scaffold a new feature area,
-  or mentions creating a new entity/service/module in the RPC service. Also trigger when the user mentions
-  domain-driven design patterns, repository patterns, clean architecture scaffolding, or adding a new database entity
-  in the context of CloudWeGo/Kitex/Hertz microservices. Triggers on keywords: new domain, new module, new entity,
-  scaffold, skeleton, create domain, add domain, new feature module, new business area.
+description: "Create a new business domain module skeleton in the CloudWeGo RPC service (Model→DAL→Converter→Logic→Wire). Use this skill whenever the user wants to add a new domain, create a new business module, scaffold a new feature area, or mentions creating a new entity/service/module in the RPC service. Also trigger when the user mentions domain-driven design patterns, repository patterns, clean architecture scaffolding, or adding a new database entity in the context of CloudWeGo/Kitex/Hertz microservices. Triggers on keywords: new domain, new module, new entity, scaffold, skeleton, create domain, add domain, new feature module, new business area."
 argument-hint: <domain-name>
 ---
 

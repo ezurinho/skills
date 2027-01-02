@@ -1,17 +1,6 @@
 ---
-name: argo-to-zenml-migration
-description: >-
-  Migrate Argo Workflows, WorkflowTemplates, ClusterWorkflowTemplates, and
-  CronWorkflows to idiomatic ZenML pipelines. Handles concept mapping,
-  YAML-to-Python translation, scheduling, retries, Kubernetes-native pattern
-  analysis, and flags unsupported patterns such as status-based depends logic,
-  shared volumes, containerSet, sidecars, synchronization locks, and Argo
-  Events for human review. Use this skill whenever the user mentions Argo
-  migration, converting Argo YAML, replacing Argo with ZenML, mapping an Argo
-  concept to ZenML, or provides workflow YAML using terms like
-  WorkflowTemplate, CronWorkflow, when, withItems, withParam, containerSet,
-  onExit, Sensor, or EventSource. For quick conceptual questions, answer from
-  the concept map without running the full migration workflow.
+name: argo-migration
+description: Migrate Argo Workflows, WorkflowTemplates, ClusterWorkflowTemplates, and CronWorkflows to idiomatic ZenML pipelines. Handles concept mapping, YAML-to-Python translation, scheduling, retries, Kubernetes-native pattern analysis, and flags unsupported patterns such as status-based depends logic, shared volumes, containerSet, sidecars, synchronization locks, and Argo Events for human review. Use this skill whenever the user mentions Argo migration, converting Argo YAML, replacing Argo with ZenML, mapping an Argo concept to ZenML, or provides workflow YAML using terms like WorkflowTemplate, CronWorkflow, when, withItems, withParam, containerSet, onExit, Sensor, or EventSource. For quick conceptual questions, answer from the concept map without running the full migration workflow.
 ---
 
 # Migrate Argo Workflows to ZenML

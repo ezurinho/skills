@@ -1,12 +1,7 @@
 ---
 name: alphafold-database-fetch-and-analyze
 category: science
-description: >
-  Retrieve and analyze AlphaFold predicted structures for a protein. Use when
-  the user provides a specific UniProt Accession ID and wants structural
-  confidence metrics (pLDDT), domain boundary analysis, or disorder
-  assessment. Do not use if the user only has a protein name, gene name,
-  or amino acid sequence — ask for a UniProt ID first.
+description: Retrieve and analyze AlphaFold predicted structures for a protein. Use when the user provides a specific UniProt Accession ID and wants structural confidence metrics (pLDDT), domain boundary analysis, or disorder assessment. Do not use if the user only has a protein name, gene name, or amino acid sequence — ask for a UniProt ID first.
 ---
 
 # AlphaFold Database: Fetch and Analyze

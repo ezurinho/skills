@@ -1,8 +1,6 @@
 ---
 name: aerospace-engineering-scheduling-workload
-description: |
-  Plan schedules, caseloads and turnaround times for a aerospace engineer in design offices, test facilities and hangars.
-  TRIGGERS - Use when a aerospace engineer needs a scheduling & workload management for aircraft manufacturers, airlines and space agencies in design offices, test facilities and hangars.
+description: Plan schedules, caseloads and turnaround times for a aerospace engineer in design offices, test facilities and hangars. TRIGGERS - Use when a aerospace engineer needs a scheduling & workload management for aircraft manufacturers, airlines and space agencies in design offices, test facilities and hangars.
 category: Aerospace Engineering
 license: MIT
 version: 1.0

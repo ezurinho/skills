@@ -1,8 +1,6 @@
 ---
 name: 1031-exchange-guide
-description: |
-  Guide 1031 exchange processes and requirements.
-  TRIGGERS - Use when user needs help with 1031-exchange-guide related tasks.
+description: Guide 1031 exchange processes and requirements. TRIGGERS - Use when user needs help with 1031-exchange-guide related tasks.
 category: Real Estate
 version: 1.0
 ---

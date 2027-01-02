@@ -1,14 +1,6 @@
 ---
 name: ai-agent-chat-ui
-description: >-
-  Build a production-grade streaming agentic chat front-end: an SSE-streamed conversation
-  with a live tool-call timeline, a collapsible "thinking" panel, typing/status animations,
-  an auto-growing input, stop/retry/abort, and graceful failure. Framework-light (React +
-  fetch + the Streams API + Tailwind + lucide icons — no chat library, no SSE library) so it
-  ports cleanly into any Next.js/React product. Use when building ANY chat UI for an
-  LLM/agent backend: a support assistant, a research agent, an admin copilot, a data-Q&A
-  surface. Triggers on: "chat interface", "streaming assistant UI", "agent front-end",
-  "tool-call timeline", "SSE chat", "real-time AI chat", "build a ChatGPT-style UI".
+description: "Build a production-grade streaming agentic chat front-end: an SSE-streamed conversation with a live tool-call timeline, a collapsible \"thinking\" panel, typing/status animations, an auto-growing input, stop/retry/abort, and graceful failure. Framework-light (React + fetch + the Streams API + Tailwind + lucide icons — no chat library, no SSE library) so it ports cleanly into any Next.js/React product. Use when building ANY chat UI for an LLM/agent backend: a support assistant, a research agent, an admin copilot, a data-Q&A surface. Triggers on: \"chat interface\", \"streaming assistant UI\", \"agent front-end\", \"tool-call timeline\", \"SSE chat\", \"real-time AI chat\", \"build a ChatGPT-style UI\"."
 ---
 
 # Agentic chat interface

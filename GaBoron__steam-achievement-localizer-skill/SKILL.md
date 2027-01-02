@@ -1,5 +1,5 @@
 ---
-name: steam-achievement-localizer
+name: GaBoron__steam-achievement-localizer-skill
 description: Research, translate, and verify Steam achievements from a real UserGameStatsSchema BIN or publicly accessible App ID. Compare all acquired languages, research achievement context online, consult verified community translations, and produce standalone translation-library JSON. Real BIN projects also retain lossless BIN and contribution ZIP output. Use when preparing, reviewing, applying, or packaging Steam achievement localization.
 ---
 

@@ -1,8 +1,6 @@
 ---
 name: ai-competitive-monitor
-description: |
-  Build AI competitive intelligence monitors.
-  TRIGGERS - Use when user needs help with ai-competitive-monitor related tasks.
+description: Build AI competitive intelligence monitors. TRIGGERS - Use when user needs help with ai-competitive-monitor related tasks.
 category: AI & Automation
 version: 1.0
 ---

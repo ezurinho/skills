@@ -1,13 +1,6 @@
 ---
 name: alibabacloud-analyticdb-spark-application-analysis-helper
-description: >
-  Analyze and troubleshoot Alibaba Cloud AnalyticDB (ADB) Spark applications—execution monitoring, failure diagnosis, performance anomaly detection, and cross-application comparison.
-  Use this Skill when users need to:
-  1. Check the execution status of AnalyticsDB Spark applications (running, succeeded, failed, etc.).
-  2. Analyze root causes of failed AnalyticsDB Spark applications (e.g., OOM, data skew, dependency errors, permission issues).
-  3. Identify Spark applications with abnormal execution duration by statistical analysis.
-  4. Compare similar Spark applications to pinpoint performance anomalies or detect SQL execution plan differences.
-  Also applicable for "why did my Spark job fail", "which Spark app is running slow", "compare two Spark runs", etc.
+description: "Analyze and troubleshoot Alibaba Cloud AnalyticDB (ADB) Spark applications—execution monitoring, failure diagnosis, performance anomaly detection, and cross-application comparison. Use this Skill when users need to: 1. Check the execution status of AnalyticsDB Spark applications (running, succeeded, failed, etc.). 2. Analyze root causes of failed AnalyticsDB Spark applications (e.g., OOM, data skew, dependency errors, permission issues). 3. Identify Spark applications with abnormal execution duration by statistical analysis. 4. Compare similar Spark applications to pinpoint performance anomalies or detect SQL execution plan differences. Also applicable for \"why did my Spark job fail\", \"which Spark app is running slow\", \"compare two Spark runs\", etc."
 license: MIT
 compatibility: >
   Requires Alibaba Cloud CLI (aliyun >= 3.3.3), with AccessKey or STS Token configured.

@@ -1,9 +1,6 @@
 ---
 name: agent-cache-clear
-description: >-
-  Czyści cache agenta w `CACHE_PATH` (domyślnie `var/agent/cache`, podkatalogi
-  per skill). Użyj wyłącznie na wyraźne życzenie użytkownika przy zatrzymanych
-  workflow; nie usuwa trwałych danych pracy.
+description: Czyści cache agenta w `CACHE_PATH` (domyślnie `var/agent/cache`, podkatalogi per skill). Użyj wyłącznie na wyraźne życzenie użytkownika przy zatrzymanych workflow; nie usuwa trwałych danych pracy.
 shared_files:
   - _shared/references/runtime-core.md
   - _shared/references/skill-routing-policy.md

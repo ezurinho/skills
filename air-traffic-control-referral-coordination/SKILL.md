@@ -1,8 +1,6 @@
 ---
 name: air-traffic-control-referral-coordination
-description: |
-  Refer pilots, airlines and airport operators onward and coordinate with other professionals and services.
-  TRIGGERS - Use when a air traffic controller needs a referral & coordination for pilots, airlines and airport operators in control towers and radar centres.
+description: Refer pilots, airlines and airport operators onward and coordinate with other professionals and services. TRIGGERS - Use when a air traffic controller needs a referral & coordination for pilots, airlines and airport operators in control towers and radar centres.
 category: Air Traffic Control
 license: MIT
 version: 1.0

@@ -1,8 +1,6 @@
 ---
 name: ai-roi-calculator
-description: |
-  Calculate ROI for AI initiatives with cost modeling and benefit quantification.
-  TRIGGERS - Use when user needs help with ai-roi-calculator related tasks.
+description: Calculate ROI for AI initiatives with cost modeling and benefit quantification. TRIGGERS - Use when user needs help with ai-roi-calculator related tasks.
 category: AI & Automation
 version: 1.0
 ---

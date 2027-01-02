@@ -1,8 +1,6 @@
 ---
 name: aquaculture-troubleshooting-guide
-description: |
-  Diagnose and resolve common problems a fish farm manager meets in lakes, coastal sites and fish farms.
-  TRIGGERS - Use when a fish farm manager needs a troubleshooting & problem solving for seafood buyers and processors in lakes, coastal sites and fish farms.
+description: Diagnose and resolve common problems a fish farm manager meets in lakes, coastal sites and fish farms. TRIGGERS - Use when a fish farm manager needs a troubleshooting & problem solving for seafood buyers and processors in lakes, coastal sites and fish farms.
 category: Aquaculture
 license: MIT
 version: 1.0

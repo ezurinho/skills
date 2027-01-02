@@ -1,8 +1,6 @@
 ---
 name: appliance-repair-incident-report
-description: |
-  Respond to, record and learn from incidents involving homeowners, landlords and retailers in customers' homes and workshops.
-  TRIGGERS - Use when a appliance repair technician needs a incident reporting & response for homeowners, landlords and retailers in customers' homes and workshops.
+description: Respond to, record and learn from incidents involving homeowners, landlords and retailers in customers' homes and workshops. TRIGGERS - Use when a appliance repair technician needs a incident reporting & response for homeowners, landlords and retailers in customers' homes and workshops.
 category: Appliance Repair
 license: MIT
 version: 1.0

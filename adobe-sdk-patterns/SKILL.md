@@ -1,7 +1,6 @@
 ---
 name: adobe-sdk-patterns
-description: >-
-  Create narrow, version-pinned Adobe SDK and REST adapters with typed contracts, redaction, bounded polling, and compatibility evidence. Use when writing or upgrading integration code. Trigger with "Adobe SDK patterns", "wrap Adobe API", or "review Adobe client".
+description: Create narrow, version-pinned Adobe SDK and REST adapters with typed contracts, redaction, bounded polling, and compatibility evidence. Use when writing or upgrading integration code. Trigger with "Adobe SDK patterns", "wrap Adobe API", or "review Adobe client".
 allowed-tools: Read,Glob,Grep,Write,Edit
 argument-hint: "<language> <services> <operations>"
 version: 1.8.0

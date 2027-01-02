@@ -1,5 +1,5 @@
 ---
-name: xiaoqishuo-card
+name: Wh1tZz__xiaoqishuo-card
 description: Create or extend a portable Three Kingdoms-style 3D holographic card web app from one uploaded front-cover image. Use when a user wants their cover turned into a floating Three.js card with automatic subject extraction, a bundled shared back, canonical paper-color matching, character depth, foil lighting, drag rotation, damped zoom, and card switching while preserving existing cards.
 ---
 

@@ -1,17 +1,6 @@
 ---
 name: advanced-seo-optimizer
-description: >
-  Страница отдаётся, а поисковик её не берёт: индексируемость и разметка
-  server-rendered HTML (Django-шаблоны, FastAPI + Jinja2) — Schema.org
-  JSON-LD, meta/OG/Twitter, canonical, robots.txt и sitemap.xml, hreflang,
-  хлебные крошки, Core Web Vitals, доступ AI-краулеров (GPTBot, ClaudeBot,
-  PerplexityBot) и llms.txt. Отдельная линза — попадание статьи в мобильную
-  ленту Google Discover («Рекомендации Google», Web Stories,
-  max-image-preview, E-E-A-T, RSS). Используй когда пользователь говорит
-  «проверь sitemap.xml», «Search Console не может обработать файл»,
-  «проверь schema разметку», «почему страница не индексируется», «почему
-  статья не попадает в Discover», просит SEO-аудит шаблонов, meta-теги,
-  canonical или видимость в AI-поиске.
+description: "Страница отдаётся, а поисковик её не берёт: индексируемость и разметка server-rendered HTML (Django-шаблоны, FastAPI + Jinja2) — Schema.org JSON-LD, meta/OG/Twitter, canonical, robots.txt и sitemap.xml, hreflang, хлебные крошки, Core Web Vitals, доступ AI-краулеров (GPTBot, ClaudeBot, PerplexityBot) и llms.txt. Отдельная линза — попадание статьи в мобильную ленту Google Discover («Рекомендации Google», Web Stories, max-image-preview, E-E-A-T, RSS). Используй когда пользователь говорит «проверь sitemap.xml», «Search Console не может обработать файл», «проверь schema разметку», «почему страница не индексируется», «почему статья не попадает в Discover», просит SEO-аудит шаблонов, meta-теги, canonical или видимость в AI-поиске."
 metadata:
   version: 1.4.1
   verified: 2026-09-10

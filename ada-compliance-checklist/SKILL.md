@@ -1,8 +1,6 @@
 ---
 name: ada-compliance-checklist
-description: |
-  Create ADA compliance checklists for construction.
-  TRIGGERS - Use when user needs help with ada-compliance-checklist related tasks.
+description: Create ADA compliance checklists for construction. TRIGGERS - Use when user needs help with ada-compliance-checklist related tasks.
 category: Construction
 version: 1.0
 ---

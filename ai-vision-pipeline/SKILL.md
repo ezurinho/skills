@@ -1,8 +1,6 @@
 ---
 name: ai-vision-pipeline
-description: |
-  Build AI computer vision pipelines.
-  TRIGGERS - Use when user needs help with ai-vision-pipeline related tasks.
+description: Build AI computer vision pipelines. TRIGGERS - Use when user needs help with ai-vision-pipeline related tasks.
 category: AI & Automation
 version: 1.0
 ---

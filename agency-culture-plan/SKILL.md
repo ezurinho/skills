@@ -1,8 +1,6 @@
 ---
 name: agency-culture-plan
-description: |
-  Design agency culture.
-  TRIGGERS - Use when user needs help with agency-culture-plan related tasks.
+description: Design agency culture. TRIGGERS - Use when user needs help with agency-culture-plan related tasks.
 category: Agency
 version: 1.0
 ---

@@ -1,8 +1,6 @@
 ---
 name: 8a-certification-guide
-description: |
-  Guide 8(a) certification processes.
-  TRIGGERS - Use when user needs help with 8a-certification-guide related tasks.
+description: Guide 8(a) certification processes. TRIGGERS - Use when user needs help with 8a-certification-guide related tasks.
 category: Government
 version: 1.0
 ---

@@ -1,8 +1,6 @@
 ---
 name: aquaculture-scheduling-workload
-description: |
-  Plan schedules, caseloads and turnaround times for a fish farm manager in lakes, coastal sites and fish farms.
-  TRIGGERS - Use when a fish farm manager needs a scheduling & workload management for seafood buyers and processors in lakes, coastal sites and fish farms.
+description: Plan schedules, caseloads and turnaround times for a fish farm manager in lakes, coastal sites and fish farms. TRIGGERS - Use when a fish farm manager needs a scheduling & workload management for seafood buyers and processors in lakes, coastal sites and fish farms.
 category: Aquaculture
 license: MIT
 version: 1.0

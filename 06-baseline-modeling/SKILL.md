@@ -1,5 +1,5 @@
 ---
-name: baseline-modeling
+name: 06-baseline-modeling
 description: Fit honest baselines and candidate models, select among them with cross-validation on training data only, and refit the winner on the full training split. Use after features are pipelined and before any hold-out evaluation.
 ---
 

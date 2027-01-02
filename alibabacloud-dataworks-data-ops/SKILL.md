@@ -1,17 +1,6 @@
 ---
 name: alibabacloud-dataworks-data-ops
-description: |
-  DataWorks Operations Center assistant for task and workflow operations, alert rule creation and management.
-  Covers troubleshooting, failure recovery, baseline assurance, monitoring and alerting.
-  Supports periodic, manual, and triggered tasks/workflows (excludes real-time/streaming tasks).
-  Uses aliyun CLI to call dataworks-public OpenAPI (2024-05-18).
-  Trigger keywords: query task, task instance, instance log, workflow, workflow instance, alert rule,
-  operations center, task failure, instance status, upstream/downstream dependency, rerun,
-  monitoring alert, custom monitoring, alert rule, task instance, workflow instance, operation log,
-  baseline assurance, failure recovery, DataWorks operations.
-  Do NOT trigger: data source management, compute resources, resource groups, data development,
-  MaxCompute table management, ECS/RDS/OSS operations, workspace member management,
-  data quality, data lineage, data preview.
+description: "DataWorks Operations Center assistant for task and workflow operations, alert rule creation and management. Covers troubleshooting, failure recovery, baseline assurance, monitoring and alerting. Supports periodic, manual, and triggered tasks/workflows (excludes real-time/streaming tasks). Uses aliyun CLI to call dataworks-public OpenAPI (2024-05-18). Trigger keywords: query task, task instance, instance log, workflow, workflow instance, alert rule, operations center, task failure, instance status, upstream/downstream dependency, rerun, monitoring alert, custom monitoring, alert rule, task instance, workflow instance, operation log, baseline assurance, failure recovery, DataWorks operations. Do NOT trigger: data source management, compute resources, resource groups, data development, MaxCompute table management, ECS/RDS/OSS operations, workspace member management, data quality, data lineage, data preview."
 ---
 
 # DataWorks Data Operations

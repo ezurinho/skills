@@ -1,10 +1,6 @@
 ---
 name: api-resilience-tester
-description: >-
-  Plan controlled API resilience tests for timeouts, retries, throttling, duplicate
-  delivery, dependency failures, idempotency, and recovery. Use when asked to test
-  429 handling, retry behavior, duplicate submissions, partial failure, or fault recovery.
-  Produce a bounded fault matrix and safe runbook rather than an unapproved chaos run.
+description: Plan controlled API resilience tests for timeouts, retries, throttling, duplicate delivery, dependency failures, idempotency, and recovery. Use when asked to test 429 handling, retry behavior, duplicate submissions, partial failure, or fault recovery. Produce a bounded fault matrix and safe runbook rather than an unapproved chaos run.
 license: MIT
 metadata:
   author: TheTestingAcademy

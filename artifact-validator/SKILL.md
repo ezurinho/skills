@@ -1,12 +1,6 @@
 ---
 name: artifact-validator
-description: |
-  Discover and validate Agent Skills, host plugins and subagents, MCP servers
-  and configurations, hooks, and marketplace catalogs against the correct
-  authority. Use when performing pre-merge review, external submission checks,
-  portability audits, security checks, or validation of mixed agent-system
-  repositories. Trigger with "validate this skill", "audit this plugin", "check
-  this agent", "review this MCP config", or "is this marketplace ready".
+description: Discover and validate Agent Skills, host plugins and subagents, MCP servers and configurations, hooks, and marketplace catalogs against the correct authority. Use when performing pre-merge review, external submission checks, portability audits, security checks, or validation of mixed agent-system repositories. Trigger with "validate this skill", "audit this plugin", "check this agent", "review this MCP config", or "is this marketplace ready".
 allowed-tools: Read
 version: 1.0.0
 author: Jeremy Longshore <jeremy@intentsolutions.io>

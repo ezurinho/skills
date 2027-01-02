@@ -1,8 +1,6 @@
 ---
 name: animal-rescue-plan
-description: |
-  Plan animal rescue operations.
-  TRIGGERS - Use when user needs help with animal-rescue-plan related tasks.
+description: Plan animal rescue operations. TRIGGERS - Use when user needs help with animal-rescue-plan related tasks.
 category: Pet Care
 version: 1.0
 ---

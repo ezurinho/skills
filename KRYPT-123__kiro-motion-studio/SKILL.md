@@ -1,5 +1,5 @@
 ---
-name: "kiro-motion-studio"
+name: KRYPT-123__kiro-motion-studio
 description: "KIRO 风格炫酷视觉视频工作流：片头、个人展示片、热点视频、歌词MV、3D铬金属Logo片、说唱/演出VJ循环，含卡点剪辑、封面和抖音文案。"
 ---
 

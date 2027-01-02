@@ -1,8 +1,6 @@
 ---
 name: agricultural-extension-incident-report
-description: |
-  Respond to, record and learn from incidents involving farmers and rural communities in farms and community venues.
-  TRIGGERS - Use when a agricultural extension officer needs a incident reporting & response for farmers and rural communities in farms and community venues.
+description: Respond to, record and learn from incidents involving farmers and rural communities in farms and community venues. TRIGGERS - Use when a agricultural extension officer needs a incident reporting & response for farmers and rural communities in farms and community venues.
 category: Agricultural Extension
 license: MIT
 version: 1.0

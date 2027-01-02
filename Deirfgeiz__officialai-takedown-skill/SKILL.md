@@ -1,5 +1,5 @@
 ---
-name: takedown
+name: Deirfgeiz__officialai-takedown-skill
 description: Free takedown toolkit by Official AI. Use when someone reports a fake account, deepfake, impersonation, stolen photo or video, or scam ad using their likeness, and wants it taken down. Captures evidence (archive snapshot, hashes, perceptual fingerprint), fetches the exact platform reporting process with cited sources, and drafts a platform-correct takedown notice the user reviews and files themselves.
 ---
 

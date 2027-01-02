@@ -1,16 +1,11 @@
 ---
 name: apollo-data-handling
-description: 'Apollo.io data management and compliance.
+description: "'Apollo.io data management and compliance. Use when handling contact data, implementing GDPR compliance, or managing data exports and retention. Trigger with phrases like \"apollo data\", \"apollo gdpr\", \"apollo compliance\", \"apollo data export\", \"apollo data retention\", \"apollo pii\". '"
 
-  Use when handling contact data, implementing GDPR compliance,
 
-  or managing data exports and retention.
 
-  Trigger with phrases like "apollo data", "apollo gdpr", "apollo compliance",
 
-  "apollo data export", "apollo data retention", "apollo pii".
 
-  '
 allowed-tools: Read, Write, Edit, Bash(kubectl:*), Bash(curl:*)
 version: 1.14.0
 license: MIT

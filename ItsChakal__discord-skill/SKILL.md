@@ -1,13 +1,6 @@
 ---
-name: discord
-description: >
-  Expert-level Discord bot development with discord.js v14, the Discord REST API, and bot architecture.
-  Use this skill whenever the user is building, debugging, or architecting a Discord bot or integration.
-  Triggers on: discord.js, slash commands, interactions, embeds, buttons, modals, select menus, autocomplete,
-  context menus, collectors, voice channels, threads, forum channels, automod, sharding, webhooks,
-  Discord OAuth2, gateway intents, bot deployment, command registration, rate limits, GatewayIntentBits,
-  ActionRowBuilder, EmbedBuilder, SlashCommandBuilder, ModalBuilder, @discordjs/voice, @discordjs/rest —
-  anything touching Discord development. Use this skill even if the user just mentions "my bot" or "Discord server".
+name: ItsChakal__discord-skill
+description: "Expert-level Discord bot development with discord.js v14, the Discord REST API, and bot architecture. Use this skill whenever the user is building, debugging, or architecting a Discord bot or integration. Triggers on: discord.js, slash commands, interactions, embeds, buttons, modals, select menus, autocomplete, context menus, collectors, voice channels, threads, forum channels, automod, sharding, webhooks, Discord OAuth2, gateway intents, bot deployment, command registration, rate limits, GatewayIntentBits, ActionRowBuilder, EmbedBuilder, SlashCommandBuilder, ModalBuilder, @discordjs/voice, @discordjs/rest — anything touching Discord development. Use this skill even if the user just mentions \"my bot\" or \"Discord server\"."
 ---
 
 # Discord Expert Skill

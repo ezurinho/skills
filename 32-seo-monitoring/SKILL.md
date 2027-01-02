@@ -1,5 +1,5 @@
 ---
-name: seo-32
+name: 32-seo-monitoring
 description: 32. SEO Monitoring (SEO). Use when the request involves: seo monitoring, rank tracking, traffic drop, indexing monitoring, technical errors, alerts, seo drift. Not for topics owned by sibling SEO skills or other categories; routed by seo-master.
 ---
 

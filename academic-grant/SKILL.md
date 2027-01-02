@@ -1,16 +1,6 @@
 ---
 name: academic-grant
-description: |
-  Generate or fill in academic grant application forms (project statement, education plan,
-  pathway to impact, references) using draft research material. MUST trigger when the user
-  mentions: grant application, grant proposal, project statement, funding application,
-  RGC/GRF/ECS/TRS proposal, filling in grant forms, academic grant, research grant, or any
-  task involving converting research papers/drafts into grant application documents. Also
-  trigger when the user provides sample grant forms and asks to fill them with project content,
-  or says things like "write my grant", "help with the grant application", "fill in the
-  application form". This skill uses a multi-agent approach: parallel section drafting,
-  cross-section review with scored feedback, revision/assembly, citation verification, and
-  supporting document generation.
+description: "Generate or fill in academic grant application forms (project statement, education plan, pathway to impact, references) using draft research material. MUST trigger when the user mentions: grant application, grant proposal, project statement, funding application, RGC/GRF/ECS/TRS proposal, filling in grant forms, academic grant, research grant, or any task involving converting research papers/drafts into grant application documents. Also trigger when the user provides sample grant forms and asks to fill them with project content, or says things like \"write my grant\", \"help with the grant application\", \"fill in the application form\". This skill uses a multi-agent approach: parallel section drafting, cross-section review with scored feedback, revision/assembly, citation verification, and supporting document generation."
 version: 1.0.0
 argument-hint: "[@blank_form.docx] [using @paper_draft.docx] [following sample @sample.docx]"
 allowed-tools: [Read, Write, Edit, Bash, Agent]

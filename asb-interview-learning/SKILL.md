@@ -1,9 +1,6 @@
 ---
 name: asb-interview-learning
-description: >-
-  Proposes updates to a hypothesis list from interview notes the user pastes.
-  Use when the user has debriefs and wants each hypothesis kept, revised, or
-  marked disproved. It does not invent an interview and it does not run one.
+description: Proposes updates to a hypothesis list from interview notes the user pastes. Use when the user has debriefs and wants each hypothesis kept, revised, or marked disproved. It does not invent an interview and it does not run one.
 license: CC-BY-4.0
 metadata:
   category: people

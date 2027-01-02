@@ -1,19 +1,6 @@
 ---
 name: acquisition-model-builder
-description: >
-  Builds a 5-year acquisition pro forma and runs a 27-scenario stress test for a
-  multifamily or mixed-use CRE acquisition. Produces a complete income waterfall,
-  operating expense schedule, debt service, CapEx overlay, and returns analysis
-  (cap rate, IRR, equity multiple, DSCR, cash-on-cash, debt yield), then
-  stress-tests the base case across rent growth, expense growth, and exit cap
-  rate permutations with probability-weighted returns and sensitivity ranking.
-  Use when you have a completed rent roll analysis, validated T-12 expenses, a
-  physical inspection CapEx schedule, and deal terms, and need an auditable
-  underwriting model before writing the IC memo. Triggers include any request to
-  "build a pro forma," "underwrite the deal," "stress-test the returns," "run
-  scenarios," "model the acquisition," or any attachment of a completed DD
-  package with deal terms. Default to this skill for any acquisition underwriting
-  or scenario analysis request even if the user does not name it.
+description: Builds a 5-year acquisition pro forma and runs a 27-scenario stress test for a multifamily or mixed-use CRE acquisition. Produces a complete income waterfall, operating expense schedule, debt service, CapEx overlay, and returns analysis (cap rate, IRR, equity multiple, DSCR, cash-on-cash, debt yield), then stress-tests the base case across rent growth, expense growth, and exit cap rate permutations with probability-weighted returns and sensitivity ranking. Use when you have a completed rent roll analysis, validated T-12 expenses, a physical inspection CapEx schedule, and deal terms, and need an auditable underwriting model before writing the IC memo. Triggers include any request to "build a pro forma," "underwrite the deal," "stress-test the returns," "run scenarios," "model the acquisition," or any attachment of a completed DD package with deal terms. Default to this skill for any acquisition underwriting or scenario analysis request even if the user does not name it.
 ---
 
 # Acquisition model builder

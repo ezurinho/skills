@@ -1,8 +1,6 @@
 ---
 name: air-traffic-control-professional-development
-description: |
-  Plan and evidence continuing professional development for a practising air traffic controller.
-  TRIGGERS - Use when a air traffic controller needs a continuing professional development plan for pilots, airlines and airport operators in control towers and radar centres.
+description: Plan and evidence continuing professional development for a practising air traffic controller. TRIGGERS - Use when a air traffic controller needs a continuing professional development plan for pilots, airlines and airport operators in control towers and radar centres.
 category: Air Traffic Control
 license: MIT
 version: 1.0

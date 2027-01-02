@@ -1,8 +1,6 @@
 ---
 name: affiliate-optimization
-description: |
-  Optimize affiliate programs with commission and activation.
-  TRIGGERS - Use when user needs help with affiliate-optimization related tasks.
+description: Optimize affiliate programs with commission and activation. TRIGGERS - Use when user needs help with affiliate-optimization related tasks.
 category: Sales & Marketing
 version: 1.0
 ---

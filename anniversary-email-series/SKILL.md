@@ -1,8 +1,6 @@
 ---
 name: anniversary-email-series
-description: |
-  Write anniversary email series.
-  TRIGGERS - Use when user needs help with anniversary-email-series related tasks.
+description: Write anniversary email series. TRIGGERS - Use when user needs help with anniversary-email-series related tasks.
 category: Content Creation
 version: 1.0
 ---

@@ -1,8 +1,6 @@
 ---
 name: anaesthesiology-intake-assessment
-description: |
-  Run a structured intake and initial assessment for patients undergoing surgery or painful procedures in operating theatres and recovery units.
-  TRIGGERS - Use when a anaesthetist needs a intake & initial assessment for patients undergoing surgery or painful procedures in operating theatres and recovery units.
+description: Run a structured intake and initial assessment for patients undergoing surgery or painful procedures in operating theatres and recovery units. TRIGGERS - Use when a anaesthetist needs a intake & initial assessment for patients undergoing surgery or painful procedures in operating theatres and recovery units.
 category: Anaesthesiology
 license: MIT
 version: 1.0

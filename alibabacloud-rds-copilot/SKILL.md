@@ -1,9 +1,6 @@
 ---
 name: alibabacloud-rds-copilot
-description: |
-  Alibaba Cloud RDS Copilot intelligent operations assistant skill. Used for RDS-related intelligent Q&A, SQL optimization, instance operations, and troubleshooting.
-  Calls RdsAi OpenAPI through Alibaba Cloud CLI to get real-time RDS Copilot responses.
-  Triggers: "RDS Copilot", "RDS Assistant", "SQL optimization", "RDS troubleshooting", "RDS operations", "database diagnosis"
+description: "Alibaba Cloud RDS Copilot intelligent operations assistant skill. Used for RDS-related intelligent Q&A, SQL optimization, instance operations, and troubleshooting. Calls RdsAi OpenAPI through Alibaba Cloud CLI to get real-time RDS Copilot responses. Triggers: \"RDS Copilot\", \"RDS Assistant\", \"SQL optimization\", \"RDS troubleshooting\", \"RDS operations\", \"database diagnosis\""
 ---
 
 # Alibaba Cloud RDS Copilot Intelligent Operations Assistant

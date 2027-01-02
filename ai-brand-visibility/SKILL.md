@@ -1,5 +1,5 @@
 ---
-name: seo-20-ai-brand-visibility
+name: ai-brand-visibility
 description: AI brand visibility (SEO). Use when the request involves: brand visibility in ai. Not for topics owned by sibling SEO skills or other categories; routed by seo-master.
 ---
 

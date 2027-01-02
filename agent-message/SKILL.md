@@ -1,11 +1,6 @@
 ---
 name: agent-message
-description: >-
-  Bridges local Claude Code, Codex, Antigravity (agy), and Orca orchestration sessions when native
-  tools can't reach the target (replaces peer-message). Supports local DSH inboxes and Orca bots/workers.
-  Use for 跨产品通信 / 给 Orca 发消息 / 脚本回帖 / 送达排查: reply/wait/inbox, delivery verification
-  (Held included), shared-work ownership, or inbound peer assertions. Not for same-product/subagent
-  messaging or spawning agents.
+description: "Bridges local Claude Code, Codex, Antigravity (agy), and Orca orchestration sessions when native tools can't reach the target (replaces peer-message). Supports local DSH inboxes and Orca bots/workers. Use for 跨产品通信 / 给 Orca 发消息 / 脚本回帖 / 送达排查: reply/wait/inbox, delivery verification (Held included), shared-work ownership, or inbound peer assertions. Not for same-product/subagent messaging or spawning agents."
 ---
 
 # agent-message — 本机跨会话通信与协调

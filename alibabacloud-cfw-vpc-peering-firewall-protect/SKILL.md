@@ -1,19 +1,6 @@
 ---
 name: alibabacloud-cfw-vpc-peering-firewall-protect
-description: >
-  Manage Alibaba Cloud Firewall (CFW) VPC boundary firewall for VPCs connected by Express Connect /
-  VPC peering (对等连接): query firewalls and switch status, view detail, enable/disable the protection
-  switch, assess protectable pairs and produce an enablement plan, run the creation pre-check, create
-  a firewall, rename it or adjust its protected route (CIDR) tables, and read or adjust its IPS
-  defense config (mode / rule group) and ACL engine mode (strict vs loose).
-  Deleting/releasing is NOT supported: close the switch instead; release happens in the console.
-  CEN-based VPC firewalls are out of scope.
-  管理阿里云云防火墙（CFW）VPC边界防火墙（高速通道/VPC对等连接）：查询防火墙与开关状态、查看详情、
-  开启/关闭防护开关、开墙评估与方案、创建预检查、创建VPC防火墙、重命名或调整防护路由（CIDR）表、
-  读取或调整IPS入侵防御配置与访问控制引擎模式（严格/宽松）。不支持删除/释放防火墙，需用户在控制台
-  自行操作；不含云企业网CEN类VPC防火墙。适用于VPC对等连接防火墙、及该防火墙下的IPS入侵防御引擎
-  与ACL访问控制引擎（严格/宽松）等场景。
-  Triggers: "对等连接防火墙", "VPC peering firewall", "VPC对等链接防火墙".
+description: "Manage Alibaba Cloud Firewall (CFW) VPC boundary firewall for VPCs connected by Express Connect / VPC peering (对等连接): query firewalls and switch status, view detail, enable/disable the protection switch, assess protectable pairs and produce an enablement plan, run the creation pre-check, create a firewall, rename it or adjust its protected route (CIDR) tables, and read or adjust its IPS defense config (mode / rule group) and ACL engine mode (strict vs loose). Deleting/releasing is NOT supported: close the switch instead; release happens in the console. CEN-based VPC firewalls are out of scope. 管理阿里云云防火墙（CFW）VPC边界防火墙（高速通道/VPC对等连接）：查询防火墙与开关状态、查看详情、 开启/关闭防护开关、开墙评估与方案、创建预检查、创建VPC防火墙、重命名或调整防护路由（CIDR）表、 读取或调整IPS入侵防御配置与访问控制引擎模式（严格/宽松）。不支持删除/释放防火墙，需用户在控制台 自行操作；不含云企业网CEN类VPC防火墙。适用于VPC对等连接防火墙、及该防火墙下的IPS入侵防御引擎 与ACL访问控制引擎（严格/宽松）等场景。 Triggers: \"对等连接防火墙\", \"VPC peering firewall\", \"VPC对等链接防火墙\"."
 license: Apache-2.0
 compatibility: >
   Requires aliyun CLI >= 3.3.3 with the CFW plugin and Vpc plugin installed.

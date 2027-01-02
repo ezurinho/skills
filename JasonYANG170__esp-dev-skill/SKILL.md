@@ -1,10 +1,6 @@
 ---
-name: esp-dev-skill
-description: >-
-  Use for Espressif ESP32 / ESP8266 firmware and component development across
-  ESP-IDF, Arduino-ESP32, ESP8266 RTOS SDK, Matter, Zigbee, Thread, BLE/NimBLE,
-  Wi-Fi, ESP-NOW, MQTT, USB, audio, AI, security, and other ESP repositories.
-  Routes work to local repo modules, recipes, source, examples, and API references.
+name: JasonYANG170__esp-dev-skill
+description: Use for Espressif ESP32 / ESP8266 firmware and component development across ESP-IDF, Arduino-ESP32, ESP8266 RTOS SDK, Matter, Zigbee, Thread, BLE/NimBLE, Wi-Fi, ESP-NOW, MQTT, USB, audio, AI, security, and other ESP repositories. Routes work to local repo modules, recipes, source, examples, and API references.
 license: Apache-2.0
 metadata:
   author: Community

@@ -1,5 +1,5 @@
 ---
-name: seo-31
+name: 31-seo-migration
 description: 31. SEO Migration (SEO). Use when the request involves: seo migration, domain change, https migration, replatform, redirect map, relaunch, ranking recovery. Not for topics owned by sibling SEO skills or other categories; routed by seo-master.
 ---
 

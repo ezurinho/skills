@@ -1,8 +1,6 @@
 ---
 name: ai-bias-audit
-description: |
-  Audit AI systems for bias and fairness.
-  TRIGGERS - Use when user needs help with ai-bias-audit related tasks.
+description: Audit AI systems for bias and fairness. TRIGGERS - Use when user needs help with ai-bias-audit related tasks.
 category: AI & Automation
 version: 1.0
 ---

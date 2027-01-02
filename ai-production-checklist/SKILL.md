@@ -1,8 +1,6 @@
 ---
 name: ai-production-checklist
-description: |
-  Create production readiness checklists for AI.
-  TRIGGERS - Use when user needs help with ai-production-checklist related tasks.
+description: Create production readiness checklists for AI. TRIGGERS - Use when user needs help with ai-production-checklist related tasks.
 category: AI & Automation
 version: 1.0
 ---

@@ -1,8 +1,6 @@
 ---
 name: arbitration-clause-design
-description: |
-  Design arbitration clauses.
-  TRIGGERS - Use when user needs help with arbitration-clause-design related tasks.
+description: Design arbitration clauses. TRIGGERS - Use when user needs help with arbitration-clause-design related tasks.
 category: Legal
 version: 1.0
 ---

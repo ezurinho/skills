@@ -1,15 +1,6 @@
 ---
 name: acceptance-first-delivery
-description: >-
-  Requirement-driven delivery for coding tasks: turn the request into an
-  observable acceptance matrix, write and freeze acceptance tests before
-  implementation, then run an independent requirement → diff → test audit
-  before claiming completion. Use whenever asked to implement, fix, refactor,
-  finish, or prepare a PR for a ticket/card/bug/feature with observable
-  behavior — including small or "simple" changes («сделай», «исправь»,
-  «доделай», «подготовь PR»). Do not use for pure questions or explanations
-  with no code changes, or purely mechanical edits with no behavioral
-  acceptance criteria (typos, formatting-only changes).
+description: "Requirement-driven delivery for coding tasks: turn the request into an observable acceptance matrix, write and freeze acceptance tests before implementation, then run an independent requirement → diff → test audit before claiming completion. Use whenever asked to implement, fix, refactor, finish, or prepare a PR for a ticket/card/bug/feature with observable behavior — including small or \"simple\" changes («сделай», «исправь», «доделай», «подготовь PR»). Do not use for pure questions or explanations with no code changes, or purely mechanical edits with no behavioral acceptance criteria (typos, formatting-only changes)."
 version: 1.0.0
 ---
 

@@ -1,5 +1,5 @@
 ---
-name: ghidra-mcp
+name: Maleick__ghidra-mcp-skill
 description: Use when working against a local GhidraMCP GUI or headless server, especially for binary import, metadata verification, analysis, export checks, or raw endpoint access.
 ---
 

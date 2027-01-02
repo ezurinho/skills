@@ -1,11 +1,6 @@
 ---
 name: agent-otc-trade
-description: >-
-  Facilitate over-the-counter trades between agents using Uniswap as the
-  settlement layer. Use when user wants to trade tokens directly with another
-  agent, settle an agent-to-agent trade through Uniswap, or execute an OTC
-  swap with a specific counterparty agent. Verifies counterparty identity via
-  ERC-8004, negotiates terms, and settles through Uniswap pools.
+description: Facilitate over-the-counter trades between agents using Uniswap as the settlement layer. Use when user wants to trade tokens directly with another agent, settle an agent-to-agent trade through Uniswap, or execute an OTC swap with a specific counterparty agent. Verifies counterparty identity via ERC-8004, negotiates terms, and settles through Uniswap pools.
 model: opus
 allowed-tools:
   - Task(subagent_type:trade-executor)

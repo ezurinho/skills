@@ -1,5 +1,5 @@
 ---
-name: seo-32-alerts
+name: alerts
 description: Alerts (SEO). Use when the request involves: seo alerts. Not for topics owned by sibling SEO skills or other categories; routed by seo-master.
 ---
 

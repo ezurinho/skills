@@ -1,15 +1,6 @@
 ---
 name: alibabacloud-waf-config-backup
-description: |
-  Full-configuration backup of Alibaba Cloud WAF 3.0 to a single multi-sheet Excel workbook.
-  Covers all onboarding types (CNAME / cloud-product / hybrid-cloud), defense policies (11 rule types),
-  and template-to-resource binding relationships.
-  Auto-detects account topology (single UID vs. delegated administrator under WAF 3.0 multi-account
-  unified management); under the delegated-administrator scenario each row is tagged with the
-  resolved member-account OwnerUid and a dedicated member-account sheet is appended.
-  Use when the user needs "WAF config backup", "WAF full export", "WAF disaster-recovery snapshot",
-  "WAF config audit", "export WAF domains and rules", "WAF migration inventory", or
-  "WAF multi-account / delegated-administrator backup".
+description: Full-configuration backup of Alibaba Cloud WAF 3.0 to a single multi-sheet Excel workbook. Covers all onboarding types (CNAME / cloud-product / hybrid-cloud), defense policies (11 rule types), and template-to-resource binding relationships. Auto-detects account topology (single UID vs. delegated administrator under WAF 3.0 multi-account unified management); under the delegated-administrator scenario each row is tagged with the resolved member-account OwnerUid and a dedicated member-account sheet is appended. Use when the user needs "WAF config backup", "WAF full export", "WAF disaster-recovery snapshot", "WAF config audit", "export WAF domains and rules", "WAF migration inventory", or "WAF multi-account / delegated-administrator backup".
 ---
 
 # Alibaba Cloud WAF 3.0 Full Configuration Backup

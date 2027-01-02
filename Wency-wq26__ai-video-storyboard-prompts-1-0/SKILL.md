@@ -1,5 +1,5 @@
 ---
-name: ai-video-storyboard-prompts-1-0
+name: Wency-wq26__ai-video-storyboard-prompts-1-0
 description: "Use when Codex needs to analyze a local video file, public video link, screenshot, or reference decomposition image, then produce Chinese Seedance-ready ecommerce storyboard prompts from dense dynamic frame analysis for domestic Chinese ecommerce content leads. Use for AI-Video-Storyboard-Prompts-1.0, 视频拆解, 动态抽帧, 动作连续性, 视频分镜, 拆片复刻, Seedance提示词, 电商短视频投放素材, 逐镜头提示词, 全局设定, 主体设定, @代号锁定, 旁白识别, 完整整片提示词, Markdown表格, JSON分镜."
 ---
 

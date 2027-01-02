@@ -1,11 +1,7 @@
 ---
 name: animation-production
 version: 2026.04.04
-description: |
-  AI 動畫製作技能，涵蓋 2D/3D 動畫、Motion Graphics、AI 影片生成。
-  支援工具：Midjourney、Runway、Sora、Stable Diffusion、Blender、After Effects。
-  當 Peter 提到動畫、影片、Midjourney、Runway、Sora、角色、分鏡、motion graphics 時，
-  務必使用此技能。
+description: AI 動畫製作技能，涵蓋 2D/3D 動畫、Motion Graphics、AI 影片生成。 支援工具：Midjourney、Runway、Sora、Stable Diffusion、Blender、After Effects。 當 Peter 提到動畫、影片、Midjourney、Runway、Sora、角色、分鏡、motion graphics 時， 務必使用此技能。
 last_updated: 2026-04-04T11:30:00+08:00
 update_sources:
   - Runway Documentation

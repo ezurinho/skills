@@ -1,5 +1,5 @@
 ---
-name: mit-trader
+name: Allencake__mit-trader-skill
 description: 基于 MIT OpenCourseWare 18.S096《Topics in Mathematics with Applications in Finance》公开课方法的交易研究与模拟交易 skill。用户说 /mit-trader research、/mit-trader today、/mit-trader explain <概念>，或者想用课程里的数学（walk-forward 样本外检验、运气检验、GARCH 止损、蒙特卡洛 + Kelly 仓位、VaR）回测策略、出待批交易单、解释概念时使用。默认只写模拟账本，用户对某一笔回复 yes 才执行。
 ---
 

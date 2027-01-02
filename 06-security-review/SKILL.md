@@ -1,8 +1,6 @@
 ---
-name: security-review
-description: |
-  Revisa seguranca de codigo, configuracao e aplicacoes.
-  Trigger em: "segurança", "security review", "vulnerabilidade", "OWASP", "XSS", "CSRF", "CORS", "injection", "HttpOnly", "cookie seguro", "DRY", "code review", "boas práticas", "audit", "pentest", "sanitização".
+name: 06-security-review
+description: "Revisa seguranca de codigo, configuracao e aplicacoes. Trigger em: \"segurança\", \"security review\", \"vulnerabilidade\", \"OWASP\", \"XSS\", \"CSRF\", \"CORS\", \"injection\", \"HttpOnly\", \"cookie seguro\", \"DRY\", \"code review\", \"boas práticas\", \"audit\", \"pentest\", \"sanitização\"."
 allowed-tools: Read, Grep, Glob, Bash(grep *), Bash(git log *), Bash(git diff *), Bash(npm audit *), Bash(npx *), Bash(pip audit *)
 ---
 

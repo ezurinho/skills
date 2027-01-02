@@ -1,5 +1,5 @@
 ---
-name: aidd-async-dev:02:run
+name: 02-run
 description: Runs one async development pipeline cycle: polls ready GitHub issues, resolves dependencies, locks the issue, delegates implementation to whichever SDLC capability is loaded at runtime, then writes audit log and SIEM webhook. Use when the user (or CI / cron / @claude mention / project board move) says "run async dev", "implement ready issues", "process the async queue", or invokes this skill on a specific issue. Do NOT use for setup or for handling PR review comment loops; other skills in this plugin cover those.
 ---
 

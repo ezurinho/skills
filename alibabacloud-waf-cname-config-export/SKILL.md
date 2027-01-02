@@ -1,8 +1,6 @@
 ---
 name: alibabacloud-waf-cname-config-export
-description: |
-  Batch export Alibaba Cloud WAF 3.0 CNAME-based domain configuration to Excel.
-  Use when the user needs "export WAF domain config", "WAF onboarding checklist", "WAF domain audit", or "WAF config inspection".
+description: Batch export Alibaba Cloud WAF 3.0 CNAME-based domain configuration to Excel. Use when the user needs "export WAF domain config", "WAF onboarding checklist", "WAF domain audit", or "WAF config inspection".
 ---
 
 # Alibaba Cloud WAF 3.0 CNAME Domain Configuration Batch Export

@@ -1,16 +1,11 @@
 ---
 name: apollo-core-workflow-b
-description: 'Implement Apollo.io email sequences and outreach workflow.
+description: "'Implement Apollo.io email sequences and outreach workflow. Use when building automated email campaigns, creating sequences, or managing outreach through Apollo. Trigger with phrases like \"apollo email sequence\", \"apollo outreach\", \"apollo campaign\", \"apollo sequences\", \"apollo automated emails\". '"
 
-  Use when building automated email campaigns, creating sequences,
 
-  or managing outreach through Apollo.
 
-  Trigger with phrases like "apollo email sequence", "apollo outreach",
 
-  "apollo campaign", "apollo sequences", "apollo automated emails".
 
-  '
 allowed-tools: Read, Write, Edit, Bash(npm:*), Bash(pip:*), Grep
 version: 1.14.0
 license: MIT

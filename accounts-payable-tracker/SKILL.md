@@ -1,8 +1,6 @@
 ---
 name: accounts-payable-tracker
-description: |
-  Design AP tracking with payment scheduling.
-  TRIGGERS - Use when user needs help with accounts-payable-tracker related tasks.
+description: Design AP tracking with payment scheduling. TRIGGERS - Use when user needs help with accounts-payable-tracker related tasks.
 category: Finance
 version: 1.0
 ---

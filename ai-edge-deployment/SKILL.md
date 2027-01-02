@@ -1,8 +1,6 @@
 ---
 name: ai-edge-deployment
-description: |
-  Deploy AI models to edge devices.
-  TRIGGERS - Use when user needs help with ai-edge-deployment related tasks.
+description: Deploy AI models to edge devices. TRIGGERS - Use when user needs help with ai-edge-deployment related tasks.
 category: AI & Automation
 version: 1.0
 ---

@@ -1,5 +1,5 @@
 ---
-name: google-calendar
+name: MildWhite__llm-skills
 description: Schedule, list, update, and delete Google Calendar events. Check availability for meeting slots.
 argument-hint: [schedule <event> | list events | check availability | create meeting | delete event]
 allowed-tools: Bash

@@ -1,8 +1,6 @@
 ---
 name: agency-scope-of-work
-description: |
-  Write agency scopes of work.
-  TRIGGERS - Use when user needs help with agency-scope-of-work related tasks.
+description: Write agency scopes of work. TRIGGERS - Use when user needs help with agency-scope-of-work related tasks.
 category: Agency
 version: 1.0
 ---

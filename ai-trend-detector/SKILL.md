@@ -1,8 +1,6 @@
 ---
 name: ai-trend-detector
-description: |
-  Build AI trend detection systems.
-  TRIGGERS - Use when user needs help with ai-trend-detector related tasks.
+description: Build AI trend detection systems. TRIGGERS - Use when user needs help with ai-trend-detector related tasks.
 category: AI & Automation
 version: 1.0
 ---

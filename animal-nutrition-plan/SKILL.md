@@ -1,8 +1,6 @@
 ---
 name: animal-nutrition-plan
-description: |
-  Create animal nutrition plans with dietary guidance.
-  TRIGGERS - Use when user needs help with animal-nutrition-plan related tasks.
+description: Create animal nutrition plans with dietary guidance. TRIGGERS - Use when user needs help with animal-nutrition-plan related tasks.
 category: Veterinary
 version: 1.0
 ---

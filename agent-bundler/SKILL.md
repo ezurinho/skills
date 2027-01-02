@@ -1,9 +1,6 @@
 ---
 name: agent-bundler
-description: >-
-  Composes an agent manifest that bundles existing skills, names the connectors
-  it needs, and includes sample prompts. Use when the user asks to define an
-  agent or to bundle skills into one workflow.
+description: Composes an agent manifest that bundles existing skills, names the connectors it needs, and includes sample prompts. Use when the user asks to define an agent or to bundle skills into one workflow.
 license: Apache-2.0
 metadata:
   category: skill-authoring

@@ -1,13 +1,9 @@
 ---
 name: airay-skill-backup
 version: 1.0.0
-description: >
-  Backup and restore installed Claude Code global skills (~/.claude/skills/).
+description: "Backup and restore installed Claude Code global skills (~/.claude/skills/). TRIGGER when: user says \"备份技能\", \"backup skills\", \"恢复技能\", \"restore skills\", \"列出备份\", \"list backup\", \"/skill-backup\", or mentions exporting/importing/syncing skills."
 
-  TRIGGER when: user says "备份技能", "backup skills", "恢复技能", "restore skills",
 
-  "列出备份", "list backup", "/skill-backup", or mentions
-  exporting/importing/syncing skills.
 disable: true
 ---
 

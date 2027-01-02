@@ -1,8 +1,6 @@
 ---
 name: architectural-technology-case-conference-notes
-description: |
-  Prepare for, contribute to and record case conferences and multi-professional meetings.
-  TRIGGERS - Use when a architectural technologist needs a case conference & meeting notes for architects, developers and homeowners in design studios and construction sites.
+description: Prepare for, contribute to and record case conferences and multi-professional meetings. TRIGGERS - Use when a architectural technologist needs a case conference & meeting notes for architects, developers and homeowners in design studios and construction sites.
 category: Architectural Technology
 license: MIT
 version: 1.0

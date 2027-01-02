@@ -1,8 +1,6 @@
 ---
 name: ai-model-evaluator
-description: |
-  Evaluate AI model performance with metrics, benchmarks, and comparison.
-  TRIGGERS - Use when user needs help with ai-model-evaluator related tasks.
+description: Evaluate AI model performance with metrics, benchmarks, and comparison. TRIGGERS - Use when user needs help with ai-model-evaluator related tasks.
 category: AI & Automation
 version: 1.0
 ---

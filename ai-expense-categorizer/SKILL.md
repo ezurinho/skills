@@ -1,8 +1,6 @@
 ---
 name: ai-expense-categorizer
-description: |
-  Build AI expense categorization.
-  TRIGGERS - Use when user needs help with ai-expense-categorizer related tasks.
+description: Build AI expense categorization. TRIGGERS - Use when user needs help with ai-expense-categorizer related tasks.
 category: AI & Automation
 version: 1.0
 ---

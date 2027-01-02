@@ -1,5 +1,5 @@
 ---
-name: ansys-sim
+name: QiYa-whimsy__ansys-sim-skill
 description: Automate ANSYS Workbench structural simulation via PyAnsys (PyMechanical, PyMAPDL, PyDPF-Post). Use for static structural, modal, harmonic response, random vibration, transient structural, Explicit Dynamics (drop/impact tests), and fatigue analyses; for writing or debugging Python that drives Mechanical's object model or MAPDL command-level solving; for batch parameter sweeps or multi-load-case studies; and for extracting stress, strain, displacement, frequency, or mode-shape results and turning them into charts, tables, contour images, or Word/Excel/PDF simulation reports. Do not use for CAD geometry authoring (use `$cad`), CFD/thermal-only/electromagnetics workflows, or non-ANSYS FEA tools.
 ---
 

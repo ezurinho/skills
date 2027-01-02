@@ -1,8 +1,6 @@
 ---
 name: ai-documentation-writer
-description: |
-  Build AI documentation writing.
-  TRIGGERS - Use when user needs help with ai-documentation-writer related tasks.
+description: Build AI documentation writing. TRIGGERS - Use when user needs help with ai-documentation-writer related tasks.
 category: AI & Automation
 version: 1.0
 ---

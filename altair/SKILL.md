@@ -1,11 +1,7 @@
 ---
 name: altair
 version: 1.0.0
-description: >
-  Altair declarative statistical visualization reference for Python.
-  Covers chart types, encodings, interactive selections, layering,
-  faceting, transforms, themes, color schemes, dashboards,
-  and large data optimization. Built on Vega-Lite.
+description: Altair declarative statistical visualization reference for Python. Covers chart types, encodings, interactive selections, layering, faceting, transforms, themes, color schemes, dashboards, and large data optimization. Built on Vega-Lite.
 author: BytesAgain
 homepage: https://bytesagain.com
 source: https://github.com/bytesagain/ai-skills

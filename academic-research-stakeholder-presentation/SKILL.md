@@ -1,8 +1,6 @@
 ---
 name: academic-research-stakeholder-presentation
-description: |
-  Present academic researcher findings and proposals to decision-makers and stakeholders.
-  TRIGGERS - Use when a academic researcher needs a stakeholder presentation for funders, collaborators and the wider research community in a university or research institute.
+description: Present academic researcher findings and proposals to decision-makers and stakeholders. TRIGGERS - Use when a academic researcher needs a stakeholder presentation for funders, collaborators and the wider research community in a university or research institute.
 category: Academic Research
 license: MIT
 version: 1.0

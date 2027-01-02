@@ -1,8 +1,6 @@
 ---
 name: animal-welfare-audit
-description: |
-  Design animal welfare audit programs with standards.
-  TRIGGERS - Use when user needs help with animal-welfare-audit related tasks.
+description: Design animal welfare audit programs with standards. TRIGGERS - Use when user needs help with animal-welfare-audit related tasks.
 category: Agriculture
 version: 1.0
 ---

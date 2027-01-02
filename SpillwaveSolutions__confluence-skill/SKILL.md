@@ -1,5 +1,5 @@
 ---
-name: confluence
+name: SpillwaveSolutions__confluence-skill
 description: Manage Confluence documentation with downloads, uploads, conversions, and diagrams. Use when asked to "download Confluence pages", "upload to Confluence", "convert Wiki Markup", "sync markdown to Confluence", "create Confluence page", or "handle Confluence images".
 ---
 

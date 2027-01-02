@@ -1,7 +1,6 @@
 ---
 name: alibabacloud-waf-lua-extension-dev
-description: |
-  Use when creating, editing, or reviewing WAF 3.0 custom Lua extension plugins, plugin parameters, or request validation logic.
+description: Use when creating, editing, or reviewing WAF 3.0 custom Lua extension plugins, plugin parameters, or request validation logic.
 ---
 
 # WAF Extension Plugin (Lua) Development & Review

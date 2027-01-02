@@ -1,5 +1,5 @@
 ---
-name: api-connector
+name: api-connector-converted
 description: Connect to REST APIs, manage authentication, and process responses. Use for API integration tasks.
 allowed-tools:
   - Read

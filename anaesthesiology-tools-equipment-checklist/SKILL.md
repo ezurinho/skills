@@ -1,8 +1,6 @@
 ---
 name: anaesthesiology-tools-equipment-checklist
-description: |
-  Select, check and maintain the tools and equipment a anaesthetist relies on.
-  TRIGGERS - Use when a anaesthetist needs a tools & equipment checklist for patients undergoing surgery or painful procedures in operating theatres and recovery units.
+description: Select, check and maintain the tools and equipment a anaesthetist relies on. TRIGGERS - Use when a anaesthetist needs a tools & equipment checklist for patients undergoing surgery or painful procedures in operating theatres and recovery units.
 category: Anaesthesiology
 license: MIT
 version: 1.0

@@ -1,9 +1,6 @@
 ---
 name: alibabacloud-analyticdb-postgresql-supabase-ops
-description: |
-  Manage the full lifecycle of ADBPG Supabase projects.
-  Use for listing/querying projects, create, pause/resume, reset password, API Keys, and security IP management.
-  Triggers: "Supabase", "supabase project", "spb-xxx", "ADBPG Supabase"
+description: "Manage the full lifecycle of ADBPG Supabase projects. Use for listing/querying projects, create, pause/resume, reset password, API Keys, and security IP management. Triggers: \"Supabase\", \"supabase project\", \"spb-xxx\", \"ADBPG Supabase\""
 ---
 
 # ADBPG Supabase Project Management

@@ -1,10 +1,6 @@
 ---
 name: alibabacloud-video-prompt-architect
-description: |
-  Generates structured, high-quality prompts for AI video and image generation models.
-  Transforms natural language descriptions into optimized prompts adapted for 18 models including Happy Horse, Seedance, Kling, Pika, Midjourney, Recraft, FLUX, and more.
-  Use when creating video prompts, image prompts, product images, posters, or adapting prompts across different AI generation models.
-  Triggers: "生成视频提示词", "视频prompt", "文生视频", "图生视频", "文生图", "商品图", "海报生成", "AI生成提示词", "prompt architect", "media prompt"
+description: "Generates structured, high-quality prompts for AI video and image generation models. Transforms natural language descriptions into optimized prompts adapted for 18 models including Happy Horse, Seedance, Kling, Pika, Midjourney, Recraft, FLUX, and more. Use when creating video prompts, image prompts, product images, posters, or adapting prompts across different AI generation models. Triggers: \"生成视频提示词\", \"视频prompt\", \"文生视频\", \"图生视频\", \"文生图\", \"商品图\", \"海报生成\", \"AI生成提示词\", \"prompt architect\", \"media prompt\""
 ---
 
 # AI Media Generation Prompt Architect

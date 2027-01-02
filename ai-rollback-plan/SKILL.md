@@ -1,8 +1,6 @@
 ---
 name: ai-rollback-plan
-description: |
-  Design rollback plans for AI deployments.
-  TRIGGERS - Use when user needs help with ai-rollback-plan related tasks.
+description: Design rollback plans for AI deployments. TRIGGERS - Use when user needs help with ai-rollback-plan related tasks.
 category: AI & Automation
 version: 1.0
 ---

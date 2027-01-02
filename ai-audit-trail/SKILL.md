@@ -1,8 +1,6 @@
 ---
 name: ai-audit-trail
-description: |
-  Build audit trails for AI decision-making.
-  TRIGGERS - Use when user needs help with ai-audit-trail related tasks.
+description: Build audit trails for AI decision-making. TRIGGERS - Use when user needs help with ai-audit-trail related tasks.
 category: AI & Automation
 version: 1.0
 ---

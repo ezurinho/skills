@@ -1,8 +1,6 @@
 ---
 name: agency-portfolio-builder
-description: |
-  Build agency portfolios.
-  TRIGGERS - Use when user needs help with agency-portfolio-builder related tasks.
+description: Build agency portfolios. TRIGGERS - Use when user needs help with agency-portfolio-builder related tasks.
 category: Agency
 version: 1.0
 ---

@@ -1,8 +1,6 @@
 ---
 name: agent-bio-writer
-description: |
-  Write real estate agent bio and profile pages.
-  TRIGGERS - Use when user needs help with agent-bio-writer related tasks.
+description: Write real estate agent bio and profile pages. TRIGGERS - Use when user needs help with agent-bio-writer related tasks.
 category: Real Estate
 version: 1.0
 ---

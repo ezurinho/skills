@@ -1,13 +1,6 @@
 ---
 name: architecture-docs
-description: >-
-  Generate architecture documentation for .NET and Angular projects:
-  ADRs (Architecture Decision Records), C4 diagrams (context, container,
-  component), dependency and sequence diagrams in Mermaid, and high-level
-  architecture overviews. Use whenever the user asks about documenting
-  architecture, system design, project structure, dependencies between
-  modules/services, data flow, or mentions "ADR", "C4", "diagram",
-  "architektura", "przepływ danych" — even without the word "documentation".
+description: "Generate architecture documentation for .NET and Angular projects: ADRs (Architecture Decision Records), C4 diagrams (context, container, component), dependency and sequence diagrams in Mermaid, and high-level architecture overviews. Use whenever the user asks about documenting architecture, system design, project structure, dependencies between modules/services, data flow, or mentions \"ADR\", \"C4\", \"diagram\", \"architektura\", \"przepływ danych\" — even without the word \"documentation\"."
 ---
 
 # Architecture Documentation Generator

@@ -2,8 +2,7 @@
 name: ai-text-to-video-generator
 version: "1.2.1"
 displayName: "AI Text to Video Generator — Turn Words Into Stunning Clips"
-description: >
-  The ai-text-to-video-generator skill on ClawHub transforms written prompts into fully rendered video content through a conversational interface. Describe your scene, tone, pacing, and visual style in plain language — the skill interprets your intent and produces polished video output without requiring editing software or technical know-how. Ideal for content creators, marketers, educators, and social media managers who need video at scale. Supports mp4, mov, avi, webm, and mkv output formats.
+description: The ai-text-to-video-generator skill on ClawHub transforms written prompts into fully rendered video content through a conversational interface. Describe your scene, tone, pacing, and visual style in plain language — the skill interprets your intent and produces polished video output without requiring editing software or technical know-how. Ideal for content creators, marketers, educators, and social media managers who need video at scale. Supports mp4, mov, avi, webm, and mkv output formats.
 metadata: {"openclaw": {"emoji": "🎬", "requires": {"env": [], "configPaths": ["~/.config/nemovideo/"]}, "primaryEnv": "NEMO_TOKEN"}}
 homepage: https://nemovideo.com
 repository: https://github.com/nemovideo/nemovideo_skills

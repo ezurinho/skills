@@ -1,8 +1,6 @@
 ---
 name: aerospace-engineering-safety-protocol
-description: |
-  Work safely in design offices, test facilities and hangars: a practical safety protocol for a aerospace engineer and aircraft manufacturers, airlines and space agencies.
-  TRIGGERS - Use when a aerospace engineer needs a safety protocol for aircraft manufacturers, airlines and space agencies in design offices, test facilities and hangars.
+description: "Work safely in design offices, test facilities and hangars: a practical safety protocol for a aerospace engineer and aircraft manufacturers, airlines and space agencies. TRIGGERS - Use when a aerospace engineer needs a safety protocol for aircraft manufacturers, airlines and space agencies in design offices, test facilities and hangars."
 category: Aerospace Engineering
 license: MIT
 version: 1.0

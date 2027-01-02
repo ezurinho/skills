@@ -1,8 +1,6 @@
 ---
 name: alibabacloud-sas-alert-handler
-description: |
-  Alibaba Cloud Security Center (SAS) CWPP host security alert handling skill. Used for querying, analyzing, and handling security alerts from Cloud Security Center.
-  Triggers: "security alert", "alert handling", "CWPP alert", "Cloud Security Center alert", "SAS alert", "Aegis alert", "view alerts", "handle alerts"
+description: "Alibaba Cloud Security Center (SAS) CWPP host security alert handling skill. Used for querying, analyzing, and handling security alerts from Cloud Security Center. Triggers: \"security alert\", \"alert handling\", \"CWPP alert\", \"Cloud Security Center alert\", \"SAS alert\", \"Aegis alert\", \"view alerts\", \"handle alerts\""
 ---
 
 # Cloud Security Center CWPP Alert Handling Skill

@@ -1,8 +1,6 @@
 ---
 name: agricultural-extension-progress-review
-description: |
-  Review progress for farmers and rural communities against their plan and adjust it with evidence.
-  TRIGGERS - Use when a agricultural extension officer needs a progress review & adjustment for farmers and rural communities in farms and community venues.
+description: Review progress for farmers and rural communities against their plan and adjust it with evidence. TRIGGERS - Use when a agricultural extension officer needs a progress review & adjustment for farmers and rural communities in farms and community venues.
 category: Agricultural Extension
 license: MIT
 version: 1.0

@@ -1,8 +1,6 @@
 ---
 name: annual-report-writer
-description: |
-  Write annual reports with data and narrative.
-  TRIGGERS - Use when user needs help with annual-report-writer related tasks.
+description: Write annual reports with data and narrative. TRIGGERS - Use when user needs help with annual-report-writer related tasks.
 category: Content Creation
 version: 1.0
 ---

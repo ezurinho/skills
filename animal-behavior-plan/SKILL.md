@@ -1,8 +1,6 @@
 ---
 name: animal-behavior-plan
-description: |
-  Create animal behavior modification plans.
-  TRIGGERS - Use when user needs help with animal-behavior-plan related tasks.
+description: Create animal behavior modification plans. TRIGGERS - Use when user needs help with animal-behavior-plan related tasks.
 category: Veterinary
 version: 1.0
 ---

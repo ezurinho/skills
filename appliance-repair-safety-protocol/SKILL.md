@@ -1,8 +1,6 @@
 ---
 name: appliance-repair-safety-protocol
-description: |
-  Work safely in customers' homes and workshops: a practical safety protocol for a appliance repair technician and homeowners, landlords and retailers.
-  TRIGGERS - Use when a appliance repair technician needs a safety protocol for homeowners, landlords and retailers in customers' homes and workshops.
+description: "Work safely in customers' homes and workshops: a practical safety protocol for a appliance repair technician and homeowners, landlords and retailers. TRIGGERS - Use when a appliance repair technician needs a safety protocol for homeowners, landlords and retailers in customers' homes and workshops."
 category: Appliance Repair
 license: MIT
 version: 1.0

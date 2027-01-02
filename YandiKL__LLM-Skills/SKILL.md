@@ -1,5 +1,5 @@
 ---
-name: leitnerleitner-pptx
+name: YandiKL__LLM-Skills
 description: "Create professional presentations in the LeitnerLeitner Advisory corporate design. Use this skill whenever the user asks to create a presentation, slide deck, or report in the LeitnerLeitner style or template, or references this skill by name. Also trigger when creating slides that should follow a specific 9-type slide catalog (Type 1 through Type 9). The skill produces .pptx files using pptxgenjs with exact colors (#F08050 orange, #303AB2 blue, Verdana font), logo placement, footer, and layout matching the LeitnerLeitner Advisory template. Each slide type has a named layout (e.g., 'Two-Column Text', 'Chart + Info Box + Fazit', 'Financial Table + Description') that the user references when specifying content."
 license: Alexander Klement - LeinterLeitner
 ---

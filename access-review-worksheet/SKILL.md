@@ -1,8 +1,6 @@
 ---
 name: access-review-worksheet
-description: >-
-  Builds an access review worksheet from account lists the user pastes. Use when
-  the user asks to prepare a periodic access review.
+description: Builds an access review worksheet from account lists the user pastes. Use when the user asks to prepare a periodic access review.
 license: Apache-2.0
 metadata:
   category: security-compliance

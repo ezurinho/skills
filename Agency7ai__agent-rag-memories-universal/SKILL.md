@@ -1,5 +1,5 @@
 ---
-name: rag-memory
+name: Agency7ai__agent-rag-memories-universal
 description: Full RAG (Retrieval-Augmented Generation) context memory system. Automatically preserves and retrieves context across sessions using vector search. Framework agnostic - works with any project.
 user_invocable: true
 ---

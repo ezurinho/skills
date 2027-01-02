@@ -1,11 +1,6 @@
 ---
 name: agent-safety-preflight
-description: |
-  Generate a local repository risk receipt before Claude Code or other AI-agent edits.
-  Use when the user asks to prepare a repository for agent changes, check for risky
-  hooks or credential-writing automation, or run the /agent-preflight command.
-  Trigger with "run agent preflight", "check this repo before agent edits", or
-  "/agent-preflight".
+description: Generate a local repository risk receipt before Claude Code or other AI-agent edits. Use when the user asks to prepare a repository for agent changes, check for risky hooks or credential-writing automation, or run the /agent-preflight command. Trigger with "run agent preflight", "check this repo before agent edits", or "/agent-preflight".
 argument-hint: "[repo-path]"
 allowed-tools: Read, Bash(git:*), Bash(python3:*)
 version: 1.2.0

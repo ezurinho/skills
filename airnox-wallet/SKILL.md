@@ -1,11 +1,6 @@
 ---
 name: airnox-wallet
-description: >-
-  Works with a person's AirNox Wallet through its local MCP server (server name airnox-wallet): reads the wallets,
-  addresses, balances, prices, fees, policy and history the person has made available, and asks the wallet to send,
-  call a contract, speed up or cancel within the limits the person set. Use when the airnox-wallet MCP tools are
-  connected, or when the person asks to check balances, send crypto, follow a transaction or connect an agent to
-  AirNox Wallet. The wallet decides every write; the agent never handles a seed, key or mnemonic.
+description: "Works with a person's AirNox Wallet through its local MCP server (server name airnox-wallet): reads the wallets, addresses, balances, prices, fees, policy and history the person has made available, and asks the wallet to send, call a contract, speed up or cancel within the limits the person set. Use when the airnox-wallet MCP tools are connected, or when the person asks to check balances, send crypto, follow a transaction or connect an agent to AirNox Wallet. The wallet decides every write; the agent never handles a seed, key or mnemonic."
 license: Apache-2.0
 compatibility: >-
   Needs the AirNox Wallet desktop app running and unlocked, MCP switched on in it, and this client added there

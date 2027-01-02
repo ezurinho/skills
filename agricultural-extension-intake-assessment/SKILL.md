@@ -1,8 +1,6 @@
 ---
 name: agricultural-extension-intake-assessment
-description: |
-  Run a structured intake and initial assessment for farmers and rural communities in farms and community venues.
-  TRIGGERS - Use when a agricultural extension officer needs a intake & initial assessment for farmers and rural communities in farms and community venues.
+description: Run a structured intake and initial assessment for farmers and rural communities in farms and community venues. TRIGGERS - Use when a agricultural extension officer needs a intake & initial assessment for farmers and rural communities in farms and community venues.
 category: Agricultural Extension
 license: MIT
 version: 1.0

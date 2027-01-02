@@ -1,8 +1,6 @@
 ---
 name: actuarial-practice-feedback-complaints
-description: |
-  Collect feedback from insurers, pension schemes and regulators and handle complaints fairly and visibly.
-  TRIGGERS - Use when a actuary needs a feedback & complaints handling for insurers, pension schemes and regulators in insurance and pensions offices.
+description: Collect feedback from insurers, pension schemes and regulators and handle complaints fairly and visibly. TRIGGERS - Use when a actuary needs a feedback & complaints handling for insurers, pension schemes and regulators in insurance and pensions offices.
 category: Actuarial Practice
 license: MIT
 version: 1.0

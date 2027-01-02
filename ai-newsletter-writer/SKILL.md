@@ -1,8 +1,6 @@
 ---
 name: ai-newsletter-writer
-description: |
-  Build AI newsletter writing systems.
-  TRIGGERS - Use when user needs help with ai-newsletter-writer related tasks.
+description: Build AI newsletter writing systems. TRIGGERS - Use when user needs help with ai-newsletter-writer related tasks.
 category: AI & Automation
 version: 1.0
 ---

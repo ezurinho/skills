@@ -1,5 +1,5 @@
 ---
-name: Outline Architect
+name: S14-outline-architect
 description: 把叙事主线转为可写作章节树。 Use when: narrative_spine.md 已存在. Do not use when: outline_graph.json 已批准.
 version: 2.0.0
 ---

@@ -1,8 +1,6 @@
 ---
 name: ai-supply-chain-optimizer
-description: |
-  Build AI supply chain optimization systems.
-  TRIGGERS - Use when user needs help with ai-supply-chain-optimizer related tasks.
+description: Build AI supply chain optimization systems. TRIGGERS - Use when user needs help with ai-supply-chain-optimizer related tasks.
 category: AI & Automation
 version: 1.0
 ---

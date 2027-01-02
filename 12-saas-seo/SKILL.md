@@ -1,5 +1,5 @@
 ---
-name: seo-12
+name: 12-saas-seo
 description: 12. SaaS SEO (SEO). Use when the request involves: saas seo, landing page, feature page, use case page, integration page, comparison page, alternative page, free tool, docs seo, product-led seo. Not for topics owned by sibling SEO skills or other categories; routed by seo-master.
 ---
 

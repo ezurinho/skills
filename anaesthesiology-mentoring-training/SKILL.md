@@ -1,8 +1,6 @@
 ---
 name: anaesthesiology-mentoring-training
-description: |
-  Train and mentor junior colleagues toward competent, safe anaesthetist practice.
-  TRIGGERS - Use when a anaesthetist needs a mentoring & training junior staff for patients undergoing surgery or painful procedures in operating theatres and recovery units.
+description: Train and mentor junior colleagues toward competent, safe anaesthetist practice. TRIGGERS - Use when a anaesthetist needs a mentoring & training junior staff for patients undergoing surgery or painful procedures in operating theatres and recovery units.
 category: Anaesthesiology
 license: MIT
 version: 1.0

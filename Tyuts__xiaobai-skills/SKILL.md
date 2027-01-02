@@ -1,5 +1,5 @@
 ---
-name: xiaobai-skills
+name: Tyuts__xiaobai-skills
 description: One-click starter pack and curator for Codex/agent skills. Use when a beginner wants a high-quality default skills setup across common needs, when the user asks to install useful skills without researching them one by one, or when the installed skills library needs auditing, deduplication, conflict resolution, global-vs-backup selection, restore planning, or a written skills inventory.
 ---
 

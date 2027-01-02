@@ -1,5 +1,5 @@
 ---
-name: investor-skill
+name: D-kart__investor-skill
 description: 把 Agent 变成一名职业机构投资人。当用户需要做一级市场/创投相关工作时启用本技能，涵盖：行业研究（industry research、赛道扫描、市场规模 TAM/SAM/SOM 测算）、项目尽职调查（due diligence、DD、财务/法务/业务/团队背调）、商业计划书快速分析（BP 分析、pitch deck review、融资材料点评）、竞争格局分析与市场定位（competitive landscape、市场地图、positioning map、护城河评估）、核心技术与产品特点呈现（技术卖点提炼、产品差异化、tech stack 拆解）、投资备忘录撰写（investment memo、IC memo、投委会材料、投资决策备忘）。触发词：投资人、投资经理、VC、PE、FA、机构投资、看项目、过会、IC、投决、投资备忘录、尽调、DD、行研、BP 分析、商业计划书、赛道研究、市场分析、竞争格局、投资决策。
 license: MIT
 compatibility: 纯 Markdown 技能，无外部依赖；兼容 Claude Skills / WorkBuddy / OpenClaw / Hermes / SkillHub。

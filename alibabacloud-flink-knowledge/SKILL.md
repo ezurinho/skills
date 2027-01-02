@@ -1,11 +1,6 @@
 ---
 name: alibabacloud-flink-knowledge
-description: >
-  阿里云实时计算 Flink 版专家助手。Use when you need expert assistance with Alibaba Cloud
-  Realtime Compute for Flink (阿里云实时计算 Flink 版), including product parameters,
-  engine versions, billing information, general troubleshooting, Flink SQL generation
-  (DDL/pipeline/risk-monitoring scenarios), and explicit file output requests.
-  Covers: parameter/version/billing queries, problem diagnosis, SQL generation, file output.
+description: "阿里云实时计算 Flink 版专家助手。Use when you need expert assistance with Alibaba Cloud Realtime Compute for Flink (阿里云实时计算 Flink 版), including product parameters, engine versions, billing information, general troubleshooting, Flink SQL generation (DDL/pipeline/risk-monitoring scenarios), and explicit file output requests. Covers: parameter/version/billing queries, problem diagnosis, SQL generation, file output."
 ---
 
 # Alibaba Cloud Realtime Compute for Flink -- Protocol v3

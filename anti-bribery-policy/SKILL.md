@@ -1,8 +1,6 @@
 ---
 name: anti-bribery-policy
-description: |
-  Create anti-bribery and corruption policies.
-  TRIGGERS - Use when user needs help with anti-bribery-policy related tasks.
+description: Create anti-bribery and corruption policies. TRIGGERS - Use when user needs help with anti-bribery-policy related tasks.
 category: Legal
 version: 1.0
 ---

@@ -1,6 +1,6 @@
 ---
 version: "2.0.0"
-name: Semaphore
+name: ansible-ui
 description: "Modern UI and powerful API for Ansible, Terraform/OpenTofu/Terragrunt, PowerShell and other DevOps t ansible-ui, go, ansible, awx, ci, cicd."
 author: BytesAgain
 homepage: https://bytesagain.com

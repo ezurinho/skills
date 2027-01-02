@@ -1,5 +1,5 @@
 ---
-name: 应用服务
+name: application-service
 description: "应用层的服务，负责用例编排、事务管理和协调领域对象，不包含业务逻辑。"
 ---
 

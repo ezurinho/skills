@@ -1,5 +1,5 @@
 ---
-name: arbiscan
+name: arbiscan-skill
 display_name: ArbiScan - Cross-Exchange Crypto Scanner & Monitor
 description: Comprehensive crypto market scanner across Binance, OKX, Bybit, and Bitget. 12 scan types covering arbitrage (funding rate, basis, spot spread, futures spread), market monitoring (open interest, price movers, volume anomaly, stablecoin depeg, funding extreme), and trading signals (funding trend, long/short ratio, new listing detection). Read-only — no trading, no API keys needed.
 version: 0.2.0

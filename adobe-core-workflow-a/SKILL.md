@@ -1,7 +1,6 @@
 ---
 name: adobe-core-workflow-a
-description: >-
-  Run a current Adobe Firefly image generation job with prompt approval, response-led polling, artifact custody, and cancellation. Use for approved creative automation. Use when the task requires firefly controlled async generation. Trigger with "generate with Firefly", "Firefly async job", or "Adobe image generation".
+description: Run a current Adobe Firefly image generation job with prompt approval, response-led polling, artifact custody, and cancellation. Use for approved creative automation. Use when the task requires firefly controlled async generation. Trigger with "generate with Firefly", "Firefly async job", or "Adobe image generation".
 allowed-tools: Read,Glob,Grep,Write,Edit
 argument-hint: "<approved-prompt> <model-operation> <output-destination>"
 version: 1.8.0

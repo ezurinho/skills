@@ -1,15 +1,9 @@
 ---
 name: analyzing-market-sentiment
-description: 'Analyze cryptocurrency market sentiment using Fear & Greed Index, news
-  analysis, and market momentum.
+description: "'Analyze cryptocurrency market sentiment using Fear & Greed Index, news analysis, and market momentum. Use when gauging overall market mood, checking if markets are fearful or greedy, or analyzing sentiment for specific coins. Trigger with phrases like \"analyze crypto sentiment\", \"check market mood\", \"is the market fearful\", \"sentiment for Bitcoin\", or \"Fear and Greed index\". '"
 
-  Use when gauging overall market mood, checking if markets are fearful or greedy,
-  or analyzing sentiment for specific coins.
 
-  Trigger with phrases like "analyze crypto sentiment", "check market mood", "is the
-  market fearful", "sentiment for Bitcoin", or "Fear and Greed index".
 
-  '
 allowed-tools: Read, Bash(crypto:sentiment-*)
 version: 1.25.0
 author: Jeremy Longshore <jeremy@intentsolutions.io>

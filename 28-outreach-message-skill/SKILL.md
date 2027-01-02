@@ -1,5 +1,5 @@
 ---
-name: outreach-message-skill
+name: 28-outreach-message-skill
 description: When a LinkedIn prospect connects, updates their status in the master tracker, creates their outreach message file, and generates a ready-to-post comment on their latest post.
 categories: [linkedin, outreach, prospecting, crm, sales]
 ---

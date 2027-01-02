@@ -1,8 +1,6 @@
 ---
 name: ai-scheduling-assistant
-description: |
-  Build AI scheduling assistants with optimization.
-  TRIGGERS - Use when user needs help with ai-scheduling-assistant related tasks.
+description: Build AI scheduling assistants with optimization. TRIGGERS - Use when user needs help with ai-scheduling-assistant related tasks.
 category: AI & Automation
 version: 1.0
 ---

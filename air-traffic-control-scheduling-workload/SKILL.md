@@ -1,8 +1,6 @@
 ---
 name: air-traffic-control-scheduling-workload
-description: |
-  Plan schedules, caseloads and turnaround times for a air traffic controller in control towers and radar centres.
-  TRIGGERS - Use when a air traffic controller needs a scheduling & workload management for pilots, airlines and airport operators in control towers and radar centres.
+description: Plan schedules, caseloads and turnaround times for a air traffic controller in control towers and radar centres. TRIGGERS - Use when a air traffic controller needs a scheduling & workload management for pilots, airlines and airport operators in control towers and radar centres.
 category: Air Traffic Control
 license: MIT
 version: 1.0

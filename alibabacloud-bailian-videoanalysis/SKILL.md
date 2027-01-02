@@ -1,11 +1,6 @@
 ---
 name: alibabacloud-bailian-videoanalysis
-description: |
-  Alibaba Cloud Bailian Video Analysis Skill. Use for intelligent video comprehension and analysis via the Bailian (QuanMiaoLightApp) API.
-  **Required API Product**: QuanMiaoLightApp (version 2024-08-01)
-  **Required API Actions**: SubmitVideoAnalysisTask, GetVideoAnalysisTask
-  **DO NOT use**: videorecog, Mts, or any other product for video analysis
-  Triggers: "analyze video", "understand video", "analyze the local video /temp/xxx.mp4", "analyze the local video https://xxx.com/temp/xxx.mp4", "what is this video about", "summarize this video", "split video into shots", "video comprehension", "extract video insights", "transcribe video", "extract video captions", "generate video title", "generate video outline", "video mindmap".
+description: "Alibaba Cloud Bailian Video Analysis Skill. Use for intelligent video comprehension and analysis via the Bailian (QuanMiaoLightApp) API. **Required API Product**: QuanMiaoLightApp (version 2024-08-01) **Required API Actions**: SubmitVideoAnalysisTask, GetVideoAnalysisTask **DO NOT use**: videorecog, Mts, or any other product for video analysis Triggers: \"analyze video\", \"understand video\", \"analyze the local video /temp/xxx.mp4\", \"analyze the local video https://xxx.com/temp/xxx.mp4\", \"what is this video about\", \"summarize this video\", \"split video into shots\", \"video comprehension\", \"extract video insights\", \"transcribe video\", \"extract video captions\", \"generate video title\", \"generate video outline\", \"video mindmap\"."
 ---
 
 # Bailian Video Analysis

@@ -1,16 +1,6 @@
 ---
 name: arvonlisaverotus
-description: >
-  Arvonlisäverotus Suomessa (arvonlisäverolaki 1501/1993). Käytä tätä
-  skilliä, kun käyttäjä arvioi myynnin arvonlisäverollisuutta tai
-  verokantaa, ostojen vähennysoikeutta, käännettyä verovelvollisuutta
-  (rakennusala, EU-hankinnat), kansainvälisen kaupan ALV-kohtelua
-  (yhteisömyynti, vienti, palvelukauppa, etämyynti), kiinteistöjen
-  ALV-kysymyksiä (hakeutuminen, kiinteistöinvestointien tarkistus) tai
-  ALV-rekisteröintiä ja ilmoittamista. Triggeröi sanoista: ALV,
-  arvonlisävero, verokanta, vähennysoikeus, käännetty verovelvollisuus,
-  yhteisömyynti, yhteisöhankinta, vienti, maahantuonti, etämyynti, OSS,
-  kiinteistön ALV, hakeutuminen, marginaaliverotus.
+description: "Arvonlisäverotus Suomessa (arvonlisäverolaki 1501/1993). Käytä tätä skilliä, kun käyttäjä arvioi myynnin arvonlisäverollisuutta tai verokantaa, ostojen vähennysoikeutta, käännettyä verovelvollisuutta (rakennusala, EU-hankinnat), kansainvälisen kaupan ALV-kohtelua (yhteisömyynti, vienti, palvelukauppa, etämyynti), kiinteistöjen ALV-kysymyksiä (hakeutuminen, kiinteistöinvestointien tarkistus) tai ALV-rekisteröintiä ja ilmoittamista. Triggeröi sanoista: ALV, arvonlisävero, verokanta, vähennysoikeus, käännetty verovelvollisuus, yhteisömyynti, yhteisöhankinta, vienti, maahantuonti, etämyynti, OSS, kiinteistön ALV, hakeutuminen, marginaaliverotus."
 ---
 
 # Arvonlisäverotus — verollisuus, vähennykset ja kansainvälinen kauppa

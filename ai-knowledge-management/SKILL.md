@@ -1,8 +1,6 @@
 ---
 name: ai-knowledge-management
-description: |
-  Design AI knowledge management systems.
-  TRIGGERS - Use when user needs help with ai-knowledge-management related tasks.
+description: Design AI knowledge management systems. TRIGGERS - Use when user needs help with ai-knowledge-management related tasks.
 category: AI & Automation
 version: 1.0
 ---

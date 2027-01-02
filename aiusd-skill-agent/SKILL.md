@@ -1,5 +1,5 @@
 ---
-name: aiusd-skill
+name: aiusd-skill-agent
 description: "AIUSD trading and account management skill for cryptocurrency trading and account management."
 license: MIT
 ---

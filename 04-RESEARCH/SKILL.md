@@ -1,5 +1,5 @@
 ---
-name: master-04-research
+name: 04-RESEARCH
 description: 04-RESEARCH domain of the master skills library (research methodology, literature review, statistics, scientific writing and domain science). Use when the task needs research design, paper analysis, statistics or citation work and no more specific installed skill matches. Not when the task is software development.
 ---
 

@@ -1,12 +1,6 @@
 ---
 name: "agenticscr-an-autonomous-agentic"
-description: >
-  Agentic secure code review for detecting immature vulnerabilities at pre-commit stage.
-  Uses a two-phase Detector-Validator pipeline with SAST-rule semantic memory and CWE-tree
-  validation to localize, classify, and explain security weaknesses in code diffs.
-  Trigger phrases: "review this diff for security issues", "secure code review",
-  "find vulnerabilities in my changes", "pre-commit security check",
-  "check this PR for security weaknesses", "agentic security review"
+description: "Agentic secure code review for detecting immature vulnerabilities at pre-commit stage. Uses a two-phase Detector-Validator pipeline with SAST-rule semantic memory and CWE-tree validation to localize, classify, and explain security weaknesses in code diffs. Trigger phrases: \"review this diff for security issues\", \"secure code review\", \"find vulnerabilities in my changes\", \"pre-commit security check\", \"check this PR for security weaknesses\", \"agentic security review\""
 ---
 
 # AgenticSCR: Agentic Secure Code Review for Immature Vulnerability Detection

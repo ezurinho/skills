@@ -1,8 +1,6 @@
 ---
 name: analytics-implementation
-description: |
-  Implement analytics tracking with events and properties.
-  TRIGGERS - Use when user needs help with analytics-implementation related tasks.
+description: Implement analytics tracking with events and properties. TRIGGERS - Use when user needs help with analytics-implementation related tasks.
 category: Development
 version: 1.0
 ---

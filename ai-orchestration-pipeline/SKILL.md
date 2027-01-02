@@ -1,8 +1,6 @@
 ---
 name: ai-orchestration-pipeline
-description: |
-  Build AI orchestration pipelines with routing.
-  TRIGGERS - Use when user needs help with ai-orchestration-pipeline related tasks.
+description: Build AI orchestration pipelines with routing. TRIGGERS - Use when user needs help with ai-orchestration-pipeline related tasks.
 category: AI & Automation
 version: 1.0
 ---

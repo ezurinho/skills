@@ -1,5 +1,5 @@
 ---
-name: SEC-087-ai-ml-security-reviewer
+name: ai-ml-security-reviewer
 description: "Generated Analytical skill for Cybersecurity. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

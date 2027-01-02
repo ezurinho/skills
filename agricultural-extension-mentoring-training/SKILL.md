@@ -1,8 +1,6 @@
 ---
 name: agricultural-extension-mentoring-training
-description: |
-  Train and mentor junior colleagues toward competent, safe agricultural extension officer practice.
-  TRIGGERS - Use when a agricultural extension officer needs a mentoring & training junior staff for farmers and rural communities in farms and community venues.
+description: Train and mentor junior colleagues toward competent, safe agricultural extension officer practice. TRIGGERS - Use when a agricultural extension officer needs a mentoring & training junior staff for farmers and rural communities in farms and community venues.
 category: Agricultural Extension
 license: MIT
 version: 1.0

@@ -1,8 +1,6 @@
 ---
 name: alibabacloud-liverecord-diagnosis
-description: |
-  Alibaba Cloud Live Recording Diagnostic Skill. Use for diagnosing live stream record issues including missing recordings, file generation problems, unexpected recording behavior, and callback issues.
-  Triggers: "live record", "live stream record diagnosis", "record not working", "record file missing", "record callback issue", "录制诊断", "直播录制问题".
+description: "Alibaba Cloud Live Recording Diagnostic Skill. Use for diagnosing live stream record issues including missing recordings, file generation problems, unexpected recording behavior, and callback issues. Triggers: \"live record\", \"live stream record diagnosis\", \"record not working\", \"record file missing\", \"record callback issue\", \"录制诊断\", \"直播录制问题\"."
 ---
 
 # Alibaba Cloud Live Recording Diagnostic Skill

@@ -1,14 +1,7 @@
 ---
 name: alibabacloud-cadt-probe
-description: |
-  Use CADT probe service to discover cloud resources under an Alibaba Cloud account. Use this skill when users need to:
-  (1) Discover existing cloud resources via CADT probe
-  (2) Inventory existing resource list
-  (3) Export resource list for CADT architecture import
-  (4) Understand resource distribution within an account
-  (5) Query related/associated resources for a specific resource (e.g., find security groups and vswitches linked to an ECS instance)
+description: "Use CADT probe service to discover cloud resources under an Alibaba Cloud account. Use this skill when users need to: (1) Discover existing cloud resources via CADT probe (2) Inventory existing resource list (3) Export resource list for CADT architecture import (4) Understand resource distribution within an account (5) Query related/associated resources for a specific resource (e.g., find security groups and vswitches linked to an ECS instance) Trigger words: resource probe, CADT probe, probe, resource inventory, list resources, view cloud resources, related resources, associated resources, resource relationships"
   
-  Trigger words: resource probe, CADT probe, probe, resource inventory, list resources, view cloud resources, related resources, associated resources, resource relationships
 ---
 
 # CADT Alibaba Cloud Resource Probe

@@ -1,8 +1,6 @@
 ---
 name: ai-recruiting-assistant
-description: |
-  Design AI recruiting assistants with screening.
-  TRIGGERS - Use when user needs help with ai-recruiting-assistant related tasks.
+description: Design AI recruiting assistants with screening. TRIGGERS - Use when user needs help with ai-recruiting-assistant related tasks.
 category: AI & Automation
 version: 1.0
 ---

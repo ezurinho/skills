@@ -1,8 +1,6 @@
 ---
 name: alibabacloud-ebs-disk-events
-description: |
-  Alibaba Cloud EBS Disk Risk Events Skill. Query and analyze cloud disk risk events via the DescribeEvents API, supporting filtering by disk, event name, level, status, and time range.
-  Triggers: "EBS events", "disk events", "cloud disk risk events", "DescribeEvents", "EBS disk events", "IOHang event", "NoSnapshot event", "cost optimization event", "query disk events", "filtering disk events".
+description: "Alibaba Cloud EBS Disk Risk Events Skill. Query and analyze cloud disk risk events via the DescribeEvents API, supporting filtering by disk, event name, level, status, and time range. Triggers: \"EBS events\", \"disk events\", \"cloud disk risk events\", \"DescribeEvents\", \"EBS disk events\", \"IOHang event\", \"NoSnapshot event\", \"cost optimization event\", \"query disk events\", \"filtering disk events\"."
 ---
 
 # Alibaba Cloud EBS Disk Risk Events Analysis

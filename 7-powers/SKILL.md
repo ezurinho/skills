@@ -1,5 +1,5 @@
 ---
-name: 7-powers-analysis
+name: 7-powers
 description: Analyze a business, product, or feature using Hamilton Helmer's 7 Powers framework to assess competitive advantage and strategic durability. Use when the user asks about competitive moats, strategic positioning, power analysis, defensibility, competitive advantage, or "7 Powers".
 ---
 

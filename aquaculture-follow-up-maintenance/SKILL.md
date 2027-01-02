@@ -1,8 +1,6 @@
 ---
 name: aquaculture-follow-up-maintenance
-description: |
-  Plan follow-up and maintenance so gains for seafood buyers and processors are checked and sustained.
-  TRIGGERS - Use when a fish farm manager needs a follow-up & maintenance schedule for seafood buyers and processors in lakes, coastal sites and fish farms.
+description: Plan follow-up and maintenance so gains for seafood buyers and processors are checked and sustained. TRIGGERS - Use when a fish farm manager needs a follow-up & maintenance schedule for seafood buyers and processors in lakes, coastal sites and fish farms.
 category: Aquaculture
 license: MIT
 version: 1.0

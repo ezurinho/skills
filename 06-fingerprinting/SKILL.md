@@ -1,5 +1,5 @@
 ---
-name: fingerprinting
+name: 06-fingerprinting
 description: Identify exact technology stack, frameworks, versions, and CMS on live hosts. Use when the user has a live host list and needs to know what's running before choosing vuln classes to test.
 metadata:
   type: skill

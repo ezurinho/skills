@@ -1,8 +1,6 @@
 ---
 name: anaesthesiology-formal-report-writing
-description: |
-  Write formal reports as a anaesthetist that stand up to scrutiny from any reader.
-  TRIGGERS - Use when a anaesthetist needs a formal report writing for patients undergoing surgery or painful procedures in operating theatres and recovery units.
+description: Write formal reports as a anaesthetist that stand up to scrutiny from any reader. TRIGGERS - Use when a anaesthetist needs a formal report writing for patients undergoing surgery or painful procedures in operating theatres and recovery units.
 category: Anaesthesiology
 license: MIT
 version: 1.0

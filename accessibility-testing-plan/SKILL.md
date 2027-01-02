@@ -1,8 +1,6 @@
 ---
 name: accessibility-testing-plan
-description: |
-  Plan accessibility testing.
-  TRIGGERS - Use when user needs help with accessibility-testing-plan related tasks.
+description: Plan accessibility testing. TRIGGERS - Use when user needs help with accessibility-testing-plan related tasks.
 category: Accessibility
 version: 1.0
 ---

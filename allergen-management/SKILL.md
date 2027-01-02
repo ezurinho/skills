@@ -1,8 +1,6 @@
 ---
 name: allergen-management
-description: |
-  Create allergen management programs for foodservice.
-  TRIGGERS - Use when user needs help with allergen-management related tasks.
+description: Create allergen management programs for foodservice. TRIGGERS - Use when user needs help with allergen-management related tasks.
 category: Food & Beverage
 version: 1.0
 ---

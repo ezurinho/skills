@@ -1,8 +1,6 @@
 ---
 name: ai-observability-setup
-description: |
-  Set up observability for AI systems.
-  TRIGGERS - Use when user needs help with ai-observability-setup related tasks.
+description: Set up observability for AI systems. TRIGGERS - Use when user needs help with ai-observability-setup related tasks.
 category: AI & Automation
 version: 1.0
 ---

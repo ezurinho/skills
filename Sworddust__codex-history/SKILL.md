@@ -1,5 +1,5 @@
 ---
-name: codex-history
+name: Sworddust__codex-history
 description: 在 Codex 对话中管理本机历史会话，支持 list、preview、export、archive、recover、delete，并同步清理 history.jsonl。
 license: MIT
 ---

@@ -1,5 +1,5 @@
 ---
-name: sanitize-for-release
+name: Engccer__sanitize-for-release
 description: "저장소나 폴더를 외부 공개로 전환하기 전에 개인정보와 개인 흔적을 제거하는 정제 절차. 저장소 유형(동일 파일 공개형·정본/반출본 분리형·원본 격리형)을 먼저 가른 뒤 크리덴셜·한국어 실명·머신 로컬 경로·개인 도구 결합·git 히스토리를 축별로 스윕한다. 다음 상황에서 반드시 사용: 공개 전환, 오픈소스로 공개, 저장소를 public으로 전환, gh repo edit --visibility public 실행 직전, 개인정보 제거하고 공개, 실명·학교명·부서명·문서번호 제거, 반출본 동기화, 개인 경로 제거, 익명화, 공개 배포 전 점검, sanitize, redact, anonymize, scrub personal data, make this repo public, open source this project, prepare for public release, pre-release privacy check, git 이력에 남은 개인정보, filter-repo 재작성 판정, rewrite git history to remove personal data. 새 폴더를 공개 배포 대상(GitHub Public·npm·PyPI·npx skills)으로 만들려 할 때도 커밋 전에 먼저 사용한다."
 license: MIT
 ---

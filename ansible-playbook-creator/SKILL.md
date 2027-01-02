@@ -1,5 +1,5 @@
 ---
-name: DEV-006-ansible-playbook-creator
+name: ansible-playbook-creator
 description: "Generated Generative skill for DevOps. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

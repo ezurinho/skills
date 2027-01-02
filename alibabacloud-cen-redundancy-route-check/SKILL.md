@@ -1,8 +1,6 @@
 ---
 name: alibabacloud-cen-redundancy-route-check
-description: |
-  Alicloud Service Scenario-Based Skill. Use for read-only auditing of Alibaba Cloud CEN dedicated-line/VPN down-cloud (cloud-to-IDC) route redundancy: detect missing VBR/VPN paths, Route Maps that break redundancy, conflicting routes, and policy-based routes that need manual confirmation. Covers dual-VBR ECMP, dual-VBR active/standby, VBR+VPN active/standby, CEN 1.0 and CEN 2.0 (Transit Router).
-  Triggers: "CEN redundancy route check", "verify dual dedicated-line redundancy", "missing down-cloud route", "pre-failover route audit", "check CEN dedicated-line redundant routes", and equivalent requests in other languages.
+description: "Alicloud Service Scenario-Based Skill. Use for read-only auditing of Alibaba Cloud CEN dedicated-line/VPN down-cloud (cloud-to-IDC) route redundancy: detect missing VBR/VPN paths, Route Maps that break redundancy, conflicting routes, and policy-based routes that need manual confirmation. Covers dual-VBR ECMP, dual-VBR active/standby, VBR+VPN active/standby, CEN 1.0 and CEN 2.0 (Transit Router). Triggers: \"CEN redundancy route check\", \"verify dual dedicated-line redundancy\", \"missing down-cloud route\", \"pre-failover route audit\", \"check CEN dedicated-line redundant routes\", and equivalent requests in other languages."
 ---
 
 # Alibaba Cloud CEN Dedicated Line / VPN Redundancy Route Check

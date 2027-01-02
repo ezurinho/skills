@@ -1,16 +1,11 @@
 ---
 name: apollo-cost-tuning
-description: 'Optimize Apollo.io costs and credit usage.
+description: "'Optimize Apollo.io costs and credit usage. Use when managing Apollo credits, reducing API costs, or optimizing subscription usage. Trigger with phrases like \"apollo cost\", \"apollo credits\", \"apollo billing\", \"reduce apollo costs\", \"apollo usage\". '"
 
-  Use when managing Apollo credits, reducing API costs,
 
-  or optimizing subscription usage.
 
-  Trigger with phrases like "apollo cost", "apollo credits",
 
-  "apollo billing", "reduce apollo costs", "apollo usage".
 
-  '
 allowed-tools: Read, Write, Edit, Bash(gh:*), Bash(curl:*)
 version: 1.14.0
 license: MIT

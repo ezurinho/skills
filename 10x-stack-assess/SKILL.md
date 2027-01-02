@@ -1,17 +1,6 @@
 ---
 name: 10x-stack-assess
-description: >
-  Assess an existing project's stack for agent-friendliness using the 4 quality
-  gates (typed, convention-based, popular in training data, well-documented) as
-  an evaluation lens. Detects stack components from cwd, scores each against the
-  gates, identifies compensation strategies for failures, and writes
-  context/foundation/stack-assessment.md with per-component scores, gap analysis,
-  and ready-to-paste CLAUDE.md/AGENTS.md entries. Use when the user has an
-  existing project and wants to evaluate how well their stack supports AI agent
-  workflows. Trigger phrases: "assess my stack", "evaluate my project",
-  "is my stack agent-friendly", "oceń mój stack", "sprawdź projekt",
-  "stack assessment", "brownfield assessment".
-  Use AFTER /10x-prd (brownfield), BEFORE /10x-health-check.
+description: "Assess an existing project's stack for agent-friendliness using the 4 quality gates (typed, convention-based, popular in training data, well-documented) as an evaluation lens. Detects stack components from cwd, scores each against the gates, identifies compensation strategies for failures, and writes context/foundation/stack-assessment.md with per-component scores, gap analysis, and ready-to-paste CLAUDE.md/AGENTS.md entries. Use when the user has an existing project and wants to evaluate how well their stack supports AI agent workflows. Trigger phrases: \"assess my stack\", \"evaluate my project\", \"is my stack agent-friendly\", \"oceń mój stack\", \"sprawdź projekt\", \"stack assessment\", \"brownfield assessment\". Use AFTER /10x-prd (brownfield), BEFORE /10x-health-check."
 ---
 
 # Stack Assess: Evaluate an Existing Stack for Agent-Friendliness

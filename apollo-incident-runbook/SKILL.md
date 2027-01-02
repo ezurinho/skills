@@ -1,16 +1,11 @@
 ---
 name: apollo-incident-runbook
-description: 'Apollo.io incident response procedures.
+description: "'Apollo.io incident response procedures. Use when handling Apollo outages, debugging production issues, or responding to integration failures. Trigger with phrases like \"apollo incident\", \"apollo outage\", \"apollo down\", \"apollo production issue\", \"apollo emergency\". '"
 
-  Use when handling Apollo outages, debugging production issues,
 
-  or responding to integration failures.
 
-  Trigger with phrases like "apollo incident", "apollo outage",
 
-  "apollo down", "apollo production issue", "apollo emergency".
 
-  '
 allowed-tools: Read, Write, Edit, Bash(kubectl:*), Bash(curl:*)
 version: 1.14.0
 license: MIT

@@ -1,5 +1,5 @@
 ---
-name: h3lite
+name: Rimagination__h3lite
 description: Use when configuring, repairing, planning, or running MiniMax H3 locally on a Windows NVIDIA computer, especially when installation compatibility, component sets, resolution, generation-time budget, path, low-VRAM risk, or H3 prompt mode must be chosen from hardware and user requirements.
 ---
 

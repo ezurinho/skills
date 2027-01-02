@@ -1,8 +1,6 @@
 ---
 name: animal-hospice-plan
-description: |
-  Design animal hospice and palliative care programs.
-  TRIGGERS - Use when user needs help with animal-hospice-plan related tasks.
+description: Design animal hospice and palliative care programs. TRIGGERS - Use when user needs help with animal-hospice-plan related tasks.
 category: Veterinary
 version: 1.0
 ---

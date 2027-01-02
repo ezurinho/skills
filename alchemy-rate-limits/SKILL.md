@@ -1,7 +1,6 @@
 ---
 name: alchemy-rate-limits
-description: >-
-  Design account-aware Alchemy throttling, bounded retries, and admission control from observed throughput rather than stale plan constants. Use when preventing or handling rate limits. Trigger with "Alchemy rate limit", "Alchemy throughput", or "fix Alchemy 429s".
+description: Design account-aware Alchemy throttling, bounded retries, and admission control from observed throughput rather than stale plan constants. Use when preventing or handling rate limits. Trigger with "Alchemy rate limit", "Alchemy throughput", or "fix Alchemy 429s".
 allowed-tools: Read,Glob,Grep,Write,Edit
 argument-hint: "<traffic-class> <account> <slo>"
 version: 2.0.0

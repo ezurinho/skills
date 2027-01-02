@@ -1,8 +1,6 @@
 ---
 name: analyst-relations-plan
-description: |
-  Design analyst relations plans.
-  TRIGGERS - Use when user needs help with analyst-relations-plan related tasks.
+description: Design analyst relations plans. TRIGGERS - Use when user needs help with analyst-relations-plan related tasks.
 category: Sales & Marketing
 version: 1.0
 ---

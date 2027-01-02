@@ -1,8 +1,6 @@
 ---
 name: anti-inflammatory-diet
-description: |
-  Design anti-inflammatory diets.
-  TRIGGERS - Use when user needs help with anti-inflammatory-diet related tasks.
+description: Design anti-inflammatory diets. TRIGGERS - Use when user needs help with anti-inflammatory-diet related tasks.
 category: Fitness & Nutrition
 version: 1.0
 ---

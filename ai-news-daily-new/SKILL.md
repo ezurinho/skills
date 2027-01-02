@@ -1,5 +1,5 @@
 ---
-name: ai-news-daily-brief
+name: ai-news-daily-new
 description: 从指定信源检索最近24小时AI新闻，完成去重/分类/摘要，生成结构化AI新闻日报。Invoke when user wants AI news digest or daily brief.
 ---
 

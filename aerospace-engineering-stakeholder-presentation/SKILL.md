@@ -1,8 +1,6 @@
 ---
 name: aerospace-engineering-stakeholder-presentation
-description: |
-  Present aerospace engineer findings and proposals to decision-makers and stakeholders.
-  TRIGGERS - Use when a aerospace engineer needs a stakeholder presentation for aircraft manufacturers, airlines and space agencies in design offices, test facilities and hangars.
+description: Present aerospace engineer findings and proposals to decision-makers and stakeholders. TRIGGERS - Use when a aerospace engineer needs a stakeholder presentation for aircraft manufacturers, airlines and space agencies in design offices, test facilities and hangars.
 category: Aerospace Engineering
 license: MIT
 version: 1.0

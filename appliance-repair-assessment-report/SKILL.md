@@ -1,8 +1,6 @@
 ---
 name: appliance-repair-assessment-report
-description: |
-  Assess homeowners, landlords and retailers and write a defensible findings report as a appliance repair technician.
-  TRIGGERS - Use when a appliance repair technician needs a assessment & findings report for homeowners, landlords and retailers in customers' homes and workshops.
+description: Assess homeowners, landlords and retailers and write a defensible findings report as a appliance repair technician. TRIGGERS - Use when a appliance repair technician needs a assessment & findings report for homeowners, landlords and retailers in customers' homes and workshops.
 category: Appliance Repair
 license: MIT
 version: 1.0

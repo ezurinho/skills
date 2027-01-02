@@ -1,10 +1,6 @@
 ---
 name: asb-interview-hypotheses
-description: >-
-  Records the user's current guesses as numbered, falsifiable hypotheses
-  mapped to goals they already wrote. Use when the user wants those guesses
-  written down before customer interviews. It does not write the questions and
-  it does not decide which guess is true.
+description: Records the user's current guesses as numbered, falsifiable hypotheses mapped to goals they already wrote. Use when the user wants those guesses written down before customer interviews. It does not write the questions and it does not decide which guess is true.
 license: CC-BY-4.0
 metadata:
   category: people

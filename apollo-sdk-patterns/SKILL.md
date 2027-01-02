@@ -1,16 +1,11 @@
 ---
 name: apollo-sdk-patterns
-description: 'Apply production-ready Apollo.io SDK patterns.
+description: "'Apply production-ready Apollo.io SDK patterns. Use when implementing Apollo integrations, refactoring API usage, or establishing team coding standards. Trigger with phrases like \"apollo sdk patterns\", \"apollo best practices\", \"apollo code patterns\", \"idiomatic apollo\", \"apollo client wrapper\". '"
 
-  Use when implementing Apollo integrations, refactoring API usage,
 
-  or establishing team coding standards.
 
-  Trigger with phrases like "apollo sdk patterns", "apollo best practices",
 
-  "apollo code patterns", "idiomatic apollo", "apollo client wrapper".
 
-  '
 allowed-tools: Read, Write, Edit
 version: 1.14.0
 license: MIT

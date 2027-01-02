@@ -1,8 +1,6 @@
 ---
 name: ai-tutoring-system
-description: |
-  Design AI tutoring systems with adaptive learning.
-  TRIGGERS - Use when user needs help with ai-tutoring-system related tasks.
+description: Design AI tutoring systems with adaptive learning. TRIGGERS - Use when user needs help with ai-tutoring-system related tasks.
 category: Education
 version: 1.0
 ---

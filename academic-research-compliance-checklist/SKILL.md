@@ -1,8 +1,6 @@
 ---
 name: academic-research-compliance-checklist
-description: |
-  Check work in a university or research institute against the laws, standards and codes that govern a academic researcher.
-  TRIGGERS - Use when a academic researcher needs a compliance & standards checklist for funders, collaborators and the wider research community in a university or research institute.
+description: Check work in a university or research institute against the laws, standards and codes that govern a academic researcher. TRIGGERS - Use when a academic researcher needs a compliance & standards checklist for funders, collaborators and the wider research community in a university or research institute.
 category: Academic Research
 license: MIT
 version: 1.0

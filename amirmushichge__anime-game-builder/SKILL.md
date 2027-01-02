@@ -1,5 +1,5 @@
 ---
-name: anime-game-builder
+name: amirmushichge__anime-game-builder
 description: Build or refine an original playable 3D anime game, especially a cozy neighborhood, exploration mystery or stylized town. Use for anime environment art direction, cel shading, interactive scenes and gameplay camera review in Unity, Three.js or Unreal, with Blender for asset work.
 ---
 

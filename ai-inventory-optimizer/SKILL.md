@@ -1,8 +1,6 @@
 ---
 name: ai-inventory-optimizer
-description: |
-  Build AI inventory optimization systems.
-  TRIGGERS - Use when user needs help with ai-inventory-optimizer related tasks.
+description: Build AI inventory optimization systems. TRIGGERS - Use when user needs help with ai-inventory-optimizer related tasks.
 category: AI & Automation
 version: 1.0
 ---

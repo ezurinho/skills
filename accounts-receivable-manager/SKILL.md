@@ -1,5 +1,5 @@
 ---
-name: FIN-017-accounts-receivable-manager
+name: accounts-receivable-manager
 description: "Generated Analytical skill for Finance. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

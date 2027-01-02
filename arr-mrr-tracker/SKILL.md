@@ -1,5 +1,5 @@
 ---
-name: FIN-013-arr-mrr-tracker
+name: arr-mrr-tracker
 description: "Generated Agentic skill for Finance. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

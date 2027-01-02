@@ -1,17 +1,7 @@
 ---
-name: Amazon Product Research & Seller Analytics
+name: amazon-seller-research
 version: 1.1.5
-description: >
-  Amazon product research and seller analytics for FBA and FBM businesses.
-  Find winning products with 14 selection strategies, track competitors,
-  monitor BSR trends, analyze reviews, estimate monthly sales, optimize
-  listings, and assess market opportunities. Real-time ASIN lookup with
-  200M+ product database. Amazon seller tools, niche research, keyword
-  analysis, pricing strategy, and category insights powered by APIClaw API.
-  Use when user asks about: Amazon product selection, finding products to sell,
-  ASIN lookup, BSR analysis, competitor tracking, market opportunity, risk
-  assessment, FBA research, review analysis, or listing optimization.
-  Requires APICLAW_API_KEY.
+description: "Amazon product research and seller analytics for FBA and FBM businesses. Find winning products with 14 selection strategies, track competitors, monitor BSR trends, analyze reviews, estimate monthly sales, optimize listings, and assess market opportunities. Real-time ASIN lookup with 200M+ product database. Amazon seller tools, niche research, keyword analysis, pricing strategy, and category insights powered by APIClaw API. Use when user asks about: Amazon product selection, finding products to sell, ASIN lookup, BSR analysis, competitor tracking, market opportunity, risk assessment, FBA research, review analysis, or listing optimization. Requires APICLAW_API_KEY."
 author: SerendipityOneInc
 homepage: https://github.com/SerendipityOneInc/Amazon-analysis-skill
 metadata: {"openclaw": {"requires": {"env": ["APICLAW_API_KEY"]}, "primaryEnv": "APICLAW_API_KEY"}}

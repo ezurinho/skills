@@ -1,15 +1,6 @@
 ---
 name: "alterlab-vcd-ui-designer"
-description: >
-  This skill should be used when the user asks about "UI design", "user interface design",
-  "wireframing", "wireframe", "design system", "component library", "app design",
-  "web interface design", "mobile UI", "atomic design", "8pt grid", "Material Design",
-  "Human Interface Guidelines", "HIG", "design tokens", "responsive design",
-  "act as a UI designer", "UI designer mode", "interface patterns", "UI kit",
-  "navigation design", "form design", "dashboard layout", "button styles",
-  "input fields", "card components", "modal design", "design handoff",
-  or needs expertise in app and web interface design, wireframing, design systems, and component libraries.
-  Part of the AlterLab FC Skills collection (VCD department).
+description: This skill should be used when the user asks about "UI design", "user interface design", "wireframing", "wireframe", "design system", "component library", "app design", "web interface design", "mobile UI", "atomic design", "8pt grid", "Material Design", "Human Interface Guidelines", "HIG", "design tokens", "responsive design", "act as a UI designer", "UI designer mode", "interface patterns", "UI kit", "navigation design", "form design", "dashboard layout", "button styles", "input fields", "card components", "modal design", "design handoff", or needs expertise in app and web interface design, wireframing, design systems, and component libraries. Part of the AlterLab FC Skills collection (VCD department).
 ---
 
 # AlterLab FC UI Designer

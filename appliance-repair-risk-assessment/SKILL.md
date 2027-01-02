@@ -1,8 +1,6 @@
 ---
 name: appliance-repair-risk-assessment
-description: |
-  Identify, score and control the risks in work for homeowners, landlords and retailers in customers' homes and workshops.
-  TRIGGERS - Use when a appliance repair technician needs a risk assessment for homeowners, landlords and retailers in customers' homes and workshops.
+description: Identify, score and control the risks in work for homeowners, landlords and retailers in customers' homes and workshops. TRIGGERS - Use when a appliance repair technician needs a risk assessment for homeowners, landlords and retailers in customers' homes and workshops.
 category: Appliance Repair
 license: MIT
 version: 1.0

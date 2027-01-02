@@ -1,5 +1,5 @@
 ---
-name: seo-08
+name: 08-ecommerce-seo
 description: 08. E-commerce SEO (SEO). Use when the request involves: ecommerce seo, product page seo, category page, faceted navigation, product schema, merchant center, out of stock. Not for topics owned by sibling SEO skills or other categories; routed by seo-master.
 ---
 

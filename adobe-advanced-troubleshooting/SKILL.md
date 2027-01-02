@@ -1,7 +1,6 @@
 ---
 name: adobe-advanced-troubleshooting
-description: >-
-  Isolate complex Adobe failures across DNS/TLS, auth, entitlement, schema, async state, storage, Runtime, and downstream layers without leaking credentials or content. Use when the task requires adobe layered failure isolation. Trigger with "deep debug Adobe", "Adobe job stuck", or "Adobe intermittent failure".
+description: Isolate complex Adobe failures across DNS/TLS, auth, entitlement, schema, async state, storage, Runtime, and downstream layers without leaking credentials or content. Use when the task requires adobe layered failure isolation. Trigger with "deep debug Adobe", "Adobe job stuck", or "Adobe intermittent failure".
 allowed-tools: Read,Glob,Grep,Write,Edit
 argument-hint: "<service> <operation> <incident-evidence>"
 version: 1.8.0

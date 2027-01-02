@@ -1,19 +1,6 @@
 ---
 name: ai-content-authenticity
-description: >-
-  Review text for generic, formulaic, or AI-sounding patterns — filler
-  phrases, empty intensifiers, false balance, hedging stacks, stock
-  metaphors, listicle and triad structure tics, vague unsupported claims, and
-  tone that sounds like nobody in particular — and revise it into writing that
-  is specific, substantive, accurate, and recognizably the author's own.
-  Focuses on improving substance (concrete detail, real examples, actual
-  positions, verified facts), not on disguising origin or evading detectors.
-  Use when asked to "make this sound less like AI", "less generic", "more
-  human", "remove the fluff", "this sounds robotic/corporate", review
-  AI-assisted drafts before publishing, or audit content quality. Not for
-  academic dishonesty, passing off work where disclosure is required, or
-  impersonating real people. For general editing use
-  writing-review-and-editing; for verifying claims use fact-checking.
+description: Review text for generic, formulaic, or AI-sounding patterns — filler phrases, empty intensifiers, false balance, hedging stacks, stock metaphors, listicle and triad structure tics, vague unsupported claims, and tone that sounds like nobody in particular — and revise it into writing that is specific, substantive, accurate, and recognizably the author's own. Focuses on improving substance (concrete detail, real examples, actual positions, verified facts), not on disguising origin or evading detectors. Use when asked to "make this sound less like AI", "less generic", "more human", "remove the fluff", "this sounds robotic/corporate", review AI-assisted drafts before publishing, or audit content quality. Not for academic dishonesty, passing off work where disclosure is required, or impersonating real people. For general editing use writing-review-and-editing; for verifying claims use fact-checking.
 metadata:
   category: quality
   related: writing-review-and-editing, fact-checking, copywriting, technical-writing, business-communication, prompt-engineering, seo, ux-writing

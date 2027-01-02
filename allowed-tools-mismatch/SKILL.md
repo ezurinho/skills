@@ -1,5 +1,5 @@
 ---
-name: allowed-tools-mismatch-counterexample
+name: allowed-tools-mismatch
 description: Generated counterexample declaring narrow tool access while scripts perform network activity
 allowed-tools:
   - read

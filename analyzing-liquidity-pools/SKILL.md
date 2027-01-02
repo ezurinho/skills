@@ -1,15 +1,9 @@
 ---
 name: analyzing-liquidity-pools
-description: 'Analyze DEX liquidity pools for TVL, volume, fees, impermanent loss,
-  and LP profitability.
+description: "'Analyze DEX liquidity pools for TVL, volume, fees, impermanent loss, and LP profitability. Use when analyzing liquidity pools, calculating impermanent loss, or comparing DEX pools. Trigger with phrases like \"analyze liquidity pool\", \"calculate impermanent loss\", \"LP returns\", \"pool TVL\", \"DEX pool metrics\", or \"compare pools\". '"
 
-  Use when analyzing liquidity pools, calculating impermanent loss, or comparing DEX
-  pools.
 
-  Trigger with phrases like "analyze liquidity pool", "calculate impermanent loss",
-  "LP returns", "pool TVL", "DEX pool metrics", or "compare pools".
 
-  '
 allowed-tools: Read, Write, Bash(crypto:liquidity-*)
 version: 1.24.0
 author: Jeremy Longshore <jeremy@intentsolutions.io>

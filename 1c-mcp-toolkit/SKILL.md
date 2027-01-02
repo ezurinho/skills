@@ -1,21 +1,6 @@
 ---
 name: 1c-mcp-toolkit
-description: >
-  Прямой HTTP API к живой запущенной базе 1С:Предприятие через обработку
-  MCP_Toolkit.epf (REST на http://localhost:6003/api/*). 12 эндпоинтов: запросы
-  (execute_query), BSL-код (execute_code), метаданные (get_metadata), ссылки и
-  навигация (get_object_by_link, get_link_of_object), поиск ссылок на объект
-  (find_references_to_object), права (get_access_rights), журнал регистрации
-  (get_event_log), справка платформы (get_bsl_syntax_help), управление сессией
-  (restart_1c_session, close_1c_session). EPF и скрипты запуска включены в скилл.
-  Используй когда нужно проверить реальные данные в живой БД, выполнить
-  exploratory-запрос, прямо вызвать экспортную функцию модуля выгрузки, прочитать
-  журнал регистрации, диагностировать данные до или после доработки. Триггеры на
-  русском: "выполни запрос в живой базе", "проверить данные в БД", "сколько
-  записей в", "вызвать функцию модуля 1С", "что в журнале регистрации",
-  "выполни BSL-код в живой 1С", "запусти 1С с MCP-toolkit". Триггеры на
-  английском: "query live 1C database", "execute BSL in 1C", "check 1C data",
-  "explore 1C metadata at runtime".
+description: "Прямой HTTP API к живой запущенной базе 1С:Предприятие через обработку MCP_Toolkit.epf (REST на http://localhost:6003/api/*). 12 эндпоинтов: запросы (execute_query), BSL-код (execute_code), метаданные (get_metadata), ссылки и навигация (get_object_by_link, get_link_of_object), поиск ссылок на объект (find_references_to_object), права (get_access_rights), журнал регистрации (get_event_log), справка платформы (get_bsl_syntax_help), управление сессией (restart_1c_session, close_1c_session). EPF и скрипты запуска включены в скилл. Используй когда нужно проверить реальные данные в живой БД, выполнить exploratory-запрос, прямо вызвать экспортную функцию модуля выгрузки, прочитать журнал регистрации, диагностировать данные до или после доработки. Триггеры на русском: \"выполни запрос в живой базе\", \"проверить данные в БД\", \"сколько записей в\", \"вызвать функцию модуля 1С\", \"что в журнале регистрации\", \"выполни BSL-код в живой 1С\", \"запусти 1С с MCP-toolkit\". Триггеры на английском: \"query live 1C database\", \"execute BSL in 1C\", \"check 1C data\", \"explore 1C metadata at runtime\"."
 ---
 
 # 1C MCP Toolkit - прямой HTTP API к живой базе 1С

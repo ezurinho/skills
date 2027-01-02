@@ -1,11 +1,6 @@
 ---
-name: hud-local-pov-01-check-inputs
-description: >-
-  Step 1 (phase X1) of the hud-local-pov skill: validate the brief install-hud-sdk handed
-  over (services, runtime, Hud wiring, verification setup), check the Hud MCP is connected,
-  pick the language pack, read the repo for what a test run needs, and settle every input
-  the run needs with its default, asking nothing unless an input has no possible default.
-  Run it from hud-local-pov's SKILL.md, not on its own.
+name: 01-check-inputs
+description: "Step 1 (phase X1) of the hud-local-pov skill: validate the brief install-hud-sdk handed over (services, runtime, Hud wiring, verification setup), check the Hud MCP is connected, pick the language pack, read the repo for what a test run needs, and settle every input the run needs with its default, asking nothing unless an input has no possible default. Run it from hud-local-pov's SKILL.md, not on its own."
 ---
 
 # Step 1 (X1) — Check the inputs and settle the defaults

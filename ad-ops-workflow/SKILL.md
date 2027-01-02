@@ -1,8 +1,6 @@
 ---
 name: ad-ops-workflow
-description: |
-  Design ad operations workflows.
-  TRIGGERS - Use when user needs help with ad-ops-workflow related tasks.
+description: Design ad operations workflows. TRIGGERS - Use when user needs help with ad-ops-workflow related tasks.
 category: Media
 version: 1.0
 ---

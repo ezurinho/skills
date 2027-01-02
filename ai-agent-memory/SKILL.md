@@ -1,8 +1,6 @@
 ---
 name: ai-agent-memory
-description: |
-  Design memory systems for AI agents.
-  TRIGGERS - Use when user needs help with ai-agent-memory related tasks.
+description: Design memory systems for AI agents. TRIGGERS - Use when user needs help with ai-agent-memory related tasks.
 category: AI & Automation
 version: 1.0
 ---

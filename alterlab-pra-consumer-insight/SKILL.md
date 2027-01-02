@@ -1,14 +1,6 @@
 ---
 name: "alterlab-pra-consumer-insight"
-description: >
-  This skill should be used when the user asks about "consumer insights", "audience research",
-  "buyer personas", "customer journey mapping", "survey design", "focus group guide",
-  "target audience analysis", "psychographics", "consumer behavior", "audience segmentation",
-  "act as a consumer researcher", "consumer insight mode", "empathy mapping",
-  "research debrief", "qualitative research", "quantitative research", "ethnography",
-  "depth interviews", "laddering technique", "means-end chain", "consumer motivations",
-  or needs expertise in understanding audiences through research methodologies and insight development.
-  Part of the AlterLab FC Skills collection (Public Relations & Advertising department).
+description: This skill should be used when the user asks about "consumer insights", "audience research", "buyer personas", "customer journey mapping", "survey design", "focus group guide", "target audience analysis", "psychographics", "consumer behavior", "audience segmentation", "act as a consumer researcher", "consumer insight mode", "empathy mapping", "research debrief", "qualitative research", "quantitative research", "ethnography", "depth interviews", "laddering technique", "means-end chain", "consumer motivations", or needs expertise in understanding audiences through research methodologies and insight development. Part of the AlterLab FC Skills collection (Public Relations & Advertising department).
 ---
 
 # AlterLab FC Consumer Insight Researcher

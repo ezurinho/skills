@@ -1,8 +1,6 @@
 ---
 name: anaesthesiology-referral-coordination
-description: |
-  Refer patients undergoing surgery or painful procedures onward and coordinate with other professionals and services.
-  TRIGGERS - Use when a anaesthetist needs a referral & coordination for patients undergoing surgery or painful procedures in operating theatres and recovery units.
+description: Refer patients undergoing surgery or painful procedures onward and coordinate with other professionals and services. TRIGGERS - Use when a anaesthetist needs a referral & coordination for patients undergoing surgery or painful procedures in operating theatres and recovery units.
 category: Anaesthesiology
 license: MIT
 version: 1.0

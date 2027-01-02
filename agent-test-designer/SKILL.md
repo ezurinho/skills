@@ -1,11 +1,6 @@
 ---
 name: agent-test-designer
-description: >-
-  Designs test scenarios for tool-using AI agents, from task success to cost limits.
-  Use when an SDET says "how do we test this agent", "write test scenarios for our AI
-  agent", "check it picks the right tools", or pastes an agent's tool definitions and
-  system prompt. Produces a draft scenario suite (task success, tool choice, arguments,
-  multi-step plans, error recovery, stop conditions, budgets) for the engineer to run.
+description: Designs test scenarios for tool-using AI agents, from task success to cost limits. Use when an SDET says "how do we test this agent", "write test scenarios for our AI agent", "check it picks the right tools", or pastes an agent's tool definitions and system prompt. Produces a draft scenario suite (task success, tool choice, arguments, multi-step plans, error recovery, stop conditions, budgets) for the engineer to run.
 license: MIT
 metadata:
   author: TheTestingAcademy

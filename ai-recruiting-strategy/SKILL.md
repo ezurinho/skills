@@ -1,8 +1,6 @@
 ---
 name: ai-recruiting-strategy
-description: |
-  Design AI-powered recruiting strategies.
-  TRIGGERS - Use when user needs help with ai-recruiting-strategy related tasks.
+description: Design AI-powered recruiting strategies. TRIGGERS - Use when user needs help with ai-recruiting-strategy related tasks.
 category: HR & People
 version: 1.0
 ---

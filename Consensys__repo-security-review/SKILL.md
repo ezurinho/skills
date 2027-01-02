@@ -1,26 +1,6 @@
 ---
-name: repo-security-review
-description: >
-  Full automated security review pipeline for a code repository. Use this skill
-  whenever the user asks to: review a repo for security issues, run a security
-  audit, find vulnerabilities in a codebase, perform a security assessment, check
-  for OWASP Top 10 and OWASP API Top 10 issues, scan for secrets or exposed credentials, audit dependencies
-  for CVEs, or analyze architecture for security flaws. Trigger even for casual
-  phrasings like "can you check this repo for security issues" or "run security
-  on this". This skill orchestrates a multi-phase pipeline of isolated
-  subagents: secret scanning, tech-stack detection, architectural analysis,
-  dependency CVE scanning with reachability validation, code-level OWASP
-  analysis, independent finding validation (confirm / needs review / reject),
-  and final report generation. Opt-in extras: persisted PoC scripts (`--poc`),
-  dynamic verification against the app in Docker (`--runtime`, independent of
-  `--poc`), and deployment context (exposure, a deployed URL for a
-  live check, attached design documents) that calibrate severity (`--context`). Also supports multi-repo
-  system reviews (`--repos`), third-party/vendor adoption audits (`--vendor`
-  — trigger on "is this open-source tool safe to adopt"), and reviewing a
-  single pull request's diff for security issues (`--pr` flag) — trigger on
-  phrasings like "review this PR for security issues" or "security review
-  this diff before merge" — a fast, diff-scoped mode that does not require
-  the repo to have been scanned before.
+name: Consensys__repo-security-review
+description: "Full automated security review pipeline for a code repository. Use this skill whenever the user asks to: review a repo for security issues, run a security audit, find vulnerabilities in a codebase, perform a security assessment, check for OWASP Top 10 and OWASP API Top 10 issues, scan for secrets or exposed credentials, audit dependencies for CVEs, or analyze architecture for security flaws. Trigger even for casual phrasings like \"can you check this repo for security issues\" or \"run security on this\". This skill orchestrates a multi-phase pipeline of isolated subagents: secret scanning, tech-stack detection, architectural analysis, dependency CVE scanning with reachability validation, code-level OWASP analysis, independent finding validation (confirm / needs review / reject), and final report generation. Opt-in extras: persisted PoC scripts (`--poc`), dynamic verification against the app in Docker (`--runtime`, independent of `--poc`), and deployment context (exposure, a deployed URL for a live check, attached design documents) that calibrate severity (`--context`). Also supports multi-repo system reviews (`--repos`), third-party/vendor adoption audits (`--vendor` — trigger on \"is this open-source tool safe to adopt\"), and reviewing a single pull request's diff for security issues (`--pr` flag) — trigger on phrasings like \"review this PR for security issues\" or \"security review this diff before merge\" — a fast, diff-scoped mode that does not require the repo to have been scanned before."
 maturity: experimental
 ---
 

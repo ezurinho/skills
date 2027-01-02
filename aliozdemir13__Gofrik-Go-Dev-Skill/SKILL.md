@@ -1,14 +1,6 @@
 ---
-name: gopher
-description: >
-  Idiomatic Go development guidance and code generation. Use this skill whenever the user asks
-  you to write, review, refactor, debug, or improve Go code — including packages, services,
-  CLI tools, web APIs, microservices, or any .go file. Also trigger when the user asks about
-  Go best practices, error handling patterns, concurrency design, interface design, testing
-  strategies, or performance optimization in Go. Trigger on mentions of "Go", "Golang",
-  "goroutine", "channel", ".go file", "go mod", "go test", "go build", or any Go standard
-  library package. Even if the user just pastes Go code without explicit instructions, use
-  this skill to inform your review and suggestions.
+name: aliozdemir13__Gofrik-Go-Dev-Skill
+description: Idiomatic Go development guidance and code generation. Use this skill whenever the user asks you to write, review, refactor, debug, or improve Go code — including packages, services, CLI tools, web APIs, microservices, or any .go file. Also trigger when the user asks about Go best practices, error handling patterns, concurrency design, interface design, testing strategies, or performance optimization in Go. Trigger on mentions of "Go", "Golang", "goroutine", "channel", ".go file", "go mod", "go test", "go build", or any Go standard library package. Even if the user just pastes Go code without explicit instructions, use this skill to inform your review and suggestions.
 ---
 
 # Idiomatic Go Development

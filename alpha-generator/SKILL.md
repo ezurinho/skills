@@ -1,5 +1,5 @@
 ---
-name: FIN-031-alpha-generator
+name: alpha-generator
 description: "Generated Generative skill for Finance. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

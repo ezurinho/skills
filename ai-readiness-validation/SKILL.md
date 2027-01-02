@@ -1,4 +1,5 @@
 ---
+name: ai-readiness-validation
 description: "Validating that a website is ready for AI agents: a curl smoke test of llms.txt, robots.txt, Markdown twins, HTTP search, MCP endpoint, discovery files and headers; Lighthouse including the agentic-browsing audits run locally without public uploads; WebMCP checks in a real browser; external AI-readiness scanners used with private scans; reading scanner reports critically; and which findings to fix versus accept. Use after building or changing agent access, before a release, or when a scanner or reviewer hands over an AI-readiness report."
 ---
 

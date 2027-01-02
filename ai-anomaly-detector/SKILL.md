@@ -1,8 +1,6 @@
 ---
 name: ai-anomaly-detector
-description: |
-  Build AI anomaly detection systems.
-  TRIGGERS - Use when user needs help with ai-anomaly-detector related tasks.
+description: Build AI anomaly detection systems. TRIGGERS - Use when user needs help with ai-anomaly-detector related tasks.
 category: AI & Automation
 version: 1.0
 ---

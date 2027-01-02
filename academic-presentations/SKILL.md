@@ -1,11 +1,6 @@
 ---
 name: academic-presentations
-description: >-
-  Create academic presentation slide decks and optionally demo videos from
-  research papers. Use when the user asks to "make slides", "create a deck",
-  "make a presentation", "demo video", "paper slides", "conference talk slides",
-  or wants to turn a paper into a visual presentation. Covers slide generation,
-  narration scripts, TTS audio, and video assembly.
+description: Create academic presentation slide decks and optionally demo videos from research papers. Use when the user asks to "make slides", "create a deck", "make a presentation", "demo video", "paper slides", "conference talk slides", or wants to turn a paper into a visual presentation. Covers slide generation, narration scripts, TTS audio, and video assembly.
 ---
 
 # Academic Presentations

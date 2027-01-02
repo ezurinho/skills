@@ -1,5 +1,5 @@
 ---
-name: nature-paper-polishing
+name: AlexZander-666__nature-paper-polishing-codex-skill
 description: Use when Codex needs to polish, translate, restructure, or critique academic manuscript text for scientific-paper style, especially Chinese-to-English drafts, abstracts, introductions, results, discussion, methods, titles, citation wording, claim calibration, overclaim detection, and Nature-aware British English conventions.
 ---
 

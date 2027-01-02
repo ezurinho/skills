@@ -1,8 +1,6 @@
 ---
 name: ai-ab-testing-system
-description: |
-  Build AI A/B test analysis systems.
-  TRIGGERS - Use when user needs help with ai-ab-testing-system related tasks.
+description: Build AI A/B test analysis systems. TRIGGERS - Use when user needs help with ai-ab-testing-system related tasks.
 category: AI & Automation
 version: 1.0
 ---

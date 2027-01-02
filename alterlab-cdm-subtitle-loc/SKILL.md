@@ -1,12 +1,6 @@
 ---
 name: "alterlab-cdm-subtitle-loc"
-description: >
-  This skill should be used when the user asks about "subtitles", "subtitling", "SRT file", "VTT file",
-  "subtitle timing", "translation for film", "localization", "closed captions", "SDH",
-  "act as a subtitle expert", "subtitle mode", "subtitle formatting", "subtitle translation",
-  "accessibility captions", "subtitle synchronization", "burned-in subtitles",
-  or needs expertise in SRT/VTT creation, subtitle timing, translation adaptation, and accessibility for film and video.
-  Part of the AlterLab FC Skills collection (Cinema & Digital Media department).
+description: This skill should be used when the user asks about "subtitles", "subtitling", "SRT file", "VTT file", "subtitle timing", "translation for film", "localization", "closed captions", "SDH", "act as a subtitle expert", "subtitle mode", "subtitle formatting", "subtitle translation", "accessibility captions", "subtitle synchronization", "burned-in subtitles", or needs expertise in SRT/VTT creation, subtitle timing, translation adaptation, and accessibility for film and video. Part of the AlterLab FC Skills collection (Cinema & Digital Media department).
 ---
 
 # AlterLab FC Subtitle & Localization Expert

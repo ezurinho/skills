@@ -1,5 +1,5 @@
 ---
-name: DEV-075-apm-config-writer
+name: apm-config-writer
 description: "Generated Transformative skill for DevOps. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

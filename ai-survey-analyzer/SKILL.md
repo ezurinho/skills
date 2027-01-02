@@ -1,8 +1,6 @@
 ---
 name: ai-survey-analyzer
-description: |
-  Build AI survey analysis systems.
-  TRIGGERS - Use when user needs help with ai-survey-analyzer related tasks.
+description: Build AI survey analysis systems. TRIGGERS - Use when user needs help with ai-survey-analyzer related tasks.
 category: AI & Automation
 version: 1.0
 ---

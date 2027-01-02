@@ -1,8 +1,6 @@
 ---
 name: a11y-implementation-guide
-description: |
-  Implement accessibility.
-  TRIGGERS - Use when user needs help with a11y-implementation-guide related tasks.
+description: Implement accessibility. TRIGGERS - Use when user needs help with a11y-implementation-guide related tasks.
 category: Development
 version: 1.0
 ---

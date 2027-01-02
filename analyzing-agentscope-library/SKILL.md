@@ -1,5 +1,5 @@
 ---
-name: Analyzing AgentScope Library
+name: analyzing-agentscope-library
 description: This skill provides a way to retrieve information from the AgentScope library for analysis and decision-making.
 ---
 

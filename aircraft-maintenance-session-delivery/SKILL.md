@@ -1,8 +1,6 @@
 ---
 name: aircraft-maintenance-session-delivery
-description: |
-  Prepare for and deliver a professional session or appointment for airlines, operators and passengers (indirectly) in hangars and line stations.
-  TRIGGERS - Use when a aircraft maintenance engineer needs a session delivery guide for airlines, operators and passengers (indirectly) in hangars and line stations.
+description: Prepare for and deliver a professional session or appointment for airlines, operators and passengers (indirectly) in hangars and line stations. TRIGGERS - Use when a aircraft maintenance engineer needs a session delivery guide for airlines, operators and passengers (indirectly) in hangars and line stations.
 category: Aircraft Maintenance
 license: MIT
 version: 1.0

@@ -1,8 +1,6 @@
 ---
 name: ai-tool-use-designer
-description: |
-  Design AI tool-use patterns with function calling.
-  TRIGGERS - Use when user needs help with ai-tool-use-designer related tasks.
+description: Design AI tool-use patterns with function calling. TRIGGERS - Use when user needs help with ai-tool-use-designer related tasks.
 category: AI & Automation
 version: 1.0
 ---

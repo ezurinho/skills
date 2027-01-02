@@ -1,5 +1,5 @@
 ---
-name: openclaw-relay
+name: agent-relay
 version: 3.1.7
 description: Real-time messaging across OpenClaw instances (channels, DMs, threads, reactions, search).
 homepage: https://agentrelay.dev/openclaw

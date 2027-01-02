@@ -1,12 +1,6 @@
 ---
 name: "adoption-use-at-academic"
-description: >
-  Build institutional LLM platforms that integrate with existing data systems (EHR, CRM, ERP)
-  using the ChatEHR pattern: model-agnostic automations, interactive UI, hallucination monitoring,
-  and value assessment frameworks. Use when asked to "build an LLM platform for our organization",
-  "create automations that combine prompts with live data", "design a model-agnostic AI system",
-  "set up LLM monitoring and evaluation", "build a ChatEHR-style integration", or
-  "create a value assessment framework for AI deployments".
+description: "Build institutional LLM platforms that integrate with existing data systems (EHR, CRM, ERP) using the ChatEHR pattern: model-agnostic automations, interactive UI, hallucination monitoring, and value assessment frameworks. Use when asked to \"build an LLM platform for our organization\", \"create automations that combine prompts with live data\", \"design a model-agnostic AI system\", \"set up LLM monitoring and evaluation\", \"build a ChatEHR-style integration\", or \"create a value assessment framework for AI deployments\"."
 ---
 
 # Institutional LLM Platform Builder (ChatEHR Pattern)

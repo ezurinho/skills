@@ -1,5 +1,5 @@
 ---
-name: DEV-011-alert-rule-designer
+name: alert-rule-designer
 description: "Generated Generative skill for DevOps. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

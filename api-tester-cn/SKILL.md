@@ -1,5 +1,5 @@
 ---
-name: "Api Tester Cn — Bilingual Enhanced Edition"
+name: api-tester-cn
 description: "Test and debug API endpoints from terminal. Use when checking endpoint status, validating JSON responses, comparing API versions, or running best-practice lints. Supports bilingual documentation and optimized AI agent interaction. 支持中英双语文档与AI助手深度优化。"
 version: "3.0.3"
 author: "BytesAgain"

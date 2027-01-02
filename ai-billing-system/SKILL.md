@@ -1,8 +1,6 @@
 ---
 name: ai-billing-system
-description: |
-  Design billing systems for AI services.
-  TRIGGERS - Use when user needs help with ai-billing-system related tasks.
+description: Design billing systems for AI services. TRIGGERS - Use when user needs help with ai-billing-system related tasks.
 category: AI & Automation
 version: 1.0
 ---

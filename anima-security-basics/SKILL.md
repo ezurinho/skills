@@ -1,14 +1,10 @@
 ---
 name: anima-security-basics
-description: 'Audit and harden Anima and Figma tokens for design-to-code pipelines.
+description: "'Audit and harden Anima and Figma tokens for design-to-code pipelines. Use when protecting API credentials, restricting Figma access scope, or hardening CI/CD design automation pipelines. Trigger with: \"anima security\", \"anima token safety\", \"figma token security\". '"
 
-  Use when protecting API credentials, restricting Figma access scope,
 
-  or hardening CI/CD design automation pipelines.
 
-  Trigger with: "anima security", "anima token safety", "figma token security".
 
-  '
 allowed-tools: Read, Write, Edit, Grep
 version: 2.0.0
 argument-hint: "[pipeline-or-environment]"

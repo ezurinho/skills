@@ -1,10 +1,6 @@
 ---
 name: alibabacloud-devops
-description: |
-  Automate Alibaba Cloud Yunxiao DevOps tasks — create and run pipelines, manage code repositories
-  and merge requests, track work items and sprints, create test cases, manage artifacts, and drive
-  application release workflows across 8 Yunxiao products.
-  Triggers: "Yunxiao", "DevOps", "pipeline", "code repository", "merge request", "work item", "sprint", "test case", "application delivery", "artifact repository", "Codeup", "Flow", "Projex", "AppStack", "Packages", "Testhub"
+description: "Automate Alibaba Cloud Yunxiao DevOps tasks — create and run pipelines, manage code repositories and merge requests, track work items and sprints, create test cases, manage artifacts, and drive application release workflows across 8 Yunxiao products. Triggers: \"Yunxiao\", \"DevOps\", \"pipeline\", \"code repository\", \"merge request\", \"work item\", \"sprint\", \"test case\", \"application delivery\", \"artifact repository\", \"Codeup\", \"Flow\", \"Projex\", \"AppStack\", \"Packages\", \"Testhub\""
 ---
 
 # Intelligent DevOps Execution via Yunxiao Tools

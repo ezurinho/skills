@@ -1,5 +1,5 @@
 ---
-name: anime-editorial-poster
+name: FanYUJ1U__anime-editorial-poster-skill
 version: 2.0.0
 description: Reference-driven anime editorial poster generator. 将角色、服装、姿势、版式、色彩、光影与角色故事文案拆分为独立参考职责，并以版式参考图的视觉系统为核心进行重组。适用于动漫角色时尚海报、角色特刊、服装替换、姿势设计、多参考图融合和系列视觉延展。无版式参考时回退到高级日系 Editorial 默认系统。
 ---

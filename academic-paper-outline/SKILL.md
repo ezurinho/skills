@@ -1,8 +1,6 @@
 ---
 name: academic-paper-outline
-description: |
-  Outline academic papers with structure and arguments.
-  TRIGGERS - Use when user needs help with academic-paper-outline related tasks.
+description: Outline academic papers with structure and arguments. TRIGGERS - Use when user needs help with academic-paper-outline related tasks.
 category: Education
 version: 1.0
 ---

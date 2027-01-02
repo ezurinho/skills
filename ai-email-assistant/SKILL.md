@@ -1,8 +1,6 @@
 ---
 name: ai-email-assistant
-description: |
-  Design AI email assistants with drafting and triage.
-  TRIGGERS - Use when user needs help with ai-email-assistant related tasks.
+description: Design AI email assistants with drafting and triage. TRIGGERS - Use when user needs help with ai-email-assistant related tasks.
 category: AI & Automation
 version: 1.0
 ---

@@ -1,7 +1,6 @@
 ---
 name: alchemy-ci-integration
-description: >-
-  Gate Alchemy integration changes with deterministic unit, contract, fork, secret, and negative-path checks. Use when adding Alchemy to CI or hardening an existing pipeline. Trigger with "Alchemy CI", "Alchemy GitHub Actions", or "test Alchemy in CI".
+description: Gate Alchemy integration changes with deterministic unit, contract, fork, secret, and negative-path checks. Use when adding Alchemy to CI or hardening an existing pipeline. Trigger with "Alchemy CI", "Alchemy GitHub Actions", or "test Alchemy in CI".
 allowed-tools: Read,Glob,Grep,Write,Edit
 argument-hint: "<ci-provider> <test-layers> <deployment-boundary>"
 version: 2.0.0

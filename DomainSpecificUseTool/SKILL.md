@@ -1,5 +1,5 @@
 ---
-name: domain-knowledge-enhanced-qa
+name: DomainSpecificUseTool
 description: 面向用户问答场景，自动读取垂域概念关系与知识图谱数据，回填 domain_knowledge，生成并展示增强问题，再将增强问题发送给 LLM 作答并展示最终答案。
 version: 3.0.0
 triggers:

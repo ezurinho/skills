@@ -1,8 +1,6 @@
 ---
-name: post-deploy-canary-monitor
-description: |
-  Monitora a saude e regressoes de producao apos deploy.
-  Trigger em: "monitor producao", "monitora producao", "monitora se", "watch deploy", "watch production", "post-deploy check", "pos-deploy", "depois do deploy", "depois do rollout", "vigiar producao", "regressao silenciosa", "deploy passou mas", "verificar producao", "deploy stuck", "production health check", "screenshot diff", "lcp regrediu", "baseline comparativo".
+name: 46-post-deploy-canary-monitor
+description: "Monitora a saude e regressoes de producao apos deploy. Trigger em: \"monitor producao\", \"monitora producao\", \"monitora se\", \"watch deploy\", \"watch production\", \"post-deploy check\", \"pos-deploy\", \"depois do deploy\", \"depois do rollout\", \"vigiar producao\", \"regressao silenciosa\", \"deploy passou mas\", \"verificar producao\", \"deploy stuck\", \"production health check\", \"screenshot diff\", \"lcp regrediu\", \"baseline comparativo\"."
 allowed-tools: Read, Write, Bash, Glob
 metadata:
   argument-hint: "[--url=https://prod.exemplo] [--baseline=path] [--interval=15m] [--duration=24h]"

@@ -1,11 +1,6 @@
 ---
 name: alibabacloud-pai-eas-service-deploy
-description: |
-  Deploy AI models as PAI-EAS inference services.
-  Supports LLMs (Qwen, Llama), image gen (SD, SDXL),
-  speech synthesis, and more.
-  When to use: deploy models, create inference services,
-  EAS deployment, model serving, deploy vLLM/SGLang/ComfyUI.
+description: "Deploy AI models as PAI-EAS inference services. Supports LLMs (Qwen, Llama), image gen (SD, SDXL), speech synthesis, and more. When to use: deploy models, create inference services, EAS deployment, model serving, deploy vLLM/SGLang/ComfyUI."
 license: Apache-2.0
 metadata:
   version: "1.0.0"

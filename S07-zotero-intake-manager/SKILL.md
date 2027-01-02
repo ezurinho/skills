@@ -1,5 +1,5 @@
 ---
-name: Zotero Intake Manager
+name: S07-zotero-intake-manager
 description: 把检索结果导入 Zotero，建立 collections 与附件映射。 Use when: master_records.csv 已完成. Do not use when: zotero_sync_report.json 已存在.
 version: 2.0.0
 ---

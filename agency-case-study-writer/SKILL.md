@@ -1,8 +1,6 @@
 ---
 name: agency-case-study-writer
-description: |
-  Write agency case studies.
-  TRIGGERS - Use when user needs help with agency-case-study-writer related tasks.
+description: Write agency case studies. TRIGGERS - Use when user needs help with agency-case-study-writer related tasks.
 category: Agency
 version: 1.0
 ---

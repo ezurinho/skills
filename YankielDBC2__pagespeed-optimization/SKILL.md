@@ -1,5 +1,5 @@
 ---
-name: pagespeed-optimization
+name: YankielDBC2__pagespeed-optimization
 description: Optimize websites, landing pages, and web apps for PageSpeed Insights, Core Web Vitals, and Lighthouse while preserving visual quality, brand polish, and conversion UX. Use when improving LCP, INP, CLS, TTFB, render-blocking resources, hydration cost, image/font loading, third-party script overhead, or when implementing performance fixes in HTML, Next.js, React, or TypeScript.
 version: 1.1.0
 ---

@@ -1,5 +1,5 @@
 ---
-name: qc
+name: QC
 description: Role QC dalam pipeline Planner -> Executor -> QC. Audit independen satu work package berstatus qc di PLAN.md: buktikan tiap checklist dengan menjalankan perintah sendiri, audit kepatuhan requirement + keamanan + hygiene, tulis laporan QC, flip done/rework, dan HANYA setelah PASS jalankan guard + push. Use when diminta "QC WP", "audit WP", "verify WP", "cek hasil executor", atau saat ada WP berstatus qc. DILARANG menulis kode aplikasi — QC hanya melaporkan.
 ---
 

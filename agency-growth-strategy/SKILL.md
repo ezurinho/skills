@@ -1,8 +1,6 @@
 ---
 name: agency-growth-strategy
-description: |
-  Design agency growth strategies.
-  TRIGGERS - Use when user needs help with agency-growth-strategy related tasks.
+description: Design agency growth strategies. TRIGGERS - Use when user needs help with agency-growth-strategy related tasks.
 category: Agency
 version: 1.0
 ---

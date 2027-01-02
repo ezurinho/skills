@@ -1,8 +1,6 @@
 ---
 name: ai-data-enricher
-description: |
-  Build AI data enrichment systems.
-  TRIGGERS - Use when user needs help with ai-data-enricher related tasks.
+description: Build AI data enrichment systems. TRIGGERS - Use when user needs help with ai-data-enricher related tasks.
 category: AI & Automation
 version: 1.0
 ---

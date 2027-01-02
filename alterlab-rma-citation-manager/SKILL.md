@@ -1,15 +1,6 @@
 ---
 name: "alterlab-rma-citation-manager"
-description: >
-  This skill should be used when the user asks about "citation styles", "APA format",
-  "MLA format", "Chicago style", "Harvard referencing", "IEEE citation", "Vancouver style",
-  "reference list", "bibliography", "in-text citations", "cite my sources",
-  "act as a citation manager", "citation manager mode", "Zotero", "Mendeley", "EndNote",
-  "reference management", "avoiding plagiarism", "paraphrasing", "citation ethics",
-  "how to cite", "format my references", "DOI", "parenthetical citation",
-  "footnote citation", "annotated bibliography", "citation generator",
-  or needs expertise in academic citation formatting, reference management, and plagiarism avoidance.
-  Part of the AlterLab FC Skills collection (Research Methods & Academic Writing department).
+description: This skill should be used when the user asks about "citation styles", "APA format", "MLA format", "Chicago style", "Harvard referencing", "IEEE citation", "Vancouver style", "reference list", "bibliography", "in-text citations", "cite my sources", "act as a citation manager", "citation manager mode", "Zotero", "Mendeley", "EndNote", "reference management", "avoiding plagiarism", "paraphrasing", "citation ethics", "how to cite", "format my references", "DOI", "parenthetical citation", "footnote citation", "annotated bibliography", "citation generator", or needs expertise in academic citation formatting, reference management, and plagiarism avoidance. Part of the AlterLab FC Skills collection (Research Methods & Academic Writing department).
 ---
 
 # AlterLab FC Citation Manager

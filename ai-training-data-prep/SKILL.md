@@ -1,8 +1,6 @@
 ---
 name: ai-training-data-prep
-description: |
-  Prepare training datasets with cleaning, labeling, and quality assurance.
-  TRIGGERS - Use when user needs help with ai-training-data-prep related tasks.
+description: Prepare training datasets with cleaning, labeling, and quality assurance. TRIGGERS - Use when user needs help with ai-training-data-prep related tasks.
 category: AI & Automation
 version: 1.0
 ---

@@ -1,8 +1,6 @@
 ---
 name: ai-code-generator
-description: |
-  Build AI code generation systems.
-  TRIGGERS - Use when user needs help with ai-code-generator related tasks.
+description: Build AI code generation systems. TRIGGERS - Use when user needs help with ai-code-generator related tasks.
 category: AI & Automation
 version: 1.0
 ---

@@ -1,18 +1,6 @@
 ---
 name: alibabacloud-dataworks-context-graph
-description: >
-  Retrieve business and data warehouse knowledge through DataWorks Context Graph OpenAPI.
-  Use for business or warehouse knowledge even without naming DataWorks:
-  metric definitions and calculation rules, table fields and relationships,
-  business terms, knowledge Wiki pages, or documents across business domains.
-  Also interpret already supplied Context Graph knowledge evidence, compare documented
-  definitions, and identify unknown facts without a fresh cloud call.
-  Supports read-only knowledge retrieval, interpretation, and catalogs.
-  General technology explanations and local document summaries without a request for
-  stored business knowledge or supplied Context Graph evidence are outside this scope.
-  Operational telemetry, resource usage, and capacity monitoring are outside this scope.
-  Excludes creating knowledge bases, uploading documents, editing, builds, grants,
-  internal BFF calls, SQL execution, scheduler operations, and runtime task execution.
+description: "Retrieve business and data warehouse knowledge through DataWorks Context Graph OpenAPI. Use for business or warehouse knowledge even without naming DataWorks: metric definitions and calculation rules, table fields and relationships, business terms, knowledge Wiki pages, or documents across business domains. Also interpret already supplied Context Graph knowledge evidence, compare documented definitions, and identify unknown facts without a fresh cloud call. Supports read-only knowledge retrieval, interpretation, and catalogs. General technology explanations and local document summaries without a request for stored business knowledge or supplied Context Graph evidence are outside this scope. Operational telemetry, resource usage, and capacity monitoring are outside this scope. Excludes creating knowledge bases, uploading documents, editing, builds, grants, internal BFF calls, SQL execution, scheduler operations, and runtime task execution."
 compatibility: Cloud calls require Python 3.10+, target-region HTTPS, and pinned SDK dependencies; aliyun mode requires CLI 3.3.3+ (3.x) and dataworks-public 0.9.20+, without Python SDK. Supports session STS, explicit credential files, injected variables, or CLI profiles in aliyun mode. Local source extraction requires POSIX Python 3.10+ standard library, without cloud runtime, credentials, or network for supplied evidence. Routing-only tasks need installed instructions.
 metadata:
   domain: aiops

@@ -1,8 +1,6 @@
 ---
 name: academic-research-incident-report
-description: |
-  Respond to, record and learn from incidents involving funders, collaborators and the wider research community in a university or research institute.
-  TRIGGERS - Use when a academic researcher needs a incident reporting & response for funders, collaborators and the wider research community in a university or research institute.
+description: Respond to, record and learn from incidents involving funders, collaborators and the wider research community in a university or research institute. TRIGGERS - Use when a academic researcher needs a incident reporting & response for funders, collaborators and the wider research community in a university or research institute.
 category: Academic Research
 license: MIT
 version: 1.0

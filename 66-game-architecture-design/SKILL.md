@@ -1,8 +1,6 @@
 ---
-name: game-architecture-design
-description: |
-  Projeta e revisa arquitetura e sistemas de jogos.
-  Trigger em: "arquitetura de jogo", "design de sistema de combate", "sistema de skill de jogo", "GDD", "game design document", "revisar mecanica de jogo", "balancear economia do jogo", "curva de progressao", "drop rate", "pity system", "loot table", "metagame", "PvP balance", "paradigma de arquitetura de jogo", "ECS vs OOP para jogo", "sistema de IA de jogo", "procedural content generation", "PCG", "revisao de design de jogo", "avaliar proposta de balance", "diagnosticar desbalanceamento", "economia de jogo mobile", "sistema de buff e debuff".
+name: 66-game-architecture-design
+description: "Projeta e revisa arquitetura e sistemas de jogos. Trigger em: \"arquitetura de jogo\", \"design de sistema de combate\", \"sistema de skill de jogo\", \"GDD\", \"game design document\", \"revisar mecanica de jogo\", \"balancear economia do jogo\", \"curva de progressao\", \"drop rate\", \"pity system\", \"loot table\", \"metagame\", \"PvP balance\", \"paradigma de arquitetura de jogo\", \"ECS vs OOP para jogo\", \"sistema de IA de jogo\", \"procedural content generation\", \"PCG\", \"revisao de design de jogo\", \"avaliar proposta de balance\", \"diagnosticar desbalanceamento\", \"economia de jogo mobile\", \"sistema de buff e debuff\"."
 ---
 
 # Game Architecture Design — Arquitetura, Review e Balanceamento de Jogo

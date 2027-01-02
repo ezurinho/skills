@@ -1,8 +1,6 @@
 ---
 name: aerospace-engineering-risk-assessment
-description: |
-  Identify, score and control the risks in work for aircraft manufacturers, airlines and space agencies in design offices, test facilities and hangars.
-  TRIGGERS - Use when a aerospace engineer needs a risk assessment for aircraft manufacturers, airlines and space agencies in design offices, test facilities and hangars.
+description: Identify, score and control the risks in work for aircraft manufacturers, airlines and space agencies in design offices, test facilities and hangars. TRIGGERS - Use when a aerospace engineer needs a risk assessment for aircraft manufacturers, airlines and space agencies in design offices, test facilities and hangars.
 category: Aerospace Engineering
 license: MIT
 version: 1.0

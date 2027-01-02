@@ -1,8 +1,6 @@
 ---
 name: aerospace-engineering-records-documentation
-description: |
-  Create and maintain accurate, auditable records for work with aircraft manufacturers, airlines and space agencies.
-  TRIGGERS - Use when a aerospace engineer needs a records & documentation for aircraft manufacturers, airlines and space agencies in design offices, test facilities and hangars.
+description: Create and maintain accurate, auditable records for work with aircraft manufacturers, airlines and space agencies. TRIGGERS - Use when a aerospace engineer needs a records & documentation for aircraft manufacturers, airlines and space agencies in design offices, test facilities and hangars.
 category: Aerospace Engineering
 license: MIT
 version: 1.0

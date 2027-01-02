@@ -1,8 +1,6 @@
 ---
 name: actuarial-practice-incident-report
-description: |
-  Respond to, record and learn from incidents involving insurers, pension schemes and regulators in insurance and pensions offices.
-  TRIGGERS - Use when a actuary needs a incident reporting & response for insurers, pension schemes and regulators in insurance and pensions offices.
+description: Respond to, record and learn from incidents involving insurers, pension schemes and regulators in insurance and pensions offices. TRIGGERS - Use when a actuary needs a incident reporting & response for insurers, pension schemes and regulators in insurance and pensions offices.
 category: Actuarial Practice
 license: MIT
 version: 1.0

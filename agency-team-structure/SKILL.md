@@ -1,8 +1,6 @@
 ---
 name: agency-team-structure
-description: |
-  Design agency team structures.
-  TRIGGERS - Use when user needs help with agency-team-structure related tasks.
+description: Design agency team structures. TRIGGERS - Use when user needs help with agency-team-structure related tasks.
 category: Agency
 version: 1.0
 ---

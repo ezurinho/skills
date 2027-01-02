@@ -1,8 +1,6 @@
 ---
 name: ai-system-prompt-designer
-description: |
-  Design system prompts for AI applications.
-  TRIGGERS - Use when user needs help with ai-system-prompt-designer related tasks.
+description: Design system prompts for AI applications. TRIGGERS - Use when user needs help with ai-system-prompt-designer related tasks.
 category: AI & Automation
 version: 1.0
 ---

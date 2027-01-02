@@ -1,8 +1,6 @@
 ---
 name: alibabacloud-odps-project-manage
-description: |
-  Alibaba Cloud MaxCompute Project Management Skill. Use for creating, querying, and listing MaxCompute projects.
-  Triggers: "maxcompute project", "odps project", "create maxcompute project", "manage maxcompute project", "list maxcompute project".
+description: "Alibaba Cloud MaxCompute Project Management Skill. Use for creating, querying, and listing MaxCompute projects. Triggers: \"maxcompute project\", \"odps project\", \"create maxcompute project\", \"manage maxcompute project\", \"list maxcompute project\"."
 ---
 
 # MaxCompute Project Management

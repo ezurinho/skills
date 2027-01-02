@@ -1,11 +1,6 @@
 ---
 name: apify-security-basics
-description: |
-  Secure Apify API tokens, configure proxy access, and protect Actor data.
-  Use when hardening API key management, setting up environment-specific tokens,
-  rotating a leaked token, or auditing Apify security configuration.
-  Trigger with "apify security", "apify secrets", "secure apify token",
-  "apify API key security", "rotate apify token".
+description: Secure Apify API tokens, configure proxy access, and protect Actor data. Use when hardening API key management, setting up environment-specific tokens, rotating a leaked token, or auditing Apify security configuration. Trigger with "apify security", "apify secrets", "secure apify token", "apify API key security", "rotate apify token".
 allowed-tools: Read, Write, Edit, Grep
 version: 1.5.0
 license: MIT

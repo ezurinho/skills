@@ -1,5 +1,5 @@
 ---
-name: product-reviews-summary
+name: 20vision__product-reviews-summary-skill
 description: Read recent reviews of a product on several sites and get a short summary of praise and complaints, each with its source link. Use when someone wants to know what buyers say about a product.
 ---
 

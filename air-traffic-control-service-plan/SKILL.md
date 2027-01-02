@@ -1,8 +1,6 @@
 ---
 name: air-traffic-control-service-plan
-description: |
-  Design a realistic, measurable service plan for pilots, airlines and airport operators as a air traffic controller.
-  TRIGGERS - Use when a air traffic controller needs a service plan design for pilots, airlines and airport operators in control towers and radar centres.
+description: Design a realistic, measurable service plan for pilots, airlines and airport operators as a air traffic controller. TRIGGERS - Use when a air traffic controller needs a service plan design for pilots, airlines and airport operators in control towers and radar centres.
 category: Air Traffic Control
 license: MIT
 version: 1.0

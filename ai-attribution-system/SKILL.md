@@ -1,8 +1,6 @@
 ---
 name: ai-attribution-system
-description: |
-  Build AI attribution systems for content sourcing.
-  TRIGGERS - Use when user needs help with ai-attribution-system related tasks.
+description: Build AI attribution systems for content sourcing. TRIGGERS - Use when user needs help with ai-attribution-system related tasks.
 category: AI & Automation
 version: 1.0
 ---

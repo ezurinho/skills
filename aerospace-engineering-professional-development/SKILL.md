@@ -1,8 +1,6 @@
 ---
 name: aerospace-engineering-professional-development
-description: |
-  Plan and evidence continuing professional development for a practising aerospace engineer.
-  TRIGGERS - Use when a aerospace engineer needs a continuing professional development plan for aircraft manufacturers, airlines and space agencies in design offices, test facilities and hangars.
+description: Plan and evidence continuing professional development for a practising aerospace engineer. TRIGGERS - Use when a aerospace engineer needs a continuing professional development plan for aircraft manufacturers, airlines and space agencies in design offices, test facilities and hangars.
 category: Aerospace Engineering
 license: MIT
 version: 1.0

@@ -1,8 +1,6 @@
 ---
-name: po-feature-spec
-description: |
-  Especifica requisitos, historias, prioridades e criterios de aceite de produto.
-  Trigger em: "nova feature", "especificação", "user story", "requisito", "backlog", "PO", "definir escopo", "critério de aceitação", "MVP", "roadmap", "validação de hipótese", "discovery", "monetização", "pricing", "product-market fit", "métricas AARRR".
+name: 01-po-feature-spec
+description: "Especifica requisitos, historias, prioridades e criterios de aceite de produto. Trigger em: \"nova feature\", \"especificação\", \"user story\", \"requisito\", \"backlog\", \"PO\", \"definir escopo\", \"critério de aceitação\", \"MVP\", \"roadmap\", \"validação de hipótese\", \"discovery\", \"monetização\", \"pricing\", \"product-market fit\", \"métricas AARRR\"."
 ---
 
 # Product Owner - Especificação de Features

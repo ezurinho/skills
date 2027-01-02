@@ -1,5 +1,5 @@
 ---
-name: Journal Matcher
+name: S21-journal-matcher
 description: 匹配目标期刊并输出多维 fit 报告。 Use when: 整稿初稿形成. Do not use when: journal_fit_report.json 已批准.
 version: 2.0.0
 ---

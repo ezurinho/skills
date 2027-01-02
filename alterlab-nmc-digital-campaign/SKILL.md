@@ -1,13 +1,6 @@
 ---
 name: "alterlab-nmc-digital-campaign"
-description: >
-  This skill should be used when the user asks about "digital campaign", "social impact campaign",
-  "digital activism", "civic tech", "awareness campaign", "advocacy campaign",
-  "act as a digital campaign planner", "digital campaign mode", "hashtag campaign",
-  "change.org petition", "awareness-to-action funnel", "online mobilization",
-  "cause marketing", "social change campaign", "petition strategy",
-  or needs expertise in designing and executing digital campaigns for social impact and civic engagement.
-  Part of the AlterLab FC Skills collection (New Media & Communication department).
+description: This skill should be used when the user asks about "digital campaign", "social impact campaign", "digital activism", "civic tech", "awareness campaign", "advocacy campaign", "act as a digital campaign planner", "digital campaign mode", "hashtag campaign", "change.org petition", "awareness-to-action funnel", "online mobilization", "cause marketing", "social change campaign", "petition strategy", or needs expertise in designing and executing digital campaigns for social impact and civic engagement. Part of the AlterLab FC Skills collection (New Media & Communication department).
 ---
 
 # AlterLab FC Digital Campaign Planner

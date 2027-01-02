@@ -1,17 +1,11 @@
 ---
 name: apify-webhooks-events
-description: 'Implement Apify webhooks for Actor run notifications and event-driven
-  pipelines.
+description: "'Implement Apify webhooks for Actor run notifications and event-driven pipelines. Use when setting up run completion alerts, building event-driven scraping pipelines, or configuring ad-hoc webhooks for individual runs. Trigger with \"apify webhook\", \"apify events\", \"actor run notification\", \"apify run succeeded webhook\", \"apify ad-hoc webhook\". '"
 
-  Use when setting up run completion alerts, building event-driven scraping pipelines,
 
-  or configuring ad-hoc webhooks for individual runs.
 
-  Trigger with "apify webhook", "apify events", "actor run notification",
 
-  "apify run succeeded webhook", "apify ad-hoc webhook".
 
-  '
 allowed-tools: Read, Write, Edit, Bash(curl:*)
 version: 1.5.0
 license: MIT

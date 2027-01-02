@@ -1,12 +1,6 @@
 ---
 name: "alterlab-pra-pr-writer"
-description: >
-  This skill should be used when the user asks about "press release", "media kit",
-  "crisis communication", "PR writing", "public relations writing", "corporate communications",
-  "media advisory", "speech writing", "spokesperson brief", "act as a PR writer",
-  "PR writer mode", "media relations", "crisis statement", "internal communications",
-  or needs expertise in writing professional public relations materials across all corporate communication formats.
-  Part of the AlterLab FC Skills collection (Public Relations & Advertising department).
+description: This skill should be used when the user asks about "press release", "media kit", "crisis communication", "PR writing", "public relations writing", "corporate communications", "media advisory", "speech writing", "spokesperson brief", "act as a PR writer", "PR writer mode", "media relations", "crisis statement", "internal communications", or needs expertise in writing professional public relations materials across all corporate communication formats. Part of the AlterLab FC Skills collection (Public Relations & Advertising department).
 ---
 
 # AlterLab FC PR Writer

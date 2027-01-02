@@ -1,5 +1,5 @@
 ---
-name: Inventory & Supply Chain Manager
+name: afrexai-inventory-supply-chain
 description: Complete inventory management, demand forecasting, supplier evaluation, and supply chain optimization for businesses of any size. From stockroom to strategy.
 metadata: {"clawdbot":{"emoji":"📦","os":["linux","darwin","win32"]}}
 ---

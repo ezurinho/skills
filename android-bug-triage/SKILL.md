@@ -1,14 +1,6 @@
 ---
 name: android-bug-triage
-description: >-
-  Triage an Android bug before anyone fixes it: reproduce it on a device (Maestro flow on the base
-  build, video and filtered logcat), find the cause with file:line, plan the fix and draft the ticket
-  or the comment on the existing one (and a reply in the Slack thread it came from), posted only after
-  the developer's OK. Takes anything that reports the bug: a Jira or Linear key or link, a Slack
-  thread, a GitHub issue, a Sentry or Crashlytics link, a doc, a stack trace, a description, or a
-  mix. Use when the user types /android-bug-triage,
-  or asks to triage, reproduce or investigate an Android bug or crash ("triage this bug",
-  "reproduz esse bug", "investiga esse crash").
+description: "Triage an Android bug before anyone fixes it: reproduce it on a device (Maestro flow on the base build, video and filtered logcat), find the cause with file:line, plan the fix and draft the ticket or the comment on the existing one (and a reply in the Slack thread it came from), posted only after the developer's OK. Takes anything that reports the bug: a Jira or Linear key or link, a Slack thread, a GitHub issue, a Sentry or Crashlytics link, a doc, a stack trace, a description, or a mix. Use when the user types /android-bug-triage, or asks to triage, reproduce or investigate an Android bug or crash (\"triage this bug\", \"reproduz esse bug\", \"investiga esse crash\")."
 ---
 
 # Android Bug Triage

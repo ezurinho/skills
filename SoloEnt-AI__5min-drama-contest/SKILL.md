@@ -1,5 +1,5 @@
 ---
-name: 5min-drama-contest
+name: SoloEnt-AI__5min-drama-contest
 description: 引导参赛者从零推演并写出高质量的五分钟短剧剧本。适用于五分钟短剧大赛选题、世界与角色设定、首尾设计、四幕卡点大纲、正式剧本和分镜脚本创作；强调前 30 秒入戏、结构承诺兑现与设定一致性。
 ---
 

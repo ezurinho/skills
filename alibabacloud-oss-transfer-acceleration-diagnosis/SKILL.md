@@ -1,19 +1,6 @@
 ---
 name: alibabacloud-oss-transfer-acceleration-diagnosis
-description: |
-  Read-only OSS transfer acceleration diagnosis: detects acceleration not taking
-  effect (client still on the plain endpoint), separates OSS Data Accelerator
-  (same-region hot data) from Transfer Acceleration (cross-region links),
-  attributes slow cross-border access and fees; never changes anything.
-  Triggers: "transfer acceleration not working", "oss-accelerate endpoint",
-  "cross-border access slow", "overseas upload slow", "transfer acceleration
-  fee", "accelerator vs transfer acceleration". Do NOT use for bill line-item
-  attribution (defer alibabacloud-oss-billing-diagnosis), endpoint choice
-  (alibabacloud-oss-endpoint-internal-diagnosis), multipart fragments
-  (alibabacloud-oss-multipart-upload-diagnosis), presigned URL errors
-  (alibabacloud-oss-presigned-url-v4-diagnosis), QPS/bandwidth throttling
-  (alibabacloud-oss-quota-throttling-diagnosis), GA/ESA/CDN back-to-origin, or
-  executing enablement (write, out of scope).
+description: "Read-only OSS transfer acceleration diagnosis: detects acceleration not taking effect (client still on the plain endpoint), separates OSS Data Accelerator (same-region hot data) from Transfer Acceleration (cross-region links), attributes slow cross-border access and fees; never changes anything. Triggers: \"transfer acceleration not working\", \"oss-accelerate endpoint\", \"cross-border access slow\", \"overseas upload slow\", \"transfer acceleration fee\", \"accelerator vs transfer acceleration\". Do NOT use for bill line-item attribution (defer alibabacloud-oss-billing-diagnosis), endpoint choice (alibabacloud-oss-endpoint-internal-diagnosis), multipart fragments (alibabacloud-oss-multipart-upload-diagnosis), presigned URL errors (alibabacloud-oss-presigned-url-v4-diagnosis), QPS/bandwidth throttling (alibabacloud-oss-quota-throttling-diagnosis), GA/ESA/CDN back-to-origin, or executing enablement (write, out of scope)."
 ---
 
 # OSS Transfer Acceleration Diagnosis

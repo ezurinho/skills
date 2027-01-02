@@ -1,8 +1,6 @@
 ---
 name: aircraft-maintenance-handover-briefing
-description: |
-  Hand over airlines, operators and passengers (indirectly) or active work to another professional without losing critical detail.
-  TRIGGERS - Use when a aircraft maintenance engineer needs a handover briefing for airlines, operators and passengers (indirectly) in hangars and line stations.
+description: Hand over airlines, operators and passengers (indirectly) or active work to another professional without losing critical detail. TRIGGERS - Use when a aircraft maintenance engineer needs a handover briefing for airlines, operators and passengers (indirectly) in hangars and line stations.
 category: Aircraft Maintenance
 license: MIT
 version: 1.0

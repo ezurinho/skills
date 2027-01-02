@@ -1,8 +1,6 @@
 ---
 name: architectural-technology-risk-assessment
-description: |
-  Identify, score and control the risks in work for architects, developers and homeowners in design studios and construction sites.
-  TRIGGERS - Use when a architectural technologist needs a risk assessment for architects, developers and homeowners in design studios and construction sites.
+description: Identify, score and control the risks in work for architects, developers and homeowners in design studios and construction sites. TRIGGERS - Use when a architectural technologist needs a risk assessment for architects, developers and homeowners in design studios and construction sites.
 category: Architectural Technology
 license: MIT
 version: 1.0

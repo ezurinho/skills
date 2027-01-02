@@ -1,19 +1,6 @@
 ---
 name: alibabacloud-oss-access-log-trace-diagnosis
-description: |
-  Read-only diagnosis of OSS request failures and access-log tracing from the
-  customer's own log and configuration. Use when a request returns 403
-  AccessDenied, 404 NoSuchKey, SignatureDoesNotMatch or an unexplained EC error
-  code, when a bucket policy seems to deny a request that should be allowed,
-  when anonymous access is rejected, when the customer asks who accessed or
-  deleted an object, or when log enablement must be checked. Shows which policy
-  statement matched, degrades to console statements when logs cannot be read,
-  and states which causes need a ticket. Never changes configuration. Do NOT
-  use for billing, traffic abuse, endpoint or transfer-acceleration errors.
-  Triggers: "OSS 403 error diagnosis", "bucket policy denied my request",
-  "SignatureDoesNotMatch", "presigned upload fails", "OSS EC error code lookup",
-  "NoSuchKey diagnosis", "who accessed my files", "who deleted my object",
-  "access log not enabled", "which IP accessed my bucket".
+description: "Read-only diagnosis of OSS request failures and access-log tracing from the customer's own log and configuration. Use when a request returns 403 AccessDenied, 404 NoSuchKey, SignatureDoesNotMatch or an unexplained EC error code, when a bucket policy seems to deny a request that should be allowed, when anonymous access is rejected, when the customer asks who accessed or deleted an object, or when log enablement must be checked. Shows which policy statement matched, degrades to console statements when logs cannot be read, and states which causes need a ticket. Never changes configuration. Do NOT use for billing, traffic abuse, endpoint or transfer-acceleration errors. Triggers: \"OSS 403 error diagnosis\", \"bucket policy denied my request\", \"SignatureDoesNotMatch\", \"presigned upload fails\", \"OSS EC error code lookup\", \"NoSuchKey diagnosis\", \"who accessed my files\", \"who deleted my object\", \"access log not enabled\", \"which IP accessed my bucket\"."
 ---
 
 # OSS Access-Log Trace Diagnosis

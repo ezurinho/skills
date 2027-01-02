@@ -1,5 +1,5 @@
 ---
-name: tyc-aml
+name: aml
 description: 客户开户与增强尽职调查 EDD 全流程工具，输出符合 FATF Recommendation 10/12 的标准化反洗钱尽调报告
 category: banking
 version: 1.0

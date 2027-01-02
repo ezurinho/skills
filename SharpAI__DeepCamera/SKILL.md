@@ -1,5 +1,5 @@
 ---
-name: depth-estimation
+name: SharpAI__DeepCamera
 description: "Real-time depth map privacy transforms using Depth Anything v2 (CoreML + PyTorch)"
 version: 1.2.0
 category: privacy

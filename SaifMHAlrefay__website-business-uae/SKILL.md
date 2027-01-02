@@ -1,5 +1,5 @@
 ---
-name: website-business-uae
+name: SaifMHAlrefay__website-business-uae
 description: Run a small website design business in the UAE — licensing to freelance legally, finding and contacting leads within UAE telemarketing and privacy rules, discovery calls, pricing and packages in AED, proposals, contracts, payment terms, bilingual Arabic/English and RTL delivery, the UAE legal requirements a client's site must meet (Arabic content, licence details, VAT-inclusive prices, e-commerce/TDRA approval, PDPL), .ae domains, hosting, handover and maintenance retainers. Use when the user is selling, quoting, scoping, contracting, delivering or maintaining websites for small businesses in the UAE/Gulf.
 ---
 

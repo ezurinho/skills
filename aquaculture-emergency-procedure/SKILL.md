@@ -1,8 +1,6 @@
 ---
 name: aquaculture-emergency-procedure
-description: |
-  Respond to emergencies in lakes, coastal sites and fish farms calmly, in role and in the right order.
-  TRIGGERS - Use when a fish farm manager needs a emergency response procedure for seafood buyers and processors in lakes, coastal sites and fish farms.
+description: Respond to emergencies in lakes, coastal sites and fish farms calmly, in role and in the right order. TRIGGERS - Use when a fish farm manager needs a emergency response procedure for seafood buyers and processors in lakes, coastal sites and fish farms.
 category: Aquaculture
 license: MIT
 version: 1.0

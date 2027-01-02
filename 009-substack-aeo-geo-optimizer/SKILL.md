@@ -1,17 +1,6 @@
 ---
-name: substack-aeo-geo-optimizer
-description: >
-  Optimizes any Substack content for AEO (Answer Engine Optimization) and GEO
-  (Generative Engine Optimization) — making it citable by ChatGPT, Perplexity,
-  Claude, Gemini, and Google AI Overviews. Use this skill whenever the user
-  provides a Substack URL or pastes Substack post content and wants to increase
-  AI visibility, get cited by AI search engines, optimize for generative search,
-  or asks things like "optimize this for AI search", "make this citable by
-  ChatGPT or Perplexity", "GEO optimize this post", "AEO this article",
-  "how do I get AI to cite my newsletter", "optimize for AI overviews",
-  "make this show up in AI answers". Always trigger this skill when the goal
-  is to make a Substack post more visible inside AI-generated answers, not just
-  Google rankings. This is separate from SEO metadata optimization.
+name: 009-substack-aeo-geo-optimizer
+description: Optimizes any Substack content for AEO (Answer Engine Optimization) and GEO (Generative Engine Optimization) — making it citable by ChatGPT, Perplexity, Claude, Gemini, and Google AI Overviews. Use this skill whenever the user provides a Substack URL or pastes Substack post content and wants to increase AI visibility, get cited by AI search engines, optimize for generative search, or asks things like "optimize this for AI search", "make this citable by ChatGPT or Perplexity", "GEO optimize this post", "AEO this article", "how do I get AI to cite my newsletter", "optimize for AI overviews", "make this show up in AI answers". Always trigger this skill when the goal is to make a Substack post more visible inside AI-generated answers, not just Google rankings. This is separate from SEO metadata optimization.
 ---
 
 # Substack AEO/GEO Optimizer

@@ -4,10 +4,7 @@ compatibility:
   uncached topic pages.
 coordination: exempt
 name: agents-docs
-description: >-
-  Use for current official documentation about Codex, Codex CLI, or Claude Code behavior, configuration, prompting,
-  skills, permissions, tools, surfaces, capabilities, troubleshooting, hooks, app-server, or hook trust. Consult the
-  relevant official source before answering.
+description: Use for current official documentation about Codex, Codex CLI, or Claude Code behavior, configuration, prompting, skills, permissions, tools, surfaces, capabilities, troubleshooting, hooks, app-server, or hook trust. Consult the relevant official source before answering.
 ---
 
 # Agents Docs

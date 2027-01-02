@@ -1,5 +1,5 @@
 ---
-name: kalopilot-sender
+name: adanghd__sender-kalopilot-skill
 description: Kirim data TikTok Shop dari KaloPilot ke WhatsApp dan/atau Telegram secara terjadwal. Gunakan skill ini ketika user ingin setup pengiriman otomatis data kalopilot ke WA atau Telegram, mengubah jadwal, mengirim data sekarang, atau mengelola konfigurasi sender.
 ---
 

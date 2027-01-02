@@ -1,8 +1,6 @@
 ---
 name: actuarial-practice-client-explanation
-description: |
-  Explain complex actuary matters to insurers, pension schemes and regulators in plain, honest language.
-  TRIGGERS - Use when a actuary needs a client explanation & communication guide for insurers, pension schemes and regulators in insurance and pensions offices.
+description: Explain complex actuary matters to insurers, pension schemes and regulators in plain, honest language. TRIGGERS - Use when a actuary needs a client explanation & communication guide for insurers, pension schemes and regulators in insurance and pensions offices.
 category: Actuarial Practice
 license: MIT
 version: 1.0

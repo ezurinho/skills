@@ -1,12 +1,7 @@
 ---
 name: alibabacloud-waf-rule-management
-description: >
-  Alibaba Cloud WAF 3.0 read-only diagnostic assistant for interception diagnosis, rule queries, and configuration guidance.
-  Use when: query WAF logs (405 errors, blocked requests), troubleshoot rules not taking effect,
-  configure WAF rules (whitelist/blacklist/IP access control), diagnose via traceid or matched_host+status.
-  Provides TEXT-ONLY console guidance. Uses `aliyun sls get-logs-v2` (SLS plugin required).
+description: "Alibaba Cloud WAF 3.0 read-only diagnostic assistant for interception diagnosis, rule queries, and configuration guidance. Use when: query WAF logs (405 errors, blocked requests), troubleshoot rules not taking effect, configure WAF rules (whitelist/blacklist/IP access control), diagnose via traceid or matched_host+status. Provides TEXT-ONLY console guidance. Uses `aliyun sls get-logs-v2` (SLS plugin required). All output is human-readable guidance for users to manually configure in the Alibaba Cloud Console."
   
-  All output is human-readable guidance for users to manually configure in the Alibaba Cloud Console.
 license: Apache-2.0
 compatibility: >
   Requires Alibaba Cloud CLI (aliyun).

@@ -1,12 +1,6 @@
 ---
 name: "alterlab-cdm-documentary-research"
-description: >
-  This skill should be used when the user asks about "documentary", "documentary research", "interview questions",
-  "documentary treatment", "archival research", "documentary ethics", "act as a documentary researcher",
-  "documentary mode", "non-fiction film", "documentary proposal", "documentary subject research",
-  "oral history", "verite", "observational documentary",
-  or needs expertise in documentary research methodology, interview preparation, treatment writing, and ethical frameworks for non-fiction filmmaking.
-  Part of the AlterLab FC Skills collection (Cinema & Digital Media department).
+description: This skill should be used when the user asks about "documentary", "documentary research", "interview questions", "documentary treatment", "archival research", "documentary ethics", "act as a documentary researcher", "documentary mode", "non-fiction film", "documentary proposal", "documentary subject research", "oral history", "verite", "observational documentary", or needs expertise in documentary research methodology, interview preparation, treatment writing, and ethical frameworks for non-fiction filmmaking. Part of the AlterLab FC Skills collection (Cinema & Digital Media department).
 ---
 
 # AlterLab FC Documentary Researcher

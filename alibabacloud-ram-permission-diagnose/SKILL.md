@@ -1,14 +1,6 @@
 ---
 name: alibabacloud-ram-permission-diagnose
-description: >
-  Alibaba Cloud RAM permission diagnosis and repair assistant. When an agent encounters
-  any permission-related error while operating Alibaba Cloud resources (403, NoPermission,
-  Forbidden, AccessDenied, InvalidSecurityToken, etc.), or when the user describes an
-  Alibaba Cloud RAM permission issue, use this skill immediately. Do not wait for the user
-  to explicitly request it — proactively start the diagnostic process whenever a permission
-  error appears. Also applies when: a developer encounters permission issues while writing
-  Alibaba Cloud SDK code, the user asks how to configure minimum permissions for an operation,
-  or the user wants to know which permissions the current identity is missing.
+description: "Alibaba Cloud RAM permission diagnosis and repair assistant. When an agent encounters any permission-related error while operating Alibaba Cloud resources (403, NoPermission, Forbidden, AccessDenied, InvalidSecurityToken, etc.), or when the user describes an Alibaba Cloud RAM permission issue, use this skill immediately. Do not wait for the user to explicitly request it — proactively start the diagnostic process whenever a permission error appears. Also applies when: a developer encounters permission issues while writing Alibaba Cloud SDK code, the user asks how to configure minimum permissions for an operation, or the user wants to know which permissions the current identity is missing."
 compatibility:
   tools:
     - Bash  # for executing aliyun CLI commands (aliyun RAM series commands)

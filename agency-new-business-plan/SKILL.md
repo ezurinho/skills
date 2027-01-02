@@ -1,8 +1,6 @@
 ---
 name: agency-new-business-plan
-description: |
-  Design new business strategies.
-  TRIGGERS - Use when user needs help with agency-new-business-plan related tasks.
+description: Design new business strategies. TRIGGERS - Use when user needs help with agency-new-business-plan related tasks.
 category: Agency
 version: 1.0
 ---

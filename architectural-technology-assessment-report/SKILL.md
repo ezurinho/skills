@@ -1,8 +1,6 @@
 ---
 name: architectural-technology-assessment-report
-description: |
-  Assess architects, developers and homeowners and write a defensible findings report as a architectural technologist.
-  TRIGGERS - Use when a architectural technologist needs a assessment & findings report for architects, developers and homeowners in design studios and construction sites.
+description: Assess architects, developers and homeowners and write a defensible findings report as a architectural technologist. TRIGGERS - Use when a architectural technologist needs a assessment & findings report for architects, developers and homeowners in design studios and construction sites.
 category: Architectural Technology
 license: MIT
 version: 1.0

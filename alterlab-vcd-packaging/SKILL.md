@@ -1,16 +1,6 @@
 ---
 name: "alterlab-vcd-packaging"
-description: >
-  This skill should be used when the user asks about "packaging design", "product packaging",
-  "label design", "dieline", "die line", "structural design", "box design",
-  "unboxing experience", "shelf impact", "packaging mockup", "package prototype",
-  "regulatory compliance packaging", "nutrition label", "barcode placement",
-  "sustainable packaging", "packaging materials", "act as a packaging designer",
-  "packaging designer mode", "carton design", "bottle label", "pouch design",
-  "retail packaging", "packaging hierarchy", "packaging typography",
-  "gift box design", "packaging production", "print-ready packaging",
-  or needs expertise in product packaging, label design, structural design, and dieline creation.
-  Part of the AlterLab FC Skills collection (VCD department).
+description: This skill should be used when the user asks about "packaging design", "product packaging", "label design", "dieline", "die line", "structural design", "box design", "unboxing experience", "shelf impact", "packaging mockup", "package prototype", "regulatory compliance packaging", "nutrition label", "barcode placement", "sustainable packaging", "packaging materials", "act as a packaging designer", "packaging designer mode", "carton design", "bottle label", "pouch design", "retail packaging", "packaging hierarchy", "packaging typography", "gift box design", "packaging production", "print-ready packaging", or needs expertise in product packaging, label design, structural design, and dieline creation. Part of the AlterLab FC Skills collection (VCD department).
 ---
 
 # AlterLab FC Packaging Designer

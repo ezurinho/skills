@@ -1,13 +1,6 @@
 ---
-name: cool-website
-description: >
-  Erstellt individuelle, standardmäßig deutsche Landingpages mit räumlichen
-  Einstiegen, Scroll-Animationen und eigenständigen Interaktionen. Nutzt eigene
-  Medien oder das integrierte Bildmodell für Bilder, kie.ai oder die Higgsfield API für Videos und
-  den integrierten Browser zur Kontrolle. Bietet nach dem ersten Interview
-  optional datenbasierte SEO mit dem DataForSEO MCP samt Einrichtung an.
-  Verwenden für Cool Website,
-  interaktive Landingpages, cinematische Websites und Scrollytelling.
+name: Arnie936__cool-website
+description: Erstellt individuelle, standardmäßig deutsche Landingpages mit räumlichen Einstiegen, Scroll-Animationen und eigenständigen Interaktionen. Nutzt eigene Medien oder das integrierte Bildmodell für Bilder, kie.ai oder die Higgsfield API für Videos und den integrierten Browser zur Kontrolle. Bietet nach dem ersten Interview optional datenbasierte SEO mit dem DataForSEO MCP samt Einrichtung an. Verwenden für Cool Website, interaktive Landingpages, cinematische Websites und Scrollytelling.
 
 ---
 

@@ -4,7 +4,7 @@
 # ═══════════════════════════════════════════════════════════════════════════════
 
 # Basic Information
-name: Applicant Screening
+name: applicant-screening
 description: "Screen job applications against requirements and score candidates"
 version: "1.0"
 author: claude-office-skills

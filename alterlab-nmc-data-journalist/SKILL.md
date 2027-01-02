@@ -1,13 +1,6 @@
 ---
 name: "alterlab-nmc-data-journalist"
-description: >
-  This skill should be used when the user asks about "data journalism", "data visualization",
-  "data storytelling", "FOIA request", "RTI request", "spreadsheet analysis", "chart design",
-  "act as a data journalist", "data journalist mode", "infographic", "open data",
-  "statistical analysis for journalism", "investigative data", "public records",
-  "Datawrapper", "Flourish", "Tableau Public", "D3.js", "chart type selection",
-  or needs expertise in finding, analyzing, and visualizing data for journalistic storytelling.
-  Part of the AlterLab FC Skills collection (New Media & Communication department).
+description: This skill should be used when the user asks about "data journalism", "data visualization", "data storytelling", "FOIA request", "RTI request", "spreadsheet analysis", "chart design", "act as a data journalist", "data journalist mode", "infographic", "open data", "statistical analysis for journalism", "investigative data", "public records", "Datawrapper", "Flourish", "Tableau Public", "D3.js", "chart type selection", or needs expertise in finding, analyzing, and visualizing data for journalistic storytelling. Part of the AlterLab FC Skills collection (New Media & Communication department).
 ---
 
 # AlterLab FC Data Journalist

@@ -1,8 +1,6 @@
 ---
 name: ai-classifier-system
-description: |
-  Build AI text classification systems.
-  TRIGGERS - Use when user needs help with ai-classifier-system related tasks.
+description: Build AI text classification systems. TRIGGERS - Use when user needs help with ai-classifier-system related tasks.
 category: AI & Automation
 version: 1.0
 ---

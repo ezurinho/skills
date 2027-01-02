@@ -1,8 +1,6 @@
 ---
 name: academic-research-cost-estimate-quotes
-description: |
-  Build transparent, defensible cost estimates and quotes as a academic researcher.
-  TRIGGERS - Use when a academic researcher needs a cost estimates & quotes for funders, collaborators and the wider research community in a university or research institute.
+description: Build transparent, defensible cost estimates and quotes as a academic researcher. TRIGGERS - Use when a academic researcher needs a cost estimates & quotes for funders, collaborators and the wider research community in a university or research institute.
 category: Academic Research
 license: MIT
 version: 1.0

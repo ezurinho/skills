@@ -1,8 +1,6 @@
 ---
 name: actuarial-analysis
-description: |
-  Guide actuarial analysis for insurance pricing.
-  TRIGGERS - Use when user needs help with actuarial-analysis related tasks.
+description: Guide actuarial analysis for insurance pricing. TRIGGERS - Use when user needs help with actuarial-analysis related tasks.
 category: Banking
 version: 1.0
 ---

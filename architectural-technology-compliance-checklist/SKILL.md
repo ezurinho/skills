@@ -1,8 +1,6 @@
 ---
 name: architectural-technology-compliance-checklist
-description: |
-  Check work in design studios and construction sites against the laws, standards and codes that govern a architectural technologist.
-  TRIGGERS - Use when a architectural technologist needs a compliance & standards checklist for architects, developers and homeowners in design studios and construction sites.
+description: Check work in design studios and construction sites against the laws, standards and codes that govern a architectural technologist. TRIGGERS - Use when a architectural technologist needs a compliance & standards checklist for architects, developers and homeowners in design studios and construction sites.
 category: Architectural Technology
 license: MIT
 version: 1.0

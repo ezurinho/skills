@@ -1,7 +1,6 @@
 ---
 name: alert-noise-reduction
-description: >-
-  Diagnose and reduce paging noise using SRE practices: symptom vs cause, actionability, dependency fan-in, flapping, and SLO-based alerting. Use when on-call is drowning, auditing alert health, or cutting false positives.
+description: "Diagnose and reduce paging noise using SRE practices: symptom vs cause, actionability, dependency fan-in, flapping, and SLO-based alerting. Use when on-call is drowning, auditing alert health, or cutting false positives."
 ---
 
 # Alert Noise Reduction

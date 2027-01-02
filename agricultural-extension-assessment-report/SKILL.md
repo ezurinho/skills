@@ -1,8 +1,6 @@
 ---
 name: agricultural-extension-assessment-report
-description: |
-  Assess farmers and rural communities and write a defensible findings report as a agricultural extension officer.
-  TRIGGERS - Use when a agricultural extension officer needs a assessment & findings report for farmers and rural communities in farms and community venues.
+description: Assess farmers and rural communities and write a defensible findings report as a agricultural extension officer. TRIGGERS - Use when a agricultural extension officer needs a assessment & findings report for farmers and rural communities in farms and community venues.
 category: Agricultural Extension
 license: MIT
 version: 1.0

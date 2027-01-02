@@ -1,11 +1,6 @@
 ---
 name: action-cable-patterns
-description: >-
-  Implements real-time features with Action Cable and WebSockets. Use when
-  adding live updates, chat features, notifications, real-time dashboards,
-  or when user mentions Action Cable, WebSockets, channels, or real-time.
-  WHEN NOT: Simple HTTP request/response flows, REST APIs, static content,
-  or features that don't need real-time updates.
+description: "Implements real-time features with Action Cable and WebSockets. Use when adding live updates, chat features, notifications, real-time dashboards, or when user mentions Action Cable, WebSockets, channels, or real-time. WHEN NOT: Simple HTTP request/response flows, REST APIs, static content, or features that don't need real-time updates."
 paths: "app/channels/**/*.rb, app/javascript/channels/**/*.js, spec/channels/**/*.rb"
 ---
 

@@ -1,5 +1,5 @@
 ---
-name: explainer-3d-short
+name: arafat7435__explainer-3d-short
 description: Plan, build and revise original Blender 3D explainer shorts, anatomy and engineering cutaways, incident reconstructions and cinematic character or fight scenes. Use for CurioFrame or Zack D Films style requests, the penny example, narration sync, Mixamo retargeting, ensemble blocking and shot review.
 ---
 

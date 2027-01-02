@@ -1,5 +1,5 @@
 ---
-name: aidd-pm:03:prd
+name: 03-prd
 description: Generate a Product Requirements Document from a feature description or user stories.
 ---
 

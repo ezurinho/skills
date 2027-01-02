@@ -1,5 +1,5 @@
 ---
-name: 适配器模式
+name: adapter-pattern
 description: "将一个类的接口转换为客户端期望的另一个接口，解决不兼容问题。"
 license: MIT
 ---

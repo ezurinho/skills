@@ -1,8 +1,6 @@
 ---
 name: academic-research-service-plan
-description: |
-  Design a realistic, measurable service plan for funders, collaborators and the wider research community as a academic researcher.
-  TRIGGERS - Use when a academic researcher needs a service plan design for funders, collaborators and the wider research community in a university or research institute.
+description: Design a realistic, measurable service plan for funders, collaborators and the wider research community as a academic researcher. TRIGGERS - Use when a academic researcher needs a service plan design for funders, collaborators and the wider research community in a university or research institute.
 category: Academic Research
 license: MIT
 version: 1.0

@@ -1,10 +1,6 @@
 ---
 name: alibabacloud-mcp-core-script-generate
-description: >
-  Generate Alibaba Cloud MCP Core RunScript-compatible Python scripts
-  from natural-language cloud operation requests. Use when the user explicitly asks for
-  RunScript scripts, MCP Core scripts, or sandbox-compatible cloud automation code.
-  For standard SDK Python code with imports and credentials, use `alibabacloud-sdk-usage` instead.
+description: Generate Alibaba Cloud MCP Core RunScript-compatible Python scripts from natural-language cloud operation requests. Use when the user explicitly asks for RunScript scripts, MCP Core scripts, or sandbox-compatible cloud automation code. For standard SDK Python code with imports and credentials, use `alibabacloud-sdk-usage` instead.
 license: Apache-2.0
 metadata:
   domain: aliyun-runscript

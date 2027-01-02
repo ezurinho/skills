@@ -1,14 +1,7 @@
 ---
 name: alibabacloud-pai-resource-group-management
 domain: aiops
-description: |
-  End-to-end Alibaba Cloud PAI ResourceGroup (resource pool) lifecycle management via `aliyun paistudio`.
-  Covers list / get / create / update / delete of ResourceGroups (general computing ECS or Lingjun GPU),
-  read-only inspection of MachineGroups, and bind/unbind UserVpc.
-  Use when the user asks to list / get / create / update / delete PAI resource groups, inspect machine
-  groups, bind/unbind UserVpc, or audit resource-group capacity. Trigger phrases: "PAI resource
-  group", "PAI resource pool", "Lingjun resource group", "create PAI resource group", "list PAI resource
-  groups", "PAI machine group", "Lingjun resource group (灵骏资源组)", "PAI resource pool (PAI 资源池)", "PAI 资源组".
+description: "End-to-end Alibaba Cloud PAI ResourceGroup (resource pool) lifecycle management via `aliyun paistudio`. Covers list / get / create / update / delete of ResourceGroups (general computing ECS or Lingjun GPU), read-only inspection of MachineGroups, and bind/unbind UserVpc. Use when the user asks to list / get / create / update / delete PAI resource groups, inspect machine groups, bind/unbind UserVpc, or audit resource-group capacity. Trigger phrases: \"PAI resource group\", \"PAI resource pool\", \"Lingjun resource group\", \"create PAI resource group\", \"list PAI resource groups\", \"PAI machine group\", \"Lingjun resource group (灵骏资源组)\", \"PAI resource pool (PAI 资源池)\", \"PAI 资源组\"."
 required_permissions:
   - pai:ListResourceGroups
   - pai:GetResourceGroup

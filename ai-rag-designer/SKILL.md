@@ -1,8 +1,6 @@
 ---
 name: ai-rag-designer
-description: |
-  Design RAG systems with document processing, embedding, and retrieval.
-  TRIGGERS - Use when user needs help with ai-rag-designer related tasks.
+description: Design RAG systems with document processing, embedding, and retrieval. TRIGGERS - Use when user needs help with ai-rag-designer related tasks.
 category: AI & Automation
 version: 1.0
 ---

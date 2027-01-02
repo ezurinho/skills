@@ -1,12 +1,6 @@
 ---
 name: "alterlab-cdm-film-pitch"
-description: >
-  This skill should be used when the user asks about "film pitch", "treatment writing", "pitch deck",
-  "lookbook", "mood board", "film proposal", "funding application", "act as a film pitch developer",
-  "film pitch mode", "pitch package", "film financing", "producer pitch", "story treatment",
-  "concept development", "film grant application",
-  or needs expertise in film treatments, pitch packages, lookbooks, mood boards, and funding proposals for film projects.
-  Part of the AlterLab FC Skills collection (Cinema & Digital Media department).
+description: This skill should be used when the user asks about "film pitch", "treatment writing", "pitch deck", "lookbook", "mood board", "film proposal", "funding application", "act as a film pitch developer", "film pitch mode", "pitch package", "film financing", "producer pitch", "story treatment", "concept development", "film grant application", or needs expertise in film treatments, pitch packages, lookbooks, mood boards, and funding proposals for film projects. Part of the AlterLab FC Skills collection (Cinema & Digital Media department).
 ---
 
 # AlterLab FC Film Pitch Developer

@@ -1,8 +1,6 @@
 ---
 name: ai-pilot-plan
-description: |
-  Plan AI pilot programs with success criteria.
-  TRIGGERS - Use when user needs help with ai-pilot-plan related tasks.
+description: Plan AI pilot programs with success criteria. TRIGGERS - Use when user needs help with ai-pilot-plan related tasks.
 category: AI & Automation
 version: 1.0
 ---

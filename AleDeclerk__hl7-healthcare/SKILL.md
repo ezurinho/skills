@@ -1,13 +1,6 @@
 ---
-name: hl7-healthcare
-description: >
-  Generate, validate, parse, and transmit HL7 v2 messages for healthcare interoperability workflows.
-  Use this skill whenever the user needs to work with HL7 messages of any type — including ADT^A04
-  (patient/donor registration), ORM^O01 (lab orders), ORU^R01 (results), and ACK (acknowledgments).
-  Also trigger for MLLP transport, SoftBank/Epic/Beaker integration, anonymous donor workflows,
-  ISBT-128 product registration, or any task involving healthcare system messaging, HL7 segment
-  construction, field mapping, or clinical interoperability. Even if the user just says "build an
-  HL7 message" or "send a result to Epic", use this skill.
+name: AleDeclerk__hl7-healthcare
+description: Generate, validate, parse, and transmit HL7 v2 messages for healthcare interoperability workflows. Use this skill whenever the user needs to work with HL7 messages of any type — including ADT^A04 (patient/donor registration), ORM^O01 (lab orders), ORU^R01 (results), and ACK (acknowledgments). Also trigger for MLLP transport, SoftBank/Epic/Beaker integration, anonymous donor workflows, ISBT-128 product registration, or any task involving healthcare system messaging, HL7 segment construction, field mapping, or clinical interoperability. Even if the user just says "build an HL7 message" or "send a result to Epic", use this skill.
 ---
 
 # HL7 Healthcare Interoperability Skill

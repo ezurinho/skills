@@ -1,11 +1,6 @@
 ---
 name: api-provider-topup
-description: >-
-  Top up third-party API/data providers: check balance, compare channel fees,
-  generate mobile QR codes (WeChat Pay/Alipay/Stripe checkout), renew expired
-  QR orders, verify credit arrival, run post-topup gateway resets, and persist
-  non-secret provider registries/preferences. Use for API 充值/供应商充值/查余额/生成充值二维码/续费/重置路由/JustOneAPI/TikHub/第三方 API 充值.
-  Not for bookkeeping or auto-charging saved cards.
+description: "Top up third-party API/data providers: check balance, compare channel fees, generate mobile QR codes (WeChat Pay/Alipay/Stripe checkout), renew expired QR orders, verify credit arrival, run post-topup gateway resets, and persist non-secret provider registries/preferences. Use for API 充值/供应商充值/查余额/生成充值二维码/续费/重置路由/JustOneAPI/TikHub/第三方 API 充值. Not for bookkeeping or auto-charging saved cards."
 ---
 
 # API Provider Top-Up

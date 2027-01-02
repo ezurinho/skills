@@ -1,5 +1,5 @@
 ---
-name: grok-search
+name: Frankieli123__grok-skill
 description: Real-time web research/search with sources (outputs JSON).
 ---
 

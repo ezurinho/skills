@@ -1,5 +1,5 @@
 ---
-name: m5stack-arduino-cli
+name: Sunwood-ai-labs__m5stack-arduino-cli-skill
 description: Set up, diagnose, flash, and support development for M5Stack boards with Arduino CLI on Windows. Use when Codex needs to install ESP32 board support, detect the correct COM port, explain why `arduino-cli board list` shows `Unknown`, attach a board/FQBN to a sketch, compile or upload to M5Stack devices such as M5Core2, prepare supporting libraries, add or update sample sketches, or troubleshoot CH9102/CP210x USB-serial behavior.
 ---
 

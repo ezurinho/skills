@@ -1,12 +1,6 @@
 ---
 name: apply-renovate-prs
-description: >
-  Apply the changes from all open Renovate bot pull requests of a GitHub
-  repository into the local working tree. Use this skill when asked to apply,
-  merge locally, consolidate, batch, or try out Renovate/dependabot-style
-  dependency update PRs so the combined upgrade can be built and tested in one
-  go. This skill only modifies local files; it never commits, pushes, merges,
-  or closes anything on GitHub.
+description: Apply the changes from all open Renovate bot pull requests of a GitHub repository into the local working tree. Use this skill when asked to apply, merge locally, consolidate, batch, or try out Renovate/dependabot-style dependency update PRs so the combined upgrade can be built and tested in one go. This skill only modifies local files; it never commits, pushes, merges, or closes anything on GitHub.
 disable-model-invocation: true
 ---
 

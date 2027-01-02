@@ -1,8 +1,6 @@
 ---
 name: arr-calculator
-description: |
-  Calculate ARR and MRR with analysis.
-  TRIGGERS - Use when user needs help with arr-calculator related tasks.
+description: Calculate ARR and MRR with analysis. TRIGGERS - Use when user needs help with arr-calculator related tasks.
 category: Finance
 version: 1.0
 ---

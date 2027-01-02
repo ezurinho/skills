@@ -1,5 +1,5 @@
 ---
-name: Product Management OS
+name: afrexai-product-manager
 description: Complete product management system — discovery, prioritization, roadmapping, metrics, and cross-functional leadership. Use when building products, running discovery, prioritizing features, writing specs, planning launches, or measuring outcomes.
 metadata: {"clawdbot":{"emoji":"🎯","os":["linux","darwin","win32"]}}
 ---

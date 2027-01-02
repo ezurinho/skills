@@ -1,5 +1,5 @@
 ---
-name: manuscript-writing
+name: YSLAB-ai__manuscript-writing
 description: Use when drafting, revising, or reviewing scientific, technical, or academic manuscripts, LaTeX or Markdown drafts, proposals, abstracts, figure captions, reviewer rebuttals, or technical reports for logical flow, clarity, precision, citation support, evidence alignment, and natural scholarly voice.
 ---
 

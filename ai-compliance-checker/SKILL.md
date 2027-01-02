@@ -1,8 +1,6 @@
 ---
 name: ai-compliance-checker
-description: |
-  Build AI compliance checking systems.
-  TRIGGERS - Use when user needs help with ai-compliance-checker related tasks.
+description: Build AI compliance checking systems. TRIGGERS - Use when user needs help with ai-compliance-checker related tasks.
 category: AI & Automation
 version: 1.0
 ---

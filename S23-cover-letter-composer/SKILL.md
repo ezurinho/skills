@@ -1,5 +1,5 @@
 ---
-name: Cover Letter Composer
+name: S23-cover-letter-composer
 description: 生成投稿信与创新点摘要。 Use when: 目标期刊已锁定. Do not use when: cover_letter.md 已存在.
 version: 2.0.0
 ---

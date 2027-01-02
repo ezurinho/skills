@@ -1,8 +1,6 @@
 ---
 name: aerospace-engineering-assessment-report
-description: |
-  Assess aircraft manufacturers, airlines and space agencies and write a defensible findings report as a aerospace engineer.
-  TRIGGERS - Use when a aerospace engineer needs a assessment & findings report for aircraft manufacturers, airlines and space agencies in design offices, test facilities and hangars.
+description: Assess aircraft manufacturers, airlines and space agencies and write a defensible findings report as a aerospace engineer. TRIGGERS - Use when a aerospace engineer needs a assessment & findings report for aircraft manufacturers, airlines and space agencies in design offices, test facilities and hangars.
 category: Aerospace Engineering
 license: MIT
 version: 1.0

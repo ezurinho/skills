@@ -1,11 +1,6 @@
 ---
 name: agent-deck
-description: |
-  Управление сессиями AI агентов через agent-deck CLI.
-  Триггеры (RU): "запусти агента", "запусти саб-агента", "создай сессию",
-  "проверь сессию", "проверь статус", "покажи вывод агента", "что агент ответил".
-  Triggers (EN): "launch sub-agent", "create sub-agent", "start session",
-  "check session", "show agent output".
+description: "Управление сессиями AI агентов через agent-deck CLI. Триггеры (RU): \"запусти агента\", \"запусти саб-агента\", \"создай сессию\", \"проверь сессию\", \"проверь статус\", \"покажи вывод агента\", \"что агент ответил\". Triggers (EN): \"launch sub-agent\", \"create sub-agent\", \"start session\", \"check session\", \"show agent output\"."
 ---
 
 # Agent Deck CLI

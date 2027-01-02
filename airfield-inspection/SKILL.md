@@ -1,8 +1,6 @@
 ---
 name: airfield-inspection
-description: |
-  Create airfield inspection checklists and procedures.
-  TRIGGERS - Use when user needs help with airfield-inspection related tasks.
+description: Create airfield inspection checklists and procedures. TRIGGERS - Use when user needs help with airfield-inspection related tasks.
 category: Aviation
 version: 1.0
 ---

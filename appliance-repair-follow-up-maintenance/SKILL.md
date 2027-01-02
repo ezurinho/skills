@@ -1,8 +1,6 @@
 ---
 name: appliance-repair-follow-up-maintenance
-description: |
-  Plan follow-up and maintenance so gains for homeowners, landlords and retailers are checked and sustained.
-  TRIGGERS - Use when a appliance repair technician needs a follow-up & maintenance schedule for homeowners, landlords and retailers in customers' homes and workshops.
+description: Plan follow-up and maintenance so gains for homeowners, landlords and retailers are checked and sustained. TRIGGERS - Use when a appliance repair technician needs a follow-up & maintenance schedule for homeowners, landlords and retailers in customers' homes and workshops.
 category: Appliance Repair
 license: MIT
 version: 1.0

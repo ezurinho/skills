@@ -1,5 +1,5 @@
 ---
-name: client-onboarding-workflow
+name: 08-client-onboarding-workflow
 description: Create automated onboarding sequences, information gathering forms, kickoff meeting agendas, requirements documentation templates, and progress update schedules that make clients feel they made the right $15K decision.
 ---
 

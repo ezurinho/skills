@@ -1,8 +1,6 @@
 ---
 name: aircraft-maintenance-case-conference-notes
-description: |
-  Prepare for, contribute to and record case conferences and multi-professional meetings.
-  TRIGGERS - Use when a aircraft maintenance engineer needs a case conference & meeting notes for airlines, operators and passengers (indirectly) in hangars and line stations.
+description: Prepare for, contribute to and record case conferences and multi-professional meetings. TRIGGERS - Use when a aircraft maintenance engineer needs a case conference & meeting notes for airlines, operators and passengers (indirectly) in hangars and line stations.
 category: Aircraft Maintenance
 license: MIT
 version: 1.0

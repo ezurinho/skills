@@ -1,11 +1,6 @@
 ---
 name: android-testing
-description: >
-  Use when writing, fixing, or refactoring Android/KMP code in Kotlin — a test-first
-  (RED-GREEN-REFACTOR) foundation plus the Android/KMP test traps: Compose-test dispatching
-  (v1 vs v2 test APIs, the two-schedulers trap), semantics-first selectors,
-  choosing the smallest test shape, test-clock vs wall-clock, animation/screenshot
-  determinism, and a `commonTest` name that fails the iOS compile while `jvmTest` stays green.
+description: "Use when writing, fixing, or refactoring Android/KMP code in Kotlin — a test-first (RED-GREEN-REFACTOR) foundation plus the Android/KMP test traps: Compose-test dispatching (v1 vs v2 test APIs, the two-schedulers trap), semantics-first selectors, choosing the smallest test shape, test-clock vs wall-clock, animation/screenshot determinism, and a `commonTest` name that fails the iOS compile while `jvmTest` stays green."
 ---
 
 # Android Testing

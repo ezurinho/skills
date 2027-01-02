@@ -1,5 +1,5 @@
 ---
-name: lecture-deck
+name: RinDig__lecture-deck-skill
 description: Build a high-quality animated HTML lecture or workshop deck from a storyboard, in any theme. Use whenever someone asks for a slide deck, session deck, workshop slides, lecture screens, a run-of-show deck, or speaker notes for a talk, especially one delivered live (in a room or on Zoom) with breakouts, share-screen moments and handoffs. Produces one self-contained HTML file with keyboard navigation, speaker notes, overview, print, copy-to-clipboard prompts and a mode strip on every screen, plus PNG renders for checking. Ships with three themes and a kit for diagrams, animation, a recurring cast of figures, and a register checker. Not for pitch decks that must be PowerPoint, or for data dashboards.
 ---
 

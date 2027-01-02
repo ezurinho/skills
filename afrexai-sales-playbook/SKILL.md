@@ -3,7 +3,16 @@ name: afrexai-sales-playbook
 version: 1.0.0
 description: "Complete B2B sales system — from ICP to closed-won. Discovery frameworks, objection handling, pipeline management, forecasting, and deal acceleration. Works for any B2B company."
 author: afrexai
-tags: sales, b2b, pipeline, crm, deals, closing, objections, forecasting, revenue
+tags:
+- sales
+- b2b
+- pipeline
+- crm
+- deals
+- closing
+- objections
+- forecasting
+- revenue
 ---
 
 # B2B Sales Playbook ⚡

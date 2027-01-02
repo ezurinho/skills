@@ -1,5 +1,5 @@
 ---
-name: alongdesk
+name: HaoW-Tao__AlongDesk
 description: "Operate Windows GUI apps, native Open/Save file dialogs, and desktop workflows inside AlongDesk's isolated background companion desktop without stealing the user's physical mouse, keyboard, or window focus. Use when tasks need non-intrusive Windows desktop automation, Computer Use via AlongDesk MCP or alongdeskctl CLI, or GUI execution from an isolated sandbox terminal."
 license: GPL-3.0-only
 metadata:

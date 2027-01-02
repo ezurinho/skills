@@ -6,9 +6,14 @@ author: Happy Technologies LLC
 tags: [admin, scope, application, development, scoped-app]
 platforms: [claude-code, claude-desktop, cursor, any]
 tools:
-  mcp: [SN-Set-Current-Application, SN-Set-Update-Set, SN-Get-Current-Update-Set, SN-Query-Table, SN-Create-Record, SN-Update-Record]
-  rest: [/api/now/table/sys_app, /api/now/table/sys_update_set]
-  native: [Bash, Read]
+- "mcp: [SN-Set-Current-Application"
+- SN-Set-Update-Set
+- SN-Get-Current-Update-Set
+- SN-Query-Table
+- SN-Create-Record
+- "SN-Update-Record] rest: [/api/now/table/sys_app"
+- "/api/now/table/sys_update_set] native: [Bash"
+- Read]
 complexity: intermediate
 estimated_time: 10-15 minutes
 ---

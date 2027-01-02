@@ -1,7 +1,6 @@
 ---
 name: alchemy-security-basics
-description: >-
-  Analyze and secure Alchemy credentials, browser access, wallet authority, webhook verification, and untrusted chain data. Use when securing an Alchemy-backed application. Trigger with "secure Alchemy", "Alchemy API key exposure", or "verify an Alchemy webhook".
+description: Analyze and secure Alchemy credentials, browser access, wallet authority, webhook verification, and untrusted chain data. Use when securing an Alchemy-backed application. Trigger with "secure Alchemy", "Alchemy API key exposure", or "verify an Alchemy webhook".
 allowed-tools: Read,Glob,Grep,Write,Edit
 argument-hint: "<application> <credential-class> <runtime>"
 version: 2.0.0

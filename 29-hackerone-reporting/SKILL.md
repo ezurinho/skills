@@ -1,5 +1,5 @@
 ---
-name: hackerone-reporting
+name: 29-hackerone-reporting
 description: Write production-grade HackerOne reports — title formula, impact-led writing, CVSS 3.1 scoring, complete PoC formatting, attached files, and submission etiquette. Use AFTER triage-validation passes and you're ready to submit on HackerOne.
 metadata:
   type: skill

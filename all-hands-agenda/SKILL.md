@@ -1,8 +1,6 @@
 ---
 name: all-hands-agenda
-description: |
-  Plan all-hands meetings with updates and Q&A.
-  TRIGGERS - Use when user needs help with all-hands-agenda related tasks.
+description: Plan all-hands meetings with updates and Q&A. TRIGGERS - Use when user needs help with all-hands-agenda related tasks.
 category: Operations
 version: 1.0
 ---

@@ -1,9 +1,6 @@
 ---
-name: cost-tracker
-description: |
-  Skill de rastreamento de custo por sessao. Monitora tokens consumidos, chamadas de API (fal.ai, Brave, Firecrawl),
-  tempo de execucao e custo estimado por skill no pipeline. Gera relatorio de custo ao final da sessao.
-  Trigger em: "custo", "cost", "quanto gastou", "token usage", "consumo", "budget", "relatorio de custo".
+name: 30-cost-tracker
+description: "Skill de rastreamento de custo por sessao. Monitora tokens consumidos, chamadas de API (fal.ai, Brave, Firecrawl), tempo de execucao e custo estimado por skill no pipeline. Gera relatorio de custo ao final da sessao. Trigger em: \"custo\", \"cost\", \"quanto gastou\", \"token usage\", \"consumo\", \"budget\", \"relatorio de custo\"."
 allowed-tools: Read, Write, Bash
 metadata:
   argument-hint: "[sessao-id ou --current]"

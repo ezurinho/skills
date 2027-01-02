@@ -1,15 +1,6 @@
 ---
 name: apify-easy-competitive-intelligence
-description: >
-  This skill should be used when the user asks to "analyze a competitor",
-  "compare pricing", "competitive landscape", "market research",
-  "what do customers think", "review intelligence", "hiring signals",
-  "content strategy", "SEO battle", "build a battlecard", "competitive analysis",
-  "who are the players", "who competes with", "market intelligence",
-  "competitive positioning", "deep dive on a company", "board prep",
-  "SWOT analysis", "how does [X] compare to [Y]",
-  or mentions competitor analysis, pricing comparison, customer sentiment,
-  or market landscape research. Requires Apify CLI or Apify MCP server.
+description: This skill should be used when the user asks to "analyze a competitor", "compare pricing", "competitive landscape", "market research", "what do customers think", "review intelligence", "hiring signals", "content strategy", "SEO battle", "build a battlecard", "competitive analysis", "who are the players", "who competes with", "market intelligence", "competitive positioning", "deep dive on a company", "board prep", "SWOT analysis", "how does [X] compare to [Y]", or mentions competitor analysis, pricing comparison, customer sentiment, or market landscape research. Requires Apify CLI or Apify MCP server.
 author: chocholous
 author_url: https://github.com/chocholous
 metadata:

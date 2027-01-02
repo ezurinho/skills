@@ -1,8 +1,6 @@
 ---
 name: ai-task-prioritizer
-description: |
-  Build AI task prioritization systems.
-  TRIGGERS - Use when user needs help with ai-task-prioritizer related tasks.
+description: Build AI task prioritization systems. TRIGGERS - Use when user needs help with ai-task-prioritizer related tasks.
 category: AI & Automation
 version: 1.0
 ---

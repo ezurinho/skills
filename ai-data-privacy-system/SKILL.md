@@ -1,8 +1,6 @@
 ---
 name: ai-data-privacy-system
-description: |
-  Build data privacy systems for AI.
-  TRIGGERS - Use when user needs help with ai-data-privacy-system related tasks.
+description: Build data privacy systems for AI. TRIGGERS - Use when user needs help with ai-data-privacy-system related tasks.
 category: AI & Automation
 version: 1.0
 ---

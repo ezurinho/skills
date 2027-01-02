@@ -1,5 +1,5 @@
 ---
-name: gc-still-image-motion-director
+name: LiamGvchi__gc-still-image-motion-director
 description: Analyze still images and design restrained, image-specific motion for image-to-video generation. Use when the user provides one or more images, screenshots, posters, collages, illustrations, editorial graphics, or an image folder and asks how the image should move, which elements must stay fixed, whether it should move at all, or how to write a prompt for Jimeng or another image-to-video model. Also use for requests about preventing text, paper, layouts, frames, or graphic elements from drifting during animation. Do not use for ordinary image generation, image editing, or analysis of an existing finished video unless the user wants a reusable still-image motion prompt from it.
 ---
 

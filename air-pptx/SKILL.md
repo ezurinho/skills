@@ -1,5 +1,5 @@
 ---
-name: pv-forecast-pptx
+name: air-pptx
 description: "Create professional research presentations for photovoltaic/energy forecasting projects. Use when: (1) creating presentations about solar power prediction, photovoltaic field forecasting, or radiation calculation, (2) building 课题汇报 or 项目申报 style research proposals, (3) making slides with technical architecture diagrams and data callouts. Applies Anthropic brand styling (colors: #141413/#faf9f5/#d97757/#6a9bcc/#788c5d, fonts: Poppins/Lora) and follows the structured research proposal format with numbered sections, large stat callouts, and hierarchical content."
 license: Proprietary
 ---

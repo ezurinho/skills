@@ -1,11 +1,6 @@
 ---
 name: accessibility-pass
-description: >-
-  Use this skill whenever the user asks to check, review, or fix the
-  accessibility of a PowerPoint deck, Word document, HTML page, or Markdown
-  file, and before handing over any deck or document this agent just
-  generated, so it does not ship with missing alt text, untitled slides, or
-  unreadable colour contrast.
+description: Use this skill whenever the user asks to check, review, or fix the accessibility of a PowerPoint deck, Word document, HTML page, or Markdown file, and before handing over any deck or document this agent just generated, so it does not ship with missing alt text, untitled slides, or unreadable colour contrast.
 ---
 
 Review the artefact against Microsoft's Accessibility Checker rules, report what

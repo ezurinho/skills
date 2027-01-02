@@ -1,5 +1,5 @@
 ---
-name: HR-025-360-feedback-designer
+name: 360-feedback-designer
 description: "Generated Transformative skill for Human Resources. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

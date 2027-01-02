@@ -1,8 +1,6 @@
 ---
 name: ai-multimodal-app
-description: |
-  Build multimodal AI applications with vision and text.
-  TRIGGERS - Use when user needs help with ai-multimodal-app related tasks.
+description: Build multimodal AI applications with vision and text. TRIGGERS - Use when user needs help with ai-multimodal-app related tasks.
 category: AI & Automation
 version: 1.0
 ---

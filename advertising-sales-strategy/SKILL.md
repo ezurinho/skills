@@ -1,8 +1,6 @@
 ---
 name: advertising-sales-strategy
-description: |
-  Design advertising sales strategies.
-  TRIGGERS - Use when user needs help with advertising-sales-strategy related tasks.
+description: Design advertising sales strategies. TRIGGERS - Use when user needs help with advertising-sales-strategy related tasks.
 category: Media
 version: 1.0
 ---

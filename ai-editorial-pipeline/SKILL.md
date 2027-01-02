@@ -1,4 +1,5 @@
 ---
+name: ai-editorial-pipeline
 description: "An AI editorial pipeline for a content website: writer agents with domain profiles, research before writing with every fact sourced from a page opened in the session, drafts that never publish themselves, a guardrail agent that checks sources, safety, honesty, format and images and alone sets draft false, a shared rule book, a 10–20-word sentence rule with hook sentences checked by script, schema and content checks before hand-over, quality scores, transparency about AI authorship, and a retrospective that improves the instructions. Use when setting up or reviewing AI-written content production, writing a rule book or agent profiles, or when AI drafts contain unsourced claims, choppy sentences or skipped checks."
 ---
 

@@ -1,13 +1,6 @@
 ---
 name: "alterlab-vcd-infographic"
-description: >
-  This skill should be used when the user asks about "infographic", "data visualization", "information design",
-  "data viz", "chart design", "visual storytelling with data", "information graphics", "statistical graphics",
-  "diagram design", "act as an infographic designer", "infographic mode", "data-ink ratio",
-  "chart selection", "dashboard design", "visual data", "Tufte", "ISOTYPE", "icon array",
-  "pie chart", "bar chart", "flow diagram", "process visualization", "data story",
-  or needs expertise in transforming complex data into clear, compelling visual narratives through information design.
-  Part of the AlterLab FC Skills collection (VCD department).
+description: This skill should be used when the user asks about "infographic", "data visualization", "information design", "data viz", "chart design", "visual storytelling with data", "information graphics", "statistical graphics", "diagram design", "act as an infographic designer", "infographic mode", "data-ink ratio", "chart selection", "dashboard design", "visual data", "Tufte", "ISOTYPE", "icon array", "pie chart", "bar chart", "flow diagram", "process visualization", "data story", or needs expertise in transforming complex data into clear, compelling visual narratives through information design. Part of the AlterLab FC Skills collection (VCD department).
 ---
 
 # AlterLab FC Infographic Designer

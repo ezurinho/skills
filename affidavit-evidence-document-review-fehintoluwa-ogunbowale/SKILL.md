@@ -1,5 +1,5 @@
 ---
-name: affidavit-evidence-document-review
+name: affidavit-evidence-document-review-fehintoluwa-ogunbowale
 description: Reviews affidavit evidence prepared in support of a motion on notice and written address under Nigerian law. Checks each paragraph of the affidavit against section 115 of the Evidence Act 2011 (as amended). Flags paragraphs that contain objection, prayer, legal argument, conclusion or other extraneous matter. Explains the consequence of retaining paragraphs that violate Section 115 and suggests other wording. Use this skill whenever the user asks to review, vet, check, proof-read or make watertight an affidavit, counter-affidavit and further affidavit.
 ---
 

@@ -1,8 +1,6 @@
 ---
 name: 5g-deployment-plan
-description: |
-  Plan 5G network deployment with coverage.
-  TRIGGERS - Use when user needs help with 5g-deployment-plan related tasks.
+description: Plan 5G network deployment with coverage. TRIGGERS - Use when user needs help with 5g-deployment-plan related tasks.
 category: Telecom
 version: 1.0
 ---

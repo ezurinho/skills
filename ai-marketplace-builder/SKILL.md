@@ -1,8 +1,6 @@
 ---
 name: ai-marketplace-builder
-description: |
-  Build marketplaces for AI models and prompts.
-  TRIGGERS - Use when user needs help with ai-marketplace-builder related tasks.
+description: Build marketplaces for AI models and prompts. TRIGGERS - Use when user needs help with ai-marketplace-builder related tasks.
 category: AI & Automation
 version: 1.0
 ---

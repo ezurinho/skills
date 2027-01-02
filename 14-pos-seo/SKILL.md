@@ -1,5 +1,5 @@
 ---
-name: seo-14
+name: 14-pos-seo
 description: 14. POS SEO (SEO). Use when the request involves: pos seo, point of sale, restaurant pos, grocery pos, pharmacy pos, retail pos, multi-branch pos, pos hardware. Not for topics owned by sibling SEO skills or other categories; routed by seo-master.
 ---
 

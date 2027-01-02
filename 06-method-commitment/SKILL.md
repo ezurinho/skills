@@ -1,5 +1,5 @@
 ---
-name: paper-reading-method-commitment
+name: 06-method-commitment
 description: Use when the user has a selected Candidate Method, multiple Candidate Methods to merge, a user-authored rough method, or a reconstructed chat method and wants to converge on one human-owned method outcome before experiment design, research framing, or risk review.
 ---
 

@@ -1,16 +1,11 @@
 ---
 name: apollo-prod-checklist
-description: 'Execute Apollo.io production deployment checklist.
+description: "'Execute Apollo.io production deployment checklist. Use when preparing to deploy Apollo integrations to production, doing pre-launch verification, or auditing production readiness. Trigger with phrases like \"apollo production checklist\", \"deploy apollo\", \"apollo go-live\", \"apollo production ready\", \"apollo launch checklist\". '"
 
-  Use when preparing to deploy Apollo integrations to production,
 
-  doing pre-launch verification, or auditing production readiness.
 
-  Trigger with phrases like "apollo production checklist", "deploy apollo",
 
-  "apollo go-live", "apollo production ready", "apollo launch checklist".
 
-  '
 allowed-tools: Read, Grep, Bash(curl:*)
 version: 1.14.0
 license: MIT

@@ -1,9 +1,6 @@
 ---
 name: address-review
-description: >-
-  Fetch unresolved GitHub PR review threads, triage each comment critically,
-  apply minimal verified fixes, and draft concise replies. Use when asked to
-  address, fix, or respond to PR review comments.
+description: Fetch unresolved GitHub PR review threads, triage each comment critically, apply minimal verified fixes, and draft concise replies. Use when asked to address, fix, or respond to PR review comments.
 ---
 
 # Address PR Review Comments

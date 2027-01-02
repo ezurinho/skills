@@ -1,8 +1,6 @@
 ---
 name: adventure-travel-plan
-description: |
-  Plan adventure travel with safety and equipment.
-  TRIGGERS - Use when user needs help with adventure-travel-plan related tasks.
+description: Plan adventure travel with safety and equipment. TRIGGERS - Use when user needs help with adventure-travel-plan related tasks.
 category: Travel & Tourism
 version: 1.0
 ---

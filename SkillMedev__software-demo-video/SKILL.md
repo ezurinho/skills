@@ -1,20 +1,6 @@
 ---
-name: software-demo-video
-description: >-
-  Build polished, animated software product demo videos in code with Remotion
-  (React-based programmatic video rendered to an MP4). Use whenever someone wants
-  to make, build, or create a video that shows software working: a product demo,
-  feature walkthrough, launch or teaser, animated explainer, "show how this
-  works" video, or a highlight reel of several features — for dev tools, SaaS
-  features, APIs, CLIs, MCP servers, or AI/agent products. Catch loose phrasings
-  too: "make a demo video", "animate this feature", "turn this into a video",
-  even when Remotion isn't named. It scaffolds the project, supplies an animation
-  toolkit (typewriters, cursors, node graphs, request/response flows, data
-  transforms), enforces pacing and honest real-data use, and verifies renders by
-  sampling frames. Do NOT use for slide decks, static graphics or banners, 3D
-  renders, screen recording, trimming or captioning existing footage,
-  transcription, or video analytics — it makes animated video from code, not
-  edits or recordings.
+name: SkillMedev__software-demo-video
+description: "Build polished, animated software product demo videos in code with Remotion (React-based programmatic video rendered to an MP4). Use whenever someone wants to make, build, or create a video that shows software working: a product demo, feature walkthrough, launch or teaser, animated explainer, \"show how this works\" video, or a highlight reel of several features — for dev tools, SaaS features, APIs, CLIs, MCP servers, or AI/agent products. Catch loose phrasings too: \"make a demo video\", \"animate this feature\", \"turn this into a video\", even when Remotion isn't named. It scaffolds the project, supplies an animation toolkit (typewriters, cursors, node graphs, request/response flows, data transforms), enforces pacing and honest real-data use, and verifies renders by sampling frames. Do NOT use for slide decks, static graphics or banners, 3D renders, screen recording, trimming or captioning existing footage, transcription, or video analytics — it makes animated video from code, not edits or recordings."
 ---
 
 # Software Demo Video

@@ -1,8 +1,6 @@
 ---
 name: ab-test-implementation
-description: |
-  Implement A/B tests with code and analytics.
-  TRIGGERS - Use when user needs help with ab-test-implementation related tasks.
+description: Implement A/B tests with code and analytics. TRIGGERS - Use when user needs help with ab-test-implementation related tasks.
 category: Development
 version: 1.0
 ---

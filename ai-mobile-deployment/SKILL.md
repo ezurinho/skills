@@ -1,8 +1,6 @@
 ---
 name: ai-mobile-deployment
-description: |
-  Deploy AI models to mobile applications.
-  TRIGGERS - Use when user needs help with ai-mobile-deployment related tasks.
+description: Deploy AI models to mobile applications. TRIGGERS - Use when user needs help with ai-mobile-deployment related tasks.
 category: AI & Automation
 version: 1.0
 ---

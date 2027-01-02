@@ -1,5 +1,5 @@
 ---
-name: paper-to-presentation
+name: Paper-to-Presentation
 description: Use when creating course presentation slides from academic papers. Triggers on: "做 pre", "课程汇报", "论文 PPT", "presentation from papers", "把论文做成 PPT", or any request to turn research papers into slides for an academic talk.
 ---
 

@@ -1,12 +1,6 @@
 ---
 name: alibabacloud-pai-dlc-job-diagnostics
-description: |
-  PAI-DLC job diagnostics and health inspection. Queuing-stuck root cause
-  analysis, failed-job localization, cluster health checks.
-  Companion to the `alibabacloud-pai-dlc-job` skill (read-only — no writes).
-  Triggers: "diagnose", "diagnose job", "job stuck", "why queuing",
-  "queue stuck", "stuck in queue", "job failed", "failure reason",
-  "healthcheck", "health check", "inspect job", "inspection".
+description: "PAI-DLC job diagnostics and health inspection. Queuing-stuck root cause analysis, failed-job localization, cluster health checks. Companion to the `alibabacloud-pai-dlc-job` skill (read-only — no writes). Triggers: \"diagnose\", \"diagnose job\", \"job stuck\", \"why queuing\", \"queue stuck\", \"stuck in queue\", \"job failed\", \"failure reason\", \"healthcheck\", \"health check\", \"inspect job\", \"inspection\"."
 ---
 
 # PAI-DLC Job Diagnostics and Health Inspection

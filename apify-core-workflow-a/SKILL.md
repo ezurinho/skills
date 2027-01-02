@@ -1,15 +1,9 @@
 ---
 name: apify-core-workflow-a
-description: 'Build a complete web scraping Actor with Crawlee and deploy to Apify.
+description: "'Build a complete web scraping Actor with Crawlee and deploy to Apify. Use when you need end-to-end web scraping on Apify: defining an input schema, building a router-based Crawlee crawler, extracting structured data, storing results in a dataset, testing locally, and deploying the Actor to the platform. Trigger with \"apify scrape website\", \"build apify actor\", \"crawlee scraper\", \"apify main workflow\". '"
 
-  Use when you need end-to-end web scraping on Apify: defining an input schema,
-  building a router-based Crawlee crawler, extracting structured data, storing
-  results in a dataset, testing locally, and deploying the Actor to the platform.
 
-  Trigger with "apify scrape website", "build apify actor", "crawlee scraper",
-  "apify main workflow".
 
-  '
 allowed-tools: Read, Write, Edit, Bash(npm:*), Bash(npx:*), Bash(apify:*), Grep
 version: 1.5.0
 license: MIT

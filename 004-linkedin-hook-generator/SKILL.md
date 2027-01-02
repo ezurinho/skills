@@ -1,14 +1,6 @@
 ---
-name: linkedin-hook-generator
-description: >
-  Generates 20 hook variants for LinkedIn posts with the goal of maximizing
-  reader attention and engagement. Use this skill whenever the user provides
-  a LinkedIn post and wants to improve its opening, rewrite its intro, or
-  generate alternatives for the initial hook. Also trigger when the user asks
-  for "LinkedIn hooks", "post opener", "first line of the post",
-  "how to grab attention on LinkedIn", or provides a text and asks for
-  opening variants. This skill is essential whenever working on LinkedIn
-  content and aiming to increase its impact, reach, or impressions.
+name: 004-linkedin-hook-generator
+description: Generates 20 hook variants for LinkedIn posts with the goal of maximizing reader attention and engagement. Use this skill whenever the user provides a LinkedIn post and wants to improve its opening, rewrite its intro, or generate alternatives for the initial hook. Also trigger when the user asks for "LinkedIn hooks", "post opener", "first line of the post", "how to grab attention on LinkedIn", or provides a text and asks for opening variants. This skill is essential whenever working on LinkedIn content and aiming to increase its impact, reach, or impressions.
 ---
 
 # LinkedIn Hook Generator

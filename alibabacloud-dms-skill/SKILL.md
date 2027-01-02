@@ -1,8 +1,6 @@
 ---
 name: alibabacloud-dms-skill
-description: |
-  Alibaba Cloud DMS Database Read/Write Skill. Use this skill to search for target databases in DMS and execute SQL queries and data modifications.
-  Triggers: "DMS query", "database query", "execute SQL", "search database", "DMS SQL", "insert data", "update data".
+description: "Alibaba Cloud DMS Database Read/Write Skill. Use this skill to search for target databases in DMS and execute SQL queries and data modifications. Triggers: \"DMS query\", \"database query\", \"execute SQL\", \"search database\", \"DMS SQL\", \"insert data\", \"update data\"."
 ---
 
 # Alibaba Cloud DMS Database Read/Write

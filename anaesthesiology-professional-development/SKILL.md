@@ -1,8 +1,6 @@
 ---
 name: anaesthesiology-professional-development
-description: |
-  Plan and evidence continuing professional development for a practising anaesthetist.
-  TRIGGERS - Use when a anaesthetist needs a continuing professional development plan for patients undergoing surgery or painful procedures in operating theatres and recovery units.
+description: Plan and evidence continuing professional development for a practising anaesthetist. TRIGGERS - Use when a anaesthetist needs a continuing professional development plan for patients undergoing surgery or painful procedures in operating theatres and recovery units.
 category: Anaesthesiology
 license: MIT
 version: 1.0

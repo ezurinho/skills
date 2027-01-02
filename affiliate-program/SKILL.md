@@ -2,7 +2,7 @@
 name: affiliate-program
 description: "Track affiliate sales with unique links, manage commission tiers, automate payouts, and detect fraudulent referrals to protect your margins"
 category: marketing-growth
-risk: safe
+risk: low
 source: curated
 date_added: "2026-03-12"
 tags: [affiliate, referral, commission, tracking, fraud-detection, payout, utm, partner-program]

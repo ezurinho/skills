@@ -1,8 +1,6 @@
 ---
 name: alibabacloud-iqs-weather-query
-description: |
-  7-day weather forecast query powered by Alibaba Cloud IQS web search and page reading.
-  Triggers: "weather forecast", "7-day weather", "weekly weather", "weather in [city]", "will it rain", "temperature forecast"
+description: "7-day weather forecast query powered by Alibaba Cloud IQS web search and page reading. Triggers: \"weather forecast\", \"7-day weather\", \"weekly weather\", \"weather in [city]\", \"will it rain\", \"temperature forecast\""
 ---
 
 # IQS Weather Query - 7-Day Weather Forecast

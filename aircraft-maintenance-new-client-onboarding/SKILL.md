@@ -1,8 +1,6 @@
 ---
 name: aircraft-maintenance-new-client-onboarding
-description: |
-  Onboard airlines, operators and passengers (indirectly) smoothly into a aircraft maintenance engineer's service in hangars and line stations.
-  TRIGGERS - Use when a aircraft maintenance engineer needs a new client onboarding pack for airlines, operators and passengers (indirectly) in hangars and line stations.
+description: Onboard airlines, operators and passengers (indirectly) smoothly into a aircraft maintenance engineer's service in hangars and line stations. TRIGGERS - Use when a aircraft maintenance engineer needs a new client onboarding pack for airlines, operators and passengers (indirectly) in hangars and line stations.
 category: Aircraft Maintenance
 license: MIT
 version: 1.0

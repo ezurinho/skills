@@ -1,5 +1,5 @@
 ---
-name: advertisable-mcp
+name: APX-Solutions__advertisable-mcp-skill
 description: MUST READ BEFORE USING Advertisable MCP tools. Contains mandatory runtime protocols for video ad creation and management, including product selection memory, temp file handling, wallet/balance checks before paid generation, confirmation before compute, digestible brand/product outputs, and OAuth-first install handoff handling. Trigger on ANY Advertisable MCP usage: listing brands, listing products, checking wallet balance or credits, creating a video ad, checking ad job status, regenerating ad variations, installing/configuring/verifying/troubleshooting the Advertisable MCP server, API key, bearer token, or OAuth device flow across any MCP-capable agent client.
 homepage: https://advertisable.ai
 repository: https://github.com/advertisable/advertisable-mcp-skill

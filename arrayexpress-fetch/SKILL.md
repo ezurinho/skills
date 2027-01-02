@@ -1,12 +1,6 @@
 ---
 name: arrayexpress-fetch
-description: >-
-  Query metadata and download data from ArrayExpress, EMBL-EBI's functional
-  genomics collection, now hosted inside BioStudies. Fetch study metadata by
-  E-MTAB accession, list and classify files (IDF/SDRF MAGE-TAB, raw,
-  processed), print the SDRF experimental design, download data by category,
-  write a harmonised metadata.tsv, and build an nf-core/rnaseq or
-  nf-core/scrnaseq samplesheet.csv from the SDRF.
+description: Query metadata and download data from ArrayExpress, EMBL-EBI's functional genomics collection, now hosted inside BioStudies. Fetch study metadata by E-MTAB accession, list and classify files (IDF/SDRF MAGE-TAB, raw, processed), print the SDRF experimental design, download data by category, write a harmonised metadata.tsv, and build an nf-core/rnaseq or nf-core/scrnaseq samplesheet.csv from the SDRF.
 license: MIT
 compatibility: "Needs network access to www.ebi.ac.uk, ftp.ebi.ac.uk"
 metadata:

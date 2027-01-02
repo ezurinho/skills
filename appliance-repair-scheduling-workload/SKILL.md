@@ -1,8 +1,6 @@
 ---
 name: appliance-repair-scheduling-workload
-description: |
-  Plan schedules, caseloads and turnaround times for a appliance repair technician in customers' homes and workshops.
-  TRIGGERS - Use when a appliance repair technician needs a scheduling & workload management for homeowners, landlords and retailers in customers' homes and workshops.
+description: Plan schedules, caseloads and turnaround times for a appliance repair technician in customers' homes and workshops. TRIGGERS - Use when a appliance repair technician needs a scheduling & workload management for homeowners, landlords and retailers in customers' homes and workshops.
 category: Appliance Repair
 license: MIT
 version: 1.0

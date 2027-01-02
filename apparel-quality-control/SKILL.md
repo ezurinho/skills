@@ -1,8 +1,6 @@
 ---
 name: apparel-quality-control
-description: |
-  Design apparel quality control programs.
-  TRIGGERS - Use when user needs help with apparel-quality-control related tasks.
+description: Design apparel quality control programs. TRIGGERS - Use when user needs help with apparel-quality-control related tasks.
 category: Fashion
 version: 1.0
 ---

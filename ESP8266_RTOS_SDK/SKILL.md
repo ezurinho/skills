@@ -1,11 +1,6 @@
 ---
-name: esp8266-rtos-sdk-skill
-description: >-
-  AI Skill for ESP8266_RTOS_SDK (esp-idf style) firmware development on the ESP8266EX chip.
-  Used when users need to create, modify, or debug ESP8266 FreeRTOS projects, including WiFi STA/AP/ESPNOW,
-  peripheral drivers (GPIO/UART/I2C/SPI/PWM/ADC/hw_timer), sockets/HTTP/MQTT/SNTP networking, NVS/SPIFFS storage,
-  partition tables, OTA firmware upgrade, and sleep/power management.
-  Trigger words: "ESP8266", "ESP8266_RTOS_SDK", "ESP8266EX", "乐鑫", "安信可", "FreeRTOS", "esp-idf style", "xtensa-lx106", "IDF_PATH", "menuconfig", "SoftAP", "ESPNOW", "smartconfig", "OTA"
+name: ESP8266_RTOS_SDK
+description: "AI Skill for ESP8266_RTOS_SDK (esp-idf style) firmware development on the ESP8266EX chip. Used when users need to create, modify, or debug ESP8266 FreeRTOS projects, including WiFi STA/AP/ESPNOW, peripheral drivers (GPIO/UART/I2C/SPI/PWM/ADC/hw_timer), sockets/HTTP/MQTT/SNTP networking, NVS/SPIFFS storage, partition tables, OTA firmware upgrade, and sleep/power management. Trigger words: \"ESP8266\", \"ESP8266_RTOS_SDK\", \"ESP8266EX\", \"乐鑫\", \"安信可\", \"FreeRTOS\", \"esp-idf style\", \"xtensa-lx106\", \"IDF_PATH\", \"menuconfig\", \"SoftAP\", \"ESPNOW\", \"smartconfig\", \"OTA\""
 license: Apache-2.0
 metadata:
   author: Community

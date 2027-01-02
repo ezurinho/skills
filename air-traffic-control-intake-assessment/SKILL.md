@@ -1,8 +1,6 @@
 ---
 name: air-traffic-control-intake-assessment
-description: |
-  Run a structured intake and initial assessment for pilots, airlines and airport operators in control towers and radar centres.
-  TRIGGERS - Use when a air traffic controller needs a intake & initial assessment for pilots, airlines and airport operators in control towers and radar centres.
+description: Run a structured intake and initial assessment for pilots, airlines and airport operators in control towers and radar centres. TRIGGERS - Use when a air traffic controller needs a intake & initial assessment for pilots, airlines and airport operators in control towers and radar centres.
 category: Air Traffic Control
 license: MIT
 version: 1.0

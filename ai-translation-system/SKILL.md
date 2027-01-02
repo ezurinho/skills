@@ -1,8 +1,6 @@
 ---
 name: ai-translation-system
-description: |
-  Design AI translation systems with quality.
-  TRIGGERS - Use when user needs help with ai-translation-system related tasks.
+description: Design AI translation systems with quality. TRIGGERS - Use when user needs help with ai-translation-system related tasks.
 category: AI & Automation
 version: 1.0
 ---

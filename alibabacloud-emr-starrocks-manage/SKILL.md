@@ -1,12 +1,6 @@
 ---
 name: alibabacloud-emr-starrocks-manage
-description: >
-  Manage the full lifecycle of Alibaba Cloud EMR Serverless StarRocks instances — create, scale, configure, maintain and diagnose.
-  Use this Skill when operations engineers, SREs, or architects need to manage StarRocks instances.
-  Typical scenarios include: "create a StarRocks", "check instance status", "scale up CU", "modify configuration",
-  "restart instance", "diagnose issues", etc.
-  Not applicable for: writing SQL/DDL, data import/export, query tuning, materialized view configuration,
-  or managing non-StarRocks products (EMR clusters, Spark, Milvus, ClickHouse, Doris, RDS, ECS).
+description: "Manage the full lifecycle of Alibaba Cloud EMR Serverless StarRocks instances — create, scale, configure, maintain and diagnose. Use this Skill when operations engineers, SREs, or architects need to manage StarRocks instances. Typical scenarios include: \"create a StarRocks\", \"check instance status\", \"scale up CU\", \"modify configuration\", \"restart instance\", \"diagnose issues\", etc. Not applicable for: writing SQL/DDL, data import/export, query tuning, materialized view configuration, or managing non-StarRocks products (EMR clusters, Spark, Milvus, ClickHouse, Doris, RDS, ECS)."
 license: MIT
 compatibility: >
   Requires Alibaba Cloud CLI (aliyun >= 3.0) with AccessKey or STS Token configured.

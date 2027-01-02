@@ -1,5 +1,5 @@
 ---
-name: seedance-luxury-aesthetic
+name: 06-luxury-aesthetic
 description: Generate luxury and premium aesthetic video prompts for Seedance 2.0 on Higgsfield. Use for luxury brand content, premium product showcases, high-end lifestyle, minimalist aesthetic, elegant brand videos, or any content requiring sophisticated visual treatment. Triggers on luxury, premium, high-end, elegant, minimalist, sophisticated, exclusive, refined, designer, couture, bespoke.
 ---
 

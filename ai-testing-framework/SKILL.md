@@ -1,8 +1,6 @@
 ---
 name: ai-testing-framework
-description: |
-  Build AI testing frameworks with evaluation metrics.
-  TRIGGERS - Use when user needs help with ai-testing-framework related tasks.
+description: Build AI testing frameworks with evaluation metrics. TRIGGERS - Use when user needs help with ai-testing-framework related tasks.
 category: AI & Automation
 version: 1.0
 ---

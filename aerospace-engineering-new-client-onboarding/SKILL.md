@@ -1,8 +1,6 @@
 ---
 name: aerospace-engineering-new-client-onboarding
-description: |
-  Onboard aircraft manufacturers, airlines and space agencies smoothly into a aerospace engineer's service in design offices, test facilities and hangars.
-  TRIGGERS - Use when a aerospace engineer needs a new client onboarding pack for aircraft manufacturers, airlines and space agencies in design offices, test facilities and hangars.
+description: Onboard aircraft manufacturers, airlines and space agencies smoothly into a aerospace engineer's service in design offices, test facilities and hangars. TRIGGERS - Use when a aerospace engineer needs a new client onboarding pack for aircraft manufacturers, airlines and space agencies in design offices, test facilities and hangars.
 category: Aerospace Engineering
 license: MIT
 version: 1.0

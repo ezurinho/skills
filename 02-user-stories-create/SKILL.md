@@ -1,5 +1,5 @@
 ---
-name: aidd-pm:02:user-stories-create
+name: 02-user-stories-create
 description: Generate well-structured user stories from feature requirements through iterative Product Owner questioning.
 ---
 

@@ -1,9 +1,6 @@
 ---
 name: agriculture-specialist
-description: Farm and agriculture safety — quad bikes, side-by-sides and tractors (rollover,
-  CPD/OPD, PTO), livestock and cattle yards, working alone, children and visitors on farm,
-  agrichemicals and fuel, farmer/contractor roles. WorkSafe NZ farm ACOPs, Safer Farms; AU quad
-  bike standard.
+description: Farm and agriculture safety — quad bikes, side-by-sides and tractors (rollover, CPD/OPD, PTO), livestock and cattle yards, working alone, children and visitors on farm, agrichemicals and fuel, farmer/contractor roles. WorkSafe NZ farm ACOPs, Safer Farms; AU quad bike standard.
 ---
 
 # Agriculture Specialist (farm safety SME)

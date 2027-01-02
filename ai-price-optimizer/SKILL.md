@@ -1,8 +1,6 @@
 ---
 name: ai-price-optimizer
-description: |
-  Build AI dynamic pricing systems.
-  TRIGGERS - Use when user needs help with ai-price-optimizer related tasks.
+description: Build AI dynamic pricing systems. TRIGGERS - Use when user needs help with ai-price-optimizer related tasks.
 category: AI & Automation
 version: 1.0
 ---

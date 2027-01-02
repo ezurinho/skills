@@ -1,8 +1,6 @@
 ---
 name: ai-agent-tools
-description: |
-  Design tool-use patterns for AI agents.
-  TRIGGERS - Use when user needs help with ai-agent-tools related tasks.
+description: Design tool-use patterns for AI agents. TRIGGERS - Use when user needs help with ai-agent-tools related tasks.
 category: AI & Automation
 version: 1.0
 ---

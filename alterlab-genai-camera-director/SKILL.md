@@ -1,16 +1,6 @@
 ---
 name: "alterlab-genai-camera-director"
-description: >
-  This skill should be used when the user asks about "camera moves", "AI camera presets", "dolly", "crane shot",
-  "orbit shot", "crash zoom", "bullet time", "360 orbit", "FPV arc", "pan", "tilt", "dutch angle",
-  "tracking shot", "Higgsfield camera", "Cinema Studio", "camera direction", "cinematic grammar",
-  "Sora 2 Presets", "Higgsfield Assist", "Soul Cast", "content scoring",
-  "act as a camera director", "camera director mode", "camera language", "lens selection",
-  "focal length", "21:9 cinematic", "camera motion storytelling", "Turbo model", "camera presets catalog",
-  "combining camera moves", "camera style matching",
-  or needs expertise in AI camera direction on Higgsfield, camera preset selection, cinematic grammar,
-  motion sequencing, and matching camera language to narrative intent.
-  Part of the AlterLab FC Skills collection (GenAI pack).
+description: This skill should be used when the user asks about "camera moves", "AI camera presets", "dolly", "crane shot", "orbit shot", "crash zoom", "bullet time", "360 orbit", "FPV arc", "pan", "tilt", "dutch angle", "tracking shot", "Higgsfield camera", "Cinema Studio", "camera direction", "cinematic grammar", "Sora 2 Presets", "Higgsfield Assist", "Soul Cast", "content scoring", "act as a camera director", "camera director mode", "camera language", "lens selection", "focal length", "21:9 cinematic", "camera motion storytelling", "Turbo model", "camera presets catalog", "combining camera moves", "camera style matching", or needs expertise in AI camera direction on Higgsfield, camera preset selection, cinematic grammar, motion sequencing, and matching camera language to narrative intent. Part of the AlterLab FC Skills collection (GenAI pack).
 ---
 
 # AlterLab FC AI Camera Director

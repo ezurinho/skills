@@ -1,8 +1,6 @@
 ---
 name: ai-champion-program
-description: |
-  Build AI champion programs for adoption.
-  TRIGGERS - Use when user needs help with ai-champion-program related tasks.
+description: Build AI champion programs for adoption. TRIGGERS - Use when user needs help with ai-champion-program related tasks.
 category: AI & Automation
 version: 1.0
 ---

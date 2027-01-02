@@ -1,8 +1,6 @@
 ---
-name: game-engine-development
-description: |
-  Implementa codigo e sistemas de runtime para jogos.
-  Trigger em: "Unity C#", "Unreal C++", "MonoBehaviour", "ScriptableObject", "UCLASS", "UPROPERTY", "UFUNCTION", "object pooling jogo", "ECS Unity", "otimizar FPS", "profiler Unity", "Unreal Insights", "multiplayer networking jogo", "client-side prediction", "lag compensation", "state machine jogo", "spatial partitioning", "coroutine Unity", "Blueprint callable", "smart pointer Unreal", "implementar sistema de jogo em Unity", "Godot GDScript", "Godot instalado", "Roblox Studio", "Luau", "Rojo", "Unity batch mode", "UnrealEditor-Cmd", "Niagara", "Sequencer Unreal", "AssetPostprocessor", "Addressables", "Tilemap", "Cinemachine", "VFX Graph", "Shader Graph", "DataStore", "dirigir engine instalada".
+name: 67-game-engine-development
+description: "Implementa codigo e sistemas de runtime para jogos. Trigger em: \"Unity C#\", \"Unreal C++\", \"MonoBehaviour\", \"ScriptableObject\", \"UCLASS\", \"UPROPERTY\", \"UFUNCTION\", \"object pooling jogo\", \"ECS Unity\", \"otimizar FPS\", \"profiler Unity\", \"Unreal Insights\", \"multiplayer networking jogo\", \"client-side prediction\", \"lag compensation\", \"state machine jogo\", \"spatial partitioning\", \"coroutine Unity\", \"Blueprint callable\", \"smart pointer Unreal\", \"implementar sistema de jogo em Unity\", \"Godot GDScript\", \"Godot instalado\", \"Roblox Studio\", \"Luau\", \"Rojo\", \"Unity batch mode\", \"UnrealEditor-Cmd\", \"Niagara\", \"Sequencer Unreal\", \"AssetPostprocessor\", \"Addressables\", \"Tilemap\", \"Cinemachine\", \"VFX Graph\", \"Shader Graph\", \"DataStore\", \"dirigir engine instalada\"."
 ---
 
 # Game Engine Development — Unity C# e Unreal C++

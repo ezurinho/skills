@@ -1,9 +1,6 @@
 ---
 name: aic-cli
-description: |
-  AIC CLI 命令行工具使用指南。搜索、下载、安装、管理 Coding Agent 的 skills。
-  当用户需要搜索、下载、安装、导入、打包 skills，或管理技能包时使用。
-  触发词："skill"、"技能"、"技能包"、"aic-cli"、"下载skill"、"安装skill"、"搜索skill"。
+description: AIC CLI 命令行工具使用指南。搜索、下载、安装、管理 Coding Agent 的 skills。 当用户需要搜索、下载、安装、导入、打包 skills，或管理技能包时使用。 触发词："skill"、"技能"、"技能包"、"aic-cli"、"下载skill"、"安装skill"、"搜索skill"。
 ---
 
 # AIC CLI 使用指南

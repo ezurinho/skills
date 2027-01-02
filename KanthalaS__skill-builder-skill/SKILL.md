@@ -1,5 +1,5 @@
 ---
-name: skill-builder
+name: KanthalaS__skill-builder-skill
 description: Use when the user wants to create, scaffold, or review a new Agent Skill (a SKILL.md-based reusable capability for Claude, Cursor, Codex, or any agentskills.io-compliant agent). Not for general questions about what skills are, and not for writing regular prompts or one-off instructions.
 ---
 

@@ -1,5 +1,5 @@
 ---
-name: seo-26-agent-accessibility
+name: agent-accessibility
 description: Agent accessibility (SEO). Use when the request involves: agent accessible forms. Not for topics owned by sibling SEO skills or other categories; routed by seo-master.
 ---
 

@@ -1,5 +1,5 @@
 ---
-name: ltspice-mcp
+name: Xsanmu919__ltspice-mcp-skill
 description: Connect a local LTspice 26 installation to this agent through LTspice's built-in MCP server, so the agent can open schematics, run SPICE simulations and read .raw waveforms. Use when the user asks to hook LTspice into Cursor, Claude Code, VS Code or DeepSeek Harness, or reports that LTspice tools are missing.
 ---
 

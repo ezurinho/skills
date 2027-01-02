@@ -1,5 +1,5 @@
 ---
-name: cl1-base
+name: SeanCole02__cl1-base
 description: Build or adapt baseline CL1 human-neuron models, stimulation loops, and evaluation workflows. Use when Codex needs to design or modify CL1 training code, UDP stimulation and spike protocols, safe stimulation ranges, Same Frame Encoding (SFE), ablations, feedback-channel logic, or hardware-aware data and training loops for CL1 systems.
 ---
 

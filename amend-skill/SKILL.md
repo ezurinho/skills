@@ -1,13 +1,6 @@
 ---
 name: amend-skill
-description: >
-  Inspects a skill's SKILL.md and its observations/runs.md log, identifies failure patterns,
-  and proposes a targeted amendment to improve the skill. Trigger on: "improve this skill",
-  "fix this skill", "update this skill", "why does X keep failing", "this skill is wrong",
-  "add this to the skill", or automatically when observations/<skill-name>/runs.md contains
-  3 or more failure entries. Outputs the amendment as a diff the user can review before
-  applying. Records the amendment rationale in observations/<skill-name>/runs.md after
-  user confirmation.
+description: "Inspects a skill's SKILL.md and its observations/runs.md log, identifies failure patterns, and proposes a targeted amendment to improve the skill. Trigger on: \"improve this skill\", \"fix this skill\", \"update this skill\", \"why does X keep failing\", \"this skill is wrong\", \"add this to the skill\", or automatically when observations/<skill-name>/runs.md contains 3 or more failure entries. Outputs the amendment as a diff the user can review before applying. Records the amendment rationale in observations/<skill-name>/runs.md after user confirmation."
 license: MIT
 compatibility: Designed for Claude Code. No external tools required.
 metadata:

@@ -1,8 +1,6 @@
 ---
 name: aerospace-engineering-intake-assessment
-description: |
-  Run a structured intake and initial assessment for aircraft manufacturers, airlines and space agencies in design offices, test facilities and hangars.
-  TRIGGERS - Use when a aerospace engineer needs a intake & initial assessment for aircraft manufacturers, airlines and space agencies in design offices, test facilities and hangars.
+description: Run a structured intake and initial assessment for aircraft manufacturers, airlines and space agencies in design offices, test facilities and hangars. TRIGGERS - Use when a aerospace engineer needs a intake & initial assessment for aircraft manufacturers, airlines and space agencies in design offices, test facilities and hangars.
 category: Aerospace Engineering
 license: MIT
 version: 1.0

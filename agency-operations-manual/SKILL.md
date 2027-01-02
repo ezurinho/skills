@@ -1,8 +1,6 @@
 ---
 name: agency-operations-manual
-description: |
-  Write agency operations manuals.
-  TRIGGERS - Use when user needs help with agency-operations-manual related tasks.
+description: Write agency operations manuals. TRIGGERS - Use when user needs help with agency-operations-manual related tasks.
 category: Agency
 version: 1.0
 ---

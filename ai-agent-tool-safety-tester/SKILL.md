@@ -1,11 +1,6 @@
 ---
 name: ai-agent-tool-safety-tester
-description: >-
-  Design and assess authorized safety tests for AI agents that call tools or act
-  on external systems. Use when a tester needs to verify tool allowlists,
-  authentication, authorization, least privilege, argument validation, approval
-  gates, dry-run behavior, tenant isolation, idempotency, rollback, or prevention
-  of unintended and injection-triggered side effects.
+description: Design and assess authorized safety tests for AI agents that call tools or act on external systems. Use when a tester needs to verify tool allowlists, authentication, authorization, least privilege, argument validation, approval gates, dry-run behavior, tenant isolation, idempotency, rollback, or prevention of unintended and injection-triggered side effects.
 license: MIT
 metadata:
   author: TheTestingAcademy

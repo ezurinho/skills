@@ -1,5 +1,5 @@
 ---
-name: alongdesk-full-session
+name: HeadlessSession
 description: "Configure, diagnose, and test AlongDesk's optional Full headless interactive session route (EXPERIMENTAL_WTSCreateHeadlessSession), preset or custom high-refresh GPU display modes, and WinPcmFork per-desktop audio routing. For normal background GUI automation on either route, use the primary alongdesk skill."
 license: GPL-3.0-only
 metadata:

@@ -1,8 +1,6 @@
 ---
 name: ai-lead-scorer
-description: |
-  Build AI lead scoring systems.
-  TRIGGERS - Use when user needs help with ai-lead-scorer related tasks.
+description: Build AI lead scoring systems. TRIGGERS - Use when user needs help with ai-lead-scorer related tasks.
 category: AI & Automation
 version: 1.0
 ---

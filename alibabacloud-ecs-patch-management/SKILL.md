@@ -1,8 +1,6 @@
 ---
 name: alibabacloud-ecs-patch-management
-description: |
-  Alibaba Cloud ECS Patch Management Skill. Use for scanning and installing OS patches on ECS instances via OOS (Operation Orchestration Service).
-  Triggers: "patch management", "scan patches", "install patches", "OS update", "security patches", "ACS-ECS-BulkyApplyPatchBaseline", "oos patch", "系统补丁扫描", "系统补丁安装".
+description: "Alibaba Cloud ECS Patch Management Skill. Use for scanning and installing OS patches on ECS instances via OOS (Operation Orchestration Service). Triggers: \"patch management\", \"scan patches\", \"install patches\", \"OS update\", \"security patches\", \"ACS-ECS-BulkyApplyPatchBaseline\", \"oos patch\", \"系统补丁扫描\", \"系统补丁安装\"."
 ---
 
 # ECS Patch Management

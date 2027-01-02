@@ -1,13 +1,6 @@
 ---
 name: "alterlab-vcd-brand-identity"
-description: >
-  This skill should be used when the user asks about "brand identity", "logo design", "visual identity",
-  "brand guidelines", "brand book", "brand system", "logo system", "brand architecture",
-  "identity design", "brand standards", "style guide", "brand manual", "act as a brand identity designer",
-  "brand identity mode", "visual identity system", "logo variations", "brand audit", "rebrand",
-  "brand refresh", "wordmark", "brandmark", "monogram", "color palette for brand", "brand assets",
-  or needs expertise in designing comprehensive visual identity systems, logo families, and brand guideline documents.
-  Part of the AlterLab FC Skills collection (VCD department).
+description: This skill should be used when the user asks about "brand identity", "logo design", "visual identity", "brand guidelines", "brand book", "brand system", "logo system", "brand architecture", "identity design", "brand standards", "style guide", "brand manual", "act as a brand identity designer", "brand identity mode", "visual identity system", "logo variations", "brand audit", "rebrand", "brand refresh", "wordmark", "brandmark", "monogram", "color palette for brand", "brand assets", or needs expertise in designing comprehensive visual identity systems, logo families, and brand guideline documents. Part of the AlterLab FC Skills collection (VCD department).
 ---
 
 # AlterLab FC Brand Identity Designer

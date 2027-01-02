@@ -1,12 +1,6 @@
 ---
 name: alibabacloud-sysom-diagnosis
-description: >
-  Use when troubleshooting Linux server performance or stability issues —
-  CPU saturation, high load, scheduling delay, memory pressure, OOM events,
-  high RSS, page cache / shared memory growth, memory cgroup residue, Java
-  heap issues, disk IO saturation or latency, packet loss, network jitter,
-  or a server that is slow, stuck, or unstable. Performs diagnosis and
-  surfaces recommendations; does not apply fixes automatically.
+description: Use when troubleshooting Linux server performance or stability issues — CPU saturation, high load, scheduling delay, memory pressure, OOM events, high RSS, page cache / shared memory growth, memory cgroup residue, Java heap issues, disk IO saturation or latency, packet loss, network jitter, or a server that is slow, stuck, or unstable. Performs diagnosis and surfaces recommendations; does not apply fixes automatically.
 license: Apache-2.0
 compatibility: >
   Requires sysom-osops CLI. The control host running the CLI can be Linux or

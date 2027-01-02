@@ -1,5 +1,5 @@
 ---
-name: Search Query Generator
+name: S03-search-query-generator
 description: 把科学问题翻译为多数据库检索式。 Use when: 候选问题已确认. Do not use when: search_plan.json 已批准.
 version: 2.0.0
 ---

@@ -1,8 +1,6 @@
 ---
 name: agricultural-education-program
-description: |
-  Design agricultural education.
-  TRIGGERS - Use when user needs help with agricultural-education-program related tasks.
+description: Design agricultural education. TRIGGERS - Use when user needs help with agricultural-education-program related tasks.
 category: Agriculture
 version: 1.0
 ---

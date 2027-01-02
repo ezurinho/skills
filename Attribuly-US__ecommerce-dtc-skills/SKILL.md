@@ -1,5 +1,5 @@
 ---
-name: attribuly-dtc-analyst
+name: Attribuly-US__ecommerce-dtc-skills
 version: 1.2.0
 description: A comprehensive AI marketing partner for DTC ecommerce. Combines multiple diagnostic and optimization skills powered by Attribuly first-party data. Also supports direct MySQL and ClickHouse database connections.
 metadata:

@@ -1,8 +1,6 @@
 ---
 name: ai-form-filler
-description: |
-  Build AI form auto-fill systems.
-  TRIGGERS - Use when user needs help with ai-form-filler related tasks.
+description: Build AI form auto-fill systems. TRIGGERS - Use when user needs help with ai-form-filler related tasks.
 category: AI & Automation
 version: 1.0
 ---

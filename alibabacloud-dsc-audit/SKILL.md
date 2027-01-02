@@ -1,8 +1,6 @@
 ---
 name: alibabacloud-dsc-audit
-description: |
-  Query and handle security risk events from Alibaba Cloud Data Security Center. Supports viewing the list of unprocessed risk events and performing manual handling operations on risk events.
-  Trigger words: "Data Security Center", "security risk events", "DSC", "risk handling", "DescribeRiskRules", "PreHandleAuditRisk"
+description: "Query and handle security risk events from Alibaba Cloud Data Security Center. Supports viewing the list of unprocessed risk events and performing manual handling operations on risk events. Trigger words: \"Data Security Center\", \"security risk events\", \"DSC\", \"risk handling\", \"DescribeRiskRules\", \"PreHandleAuditRisk\""
 ---
 
 # Alibaba Cloud Data Security Center Risk Event Query and Handling

@@ -1,16 +1,6 @@
 ---
 name: ai-opportunity-audit
-description: >
-  Scans a client's business, department, or set of workflows and produces a
-  ranked map of where AI creates measurable value — scoring each opportunity
-  on value, feasibility, data availability, and risk, and separating quick
-  wins from strategic bets from hype traps. The core deliverable of an AI
-  consulting engagement. Trigger when the user asks "where should we/this
-  client use AI," "AI opportunities for X business," "what should we automate
-  with AI," "AI strategy for my company," "which of our processes are good
-  AI candidates," or describes a business and wants to know where AI fits.
-  Do NOT trigger for implementing a specific already-chosen AI feature, or
-  for general AI news/education questions.
+description: Scans a client's business, department, or set of workflows and produces a ranked map of where AI creates measurable value — scoring each opportunity on value, feasibility, data availability, and risk, and separating quick wins from strategic bets from hype traps. The core deliverable of an AI consulting engagement. Trigger when the user asks "where should we/this client use AI," "AI opportunities for X business," "what should we automate with AI," "AI strategy for my company," "which of our processes are good AI candidates," or describes a business and wants to know where AI fits. Do NOT trigger for implementing a specific already-chosen AI feature, or for general AI news/education questions.
 ---
 
 # AI Opportunity Audit

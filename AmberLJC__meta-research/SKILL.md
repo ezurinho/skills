@@ -1,12 +1,6 @@
 ---
-name: meta-research
-description: >
-  Hypothesis-driven research workflow agent for AI and scientific research with
-  two explicit roles: Clawbot Executor (execution) and Research Advisor (heartbeat
-  check-ins). Starts with literature survey, builds hypothesis tree, evaluates
-  via judgment gate, executes experiments, and reflects in a research loop.
-  Trigger words: "research", "hypothesis", "literature survey", "experiment",
-  "write paper", "meta-research", "clawbot", "advisor review", "heartbeat".
+name: AmberLJC__meta-research
+description: "Hypothesis-driven research workflow agent for AI and scientific research with two explicit roles: Clawbot Executor (execution) and Research Advisor (heartbeat check-ins). Starts with literature survey, builds hypothesis tree, evaluates via judgment gate, executes experiments, and reflects in a research loop. Trigger words: \"research\", \"hypothesis\", \"literature survey\", \"experiment\", \"write paper\", \"meta-research\", \"clawbot\", \"advisor review\", \"heartbeat\"."
 user-invocable: true
 argument-hint: "[research question or topic]"
 allowed-tools: Read, Write, Edit, Glob, Grep, Bash, WebSearch, WebFetch, Task, TaskCreate, TaskUpdate, TaskList, AskUserQuestion

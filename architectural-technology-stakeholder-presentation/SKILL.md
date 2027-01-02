@@ -1,8 +1,6 @@
 ---
 name: architectural-technology-stakeholder-presentation
-description: |
-  Present architectural technologist findings and proposals to decision-makers and stakeholders.
-  TRIGGERS - Use when a architectural technologist needs a stakeholder presentation for architects, developers and homeowners in design studios and construction sites.
+description: Present architectural technologist findings and proposals to decision-makers and stakeholders. TRIGGERS - Use when a architectural technologist needs a stakeholder presentation for architects, developers and homeowners in design studios and construction sites.
 category: Architectural Technology
 license: MIT
 version: 1.0

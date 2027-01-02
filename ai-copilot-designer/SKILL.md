@@ -1,8 +1,6 @@
 ---
 name: ai-copilot-designer
-description: |
-  Design AI copilot experiences for products.
-  TRIGGERS - Use when user needs help with ai-copilot-designer related tasks.
+description: Design AI copilot experiences for products. TRIGGERS - Use when user needs help with ai-copilot-designer related tasks.
 category: AI & Automation
 version: 1.0
 ---

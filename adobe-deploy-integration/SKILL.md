@@ -1,7 +1,6 @@
 ---
 name: adobe-deploy-integration
-description: >-
-  Deploy an Adobe-backed service or App Builder application with isolated environments, immutable artifacts, canaries, observability, and rollback. Use when the task requires adobe integration deployment. Trigger with "deploy Adobe integration", "aio app deploy", or "promote Adobe app".
+description: Deploy an Adobe-backed service or App Builder application with isolated environments, immutable artifacts, canaries, observability, and rollback. Use when the task requires adobe integration deployment. Trigger with "deploy Adobe integration", "aio app deploy", or "promote Adobe app".
 allowed-tools: Read,Glob,Grep,Write,Edit
 argument-hint: "<artifact> <target-environment> <rollout-scope>"
 version: 1.8.0

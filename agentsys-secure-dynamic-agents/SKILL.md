@@ -1,12 +1,6 @@
 ---
 name: agentsys-secure-dynamic-agents
-description: >
-  Build LLM agent systems hardened against indirect prompt injection using hierarchical
-  memory isolation, schema-validated return values, and event-triggered sanitization
-  inspired by OS process isolation. Use this skill when a user asks to "build a secure
-  agent pipeline", "protect agents from prompt injection", "isolate agent memory",
-  "design a multi-agent system with security boundaries", "implement safe tool
-  calling for LLM agents", or "add injection defense to an agent framework".
+description: Build LLM agent systems hardened against indirect prompt injection using hierarchical memory isolation, schema-validated return values, and event-triggered sanitization inspired by OS process isolation. Use this skill when a user asks to "build a secure agent pipeline", "protect agents from prompt injection", "isolate agent memory", "design a multi-agent system with security boundaries", "implement safe tool calling for LLM agents", or "add injection defense to an agent framework".
 ---
 
 # AgentSys: Secure LLM Agents Through Hierarchical Memory Isolation

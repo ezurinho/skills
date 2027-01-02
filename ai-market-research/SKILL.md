@@ -1,8 +1,6 @@
 ---
 name: ai-market-research
-description: |
-  Apply AI to market research.
-  TRIGGERS - Use when user needs help with ai-market-research related tasks.
+description: Apply AI to market research. TRIGGERS - Use when user needs help with ai-market-research related tasks.
 category: AI & Automation
 version: 1.0
 ---

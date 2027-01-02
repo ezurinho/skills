@@ -1,14 +1,6 @@
 ---
 name: "alertguardian-intelligent-alert-life-cycle"
-description: |
-  Build intelligent alert lifecycle management systems for cloud infrastructure using graph-based denoising, RAG-powered summarization, and multi-agent rule refinement.
-  Trigger phrases:
-  - "reduce alert fatigue in our monitoring system"
-  - "deduplicate and correlate alerts"
-  - "summarize alerts for on-call engineers"
-  - "refine our alerting rules automatically"
-  - "build an alert denoising pipeline"
-  - "too many alerts, help me triage"
+description: "Build intelligent alert lifecycle management systems for cloud infrastructure using graph-based denoising, RAG-powered summarization, and multi-agent rule refinement. Trigger phrases: - \"reduce alert fatigue in our monitoring system\" - \"deduplicate and correlate alerts\" - \"summarize alerts for on-call engineers\" - \"refine our alerting rules automatically\" - \"build an alert denoising pipeline\" - \"too many alerts, help me triage\""
 ---
 
 # AlertGuardian: Intelligent Alert Life-Cycle Management

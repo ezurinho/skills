@@ -1,7 +1,6 @@
 ---
 name: alerting-on-slos
-description: >-
-  Turn SLOs into actionable multi-window multi-burn-rate alerts that page on significant error-budget consumption. Use when creating burn alerts, replacing threshold spam, or tuning pages-per-shift.
+description: Turn SLOs into actionable multi-window multi-burn-rate alerts that page on significant error-budget consumption. Use when creating burn alerts, replacing threshold spam, or tuning pages-per-shift.
 ---
 
 # Alerting On SLOS

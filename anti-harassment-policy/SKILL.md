@@ -1,8 +1,6 @@
 ---
 name: anti-harassment-policy
-description: |
-  Write anti-harassment policies with reporting procedures.
-  TRIGGERS - Use when user needs help with anti-harassment-policy related tasks.
+description: Write anti-harassment policies with reporting procedures. TRIGGERS - Use when user needs help with anti-harassment-policy related tasks.
 category: HR & People
 version: 1.0
 ---

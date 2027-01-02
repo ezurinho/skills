@@ -1,15 +1,6 @@
 ---
 name: "alterlab-genai-soundtrack-composer"
-description: >
-  This skill should be used when the user asks about "soundtrack", "film scoring", "background music",
-  "scene music", "mood music", "instrumental generation", "content scoring", "video music",
-  "podcast music", "ambient music", "transition music", "stinger", "musical identity",
-  "music licensing", "soundtrack library", "act as a soundtrack composer", "soundtrack composer mode",
-  "score a scene", "music for video", "emotional music", "cinematic score", "Suno instrumental",
-  "MIDI export for scoring", "negative prompt scoring", "section editing cue", "sample to song",
-  "Suno Studio", "re-score segment", "temp track", "loops",
-  or needs expertise in creating instrumental music and soundtracks for visual content using Suno.
-  Part of the AlterLab FC Skills collection (GenAI pack).
+description: This skill should be used when the user asks about "soundtrack", "film scoring", "background music", "scene music", "mood music", "instrumental generation", "content scoring", "video music", "podcast music", "ambient music", "transition music", "stinger", "musical identity", "music licensing", "soundtrack library", "act as a soundtrack composer", "soundtrack composer mode", "score a scene", "music for video", "emotional music", "cinematic score", "Suno instrumental", "MIDI export for scoring", "negative prompt scoring", "section editing cue", "sample to song", "Suno Studio", "re-score segment", "temp track", "loops", or needs expertise in creating instrumental music and soundtracks for visual content using Suno. Part of the AlterLab FC Skills collection (GenAI pack).
 ---
 
 # AlterLab FC AI Soundtrack Composer

@@ -1,8 +1,6 @@
 ---
 name: air-traffic-control-compliance-checklist
-description: |
-  Check work in control towers and radar centres against the laws, standards and codes that govern a air traffic controller.
-  TRIGGERS - Use when a air traffic controller needs a compliance & standards checklist for pilots, airlines and airport operators in control towers and radar centres.
+description: Check work in control towers and radar centres against the laws, standards and codes that govern a air traffic controller. TRIGGERS - Use when a air traffic controller needs a compliance & standards checklist for pilots, airlines and airport operators in control towers and radar centres.
 category: Air Traffic Control
 license: MIT
 version: 1.0

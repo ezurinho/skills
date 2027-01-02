@@ -1,9 +1,6 @@
 ---
 name: alibabacloud-oss-manage-network-probe
-description: |
-  Alicloud Service Scenario-Based Skill. Use for diagnosing local-to-OSS network state,
-  upload/download bandwidth, download time, and local symlink issues with `aliyun ossutil probe`.
-  Triggers: "aliyun ossutil probe", "OSS 网络探测", "OSS 带宽探测", "OSS 下载时间探测", "OSS 软链接探测".
+description: "Alicloud Service Scenario-Based Skill. Use for diagnosing local-to-OSS network state, upload/download bandwidth, download time, and local symlink issues with `aliyun ossutil probe`. Triggers: \"aliyun ossutil probe\", \"OSS 网络探测\", \"OSS 带宽探测\", \"OSS 下载时间探测\", \"OSS 软链接探测\"."
 ---
 
 # Detailed description of the scenario's application and purpose.

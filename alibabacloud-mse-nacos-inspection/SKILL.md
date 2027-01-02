@@ -1,7 +1,6 @@
 ---
 name: alibabacloud-mse-nacos-inspection
-description: >
-  Perform batch inspection on Alibaba Cloud MSE Nacos instances, checking configuration count usage, connection count usage, QPS usage, and TPS usage. Supports two modes: inspecting a specified list of instance IDs, or inspecting all Nacos instances in a region by region. Triggers when the user needs to perform health inspection, capacity assessment, or usage check on MSE Registration & Configuration Center instances, or when the user mentions "inspect nacos", "check nacos instance usage", "nacos capacity inspection", "MSE registry inspection", "nacos inspection", "check nacos config count", "nacos connection count over limit", "nacos QPS/TPS usage", "inspect all nacos in a region", "inspect nacos instances in cn-hangzhou", "check nacos usage across all regions"
+description: "Perform batch inspection on Alibaba Cloud MSE Nacos instances, checking configuration count usage, connection count usage, QPS usage, and TPS usage. Supports two modes: inspecting a specified list of instance IDs, or inspecting all Nacos instances in a region by region. Triggers when the user needs to perform health inspection, capacity assessment, or usage check on MSE Registration & Configuration Center instances, or when the user mentions \"inspect nacos\", \"check nacos instance usage\", \"nacos capacity inspection\", \"MSE registry inspection\", \"nacos inspection\", \"check nacos config count\", \"nacos connection count over limit\", \"nacos QPS/TPS usage\", \"inspect all nacos in a region\", \"inspect nacos instances in cn-hangzhou\", \"check nacos usage across all regions\""
 ---
 
 # MSE Nacos Instance Batch Inspection

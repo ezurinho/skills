@@ -1,8 +1,6 @@
 ---
 name: agricultural-extension-case-conference-notes
-description: |
-  Prepare for, contribute to and record case conferences and multi-professional meetings.
-  TRIGGERS - Use when a agricultural extension officer needs a case conference & meeting notes for farmers and rural communities in farms and community venues.
+description: Prepare for, contribute to and record case conferences and multi-professional meetings. TRIGGERS - Use when a agricultural extension officer needs a case conference & meeting notes for farmers and rural communities in farms and community venues.
 category: Agricultural Extension
 license: MIT
 version: 1.0

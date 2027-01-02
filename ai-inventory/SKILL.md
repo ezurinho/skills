@@ -1,13 +1,6 @@
 ---
 name: ai-inventory
-description: >
-  EU AI Act per-system inventory — track each AI system's role (provider,
-  deployer, importer, distributor, authorized representative, product
-  manufacturer) and risk tier (prohibited, high-risk, limited, minimal,
-  GPAI, GPAI+systemic). Role and tier are assessed per system, not per
-  company. Use when the user says "ai inventory", "add an ai system",
-  "what systems do we have", "classify this ai system", "eu ai act
-  register", or "ai system registry".
+description: EU AI Act per-system inventory — track each AI system's role (provider, deployer, importer, distributor, authorized representative, product manufacturer) and risk tier (prohibited, high-risk, limited, minimal, GPAI, GPAI+systemic). Role and tier are assessed per system, not per company. Use when the user says "ai inventory", "add an ai system", "what systems do we have", "classify this ai system", "eu ai act register", or "ai system registry".
 argument-hint: "[list | add | edit <id> | classify <id> | show <id>]"
 ---
 

@@ -1,8 +1,6 @@
 ---
 name: ai-workflow-automator
-description: |
-  Build AI workflow automation systems.
-  TRIGGERS - Use when user needs help with ai-workflow-automator related tasks.
+description: Build AI workflow automation systems. TRIGGERS - Use when user needs help with ai-workflow-automator related tasks.
 category: AI & Automation
 version: 1.0
 ---

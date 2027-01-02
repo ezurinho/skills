@@ -1,9 +1,6 @@
 ---
-name: "r00-ComposioHQ-awesome-claude-skills--datascience"
-description: >
-  🤖 Data Science & AI/ML skill suite derived from ComposioHQ/awesome-claude-skills.
-  Data pipelines, model training, evaluation, MLOps and analytical reporting.
-  Provides 10 specialised commands for data-science, machine-learning, analytics workflows.
+name: Tameoltreasure34__r08-composiohq-awesome-claude-skills-datascience
+description: 🤖 Data Science & AI/ML skill suite derived from ComposioHQ/awesome-claude-skills. Data pipelines, model training, evaluation, MLOps and analytical reporting. Provides 10 specialised commands for data-science, machine-learning, analytics workflows.
 version: "1.0.0"
 domain: datascience
 tags: ["data-science", "machine-learning", "analytics", "pandas", "mlops"]

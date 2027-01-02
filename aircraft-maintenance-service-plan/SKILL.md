@@ -1,8 +1,6 @@
 ---
 name: aircraft-maintenance-service-plan
-description: |
-  Design a realistic, measurable service plan for airlines, operators and passengers (indirectly) as a aircraft maintenance engineer.
-  TRIGGERS - Use when a aircraft maintenance engineer needs a service plan design for airlines, operators and passengers (indirectly) in hangars and line stations.
+description: Design a realistic, measurable service plan for airlines, operators and passengers (indirectly) as a aircraft maintenance engineer. TRIGGERS - Use when a aircraft maintenance engineer needs a service plan design for airlines, operators and passengers (indirectly) in hangars and line stations.
 category: Aircraft Maintenance
 license: MIT
 version: 1.0

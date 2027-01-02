@@ -1,8 +1,6 @@
 ---
 name: ai-rfp-responder
-description: |
-  Build AI RFP response systems.
-  TRIGGERS - Use when user needs help with ai-rfp-responder related tasks.
+description: Build AI RFP response systems. TRIGGERS - Use when user needs help with ai-rfp-responder related tasks.
 category: AI & Automation
 version: 1.0
 ---

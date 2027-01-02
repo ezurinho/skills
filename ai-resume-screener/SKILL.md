@@ -1,8 +1,6 @@
 ---
 name: ai-resume-screener
-description: |
-  Build AI resume screening systems.
-  TRIGGERS - Use when user needs help with ai-resume-screener related tasks.
+description: Build AI resume screening systems. TRIGGERS - Use when user needs help with ai-resume-screener related tasks.
 category: AI & Automation
 version: 1.0
 ---

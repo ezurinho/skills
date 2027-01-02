@@ -1,5 +1,5 @@
 ---
-name: tcad-sde
+name: TongLeen__tcad-sde-skill
 description: Generate Sentaurus SDE scripts (Scheme dialect) as TypeScript with the @tongleen/tcad-sde wrapper. Use when defining 2D TCAD device structures — drawing geometry/regions, adding contacts/electrodes, constant or Gaussian doping, and mesh refinement — and emitting a Sentaurus SDE (.cmd) script.
 ---
 

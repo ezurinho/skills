@@ -1,5 +1,5 @@
 ---
-name: psd-layer-extractor
+name: JongLeePc__gpt-image2-layered-psd
 description: Process uploaded or local images into single semantic element PNGs and layered PSD files. Use whenever the user says PSD图层提取, use this skill, process an uploaded image, extract all image elements, split an image into PSD layers, create elements_contact_sheet.png for confirmation, or convert a poster/product/detail image into editable Photoshop layers. Default workflow is image to single element extraction to elements_contact_sheet.png confirmation to PSD assembly.
 ---
 

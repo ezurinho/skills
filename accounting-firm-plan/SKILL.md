@@ -1,8 +1,6 @@
 ---
 name: accounting-firm-plan
-description: |
-  Create accounting firm business plans.
-  TRIGGERS - Use when user needs help with accounting-firm-plan related tasks.
+description: Create accounting firm business plans. TRIGGERS - Use when user needs help with accounting-firm-plan related tasks.
 category: Accounting
 version: 1.0
 ---

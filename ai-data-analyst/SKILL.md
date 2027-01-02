@@ -1,8 +1,6 @@
 ---
 name: ai-data-analyst
-description: |
-  Build AI data analysis assistants with visualization.
-  TRIGGERS - Use when user needs help with ai-data-analyst related tasks.
+description: Build AI data analysis assistants with visualization. TRIGGERS - Use when user needs help with ai-data-analyst related tasks.
 category: AI & Automation
 version: 1.0
 ---

@@ -1,8 +1,6 @@
 ---
 name: ai-voice-assistant
-description: |
-  Design AI voice assistant experiences.
-  TRIGGERS - Use when user needs help with ai-voice-assistant related tasks.
+description: Design AI voice assistant experiences. TRIGGERS - Use when user needs help with ai-voice-assistant related tasks.
 category: AI & Automation
 version: 1.0
 ---

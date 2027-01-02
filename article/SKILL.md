@@ -1,5 +1,5 @@
 ---
-name: seo-27-article
+name: article
 description: Article / BlogPosting (SEO). Use when the request involves: article schema. Not for topics owned by sibling SEO skills or other categories; routed by seo-master.
 ---
 

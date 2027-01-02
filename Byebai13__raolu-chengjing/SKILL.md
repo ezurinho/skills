@@ -1,5 +1,5 @@
 ---
-name: raolu-chengjing
+name: Byebai13__raolu-chengjing
 description: Audit an agent fallback, missing tool, missing dependency, failed preflight, or temporary workaround to decide whether it should become a durable capability improvement instead of a one-off fix.
 metadata:
   short-description: Turn agent fallbacks into capability decisions

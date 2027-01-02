@@ -1,8 +1,6 @@
 ---
 name: amazon-fba-strategy
-description: |
-  Design Amazon FBA strategies with optimization.
-  TRIGGERS - Use when user needs help with amazon-fba-strategy related tasks.
+description: Design Amazon FBA strategies with optimization. TRIGGERS - Use when user needs help with amazon-fba-strategy related tasks.
 category: Ecommerce
 version: 1.0
 ---

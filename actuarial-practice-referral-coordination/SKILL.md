@@ -1,8 +1,6 @@
 ---
 name: actuarial-practice-referral-coordination
-description: |
-  Refer insurers, pension schemes and regulators onward and coordinate with other professionals and services.
-  TRIGGERS - Use when a actuary needs a referral & coordination for insurers, pension schemes and regulators in insurance and pensions offices.
+description: Refer insurers, pension schemes and regulators onward and coordinate with other professionals and services. TRIGGERS - Use when a actuary needs a referral & coordination for insurers, pension schemes and regulators in insurance and pensions offices.
 category: Actuarial Practice
 license: MIT
 version: 1.0

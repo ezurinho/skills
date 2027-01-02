@@ -1,7 +1,6 @@
 ---
 name: adobe-policy-guardrails
-description: >-
-  Analyze and enforce repository, runtime, data, spend, endpoint, and approval guardrails without guessing secret formats or content-policy rules. Use when the task requires adobe policy and execution guardrails. Trigger with "Adobe guardrails", "block unsafe Adobe calls", or "Adobe policy checks".
+description: Analyze and enforce repository, runtime, data, spend, endpoint, and approval guardrails without guessing secret formats or content-policy rules. Use when the task requires adobe policy and execution guardrails. Trigger with "Adobe guardrails", "block unsafe Adobe calls", or "Adobe policy checks".
 allowed-tools: Read,Glob,Grep,Write,Edit
 argument-hint: "<repository-or-service> <operations> <policy-owners>"
 version: 1.8.0

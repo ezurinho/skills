@@ -1,8 +1,6 @@
 ---
-name: mobile-tauri
-description: |
-  Implementa e empacota aplicacoes mobile e desktop com Tauri.
-  Trigger em: "mobile", "Tauri", "APK", "app nativo", "desktop app", "Windows app", "macOS app", "Android", "cross-platform", "build nativo", "executável", ".exe", ".dmg", ".deb", ".AppImage", "notificação nativa", "file system nativo".
+name: 15-mobile-tauri
+description: "Implementa e empacota aplicacoes mobile e desktop com Tauri. Trigger em: \"mobile\", \"Tauri\", \"APK\", \"app nativo\", \"desktop app\", \"Windows app\", \"macOS app\", \"Android\", \"cross-platform\", \"build nativo\", \"executável\", \".exe\", \".dmg\", \".deb\", \".AppImage\", \"notificação nativa\", \"file system nativo\"."
 ---
 
 # Mobile/Desktop Developer - Tauri v2 (OPCIONAL)

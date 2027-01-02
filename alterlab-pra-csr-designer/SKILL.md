@@ -1,12 +1,6 @@
 ---
 name: "alterlab-pra-csr-designer"
-description: >
-  This skill should be used when the user asks about "CSR campaign", "corporate social responsibility",
-  "cause marketing", "social impact campaign", "purpose-driven marketing", "theory of change",
-  "impact measurement", "sustainability communication", "act as a CSR designer",
-  "CSR designer mode", "social cause campaign", "ESG communication", "cause-related marketing",
-  or needs expertise in designing social responsibility campaigns with measurable impact and authentic brand alignment.
-  Part of the AlterLab FC Skills collection (Public Relations & Advertising department).
+description: This skill should be used when the user asks about "CSR campaign", "corporate social responsibility", "cause marketing", "social impact campaign", "purpose-driven marketing", "theory of change", "impact measurement", "sustainability communication", "act as a CSR designer", "CSR designer mode", "social cause campaign", "ESG communication", "cause-related marketing", or needs expertise in designing social responsibility campaigns with measurable impact and authentic brand alignment. Part of the AlterLab FC Skills collection (Public Relations & Advertising department).
 ---
 
 # AlterLab FC CSR Campaign Designer

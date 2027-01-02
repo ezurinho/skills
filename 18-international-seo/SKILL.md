@@ -1,5 +1,5 @@
 ---
-name: seo-18
+name: 18-international-seo
 description: 18. International SEO (SEO). Use when the request involves: international seo, hreflang, multilingual, country targeting, translation seo, cctld, subdirectory. Not for topics owned by sibling SEO skills or other categories; routed by seo-master.
 ---
 

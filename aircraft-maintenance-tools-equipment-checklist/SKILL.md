@@ -1,8 +1,6 @@
 ---
 name: aircraft-maintenance-tools-equipment-checklist
-description: |
-  Select, check and maintain the tools and equipment a aircraft maintenance engineer relies on.
-  TRIGGERS - Use when a aircraft maintenance engineer needs a tools & equipment checklist for airlines, operators and passengers (indirectly) in hangars and line stations.
+description: Select, check and maintain the tools and equipment a aircraft maintenance engineer relies on. TRIGGERS - Use when a aircraft maintenance engineer needs a tools & equipment checklist for airlines, operators and passengers (indirectly) in hangars and line stations.
 category: Aircraft Maintenance
 license: MIT
 version: 1.0

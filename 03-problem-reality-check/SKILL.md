@@ -1,5 +1,5 @@
 ---
-name: paper-reading-problem-reality-check
+name: 03-problem-reality-check
 description: Use when the user wants to stress-test whether one selected Research Question Card's problem is real, evidence-backed, externally grounded, safely motivated, and worth keeping as a research motivation.
 ---
 

@@ -1,5 +1,5 @@
 ---
-name: listing-to-3d
+name: aek15__listing-to-3d
 description: Reconstruct an actual apartment or house from a real-estate listing URL as a metric, furnished, walkable 3D scene. Use when the user invokes Listing to 3D or asks to visualize a property, even without a URL; ask for the listing link first when missing. Also use when this user pastes only an individual property-listing link, including Funda or another property portal. A bare listing link means run the reconstruction workflow. Do not override an explicit different request such as summarizing, pricing, or evaluating the listing.
 ---
 

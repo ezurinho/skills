@@ -1,8 +1,6 @@
 ---
 name: agricultural-extension-client-explanation
-description: |
-  Explain complex agricultural extension officer matters to farmers and rural communities in plain, honest language.
-  TRIGGERS - Use when a agricultural extension officer needs a client explanation & communication guide for farmers and rural communities in farms and community venues.
+description: Explain complex agricultural extension officer matters to farmers and rural communities in plain, honest language. TRIGGERS - Use when a agricultural extension officer needs a client explanation & communication guide for farmers and rural communities in farms and community venues.
 category: Agricultural Extension
 license: MIT
 version: 1.0

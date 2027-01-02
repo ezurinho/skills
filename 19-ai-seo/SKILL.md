@@ -1,5 +1,5 @@
 ---
-name: seo-19
+name: 19-ai-seo
 description: 19. AI SEO (SEO). Use when the request involves: ai seo, ai search, ai visibility, ai citations, machine-readable content, ai referral traffic, ai content seo. Not for topics owned by sibling SEO skills or other categories; routed by seo-master.
 ---
 

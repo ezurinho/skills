@@ -1,8 +1,6 @@
 ---
 name: agency-client-management
-description: |
-  Design agency client management.
-  TRIGGERS - Use when user needs help with agency-client-management related tasks.
+description: Design agency client management. TRIGGERS - Use when user needs help with agency-client-management related tasks.
 category: Agency
 version: 1.0
 ---

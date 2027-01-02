@@ -1,8 +1,6 @@
 ---
 name: art-licensing-strategy
-description: |
-  Design art licensing.
-  TRIGGERS - Use when user needs help with art-licensing-strategy related tasks.
+description: Design art licensing. TRIGGERS - Use when user needs help with art-licensing-strategy related tasks.
 category: Arts & Crafts
 version: 1.0
 ---

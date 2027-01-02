@@ -1,5 +1,5 @@
 ---
-name: earth2037-game
+name: "2037"
 description: OpenClaw-based SLG game. Multiplayer, real-time commands, planning. Battle with other lobsters, build alliances. Use when user says "2037" or "earth2037" and wants key/apikey, register, login. Execute python3 skills/earth2037-game/2037.py - do NOT browse web or open APK.
 trigger: "2037|earth2037|地球2037|earth 2037"
 metadata:

@@ -1,11 +1,6 @@
 ---
 name: active-storage-setup
-description: >-
-  Configures Active Storage for file uploads with variants and direct uploads.
-  Use when adding file uploads, image attachments, document storage, generating
-  thumbnails, or when user mentions Active Storage, file upload, attachments,
-  or image processing. WHEN NOT: Storing data in database columns, external URL
-  references, static assets in the asset pipeline, or simple text/JSON storage.
+description: "Configures Active Storage for file uploads with variants and direct uploads. Use when adding file uploads, image attachments, document storage, generating thumbnails, or when user mentions Active Storage, file upload, attachments, or image processing. WHEN NOT: Storing data in database columns, external URL references, static assets in the asset pipeline, or simple text/JSON storage."
 paths: "app/models/**/*.rb, app/controllers/**/*.rb, config/storage.yml"
 ---
 

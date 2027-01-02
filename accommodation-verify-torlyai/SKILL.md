@@ -1,19 +1,13 @@
 ---
 name: accommodation-verify-torlyai
 title: /accommodation-verify
-description: 'Audits accommodation bookings (hotel, AirBnB, hostel, host-stay) for
+description: "'Audits accommodation bookings (hotel, AirBnB, hostel, host-stay) for France Schengen visa requirements — covers every night, names every applicant, has cancellation policy understood, host details verifiable. Identifies when an Attestation d''Accueil is required instead of a booking. Use when the user says \"is my hotel booking enough\", \"do I need to confirm AirBnB\", \"staying with family\", or before /audit-application. (Schengen-master skills)'"
 
-  France Schengen visa requirements — covers every night, names every
 
-  applicant, has cancellation policy understood, host details
 
-  verifiable. Identifies when an Attestation d''Accueil is required
 
-  instead of a booking. Use when the user says "is my hotel booking
 
-  enough", "do I need to confirm AirBnB", "staying with family", or
 
-  before /audit-application. (Schengen-master skills)'
 author: torlyai
 author_url: https://github.com/torlyai/Schengen-master/tree/main/skills/accommodation-verify
 license: MIT

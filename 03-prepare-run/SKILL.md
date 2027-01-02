@@ -1,11 +1,6 @@
 ---
-name: hud-local-pov-03-prepare-run
-description: >-
-  Step 3 (phase X3) of the hud-local-pov skill: prepare the run. Send the coverage sweep
-  (the run's one coverage pass), check that Hud sees the service and match the PR's
-  changed functions to Hud's, probe each outcome and fix or drop what doesn't reach the
-  changed code, then write the final two-minute plan: one phase of the mapped requests.
-  Run it from hud-local-pov's SKILL.md, not on its own.
+name: 03-prepare-run
+description: "Step 3 (phase X3) of the hud-local-pov skill: prepare the run. Send the coverage sweep (the run's one coverage pass), check that Hud sees the service and match the PR's changed functions to Hud's, probe each outcome and fix or drop what doesn't reach the changed code, then write the final two-minute plan: one phase of the mapped requests. Run it from hud-local-pov's SKILL.md, not on its own."
 ---
 
 # Step 3 (X3) — Prepare the run

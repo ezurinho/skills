@@ -1,5 +1,5 @@
 ---
-name: local-business-list-from-maps
+name: 20vision__local-business-list-from-maps-skill
 description: Search a map for a type of business in an area and get a spreadsheet of name, address, phone, website and rating. Use when someone wants a list of local businesses.
 ---
 

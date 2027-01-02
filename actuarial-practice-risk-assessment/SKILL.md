@@ -1,8 +1,6 @@
 ---
 name: actuarial-practice-risk-assessment
-description: |
-  Identify, score and control the risks in work for insurers, pension schemes and regulators in insurance and pensions offices.
-  TRIGGERS - Use when a actuary needs a risk assessment for insurers, pension schemes and regulators in insurance and pensions offices.
+description: Identify, score and control the risks in work for insurers, pension schemes and regulators in insurance and pensions offices. TRIGGERS - Use when a actuary needs a risk assessment for insurers, pension schemes and regulators in insurance and pensions offices.
 category: Actuarial Practice
 license: MIT
 version: 1.0

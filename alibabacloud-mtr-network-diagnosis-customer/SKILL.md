@@ -1,11 +1,6 @@
 ---
 name: alibabacloud-mtr-network-diagnosis-customer
-description: >
-  Public network MTR diagnosis tool. Supports both manual guidance and Cloud Assistant automation modes.
-  Manual mode guides users to run MTR tools locally (macOS/Linux/Android/Windows) and analyze result screenshots.
-  Automated mode remotely executes mtr/ping/curl diagnostics on ECS instances via Alibaba Cloud Cloud Assistant.
-  Applicable to public network access failures, high latency, packet loss, SLB health check failures, NAT outbound packet loss, etc.
-  Use this skill when users encounter network connectivity issues, need to troubleshoot public network link quality, or analyze MTR screenshots.
+description: Public network MTR diagnosis tool. Supports both manual guidance and Cloud Assistant automation modes. Manual mode guides users to run MTR tools locally (macOS/Linux/Android/Windows) and analyze result screenshots. Automated mode remotely executes mtr/ping/curl diagnostics on ECS instances via Alibaba Cloud Cloud Assistant. Applicable to public network access failures, high latency, packet loss, SLB health check failures, NAT outbound packet loss, etc. Use this skill when users encounter network connectivity issues, need to troubleshoot public network link quality, or analyze MTR screenshots.
 license: Apache-2.0
 metadata:
   domain: aiops

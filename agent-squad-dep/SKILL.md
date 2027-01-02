@@ -1,5 +1,5 @@
 ---
-name: dep
+name: agent-squad-dep
 description: Handles containerization, CI/CD pipelines, and deployment setup. 
 category: Security & Systems
 source: antigravity

@@ -1,8 +1,6 @@
 ---
 name: aquaculture-compliance-checklist
-description: |
-  Check work in lakes, coastal sites and fish farms against the laws, standards and codes that govern a fish farm manager.
-  TRIGGERS - Use when a fish farm manager needs a compliance & standards checklist for seafood buyers and processors in lakes, coastal sites and fish farms.
+description: Check work in lakes, coastal sites and fish farms against the laws, standards and codes that govern a fish farm manager. TRIGGERS - Use when a fish farm manager needs a compliance & standards checklist for seafood buyers and processors in lakes, coastal sites and fish farms.
 category: Aquaculture
 license: MIT
 version: 1.0

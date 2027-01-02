@@ -1,8 +1,6 @@
 ---
-name: i18n-localization
-description: |
-  Planeja e implementa internacionalizacao e localizacao.
-  Trigger em: "i18n", "internacionalizacao", "localizacao", "l10n", "traducao", "multi-idioma", "outro idioma", "RTL", "arabe", "hebraico", "direita para esquerda", "pseudolocale", "texto quebrou traduzido", "formato de data", "formato de moeda", "plural", "locale", "timezone", "fuso horario", "expansao de texto".
+name: 58-i18n-localization
+description: "Planeja e implementa internacionalizacao e localizacao. Trigger em: \"i18n\", \"internacionalizacao\", \"localizacao\", \"l10n\", \"traducao\", \"multi-idioma\", \"outro idioma\", \"RTL\", \"arabe\", \"hebraico\", \"direita para esquerda\", \"pseudolocale\", \"texto quebrou traduzido\", \"formato de data\", \"formato de moeda\", \"plural\", \"locale\", \"timezone\", \"fuso horario\", \"expansao de texto\"."
 allowed-tools: Read, Grep, Glob, Bash, Edit, Write
 metadata:
   argument-hint: "[--audit=path] [--target-locales=pt-BR,en,ar]"

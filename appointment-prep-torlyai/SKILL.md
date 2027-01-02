@@ -1,13 +1,10 @@
 ---
 name: appointment-prep-torlyai
 title: /appointment-prep
-description: 'TLScontact 法国申根签证赴约前 24 小时清单。核实所有文件已打印（不能
+description: "'TLScontact 法国申根签证赴约前 24 小时清单。核实所有文件已打印（不能 仅屏幕看）、照片是实物打印（不是手机图）、付款卡在钱包、交通已规划 早 15 分钟到、用户已收拾合理的文件夹。在 TLS 赴约前一天或前一晚使用， 尤其是用户首次走此流程。(Schengen-master 技能)'"
 
-  仅屏幕看）、照片是实物打印（不是手机图）、付款卡在钱包、交通已规划
 
-  早 15 分钟到、用户已收拾合理的文件夹。在 TLS 赴约前一天或前一晚使用，
 
-  尤其是用户首次走此流程。(Schengen-master 技能)'
 author: torlyai
 author_url: https://github.com/torlyai/Schengen-master/tree/main/skills/i18n/zh-CN/appointment-prep
 license: MIT

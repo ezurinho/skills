@@ -1,10 +1,6 @@
 ---
 name: alibabacloud-ecs-compliance-and-filing-docs
-description: |
-  Answer ECS compliance and filing documentation questions: IDC address certificates for ICP filing, compliance certificate retrieval.
-  Use when (customer wording): compliance certificate; cryptographic assessment; dengbao requirements; implicitdeny; level 3 protection compliance; mlps 2.0 assessment; nopermission; proof documents; security qualification materials.
-  Do NOT use for symptoms covered by alibabacloud-ecs-high-frequency-issues (it routes first); non-ECS products.
-  Triggers: "compliance certificate", "cryptographic assessment", "level 3 protection compliance", "mlps 2.0 assessment", "proof documents".
+description: "Answer ECS compliance and filing documentation questions: IDC address certificates for ICP filing, compliance certificate retrieval. Use when (customer wording): compliance certificate; cryptographic assessment; dengbao requirements; implicitdeny; level 3 protection compliance; mlps 2.0 assessment; nopermission; proof documents; security qualification materials. Do NOT use for symptoms covered by alibabacloud-ecs-high-frequency-issues (it routes first); non-ECS products. Triggers: \"compliance certificate\", \"cryptographic assessment\", \"level 3 protection compliance\", \"mlps 2.0 assessment\", \"proof documents\"."
 ---
 
 # alibabacloud-ecs-compliance-and-filing-docs

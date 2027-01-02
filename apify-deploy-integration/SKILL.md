@@ -1,14 +1,9 @@
 ---
 name: apify-deploy-integration
-description: 'Deploy Apify Actors and integrate scraping into external applications.
+description: "'Deploy Apify Actors and integrate scraping into external applications. Use when deploying an Actor to the platform, integrating Actor results into a web app (Next.js, Express), wiring webhooks, or scheduling scraping pipelines. Trigger with \"deploy apify actor\", \"apify Vercel integration\", \"apify production deploy\", \"integrate apify results\", \"apify API endpoint\". '"
 
-  Use when deploying an Actor to the platform, integrating Actor results into a web
-  app (Next.js, Express), wiring webhooks, or scheduling scraping pipelines.
 
-  Trigger with "deploy apify actor", "apify Vercel integration",
-  "apify production deploy", "integrate apify results", "apify API endpoint".
 
-  '
 allowed-tools: Read, Write, Edit, Bash(apify:*), Bash(npm:*), Bash(vercel:*), Bash(gcloud:*)
 version: 1.5.0
 license: MIT

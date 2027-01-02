@@ -1,16 +1,11 @@
 ---
 name: anima-hello-world
-description: 'Generate reviewable React or HTML code from a Figma design using the Anima SDK.
+description: "'Generate reviewable React or HTML code from a Figma design using the Anima SDK. Use when testing design-to-code conversion, learning Anima''s code output format, or building your first automated design-to-code pipeline. Trigger with: \"anima hello world\", \"anima example\", \"figma to react\", \"figma to code\", \"anima generate code\". '"
 
-  Use when testing design-to-code conversion, learning Anima''s code output format,
 
-  or building your first automated design-to-code pipeline.
 
-  Trigger with: "anima hello world", "anima example", "figma to react",
 
-  "figma to code", "anima generate code".
 
-  '
 allowed-tools: Read, Write, Edit, Bash(npm:*)
 version: 2.0.0
 argument-hint: "[figma-url] [node-id]"

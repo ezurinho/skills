@@ -1,8 +1,6 @@
 ---
 name: agricultural-extension-scheduling-workload
-description: |
-  Plan schedules, caseloads and turnaround times for a agricultural extension officer in farms and community venues.
-  TRIGGERS - Use when a agricultural extension officer needs a scheduling & workload management for farmers and rural communities in farms and community venues.
+description: Plan schedules, caseloads and turnaround times for a agricultural extension officer in farms and community venues. TRIGGERS - Use when a agricultural extension officer needs a scheduling & workload management for farmers and rural communities in farms and community venues.
 category: Agricultural Extension
 license: MIT
 version: 1.0

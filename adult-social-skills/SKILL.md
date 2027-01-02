@@ -1,7 +1,6 @@
 ---
 name: adult-social-skills
-description: >-
-  Building and maintaining social connections as an adult. Use when someone is lonely, has moved to a new city, wants to make friends, struggles in group settings, or needs to rebuild a social life.
+description: Building and maintaining social connections as an adult. Use when someone is lonely, has moved to a new city, wants to make friends, struggles in group settings, or needs to rebuild a social life.
 metadata:
   category: life
   tagline: >-

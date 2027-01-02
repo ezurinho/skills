@@ -1,15 +1,6 @@
 ---
 name: alibabacloud-terraform-code-generation
-description: |
-  Use when the user wants Terraform HCL for Alibaba Cloud (Alicloud) infrastructure —
-  new project or extending an existing one. Covers VPC, ECS, ApsaraDB RDS, OSS,
-  SLB / ALB, Function Compute v3, ACK, and any other `alicloud_*` resource via the
-  provider's own documentation fetched at generation time. For AWS → Alicloud
-  migration or importing existing resources into state, use a different skill.
-  Triggers: "write terraform for alicloud", "generate alibaba cloud terraform",
-  "alicloud HCL", "create alibaba cloud vpc/ecs/rds", "生成阿里云 Terraform",
-  "阿里云 HCL", "用 Terraform 部署阿里云", "alicloud provider", "aliyun/alicloud",
-  "terraform-provider-alicloud".
+description: "Use when the user wants Terraform HCL for Alibaba Cloud (Alicloud) infrastructure — new project or extending an existing one. Covers VPC, ECS, ApsaraDB RDS, OSS, SLB / ALB, Function Compute v3, ACK, and any other `alicloud_*` resource via the provider's own documentation fetched at generation time. For AWS → Alicloud migration or importing existing resources into state, use a different skill. Triggers: \"write terraform for alicloud\", \"generate alibaba cloud terraform\", \"alicloud HCL\", \"create alibaba cloud vpc/ecs/rds\", \"生成阿里云 Terraform\", \"阿里云 HCL\", \"用 Terraform 部署阿里云\", \"alicloud provider\", \"aliyun/alicloud\", \"terraform-provider-alicloud\"."
 ---
 
 # Alibaba Cloud Terraform Code Generation

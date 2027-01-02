@@ -1,8 +1,6 @@
 ---
 name: academic-research-client-explanation
-description: |
-  Explain complex academic researcher matters to funders, collaborators and the wider research community in plain, honest language.
-  TRIGGERS - Use when a academic researcher needs a client explanation & communication guide for funders, collaborators and the wider research community in a university or research institute.
+description: Explain complex academic researcher matters to funders, collaborators and the wider research community in plain, honest language. TRIGGERS - Use when a academic researcher needs a client explanation & communication guide for funders, collaborators and the wider research community in a university or research institute.
 category: Academic Research
 license: MIT
 version: 1.0

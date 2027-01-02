@@ -1,7 +1,6 @@
 ---
 name: assemblyai-debug-bundle
-description: >-
-  Produce a redacted AssemblyAI diagnostic bundle for support and incident triage. Use when evidence is needed without exposing keys, URLs, audio, transcripts, or prompts. Trigger with "AssemblyAI debug bundle" or "support evidence".
+description: Produce a redacted AssemblyAI diagnostic bundle for support and incident triage. Use when evidence is needed without exposing keys, URLs, audio, transcripts, or prompts. Trigger with "AssemblyAI debug bundle" or "support evidence".
 allowed-tools: Read,Glob,Grep,Write,Edit
 argument-hint: "<incident-id> <environment> <time-window>"
 version: 1.12.0

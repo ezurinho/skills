@@ -1,8 +1,6 @@
 ---
 name: 5s-implementation
-description: |
-  Implement 5S workplace organization.
-  TRIGGERS - Use when user needs help with 5s-implementation related tasks.
+description: Implement 5S workplace organization. TRIGGERS - Use when user needs help with 5s-implementation related tasks.
 category: Operations
 version: 1.0
 ---

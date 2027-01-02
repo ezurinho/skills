@@ -1,8 +1,6 @@
 ---
 name: aquaculture-tools-equipment-checklist
-description: |
-  Select, check and maintain the tools and equipment a fish farm manager relies on.
-  TRIGGERS - Use when a fish farm manager needs a tools & equipment checklist for seafood buyers and processors in lakes, coastal sites and fish farms.
+description: Select, check and maintain the tools and equipment a fish farm manager relies on. TRIGGERS - Use when a fish farm manager needs a tools & equipment checklist for seafood buyers and processors in lakes, coastal sites and fish farms.
 category: Aquaculture
 license: MIT
 version: 1.0

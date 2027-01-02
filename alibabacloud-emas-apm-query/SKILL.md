@@ -1,21 +1,6 @@
 ---
 name: alibabacloud-emas-apm-query
-description: |
-  Alibaba Cloud EMAS APM (mobile Application Performance Monitoring) issue
-  troubleshooting skill. Covers the 4 read-only OpenAPIs exposed by the
-  `aliyun emas-appmonitor` plugin: `get-issues` / `get-issue` / `get-errors`
-  / `get-error`. Capabilities: Top-N aggregation, sample stack drill-down and
-  dimension breakdowns for 6 issue types (crash / anr / lag / custom /
-  memory_leak / memory_alloc), combined with the user's source code (Java /
-  Kotlin / Objective-C / Swift / ArkTS / Dart / C# / JS) to produce root cause
-  analysis and fix suggestions.
-  Client coverage: native Android / iOS / HarmonyOS, Flutter, Unity
-  (bundled to android / iphoneos / harmony; H5 is out of scope).
-  Triggers: analyze app crash, troubleshoot ANR, APM crash investigation,
-  list top issues, "what is this digestHash", iOS ANR Top 5, Android memory
-  leak analysis, Flutter custom exception stacks, pull lag samples,
-  emas appmonitor usage, sort issues by error rate, map stack to source,
-  appKey problem, EMAS APM issue analysis, analyze APM issues.
+description: "Alibaba Cloud EMAS APM (mobile Application Performance Monitoring) issue troubleshooting skill. Covers the 4 read-only OpenAPIs exposed by the `aliyun emas-appmonitor` plugin: `get-issues` / `get-issue` / `get-errors` / `get-error`. Capabilities: Top-N aggregation, sample stack drill-down and dimension breakdowns for 6 issue types (crash / anr / lag / custom / memory_leak / memory_alloc), combined with the user's source code (Java / Kotlin / Objective-C / Swift / ArkTS / Dart / C# / JS) to produce root cause analysis and fix suggestions. Client coverage: native Android / iOS / HarmonyOS, Flutter, Unity (bundled to android / iphoneos / harmony; H5 is out of scope). Triggers: analyze app crash, troubleshoot ANR, APM crash investigation, list top issues, \"what is this digestHash\", iOS ANR Top 5, Android memory leak analysis, Flutter custom exception stacks, pull lag samples, emas appmonitor usage, sort issues by error rate, map stack to source, appKey problem, EMAS APM issue analysis, analyze APM issues."
 ---
 
 # alibabacloud-emas-apm-query

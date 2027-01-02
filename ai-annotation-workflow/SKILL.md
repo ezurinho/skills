@@ -1,8 +1,6 @@
 ---
 name: ai-annotation-workflow
-description: |
-  Design data annotation workflows for AI.
-  TRIGGERS - Use when user needs help with ai-annotation-workflow related tasks.
+description: Design data annotation workflows for AI. TRIGGERS - Use when user needs help with ai-annotation-workflow related tasks.
 category: AI & Automation
 version: 1.0
 ---

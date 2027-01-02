@@ -1,8 +1,6 @@
 ---
 name: ai-call-analyzer
-description: |
-  Build AI call analysis systems.
-  TRIGGERS - Use when user needs help with ai-call-analyzer related tasks.
+description: Build AI call analysis systems. TRIGGERS - Use when user needs help with ai-call-analyzer related tasks.
 category: AI & Automation
 version: 1.0
 ---

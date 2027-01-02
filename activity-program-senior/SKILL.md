@@ -1,8 +1,6 @@
 ---
 name: activity-program-senior
-description: |
-  Design activity programs for senior engagement.
-  TRIGGERS - Use when user needs help with activity-program-senior related tasks.
+description: Design activity programs for senior engagement. TRIGGERS - Use when user needs help with activity-program-senior related tasks.
 category: Senior Care
 version: 1.0
 ---

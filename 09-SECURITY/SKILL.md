@@ -1,5 +1,5 @@
 ---
-name: master-09-security
+name: 09-SECURITY
 description: 09-SECURITY domain of the master skills library (web/API security, authentication, compliance, privacy and audits). Use when the task needs security review, auth design, compliance readiness and no more specific installed skill matches. Not when the request is offensive testing against systems without authorization.
 ---
 

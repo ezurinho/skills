@@ -1,10 +1,6 @@
 ---
 name: airnox-mcp-limits
-description: >-
-  Writes a file of MCP limits (a policy) for AirNox Wallet from what a person says in plain words: how much an agent
-  may send, how often, which tokens, to whom, and when the wallet must ask first. Use when the person wants to set,
-  change, tighten, explain or check the limits, rules or policy of AirNox Wallet's MCP server, or asks for a limits
-  file or template. The person imports the file in the wallet and decides; the agent changes nothing itself.
+description: "Writes a file of MCP limits (a policy) for AirNox Wallet from what a person says in plain words: how much an agent may send, how often, which tokens, to whom, and when the wallet must ask first. Use when the person wants to set, change, tighten, explain or check the limits, rules or policy of AirNox Wallet's MCP server, or asks for a limits file or template. The person imports the file in the wallet and decides; the agent changes nothing itself."
 license: Apache-2.0
 compatibility: >-
   The file is for AirNox Wallet desktop 0.9.4 or later. The skill needs no connection to the wallet: it only writes a

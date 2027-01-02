@@ -1,17 +1,12 @@
 ---
 name: apostille-zh-cn-torlyai
 title: /apostille
-description: '关于英国 FCDO apostille（公证认证）的指引，用于申根签证申请 — 何时
+description: "'关于英国 FCDO apostille（公证认证）的指引，用于申根签证申请 — 何时 需要（外国出具的民事文件如结婚证、出生证、离婚证）、如何申请（ gov.uk Get a Document Legalised 服务）、费用（标准 £30、加急 £100）、 准备时间（标准 5-15 个工作日；加急 24 小时）。明确顺序：先 apostille， 再翻译。当用户有需在国外使用的英国文件、或有外国文件不确定还需哪步时 使用。(Schengen-master 技能)'"
 
-  需要（外国出具的民事文件如结婚证、出生证、离婚证）、如何申请（
 
-  gov.uk Get a Document Legalised 服务）、费用（标准 £30、加急 £100）、
 
-  准备时间（标准 5-15 个工作日；加急 24 小时）。明确顺序：先 apostille，
 
-  再翻译。当用户有需在国外使用的英国文件、或有外国文件不确定还需哪步时
 
-  使用。(Schengen-master 技能)'
 author: torlyai
 author_url: https://github.com/torlyai/Schengen-master/tree/main/skills/i18n/zh-CN/apostille
 license: MIT

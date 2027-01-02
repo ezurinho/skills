@@ -1,5 +1,5 @@
 ---
-name: paper-reading-field-map
+name: 01-field-map
 description: Use when the user is new to a research direction and wants to scan papers to understand branches, representative works, common methods, benchmarks, metrics, saturated areas, and unclear areas.
 ---
 

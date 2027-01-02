@@ -1,5 +1,5 @@
 ---
-name: amazon-competitor-monitor
+name: WaytoAIC__amazon-competitor-monitor
 description: Build and operate long-running Amazon competitor monitoring workflows for single ASIN, multi-ASIN, seller, or brand tracking with daily and weekly outputs. Use when Codex needs to scaffold or maintain recurring Amazon competitor watch tasks, preserve per-task memory from previous reports and snapshots, choose exactly one MCP per task (default sellersprite-mcp, optional sorftime_mcp), or turn marketplace data into Chinese-first monitoring reports, profit-model radar analysis, and action lists.
 ---
 

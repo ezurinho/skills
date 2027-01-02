@@ -1,8 +1,6 @@
 ---
 name: aquaculture-case-conference-notes
-description: |
-  Prepare for, contribute to and record case conferences and multi-professional meetings.
-  TRIGGERS - Use when a fish farm manager needs a case conference & meeting notes for seafood buyers and processors in lakes, coastal sites and fish farms.
+description: Prepare for, contribute to and record case conferences and multi-professional meetings. TRIGGERS - Use when a fish farm manager needs a case conference & meeting notes for seafood buyers and processors in lakes, coastal sites and fish farms.
 category: Aquaculture
 license: MIT
 version: 1.0

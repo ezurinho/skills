@@ -1,17 +1,6 @@
 ---
 name: alibabacloud-web-application-attacks-analysis
-description: |
-  Analyze origin web access logs (Nginx/Apache/IIS) to detect CC attacks,
-  proxy-pool distributed bots, scanning probes, login brute force, abnormal
-  crawlers, QPS/bandwidth/status-code surges, and slow resource consumption,
-  then produce an actionable security report with mitigation advice.
-  Read-only; no credentials required.
-  Triggers: "CC attack", "HTTP flood", "proxy pool bot", "login brute force",
-  "web access log analysis", "access log security analysis",
-  "abnormal crawler", "QPS surge", "bandwidth surge", "4xx/5xx surge",
-  "site being attacked", "scanning probe", "API abuse",
-  "slow request analysis".
-  中文触发：网站被 CC 攻击、HTTP 洪水、代理池爬虫、登录爆破、扫描探测、带宽突增、QPS 突增、4xx/5xx 突增、异常爬虫。
+description: "Analyze origin web access logs (Nginx/Apache/IIS) to detect CC attacks, proxy-pool distributed bots, scanning probes, login brute force, abnormal crawlers, QPS/bandwidth/status-code surges, and slow resource consumption, then produce an actionable security report with mitigation advice. Read-only; no credentials required. Triggers: \"CC attack\", \"HTTP flood\", \"proxy pool bot\", \"login brute force\", \"web access log analysis\", \"access log security analysis\", \"abnormal crawler\", \"QPS surge\", \"bandwidth surge\", \"4xx/5xx surge\", \"site being attacked\", \"scanning probe\", \"API abuse\", \"slow request analysis\". 中文触发：网站被 CC 攻击、HTTP 洪水、代理池爬虫、登录爆破、扫描探测、带宽突增、QPS 突增、4xx/5xx 突增、异常爬虫。"
 ---
 
 # Web Application Attacks Analysis

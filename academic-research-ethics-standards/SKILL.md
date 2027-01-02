@@ -1,8 +1,6 @@
 ---
 name: academic-research-ethics-standards
-description: |
-  Apply the ethical codes and professional standards that govern a academic researcher.
-  TRIGGERS - Use when a academic researcher needs a ethics & professional standards for funders, collaborators and the wider research community in a university or research institute.
+description: Apply the ethical codes and professional standards that govern a academic researcher. TRIGGERS - Use when a academic researcher needs a ethics & professional standards for funders, collaborators and the wider research community in a university or research institute.
 category: Academic Research
 license: MIT
 version: 1.0

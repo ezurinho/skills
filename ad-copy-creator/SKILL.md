@@ -1,8 +1,6 @@
 ---
 name: ad-copy-creator
-description: |
-  Write high-converting ad copy for Facebook, Google, LinkedIn, and TikTok ads.
-  TRIGGERS - Use when user wants ad copy, paid media creative, or advertising text for any platform.
+description: Write high-converting ad copy for Facebook, Google, LinkedIn, and TikTok ads. TRIGGERS - Use when user wants ad copy, paid media creative, or advertising text for any platform.
 ---
 
 # Ad Copy Creator

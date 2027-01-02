@@ -1,8 +1,6 @@
 ---
 name: accessible-website-design
-description: |
-  Design accessible websites.
-  TRIGGERS - Use when user needs help with accessible-website-design related tasks.
+description: Design accessible websites. TRIGGERS - Use when user needs help with accessible-website-design related tasks.
 category: Accessibility
 version: 1.0
 ---

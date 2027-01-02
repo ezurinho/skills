@@ -1,8 +1,6 @@
 ---
 name: academic-research-session-delivery
-description: |
-  Prepare for and deliver a professional session or appointment for funders, collaborators and the wider research community in a university or research institute.
-  TRIGGERS - Use when a academic researcher needs a session delivery guide for funders, collaborators and the wider research community in a university or research institute.
+description: Prepare for and deliver a professional session or appointment for funders, collaborators and the wider research community in a university or research institute. TRIGGERS - Use when a academic researcher needs a session delivery guide for funders, collaborators and the wider research community in a university or research institute.
 category: Academic Research
 license: MIT
 version: 1.0

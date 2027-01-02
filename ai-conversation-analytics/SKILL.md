@@ -1,8 +1,6 @@
 ---
 name: ai-conversation-analytics
-description: |
-  Analyze AI conversations.
-  TRIGGERS - Use when user needs help with ai-conversation-analytics related tasks.
+description: Analyze AI conversations. TRIGGERS - Use when user needs help with ai-conversation-analytics related tasks.
 category: AI & Automation
 version: 1.0
 ---

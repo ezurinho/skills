@@ -1,5 +1,5 @@
 ---
-name: Web Application Security Testing
+name: 09-web-security
 description: OWASP Top 10 testing, XSS/SQLi detection, API security assessment, and authentication testing
 version: 1.0.0
 author: Masriyan

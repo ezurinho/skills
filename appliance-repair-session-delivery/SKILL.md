@@ -1,8 +1,6 @@
 ---
 name: appliance-repair-session-delivery
-description: |
-  Prepare for and deliver a professional session or appointment for homeowners, landlords and retailers in customers' homes and workshops.
-  TRIGGERS - Use when a appliance repair technician needs a session delivery guide for homeowners, landlords and retailers in customers' homes and workshops.
+description: Prepare for and deliver a professional session or appointment for homeowners, landlords and retailers in customers' homes and workshops. TRIGGERS - Use when a appliance repair technician needs a session delivery guide for homeowners, landlords and retailers in customers' homes and workshops.
 category: Appliance Repair
 license: MIT
 version: 1.0

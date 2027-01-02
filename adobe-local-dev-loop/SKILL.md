@@ -1,7 +1,6 @@
 ---
 name: adobe-local-dev-loop
-description: >-
-  Build a repeatable local loop for Adobe adapters using synthetic contracts before any remote Runtime or product call. Use when implementing or debugging locally. Trigger with "develop Adobe integration locally", "mock Adobe API", or "aio app dev".
+description: Build a repeatable local loop for Adobe adapters using synthetic contracts before any remote Runtime or product call. Use when implementing or debugging locally. Trigger with "develop Adobe integration locally", "mock Adobe API", or "aio app dev".
 allowed-tools: Read,Glob,Grep,Write,Edit
 argument-hint: "<repository> <service> <feature>"
 version: 1.8.0

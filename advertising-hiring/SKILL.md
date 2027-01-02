@@ -1,10 +1,6 @@
 ---
 name: advertising-hiring
-description: >-
-  Drafts a paid-advertising hiring packet: the rung, an outcome scorecard, a
-  short interview loop, and a ramp outline. Use when the user asks to hire a
-  media buyer, performance marketer, or growth marketer. It does not post a
-  job or name a candidate.
+description: "Drafts a paid-advertising hiring packet: the rung, an outcome scorecard, a short interview loop, and a ramp outline. Use when the user asks to hire a media buyer, performance marketer, or growth marketer. It does not post a job or name a candidate."
 license: MIT
 metadata:
   category: people

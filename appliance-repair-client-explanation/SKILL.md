@@ -1,8 +1,6 @@
 ---
 name: appliance-repair-client-explanation
-description: |
-  Explain complex appliance repair technician matters to homeowners, landlords and retailers in plain, honest language.
-  TRIGGERS - Use when a appliance repair technician needs a client explanation & communication guide for homeowners, landlords and retailers in customers' homes and workshops.
+description: Explain complex appliance repair technician matters to homeowners, landlords and retailers in plain, honest language. TRIGGERS - Use when a appliance repair technician needs a client explanation & communication guide for homeowners, landlords and retailers in customers' homes and workshops.
 category: Appliance Repair
 license: MIT
 version: 1.0

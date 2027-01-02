@@ -1,8 +1,6 @@
 ---
 name: ai-forecasting-system
-description: |
-  Build AI time series forecasting systems.
-  TRIGGERS - Use when user needs help with ai-forecasting-system related tasks.
+description: Build AI time series forecasting systems. TRIGGERS - Use when user needs help with ai-forecasting-system related tasks.
 category: AI & Automation
 version: 1.0
 ---

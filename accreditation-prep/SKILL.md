@@ -1,8 +1,6 @@
 ---
 name: accreditation-prep
-description: |
-  Prepare for educational accreditation.
-  TRIGGERS - Use when user needs help with accreditation-prep related tasks.
+description: Prepare for educational accreditation. TRIGGERS - Use when user needs help with accreditation-prep related tasks.
 category: Education
 version: 1.0
 ---

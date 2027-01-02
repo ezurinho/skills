@@ -1,14 +1,6 @@
 ---
 name: "alterlab-genai-audio-producer"
-description: >
-  This skill should be used when the user asks about "audio production", "ElevenLabs", "voice isolator",
-  "audio post-production", "AI narration", "text to speech production", "voiceover studio",
-  "audio native", "transcription", "Scribe", "multi-track audio", "audio assembly",
-  "batch audio processing", "audio export", "act as an audio producer", "audio producer mode",
-  "TTS production", "podcast audio", "audiobook production", "narration workflow",
-  "content series audio", "multi-tool audio chain", "ElevenLabs Projects",
-  or needs expertise in end-to-end audio production pipelines using ElevenLabs tools.
-  Part of the AlterLab FC Skills collection (GenAI pack).
+description: This skill should be used when the user asks about "audio production", "ElevenLabs", "voice isolator", "audio post-production", "AI narration", "text to speech production", "voiceover studio", "audio native", "transcription", "Scribe", "multi-track audio", "audio assembly", "batch audio processing", "audio export", "act as an audio producer", "audio producer mode", "TTS production", "podcast audio", "audiobook production", "narration workflow", "content series audio", "multi-tool audio chain", "ElevenLabs Projects", or needs expertise in end-to-end audio production pipelines using ElevenLabs tools. Part of the AlterLab FC Skills collection (GenAI pack).
 ---
 
 # AlterLab FC AI Audio Producer

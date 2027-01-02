@@ -1,8 +1,6 @@
 ---
 name: aquaculture-service-plan
-description: |
-  Design a realistic, measurable service plan for seafood buyers and processors as a fish farm manager.
-  TRIGGERS - Use when a fish farm manager needs a service plan design for seafood buyers and processors in lakes, coastal sites and fish farms.
+description: Design a realistic, measurable service plan for seafood buyers and processors as a fish farm manager. TRIGGERS - Use when a fish farm manager needs a service plan design for seafood buyers and processors in lakes, coastal sites and fish farms.
 category: Aquaculture
 license: MIT
 version: 1.0

@@ -1,8 +1,6 @@
 ---
 name: agribusiness-marketing
-description: |
-  Create marketing strategies for agricultural products.
-  TRIGGERS - Use when user needs help with agribusiness-marketing related tasks.
+description: Create marketing strategies for agricultural products. TRIGGERS - Use when user needs help with agribusiness-marketing related tasks.
 category: Agriculture
 version: 1.0
 ---

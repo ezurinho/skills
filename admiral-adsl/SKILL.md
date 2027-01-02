@@ -1,11 +1,6 @@
 ---
 name: admiral-adsl
-description: >
-  Derives an ADaM Subject-Level Analysis Dataset (ADSL) using the {admiral}
-  R package and pharmaverse ecosystem. Use when a user needs to create ADSL
-  from SDTM domains, derive standard subject-level variables (treatment dates,
-  disposition, demographics, population flags), or generate QC-ready R code
-  following CDISC ADaM conventions. Requires SDTM input data and an ADaM spec.
+description: Derives an ADaM Subject-Level Analysis Dataset (ADSL) using the {admiral} R package and pharmaverse ecosystem. Use when a user needs to create ADSL from SDTM domains, derive standard subject-level variables (treatment dates, disposition, demographics, population flags), or generate QC-ready R code following CDISC ADaM conventions. Requires SDTM input data and an ADaM spec.
 license: MIT
 metadata:
   author: Navitas Data Sciences

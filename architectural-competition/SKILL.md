@@ -1,8 +1,6 @@
 ---
 name: architectural-competition
-description: |
-  Prepare for architecture competitions.
-  TRIGGERS - Use when user needs help with architectural-competition related tasks.
+description: Prepare for architecture competitions. TRIGGERS - Use when user needs help with architectural-competition related tasks.
 category: Architecture
 version: 1.0
 ---

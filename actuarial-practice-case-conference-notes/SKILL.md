@@ -1,8 +1,6 @@
 ---
 name: actuarial-practice-case-conference-notes
-description: |
-  Prepare for, contribute to and record case conferences and multi-professional meetings.
-  TRIGGERS - Use when a actuary needs a case conference & meeting notes for insurers, pension schemes and regulators in insurance and pensions offices.
+description: Prepare for, contribute to and record case conferences and multi-professional meetings. TRIGGERS - Use when a actuary needs a case conference & meeting notes for insurers, pension schemes and regulators in insurance and pensions offices.
 category: Actuarial Practice
 license: MIT
 version: 1.0

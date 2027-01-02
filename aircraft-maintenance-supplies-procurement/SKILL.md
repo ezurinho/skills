@@ -1,8 +1,6 @@
 ---
 name: aircraft-maintenance-supplies-procurement
-description: |
-  Specify, source and manage the supplies and materials used in hangars and line stations.
-  TRIGGERS - Use when a aircraft maintenance engineer needs a supplies & procurement for airlines, operators and passengers (indirectly) in hangars and line stations.
+description: Specify, source and manage the supplies and materials used in hangars and line stations. TRIGGERS - Use when a aircraft maintenance engineer needs a supplies & procurement for airlines, operators and passengers (indirectly) in hangars and line stations.
 category: Aircraft Maintenance
 license: MIT
 version: 1.0

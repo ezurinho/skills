@@ -1,15 +1,6 @@
 ---
-name: identity-eraser
-description: >-
-  Erase a person's personal information from people-search sites and data brokers, and confirm it's gone.
-  Drives the operator's OWN authenticated browser (via Claude-in-Chrome) to (1) discover which brokers expose
-  their name, address, phone, age, and relatives, then (2) submit each site's official opt-out / removal
-  request one at a time, logging status and handing off to the operator only for verification codes.
-  Covers Whitepages, Spokeo, BeenVerified, TruePeopleSearch, Nuwber, Radaris, MyLife, Intelius, PeopleFinders,
-  FastPeopleSearch, USPhonebook, CheckPeople and similar sites. Use this whenever the user wants to remove,
-  delete, scrub, suppress, hide, or opt out their personal info / PII from the internet, data brokers, or
-  people-search sites; reduce doxxing, stalking, or harassment exposure; "get my information taken down"; or
-  protect their online privacy — even if they don't name a specific site.
+name: AKCodez__identity-eraser
+description: Erase a person's personal information from people-search sites and data brokers, and confirm it's gone. Drives the operator's OWN authenticated browser (via Claude-in-Chrome) to (1) discover which brokers expose their name, address, phone, age, and relatives, then (2) submit each site's official opt-out / removal request one at a time, logging status and handing off to the operator only for verification codes. Covers Whitepages, Spokeo, BeenVerified, TruePeopleSearch, Nuwber, Radaris, MyLife, Intelius, PeopleFinders, FastPeopleSearch, USPhonebook, CheckPeople and similar sites. Use this whenever the user wants to remove, delete, scrub, suppress, hide, or opt out their personal info / PII from the internet, data brokers, or people-search sites; reduce doxxing, stalking, or harassment exposure; "get my information taken down"; or protect their online privacy — even if they don't name a specific site.
 ---
 
 # Identity Eraser

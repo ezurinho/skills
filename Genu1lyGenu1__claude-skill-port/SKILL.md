@@ -1,5 +1,5 @@
 ---
-name: claude-skill-port
+name: Genu1lyGenu1__claude-skill-port
 description: Ports Claude Agent Skills (SKILL.md folders) from GitHub or a local folder into Freebuff skills. Use when the user gives a skill URL, repo or folder and asks to convert, import or port it for Freebuff.
 ---
 

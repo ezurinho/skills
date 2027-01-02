@@ -1,5 +1,5 @@
 ---
-name: http-smuggling
+name: 24-http-smuggling
 description: Hunt HTTP Request Smuggling (CL.TE, TE.CL, TE.TE, H2.CL, H2.TE, downgrade smuggling). Use when target is behind a reverse proxy / load balancer / CDN and you want to test for desync attacks that bypass front-end security controls.
 metadata:
   type: skill

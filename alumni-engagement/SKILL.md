@@ -1,8 +1,6 @@
 ---
 name: alumni-engagement
-description: |
-  Design alumni engagement programs.
-  TRIGGERS - Use when user needs help with alumni-engagement related tasks.
+description: Design alumni engagement programs. TRIGGERS - Use when user needs help with alumni-engagement related tasks.
 category: Education
 version: 1.0
 ---

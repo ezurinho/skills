@@ -1,8 +1,6 @@
 ---
 name: ai-prompt-library
-description: |
-  Build organized prompt libraries with categories, versions, and performance tracking.
-  TRIGGERS - Use when user needs help with ai-prompt-library related tasks.
+description: Build organized prompt libraries with categories, versions, and performance tracking. TRIGGERS - Use when user needs help with ai-prompt-library related tasks.
 category: AI & Automation
 version: 1.0
 ---

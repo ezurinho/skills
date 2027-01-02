@@ -1,9 +1,6 @@
 ---
 name: alibabacloud-pai-rec-diagnosis
-description: |
-  Alibaba Cloud PAI-Rec Engine Diagnostic and Configuration Validation Skill.
-  Use for diagnosing PAI-Rec engine interface issues and validating engine configurations. Also use for analyzing service logs, module cost distributions, slow requests and ERROR logs in a time window.
-  Triggers: "PAI-Rec", "engine diagnosis", "engine config validation", "pairec", "recommendation engine", "engine service diagnosis", "引擎日志诊断", "TP99/P99 latency log analysis".
+description: "Alibaba Cloud PAI-Rec Engine Diagnostic and Configuration Validation Skill. Use for diagnosing PAI-Rec engine interface issues and validating engine configurations. Also use for analyzing service logs, module cost distributions, slow requests and ERROR logs in a time window. Triggers: \"PAI-Rec\", \"engine diagnosis\", \"engine config validation\", \"pairec\", \"recommendation engine\", \"engine service diagnosis\", \"引擎日志诊断\", \"TP99/P99 latency log analysis\"."
 ---
 
 # PAI-Rec Engine Diagnosis and Configuration Validation

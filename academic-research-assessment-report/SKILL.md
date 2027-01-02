@@ -1,8 +1,6 @@
 ---
 name: academic-research-assessment-report
-description: |
-  Assess funders, collaborators and the wider research community and write a defensible findings report as a academic researcher.
-  TRIGGERS - Use when a academic researcher needs a assessment & findings report for funders, collaborators and the wider research community in a university or research institute.
+description: Assess funders, collaborators and the wider research community and write a defensible findings report as a academic researcher. TRIGGERS - Use when a academic researcher needs a assessment & findings report for funders, collaborators and the wider research community in a university or research institute.
 category: Academic Research
 license: MIT
 version: 1.0

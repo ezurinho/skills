@@ -1,8 +1,6 @@
 ---
 name: api-connector
-description: |
-  Connect to external APIs, process responses, and build integrations.
-  TRIGGERS - Use when user wants to connect APIs, build integrations, or process API data.
+description: Connect to external APIs, process responses, and build integrations. TRIGGERS - Use when user wants to connect APIs, build integrations, or process API data.
 ---
 
 # API Connector

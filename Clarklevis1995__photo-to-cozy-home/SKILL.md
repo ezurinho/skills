@@ -1,5 +1,5 @@
 ---
-name: photo-to-cozy-home
+name: Clarklevis1995__photo-to-cozy-home
 description: 根据用户家中的照片与可选户型图，推导并校准住宅平面布局，构建暖色 Q 版 WebGL 互动小家，支持房间独立查看、家具开关、双人活动和昼夜天气。适用于照片还原住宅及持续校正户型、家具、交互及移动端适配的请求。
 ---
 

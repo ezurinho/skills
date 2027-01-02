@@ -1,20 +1,6 @@
 ---
 name: alibabacloud-oss-crr-config-check
-description: |
-  Read-only OSS cross-region replication (CRR) configuration checks. Verify a
-  replication rule and explain why replication is not starting; never creates or
-  modifies a rule. Covers whether a bucket has any replication rule configured
-  before it is relied on for DR, the authorization role, prefix scope,
-  delete-marker and historical-data sync switches, and cold archive or
-  cross-border transfer-acceleration mis-configurations. Also use for a
-  replication investigation plan before execution. Triggers:
-  "cross-region replication not starting", "replication rule config error",
-  "AliyunOSSRole authorization", "replication delete marker sync",
-  "verify whether a bucket has cross-region replication configured",
-  "rely on replication for DR", "replication investigation plan",
-  "replication check", "cold archive replication",
-  "transfer acceleration not enabled for cross-region replication",
-  "replication slow", "replication capacity".
+description: "Read-only OSS cross-region replication (CRR) configuration checks. Verify a replication rule and explain why replication is not starting; never creates or modifies a rule. Covers whether a bucket has any replication rule configured before it is relied on for DR, the authorization role, prefix scope, delete-marker and historical-data sync switches, and cold archive or cross-border transfer-acceleration mis-configurations. Also use for a replication investigation plan before execution. Triggers: \"cross-region replication not starting\", \"replication rule config error\", \"AliyunOSSRole authorization\", \"replication delete marker sync\", \"verify whether a bucket has cross-region replication configured\", \"rely on replication for DR\", \"replication investigation plan\", \"replication check\", \"cold archive replication\", \"transfer acceleration not enabled for cross-region replication\", \"replication slow\", \"replication capacity\"."
 ---
 
 # OSS Cross-Region Replication Config Check

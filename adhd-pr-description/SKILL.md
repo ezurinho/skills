@@ -1,12 +1,6 @@
 ---
 name: adhd-pr-description
-description: >-
-  Write or rewrite GitHub PR descriptions in a scannable ADHD-friendly format:
-  outcome-first lead, two-line before/after, short why-safe list, residual one-liner,
-  tight test plan, and UI proof (a screenshot) when the PR changes the UI. Default for all Nakama PR bodies (agents and humans). Use when
-  writing, improving, or rewriting a PR description, opening a PR via ce-commit-push-pr,
-  or when the user mentions ADHD PR / adhd-pr-description. Prefer this shape over long
-  narrative PR prose.
+description: "Write or rewrite GitHub PR descriptions in a scannable ADHD-friendly format: outcome-first lead, two-line before/after, short why-safe list, residual one-liner, tight test plan, and UI proof (a screenshot) when the PR changes the UI. Default for all Nakama PR bodies (agents and humans). Use when writing, improving, or rewriting a PR description, opening a PR via ce-commit-push-pr, or when the user mentions ADHD PR / adhd-pr-description. Prefer this shape over long narrative PR prose."
 ---
 
 # ADHD PR description

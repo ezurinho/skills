@@ -1,5 +1,5 @@
 ---
-name: HEA-020-allergy-alert-manager
+name: allergy-alert-manager
 description: "Generated Transformative skill for Healthcare. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

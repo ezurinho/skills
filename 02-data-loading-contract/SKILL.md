@@ -1,5 +1,5 @@
 ---
-name: data-loading-contract
+name: 02-data-loading-contract
 description: Load a dataset under an explicit contract covering source, license, schema, row meaning, missing-value codes, and a content hash. Use whenever data enters a pipeline, so later agents can trust what the rows and columns mean.
 ---
 

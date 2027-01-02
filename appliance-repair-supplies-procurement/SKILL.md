@@ -1,8 +1,6 @@
 ---
 name: appliance-repair-supplies-procurement
-description: |
-  Specify, source and manage the supplies and materials used in customers' homes and workshops.
-  TRIGGERS - Use when a appliance repair technician needs a supplies & procurement for homeowners, landlords and retailers in customers' homes and workshops.
+description: Specify, source and manage the supplies and materials used in customers' homes and workshops. TRIGGERS - Use when a appliance repair technician needs a supplies & procurement for homeowners, landlords and retailers in customers' homes and workshops.
 category: Appliance Repair
 license: MIT
 version: 1.0

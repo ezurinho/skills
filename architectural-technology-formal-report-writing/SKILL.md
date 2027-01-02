@@ -1,8 +1,6 @@
 ---
 name: architectural-technology-formal-report-writing
-description: |
-  Write formal reports as a architectural technologist that stand up to scrutiny from any reader.
-  TRIGGERS - Use when a architectural technologist needs a formal report writing for architects, developers and homeowners in design studios and construction sites.
+description: Write formal reports as a architectural technologist that stand up to scrutiny from any reader. TRIGGERS - Use when a architectural technologist needs a formal report writing for architects, developers and homeowners in design studios and construction sites.
 category: Architectural Technology
 license: MIT
 version: 1.0

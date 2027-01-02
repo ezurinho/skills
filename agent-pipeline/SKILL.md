@@ -1,15 +1,6 @@
 ---
 name: agent-pipeline
-description: >-
-  Opt-in, heavy and slow: do NOT use by default for ordinary development tasks,
-  however large. Use ONLY when the user explicitly asks for it in this request:
-  "run the pipeline", "full cycle", "agent-pipeline", "/agent-pipeline",
-  «по пайплайну», «полный цикл», «запусти пайплайн», «ревью чистым контекстом»,
-  «оркестратор с субагентом на каждую фазу». One exception: when the task
-  changes a database schema or migration, a public API contract, data synced
-  between client and server, or auth / permissions / secrets — do not start the
-  pipeline, but offer it in one line and continue the ordinary way unless the
-  user says yes.
+description: "Opt-in, heavy and slow: do NOT use by default for ordinary development tasks, however large. Use ONLY when the user explicitly asks for it in this request: \"run the pipeline\", \"full cycle\", \"agent-pipeline\", \"/agent-pipeline\", «по пайплайну», «полный цикл», «запусти пайплайн», «ревью чистым контекстом», «оркестратор с субагентом на каждую фазу». One exception: when the task changes a database schema or migration, a public API contract, data synced between client and server, or auth / permissions / secrets — do not start the pipeline, but offer it in one line and continue the ordinary way unless the user says yes."
 ---
 
 # Agent Pipeline

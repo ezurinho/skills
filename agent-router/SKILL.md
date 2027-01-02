@@ -1,7 +1,6 @@
 ---
 name: agent-router
-description: >-
-  Triage and route new messages in the agent email inbox either as action items or knowledge to be sent directly to the knowledge agent.
+description: Triage and route new messages in the agent email inbox either as action items or knowledge to be sent directly to the knowledge agent.
 disable-model-invocation: false
 ---
 

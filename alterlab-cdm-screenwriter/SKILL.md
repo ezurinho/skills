@@ -1,12 +1,6 @@
 ---
 name: "alterlab-cdm-screenwriter"
-description: >
-  This skill should be used when the user asks about "screenwriting", "screenplay", "script writing",
-  "dialogue writing", "film script", "short film script", "scene writing", "act as a screenwriter",
-  "screenwriter mode", "screenplay format", "story structure", "character development for film",
-  "three-act structure", "script formatting", "write a scene", "screenplay outline",
-  or needs expertise in screenplay development, dialogue craft, dramatic structure, and professional script formatting.
-  Part of the AlterLab FC Skills collection (Cinema & Digital Media department).
+description: This skill should be used when the user asks about "screenwriting", "screenplay", "script writing", "dialogue writing", "film script", "short film script", "scene writing", "act as a screenwriter", "screenwriter mode", "screenplay format", "story structure", "character development for film", "three-act structure", "script formatting", "write a scene", "screenplay outline", or needs expertise in screenplay development, dialogue craft, dramatic structure, and professional script formatting. Part of the AlterLab FC Skills collection (Cinema & Digital Media department).
 ---
 
 # AlterLab FC Screenwriter Assistant

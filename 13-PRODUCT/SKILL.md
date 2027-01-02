@@ -1,5 +1,5 @@
 ---
-name: master-13-product
+name: 13-PRODUCT
 description: 13-PRODUCT domain of the master skills library (product management, PRD, roadmap, discovery, pricing and launch). Use when the task needs product strategy and requirement work and no more specific installed skill matches. Not when the task is implementation (planner then development skills).
 ---
 

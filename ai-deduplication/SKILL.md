@@ -1,8 +1,6 @@
 ---
 name: ai-deduplication
-description: |
-  Build AI data deduplication systems.
-  TRIGGERS - Use when user needs help with ai-deduplication related tasks.
+description: Build AI data deduplication systems. TRIGGERS - Use when user needs help with ai-deduplication related tasks.
 category: AI & Automation
 version: 1.0
 ---

@@ -1,8 +1,6 @@
 ---
 name: aquaculture-assessment-report
-description: |
-  Assess seafood buyers and processors and write a defensible findings report as a fish farm manager.
-  TRIGGERS - Use when a fish farm manager needs a assessment & findings report for seafood buyers and processors in lakes, coastal sites and fish farms.
+description: Assess seafood buyers and processors and write a defensible findings report as a fish farm manager. TRIGGERS - Use when a fish farm manager needs a assessment & findings report for seafood buyers and processors in lakes, coastal sites and fish farms.
 category: Aquaculture
 license: MIT
 version: 1.0

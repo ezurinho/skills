@@ -1,8 +1,6 @@
 ---
 name: academic-publishing-guide
-description: |
-  Guide academic publishing.
-  TRIGGERS - Use when user needs help with academic-publishing-guide related tasks.
+description: Guide academic publishing. TRIGGERS - Use when user needs help with academic-publishing-guide related tasks.
 category: Publishing
 version: 1.0
 ---

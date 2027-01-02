@@ -1,5 +1,5 @@
 ---
-name: seo-29
+name: 29-seo-tools-api
 description: 29. SEO Tools and APIs (SEO). Use when the request involves: seo tools, ahrefs, semrush, screaming frog, dataforseo, pagespeed api, gsc api, seo scraping. Not for topics owned by sibling SEO skills or other categories; routed by seo-master.
 ---
 

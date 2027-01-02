@@ -1,20 +1,6 @@
 ---
 name: alibabacloud-emr-starrocks-assistant
-description: >
-  Alibaba Cloud EMR Serverless StarRocks development & operations assistant.
-  Covers five scenarios: cluster connection, schema design, data ingestion,
-  SQL development & tuning, and cluster health diagnostics.
-  Use this Skill when users ask about StarRocks table design, writing SQL,
-  choosing an ingestion method, query execution plans, materialized views,
-  cluster health checks, FE/BE/CN node status, tablet health, or compaction.
-  Typical scenarios: table design, Stream Load / Routine Load / Broker Load
-  selection, SQL optimization, window functions, CTEs, JOIN tuning,
-  materialized view design, cluster health inspection, node-down diagnosis.
-  Not applicable for: StarRocks instance lifecycle management
-  (create / scale / restart / config change / version upgrade — these are
-  control-plane operations, please use the EMR Serverless console or the
-  corresponding OpenAPI), or other Alibaba Cloud products (EMR Cluster,
-  Spark, Milvus, ClickHouse, Doris, RDS, ECS).
+description: "Alibaba Cloud EMR Serverless StarRocks development & operations assistant. Covers five scenarios: cluster connection, schema design, data ingestion, SQL development & tuning, and cluster health diagnostics. Use this Skill when users ask about StarRocks table design, writing SQL, choosing an ingestion method, query execution plans, materialized views, cluster health checks, FE/BE/CN node status, tablet health, or compaction. Typical scenarios: table design, Stream Load / Routine Load / Broker Load selection, SQL optimization, window functions, CTEs, JOIN tuning, materialized view design, cluster health inspection, node-down diagnosis. Not applicable for: StarRocks instance lifecycle management (create / scale / restart / config change / version upgrade — these are control-plane operations, please use the EMR Serverless console or the corresponding OpenAPI), or other Alibaba Cloud products (EMR Cluster, Spark, Milvus, ClickHouse, Doris, RDS, ECS)."
 license: MIT
 allowed-tools: Bash Read
 compatibility: >

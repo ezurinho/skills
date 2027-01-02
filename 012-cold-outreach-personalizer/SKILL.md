@@ -1,5 +1,5 @@
 ---
-name: cold-outreach-personalizer
+name: 012-cold-outreach-personalizer
 description: Generates hyper-personalized cold outreach messages (email, LinkedIn DM, connection request) from raw prospect research. Use this skill every time the user wants to write a personalized cold email, LinkedIn message, or outbound sequence for a specific prospect. Trigger on phrases like "write a cold email to", "outreach for this prospect", "LinkedIn message for", "cold email for", "personalize this outreach", "write a sequence for", or whenever the user pastes prospect information and asks for a message. Always trigger this skill when the goal is to write outreach that references specific, real signals about the prospect — not a generic template.
 ---
  

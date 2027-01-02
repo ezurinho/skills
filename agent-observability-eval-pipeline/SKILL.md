@@ -1,15 +1,6 @@
 ---
 name: agent-observability-eval-pipeline
-description: >-
-  End-to-end Agent Observability pipeline for an instrumented ml_app: classify production traces,
-  root-cause failures, bootstrap evaluators, and optionally publish a dataset, run an experiment,
-  and analyze results. Orchestrates observability sub-skills in six narrated phases with a continue
-  checkpoint between each. Use when the user says "run the eval pipeline", "go from traces to
-  evals", "bootstrap evals end to end", "classify then RCA then bootstrap", "build an eval set from
-  scratch", "onboard me to datasets and experiments", "walk me through experiments", "I have an
-  ml_app, now what", "Agent Observability onboarding", "guided experiment setup", or "from traces
-  to experiments", or wants a guided tour from production data through evaluators, datasets, and
-  experiments. Stop early with `--stop-after <phase>` or resume with `--start-at <phase>`.
+description: "End-to-end Agent Observability pipeline for an instrumented ml_app: classify production traces, root-cause failures, bootstrap evaluators, and optionally publish a dataset, run an experiment, and analyze results. Orchestrates observability sub-skills in six narrated phases with a continue checkpoint between each. Use when the user says \"run the eval pipeline\", \"go from traces to evals\", \"bootstrap evals end to end\", \"classify then RCA then bootstrap\", \"build an eval set from scratch\", \"onboard me to datasets and experiments\", \"walk me through experiments\", \"I have an ml_app, now what\", \"Agent Observability onboarding\", \"guided experiment setup\", or \"from traces to experiments\", or wants a guided tour from production data through evaluators, datasets, and experiments. Stop early with `--stop-after <phase>` or resume with `--start-at <phase>`."
 ---
 
 ## Backend

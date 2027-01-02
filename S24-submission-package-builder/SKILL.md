@@ -1,5 +1,5 @@
 ---
-name: Submission Package Builder
+name: S24-submission-package-builder
 description: 组装投稿包并输出提交清单。 Use when: 期刊化稿件与 Cover Letter 已完成. Do not use when: submission_manifest.json 已存在.
 version: 2.0.0
 ---

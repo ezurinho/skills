@@ -1,8 +1,6 @@
 ---
 name: 409a-valuation-guide
-description: |
-  Guide 409A valuation processes.
-  TRIGGERS - Use when user needs help with 409a-valuation-guide related tasks.
+description: Guide 409A valuation processes. TRIGGERS - Use when user needs help with 409a-valuation-guide related tasks.
 category: Finance
 version: 1.0
 ---

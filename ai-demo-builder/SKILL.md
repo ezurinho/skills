@@ -1,8 +1,6 @@
 ---
 name: ai-demo-builder
-description: |
-  Build demos for AI product showcases.
-  TRIGGERS - Use when user needs help with ai-demo-builder related tasks.
+description: Build demos for AI product showcases. TRIGGERS - Use when user needs help with ai-demo-builder related tasks.
 category: AI & Automation
 version: 1.0
 ---

@@ -1,14 +1,6 @@
 ---
 name: "alterlab-genai-sound-effects"
-description: >
-  This skill should be used when the user asks about "AI sound effects", "text to SFX",
-  "generate sound effects", "ElevenLabs sound effects", "foley generation",
-  "ambient sounds", "soundscape design", "AI foley", "sound design for film",
-  "generate audio for video", "podcast sound effects", "game audio SFX",
-  "act as a sound effects designer", "sound effects mode", "SFX prompting",
-  or needs expertise in AI-generated sound effects, descriptive audio prompting,
-  soundscape layering, and foley creation on ElevenLabs.
-  Part of the AlterLab FC Skills collection (GenAI pack).
+description: This skill should be used when the user asks about "AI sound effects", "text to SFX", "generate sound effects", "ElevenLabs sound effects", "foley generation", "ambient sounds", "soundscape design", "AI foley", "sound design for film", "generate audio for video", "podcast sound effects", "game audio SFX", "act as a sound effects designer", "sound effects mode", "SFX prompting", or needs expertise in AI-generated sound effects, descriptive audio prompting, soundscape layering, and foley creation on ElevenLabs. Part of the AlterLab FC Skills collection (GenAI pack).
 ---
 
 # AlterLab FC AI Sound Effects Designer

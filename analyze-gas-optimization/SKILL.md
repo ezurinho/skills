@@ -1,9 +1,6 @@
 ---
 name: analyze-gas-optimization
-description:
-  "Analyze and optimize Aptos Move contracts for gas efficiency, identifying expensive operations and suggesting
-  optimizations. Triggers on: 'optimize gas', 'reduce gas costs', 'gas analysis', 'make contract cheaper', 'gas
-  efficiency', 'analyze gas usage', 'reduce transaction costs'."
+description: "Analyze and optimize Aptos Move contracts for gas efficiency, identifying expensive operations and suggesting optimizations. Triggers on: 'optimize gas', 'reduce gas costs', 'gas analysis', 'make contract cheaper', 'gas efficiency', 'analyze gas usage', 'reduce transaction costs'."
 license: MIT
 metadata:
   author: aptos-labs

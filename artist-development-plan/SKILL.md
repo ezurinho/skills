@@ -1,8 +1,6 @@
 ---
 name: artist-development-plan
-description: |
-  Plan artist development with branding and growth.
-  TRIGGERS - Use when user needs help with artist-development-plan related tasks.
+description: Plan artist development with branding and growth. TRIGGERS - Use when user needs help with artist-development-plan related tasks.
 category: Music Industry
 version: 1.0
 ---

@@ -1,8 +1,6 @@
 ---
 name: anaesthesiology-handover-briefing
-description: |
-  Hand over patients undergoing surgery or painful procedures or active work to another professional without losing critical detail.
-  TRIGGERS - Use when a anaesthetist needs a handover briefing for patients undergoing surgery or painful procedures in operating theatres and recovery units.
+description: Hand over patients undergoing surgery or painful procedures or active work to another professional without losing critical detail. TRIGGERS - Use when a anaesthetist needs a handover briefing for patients undergoing surgery or painful procedures in operating theatres and recovery units.
 category: Anaesthesiology
 license: MIT
 version: 1.0

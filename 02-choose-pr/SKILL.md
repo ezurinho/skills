@@ -1,12 +1,6 @@
 ---
-name: hud-local-pov-02-choose-pr
-description: >-
-  Step 2 (phase X2) of the hud-local-pov skill: confirm the test instance install-hud-sdk
-  left (or start it), sign in a test user and pass readiness checks, rank recent merged PRs
-  and pick one with a light feasibility pass over the top five (or take the PR the user
-  named in their request), trace the winner's endpoints, and draft plan entries for the outcomes
-  on its changed paths. Sends no load. Run it from hud-local-pov's SKILL.md, not on its
-  own.
+name: 02-choose-pr
+description: "Step 2 (phase X2) of the hud-local-pov skill: confirm the test instance install-hud-sdk left (or start it), sign in a test user and pass readiness checks, rank recent merged PRs and pick one with a light feasibility pass over the top five (or take the PR the user named in their request), trace the winner's endpoints, and draft plan entries for the outcomes on its changed paths. Sends no load. Run it from hud-local-pov's SKILL.md, not on its own."
 ---
 
 # Step 2 (X2) — Get the service ready, choose the PR, map its changed paths' outcomes

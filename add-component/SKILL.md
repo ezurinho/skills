@@ -1,8 +1,6 @@
 ---
 name: add-component
-description: >
-  Add a SwiftUI component from ShipSwift. Use when the user says "add component",
-  "add a view", "add X view", "I need a chart", "add animation", or wants a specific UI element.
+description: Add a SwiftUI component from ShipSwift. Use when the user says "add component", "add a view", "add X view", "I need a chart", "add animation", or wants a specific UI element.
 ---
 
 # Add Component from ShipSwift

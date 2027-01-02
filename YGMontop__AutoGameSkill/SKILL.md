@@ -1,5 +1,5 @@
 ---
-name: roblox-game-builder
+name: YGMontop__AutoGameSkill
 description: Builds a complete Roblox game from a one-line idea. Interviews the user with many questions, writes a design doc for approval, has the user sign in through the integrated browser, then makes the images, gamepasses and developer products, 3D models, uploads, map and code, tests it, and publishes. Use whenever the user gives a Roblox game idea or says things like "make me a Roblox game", "build a tycoon/obby/simulator/horror game", or "turn this idea into a full game".
 ---
 

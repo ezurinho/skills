@@ -1,12 +1,6 @@
 ---
 name: "alrm-agentic-robotic-manipulation"
-description: >
-  Build agentic LLM-driven robotic manipulation pipelines using the ALRM framework pattern:
-  a ReAct-style reasoning loop with dual execution modes (Code-as-Policy for direct code generation,
-  Tool-as-Policy for iterative tool-based execution). Generates modular robot control code with
-  closed-loop planning, observation, and replanning.
-  Trigger phrases: "robot manipulation agent", "agentic robot control", "ReAct robot planner",
-  "code-as-policy generation", "tool-as-policy robot", "LLM robotic pipeline"
+description: "Build agentic LLM-driven robotic manipulation pipelines using the ALRM framework pattern: a ReAct-style reasoning loop with dual execution modes (Code-as-Policy for direct code generation, Tool-as-Policy for iterative tool-based execution). Generates modular robot control code with closed-loop planning, observation, and replanning. Trigger phrases: \"robot manipulation agent\", \"agentic robot control\", \"ReAct robot planner\", \"code-as-policy generation\", \"tool-as-policy robot\", \"LLM robotic pipeline\""
 ---
 
 # ALRM: Agentic LLM for Robotic Manipulation

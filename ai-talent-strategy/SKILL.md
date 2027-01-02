@@ -1,8 +1,6 @@
 ---
 name: ai-talent-strategy
-description: |
-  Design AI talent acquisition.
-  TRIGGERS - Use when user needs help with ai-talent-strategy related tasks.
+description: Design AI talent acquisition. TRIGGERS - Use when user needs help with ai-talent-strategy related tasks.
 category: AI & Automation
 version: 1.0
 ---

@@ -1,8 +1,6 @@
 ---
 name: agency-builder
-description: |
-  Plan transition from freelancer to agency with scaling.
-  TRIGGERS - Use when user needs help with agency-builder related tasks.
+description: Plan transition from freelancer to agency with scaling. TRIGGERS - Use when user needs help with agency-builder related tasks.
 category: Freelance
 version: 1.0
 ---

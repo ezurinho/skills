@@ -1,8 +1,6 @@
 ---
 name: aquaculture-cost-estimate-quotes
-description: |
-  Build transparent, defensible cost estimates and quotes as a fish farm manager.
-  TRIGGERS - Use when a fish farm manager needs a cost estimates & quotes for seafood buyers and processors in lakes, coastal sites and fish farms.
+description: Build transparent, defensible cost estimates and quotes as a fish farm manager. TRIGGERS - Use when a fish farm manager needs a cost estimates & quotes for seafood buyers and processors in lakes, coastal sites and fish farms.
 category: Aquaculture
 license: MIT
 version: 1.0

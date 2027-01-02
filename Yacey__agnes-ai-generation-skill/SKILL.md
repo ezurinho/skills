@@ -1,5 +1,5 @@
 ---
-name: agnes-ai-generation
+name: Yacey__agnes-ai-generation-skill
 description: Use when the user requests Agnes AI or Sapiens AI model generation, Agnes API integration or testing, or text, image, or video creation specifically through apihub.agnes-ai.com.
 ---
 

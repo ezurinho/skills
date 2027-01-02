@@ -1,8 +1,6 @@
 ---
 name: agency-proposal-template
-description: |
-  Create agency proposal templates.
-  TRIGGERS - Use when user needs help with agency-proposal-template related tasks.
+description: Create agency proposal templates. TRIGGERS - Use when user needs help with agency-proposal-template related tasks.
 category: Agency
 version: 1.0
 ---

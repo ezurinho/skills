@@ -1,8 +1,6 @@
 ---
 name: alibabacloud-analyticdb-postgresql-knowledgebase-ops
-description: |
-  ADBPG Knowledge Base Management: Create knowledge bases, upload documents, search, Q&A.
-  Triggers: "knowledge base", "document library", "document upload", "knowledge search", "RAG", "Q&A", "embedding", "ADBPG", "AnalyticDB PostgreSQL"
+description: "ADBPG Knowledge Base Management: Create knowledge bases, upload documents, search, Q&A. Triggers: \"knowledge base\", \"document library\", \"document upload\", \"knowledge search\", \"RAG\", \"Q&A\", \"embedding\", \"ADBPG\", \"AnalyticDB PostgreSQL\""
 ---
 
 # ADBPG Knowledge Base Management

@@ -1,9 +1,6 @@
 ---
-name: agent-scope-dev
-description: |
-  [MANDATORY] AgentScope Java 2.0 智能体框架开发指南。**所有涉及 AgentScope 框架的工作必须使用此 skill**，包括但不限于：构建 Java agent 应用、开发 ReActAgent/HarnessAgent、集成 LLM 模型、实现 MCP 工具、配置沙箱/工作区/文件系统、多 agent 编排、生产级多副本部署、技能系统、Plan Mode、Channel 路由等。
-  Use when: ANY work related to AgentScope Java framework — building agents, integrating models, configuring sandbox/workspace/filesystem, multi-agent orchestration, production deployment, skill system, Plan Mode, Channel routing, or referencing AgentScope source code.
-  TRIGGER: any mention of "AgentScope", "agentscope", "agent-scope", "agentscope-java", AgentScope project files, or any task inside an AgentScope project.
+name: HillYoungs__agent-scope-dev-skill
+description: "[MANDATORY] AgentScope Java 2.0 智能体框架开发指南。**所有涉及 AgentScope 框架的工作必须使用此 skill**，包括但不限于：构建 Java agent 应用、开发 ReActAgent/HarnessAgent、集成 LLM 模型、实现 MCP 工具、配置沙箱/工作区/文件系统、多 agent 编排、生产级多副本部署、技能系统、Plan Mode、Channel 路由等。 Use when: ANY work related to AgentScope Java framework — building agents, integrating models, configuring sandbox/workspace/filesystem, multi-agent orchestration, production deployment, skill system, Plan Mode, Channel routing, or referencing AgentScope source code. TRIGGER: any mention of \"AgentScope\", \"agentscope\", \"agent-scope\", \"agentscope-java\", AgentScope project files, or any task inside an AgentScope project."
 license: MIT
 metadata:
   version: "2.0.0"

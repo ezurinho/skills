@@ -1,5 +1,5 @@
 ---
-name: EDU-010-annotation-guide-writer
+name: annotation-guide-writer
 description: "Generated Transformative skill for Education. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

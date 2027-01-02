@@ -1,10 +1,6 @@
 ---
 name: alibabacloud-waf-protectionconfig-backup
-description: |
-  Export and backup Alibaba Cloud WAF protection configurations for WAF 3.0 and WAF 2.0 instances.
-  Supports both China mainland (cn-hangzhou) and international (ap-southeast-1) regions.
-  Output format: Excel workbooks (.xlsx) with each data module as a separate sheet.
-  Triggers: "WAF backup", "WAF config export", "WAF config backup", "protection config backup"
+description: "Export and backup Alibaba Cloud WAF protection configurations for WAF 3.0 and WAF 2.0 instances. Supports both China mainland (cn-hangzhou) and international (ap-southeast-1) regions. Output format: Excel workbooks (.xlsx) with each data module as a separate sheet. Triggers: \"WAF backup\", \"WAF config export\", \"WAF config backup\", \"protection config backup\""
 ---
 
 # WAF Protection Config Backup

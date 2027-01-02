@@ -1,8 +1,6 @@
 ---
 name: ai-healthcare-assistant
-description: |
-  Design AI healthcare assistants with triage.
-  TRIGGERS - Use when user needs help with ai-healthcare-assistant related tasks.
+description: Design AI healthcare assistants with triage. TRIGGERS - Use when user needs help with ai-healthcare-assistant related tasks.
 category: AI & Automation
 version: 1.0
 ---

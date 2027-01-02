@@ -1,5 +1,5 @@
 ---
-name: seo-05
+name: 05-off-page-seo
 description: 05. Off-Page SEO (SEO). Use when the request involves: backlinks, link building, digital pr, guest post, brand mentions, citations, link audit, toxic links, disavow. Not for topics owned by sibling SEO skills or other categories; routed by seo-master.
 ---
 

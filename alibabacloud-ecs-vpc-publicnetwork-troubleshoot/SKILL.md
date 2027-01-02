@@ -1,19 +1,6 @@
 ---
 name: alibabacloud-ecs-vpc-publicnetwork-troubleshoot
-description: |
-  Use when an ECS instance cannot reach the internet, its public IP is
-  unreachable, ping to the public network times out, a security group blocks
-  public access, or a VPC cloud service (DataWorks / SAE / ACK) cannot access the
-  public network. Diagnoses Alibaba Cloud ECS public network access and VPC cloud
-  service public egress: ECS public IP reachability and security-group blocking
-  (auto-handling the NAT-gateway egress path for instances without a public IP),
-  plus NAT gateway / SNAT / route / EIP checks for DataWorks, SAE, ACK and others.
-  Triggers: "ECS public network access diagnosis", "ECS public IP reachability",
-  "ECS security group blocking public access", "ECS cannot access the public network",
-  "VPC cloud service public network access",
-  "DataWorks cannot access the public network", "SAE public network egress failure",
-  "ACK public network unreachable"
-  中文触发：ECS 公网不通、安全组拦截、NAT/SNAT 不通、跨 VPC 不通、云产品出网失败
+description: "Use when an ECS instance cannot reach the internet, its public IP is unreachable, ping to the public network times out, a security group blocks public access, or a VPC cloud service (DataWorks / SAE / ACK) cannot access the public network. Diagnoses Alibaba Cloud ECS public network access and VPC cloud service public egress: ECS public IP reachability and security-group blocking (auto-handling the NAT-gateway egress path for instances without a public IP), plus NAT gateway / SNAT / route / EIP checks for DataWorks, SAE, ACK and others. Triggers: \"ECS public network access diagnosis\", \"ECS public IP reachability\", \"ECS security group blocking public access\", \"ECS cannot access the public network\", \"VPC cloud service public network access\", \"DataWorks cannot access the public network\", \"SAE public network egress failure\", \"ACK public network unreachable\" 中文触发：ECS 公网不通、安全组拦截、NAT/SNAT 不通、跨 VPC 不通、云产品出网失败"
 ---
 
 # ECS/VPC Public Network Connectivity Troubleshooting

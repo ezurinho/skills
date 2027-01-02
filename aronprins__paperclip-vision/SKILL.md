@@ -1,18 +1,6 @@
 ---
-name: paperclip-vision
-description: >
-  Paperclip Vision is an AI-powered founder interview skill that extracts strategic
-  direction from a company founder and produces two ready-to-use documents:
-  VISION.md (the company constitution) and CEO_BOOTSTRAP.md (the AI CEO's activation
-  instructions). Use this skill whenever a founder, entrepreneur, or business owner
-  wants to set up an autonomous AI-run company, define their company vision, create
-  a CEO agent brief, build a strategic direction document, or make their AI team
-  self-directing. Also trigger for phrases like "run my company autonomously",
-  "give my AI agent direction", "create a vision document", "set up my AI org",
-  "write a company brief", or "help my CEO agent know what to do". This skill
-  conducts a structured interview with interactive multiple-choice questions —
-  one section at a time — then generates professional output files the founder
-  can hand directly to their AI team.
+name: aronprins__paperclip-vision
+description: "Paperclip Vision is an AI-powered founder interview skill that extracts strategic direction from a company founder and produces two ready-to-use documents: VISION.md (the company constitution) and CEO_BOOTSTRAP.md (the AI CEO's activation instructions). Use this skill whenever a founder, entrepreneur, or business owner wants to set up an autonomous AI-run company, define their company vision, create a CEO agent brief, build a strategic direction document, or make their AI team self-directing. Also trigger for phrases like \"run my company autonomously\", \"give my AI agent direction\", \"create a vision document\", \"set up my AI org\", \"write a company brief\", or \"help my CEO agent know what to do\". This skill conducts a structured interview with interactive multiple-choice questions — one section at a time — then generates professional output files the founder can hand directly to their AI team."
 ---
 
 # Paperclip Vision

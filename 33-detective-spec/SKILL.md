@@ -1,8 +1,6 @@
 ---
-name: detective-spec
-description: |
-  Reconstrói especificacoes e regras de sistemas existentes.
-  Trigger em: "legado", "engenharia reversa", "extrair spec", "documentar codigo existente", "vibe coding sem doc", "detective", "reverse spec", "o que esse codigo faz", "spec a partir do codigo".
+name: 33-detective-spec
+description: "Reconstrói especificacoes e regras de sistemas existentes. Trigger em: \"legado\", \"engenharia reversa\", \"extrair spec\", \"documentar codigo existente\", \"vibe coding sem doc\", \"detective\", \"reverse spec\", \"o que esse codigo faz\", \"spec a partir do codigo\"."
 allowed-tools: Read, Grep, Glob, Bash(git *), Bash(ls *), Bash(wc *), Bash(find *), Bash(graphify *), Bash(python3 *)
 metadata:
   argument-hint: "[caminho-do-repo] [--module=path] [--phase=1|2|3|4|5] [--resume]"

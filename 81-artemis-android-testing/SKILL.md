@@ -1,8 +1,6 @@
 ---
-name: artemis-android-testing
-description: |
-  Testa aplicacoes Android em dispositivo ou emulador real.
-  Trigger em: "testa esse apk no emulador", "roda isso no artemis", "abre o emulador e testa", "verifica isso no android", "testa a tela de", "no celular", "simula um usuário tocando", "testa no emulador com IA", "funcionando no android antes de", "antes de dar merge", "antes de commitar", "testa esse app no celular".
+name: 81-artemis-android-testing
+description: "Testa aplicacoes Android em dispositivo ou emulador real. Trigger em: \"testa esse apk no emulador\", \"roda isso no artemis\", \"abre o emulador e testa\", \"verifica isso no android\", \"testa a tela de\", \"no celular\", \"simula um usuário tocando\", \"testa no emulador com IA\", \"funcionando no android antes de\", \"antes de dar merge\", \"antes de commitar\", \"testa esse app no celular\"."
 allowed-tools: Bash, Read, Grep, Glob
 metadata:
   argument-hint: "<tarefa em linguagem natural> [--apk caminho.apk] [--profile flash|pro]"

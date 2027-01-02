@@ -1,15 +1,6 @@
 ---
 name: applitools-migration-skill
-description: >
-  Migrate visual testing from Applitools Eyes (Eyes SDKs, Ultrafast Grid,
-  Classic runner, Eyes Storybook, Eyes Images) to TestMu AI SmartUI in any
-  language or framework: Playwright, Cypress, Selenium (JS, Java, Python, C#,
-  Ruby), WebdriverIO, Puppeteer, TestCafe, Appium, Storybook. Use whenever
-  someone wants to move from Applitools to SmartUI or LambdaTest, mentions
-  @applitools/eyes-*, eyes.open, eyes.check, Target.window, cy.eyesCheckWindow,
-  APPLITOOLS_API_KEY, applitools.config.js, match levels, the Ultrafast Grid or
-  Applitools baselines, or asks for the SmartUI equivalent of an Eyes call,
-  setting or match level.
+description: "Migrate visual testing from Applitools Eyes (Eyes SDKs, Ultrafast Grid, Classic runner, Eyes Storybook, Eyes Images) to TestMu AI SmartUI in any language or framework: Playwright, Cypress, Selenium (JS, Java, Python, C#, Ruby), WebdriverIO, Puppeteer, TestCafe, Appium, Storybook. Use whenever someone wants to move from Applitools to SmartUI or LambdaTest, mentions @applitools/eyes-*, eyes.open, eyes.check, Target.window, cy.eyesCheckWindow, APPLITOOLS_API_KEY, applitools.config.js, match levels, the Ultrafast Grid or Applitools baselines, or asks for the SmartUI equivalent of an Eyes call, setting or match level."
 license: MIT
 metadata:
   author: TestMu AI

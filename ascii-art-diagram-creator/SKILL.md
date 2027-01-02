@@ -1,15 +1,9 @@
 ---
 name: ascii-art-diagram-creator
-description: 'Create ascii art diagram creator operations. Auto-activating skill for
-  Visual Content.
+description: "'Create ascii art diagram creator operations. Auto-activating skill for Visual Content. Triggers on: ascii art diagram creator, ascii art diagram creator Part of the Visual Content skill category. Use when working with ascii art diagram creator functionality. Trigger with phrases like \"ascii art diagram creator\", \"ascii creator\", \"ascii\". '"
 
-  Triggers on: ascii art diagram creator, ascii art diagram creator
 
-  Part of the Visual Content skill category. Use when working with ascii art diagram
-  creator functionality. Trigger with phrases like "ascii art diagram creator", "ascii
-  creator", "ascii".
 
-  '
 allowed-tools: Read, Write, Edit, Bash(cmd:*), Grep
 version: 1.0.0
 license: MIT

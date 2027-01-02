@@ -1,8 +1,6 @@
 ---
 name: ai-fraud-detection
-description: |
-  Build AI fraud detection systems with alerts.
-  TRIGGERS - Use when user needs help with ai-fraud-detection related tasks.
+description: Build AI fraud detection systems with alerts. TRIGGERS - Use when user needs help with ai-fraud-detection related tasks.
 category: AI & Automation
 version: 1.0
 ---

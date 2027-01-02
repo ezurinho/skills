@@ -1,12 +1,6 @@
 ---
 name: arabic-writing
-description: >-
-  Write and translate natural, grammatically correct Arabic — Modern Standard Arabic
-  plus Egyptian, Levantine, Gulf, and Maghrebi dialects — that avoids machine-translation
-  tells. Use whenever producing Arabic prose: writing original Arabic, translating into
-  Arabic (especially from English), or editing/proofreading Arabic for grammar, spelling
-  (hamza, ة/ه, ى/ي), agreement, collocations, punctuation, register, or naturalness. Use
-  even when the user only asks to "say this in Arabic" or pastes Arabic text to fix.
+description: "Write and translate natural, grammatically correct Arabic — Modern Standard Arabic plus Egyptian, Levantine, Gulf, and Maghrebi dialects — that avoids machine-translation tells. Use whenever producing Arabic prose: writing original Arabic, translating into Arabic (especially from English), or editing/proofreading Arabic for grammar, spelling (hamza, ة/ه, ى/ي), agreement, collocations, punctuation, register, or naturalness. Use even when the user only asks to \"say this in Arabic\" or pastes Arabic text to fix."
 license: MIT
 ---
 

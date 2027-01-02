@@ -1,8 +1,6 @@
 ---
 name: architect-selection-guide
-description: |
-  Guide architect selection processes.
-  TRIGGERS - Use when user needs help with architect-selection-guide related tasks.
+description: Guide architect selection processes. TRIGGERS - Use when user needs help with architect-selection-guide related tasks.
 category: Architecture
 version: 1.0
 ---

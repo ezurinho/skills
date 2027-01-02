@@ -2,7 +2,7 @@
 name: accessibility-commerce
 description: "Make your store usable by everyone with WCAG 2.1 AA compliance — screen reader support, keyboard navigation, and accessible cart and checkout flows"
 category: storefront-ui
-risk: safe
+risk: low
 source: curated
 date_added: "2026-03-12"
 tags: [accessibility, wcag, aria, screen-reader, keyboard-navigation, a11y, inclusive-design]

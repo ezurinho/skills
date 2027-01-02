@@ -1,8 +1,6 @@
 ---
 name: accounts-receivable-tracker
-description: |
-  Design AR tracking with aging and collection processes.
-  TRIGGERS - Use when user needs help with accounts-receivable-tracker related tasks.
+description: Design AR tracking with aging and collection processes. TRIGGERS - Use when user needs help with accounts-receivable-tracker related tasks.
 category: Finance
 version: 1.0
 ---

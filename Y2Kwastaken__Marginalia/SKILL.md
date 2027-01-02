@@ -1,5 +1,5 @@
 ---
-name: marginalia
+name: Y2Kwastaken__Marginalia
 description: PaperMC plugin work — writing, building, and debugging Paper/Spigot/Bukkit server plugins (plugin.yml, Brigadier commands, event listeners, Adventure/MiniMessage, inventories, PDC, scheduler, Folia, particles, paper-api Gradle setup). Use for any Paper, Spigot, Bukkit, Folia, or Adventure plugin question.
 ---
 

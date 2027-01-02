@@ -1,5 +1,5 @@
 ---
-name: "ai-job-digest"
+name: YashDev29__assignment1
 description: Build a daily digest of up to 100 recent AI job postings (AI engineer, ML engineer, GenAI/LLM engineer, agentic AI, data scientist, research scientist, MLOps, AI product roles) for India or any region, by searching and fetching public job boards, with LinkedIn postings included only where they are reachable. Make sure to use this skill whenever the user asks for today's AI jobs, top 100 AI job postings, "AI jobs on LinkedIn", AI jobs in India or a city like Bengaluru or Hyderabad, a daily or weekly AI job list, new ML/GenAI openings, or wants to find, track or compare AI/ML job openings, even if they don't say "digest".
 ---
 

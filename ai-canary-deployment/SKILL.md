@@ -1,8 +1,6 @@
 ---
 name: ai-canary-deployment
-description: |
-  Design canary deployment strategies for AI.
-  TRIGGERS - Use when user needs help with ai-canary-deployment related tasks.
+description: Design canary deployment strategies for AI. TRIGGERS - Use when user needs help with ai-canary-deployment related tasks.
 category: AI & Automation
 version: 1.0
 ---

@@ -1,5 +1,5 @@
 ---
-name: lightgbm-analysis
+name: LightGBM-analysis
 description: Use when training a LightGBM model on tabular data in R and returning model metrics, feature importance ranking tables, and feature importance plots.
 license: MIT
 author: AIPOCH

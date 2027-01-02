@@ -1,16 +1,11 @@
 ---
 name: apollo-webhooks-events
-description: 'Implement Apollo.io webhook and event-driven integrations.
+description: "'Implement Apollo.io webhook and event-driven integrations. Use when receiving Apollo notifications, syncing data on changes, or building event-driven pipelines from Apollo activity. Trigger with phrases like \"apollo webhooks\", \"apollo events\", \"apollo notifications\", \"apollo webhook handler\", \"apollo triggers\". '"
 
-  Use when receiving Apollo notifications, syncing data on changes,
 
-  or building event-driven pipelines from Apollo activity.
 
-  Trigger with phrases like "apollo webhooks", "apollo events",
 
-  "apollo notifications", "apollo webhook handler", "apollo triggers".
 
-  '
 allowed-tools: Read, Write, Edit, Bash(gh:*), Bash(curl:*)
 version: 1.14.0
 license: MIT

@@ -1,5 +1,5 @@
 ---
-name: Email Marketing Command Center
+name: afrexai-email-marketing
 description: Complete email marketing system — strategy, sequences, segmentation, automation, deliverability, and analytics. Build campaigns that convert.
 metadata:
   category: marketing

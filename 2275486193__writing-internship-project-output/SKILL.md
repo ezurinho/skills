@@ -1,5 +1,5 @@
 ---
-name: writing-internship-project-output
+name: 2275486193__writing-internship-project-output
 description: Use when 将实习项目、代码模块、技术特性、已有项目笔记或现有“项目产出”整理或改写为中文实习项目产出、简历项目经历、面试话术、深挖问答、项目总结、开发复盘、真实问题、联调坑点、vibe coding 难点、项目踩坑总结；尤其适用于需要把真实证据提炼成简历亮点、面试可讲故事、技术深挖和真实落地问题复盘的场景。
 ---
 

@@ -1,7 +1,6 @@
 ---
 name: add-rpc-method
-description: |
-  End-to-end guide for adding a new RPC interface method to a CloudWeGo/Kitex microservice — from IDL definition through all-layer implementation (IDL → codegen → DAL → Converter → Logic → Handler → Wire). Trigger this skill whenever the user wants to add a new RPC method, create a new service endpoint, implement a new Thrift IDL method, or extend an existing RPC service. Also trigger on mentions of adding API methods, creating new service operations, implementing new backend endpoints, or any task involving Kitex RPC interface changes in a CloudWeGo project.
+description: End-to-end guide for adding a new RPC interface method to a CloudWeGo/Kitex microservice — from IDL definition through all-layer implementation (IDL → codegen → DAL → Converter → Logic → Handler → Wire). Trigger this skill whenever the user wants to add a new RPC method, create a new service endpoint, implement a new Thrift IDL method, or extend an existing RPC service. Also trigger on mentions of adding API methods, creating new service operations, implementing new backend endpoints, or any task involving Kitex RPC interface changes in a CloudWeGo project.
 argument-hint: "<MethodName>"
 ---
 

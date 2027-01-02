@@ -1,8 +1,6 @@
 ---
 name: ai-memory-system
-description: |
-  Design AI memory systems with context management.
-  TRIGGERS - Use when user needs help with ai-memory-system related tasks.
+description: Design AI memory systems with context management. TRIGGERS - Use when user needs help with ai-memory-system related tasks.
 category: AI & Automation
 version: 1.0
 ---

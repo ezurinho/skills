@@ -1,8 +1,6 @@
 ---
 name: airbnb-listing-optimizer
-description: |
-  Optimize Airbnb listings for bookings and reviews.
-  TRIGGERS - Use when user needs help with airbnb-listing-optimizer related tasks.
+description: Optimize Airbnb listings for bookings and reviews. TRIGGERS - Use when user needs help with airbnb-listing-optimizer related tasks.
 category: Travel & Tourism
 version: 1.0
 ---

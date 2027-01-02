@@ -1,12 +1,7 @@
 ---
 name: acme
 version: 1.0.0
-description: >
-  ACME protocol and SSL/TLS certificate automation reference.
-  Covers challenge types (HTTP-01, DNS-01, TLS-ALPN-01), major clients
-  (certbot, acme.sh, lego, Caddy), certificate lifecycle management,
-  Kubernetes cert-manager, Docker/Traefik integration, and security
-  best practices.
+description: ACME protocol and SSL/TLS certificate automation reference. Covers challenge types (HTTP-01, DNS-01, TLS-ALPN-01), major clients (certbot, acme.sh, lego, Caddy), certificate lifecycle management, Kubernetes cert-manager, Docker/Traefik integration, and security best practices.
 author: BytesAgain
 homepage: https://bytesagain.com
 source: https://github.com/bytesagain/ai-skills

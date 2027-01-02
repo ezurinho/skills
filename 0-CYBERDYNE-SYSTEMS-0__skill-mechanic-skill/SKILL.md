@@ -1,5 +1,5 @@
 ---
-name: skill-mechanic
+name: 0-CYBERDYNE-SYSTEMS-0__skill-mechanic-skill
 description: Audit, secure, deduplicate, update-check, and manage the local agent skill library. Use when asked to audit skills, check skill health or security, review a newly installed or third-party skill, find duplicate/overlapping skills, check skills for updates or drift, or clean up the skill library. Not for authoring new skills from scratch (use skill-creator for that).
 license: MIT
 compatibility: Requires python3. Works on any Agent Skills (agentskills.io) library; auto-detects Claude Code, OpenClaw, hermes-agent, and fft_nano skill directories.

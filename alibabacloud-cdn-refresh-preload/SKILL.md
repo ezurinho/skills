@@ -1,14 +1,6 @@
 ---
 name: alibabacloud-cdn-refresh-preload
-description: |
-  Read-only diagnostics for Alibaba Cloud CDN refresh and preload issues.
-  Use when a URL/file/directory refresh or preload looks ineffective -
-  refresh failed, preload failed, cache not cleared, or the task failed.
-  Verifies task records and edge cache status, and produces a diagnosis
-  report; never submits refresh/preload jobs.
-  Triggers: "refresh failed", "preload failed", "cache not cleared",
-  "purge not working", "prefetch not cached", "warm up ineffective",
-  "invalidation unsuccessful", "pre-warming failure", "pre-fetching".
+description: "Read-only diagnostics for Alibaba Cloud CDN refresh and preload issues. Use when a URL/file/directory refresh or preload looks ineffective - refresh failed, preload failed, cache not cleared, or the task failed. Verifies task records and edge cache status, and produces a diagnosis report; never submits refresh/preload jobs. Triggers: \"refresh failed\", \"preload failed\", \"cache not cleared\", \"purge not working\", \"prefetch not cached\", \"warm up ineffective\", \"invalidation unsuccessful\", \"pre-warming failure\", \"pre-fetching\"."
 ---
 
 # CDN Refresh and Preload Diagnostics

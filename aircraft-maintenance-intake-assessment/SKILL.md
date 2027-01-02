@@ -1,8 +1,6 @@
 ---
 name: aircraft-maintenance-intake-assessment
-description: |
-  Run a structured intake and initial assessment for airlines, operators and passengers (indirectly) in hangars and line stations.
-  TRIGGERS - Use when a aircraft maintenance engineer needs a intake & initial assessment for airlines, operators and passengers (indirectly) in hangars and line stations.
+description: Run a structured intake and initial assessment for airlines, operators and passengers (indirectly) in hangars and line stations. TRIGGERS - Use when a aircraft maintenance engineer needs a intake & initial assessment for airlines, operators and passengers (indirectly) in hangars and line stations.
 category: Aircraft Maintenance
 license: MIT
 version: 1.0

@@ -1,14 +1,9 @@
 ---
 name: analyzing-options-flow
-description: 'Track crypto options flow to identify institutional positioning and
-  market sentiment.
+description: "'Track crypto options flow to identify institutional positioning and market sentiment. Use when tracking institutional options flow. Trigger with phrases like \"track options flow\", \"analyze derivatives\", or \"check institutional\". '"
 
-  Use when tracking institutional options flow.
 
-  Trigger with phrases like "track options flow", "analyze derivatives", or "check
-  institutional".
 
-  '
 allowed-tools: Read, Write, Edit, Grep, Glob, Bash(crypto:options-*)
 version: 1.30.0
 author: Jeremy Longshore <jeremy@intentsolutions.io>

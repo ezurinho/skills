@@ -1,8 +1,6 @@
 ---
 name: ai-attribution-analyzer
-description: |
-  Build AI marketing attribution systems.
-  TRIGGERS - Use when user needs help with ai-attribution-analyzer related tasks.
+description: Build AI marketing attribution systems. TRIGGERS - Use when user needs help with ai-attribution-analyzer related tasks.
 category: AI & Automation
 version: 1.0
 ---

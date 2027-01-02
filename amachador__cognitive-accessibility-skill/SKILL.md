@@ -1,5 +1,5 @@
 ---
-name: cognitive-accessibility
+name: amachador__cognitive-accessibility-skill
 description: Evaluate a website, app, screenshot, or Figma design for cognitive accessibility using 9 research-based heuristics for neurodivergent and cognitively diverse users (sensory load, plain language, guidance, progressive disclosure, customization, cohesion, consistency, error tolerance, focus management). Returns short, scannable findings with fixes tiered quick / structural / foundational. Use when asked to audit, review, or improve a digital product for cognitive accessibility, neurodivergent users, autistic users, neuroinclusive design, cognitive load, sensory overload, or when a WCAG-style review needs to cover cognition rather than only perception and motor access.
 ---
 

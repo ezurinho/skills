@@ -1,5 +1,5 @@
 ---
-name: throughline
+name: Lother13501350__throughline
 description: Makes a complete brand or product film (16:9 unless they want another shape, as long as the content needs) from nothing but a product name or URL - research into the product's core flow and its real logo, one idea that only fits this brand (a physical metaphor, a fictional interface freed from the screen, or both), a storyboard planned backwards from the logo with unbroken handoffs, processed real footage, 2D and spatial motion written in code, music and sound design, a playable HTML preview to approve, then the 1080p60 final and a voice-over mix. Use it whenever someone wants a brand film, launch film, product video, promo, ad, motion-graphics or cinematic UI motion film, or "a video for <product>", asks to remake or improve one, wants its next step (storyboard, preview, final, voice-over), or wants a brand's logo, colours or facts kept for its films, even if they do not name this skill. Not for trimming clips, subtitles, screen recordings or single animated UI elements.
 ---
 

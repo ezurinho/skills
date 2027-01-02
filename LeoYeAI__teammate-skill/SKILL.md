@@ -1,5 +1,5 @@
 ---
-name: create-teammate
+name: LeoYeAI__teammate-skill
 description: "Distill a teammate into an AI Skill. Auto-collect Slack/Teams/GitHub data, generate Work Skill + 5-layer Persona, with continuous evolution. Use when: user wants to capture a colleague's knowledge before they leave, create an AI version of a teammate, distill tribal knowledge into a reusable skill, or says /create-teammate."
 user-invocable: true
 argument-hint: "[teammate-name-or-slug]"

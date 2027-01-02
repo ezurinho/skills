@@ -1,5 +1,5 @@
 ---
-name: Code Review Sensei
+name: 02-code-review-sensei
 version: 1.0.0
 description: Expert code reviewer that catches bugs, security issues, performance problems, and design flaws with actionable fix suggestions.
 author: yundu-ai

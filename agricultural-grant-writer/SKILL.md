@@ -1,8 +1,6 @@
 ---
 name: agricultural-grant-writer
-description: |
-  Write agricultural grant applications with project plans.
-  TRIGGERS - Use when user needs help with agricultural-grant-writer related tasks.
+description: Write agricultural grant applications with project plans. TRIGGERS - Use when user needs help with agricultural-grant-writer related tasks.
 category: Agriculture
 version: 1.0
 ---

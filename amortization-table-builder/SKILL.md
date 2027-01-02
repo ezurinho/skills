@@ -1,5 +1,5 @@
 ---
-name: FIN-022-amortization-table-builder
+name: amortization-table-builder
 description: "Generated Analytical skill for Finance. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

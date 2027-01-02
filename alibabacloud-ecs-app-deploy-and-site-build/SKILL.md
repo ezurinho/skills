@@ -1,10 +1,6 @@
 ---
 name: alibabacloud-ecs-app-deploy-and-site-build
-description: |
-  Guide application deployment and site building on ECS: app server deploy, marketplace images, image boot repair and cross-account encryption, website build basics.
-  Use when (customer wording): bought an ecs server but don't know how to build a website; create a new site in bt panel; deploy an app server; choose a marketplace image; repair a custom image that fails to boot; copy an encrypted image across accounts.
-  Do NOT use for symptoms covered by alibabacloud-ecs-high-frequency-issues (it routes first; SSL/HTTPS certificate request, renewal and deployment belong there); non-ECS products.
-  Triggers: "bought an ecs server but don't know how to build a website", "create a new site in bt panel", "deploy an app server", "choose a marketplace image", "repair a custom image that fails to boot".
+description: "Guide application deployment and site building on ECS: app server deploy, marketplace images, image boot repair and cross-account encryption, website build basics. Use when (customer wording): bought an ecs server but don't know how to build a website; create a new site in bt panel; deploy an app server; choose a marketplace image; repair a custom image that fails to boot; copy an encrypted image across accounts. Do NOT use for symptoms covered by alibabacloud-ecs-high-frequency-issues (it routes first; SSL/HTTPS certificate request, renewal and deployment belong there); non-ECS products. Triggers: \"bought an ecs server but don't know how to build a website\", \"create a new site in bt panel\", \"deploy an app server\", \"choose a marketplace image\", \"repair a custom image that fails to boot\"."
 ---
 
 # alibabacloud-ecs-app-deploy-and-site-build

@@ -1,5 +1,5 @@
 ---
-name: linux-phone-porting
+name: angelwzr__linux-phone-porting
 description: Use for every hardware bring-up or debug session that ports mainline Linux to a phone or tablet. Retail-unlock targets require an already-unlocked bootloader; locked retail bootloaders are out of scope. Exploit-booted and firmware-booted targets require a demonstrated boot path; the skill never provides unlock or exploit steps.
 ---
 

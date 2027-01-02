@@ -1,8 +1,6 @@
 ---
 name: actuarial-practice-ethics-standards
-description: |
-  Apply the ethical codes and professional standards that govern a actuary.
-  TRIGGERS - Use when a actuary needs a ethics & professional standards for insurers, pension schemes and regulators in insurance and pensions offices.
+description: Apply the ethical codes and professional standards that govern a actuary. TRIGGERS - Use when a actuary needs a ethics & professional standards for insurers, pension schemes and regulators in insurance and pensions offices.
 category: Actuarial Practice
 license: MIT
 version: 1.0

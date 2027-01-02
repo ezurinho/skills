@@ -1,5 +1,5 @@
 ---
-name: minibt-strategy
+name: MiniBtMaster__minibt-strategy
 description: Develop, debug, backtest, optimize and run quantitative trading strategies with the MiniBT (minibt) framework — Strategy classes, custom indicators (BtIndicator / PlotInfo), signal_backtest / pair_backtest, parameter optimization (OpConfig / OptunaConfig), stop-loss, orders & position, live trading (TqKq / TqAccount / Futu), data layer (LocalDatas / KLine / IndFrame / IndSeries), plus minibt desk (行情终端), the PI assistant / MCP bridge and the VS Code extension. Invoke whenever the user mentions minibt, MiniBT, desk, 回测, 指标, 策略, 实盘, 参数优化, 止损, or asks to write / fix / speed up trading code with minibt.
 metadata:
   version: "2.0.0"

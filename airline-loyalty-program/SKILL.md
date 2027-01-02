@@ -1,8 +1,6 @@
 ---
 name: airline-loyalty-program
-description: |
-  Design airline loyalty programs with tiers.
-  TRIGGERS - Use when user needs help with airline-loyalty-program related tasks.
+description: Design airline loyalty programs with tiers. TRIGGERS - Use when user needs help with airline-loyalty-program related tasks.
 category: Travel
 version: 1.0
 ---

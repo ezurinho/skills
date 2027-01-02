@@ -1,5 +1,5 @@
 ---
-name: business-problem-to-blueprint
+name: 01-business-problem-to-blueprint
 description: Transform any boring B2B business problem into a complete software blueprint with architecture, database schema, feature breakdown, and step-by-step implementation plan formatted as a CLAUDE.md file ready for development.
 ---
 

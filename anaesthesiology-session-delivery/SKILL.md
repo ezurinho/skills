@@ -1,8 +1,6 @@
 ---
 name: anaesthesiology-session-delivery
-description: |
-  Prepare for and deliver a professional session or appointment for patients undergoing surgery or painful procedures in operating theatres and recovery units.
-  TRIGGERS - Use when a anaesthetist needs a session delivery guide for patients undergoing surgery or painful procedures in operating theatres and recovery units.
+description: Prepare for and deliver a professional session or appointment for patients undergoing surgery or painful procedures in operating theatres and recovery units. TRIGGERS - Use when a anaesthetist needs a session delivery guide for patients undergoing surgery or painful procedures in operating theatres and recovery units.
 category: Anaesthesiology
 license: MIT
 version: 1.0

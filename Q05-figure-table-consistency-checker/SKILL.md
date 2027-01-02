@@ -1,5 +1,5 @@
 ---
-name: Figure/Table Consistency Checker
+name: Q05-figure-table-consistency-checker
 description: 检查图表计划、图题表题与正文引用的一致性。 Use when: figure_table_plan 生成后. Do not use when: 无图表计划.
 version: 2.0.0
 ---

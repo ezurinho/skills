@@ -1,8 +1,6 @@
 ---
 name: academic-research-troubleshooting-guide
-description: |
-  Diagnose and resolve common problems a academic researcher meets in a university or research institute.
-  TRIGGERS - Use when a academic researcher needs a troubleshooting & problem solving for funders, collaborators and the wider research community in a university or research institute.
+description: Diagnose and resolve common problems a academic researcher meets in a university or research institute. TRIGGERS - Use when a academic researcher needs a troubleshooting & problem solving for funders, collaborators and the wider research community in a university or research institute.
 category: Academic Research
 license: MIT
 version: 1.0

@@ -1,15 +1,6 @@
 ---
 name: alibabacloud-quickbi-smartq
-description: |
-  Quick BI-SmartQ skill with multiple data analysis capabilities:
-  1. **File Q&A**: Upload Excel/CSV files for intelligent analysis via Quick BI API
-  2. **Dataset Q&A**: Natural language queries on Quick BI platform datasets, with automatic intelligent table selection and matching
-  3. **Document Parsing**: Parse PDF/Word/Excel/CSV/images, extract text, and support extracting key fields to generate structured Excel
-  4. **Dashboard Skill Generation**: Auto-convert QuickBI dashboards into data query skills
-  5. **Data Insight**: Deep data insight analysis on Quick BI datasets
-  6. **Data Report**: Auto-generate professional data reports based on analysis results
-  Use when users mention data analysis, smart Q&A, querying data, file analysis,
-  document parsing, dashboard skills, data insight, or data reports.
+description: "Quick BI-SmartQ skill with multiple data analysis capabilities: 1. **File Q&A**: Upload Excel/CSV files for intelligent analysis via Quick BI API 2. **Dataset Q&A**: Natural language queries on Quick BI platform datasets, with automatic intelligent table selection and matching 3. **Document Parsing**: Parse PDF/Word/Excel/CSV/images, extract text, and support extracting key fields to generate structured Excel 4. **Dashboard Skill Generation**: Auto-convert QuickBI dashboards into data query skills 5. **Data Insight**: Deep data insight analysis on Quick BI datasets 6. **Data Report**: Auto-generate professional data reports based on analysis results Use when users mention data analysis, smart Q&A, querying data, file analysis, document parsing, dashboard skills, data insight, or data reports."
 compatibility: "tools: [python3, pip, browser], runtime: [requests, pyyaml, matplotlib, numpy]"
 metadata:
   label: Quick BI-SmartQ

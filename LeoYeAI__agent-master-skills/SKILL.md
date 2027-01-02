@@ -1,5 +1,5 @@
 ---
-name: agent-master-skills
+name: LeoYeAI__agent-master-skills
 description: "A curated collection of 3245+ best agent skills — AI tools, productivity, marketing, frontend, mobile, backend, DevOps and more. Harness-agnostic, refreshed daily by MyClaw.ai — Powered by MyClaw.ai"
 metadata:
   openclaw: {}

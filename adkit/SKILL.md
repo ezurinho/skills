@@ -1,12 +1,7 @@
 ---
 name: adkit
 displayName: "AdKit: Google Ads MCP & Meta Ads MCP, Facebook, Instagram, PPC Campaign Agent"
-description: >
-    AI agent for managing ads on Meta, Google, TikTok, LinkedIn, Microsoft, Reddit, X, and
-    Pinterest. Create and publish campaigns, ad sets/groups, and ads; manage drafts; upload images and video; research
-    keywords and audiences; browse the ad library; and generate ads with AI. Works through
-    the AdKit CLI or MCP. Load when the user wants to execute ad operations or is ready to
-    publish a campaign. Not for strategy, copywriting, creative advice, or learning about ads.
+description: AI agent for managing ads on Meta, Google, TikTok, LinkedIn, Microsoft, Reddit, X, and Pinterest. Create and publish campaigns, ad sets/groups, and ads; manage drafts; upload images and video; research keywords and audiences; browse the ad library; and generate ads with AI. Works through the AdKit CLI or MCP. Load when the user wants to execute ad operations or is ready to publish a campaign. Not for strategy, copywriting, creative advice, or learning about ads.
 version: 0.2.3
 metadata:
     openclaw:

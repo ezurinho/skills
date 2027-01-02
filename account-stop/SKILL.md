@@ -1,5 +1,5 @@
 ---
-name: twitter-account-stop
+name: account-stop
 description: A test fixture that composes twitter with the packages it calls.
 ---
 

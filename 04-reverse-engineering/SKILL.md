@@ -1,17 +1,16 @@
 ---
-name: Reverse Engineering & Binary Analysis
+name: 04-reverse-engineering
 description: Binary analysis, disassembly, decompilation, firmware RE, and protocol reverse engineering
 version: 1.0.0
 author: Masriyan
 tags:
-  [
-    cybersecurity,
-    reverse-engineering,
-    binary-analysis,
-    disassembly,
-    firmware,
-    malware,
-  ]
+- "[ cybersecurity"
+- reverse-engineering
+- binary-analysis
+- disassembly
+- firmware
+- malware
+- "]"
 ---
 
 # 🔬 Reverse Engineering & Binary Analysis

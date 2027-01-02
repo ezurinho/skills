@@ -1,5 +1,5 @@
 ---
-name: amazon-kdp-analyze-metadata
+name: analyze-metadata
 description: Audits cached KDP book metadata for keyword gaps, missing categories, duplicate keywords, short descriptions. Use for SEO audits, catalog health checks, or finding books needing updates.
 disable-model-invocation: true
 ---

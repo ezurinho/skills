@@ -1,8 +1,6 @@
 ---
 name: ai-market-researcher
-description: |
-  Build AI market research systems.
-  TRIGGERS - Use when user needs help with ai-market-researcher related tasks.
+description: Build AI market research systems. TRIGGERS - Use when user needs help with ai-market-researcher related tasks.
 category: AI & Automation
 version: 1.0
 ---

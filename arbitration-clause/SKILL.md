@@ -1,8 +1,6 @@
 ---
 name: arbitration-clause
-description: |
-  Draft arbitration clauses with procedural rules.
-  TRIGGERS - Use when user needs help with arbitration-clause related tasks.
+description: Draft arbitration clauses with procedural rules. TRIGGERS - Use when user needs help with arbitration-clause related tasks.
 category: Legal
 version: 1.0
 ---

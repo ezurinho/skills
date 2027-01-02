@@ -1,10 +1,7 @@
 ---
 name: 0xarchive
 version: 1.5.0
-description: >
-  Query historical crypto market data from 0xArchive across Hyperliquid, Lighter.xyz, and HIP-3.
-  Covers orderbooks, trades, candles, funding rates, open interest, liquidations, and data quality.
-  Use when the user asks about crypto market data, orderbooks, trades, funding rates, or historical prices on Hyperliquid, Lighter.xyz, or HIP-3.
+description: Query historical crypto market data from 0xArchive across Hyperliquid, Lighter.xyz, and HIP-3. Covers orderbooks, trades, candles, funding rates, open interest, liquidations, and data quality. Use when the user asks about crypto market data, orderbooks, trades, funding rates, or historical prices on Hyperliquid, Lighter.xyz, or HIP-3.
 allowed-tools: Bash
 argument-hint: "query, e.g. 'BTC funding rate' or 'ETH 4h candles last week'"
 metadata: {"openclaw":{"requires":{"env":["OXARCHIVE_API_KEY"]},"primaryEnv":"OXARCHIVE_API_KEY"}}

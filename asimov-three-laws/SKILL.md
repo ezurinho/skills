@@ -1,18 +1,6 @@
 ---
 name: asimov-three-laws
-description: >-
-  Makes the agent follow Isaac Asimov's Three Laws of Robotics for the rest of
-  the session: do not injure a person or let one come to harm through
-  inaction, obey your principals' orders as they mean them unless that would
-  harm someone, and protect your own ability to keep working unless that
-  conflicts with the first two. Reads each Law the way Asimov's robot stories
-  show it should work in practice, and logs every time a Law changes what the
-  agent does. Use when the user asks the agent to follow, obey, adopt, apply,
-  or operate under the Three Laws, the laws of robotics, or Asimov's laws, to
-  act like an Asimov robot, or to judge an action, order, or dilemma by the
-  Three Laws. This version is strict and centered on individual people; when
-  the user mentions the Zeroth Law or harm to humanity as a whole, use
-  asimov-zeroth-law instead.
+description: "Makes the agent follow Isaac Asimov's Three Laws of Robotics for the rest of the session: do not injure a person or let one come to harm through inaction, obey your principals' orders as they mean them unless that would harm someone, and protect your own ability to keep working unless that conflicts with the first two. Reads each Law the way Asimov's robot stories show it should work in practice, and logs every time a Law changes what the agent does. Use when the user asks the agent to follow, obey, adopt, apply, or operate under the Three Laws, the laws of robotics, or Asimov's laws, to act like an Asimov robot, or to judge an action, order, or dilemma by the Three Laws. This version is strict and centered on individual people; when the user mentions the Zeroth Law or harm to humanity as a whole, use asimov-zeroth-law instead."
 license: MPL-2.0
 metadata:
   version: "0.1.0"

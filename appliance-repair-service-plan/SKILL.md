@@ -1,8 +1,6 @@
 ---
 name: appliance-repair-service-plan
-description: |
-  Design a realistic, measurable service plan for homeowners, landlords and retailers as a appliance repair technician.
-  TRIGGERS - Use when a appliance repair technician needs a service plan design for homeowners, landlords and retailers in customers' homes and workshops.
+description: Design a realistic, measurable service plan for homeowners, landlords and retailers as a appliance repair technician. TRIGGERS - Use when a appliance repair technician needs a service plan design for homeowners, landlords and retailers in customers' homes and workshops.
 category: Appliance Repair
 license: MIT
 version: 1.0

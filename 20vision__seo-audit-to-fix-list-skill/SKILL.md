@@ -1,5 +1,5 @@
 ---
-name: seo-audit-to-fix-list
+name: 20vision__seo-audit-to-fix-list-skill
 description: Audit the pages of a website and get a spreadsheet with title, description, H1, broken links and what to fix for each page. Use when someone wants an on-page SEO check of their site.
 ---
 

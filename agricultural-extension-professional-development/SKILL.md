@@ -1,8 +1,6 @@
 ---
 name: agricultural-extension-professional-development
-description: |
-  Plan and evidence continuing professional development for a practising agricultural extension officer.
-  TRIGGERS - Use when a agricultural extension officer needs a continuing professional development plan for farmers and rural communities in farms and community venues.
+description: Plan and evidence continuing professional development for a practising agricultural extension officer. TRIGGERS - Use when a agricultural extension officer needs a continuing professional development plan for farmers and rural communities in farms and community venues.
 category: Agricultural Extension
 license: MIT
 version: 1.0

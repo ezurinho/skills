@@ -1,5 +1,5 @@
 ---
-name: apple-design
+name: apple-design-skill
 description: Reviews and improves iOS, macOS, and cross-platform UI/UX designs using Apple's Human Interface Guidelines. Evaluates accessibility, typography, color, layout, navigation, components, dark mode, Liquid Glass, and visual consistency. Supports screenshots, Figma designs, wireframes, and source code. Provides actionable design recommendations. It also builds new HTML and CSS screens in Apple's style and writes Brazilian Portuguese UI copy. Use it for review, audit, improvement, or creation of iOS, macOS, Liquid Glass, or HIG-style interfaces, including requests in Portuguese such as 'estilo Apple', 'estilo iOS', or 'revisar esta tela'.
 
 ---

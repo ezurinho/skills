@@ -1,8 +1,6 @@
 ---
 name: ai-prompt-injection-defense
-description: |
-  Build defenses against prompt injection.
-  TRIGGERS - Use when user needs help with ai-prompt-injection-defense related tasks.
+description: Build defenses against prompt injection. TRIGGERS - Use when user needs help with ai-prompt-injection-defense related tasks.
 category: AI & Automation
 version: 1.0
 ---

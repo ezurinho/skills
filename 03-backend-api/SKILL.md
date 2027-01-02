@@ -1,8 +1,6 @@
 ---
-name: backend-api
-description: |
-  Projeta e implementa APIs, dados, autenticacao e logica de backend.
-  Trigger em: "API", "endpoint", "banco de dados", "schema", "migration", "backend", "servidor", "autenticação", "JWT", "middleware", "ORM", "Prisma", "PostgreSQL", "Node.js", "Express", "NestJS", "validação server-side".
+name: 03-backend-api
+description: "Projeta e implementa APIs, dados, autenticacao e logica de backend. Trigger em: \"API\", \"endpoint\", \"banco de dados\", \"schema\", \"migration\", \"backend\", \"servidor\", \"autenticação\", \"JWT\", \"middleware\", \"ORM\", \"Prisma\", \"PostgreSQL\", \"Node.js\", \"Express\", \"NestJS\", \"validação server-side\"."
 ---
 
 # Backend Developer - API e Banco de Dados

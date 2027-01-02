@@ -1,8 +1,6 @@
 ---
 name: agricultural-extension-metrics-review
-description: |
-  Track, interpret and act on the outcome metrics that matter for a agricultural extension officer.
-  TRIGGERS - Use when a agricultural extension officer needs a metrics & outcomes review for farmers and rural communities in farms and community venues.
+description: Track, interpret and act on the outcome metrics that matter for a agricultural extension officer. TRIGGERS - Use when a agricultural extension officer needs a metrics & outcomes review for farmers and rural communities in farms and community venues.
 category: Agricultural Extension
 license: MIT
 version: 1.0

@@ -1,11 +1,6 @@
 ---
 name: apim-ai-gateway
-description: >-
-  Design Azure API Management as the runtime AI gateway for model and tool traffic, including
-  token-per-minute controls, token limits, quotas, multi-backend load-balanced backend pools,
-  circuit breakers, semantic caching, token metrics, managed identity, and content safety. Use
-  when fronting model deployments, enforcing token budgets, adding semantic cache, load balancing
-  LLM endpoints, or governing tool API calls at runtime.
+description: Design Azure API Management as the runtime AI gateway for model and tool traffic, including token-per-minute controls, token limits, quotas, multi-backend load-balanced backend pools, circuit breakers, semantic caching, token metrics, managed identity, and content safety. Use when fronting model deployments, enforcing token budgets, adding semantic cache, load balancing LLM endpoints, or governing tool API calls at runtime.
 argument-hint: >-
   what to front, for example token-limited load balancing across two model deployments with
   semantic cache

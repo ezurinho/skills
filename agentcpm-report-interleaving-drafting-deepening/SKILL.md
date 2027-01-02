@@ -1,12 +1,6 @@
 ---
 name: "agentcpm-report-interleaving-drafting-deepening"
-description: >
-  Generate deep research reports by interleaving evidence-based drafting with reasoning-driven
-  deepening. Uses the WARP (Writing As Reasoning Policy) framework from AgentCPM-Report to
-  dynamically evolve outlines during writing instead of rigidly following a static plan.
-  Trigger phrases: "deep research report", "write a comprehensive analysis",
-  "investigate and write up", "research report on", "deep dive report",
-  "analyze this topic thoroughly and produce a report"
+description: "Generate deep research reports by interleaving evidence-based drafting with reasoning-driven deepening. Uses the WARP (Writing As Reasoning Policy) framework from AgentCPM-Report to dynamically evolve outlines during writing instead of rigidly following a static plan. Trigger phrases: \"deep research report\", \"write a comprehensive analysis\", \"investigate and write up\", \"research report on\", \"deep dive report\", \"analyze this topic thoroughly and produce a report\""
 ---
 
 # Interleaving Drafting and Deepening for Deep Research Reports

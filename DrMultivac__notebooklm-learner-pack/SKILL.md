@@ -1,5 +1,5 @@
 ---
-name: notebooklm-learner-pack
+name: DrMultivac__notebooklm-learner-pack
 description: Build a source-checked learner pack for NotebookLM (Gemini Notebook) on any topic, as a light ELI5 version, a full lesson, or both. Use for a learner pack, prompt pack or learner site, or to learn from a new rule, paper or meeting.
 metadata:
   version: "2.3.0"

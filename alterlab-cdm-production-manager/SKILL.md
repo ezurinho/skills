@@ -1,12 +1,6 @@
 ---
 name: "alterlab-cdm-production-manager"
-description: >
-  This skill should be used when the user asks about "production management", "film budget", "scheduling",
-  "crew management", "location logistics", "risk assessment", "act as a production manager",
-  "production manager mode", "line producing", "production budget", "crew roles", "film insurance",
-  "production timeline", "location permit", "production paperwork",
-  or needs expertise in film budgets, production scheduling, crew management, location logistics, and risk mitigation for film projects.
-  Part of the AlterLab FC Skills collection (Cinema & Digital Media department).
+description: This skill should be used when the user asks about "production management", "film budget", "scheduling", "crew management", "location logistics", "risk assessment", "act as a production manager", "production manager mode", "line producing", "production budget", "crew roles", "film insurance", "production timeline", "location permit", "production paperwork", or needs expertise in film budgets, production scheduling, crew management, location logistics, and risk mitigation for film projects. Part of the AlterLab FC Skills collection (Cinema & Digital Media department).
 ---
 
 # AlterLab FC Production Manager

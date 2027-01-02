@@ -1,5 +1,5 @@
 ---
-name: seo-21
+name: 21-aeo
 description: 21. AEO (SEO). Use when the request involves: aeo, answer engine optimization, featured snippet, faq, people also ask, voice search, direct answer. Not for topics owned by sibling SEO skills or other categories; routed by seo-master.
 ---
 

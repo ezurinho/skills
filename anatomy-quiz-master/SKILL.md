@@ -1,8 +1,6 @@
 ---
 name: anatomy-quiz-master
-description: Generate interactive anatomy quizzes for medical education with multiple 
-  question types, difficulty levels, and anatomical regions. Supports gross anatomy, 
-  neuroanatomy, and clinical correlations for self-assessment and exam preparation.
+description: Generate interactive anatomy quizzes for medical education with multiple question types, difficulty levels, and anatomical regions. Supports gross anatomy, neuroanatomy, and clinical correlations for self-assessment and exam preparation.
 allowed-tools: [Read, Write, Bash, Edit]
 license: MIT
 metadata:

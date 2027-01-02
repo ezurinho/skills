@@ -1,5 +1,5 @@
 ---
-name: seo-26
+name: 26-ai-agent-seo
 description: 26. AI Agent / Agentic SEO (SEO). Use when the request involves: ai agent seo, agentic, llms.txt, webmcp, machine-readable website, agent discoverability. Not for topics owned by sibling SEO skills or other categories; routed by seo-master.
 ---
 

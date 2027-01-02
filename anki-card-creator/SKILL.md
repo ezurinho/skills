@@ -1,9 +1,6 @@
 ---
 name: anki-card-creator
-description: Convert medical textbook content, lecture notes, and study materials into 
-  Anki flashcards using spaced repetition optimization. Supports multiple card types 
-  (basic, cloze, image occlusion) with automated tagging and deck organization for 
-  efficient medical exam preparation.
+description: Convert medical textbook content, lecture notes, and study materials into Anki flashcards using spaced repetition optimization. Supports multiple card types (basic, cloze, image occlusion) with automated tagging and deck organization for efficient medical exam preparation.
 allowed-tools: [Read, Write, Bash, Edit]
 license: MIT
 metadata:

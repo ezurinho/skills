@@ -1,8 +1,6 @@
 ---
 name: ai-content-workflow
-description: |
-  Design AI-assisted content creation workflows.
-  TRIGGERS - Use when user needs help with ai-content-workflow related tasks.
+description: Design AI-assisted content creation workflows. TRIGGERS - Use when user needs help with ai-content-workflow related tasks.
 category: Content Creation
 version: 1.0
 ---

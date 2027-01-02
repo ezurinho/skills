@@ -1,8 +1,6 @@
 ---
 name: ai-faq-generator
-description: |
-  Build AI FAQ generation systems.
-  TRIGGERS - Use when user needs help with ai-faq-generator related tasks.
+description: Build AI FAQ generation systems. TRIGGERS - Use when user needs help with ai-faq-generator related tasks.
 category: AI & Automation
 version: 1.0
 ---

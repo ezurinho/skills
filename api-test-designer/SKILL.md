@@ -1,11 +1,6 @@
 ---
 name: api-test-designer
-description: >-
-  Design API-level test coverage from an endpoint or contract. Use when a tester says
-  "design API tests for POST /orders", "test this endpoint", or pastes an OpenAPI /
-  contract snippet and wants coverage mapped. Produces a coverage matrix across happy
-  path, schema validation, auth/permission, negative inputs, boundary values, and
-  idempotency, each case tied to the contract, then stops for review before cases are built.
+description: Design API-level test coverage from an endpoint or contract. Use when a tester says "design API tests for POST /orders", "test this endpoint", or pastes an OpenAPI / contract snippet and wants coverage mapped. Produces a coverage matrix across happy path, schema validation, auth/permission, negative inputs, boundary values, and idempotency, each case tied to the contract, then stops for review before cases are built.
 license: MIT
 metadata:
   author: TheTestingAcademy

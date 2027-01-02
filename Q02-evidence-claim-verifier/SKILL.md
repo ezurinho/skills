@@ -1,5 +1,5 @@
 ---
-name: Evidence-Claim Verifier
+name: Q02-evidence-claim-verifier
 description: 检查核心论断能否回链到证据矩阵。 Use when: 形成问题、证据矩阵或章节草稿后. Do not use when: 仅做纯格式调整.
 version: 2.0.0
 ---

@@ -1,8 +1,6 @@
 ---
 name: aircraft-maintenance-follow-up-maintenance
-description: |
-  Plan follow-up and maintenance so gains for airlines, operators and passengers (indirectly) are checked and sustained.
-  TRIGGERS - Use when a aircraft maintenance engineer needs a follow-up & maintenance schedule for airlines, operators and passengers (indirectly) in hangars and line stations.
+description: Plan follow-up and maintenance so gains for airlines, operators and passengers (indirectly) are checked and sustained. TRIGGERS - Use when a aircraft maintenance engineer needs a follow-up & maintenance schedule for airlines, operators and passengers (indirectly) in hangars and line stations.
 category: Aircraft Maintenance
 license: MIT
 version: 1.0

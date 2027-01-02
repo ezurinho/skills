@@ -1,5 +1,5 @@
 ---
-name: Reconnaissance & OSINT Automation
+name: 01-recon-osint
 description: Comprehensive reconnaissance and open-source intelligence gathering for security assessments
 version: 1.0.0
 author: Masriyan

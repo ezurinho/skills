@@ -1,11 +1,6 @@
 ---
 name: alibabacloud-dataworks-data-agent
-description: >
-  Interact with DataWorks Data Agent for conversational data analysis,
-  session lifecycle management, and artifact download. Use this Skill when users
-  want to chat with a Data Agent for data querying, create or resume Agent
-  sessions, list session history, download analysis artifacts, check
-  token usage, or cancel an active session.
+description: Interact with DataWorks Data Agent for conversational data analysis, session lifecycle management, and artifact download. Use this Skill when users want to chat with a Data Agent for data querying, create or resume Agent sessions, list session history, download analysis artifacts, check token usage, or cancel an active session.
 license: Apache-2.0
 compatibility: >
   Requires aliyun CLI >= 3.4.5 with dataworks-public plugin >= 0.5.9.

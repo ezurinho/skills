@@ -1,17 +1,6 @@
 ---
 name: asianomistajan-asema
-description: >
-  Asianomistajan (rikoksen uhrin) asema ja oikeudet Suomen
-  rikosprosessissa: yksityisoikeudelliset vaatimukset, vahingonkorvaus ja
-  valtion korvaus, toissijainen syyteoikeus, avustaja ja tukihenkilö sekä
-  lähestymiskielto. Käytä tätä skilliä, kun avustetaan rikoksen uhria:
-  korvausvaatimusten laatiminen ja määrän perusteleminen, syyttäjän
-  ajamispyyntö, rikosvahinkokorvauksen hakeminen Valtiokonttorilta,
-  syyttämättäjättämispäätökseen reagointi tai lähestymiskiellon
-  hakeminen. Triggeröi sanoista: asianomistaja, rikoksen uhri,
-  korvausvaatimus rikosasiassa, kärsimyskorvaus, rikosvahinkokorvaus,
-  Valtiokonttori, toissijainen syyteoikeus, asianomistajarikos,
-  tukihenkilö, lähestymiskielto.
+description: "Asianomistajan (rikoksen uhrin) asema ja oikeudet Suomen rikosprosessissa: yksityisoikeudelliset vaatimukset, vahingonkorvaus ja valtion korvaus, toissijainen syyteoikeus, avustaja ja tukihenkilö sekä lähestymiskielto. Käytä tätä skilliä, kun avustetaan rikoksen uhria: korvausvaatimusten laatiminen ja määrän perusteleminen, syyttäjän ajamispyyntö, rikosvahinkokorvauksen hakeminen Valtiokonttorilta, syyttämättäjättämispäätökseen reagointi tai lähestymiskiellon hakeminen. Triggeröi sanoista: asianomistaja, rikoksen uhri, korvausvaatimus rikosasiassa, kärsimyskorvaus, rikosvahinkokorvaus, Valtiokonttori, toissijainen syyteoikeus, asianomistajarikos, tukihenkilö, lähestymiskielto."
 ---
 
 # Asianomistajan asema — vaatimukset ja oikeudet

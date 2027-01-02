@@ -1,5 +1,5 @@
 ---
-name: Evidence Matrix Builder
+name: S10-evidence-matrix-builder
 description: 从 study cards 提取结构化证据矩阵。 Use when: study_cards 数量达阈值. Do not use when: evidence_matrix.json 已通过校验.
 version: 2.0.0
 ---

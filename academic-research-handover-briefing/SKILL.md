@@ -1,8 +1,6 @@
 ---
 name: academic-research-handover-briefing
-description: |
-  Hand over funders, collaborators and the wider research community or active work to another professional without losing critical detail.
-  TRIGGERS - Use when a academic researcher needs a handover briefing for funders, collaborators and the wider research community in a university or research institute.
+description: Hand over funders, collaborators and the wider research community or active work to another professional without losing critical detail. TRIGGERS - Use when a academic researcher needs a handover briefing for funders, collaborators and the wider research community in a university or research institute.
 category: Academic Research
 license: MIT
 version: 1.0

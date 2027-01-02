@@ -1,5 +1,5 @@
 ---
-name: seo-15
+name: 15-programmatic-seo
 description: 15. Programmatic SEO (SEO). Use when the request involves: programmatic seo, pages at scale, template pages, location pages, database pages, directory. Not for topics owned by sibling SEO skills or other categories; routed by seo-master.
 ---
 

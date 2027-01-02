@@ -1,8 +1,6 @@
 ---
 name: ai-recommendation-engine
-description: |
-  Design recommendation engines with collaborative and content-based filtering.
-  TRIGGERS - Use when user needs help with ai-recommendation-engine related tasks.
+description: Design recommendation engines with collaborative and content-based filtering. TRIGGERS - Use when user needs help with ai-recommendation-engine related tasks.
 category: AI & Automation
 version: 1.0
 ---

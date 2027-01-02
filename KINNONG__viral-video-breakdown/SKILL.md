@@ -1,5 +1,5 @@
 ---
-name: viral-video-breakdown
+name: KINNONG__viral-video-breakdown
 description: Generic viral short-video breakdown workflow. Use when the user asks to 拆解/复盘/分析 爆款视频、短视频、AI短片、剧情短片、账号视频、对标视频, or wants a package with source video, keyframes, Chinese transcript, speaker-attributed transcript, story/conflict/hook analysis, and optional Douyin comment-area insight. Supports Douyin share links, local video files, and other yt-dlp-supported video URLs without tying the output to any single IP or account.
 ---
 

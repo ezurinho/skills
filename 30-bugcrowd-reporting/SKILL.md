@@ -1,5 +1,5 @@
 ---
-name: bugcrowd-reporting
+name: 30-bugcrowd-reporting
 description: Write Bugcrowd-format reports — VRT (Vulnerability Rating Taxonomy) mapping, P1-P5 severity, impact-led writing, and Bugcrowd-specific submission etiquette. Use AFTER triage-validation passes for Bugcrowd programs.
 metadata:
   type: skill

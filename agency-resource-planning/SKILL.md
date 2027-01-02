@@ -1,8 +1,6 @@
 ---
 name: agency-resource-planning
-description: |
-  Plan agency resources.
-  TRIGGERS - Use when user needs help with agency-resource-planning related tasks.
+description: Plan agency resources. TRIGGERS - Use when user needs help with agency-resource-planning related tasks.
 category: Agency
 version: 1.0
 ---

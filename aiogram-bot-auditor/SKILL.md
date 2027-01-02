@@ -1,15 +1,6 @@
 ---
 name: aiogram-bot-auditor
-description: >
-  Telegram-бот на aiogram 3.x падает, молчит или дублирует ответы — найти
-  причину и укрепить: необработанный flood-control (429/TelegramRetryAfter),
-  второй polling-инстанс (409 Conflict), блокировка event loop,
-  MemoryStorage в проде, отсутствие graceful shutdown и идемпотентности,
-  структура Router/middlewares/FSM, небезопасный webhook. Используй когда
-  пользователь говорит «бот запущен, на /help не реагирует», «бот
-  падает/тормозит/дублирует», пишет или чинит aiogram-бота, настраивает FSM,
-  middlewares, webhook или рассылку. Только aiogram 3.x. Сервис на сервере
-  не поднимается вовсе — vps-ops.
+description: "Telegram-бот на aiogram 3.x падает, молчит или дублирует ответы — найти причину и укрепить: необработанный flood-control (429/TelegramRetryAfter), второй polling-инстанс (409 Conflict), блокировка event loop, MemoryStorage в проде, отсутствие graceful shutdown и идемпотентности, структура Router/middlewares/FSM, небезопасный webhook. Используй когда пользователь говорит «бот запущен, на /help не реагирует», «бот падает/тормозит/дублирует», пишет или чинит aiogram-бота, настраивает FSM, middlewares, webhook или рассылку. Только aiogram 3.x. Сервис на сервере не поднимается вовсе — vps-ops."
 metadata:
   version: 1.2.1
   verified: 2026-09-10

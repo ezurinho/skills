@@ -1,7 +1,6 @@
 ---
 name: adobe-prod-checklist
-description: >-
-  Issue an evidence-backed production decision across Adobe auth, entitlements, API versions, data custody, async reliability, spend, observability, and rollback. Use before launch or a material integration change. Use when the task requires adobe production readiness decision. Trigger with "Adobe production checklist", "approve Adobe launch", or "Adobe go-live review".
+description: Issue an evidence-backed production decision across Adobe auth, entitlements, API versions, data custody, async reliability, spend, observability, and rollback. Use before launch or a material integration change. Use when the task requires adobe production readiness decision. Trigger with "Adobe production checklist", "approve Adobe launch", or "Adobe go-live review".
 allowed-tools: Read,Glob,Grep,Write,Edit
 argument-hint: "<release> <environment> <change-scope>"
 version: 1.8.0

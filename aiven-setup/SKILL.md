@@ -1,14 +1,6 @@
 ---
 name: aiven-setup
-description: >
-  Deploy OpenSearch search applications to Aiven for OpenSearch (a fully
-  managed OpenSearch service across AWS, GCP, Azure, DigitalOcean, and
-  UpCloud). Use this skill when the user wants to provision an Aiven
-  OpenSearch service, deploy a search configuration to Aiven, migrate a
-  local search setup to Aiven, or manage Aiven-hosted OpenSearch
-  infrastructure. Activate even if the user says Aiven, avn, Aiven Console,
-  managed OpenSearch on Aiven, or Aiven OpenSearch without mentioning
-  search. For Amazon OpenSearch Service or Serverless, use aws-setup instead.
+description: Deploy OpenSearch search applications to Aiven for OpenSearch (a fully managed OpenSearch service across AWS, GCP, Azure, DigitalOcean, and UpCloud). Use this skill when the user wants to provision an Aiven OpenSearch service, deploy a search configuration to Aiven, migrate a local search setup to Aiven, or manage Aiven-hosted OpenSearch infrastructure. Activate even if the user says Aiven, avn, Aiven Console, managed OpenSearch on Aiven, or Aiven OpenSearch without mentioning search. For Amazon OpenSearch Service or Serverless, use aws-setup instead.
 compatibility: >
   Requires the Aiven MCP server (aiven-mcp) connected with full access and
   allow_secrets=true, plus opensearch-mcp-server. An Aiven account with a

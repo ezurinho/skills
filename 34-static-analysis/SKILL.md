@@ -1,8 +1,6 @@
 ---
-name: static-analysis
-description: |
-  Analisa vulnerabilidades, bugs e sinais de manutencao com evidencias.
-  Trigger em: "semgrep", "codeql", "static analysis", "scan de seguranca", "SAST", "varredura", "pre-deploy security", "OWASP scan", "CVE check", "auditoria automatizada", "CRAP score", "complexidade ciclomática", "duplicação estrutural".
+name: 34-static-analysis
+description: "Analisa vulnerabilidades, bugs e sinais de manutencao com evidencias. Trigger em: \"semgrep\", \"codeql\", \"static analysis\", \"scan de seguranca\", \"SAST\", \"varredura\", \"pre-deploy security\", \"OWASP scan\", \"CVE check\", \"auditoria automatizada\", \"CRAP score\", \"complexidade ciclomática\", \"duplicação estrutural\"."
 allowed-tools: Read, Grep, Glob, Bash(semgrep *), Bash(codeql *), Bash(npx *), Bash(pip *), Bash(node scripts/code-quality-report.mjs *)
 metadata:
   argument-hint: "[--tool=semgrep|codeql|both] [--ruleset=p/owasp-top-ten] [--lang=js,py,go]"

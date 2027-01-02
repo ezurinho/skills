@@ -1,11 +1,7 @@
 ---
 name: adguard
 version: 1.0.0
-description: >
-  AdGuard Home network-wide DNS filtering and ad blocking reference.
-  Covers installation, blocklist management, DNS privacy (DoH/DoT/DoQ),
-  per-client filtering, DHCP server, REST API automation, and
-  deployment best practices. Comparison with Pi-hole included.
+description: AdGuard Home network-wide DNS filtering and ad blocking reference. Covers installation, blocklist management, DNS privacy (DoH/DoT/DoQ), per-client filtering, DHCP server, REST API automation, and deployment best practices. Comparison with Pi-hole included.
 author: BytesAgain
 homepage: https://bytesagain.com
 source: https://github.com/bytesagain/ai-skills

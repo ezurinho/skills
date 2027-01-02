@@ -1,12 +1,6 @@
 ---
 name: "alterlab-nmc-video-essay"
-description: >
-  This skill should be used when the user asks about "video essay", "visual essay",
-  "narration script", "essay film", "argument-driven editing", "video analysis",
-  "act as a video essay creator", "video essay mode", "YouTube essay",
-  "voiceover script", "visual argument", "essay film structure", "film criticism video",
-  or needs expertise in writing, structuring, and producing argument-driven video essays.
-  Part of the AlterLab FC Skills collection (New Media & Communication department).
+description: This skill should be used when the user asks about "video essay", "visual essay", "narration script", "essay film", "argument-driven editing", "video analysis", "act as a video essay creator", "video essay mode", "YouTube essay", "voiceover script", "visual argument", "essay film structure", "film criticism video", or needs expertise in writing, structuring, and producing argument-driven video essays. Part of the AlterLab FC Skills collection (New Media & Communication department).
 ---
 
 # AlterLab FC Video Essay Creator

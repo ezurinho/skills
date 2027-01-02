@@ -1,5 +1,5 @@
 ---
-name: skill-doctor
+name: a818818300-prog__skill-doctor
 description: 体检并修复本地 SKILL.md 技能包：frontmatter 合规性、资源引用完整性、跨 skill 断链、不可移植依赖、脚本语法、Windows 换行与编码、跨技能触发冲突。当用户要求「检查这个 skill 能不能用／能不能上架」「为什么这个 skill 不触发」「发布前体检」「修一下 SKILL.md 格式」，或刚写完 skill 想自检、批量扫描 skills 目录时使用。触发词：skill 体检、skill doctor、SKILL.md 校验、skill 不触发、上架前检查、frontmatter 报错、skill 冲突、技能包检查、linter。
 agent_created: true
 ---

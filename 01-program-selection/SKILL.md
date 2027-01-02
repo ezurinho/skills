@@ -1,5 +1,5 @@
 ---
-name: program-selection
+name: 01-program-selection
 description: Evaluate HackerOne / Bugcrowd / Intigriti programs before committing time. Decide signal-to-noise, payout history, response time, scope size, and competition level. Use when the user is considering a new bug bounty target or asking "should I hunt this".
 metadata:
   type: skill

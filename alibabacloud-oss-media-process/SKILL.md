@@ -1,17 +1,6 @@
 ---
 name: alibabacloud-oss-media-process
-description: |
-  Process images, audio, and video files stored in Alibaba Cloud OSS.
-  Supports 14+ image operations (resize, crop, rotate, watermark, blur, format conversion, etc.),
-  image-intelligent features via IMM (blind watermark, face/body/car detection, QR recognition, labeling, scoring),
-  and audio/video processing (transcoding, screenshot, animation, sprite sheet, concatenation, metadata extraction, HLS streaming).
-  Results can be returned as signed URL, downloaded locally, or saved as new OSS object.
-  Also supports plain file upload/download.
-  Use when the user needs to process or transform media files in OSS, such as generating thumbnails, transcoding video,
-  extracting audio, adding watermarks, detecting faces, compressing images, or converting formats.
-  Triggers on media processing requests in English or Chinese
-  (resize, crop, thumbnail, transcode, video convert, audio convert, watermark,
-  face detection, 缩略图, 裁剪, 压缩, 转码, 视频转换, 音频处理, 水印, 盲水印, 人脸检测, 截帧, 拼接).
+description: Process images, audio, and video files stored in Alibaba Cloud OSS. Supports 14+ image operations (resize, crop, rotate, watermark, blur, format conversion, etc.), image-intelligent features via IMM (blind watermark, face/body/car detection, QR recognition, labeling, scoring), and audio/video processing (transcoding, screenshot, animation, sprite sheet, concatenation, metadata extraction, HLS streaming). Results can be returned as signed URL, downloaded locally, or saved as new OSS object. Also supports plain file upload/download. Use when the user needs to process or transform media files in OSS, such as generating thumbnails, transcoding video, extracting audio, adding watermarks, detecting faces, compressing images, or converting formats. Triggers on media processing requests in English or Chinese (resize, crop, thumbnail, transcode, video convert, audio convert, watermark, face detection, 缩略图, 裁剪, 压缩, 转码, 视频转换, 音频处理, 水印, 盲水印, 人脸检测, 截帧, 拼接).
 license: Apache-2.0
 metadata:
   domain: aiops

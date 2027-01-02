@@ -1,5 +1,5 @@
 ---
-name: idor-hunting
+name: 10-idor-hunting
 description: Hunt Insecure Direct Object Reference (IDOR) — test horizontal and vertical privilege escalation across user IDs, org IDs, tenant boundaries, and unguessable identifiers. Use when the user has an API endpoint with an identifier in the path/body that may be tested for unauthorized cross-user access.
 metadata:
   type: skill

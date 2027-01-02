@@ -1,15 +1,6 @@
 ---
 name: ai-text-humanizer
-description: >
-  AI（LLM）が生成した日本語テキストの「AI臭」を検出・診断し、人間らしい文章にリライトするスキル。
-  Use when: 「AIっぽい文章を直して」「人間らしくリライトして」「AI臭を消して」「この文章をもっと自然にして」
-  「テキストのAI感を減らして」「機械っぽさを取りたい」
-  "make this sound more human", "remove AI tone", "humanize this text",
-  "detect if this is AI-generated".
-  6つのAI特有パターン（視覚的マーカー、単調なリズム、マニュアル的構成、非コミット姿勢、抽象語の濫用、
-  定型メタファー）を正規表現ベースで検出し、0-100のAI臭スコアを算出。3つの人間化技法
-  （バランスを崩す・客観を崩す・論理を崩す）でリライトを実行する。
-  Note: 検出スクリプトは日本語テキスト専用。英語テキストの場合はClaude自身がreferences/を参照して分析・リライトする。
+description: "AI（LLM）が生成した日本語テキストの「AI臭」を検出・診断し、人間らしい文章にリライトするスキル。 Use when: 「AIっぽい文章を直して」「人間らしくリライトして」「AI臭を消して」「この文章をもっと自然にして」 「テキストのAI感を減らして」「機械っぽさを取りたい」 \"make this sound more human\", \"remove AI tone\", \"humanize this text\", \"detect if this is AI-generated\". 6つのAI特有パターン（視覚的マーカー、単調なリズム、マニュアル的構成、非コミット姿勢、抽象語の濫用、 定型メタファー）を正規表現ベースで検出し、0-100のAI臭スコアを算出。3つの人間化技法 （バランスを崩す・客観を崩す・論理を崩す）でリライトを実行する。 Note: 検出スクリプトは日本語テキスト専用。英語テキストの場合はClaude自身がreferences/を参照して分析・リライトする。"
 ---
 
 # AI Text Humanizer

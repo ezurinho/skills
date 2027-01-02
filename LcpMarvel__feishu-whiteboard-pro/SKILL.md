@@ -1,14 +1,7 @@
 ---
-name: feishu-whiteboard-pro
+name: LcpMarvel__feishu-whiteboard-pro
 version: 1.1.0
-description: >
-  Builds, revises, restyles, and critiques deliberate, editable Feishu / Lark whiteboards from
-  content, references, existing SVGs, or live boards. Use for whiteboards, infographics, diagrams,
-  system maps, timelines, decision boards, posters, and visual explainers that need factual fidelity,
-  strong hierarchy, intentional composition, and evidence-based review rather than a generic grid of
-  equal cards. Routes creation, revision, and critique through separate playbooks; commits to a
-  content-and-design contract before drawing; validates deterministic SVG defects; renders and
-  inspects the actual artifact; and uses an independent final reviewer for material deliveries.
+description: Builds, revises, restyles, and critiques deliberate, editable Feishu / Lark whiteboards from content, references, existing SVGs, or live boards. Use for whiteboards, infographics, diagrams, system maps, timelines, decision boards, posters, and visual explainers that need factual fidelity, strong hierarchy, intentional composition, and evidence-based review rather than a generic grid of equal cards. Routes creation, revision, and critique through separate playbooks; commits to a content-and-design contract before drawing; validates deterministic SVG defects; renders and inspects the actual artifact; and uses an independent final reviewer for material deliveries.
 license: MIT. Palette templates and the medium rules are adapted from beautiful-feishu-whiteboard (MIT, © Zara Zhang @zarazhangrui); the composition, critique, fit-check, and gated-pipeline layers are original additions. Design-judgment approach inspired by the impeccable / frontend-design skills (no code copied).
 ---
 

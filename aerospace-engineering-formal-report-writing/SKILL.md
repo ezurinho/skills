@@ -1,8 +1,6 @@
 ---
 name: aerospace-engineering-formal-report-writing
-description: |
-  Write formal reports as a aerospace engineer that stand up to scrutiny from any reader.
-  TRIGGERS - Use when a aerospace engineer needs a formal report writing for aircraft manufacturers, airlines and space agencies in design offices, test facilities and hangars.
+description: Write formal reports as a aerospace engineer that stand up to scrutiny from any reader. TRIGGERS - Use when a aerospace engineer needs a formal report writing for aircraft manufacturers, airlines and space agencies in design offices, test facilities and hangars.
 category: Aerospace Engineering
 license: MIT
 version: 1.0

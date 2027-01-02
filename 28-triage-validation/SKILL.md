@@ -1,5 +1,5 @@
 ---
-name: triage-validation
+name: 28-triage-validation
 description: Validate a bug bounty finding before writing a report — the 7-Question Gate, 4 pre-submission gates, always-rejected list, conditional chain table, CVSS 3.1 quick reference, and severity decision guide. Use BEFORE writing any report to avoid N/A and low quality submissions.
 metadata:
   type: skill

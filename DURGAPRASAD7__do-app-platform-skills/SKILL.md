@@ -1,5 +1,5 @@
 ---
-name: app-platform-router
+name: DURGAPRASAD7__do-app-platform-skills
 description: Routes DigitalOcean App Platform tasks to specialized sub-skills. Use when working with App Platform deployments, migrations, database configuration, networking, or troubleshooting.
 ---
 

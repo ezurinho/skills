@@ -1,10 +1,6 @@
 ---
 name: api-workflow-tester
-description: >-
-  Design stateful tests spanning multiple API calls, lifecycle transitions,
-  asynchronous jobs, events, or callbacks. Use when asked to test an end-to-end API
-  workflow, chain endpoints, verify a resource lifecycle, or validate eventual outcomes.
-  Produce a cross-operation sequence with state evidence and cleanup, not a single-endpoint matrix.
+description: Design stateful tests spanning multiple API calls, lifecycle transitions, asynchronous jobs, events, or callbacks. Use when asked to test an end-to-end API workflow, chain endpoints, verify a resource lifecycle, or validate eventual outcomes. Produce a cross-operation sequence with state evidence and cleanup, not a single-endpoint matrix.
 license: MIT
 metadata:
   author: TheTestingAcademy

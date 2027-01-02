@@ -1,5 +1,5 @@
 ---
-name: Discussion Limitation Writer
+name: S19-discussion-limitation-writer
 description: 撰写讨论、局限与未来展望。 Use when: 主体章节齐备. Do not use when: 05_discussion.md 已存在.
 version: 2.0.0
 ---

@@ -1,8 +1,6 @@
 ---
 name: air-traffic-control-case-conference-notes
-description: |
-  Prepare for, contribute to and record case conferences and multi-professional meetings.
-  TRIGGERS - Use when a air traffic controller needs a case conference & meeting notes for pilots, airlines and airport operators in control towers and radar centres.
+description: Prepare for, contribute to and record case conferences and multi-professional meetings. TRIGGERS - Use when a air traffic controller needs a case conference & meeting notes for pilots, airlines and airport operators in control towers and radar centres.
 category: Air Traffic Control
 license: MIT
 version: 1.0

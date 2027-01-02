@@ -1,8 +1,6 @@
 ---
-name: canary-deployment
-description: |
-  Planeja rollout gradual, observacao e rollback de releases.
-  Trigger em: "canary", "canary deployment", "rollout gradual", "blue-green", "feature flag rollout", "progressive deployment", "gradual release", "rollback automatico", "deploy seguro".
+name: 43-canary-deployment
+description: "Planeja rollout gradual, observacao e rollback de releases. Trigger em: \"canary\", \"canary deployment\", \"rollout gradual\", \"blue-green\", \"feature flag rollout\", \"progressive deployment\", \"gradual release\", \"rollback automatico\", \"deploy seguro\"."
 ---
 
 # Canary Deployment

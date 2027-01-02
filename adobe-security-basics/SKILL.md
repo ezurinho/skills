@@ -1,7 +1,6 @@
 ---
 name: adobe-security-basics
-description: >-
-  Establish least privilege, credential rotation, webhook authenticity, signed-URL custody, log minimization, and destructive-action controls. Use when designing or hardening Adobe integrations. Trigger with "secure Adobe integration", "rotate Adobe secret", or "verify Adobe webhook".
+description: Establish least privilege, credential rotation, webhook authenticity, signed-URL custody, log minimization, and destructive-action controls. Use when designing or hardening Adobe integrations. Trigger with "secure Adobe integration", "rotate Adobe secret", or "verify Adobe webhook".
 allowed-tools: Read,Glob,Grep,Write,Edit
 argument-hint: "<application> <services> <data-classification>"
 version: 1.8.0

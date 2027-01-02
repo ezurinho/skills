@@ -1,15 +1,6 @@
 ---
 name: alibabacloud-polardb-mysql-sql-lint
-description: >
-  Pre-release SQL assessment and optimization for PolarDB MySQL.
-  Combines 28+ static lint rules with Alibaba Cloud DAS dynamic diagnosis.
-  Detects full table scans, missing indexes, dangerous UPDATE/DELETE 
-  without WHERE, schema design issues, naming violations, and provides 
-  index recommendations with cost estimation.
-  Triggers when users ask to review SQL statements, assess SQL quality,
-  optimize queries before deployment, validate DDL changes, check for
-  SQL injection risks, analyze execution plans, or get DAS-based
-  optimization suggestions for PolarDB MySQL instances.
+description: Pre-release SQL assessment and optimization for PolarDB MySQL. Combines 28+ static lint rules with Alibaba Cloud DAS dynamic diagnosis. Detects full table scans, missing indexes, dangerous UPDATE/DELETE without WHERE, schema design issues, naming violations, and provides index recommendations with cost estimation. Triggers when users ask to review SQL statements, assess SQL quality, optimize queries before deployment, validate DDL changes, check for SQL injection risks, analyze execution plans, or get DAS-based optimization suggestions for PolarDB MySQL instances.
 ---
 # Alibaba Cloud PolarDB MySQL SQL Linting Skill
 

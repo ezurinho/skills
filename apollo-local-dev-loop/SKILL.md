@@ -1,16 +1,11 @@
 ---
 name: apollo-local-dev-loop
-description: 'Configure Apollo.io local development workflow.
+description: "'Configure Apollo.io local development workflow. Use when setting up development environment, testing API calls locally, or establishing team development practices. Trigger with phrases like \"apollo local dev\", \"apollo development setup\", \"apollo dev environment\", \"apollo testing locally\". '"
 
-  Use when setting up development environment, testing API calls locally,
 
-  or establishing team development practices.
 
-  Trigger with phrases like "apollo local dev", "apollo development setup",
 
-  "apollo dev environment", "apollo testing locally".
 
-  '
 allowed-tools: Read, Write, Edit, Bash(npm:*), Bash(pip:*), Grep
 version: 1.14.0
 license: MIT

@@ -1,14 +1,10 @@
 ---
 name: anima-local-dev-loop
-description: 'Set up iterative design-to-code development loop with Anima SDK.
+description: "'Set up iterative design-to-code development loop with Anima SDK. Use when rapidly iterating on Figma-to-code output, comparing framework outputs, or building a local preview server for generated components. Trigger with: \"anima local dev\", \"anima dev loop\", \"anima preview\", \"anima iteration\". '"
 
-  Use when rapidly iterating on Figma-to-code output, comparing framework outputs,
 
-  or building a local preview server for generated components.
 
-  Trigger with: "anima local dev", "anima dev loop", "anima preview", "anima iteration".
 
-  '
 allowed-tools: Read, Write, Edit, Bash(npm:*), Grep
 version: 2.0.0
 argument-hint: "[figma-file-key] [node-id]"

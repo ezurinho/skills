@@ -1,17 +1,6 @@
 ---
 name: arvopaperimarkkinat
-description: >
-  Arvopaperimarkkinasääntely Suomessa (arvopaperimarkkinalaki 746/2012,
-  EU:n markkinoiden väärinkäyttöasetus MAR). Käytä tätä skilliä, kun
-  listayhtiö tai sen neuvonantaja käsittelee tiedonantovelvollisuutta
-  (pörssitiedote, sisäpiiritiedon julkistaminen tai lykkääminen),
-  sisäpiiriluetteloita ja kaupankäyntirajoituksia, johdon liiketoimia,
-  liputusvelvollisuutta, esitesääntelyä, listautumista tai julkista
-  ostotarjousta – tai kun arvioidaan markkinoiden väärinkäytön riskiä.
-  Triggeröi sanoista: pörssitiedote, sisäpiiritieto, sisäpiiriluettelo,
-  julkistamisen lykkääminen, MAR, johdon liiketoimet, suljettu ikkuna,
-  liputus, esite, listautuminen, IPO, ostotarjous, markkinoiden
-  väärinkäyttö, kurssimanipulaatio.
+description: "Arvopaperimarkkinasääntely Suomessa (arvopaperimarkkinalaki 746/2012, EU:n markkinoiden väärinkäyttöasetus MAR). Käytä tätä skilliä, kun listayhtiö tai sen neuvonantaja käsittelee tiedonantovelvollisuutta (pörssitiedote, sisäpiiritiedon julkistaminen tai lykkääminen), sisäpiiriluetteloita ja kaupankäyntirajoituksia, johdon liiketoimia, liputusvelvollisuutta, esitesääntelyä, listautumista tai julkista ostotarjousta – tai kun arvioidaan markkinoiden väärinkäytön riskiä. Triggeröi sanoista: pörssitiedote, sisäpiiritieto, sisäpiiriluettelo, julkistamisen lykkääminen, MAR, johdon liiketoimet, suljettu ikkuna, liputus, esite, listautuminen, IPO, ostotarjous, markkinoiden väärinkäyttö, kurssimanipulaatio."
 ---
 
 # Arvopaperimarkkinat — tiedonanto, sisäpiiri ja transaktiot

@@ -1,8 +1,6 @@
 ---
 name: apiary-management
-description: |
-  Design beekeeping management plans with hive tracking.
-  TRIGGERS - Use when user needs help with apiary-management related tasks.
+description: Design beekeeping management plans with hive tracking. TRIGGERS - Use when user needs help with apiary-management related tasks.
 category: Agriculture
 version: 1.0
 ---

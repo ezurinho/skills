@@ -1,8 +1,6 @@
 ---
 name: aquaculture-business-plan
-description: |
-  Plan aquaculture businesses.
-  TRIGGERS - Use when user needs help with aquaculture-business-plan related tasks.
+description: Plan aquaculture businesses. TRIGGERS - Use when user needs help with aquaculture-business-plan related tasks.
 category: Marine
 version: 1.0
 ---

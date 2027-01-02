@@ -1,8 +1,6 @@
 ---
 name: ai-voice-pipeline
-description: |
-  Design voice AI pipelines for transcription, synthesis, and conversation.
-  TRIGGERS - Use when user needs help with ai-voice-pipeline related tasks.
+description: Design voice AI pipelines for transcription, synthesis, and conversation. TRIGGERS - Use when user needs help with ai-voice-pipeline related tasks.
 category: AI & Automation
 version: 1.0
 ---

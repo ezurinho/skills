@@ -1,8 +1,6 @@
 ---
 name: alt-text-writer
-description: |
-  Write accessible and SEO-friendly alt text for images.
-  TRIGGERS - Use when user needs help with alt-text-writer related tasks.
+description: Write accessible and SEO-friendly alt text for images. TRIGGERS - Use when user needs help with alt-text-writer related tasks.
 category: Content Creation
 version: 1.0
 ---

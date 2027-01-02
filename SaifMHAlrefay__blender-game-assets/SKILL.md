@@ -1,5 +1,5 @@
 ---
-name: blender-game-assets
+name: SaifMHAlrefay__blender-game-assets
 description: Make game-ready 3D assets in Blender for Roblox (accessories, layered clothing, bodies, UGC Marketplace), Unreal Engine 5 and web/three.js — modelling and topology, polycount budgets, UVs and texel density, baking, PBR texturing, rigging, cleaning up AI-generated meshes (Meshy, Tripo, Rodin, Roblox Cube), and exact export settings. Use when the user is modelling, fixing, exporting or selling a 3D asset, or a mesh fails validation, looks wrong in-engine, or is too heavy. Not for deep modelling and topology craft (modeling-topology-pro), material look-dev (lookdev-materials), rigging (character-rigging-cfx), engine budgets and performance (game-realtime-3d) or AI and scan intake (capture-ai-3d).
 ---
 

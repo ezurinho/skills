@@ -1,7 +1,6 @@
 ---
 name: alchemy-webhooks-events
-description: >-
-  Operate Alchemy Notify webhooks with raw-body HMAC verification, idempotent intake, durable processing, and safe lifecycle changes. Use when implementing or repairing blockchain event delivery. Trigger with "Alchemy webhook", "Alchemy Notify", or "verify X-Alchemy-Signature".
+description: Operate Alchemy Notify webhooks with raw-body HMAC verification, idempotent intake, durable processing, and safe lifecycle changes. Use when implementing or repairing blockchain event delivery. Trigger with "Alchemy webhook", "Alchemy Notify", or "verify X-Alchemy-Signature".
 allowed-tools: Read,Glob,Grep,Write,Edit
 argument-hint: "<webhook-type> <network> <callback>"
 version: 2.0.0

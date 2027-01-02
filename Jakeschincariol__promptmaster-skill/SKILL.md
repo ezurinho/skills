@@ -1,11 +1,6 @@
 ---
-name: promptmaster
-description: >-
-  Rewrite the user's raw request into an optimized prompt before answering it,
-  audit it against the 35 credit-waste patterns in waste-patterns.json, and
-  enforce every locked decision in decisions.md so nothing gets re-explained
-  and nothing contradicts itself. Use whenever the user types /promptmaster,
-  prefixes a request with it, or asks to optimize / tighten / fix a prompt.
+name: Jakeschincariol__promptmaster-skill
+description: Rewrite the user's raw request into an optimized prompt before answering it, audit it against the 35 credit-waste patterns in waste-patterns.json, and enforce every locked decision in decisions.md so nothing gets re-explained and nothing contradicts itself. Use whenever the user types /promptmaster, prefixes a request with it, or asks to optimize / tighten / fix a prompt.
 ---
 
 # Promptmaster

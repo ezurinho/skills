@@ -1,14 +1,6 @@
 ---
 name: 10x-roadmap
-description: >
-  Generate context/foundation/roadmap.md from a PRD as an ordered set of
-  vertical, end-to-end slices. Use AFTER /10x-prd (and after the tech-stack
-  selection / bootstrap step, when applicable) to turn a holistic PRD into a
-  sequence of user-visible milestones a programmer can pick off and hand to
-  /10x-plan. Trigger phrases: "write the roadmap", "generate roadmap",
-  "create the roadmap from PRD", "stwórz roadmapę", "turn PRD into a
-  roadmap", "what should I build first". Do NOT use for per-change planning
-  — that's /10x-plan's job.
+description: "Generate context/foundation/roadmap.md from a PRD as an ordered set of vertical, end-to-end slices. Use AFTER /10x-prd (and after the tech-stack selection / bootstrap step, when applicable) to turn a holistic PRD into a sequence of user-visible milestones a programmer can pick off and hand to /10x-plan. Trigger phrases: \"write the roadmap\", \"generate roadmap\", \"create the roadmap from PRD\", \"stwórz roadmapę\", \"turn PRD into a roadmap\", \"what should I build first\". Do NOT use for per-change planning — that's /10x-plan's job."
 ---
 
 # Roadmap: Generate context/foundation/roadmap.md from a PRD

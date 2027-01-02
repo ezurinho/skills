@@ -1,5 +1,5 @@
 ---
-name: APIMon
+name: apimon
 description: "Monitor API endpoints and track response times to catch outages. Use when checking uptime, validating schemas, or generating status reports."
 version: "2.0.0"
 author: "BytesAgain"

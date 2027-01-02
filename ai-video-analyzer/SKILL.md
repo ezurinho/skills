@@ -1,8 +1,6 @@
 ---
 name: ai-video-analyzer
-description: |
-  Build AI video content analysis systems.
-  TRIGGERS - Use when user needs help with ai-video-analyzer related tasks.
+description: Build AI video content analysis systems. TRIGGERS - Use when user needs help with ai-video-analyzer related tasks.
 category: AI & Automation
 version: 1.0
 ---

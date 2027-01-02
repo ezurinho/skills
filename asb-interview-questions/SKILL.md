@@ -1,10 +1,6 @@
 ---
 name: asb-interview-questions
-description: >-
-  Turns a customer-interview hypothesis into open questions that do not lead the
-  witness. Use when the user has a hypothesis and wants interview questions, or
-  asks how to ask customers about it without biasing the answer. It does not
-  run the interview.
+description: Turns a customer-interview hypothesis into open questions that do not lead the witness. Use when the user has a hypothesis and wants interview questions, or asks how to ask customers about it without biasing the answer. It does not run the interview.
 license: CC-BY-4.0
 metadata:
   category: people

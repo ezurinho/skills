@@ -1,14 +1,7 @@
 ---
-name: deep-teach
+name: 1786329860__deep-teach
 display_name: 深度教学模式
-description: >
-  Deep Teaching Mode — After every programming operation, automatically output expert-level
-  technical analysis cards covering: what technology was used, why it was chosen, deep-dive
-  into underlying principles (source-code level), alternative solutions comparison with performance data,
-  advantages summary with quantitative evidence, and knowledge transfer paths.
-  Transforms AI from "doing for you" to "teaching you" so users truly learn while building projects.
-  深度教学模式——每次编程操作（文件操作、依赖管理、代码编写、配置变更、数据操作、第三方集成、架构决策、Bug 修复）完成后，
-  自动输出专家级技术解析卡片（Teaching Card），让 AI 从「代做」变为「教做」，用户在做项目的过程中真正学会技术决策。
+description: "Deep Teaching Mode — After every programming operation, automatically output expert-level technical analysis cards covering: what technology was used, why it was chosen, deep-dive into underlying principles (source-code level), alternative solutions comparison with performance data, advantages summary with quantitative evidence, and knowledge transfer paths. Transforms AI from \"doing for you\" to \"teaching you\" so users truly learn while building projects. 深度教学模式——每次编程操作（文件操作、依赖管理、代码编写、配置变更、数据操作、第三方集成、架构决策、Bug 修复）完成后， 自动输出专家级技术解析卡片（Teaching Card），让 AI 从「代做」变为「教做」，用户在做项目的过程中真正学会技术决策。"
 description_zh: 每次编程操作完成后自动输出专家级技术解析卡片，讲透选型逻辑、底层原理与知识迁移，让 AI 从「代做」变为「教做」。
 description_en: >-
   After every coding operation, automatically output an expert-level Teaching Card explaining

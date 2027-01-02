@@ -1,7 +1,6 @@
 ---
 name: alchemy-reference-architecture
-description: >-
-  Design a production Alchemy architecture with capability-specific adapters, explicit trust boundaries, partial-state semantics, and reversible operations. Use when reviewing or creating an Alchemy-backed system. Trigger with "Alchemy architecture", "design an Alchemy dApp backend", or "review Alchemy boundaries".
+description: Design a production Alchemy architecture with capability-specific adapters, explicit trust boundaries, partial-state semantics, and reversible operations. Use when reviewing or creating an Alchemy-backed system. Trigger with "Alchemy architecture", "design an Alchemy dApp backend", or "review Alchemy boundaries".
 allowed-tools: Read,Glob,Grep,Write,Edit
 argument-hint: "<product-capabilities> <chain-set> <trust-model>"
 version: 2.0.0

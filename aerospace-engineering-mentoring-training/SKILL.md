@@ -1,8 +1,6 @@
 ---
 name: aerospace-engineering-mentoring-training
-description: |
-  Train and mentor junior colleagues toward competent, safe aerospace engineer practice.
-  TRIGGERS - Use when a aerospace engineer needs a mentoring & training junior staff for aircraft manufacturers, airlines and space agencies in design offices, test facilities and hangars.
+description: Train and mentor junior colleagues toward competent, safe aerospace engineer practice. TRIGGERS - Use when a aerospace engineer needs a mentoring & training junior staff for aircraft manufacturers, airlines and space agencies in design offices, test facilities and hangars.
 category: Aerospace Engineering
 license: MIT
 version: 1.0

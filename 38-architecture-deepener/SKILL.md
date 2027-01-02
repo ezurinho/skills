@@ -1,8 +1,6 @@
 ---
-name: architecture-deepener
-description: |
-  Identifica melhorias estruturais e fronteiras arquiteturais.
-  Trigger em: "deepening", "deep module", "shallow module", "refactor architecture", "improve architecture", "consolidate modules", "agent-friendly codebase", "AI-navigable", "module depth", "melhorar a arquitetura", "fronteiras de domínio", "estado compartilhado".
+name: 38-architecture-deepener
+description: "Identifica melhorias estruturais e fronteiras arquiteturais. Trigger em: \"deepening\", \"deep module\", \"shallow module\", \"refactor architecture\", \"improve architecture\", \"consolidate modules\", \"agent-friendly codebase\", \"AI-navigable\", \"module depth\", \"melhorar a arquitetura\", \"fronteiras de domínio\", \"estado compartilhado\"."
 allowed-tools: Read, Grep, Glob, Bash
 metadata:
   argument-hint: "[--scope=src/foo] [--max-candidates=N]"

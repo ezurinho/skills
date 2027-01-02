@@ -1,8 +1,6 @@
 ---
-name: design-intelligence
-description: |
-  Pesquisa referencias, identidade visual e direcao de design.
-  Trigger em: "pesquisar concorrentes", "benchmark visual", "tendencias de design", "moodboard", "design competitivo", "analise visual dos concorrentes", "referencia visual de mercado", "referências de mercado", "melhores landings", "referencia UI pra dashboard".
+name: 29-design-intelligence
+description: "Pesquisa referencias, identidade visual e direcao de design. Trigger em: \"pesquisar concorrentes\", \"benchmark visual\", \"tendencias de design\", \"moodboard\", \"design competitivo\", \"analise visual dos concorrentes\", \"referencia visual de mercado\", \"referências de mercado\", \"melhores landings\", \"referencia UI pra dashboard\"."
 metadata:
   argument-hint: "[nicho ou descricao do projeto]"
 ---

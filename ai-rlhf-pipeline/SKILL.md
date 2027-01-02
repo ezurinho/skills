@@ -1,8 +1,6 @@
 ---
 name: ai-rlhf-pipeline
-description: |
-  Build RLHF pipelines for model improvement.
-  TRIGGERS - Use when user needs help with ai-rlhf-pipeline related tasks.
+description: Build RLHF pipelines for model improvement. TRIGGERS - Use when user needs help with ai-rlhf-pipeline related tasks.
 category: AI & Automation
 version: 1.0
 ---

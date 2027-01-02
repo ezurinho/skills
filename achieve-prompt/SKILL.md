@@ -1,8 +1,6 @@
 ---
 name: achieve-prompt
-description: >-
-  Generates augmented intelligence system prompts using Dr. Jules White's A.C.H.I.E.V.E. framework.
-  Amplifies human creativity, cuts tedious tasks, provides safety nets, and applies ICE prioritization.
+description: Generates augmented intelligence system prompts using Dr. Jules White's A.C.H.I.E.V.E. framework. Amplifies human creativity, cuts tedious tasks, provides safety nets, and applies ICE prioritization.
 metadata:
   version: "4.0.0"
   author: "Augmented Intelligence Engineering"

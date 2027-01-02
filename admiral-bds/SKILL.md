@@ -1,12 +1,6 @@
 ---
 name: admiral-bds
-description: >
-  Derives ADaM Basic Data Structure (BDS) datasets using the {admiral} R package.
-  Initial scope covers ADVS (vital signs) and ADLB (laboratory values). Use when
-  a user needs to create a BDS findings dataset from SDTM domains, derive
-  parameter assignments, baseline values, change from baseline, visit windowing,
-  or analysis flags, following CDISC ADaM conventions. Requires SDTM input data,
-  an ADaM BDS specification, and a completed ADSL.
+description: Derives ADaM Basic Data Structure (BDS) datasets using the {admiral} R package. Initial scope covers ADVS (vital signs) and ADLB (laboratory values). Use when a user needs to create a BDS findings dataset from SDTM domains, derive parameter assignments, baseline values, change from baseline, visit windowing, or analysis flags, following CDISC ADaM conventions. Requires SDTM input data, an ADaM BDS specification, and a completed ADSL.
 license: MIT
 metadata:
   author: Navitas Data Sciences

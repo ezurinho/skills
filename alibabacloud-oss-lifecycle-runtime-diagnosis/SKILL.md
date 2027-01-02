@@ -1,19 +1,6 @@
 ---
 name: alibabacloud-oss-lifecycle-runtime-diagnosis
-description: |
-  Read-only OSS diagnosis for lifecycle runtime and archive restore.
-  Use when a lifecycle rule does not take effect (loading window, prefix/tag matching,
-  one-way transition, versioning), when an archive / cold archive / deep cold archive
-  object cannot be read (restore tiers, archive direct read), or for storage tiering
-  advice and restore/retrieval fee composition.
-  Triggers: "lifecycle rule not working", "archive file cannot download",
-  "InvalidObjectState", "RestoreAlreadyInProgress", "Overlap for same action type",
-  "The operation is not valid for the object's state", "restore fee",
-  "storage class transition", "cold archive restore duration", "storage tiering".
-  Do NOT use for bill line-items (alibabacloud-oss-billing-diagnosis), data recovery
-  (alibabacloud-oss-deletion-recovery-diagnosis), transfer error codes
-  (alibabacloud-oss-transfer-error-code-diagnosis), backup-tool retrieval fees
-  (alibabacloud-oss-backup-integration-diagnosis), or write operations.
+description: "Read-only OSS diagnosis for lifecycle runtime and archive restore. Use when a lifecycle rule does not take effect (loading window, prefix/tag matching, one-way transition, versioning), when an archive / cold archive / deep cold archive object cannot be read (restore tiers, archive direct read), or for storage tiering advice and restore/retrieval fee composition. Triggers: \"lifecycle rule not working\", \"archive file cannot download\", \"InvalidObjectState\", \"RestoreAlreadyInProgress\", \"Overlap for same action type\", \"The operation is not valid for the object's state\", \"restore fee\", \"storage class transition\", \"cold archive restore duration\", \"storage tiering\". Do NOT use for bill line-items (alibabacloud-oss-billing-diagnosis), data recovery (alibabacloud-oss-deletion-recovery-diagnosis), transfer error codes (alibabacloud-oss-transfer-error-code-diagnosis), backup-tool retrieval fees (alibabacloud-oss-backup-integration-diagnosis), or write operations."
 ---
 
 # OSS Lifecycle Runtime & Archive Restore Diagnosis

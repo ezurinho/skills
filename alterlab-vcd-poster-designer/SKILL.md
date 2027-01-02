@@ -1,14 +1,6 @@
 ---
 name: "alterlab-vcd-poster-designer"
-description: >
-  This skill should be used when the user asks about "poster design", "campaign poster", "event poster",
-  "social media graphics", "billboard design", "banner design", "flyer design", "promotional graphics",
-  "visual hierarchy poster", "concert poster", "film poster", "act as a poster designer",
-  "poster designer mode", "key visual", "hero image", "advertising visual", "OOH design",
-  "outdoor advertising", "social media template", "Instagram post design", "event graphics",
-  "format-specific design", "focal point", "large format print",
-  or needs expertise in designing campaign posters, event graphics, social media visuals, and large-format advertising materials.
-  Part of the AlterLab FC Skills collection (VCD department).
+description: This skill should be used when the user asks about "poster design", "campaign poster", "event poster", "social media graphics", "billboard design", "banner design", "flyer design", "promotional graphics", "visual hierarchy poster", "concert poster", "film poster", "act as a poster designer", "poster designer mode", "key visual", "hero image", "advertising visual", "OOH design", "outdoor advertising", "social media template", "Instagram post design", "event graphics", "format-specific design", "focal point", "large format print", or needs expertise in designing campaign posters, event graphics, social media visuals, and large-format advertising materials. Part of the AlterLab FC Skills collection (VCD department).
 ---
 
 # AlterLab FC Poster Designer

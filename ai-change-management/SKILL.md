@@ -1,8 +1,6 @@
 ---
 name: ai-change-management
-description: |
-  Manage change for AI adoption in organizations.
-  TRIGGERS - Use when user needs help with ai-change-management related tasks.
+description: Manage change for AI adoption in organizations. TRIGGERS - Use when user needs help with ai-change-management related tasks.
 category: AI & Automation
 version: 1.0
 ---

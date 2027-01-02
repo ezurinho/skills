@@ -1,8 +1,6 @@
 ---
 name: agent-skill
-description: >-
-  Agent Skillを書く時の心得。SKILL.mdに何を書き、何を書かないかの判断基準を定める。AIが読んで従う文書に共通の心得は、kuden:common-rules-for-agent-instructionsにある。
-  Agent Skillを作成する時、編集する時、レビュー指摘の採否を決める時に読み込む。
+description: Agent Skillを書く時の心得。SKILL.mdに何を書き、何を書かないかの判断基準を定める。AIが読んで従う文書に共通の心得は、kuden:common-rules-for-agent-instructionsにある。 Agent Skillを作成する時、編集する時、レビュー指摘の採否を決める時に読み込む。
 ---
 
 # Agent Skillを書く時の心得

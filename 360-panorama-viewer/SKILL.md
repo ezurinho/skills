@@ -1,14 +1,6 @@
 ---
 name: 360-panorama-viewer
-description: >
-  Build a fully self-contained 360° equirectangular panorama viewer as a single HTML file.
-  The viewer uses Three.js to render immersive spherical panoramas with drag-to-look,
-  zoom, auto-rotate, and a scene-switcher sidebar. All panorama images are embedded as
-  base64 JPEG — no server needed. Use this skill whenever the user asks to create a 360
-  viewer, VR panorama app, immersive scene gallery, equirectangular image viewer, or
-  wants to combine multiple AI-generated panoramas into an interactive webpage.
-  Also trigger when the user says things like "make a 360 viewer", "VR world gallery",
-  "360度全景", "全景查看器", "make scenes I can look around in", etc.
+description: Build a fully self-contained 360° equirectangular panorama viewer as a single HTML file. The viewer uses Three.js to render immersive spherical panoramas with drag-to-look, zoom, auto-rotate, and a scene-switcher sidebar. All panorama images are embedded as base64 JPEG — no server needed. Use this skill whenever the user asks to create a 360 viewer, VR panorama app, immersive scene gallery, equirectangular image viewer, or wants to combine multiple AI-generated panoramas into an interactive webpage. Also trigger when the user says things like "make a 360 viewer", "VR world gallery", "360度全景", "全景查看器", "make scenes I can look around in", etc.
 ---
 
 # 360° Panorama Viewer Skill

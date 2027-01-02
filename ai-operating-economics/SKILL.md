@@ -1,13 +1,6 @@
 ---
 name: ai-operating-economics
-description: >-
-  Use when deciding whether an AI-enabled workflow should be adopted, scaled,
-  constrained, redesigned, or retired, and the decision must connect business
-  outcomes, worker or user effects, quality guardrails, full operating cost,
-  telemetry, uncertainty, and accountable governance. Do not use for a standalone
-  financial model, infrastructure cost calculation, agent evaluation design,
-  runtime operations, or general AI governance; route those details to the
-  neighboring specialist skills.
+description: Use when deciding whether an AI-enabled workflow should be adopted, scaled, constrained, redesigned, or retired, and the decision must connect business outcomes, worker or user effects, quality guardrails, full operating cost, telemetry, uncertainty, and accountable governance. Do not use for a standalone financial model, infrastructure cost calculation, agent evaluation design, runtime operations, or general AI governance; route those details to the neighboring specialist skills.
 license: MIT
 compatibility: Agent-agnostic methodology; no runtime dependency.
 metadata:

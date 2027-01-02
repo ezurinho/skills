@@ -1,8 +1,6 @@
 ---
 name: aircraft-maintenance-emergency-procedure
-description: |
-  Respond to emergencies in hangars and line stations calmly, in role and in the right order.
-  TRIGGERS - Use when a aircraft maintenance engineer needs a emergency response procedure for airlines, operators and passengers (indirectly) in hangars and line stations.
+description: Respond to emergencies in hangars and line stations calmly, in role and in the right order. TRIGGERS - Use when a aircraft maintenance engineer needs a emergency response procedure for airlines, operators and passengers (indirectly) in hangars and line stations.
 category: Aircraft Maintenance
 license: MIT
 version: 1.0

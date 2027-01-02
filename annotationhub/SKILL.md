@@ -1,5 +1,5 @@
 ---
-name: bioconductor-annotationhub
+name: annotationhub
 description: This package provides a client for the Bioconductor AnnotationHub web resource. The AnnotationHub web resource provides a central location where genomic files (e.g., VCF, bed, wig) and other resources from standard locations (e.g., UCSC, En
 when_to_use: "Use when: Download organism annotation databases (OrgDb, TxDb, EnsDb); Get GTF/GFF files, chain files, FASTA sequences for any organism; Access reference genome resources without manual downloads"
 user-invocable: false

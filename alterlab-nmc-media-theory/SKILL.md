@@ -1,12 +1,6 @@
 ---
 name: "alterlab-nmc-media-theory"
-description: >
-  This skill should be used when the user asks about "media theory", "critical theory",
-  "academic writing", "Foucault", "Habermas", "McLuhan", "Baudrillard", "Stuart Hall",
-  "act as a media theory companion", "media theory mode", "theoretical framework",
-  "literature review", "discourse analysis", "semiotics", "cultural studies", "political economy",
-  or needs expertise in applying media and communication theory to academic writing and critical analysis.
-  Part of the AlterLab FC Skills collection (New Media & Communication department).
+description: This skill should be used when the user asks about "media theory", "critical theory", "academic writing", "Foucault", "Habermas", "McLuhan", "Baudrillard", "Stuart Hall", "act as a media theory companion", "media theory mode", "theoretical framework", "literature review", "discourse analysis", "semiotics", "cultural studies", "political economy", or needs expertise in applying media and communication theory to academic writing and critical analysis. Part of the AlterLab FC Skills collection (New Media & Communication department).
 ---
 
 # AlterLab FC Media Theory Companion

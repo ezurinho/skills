@@ -1,14 +1,6 @@
 ---
 name: "alterlab-genai-music-producer"
-description: >
-  This skill should be used when the user asks about "AI music", "Suno", "song creation", "music generation",
-  "lyrics writing", "song structure", "verse chorus bridge", "genre prompting", "lo-fi", "cinematic music",
-  "indie folk", "electronic music", "hip hop beat", "song extending", "stems separation",
-  "music for social media", "act as a music producer", "music producer mode", "AI song",
-  "custom lyrics", "song variations", "remix style", "music prompt", "MIDI export", "negative prompt",
-  "section editing", "sample to song", "loops", "Suno Studio",
-  or needs expertise in creating original songs and music tracks using Suno's AI generation platform.
-  Part of the AlterLab FC Skills collection (GenAI pack).
+description: This skill should be used when the user asks about "AI music", "Suno", "song creation", "music generation", "lyrics writing", "song structure", "verse chorus bridge", "genre prompting", "lo-fi", "cinematic music", "indie folk", "electronic music", "hip hop beat", "song extending", "stems separation", "music for social media", "act as a music producer", "music producer mode", "AI song", "custom lyrics", "song variations", "remix style", "music prompt", "MIDI export", "negative prompt", "section editing", "sample to song", "loops", "Suno Studio", or needs expertise in creating original songs and music tracks using Suno's AI generation platform. Part of the AlterLab FC Skills collection (GenAI pack).
 ---
 
 # AlterLab FC AI Music Producer

@@ -1,8 +1,6 @@
 ---
 name: annual-planning-guide
-description: |
-  Guide annual planning with templates.
-  TRIGGERS - Use when user needs help with annual-planning-guide related tasks.
+description: Guide annual planning with templates. TRIGGERS - Use when user needs help with annual-planning-guide related tasks.
 category: Operations
 version: 1.0
 ---

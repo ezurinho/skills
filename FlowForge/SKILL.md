@@ -1,12 +1,6 @@
 ---
 name: FlowForge
-description: >
-  TRIGGER when: user asks to draw, illustrate, or visualize any process, structure, or concept — "画个流程图",
-  "draw an architecture diagram", "帮我画个对比图", "visualize this process", "make a diagram for this doc",
-  or mentions 流程图/架构图/示意图/对比图/时序图/泳道图/时间线.
-  Also trigger when user provides a document/article and asks for illustrations or diagrams.
-  DO NOT trigger for: chart/plot requests (bar charts, line graphs — those need a charting library, not draw.io),
-  or artistic image requests (logos, mascots, drawings of objects/people — those need an image tool).
+description: "TRIGGER when: user asks to draw, illustrate, or visualize any process, structure, or concept — \"画个流程图\", \"draw an architecture diagram\", \"帮我画个对比图\", \"visualize this process\", \"make a diagram for this doc\", or mentions 流程图/架构图/示意图/对比图/时序图/泳道图/时间线. Also trigger when user provides a document/article and asks for illustrations or diagrams. DO NOT trigger for: chart/plot requests (bar charts, line graphs — those need a charting library, not draw.io), or artistic image requests (logos, mascots, drawings of objects/people — those need an image tool)."
 ---
 
 # FlowForge — Draw.io Diagram Skill

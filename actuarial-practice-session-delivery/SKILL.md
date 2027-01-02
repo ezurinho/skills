@@ -1,8 +1,6 @@
 ---
 name: actuarial-practice-session-delivery
-description: |
-  Prepare for and deliver a professional session or appointment for insurers, pension schemes and regulators in insurance and pensions offices.
-  TRIGGERS - Use when a actuary needs a session delivery guide for insurers, pension schemes and regulators in insurance and pensions offices.
+description: Prepare for and deliver a professional session or appointment for insurers, pension schemes and regulators in insurance and pensions offices. TRIGGERS - Use when a actuary needs a session delivery guide for insurers, pension schemes and regulators in insurance and pensions offices.
 category: Actuarial Practice
 license: MIT
 version: 1.0

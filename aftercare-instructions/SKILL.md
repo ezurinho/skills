@@ -1,8 +1,6 @@
 ---
 name: aftercare-instructions
-description: |
-  Write aftercare instructions for beauty treatments.
-  TRIGGERS - Use when user needs help with aftercare-instructions related tasks.
+description: Write aftercare instructions for beauty treatments. TRIGGERS - Use when user needs help with aftercare-instructions related tasks.
 category: Beauty & Wellness
 version: 1.0
 ---

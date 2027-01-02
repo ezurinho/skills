@@ -1,10 +1,6 @@
 ---
 name: admiral
-description: >
-  Parent skill for the admiral ADaM derivation family. Covers shared
-  conventions used across all admiral child skills: library setup, pipe
-  style, date derivation rules, flag variable conventions, and QC patterns.
-  Route to a child skill for dataset-specific derivation workflows.
+description: "Parent skill for the admiral ADaM derivation family. Covers shared conventions used across all admiral child skills: library setup, pipe style, date derivation rules, flag variable conventions, and QC patterns. Route to a child skill for dataset-specific derivation workflows."
 license: MIT
 metadata:
   author: Navitas Data Sciences

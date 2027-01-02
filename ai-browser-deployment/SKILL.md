@@ -1,8 +1,6 @@
 ---
 name: ai-browser-deployment
-description: |
-  Deploy AI models to browser environments.
-  TRIGGERS - Use when user needs help with ai-browser-deployment related tasks.
+description: Deploy AI models to browser environments. TRIGGERS - Use when user needs help with ai-browser-deployment related tasks.
 category: AI & Automation
 version: 1.0
 ---

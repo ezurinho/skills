@@ -1,8 +1,6 @@
 ---
 name: air-traffic-control-new-client-onboarding
-description: |
-  Onboard pilots, airlines and airport operators smoothly into a air traffic controller's service in control towers and radar centres.
-  TRIGGERS - Use when a air traffic controller needs a new client onboarding pack for pilots, airlines and airport operators in control towers and radar centres.
+description: Onboard pilots, airlines and airport operators smoothly into a air traffic controller's service in control towers and radar centres. TRIGGERS - Use when a air traffic controller needs a new client onboarding pack for pilots, airlines and airport operators in control towers and radar centres.
 category: Air Traffic Control
 license: MIT
 version: 1.0

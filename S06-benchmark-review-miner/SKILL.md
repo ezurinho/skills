@@ -1,5 +1,5 @@
 ---
-name: Benchmark Review Miner
+name: S06-benchmark-review-miner
 description: 建立对标综述库，学习写作逻辑与范围边界。 Use when: screening_pack.csv 已完成. Do not use when: benchmark_reviews.csv 已稳定.
 version: 2.0.0
 ---

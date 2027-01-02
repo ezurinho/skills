@@ -1,8 +1,6 @@
 ---
 name: anaesthesiology-progress-review
-description: |
-  Review progress for patients undergoing surgery or painful procedures against their plan and adjust it with evidence.
-  TRIGGERS - Use when a anaesthetist needs a progress review & adjustment for patients undergoing surgery or painful procedures in operating theatres and recovery units.
+description: Review progress for patients undergoing surgery or painful procedures against their plan and adjust it with evidence. TRIGGERS - Use when a anaesthetist needs a progress review & adjustment for patients undergoing surgery or painful procedures in operating theatres and recovery units.
 category: Anaesthesiology
 license: MIT
 version: 1.0

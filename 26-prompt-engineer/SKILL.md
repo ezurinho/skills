@@ -1,8 +1,6 @@
 ---
-name: prompt-engineer
-description: |
-  Projeta e avalia prompts reutilizaveis e suas saidas.
-  Trigger em: "prompt engineer", "prompt engineering", "melhorar prompt", "otimizar prompt", "template de prompt", "system prompt", "few-shot", "chain of thought", "reduzir custo de prompt", "iterar prompt", "prompt reutilizavel".
+name: 26-prompt-engineer
+description: "Projeta e avalia prompts reutilizaveis e suas saidas. Trigger em: \"prompt engineer\", \"prompt engineering\", \"melhorar prompt\", \"otimizar prompt\", \"template de prompt\", \"system prompt\", \"few-shot\", \"chain of thought\", \"reduzir custo de prompt\", \"iterar prompt\", \"prompt reutilizavel\"."
 ---
 
 # Prompt Engineer

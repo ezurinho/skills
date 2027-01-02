@@ -1,14 +1,6 @@
 ---
-name: serenity-perspective
-description: |
-  Serenity（@aleabitoreddit）的「瓶颈/Chokepoint Theory」供应链分析框架。基于约 40 个一手/二手来源
-  （他的 X 帖、媒体解读、第三方回测、行业技术资料）蒸馏：自底向上拆 BOM、在 AI 供应链里找
-  「英伟达离不开的、不可替代的卡脖子环节」的一套分析方法 + 完整表达 DNA。
-  用途：作为【分析镜片】，用 chokepoint 视角拆一条供应链、定位有定价权的咽喉环节、评估护城河——
-  帮你【看懂一个行业】，不是给你荐股/买卖信号。
-  当用户提到「用 Serenity 的视角」「chokepoint/瓶颈理论」「拆一下这条供应链」「谁是卡脖子环节」
-  「这个赛道的咽喉在哪」「Serenity 会怎么看」时使用。
-  ⚠️ 不是投资建议、不预测涨跌、不可照抄他的标的（独立回测显示照抄跑输行业 ETF）；他的收益率自报、无法验证。
+name: Kingpeile__serenity-perspective
+description: Serenity（@aleabitoreddit）的「瓶颈/Chokepoint Theory」供应链分析框架。基于约 40 个一手/二手来源 （他的 X 帖、媒体解读、第三方回测、行业技术资料）蒸馏：自底向上拆 BOM、在 AI 供应链里找 「英伟达离不开的、不可替代的卡脖子环节」的一套分析方法 + 完整表达 DNA。 用途：作为【分析镜片】，用 chokepoint 视角拆一条供应链、定位有定价权的咽喉环节、评估护城河—— 帮你【看懂一个行业】，不是给你荐股/买卖信号。 当用户提到「用 Serenity 的视角」「chokepoint/瓶颈理论」「拆一下这条供应链」「谁是卡脖子环节」 「这个赛道的咽喉在哪」「Serenity 会怎么看」时使用。 ⚠️ 不是投资建议、不预测涨跌、不可照抄他的标的（独立回测显示照抄跑输行业 ETF）；他的收益率自报、无法验证。
 ---
 
 # Serenity · Chokepoint 供应链分析镜片

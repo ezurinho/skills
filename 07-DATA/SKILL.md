@@ -1,5 +1,5 @@
 ---
-name: master-07-data
+name: 07-DATA
 description: 07-DATA domain of the master skills library (data analysis, data science, SQL, visualization and BI). Use when the task needs dataset analysis, modeling, SQL or BI tasks and no more specific installed skill matches. Not when the task is an ERP/SaaS business dashboard (erp-saas-analytics-visualization).
 ---
 

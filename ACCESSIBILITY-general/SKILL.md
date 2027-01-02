@@ -1,14 +1,6 @@
 ---
-name: accessibility-general
-description: >
-  Load this skill for accessibility implementation, review, repair, or
-  assessment work, and immediately whenever a project contains an
-  ACCESSIBILITY.md file or you are contributing to the mgifford/ACCESSIBILITY.md
-  repository. Read ACCESSIBILITY.md before proposing changes when one exists.
-  WCAG 2.2 Level AA is the required baseline; applicable Level AAA
-  improvements are an expected stretch goal, not an optional extra. Consider
-  AAA whenever AA is considered, without waiting for the user to ask for it.
-  This skill governs when and how topic skills load.
+name: ACCESSIBILITY-general
+description: Load this skill for accessibility implementation, review, repair, or assessment work, and immediately whenever a project contains an ACCESSIBILITY.md file or you are contributing to the mgifford/ACCESSIBILITY.md repository. Read ACCESSIBILITY.md before proposing changes when one exists. WCAG 2.2 Level AA is the required baseline; applicable Level AAA improvements are an expected stretch goal, not an optional extra. Consider AAA whenever AA is considered, without waiting for the user to ask for it. This skill governs when and how topic skills load.
 ---
 
 # ACCESSIBILITY.md Agent Skill

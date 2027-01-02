@@ -1,8 +1,6 @@
 ---
 name: agricultural-extension-follow-up-maintenance
-description: |
-  Plan follow-up and maintenance so gains for farmers and rural communities are checked and sustained.
-  TRIGGERS - Use when a agricultural extension officer needs a follow-up & maintenance schedule for farmers and rural communities in farms and community venues.
+description: Plan follow-up and maintenance so gains for farmers and rural communities are checked and sustained. TRIGGERS - Use when a agricultural extension officer needs a follow-up & maintenance schedule for farmers and rural communities in farms and community venues.
 category: Agricultural Extension
 license: MIT
 version: 1.0

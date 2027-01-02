@@ -1,8 +1,6 @@
 ---
 name: ai-ab-test-system
-description: |
-  Design AI A/B testing systems for prompts and models.
-  TRIGGERS - Use when user needs help with ai-ab-test-system related tasks.
+description: Design AI A/B testing systems for prompts and models. TRIGGERS - Use when user needs help with ai-ab-test-system related tasks.
 category: AI & Automation
 version: 1.0
 ---

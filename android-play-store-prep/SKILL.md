@@ -1,8 +1,6 @@
 ---
 name: android-play-store-prep
-description: |
-  Prepare Android apps for Play Store launch.
-  TRIGGERS - Use when user needs help with android-play-store-prep related tasks.
+description: Prepare Android apps for Play Store launch. TRIGGERS - Use when user needs help with android-play-store-prep related tasks.
 category: Development
 version: 1.0
 ---

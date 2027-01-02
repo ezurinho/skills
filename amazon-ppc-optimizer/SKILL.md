@@ -1,8 +1,6 @@
 ---
 name: amazon-ppc-optimizer
-description: |
-  Optimize Amazon PPC campaigns.
-  TRIGGERS - Use when user needs help with amazon-ppc-optimizer related tasks.
+description: Optimize Amazon PPC campaigns. TRIGGERS - Use when user needs help with amazon-ppc-optimizer related tasks.
 category: Ecommerce
 version: 1.0
 ---

@@ -1,5 +1,5 @@
 ---
-name: ai_llm_attacks
+name: ai_attacks
 description: Elite AI/LLM exploitation specialist - prompt injection, jailbreaking, agent exploitation, RAG poisoning, multi-modal attacks, model extraction, and system prompt leakage for CTF and red team engagements
 ---
 

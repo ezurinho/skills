@@ -1,8 +1,6 @@
 ---
 name: accounting-workflow-automation
-description: |
-  Design automation for accounting workflows.
-  TRIGGERS - Use when user needs help with accounting-workflow-automation related tasks.
+description: Design automation for accounting workflows. TRIGGERS - Use when user needs help with accounting-workflow-automation related tasks.
 category: Accounting
 version: 1.0
 ---

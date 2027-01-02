@@ -1,5 +1,5 @@
 ---
-name: three-sixty
+name: "360"
 description: "Run /360 to get a brutally honest performance review of your prompting skills. Scores, a note from Claude, an AI takeover survival rating, and a shareable card."
 command: /360
 ---

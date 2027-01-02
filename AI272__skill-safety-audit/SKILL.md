@@ -1,5 +1,5 @@
 ---
-name: skill-safety-audit
+name: AI272__skill-safety-audit
 description: "Audit third-party Agent Skills before installation. Use when the user wants to inspect a Codex, Claude Code, or SKILL.md-based skill, GitHub skill repository, install script, or local skill folder for malicious instructions, secret access, dangerous shell commands, prompt injection, persistence, network exfiltration, or install-time risk."
 ---
 

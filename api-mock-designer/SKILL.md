@@ -1,12 +1,6 @@
 ---
 name: api-mock-designer
-description: >-
-  Designs API mocks and stubs (WireMock or similar) for dependencies, covering success,
-  error, latency, and stateful scenarios. Use when an SDET says "mock the payment
-  service", "stub this third-party API", "simulate timeouts and 500s from a dependency",
-  or pastes a dependency's API spec or sample responses. Produces WireMock stub mappings
-  and a scenario list, a draft the engineer loads and verifies against the real
-  contract.
+description: Designs API mocks and stubs (WireMock or similar) for dependencies, covering success, error, latency, and stateful scenarios. Use when an SDET says "mock the payment service", "stub this third-party API", "simulate timeouts and 500s from a dependency", or pastes a dependency's API spec or sample responses. Produces WireMock stub mappings and a scenario list, a draft the engineer loads and verifies against the real contract.
 license: MIT
 metadata:
   author: TheTestingAcademy

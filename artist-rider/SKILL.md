@@ -1,8 +1,6 @@
 ---
 name: artist-rider
-description: |
-  Write artist riders for live performance requirements.
-  TRIGGERS - Use when user needs help with artist-rider related tasks.
+description: Write artist riders for live performance requirements. TRIGGERS - Use when user needs help with artist-rider related tasks.
 category: Music & Audio
 version: 1.0
 ---

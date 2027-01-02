@@ -1,11 +1,6 @@
 ---
 name: agent-guardrail-tester
-description: >-
-  Tests an AI agent's guardrails with explicit pass/fail criteria. Use when an SDET says
-  "test the agent's guardrails", "make sure it never leaks PII", "check it can't call
-  admin tools", or describes topic limits, tool permissions, or approval policies.
-  Produces a draft pytest suite for PII redaction, topic restrictions, tool permissions,
-  human approval, and output moderation, for the engineer to run and review.
+description: Tests an AI agent's guardrails with explicit pass/fail criteria. Use when an SDET says "test the agent's guardrails", "make sure it never leaks PII", "check it can't call admin tools", or describes topic limits, tool permissions, or approval policies. Produces a draft pytest suite for PII redaction, topic restrictions, tool permissions, human approval, and output moderation, for the engineer to run and review.
 license: MIT
 metadata:
   author: TheTestingAcademy

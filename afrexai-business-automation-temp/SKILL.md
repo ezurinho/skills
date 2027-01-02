@@ -1,5 +1,5 @@
 ---
-name: afrexai-business-automation
+name: afrexai-business-automation-temp
 description: Turn your AI agent into a business automation architect. Design, document, implement, and monitor automated workflows across sales, ops, finance, HR, and support — no n8n or Zapier required.
 auto_trigger: false
 ---

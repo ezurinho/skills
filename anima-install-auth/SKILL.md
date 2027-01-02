@@ -1,15 +1,10 @@
 ---
 name: anima-install-auth
-description: 'Install the Anima SDK and configure authentication for Figma-to-code
-  generation.
+description: "'Install the Anima SDK and configure authentication for Figma-to-code generation. Use when setting up design-to-code automation, configuring Figma token access, or initializing the @animaapp/anima-sdk for server-side code generation. Trigger with: \"install anima\", \"setup anima\", \"anima auth\", \"anima figma token\". '"
 
-  Use when setting up design-to-code automation, configuring Figma token access,
 
-  or initializing the @animaapp/anima-sdk for server-side code generation.
 
-  Trigger with: "install anima", "setup anima", "anima auth", "anima figma token".
 
-  '
 allowed-tools: Read, Write, Edit, Bash(npm:*), Grep
 version: 2.0.0
 argument-hint: "[backend-project]"

@@ -1,8 +1,6 @@
 ---
 name: all-hands-meeting
-description: |
-  Plan all-hands meetings with format.
-  TRIGGERS - Use when user needs help with all-hands-meeting related tasks.
+description: Plan all-hands meetings with format. TRIGGERS - Use when user needs help with all-hands-meeting related tasks.
 category: Operations
 version: 1.0
 ---

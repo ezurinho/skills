@@ -1,5 +1,5 @@
 ---
-name: excalidraw-diagram
+name: Briantmorr__excalidraw-diagram
 description: Create and edit Excalidraw diagrams that argue visually — architecture diagrams, system flows, and visualizations of papers or ideas. Batch helpers eliminate boilerplate while you control every artistic decision (positions, sizes, colors, hierarchy). Use when the user wants to create, modify, or compose .excalidraw files.
 ---
 

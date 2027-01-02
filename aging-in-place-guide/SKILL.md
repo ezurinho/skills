@@ -1,8 +1,6 @@
 ---
 name: aging-in-place-guide
-description: |
-  Guide aging in place with home modifications.
-  TRIGGERS - Use when user needs help with aging-in-place-guide related tasks.
+description: Guide aging in place with home modifications. TRIGGERS - Use when user needs help with aging-in-place-guide related tasks.
 category: Senior Care
 version: 1.0
 ---

@@ -1,12 +1,6 @@
 ---
 name: "alterlab-pra-media-planner"
-description: >
-  This skill should be used when the user asks about "media planning", "media strategy",
-  "media buying", "channel selection", "budget allocation", "CPM", "GRP", "reach and frequency",
-  "media mix", "flighting schedule", "media flowchart", "act as a media planner",
-  "media planner mode", "advertising spend", "media brief",
-  or needs expertise in strategic media planning, channel selection, and budget optimization across paid media.
-  Part of the AlterLab FC Skills collection (Public Relations & Advertising department).
+description: This skill should be used when the user asks about "media planning", "media strategy", "media buying", "channel selection", "budget allocation", "CPM", "GRP", "reach and frequency", "media mix", "flighting schedule", "media flowchart", "act as a media planner", "media planner mode", "advertising spend", "media brief", or needs expertise in strategic media planning, channel selection, and budget optimization across paid media. Part of the AlterLab FC Skills collection (Public Relations & Advertising department).
 ---
 
 # AlterLab FC Media Planner

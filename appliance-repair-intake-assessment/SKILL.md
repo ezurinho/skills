@@ -1,8 +1,6 @@
 ---
 name: appliance-repair-intake-assessment
-description: |
-  Run a structured intake and initial assessment for homeowners, landlords and retailers in customers' homes and workshops.
-  TRIGGERS - Use when a appliance repair technician needs a intake & initial assessment for homeowners, landlords and retailers in customers' homes and workshops.
+description: Run a structured intake and initial assessment for homeowners, landlords and retailers in customers' homes and workshops. TRIGGERS - Use when a appliance repair technician needs a intake & initial assessment for homeowners, landlords and retailers in customers' homes and workshops.
 category: Appliance Repair
 license: MIT
 version: 1.0

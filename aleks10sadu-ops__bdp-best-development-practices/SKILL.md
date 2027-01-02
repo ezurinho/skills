@@ -1,5 +1,5 @@
 ---
-name: bdp-best-development-practices
+name: aleks10sadu-ops__bdp-best-development-practices
 version: 1.1.0
 description: Apply when planning, implementing, reviewing, refactoring, testing, or designing software with AI agents. Enforces pragmatic KISS, YAGNI, DRY, SOLID, SoC, Fail Fast, tool contracts, guardrails, evals, observability, and anti-overengineering discipline. Use this skill whenever the user asks to write, fix, review, refactor, design, or test any code — even if they don't mention "best practices" explicitly. Also activate for architecture decisions, code quality discussions, PR reviews, and any task where an AI agent produces or modifies source code.
 ---

@@ -1,5 +1,5 @@
 ---
-name: decision-debugger
+name: ARKANAALZAIR__decision-debugger
 description: Audit, stress-test, compare, or post-mortem consequential decisions across objectives, constraints, evidence, assumptions, failure modes, alternatives, reversibility, and reassessment.
 ---
 

@@ -1,8 +1,6 @@
 ---
 name: account-planning-template
-description: |
-  Create strategic account planning templates.
-  TRIGGERS - Use when user needs help with account-planning-template related tasks.
+description: Create strategic account planning templates. TRIGGERS - Use when user needs help with account-planning-template related tasks.
 category: Sales & Marketing
 version: 1.0
 ---

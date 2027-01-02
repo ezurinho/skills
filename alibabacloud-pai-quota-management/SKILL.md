@@ -1,15 +1,7 @@
 ---
 name: alibabacloud-pai-quota-management
 domain: aiops
-description: |
-  End-to-end Alibaba Cloud PAI Quota lifecycle management via `aliyun paistudio` (Quota CRUD, scale,
-  workload inspection) and `aliyun aiworkspace` (binding Quotas to Workspaces). Covers root and child
-  quota creation, absolute scaling, metadata update, deletion, listing quota workloads / active user
-  usages, plus attaching and detaching quotas to PAI workspaces. Use when the user asks to list / get /
-  create / update / scale / delete PAI quotas, inspect quota workloads or active users, or attach /
-  detach quotas to a workspace. Trigger phrases: "PAI quota", "create PAI quota", "scale PAI quota",
-  "child quota", "quota tree", "bind quota to workspace", "list PAI quotas", "Lingjun quota",
-  "PAI 资源配额", "Quota 扩缩容".
+description: "End-to-end Alibaba Cloud PAI Quota lifecycle management via `aliyun paistudio` (Quota CRUD, scale, workload inspection) and `aliyun aiworkspace` (binding Quotas to Workspaces). Covers root and child quota creation, absolute scaling, metadata update, deletion, listing quota workloads / active user usages, plus attaching and detaching quotas to PAI workspaces. Use when the user asks to list / get / create / update / scale / delete PAI quotas, inspect quota workloads or active users, or attach / detach quotas to a workspace. Trigger phrases: \"PAI quota\", \"create PAI quota\", \"scale PAI quota\", \"child quota\", \"quota tree\", \"bind quota to workspace\", \"list PAI quotas\", \"Lingjun quota\", \"PAI 资源配额\", \"Quota 扩缩容\"."
 required_permissions:
   - pai:ListQuotas
   - pai:GetQuota

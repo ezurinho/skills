@@ -1,8 +1,6 @@
 ---
 name: accessibility-design-architecture
-description: |
-  Design for accessibility compliance.
-  TRIGGERS - Use when user needs help with accessibility-design-architecture related tasks.
+description: Design for accessibility compliance. TRIGGERS - Use when user needs help with accessibility-design-architecture related tasks.
 category: Architecture
 version: 1.0
 ---

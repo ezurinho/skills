@@ -1,24 +1,9 @@
 ---
 name: ad-ready
-description: |
-  Generate advertising images automatically from a product URL + brand profile.
+description: "Generate advertising images automatically from a product URL + brand profile. ✅ USE WHEN: - User provides a product URL (e-commerce link) - Want automated product scraping + image generation - Have a brand profile to apply (70+ brands available) - Need funnel-stage targeting (awareness/consideration/conversion) - Want AI to auto-select model, scene, lighting based on brand ❌ DON'T USE WHEN: - User provides local product image file → use morpheus-fashion-design - Don't need a person in the image → use nano-banana-pro - Want manual control over model, scene, packs → use morpheus-fashion-design - Already have hero image, need variations → use multishot-ugc - Need video output → use veed-ugc after image generation INPUT: Product URL + brand name (optional) + funnel stage (optional) OUTPUT: PNG advertising image with product + model"
   
-  ✅ USE WHEN:
-  - User provides a product URL (e-commerce link)
-  - Want automated product scraping + image generation
-  - Have a brand profile to apply (70+ brands available)
-  - Need funnel-stage targeting (awareness/consideration/conversion)
-  - Want AI to auto-select model, scene, lighting based on brand
   
-  ❌ DON'T USE WHEN:
-  - User provides local product image file → use morpheus-fashion-design
-  - Don't need a person in the image → use nano-banana-pro
-  - Want manual control over model, scene, packs → use morpheus-fashion-design
-  - Already have hero image, need variations → use multishot-ugc
-  - Need video output → use veed-ugc after image generation
   
-  INPUT: Product URL + brand name (optional) + funnel stage (optional)
-  OUTPUT: PNG advertising image with product + model
 ---
 
 # Ad-Ready: AI Advertising Image Generator

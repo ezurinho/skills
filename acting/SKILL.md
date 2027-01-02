@@ -1,10 +1,6 @@
 ---
 name: acting
-description: >
-  Design, review, and improve observable character performance for cinematic
-  AI-video prompts, especially Seedance 2.0. Use for acting profiles, scene
-  behavior, objectives, tactics, beats, subtext, eye life, voice, reactions,
-  blocking, and fixing flat or synthetic performances.
+description: Design, review, and improve observable character performance for cinematic AI-video prompts, especially Seedance 2.0. Use for acting profiles, scene behavior, objectives, tactics, beats, subtext, eye life, voice, reactions, blocking, and fixing flat or synthetic performances.
 ---
 
 # ACTING SYSTEM

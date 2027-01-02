@@ -1,8 +1,6 @@
 ---
 name: alibabacloud-sls-index-config-management
-description: |
-  Alibaba Cloud SLS (Simple Log Service) index configuration manager skill. Use this skill to help users inspect, create, update, or delete a Logstore index, generate an index configuration from user-provided structured log samples, and optimize an existing index configuration for given query/SQL workloads, write throughput, and storage cost — all through the aliyun CLI.
-  Triggers: "SLS 索引", "索引配置", "create index", "update index", "delete index", "generate index", "optimize index", "全文索引", "字段索引", "log index config", "aliyun sls index".
+description: "Alibaba Cloud SLS (Simple Log Service) index configuration manager skill. Use this skill to help users inspect, create, update, or delete a Logstore index, generate an index configuration from user-provided structured log samples, and optimize an existing index configuration for given query/SQL workloads, write throughput, and storage cost — all through the aliyun CLI. Triggers: \"SLS 索引\", \"索引配置\", \"create index\", \"update index\", \"delete index\", \"generate index\", \"optimize index\", \"全文索引\", \"字段索引\", \"log index config\", \"aliyun sls index\"."
 ---
 
 # Alibaba Cloud SLS Index Configuration Manager

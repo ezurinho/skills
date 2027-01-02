@@ -1,5 +1,5 @@
 ---
-name: email-subject-line-optimizer
+name: 001-email-subject-line-optimizer
 description: Analyzes a subject line against proven best practices and generates 5 optimized alternative versions. Use this skill whenever the user wants to improve, test, or rewrite an email subject line. Trigger on phrases like "improve this subject line", "optimize the subject", "write a better subject line", "suggest subject line alternatives", "this subject line isn't converting", "help me with the subject line", "rewrites for the subject", or when the user pastes an email and asks specifically about the subject line (not the full body). Also trigger when the user uploads or pastes an email and says "can you improve the subject?" or similar. Do NOT trigger this skill for full email body rewrites — use email-copywriter-optimizer for that.
 ---
  

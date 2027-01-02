@@ -1,14 +1,10 @@
 ---
 name: anima-rate-limits
-description: 'Implement rate limiting for Anima API code generation requests.
+description: "'Implement rate limiting for Anima API code generation requests. Use when batching component generation, handling rate limit errors, or optimizing API throughput for large design systems. Trigger with: \"anima rate limit\", \"anima throttling\", \"anima batch generation\". '"
 
-  Use when batching component generation, handling rate limit errors,
 
-  or optimizing API throughput for large design systems.
 
-  Trigger with: "anima rate limit", "anima throttling", "anima batch generation".
 
-  '
 allowed-tools: Read, Write, Edit, Bash(npm:*)
 version: 2.0.0
 argument-hint: "[figma-workload]"

@@ -1,8 +1,6 @@
 ---
 name: aquaculture-risk-assessment
-description: |
-  Identify, score and control the risks in work for seafood buyers and processors in lakes, coastal sites and fish farms.
-  TRIGGERS - Use when a fish farm manager needs a risk assessment for seafood buyers and processors in lakes, coastal sites and fish farms.
+description: Identify, score and control the risks in work for seafood buyers and processors in lakes, coastal sites and fish farms. TRIGGERS - Use when a fish farm manager needs a risk assessment for seafood buyers and processors in lakes, coastal sites and fish farms.
 category: Aquaculture
 license: MIT
 version: 1.0

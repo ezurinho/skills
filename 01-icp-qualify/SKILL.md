@@ -1,17 +1,6 @@
 ---
 name: 01-icp-qualify
-description: >-
-  The qualification gate of the GTM chain - judges every discovered company
-  against the client's ICP before any paid enrichment, so credits are spent only
-  on companies that could actually buy. Works for any client and any vertical:
-  it studies the client first, then compiles client-specific qualification
-  criteria and applies them. Use whenever a prospect list needs cleaning before
-  outreach or enrichment - "qualify this list", "remove non-ICP companies",
-  "which of these fit the ICP", "filter this lead list", "clean the list before
-  enriching" - and always between discovery and any credit-spending skill when
-  running as part of the chain. Also use when the user has a CSV/JSONL of
-  companies and asks which ones are worth pursuing, even if they never say the
-  word "qualify". Runs on model judgment by default - no API keys required.
+description: "The qualification gate of the GTM chain - judges every discovered company against the client's ICP before any paid enrichment, so credits are spent only on companies that could actually buy. Works for any client and any vertical: it studies the client first, then compiles client-specific qualification criteria and applies them. Use whenever a prospect list needs cleaning before outreach or enrichment - \"qualify this list\", \"remove non-ICP companies\", \"which of these fit the ICP\", \"filter this lead list\", \"clean the list before enriching\" - and always between discovery and any credit-spending skill when running as part of the chain. Also use when the user has a CSV/JSONL of companies and asks which ones are worth pursuing, even if they never say the word \"qualify\". Runs on model judgment by default - no API keys required."
 ---
 
 # ICP Qualify - the gate

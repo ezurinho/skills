@@ -1,7 +1,7 @@
 ---
 name: android-cicd
 description: "Automated Android CI/CD pipeline to Google Play — supports TWA, React Native, Flutter, and native Android. Run npx android-cicd to set up keystore generation, GitHub Secrets, and a multi-stage workflow (internal/alpha/beta/production) with auto-bump versionCode."
-risk: safe
+risk: low
 source: community
 date_added: "2026-05-12"
 license: MIT

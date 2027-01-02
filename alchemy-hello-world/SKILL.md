@@ -1,7 +1,6 @@
 ---
 name: alchemy-hello-world
-description: >-
-  Build a minimal, reviewable Alchemy EVM read with viem and prove its network, authentication, and failure behavior. Use when starting an Alchemy integration or replacing an SDK sample. Trigger with "Alchemy hello world", "read an Ethereum block", or "test my Alchemy connection".
+description: Build a minimal, reviewable Alchemy EVM read with viem and prove its network, authentication, and failure behavior. Use when starting an Alchemy integration or replacing an SDK sample. Trigger with "Alchemy hello world", "read an Ethereum block", or "test my Alchemy connection".
 allowed-tools: Read,Glob,Grep,Write,Edit
 argument-hint: "<chain> <read-method> <fixture>"
 version: 2.0.0

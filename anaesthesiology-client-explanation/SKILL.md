@@ -1,8 +1,6 @@
 ---
 name: anaesthesiology-client-explanation
-description: |
-  Explain complex anaesthetist matters to patients undergoing surgery or painful procedures in plain, honest language.
-  TRIGGERS - Use when a anaesthetist needs a client explanation & communication guide for patients undergoing surgery or painful procedures in operating theatres and recovery units.
+description: Explain complex anaesthetist matters to patients undergoing surgery or painful procedures in plain, honest language. TRIGGERS - Use when a anaesthetist needs a client explanation & communication guide for patients undergoing surgery or painful procedures in operating theatres and recovery units.
 category: Anaesthesiology
 license: MIT
 version: 1.0

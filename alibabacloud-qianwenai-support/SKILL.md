@@ -1,18 +1,6 @@
 ---
 name: alibabacloud-qianwenai-support
-description: |
-  Manage QianWen support tickets from the conversation: submit, list, view,
-  follow up, expedite, reply, close and rate — covering QianWen AI, Bailian,
-  DashScope and Alibaba Cloud model-service issues. Triggers: "submit ticket",
-  "create ticket", "list tickets", "view ticket", "reply ticket", "close
-  ticket", "rate ticket", "transfer to human", "work order", "customer
-  service", "human support", "open ticket", "check ticket", "cancel ticket",
-  "evaluate ticket", "ticket list", "ticket status", "expedite ticket",
-  "overdue payment", "billing issue", "invoice discrepancy", "quota exhausted",
-  "account suspended", "contact support". Do NOT trigger for general product
-  knowledge, model usage how-tos, API Key management, or vague feedback
-  without explicit ticket intent — confirm intent first.
-  中文触发：查工单、工单进度、提工单、回复工单、关闭工单、评价工单、转人工、账单问题、发票问题、额度不足、账号被停用。
+description: "Manage QianWen support tickets from the conversation: submit, list, view, follow up, expedite, reply, close and rate — covering QianWen AI, Bailian, DashScope and Alibaba Cloud model-service issues. Triggers: \"submit ticket\", \"create ticket\", \"list tickets\", \"view ticket\", \"reply ticket\", \"close ticket\", \"rate ticket\", \"transfer to human\", \"work order\", \"customer service\", \"human support\", \"open ticket\", \"check ticket\", \"cancel ticket\", \"evaluate ticket\", \"ticket list\", \"ticket status\", \"expedite ticket\", \"overdue payment\", \"billing issue\", \"invoice discrepancy\", \"quota exhausted\", \"account suspended\", \"contact support\". Do NOT trigger for general product knowledge, model usage how-tos, API Key management, or vague feedback without explicit ticket intent — confirm intent first. 中文触发：查工单、工单进度、提工单、回复工单、关闭工单、评价工单、转人工、账单问题、发票问题、额度不足、账号被停用。"
 compatibility: Requires QianWen CLI v1.2.0+ (v1.4.0+ for usage logs), authenticated via `qianwen auth login` (CLI device flow) or the `QIANWEN_ACCESS_TOKEN` environment variable. Problem summarization is handled by the calling agent's own model.
 metadata:
   version: "3.7.0"

@@ -1,8 +1,6 @@
 ---
 name: ai-output-validator
-description: |
-  Build AI output validation systems with guardrails.
-  TRIGGERS - Use when user needs help with ai-output-validator related tasks.
+description: Build AI output validation systems with guardrails. TRIGGERS - Use when user needs help with ai-output-validator related tasks.
 category: AI & Automation
 version: 1.0
 ---

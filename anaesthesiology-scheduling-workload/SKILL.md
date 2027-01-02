@@ -1,8 +1,6 @@
 ---
 name: anaesthesiology-scheduling-workload
-description: |
-  Plan schedules, caseloads and turnaround times for a anaesthetist in operating theatres and recovery units.
-  TRIGGERS - Use when a anaesthetist needs a scheduling & workload management for patients undergoing surgery or painful procedures in operating theatres and recovery units.
+description: Plan schedules, caseloads and turnaround times for a anaesthetist in operating theatres and recovery units. TRIGGERS - Use when a anaesthetist needs a scheduling & workload management for patients undergoing surgery or painful procedures in operating theatres and recovery units.
 category: Anaesthesiology
 license: MIT
 version: 1.0

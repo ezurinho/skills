@@ -1,21 +1,6 @@
 ---
 name: alibabacloud-oss-cdn-origin-config-diagnosis
-description: |
-  Read-only diagnostics for CDN back-to-origin to OSS. Use when CDN
-  fetching from an OSS origin fails or looks wrong: back-to-origin 403
-  on a private bucket, traffic bypassing the CDN straight to OSS, wrong
-  origin host or port, or a CDN domain that is offline or never
-  configured. Checks configuration and attributes the cause; never
-  changes any CDN or OSS setting.
-  Triggers: "CDN back-to-origin 403", "private bucket CDN origin",
-  "traffic bypasses CDN", "origin host misconfigured", "CDN domain
-  offline", "origin port check", "OSS origin authorization".
-  Do NOT use for refresh/preload tasks (use
-  alibabacloud-cdn-refresh-preload), CDN traffic anomaly analysis (use
-  alibabacloud-cdn-traffic-anomaly), OSS endpoint selection or
-  internal-endpoint errors (use
-  alibabacloud-oss-endpoint-internal-diagnosis), or OSS billing (use
-  alibabacloud-oss-billing-diagnosis).
+description: "Read-only diagnostics for CDN back-to-origin to OSS. Use when CDN fetching from an OSS origin fails or looks wrong: back-to-origin 403 on a private bucket, traffic bypassing the CDN straight to OSS, wrong origin host or port, or a CDN domain that is offline or never configured. Checks configuration and attributes the cause; never changes any CDN or OSS setting. Triggers: \"CDN back-to-origin 403\", \"private bucket CDN origin\", \"traffic bypasses CDN\", \"origin host misconfigured\", \"CDN domain offline\", \"origin port check\", \"OSS origin authorization\". Do NOT use for refresh/preload tasks (use alibabacloud-cdn-refresh-preload), CDN traffic anomaly analysis (use alibabacloud-cdn-traffic-anomaly), OSS endpoint selection or internal-endpoint errors (use alibabacloud-oss-endpoint-internal-diagnosis), or OSS billing (use alibabacloud-oss-billing-diagnosis)."
 ---
 
 # OSS CDN Origin Configuration Diagnosis

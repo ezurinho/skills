@@ -1,5 +1,5 @@
 ---
-name: add_repo_inst
+name: add-repo-inst
 description: Please browse the current repository under /workspace/{{ REPO_FOLDER_NAME }}, look at the documentation and relevant code, and understand the purpose of this repository. 
 category: Development & Code Tools
 source: openhands

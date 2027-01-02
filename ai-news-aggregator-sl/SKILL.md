@@ -1,11 +1,6 @@
 ---
 name: ai-news-aggregator-sl
-description: >
-  Fetches AI & tech news (default) or any custom topic (crypto, geopolitics, etc.)
-  from RSS feeds, Tavily search, Twitter/X, and YouTube. Writes an English editorial
-  digest using OpenAI by default (or DeepSeek / Claude), then posts it to Discord.
-  Supports any time range (today, last 3 days, last week). Trigger when user asks for
-  news, a digest, trending topics, or YouTube updates on any subject.
+description: Fetches AI & tech news (default) or any custom topic (crypto, geopolitics, etc.) from RSS feeds, Tavily search, Twitter/X, and YouTube. Writes an English editorial digest using OpenAI by default (or DeepSeek / Claude), then posts it to Discord. Supports any time range (today, last 3 days, last week). Trigger when user asks for news, a digest, trending topics, or YouTube updates on any subject.
 version: 1.5.1
 
 metadata:

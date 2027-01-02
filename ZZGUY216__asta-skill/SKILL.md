@@ -1,5 +1,5 @@
 ---
-name: asta-skill
+name: ZZGUY216__asta-skill
 description: Domain expertise for Ai2 Asta MCP tools (Semantic Scholar corpus). Intent-to-tool routing, safe defaults, workflow patterns, and pitfall warnings for academic paper search, citation traversal, and author discovery.
 license: MIT
 homepage: https://github.com/Agents365-ai/asta-skill

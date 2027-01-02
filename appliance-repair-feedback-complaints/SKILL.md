@@ -1,8 +1,6 @@
 ---
 name: appliance-repair-feedback-complaints
-description: |
-  Collect feedback from homeowners, landlords and retailers and handle complaints fairly and visibly.
-  TRIGGERS - Use when a appliance repair technician needs a feedback & complaints handling for homeowners, landlords and retailers in customers' homes and workshops.
+description: Collect feedback from homeowners, landlords and retailers and handle complaints fairly and visibly. TRIGGERS - Use when a appliance repair technician needs a feedback & complaints handling for homeowners, landlords and retailers in customers' homes and workshops.
 category: Appliance Repair
 license: MIT
 version: 1.0

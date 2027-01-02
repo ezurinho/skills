@@ -1,16 +1,6 @@
 ---
 name: "alignagent-adaptive-learner-intelligence"
-description: |
-  Build multi-agent adaptive learning systems that diagnose knowledge gaps and recommend targeted resources.
-  Implements the ALIGNAgent framework: Skill Gap Agent (proficiency estimation + concept-level diagnostic reasoning)
-  and Recommender Agent (preference-aware resource retrieval aligned to deficiencies).
-  Trigger phrases:
-  - "Build an adaptive learning system"
-  - "Create a personalized tutoring agent"
-  - "Diagnose student knowledge gaps from quiz data"
-  - "Build a skill gap analyzer for learners"
-  - "Create an educational recommender that adapts to student performance"
-  - "Implement a multi-agent pipeline for personalized education"
+description: "Build multi-agent adaptive learning systems that diagnose knowledge gaps and recommend targeted resources. Implements the ALIGNAgent framework: Skill Gap Agent (proficiency estimation + concept-level diagnostic reasoning) and Recommender Agent (preference-aware resource retrieval aligned to deficiencies). Trigger phrases: - \"Build an adaptive learning system\" - \"Create a personalized tutoring agent\" - \"Diagnose student knowledge gaps from quiz data\" - \"Build a skill gap analyzer for learners\" - \"Create an educational recommender that adapts to student performance\" - \"Implement a multi-agent pipeline for personalized education\""
 ---
 
 # ALIGNAgent: Adaptive Learner Intelligence for Gap Identification and Next-step Guidance

@@ -1,15 +1,6 @@
 ---
 name: api-design-and-evolution
-description: >-
-  Design, govern, document, review, and evolve consumer-facing APIs and event
-  interfaces. Use when choosing REST/HTTP, GraphQL, RPC, events, webhooks, or
-  streaming; writing OpenAPI or AsyncAPI contracts; assessing an API landscape,
-  ownership, duplication, lifecycle, discoverability, retirement, gateways, service
-  meshes, north-south or east-west traffic, routing, policy, observability, or failure
-  boundaries; defining schemas, pagination, mutations, errors, idempotency, or
-  compatibility; or planning versioning, deprecation, and migration. Do not use for
-  product discovery, platform operations, full security assessment, ADR authoring,
-  or delivery gates; route those to the neighboring specialist skills.
+description: Design, govern, document, review, and evolve consumer-facing APIs and event interfaces. Use when choosing REST/HTTP, GraphQL, RPC, events, webhooks, or streaming; writing OpenAPI or AsyncAPI contracts; assessing an API landscape, ownership, duplication, lifecycle, discoverability, retirement, gateways, service meshes, north-south or east-west traffic, routing, policy, observability, or failure boundaries; defining schemas, pagination, mutations, errors, idempotency, or compatibility; or planning versioning, deprecation, and migration. Do not use for product discovery, platform operations, full security assessment, ADR authoring, or delivery gates; route those to the neighboring specialist skills.
 license: MIT
 compatibility: No runtime dependency. References version- and status-aware public standards indexed in references/source-index.md.
 ---

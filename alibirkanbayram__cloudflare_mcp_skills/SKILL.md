@@ -1,5 +1,5 @@
 ---
-name: cloudflare-management
+name: alibirkanbayram__cloudflare_mcp_skills
 description: Cloudflare servislerini wrangler CLI ile coklu hesap destegiyle yonetmek icin kullan. D1, Workers, R2 ve zone islemlerinde komut kaliplarini ve guvenli uygulama kurallarini saglar.
 ---
 

@@ -1,5 +1,5 @@
 ---
-name: DEV-058-argocd-app-designer
+name: argocd-app-designer
 description: "Generated Agentic skill for DevOps. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

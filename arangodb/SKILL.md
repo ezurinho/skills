@@ -1,11 +1,7 @@
 ---
 name: arangodb
 version: 1.0.0
-description: >
-  ArangoDB multi-model database reference covering document, graph,
-  and key-value operations. Includes AQL query language, graph
-  traversals, shortest path algorithms, indexing, ArangoSearch,
-  clustering, backup, and administration.
+description: ArangoDB multi-model database reference covering document, graph, and key-value operations. Includes AQL query language, graph traversals, shortest path algorithms, indexing, ArangoSearch, clustering, backup, and administration.
 author: BytesAgain
 homepage: https://bytesagain.com
 source: https://github.com/bytesagain/ai-skills

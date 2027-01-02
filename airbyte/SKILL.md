@@ -1,11 +1,7 @@
 ---
 name: airbyte
 version: 1.0.0
-description: >
-  Airbyte open-source ELT data integration reference. Covers deployment
-  (Docker, Kubernetes, Cloud), 400+ connectors, sync modes, CDC setup
-  for PostgreSQL/MySQL, REST API automation, Terraform provider,
-  and production best practices.
+description: Airbyte open-source ELT data integration reference. Covers deployment (Docker, Kubernetes, Cloud), 400+ connectors, sync modes, CDC setup for PostgreSQL/MySQL, REST API automation, Terraform provider, and production best practices.
 author: BytesAgain
 homepage: https://bytesagain.com
 source: https://github.com/bytesagain/ai-skills

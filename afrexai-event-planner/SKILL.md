@@ -1,5 +1,5 @@
 ---
-name: Event Planner Pro
+name: afrexai-event-planner
 description: Plan, execute, and measure business events — conferences, webinars, workshops, product launches, networking events, trade shows, and corporate gatherings. Complete event lifecycle from concept to post-event ROI analysis.
 metadata: {"clawdbot":{"emoji":"🎪","os":["linux","darwin","win32"]}}
 ---

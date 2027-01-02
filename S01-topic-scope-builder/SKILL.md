@@ -1,5 +1,5 @@
 ---
-name: Topic Scope Builder
+name: S01-topic-scope-builder
 description: 将研究方向压缩为可检索、可综述、可审题的问题空间。 Use when: 新项目启动且尚无 project_brief.json. Do not use when: 已有明确 primary_question 且 Gate 1 已通过.
 version: 2.0.0
 ---

@@ -1,10 +1,6 @@
 ---
 name: alibabacloud-solution-deploy
-description: >
-  Deploy Alibaba Cloud official tech solutions. Trigger when the user mentions
-  an Alibaba Cloud solution, pastes a solution URL (aliyun.com/solution/tech-solution/...),
-  or wants to deploy an official solution template. Covers both Terraform module
-  deployment and CLI step-by-step execution paths.
+description: Deploy Alibaba Cloud official tech solutions. Trigger when the user mentions an Alibaba Cloud solution, pastes a solution URL (aliyun.com/solution/tech-solution/...), or wants to deploy an official solution template. Covers both Terraform module deployment and CLI step-by-step execution paths.
 ---
 
 # Alibaba Cloud Solution Deploy

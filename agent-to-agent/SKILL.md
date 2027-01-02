@@ -1,7 +1,13 @@
 ---
 name: agent-to-agent
 description: Agent-to-Agent (A2A) communication protocol. Connect two or more Claude agents that pass messages, share context, delegate tasks, and collaborate. Implements structured handoffs, shared memory, and multi-agent conversations.
-tools: Read, Write, Agent, Bash, Glob, Grep
+tools:
+- Read
+- Write
+- Agent
+- Bash
+- Glob
+- Grep
 model: inherit
 ---
 

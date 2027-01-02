@@ -1,7 +1,11 @@
 ---
 name: agent-team-builder
 description: Designs and deploys custom agent teams for specific business workflows. Interactive discovery of business processes, then generates complete team configurations with specialized agent roles, tool access, communication protocols, and handoff rules.
-tools: Read, Write, Bash, Glob
+tools:
+- Read
+- Write
+- Bash
+- Glob
 model: inherit
 ---
 

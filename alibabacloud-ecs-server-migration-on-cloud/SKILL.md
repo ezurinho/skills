@@ -1,10 +1,6 @@
 ---
 name: alibabacloud-ecs-server-migration-on-cloud
-description: |
-  Assess and troubleshoot moving workloads to and between Alibaba Cloud ECS: website and inter-server relocation, on-migration assessment, forced-migration notices, instance cloning for environment replication.
-  Use when (customer wording): copy a server to another region; error establishing a database connection; error establishing a database connection" after a move; instance expired, rescue my data; migrate the whole site to a new server; move my website to another ecs server; move off a virtual host; other cloud; site still loads the old server after dns change; transfer an instance to another account.
-  Do NOT use for symptoms covered by alibabacloud-ecs-high-frequency-issues (it routes first); non-ECS products.
-  Triggers: "copy a server to another region", "migrate the whole site to a new server", "move my website to another ecs server", "site still loads the old server after dns change", "instance expired, rescue my data".
+description: "Assess and troubleshoot moving workloads to and between Alibaba Cloud ECS: website and inter-server relocation, on-migration assessment, forced-migration notices, instance cloning for environment replication. Use when (customer wording): copy a server to another region; error establishing a database connection; error establishing a database connection\" after a move; instance expired, rescue my data; migrate the whole site to a new server; move my website to another ecs server; move off a virtual host; other cloud; site still loads the old server after dns change; transfer an instance to another account. Do NOT use for symptoms covered by alibabacloud-ecs-high-frequency-issues (it routes first); non-ECS products. Triggers: \"copy a server to another region\", \"migrate the whole site to a new server\", \"move my website to another ecs server\", \"site still loads the old server after dns change\", \"instance expired, rescue my data\"."
 ---
 
 # alibabacloud-ecs-server-migration-on-cloud

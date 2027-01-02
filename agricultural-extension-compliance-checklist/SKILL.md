@@ -1,8 +1,6 @@
 ---
 name: agricultural-extension-compliance-checklist
-description: |
-  Check work in farms and community venues against the laws, standards and codes that govern a agricultural extension officer.
-  TRIGGERS - Use when a agricultural extension officer needs a compliance & standards checklist for farmers and rural communities in farms and community venues.
+description: Check work in farms and community venues against the laws, standards and codes that govern a agricultural extension officer. TRIGGERS - Use when a agricultural extension officer needs a compliance & standards checklist for farmers and rural communities in farms and community venues.
 category: Agricultural Extension
 license: MIT
 version: 1.0

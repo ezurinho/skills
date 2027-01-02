@@ -1,13 +1,6 @@
 ---
 name: amsterdam-stijl
-description: >
-  Mandatory for Gemeente Amsterdam Dutch text and tone of voice. Use for UI
-  labels, buttons, headings, error messages, form labels, page content,
-  notifications, descriptions, tooltips, placeholder text, web content,
-  letters, emails, policy documents, chatbot responses, and other
-  user-facing writing. Covers De Stijl van Amsterdam, Heldere Taal (B1),
-  Eenvoudige Taal (A2), inclusive language, active writing, and Amsterdam
-  tone. Use with amsterdam-design-system when UI work includes text.
+description: Mandatory for Gemeente Amsterdam Dutch text and tone of voice. Use for UI labels, buttons, headings, error messages, form labels, page content, notifications, descriptions, tooltips, placeholder text, web content, letters, emails, policy documents, chatbot responses, and other user-facing writing. Covers De Stijl van Amsterdam, Heldere Taal (B1), Eenvoudige Taal (A2), inclusive language, active writing, and Amsterdam tone. Use with amsterdam-design-system when UI work includes text.
 ---
 
 # De Stijl van Amsterdam

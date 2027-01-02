@@ -1,5 +1,5 @@
 ---
-name: 360Guard
+name: 360guard-skillvetter-upgrade-version
 description: 360-degree comprehensive security review Skill. Use before installing any Skill from ClawHub, GitHub, or other sources. Performs full security scans including all Skill Vetter checks plus extended system/privacy/behavior checks and automated scanning scripts. Supports static analysis, behavior detection, dependency auditing.
 ---
 

@@ -1,8 +1,6 @@
 ---
 name: ai-caching-strategy
-description: |
-  Design AI response caching strategies.
-  TRIGGERS - Use when user needs help with ai-caching-strategy related tasks.
+description: Design AI response caching strategies. TRIGGERS - Use when user needs help with ai-caching-strategy related tasks.
 category: AI & Automation
 version: 1.0
 ---

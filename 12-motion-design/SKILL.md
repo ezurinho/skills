@@ -1,8 +1,6 @@
 ---
-name: motion-design
-description: |
-  Projeta e implementa animacoes e microinteracoes de interface.
-  Trigger em: "animacao", "transicao", "motion", "micro-interacao", "framer motion", "spring", "easing", "parallax", "scroll animation", "hover effect", "shared element", "flip", "layout animation", "haptic", "vibracao", "som de interface", "reduced motion", "flash", "piscando", "quando nao animar", "animacao demais".
+name: 12-motion-design
+description: "Projeta e implementa animacoes e microinteracoes de interface. Trigger em: \"animacao\", \"transicao\", \"motion\", \"micro-interacao\", \"framer motion\", \"spring\", \"easing\", \"parallax\", \"scroll animation\", \"hover effect\", \"shared element\", \"flip\", \"layout animation\", \"haptic\", \"vibracao\", \"som de interface\", \"reduced motion\", \"flash\", \"piscando\", \"quando nao animar\", \"animacao demais\"."
 ---
 
 # Motion Design - Animações, Transições e Micro-Interações

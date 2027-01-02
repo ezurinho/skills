@@ -1,12 +1,6 @@
 ---
 name: alibabacloud-flink-instance-manage
-description: >
-  Use when asked to create or query Alibaba Cloud Flink instances, create or
-  list Flink namespaces, list supported Flink regions or availability zones, or
-  query Flink resource tags. For Flink AI service, use only when the operation
-  directly targets the account's regional service to query its status or free
-  quota and usage, activate or deactivate the service, or query or change its
-  closure protection (deletion protection).
+description: Use when asked to create or query Alibaba Cloud Flink instances, create or list Flink namespaces, list supported Flink regions or availability zones, or query Flink resource tags. For Flink AI service, use only when the operation directly targets the account's regional service to query its status or free quota and usage, activate or deactivate the service, or query or change its closure protection (deletion protection).
 license: Apache-2.0
 compatibility: >
   Requires Python dependencies from assets/requirements.txt, valid Alibaba Cloud

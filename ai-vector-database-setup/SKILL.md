@@ -1,8 +1,6 @@
 ---
 name: ai-vector-database-setup
-description: |
-  Set up vector databases for AI search.
-  TRIGGERS - Use when user needs help with ai-vector-database-setup related tasks.
+description: Set up vector databases for AI search. TRIGGERS - Use when user needs help with ai-vector-database-setup related tasks.
 category: AI & Automation
 version: 1.0
 ---

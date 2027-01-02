@@ -1,8 +1,6 @@
 ---
 name: air-traffic-control-assessment-report
-description: |
-  Assess pilots, airlines and airport operators and write a defensible findings report as a air traffic controller.
-  TRIGGERS - Use when a air traffic controller needs a assessment & findings report for pilots, airlines and airport operators in control towers and radar centres.
+description: Assess pilots, airlines and airport operators and write a defensible findings report as a air traffic controller. TRIGGERS - Use when a air traffic controller needs a assessment & findings report for pilots, airlines and airport operators in control towers and radar centres.
 category: Air Traffic Control
 license: MIT
 version: 1.0

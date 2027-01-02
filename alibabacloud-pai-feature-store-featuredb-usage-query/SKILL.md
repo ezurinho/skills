@@ -1,8 +1,6 @@
 ---
 name: alibabacloud-pai-feature-store-featuredb-usage-query
-description: |
-  Query FeatureDB read/write usage data from PAI-FeatureStore. Use for analyzing consumption, usage trends, and cost estimation by official pricing. Supports date range queries with breakdowns.
-  Triggers: "FeatureDB read/write volume", "PAI-FeatureStore usage", "FeatureDB usage", "FeatureDB statistics", "Feature View usage", "PAI-FeatureStore billing"
+description: "Query FeatureDB read/write usage data from PAI-FeatureStore. Use for analyzing consumption, usage trends, and cost estimation by official pricing. Supports date range queries with breakdowns. Triggers: \"FeatureDB read/write volume\", \"PAI-FeatureStore usage\", \"FeatureDB usage\", \"FeatureDB statistics\", \"Feature View usage\", \"PAI-FeatureStore billing\""
 ---
 
 # PAI-FeatureStore FeatureDB Usage Query and Analysis

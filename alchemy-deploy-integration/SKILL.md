@@ -1,7 +1,6 @@
 ---
 name: alchemy-deploy-integration
-description: >-
-  Deploy an Alchemy-backed service through environment-scoped credentials, chain assertions, canaries, and rollback gates. Use when promoting an integration to hosted environments. Trigger with "deploy Alchemy integration", "Alchemy production deploy", or "promote an Alchemy service".
+description: Deploy an Alchemy-backed service through environment-scoped credentials, chain assertions, canaries, and rollback gates. Use when promoting an integration to hosted environments. Trigger with "deploy Alchemy integration", "Alchemy production deploy", or "promote an Alchemy service".
 allowed-tools: Read,Glob,Grep,Write,Edit
 argument-hint: "<platform> <source-env> <target-env>"
 version: 2.0.0

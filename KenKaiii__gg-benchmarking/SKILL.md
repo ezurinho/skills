@@ -1,5 +1,5 @@
 ---
-name: bench
+name: KenKaiii__gg-benchmarking
 description: Use for "make my app better", "it feels slow", battery drain or performance quick wins, even without a target. Discover and benchmark speed, smoothness, memory, size, energy, tokens or cost. Not for design or correctness alone.
 ---
 

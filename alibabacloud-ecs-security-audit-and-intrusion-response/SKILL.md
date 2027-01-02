@@ -1,10 +1,6 @@
 ---
 name: alibabacloud-ecs-security-audit-and-intrusion-response
-description: |
-  Non-destructive security audit and intrusion response for ECS: brute-force defence check, AK-leak forensics, RAM policy diagnosis, ActionTrail audit, service-linked role checks.
-  Use when (customer wording): block malicious ip; brute force attack on my ecs; many ips accessing my server; ssh failed connections; too many failed login attempts; user account has been locked; granted aliyunecsfullaccess but still denied; no permission to do the action; ram user cannot see ecs instances; resource group authorization not working.
-  Do NOT use for symptoms covered by alibabacloud-ecs-high-frequency-issues (it routes first); non-ECS products.
-  Triggers: "brute force attack on my ecs", "too many failed login attempts", "granted aliyunecsfullaccess but still denied", "ram user cannot see ecs instances", "resource group authorization not working".
+description: "Non-destructive security audit and intrusion response for ECS: brute-force defence check, AK-leak forensics, RAM policy diagnosis, ActionTrail audit, service-linked role checks. Use when (customer wording): block malicious ip; brute force attack on my ecs; many ips accessing my server; ssh failed connections; too many failed login attempts; user account has been locked; granted aliyunecsfullaccess but still denied; no permission to do the action; ram user cannot see ecs instances; resource group authorization not working. Do NOT use for symptoms covered by alibabacloud-ecs-high-frequency-issues (it routes first); non-ECS products. Triggers: \"brute force attack on my ecs\", \"too many failed login attempts\", \"granted aliyunecsfullaccess but still denied\", \"ram user cannot see ecs instances\", \"resource group authorization not working\"."
 ---
 
 # alibabacloud-ecs-security-audit-and-intrusion-response

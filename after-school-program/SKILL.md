@@ -1,8 +1,6 @@
 ---
 name: after-school-program
-description: |
-  Design after-school program activities and structure.
-  TRIGGERS - Use when user needs help with after-school-program related tasks.
+description: Design after-school program activities and structure. TRIGGERS - Use when user needs help with after-school-program related tasks.
 category: Childcare
 version: 1.0
 ---

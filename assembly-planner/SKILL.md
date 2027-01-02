@@ -1,8 +1,6 @@
 ---
 name: assembly-planner
-description: |
-  Plan school assemblies with programs and logistics.
-  TRIGGERS - Use when user needs help with assembly-planner related tasks.
+description: Plan school assemblies with programs and logistics. TRIGGERS - Use when user needs help with assembly-planner related tasks.
 category: Education
 version: 1.0
 ---

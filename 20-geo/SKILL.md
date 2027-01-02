@@ -1,5 +1,5 @@
 ---
-name: seo-20
+name: 20-geo
 description: 20. GEO (SEO). Use when the request involves: geo, generative engine optimization, ai overviews, generative search, ai brand visibility, entity authority. Not for topics owned by sibling SEO skills or other categories; routed by seo-master.
 ---
 

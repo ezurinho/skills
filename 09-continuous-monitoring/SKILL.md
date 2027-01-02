@@ -1,5 +1,5 @@
 ---
-name: continuous-monitoring
+name: 09-continuous-monitoring
 description: Set up nightly monitoring of subdomain changes, JS file diffs, new endpoints, and CVE matches against in-scope assets, with Discord/Slack/Telegram notifications. Use when the user has an active engagement and wants to be alerted to new attack surface without manual re-recon.
 metadata:
   type: skill

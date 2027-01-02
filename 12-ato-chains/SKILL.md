@@ -1,5 +1,5 @@
 ---
-name: ato-chains
+name: 12-ato-chains
 description: Hunt full Account Takeover (ATO) by chaining lower-severity findings — IDOR-to-email-disclosure, password-reset-token-theft, OAuth-redirect-uri abuse, response-manipulation, cookie scope, CRLF in Set-Cookie, race-condition on signup. Use when the user wants to escalate small findings to ATO or thinks an ATO path exists.
 metadata:
   type: skill

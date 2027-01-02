@@ -1,7 +1,6 @@
 ---
 name: add-http-endpoint
-description: |
-  Add a new HTTP endpoint to the CloudWeGo/Hertz API gateway (IDL → codegen → handler → domain service → assembler → Wire DI → Casbin permissions). Trigger this skill whenever the user wants to add a REST API endpoint, create a new HTTP route, expose an RPC method via the gateway, or mentions HTTP methods (GET/POST/PUT/DELETE) in the context of the CloudWeGo/Hertz gateway. Also covers Hertz Thrift IDL definition, Hertz code generation, gateway domain service implementation, DTO assembler creation, Wire dependency injection, and Casbin RBAC permission configuration.
+description: Add a new HTTP endpoint to the CloudWeGo/Hertz API gateway (IDL → codegen → handler → domain service → assembler → Wire DI → Casbin permissions). Trigger this skill whenever the user wants to add a REST API endpoint, create a new HTTP route, expose an RPC method via the gateway, or mentions HTTP methods (GET/POST/PUT/DELETE) in the context of the CloudWeGo/Hertz gateway. Also covers Hertz Thrift IDL definition, Hertz code generation, gateway domain service implementation, DTO assembler creation, Wire dependency injection, and Casbin RBAC permission configuration.
 argument-hint: "<METHOD /api/v1/path>"
 ---
 

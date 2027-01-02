@@ -2,7 +2,7 @@
 name: ab-testing-ecommerce
 description: "Run controlled experiments on product pages, checkout flows, and pricing to find what converts best using statistical significance testing"
 category: data-analytics
-risk: safe
+risk: low
 source: curated
 date_added: "2026-03-12"
 tags: [ab-testing, experimentation, statistical-significance, feature-flags, checkout, pricing, conversion, hypothesis-testing]

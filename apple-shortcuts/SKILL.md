@@ -1,5 +1,5 @@
 ---
-name: Apple Shortcuts Integration
+name: apple-shortcuts
 description: Create and trigger Apple Shortcuts for iOS/macOS automation and cross-platform workflows
 version: 1.0.0
 author: Claude Office Skills

@@ -1,5 +1,5 @@
 ---
-name: paper-to-course
+name: KaguraTart__paper-to-course
 description: 将学术论文转换为交互式 HTML 课程 + Markdown 文档 + PPTX 演示文稿，一键生成全部三种输出
 ---
 

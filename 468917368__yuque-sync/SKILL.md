@@ -1,5 +1,5 @@
 ---
-name: yuque-sync
+name: 468917368__yuque-sync
 description: 公网语雀（www.yuque.com）文档阅读、知识库同步与 Markdown 写回。当用户发语雀链接说「看一下/读一下这篇语雀文档」「这个语雀链接讲了什么」「总结一下这篇语雀」，或说「同步语雀」「把语雀知识库下载/拉取到本地」「更新语雀文档」「重写这篇讲义」「把这份 Markdown 写回语雀」等时使用。skill 完全自包含（不依赖任何本地仓库文件），走 Playwright + Chrome profile 登录态。**默认 read：只在对话里回答，绝不落盘**；明确要求下载/同步才 sync，明确要求更新/重写才 write。
 ---
 

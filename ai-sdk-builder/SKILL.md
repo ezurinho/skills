@@ -1,8 +1,6 @@
 ---
 name: ai-sdk-builder
-description: |
-  Build SDKs for AI platform integration.
-  TRIGGERS - Use when user needs help with ai-sdk-builder related tasks.
+description: Build SDKs for AI platform integration. TRIGGERS - Use when user needs help with ai-sdk-builder related tasks.
 category: AI & Automation
 version: 1.0
 ---

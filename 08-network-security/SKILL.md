@@ -1,19 +1,18 @@
 ---
-name: Network Security & Traffic Analysis
+name: 08-network-security
 description: Network traffic analysis, PCAP parsing, IDS/IPS rule creation, and firewall configuration auditing
 version: 1.0.0
 author: Masriyan
 tags:
-  [
-    cybersecurity,
-    network,
-    traffic-analysis,
-    pcap,
-    ids,
-    firewall,
-    snort,
-    suricata,
-  ]
+- "[ cybersecurity"
+- network
+- traffic-analysis
+- pcap
+- ids
+- firewall
+- snort
+- suricata
+- "]"
 ---
 
 # 🌐 Network Security & Traffic Analysis

@@ -1,19 +1,6 @@
 ---
 name: ai-company-control-board
-description: >
-  Run a company, enterprise unit or multi-sided ecosystem (customers, suppliers,
-  partners, resellers) with AI agents as an autonomous engine: owner-defined
-  authority and an earned-autonomy ladder, a control plane (kill switch, per-loop
-  pauses, outcome circuit breakers, append-only audit), idempotent side effects
-  that are never blindly retried, reviewed bulk actions, verified outcomes instead
-  of activity, provider reconciliation, owner briefs, and one persistent board as
-  the record, with write-then-read-back plus a paced read-only exporter, a board
-  health report and a verified poster. Use for "set up autonomous operations",
-  "run the operating cycle", "agentic company management", "autonomy console",
-  "daily owner brief", "update the board", "what is everyone working on",
-  "export the board", "board health", "hand off to another agent", "kill switch /
-  pause the agents", "audit what the agents did", or any multi-agent work that
-  must survive between sessions.
+description: "Run a company, enterprise unit or multi-sided ecosystem (customers, suppliers, partners, resellers) with AI agents as an autonomous engine: owner-defined authority and an earned-autonomy ladder, a control plane (kill switch, per-loop pauses, outcome circuit breakers, append-only audit), idempotent side effects that are never blindly retried, reviewed bulk actions, verified outcomes instead of activity, provider reconciliation, owner briefs, and one persistent board as the record, with write-then-read-back plus a paced read-only exporter, a board health report and a verified poster. Use for \"set up autonomous operations\", \"run the operating cycle\", \"agentic company management\", \"autonomy console\", \"daily owner brief\", \"update the board\", \"what is everyone working on\", \"export the board\", \"board health\", \"hand off to another agent\", \"kill switch / pause the agents\", \"audit what the agents did\", or any multi-agent work that must survive between sessions."
 ---
 
 # AI Company Control Board: the autonomous company engine

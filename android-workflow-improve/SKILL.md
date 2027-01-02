@@ -1,14 +1,6 @@
 ---
 name: android-workflow-improve
-description: >-
-  Plan and make improvements to the android-workflow, android-review and android-bug-triage workflows
-  from what their runs recorded on this machine (`CLI retro`): fix rounds, partial device checks,
-  questions to the developer, changes human reviewers asked for that our Reviewer missed, triages that
-  did not reproduce, and the agents' retro notes. Writes a plan; changes the kit only with the
-  developer's OK, proves each change with the evals, and keeps the kit generic (no app's name, ticket,
-  path or code). Never pushes or opens a PR. Use when the user types /android-workflow-improve, or
-  asks to improve the workflows from their runs ("melhora os workflows", "o que os runs dizem",
-  "plan workflow improvements", "retro dos workflows").
+description: "Plan and make improvements to the android-workflow, android-review and android-bug-triage workflows from what their runs recorded on this machine (`CLI retro`): fix rounds, partial device checks, questions to the developer, changes human reviewers asked for that our Reviewer missed, triages that did not reproduce, and the agents' retro notes. Writes a plan; changes the kit only with the developer's OK, proves each change with the evals, and keeps the kit generic (no app's name, ticket, path or code). Never pushes or opens a PR. Use when the user types /android-workflow-improve, or asks to improve the workflows from their runs (\"melhora os workflows\", \"o que os runs dizem\", \"plan workflow improvements\", \"retro dos workflows\")."
 disable-model-invocation: true
 ---
 

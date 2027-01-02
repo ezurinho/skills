@@ -1,5 +1,5 @@
 ---
-name: Technical Documentation Engine
+name: afrexai-technical-docs
 description: Complete technical documentation system — from planning through maintenance. Covers READMEs, API docs, guides, architecture docs, runbooks, and developer portals. Includes templates, quality scoring, and automation.
 metadata:
   category: writing

@@ -1,12 +1,6 @@
 ---
 name: alibabacloud-agent-toolkit-install
-description: >
-  Install Alibaba Cloud Agent Toolkit end-to-end: verify and set up prerequisites
-  (uv, Alibaba Cloud CLI, authentication, CLI plugins, MCP Server Core, bearer
-  token exchange), then install the toolkit via the current client's supported
-  plugin mechanism. Use when: alibabacloud agent toolkit install, environment check,
-  prerequisite check, setup alibabacloud, plugin install, toolkit setup, mcp core
-  setup, aliyun CLI setup.
+description: "Install Alibaba Cloud Agent Toolkit end-to-end: verify and set up prerequisites (uv, Alibaba Cloud CLI, authentication, CLI plugins, MCP Server Core, bearer token exchange), then install the toolkit via the current client's supported plugin mechanism. Use when: alibabacloud agent toolkit install, environment check, prerequisite check, setup alibabacloud, plugin install, toolkit setup, mcp core setup, aliyun CLI setup."
 license: Apache-2.0
 metadata:
   domain: environment-setup

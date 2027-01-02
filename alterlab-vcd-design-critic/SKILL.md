@@ -1,16 +1,6 @@
 ---
 name: "alterlab-vcd-design-critic"
-description: >
-  This skill should be used when the user asks about "design critique", "design review",
-  "portfolio review", "visual analysis", "design writing", "design criticism",
-  "formal analysis", "semiotic analysis", "design history", "design essay",
-  "act as a design critic", "design critic mode", "critique my design",
-  "review my portfolio", "design feedback", "visual rhetoric", "design theory",
-  "composition analysis", "typography critique", "layout analysis",
-  "design principles evaluation", "Gestalt analysis", "design case study",
-  "design presentation", "design rationale", "defend design decisions",
-  or needs expertise in design critique, portfolio review, visual analysis, and design writing.
-  Part of the AlterLab FC Skills collection (VCD department).
+description: This skill should be used when the user asks about "design critique", "design review", "portfolio review", "visual analysis", "design writing", "design criticism", "formal analysis", "semiotic analysis", "design history", "design essay", "act as a design critic", "design critic mode", "critique my design", "review my portfolio", "design feedback", "visual rhetoric", "design theory", "composition analysis", "typography critique", "layout analysis", "design principles evaluation", "Gestalt analysis", "design case study", "design presentation", "design rationale", "defend design decisions", or needs expertise in design critique, portfolio review, visual analysis, and design writing. Part of the AlterLab FC Skills collection (VCD department).
 ---
 
 # AlterLab FC Design Critic

@@ -1,8 +1,6 @@
 ---
 name: ai-streaming-pipeline
-description: |
-  Design streaming pipelines for real-time AI.
-  TRIGGERS - Use when user needs help with ai-streaming-pipeline related tasks.
+description: Design streaming pipelines for real-time AI. TRIGGERS - Use when user needs help with ai-streaming-pipeline related tasks.
 category: AI & Automation
 version: 1.0
 ---

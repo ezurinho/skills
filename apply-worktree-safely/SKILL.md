@@ -1,9 +1,6 @@
 ---
 name: apply-worktree-safely
-description: >-
-  Safely applies changes from a Git worktree back to the main checkout. Use when
-  the user mentions apply worktree, worktree changes, source worktree, main
-  worktree, or moving agent worktree changes back to main.
+description: Safely applies changes from a Git worktree back to the main checkout. Use when the user mentions apply worktree, worktree changes, source worktree, main worktree, or moving agent worktree changes back to main.
 ---
 
 # Apply Worktree Safely

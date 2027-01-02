@@ -1,5 +1,5 @@
 ---
-name: create-partner
+name: NatalieCao323__partner-skill
 description: "Distill your partner into a living AI Skill. Powered by a 3-layer expert system: State Engine (S1-S6 relationship states), Policy Selector (7 intervention strategies), and Counterfactual Engine (multi-path RQI simulation). Covers 23 life scenarios with personalized scripts based on Attachment Theory, Big Five (OCEAN), Gottman's Four Horsemen, and Love Language science. | 把现任蒸馏成 AI Skill，三层专家系统：关系状态机 × 策略选择器 × 反事实模拟引擎，覆盖 23 个生活场景，基于依恋理论、大五人格、Gottman 四骑士和爱的语言，输出逐字话术。"
 argument-hint: "[partner-name-or-slug]"
 version: "4.0.0"

@@ -1,7 +1,6 @@
 ---
 name: agent-governance-patterns
-description: >
-    Design and implement governance controls for tool-using and multi-agent AI systems, including policy enforcement, approval gates, audit trails, trust scoring, rate limits, and safe tool execution.
+description: Design and implement governance controls for tool-using and multi-agent AI systems, including policy enforcement, approval gates, audit trails, trust scoring, rate limits, and safe tool execution.
 metadata:
   skill-author: 'Marie-Lynne Block'
 ---

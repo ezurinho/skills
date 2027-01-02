@@ -1,7 +1,6 @@
 ---
 name: adobe-rate-limits
-description: >-
-  Implement service-specific Adobe admission control, Retry-After handling, bounded retries, and spend-aware queues. Use when scaling workloads or handling 429 responses. Trigger with "Adobe rate limit", "Adobe 429", or "Adobe backoff".
+description: Implement service-specific Adobe admission control, Retry-After handling, bounded retries, and spend-aware queues. Use when scaling workloads or handling 429 responses. Trigger with "Adobe rate limit", "Adobe 429", or "Adobe backoff".
 allowed-tools: Read,Glob,Grep,Write,Edit
 argument-hint: "<service> <workload> <recovery-objective>"
 version: 1.8.0

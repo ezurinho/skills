@@ -1,5 +1,5 @@
 ---
-name: attention-please
+name: Mindgames__attention-please
 description: Play an alert sound and speak "Project NAME needs your attention." Use only when the user explicitly asks for an alert, a long-running task blocks on human input, or a background process finishes and needs attention.
 ---
 

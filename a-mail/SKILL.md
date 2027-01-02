@@ -1,18 +1,7 @@
 ---
 name: a-mail
 argument-hint: "[<agent>[/<scope>][@<node>] <message>]"
-description: >-
-  Multi-agent asynchronous handoff and inbox skill using the local ~/.a-mail/
-  message bus. Use when the user types /a-mail (bare to check inbox, or with a
-  recipient/task like "/a-mail Opus review this"), asks to check mail or see if
-  another agent replied, wants to reply to/archive/manage a-mail, OR naturally
-  delegates a task to another AI model, harness, or UI without saying "a-mail"
-  (e.g., "Have Neon review this document", "Ask Opus to do it", "Send this to
-  Claude", "Pass this to t3.agy", "Get a second opinion from Codex"), asks this
-  session to expect work from another session or to mint, give or revoke a
-  ticket or endorsement ("Mint a ticket for /my-repo", "Be ready for Claude in
-  my-repo"), or types /a-mail setup or asks to set up a relay such as the Gmail
-  Relay in their chat apps.
+description: Multi-agent asynchronous handoff and inbox skill using the local ~/.a-mail/ message bus. Use when the user types /a-mail (bare to check inbox, or with a recipient/task like "/a-mail Opus review this"), asks to check mail or see if another agent replied, wants to reply to/archive/manage a-mail, OR naturally delegates a task to another AI model, harness, or UI without saying "a-mail" (e.g., "Have Neon review this document", "Ask Opus to do it", "Send this to Claude", "Pass this to t3.agy", "Get a second opinion from Codex"), asks this session to expect work from another session or to mint, give or revoke a ticket or endorsement ("Mint a ticket for /my-repo", "Be ready for Claude in my-repo"), or types /a-mail setup or asks to set up a relay such as the Gmail Relay in their chat apps.
 ---
 
 # a-mail — Multi-Agent Messaging Skill

@@ -1,5 +1,5 @@
 ---
-name: master-12-automation
+name: 12-AUTOMATION
 description: 12-AUTOMATION domain of the master skills library (browser automation, scraping, workflows, file automation and scheduling). Use when the task needs repeatable automations and scripted workflows and no more specific installed skill matches. Not when a SaaS integration with a dedicated installed skill exists.
 ---
 

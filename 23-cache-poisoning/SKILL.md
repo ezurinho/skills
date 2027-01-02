@@ -1,5 +1,5 @@
 ---
-name: cache-poisoning
+name: 23-cache-poisoning
 description: Hunt web cache poisoning, CDN cache poisoning, and cache deception attacks. Use when target uses a CDN (Cloudflare, Akamai, Fastly, AWS CloudFront) or has Varnish/nginx caches and you want to identify cache key flaws that let attackers serve malicious content to other users.
 metadata:
   type: skill

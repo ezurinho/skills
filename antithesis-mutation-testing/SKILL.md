@@ -1,12 +1,6 @@
 ---
 name: antithesis-mutation-testing
-description: >
-  Validate that an Antithesis property catalog can actually catch bugs. For
-  each safety property, inject one realistic mutant into the SUT, run it, and
-  confirm the targeted property fires. Diagnoses survivors as a bad mutant, bad
-  oracle, bad workload, or bad property, and routes fixes back to
-  the antithesis plugin's workload module or antithesis-research. Use once the harness is built and
-  a baseline run is green.
+description: Validate that an Antithesis property catalog can actually catch bugs. For each safety property, inject one realistic mutant into the SUT, run it, and confirm the targeted property fires. Diagnoses survivors as a bad mutant, bad oracle, bad workload, or bad property, and routes fixes back to the antithesis plugin's workload module or antithesis-research. Use once the harness is built and a baseline run is green.
 compatibility: Requires the `docker-compose` binary (Docker Compose v2), which snouty execs directly; `podman compose` is not supported, though podman as the container runtime behind `DOCKER_HOST` is fine. Also requires snouty (https://github.com/antithesishq/snouty), jq, git, and rsync.
 metadata:
   version: "2026-11-12 6ba10e2"

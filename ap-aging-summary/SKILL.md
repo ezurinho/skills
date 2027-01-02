@@ -1,8 +1,6 @@
 ---
 name: ap-aging-summary
-description: >-
-  Summarizes AP aging from invoice rows the user pastes. Use when the user asks
-  for an aged payables view.
+description: Summarizes AP aging from invoice rows the user pastes. Use when the user asks for an aged payables view.
 license: Apache-2.0
 metadata:
   category: accounting

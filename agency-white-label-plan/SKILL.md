@@ -1,8 +1,6 @@
 ---
 name: agency-white-label-plan
-description: |
-  Design white-label programs.
-  TRIGGERS - Use when user needs help with agency-white-label-plan related tasks.
+description: Design white-label programs. TRIGGERS - Use when user needs help with agency-white-label-plan related tasks.
 category: Agency
 version: 1.0
 ---

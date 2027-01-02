@@ -1,8 +1,6 @@
 ---
 name: academic-research-intake-assessment
-description: |
-  Run a structured intake and initial assessment for funders, collaborators and the wider research community in a university or research institute.
-  TRIGGERS - Use when a academic researcher needs a intake & initial assessment for funders, collaborators and the wider research community in a university or research institute.
+description: Run a structured intake and initial assessment for funders, collaborators and the wider research community in a university or research institute. TRIGGERS - Use when a academic researcher needs a intake & initial assessment for funders, collaborators and the wider research community in a university or research institute.
 category: Academic Research
 license: MIT
 version: 1.0

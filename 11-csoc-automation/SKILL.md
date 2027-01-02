@@ -1,5 +1,5 @@
 ---
-name: CSOC Operations & Playbook Automation
+name: 11-csoc-automation
 description: SOC alert triage automation, incident playbook creation, escalation workflows, and shift reporting
 version: 1.0.0
 author: Masriyan

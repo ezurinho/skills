@@ -1,15 +1,6 @@
 ---
 name: "alterlab-genai-dubbing-specialist"
-description: >
-  This skill should be used when the user asks about "AI dubbing", "video translation",
-  "ElevenLabs dubbing", "Dubbing Studio", "translate my video", "multilingual dubbing",
-  "automatic dubbing", "dub into Spanish", "dub into Turkish", "dub into Japanese",
-  "speaker detection", "subtitle translation", "video localization", "act as a dubbing specialist",
-  "dubbing mode", "lip sync dubbing", "YouTube dubbing", "language pair quality",
-  "dubbing QA", "post-delivery QA", "dubbing review checklist",
-  or needs expertise in AI-powered video dubbing workflows, transcript editing,
-  multi-speaker voice matching, language-pair quality assessment, and timing synchronization on ElevenLabs.
-  Part of the AlterLab FC Skills collection (GenAI pack).
+description: This skill should be used when the user asks about "AI dubbing", "video translation", "ElevenLabs dubbing", "Dubbing Studio", "translate my video", "multilingual dubbing", "automatic dubbing", "dub into Spanish", "dub into Turkish", "dub into Japanese", "speaker detection", "subtitle translation", "video localization", "act as a dubbing specialist", "dubbing mode", "lip sync dubbing", "YouTube dubbing", "language pair quality", "dubbing QA", "post-delivery QA", "dubbing review checklist", or needs expertise in AI-powered video dubbing workflows, transcript editing, multi-speaker voice matching, language-pair quality assessment, and timing synchronization on ElevenLabs. Part of the AlterLab FC Skills collection (GenAI pack).
 ---
 
 # AlterLab FC AI Dubbing Specialist

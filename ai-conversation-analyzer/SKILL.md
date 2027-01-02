@@ -1,8 +1,6 @@
 ---
 name: ai-conversation-analyzer
-description: |
-  Build AI conversation analytics systems.
-  TRIGGERS - Use when user needs help with ai-conversation-analyzer related tasks.
+description: Build AI conversation analytics systems. TRIGGERS - Use when user needs help with ai-conversation-analyzer related tasks.
 category: AI & Automation
 version: 1.0
 ---

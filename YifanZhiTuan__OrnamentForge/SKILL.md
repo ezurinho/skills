@@ -1,5 +1,5 @@
 ---
-name: ornamentforge
+name: YifanZhiTuan__OrnamentForge
 description: Build editable traditional ornament, relief, engraving and painted ceramic assets from references or selected Codex-generated 2D designs. Use for ornament modeling through PlanarMaster, bounded SurfaceMap hosts and Blender; not generic modeling or automatic UV unwrapping.
 ---
 

@@ -1,8 +1,6 @@
 ---
 name: ai-hallucination-detector
-description: |
-  Build hallucination detection systems for AI.
-  TRIGGERS - Use when user needs help with ai-hallucination-detector related tasks.
+description: Build hallucination detection systems for AI. TRIGGERS - Use when user needs help with ai-hallucination-detector related tasks.
 category: AI & Automation
 version: 1.0
 ---

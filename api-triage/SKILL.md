@@ -1,5 +1,5 @@
 ---
-name: API Triage
+name: api-triage
 description: Investigates API integration failures and remote behavior.
 ---
 

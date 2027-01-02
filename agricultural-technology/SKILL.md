@@ -1,8 +1,6 @@
 ---
 name: agricultural-technology
-description: |
-  Evaluate and implement agricultural technology solutions.
-  TRIGGERS - Use when user needs help with agricultural-technology related tasks.
+description: Evaluate and implement agricultural technology solutions. TRIGGERS - Use when user needs help with agricultural-technology related tasks.
 category: Agriculture
 version: 1.0
 ---

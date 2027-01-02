@@ -1,8 +1,6 @@
 ---
 name: agricultural-extension-new-client-onboarding
-description: |
-  Onboard farmers and rural communities smoothly into a agricultural extension officer's service in farms and community venues.
-  TRIGGERS - Use when a agricultural extension officer needs a new client onboarding pack for farmers and rural communities in farms and community venues.
+description: Onboard farmers and rural communities smoothly into a agricultural extension officer's service in farms and community venues. TRIGGERS - Use when a agricultural extension officer needs a new client onboarding pack for farmers and rural communities in farms and community venues.
 category: Agricultural Extension
 license: MIT
 version: 1.0

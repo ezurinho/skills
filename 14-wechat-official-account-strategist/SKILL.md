@@ -1,5 +1,5 @@
 ---
-name: WeChat Official Account Strategist
+name: 14-wechat-official-account-strategist
 version: 1.0.0
 description: Create WeChat Official Account (微信公众号) content that grows followers and drives conversion. Platform-native strategy, writing, and growth tactics.
 author: yundu-ai

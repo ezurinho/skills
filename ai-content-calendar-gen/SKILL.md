@@ -1,8 +1,6 @@
 ---
 name: ai-content-calendar-gen
-description: |
-  Generate content calendars with AI.
-  TRIGGERS - Use when user needs help with ai-content-calendar-gen related tasks.
+description: Generate content calendars with AI. TRIGGERS - Use when user needs help with ai-content-calendar-gen related tasks.
 category: AI & Automation
 version: 1.0
 ---

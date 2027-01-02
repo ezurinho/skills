@@ -1,4 +1,5 @@
 ---
+name: agent-readable-markup
 description: "HTML that agents, answer engines and AI-readiness scanners read well: JSON-LD as one script block per node with its own @context and @type, content-to-markup ratio and HTML weight, trimming responsive image markup, stripping framework hydration comments from static output, semantic landmarks, question headings and short answer paragraphs, readability signals scanners measure, and when to stop optimising a score. Use when a scanner reports low content density, JSON-LD parse or type problems, heavy HTML, or poor readability, or when preparing pages to be quoted by answer engines."
 ---
 

@@ -1,8 +1,6 @@
 ---
 name: acceptance-speech
-description: |
-  Write acceptance speeches for awards and honors.
-  TRIGGERS - Use when user needs help with acceptance-speech related tasks.
+description: Write acceptance speeches for awards and honors. TRIGGERS - Use when user needs help with acceptance-speech related tasks.
 category: Media
 version: 1.0
 ---

@@ -1,11 +1,6 @@
 ---
 name: alibabacloud-aes-sysom-os-diagnosis
-description: |
-  Perform SysOM deep OS-level diagnosis on Alibaba Cloud ECS instances to identify
-  root causes of performance issues (CPU spikes, memory leaks, IO latency, etc.).
-  Use when users report ECS instance performance problems, need kernel-level
-  troubleshooting, or want to set up continuous automated diagnosis with instance
-  enrollment and DingTalk alert notifications.
+description: Perform SysOM deep OS-level diagnosis on Alibaba Cloud ECS instances to identify root causes of performance issues (CPU spikes, memory leaks, IO latency, etc.). Use when users report ECS instance performance problems, need kernel-level troubleshooting, or want to set up continuous automated diagnosis with instance enrollment and DingTalk alert notifications.
 ---
 
 # alibabacloud-aes-sysom-os-diagnosis

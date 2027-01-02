@@ -1,17 +1,6 @@
 ---
 name: analyze-related-contracts
-description: >-
-  Analyzes how a set of contracts relate and produces a Related Contracts
-  Report: which document amends, restates, replaces or terminates which, the
-  effective sequence, and the currently operative version of each key term with
-  its governing clause. Read-only on sources. Use when the user asks "how do
-  these contracts relate", "which amendment is currently operative", "build a
-  related contracts report", "map this contract family", "which version of this
-  term applies now", or supplies amendments, restatements, SOWs, variations or
-  novations and asks what is still in force. Do NOT use for one
-  agreement family answered inline in chat — use legal-reasoning instead; for
-  the same fields compared across documents use compare-key-terms, and for
-  duties and dates use extract-obligations-and-deadlines.
+description: "Analyzes how a set of contracts relate and produces a Related Contracts Report: which document amends, restates, replaces or terminates which, the effective sequence, and the currently operative version of each key term with its governing clause. Read-only on sources. Use when the user asks \"how do these contracts relate\", \"which amendment is currently operative\", \"build a related contracts report\", \"map this contract family\", \"which version of this term applies now\", or supplies amendments, restatements, SOWs, variations or novations and asks what is still in force. Do NOT use for one agreement family answered inline in chat — use legal-reasoning instead; for the same fields compared across documents use compare-key-terms, and for duties and dates use extract-obligations-and-deadlines."
 metadata:
   displayName: Analyze related contracts
   category: analysis

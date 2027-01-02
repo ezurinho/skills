@@ -1,5 +1,5 @@
 ---
-name: bingx-activity
+name: activity
 description: Query BingX Activity Center campaigns, trading competitions, and promotions — supports both public unauthenticated activity listings and authenticated account-visible activity listings. Use when the user asks about BingX activities, ongoing or upcoming events, trading tournaments, prize draws, campaign tags, or Activity Center APIs.
 ---
 

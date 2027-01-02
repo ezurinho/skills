@@ -1,5 +1,5 @@
 ---
-name: ai-engineering
+name: SaifMHAlrefay__ai-engineering
 description: Build production LLM applications — prompt and context engineering, tool use and agents, MCP servers, Agent Skills, RAG (chunking, hybrid search, reranking, contextual retrieval), evals and LLM-as-judge, observability, cost and latency (prompt caching, batching, model routing), security (prompt injection), fine-tuning vs RAG decisions, local/open models, and the Claude API. Use when the user is designing, building, debugging, evaluating or pricing an AI feature, agent, chatbot, RAG system or MCP server, or planning an AI engineering career or portfolio.
 ---
 

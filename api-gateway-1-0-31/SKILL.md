@@ -1,10 +1,6 @@
 ---
-name: api-gateway
-description: |
-  API gateway for calling third-party APIs with managed OAuth connections, provided by Maton (https://maton.ai).
-  Use this skill when users want to interact with external services like Slack, HubSpot, Salesforce, Google Workspace, Stripe, and more.
-  Access is scoped to connections you explicitly authorize via OAuth - the API key alone does not grant access to any third-party service.
-  Requires network access and valid Maton API key.
+name: api-gateway-1-0-31
+description: API gateway for calling third-party APIs with managed OAuth connections, provided by Maton (https://maton.ai). Use this skill when users want to interact with external services like Slack, HubSpot, Salesforce, Google Workspace, Stripe, and more. Access is scoped to connections you explicitly authorize via OAuth - the API key alone does not grant access to any third-party service. Requires network access and valid Maton API key.
 metadata:
   author: maton
   version: "1.0"

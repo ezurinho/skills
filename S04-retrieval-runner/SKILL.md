@@ -1,5 +1,5 @@
 ---
-name: Retrieval Runner
+name: S04-retrieval-runner
 description: 执行多数据库检索并导出原始结果。 Use when: search_plan.json 已生成. Do not use when: retrieval_manifest.json 已存在.
 version: 2.0.0
 ---

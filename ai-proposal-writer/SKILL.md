@@ -1,8 +1,6 @@
 ---
 name: ai-proposal-writer
-description: |
-  Build AI proposal writing systems.
-  TRIGGERS - Use when user needs help with ai-proposal-writer related tasks.
+description: Build AI proposal writing systems. TRIGGERS - Use when user needs help with ai-proposal-writer related tasks.
 category: AI & Automation
 version: 1.0
 ---

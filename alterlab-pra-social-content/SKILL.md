@@ -1,12 +1,6 @@
 ---
 name: "alterlab-pra-social-content"
-description: >
-  This skill should be used when the user asks about "social media content", "content calendar",
-  "Instagram posts", "TikTok scripts", "Reels", "social media strategy", "hashtag strategy",
-  "content creation", "social media captions", "platform-native content", "act as a social content creator",
-  "social content mode", "content planning", "social media copywriting", "engagement strategy",
-  or needs expertise in creating platform-optimized social media content and editorial calendars.
-  Part of the AlterLab FC Skills collection (Public Relations & Advertising department).
+description: This skill should be used when the user asks about "social media content", "content calendar", "Instagram posts", "TikTok scripts", "Reels", "social media strategy", "hashtag strategy", "content creation", "social media captions", "platform-native content", "act as a social content creator", "social content mode", "content planning", "social media copywriting", "engagement strategy", or needs expertise in creating platform-optimized social media content and editorial calendars. Part of the AlterLab FC Skills collection (Public Relations & Advertising department).
 ---
 
 # AlterLab FC Social Content Creator

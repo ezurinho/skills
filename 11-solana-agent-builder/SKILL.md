@@ -1,5 +1,5 @@
 ---
-name: Solana Agent Builder
+name: 11-solana-agent-builder
 version: 1.0.0
 description: Build AI-powered agents for Solana blockchain — trading bots, DeFi strategies, token analysis, and on-chain automation with TypeScript.
 author: yundu-ai

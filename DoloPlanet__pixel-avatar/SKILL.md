@@ -1,5 +1,5 @@
 ---
-name: arcrouter-pixel-avatar
+name: DoloPlanet__pixel-avatar
 description: Write Korean and English prompts to turn a character reference into a compact, large-headed 2D MMORPG pixel avatar with a MapleStory-like feel. Generate an image only when requested.
 license: MIT
 ---

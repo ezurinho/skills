@@ -1,5 +1,5 @@
 ---
-name: 13-Day Sprint Method
+name: 13-day-sprint-method
 description: Productivity system based on Maya calendar with 13 natural tones for project management and personal development
 homepage: https://www.amazon.de/-/en/13-DAY-SPRINT-METHOD-Inspired-Management/dp/3384763025/
 metadata: {"clawdbot":{"emoji":"📅","requires":{"bins":[],"env":[]}}}

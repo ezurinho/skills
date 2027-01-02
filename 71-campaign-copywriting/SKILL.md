@@ -1,8 +1,6 @@
 ---
-name: campaign-copywriting
-description: |
-  Transforma estrategia de campanha em mensagens e copy.
-  Trigger em: "copy baseada na pesquisa", "copy baseada na pesquisa e mantenha as evidencias", "copy deck da campanha", "variações de anúncio com evidência", "variacoes de anuncio", "copy rastreável", "transforma a estratégia em anúncios", "transforma a estrategia", "rotas de copy da campanha", "copy com claim ledger".
+name: 71-campaign-copywriting
+description: "Transforma estrategia de campanha em mensagens e copy. Trigger em: \"copy baseada na pesquisa\", \"copy baseada na pesquisa e mantenha as evidencias\", \"copy deck da campanha\", \"variações de anúncio com evidência\", \"variacoes de anuncio\", \"copy rastreável\", \"transforma a estratégia em anúncios\", \"transforma a estrategia\", \"rotas de copy da campanha\", \"copy com claim ledger\"."
 allowed-tools: Read, Grep, Glob
 metadata:
   argument-hint: "<ResearchStrategyArtifact> [--channel <canal>] [--duration <segundos>]"

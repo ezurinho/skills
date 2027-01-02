@@ -1,8 +1,6 @@
 ---
 name: anaesthesiology-service-plan
-description: |
-  Design a realistic, measurable service plan for patients undergoing surgery or painful procedures as a anaesthetist.
-  TRIGGERS - Use when a anaesthetist needs a service plan design for patients undergoing surgery or painful procedures in operating theatres and recovery units.
+description: Design a realistic, measurable service plan for patients undergoing surgery or painful procedures as a anaesthetist. TRIGGERS - Use when a anaesthetist needs a service plan design for patients undergoing surgery or painful procedures in operating theatres and recovery units.
 category: Anaesthesiology
 license: MIT
 version: 1.0

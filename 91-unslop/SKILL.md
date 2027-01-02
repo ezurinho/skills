@@ -1,8 +1,6 @@
 ---
-name: unslop
-description: |
-  Aperfeiçoa interfaces existentes que parecem genéricas ou artificiais, com decisões visuais fundamentadas no produto e preservação funcional.
-  Trigger em: "unslop", "tirar cara de IA", "parece feito por IA", "visual genérico de IA", "deixar a interface menos genérica", "AI-looking UI", "remove AI slop".
+name: 91-unslop
+description: "Aperfeiçoa interfaces existentes que parecem genéricas ou artificiais, com decisões visuais fundamentadas no produto e preservação funcional. Trigger em: \"unslop\", \"tirar cara de IA\", \"parece feito por IA\", \"visual genérico de IA\", \"deixar a interface menos genérica\", \"AI-looking UI\", \"remove AI slop\"."
 metadata:
   argument-hint: "[repositorio, URL, tela ou escopo]"
   version: "1.0.0"

@@ -1,8 +1,6 @@
 ---
 name: ai-ethics-framework
-description: |
-  Design AI ethics frameworks with principles, review processes, and governance.
-  TRIGGERS - Use when user needs help with ai-ethics-framework related tasks.
+description: Design AI ethics frameworks with principles, review processes, and governance. TRIGGERS - Use when user needs help with ai-ethics-framework related tasks.
 category: AI & Automation
 version: 1.0
 ---

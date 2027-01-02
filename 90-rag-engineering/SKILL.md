@@ -1,8 +1,6 @@
 ---
-name: rag-engineering
-description: |
-  Projeta, implementa e avalia sistemas RAG e busca sobre documentos com evidências, segurança e custo mensuráveis.
-  Trigger em: "RAG", "retrieval augmented generation", "busca semântica", "busca híbrida", "reranking", "pipeline de recuperação", "retrieval evaluation", "chunking de documentos", "graph rag", "agentic rag".
+name: 90-rag-engineering
+description: "Projeta, implementa e avalia sistemas RAG e busca sobre documentos com evidências, segurança e custo mensuráveis. Trigger em: \"RAG\", \"retrieval augmented generation\", \"busca semântica\", \"busca híbrida\", \"reranking\", \"pipeline de recuperação\", \"retrieval evaluation\", \"chunking de documentos\", \"graph rag\", \"agentic rag\"."
 allowed-tools: Read, Grep, Glob, Bash, Edit, Write
 metadata:
   version: "1.0.0"

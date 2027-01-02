@@ -1,8 +1,6 @@
 ---
 name: ai-playground-builder
-description: |
-  Build playgrounds for AI model testing.
-  TRIGGERS - Use when user needs help with ai-playground-builder related tasks.
+description: Build playgrounds for AI model testing. TRIGGERS - Use when user needs help with ai-playground-builder related tasks.
 category: AI & Automation
 version: 1.0
 ---

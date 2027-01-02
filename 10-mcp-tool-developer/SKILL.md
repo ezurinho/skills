@@ -1,5 +1,5 @@
 ---
-name: MCP Tool Developer
+name: 10-mcp-tool-developer
 version: 1.0.0
 description: Build Model Context Protocol (MCP) servers and tools from scratch. Full-stack MCP development with TypeScript/Python, testing, and deployment.
 author: yundu-ai

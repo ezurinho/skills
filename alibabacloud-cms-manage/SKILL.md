@@ -1,12 +1,6 @@
 ---
 name: alibabacloud-cms-manage
-description: |
-  Entry skill for the aliyun CLI distribution of CloudMonitor (CMS).
-  Use when the user mentions aliyun cms2, CloudMonitor, CMS commands,
-  or any CMS module operation such as Integration Policy/Center, APM, RUM,
-  Prometheus Service, Recording rule, alert rule, alert template, alert history,
-  event hub, SLS event, PromQL, cloud resource, service observability,
-  monitoring onboarding, metric query, etc.
+description: Entry skill for the aliyun CLI distribution of CloudMonitor (CMS). Use when the user mentions aliyun cms2, CloudMonitor, CMS commands, or any CMS module operation such as Integration Policy/Center, APM, RUM, Prometheus Service, Recording rule, alert rule, alert template, alert history, event hub, SLS event, PromQL, cloud resource, service observability, monitoring onboarding, metric query, etc.
 license: Apache-2.0
 compatibility: aliyun-cli>=3.3.15
 metadata:

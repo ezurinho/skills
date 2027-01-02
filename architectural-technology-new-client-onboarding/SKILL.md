@@ -1,8 +1,6 @@
 ---
 name: architectural-technology-new-client-onboarding
-description: |
-  Onboard architects, developers and homeowners smoothly into a architectural technologist's service in design studios and construction sites.
-  TRIGGERS - Use when a architectural technologist needs a new client onboarding pack for architects, developers and homeowners in design studios and construction sites.
+description: Onboard architects, developers and homeowners smoothly into a architectural technologist's service in design studios and construction sites. TRIGGERS - Use when a architectural technologist needs a new client onboarding pack for architects, developers and homeowners in design studios and construction sites.
 category: Architectural Technology
 license: MIT
 version: 1.0

@@ -1,8 +1,6 @@
 ---
 name: architectural-technology-intake-assessment
-description: |
-  Run a structured intake and initial assessment for architects, developers and homeowners in design studios and construction sites.
-  TRIGGERS - Use when a architectural technologist needs a intake & initial assessment for architects, developers and homeowners in design studios and construction sites.
+description: Run a structured intake and initial assessment for architects, developers and homeowners in design studios and construction sites. TRIGGERS - Use when a architectural technologist needs a intake & initial assessment for architects, developers and homeowners in design studios and construction sites.
 category: Architectural Technology
 license: MIT
 version: 1.0

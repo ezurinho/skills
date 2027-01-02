@@ -1,15 +1,10 @@
 ---
 name: anima-ci-integration
-description: 'Configure CI/CD pipeline for automated Figma-to-code generation with
-  Anima.
+description: "'Configure CI/CD pipeline for automated Figma-to-code generation with Anima. Use when automating design-to-code in GitHub Actions, setting up PR-based component generation, or integrating Anima into design handoff workflows. Trigger with: \"anima CI\", \"anima GitHub Actions\", \"anima automated generation\". '"
 
-  Use when automating design-to-code in GitHub Actions, setting up PR-based
 
-  component generation, or integrating Anima into design handoff workflows.
 
-  Trigger with: "anima CI", "anima GitHub Actions", "anima automated generation".
 
-  '
 allowed-tools: Read, Write, Edit, Bash(npm:*), Grep
 version: 2.0.0
 argument-hint: "[workflow-file] [figma-file-key]"

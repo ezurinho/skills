@@ -1,5 +1,5 @@
 ---
-name: top-journal-manuscript-review
+name: Top-journal-manuscript-review-main
 description: Audit, review, restructure, and rewrite research manuscripts for top multidisciplinary and field-leading journals. Use when evaluating whether a paper is ready for editorial screening or external review; diagnosing desk-rejection risks; aligning title, abstract, introduction, results, figures, methods, discussion, supplementary materials, and cover letter around one contribution; checking claim-evidence boundaries, causal language, methodological triangulation, narrative coherence, or journal fit; or revising manuscripts for Nature, Science, Cell, PNAS, Nature Human Behaviour, Management Science, ISR, and comparable journals.
 ---
 

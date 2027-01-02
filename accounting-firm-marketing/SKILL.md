@@ -1,8 +1,6 @@
 ---
 name: accounting-firm-marketing
-description: |
-  Create marketing plans for accounting firms.
-  TRIGGERS - Use when user needs help with accounting-firm-marketing related tasks.
+description: Create marketing plans for accounting firms. TRIGGERS - Use when user needs help with accounting-firm-marketing related tasks.
 category: Accounting
 version: 1.0
 ---

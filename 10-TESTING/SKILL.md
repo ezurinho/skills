@@ -1,5 +1,5 @@
 ---
-name: master-10-testing
+name: 10-TESTING
 description: 10-TESTING domain of the master skills library (unit, integration, E2E, Playwright and QA). Use when the task needs test strategy, test writing, coverage and QA and no more specific installed skill matches. Not when the task is writing production features.
 ---
 

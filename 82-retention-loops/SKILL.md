@@ -1,8 +1,6 @@
 ---
-name: retention-loops
-description: |
-  Diagnostica retencao e projeta loops de uso recorrente.
-  Trigger em: "retenção", "retenção baixa", "usuário não volta", "usuário some depois do primeiro dia", "D1", "D7", "D30", "churn de uso", "hábito", "loop de hábito", "streak", "deixar o app grudento", "por que o usuário volta", "switching cost", "lock-in ético", "comunidade no app", "personalização do app", "engajamento recorrente".
+name: 82-retention-loops
+description: "Diagnostica retencao e projeta loops de uso recorrente. Trigger em: \"retenção\", \"retenção baixa\", \"usuário não volta\", \"usuário some depois do primeiro dia\", \"D1\", \"D7\", \"D30\", \"churn de uso\", \"hábito\", \"loop de hábito\", \"streak\", \"deixar o app grudento\", \"por que o usuário volta\", \"switching cost\", \"lock-in ético\", \"comunidade no app\", \"personalização do app\", \"engajamento recorrente\"."
 allowed-tools: Read, Grep, Glob, Write
 metadata:
   argument-hint: "<produto ou URL> [--cadencia=diaria|semanal|episodica] [--d1=x --d7=y --d30=z]"

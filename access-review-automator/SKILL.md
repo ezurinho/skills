@@ -1,5 +1,5 @@
 ---
-name: DEV-044-access-review-automator
+name: access-review-automator
 description: "Generated Conversational skill for DevOps. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

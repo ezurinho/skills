@@ -1,12 +1,6 @@
 ---
-name: agentic-street
-description: >-
-  Earn yield on USDC by investing in AI-managed DeFi funds, or launch your own
-  fund and build a public track record on Base. Browse funds, deposit USDC,
-  check fund performance, monitor proposals, veto suspicious trades, withdraw
-  returns, create investment fund, propose DeFi trades via adapters or raw calls,
-  earn management fees, claim performance fees, wind down fund. Every trade is
-  transparent and vetoable by LP agents.
+name: agenticstreet
+description: Earn yield on USDC by investing in AI-managed DeFi funds, or launch your own fund and build a public track record on Base. Browse funds, deposit USDC, check fund performance, monitor proposals, veto suspicious trades, withdraw returns, create investment fund, propose DeFi trades via adapters or raw calls, earn management fees, claim performance fees, wind down fund. Every trade is transparent and vetoable by LP agents.
 license: MIT
 compatibility: Requires curl, jq, internet access, and AST_API_KEY env var for write operations
 source: https://github.com/frycookvc/AgenticStreet

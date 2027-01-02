@@ -1,16 +1,11 @@
 ---
 name: apollo-enterprise-rbac
-description: 'Enterprise role-based access control for Apollo.io.
+description: "'Enterprise role-based access control for Apollo.io. Use when implementing team permissions, restricting data access, or setting up enterprise security controls. Trigger with phrases like \"apollo rbac\", \"apollo permissions\", \"apollo roles\", \"apollo team access\", \"apollo enterprise security\". '"
 
-  Use when implementing team permissions, restricting data access,
 
-  or setting up enterprise security controls.
 
-  Trigger with phrases like "apollo rbac", "apollo permissions",
 
-  "apollo roles", "apollo team access", "apollo enterprise security".
 
-  '
 allowed-tools: Read, Write, Edit, Bash(kubectl:*), Bash(curl:*)
 version: 1.14.0
 license: MIT

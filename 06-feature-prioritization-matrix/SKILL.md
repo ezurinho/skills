@@ -1,5 +1,5 @@
 ---
-name: feature-prioritization-matrix
+name: 06-feature-prioritization-matrix
 description: Transform overwhelming client feature wish lists into structured MVP/Phase 2/Phase 3 plans with time estimates, preventing scope creep and creating profitable upsell opportunities.
 ---
 

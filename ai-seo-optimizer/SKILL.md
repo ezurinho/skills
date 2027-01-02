@@ -1,8 +1,6 @@
 ---
 name: ai-seo-optimizer
-description: |
-  Build AI SEO optimization systems.
-  TRIGGERS - Use when user needs help with ai-seo-optimizer related tasks.
+description: Build AI SEO optimization systems. TRIGGERS - Use when user needs help with ai-seo-optimizer related tasks.
 category: AI & Automation
 version: 1.0
 ---

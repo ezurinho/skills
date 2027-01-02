@@ -1,5 +1,5 @@
 ---
-name: precoil-emt
+name: David-Precoil__testing-business-ideas-with-claude
 metadata:
   version: 2.2.0
 description: "Use this skill when the user wants to test a business idea, strategy, or initiative against real-world risk, uploads artifacts such as a Business Model Canvas, Value Proposition Canvas, one-pager, executive summary, pitch deck, roadmap, or report for assumption extraction, or shares an assumption map for critique. Triggers include: 'test my idea', 'what are the riskiest assumptions', 'help me validate this', 'run EMT on this', 'extract assumptions', 'extract from my canvas', 'assumption mapping', 'what could go wrong with this plan', 'pressure test this', or any request to pressure-test a business decision before committing resources. Map-phase triggers: 'critique my map', 'review my assumption map', 'here's my map', 'feedback on my 2x2', 'did I place these right', or any upload of a 2x2 matrix plotting assumptions by importance and evidence. Runs a guided Extract → Map → Test system based on David J. Bland's Precoil methodology."

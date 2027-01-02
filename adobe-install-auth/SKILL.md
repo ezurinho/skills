@@ -1,7 +1,6 @@
 ---
 name: adobe-install-auth
-description: >-
-  Select and prove the correct Adobe authentication model, entitlement, product profile, and secret lifecycle before integration work. Use when creating or repairing Adobe credentials. Trigger with "set up Adobe auth", "Adobe OAuth server-to-server", or "Adobe user authentication".
+description: Select and prove the correct Adobe authentication model, entitlement, product profile, and secret lifecycle before integration work. Use when creating or repairing Adobe credentials. Trigger with "set up Adobe auth", "Adobe OAuth server-to-server", or "Adobe user authentication".
 allowed-tools: Read,Glob,Grep,Write,Edit
 argument-hint: "<product-api> <data-owner> <environment>"
 version: 1.8.0

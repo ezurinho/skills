@@ -1,8 +1,6 @@
 ---
 name: anaesthesiology-records-documentation
-description: |
-  Create and maintain accurate, auditable records for work with patients undergoing surgery or painful procedures.
-  TRIGGERS - Use when a anaesthetist needs a records & documentation for patients undergoing surgery or painful procedures in operating theatres and recovery units.
+description: Create and maintain accurate, auditable records for work with patients undergoing surgery or painful procedures. TRIGGERS - Use when a anaesthetist needs a records & documentation for patients undergoing surgery or painful procedures in operating theatres and recovery units.
 category: Anaesthesiology
 license: MIT
 version: 1.0

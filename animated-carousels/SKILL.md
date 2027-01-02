@@ -1,11 +1,6 @@
 ---
 name: animated-carousels
-description: >-
-  Build Instagram carousels as HTML slides from a bundled design library, check every word and
-  every slide with render.mjs, pass a blind visual review, then optionally turn every slide into a
-  silent 1080x1440 MP4 with HyperFrames (animate.mjs) for an animated carousel. Use when the user
-  asks for an Instagram carousel, an animated or video carousel, a hyper carousel, or a
-  multi-slide social post.
+description: Build Instagram carousels as HTML slides from a bundled design library, check every word and every slide with render.mjs, pass a blind visual review, then optionally turn every slide into a silent 1080x1440 MP4 with HyperFrames (animate.mjs) for an animated carousel. Use when the user asks for an Instagram carousel, an animated or video carousel, a hyper carousel, or a multi-slide social post.
 ---
 
 # Animated Carousels

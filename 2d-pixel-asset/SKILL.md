@@ -1,13 +1,6 @@
 ---
 name: 2d-pixel-asset
-description: >
-  Generate 2D pixel art game assets using Google Gemini via Chrome browser automation.
-  Triggers when the user wants to create pixel art, game sprites, tilesets, game assets,
-  or edit existing game art. Supports reference image uploads for style consistency,
-  model selection (Flash/Pro), resolution control, automatic background removal (chroma key,
-  ML-based via BiRefNet, or Adobe Express), and rasterization to exact pixel dimensions.
-  Use for requests like "create a pixel art sword", "generate a 32x32 character sprite",
-  "make a tileset", or "edit this sprite".
+description: Generate 2D pixel art game assets using Google Gemini via Chrome browser automation. Triggers when the user wants to create pixel art, game sprites, tilesets, game assets, or edit existing game art. Supports reference image uploads for style consistency, model selection (Flash/Pro), resolution control, automatic background removal (chroma key, ML-based via BiRefNet, or Adobe Express), and rasterization to exact pixel dimensions. Use for requests like "create a pixel art sword", "generate a 32x32 character sprite", "make a tileset", or "edit this sprite".
 ---
 
 # 2D Pixel Asset Generator via Gemini + Chrome

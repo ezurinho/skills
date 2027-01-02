@@ -1,11 +1,6 @@
 ---
 name: alibabacloud-aes-sysom-lingjun-diagnosis
-description: |
-  Perform SysOM deep OS-level diagnosis on Alibaba Cloud lingjun node to identify
-  root causes of performance issues (CPU spikes, memory leaks, IO latency, etc.).
-  Use when users report lingjun node performance problems, need kernel-level
-  troubleshooting, or want to configure DingTalk alert notifications for SysOM
-  diagnosis reports.
+description: Perform SysOM deep OS-level diagnosis on Alibaba Cloud lingjun node to identify root causes of performance issues (CPU spikes, memory leaks, IO latency, etc.). Use when users report lingjun node performance problems, need kernel-level troubleshooting, or want to configure DingTalk alert notifications for SysOM diagnosis reports.
 ---
 # alibabacloud-aes-sysom-lingjun-diagnosis
 

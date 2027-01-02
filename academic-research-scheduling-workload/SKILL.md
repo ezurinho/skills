@@ -1,8 +1,6 @@
 ---
 name: academic-research-scheduling-workload
-description: |
-  Plan schedules, caseloads and turnaround times for a academic researcher in a university or research institute.
-  TRIGGERS - Use when a academic researcher needs a scheduling & workload management for funders, collaborators and the wider research community in a university or research institute.
+description: Plan schedules, caseloads and turnaround times for a academic researcher in a university or research institute. TRIGGERS - Use when a academic researcher needs a scheduling & workload management for funders, collaborators and the wider research community in a university or research institute.
 category: Academic Research
 license: MIT
 version: 1.0

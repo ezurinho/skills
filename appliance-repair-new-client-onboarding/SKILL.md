@@ -1,8 +1,6 @@
 ---
 name: appliance-repair-new-client-onboarding
-description: |
-  Onboard homeowners, landlords and retailers smoothly into a appliance repair technician's service in customers' homes and workshops.
-  TRIGGERS - Use when a appliance repair technician needs a new client onboarding pack for homeowners, landlords and retailers in customers' homes and workshops.
+description: Onboard homeowners, landlords and retailers smoothly into a appliance repair technician's service in customers' homes and workshops. TRIGGERS - Use when a appliance repair technician needs a new client onboarding pack for homeowners, landlords and retailers in customers' homes and workshops.
 category: Appliance Repair
 license: MIT
 version: 1.0

@@ -1,8 +1,6 @@
 ---
 name: ai-ticket-router
-description: |
-  Build AI ticket routing systems.
-  TRIGGERS - Use when user needs help with ai-ticket-router related tasks.
+description: Build AI ticket routing systems. TRIGGERS - Use when user needs help with ai-ticket-router related tasks.
 category: AI & Automation
 version: 1.0
 ---

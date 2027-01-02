@@ -1,13 +1,6 @@
 ---
 name: asiakirjan-tarkistus
-description: >
-  Juridisen asiakirjan järjestelmällinen monivaiheinen laaduntarkistus suomalaisessa
-  kontekstissa. Käytä tätä skilliä, kun juridinen asiakirja pitää tarkistaa ennen
-  käyttöä: sopimus, lausunto, valitus, hallintopäätös, muistio, sopimusluonnos,
-  ohjesääntö tai muu oikeudellinen asiakirja. Triggeröi kun käyttäjä pyytää
-  tarkistamaan, oikolukemaan tai laadunvarmistamaan juridisen tekstin, etsimään
-  riskejä tai aukkoja, tai varmistamaan asiakirjan ennen allekirjoitusta, lähettämistä
-  tai jättämistä viranomaiselle tai tuomioistuimeen.
+description: "Juridisen asiakirjan järjestelmällinen monivaiheinen laaduntarkistus suomalaisessa kontekstissa. Käytä tätä skilliä, kun juridinen asiakirja pitää tarkistaa ennen käyttöä: sopimus, lausunto, valitus, hallintopäätös, muistio, sopimusluonnos, ohjesääntö tai muu oikeudellinen asiakirja. Triggeröi kun käyttäjä pyytää tarkistamaan, oikolukemaan tai laadunvarmistamaan juridisen tekstin, etsimään riskejä tai aukkoja, tai varmistamaan asiakirjan ennen allekirjoitusta, lähettämistä tai jättämistä viranomaiselle tai tuomioistuimeen."
 ---
 
 # Asiakirjan tarkistus — monivaiheinen juridinen laaduntarkistus

@@ -1,4 +1,5 @@
 ---
+name: adept-code-style
 id: adept-code-style
 description: "Go code style and conventions for the adept codebase — formatting, linters, error wrapping with sentinels, the composition-root/no-globals rule, and core invariants. Apply when writing or reviewing Go in this repo. (matches: **/*.go)"
 activation: agent

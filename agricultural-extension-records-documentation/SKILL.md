@@ -1,8 +1,6 @@
 ---
 name: agricultural-extension-records-documentation
-description: |
-  Create and maintain accurate, auditable records for work with farmers and rural communities.
-  TRIGGERS - Use when a agricultural extension officer needs a records & documentation for farmers and rural communities in farms and community venues.
+description: Create and maintain accurate, auditable records for work with farmers and rural communities. TRIGGERS - Use when a agricultural extension officer needs a records & documentation for farmers and rural communities in farms and community venues.
 category: Agricultural Extension
 license: MIT
 version: 1.0

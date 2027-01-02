@@ -1,8 +1,6 @@
 ---
 name: air-traffic-control-safety-protocol
-description: |
-  Work safely in control towers and radar centres: a practical safety protocol for a air traffic controller and pilots, airlines and airport operators.
-  TRIGGERS - Use when a air traffic controller needs a safety protocol for pilots, airlines and airport operators in control towers and radar centres.
+description: "Work safely in control towers and radar centres: a practical safety protocol for a air traffic controller and pilots, airlines and airport operators. TRIGGERS - Use when a air traffic controller needs a safety protocol for pilots, airlines and airport operators in control towers and radar centres."
 category: Air Traffic Control
 license: MIT
 version: 1.0

@@ -1,5 +1,5 @@
 ---
-name: chuiwen-writer
+name: Bella-h12__chuiwen-writer-skill
 description: 锤渣男/公开澄清声明文案生成器。基于事实清单产出法律安全、杀伤力最大化的公开文案，分熟人圈声明体（周扬青式公开信方法论）与公开平台爆款体两种体裁。触发词：锤文、撕渣男文案、公开声明、澄清文、挂人文案、朋友圈声明。方法论验证自 tasuanlaoji 产品与真实案例。
 ---
 

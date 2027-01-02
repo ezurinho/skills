@@ -1,5 +1,5 @@
 ---
-name: growth-idea-action-plan
+name: 006-growth-idea-action-plan
 description: Transforms a raw Growth Hacking experiment idea into a structured, actionable Experiment Card with market-backed description, detailed action plan with time estimates, and primary/secondary KPIs. Use this skill every time the user shares an idea for a growth experiment, a growth hypothesis, a test to launch, a marketing or product activity to experiment with, or asks to structure an idea into an action plan. Also trigger on phrases like "I have an idea for an experiment", "turn this idea into a card", "create an experiment card", "structure this experiment", "plan this growth test", "action plan for this growth idea", "give me the card for this experiment". Use this skill whenever there's a growth idea to structure, even if the user phrases it informally or incompletely.
 ---
  

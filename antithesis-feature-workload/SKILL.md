@@ -1,10 +1,6 @@
 ---
 name: antithesis-feature-workload
-description: >-
-  Design and build an Antithesis workload for a specific feature: analyze the
-  feature, discover its testable properties, build a self-driving workload
-  that runs locally and in Antithesis, and iterate until the feature's
-  behaviors are exercised and its invariants are checked.
+description: "Design and build an Antithesis workload for a specific feature: analyze the feature, discover its testable properties, build a self-driving workload that runs locally and in Antithesis, and iterate until the feature's behaviors are exercised and its invariants are checked."
 metadata:
   version: "2026-11-12 6ba10e2"
   model_guidance:

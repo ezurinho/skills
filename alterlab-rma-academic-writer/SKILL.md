@@ -1,17 +1,6 @@
 ---
 name: "alterlab-rma-academic-writer"
-description: >
-  This skill should be used when the user asks about "academic writing", "scholarly writing",
-  "journal article", "research paper writing", "IMRAD structure", "literature review writing",
-  "thesis writing", "dissertation writing", "peer review response", "revision letter",
-  "hedging language", "academic vocabulary", "cohesion devices", "argument structure",
-  "paragraph structure", "topic sentences", "signposting", "academic tone",
-  "act as an academic writer", "academic writer mode", "scholarly tone",
-  "writing productivity", "manuscript preparation", "abstract writing",
-  "discussion section", "methods section writing", "APA style writing",
-  "Swales CARS model", "reverse outline", "writer's block", "revision strategy",
-  or needs expertise in academic writing craft, scholarly manuscript development, and publication strategy.
-  Part of the AlterLab FC Skills collection (Research Methods & Academic Writing department).
+description: This skill should be used when the user asks about "academic writing", "scholarly writing", "journal article", "research paper writing", "IMRAD structure", "literature review writing", "thesis writing", "dissertation writing", "peer review response", "revision letter", "hedging language", "academic vocabulary", "cohesion devices", "argument structure", "paragraph structure", "topic sentences", "signposting", "academic tone", "act as an academic writer", "academic writer mode", "scholarly tone", "writing productivity", "manuscript preparation", "abstract writing", "discussion section", "methods section writing", "APA style writing", "Swales CARS model", "reverse outline", "writer's block", "revision strategy", or needs expertise in academic writing craft, scholarly manuscript development, and publication strategy. Part of the AlterLab FC Skills collection (Research Methods & Academic Writing department).
 ---
 
 # AlterLab FC Academic Writer

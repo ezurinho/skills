@@ -1,8 +1,6 @@
 ---
-name: app-reference-architecture
-description: |
-  Define arquitetura de referencia para aplicacoes completas.
-  Trigger em: "novo app", "app do zero", "greenfield mobile", "Next.js + Tauri", "APK do zero", "arquitetura de referencia", "auth dual web e app", "gerar APK a partir do Next.js", "template de SaaS", "monetizar app mobile", "Google Play IAP", "assinatura Stripe e Play Store", "mesma estrutura dos outros apps", "boilerplate de app", "starter kit mobile+web".
+name: 60-app-reference-architecture
+description: "Define arquitetura de referencia para aplicacoes completas. Trigger em: \"novo app\", \"app do zero\", \"greenfield mobile\", \"Next.js + Tauri\", \"APK do zero\", \"arquitetura de referencia\", \"auth dual web e app\", \"gerar APK a partir do Next.js\", \"template de SaaS\", \"monetizar app mobile\", \"Google Play IAP\", \"assinatura Stripe e Play Store\", \"mesma estrutura dos outros apps\", \"boilerplate de app\", \"starter kit mobile+web\"."
 allowed-tools: Read, Grep, Glob, Bash, Edit, Write
 metadata:
   argument-hint: "[--fase=setup|auth|pagamento|push|tauri|docker|cicd] [--app-tipo=saas-simples|conteudo|ia-pesada]"

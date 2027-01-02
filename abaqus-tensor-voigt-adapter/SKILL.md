@@ -1,7 +1,6 @@
 ---
 name: abaqus-tensor-voigt-adapter
-description: |
-  当 UMAT/VUMAT 在 NDI/NSHR/NTENS、Voigt↔tensor、工程/张量剪切、材料轴/Orientation、旋转历史或 DDSDDE 压缩间错位，或出现“Hill48 material axes / J2 8-vs-13 STATEV shear / Tsai-Wu F44 F55 F66 permutation / factor-of-two / wrong shear slot / rotated ply”时调用。只主责表示闭包；强度/标定、历史 ABI 迁移或本构更新器由相邻 skill 处理。接口、运动学或目标 Abaqus 版本不明时先查官方契约并判停。
+description: 当 UMAT/VUMAT 在 NDI/NSHR/NTENS、Voigt↔tensor、工程/张量剪切、材料轴/Orientation、旋转历史或 DDSDDE 压缩间错位，或出现“Hill48 material axes / J2 8-vs-13 STATEV shear / Tsai-Wu F44 F55 F66 permutation / factor-of-two / wrong shear slot / rotated ply”时调用。只主责表示闭包；强度/标定、历史 ABI 迁移或本构更新器由相邻 skill 处理。接口、运动学或目标 Abaqus 版本不明时先查官方契约并判停。
 ---
 
 # Abaqus 张量、Voigt 与材料坐标适配

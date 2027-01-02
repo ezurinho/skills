@@ -1,16 +1,6 @@
 ---
 name: alibabacloud-aes-sysom-pai-diagnosis
-description: |
-  Perform SysOM deep diagnosis on Alibaba Cloud PAI products (EAS / DLC) to identify
-  root causes of instance-level issues. Use when users report:
-  - EAS instance anomalies, GPU OOM (out of memory), GPU memory out-of-bounds errors
-  - Slow first-token latency, uneven request scheduling across model service instances
-  - OOM (Out Of Memory), insufficient memory, processes being killed
-  - Abnormally high system load, high IO latency, network jitter, packet loss
-  - Instance crashes, unexpected restarts, kernel oops
-  - DLC training job hangs, communication timeouts, per-step throughput degradation
-  - Any issue related to EAS instance health, DLC job health, or underlying
-    compute resource performance
+description: "Perform SysOM deep diagnosis on Alibaba Cloud PAI products (EAS / DLC) to identify root causes of instance-level issues. Use when users report: - EAS instance anomalies, GPU OOM (out of memory), GPU memory out-of-bounds errors - Slow first-token latency, uneven request scheduling across model service instances - OOM (Out Of Memory), insufficient memory, processes being killed - Abnormally high system load, high IO latency, network jitter, packet loss - Instance crashes, unexpected restarts, kernel oops - DLC training job hangs, communication timeouts, per-step throughput degradation - Any issue related to EAS instance health, DLC job health, or underlying compute resource performance"
 ---
 
 # alibabacloud-aes-sysom-pai-diagnosis

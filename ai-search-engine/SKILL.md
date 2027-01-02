@@ -1,8 +1,6 @@
 ---
 name: ai-search-engine
-description: |
-  Build AI-powered search engines with ranking.
-  TRIGGERS - Use when user needs help with ai-search-engine related tasks.
+description: Build AI-powered search engines with ranking. TRIGGERS - Use when user needs help with ai-search-engine related tasks.
 category: AI & Automation
 version: 1.0
 ---

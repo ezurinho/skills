@@ -1,5 +1,5 @@
 ---
-name: rkeeper-xml
+name: Lisovsky-UwU__skill-r_keeper-xml
 description: Справочник и рабочий процесс для XML-интерфейса r_keeper 7 (RK7Query / RK7CMD / RK7QueryResult, xmlinterface.xml, кассовый сервер, midserver) - все команды с разбором XSD-схем запросов и ответов, проверенные примеры, типовые сценарии и подводные камни, плюс скрипт для проверки запроса на живом стенде по выданным доступам. Используй этот скилл всегда, когда речь об интеграции с r_keeper / R-Keeper / RK7 / UCS по XML - составить или разобрать запрос, понять ошибку из ответа (Status, ErrorText, RK7ErrorN), найти нужную команду (заказы, оплата, чеки, возвраты, доставка, стоп-лист, КДС, справочники GetRefData), даже если пользователь просто вставил кусок XML с RK7CMD или назвал команду вроде SaveOrder, PayOrder, GetOrder. English: r_keeper 7 XML interface reference and request builder.
 ---
 

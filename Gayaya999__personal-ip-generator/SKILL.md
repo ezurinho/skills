@@ -1,5 +1,5 @@
 ---
-name: personal-ip-generator
+name: Gayaya999__personal-ip-generator
 description: Create a consistent personalized IP avatar, character sheet, digital double, sticker set, or expression pack from user-owned portrait photos and a curated catalog of preset visual styles. Run a strict Plan-Mode-style, one-question-at-a-time wizard before generating. Use when Codex needs to generate or refine a personal IP, 真人卡通形象, 个人头像, 专属角色, 数字分身, 微信表情包, sticker pack, emoji set, select a preset IP style, or derive an original character from a real person's appearance.
 ---
 

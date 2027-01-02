@@ -1,8 +1,6 @@
 ---
 name: actuarial-practice-follow-up-maintenance
-description: |
-  Plan follow-up and maintenance so gains for insurers, pension schemes and regulators are checked and sustained.
-  TRIGGERS - Use when a actuary needs a follow-up & maintenance schedule for insurers, pension schemes and regulators in insurance and pensions offices.
+description: Plan follow-up and maintenance so gains for insurers, pension schemes and regulators are checked and sustained. TRIGGERS - Use when a actuary needs a follow-up & maintenance schedule for insurers, pension schemes and regulators in insurance and pensions offices.
 category: Actuarial Practice
 license: MIT
 version: 1.0

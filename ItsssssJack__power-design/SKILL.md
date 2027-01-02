@@ -1,5 +1,5 @@
 ---
-name: power-design
+name: ItsssssJack__power-design
 description: Generate beautiful, on-brand HTML — presentation decks or full responsive websites — in any brand's design language, combining brand DNA extracted via Firecrawl with codified, research-backed design principles (20 rules for slides, 20 for the web).
 ---
 

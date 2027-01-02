@@ -1,12 +1,6 @@
 ---
 name: apify-ci-integration
-description: |
-  Configure CI/CD pipelines for Apify Actor builds and deployments.
-  Use when automating Actor deployment via GitHub Actions, running
-  integration tests against the live Apify API, or building CI/CD for
-  scrapers that push to the Apify platform.
-  Trigger with "apify CI", "apify GitHub Actions", "apify automated deploy",
-  "CI apify", "apify pipeline", "auto deploy actor".
+description: Configure CI/CD pipelines for Apify Actor builds and deployments. Use when automating Actor deployment via GitHub Actions, running integration tests against the live Apify API, or building CI/CD for scrapers that push to the Apify platform. Trigger with "apify CI", "apify GitHub Actions", "apify automated deploy", "CI apify", "apify pipeline", "auto deploy actor".
 allowed-tools: Write, Bash(gh:*), Bash(npm:*)
 version: 1.5.0
 license: MIT

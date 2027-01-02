@@ -1,10 +1,6 @@
 ---
 name: apollo-hello-world
-description: |
-  Create a first Apollo.io script that runs a free people search, then enriches one person and one
-  organization.
-  Use when testing a new API key or learning the request and response shape before building more.
-  Trigger with "apollo hello world", "test apollo api", "first apollo request".
+description: Create a first Apollo.io script that runs a free people search, then enriches one person and one organization. Use when testing a new API key or learning the request and response shape before building more. Trigger with "apollo hello world", "test apollo api", "first apollo request".
 allowed-tools: Read, Write, Edit
 version: 1.14.0
 license: MIT

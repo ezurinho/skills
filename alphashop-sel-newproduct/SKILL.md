@@ -1,9 +1,7 @@
 ---
 name: alphashop-sel-newproduct
 category: official-1688
-description: >-
-  AlphaShop新品选品SKILL：基于关键词和商品筛选条件生成深度市场分析和新品推荐报告。
-  支持Amazon和TikTok平台的跨境电商选品，提供市场评级、竞争分析、新品推荐、热销品对比等功能。
+description: AlphaShop新品选品SKILL：基于关键词和商品筛选条件生成深度市场分析和新品推荐报告。 支持Amazon和TikTok平台的跨境电商选品，提供市场评级、竞争分析、新品推荐、热销品对比等功能。
 metadata:
   version: 1.0.1
   label: AI新品选品

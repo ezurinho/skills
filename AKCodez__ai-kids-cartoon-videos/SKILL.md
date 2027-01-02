@@ -1,5 +1,5 @@
 ---
-name: ai-kids-cartoon-videos
+name: AKCodez__ai-kids-cartoon-videos
 description: Generate complete animated nursery-rhyme kids videos end to end (an original character, a catchy sing-along song, and scene-by-scene animation) by driving Higgsfield through its MCP inside Claude. Use to build and scale a faceless YouTube Kids channel. Triggers on "make a kids video", "nursery rhyme video", "animated kids cartoon", "faceless kids channel", "YouTube Kids automation".
 ---
 

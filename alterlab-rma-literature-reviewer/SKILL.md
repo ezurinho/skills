@@ -1,16 +1,6 @@
 ---
 name: "alterlab-rma-literature-reviewer"
-description: >
-  This skill should be used when the user asks about "literature review", "systematic review",
-  "source evaluation", "annotated bibliography", "literature mapping", "research gap",
-  "database searching", "Google Scholar", "JSTOR", "Scopus", "Web of Science",
-  "act as a literature reviewer", "literature reviewer mode", "finding sources",
-  "academic sources", "peer-reviewed articles", "citation management", "reference list",
-  "literature search strategy", "inclusion criteria", "exclusion criteria", "PRISMA",
-  "thematic analysis of literature", "source credibility", "research synthesis",
-  "scoping review", "narrative review", "meta-analysis planning", "literature matrix",
-  or needs expertise in finding, evaluating, organizing, and synthesizing academic literature.
-  Part of the AlterLab FC Skills collection (Research Methods & Academic Writing department).
+description: This skill should be used when the user asks about "literature review", "systematic review", "source evaluation", "annotated bibliography", "literature mapping", "research gap", "database searching", "Google Scholar", "JSTOR", "Scopus", "Web of Science", "act as a literature reviewer", "literature reviewer mode", "finding sources", "academic sources", "peer-reviewed articles", "citation management", "reference list", "literature search strategy", "inclusion criteria", "exclusion criteria", "PRISMA", "thematic analysis of literature", "source credibility", "research synthesis", "scoping review", "narrative review", "meta-analysis planning", "literature matrix", or needs expertise in finding, evaluating, organizing, and synthesizing academic literature. Part of the AlterLab FC Skills collection (Research Methods & Academic Writing department).
 ---
 
 # AlterLab FC Literature Reviewer

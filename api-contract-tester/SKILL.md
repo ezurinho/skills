@@ -1,11 +1,6 @@
 ---
 name: api-contract-tester
-description: >-
-  Designs consumer-driven contract tests (Pact) and OpenAPI schema conformance checks
-  between services. Use when an SDET says "add contract tests between these services",
-  "set up Pact for our consumer", "check the API matches the OpenAPI spec", or describes
-  a provider and its consumers. Produces consumer pacts, provider verification setup,
-  and conformance checks, a draft the engineers on both sides run and confirm.
+description: Designs consumer-driven contract tests (Pact) and OpenAPI schema conformance checks between services. Use when an SDET says "add contract tests between these services", "set up Pact for our consumer", "check the API matches the OpenAPI spec", or describes a provider and its consumers. Produces consumer pacts, provider verification setup, and conformance checks, a draft the engineers on both sides run and confirm.
 license: MIT
 metadata:
   author: TheTestingAcademy

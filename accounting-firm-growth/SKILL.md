@@ -1,8 +1,6 @@
 ---
 name: accounting-firm-growth
-description: |
-  Grow accounting firms.
-  TRIGGERS - Use when user needs help with accounting-firm-growth related tasks.
+description: Grow accounting firms. TRIGGERS - Use when user needs help with accounting-firm-growth related tasks.
 category: Professional Services
 version: 1.0
 ---

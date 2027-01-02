@@ -1,17 +1,6 @@
 ---
 name: anytime-valid
-description: >
-  Safe anytime-valid inference (Ramdas school): confidence sequences (time-uniform CIs
-  via nonnegative supermartingales + Ville — betting/empirical-Bernstein constructions),
-  e-values and e-processes (evidence that composes: multiply independent, average
-  dependent, e-BH under arbitrary dependence, universal inference when regularity
-  fails), online FDR for streaming hypotheses (LORD→SAFFRON→ADDIS alpha-wealth ladder),
-  and deployment discipline for continuously monitored experiments. Use whenever
-  results are seen before data collection ends — "the dashboard updates daily", "can
-  we stop early", "stakeholders keep peeking", "tests accumulate", "combine evidence
-  across sites" — and as the audit catching peeking at fixed-horizon CIs. Owns VALIDITY-UNDER-OPTIONAL-STOPPING only: NOT per-prediction
-  coverage under drift (conformal-uq ACI), NOT batch selection (selective-inference),
-  NOT sequential design choice (bayesian-optimal-design).
+description: "Safe anytime-valid inference (Ramdas school): confidence sequences (time-uniform CIs via nonnegative supermartingales + Ville — betting/empirical-Bernstein constructions), e-values and e-processes (evidence that composes: multiply independent, average dependent, e-BH under arbitrary dependence, universal inference when regularity fails), online FDR for streaming hypotheses (LORD→SAFFRON→ADDIS alpha-wealth ladder), and deployment discipline for continuously monitored experiments. Use whenever results are seen before data collection ends — \"the dashboard updates daily\", \"can we stop early\", \"stakeholders keep peeking\", \"tests accumulate\", \"combine evidence across sites\" — and as the audit catching peeking at fixed-horizon CIs. Owns VALIDITY-UNDER-OPTIONAL-STOPPING only: NOT per-prediction coverage under drift (conformal-uq ACI), NOT batch selection (selective-inference), NOT sequential design choice (bayesian-optimal-design)."
 compatibility: "Bundled scripts/cs_demo.py (stdlib): hedged betting confidence sequence
   with verification — peeking at fixed-n CIs measured at ~99% cumulative miscoverage vs
   CS at nominal, honest width price quantified, Ville bound checked at adversarial

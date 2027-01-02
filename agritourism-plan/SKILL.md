@@ -1,8 +1,6 @@
 ---
 name: agritourism-plan
-description: |
-  Plan agritourism activities and marketing.
-  TRIGGERS - Use when user needs help with agritourism-plan related tasks.
+description: Plan agritourism activities and marketing. TRIGGERS - Use when user needs help with agritourism-plan related tasks.
 category: Agriculture
 version: 1.0
 ---

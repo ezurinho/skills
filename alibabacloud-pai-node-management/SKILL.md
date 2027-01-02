@@ -1,18 +1,7 @@
 ---
 name: alibabacloud-pai-node-management
 domain: aiops
-description: |
-  Manage Alibaba Cloud PAI compute Nodes — list nodes within a ResourceGroup or Quota,
-  inspect a node's status, hardware spec (GPU / CPU / memory) and resource usage, and
-  perform safety-gated maintenance operations (cordon, uncordon, drain) with explicit
-  two-step confirmation. Use when the user asks to list / get / inspect PAI nodes, check
-  node status, find a node's MachineGroup or ResourceGroup, or cordon / uncordon / drain
-  a node. Out of scope: node power changes (start / stop / reboot), node replacement /
-  migration, per-node GPU metrics, and per-node pod listing — these are platform-managed
-  and require escalation to the platform Ops team / Lingjun ops ticket / account manager.
-  Trigger phrases: "PAI node", "list nodes", "node status", "GPU node", "Lingjun node",
-  "cordon node", "uncordon node", "drain node", "isolate node for maintenance",
-  "PAI 节点", "查看节点", "隔离节点", "恢复节点".
+description: "Manage Alibaba Cloud PAI compute Nodes — list nodes within a ResourceGroup or Quota, inspect a node's status, hardware spec (GPU / CPU / memory) and resource usage, and perform safety-gated maintenance operations (cordon, uncordon, drain) with explicit two-step confirmation. Use when the user asks to list / get / inspect PAI nodes, check node status, find a node's MachineGroup or ResourceGroup, or cordon / uncordon / drain a node. Out of scope: node power changes (start / stop / reboot), node replacement / migration, per-node GPU metrics, and per-node pod listing — these are platform-managed and require escalation to the platform Ops team / Lingjun ops ticket / account manager. Trigger phrases: \"PAI node\", \"list nodes\", \"node status\", \"GPU node\", \"Lingjun node\", \"cordon node\", \"uncordon node\", \"drain node\", \"isolate node for maintenance\", \"PAI 节点\", \"查看节点\", \"隔离节点\", \"恢复节点\"."
 required_permissions:
   - pai:ListNodes
   - pai:GetResourceGroup

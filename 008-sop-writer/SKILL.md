@@ -1,15 +1,6 @@
 ---
-name: sop-writer
-description: >
-  Transforms any process description — however rough, incomplete, or disorganized — into
-  a clear, delegatable Standard Operating Procedure (SOP). Use this skill every time the
-  user wants to document a process, create a procedure for a team member or VA, build
-  an operations manual, standardize a workflow, or says things like "write an SOP for this",
-  "help me document this process", "I need to delegate this", "create a procedure for my VA",
-  "turn this into a checklist someone else can follow", "document how I do X", or pastes
-  any description of how they do something and wants it structured. Always trigger this
-  skill when the goal is to make a process repeatable and delegatable — even if the user
-  phrases it casually or informally.
+name: 008-sop-writer
+description: Transforms any process description — however rough, incomplete, or disorganized — into a clear, delegatable Standard Operating Procedure (SOP). Use this skill every time the user wants to document a process, create a procedure for a team member or VA, build an operations manual, standardize a workflow, or says things like "write an SOP for this", "help me document this process", "I need to delegate this", "create a procedure for my VA", "turn this into a checklist someone else can follow", "document how I do X", or pastes any description of how they do something and wants it structured. Always trigger this skill when the goal is to make a process repeatable and delegatable — even if the user phrases it casually or informally.
 ---
  
 # SOP Writer

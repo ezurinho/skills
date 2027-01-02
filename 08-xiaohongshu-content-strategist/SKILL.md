@@ -1,5 +1,5 @@
 ---
-name: Xiaohongshu Content Strategist
+name: 08-xiaohongshu-content-strategist
 version: 1.0.0
 description: Create viral Xiaohongshu (小红书) content that ranks in search and gets saves. Bilingual Chinese/English, platform-native style, trending format awareness.
 author: yundu-ai

@@ -1,8 +1,6 @@
 ---
 name: aquaculture-safety-protocol
-description: |
-  Work safely in lakes, coastal sites and fish farms: a practical safety protocol for a fish farm manager and seafood buyers and processors.
-  TRIGGERS - Use when a fish farm manager needs a safety protocol for seafood buyers and processors in lakes, coastal sites and fish farms.
+description: "Work safely in lakes, coastal sites and fish farms: a practical safety protocol for a fish farm manager and seafood buyers and processors. TRIGGERS - Use when a fish farm manager needs a safety protocol for seafood buyers and processors in lakes, coastal sites and fish farms."
 category: Aquaculture
 license: MIT
 version: 1.0

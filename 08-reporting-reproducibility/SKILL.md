@@ -1,5 +1,5 @@
 ---
-name: reporting-reproducibility
+name: 08-reporting-reproducibility
 description: Package a finished run into reports, artifacts, and a reproducibility bundle that a reader can rerun and audit. Use at the end of every run, before anything is submitted or shared.
 ---
 

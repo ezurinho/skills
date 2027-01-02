@@ -1,8 +1,6 @@
 ---
 name: anaesthesiology-quality-audit
-description: |
-  Audit the quality of anaesthetist work in operating theatres and recovery units and drive measurable improvement.
-  TRIGGERS - Use when a anaesthetist needs a quality audit for patients undergoing surgery or painful procedures in operating theatres and recovery units.
+description: Audit the quality of anaesthetist work in operating theatres and recovery units and drive measurable improvement. TRIGGERS - Use when a anaesthetist needs a quality audit for patients undergoing surgery or painful procedures in operating theatres and recovery units.
 category: Anaesthesiology
 license: MIT
 version: 1.0

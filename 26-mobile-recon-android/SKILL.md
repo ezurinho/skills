@@ -1,5 +1,5 @@
 ---
-name: mobile-recon-android
+name: 26-mobile-recon-android
 description: Mobile (Android) app recon and analysis — decompile APK, extract secrets, find hardcoded endpoints, exposed Firebase / AWS / API keys, deeplink abuse, intent vulnerabilities, exported components, WebView XSS, MobSF static analysis. Use when target's scope includes Android apps (.apk).
 metadata:
   type: skill

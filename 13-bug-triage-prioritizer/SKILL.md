@@ -1,5 +1,5 @@
 ---
-name: bug-triage-prioritizer
+name: 13-bug-triage-prioritizer
 description: Triage bug reports by severity, recommend fix order, generate client communication templates, determine whether to charge for fixes, and provide Claude Code prompts to resolve issues quickly.
 ---
 

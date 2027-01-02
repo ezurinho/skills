@@ -1,8 +1,6 @@
 ---
 name: accounting-tech-stack
-description: |
-  Guide technology stack for accounting firms.
-  TRIGGERS - Use when user needs help with accounting-tech-stack related tasks.
+description: Guide technology stack for accounting firms. TRIGGERS - Use when user needs help with accounting-tech-stack related tasks.
 category: Accounting
 version: 1.0
 ---

@@ -1,7 +1,6 @@
 ---
 name: agent-ready-repo
-description: >-
-  Builds or audits a repo's guardrails and verification for coding agents. Use when asked "what makes a monorepo agent-friendly?", "make this repo agent-friendly", "agents keep making the same mistake", "which review comments keep coming back?" or "which lint rules are dead?". For a public website or docs site use agent-ready-site.
+description: Builds or audits a repo's guardrails and verification for coding agents. Use when asked "what makes a monorepo agent-friendly?", "make this repo agent-friendly", "agents keep making the same mistake", "which review comments keep coming back?" or "which lint rules are dead?". For a public website or docs site use agent-ready-site.
 ---
 
 # Agent ready repo

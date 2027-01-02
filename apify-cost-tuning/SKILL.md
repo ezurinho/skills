@@ -1,10 +1,6 @@
 ---
 name: apify-cost-tuning
-description: 'Optimize Apify platform costs through memory tuning, compute unit
-  management, and proxy budgeting. Use when analyzing Apify billing, reducing Actor
-  run costs, or implementing usage monitoring and budget alerts. Trigger with "apify
-  cost", "apify billing", "reduce apify costs", "apify pricing", "apify expensive",
-  "apify budget", "compute units".'
+description: "'Optimize Apify platform costs through memory tuning, compute unit management, and proxy budgeting. Use when analyzing Apify billing, reducing Actor run costs, or implementing usage monitoring and budget alerts. Trigger with \"apify cost\", \"apify billing\", \"reduce apify costs\", \"apify pricing\", \"apify expensive\", \"apify budget\", \"compute units\".'"
 allowed-tools: Read, Grep
 version: 1.5.0
 license: MIT

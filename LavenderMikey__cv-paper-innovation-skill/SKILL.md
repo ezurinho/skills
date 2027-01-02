@@ -1,9 +1,6 @@
 ---
-name: cv-paper-innovation
-description: >-
-  Develop and test research ideas for computer vision using papers, a baseline,
-  code or failure cases. Use for CV 找创新点、选题、模型改进、涨点方案、跨学科借鉴、跨论文迁移、
-  创新性查重与消融设计。单纯翻译、摘要、查询论文信息或修复代码时无需启用。
+name: LavenderMikey__cv-paper-innovation-skill
+description: Develop and test research ideas for computer vision using papers, a baseline, code or failure cases. Use for CV 找创新点、选题、模型改进、涨点方案、跨学科借鉴、跨论文迁移、 创新性查重与消融设计。单纯翻译、摘要、查询论文信息或修复代码时无需启用。
 ---
 
 # 计算机视觉研究创新

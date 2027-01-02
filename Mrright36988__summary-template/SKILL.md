@@ -1,5 +1,5 @@
 ---
-name: leo-insight
+name: Mrright36988__summary-template
 version: 1.0.0
 description: "把一场讲座/分享的录音（外加 PPT 照片或 PPT 文件）反编译成一页自包含、杂志级精排的 HTML 纪要——『主编精选』式编辑风格：暖纸底色 + 衬线×等宽字体对位、约 20 个版面模块、手写 SVG 概念图、首部可挂活动直播链接、正文可内嵌 PPT 幻灯片图片。当用户给到一段讲座录音 / 转写稿 / 纪要，希望产出一篇可分享的单页 HTML 长文洞察时使用。"
 metadata:

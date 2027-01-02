@@ -1,9 +1,6 @@
 ---
-name: "r00-travisvn-awesome-claude-skills--devops"
-description: >
-  ☁️ DevOps & Cloud Infrastructure skill suite derived from travisvn/awesome-claude-skills.
-  CI/CD pipelines, container orchestration, IaC, monitoring and incident response.
-  Provides 10 specialised commands for devops, cloud, docker workflows.
+name: TopCoppersmithRuin__r09-travisvn-awesome-claude-skills-devops
+description: ☁️ DevOps & Cloud Infrastructure skill suite derived from travisvn/awesome-claude-skills. CI/CD pipelines, container orchestration, IaC, monitoring and incident response. Provides 10 specialised commands for devops, cloud, docker workflows.
 version: "1.0.0"
 domain: devops
 tags: ["devops", "cloud", "docker", "kubernetes", "ci-cd", "terraform"]

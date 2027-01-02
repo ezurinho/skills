@@ -1,5 +1,5 @@
 ---
-name: bingx-announcement
+name: announcement
 description: Query BingX official announcements by module type — latest announcements, promotions, product updates, maintenance notices, listing/delisting, funding rate, crypto scout. Use when the user asks about BingX announcements, notices, activities, or the announcement API.
 ---
 

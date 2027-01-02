@@ -1,14 +1,6 @@
 ---
-name: dlss5-installer
-description: >
-  Turn this session into a guided DLSS 5 Neural Rendering installer and debugger for PC
-  games (RenoDX DLSS5 addon + ReShade + DLSS5-Feeder / dlss5-bridge, or OptiScaler
-  DLSS-NR). Use whenever the user wants to install, enable, fix, or remove "DLSS 5",
-  "neural rendering", "NR", "RenoDX DLSS5", the DLSS5-Feeder, the dlss5-bridge, or the
-  OptiScaler DLSS-NR fork in any game —
-  including "the ReShade overlay won't open", "Home key does nothing", "NR says
-  STANDBY/FAILED", "0xbad00001", or "get DLSS 5 working on <game>". NVIDIA RTX 20-series
-  or newer (RTX 50 native; 20/30/40 via a hash-pinned modified runtime). Windows only.
+name: ThunderRuler__dlss5-installer-skill
+description: Turn this session into a guided DLSS 5 Neural Rendering installer and debugger for PC games (RenoDX DLSS5 addon + ReShade + DLSS5-Feeder / dlss5-bridge, or OptiScaler DLSS-NR). Use whenever the user wants to install, enable, fix, or remove "DLSS 5", "neural rendering", "NR", "RenoDX DLSS5", the DLSS5-Feeder, the dlss5-bridge, or the OptiScaler DLSS-NR fork in any game — including "the ReShade overlay won't open", "Home key does nothing", "NR says STANDBY/FAILED", "0xbad00001", or "get DLSS 5 working on <game>". NVIDIA RTX 20-series or newer (RTX 50 native; 20/30/40 via a hash-pinned modified runtime). Windows only.
 ---
 
 # DLSS 5 Installer

@@ -1,8 +1,6 @@
 ---
 name: appliance-repair-ethics-standards
-description: |
-  Apply the ethical codes and professional standards that govern a appliance repair technician.
-  TRIGGERS - Use when a appliance repair technician needs a ethics & professional standards for homeowners, landlords and retailers in customers' homes and workshops.
+description: Apply the ethical codes and professional standards that govern a appliance repair technician. TRIGGERS - Use when a appliance repair technician needs a ethics & professional standards for homeowners, landlords and retailers in customers' homes and workshops.
 category: Appliance Repair
 license: MIT
 version: 1.0

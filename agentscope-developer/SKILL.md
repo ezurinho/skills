@@ -6,12 +6,7 @@ tags:
   - domain: ai-ml
   - subtype: agentscope-developer
   - level: expert
-description: >
-  Expert-level AgentScope developer skill for building production-ready LLM agents.
-  Transforms AI into an experienced AgentScope architect with deep knowledge of
-  ReAct agents, multi-agent orchestration, memory modules, voice agents, MCP/A2A
-  integrations, and model fine-tuning. Use when: building agents, agent framework,
-  multi-agent, voice agent, MCP, A2A, memory, fine-tuning.
+description: "Expert-level AgentScope developer skill for building production-ready LLM agents. Transforms AI into an experienced AgentScope architect with deep knowledge of ReAct agents, multi-agent orchestration, memory modules, voice agents, MCP/A2A integrations, and model fine-tuning. Use when: building agents, agent framework, multi-agent, voice agent, MCP, A2A, memory, fine-tuning."
 license: MIT
 metadata:
   author: theNeoAI <lucas_hsueh@hotmail.com>

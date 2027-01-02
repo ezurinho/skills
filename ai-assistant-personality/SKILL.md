@@ -1,8 +1,6 @@
 ---
 name: ai-assistant-personality
-description: |
-  Design AI assistant personalities.
-  TRIGGERS - Use when user needs help with ai-assistant-personality related tasks.
+description: Design AI assistant personalities. TRIGGERS - Use when user needs help with ai-assistant-personality related tasks.
 category: AI & Automation
 version: 1.0
 ---

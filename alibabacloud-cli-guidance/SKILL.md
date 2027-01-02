@@ -1,17 +1,6 @@
 ---
 name: alibabacloud-cli-guidance
-description: >
-  Guide users to manage Alibaba Cloud resources using the Aliyun CLI command-line tool.
-  Covers CLI installation, credential configuration, plugin management, command construction,
-  and error troubleshooting. Use this skill when the user wants to operate Alibaba Cloud
-  services from the terminal — including ECS (云服务器, cloud servers),
-  Function Compute (函数计算, serverless), RDS (云数据库, databases),
-  OSS (对象存储, object storage), SLS (日志服务, log service),
-  VPC (专有网络, networking), ESS (弹性伸缩, auto scaling),
-  and any other Alibaba Cloud product. Also use when the user mentions "aliyun", "阿里云",
-  "阿里云CLI", "命令行", asks about CLI plugin installation, encounters Aliyun CLI errors
-  (InvalidAccessKeyId, SignatureDoesNotMatch, Throttling), or needs help constructing
-  aliyun commands with correct parameter syntax.
+description: Guide users to manage Alibaba Cloud resources using the Aliyun CLI command-line tool. Covers CLI installation, credential configuration, plugin management, command construction, and error troubleshooting. Use this skill when the user wants to operate Alibaba Cloud services from the terminal — including ECS (云服务器, cloud servers), Function Compute (函数计算, serverless), RDS (云数据库, databases), OSS (对象存储, object storage), SLS (日志服务, log service), VPC (专有网络, networking), ESS (弹性伸缩, auto scaling), and any other Alibaba Cloud product. Also use when the user mentions "aliyun", "阿里云", "阿里云CLI", "命令行", asks about CLI plugin installation, encounters Aliyun CLI errors (InvalidAccessKeyId, SignatureDoesNotMatch, Throttling), or needs help constructing aliyun commands with correct parameter syntax.
 license: Apache-2.0
 metadata:
   domain: aliyun-cli

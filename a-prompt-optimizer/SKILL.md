@@ -1,5 +1,5 @@
 ---
-name: A Prompt Optimizer
+name: a-prompt-optimizer
 description: Transform a user's 'basic prompt' into an 'optimized prompt' by applying context engineering -> the right context beats the right prompt.
 recommended_llm: Gemini 3 Flash
 examples:

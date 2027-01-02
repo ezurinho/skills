@@ -1,8 +1,6 @@
 ---
 name: aquaculture-session-delivery
-description: |
-  Prepare for and deliver a professional session or appointment for seafood buyers and processors in lakes, coastal sites and fish farms.
-  TRIGGERS - Use when a fish farm manager needs a session delivery guide for seafood buyers and processors in lakes, coastal sites and fish farms.
+description: Prepare for and deliver a professional session or appointment for seafood buyers and processors in lakes, coastal sites and fish farms. TRIGGERS - Use when a fish farm manager needs a session delivery guide for seafood buyers and processors in lakes, coastal sites and fish farms.
 category: Aquaculture
 license: MIT
 version: 1.0

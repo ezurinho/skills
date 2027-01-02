@@ -1,7 +1,6 @@
 ---
 name: adobe-debug-bundle
-description: >-
-  Assemble a minimal, reproducible Adobe diagnostic bundle with default-deny collection and verifiable redaction. Use for engineering or Adobe support escalation. Use when the task requires adobe redacted diagnostic bundle. Trigger with "Adobe debug bundle", "collect Adobe diagnostics", or "prepare Adobe support case".
+description: Assemble a minimal, reproducible Adobe diagnostic bundle with default-deny collection and verifiable redaction. Use for engineering or Adobe support escalation. Use when the task requires adobe redacted diagnostic bundle. Trigger with "Adobe debug bundle", "collect Adobe diagnostics", or "prepare Adobe support case".
 allowed-tools: Read,Glob,Grep,Write,Edit
 argument-hint: "<service> <incident-window> <audience>"
 version: 1.8.0

@@ -1,11 +1,6 @@
 ---
 name: apify-hello-world
-description: |
-  Run your first Apify Actor and retrieve results via apify-client.
-  Use when starting a new Apify integration, testing connectivity,
-  or learning the Actor call/dataset retrieval pattern.
-  Trigger with "apify hello world", "apify example", "run an apify actor",
-  "apify quick start", "first apify scrape".
+description: Run your first Apify Actor and retrieve results via apify-client. Use when starting a new Apify integration, testing connectivity, or learning the Actor call/dataset retrieval pattern. Trigger with "apify hello world", "apify example", "run an apify actor", "apify quick start", "first apify scrape".
 allowed-tools: Read, Write, Edit, Bash(npm:*), Bash(npx:*), Bash(node:*)
 version: 1.5.0
 license: MIT

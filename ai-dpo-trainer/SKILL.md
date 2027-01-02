@@ -1,8 +1,6 @@
 ---
 name: ai-dpo-trainer
-description: |
-  Build DPO training pipelines for AI alignment.
-  TRIGGERS - Use when user needs help with ai-dpo-trainer related tasks.
+description: Build DPO training pipelines for AI alignment. TRIGGERS - Use when user needs help with ai-dpo-trainer related tasks.
 category: AI & Automation
 version: 1.0
 ---

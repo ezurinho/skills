@@ -1,14 +1,6 @@
 ---
 name: android-workflow
-description: >-
-  Host-driven Android ticket pipeline: plan, implement with tests, gate,
-  independent review, device verification with before/after evidence, PR, and a
-  PR Watcher that answers review comments, fixes CI and merges when approved.
-  Use when the user types /android-workflow, /Android Workflow, or asks to run
-  this workflow on an Android ticket, Jira or Linear id, or to watch or answer the
-  comments of a PR this workflow opened ("Use o Android Workflow", "PR Watcher").
-  With no ticket it listens for the developer's own open PRs and watches each
-  one in its own session until merged ("watch my PRs", "fica ouvindo meus PRs").
+description: "Host-driven Android ticket pipeline: plan, implement with tests, gate, independent review, device verification with before/after evidence, PR, and a PR Watcher that answers review comments, fixes CI and merges when approved. Use when the user types /android-workflow, /Android Workflow, or asks to run this workflow on an Android ticket, Jira or Linear id, or to watch or answer the comments of a PR this workflow opened (\"Use o Android Workflow\", \"PR Watcher\"). With no ticket it listens for the developer's own open PRs and watches each one in its own session until merged (\"watch my PRs\", \"fica ouvindo meus PRs\")."
 ---
 
 # Android Workflow

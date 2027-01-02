@@ -1,5 +1,5 @@
 ---
-name: reddit-admission
+name: admission
 description: A test fixture that composes reddit with the packages it calls.
 ---
 

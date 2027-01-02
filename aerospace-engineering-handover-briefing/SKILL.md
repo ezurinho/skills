@@ -1,8 +1,6 @@
 ---
 name: aerospace-engineering-handover-briefing
-description: |
-  Hand over aircraft manufacturers, airlines and space agencies or active work to another professional without losing critical detail.
-  TRIGGERS - Use when a aerospace engineer needs a handover briefing for aircraft manufacturers, airlines and space agencies in design offices, test facilities and hangars.
+description: Hand over aircraft manufacturers, airlines and space agencies or active work to another professional without losing critical detail. TRIGGERS - Use when a aerospace engineer needs a handover briefing for aircraft manufacturers, airlines and space agencies in design offices, test facilities and hangars.
 category: Aerospace Engineering
 license: MIT
 version: 1.0

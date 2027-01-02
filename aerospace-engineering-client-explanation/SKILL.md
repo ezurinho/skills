@@ -1,8 +1,6 @@
 ---
 name: aerospace-engineering-client-explanation
-description: |
-  Explain complex aerospace engineer matters to aircraft manufacturers, airlines and space agencies in plain, honest language.
-  TRIGGERS - Use when a aerospace engineer needs a client explanation & communication guide for aircraft manufacturers, airlines and space agencies in design offices, test facilities and hangars.
+description: Explain complex aerospace engineer matters to aircraft manufacturers, airlines and space agencies in plain, honest language. TRIGGERS - Use when a aerospace engineer needs a client explanation & communication guide for aircraft manufacturers, airlines and space agencies in design offices, test facilities and hangars.
 category: Aerospace Engineering
 license: MIT
 version: 1.0

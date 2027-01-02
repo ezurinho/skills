@@ -1,10 +1,6 @@
 ---
 name: alibabacloud-cloudfw-vpc-firewall-diagnosis
-description: >
-  Diagnose Alibaba Cloud Cloud Firewall VPC firewall provisioning failures, route policy configuration failures,
-  and closure pre-check risks using read-only CloudFirewall, CBN, VPC, STS, and ActionTrail APIs. Use this skill when
-  troubleshooting VPC firewall creation failures, route policy/drainage configuration failures, firewall status stuck
-  in configuring, or assessing route and ACL impact before closing VPC firewall drainage.
+description: Diagnose Alibaba Cloud Cloud Firewall VPC firewall provisioning failures, route policy configuration failures, and closure pre-check risks using read-only CloudFirewall, CBN, VPC, STS, and ActionTrail APIs. Use this skill when troubleshooting VPC firewall creation failures, route policy/drainage configuration failures, firewall status stuck in configuring, or assessing route and ACL impact before closing VPC firewall drainage.
 license: Apache-2.0
 compatibility: >
   Requires Alibaba Cloud CLI (aliyun-cli >= 3.3.0) and Python 3.6+.

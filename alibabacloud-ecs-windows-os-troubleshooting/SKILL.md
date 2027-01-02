@@ -1,21 +1,6 @@
 ---
 name: alibabacloud-ecs-windows-os-troubleshooting
-description: >
-    Troubleshoot and repair Alibaba Cloud ECS Windows instances from inside
-    the GuestOS or remotely via Cloud Assistant. Use whenever the user reports
-    any Windows symptom or asks for a health check on an ECS Windows instance,
-    even vague ones like "check this machine":
-    boot failures (BSOD, black screen, boot loop, stuck at logo), crashes and
-    hangs, RDP/VNC login failures, network problems (internet access, ping,
-    DNS, DHCP, firewall, SMB), a port unreachable from outside
-    while the service is running (8080, 3389), inbound firewall port
-    blocking, disk and storage, Windows activation, Windows Update, time
-    synchronization, user accounts and permissions, BitLocker, drivers,
-    application crashes, certificates and TLS, scheduled tasks, slow
-    performance, configuration not taking effect, Cloud Assistant and
-    management channel issues. Supports online diagnosis (running system) and
-    offline diagnosis (faulty system disk mounted as a data disk) via a
-    direct in-GuestOS channel or remote aliyun ecs run-command.
+description: "Troubleshoot and repair Alibaba Cloud ECS Windows instances from inside the GuestOS or remotely via Cloud Assistant. Use whenever the user reports any Windows symptom or asks for a health check on an ECS Windows instance, even vague ones like \"check this machine\": boot failures (BSOD, black screen, boot loop, stuck at logo), crashes and hangs, RDP/VNC login failures, network problems (internet access, ping, DNS, DHCP, firewall, SMB), a port unreachable from outside while the service is running (8080, 3389), inbound firewall port blocking, disk and storage, Windows activation, Windows Update, time synchronization, user accounts and permissions, BitLocker, drivers, application crashes, certificates and TLS, scheduled tasks, slow performance, configuration not taking effect, Cloud Assistant and management channel issues. Supports online diagnosis (running system) and offline diagnosis (faulty system disk mounted as a data disk) via a direct in-GuestOS channel or remote aliyun ecs run-command."
 license: Apache-2.0
 compatibility: >
     Target must be an Alibaba Cloud ECS Windows instance with PowerShell 5.1+.

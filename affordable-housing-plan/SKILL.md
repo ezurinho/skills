@@ -1,8 +1,6 @@
 ---
 name: affordable-housing-plan
-description: |
-  Plan affordable housing programs.
-  TRIGGERS - Use when user needs help with affordable-housing-plan related tasks.
+description: Plan affordable housing programs. TRIGGERS - Use when user needs help with affordable-housing-plan related tasks.
 category: Government
 version: 1.0
 ---

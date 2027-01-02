@@ -1,18 +1,6 @@
 ---
 name: alibabacloud-idaas-pam-privilege-setup
-description: >
-  Use this skill for explicit IDaaS EIAM PAM access to cloud accounts, including hosting/JIT activation,
-  health checks, policy synchronization, user/application permission templates,
-  direct grants, PAM role queries, maintenance and dehosting.
-  Load it for offline PAM permission template drafts and selecting or correcting a
-  policy from a supplied list. Offline planning requires no cloud calls.
-  托管云账号、云账号托管、开启 PAM-JIT、开启特权访问能力、移除托管、解除特权托管、权限模板、授权权限模版、策略同步、直接授权、授权规则、PAM 云账号角色查询.
-  Route requests solely about cloud-account deregistration or independent-role cleanup
-  to account/role management, and enterprise application administration (托管应用,
-  application SSO) to application management. Answer those directly without listing,
-  searching, or reading this skill's files.
-  M2M applications belong in this workflow as privilege-grant subjects only.
-  Use the verified EIAM auxiliary API workflow for missing CLI metadata only within the same requested PAM operation.
+description: Use this skill for explicit IDaaS EIAM PAM access to cloud accounts, including hosting/JIT activation, health checks, policy synchronization, user/application permission templates, direct grants, PAM role queries, maintenance and dehosting. Load it for offline PAM permission template drafts and selecting or correcting a policy from a supplied list. Offline planning requires no cloud calls. 托管云账号、云账号托管、开启 PAM-JIT、开启特权访问能力、移除托管、解除特权托管、权限模板、授权权限模版、策略同步、直接授权、授权规则、PAM 云账号角色查询. Route requests solely about cloud-account deregistration or independent-role cleanup to account/role management, and enterprise application administration (托管应用, application SSO) to application management. Answer those directly without listing, searching, or reading this skill's files. M2M applications belong in this workflow as privilege-grant subjects only. Use the verified EIAM auxiliary API workflow for missing CLI metadata only within the same requested PAM operation.
 metadata:
   domain: aiops
 compatibility: Requires Python 3 (standard library only), aliyun CLI supporting --user-agent, EIAM plugin 0.9.12 or a compatible version, configured local profiles, and access to the confirmed regional EIAM service. New cloud account registration also requires the alibabacloud-idaas-cloud-identity-setup skill with a readable SKILL.md.

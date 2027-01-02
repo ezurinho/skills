@@ -1,7 +1,6 @@
 ---
-name: mckinsey-bcg-consulting
-description: |-
-  Use this skill as a router and knowledge graph for McKinsey/BCG-style consulting methods. Use when the user asks for structured problem solving, MECE issue trees, hypothesis-driven analysis, strategy, operations, execution, stakeholder management, consulting communication, proposals, high-pressure corporate navigation, professional-service career development, or applying multiple consulting frameworks together.
+name: MichaelRochonnn__mckinsey-bcg-consulting
+description: Use this skill as a router and knowledge graph for McKinsey/BCG-style consulting methods. Use when the user asks for structured problem solving, MECE issue trees, hypothesis-driven analysis, strategy, operations, execution, stakeholder management, consulting communication, proposals, high-pressure corporate navigation, professional-service career development, or applying multiple consulting frameworks together.
 metadata:
   short-description: McKinsey/BCG consulting method router
 ---

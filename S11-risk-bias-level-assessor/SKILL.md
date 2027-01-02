@@ -1,5 +1,5 @@
 ---
-name: Risk/Bias Level Assessor
+name: S11-risk-bias-level-assessor
 description: 评估偏倚风险与证据等级。 Use when: evidence_matrix 已完成. Do not use when: bias_assessment.csv 已存在.
 version: 2.0.0
 ---

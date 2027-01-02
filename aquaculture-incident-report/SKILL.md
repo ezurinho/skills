@@ -1,8 +1,6 @@
 ---
 name: aquaculture-incident-report
-description: |
-  Respond to, record and learn from incidents involving seafood buyers and processors in lakes, coastal sites and fish farms.
-  TRIGGERS - Use when a fish farm manager needs a incident reporting & response for seafood buyers and processors in lakes, coastal sites and fish farms.
+description: Respond to, record and learn from incidents involving seafood buyers and processors in lakes, coastal sites and fish farms. TRIGGERS - Use when a fish farm manager needs a incident reporting & response for seafood buyers and processors in lakes, coastal sites and fish farms.
 category: Aquaculture
 license: MIT
 version: 1.0

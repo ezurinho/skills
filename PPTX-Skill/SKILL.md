@@ -1,5 +1,5 @@
 ---
-name: pptx-skill
+name: PPTX-Skill
 description: Create, edit, and extract content from PowerPoint (.pptx) files; use when you need to generate slides programmatically, update existing decks, or export slide previews.
 license: MIT
 author: AIPOCH

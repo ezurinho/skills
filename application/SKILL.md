@@ -1,5 +1,5 @@
 ---
-name: grill-test
+name: application
 description: 依次执行原始 grill、to-spec、to-tickets、implement Skill，通过真实会话、审批和实际测试完成代码任务。
 ---
 

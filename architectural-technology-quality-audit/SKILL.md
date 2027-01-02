@@ -1,8 +1,6 @@
 ---
 name: architectural-technology-quality-audit
-description: |
-  Audit the quality of architectural technologist work in design studios and construction sites and drive measurable improvement.
-  TRIGGERS - Use when a architectural technologist needs a quality audit for architects, developers and homeowners in design studios and construction sites.
+description: Audit the quality of architectural technologist work in design studios and construction sites and drive measurable improvement. TRIGGERS - Use when a architectural technologist needs a quality audit for architects, developers and homeowners in design studios and construction sites.
 category: Architectural Technology
 license: MIT
 version: 1.0

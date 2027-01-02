@@ -1,9 +1,6 @@
 ---
 name: analyzing-network-latency
-description: Analyze network latency and optimize request patterns for faster communication.
-  Use when diagnosing slow network performance or optimizing API calls. Trigger with
-  phrases like "analyze network latency", "optimize API calls", or "reduce network
-  delays".
+description: Analyze network latency and optimize request patterns for faster communication. Use when diagnosing slow network performance or optimizing API calls. Trigger with phrases like "analyze network latency", "optimize API calls", or "reduce network delays".
 version: 1.21.0
 allowed-tools: Read, Write, Bash(curl:*), Bash(ping:*), Bash(traceroute:*), Grep
 license: MIT

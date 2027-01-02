@@ -1,5 +1,5 @@
 ---
-name: Narrative Spine Designer
+name: S13-narrative-spine-designer
 description: 生成综述叙事主线与论证骨架。 Use when: consensus_map 已完成. Do not use when: narrative_spine.md 已批准.
 version: 2.0.0
 ---

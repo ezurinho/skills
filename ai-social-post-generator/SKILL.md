@@ -1,8 +1,6 @@
 ---
 name: ai-social-post-generator
-description: |
-  Build AI social media post generators.
-  TRIGGERS - Use when user needs help with ai-social-post-generator related tasks.
+description: Build AI social media post generators. TRIGGERS - Use when user needs help with ai-social-post-generator related tasks.
 category: AI & Automation
 version: 1.0
 ---

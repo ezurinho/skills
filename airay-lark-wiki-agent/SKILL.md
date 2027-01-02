@@ -1,8 +1,7 @@
 ---
 name: airay-lark-wiki-agent
 version: 1.0.0
-description: |
-  飞书知识库完整 CRUD 操作。当用户需要创建、查询、更新、删除 wiki 节点，或进行批量操作、成员管理时使用。
+description: 飞书知识库完整 CRUD 操作。当用户需要创建、查询、更新、删除 wiki 节点，或进行批量操作、成员管理时使用。
 allowed-tools: Bash, AskUserQuestion
 author: 磊叔
 metadata:

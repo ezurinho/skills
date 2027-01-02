@@ -1,9 +1,6 @@
 ---
 name: action-uses-class
-description: >-
-  Classifies each GitHub Actions uses value as a full-length commit SHA, a
-  movable ref, a same-repo path, or a Docker image. Use when the user asks
-  whether a workflow pins an action before it runs.
+description: Classifies each GitHub Actions uses value as a full-length commit SHA, a movable ref, a same-repo path, or a Docker image. Use when the user asks whether a workflow pins an action before it runs.
 license: Apache-2.0
 compatibility: >-
   Python 3.10 or newer for scripts/classify_uses.py. Reads one local workflow

@@ -1,10 +1,6 @@
 ---
 name: alibabacloud-maxcompute-migration-service
-description: |
-  MMS skill for MaxCompute data migration operations.
-  Handles planning, source/metadata lookup, mapping, job/timer execution, monitoring, and managed migration mode.
-  Hard constraints: bounded source_id resolution, mandatory --name for create commands, and confirmation gate before create.
-  Trigger examples: migration plan, job/timer creation, progress watch, managed migration for a datasource.
+description: "MMS skill for MaxCompute data migration operations. Handles planning, source/metadata lookup, mapping, job/timer execution, monitoring, and managed migration mode. Hard constraints: bounded source_id resolution, mandatory --name for create commands, and confirmation gate before create. Trigger examples: migration plan, job/timer creation, progress watch, managed migration for a datasource."
 ---
 
 # MMS Data Migration Management

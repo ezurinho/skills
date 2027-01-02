@@ -1,8 +1,6 @@
 ---
 name: acquisition-prep
-description: |
-  Prepare for acquisition.
-  TRIGGERS - Use when user needs help with acquisition-prep related tasks.
+description: Prepare for acquisition. TRIGGERS - Use when user needs help with acquisition-prep related tasks.
 category: Startup
 version: 1.0
 ---

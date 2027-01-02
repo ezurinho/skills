@@ -1,5 +1,5 @@
 ---
-name: huawei-lite-watch-development
+name: AlanLinYu__huawei-lite-watch-development
 description: 规范华为 HarmonyOS Lite Wearable 轻智能手表应用的开发、修改、迁移、代码审查、性能优化和故障排查。用于包含 liteWearable、HML/CSS/JavaScript、JerryScript、common/rawfile、@system.file、@system.storage、@system.sensor 传感器、加速度计、陀螺仪、心率、计步、罗盘、气压计、佩戴状态、@system.vibrator、DevEco Studio 模拟器、@system.audio、64/256/512 KB JS heap、圆屏/方屏、图片内存池或旧版 API 兼容性的任务。Develop, review, migrate, optimize, or debug Huawei HarmonyOS Lite Wearable apps under strict HML, JavaScript, file, storage, sensor, vibration, memory, resource, audio, API-version, simulator, and real-device constraints.
 ---
 

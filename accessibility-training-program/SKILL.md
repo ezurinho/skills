@@ -1,8 +1,6 @@
 ---
 name: accessibility-training-program
-description: |
-  Design accessibility training.
-  TRIGGERS - Use when user needs help with accessibility-training-program related tasks.
+description: Design accessibility training. TRIGGERS - Use when user needs help with accessibility-training-program related tasks.
 category: Accessibility
 version: 1.0
 ---

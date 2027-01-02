@@ -1,5 +1,5 @@
 ---
-name: n8n-node-configuration
+name: LGJ-n8n-node-configuration
 description: Operation-aware node configuration guidance. Use when configuring nodes, understanding property dependencies, determining required fields, choosing between get_node_essentials and get_node_info, or learning common configuration patterns by node type.
 ---
 

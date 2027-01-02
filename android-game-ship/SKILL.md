@@ -1,9 +1,6 @@
 ---
 name: android-game-ship
-description: >-
-  Ship games on Android: Capacitor/Cordova wrappers, native Kotlin/Java
-  activity, Unity/Godot Android export, touch input, lifecycle, Play Store
-  packaging. Use when targeting Android phones/tablets or Google Play.
+description: "Ship games on Android: Capacitor/Cordova wrappers, native Kotlin/Java activity, Unity/Godot Android export, touch input, lifecycle, Play Store packaging. Use when targeting Android phones/tablets or Google Play."
 category: game-development
 author: SDF-01
 license: MIT

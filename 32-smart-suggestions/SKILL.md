@@ -1,10 +1,6 @@
 ---
-name: smart-suggestions
-description: |
-  Skill de sugestoes inteligentes de proxima acao. Analisa o estado atual do pipeline, artefatos produzidos,
-  pendencias e contexto do projeto para sugerir a proxima acao mais relevante ao usuario.
-  Trigger em: "o que fazer agora", "sugestao", "suggest", "proximo passo", "next", "what now",
-  "me ajuda a decidir", "priorizar".
+name: 32-smart-suggestions
+description: "Skill de sugestoes inteligentes de proxima acao. Analisa o estado atual do pipeline, artefatos produzidos, pendencias e contexto do projeto para sugerir a proxima acao mais relevante ao usuario. Trigger em: \"o que fazer agora\", \"sugestao\", \"suggest\", \"proximo passo\", \"next\", \"what now\", \"me ajuda a decidir\", \"priorizar\"."
 allowed-tools: Read, Glob, Grep
 metadata:
   argument-hint: "[--context pipeline | feature | general]"

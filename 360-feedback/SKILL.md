@@ -1,8 +1,6 @@
 ---
 name: 360-feedback
-description: |
-  Design 360-degree feedback programs with surveys.
-  TRIGGERS - Use when user needs help with 360-feedback related tasks.
+description: Design 360-degree feedback programs with surveys. TRIGGERS - Use when user needs help with 360-feedback related tasks.
 category: HR & People
 version: 1.0
 ---

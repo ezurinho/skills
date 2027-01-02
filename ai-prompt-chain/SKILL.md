@@ -1,8 +1,6 @@
 ---
 name: ai-prompt-chain
-description: |
-  Design AI prompt chains with conditional logic.
-  TRIGGERS - Use when user needs help with ai-prompt-chain related tasks.
+description: Design AI prompt chains with conditional logic. TRIGGERS - Use when user needs help with ai-prompt-chain related tasks.
 category: AI & Automation
 version: 1.0
 ---

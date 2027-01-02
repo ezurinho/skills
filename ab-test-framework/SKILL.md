@@ -1,5 +1,5 @@
 ---
-name: A/B Test Framework
+name: ab-test-framework
 skill_id: WEB-047
 domain: Web Development
 version: 1.0.0

@@ -1,5 +1,5 @@
 ---
-name: Reviewer Response Agent
+name: S25-reviewer-response-agent
 description: 生成审稿意见逐条回应。 Use when: 收到 reviewer comments. Do not use when: response_letter.md 已存在且未更新 comments.
 version: 2.0.0
 ---

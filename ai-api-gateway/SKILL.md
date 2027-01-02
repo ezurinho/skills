@@ -1,8 +1,6 @@
 ---
 name: ai-api-gateway
-description: |
-  Design AI API gateways with rate limiting and routing.
-  TRIGGERS - Use when user needs help with ai-api-gateway related tasks.
+description: Design AI API gateways with rate limiting and routing. TRIGGERS - Use when user needs help with ai-api-gateway related tasks.
 category: AI & Automation
 version: 1.0
 ---

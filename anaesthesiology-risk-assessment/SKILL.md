@@ -1,8 +1,6 @@
 ---
 name: anaesthesiology-risk-assessment
-description: |
-  Identify, score and control the risks in work for patients undergoing surgery or painful procedures in operating theatres and recovery units.
-  TRIGGERS - Use when a anaesthetist needs a risk assessment for patients undergoing surgery or painful procedures in operating theatres and recovery units.
+description: Identify, score and control the risks in work for patients undergoing surgery or painful procedures in operating theatres and recovery units. TRIGGERS - Use when a anaesthetist needs a risk assessment for patients undergoing surgery or painful procedures in operating theatres and recovery units.
 category: Anaesthesiology
 license: MIT
 version: 1.0

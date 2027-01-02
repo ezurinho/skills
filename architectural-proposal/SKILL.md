@@ -1,8 +1,6 @@
 ---
 name: architectural-proposal
-description: |
-  Write architectural project proposals.
-  TRIGGERS - Use when user needs help with architectural-proposal related tasks.
+description: Write architectural project proposals. TRIGGERS - Use when user needs help with architectural-proposal related tasks.
 category: Architecture
 version: 1.0
 ---

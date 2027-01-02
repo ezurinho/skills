@@ -1,15 +1,6 @@
 ---
 name: alibabacloud-agent-identity-agentrun-e2e
-description: >
-  Deploy and test an Alibaba Cloud agent with end-user authentication and
-  tool authorization, then clean up test resources. Use when someone wants
-  to deploy an AgentRun-hosted agent governed by AgentIdentity and verify
-  that only signed-in users reach it, that each tool receives the
-  credentials it needs without any secret in the code, and that authorization
-  rules allow or deny expected operations — or when they want to remove the
-  resources such a trial created. Covers first-time setup on an empty account,
-  re-verification after a change, and cleanup.
-  也响应"AgentRun 端到端测试""AgentIdentity 全流程验证""AgentRun 部署 Agent"等中文请求。
+description: Deploy and test an Alibaba Cloud agent with end-user authentication and tool authorization, then clean up test resources. Use when someone wants to deploy an AgentRun-hosted agent governed by AgentIdentity and verify that only signed-in users reach it, that each tool receives the credentials it needs without any secret in the code, and that authorization rules allow or deny expected operations — or when they want to remove the resources such a trial created. Covers first-time setup on an empty account, re-verification after a change, and cleanup. 也响应"AgentRun 端到端测试""AgentIdentity 全流程验证""AgentRun 部署 Agent"等中文请求。
 license: Apache-2.0
 compatibility: >
   Requires macOS or Linux (zsh/bash), Python >= 3.10, conda (miniforge or

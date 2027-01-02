@@ -1,8 +1,6 @@
 ---
 name: api-product-strategy
-description: |
-  Design API product strategies.
-  TRIGGERS - Use when user needs help with api-product-strategy related tasks.
+description: Design API product strategies. TRIGGERS - Use when user needs help with api-product-strategy related tasks.
 category: Product Management
 version: 1.0
 ---

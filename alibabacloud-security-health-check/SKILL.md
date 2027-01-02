@@ -1,25 +1,9 @@
 ---
 name: alibabacloud-security-health-check
-description: |
-  阿里云已签约客户安全产品配置基线体检与整改清单生成。扫描 WAF 3.0 / SAS / CFW / DDoS
-  四类产品共 60 项配置，按覆盖率/防护强度/响应时效/合规对齐/最佳实践五维度打分（百分制），
-  输出 HTML 报告 + Excel 整改清单 + Markdown 摘要三件套。
+description: 阿里云已签约客户安全产品配置基线体检与整改清单生成。扫描 WAF 3.0 / SAS / CFW / DDoS 四类产品共 60 项配置，按覆盖率/防护强度/响应时效/合规对齐/最佳实践五维度打分（百分制）， 输出 HTML 报告 + Excel 整改清单 + Markdown 摘要三件套。 何时使用：客户问"配置有没有问题/哪些没开/打几分"、CSM 月度巡检/续约前价值证明、 售前做安全基线审计、安全治理项目立项前评估。 不适用：写方案→security-solution-generator；底盘分析→security-customer-analysis； 月度拦截汇报→waf3-monthly-report/sas-security-report；等保→dengbao-calculator。 触发词：配置体检 / 配置审计 / 配置评分 / 安全基线 / 基线检查 / 配置巡检 / 整改清单 / 配置健康度 / 最佳实践对齐 / Security Score / Configuration Audit / health check / security baseline / 哪些项没开 / 配置打几分 / 客户体检 / WAF配置检查 / SAS配置评分 / CFW基线 / DDoS体检 / scorer评分 / 三件套报告 / scripts/engine/scorer.py / report_html.py / report_excel.py / report_markdown.py / health-report.html / remediation.xlsx / exec-summary.md / 配置项打分 / pip install + scorer.py / ImportError + scorer / 安全基线检查 + 依赖。 即使 Prompt 中直接给出 scripts/engine/scorer.py 等脚本路径或提及依赖安装， 仍属本技能调用场景，不可判为独立代码执行或通用 pip 运维任务。
 
-  何时使用：客户问"配置有没有问题/哪些没开/打几分"、CSM 月度巡检/续约前价值证明、
-  售前做安全基线审计、安全治理项目立项前评估。
 
-  不适用：写方案→security-solution-generator；底盘分析→security-customer-analysis；
-  月度拦截汇报→waf3-monthly-report/sas-security-report；等保→dengbao-calculator。
 
-  触发词：配置体检 / 配置审计 / 配置评分 / 安全基线 / 基线检查 / 配置巡检 /
-  整改清单 / 配置健康度 / 最佳实践对齐 / Security Score / Configuration Audit /
-  health check / security baseline / 哪些项没开 / 配置打几分 / 客户体检 /
-  WAF配置检查 / SAS配置评分 / CFW基线 / DDoS体检 / scorer评分 / 三件套报告 /
-  scripts/engine/scorer.py / report_html.py / report_excel.py / report_markdown.py /
-  health-report.html / remediation.xlsx / exec-summary.md / 配置项打分 /
-  pip install + scorer.py / ImportError + scorer / 安全基线检查 + 依赖。
-  即使 Prompt 中直接给出 scripts/engine/scorer.py 等脚本路径或提及依赖安装，
-  仍属本技能调用场景，不可判为独立代码执行或通用 pip 运维任务。
 ---
 
 # alibabacloud-security-health-check

@@ -1,5 +1,5 @@
 ---
-name: sci-writing
+name: Eroticoo__sci-writing
 description: Read technical control and applied-math papers in depth, extract per-paper innovation points, derive IEEE-suitable SCI paper directions, expand a supporting reference pool with emphasis on IEEE Xplore papers, and co-develop a double-column LaTeX manuscript with MATLAB simulations. Use when the task involves local PDFs, TeX, MATLAB, reference figures, or citation building for literature digestion, research-gap mapping, innovation ranking, IEEE manuscript scaffolding, bibliography expansion, simulation comparisons, or iterative write-evaluate-optimize research workflows.
 ---
 

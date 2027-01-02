@@ -1,5 +1,5 @@
 ---
-name: Revision Diff Mapper
+name: S26-revision-diff-mapper
 description: 建立 old/new manuscript 差异映射。 Use when: 修订稿已完成. Do not use when: revision_diff_report.md 已存在.
 version: 2.0.0
 ---

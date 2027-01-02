@@ -1,5 +1,5 @@
 ---
-name: Structure Balance Auditor
+name: Q04-structure-balance-auditor
 description: 检查范围、章节树与篇幅结构平衡性。 Use when: project_brief 或 outline 生成后. Do not use when: 尚未形成结构产物.
 version: 2.0.0
 ---

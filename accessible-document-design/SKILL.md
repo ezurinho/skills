@@ -1,8 +1,6 @@
 ---
 name: accessible-document-design
-description: |
-  Design accessible documents.
-  TRIGGERS - Use when user needs help with accessible-document-design related tasks.
+description: Design accessible documents. TRIGGERS - Use when user needs help with accessible-document-design related tasks.
 category: Accessibility
 version: 1.0
 ---

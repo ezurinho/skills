@@ -1,5 +1,5 @@
 ---
-name: audit-repo
+name: 1838904818__audit-repo
 description: Audit a software repository and turn reproducible signals into a prioritized, evidence-backed health report or compare audit snapshots over time. Use when Codex is asked to assess repository health, readiness, maintainability, test and CI coverage, dependency hygiene, documentation, security posture, technical debt, release risk, regression in repository hygiene, or the most important improvements to make before shipping or handing off a codebase.
 ---
 

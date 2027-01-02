@@ -1,5 +1,5 @@
 ---
-name: "paper2video"
+name: SunandBean__paper2video
 description: "Turn an arXiv paper into a narrated, fact-checked explainer video (1080p MP4) with animated 2D/3D scenes, subtitles and a verification report. Run with /paper2video <arxiv link or id> [overrides]."
 argument-hint: <arxiv link or id> [overrides] | synthesis <folder> [--json] [--out DIR] | short <job id> --plan | short <job id> <slug> | thumbnail <job id> --plan | thumbnail <job id> <slug>
 disable-model-invocation: true

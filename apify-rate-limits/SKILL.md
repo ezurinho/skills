@@ -1,9 +1,6 @@
 ---
 name: apify-rate-limits
-description: 'Handle Apify API rate limits with proper backoff and request queuing.
-  Use when hitting 429 errors, optimizing API request throughput, or implementing
-  rate-aware client wrappers. Trigger with "apify rate limit", "apify throttling",
-  "apify 429", "apify retry", "apify backoff", "too many requests apify".'
+description: "'Handle Apify API rate limits with proper backoff and request queuing. Use when hitting 429 errors, optimizing API request throughput, or implementing rate-aware client wrappers. Trigger with \"apify rate limit\", \"apify throttling\", \"apify 429\", \"apify retry\", \"apify backoff\", \"too many requests apify\".'"
 allowed-tools: Read, Write, Edit
 version: 1.5.0
 license: MIT

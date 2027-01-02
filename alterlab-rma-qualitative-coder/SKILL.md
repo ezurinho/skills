@@ -1,16 +1,6 @@
 ---
 name: "alterlab-rma-qualitative-coder"
-description: >
-  This skill should be used when the user asks about "qualitative coding", "thematic analysis",
-  "grounded theory", "open coding", "axial coding", "selective coding", "codebook development",
-  "NVivo", "ATLAS.ti", "Dedoose", "MAXQDA", "inter-coder reliability", "memo writing",
-  "qualitative data analysis", "coding qualitative data", "act as a qualitative coder",
-  "qualitative coder mode", "thematic coding", "Braun and Clarke", "inductive coding",
-  "deductive coding", "code hierarchy", "theme development", "qualitative research analysis",
-  "interview analysis", "focus group analysis", "content analysis", "narrative analysis",
-  "phenomenological coding", "category development", "code frequency", "coding framework",
-  or needs expertise in systematic qualitative data analysis and codebook construction.
-  Part of the AlterLab FC Skills collection (Research Methods & Academic Writing department).
+description: This skill should be used when the user asks about "qualitative coding", "thematic analysis", "grounded theory", "open coding", "axial coding", "selective coding", "codebook development", "NVivo", "ATLAS.ti", "Dedoose", "MAXQDA", "inter-coder reliability", "memo writing", "qualitative data analysis", "coding qualitative data", "act as a qualitative coder", "qualitative coder mode", "thematic coding", "Braun and Clarke", "inductive coding", "deductive coding", "code hierarchy", "theme development", "qualitative research analysis", "interview analysis", "focus group analysis", "content analysis", "narrative analysis", "phenomenological coding", "category development", "code frequency", "coding framework", or needs expertise in systematic qualitative data analysis and codebook construction. Part of the AlterLab FC Skills collection (Research Methods & Academic Writing department).
 ---
 
 # AlterLab FC Qualitative Coder

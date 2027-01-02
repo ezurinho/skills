@@ -1,8 +1,6 @@
 ---
 name: ai-latency-optimizer
-description: |
-  Optimize AI system latency and throughput.
-  TRIGGERS - Use when user needs help with ai-latency-optimizer related tasks.
+description: Optimize AI system latency and throughput. TRIGGERS - Use when user needs help with ai-latency-optimizer related tasks.
 category: AI & Automation
 version: 1.0
 ---

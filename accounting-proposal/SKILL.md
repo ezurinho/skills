@@ -1,8 +1,6 @@
 ---
 name: accounting-proposal
-description: |
-  Write accounting service proposals.
-  TRIGGERS - Use when user needs help with accounting-proposal related tasks.
+description: Write accounting service proposals. TRIGGERS - Use when user needs help with accounting-proposal related tasks.
 category: Accounting
 version: 1.0
 ---

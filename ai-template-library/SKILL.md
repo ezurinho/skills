@@ -1,8 +1,6 @@
 ---
 name: ai-template-library
-description: |
-  Build template libraries for AI applications.
-  TRIGGERS - Use when user needs help with ai-template-library related tasks.
+description: Build template libraries for AI applications. TRIGGERS - Use when user needs help with ai-template-library related tasks.
 category: AI & Automation
 version: 1.0
 ---

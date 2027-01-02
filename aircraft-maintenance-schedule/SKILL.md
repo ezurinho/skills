@@ -1,8 +1,6 @@
 ---
 name: aircraft-maintenance-schedule
-description: |
-  Create aircraft maintenance schedules with compliance.
-  TRIGGERS - Use when user needs help with aircraft-maintenance-schedule related tasks.
+description: Create aircraft maintenance schedules with compliance. TRIGGERS - Use when user needs help with aircraft-maintenance-schedule related tasks.
 category: Aviation
 version: 1.0
 ---

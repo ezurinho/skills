@@ -2,7 +2,7 @@
 name: 2d-animation-engine-router
 description: "Choose the right open-source 2D motion or video animation engine for an AI agent project: Motion Canvas, Remotion, GSAP, Anime.js, Manim, Pencil2D, OpenToonz, Synfig, or FFmpeg—with license notes and zero-NPX VAS skill mappings."
 category: video
-risk: safe
+risk: low
 source: local-original
 author: "Vie Agentic Skill contributors"
 license: MIT

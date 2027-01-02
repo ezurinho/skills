@@ -1,8 +1,6 @@
 ---
 name: air-traffic-control-supplies-procurement
-description: |
-  Specify, source and manage the supplies and materials used in control towers and radar centres.
-  TRIGGERS - Use when a air traffic controller needs a supplies & procurement for pilots, airlines and airport operators in control towers and radar centres.
+description: Specify, source and manage the supplies and materials used in control towers and radar centres. TRIGGERS - Use when a air traffic controller needs a supplies & procurement for pilots, airlines and airport operators in control towers and radar centres.
 category: Air Traffic Control
 license: MIT
 version: 1.0

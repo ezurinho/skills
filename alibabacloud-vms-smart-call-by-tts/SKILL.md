@@ -1,9 +1,6 @@
 ---
 name: alibabacloud-vms-smart-call-by-tts
-description: |
-  Alicloud VMS Smart Voice Call Skill. Use for making AI-powered voice calls with natural language intent.
-  The system automatically matches contacts from the address book and generates call content via LLM.
-  Triggers: "智能语音通知", "AI 打电话", "smart voice call", "SubmitIntent", "给某人打电话", "语音通知提醒".
+description: "Alicloud VMS Smart Voice Call Skill. Use for making AI-powered voice calls with natural language intent. The system automatically matches contacts from the address book and generates call content via LLM. Triggers: \"智能语音通知\", \"AI 打电话\", \"smart voice call\", \"SubmitIntent\", \"给某人打电话\", \"语音通知提醒\"."
 ---
 
 # Alibaba Cloud VMS Smart Voice Call

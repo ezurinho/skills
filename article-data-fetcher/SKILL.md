@@ -1,9 +1,6 @@
 ---
 name: article-data-fetcher
-description: >-
-  Given an article DOI or PubMed ID, discover and download the genomics data
-  files deposited by the authors (VCF, FASTA, H5AD, CSV, JSON, BAM, etc.) from
-  public repositories such as GEO, ENA, Zenodo, Figshare, Dryad, and OSF.
+description: Given an article DOI or PubMed ID, discover and download the genomics data files deposited by the authors (VCF, FASTA, H5AD, CSV, JSON, BAM, etc.) from public repositories such as GEO, ENA, Zenodo, Figshare, Dryad, and OSF.
 license: MIT
 metadata:
   version: "0.1.0"

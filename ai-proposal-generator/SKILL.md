@@ -1,8 +1,6 @@
 ---
 name: ai-proposal-generator
-description: |
-  Build AI proposal generation systems.
-  TRIGGERS - Use when user needs help with ai-proposal-generator related tasks.
+description: Build AI proposal generation systems. TRIGGERS - Use when user needs help with ai-proposal-generator related tasks.
 category: AI & Automation
 version: 1.0
 ---

@@ -1,17 +1,6 @@
 ---
 name: android-review
-description: >-
-  Review someone else's open GitHub PR on an Android app end to end: what the
-  PR claims (body, Jira or Linear ticket, PR template), an independent code review
-  (architecture, side effects), the attached screenshots and videos, and a
-  device check of base vs PR head when the PR changes UI. Posts one review
-  (inline comments, verdict): an APPROVE or COMMENT with every check done goes
-  out by itself; REQUEST_CHANGES or anything left unchecked waits for the developer's OK. Use when the user
-  types /android-review, asks to review a PR (by number, URL or branch), or
-  asks whether our review comments on a PR were addressed ("were my comments
-  addressed?", "tudo foi addressado?"). With no PR it listens for PRs that
-  request the developer's review and starts each in its own session
-  ("listen for reviews", "fica ouvindo PRs para eu revisar").
+description: "Review someone else's open GitHub PR on an Android app end to end: what the PR claims (body, Jira or Linear ticket, PR template), an independent code review (architecture, side effects), the attached screenshots and videos, and a device check of base vs PR head when the PR changes UI. Posts one review (inline comments, verdict): an APPROVE or COMMENT with every check done goes out by itself; REQUEST_CHANGES or anything left unchecked waits for the developer's OK. Use when the user types /android-review, asks to review a PR (by number, URL or branch), or asks whether our review comments on a PR were addressed (\"were my comments addressed?\", \"tudo foi addressado?\"). With no PR it listens for PRs that request the developer's review and starts each in its own session (\"listen for reviews\", \"fica ouvindo PRs para eu revisar\")."
 ---
 
 # Android Review

@@ -1,5 +1,5 @@
 ---
-name: ky-markdown-rebuilder
+name: KyrieCheungYep__ky-markdown-rebuilder
 description: Rebuild visual documents into reliable Markdown by combining text extraction with page or screenshot alignment. Use when converting or cleaning up PDFs, slide decks, PPT/PPTX files, HTML pages, long screenshots, Word-like reports, whitepapers, course materials, business decks, scanned documents, or visually dense documents where plain text extraction may jumble layout, charts, timelines, diagrams, tables, screenshots, or logos.
 metadata:
   short-description: Rebuild visual documents into page-aligned Markdown

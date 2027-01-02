@@ -1,8 +1,6 @@
 ---
 name: anaesthesiology-metrics-review
-description: |
-  Track, interpret and act on the outcome metrics that matter for a anaesthetist.
-  TRIGGERS - Use when a anaesthetist needs a metrics & outcomes review for patients undergoing surgery or painful procedures in operating theatres and recovery units.
+description: Track, interpret and act on the outcome metrics that matter for a anaesthetist. TRIGGERS - Use when a anaesthetist needs a metrics & outcomes review for patients undergoing surgery or painful procedures in operating theatres and recovery units.
 category: Anaesthesiology
 license: MIT
 version: 1.0

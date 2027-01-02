@@ -1,20 +1,6 @@
 ---
 name: abp-dev
-description: >
-  Expert guide for developing applications with the ABP Framework (abp.io) using ASP.NET Core,
-  DDD patterns, and MVC / Razor Pages / Angular / Blazor / .NET MAUI / React Native UI. Use this skill
-  whenever the user mentions ABP, abp.io,
-  Volo.Abp, AbpModule, application services, aggregate roots, domain services, ABP CLI, 
-  IRepository, PermissionDefinitionProvider, IDataSeedContributor, Auto API Controllers,
-  AbpDbContext, or any ABP-specific concept. Also trigger for questions about layered ABP project
-  structure, startup templates, or ABP module dependencies. Always consult this skill before
-  generating any ABP-related code, architecture advice, or explaining ABP concepts — even for
-  seemingly simple questions like "how do I create an entity in ABP". Every task starts with
-  Phase 0 context intake: inspect the existing code through a knowledge graph, read the repo's
-  plan/design markdown, settle the UI source of truth (Stitch MCP if connected, otherwise the
-  project's existing UI as the reference), confirm scope with the user, then apply ABP standards,
-  SOLID and design patterns.
-  source: "https://docs.abp.io/en/abp/latest/"
+description: "Expert guide for developing applications with the ABP Framework (abp.io) using ASP.NET Core, DDD patterns, and MVC / Razor Pages / Angular / Blazor / .NET MAUI / React Native UI. Use this skill whenever the user mentions ABP, abp.io, Volo.Abp, AbpModule, application services, aggregate roots, domain services, ABP CLI, IRepository, PermissionDefinitionProvider, IDataSeedContributor, Auto API Controllers, AbpDbContext, or any ABP-specific concept. Also trigger for questions about layered ABP project structure, startup templates, or ABP module dependencies. Always consult this skill before generating any ABP-related code, architecture advice, or explaining ABP concepts — even for seemingly simple questions like \"how do I create an entity in ABP\". Every task starts with Phase 0 context intake: inspect the existing code through a knowledge graph, read the repo's plan/design markdown, settle the UI source of truth (Stitch MCP if connected, otherwise the project's existing UI as the reference), confirm scope with the user, then apply ABP standards, SOLID and design patterns. source: \"https://docs.abp.io/en/abp/latest/\""
 ---
 # Author:"Samer Abdallah"
 # company:"Xprema Systems"

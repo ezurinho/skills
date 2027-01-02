@@ -1,19 +1,6 @@
 ---
 name: architecture-explorer
-description: >-
-  Build an interactive 3D architecture explorer — an expandable pipeline graph
-  where clicking a component isolates it and shows what it does, why it exists,
-  what it saves the buyer and what the user feels. Use this skill whenever
-  someone wants to explain, present, demo, pitch or document how a system works:
-  "architecture diagram", "architecture design", "system diagram", "component
-  diagram", "show how this works", "explain my architecture", "diagram for a
-  demo video", "an architecture page for the frontend", "visualise the request
-  flow", "3D graph of the system", or a client/investor/sales presentation of a
-  technical system. Also use it when adding an Architecture tab to a Next.js or
-  React app, when someone needs per-component cost and quality rationale, or
-  when a force-directed graph looks flat, unreadable, or fights the mouse.
-  Prefer this over hand-rolling a graph or reaching for draw.io whenever the
-  diagram needs to be explored live rather than exported as a static picture.
+description: "Build an interactive 3D architecture explorer — an expandable pipeline graph where clicking a component isolates it and shows what it does, why it exists, what it saves the buyer and what the user feels. Use this skill whenever someone wants to explain, present, demo, pitch or document how a system works: \"architecture diagram\", \"architecture design\", \"system diagram\", \"component diagram\", \"show how this works\", \"explain my architecture\", \"diagram for a demo video\", \"an architecture page for the frontend\", \"visualise the request flow\", \"3D graph of the system\", or a client/investor/sales presentation of a technical system. Also use it when adding an Architecture tab to a Next.js or React app, when someone needs per-component cost and quality rationale, or when a force-directed graph looks flat, unreadable, or fights the mouse. Prefer this over hand-rolling a graph or reaching for draw.io whenever the diagram needs to be explored live rather than exported as a static picture."
 ---
 
 # Interactive architecture explorer

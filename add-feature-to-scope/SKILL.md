@@ -1,8 +1,6 @@
 ---
 name: add-feature-to-scope
-description: >-
-  Add a feature to an in-progress project's spec, or change the scope of an
-  existing one. Use for "/add-feature-to-scope <description>".
+description: Add a feature to an in-progress project's spec, or change the scope of an existing one. Use for "/add-feature-to-scope <description>".
 disable-model-invocation: true
 ---
 

@@ -1,7 +1,13 @@
 ---
 name: agent-swarm-deployer
 description: Deploys swarms of sub-agents for massive parallel data processing tasks. Unlike agent-army (which is for code changes), this is for DATA tasks -- processing 1000 documents, analyzing datasets, bulk content generation. Configurable swarm size, task distribution, result aggregation, progress tracking, and error recovery.
-tools: Read, Write, Bash, Agent, Glob, Grep
+tools:
+- Read
+- Write
+- Bash
+- Agent
+- Glob
+- Grep
 user_invocable: true
 ---
 

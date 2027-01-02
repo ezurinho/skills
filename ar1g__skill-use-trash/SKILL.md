@@ -1,13 +1,6 @@
 ---
-name: use-trash
-description: >-
-  Sets up the session to use `trash` (macOS) or `trash-put` via trash-cli
-  (Linux) instead of `rm` for all file deletions — keeping files recoverable
-  from the Trash rather than permanently gone. Checks if the tool is installed
-  and offers to install it if not. Trigger this skill when the user says "use
-  trash instead of rm", "safe delete", "don't use rm", wants to avoid accidental
-  data loss, or asks about safer file deletion. Also trigger at the start of any
-  session involving file cleanup or deletion where reversibility matters.
+name: ar1g__skill-use-trash
+description: Sets up the session to use `trash` (macOS) or `trash-put` via trash-cli (Linux) instead of `rm` for all file deletions — keeping files recoverable from the Trash rather than permanently gone. Checks if the tool is installed and offers to install it if not. Trigger this skill when the user says "use trash instead of rm", "safe delete", "don't use rm", wants to avoid accidental data loss, or asks about safer file deletion. Also trigger at the start of any session involving file cleanup or deletion where reversibility matters.
 ---
 
 # Use Trash Instead of rm

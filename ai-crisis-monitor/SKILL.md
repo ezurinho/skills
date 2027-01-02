@@ -1,8 +1,6 @@
 ---
 name: ai-crisis-monitor
-description: |
-  Build AI crisis monitoring and alerting systems.
-  TRIGGERS - Use when user needs help with ai-crisis-monitor related tasks.
+description: Build AI crisis monitoring and alerting systems. TRIGGERS - Use when user needs help with ai-crisis-monitor related tasks.
 category: AI & Automation
 version: 1.0
 ---

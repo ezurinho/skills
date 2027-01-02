@@ -1,9 +1,6 @@
 ---
-name: "r00-ComposioHQ-awesome-claude-skills--ecommerce"
-description: >
-  🛒 E-commerce & Retail skill suite derived from ComposioHQ/awesome-claude-skills.
-  Product catalogue optimisation, conversion rate, customer journey and retail analytics.
-  Provides 10 specialised commands for ecommerce, retail, shopify workflows.
+name: OrdinaryChart__r08-composiohq-awesome-claude-skills-ecommerce
+description: 🛒 E-commerce & Retail skill suite derived from ComposioHQ/awesome-claude-skills. Product catalogue optimisation, conversion rate, customer journey and retail analytics. Provides 10 specialised commands for ecommerce, retail, shopify workflows.
 version: "1.0.0"
 domain: ecommerce
 tags: ["ecommerce", "retail", "shopify", "woocommerce", "conversion", "ux"]

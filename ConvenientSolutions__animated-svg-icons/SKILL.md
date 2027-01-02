@@ -1,5 +1,5 @@
 ---
-name: animated-svg-icons
+name: ConvenientSolutions__animated-svg-icons
 description: How to build, animate, debug, and optimize high-fidelity interactive SVG icons using Framer Motion or requestAnimationFrame. Make sure to use this skill whenever the user requests creating a new animated icon, fixing a sticky or glitchy hover transition on an SVG, implementing hover states for cards, or refining micro-animations, even if they don't explicitly mention 'Framer Motion' or 'requestAnimationFrame'.
 ---
 

@@ -1,7 +1,6 @@
 ---
 name: alchemy-core-workflow-a
-description: >-
-  Design a multi-chain holdings workflow on Alchemy Portfolio APIs with explicit pagination, partial-failure, privacy, and reconciliation contracts. Use when building wallet portfolio views. Trigger with "Alchemy portfolio", "multi-chain token balances", or "wallet holdings dashboard".
+description: Design a multi-chain holdings workflow on Alchemy Portfolio APIs with explicit pagination, partial-failure, privacy, and reconciliation contracts. Use when building wallet portfolio views. Trigger with "Alchemy portfolio", "multi-chain token balances", or "wallet holdings dashboard".
 allowed-tools: Read,Glob,Grep,Write,Edit
 argument-hint: "<address-set> <network-set> <freshness-slo>"
 version: 2.0.0

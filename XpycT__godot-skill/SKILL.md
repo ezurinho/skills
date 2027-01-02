@@ -1,5 +1,5 @@
 ---
-name: godot-4-7-2
+name: XpycT__godot-skill
 description: Use for Godot 4.7.2 projects. Implement, review, debug, and validate GDScript, scenes, resources, shaders, editor tooling, procedural generation, CLI runs, tests, exports, and worktrees while enforcing 4.7.2 API compatibility.
 version: 1.1.0
 author: XpycT

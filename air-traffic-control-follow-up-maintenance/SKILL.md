@@ -1,8 +1,6 @@
 ---
 name: air-traffic-control-follow-up-maintenance
-description: |
-  Plan follow-up and maintenance so gains for pilots, airlines and airport operators are checked and sustained.
-  TRIGGERS - Use when a air traffic controller needs a follow-up & maintenance schedule for pilots, airlines and airport operators in control towers and radar centres.
+description: Plan follow-up and maintenance so gains for pilots, airlines and airport operators are checked and sustained. TRIGGERS - Use when a air traffic controller needs a follow-up & maintenance schedule for pilots, airlines and airport operators in control towers and radar centres.
 category: Air Traffic Control
 license: MIT
 version: 1.0

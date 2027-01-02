@@ -1,8 +1,6 @@
 ---
 name: aquaculture-new-client-onboarding
-description: |
-  Onboard seafood buyers and processors smoothly into a fish farm manager's service in lakes, coastal sites and fish farms.
-  TRIGGERS - Use when a fish farm manager needs a new client onboarding pack for seafood buyers and processors in lakes, coastal sites and fish farms.
+description: Onboard seafood buyers and processors smoothly into a fish farm manager's service in lakes, coastal sites and fish farms. TRIGGERS - Use when a fish farm manager needs a new client onboarding pack for seafood buyers and processors in lakes, coastal sites and fish farms.
 category: Aquaculture
 license: MIT
 version: 1.0

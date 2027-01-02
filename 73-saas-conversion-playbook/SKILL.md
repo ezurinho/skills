@@ -1,8 +1,6 @@
 ---
-name: saas-conversion-playbook
-description: |
-  Audita e melhora a conversao do funil SaaS.
-  Trigger em: "auditoria de conversão", "auditar meu SaaS", "onde colocar o paywall", "desenhar onboarding", "trial to paid", "freemium ou trial", "reverse trial", "hard paywall", "evento de ativação", "aha moment", "gatilho de upgrade", "funil de assinatura", "R por mil usuários", "modelo de monetização SaaS", "quiz de onboarding", "paywall genérico", "downsell", "cancel-save", "paywall que converte", "paywall multi-página", "fluxo de paywall", "timeline do trial", "win-back", "fricção positiva", "quando mostrar o paywall", "teste de paywall".
+name: 73-saas-conversion-playbook
+description: "Audita e melhora a conversao do funil SaaS. Trigger em: \"auditoria de conversão\", \"auditar meu SaaS\", \"onde colocar o paywall\", \"desenhar onboarding\", \"trial to paid\", \"freemium ou trial\", \"reverse trial\", \"hard paywall\", \"evento de ativação\", \"aha moment\", \"gatilho de upgrade\", \"funil de assinatura\", \"R por mil usuários\", \"modelo de monetização SaaS\", \"quiz de onboarding\", \"paywall genérico\", \"downsell\", \"cancel-save\", \"paywall que converte\", \"paywall multi-página\", \"fluxo de paywall\", \"timeline do trial\", \"win-back\", \"fricção positiva\", \"quando mostrar o paywall\", \"teste de paywall\"."
 allowed-tools: Read, Grep, Glob, Write
 metadata:
   argument-hint: "<URL, pitch ou descrição do produto> [--modelo atual]"

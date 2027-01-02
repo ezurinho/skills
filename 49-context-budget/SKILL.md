@@ -1,8 +1,6 @@
 ---
-name: context-budget
-description: |
-  Mede e reduz o peso de contexto carregado pelo agente.
-  Trigger em: "contexto inchado", "context overflow", "quanto contexto estou usando", "sessao lenta", "respostas degradadas", "context budget", "tokens carregados", "custo fixo de contexto", "overhead de rules", "overhead dos agents", "impacto do MCP no contexto", "headroom de contexto".
+name: 49-context-budget
+description: "Mede e reduz o peso de contexto carregado pelo agente. Trigger em: \"contexto inchado\", \"context overflow\", \"quanto contexto estou usando\", \"sessao lenta\", \"respostas degradadas\", \"context budget\", \"tokens carregados\", \"custo fixo de contexto\", \"overhead de rules\", \"overhead dos agents\", \"impacto do MCP no contexto\", \"headroom de contexto\"."
 metadata:
   id: 49-context-budget
   version: 1.0.0

@@ -1,8 +1,6 @@
 ---
 name: ai-deployment-strategy
-description: |
-  Design AI model deployment strategies with rollout.
-  TRIGGERS - Use when user needs help with ai-deployment-strategy related tasks.
+description: Design AI model deployment strategies with rollout. TRIGGERS - Use when user needs help with ai-deployment-strategy related tasks.
 category: AI & Automation
 version: 1.0
 ---

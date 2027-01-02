@@ -1,5 +1,5 @@
 ﻿---
-name: paper-obsidian-review
+name: LiLiXJTU__paper-obsidian-review
 description: Use when the user wants to turn one or more papers, code repositories, PDFs, or research topics into structured Obsidian literature-review notes, especially with local PDF/code links, framework figures, reproducibility notes, and academic Chinese section headings.
 ---
 

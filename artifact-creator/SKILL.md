@@ -1,12 +1,6 @@
 ---
 name: artifact-creator
-description: |
-  Create or revise Agent Skills, host plugins and subagents, MCP servers and
-  client configurations, hooks, and marketplace catalogs against their actual
-  specifications. Use when building reusable agent capabilities or consolidating
-  creator tooling without inventing a universal host format. Trigger with
-  "create an agent skill", "build a plugin", "create an MCP server", "add a
-  subagent", or "scaffold an agent integration".
+description: Create or revise Agent Skills, host plugins and subagents, MCP servers and client configurations, hooks, and marketplace catalogs against their actual specifications. Use when building reusable agent capabilities or consolidating creator tooling without inventing a universal host format. Trigger with "create an agent skill", "build a plugin", "create an MCP server", "add a subagent", or "scaffold an agent integration".
 allowed-tools: Read,Write,Edit
 version: 1.0.0
 author: Jeremy Longshore <jeremy@intentsolutions.io>

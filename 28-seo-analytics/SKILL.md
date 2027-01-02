@@ -1,5 +1,5 @@
 ---
-name: seo-28
+name: 28-seo-analytics
 description: 28. SEO Analytics (SEO). Use when the request involves: seo analytics, ga4, search console data, seo reporting, keyword tracking, organic traffic analysis. Not for topics owned by sibling SEO skills or other categories; routed by seo-master.
 ---
 

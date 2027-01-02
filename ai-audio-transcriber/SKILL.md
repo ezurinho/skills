@@ -1,8 +1,6 @@
 ---
 name: ai-audio-transcriber
-description: |
-  Build AI audio transcription systems.
-  TRIGGERS - Use when user needs help with ai-audio-transcriber related tasks.
+description: Build AI audio transcription systems. TRIGGERS - Use when user needs help with ai-audio-transcriber related tasks.
 category: AI & Automation
 version: 1.0
 ---

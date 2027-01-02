@@ -1,8 +1,6 @@
 ---
 name: aircraft-maintenance-quality-audit
-description: |
-  Audit the quality of aircraft maintenance engineer work in hangars and line stations and drive measurable improvement.
-  TRIGGERS - Use when a aircraft maintenance engineer needs a quality audit for airlines, operators and passengers (indirectly) in hangars and line stations.
+description: Audit the quality of aircraft maintenance engineer work in hangars and line stations and drive measurable improvement. TRIGGERS - Use when a aircraft maintenance engineer needs a quality audit for airlines, operators and passengers (indirectly) in hangars and line stations.
 category: Aircraft Maintenance
 license: MIT
 version: 1.0

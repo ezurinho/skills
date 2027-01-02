@@ -1,8 +1,6 @@
 ---
-name: pattern-conformity
-description: |
-  Extrai e aplica convencoes existentes do repositorio.
-  Trigger em: "segue o padrao do projeto", "coda igual ao resto", "nao reinventa padrao", "detecta padroes do codebase", "code style do projeto", "padrao do projeto", "convencao do projeto", "coda consistente", "mesma convencao", "sem reinventar roda", "padrao de codigo", "patterns do codebase", "pattern enforcement", "conformidade de padrao", "convencoes de naming", "padrao de tratamento de erro", "mesma estrutura do projeto", "detecta as convencoes", "extrai padroes de coding", "como o projeto estrutura".
+name: 47-pattern-conformity
+description: "Extrai e aplica convencoes existentes do repositorio. Trigger em: \"segue o padrao do projeto\", \"coda igual ao resto\", \"nao reinventa padrao\", \"detecta padroes do codebase\", \"code style do projeto\", \"padrao do projeto\", \"convencao do projeto\", \"coda consistente\", \"mesma convencao\", \"sem reinventar roda\", \"padrao de codigo\", \"patterns do codebase\", \"pattern enforcement\", \"conformidade de padrao\", \"convencoes de naming\", \"padrao de tratamento de erro\", \"mesma estrutura do projeto\", \"detecta as convencoes\", \"extrai padroes de coding\", \"como o projeto estrutura\"."
 allowed-tools: Read, Grep, Glob, Bash
 metadata:
   argument-hint: "[area-alvo] [--update]"

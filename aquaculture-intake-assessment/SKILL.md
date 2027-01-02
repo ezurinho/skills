@@ -1,8 +1,6 @@
 ---
 name: aquaculture-intake-assessment
-description: |
-  Run a structured intake and initial assessment for seafood buyers and processors in lakes, coastal sites and fish farms.
-  TRIGGERS - Use when a fish farm manager needs a intake & initial assessment for seafood buyers and processors in lakes, coastal sites and fish farms.
+description: Run a structured intake and initial assessment for seafood buyers and processors in lakes, coastal sites and fish farms. TRIGGERS - Use when a fish farm manager needs a intake & initial assessment for seafood buyers and processors in lakes, coastal sites and fish farms.
 category: Aquaculture
 license: MIT
 version: 1.0

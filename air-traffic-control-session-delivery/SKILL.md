@@ -1,8 +1,6 @@
 ---
 name: air-traffic-control-session-delivery
-description: |
-  Prepare for and deliver a professional session or appointment for pilots, airlines and airport operators in control towers and radar centres.
-  TRIGGERS - Use when a air traffic controller needs a session delivery guide for pilots, airlines and airport operators in control towers and radar centres.
+description: Prepare for and deliver a professional session or appointment for pilots, airlines and airport operators in control towers and radar centres. TRIGGERS - Use when a air traffic controller needs a session delivery guide for pilots, airlines and airport operators in control towers and radar centres.
 category: Air Traffic Control
 license: MIT
 version: 1.0

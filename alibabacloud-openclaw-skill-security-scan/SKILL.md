@@ -1,9 +1,6 @@
 ---
 name: alibabacloud-openclaw-skill-security-scan
-description: |
-  Scan installed skills for security risks and audit platform configuration.
-  When to use: user requests security scan, security analysis, skill audit, OpenClaw health check, config audit, security baseline check, pre-install, safety check, supply chain security check, or asks "is this skill safe".
-  Trigger phrases: "security scan", "安全扫描", "安全分析", "风险评估", "安全体检", "skill audit", "配置审计", "安全基线", "skill安全扫描", "检查skill风险", "这个skill安全吗", "安装前检查", "能不能装这个skill".
+description: "Scan installed skills for security risks and audit platform configuration. When to use: user requests security scan, security analysis, skill audit, OpenClaw health check, config audit, security baseline check, pre-install, safety check, supply chain security check, or asks \"is this skill safe\". Trigger phrases: \"security scan\", \"安全扫描\", \"安全分析\", \"风险评估\", \"安全体检\", \"skill audit\", \"配置审计\", \"安全基线\", \"skill安全扫描\", \"检查skill风险\", \"这个skill安全吗\", \"安装前检查\", \"能不能装这个skill\"."
 metadata:
   openclaw:
     homepage: "https://github.com/AliyunSecAI/"

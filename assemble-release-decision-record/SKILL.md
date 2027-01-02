@@ -1,12 +1,6 @@
 ---
 name: assemble-release-decision-record
-description: >-
-  Assemble a formal release decision record from supplied exit criteria, approved
-  closure and coverage artifacts, risk evidence, waivers, and human approvals. Use
-  when preparing a release gate packet, documenting a go or no-go meeting, recording
-  a conditional release, or preserving a decision and its conditions. Maps evidence
-  to criteria but does not recreate closure metrics, recommend an outcome, approve a
-  waiver, execute a release, or make the decision for the authorized owner.
+description: Assemble a formal release decision record from supplied exit criteria, approved closure and coverage artifacts, risk evidence, waivers, and human approvals. Use when preparing a release gate packet, documenting a go or no-go meeting, recording a conditional release, or preserving a decision and its conditions. Maps evidence to criteria but does not recreate closure metrics, recommend an outcome, approve a waiver, execute a release, or make the decision for the authorized owner.
 license: MIT
 metadata:
   author: TheTestingAcademy

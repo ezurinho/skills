@@ -1,8 +1,6 @@
 ---
 name: alignment-workshop
-description: |
-  Design alignment workshops for team and stakeholder buy-in.
-  TRIGGERS - Use when user needs help with alignment-workshop related tasks.
+description: Design alignment workshops for team and stakeholder buy-in. TRIGGERS - Use when user needs help with alignment-workshop related tasks.
 category: Consulting
 version: 1.0
 ---

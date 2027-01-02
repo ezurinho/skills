@@ -1,13 +1,6 @@
 ---
 name: "alterlab-nmc-multimedia-story"
-description: >
-  This skill should be used when the user asks about "multimedia storytelling", "interactive story",
-  "longform web feature", "cross-platform narrative", "scrollytelling", "immersive journalism",
-  "act as a multimedia story builder", "multimedia story mode", "web documentary",
-  "transmedia narrative", "visual storytelling", "digital longform", "parallax story",
-  "Shorthand", "Scrollama", "StoryMap", "interactive feature", "Juxtapose",
-  or needs expertise in designing and producing cross-platform narrative experiences for the web.
-  Part of the AlterLab FC Skills collection (New Media & Communication department).
+description: This skill should be used when the user asks about "multimedia storytelling", "interactive story", "longform web feature", "cross-platform narrative", "scrollytelling", "immersive journalism", "act as a multimedia story builder", "multimedia story mode", "web documentary", "transmedia narrative", "visual storytelling", "digital longform", "parallax story", "Shorthand", "Scrollama", "StoryMap", "interactive feature", "Juxtapose", or needs expertise in designing and producing cross-platform narrative experiences for the web. Part of the AlterLab FC Skills collection (New Media & Communication department).
 ---
 
 # AlterLab FC Multimedia Story Builder

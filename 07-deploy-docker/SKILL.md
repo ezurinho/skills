@@ -1,8 +1,6 @@
 ---
-name: deploy-docker
-description: |
-  Prepara imagens, infraestrutura e deploy de aplicacoes.
-  Trigger em: "deploy", "Docker", "Dockerfile", "docker-compose", "CI/CD", "pipeline CI/CD", "GitHub Actions", "nginx", "SSL", "produção", "staging", "Kubernetes", "AWS", "infraestrutura", "ambiente", "build", "release".
+name: 07-deploy-docker
+description: "Prepara imagens, infraestrutura e deploy de aplicacoes. Trigger em: \"deploy\", \"Docker\", \"Dockerfile\", \"docker-compose\", \"CI/CD\", \"pipeline CI/CD\", \"GitHub Actions\", \"nginx\", \"SSL\", \"produção\", \"staging\", \"Kubernetes\", \"AWS\", \"infraestrutura\", \"ambiente\", \"build\", \"release\"."
 allowed-tools: Read, Edit, Write, Grep, Glob, Bash(docker *), Bash(docker-compose *), Bash(git *), Bash(npm run *), Bash(gh *)
 ---
 

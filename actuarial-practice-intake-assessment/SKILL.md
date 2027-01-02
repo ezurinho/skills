@@ -1,8 +1,6 @@
 ---
 name: actuarial-practice-intake-assessment
-description: |
-  Run a structured intake and initial assessment for insurers, pension schemes and regulators in insurance and pensions offices.
-  TRIGGERS - Use when a actuary needs a intake & initial assessment for insurers, pension schemes and regulators in insurance and pensions offices.
+description: Run a structured intake and initial assessment for insurers, pension schemes and regulators in insurance and pensions offices. TRIGGERS - Use when a actuary needs a intake & initial assessment for insurers, pension schemes and regulators in insurance and pensions offices.
 category: Actuarial Practice
 license: MIT
 version: 1.0

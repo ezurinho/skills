@@ -1,14 +1,6 @@
 ---
-name: okf-generator
-description: >
-  Generate OKF (Open Knowledge Format) v0.2 knowledge bundles from codebases,
-  and look up exact concepts for AI agent context injection. Use this skill
-  whenever the user wants to: index a codebase, generate OKF bundles, extract
-  code knowledge into structured markdown, convert codebases into training data,
-  look up functions/classes/modules by name, prime an AI agent with codebase
-  context, or integrate codebase knowledge with OpenCode or other AI coding agents.
-  Also trigger for phrases like "index my code", "generate knowledge bundle",
-  "extract codebase concepts", "what does X class do", or "look up X in OKF".
+name: UmairBaig8__okf-generator
+description: "Generate OKF (Open Knowledge Format) v0.2 knowledge bundles from codebases, and look up exact concepts for AI agent context injection. Use this skill whenever the user wants to: index a codebase, generate OKF bundles, extract code knowledge into structured markdown, convert codebases into training data, look up functions/classes/modules by name, prime an AI agent with codebase context, or integrate codebase knowledge with OpenCode or other AI coding agents. Also trigger for phrases like \"index my code\", \"generate knowledge bundle\", \"extract codebase concepts\", \"what does X class do\", or \"look up X in OKF\"."
 ---
 
 # OKF Generator & Lookup Skill

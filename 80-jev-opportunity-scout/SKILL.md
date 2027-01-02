@@ -1,8 +1,6 @@
 ---
-name: jev-opportunity-scout
-description: |
-  Busca oportunidades de produto e crescimento a partir do projeto.
-  Trigger em: "onde eu poderia usar o jev", "faz sentido usar typesafe aqui", "classificação está frágil", "if/else de categoria", "onde usar judgment tipado", "oportunidade de ia semântica", "roteamento por regex está ruim", "analisa esse código pra ver onde IA ajudaria", "jev opportunity", "system one typesafe".
+name: 80-jev-opportunity-scout
+description: "Busca oportunidades de produto e crescimento a partir do projeto. Trigger em: \"onde eu poderia usar o jev\", \"faz sentido usar typesafe aqui\", \"classificação está frágil\", \"if/else de categoria\", \"onde usar judgment tipado\", \"oportunidade de ia semântica\", \"roteamento por regex está ruim\", \"analisa esse código pra ver onde IA ajudaria\", \"jev opportunity\", \"system one typesafe\"."
 allowed-tools: Read, Grep, Glob
 metadata:
   argument-hint: "[caminho-a-escanear]"

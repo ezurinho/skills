@@ -1,5 +1,5 @@
 ---
-name: master-15-support
+name: 15-SUPPORT
 description: 15-SUPPORT domain of the master skills library (debugging, diagnosis, migration, maintenance and performance). Use when the task needs troubleshooting and maintenance work and no more specific installed skill matches. Not when a domain skill already covers the failing area.
 ---
 

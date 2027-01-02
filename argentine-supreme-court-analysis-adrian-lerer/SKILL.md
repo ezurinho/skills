@@ -1,14 +1,6 @@
 ---
-name: jurisrank
-description: >
-  Argentine Supreme Court citation network analysis using JurisRank — a
-  peer-reviewed PageRank algorithm with temporal decay for measuring
-  jurisprudential authority. Ranks precedents by citation influence,
-  traces doctrinal evolution, and detects constitutional drift.
-  Published methodology: JCLLT (DOI: 10.47852/bonviewJCLLT62027951).
-  Activate with: which cases to cite, rank precedents, case authority,
-  doctrinal evolution, Argentine Supreme Court, CSJN jurisprudence,
-  citation network, leading case, legal research Argentina.
+name: argentine-supreme-court-analysis-adrian-lerer
+description: "Argentine Supreme Court citation network analysis using JurisRank — a peer-reviewed PageRank algorithm with temporal decay for measuring jurisprudential authority. Ranks precedents by citation influence, traces doctrinal evolution, and detects constitutional drift. Published methodology: JCLLT (DOI: 10.47852/bonviewJCLLT62027951). Activate with: which cases to cite, rank precedents, case authority, doctrinal evolution, Argentine Supreme Court, CSJN jurisprudence, citation network, leading case, legal research Argentina."
 command: /jurisrank <topic-or-case>
 allowed-tools: Read, Write, WebFetch, Bash
 when_to_use: >

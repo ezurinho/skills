@@ -1,8 +1,6 @@
 ---
-name: growth-action-plan
-description: |
-  Transforma estrategia de crescimento em plano de acoes.
-  Trigger em: "plano de ação de growth", "plano de 4 semanas", "plano de growth", "plano de produto e growth", "diretor de produto e growth", "relatório de growth", "plano operacional de conversão e retenção", "growth do meu app", "o que fazer nas próximas 4 semanas", "plano de conversão, retenção e distribuição", "auditoria completa de app", "funil até retenção".
+name: 83-growth-action-plan
+description: "Transforma estrategia de crescimento em plano de acoes. Trigger em: \"plano de ação de growth\", \"plano de 4 semanas\", \"plano de growth\", \"plano de produto e growth\", \"diretor de produto e growth\", \"relatório de growth\", \"plano operacional de conversão e retenção\", \"growth do meu app\", \"o que fazer nas próximas 4 semanas\", \"plano de conversão, retenção e distribuição\", \"auditoria completa de app\", \"funil até retenção\"."
 allowed-tools: Read, Grep, Glob, Write, WebFetch
 metadata:
   argument-hint: "<descrição do produto, URL ou o template PRODUTO preenchido>"

@@ -1,5 +1,5 @@
 ---
-name: Meeting Distiller Pro
+name: 06-meeting-distiller-pro
 version: 1.0.0
 description: Transform messy meeting notes and transcripts into structured action items, decisions, and follow-ups. Never lose a meeting insight again.
 author: yundu-ai

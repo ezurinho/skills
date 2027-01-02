@@ -1,5 +1,5 @@
 ---
-name: 聚合 (Aggregate)
+name: aggregate
 description: "以聚合根为边界，包含多个相关Entity和ValueObject的集合。保证数据一致性和事务边界。"
 ---
 

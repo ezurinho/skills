@@ -1,8 +1,6 @@
 ---
 name: accessible-app-design
-description: |
-  Design accessible apps.
-  TRIGGERS - Use when user needs help with accessible-app-design related tasks.
+description: Design accessible apps. TRIGGERS - Use when user needs help with accessible-app-design related tasks.
 category: Accessibility
 version: 1.0
 ---

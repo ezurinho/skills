@@ -1,8 +1,6 @@
 ---
 name: aircraft-maintenance-formal-report-writing
-description: |
-  Write formal reports as a aircraft maintenance engineer that stand up to scrutiny from any reader.
-  TRIGGERS - Use when a aircraft maintenance engineer needs a formal report writing for airlines, operators and passengers (indirectly) in hangars and line stations.
+description: Write formal reports as a aircraft maintenance engineer that stand up to scrutiny from any reader. TRIGGERS - Use when a aircraft maintenance engineer needs a formal report writing for airlines, operators and passengers (indirectly) in hangars and line stations.
 category: Aircraft Maintenance
 license: MIT
 version: 1.0

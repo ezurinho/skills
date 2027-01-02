@@ -1,8 +1,6 @@
 ---
 name: agricultural-extension-feedback-complaints
-description: |
-  Collect feedback from farmers and rural communities and handle complaints fairly and visibly.
-  TRIGGERS - Use when a agricultural extension officer needs a feedback & complaints handling for farmers and rural communities in farms and community venues.
+description: Collect feedback from farmers and rural communities and handle complaints fairly and visibly. TRIGGERS - Use when a agricultural extension officer needs a feedback & complaints handling for farmers and rural communities in farms and community venues.
 category: Agricultural Extension
 license: MIT
 version: 1.0

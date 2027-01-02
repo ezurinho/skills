@@ -1,8 +1,6 @@
 ---
 name: 360-review-designer
-description: |
-  Design 360-degree review processes.
-  TRIGGERS - Use when user needs help with 360-review-designer related tasks.
+description: Design 360-degree review processes. TRIGGERS - Use when user needs help with 360-review-designer related tasks.
 category: HR & People
 version: 1.0
 ---

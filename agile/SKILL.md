@@ -1,14 +1,6 @@
 ---
 name: agile
-description: >-
-  Guide Agile software delivery, coaching, team adoption, and recovery. Apply the
-  Agile Manifesto and principles to charter teams, choose Scrum or another
-  delivery approach such as Lean, Kanban, Shape Up, or Extreme Programming,
-  slice and order work, plan iterations and releases, forecast
-  with evidence, facilitate reviews and retrospectives, and improve engineering
-  feedback loops. Use for Agile transformations, stuck teams, and cross-team
-  delivery friction, AI-assisted delivery, and human-led product pods. Do not use for dedicated Kanban system design, Shape Up
-  pitches, BMad agent workflows, or project governance alone.
+description: Guide Agile software delivery, coaching, team adoption, and recovery. Apply the Agile Manifesto and principles to charter teams, choose Scrum or another delivery approach such as Lean, Kanban, Shape Up, or Extreme Programming, slice and order work, plan iterations and releases, forecast with evidence, facilitate reviews and retrospectives, and improve engineering feedback loops. Use for Agile transformations, stuck teams, and cross-team delivery friction, AI-assisted delivery, and human-led product pods. Do not use for dedicated Kanban system design, Shape Up pitches, BMad agent workflows, or project governance alone.
 license: MIT
 ---
 

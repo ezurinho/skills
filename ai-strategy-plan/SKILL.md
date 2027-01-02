@@ -1,8 +1,6 @@
 ---
 name: ai-strategy-plan
-description: |
-  Develop comprehensive AI strategy plans with use cases, roadmap, and ROI projections.
-  TRIGGERS - Use when user needs help with ai-strategy-plan related tasks.
+description: Develop comprehensive AI strategy plans with use cases, roadmap, and ROI projections. TRIGGERS - Use when user needs help with ai-strategy-plan related tasks.
 category: AI & Automation
 version: 1.0
 ---

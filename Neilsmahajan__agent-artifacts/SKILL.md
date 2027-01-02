@@ -1,5 +1,5 @@
 ---
-name: publish-cloudflare-artifact
+name: Neilsmahajan__agent-artifacts
 description: Build polished, shareable static web artifacts from implementation plans, proposals, decisions, roadmaps, research, or other structured material, preview them locally, and publish them to Cloudflare Pages only after explicit authorization. Use when the user asks for a Claude-Artifacts-like page, a hosted plan or report, a durable shareable artifact URL, a static microsite, Cloudflare Pages publishing, or adding short Markdown notes and project hubs to an artifacts root.
 ---
 

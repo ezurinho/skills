@@ -1,5 +1,5 @@
 ---
-name: Mechanism Theme Writer
+name: S17-mechanism-theme-writer
 description: 撰写机制与核心主题章节。 Use when: 主体章节开始. Do not use when: 02_mechanisms.md 和 03_themes.md 已存在.
 version: 2.0.0
 ---

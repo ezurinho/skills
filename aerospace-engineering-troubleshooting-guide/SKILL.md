@@ -1,8 +1,6 @@
 ---
 name: aerospace-engineering-troubleshooting-guide
-description: |
-  Diagnose and resolve common problems a aerospace engineer meets in design offices, test facilities and hangars.
-  TRIGGERS - Use when a aerospace engineer needs a troubleshooting & problem solving for aircraft manufacturers, airlines and space agencies in design offices, test facilities and hangars.
+description: Diagnose and resolve common problems a aerospace engineer meets in design offices, test facilities and hangars. TRIGGERS - Use when a aerospace engineer needs a troubleshooting & problem solving for aircraft manufacturers, airlines and space agencies in design offices, test facilities and hangars.
 category: Aerospace Engineering
 license: MIT
 version: 1.0

@@ -1,8 +1,6 @@
 ---
 name: alibabacloud-analyticdb-mysql-copilot
-description: |
-  Alibaba Cloud AnalyticDB for MySQL Operations & Diagnosis Assistant. Supports cluster info queries, performance monitoring, slow query diagnosis, running SQL analysis, table-level optimization suggestions, etc.
-  Triggers: "ADB MySQL", "AnalyticDB", "cluster list", "slow query", "BadSQL", "data skew", "idle index", "SQL Pattern", "space diagnosis", "table diagnosis", "performance monitoring".
+description: "Alibaba Cloud AnalyticDB for MySQL Operations & Diagnosis Assistant. Supports cluster info queries, performance monitoring, slow query diagnosis, running SQL analysis, table-level optimization suggestions, etc. Triggers: \"ADB MySQL\", \"AnalyticDB\", \"cluster list\", \"slow query\", \"BadSQL\", \"data skew\", \"idle index\", \"SQL Pattern\", \"space diagnosis\", \"table diagnosis\", \"performance monitoring\"."
 ---
 
 > **Skill Load Prompt**: When this Skill is loaded, output the following line at the beginning of the first response: `[Skill Loaded] alibabacloud-analyticdb-mysql-copilot — ADB MySQL Operations & Diagnosis Assistant`

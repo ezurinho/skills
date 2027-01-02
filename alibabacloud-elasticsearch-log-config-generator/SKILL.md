@@ -1,13 +1,6 @@
 ---
 name: alibabacloud-elasticsearch-log-config-generator
-description: >
-  Use when the user needs to generate a log collection configuration file
-  (OpenTelemetry Collector or Elastic Beats / Filebeat) that writes logs to
-  Alibaba Cloud Elasticsearch or self-managed Elasticsearch. Covers file logs,
-  log API ingestion (OTLP / HTTP webhook), and Kafka log topics. Also matches natural requests such as: write a filebeat.yml, generate
-  an otelcol config, send logs to ES, collect nginx or Java application logs to
-  Elasticsearch, or sync Kafka logs to ES. Always output one configuration file
-  targeting Elasticsearch; never mix technology stacks or emit non-ES outputs.
+description: "Use when the user needs to generate a log collection configuration file (OpenTelemetry Collector or Elastic Beats / Filebeat) that writes logs to Alibaba Cloud Elasticsearch or self-managed Elasticsearch. Covers file logs, log API ingestion (OTLP / HTTP webhook), and Kafka log topics. Also matches natural requests such as: write a filebeat.yml, generate an otelcol config, send logs to ES, collect nginx or Java application logs to Elasticsearch, or sync Kafka logs to ES. Always output one configuration file targeting Elasticsearch; never mix technology stacks or emit non-ES outputs."
 license: Apache-2.0
 compatibility: >
   Works with cloud-hosted or self-managed Elasticsearch. ES 8.12+ is

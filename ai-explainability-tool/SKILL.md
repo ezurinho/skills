@@ -1,8 +1,6 @@
 ---
 name: ai-explainability-tool
-description: |
-  Build explainability tools for AI decisions.
-  TRIGGERS - Use when user needs help with ai-explainability-tool related tasks.
+description: Build explainability tools for AI decisions. TRIGGERS - Use when user needs help with ai-explainability-tool related tasks.
 category: AI & Automation
 version: 1.0
 ---

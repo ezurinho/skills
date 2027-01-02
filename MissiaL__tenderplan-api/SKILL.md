@@ -1,7 +1,6 @@
 ---
-name: tenderplan-api
-description: >-
-  Use when the user works with Тендерплан (tenderplan.ru) via API — поиск и мониторинг тендеров 44-ФЗ/223-ФЗ, заказчики, поставщики, чек-листы, метки, ключевые слова, фильтры, календарь, экспорт. Triggers: "Тендерплан API", "tenderplan", "тендерплан", "поиск тендеров через API", tenderplan.ru/api.
+name: MissiaL__tenderplan-api
+description: "Use when the user works with Тендерплан (tenderplan.ru) via API — поиск и мониторинг тендеров 44-ФЗ/223-ФЗ, заказчики, поставщики, чек-листы, метки, ключевые слова, фильтры, календарь, экспорт. Triggers: \"Тендерплан API\", \"tenderplan\", \"тендерплан\", \"поиск тендеров через API\", tenderplan.ru/api."
 ---
 
 # Тендерплан API

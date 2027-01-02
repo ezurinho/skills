@@ -2,7 +2,7 @@
 name: applovin-ads-integration
 description: "Integrate AppLovin MAX mediation and ad campaigns for mobile commerce apps with user acquisition, retargeting, and in-app purchase event tracking"
 category: marketing-growth
-risk: safe
+risk: low
 source: curated
 date_added: "2026-03-12"
 tags: [applovin, mobile-ads, app-marketing, max-mediation]

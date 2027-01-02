@@ -1,12 +1,6 @@
 ---
 name: "agent-fence-mapping-security-vulnerabilities"
-description: >
-  Audit LLM agent systems for trust-boundary security vulnerabilities using the AgentFence
-  taxonomy of 14 attack classes across planning, memory, retrieval, tool use, and delegation.
-  Produces trace-auditable security reports with mean security break rates (MSBR) per attack surface.
-  Use when: "audit my agent for security vulnerabilities", "check agent trust boundaries",
-  "find delegation attacks in my agent code", "map security risks in my LangGraph/CrewAI pipeline",
-  "evaluate agent architecture security", "run AgentFence analysis on this agent system".
+description: "Audit LLM agent systems for trust-boundary security vulnerabilities using the AgentFence taxonomy of 14 attack classes across planning, memory, retrieval, tool use, and delegation. Produces trace-auditable security reports with mean security break rates (MSBR) per attack surface. Use when: \"audit my agent for security vulnerabilities\", \"check agent trust boundaries\", \"find delegation attacks in my agent code\", \"map security risks in my LangGraph/CrewAI pipeline\", \"evaluate agent architecture security\", \"run AgentFence analysis on this agent system\"."
 ---
 
 # AgentFence: Trust-Boundary Security Vulnerability Mapping for LLM Agents

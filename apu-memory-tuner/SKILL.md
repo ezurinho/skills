@@ -1,20 +1,6 @@
 ---
 name: apu-memory-tuner
-description: >-
-  Inspects and tunes the shared-vs-dedicated memory split on AMD Ryzen APUs
-  with unified memory (UMA) so larger LLMs and image-gen models fit on the
-  iGPU, or so reserved GPU memory is returned to the CPU. Use when the user
-  mentions Ryzen AI, Strix Halo / Strix Point / Krackan / Phoenix / Hawk
-  Point, Ryzen AI Max, gfx1150 / gfx1151 / gfx1152, integrated Radeon, iGPU
-  memory, UMA Frame Buffer Size, AMD Variable Graphics Memory, VGM, GTT,
-  GART, TTM, pages_limit, amd-ttm, amd-debug-tools, "shared GPU memory",
-  "dedicated GPU memory", carve-out, "not enough VRAM", "out of VRAM",
-  "GPU OOM", llama.cpp on iGPU, ROCm on APU; or asks how much memory the
-  iGPU can use, how to give the iGPU more memory, how to balance memory
-  between CPU and GPU on UMA, or how to change the BIOS UMA reservation.
-  Read-only diagnostics work everywhere; tuning runs automatically on Linux
-  via `amd-ttm` and prints guided BIOS steps on Windows. Do not use for
-  discrete Radeon cards, Intel iGPUs, or Apple Silicon -- it is APU-only.
+description: Inspects and tunes the shared-vs-dedicated memory split on AMD Ryzen APUs with unified memory (UMA) so larger LLMs and image-gen models fit on the iGPU, or so reserved GPU memory is returned to the CPU. Use when the user mentions Ryzen AI, Strix Halo / Strix Point / Krackan / Phoenix / Hawk Point, Ryzen AI Max, gfx1150 / gfx1151 / gfx1152, integrated Radeon, iGPU memory, UMA Frame Buffer Size, AMD Variable Graphics Memory, VGM, GTT, GART, TTM, pages_limit, amd-ttm, amd-debug-tools, "shared GPU memory", "dedicated GPU memory", carve-out, "not enough VRAM", "out of VRAM", "GPU OOM", llama.cpp on iGPU, ROCm on APU; or asks how much memory the iGPU can use, how to give the iGPU more memory, how to balance memory between CPU and GPU on UMA, or how to change the BIOS UMA reservation. Read-only diagnostics work everywhere; tuning runs automatically on Linux via `amd-ttm` and prints guided BIOS steps on Windows. Do not use for discrete Radeon cards, Intel iGPUs, or Apple Silicon -- it is APU-only.
 ---
 
 # APU Memory Tuner

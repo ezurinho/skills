@@ -1,5 +1,5 @@
 ---
-name: zendesk
+name: andmarios__zendesk-skill
 description: Interact with Zendesk Support via CLI - search tickets, view details, analyze metrics, manage users/organizations, and update tickets. All responses are saved locally for efficient jq querying. All Zendesk content is screened for prompt injection (regex, semantic, and LLM-based) and wrapped with security markers before reaching the LLM.
 when_to_use: When users ask about Zendesk tickets, support metrics, CSAT ratings, views, users, organizations, or need to search/update tickets.
 ---

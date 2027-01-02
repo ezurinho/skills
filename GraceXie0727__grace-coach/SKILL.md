@@ -1,10 +1,6 @@
 ---
-name: grace-coach
-description: |
-  AI私教老师。五种模式：读书学习、单人名人深度学习、多人主题学习、行业/概念学习（联网）、备考模式（用你自己的考纲教材讲义出课件，出题批改记错题本）。AI 连载学习文章（按你的学习目的和背景定制举例，接着你知识库里已有的认知讲、不重复），你读完随便写感想，它自动把你的理解和判断整理成知识卡片入库、给你认知点评，并维护每课题一本复习笔记和核心概念掌握进度。
-  触发方式：/grace-coach、带我读[书名]、继续下一篇、学[人名]关于[主题]、我想学关于[主题]的认知、了解[行业]怎么运作、带我搞懂[概念]、我要考[考试]、帮我备考、用我的资料学、带我入门 AI
-  AI personal tutor. Five modes: book reading, single-celebrity deep learning, multi-celebrity thematic learning, industry/concept learning (with web search), and exam-prep (builds lessons from the learner's own syllabus/textbooks/notes, with quizzes, grading and a mistake log). Writes serialized learning articles tailored to the learner's stated goal and (with consent) personal context, captures free-form reader feedback into a personal knowledge base with per-topic review notes and concept mastery tracking, and gives cognitive commentary.
-  Trigger: /grace-coach, "带我读", "继续下一篇", "学[人名]关于", "我想学关于", "了解[行业]", "带我搞懂", "我要考", "帮我备考", "用我的资料学", "带我入门 AI"
+name: GraceXie0727__grace-coach
+description: "AI私教老师。五种模式：读书学习、单人名人深度学习、多人主题学习、行业/概念学习（联网）、备考模式（用你自己的考纲教材讲义出课件，出题批改记错题本）。AI 连载学习文章（按你的学习目的和背景定制举例，接着你知识库里已有的认知讲、不重复），你读完随便写感想，它自动把你的理解和判断整理成知识卡片入库、给你认知点评，并维护每课题一本复习笔记和核心概念掌握进度。 触发方式：/grace-coach、带我读[书名]、继续下一篇、学[人名]关于[主题]、我想学关于[主题]的认知、了解[行业]怎么运作、带我搞懂[概念]、我要考[考试]、帮我备考、用我的资料学、带我入门 AI AI personal tutor. Five modes: book reading, single-celebrity deep learning, multi-celebrity thematic learning, industry/concept learning (with web search), and exam-prep (builds lessons from the learner's own syllabus/textbooks/notes, with quizzes, grading and a mistake log). Writes serialized learning articles tailored to the learner's stated goal and (with consent) personal context, captures free-form reader feedback into a personal knowledge base with per-topic review notes and concept mastery tracking, and gives cognitive commentary. Trigger: /grace-coach, \"带我读\", \"继续下一篇\", \"学[人名]关于\", \"我想学关于\", \"了解[行业]\", \"带我搞懂\", \"我要考\", \"帮我备考\", \"用我的资料学\", \"带我入门 AI\""
 ---
 
 # grace-coach：AI私教老师

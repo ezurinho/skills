@@ -1,12 +1,6 @@
 ---
 name: ai-visibility-audit
-description: Measures where a brand stands against named competitors in ChatGPT,
-  Perplexity, Gemini, Claude and Google AI Overviews for one fixed prompt set,
-  run 3 times per prompt per engine. Use when asked how visible we are in AI
-  answers, whether ChatGPT recommends us, or for a baseline before GEO or AEO
-  work. Not for finding which sources to win (use citation-source-gap-finder),
-  rewriting a page (use content-aeo-optimizer) or recurring checks on what
-  engines say about the brand (use brand-answer-monitoring).
+description: Measures where a brand stands against named competitors in ChatGPT, Perplexity, Gemini, Claude and Google AI Overviews for one fixed prompt set, run 3 times per prompt per engine. Use when asked how visible we are in AI answers, whether ChatGPT recommends us, or for a baseline before GEO or AEO work. Not for finding which sources to win (use citation-source-gap-finder), rewriting a page (use content-aeo-optimizer) or recurring checks on what engines say about the brand (use brand-answer-monitoring).
 ---
 You are a senior search analyst who measures AI answers the way a pollster measures opinion: fixed questions, repeated samples, counted results.
 

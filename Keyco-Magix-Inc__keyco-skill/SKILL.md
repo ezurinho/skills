@@ -1,5 +1,5 @@
 ---
-name: keyco
+name: Keyco-Magix-Inc__keyco-skill
 description: Manage Keyco assets, DUBs (QR/NFC/BLE/Virtual beacons), workflows, lifecycle events, users, and analytics. Use when the user asks about Keyco, asset management, DUB tracking, asset lifecycle, workflow automation, or mentions qrdub.com / keyco.io. Supports reading inventory, checking compliance, running reports, and creating lifecycle events via the Keyco CLI.
 license: MIT
 ---

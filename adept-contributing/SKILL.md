@@ -1,4 +1,5 @@
 ---
+name: adept-contributing
 id: adept-contributing
 description: "How to contribute to the adeptability (adept) Go CLI — build, the required pre-PR gates, conventional commits, and where things live. Apply when changing adept's own source, opening a PR, or adding a harness."
 activation: agent

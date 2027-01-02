@@ -1,8 +1,6 @@
 ---
-name: handoff-context
-description: |
-  Prepara contexto e pendencias para outra sessao ou agente.
-  Trigger em: "handoff", "passar bastao", "passar o bastao", "delega pra outro", "delega isso", "transfer context", "passar contexto", "outro dev vai pegar", "outro agente vai continuar", "preciso passar isso", "briefing prospectivo", "sessao fresh", "preparar handoff", "monta o pacote".
+name: 45-handoff-context
+description: "Prepara contexto e pendencias para outra sessao ou agente. Trigger em: \"handoff\", \"passar bastao\", \"passar o bastao\", \"delega pra outro\", \"delega isso\", \"transfer context\", \"passar contexto\", \"outro dev vai pegar\", \"outro agente vai continuar\", \"preciso passar isso\", \"briefing prospectivo\", \"sessao fresh\", \"preparar handoff\", \"monta o pacote\"."
 allowed-tools: Read, Write, Glob, Grep, Bash
 metadata:
   argument-hint: "[--feature=<nome>] [--target=human|agent|fresh-session]"

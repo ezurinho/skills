@@ -1,12 +1,6 @@
 ---
 name: alibabacloud-polardb-mysql-inspection
-description: |
-  Health inspection for Alibaba Cloud PolarDB MySQL instances, generating visual HTML reports.
-  Supports single-instance, multi-instance, and full-account inspection modes.
-  Trigger keywords:PolarDB inspection, instance health check, database inspection report,
-  CPU/memory/IOPS usage, disk space analysis, table space usage, largest tables,
-  top table space, slow query statistics, slow SQL analysis, alert records,
-  alert history, connection monitoring, active sessions, database performance check.
+description: Health inspection for Alibaba Cloud PolarDB MySQL instances, generating visual HTML reports. Supports single-instance, multi-instance, and full-account inspection modes. Trigger keywords:PolarDB inspection, instance health check, database inspection report, CPU/memory/IOPS usage, disk space analysis, table space usage, largest tables, top table space, slow query statistics, slow SQL analysis, alert records, alert history, connection monitoring, active sessions, database performance check.
 ---
 
 # Alibaba Cloud PolarDB MySQL Instance Health Inspection

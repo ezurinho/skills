@@ -1,8 +1,6 @@
 ---
 name: agricultural-extension-handover-briefing
-description: |
-  Hand over farmers and rural communities or active work to another professional without losing critical detail.
-  TRIGGERS - Use when a agricultural extension officer needs a handover briefing for farmers and rural communities in farms and community venues.
+description: Hand over farmers and rural communities or active work to another professional without losing critical detail. TRIGGERS - Use when a agricultural extension officer needs a handover briefing for farmers and rural communities in farms and community venues.
 category: Agricultural Extension
 license: MIT
 version: 1.0

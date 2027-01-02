@@ -1,8 +1,6 @@
 ---
 name: ai-routing-system
-description: |
-  Build intelligent routing for multi-model AI systems.
-  TRIGGERS - Use when user needs help with ai-routing-system related tasks.
+description: Build intelligent routing for multi-model AI systems. TRIGGERS - Use when user needs help with ai-routing-system related tasks.
 category: AI & Automation
 version: 1.0
 ---

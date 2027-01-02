@@ -1,10 +1,6 @@
 ---
 name: alibabacloud-ecs-account-and-service-process
-description: |
-  Handle ECS account-level and process questions: account transfer, instance cloning, simple-application-server (SWAS) boundaries, business contact routing, ticket progress triage.
-  Use when (customer wording): - can i convert my simple application server to ecs; - is my lightweight server physical; - promo price gone after refund; - simple application server / swas / lightweight server; can i move region; file-transfer function unavailable; overseas site slow from mainland china; what does 2 core 2g mean; bought the server in the wrong account.
-  Do NOT use for symptoms covered by alibabacloud-ecs-high-frequency-issues (it routes first); remote-desktop connection first response stays with the core pack; non-ECS products.
-  Triggers: "can i convert my simple application server to ecs", "is my lightweight server physical", "bought the server in the wrong account", "promo price gone after refund", "what does 2 core 2g mean".
+description: "Handle ECS account-level and process questions: account transfer, instance cloning, simple-application-server (SWAS) boundaries, business contact routing, ticket progress triage. Use when (customer wording): - can i convert my simple application server to ecs; - is my lightweight server physical; - promo price gone after refund; - simple application server / swas / lightweight server; can i move region; file-transfer function unavailable; overseas site slow from mainland china; what does 2 core 2g mean; bought the server in the wrong account. Do NOT use for symptoms covered by alibabacloud-ecs-high-frequency-issues (it routes first); remote-desktop connection first response stays with the core pack; non-ECS products. Triggers: \"can i convert my simple application server to ecs\", \"is my lightweight server physical\", \"bought the server in the wrong account\", \"promo price gone after refund\", \"what does 2 core 2g mean\"."
 ---
 
 # alibabacloud-ecs-account-and-service-process

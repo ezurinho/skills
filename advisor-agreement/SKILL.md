@@ -1,8 +1,6 @@
 ---
 name: advisor-agreement
-description: |
-  Write advisor agreements.
-  TRIGGERS - Use when user needs help with advisor-agreement related tasks.
+description: Write advisor agreements. TRIGGERS - Use when user needs help with advisor-agreement related tasks.
 category: Startup
 version: 1.0
 ---

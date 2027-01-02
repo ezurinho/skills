@@ -1,10 +1,6 @@
 ---
 name: alibabacloud-oos-chatops-agent
-description: |
-  Alibaba Cloud OOS ChatOps Agent for natural-language cloud resource management and O&M operations.
-  Supports querying ECS/RDS/VPC/SLB resources, executing operations (start/stop/restart), viewing monitoring and billing data, and batch O&M via OOS.
-  Use when users ask about Alibaba Cloud resources, instance management, cloud operations, or O&M automation.
-  Triggers: "查看实例", "ECS", "RDS", "管理资源", "运维", "OOS", "ChatOps", "阿里云资源", "实例列表", "帮我操作", "重启", "停止实例", "resource management", "cloud operations", "list instances", "batch ops".
+description: "Alibaba Cloud OOS ChatOps Agent for natural-language cloud resource management and O&M operations. Supports querying ECS/RDS/VPC/SLB resources, executing operations (start/stop/restart), viewing monitoring and billing data, and batch O&M via OOS. Use when users ask about Alibaba Cloud resources, instance management, cloud operations, or O&M automation. Triggers: \"查看实例\", \"ECS\", \"RDS\", \"管理资源\", \"运维\", \"OOS\", \"ChatOps\", \"阿里云资源\", \"实例列表\", \"帮我操作\", \"重启\", \"停止实例\", \"resource management\", \"cloud operations\", \"list instances\", \"batch ops\"."
 ---
 
 # Alibaba Cloud OOS ChatOps Agent

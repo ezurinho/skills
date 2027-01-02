@@ -1,14 +1,6 @@
 ---
 name: alibabacloud-waf-security-monitor
-description: |
-  Perform security inspection and monitoring for Alibaba Cloud WAF (Web Application Firewall),
-  covering CNAME-based domain access, hybrid cloud access, and cloud product access assets.
-  Supports querying Web attacks, CC attacks, Bot attacks, API security events, traffic analysis
-  (QPS/bandwidth), HTTP status code anomalies (4xx/5xx period-over-period), protection status,
-  certificate expiry, and instance asset inventory. Use this Skill when users need WAF security
-  inspection, protection status checks, attack event queries, traffic anomaly investigation,
-  or to confirm whether WAF products are provisioned.
-  Triggers: "WAF inspection", "WAF security check", "Web attack query", "traffic anomaly", "certificate check"
+description: "Perform security inspection and monitoring for Alibaba Cloud WAF (Web Application Firewall), covering CNAME-based domain access, hybrid cloud access, and cloud product access assets. Supports querying Web attacks, CC attacks, Bot attacks, API security events, traffic analysis (QPS/bandwidth), HTTP status code anomalies (4xx/5xx period-over-period), protection status, certificate expiry, and instance asset inventory. Use this Skill when users need WAF security inspection, protection status checks, attack event queries, traffic anomaly investigation, or to confirm whether WAF products are provisioned. Triggers: \"WAF inspection\", \"WAF security check\", \"Web attack query\", \"traffic anomaly\", \"certificate check\""
 ---
 
 # WAF Security Product Inspection & Monitoring

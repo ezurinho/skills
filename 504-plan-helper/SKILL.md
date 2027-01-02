@@ -1,5 +1,5 @@
 ---
-name: EDU-015-504-plan-helper
+name: 504-plan-helper
 description: "Generated Transformative skill for Education. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

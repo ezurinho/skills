@@ -1,5 +1,5 @@
 ---
-name: agent-teams
+name: AntonioGuadagnoAI__agent-teams
 description: Playbook operativo per creare e orchestrare agent team in Claude Code (piu istanze di Claude Code che collaborano condividendo una task list e messaggiandosi tra loro). Usa questa skill ogni volta che l'utente chiede di lanciare un team di agenti, fare spawn di teammate, parallelizzare un lavoro su piu agenti, eseguire una review o un'indagine multi-agente, coordinare lavoro su frontend/backend/test con agenti separati, o menziona "agent team", "teammate", "team lead", "team di agenti" o "agenti in parallelo", anche senza nominare esplicitamente la funzione. Usala anche quando un task e abbastanza grande da beneficiare di worker paralleli e indipendenti, e devi scegliere tra sessione singola, subagent o agent team.
 ---
 

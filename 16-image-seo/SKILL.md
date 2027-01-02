@@ -1,5 +1,5 @@
 ---
-name: seo-16
+name: 16-image-seo
 description: 16. Image SEO (SEO). Use when the request involves: image seo, alt text, image filename, webp, avif, image compression, image sitemap, google images. Not for topics owned by sibling SEO skills or other categories; routed by seo-master.
 ---
 

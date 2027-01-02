@@ -1,5 +1,5 @@
 ---
-name: product-demo-video-skill
+name: Afnanksalal__product-demo-video-skill
 description: Create polished product walkthroughs, launch films, and pitch videos from a real application, website, footage, or product brief. Use for product demos, feature reveals, launch promos, investor or sales pitches, browser capture, storyboarding, motion design, voiceover, captions, music, platform variants, and delivery-ready video. Keep real product proof distinct from illustrative visuals.
 license: MIT
 metadata:

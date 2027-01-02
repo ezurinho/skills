@@ -1,8 +1,6 @@
 ---
 name: advocacy-campaign-plan
-description: |
-  Design advocacy campaign plans.
-  TRIGGERS - Use when user needs help with advocacy-campaign-plan related tasks.
+description: Design advocacy campaign plans. TRIGGERS - Use when user needs help with advocacy-campaign-plan related tasks.
 category: Nonprofit
 version: 1.0
 ---

@@ -1,8 +1,6 @@
 ---
-name: responsive-conversion
-description: |
-  Corrige interfaces responsivas e problemas de viewport mobile.
-  Trigger em: "responsivo", "mobile", "nao pega 100%", "cortando na tela", "quebrou no celular", "scroll horizontal", "viewport", "safe area", "notch", "bottom sheet", "modal no mobile", "confirmacao de exclusao", "modal de confirmar", "undo", "grid quebrado", "overflow", "converter para mobile", "adaptar layout".
+name: 56-responsive-conversion
+description: "Corrige interfaces responsivas e problemas de viewport mobile. Trigger em: \"responsivo\", \"mobile\", \"nao pega 100%\", \"cortando na tela\", \"quebrou no celular\", \"scroll horizontal\", \"viewport\", \"safe area\", \"notch\", \"bottom sheet\", \"modal no mobile\", \"confirmacao de exclusao\", \"modal de confirmar\", \"undo\", \"grid quebrado\", \"overflow\", \"converter para mobile\", \"adaptar layout\"."
 allowed-tools: Read, Grep, Glob, Bash, Edit, Write
 metadata:
   argument-hint: "[--audit=path] [--scope=page|component|app] [--target=mobile|tablet|all]"

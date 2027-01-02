@@ -1,9 +1,6 @@
 ---
 name: alibabacloud-yike-storyboard
-description: |
-  Yike Storyboard Creation Skill - Complete AI video creation workflow from novel/script to storyboard via conversational interface.
-  Use this skill when users want to create storyboards, produce videos, convert novels/scripts to videos, or generate shot scripts.
-  Trigger scenarios: "storyboard", "novel to video", "shot script", "script parsing", "video creation", "convert novel to video", "generate storyboard".
+description: "Yike Storyboard Creation Skill - Complete AI video creation workflow from novel/script to storyboard via conversational interface. Use this skill when users want to create storyboards, produce videos, convert novels/scripts to videos, or generate shot scripts. Trigger scenarios: \"storyboard\", \"novel to video\", \"shot script\", \"script parsing\", \"video creation\", \"convert novel to video\", \"generate storyboard\"."
 ---
 
 # Yike Storyboard Creation Skill

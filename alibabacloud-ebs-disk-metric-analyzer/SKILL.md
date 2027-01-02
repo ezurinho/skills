@@ -1,8 +1,6 @@
 ---
 name: alibabacloud-ebs-disk-metric-analyzer
-description: |
-  Alibaba Cloud EBS Disk Monitoring and Metric Analysis Skill. Query and analyze monitoring metrics for single or multiple cloud disks, supporting time-series aggregation and cross-disk analysis.
-  Triggers: "EBS monitoring", "disk metrics", "cloud disk performance", "IOPS analysis", "BPS analysis", "disk monitoring data", "metric aggregation".
+description: "Alibaba Cloud EBS Disk Monitoring and Metric Analysis Skill. Query and analyze monitoring metrics for single or multiple cloud disks, supporting time-series aggregation and cross-disk analysis. Triggers: \"EBS monitoring\", \"disk metrics\", \"cloud disk performance\", \"IOPS analysis\", \"BPS analysis\", \"disk monitoring data\", \"metric aggregation\"."
 ---
 
 # Alibaba Cloud EBS Disk Monitoring and Metric Analysis

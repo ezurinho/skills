@@ -1,8 +1,6 @@
 ---
 name: ai-vendor-comparison
-description: |
-  Compare AI vendors and platforms with evaluation criteria and scoring.
-  TRIGGERS - Use when user needs help with ai-vendor-comparison related tasks.
+description: Compare AI vendors and platforms with evaluation criteria and scoring. TRIGGERS - Use when user needs help with ai-vendor-comparison related tasks.
 category: AI & Automation
 version: 1.0
 ---

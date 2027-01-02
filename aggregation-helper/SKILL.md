@@ -1,15 +1,9 @@
 ---
 name: aggregation-helper
-description: 'Configure with aggregation helper operations. Auto-activating skill
-  for Data Analytics.
+description: "'Configure with aggregation helper operations. Auto-activating skill for Data Analytics. Triggers on: aggregation helper, aggregation helper Part of the Data Analytics skill category. Use when working with aggregation helper functionality. Trigger with phrases like \"aggregation helper\", \"aggregation helper\", \"aggregation\". '"
 
-  Triggers on: aggregation helper, aggregation helper
 
-  Part of the Data Analytics skill category. Use when working with aggregation helper
-  functionality. Trigger with phrases like "aggregation helper", "aggregation helper",
-  "aggregation".
 
-  '
 allowed-tools: Read, Write, Edit, Bash(cmd:*), Grep
 version: 1.0.0
 license: MIT

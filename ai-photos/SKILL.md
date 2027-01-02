@@ -1,14 +1,7 @@
 ---
 name: ai-photos
-description: |
-  Personal AI photo album for OpenClaw.
+description: "Personal AI photo album for OpenClaw. Use when users say: - \"index my photos\" - \"set up an AI photo album\" - \"search my photo library\" - \"reconnect my photo album\" - \"find photos of ...\""
 
-  Use when users say:
-  - "index my photos"
-  - "set up an AI photo album"
-  - "search my photo library"
-  - "reconnect my photo album"
-  - "find photos of ..."
 metadata:
   version: v2.2.0
 ---

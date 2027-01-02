@@ -1,8 +1,6 @@
 ---
 name: alert-system-designer
-description: |
-  Design alert systems with escalation and routing logic.
-  TRIGGERS - Use when user needs help with alert-system-designer related tasks.
+description: Design alert systems with escalation and routing logic. TRIGGERS - Use when user needs help with alert-system-designer related tasks.
 category: AI & Automation
 version: 1.0
 ---

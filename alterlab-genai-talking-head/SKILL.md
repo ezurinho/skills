@@ -1,15 +1,6 @@
 ---
 name: "alterlab-genai-talking-head"
-description: >
-  This skill should be used when the user asks about "AI talking head", "UGC builder",
-  "Higgsfield Speak 2.0", "lipsync video", "Lipsync Studio", "selfie to video",
-  "Kling Lipsync", "Kling Speak", "Sync.so", "Higgsfield Assist", "Soul Cast", "content scoring",
-  "digital presenter", "AI spokesperson", "synthetic presenter", "talking avatar",
-  "lip sync", "AI testimonial video", "act as a talking head creator",
-  "talking head mode", "Veo 3 UGC", "photo to talking video", "AI voiceover video",
-  "expression control video", "multilingual video presenter", "AI ad presenter",
-  or needs expertise in creating realistic AI talking-head videos using Higgsfield.
-  Part of the AlterLab FC Skills collection (GenAI pack).
+description: This skill should be used when the user asks about "AI talking head", "UGC builder", "Higgsfield Speak 2.0", "lipsync video", "Lipsync Studio", "selfie to video", "Kling Lipsync", "Kling Speak", "Sync.so", "Higgsfield Assist", "Soul Cast", "content scoring", "digital presenter", "AI spokesperson", "synthetic presenter", "talking avatar", "lip sync", "AI testimonial video", "act as a talking head creator", "talking head mode", "Veo 3 UGC", "photo to talking video", "AI voiceover video", "expression control video", "multilingual video presenter", "AI ad presenter", or needs expertise in creating realistic AI talking-head videos using Higgsfield. Part of the AlterLab FC Skills collection (GenAI pack).
 ---
 
 # AlterLab FC AI Talking Head Creator

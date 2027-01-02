@@ -1,8 +1,6 @@
 ---
 name: airport-lounge-review
-description: |
-  Write airport lounge review templates and guides.
-  TRIGGERS - Use when user needs help with airport-lounge-review related tasks.
+description: Write airport lounge review templates and guides. TRIGGERS - Use when user needs help with airport-lounge-review related tasks.
 category: Travel
 version: 1.0
 ---

@@ -1,5 +1,5 @@
 ---
-name: Cryptographic Analysis & Assessment
+name: 13-crypto-analysis
 description: Cipher identification, SSL/TLS auditing, hash analysis, key strength assessment, and crypto implementation review
 version: 1.0.0
 author: Masriyan

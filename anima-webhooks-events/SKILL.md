@@ -1,15 +1,10 @@
 ---
 name: anima-webhooks-events
-description: 'Use Figma webhooks to trigger automatic Anima code generation on design
-  changes.
+description: "'Use Figma webhooks to trigger automatic Anima code generation on design changes. Use when building event-driven design-to-code pipelines, auto-generating components when Figma files change, or integrating design updates into CI. Trigger with: \"anima webhook\", \"figma webhook\", \"anima auto-generate on change\". '"
 
-  Use when building event-driven design-to-code pipelines, auto-generating
 
-  components when Figma files change, or integrating design updates into CI.
 
-  Trigger with: "anima webhook", "figma webhook", "anima auto-generate on change".
 
-  '
 allowed-tools: Read, Write, Edit, Bash(curl:*)
 version: 2.0.0
 argument-hint: "[figma-team-id] [endpoint]"

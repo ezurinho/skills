@@ -1,8 +1,6 @@
 ---
 name: ai-content-generation-system
-description: |
-  Build AI content generation systems at scale.
-  TRIGGERS - Use when user needs help with ai-content-generation-system related tasks.
+description: Build AI content generation systems at scale. TRIGGERS - Use when user needs help with ai-content-generation-system related tasks.
 category: AI & Automation
 version: 1.0
 ---

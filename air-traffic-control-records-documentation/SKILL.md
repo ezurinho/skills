@@ -1,8 +1,6 @@
 ---
 name: air-traffic-control-records-documentation
-description: |
-  Create and maintain accurate, auditable records for work with pilots, airlines and airport operators.
-  TRIGGERS - Use when a air traffic controller needs a records & documentation for pilots, airlines and airport operators in control towers and radar centres.
+description: Create and maintain accurate, auditable records for work with pilots, airlines and airport operators. TRIGGERS - Use when a air traffic controller needs a records & documentation for pilots, airlines and airport operators in control towers and radar centres.
 category: Air Traffic Control
 license: MIT
 version: 1.0

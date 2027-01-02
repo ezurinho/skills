@@ -1,5 +1,5 @@
 ---
-name: book-to-action-plan
+name: 017-book-to-action-plan
 description: Turns a book, or any content worth applying, into a short personal action plan with dated, specific commitments instead of a summary. Works from a full PDF or document of any kind (book, report, paper, course material, slides, manual, transcript), a pasted summary or notes, a link, or just a title (it researches the content online). Use whenever the user wants to apply, implement or act on what they read or studied, or says things like "book to action plan", "how do I apply this book", "turn this into actions", "what should I do with this PDF", "I read X, now what?", "piano d'azione da questo libro".
 ---
 

@@ -1,8 +1,6 @@
 ---
 name: aircraft-maintenance-troubleshooting-guide
-description: |
-  Diagnose and resolve common problems a aircraft maintenance engineer meets in hangars and line stations.
-  TRIGGERS - Use when a aircraft maintenance engineer needs a troubleshooting & problem solving for airlines, operators and passengers (indirectly) in hangars and line stations.
+description: Diagnose and resolve common problems a aircraft maintenance engineer meets in hangars and line stations. TRIGGERS - Use when a aircraft maintenance engineer needs a troubleshooting & problem solving for airlines, operators and passengers (indirectly) in hangars and line stations.
 category: Aircraft Maintenance
 license: MIT
 version: 1.0

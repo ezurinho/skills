@@ -1,5 +1,5 @@
 ---
-name: poster-style-studio
+name: YantingShen-dev__poster-style-studio
 description: 根据参考海报生成可打开、可部署的网页设计工作台与工程，支持图层、矢量编辑、工程接力和 Codex 实时画布操作。Create deployable web poster workbenches from reference images, with layers, vector editing, project handoff, and live Codex canvas control.
 ---
 

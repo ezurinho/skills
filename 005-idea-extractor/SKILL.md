@@ -1,5 +1,5 @@
 ---
-name: idea-extractor
+name: 005-idea-extractor
 description: Analyzes long-form content (transcripts, articles, interviews, webinars, podcast notes) and extracts the 3 best content ideas for any publishing platform — LinkedIn, Substack, blog, newsletter, podcast, YouTube, or other. Use this skill whenever the user provides a transcript, long-form content, or any extended text and wants to identify the best post ideas, extract content angles, mine a transcript for social content, or turn a recording/article into post ideas. Trigger on phrases like "extract ideas from this", "find post ideas in this transcript", "what can I post from this", "mine this content for ideas", "turn this transcript into posts", "help me repurpose this content", or any time the user pastes a long text and asks what to do with it for content purposes — regardless of platform. Always use this skill when repurposing long-form content into post ideas, even if the user phrases it casually.
 ---
  

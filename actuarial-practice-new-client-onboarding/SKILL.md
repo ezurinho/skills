@@ -1,8 +1,6 @@
 ---
 name: actuarial-practice-new-client-onboarding
-description: |
-  Onboard insurers, pension schemes and regulators smoothly into a actuary's service in insurance and pensions offices.
-  TRIGGERS - Use when a actuary needs a new client onboarding pack for insurers, pension schemes and regulators in insurance and pensions offices.
+description: Onboard insurers, pension schemes and regulators smoothly into a actuary's service in insurance and pensions offices. TRIGGERS - Use when a actuary needs a new client onboarding pack for insurers, pension schemes and regulators in insurance and pensions offices.
 category: Actuarial Practice
 license: MIT
 version: 1.0

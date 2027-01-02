@@ -1,5 +1,5 @@
 ---
-name: leakage-adversary
+name: 04-leakage-adversary
 description: Hunt for target, preprocessing, duplicate, and post-outcome leakage across the split and the pipeline, and issue a go, fix-first, or stop verdict. Use before modeling and again after fitting, whenever a score will be reported.
 ---
 

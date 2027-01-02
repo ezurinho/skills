@@ -1,5 +1,5 @@
 ---
-name: material-expressive-skill
+name: asimawdah__material-expressive-skill
 description: Design, implement, modernize, and review production interfaces with Material 3 and Material 3 Expressive. Use for Material Design tasks, expressive components, Material theming, motion, adaptive layouts, cross-platform Material mapping, and Material-focused accessibility reviews.
 license: MIT
 compatibility: Agent Skills-compatible clients. No runtime dependencies. Inspect the target project and verify current platform APIs before implementation.

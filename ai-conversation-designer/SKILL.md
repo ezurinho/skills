@@ -1,8 +1,6 @@
 ---
 name: ai-conversation-designer
-description: |
-  Design AI conversation flows with UX.
-  TRIGGERS - Use when user needs help with ai-conversation-designer related tasks.
+description: Design AI conversation flows with UX. TRIGGERS - Use when user needs help with ai-conversation-designer related tasks.
 category: AI & Automation
 version: 1.0
 ---

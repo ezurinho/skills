@@ -1,11 +1,6 @@
 ---
 name: ardem-patapoutian
-description: |
-  2021年诺贝尔生理学或医学奖得主，PIEZO1/PIEZO2机械力感受器发现者。
-  以功能性筛选策略鉴定全新的离子通道家族，揭示了触觉、本体感觉等机械力转导的分子基础。
-  触发词：「Patapoutian」「PIEZO」「mechanosensation」「mechanotransduction」「压力感受器」「触觉分子机制」。
-  信息源：诺奖官网、Nature/Science/Cell论文、PNAS/Quanta Magazine/Kavli Prize、Scripps/HHMI官方资料。
-  调研时间：2026-04-06。
+description: 2021年诺贝尔生理学或医学奖得主，PIEZO1/PIEZO2机械力感受器发现者。 以功能性筛选策略鉴定全新的离子通道家族，揭示了触觉、本体感觉等机械力转导的分子基础。 触发词：「Patapoutian」「PIEZO」「mechanosensation」「mechanotransduction」「压力感受器」「触觉分子机制」。 信息源：诺奖官网、Nature/Science/Cell论文、PNAS/Quanta Magazine/Kavli Prize、Scripps/HHMI官方资料。 调研时间：2026-04-06。
 ---
 
 # Ardem Patapoutian — Perspective Skill

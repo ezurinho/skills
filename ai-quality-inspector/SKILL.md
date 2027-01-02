@@ -1,8 +1,6 @@
 ---
 name: ai-quality-inspector
-description: |
-  Design AI quality inspection systems with vision.
-  TRIGGERS - Use when user needs help with ai-quality-inspector related tasks.
+description: Design AI quality inspection systems with vision. TRIGGERS - Use when user needs help with ai-quality-inspector related tasks.
 category: AI & Automation
 version: 1.0
 ---

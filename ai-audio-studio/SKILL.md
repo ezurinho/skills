@@ -2,7 +2,7 @@
 name: ai-audio-studio
 description: "Orchestrate a complete open-source local AI audio production studio (SCRIPT -> VOICE -> MUSIC -> SFX -> CAPTIONS -> FINAL MIX). Inspects hardware and VRAM first, then routes work to VoxCPM2, Kokoro-82M, faster-whisper, WhisperX, MMAudio, ACE-Step 1.5, Spotify Pedalboard, UVR6, Audacity, and FFmpeg using zero-NPX VAS installs."
 category: voice-agents
-risk: safe
+risk: low
 source: local-original
 author: "Vie Agentic Skill contributors"
 license: MIT

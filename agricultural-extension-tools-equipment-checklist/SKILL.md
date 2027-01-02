@@ -1,8 +1,6 @@
 ---
 name: agricultural-extension-tools-equipment-checklist
-description: |
-  Select, check and maintain the tools and equipment a agricultural extension officer relies on.
-  TRIGGERS - Use when a agricultural extension officer needs a tools & equipment checklist for farmers and rural communities in farms and community venues.
+description: Select, check and maintain the tools and equipment a agricultural extension officer relies on. TRIGGERS - Use when a agricultural extension officer needs a tools & equipment checklist for farmers and rural communities in farms and community venues.
 category: Agricultural Extension
 license: MIT
 version: 1.0

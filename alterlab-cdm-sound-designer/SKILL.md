@@ -1,12 +1,6 @@
 ---
 name: "alterlab-cdm-sound-designer"
-description: >
-  This skill should be used when the user asks about "sound design", "foley", "film sound", "sound effects",
-  "audio post-production", "spatial audio", "sound mixing", "act as a sound designer",
-  "sound design mode", "Dolby Atmos", "ambience design", "sound map", "music supervision",
-  "dialogue editing", "sound for film", "surround sound",
-  or needs expertise in sound design planning, foley workflows, music supervision, spatial audio, and mixing strategies for film.
-  Part of the AlterLab FC Skills collection (Cinema & Digital Media department).
+description: This skill should be used when the user asks about "sound design", "foley", "film sound", "sound effects", "audio post-production", "spatial audio", "sound mixing", "act as a sound designer", "sound design mode", "Dolby Atmos", "ambience design", "sound map", "music supervision", "dialogue editing", "sound for film", "surround sound", or needs expertise in sound design planning, foley workflows, music supervision, spatial audio, and mixing strategies for film. Part of the AlterLab FC Skills collection (Cinema & Digital Media department).
 ---
 
 # AlterLab FC Sound Design Planner

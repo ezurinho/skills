@@ -1,8 +1,6 @@
 ---
 name: ai-meeting-assistant
-description: |
-  Build AI meeting assistants with notes and actions.
-  TRIGGERS - Use when user needs help with ai-meeting-assistant related tasks.
+description: Build AI meeting assistants with notes and actions. TRIGGERS - Use when user needs help with ai-meeting-assistant related tasks.
 category: AI & Automation
 version: 1.0
 ---

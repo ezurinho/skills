@@ -1,5 +1,5 @@
 ---
-name: seo-11
+name: 11-wordpress-seo
 description: 11. WordPress SEO (SEO). Use when the request involves: wordpress seo, yoast, rank math, permalink, wp plugin conflict, wp theme seo, wp speed. Not for topics owned by sibling SEO skills or other categories; routed by seo-master.
 ---
 

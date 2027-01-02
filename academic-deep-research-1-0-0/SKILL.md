@@ -1,5 +1,5 @@
 ---
-name: academic-deep-research
+name: academic-deep-research-1-0-0
 description: Transparent, rigorous research with full methodology — not a black-box API wrapper. Conducts exhaustive investigation through mandated 2-cycle research per theme, APA 7th citations, evidence hierarchy, and 3 user checkpoints. Self-contained using native OpenClaw tools (web_search, web_fetch, sessions_spawn). Use for literature reviews, competitive intelligence, or any research requiring academic rigor and reproducibility.
 homepage: https://github.com/kesslerio/academic-deep-research-clawhub-skill
 metadata:

@@ -1,8 +1,6 @@
 ---
 name: annual-planning-framework
-description: |
-  Design annual planning frameworks.
-  TRIGGERS - Use when user needs help with annual-planning-framework related tasks.
+description: Design annual planning frameworks. TRIGGERS - Use when user needs help with annual-planning-framework related tasks.
 category: Operations
 version: 1.0
 ---

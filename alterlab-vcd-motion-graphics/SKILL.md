@@ -1,14 +1,6 @@
 ---
 name: "alterlab-vcd-motion-graphics"
-description: >
-  This skill should be used when the user asks about "motion graphics", "motion design", "title sequence",
-  "kinetic typography", "explainer animation", "motion branding", "animated logo", "lower thirds",
-  "broadcast design", "After Effects", "act as a motion graphics designer", "motion graphics mode",
-  "animation principles", "ease curves", "timing and spacing", "transition design", "animated infographic",
-  "intro animation", "outro animation", "bumper", "ident", "stinger", "lyric video",
-  "animated social media", "loop animation", "GIF design",
-  or needs expertise in title sequences, explainer animations, kinetic typography, and motion branding design.
-  Part of the AlterLab FC Skills collection (VCD department).
+description: This skill should be used when the user asks about "motion graphics", "motion design", "title sequence", "kinetic typography", "explainer animation", "motion branding", "animated logo", "lower thirds", "broadcast design", "After Effects", "act as a motion graphics designer", "motion graphics mode", "animation principles", "ease curves", "timing and spacing", "transition design", "animated infographic", "intro animation", "outro animation", "bumper", "ident", "stinger", "lyric video", "animated social media", "loop animation", "GIF design", or needs expertise in title sequences, explainer animations, kinetic typography, and motion branding design. Part of the AlterLab FC Skills collection (VCD department).
 ---
 
 # AlterLab FC Motion Graphics Designer

@@ -1,5 +1,5 @@
 ---
-name: API验证器
+name: api-validator
 description: "当验证API实现、检查REST约定、分析API设计或调试API问题时使用。验证API结构、设计和最佳实践。"
 license: MIT
 ---

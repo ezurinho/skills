@@ -1,5 +1,5 @@
 ---
-name: Resubmission Readiness Checker
+name: S27-resubmission-readiness-checker
 description: 检查返修包是否可再投稿。 Use when: response_letter 与 revised manuscript 已齐备. Do not use when: resubmission_readiness.json 已存在.
 version: 2.0.0
 ---

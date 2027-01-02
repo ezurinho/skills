@@ -1,5 +1,5 @@
 ---
-name: Incident Response & Digital Forensics
+name: 07-incident-response
 description: IR playbook execution, evidence collection, timeline analysis, memory forensics, and post-incident reporting
 version: 1.0.0
 author: Masriyan

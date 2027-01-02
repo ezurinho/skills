@@ -1,8 +1,6 @@
 ---
 name: ai-use-case-prioritizer
-description: |
-  Prioritize AI use cases by ROI and feasibility.
-  TRIGGERS - Use when user needs help with ai-use-case-prioritizer related tasks.
+description: Prioritize AI use cases by ROI and feasibility. TRIGGERS - Use when user needs help with ai-use-case-prioritizer related tasks.
 category: AI & Automation
 version: 1.0
 ---

@@ -1,5 +1,5 @@
 ---
-name: reviewer-boundary
+name: agent-task
 description: Test-only explicit agent-task boundary fixture.
 ---
 ## Agent task: review-boundary

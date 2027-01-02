@@ -1,8 +1,6 @@
 ---
 name: ai-copilot-evaluation
-description: |
-  Evaluate AI copilot performance.
-  TRIGGERS - Use when user needs help with ai-copilot-evaluation related tasks.
+description: Evaluate AI copilot performance. TRIGGERS - Use when user needs help with ai-copilot-evaluation related tasks.
 category: AI & Automation
 version: 1.0
 ---

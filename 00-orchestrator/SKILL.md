@@ -1,5 +1,5 @@
 ---
-name: orchestrator
+name: 00-orchestrator
 description: Coordinate a multi-agent data science run end to end. Use when a dataset and a prediction or analysis question must go through framing, loading, EDA, leakage checks, feature engineering, modeling, evaluation, and reporting in the right order, with every agent decision logged.
 ---
 

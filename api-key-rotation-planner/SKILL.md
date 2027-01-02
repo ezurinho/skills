@@ -1,5 +1,5 @@
 ---
-name: SEC-036-api-key-rotation-planner
+name: api-key-rotation-planner
 description: "Generated Generative skill for Cybersecurity. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

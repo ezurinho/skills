@@ -1,8 +1,6 @@
 ---
 name: aircraft-maintenance-compliance-checklist
-description: |
-  Check work in hangars and line stations against the laws, standards and codes that govern a aircraft maintenance engineer.
-  TRIGGERS - Use when a aircraft maintenance engineer needs a compliance & standards checklist for airlines, operators and passengers (indirectly) in hangars and line stations.
+description: Check work in hangars and line stations against the laws, standards and codes that govern a aircraft maintenance engineer. TRIGGERS - Use when a aircraft maintenance engineer needs a compliance & standards checklist for airlines, operators and passengers (indirectly) in hangars and line stations.
 category: Aircraft Maintenance
 license: MIT
 version: 1.0

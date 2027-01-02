@@ -1,8 +1,6 @@
 ---
 name: ai-sentiment-analyzer
-description: |
-  Design sentiment analysis systems for reviews and social media.
-  TRIGGERS - Use when user needs help with ai-sentiment-analyzer related tasks.
+description: Design sentiment analysis systems for reviews and social media. TRIGGERS - Use when user needs help with ai-sentiment-analyzer related tasks.
 category: AI & Automation
 version: 1.0
 ---

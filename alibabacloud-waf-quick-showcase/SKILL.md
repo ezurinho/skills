@@ -1,8 +1,6 @@
 ---
 name: alibabacloud-waf-quick-showcase
-description: |
-  Solution skill for using WAF to protect web applications on ECS. Used for quickly deploying network environments including VPC, security groups, and ECS instances, and integrating WAF for web application protection.
-  Trigger words: "WAF protection", "ECS web protection", "Web Application Firewall", "website security"
+description: "Solution skill for using WAF to protect web applications on ECS. Used for quickly deploying network environments including VPC, security groups, and ECS instances, and integrating WAF for web application protection. Trigger words: \"WAF protection\", \"ECS web protection\", \"Web Application Firewall\", \"website security\""
 ---
 
 # Using WAF to Protect Web Applications on ECS

@@ -1,5 +1,5 @@
 ---
-name: cn-patent-drafting
+name: HuangXinzhe__cn-patent-drafting
 description: Draft, revise, and audit Chinese invention patent materials. Use when Codex is asked to write Chinese patents, 技术交底书, 专利交底书, 权利要求书, 说明书, 摘要, 摘要附图, patentability mining, prior-art/查新 analysis, claim support checks, or iterative revisions of Chinese patent drafts from papers, code, product documents, experiments, or user notes.
 ---
 

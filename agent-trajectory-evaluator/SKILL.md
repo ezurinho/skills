@@ -1,11 +1,6 @@
 ---
 name: agent-trajectory-evaluator
-description: >-
-  Evaluates an agent's trajectory (its sequence of tool calls) against expected paths
-  using exact, in-order, and any-order matching. Use when an SDET says "check the
-  agent's tool calls", "score these agent traces", "did it take the right path", or
-  pastes agent logs or traces. Produces a draft scoring harness covering path match,
-  argument checks, step efficiency, and final-answer correctness, for engineer review.
+description: Evaluates an agent's trajectory (its sequence of tool calls) against expected paths using exact, in-order, and any-order matching. Use when an SDET says "check the agent's tool calls", "score these agent traces", "did it take the right path", or pastes agent logs or traces. Produces a draft scoring harness covering path match, argument checks, step efficiency, and final-answer correctness, for engineer review.
 license: MIT
 metadata:
   author: TheTestingAcademy

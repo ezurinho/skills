@@ -1,8 +1,6 @@
 ---
-name: frontend-slides
-description: |
-  Cria apresentacoes web com slides navegaveis.
-  Trigger em: "criar uma apresentação", "gera os slides", "deck de apresentação", "slides em HTML", "apresentação para pitch", "slide deck", "converte esse PPTX", "apresentação estilo Keynote", "deck single-file", "slides fixos 16:9", "apresentação sem usar PowerPoint", "exportar essa apresentação em PDF".
+name: 77-frontend-slides
+description: "Cria apresentacoes web com slides navegaveis. Trigger em: \"criar uma apresentação\", \"gera os slides\", \"deck de apresentação\", \"slides em HTML\", \"apresentação para pitch\", \"slide deck\", \"converte esse PPTX\", \"apresentação estilo Keynote\", \"deck single-file\", \"slides fixos 16:9\", \"apresentação sem usar PowerPoint\", \"exportar essa apresentação em PDF\"."
 allowed-tools: Read, Grep, Glob, Write, Edit, Bash(python *), Bash(bash *), Bash(npx playwright *)
 metadata:
   argument-hint: "<tema-da-apresentação> [--from-pptx <arquivo>]"

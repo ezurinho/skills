@@ -1,9 +1,6 @@
 ---
 name: adme-property-predictor
-description: Predict ADME (Absorption, Distribution, Metabolism, Excretion) properties 
-  for drug candidates using cheminformatics models and molecular descriptors. 
-  Evaluates drug-likeness, bioavailability, and pharmacokinetic profile to guide 
-  lead optimization and candidate selection in drug discovery.
+description: Predict ADME (Absorption, Distribution, Metabolism, Excretion) properties for drug candidates using cheminformatics models and molecular descriptors. Evaluates drug-likeness, bioavailability, and pharmacokinetic profile to guide lead optimization and candidate selection in drug discovery.
 allowed-tools: [Read, Write, Bash, Edit]
 license: MIT
 metadata:

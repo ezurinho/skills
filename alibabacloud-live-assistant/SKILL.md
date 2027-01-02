@@ -1,20 +1,6 @@
 ---
 name: alibabacloud-live-assistant
-description: |
-  Read-only diagnostics for Alibaba Cloud Live: stream quality checks
-  (codecs, bitrate, GOP, B-frames, A/V sync), CDN edge-node probing, local
-  recording/snapshot, traffic-theft analysis on abused live domains, and
-  signed push/pull test URL generation; never changes any configuration.
-  Use when the user reports live stream stuttering, pixelation or latency,
-  push/pull stream failures, audio-video out of sync, wants to probe live
-  CDN nodes or record a stream, suspects live traffic theft or anomalous
-  billing, needs a URL authentication check, or asks for push/pull test URLs.
-  Triggers: "live stream stuttering", "live stream pixelation",
-  "live stream latency", "push stream failed", "pull stream failed",
-  "audio video out of sync", "live CDN node check", "live traffic theft",
-  "anomalous live billing", "live URL authentication check",
-  "live stream recording", "generate push stream URL",
-  "generate pull stream URL".
+description: "Read-only diagnostics for Alibaba Cloud Live: stream quality checks (codecs, bitrate, GOP, B-frames, A/V sync), CDN edge-node probing, local recording/snapshot, traffic-theft analysis on abused live domains, and signed push/pull test URL generation; never changes any configuration. Use when the user reports live stream stuttering, pixelation or latency, push/pull stream failures, audio-video out of sync, wants to probe live CDN nodes or record a stream, suspects live traffic theft or anomalous billing, needs a URL authentication check, or asks for push/pull test URLs. Triggers: \"live stream stuttering\", \"live stream pixelation\", \"live stream latency\", \"push stream failed\", \"pull stream failed\", \"audio video out of sync\", \"live CDN node check\", \"live traffic theft\", \"anomalous live billing\", \"live URL authentication check\", \"live stream recording\", \"generate push stream URL\", \"generate pull stream URL\"."
 ---
 
 # Alibaba Cloud Live Assistant

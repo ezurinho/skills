@@ -1,5 +1,5 @@
 ---
-name: midjourney-prompt-creator
+name: Midjourney-prompt-creator
 description: Generate 2–3 Midjourney hero image prompts for the finished newsletter, in a minimalist editorial surreal-collage style. Final skill in the keynote-to-newsletter chain. Say "make the image prompts", "generate a hero image prompt", "create the Midjourney prompts", "midjourney prompt creator", or "I need a hero image for this newsletter".
 user-invocable: true
 ---

@@ -1,17 +1,6 @@
 ---
 name: "a-rag-scaling-agentic-retrieval-augmented"
-description: >
-  Build agentic RAG systems where the LLM autonomously decides retrieval strategy
-  using hierarchical interfaces (keyword search, semantic search, chunk read) instead
-  of fixed retrieval pipelines. Replaces single-shot retrieval and predefined workflows
-  with a ReAct-style loop that scales with model capability.
-  Trigger phrases:
-  - "build an agentic RAG system"
-  - "implement hierarchical retrieval"
-  - "make the LLM control its own retrieval"
-  - "scale RAG with reasoning"
-  - "multi-hop question answering over documents"
-  - "replace my fixed RAG pipeline with an agent"
+description: "Build agentic RAG systems where the LLM autonomously decides retrieval strategy using hierarchical interfaces (keyword search, semantic search, chunk read) instead of fixed retrieval pipelines. Replaces single-shot retrieval and predefined workflows with a ReAct-style loop that scales with model capability. Trigger phrases: - \"build an agentic RAG system\" - \"implement hierarchical retrieval\" - \"make the LLM control its own retrieval\" - \"scale RAG with reasoning\" - \"multi-hop question answering over documents\" - \"replace my fixed RAG pipeline with an agent\""
 ---
 
 # A-RAG: Scaling Agentic Retrieval-Augmented Generation via Hierarchical Retrieval Interfaces

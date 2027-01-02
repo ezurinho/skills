@@ -1,5 +1,5 @@
 ---
-name: DevOps Pipeline Builder
+name: 03-devops-pipeline-builder
 version: 1.0.0
 description: Design and implement CI/CD pipelines, Docker configurations, deployment strategies, and infrastructure automation with production-ready patterns.
 author: yundu-ai

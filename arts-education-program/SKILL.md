@@ -1,8 +1,6 @@
 ---
 name: arts-education-program
-description: |
-  Design arts education programs.
-  TRIGGERS - Use when user needs help with arts-education-program related tasks.
+description: Design arts education programs. TRIGGERS - Use when user needs help with arts-education-program related tasks.
 category: Arts & Culture
 version: 1.0
 ---

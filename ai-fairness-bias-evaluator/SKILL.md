@@ -1,10 +1,6 @@
 ---
 name: ai-fairness-bias-evaluator
-description: >-
-  Design and assess evidence-backed fairness and bias evaluations for AI, LLM,
-  recommendation, ranking, or agent behavior. Use when a responsible-AI tester
-  needs approved subgroup, paired counterfactual, intersectional, allocation,
-  quality-of-service, or stereotype tests using synthetic or consented data.
+description: Design and assess evidence-backed fairness and bias evaluations for AI, LLM, recommendation, ranking, or agent behavior. Use when a responsible-AI tester needs approved subgroup, paired counterfactual, intersectional, allocation, quality-of-service, or stereotype tests using synthetic or consented data.
 license: MIT
 metadata:
   author: TheTestingAcademy

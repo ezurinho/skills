@@ -1,8 +1,6 @@
 ---
 name: accommodation-plan
-description: |
-  Design accommodation plans for learning differences.
-  TRIGGERS - Use when user needs help with accommodation-plan related tasks.
+description: Design accommodation plans for learning differences. TRIGGERS - Use when user needs help with accommodation-plan related tasks.
 category: Education
 version: 1.0
 ---

@@ -1,8 +1,6 @@
 ---
 name: ai-incident-response
-description: |
-  Design incident response for AI system failures.
-  TRIGGERS - Use when user needs help with ai-incident-response related tasks.
+description: Design incident response for AI system failures. TRIGGERS - Use when user needs help with ai-incident-response related tasks.
 category: AI & Automation
 version: 1.0
 ---

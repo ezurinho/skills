@@ -1,5 +1,5 @@
 ---
-name: property-render-studio
+name: AgenticBen__property-render-studio
 description: Turn a US land listing into a 3D property world - real LiDAR terrain, real trees, real roads and creeks, a draggable property line, and a screenshot that becomes a photoreal AI drone render. Use this skill whenever someone gives a land listing link (land.com, LandWatch, Zillow, LandSearch, Realtree, Whitetail Properties, a Land id / land.id share or KML) and wants to see it, or asks to visualise raw land before buying it, mentions property renders, site plans in 3D, "what would this property look like with a lodge and a pond", gentleman's farm / equestrian village / hunting preserve / food plot layouts, or asks to scaffold, extend or debug the Property Render Studio app. Also use it when someone needs elevation, terrain or tree-canopy data for a US parcel, or asks which map data is safe to feed into an image model.
 ---
 

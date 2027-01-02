@@ -1,8 +1,6 @@
 ---
 name: anaesthesiology-safety-protocol
-description: |
-  Work safely in operating theatres and recovery units: a practical safety protocol for a anaesthetist and patients undergoing surgery or painful procedures.
-  TRIGGERS - Use when a anaesthetist needs a safety protocol for patients undergoing surgery or painful procedures in operating theatres and recovery units.
+description: "Work safely in operating theatres and recovery units: a practical safety protocol for a anaesthetist and patients undergoing surgery or painful procedures. TRIGGERS - Use when a anaesthetist needs a safety protocol for patients undergoing surgery or painful procedures in operating theatres and recovery units."
 category: Anaesthesiology
 license: MIT
 version: 1.0

@@ -1,9 +1,6 @@
 ---
 name: alibabacloud-ddoscoo-intercept-query
-description: |
-  Query Alibaba Cloud DDoS Pro (ddoscoo) block/intercept reasons via SLS full logs and ddoscoo CLI. Analyzes detailed information about intercepted requests including CC protection rules, precise access control rules, region blocking, and IP blacklist policies.
-  Use when users report being blocked by DDoS Pro, encounter block pages, or need to investigate and remediate DDoS protection rules.
-  Trigger words: "DDoS block query", "blocked by DDoS Pro", "DDoS intercept", "ddoscoo intercept query", "CC block", "precise access control block", "高防拦截查询", "request blocked by anti-ddos"
+description: "Query Alibaba Cloud DDoS Pro (ddoscoo) block/intercept reasons via SLS full logs and ddoscoo CLI. Analyzes detailed information about intercepted requests including CC protection rules, precise access control rules, region blocking, and IP blacklist policies. Use when users report being blocked by DDoS Pro, encounter block pages, or need to investigate and remediate DDoS protection rules. Trigger words: \"DDoS block query\", \"blocked by DDoS Pro\", \"DDoS intercept\", \"ddoscoo intercept query\", \"CC block\", \"precise access control block\", \"高防拦截查询\", \"request blocked by anti-ddos\""
 ---
 
 # DDoS Pro (Anti-DDoS Pro) Intercept Query

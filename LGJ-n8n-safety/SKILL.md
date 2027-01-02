@@ -1,5 +1,5 @@
 ---
-name: n8n-safety
+name: LGJ-n8n-safety
 description: Enforces safety protocols for n8n workflow modifications. Automatically activated for any workflow create/update/delete operations.
 ---
 

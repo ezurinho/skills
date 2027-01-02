@@ -1,25 +1,6 @@
 ---
 name: alibabacloud-oss-static-website-diagnosis
-description: |
-  Read-only diagnosis of OSS static website hosting: hosting config checks
-  (homepage / 404 rules, IndexDocument / ErrorDocument),
-  "website opens as a download" attribution, and domain filing (ICP) guidance.
-  Triggers:
-  "static website shows download",
-  "index.html not rendered",
-  "website hosting config",
-  "404 page rule",
-  "static site domain filing",
-  "ICP filing for OSS domain",
-  "static site opens as download",
-  "custom domain filing".
-  Do NOT use for hotlink protection, domain binding procedures or generic
-  default-domain direct access links (use
-  alibabacloud-oss-direct-access-link-diagnosis), endpoint selection (use
-  alibabacloud-oss-endpoint-internal-diagnosis), image processing (use
-  alibabacloud-oss-image-processing-diagnosis), browser upload CORS (use
-  alibabacloud-oss-browser-upload-cors-diagnosis), signed URL / V4 (use
-  alibabacloud-oss-presigned-url-v4-diagnosis).
+description: "Read-only diagnosis of OSS static website hosting: hosting config checks (homepage / 404 rules, IndexDocument / ErrorDocument), \"website opens as a download\" attribution, and domain filing (ICP) guidance. Triggers: \"static website shows download\", \"index.html not rendered\", \"website hosting config\", \"404 page rule\", \"static site domain filing\", \"ICP filing for OSS domain\", \"static site opens as download\", \"custom domain filing\". Do NOT use for hotlink protection, domain binding procedures or generic default-domain direct access links (use alibabacloud-oss-direct-access-link-diagnosis), endpoint selection (use alibabacloud-oss-endpoint-internal-diagnosis), image processing (use alibabacloud-oss-image-processing-diagnosis), browser upload CORS (use alibabacloud-oss-browser-upload-cors-diagnosis), signed URL / V4 (use alibabacloud-oss-presigned-url-v4-diagnosis)."
 ---
 
 # OSS Static Website Hosting Diagnosis

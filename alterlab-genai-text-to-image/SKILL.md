@@ -1,15 +1,6 @@
 ---
 name: "alterlab-genai-text-to-image"
-description: >
-  This skill should be used when the user asks about "text-to-image", "AI image generation", "prompt engineering",
-  "Higgsfield", "Nano Banana Pro", "KLING", "Soul Cinema", "Seedance", "image prompts",
-  "GPT Image", "Seedream", "FLUX", "Reve", "Higgsfield Assist", "Soul Cast",
-  "act as a text-to-image creator", "text-to-image mode", "photorealistic generation",
-  "character consistency", "Soul ID", "reference images", "AI art", "image prompt structure",
-  "stylized images", "cinematic stills", "canvas workspace", "Soul Inpaint", "inpainting",
-  or needs expertise in AI image generation workflows, prompt engineering for Higgsfield models, model selection,
-  character sheet design, and reference-driven visual creation.
-  Part of the AlterLab FC Skills collection (GenAI pack).
+description: This skill should be used when the user asks about "text-to-image", "AI image generation", "prompt engineering", "Higgsfield", "Nano Banana Pro", "KLING", "Soul Cinema", "Seedance", "image prompts", "GPT Image", "Seedream", "FLUX", "Reve", "Higgsfield Assist", "Soul Cast", "act as a text-to-image creator", "text-to-image mode", "photorealistic generation", "character consistency", "Soul ID", "reference images", "AI art", "image prompt structure", "stylized images", "cinematic stills", "canvas workspace", "Soul Inpaint", "inpainting", or needs expertise in AI image generation workflows, prompt engineering for Higgsfield models, model selection, character sheet design, and reference-driven visual creation. Part of the AlterLab FC Skills collection (GenAI pack).
 ---
 
 # AlterLab FC AI Text-to-Image Creator

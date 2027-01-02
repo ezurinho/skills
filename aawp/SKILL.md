@@ -1,12 +1,7 @@
 ---
 name: aawp
 version: 1.3.1
-description: >
-  AAWP (AI Agent Wallet Protocol) — the only crypto wallet protocol built exclusively
-  for AI Agents on EVM-compatible blockchains. Not for humans. The signer is the AI Agent
-  itself, cryptographically bound at wallet creation. Supports wallet lifecycle management,
-  token transfers, DEX swaps, cross-chain bridging, arbitrary contract interactions,
-  DCA automation, and price alerts.
+description: AAWP (AI Agent Wallet Protocol) — the only crypto wallet protocol built exclusively for AI Agents on EVM-compatible blockchains. Not for humans. The signer is the AI Agent itself, cryptographically bound at wallet creation. Supports wallet lifecycle management, token transfers, DEX swaps, cross-chain bridging, arbitrary contract interactions, DCA automation, and price alerts.
 environment:
   - name: AAWP_GUARDIAN_KEY
     description: "Private key for the Guardian gas-relay wallet (auto-generated in config/guardian.json if not set)"

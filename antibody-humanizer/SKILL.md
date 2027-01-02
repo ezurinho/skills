@@ -1,9 +1,6 @@
 ---
 name: antibody-humanizer
-description: Humanize murine antibody sequences using CDR grafting and framework 
-  optimization to reduce immunogenicity while preserving antigen binding. Predicts 
-  optimal human germline frameworks and identifies critical back-mutations for 
-  therapeutic antibody development.
+description: Humanize murine antibody sequences using CDR grafting and framework optimization to reduce immunogenicity while preserving antigen binding. Predicts optimal human germline frameworks and identifies critical back-mutations for therapeutic antibody development.
 allowed-tools: [Read, Write, Bash, Edit]
 license: MIT
 metadata:

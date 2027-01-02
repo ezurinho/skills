@@ -1,5 +1,5 @@
 ---
-name: seo-13
+name: 13-erp-seo
 description: 13. ERP SEO (SEO). Use when the request involves: erp seo, accounting software, inventory software, hr payroll software, crm module, manufacturing software. Not for topics owned by sibling SEO skills or other categories; routed by seo-master.
 ---
 

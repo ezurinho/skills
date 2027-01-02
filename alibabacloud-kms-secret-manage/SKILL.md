@@ -1,8 +1,6 @@
 ---
 name: alibabacloud-kms-secret-manage
-description: |
-  Alibaba Cloud KMS Secret Management Skill. Used for managing secrets in KMS, supporting create, delete, update, query operations, version management, and rotation policy configuration.
-  Trigger words: "KMS secret", "secret management", "create secret", "delete secret", "secret rotation", "get secret value"
+description: "Alibaba Cloud KMS Secret Management Skill. Used for managing secrets in KMS, supporting create, delete, update, query operations, version management, and rotation policy configuration. Trigger words: \"KMS secret\", \"secret management\", \"create secret\", \"delete secret\", \"secret rotation\", \"get secret value\""
 ---
 
 # Alibaba Cloud KMS Secret Management

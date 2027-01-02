@@ -1,8 +1,6 @@
 ---
 name: animation-system
-description: |
-  Design animation systems for UI with performance.
-  TRIGGERS - Use when user needs help with animation-system related tasks.
+description: Design animation systems for UI with performance. TRIGGERS - Use when user needs help with animation-system related tasks.
 category: Development
 version: 1.0
 ---

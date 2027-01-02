@@ -1,9 +1,6 @@
 ---
-name: video-integration-specialist
-description: |
-  Skill para integrar geracao e manipulacao de video em aplicacoes. Trigger em: "text-to-video",
-  "image-to-video", "video generativo", "avatar video", "motion explainer", "clip promocional",
-  "gerar video", "fal video", "Sora", "Veo", "Runway video", "video AI".
+name: 27-video-integration-specialist
+description: "Skill para integrar geracao e manipulacao de video em aplicacoes. Trigger em: \"text-to-video\", \"image-to-video\", \"video generativo\", \"avatar video\", \"motion explainer\", \"clip promocional\", \"gerar video\", \"fal video\", \"Sora\", \"Veo\", \"Runway video\", \"video AI\"."
 ---
 
 # Video Integration Specialist

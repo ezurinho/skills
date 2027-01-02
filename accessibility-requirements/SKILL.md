@@ -1,8 +1,6 @@
 ---
 name: accessibility-requirements
-description: |
-  Write accessibility requirements.
-  TRIGGERS - Use when user needs help with accessibility-requirements related tasks.
+description: Write accessibility requirements. TRIGGERS - Use when user needs help with accessibility-requirements related tasks.
 category: Product Management
 version: 1.0
 ---

@@ -1,8 +1,6 @@
 ---
 name: aquaculture-stakeholder-presentation
-description: |
-  Present fish farm manager findings and proposals to decision-makers and stakeholders.
-  TRIGGERS - Use when a fish farm manager needs a stakeholder presentation for seafood buyers and processors in lakes, coastal sites and fish farms.
+description: Present fish farm manager findings and proposals to decision-makers and stakeholders. TRIGGERS - Use when a fish farm manager needs a stakeholder presentation for seafood buyers and processors in lakes, coastal sites and fish farms.
 category: Aquaculture
 license: MIT
 version: 1.0

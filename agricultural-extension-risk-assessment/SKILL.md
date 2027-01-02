@@ -1,8 +1,6 @@
 ---
 name: agricultural-extension-risk-assessment
-description: |
-  Identify, score and control the risks in work for farmers and rural communities in farms and community venues.
-  TRIGGERS - Use when a agricultural extension officer needs a risk assessment for farmers and rural communities in farms and community venues.
+description: Identify, score and control the risks in work for farmers and rural communities in farms and community venues. TRIGGERS - Use when a agricultural extension officer needs a risk assessment for farmers and rural communities in farms and community venues.
 category: Agricultural Extension
 license: MIT
 version: 1.0

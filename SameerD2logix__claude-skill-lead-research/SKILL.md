@@ -1,5 +1,5 @@
 ---
-name: lead-research
+name: SameerD2logix__claude-skill-lead-research
 description: Research B2B leads (schools, hospitals, clinics, businesses) from public sources, structure them into a clean CSV, de-duplicate, score by reachability, and draft a short personalised first message. Use when the user asks to find, research, clean or prioritise leads or prospects.
 ---
 

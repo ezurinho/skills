@@ -1,8 +1,6 @@
 ---
 name: album-release-plan
-description: |
-  Plan album releases with marketing and distribution.
-  TRIGGERS - Use when user needs help with album-release-plan related tasks.
+description: Plan album releases with marketing and distribution. TRIGGERS - Use when user needs help with album-release-plan related tasks.
 category: Music & Audio
 version: 1.0
 ---

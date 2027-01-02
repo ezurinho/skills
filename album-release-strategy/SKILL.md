@@ -1,8 +1,6 @@
 ---
 name: album-release-strategy
-description: |
-  Design album release strategies with rollout.
-  TRIGGERS - Use when user needs help with album-release-strategy related tasks.
+description: Design album release strategies with rollout. TRIGGERS - Use when user needs help with album-release-strategy related tasks.
 category: Music Industry
 version: 1.0
 ---

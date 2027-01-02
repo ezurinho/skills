@@ -1,11 +1,6 @@
 ---
 name: alibabacloud-chatapp-message-send
-description: >
-  Send WhatsApp messages via Alibaba Cloud Chat App Message Service (CAMS).
-  Supports both template messages and custom (free-form) messages.
-  Use this skill when the user wants to send WhatsApp messages, broadcast notifications,
-  marketing campaigns, verification codes, reply to customer messages,
-  view available message templates, or query template structure and variables.
+description: Send WhatsApp messages via Alibaba Cloud Chat App Message Service (CAMS). Supports both template messages and custom (free-form) messages. Use this skill when the user wants to send WhatsApp messages, broadcast notifications, marketing campaigns, verification codes, reply to customer messages, view available message templates, or query template structure and variables.
 license: Apache-2.0
 compatibility: >
   aliyun-cli >= 3.3.3

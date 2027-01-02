@@ -1,8 +1,6 @@
 ---
 name: agency-management-system
-description: |
-  Guide agency management system setup and optimization.
-  TRIGGERS - Use when user needs help with agency-management-system related tasks.
+description: Guide agency management system setup and optimization. TRIGGERS - Use when user needs help with agency-management-system related tasks.
 category: Insurance
 version: 1.0
 ---

@@ -1,5 +1,5 @@
 ---
-name: generative-ui
+name: ai-freer__generative-ui-skill
 description: "Create inline visualizations and interactive widgets in hosts that support show-widget: diagrams, charts, parameter tools and spatial explainers. Use for requested visual or interactive explanations, not standalone website development or routine text-only questions."
 metadata: { "openclaw": { "emoji": "📊" } }
 ---

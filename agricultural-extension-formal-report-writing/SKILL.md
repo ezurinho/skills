@@ -1,8 +1,6 @@
 ---
 name: agricultural-extension-formal-report-writing
-description: |
-  Write formal reports as a agricultural extension officer that stand up to scrutiny from any reader.
-  TRIGGERS - Use when a agricultural extension officer needs a formal report writing for farmers and rural communities in farms and community venues.
+description: Write formal reports as a agricultural extension officer that stand up to scrutiny from any reader. TRIGGERS - Use when a agricultural extension officer needs a formal report writing for farmers and rural communities in farms and community venues.
 category: Agricultural Extension
 license: MIT
 version: 1.0

@@ -1,8 +1,6 @@
 ---
 name: anthology-editor-guide
-description: |
-  Guide anthology editing.
-  TRIGGERS - Use when user needs help with anthology-editor-guide related tasks.
+description: Guide anthology editing. TRIGGERS - Use when user needs help with anthology-editor-guide related tasks.
 category: Publishing
 version: 1.0
 ---

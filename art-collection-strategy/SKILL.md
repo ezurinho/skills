@@ -1,8 +1,6 @@
 ---
 name: art-collection-strategy
-description: |
-  Design art collection strategies.
-  TRIGGERS - Use when user needs help with art-collection-strategy related tasks.
+description: Design art collection strategies. TRIGGERS - Use when user needs help with art-collection-strategy related tasks.
 category: Arts & Culture
 version: 1.0
 ---

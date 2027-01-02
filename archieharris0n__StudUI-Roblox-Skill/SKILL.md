@@ -1,5 +1,5 @@
 ---
-name: studui
+name: archieharris0n__StudUI-Roblox-Skill
 description: Install and use StudUI, a reusable Roblox UI library of chunky "simulator" UI (studded slabs, sticker text, reward windows with studded title bars, reward cards, progress bars, toggles, HUD tiles, Yes/No dialogs, tooltips, count-up numbers, sparkle/fly-to-stat effects, hover/click sounds). Use whenever building or restyling Roblox game UI in this style, adding Daily / Playtime / Group Rewards, Rebirth or shop windows, HUD buttons, stat stacks or juicy UI effects to a Roblox place, or when the user asks to reuse "the UI library" / "StudUI" in a game.
 ---
 

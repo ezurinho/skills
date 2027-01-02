@@ -1,16 +1,11 @@
 ---
 name: apollo-upgrade-migration
-description: 'Manage Apollo.io API upgrades and endpoint migrations.
+description: "'Manage Apollo.io API upgrades and endpoint migrations. Use when upgrading Apollo API versions, migrating to new endpoints, or updating deprecated API usage. Trigger with phrases like \"apollo upgrade\", \"apollo migration\", \"update apollo api\", \"apollo breaking changes\", \"apollo deprecation\". '"
 
-  Use when upgrading Apollo API versions, migrating to new endpoints,
 
-  or updating deprecated API usage.
 
-  Trigger with phrases like "apollo upgrade", "apollo migration",
 
-  "update apollo api", "apollo breaking changes", "apollo deprecation".
 
-  '
 allowed-tools: Read, Grep, Bash(curl:*)
 version: 1.14.0
 license: MIT

@@ -1,11 +1,6 @@
 ---
 name: alibabacloud-finops-inspect
-description: |
-  Alibaba Cloud FinOps Resource Inspection Skill. Performs cost-oriented health inspection
-  across all regions of an Alibaba Cloud account. Scans ECS, RDS, EIP, Cloud Disks,
-  Load Balancers (CLB/ALB/NLB), and NAT Gateways to identify underutilized and idle resources.
-  Triggers: "FinOps巡检", "成本巡检", "资源利用率检查", "idle resource detection",
-  "cost optimization", "finops inspection", "资源浪费检查", "闲置资源检测".
+description: "Alibaba Cloud FinOps Resource Inspection Skill. Performs cost-oriented health inspection across all regions of an Alibaba Cloud account. Scans ECS, RDS, EIP, Cloud Disks, Load Balancers (CLB/ALB/NLB), and NAT Gateways to identify underutilized and idle resources. Triggers: \"FinOps巡检\", \"成本巡检\", \"资源利用率检查\", \"idle resource detection\", \"cost optimization\", \"finops inspection\", \"资源浪费检查\", \"闲置资源检测\"."
 ---
 
 # Alibaba Cloud FinOps Resource Inspection Skill

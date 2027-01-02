@@ -1,18 +1,8 @@
 ---
 name: airay-github-smart-commit
-description: |
-  智能 GitHub 提交助手。当用户说"提交 GitHub"、"push to github"、"提交代码"、"commit and push"、"推送到 GitHub"、"上传代码"、"sync to github"时自动触发。
+description: 智能 GitHub 提交助手。当用户说"提交 GitHub"、"push to github"、"提交代码"、"commit and push"、"推送到 GitHub"、"上传代码"、"sync to github"时自动触发。 自动分析代码变更，智能更新 README.md 和版本号，生成美观的 Conventional Commits 格式提交消息（带 emoji），并在用户确认后提交推送。 核心功能： - 加载项目配置（支持 .smart-commit.json） - 分析代码变更（调用 analyze_changes.py） - 自动更新 README.md（调用 update_readme.py） - 自动更新版本号（调用 update_version.py） - 生成 commit 消息（调用 generate_commit.py） - 使用 AskUserQuestion 请求确认 - 执行 git add、commit、push
 
-  自动分析代码变更，智能更新 README.md 和版本号，生成美观的 Conventional Commits 格式提交消息（带 emoji），并在用户确认后提交推送。
 
-  核心功能：
-  - 加载项目配置（支持 .smart-commit.json）
-  - 分析代码变更（调用 analyze_changes.py）
-  - 自动更新 README.md（调用 update_readme.py）
-  - 自动更新版本号（调用 update_version.py）
-  - 生成 commit 消息（调用 generate_commit.py）
-  - 使用 AskUserQuestion 请求确认
-  - 执行 git add、commit、push
 version: 2.0.0
 allowed-tools: Bash, Read, AskUserQuestion
 author: 磊叔

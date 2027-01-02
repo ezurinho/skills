@@ -1,8 +1,6 @@
 ---
-name: business-discovery
-description: |
-  Conduz discovery de negocio e converte respostas em requisitos.
-  Trigger em: "mapear minhas ferramentas", "o que eu deveria automatizar primeiro", "meu negócio usa planilha e whatsapp", "entrevista com o dono", "mapa de dados do meu negócio", "por onde eu começo a automatizar", "auditoria de ferramentas", "dono de negócio sem programador", "arquétipo de negócio", "pantry prep plate", "plano de 30 dias pra automatizar".
+name: 78-business-discovery
+description: "Conduz discovery de negocio e converte respostas em requisitos. Trigger em: \"mapear minhas ferramentas\", \"o que eu deveria automatizar primeiro\", \"meu negócio usa planilha e whatsapp\", \"entrevista com o dono\", \"mapa de dados do meu negócio\", \"por onde eu começo a automatizar\", \"auditoria de ferramentas\", \"dono de negócio sem programador\", \"arquétipo de negócio\", \"pantry prep plate\", \"plano de 30 dias pra automatizar\"."
 allowed-tools: Read, Grep, Glob, Write, Bash(python *), Bash(python3 *)
 metadata:
   argument-hint: "[arquétipo | --audit | --resume]"

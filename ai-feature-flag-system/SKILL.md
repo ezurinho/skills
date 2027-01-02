@@ -1,8 +1,6 @@
 ---
 name: ai-feature-flag-system
-description: |
-  Build feature flag systems for AI features.
-  TRIGGERS - Use when user needs help with ai-feature-flag-system related tasks.
+description: Build feature flag systems for AI features. TRIGGERS - Use when user needs help with ai-feature-flag-system related tasks.
 category: AI & Automation
 version: 1.0
 ---

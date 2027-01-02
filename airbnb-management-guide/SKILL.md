@@ -1,8 +1,6 @@
 ---
 name: airbnb-management-guide
-description: |
-  Design Airbnb management guides.
-  TRIGGERS - Use when user needs help with airbnb-management-guide related tasks.
+description: Design Airbnb management guides. TRIGGERS - Use when user needs help with airbnb-management-guide related tasks.
 category: Real Estate
 version: 1.0
 ---

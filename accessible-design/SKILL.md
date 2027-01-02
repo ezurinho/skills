@@ -1,17 +1,6 @@
 ---
 name: accessible-design
-description: >-
-  Design products that people with disabilities can use from the first
-  sketch, not after an audit: color and contrast, text size and spacing,
-  visible focus, target sizes, keyboard and screen-reader-friendly structure
-  and semantics, headings and landmarks, accessible names, forms and error
-  messaging, alt text and image descriptions, captions and transcripts,
-  motion and flashing, cognitive accessibility and plain language, and
-  inclusive representation and language. Grounded in WCAG 2.2 and platform
-  guidance. Use when designing or building any UI, document, or media and you
-  want it accessible, inclusive, ADA/EAA/Section 508 ready, screen-reader or
-  keyboard friendly, or "usable by everyone". To evaluate an existing product
-  for conformance use accessibility-audit instead.
+description: "Design products that people with disabilities can use from the first sketch, not after an audit: color and contrast, text size and spacing, visible focus, target sizes, keyboard and screen-reader-friendly structure and semantics, headings and landmarks, accessible names, forms and error messaging, alt text and image descriptions, captions and transcripts, motion and flashing, cognitive accessibility and plain language, and inclusive representation and language. Grounded in WCAG 2.2 and platform guidance. Use when designing or building any UI, document, or media and you want it accessible, inclusive, ADA/EAA/Section 508 ready, screen-reader or keyboard friendly, or \"usable by everyone\". To evaluate an existing product for conformance use accessibility-audit instead."
 metadata:
   category: design
   related: accessibility-audit, ui-design-fundamentals, visual-design, interaction-design, layout-and-responsive-design, motion-design, ux-writing, design-systems, frontend-development

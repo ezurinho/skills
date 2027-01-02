@@ -1,8 +1,6 @@
 ---
 name: agricultural-extension-referral-coordination
-description: |
-  Refer farmers and rural communities onward and coordinate with other professionals and services.
-  TRIGGERS - Use when a agricultural extension officer needs a referral & coordination for farmers and rural communities in farms and community venues.
+description: Refer farmers and rural communities onward and coordinate with other professionals and services. TRIGGERS - Use when a agricultural extension officer needs a referral & coordination for farmers and rural communities in farms and community venues.
 category: Agricultural Extension
 license: MIT
 version: 1.0

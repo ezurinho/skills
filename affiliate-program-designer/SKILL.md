@@ -1,8 +1,6 @@
 ---
 name: affiliate-program-designer
-description: |
-  Design affiliate and referral programs with commission structures and partner materials.
-  TRIGGERS - Use when user wants to create an affiliate program, referral system, or partner program.
+description: Design affiliate and referral programs with commission structures and partner materials. TRIGGERS - Use when user wants to create an affiliate program, referral system, or partner program.
 ---
 
 # Affiliate Program Designer

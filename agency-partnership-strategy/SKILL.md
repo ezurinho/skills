@@ -1,8 +1,6 @@
 ---
 name: agency-partnership-strategy
-description: |
-  Design agency partnerships.
-  TRIGGERS - Use when user needs help with agency-partnership-strategy related tasks.
+description: Design agency partnerships. TRIGGERS - Use when user needs help with agency-partnership-strategy related tasks.
 category: Agency
 version: 1.0
 ---

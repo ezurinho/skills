@@ -1,7 +1,6 @@
 ---
 name: addiction-self-assessment
-description: >-
-  Substance use and behavioral addiction self-assessment and harm reduction guidance. Use when someone suspects their drinking or substance use has become a problem, wants an honest self-assessment, or needs help finding affordable treatment.
+description: Substance use and behavioral addiction self-assessment and harm reduction guidance. Use when someone suspects their drinking or substance use has become a problem, wants an honest self-assessment, or needs help finding affordable treatment.
 metadata:
   category: mind
   tagline: >-

@@ -1,8 +1,6 @@
 ---
-name: php-extensions
-description: >
-    Guidelines, tools and resources for building safe, reliable PHP C extensions.
-    Provides best practices for memory management, error handling, and testing
+name: Attributes-PHP__php-extension-skill
+description: Guidelines, tools and resources for building safe, reliable PHP C extensions. Provides best practices for memory management, error handling, and testing
 author: matapatos
 version: 4.0.0
 ---

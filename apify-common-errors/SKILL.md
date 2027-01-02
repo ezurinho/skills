@@ -1,12 +1,6 @@
 ---
 name: apify-common-errors
-description: |
-  Diagnose and fix common Apify Actor and API errors.
-  Use when an Apify run fails, an API call returns 401/403/404/413/429,
-  a proxy connection drops, an Actor build breaks, or a scrape hits an
-  anti-bot block, and you need the cause plus a copy-paste fix.
-  Trigger with "apify error", "fix apify", "actor failed",
-  "apify not working", "debug apify", "apify 429".
+description: Diagnose and fix common Apify Actor and API errors. Use when an Apify run fails, an API call returns 401/403/404/413/429, a proxy connection drops, an Actor build breaks, or a scrape hits an anti-bot block, and you need the cause plus a copy-paste fix. Trigger with "apify error", "fix apify", "actor failed", "apify not working", "debug apify", "apify 429".
 allowed-tools: Bash(curl:*), Bash(apify:*), Bash(npm:*)
 version: 1.5.0
 license: MIT

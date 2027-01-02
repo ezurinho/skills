@@ -1,5 +1,5 @@
 ---
-name: tech-stack-decision-maker
+name: 05-tech-stack-decision-maker
 description: Get confident tech stack recommendations for any software project based on requirements, with justification for each choice, Claude Code prompts to build with that stack, deployment strategy, and cost breakdown.
 ---
 

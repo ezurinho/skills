@@ -1,7 +1,6 @@
 ---
 name: assemblyai-core-workflow-a
-description: >-
-  Analyze and operate a production AssemblyAI pre-recorded pipeline with explicit models, Speech Understanding, callbacks, and retention controls. Use when running asynchronous transcription. Trigger with "AssemblyAI async transcription" or "pre-recorded pipeline".
+description: Analyze and operate a production AssemblyAI pre-recorded pipeline with explicit models, Speech Understanding, callbacks, and retention controls. Use when running asynchronous transcription. Trigger with "AssemblyAI async transcription" or "pre-recorded pipeline".
 allowed-tools: Read,Glob,Grep,Write,Edit
 argument-hint: "<audio-source> <model-policy> <output-scope>"
 version: 1.12.0

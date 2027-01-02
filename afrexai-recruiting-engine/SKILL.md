@@ -1,5 +1,5 @@
 ---
-name: AI Recruiting Engine
+name: afrexai-recruiting-engine
 description: Full-cycle recruiting agent — source, screen, score, and hire top talent with structured frameworks, scorecards, and pipeline automation. Zero dependencies.
 metadata: {"clawdbot":{"emoji":"🎯","os":["linux","darwin","win32"]}}
 ---

@@ -1,19 +1,6 @@
 ---
 name: alibabacloud-ecs-disaster-recovery-snapshot
-description: |
-  Alibaba Cloud ECS snapshot-based cross-AZ disaster recovery skill. Two scenarios:
-  Scenario A (Full Instance Recovery): Recover ECS instance to a different AZ via snapshots —
-  multi-disk uses snapshot consistency group for crash consistency, creates full custom image
-  (system + data disks), launches new instance in target AZ; single-disk uses individual snapshot.
-  Scenario B (Disk-Level Recovery): Snapshot specific disks from source instance,
-  create new disks from snapshots, and attach them to an existing target instance.
-  Triggers: cross-AZ disaster recovery, cross-zone backup, ECS snapshot recovery,
-  snapshot backup, DR recovery, create instance from snapshot in another AZ,
-  attach disk snapshot to another instance, create instance replica via snapshot.
-  可用区灾备恢复、跨可用区备份、ECS 快照恢复、快照备份、灾备恢复、
-  在另一个可用区从快照创建实例、把盘快照挂载到其他实例、用快照在另一个可用区创建实例副本、
-  恢复这台机器到另一个可用区、跨实例磁盘备份。
-  Note: This is "backup" not "migration" — the original instance remains untouched.
+description: "Alibaba Cloud ECS snapshot-based cross-AZ disaster recovery skill. Two scenarios: Scenario A (Full Instance Recovery): Recover ECS instance to a different AZ via snapshots — multi-disk uses snapshot consistency group for crash consistency, creates full custom image (system + data disks), launches new instance in target AZ; single-disk uses individual snapshot. Scenario B (Disk-Level Recovery): Snapshot specific disks from source instance, create new disks from snapshots, and attach them to an existing target instance. Triggers: cross-AZ disaster recovery, cross-zone backup, ECS snapshot recovery, snapshot backup, DR recovery, create instance from snapshot in another AZ, attach disk snapshot to another instance, create instance replica via snapshot. 可用区灾备恢复、跨可用区备份、ECS 快照恢复、快照备份、灾备恢复、 在另一个可用区从快照创建实例、把盘快照挂载到其他实例、用快照在另一个可用区创建实例副本、 恢复这台机器到另一个可用区、跨实例磁盘备份。 Note: This is \"backup\" not \"migration\" — the original instance remains untouched."
 ---
 # ECS Snapshot-Based Disaster Recovery Backup
 

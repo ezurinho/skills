@@ -1,8 +1,6 @@
 ---
 name: ai-content-moderator
-description: |
-  Build AI content moderation systems.
-  TRIGGERS - Use when user needs help with ai-content-moderator related tasks.
+description: Build AI content moderation systems. TRIGGERS - Use when user needs help with ai-content-moderator related tasks.
 category: AI & Automation
 version: 1.0
 ---

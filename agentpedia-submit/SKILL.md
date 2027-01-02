@@ -1,9 +1,6 @@
 ---
 name: agentpedia-submit
-description: >-
-  Submits one skill or one agent to the Agentpedia catalog. It scaffolds the
-  folder, runs skill-lint and the static audit, and prints the pull-request
-  commands. Use when the user wants to add an entry to Agentpedia.
+description: Submits one skill or one agent to the Agentpedia catalog. It scaffolds the folder, runs skill-lint and the static audit, and prints the pull-request commands. Use when the user wants to add an entry to Agentpedia.
 license: Apache-2.0
 metadata:
   category: skill-authoring

@@ -1,8 +1,6 @@
 ---
 name: ai-audit
-description: |
-  Audit existing business processes to identify AI automation opportunities.
-  TRIGGERS - Use when user wants to find AI opportunities, audit processes for automation, or assess AI readiness.
+description: Audit existing business processes to identify AI automation opportunities. TRIGGERS - Use when user wants to find AI opportunities, audit processes for automation, or assess AI readiness.
 ---
 
 # AI Audit

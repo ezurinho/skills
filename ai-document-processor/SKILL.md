@@ -1,8 +1,6 @@
 ---
 name: ai-document-processor
-description: |
-  Design document processing pipelines for extraction and routing.
-  TRIGGERS - Use when user needs help with ai-document-processor related tasks.
+description: Design document processing pipelines for extraction and routing. TRIGGERS - Use when user needs help with ai-document-processor related tasks.
 category: AI & Automation
 version: 1.0
 ---

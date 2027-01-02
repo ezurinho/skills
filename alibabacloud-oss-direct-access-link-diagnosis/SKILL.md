@@ -1,20 +1,6 @@
 ---
 name: alibabacloud-oss-direct-access-link-diagnosis
-description: |
-  Read-only OSS direct-access link diagnosis: attributes
-  preview-turns-download (0048 default-domain forced download incl.
-  images on post-2019-09 buckets, attachment disposition, wrong
-  Content-Type, private-bucket 403), EC 0003-00000005 bisection
-  (object private ACL / Block Public Access / AK-signature) for 403 on
-  non-private buckets, domain binding failures (cname, ICP, CNAME),
-  and referer whitelist/blacklist false positives. Templates only,
-  never writes.
-  Triggers: "open turns into download", "file cannot preview", "image downloads instead of previewing", "image downloads instead of showing it", "0003-00000005", "custom domain binding failed", "domain requires ICP filing", "referer whitelist blocks legitimate requests".
-  Do NOT use for
-  hotlinking forensics, static website hosting, endpoints, image
-  styles, browser CORS, signed URLs, CDN origin-pull, cross-account
-  authorization, or transfer acceleration - route to the matching
-  alibabacloud-oss-* sibling skill.
+description: "Read-only OSS direct-access link diagnosis: attributes preview-turns-download (0048 default-domain forced download incl. images on post-2019-09 buckets, attachment disposition, wrong Content-Type, private-bucket 403), EC 0003-00000005 bisection (object private ACL / Block Public Access / AK-signature) for 403 on non-private buckets, domain binding failures (cname, ICP, CNAME), and referer whitelist/blacklist false positives. Templates only, never writes. Triggers: \"open turns into download\", \"file cannot preview\", \"image downloads instead of previewing\", \"image downloads instead of showing it\", \"0003-00000005\", \"custom domain binding failed\", \"domain requires ICP filing\", \"referer whitelist blocks legitimate requests\". Do NOT use for hotlinking forensics, static website hosting, endpoints, image styles, browser CORS, signed URLs, CDN origin-pull, cross-account authorization, or transfer acceleration - route to the matching alibabacloud-oss-* sibling skill."
 ---
 
 # OSS Direct Access Link Diagnosis

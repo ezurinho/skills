@@ -1,17 +1,6 @@
 ---
 name: alibabacloud-directmail
-description: >
-  Send transactional or bulk emails, manage templates, recipient lists, tags, sending domains,
-  sender addresses, and IP protection allowlists, clean up legacy invalid addresses, troubleshoot
-  delivery failures, inspect suppression and block lists, and generate DirectMail V2 SDK or SMTP
-  code on Alibaba Cloud DirectMail (DM / 邮件推送). Uses already-mounted DirectMail MCP servers
-  (dm-sending, dm-track) or Alibaba Cloud CLI (aliyun dm plugin mode, v3.3.3+, full 48-API
-  coverage), and guides aliyun CLI install or user-confirmed MCP setup when unconfigured. Use when users ask to send verification/notification/marketing emails,
-  verify SPF/DKIM/DMARC domains, manage IP allowlists, test templates, check quotas or delivery
-  stats, debug bounces, unblock recipients, or integrate DirectMail. Triggers: "DirectMail",
-  "DM", "aliyun dm", "邮件推送", "单条发信", "批量发信", "模板邮件", "发信域名", "退信排查",
-  "投递追踪", "抑制列表", "发信黑名单". Excludes inbound corporate mail (Alimail / 阿里邮箱),
-  SMS (dysms), voice (dyvms), and non-Alibaba Cloud providers.
+description: "Send transactional or bulk emails, manage templates, recipient lists, tags, sending domains, sender addresses, and IP protection allowlists, clean up legacy invalid addresses, troubleshoot delivery failures, inspect suppression and block lists, and generate DirectMail V2 SDK or SMTP code on Alibaba Cloud DirectMail (DM / 邮件推送). Uses already-mounted DirectMail MCP servers (dm-sending, dm-track) or Alibaba Cloud CLI (aliyun dm plugin mode, v3.3.3+, full 48-API coverage), and guides aliyun CLI install or user-confirmed MCP setup when unconfigured. Use when users ask to send verification/notification/marketing emails, verify SPF/DKIM/DMARC domains, manage IP allowlists, test templates, check quotas or delivery stats, debug bounces, unblock recipients, or integrate DirectMail. Triggers: \"DirectMail\", \"DM\", \"aliyun dm\", \"邮件推送\", \"单条发信\", \"批量发信\", \"模板邮件\", \"发信域名\", \"退信排查\", \"投递追踪\", \"抑制列表\", \"发信黑名单\". Excludes inbound corporate mail (Alimail / 阿里邮箱), SMS (dysms), voice (dyvms), and non-Alibaba Cloud providers."
 license: Apache-2.0
 compatibility: >
   Local Coding Agents (full 48-API coverage, no client restart): aliyun-cli v3.3.3+ plugin mode

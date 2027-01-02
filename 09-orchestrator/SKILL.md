@@ -1,9 +1,6 @@
 ---
-name: orchestrator
-description: |
-  Skill do Tech Lead/Orquestrador do pipeline de desenvolvimento. Trigger em: "nova task",
-  "iniciar", "pipeline de desenvolvimento", "orquestrar", "coordenar", "planejar execucao",
-  "proximo step do pipeline", "workflow".
+name: 09-orchestrator
+description: "Skill do Tech Lead/Orquestrador do pipeline de desenvolvimento. Trigger em: \"nova task\", \"iniciar\", \"pipeline de desenvolvimento\", \"orquestrar\", \"coordenar\", \"planejar execucao\", \"proximo step do pipeline\", \"workflow\"."
 ---
 
 # Tech Lead / Orquestrador de Pipeline (SKILL)

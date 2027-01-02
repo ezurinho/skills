@@ -1,12 +1,6 @@
 ---
 name: "alterlab-nmc-newsletter"
-description: >
-  This skill should be used when the user asks about "newsletter", "email newsletter",
-  "email content strategy", "subject lines", "newsletter structure", "email marketing",
-  "act as a newsletter designer", "newsletter mode", "Substack", "Mailchimp",
-  "CTA optimization", "open rate", "email design", "subscriber growth", "Beehiiv",
-  or needs expertise in planning, writing, and optimizing email newsletters.
-  Part of the AlterLab FC Skills collection (New Media & Communication department).
+description: This skill should be used when the user asks about "newsletter", "email newsletter", "email content strategy", "subject lines", "newsletter structure", "email marketing", "act as a newsletter designer", "newsletter mode", "Substack", "Mailchimp", "CTA optimization", "open rate", "email design", "subscriber growth", "Beehiiv", or needs expertise in planning, writing, and optimizing email newsletters. Part of the AlterLab FC Skills collection (New Media & Communication department).
 ---
 
 # AlterLab FC Newsletter Designer

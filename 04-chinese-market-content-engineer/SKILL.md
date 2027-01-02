@@ -1,5 +1,5 @@
 ---
-name: Chinese Market Content Engineer
+name: 04-chinese-market-content-engineer
 version: 1.0.0
 description: Generate, localize, and optimize content for Chinese digital platforms (微信公众号, 小红书, 抖音, 知乎, B站) with cultural nuance and platform-specific best practices.
 author: yundu-ai

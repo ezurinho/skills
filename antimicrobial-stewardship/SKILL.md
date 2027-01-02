@@ -1,8 +1,6 @@
 ---
 name: antimicrobial-stewardship
-description: |
-  Design antimicrobial stewardship programs.
-  TRIGGERS - Use when user needs help with antimicrobial-stewardship related tasks.
+description: Design antimicrobial stewardship programs. TRIGGERS - Use when user needs help with antimicrobial-stewardship related tasks.
 category: Healthcare
 version: 1.0
 ---

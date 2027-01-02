@@ -1,12 +1,6 @@
 ---
 name: alibabacloud-mongodb-instances-manage
-description: |
-  Alibaba Cloud MongoDB full lifecycle management: create/query/scale/delete standalone, replica set, sharded cluster instances.
-  Covers node management, security (whitelist/security group), public & SRV address, password reset, renewal, billing conversion, cloud disk reconfiguration, maintenance window, backup, version upgrade, HA switchover, account & tag management.
-  Triggers: "MongoDB", "create MongoDB", "dds instance", "list instances", "MongoDB scaling", "add Mongos/Shard node",
-  "MongoDB whitelist", "reset password", "allocate public address", "SRV address", "MongoDB renewal",
-  "billing type conversion", "cloud disk reconfiguration", "delete MongoDB instance", "maintenance window",
-  "restart MongoDB", "MongoDB backup", "upgrade MongoDB version", "HA switchover", "MongoDB tags", "MongoDB account"
+description: "Alibaba Cloud MongoDB full lifecycle management: create/query/scale/delete standalone, replica set, sharded cluster instances. Covers node management, security (whitelist/security group), public & SRV address, password reset, renewal, billing conversion, cloud disk reconfiguration, maintenance window, backup, version upgrade, HA switchover, account & tag management. Triggers: \"MongoDB\", \"create MongoDB\", \"dds instance\", \"list instances\", \"MongoDB scaling\", \"add Mongos/Shard node\", \"MongoDB whitelist\", \"reset password\", \"allocate public address\", \"SRV address\", \"MongoDB renewal\", \"billing type conversion\", \"cloud disk reconfiguration\", \"delete MongoDB instance\", \"maintenance window\", \"restart MongoDB\", \"MongoDB backup\", \"upgrade MongoDB version\", \"HA switchover\", \"MongoDB tags\", \"MongoDB account\""
 ---
 # Alibaba Cloud MongoDB Instance Management
 Create and manage Alibaba Cloud ApsaraDB for MongoDB instances: Standalone (dev/test), Replica Set (read-heavy), Sharded Cluster (high concurrency).

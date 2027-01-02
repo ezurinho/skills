@@ -1,8 +1,6 @@
 ---
 name: annual-review
-description: |
-  Design annual review processes for life and career.
-  TRIGGERS - Use when user needs help with annual-review related tasks.
+description: Design annual review processes for life and career. TRIGGERS - Use when user needs help with annual-review related tasks.
 category: Personal Development
 version: 1.0
 ---

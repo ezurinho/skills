@@ -1,16 +1,11 @@
 ---
 name: apollo-deploy-integration
-description: 'Deploy Apollo.io integrations to production.
+description: "'Deploy Apollo.io integrations to production. Use when deploying Apollo integrations, configuring production environments, or setting up deployment pipelines. Trigger with phrases like \"deploy apollo\", \"apollo production deploy\", \"apollo deployment pipeline\", \"apollo to production\". '"
 
-  Use when deploying Apollo integrations, configuring production environments,
 
-  or setting up deployment pipelines.
 
-  Trigger with phrases like "deploy apollo", "apollo production deploy",
 
-  "apollo deployment pipeline", "apollo to production".
 
-  '
 allowed-tools: Read, Write, Edit, Bash(gh:*), Bash(curl:*)
 version: 1.14.0
 license: MIT

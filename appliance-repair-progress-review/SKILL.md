@@ -1,8 +1,6 @@
 ---
 name: appliance-repair-progress-review
-description: |
-  Review progress for homeowners, landlords and retailers against their plan and adjust it with evidence.
-  TRIGGERS - Use when a appliance repair technician needs a progress review & adjustment for homeowners, landlords and retailers in customers' homes and workshops.
+description: Review progress for homeowners, landlords and retailers against their plan and adjust it with evidence. TRIGGERS - Use when a appliance repair technician needs a progress review & adjustment for homeowners, landlords and retailers in customers' homes and workshops.
 category: Appliance Repair
 license: MIT
 version: 1.0

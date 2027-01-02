@@ -1,20 +1,6 @@
 ---
 name: aicore-sdk-python
-description: >
-  Generate working Python boilerplate for SAP GenAI Hub using sap-ai-sdk-gen: native OpenAI
-  proxy, Google GenAI, Amazon Bedrock, LangChain (init_llm/ ChatOpenAI /
-  ChatBedrock / ChatGoogleGenerativeAI), tool calling, structured output, async,
-  multi-turn, embeddings, batch jobs, prompt registry, document grounding / RAG, tabular prediction (SAP RPT
-  classification & regression).
-  WHEN: user asks for Python code, a Python starter project, how to use GenAI Hub in Python,
-  how to connect LangChain to AI Core, how to use OpenAI (GPT), Google Gemini, or Amazon Bedrock models via SAP AI Core,
-  how to run batch LLM jobs on SAP AI Core (BatchService),
-  how to manage prompt templates or orchestration configs on SAP AI Core (Prompt Registry / OrchestrationService),
-  how to generate embeddings or do RAG / document grounding through SAP AI Core,
-  how to use the Responses API via the GenAI Hub proxy,
-  how to do tabular prediction with SAP RPT models on SAP AI Core (classification & regression) via RPTClient.
-  DO NOT USE FOR: TypeScript or JavaScript code — use `aicore-sdk-js`; managing deployments
-  — use `aicore-lifecycle-management`; credential setup — use `aicore-admin-resources`.
+description: "Generate working Python boilerplate for SAP GenAI Hub using sap-ai-sdk-gen: native OpenAI proxy, Google GenAI, Amazon Bedrock, LangChain (init_llm/ ChatOpenAI / ChatBedrock / ChatGoogleGenerativeAI), tool calling, structured output, async, multi-turn, embeddings, batch jobs, prompt registry, document grounding / RAG, tabular prediction (SAP RPT classification & regression). WHEN: user asks for Python code, a Python starter project, how to use GenAI Hub in Python, how to connect LangChain to AI Core, how to use OpenAI (GPT), Google Gemini, or Amazon Bedrock models via SAP AI Core, how to run batch LLM jobs on SAP AI Core (BatchService), how to manage prompt templates or orchestration configs on SAP AI Core (Prompt Registry / OrchestrationService), how to generate embeddings or do RAG / document grounding through SAP AI Core, how to use the Responses API via the GenAI Hub proxy, how to do tabular prediction with SAP RPT models on SAP AI Core (classification & regression) via RPTClient. DO NOT USE FOR: TypeScript or JavaScript code — use `aicore-sdk-js`; managing deployments — use `aicore-lifecycle-management`; credential setup — use `aicore-admin-resources`."
 compatibility: Requires Python 3.11+, uv, and sap-ai-sdk-gen.
 ---
 

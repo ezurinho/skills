@@ -1,5 +1,5 @@
 ---
-name: 抽象工厂模式
+name: abstract-factory-pattern
 description: "为一族相关对象的创建提供一致的接口，无需指定其具体类。"
 license: MIT
 ---

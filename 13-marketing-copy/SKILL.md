@@ -1,10 +1,6 @@
 ---
-name: marketing-copy
-description: |
-  Skill de Marketing Copy para definição de textos de conversão, landing pages e comunicação de marca. Use quando
-  precisar criar headlines, CTAs, textos de venda, landing pages, microcopy, onboarding text, ou qualquer texto
-  orientado a conversão. Trigger em: "copy", "landing page", "CTA", "headline", "texto de venda", "conversao",
-  "marketing", "slogan", "proposta de valor".
+name: 13-marketing-copy
+description: "Skill de Marketing Copy para definição de textos de conversão, landing pages e comunicação de marca. Use quando precisar criar headlines, CTAs, textos de venda, landing pages, microcopy, onboarding text, ou qualquer texto orientado a conversão. Trigger em: \"copy\", \"landing page\", \"CTA\", \"headline\", \"texto de venda\", \"conversao\", \"marketing\", \"slogan\", \"proposta de valor\"."
 ---
 
 # Marketing Copy - Textos de Conversão e Comunicação

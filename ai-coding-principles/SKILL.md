@@ -1,9 +1,6 @@
 ---
 name: ai-coding-principles
-description: >-
-  Moved to project rule `.cursor/rules/ai-coding-principles.mdc` (alwaysApply).
-  Do not duplicate — follow that rule for reuse, minimal diff, refactor decisions,
-  frontend log-assisted diagnosis, and post-deploy phased deployment (§5).
+description: Moved to project rule `.cursor/rules/ai-coding-principles.mdc` (alwaysApply). Do not duplicate — follow that rule for reuse, minimal diff, refactor decisions, frontend log-assisted diagnosis, and post-deploy phased deployment (§5).
 ---
 
 # AI Coding Principles

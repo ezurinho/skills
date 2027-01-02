@@ -1,5 +1,5 @@
 ---
-name: company-meeting-briefing
+name: 20vision__company-meeting-briefing-skill
 description: Read a company's site, news and public profiles and get a one-page briefing with every fact linked and three questions to ask. Use when someone has a meeting with a company and needs a briefing.
 ---
 

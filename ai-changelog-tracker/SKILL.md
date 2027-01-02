@@ -1,8 +1,6 @@
 ---
 name: ai-changelog-tracker
-description: |
-  Track changes and versions in AI systems.
-  TRIGGERS - Use when user needs help with ai-changelog-tracker related tasks.
+description: Track changes and versions in AI systems. TRIGGERS - Use when user needs help with ai-changelog-tracker related tasks.
 category: AI & Automation
 version: 1.0
 ---

@@ -1,8 +1,6 @@
 ---
 name: aquaculture-records-documentation
-description: |
-  Create and maintain accurate, auditable records for work with seafood buyers and processors.
-  TRIGGERS - Use when a fish farm manager needs a records & documentation for seafood buyers and processors in lakes, coastal sites and fish farms.
+description: Create and maintain accurate, auditable records for work with seafood buyers and processors. TRIGGERS - Use when a fish farm manager needs a records & documentation for seafood buyers and processors in lakes, coastal sites and fish farms.
 category: Aquaculture
 license: MIT
 version: 1.0

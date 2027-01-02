@@ -1,8 +1,6 @@
 ---
 name: appliance-repair-quality-audit
-description: |
-  Audit the quality of appliance repair technician work in customers' homes and workshops and drive measurable improvement.
-  TRIGGERS - Use when a appliance repair technician needs a quality audit for homeowners, landlords and retailers in customers' homes and workshops.
+description: Audit the quality of appliance repair technician work in customers' homes and workshops and drive measurable improvement. TRIGGERS - Use when a appliance repair technician needs a quality audit for homeowners, landlords and retailers in customers' homes and workshops.
 category: Appliance Repair
 license: MIT
 version: 1.0

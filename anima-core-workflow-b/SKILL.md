@@ -1,16 +1,11 @@
 ---
 name: anima-core-workflow-b
-description: 'Clone websites to React/HTML code and customize Anima output with AI.
+description: "'Clone websites to React/HTML code and customize Anima output with AI. Use when converting live websites to code, customizing generated components, or building design-system-aware code from URL screenshots. Trigger with: \"anima website to code\", \"anima URL clone\", \"anima AI customization\", \"website to react\", \"clone website to code\". '"
 
-  Use when converting live websites to code, customizing generated components,
 
-  or building design-system-aware code from URL screenshots.
 
-  Trigger with: "anima website to code", "anima URL clone", "anima AI customization",
 
-  "website to react", "clone website to code".
 
-  '
 allowed-tools: Read, Write, Edit, Bash(npm:*), Grep
 version: 2.0.0
 argument-hint: "[public-url-or-prompt]"

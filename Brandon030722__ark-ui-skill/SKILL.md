@@ -1,5 +1,5 @@
 ---
-name: ark-ui
+name: Brandon030722__ark-ui-skill
 description: "Design, build, or refine evidence-based Hypergryph-inspired interfaces. Covers Arknights, Endfield, Ex Astris, POPUCOM, studio UI, and 12 named Terra factions including Rhine Lab, Lungmen, Laterano, and Penguin Logistics. Choose the identity, actual user task, and one of four independent depth levels. Use for dashboards, game menus, dossiers, route tools, component systems, and visual QA."
 ---
 

@@ -1,5 +1,5 @@
 ---
-name: wechat-claude-code
+name: Wechat-ggGitHub__wechat-claude-code
 description: 微信消息桥接 - 在微信中与 Claude Code 聊天。支持文字对话、图片识别、实时进度推送、斜杠命令。
 ---
 

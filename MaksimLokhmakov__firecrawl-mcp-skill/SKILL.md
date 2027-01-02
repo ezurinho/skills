@@ -1,5 +1,5 @@
 ---
-name: firecrawl_mcp
+name: MaksimLokhmakov__firecrawl-mcp-skill
 description: Firecrawl MCP Server integration with browser automation for OpenClaw. Provides web scraping, crawling, search, LLM extraction and interactive browser automation.
 user-invocable: true
 metadata:

@@ -1,8 +1,6 @@
 ---
 name: anaesthesiology-supplies-procurement
-description: |
-  Specify, source and manage the supplies and materials used in operating theatres and recovery units.
-  TRIGGERS - Use when a anaesthetist needs a supplies & procurement for patients undergoing surgery or painful procedures in operating theatres and recovery units.
+description: Specify, source and manage the supplies and materials used in operating theatres and recovery units. TRIGGERS - Use when a anaesthetist needs a supplies & procurement for patients undergoing surgery or painful procedures in operating theatres and recovery units.
 category: Anaesthesiology
 license: MIT
 version: 1.0

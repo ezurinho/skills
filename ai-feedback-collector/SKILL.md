@@ -1,8 +1,6 @@
 ---
 name: ai-feedback-collector
-description: |
-  Build feedback collection for AI outputs.
-  TRIGGERS - Use when user needs help with ai-feedback-collector related tasks.
+description: Build feedback collection for AI outputs. TRIGGERS - Use when user needs help with ai-feedback-collector related tasks.
 category: AI & Automation
 version: 1.0
 ---

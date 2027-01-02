@@ -1,8 +1,6 @@
 ---
 name: accessibility-education
-description: |
-  Design accessible educational materials.
-  TRIGGERS - Use when user needs help with accessibility-education related tasks.
+description: Design accessible educational materials. TRIGGERS - Use when user needs help with accessibility-education related tasks.
 category: Education
 version: 1.0
 ---

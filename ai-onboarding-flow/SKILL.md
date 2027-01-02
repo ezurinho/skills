@@ -1,8 +1,6 @@
 ---
 name: ai-onboarding-flow
-description: |
-  Design onboarding flows for AI products.
-  TRIGGERS - Use when user needs help with ai-onboarding-flow related tasks.
+description: Design onboarding flows for AI products. TRIGGERS - Use when user needs help with ai-onboarding-flow related tasks.
 category: AI & Automation
 version: 1.0
 ---

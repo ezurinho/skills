@@ -1,5 +1,5 @@
 ---
-name: punk-ip-article-illustrations
+name: adrianpunk__Punk-IP
 description: Punk 出品的完整个人 IP 插图工作流：先在复古彩色扁平 3D 与松散线描水彩之间选择画风，再从人物照片创建、确认并持久化角色，或启用内置 Punk；随后读取文章、Markdown、网页、帖子或观点，生成统一角色的小剧场正文插图。适用于创建个人 IP、角色设定卡、切换角色或画风、长文自动配图、流程拆解图和核心动作图。
 ---
 

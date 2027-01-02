@@ -1,8 +1,6 @@
 ---
 name: ai-research-assistant
-description: |
-  Design AI research assistants with sourcing.
-  TRIGGERS - Use when user needs help with ai-research-assistant related tasks.
+description: Design AI research assistants with sourcing. TRIGGERS - Use when user needs help with ai-research-assistant related tasks.
 category: AI & Automation
 version: 1.0
 ---

@@ -1,5 +1,5 @@
 ---
-name: aidd-pm:01:ticket-info
+name: 01-ticket-info
 description: Retrieve and display ticket information from the project's configured ticketing tool.
 ---
 

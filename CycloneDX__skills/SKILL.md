@@ -1,13 +1,7 @@
 ---
-name: cyclonedx-spec
+name: CycloneDX__skills
 version: "0.1.0"
-description: >
-  Authoritative skill for CycloneDX (ECMA-424) Bill of Materials work across versions 1.6 and 1.7.
-  Use for any request involving CycloneDX, SBOM, CBOM, HBOM, OBOM, SaaSBOM, AI/ML-BOM, MBOM, VDR, VEX, BOV, CDXA,
-  BOM-Link, software supply chain transparency, dependency graphs, pedigree, provenance, compositions, licensing,
-  patents, citations, attestations, formulation, cryptographic transparency, post-quantum readiness, TLP or
-  distribution constraints, the property taxonomy, or the JSON Schema. Also trigger when a user describes
-  BOM-related workflows without naming CycloneDX, or mentions Ecma TC54 or ECMA-424.
+description: Authoritative skill for CycloneDX (ECMA-424) Bill of Materials work across versions 1.6 and 1.7. Use for any request involving CycloneDX, SBOM, CBOM, HBOM, OBOM, SaaSBOM, AI/ML-BOM, MBOM, VDR, VEX, BOV, CDXA, BOM-Link, software supply chain transparency, dependency graphs, pedigree, provenance, compositions, licensing, patents, citations, attestations, formulation, cryptographic transparency, post-quantum readiness, TLP or distribution constraints, the property taxonomy, or the JSON Schema. Also trigger when a user describes BOM-related workflows without naming CycloneDX, or mentions Ecma TC54 or ECMA-424.
 license: Apache-2.0
 ---
 

@@ -1,8 +1,6 @@
 ---
 name: ambassador-program
-description: |
-  Design brand ambassador programs.
-  TRIGGERS - Use when user needs help with ambassador-program related tasks.
+description: Design brand ambassador programs. TRIGGERS - Use when user needs help with ambassador-program related tasks.
 category: Sales & Marketing
 version: 1.0
 ---

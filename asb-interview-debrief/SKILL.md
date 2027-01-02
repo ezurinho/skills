@@ -1,10 +1,6 @@
 ---
 name: asb-interview-debrief
-description: >-
-  Turns notes from one customer conversation into a debrief mapped to the
-  numbered questions the user supplied. Use when the user has a transcript or
-  notes and that question list. It does not score the person and it does not
-  run the interview.
+description: Turns notes from one customer conversation into a debrief mapped to the numbered questions the user supplied. Use when the user has a transcript or notes and that question list. It does not score the person and it does not run the interview.
 license: CC-BY-4.0
 metadata:
   category: people

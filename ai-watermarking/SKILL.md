@@ -1,8 +1,6 @@
 ---
 name: ai-watermarking
-description: |
-  Implement AI content watermarking systems.
-  TRIGGERS - Use when user needs help with ai-watermarking related tasks.
+description: Implement AI content watermarking systems. TRIGGERS - Use when user needs help with ai-watermarking related tasks.
 category: AI & Automation
 version: 1.0
 ---

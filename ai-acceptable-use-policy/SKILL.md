@@ -1,8 +1,6 @@
 ---
 name: ai-acceptable-use-policy
-description: |
-  Create acceptable use policies for AI tools within organizations.
-  TRIGGERS - Use when user needs help with ai-acceptable-use-policy related tasks.
+description: Create acceptable use policies for AI tools within organizations. TRIGGERS - Use when user needs help with ai-acceptable-use-policy related tasks.
 category: AI & Automation
 version: 1.0
 ---

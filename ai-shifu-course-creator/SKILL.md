@@ -1,8 +1,6 @@
 ---
 name: ai-shifu-course-creator
-description: Convert raw course material into optimized, runnable MarkdownFlow
-  teaching scripts and deploy them as live courses through a five-phase pipeline
-  covering segmentation, orchestration, generation, optimization, and deployment.
+description: Convert raw course material into optimized, runnable MarkdownFlow teaching scripts and deploy them as live courses through a five-phase pipeline covering segmentation, orchestration, generation, optimization, and deployment.
 ---
 
 # Course Creator

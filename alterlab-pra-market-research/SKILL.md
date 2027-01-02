@@ -1,12 +1,6 @@
 ---
 name: "alterlab-pra-market-research"
-description: >
-  This skill should be used when the user asks about "market research", "market analysis",
-  "PESTEL analysis", "competitive landscape", "trend report", "industry analysis",
-  "market sizing", "data interpretation", "competitive analysis", "act as a market researcher",
-  "market research mode", "market trends", "SWOT analysis", "market opportunity",
-  or needs expertise in analyzing markets, interpreting data, and producing strategic market intelligence reports.
-  Part of the AlterLab FC Skills collection (Public Relations & Advertising department).
+description: This skill should be used when the user asks about "market research", "market analysis", "PESTEL analysis", "competitive landscape", "trend report", "industry analysis", "market sizing", "data interpretation", "competitive analysis", "act as a market researcher", "market research mode", "market trends", "SWOT analysis", "market opportunity", or needs expertise in analyzing markets, interpreting data, and producing strategic market intelligence reports. Part of the AlterLab FC Skills collection (Public Relations & Advertising department).
 ---
 
 # AlterLab FC Market Research Analyst

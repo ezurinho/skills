@@ -1,8 +1,6 @@
 ---
 name: anaesthesiology-cost-estimate-quotes
-description: |
-  Build transparent, defensible cost estimates and quotes as a anaesthetist.
-  TRIGGERS - Use when a anaesthetist needs a cost estimates & quotes for patients undergoing surgery or painful procedures in operating theatres and recovery units.
+description: Build transparent, defensible cost estimates and quotes as a anaesthetist. TRIGGERS - Use when a anaesthetist needs a cost estimates & quotes for patients undergoing surgery or painful procedures in operating theatres and recovery units.
 category: Anaesthesiology
 license: MIT
 version: 1.0

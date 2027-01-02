@@ -1,9 +1,6 @@
 ---
-name: your-skill-name
-description: >
-  Brief description of what this skill does. Include trigger phrases
-  that should activate it (e.g., "Use when user uploads an NDA",
-  "Use when user asks about contract review").
+name: SKILL_TEMPLATE
+description: Brief description of what this skill does. Include trigger phrases that should activate it (e.g., "Use when user uploads an NDA", "Use when user asks about contract review").
 ---
 
 # Your Skill Name

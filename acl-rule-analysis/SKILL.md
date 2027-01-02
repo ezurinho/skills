@@ -1,10 +1,6 @@
 ---
 name: acl-rule-analysis
-description: >-
-  Vendor-agnostic ACL and firewall rule analysis with shadowed rule detection,
-  overly permissive rule identification, unused rule discovery, redundant rule
-  flagging, and rule ordering optimization. Covers ACLs (Cisco/JunOS/EOS) and
-  firewall policies (PAN-OS/FortiGate/CheckPoint).
+description: Vendor-agnostic ACL and firewall rule analysis with shadowed rule detection, overly permissive rule identification, unused rule discovery, redundant rule flagging, and rule ordering optimization. Covers ACLs (Cisco/JunOS/EOS) and firewall policies (PAN-OS/FortiGate/CheckPoint).
 license: Apache-2.0
 metadata:
   safety: read-only

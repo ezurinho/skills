@@ -1,11 +1,7 @@
 ---
 name: airflow
 version: 1.0.0
-description: >
-  Apache Airflow workflow orchestration reference. Covers DAG authoring
-  (TaskFlow API + classic), operators, sensors, connections, XComs,
-  deployment (Docker, Kubernetes, Helm), testing, and common patterns
-  including dynamic task mapping and data-aware scheduling.
+description: Apache Airflow workflow orchestration reference. Covers DAG authoring (TaskFlow API + classic), operators, sensors, connections, XComs, deployment (Docker, Kubernetes, Helm), testing, and common patterns including dynamic task mapping and data-aware scheduling.
 author: BytesAgain
 homepage: https://bytesagain.com
 source: https://github.com/bytesagain/ai-skills

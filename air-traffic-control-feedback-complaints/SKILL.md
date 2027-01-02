@@ -1,8 +1,6 @@
 ---
 name: air-traffic-control-feedback-complaints
-description: |
-  Collect feedback from pilots, airlines and airport operators and handle complaints fairly and visibly.
-  TRIGGERS - Use when a air traffic controller needs a feedback & complaints handling for pilots, airlines and airport operators in control towers and radar centres.
+description: Collect feedback from pilots, airlines and airport operators and handle complaints fairly and visibly. TRIGGERS - Use when a air traffic controller needs a feedback & complaints handling for pilots, airlines and airport operators in control towers and radar centres.
 category: Air Traffic Control
 license: MIT
 version: 1.0

@@ -1,8 +1,6 @@
 ---
 name: aquaculture-supplies-procurement
-description: |
-  Specify, source and manage the supplies and materials used in lakes, coastal sites and fish farms.
-  TRIGGERS - Use when a fish farm manager needs a supplies & procurement for seafood buyers and processors in lakes, coastal sites and fish farms.
+description: Specify, source and manage the supplies and materials used in lakes, coastal sites and fish farms. TRIGGERS - Use when a fish farm manager needs a supplies & procurement for seafood buyers and processors in lakes, coastal sites and fish farms.
 category: Aquaculture
 license: MIT
 version: 1.0

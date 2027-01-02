@@ -1,5 +1,5 @@
 ---
-name: software-pricing-calculator
+name: 03-software-pricing-calculator
 description: Calculate the right price for custom software projects ($8K-$50K+) based on complexity, value delivered, and client ROI. Includes justification, pricing tiers, negotiation strategies, and ROI calculations to present to clients.
 ---
 

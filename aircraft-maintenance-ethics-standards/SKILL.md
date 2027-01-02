@@ -1,8 +1,6 @@
 ---
 name: aircraft-maintenance-ethics-standards
-description: |
-  Apply the ethical codes and professional standards that govern a aircraft maintenance engineer.
-  TRIGGERS - Use when a aircraft maintenance engineer needs a ethics & professional standards for airlines, operators and passengers (indirectly) in hangars and line stations.
+description: Apply the ethical codes and professional standards that govern a aircraft maintenance engineer. TRIGGERS - Use when a aircraft maintenance engineer needs a ethics & professional standards for airlines, operators and passengers (indirectly) in hangars and line stations.
 category: Aircraft Maintenance
 license: MIT
 version: 1.0

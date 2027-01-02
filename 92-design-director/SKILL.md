@@ -1,7 +1,6 @@
 ---
-name: design-director
-description: |
-  Cria e redesenha UX/UI. Trigger em: "criar uma landing", "crie uma landing", "design de uma landing", "criar um site", "crie um site", "criar um app", "crie um app", "criar um aplicativo", "criar um sistema", "crie um sistema", "redesign completo", "redesign de um app", "redesign do app", "melhorar todas as telas", "design do app inteiro", "create a landing", "build an app", "redesign entire app".
+name: 92-design-director
+description: "Cria e redesenha UX/UI. Trigger em: \"criar uma landing\", \"crie uma landing\", \"design de uma landing\", \"criar um site\", \"crie um site\", \"criar um app\", \"crie um app\", \"criar um aplicativo\", \"criar um sistema\", \"crie um sistema\", \"redesign completo\", \"redesign de um app\", \"redesign do app\", \"melhorar todas as telas\", \"design do app inteiro\", \"create a landing\", \"build an app\", \"redesign entire app\"."
 metadata:
   argument-hint: "[produto, repositorio, URL ou escopo]"
   version: "1.0.0"

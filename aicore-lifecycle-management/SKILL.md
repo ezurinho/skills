@@ -1,13 +1,6 @@
 ---
 name: aicore-lifecycle-management
-description: >
-  Manage SAP AI Core lifecycle resources: scenarios, executables, configurations, and deployments.
-  WHEN: user wants to list or inspect scenarios or executables, create or list configurations,
-  create or list or stop or delete or patch deployments, get deployment logs, or remove duplicate
-  LLM deployments.
-  DO NOT USE FOR: listing foundation models or getting inference examples — use
-  `genai-hub-foundation-models`; managing resource groups, secrets, or GitOps resources — use
-  `aicore-admin-resources`.
+description: "Manage SAP AI Core lifecycle resources: scenarios, executables, configurations, and deployments. WHEN: user wants to list or inspect scenarios or executables, create or list configurations, create or list or stop or delete or patch deployments, get deployment logs, or remove duplicate LLM deployments. DO NOT USE FOR: listing foundation models or getting inference examples — use `genai-hub-foundation-models`; managing resource groups, secrets, or GitOps resources — use `aicore-admin-resources`."
 compatibility: Requires Python 3.11+, uv, and sap-ai-sdk-core.
 allowed-tools: Bash, Read
 ---

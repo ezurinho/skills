@@ -1,8 +1,6 @@
 ---
 name: actuarial-practice-metrics-review
-description: |
-  Track, interpret and act on the outcome metrics that matter for a actuary.
-  TRIGGERS - Use when a actuary needs a metrics & outcomes review for insurers, pension schemes and regulators in insurance and pensions offices.
+description: Track, interpret and act on the outcome metrics that matter for a actuary. TRIGGERS - Use when a actuary needs a metrics & outcomes review for insurers, pension schemes and regulators in insurance and pensions offices.
 category: Actuarial Practice
 license: MIT
 version: 1.0

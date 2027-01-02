@@ -1,8 +1,6 @@
 ---
 name: anaesthesiology-ethics-standards
-description: |
-  Apply the ethical codes and professional standards that govern a anaesthetist.
-  TRIGGERS - Use when a anaesthetist needs a ethics & professional standards for patients undergoing surgery or painful procedures in operating theatres and recovery units.
+description: Apply the ethical codes and professional standards that govern a anaesthetist. TRIGGERS - Use when a anaesthetist needs a ethics & professional standards for patients undergoing surgery or painful procedures in operating theatres and recovery units.
 category: Anaesthesiology
 license: MIT
 version: 1.0

@@ -1,7 +1,6 @@
 ---
 name: 0codekit
-description: |
-  0codekit integration. Manage Workspaces. Use when the user wants to interact with 0codekit data.
+description: 0codekit integration. Manage Workspaces. Use when the user wants to interact with 0codekit data.
 compatibility: Requires network access and a valid Membrane account (Free tier supported).
 license: MIT
 homepage: https://getmembrane.com

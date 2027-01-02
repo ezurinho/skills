@@ -1,16 +1,6 @@
 ---
 name: agent-observability-replay-trace
-description: >-
-  Iterate on ONE Agent Observability / LLM Obs trace by re-running it against LOCAL code, diffing
-  old and new output, and looping (change code → replay → diff) until satisfied. Invoke as
-  /agent-observability-replay-trace <trace-id> [changes to test]. Signals: "replay this trace",
-  "iterate on a trace", "this trace's output is wrong, fix it and re-run", "re-run trace <id> with
-  <change>", or a trace ID from the Agent Observability UI with a fix. Fetches the trace via
-  datadog-llmo MCP or pup, edits code, re-runs the app to emit a new trace, and diffs them; no
-  local server or browser. For ddtrace / LLM Obs agents (Python first-class) with JSON-serializable
-  entry input. Do NOT use for scored Experiments or browser "Replay" (use
-  agent-observability-replay-experiment), building experiments from datasets/CSV, writing evaluators,
-  root-causing failed traces, or RUM/HTTP session replay.
+description: "Iterate on ONE Agent Observability / LLM Obs trace by re-running it against LOCAL code, diffing old and new output, and looping (change code → replay → diff) until satisfied. Invoke as /agent-observability-replay-trace <trace-id> [changes to test]. Signals: \"replay this trace\", \"iterate on a trace\", \"this trace's output is wrong, fix it and re-run\", \"re-run trace <id> with <change>\", or a trace ID from the Agent Observability UI with a fix. Fetches the trace via datadog-llmo MCP or pup, edits code, re-runs the app to emit a new trace, and diffs them; no local server or browser. For ddtrace / LLM Obs agents (Python first-class) with JSON-serializable entry input. Do NOT use for scored Experiments or browser \"Replay\" (use agent-observability-replay-experiment), building experiments from datasets/CSV, writing evaluators, root-causing failed traces, or RUM/HTTP session replay."
 ---
 
 # Replay a trace against local code

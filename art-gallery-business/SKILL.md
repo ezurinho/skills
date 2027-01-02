@@ -1,8 +1,6 @@
 ---
 name: art-gallery-business
-description: |
-  Plan art gallery businesses.
-  TRIGGERS - Use when user needs help with art-gallery-business related tasks.
+description: Plan art gallery businesses. TRIGGERS - Use when user needs help with art-gallery-business related tasks.
 category: Arts & Crafts
 version: 1.0
 ---

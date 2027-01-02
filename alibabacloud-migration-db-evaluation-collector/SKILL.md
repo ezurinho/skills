@@ -1,16 +1,6 @@
 ---
 name: alibabacloud-migration-db-evaluation-collector
-description: >
-  Standardized Skill based on Alibaba Cloud CMH (Rainmeter) database evaluation tool.
-  Full coverage: download collector, create collection account and grant privileges,
-  run collection, export data package, upload for evaluation, source DB profiling,
-  target DB selection recommendation, target DB compatibility assessment, generate evaluation reports.
-  Triggers: database evaluation, database collection, CMH, Rainmeter, APDS, Cloud Migration Hub,
-  source DB profiling, compatibility assessment, target DB selection, migration evaluation, Oracle DB evaluation,
-  full migration assessment, PolarDB-O, PolarDB, ADB, migrate Oracle to Alibaba Cloud, collector account,
-  collection account, common user, C## user, CDB, PDB, multitenant, data.zip, 11 reports, evaluation report,
-  MySQL collection, PostgreSQL collection, SQL Server collection, 数据库评估, 数据库采集, 迁移评估,
-  采集账号, 采集器, 源库画像, 目标库选型, 兼容评估, 兼容性分析, 评估报告.
+description: "Standardized Skill based on Alibaba Cloud CMH (Rainmeter) database evaluation tool. Full coverage: download collector, create collection account and grant privileges, run collection, export data package, upload for evaluation, source DB profiling, target DB selection recommendation, target DB compatibility assessment, generate evaluation reports. Triggers: database evaluation, database collection, CMH, Rainmeter, APDS, Cloud Migration Hub, source DB profiling, compatibility assessment, target DB selection, migration evaluation, Oracle DB evaluation, full migration assessment, PolarDB-O, PolarDB, ADB, migrate Oracle to Alibaba Cloud, collector account, collection account, common user, C## user, CDB, PDB, multitenant, data.zip, 11 reports, evaluation report, MySQL collection, PostgreSQL collection, SQL Server collection, 数据库评估, 数据库采集, 迁移评估, 采集账号, 采集器, 源库画像, 目标库选型, 兼容评估, 兼容性分析, 评估报告."
 ---
 
 # CMH Database Evaluation Skill (Based on Alibaba Cloud APDS Rainmeter Collector)

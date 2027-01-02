@@ -1,8 +1,6 @@
 ---
 name: ai-compliance-monitor
-description: |
-  Build AI compliance monitoring systems.
-  TRIGGERS - Use when user needs help with ai-compliance-monitor related tasks.
+description: Build AI compliance monitoring systems. TRIGGERS - Use when user needs help with ai-compliance-monitor related tasks.
 category: AI & Automation
 version: 1.0
 ---

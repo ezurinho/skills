@@ -1,5 +1,5 @@
 ---
-name: anima-prompt
+name: LeonLeeLi__anima-prompt-skills
 description: 根据用户意图生成、改写或翻译 Anima（circlestone-labs/Anima，ComfyUI 原生支持的 2B 动漫插图文生图模型）提示词，支持 Danbooru 风格标签、自然语言描述及两者混合。当用户要求为 Anima 编写 prompt、把想法/描述转成 Anima 提示词、优化或扩写 Anima 提示词，或需要推荐正向/负向提示词与生成参数时使用本 skill。无参数或信息不足时先提问澄清；生成前主动指出用户可能遗漏的点（角色外貌、画风、安全标签、版本、文字渲染、写实预期等），等待用户修改或补充后再输出。
 ---
 

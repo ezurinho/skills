@@ -1,8 +1,6 @@
 ---
 name: ai-token-optimizer
-description: |
-  Optimize token usage for AI cost reduction.
-  TRIGGERS - Use when user needs help with ai-token-optimizer related tasks.
+description: Optimize token usage for AI cost reduction. TRIGGERS - Use when user needs help with ai-token-optimizer related tasks.
 category: AI & Automation
 version: 1.0
 ---

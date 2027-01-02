@@ -1,16 +1,6 @@
 ---
 name: alibabacloud-sas-install-agent
-description: >
-  Alibaba Cloud Security Center (SAS) agent onboarding and management assistant.
-  Use this skill when the user wants to onboard servers to Security Center,
-  install the security agent, deploy cloud security protection, connect via proxy,
-  troubleshoot agent offline or installation failures, create image templates
-  with pre-installed agent, view Security Center version and expiration,
-  check authorization quota, upgrade or switch server protection versions,
-  toggle pay-as-you-go feature modules, uninstall the Security Center agent
-  from a server, find servers with specific software installed (e.g. Nginx,
-  MySQL, Redis), or detect security risks (vulnerability scanning, baseline
-  checks, security alert queries).
+description: Alibaba Cloud Security Center (SAS) agent onboarding and management assistant. Use this skill when the user wants to onboard servers to Security Center, install the security agent, deploy cloud security protection, connect via proxy, troubleshoot agent offline or installation failures, create image templates with pre-installed agent, view Security Center version and expiration, check authorization quota, upgrade or switch server protection versions, toggle pay-as-you-go feature modules, uninstall the Security Center agent from a server, find servers with specific software installed (e.g. Nginx, MySQL, Redis), or detect security risks (vulnerability scanning, baseline checks, security alert queries).
 ---
 
 # Security Center Agent Onboarding and Management

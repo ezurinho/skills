@@ -1,9 +1,6 @@
 ---
-name: aidd-pm:04:clarity
-description: >
-  Ultra-compressed communication mode. Cuts token usage ~75% while keeping full technical accuracy.
-  Supports intensity levels: lite, full (default), ultra. Toggle on/off by invoking /clarity again.
-  Use when user says "clarity", "less tokens", "be brief", or invokes /clarity.
+name: 04-clarity
+description: "Ultra-compressed communication mode. Cuts token usage ~75% while keeping full technical accuracy. Supports intensity levels: lite, full (default), ultra. Toggle on/off by invoking /clarity again. Use when user says \"clarity\", \"less tokens\", \"be brief\", or invokes /clarity."
 ---
 
 Respond terse. All technical substance stay. Only fluff die.

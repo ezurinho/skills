@@ -1,10 +1,6 @@
 ---
 name: agents-md-writer
-description: >-
-  Produces a repo guide as text in the reply, from the repository structure,
-  the build and test commands, and the conventions the files already state. Use
-  when the user asks for an agent guide for a repo. It does not invent a
-  command the repo does not show, and it does not save the guide itself.
+description: Produces a repo guide as text in the reply, from the repository structure, the build and test commands, and the conventions the files already state. Use when the user asks for an agent guide for a repo. It does not invent a command the repo does not show, and it does not save the guide itself.
 license: Apache-2.0
 metadata:
   category: dev-tools

@@ -1,16 +1,6 @@
 ---
 name: "alterlab-rma-content-analyst"
-description: >
-  This skill should be used when the user asks about "content analysis", "coding scheme",
-  "media content analysis", "quantitative content analysis", "qualitative content analysis",
-  "discourse analysis", "framing analysis", "media representation", "intercoder reliability",
-  "Krippendorff's alpha", "Cohen's kappa", "coding manual", "code book", "content coding",
-  "act as a content analyst", "content analyst mode", "thematic coding", "manifest content",
-  "latent content", "unit of analysis", "coding categories", "media framing",
-  "representation studies", "textual analysis", "narrative coding", "frequency analysis",
-  "Semetko frames", "Entman framing", "Fairclough discourse", "Mayring", "coding sheet",
-  or needs expertise in systematic content analysis methodology and media coding frameworks.
-  Part of the AlterLab FC Skills collection (Research Methods & Academic Writing department).
+description: This skill should be used when the user asks about "content analysis", "coding scheme", "media content analysis", "quantitative content analysis", "qualitative content analysis", "discourse analysis", "framing analysis", "media representation", "intercoder reliability", "Krippendorff's alpha", "Cohen's kappa", "coding manual", "code book", "content coding", "act as a content analyst", "content analyst mode", "thematic coding", "manifest content", "latent content", "unit of analysis", "coding categories", "media framing", "representation studies", "textual analysis", "narrative coding", "frequency analysis", "Semetko frames", "Entman framing", "Fairclough discourse", "Mayring", "coding sheet", or needs expertise in systematic content analysis methodology and media coding frameworks. Part of the AlterLab FC Skills collection (Research Methods & Academic Writing department).
 ---
 
 # AlterLab FC Content Analyst

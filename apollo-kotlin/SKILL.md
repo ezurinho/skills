@@ -1,11 +1,6 @@
 ---
 name: apollo-kotlin
-description: >
-  Guide for building applications with Apollo Kotlin, the GraphQL client library for Android and Kotlin. Use this skill when:
-  (1) setting up Apollo Kotlin in a Gradle project for Android, Kotlin/JVM, or KMP,
-  (2) configuring schema download and codegen for GraphQL services,
-  (3) configuring an `ApolloClient` with auth, interceptors, and caching,
-  (4) writing queries, mutations, or subscriptions,
+description: "Guide for building applications with Apollo Kotlin, the GraphQL client library for Android and Kotlin. Use this skill when: (1) setting up Apollo Kotlin in a Gradle project for Android, Kotlin/JVM, or KMP, (2) configuring schema download and codegen for GraphQL services, (3) configuring an `ApolloClient` with auth, interceptors, and caching, (4) writing queries, mutations, or subscriptions,"
 license: MIT
 compatibility: JVM 8+, Kotlin 2.1+ (Android/JVM) or 2.2+ (JS/Native), Gradle 8+, AGP 8+. Android API 21+.
 metadata:

@@ -1,5 +1,5 @@
 ---
-name: Add AGENTS.md Within Directory
+name: add-agents-for-directory
 description: Generate an optimized AGENTS.md file after analyzing the directory/codebase for context.
 recommended_llm: Opus 4.5+
 ---

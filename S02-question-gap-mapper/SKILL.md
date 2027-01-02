@@ -1,5 +1,5 @@
 ---
-name: Question Gap Mapper
+name: S02-question-gap-mapper
 description: 识别候选综述问题与研究空白，形成问题池。 Use when: project_brief.json 已存在. Do not use when: 已锁定唯一问题并进入检索式生成.
 version: 2.0.0
 ---

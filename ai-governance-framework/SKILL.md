@@ -1,8 +1,6 @@
 ---
 name: ai-governance-framework
-description: |
-  Design AI governance frameworks for organizations.
-  TRIGGERS - Use when user needs help with ai-governance-framework related tasks.
+description: Design AI governance frameworks for organizations. TRIGGERS - Use when user needs help with ai-governance-framework related tasks.
 category: AI & Automation
 version: 1.0
 ---

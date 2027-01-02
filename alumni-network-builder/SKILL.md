@@ -1,5 +1,5 @@
 ---
-name: HR-068-alumni-network-builder
+name: alumni-network-builder
 description: "Generated Agentic skill for Human Resources. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

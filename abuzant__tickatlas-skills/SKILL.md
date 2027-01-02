@@ -1,5 +1,5 @@
 ---
-name: tickatlas-market-data
+name: abuzant__tickatlas-skills
 description: Call the TickAtlas market-data API to answer questions about forex, crypto, indices, metals, and commodities. Use for real-time bid/ask quotes and spreads, OHLC candles, 30+ technical indicators (RSI, MACD, ADX, Bollinger Bands, Stochastic, ATR, MFI, Ichimoku, moving averages), a one-call market-bias summary (bullish/bearish/neutral with confidence and key support/resistance), a currency-strength heatmap (strongest vs weakest of the 8 majors), an indicator screener (e.g. find pairs with RSI below 30), spread analytics by trading session, market session clock, and the economic calendar (high/medium/low-impact events). Trigger whenever the user asks for live prices, quotes, charts, indicators, oversold/overbought conditions, currency strength, what the market is doing, trading-cost/spread comparisons, or upcoming economic events for any tradable instrument. Requires a TickAtlas API key in the TICKATLAS_API_KEY environment variable.
 ---
 

@@ -1,5 +1,5 @@
 ---
-name: scope-analysis
+name: 02-scope-analysis
 description: Parse HackerOne / Bugcrowd / Intigriti scope into a structured asset list with in-scope, out-of-scope, and excluded-vuln-class breakdowns. Use when the user has chosen a program and needs to understand exactly what's allowed before recon.
 metadata:
   type: skill

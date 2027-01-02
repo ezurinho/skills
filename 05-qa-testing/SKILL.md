@@ -1,8 +1,6 @@
 ---
-name: qa-testing
-description: |
-  Planeja QA, escreve testes e verifica comportamento, regressao e cobertura antes de release.
-  Trigger em: "teste", "test", "QA", "Playwright", "Vitest", "Jest", "E2E", "coverage", "mock", "fixture", "regressao", "teste de integracao", "testing library", "mutation testing", "teste de mutação", "mutantes sobreviventes".
+name: 05-qa-testing
+description: "Planeja QA, escreve testes e verifica comportamento, regressao e cobertura antes de release. Trigger em: \"teste\", \"test\", \"QA\", \"Playwright\", \"Vitest\", \"Jest\", \"E2E\", \"coverage\", \"mock\", \"fixture\", \"regressao\", \"teste de integracao\", \"testing library\", \"mutation testing\", \"teste de mutação\", \"mutantes sobreviventes\"."
 ---
 
 # QA Engineer - Testes Unitarios e E2E (SKILL)

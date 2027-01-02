@@ -1,6 +1,6 @@
 ---
 version: "2.0.0"
-name: Pinpoint
+name: apm-monitor
 description: "APM, (Application Performance Management) tool for large-scale distributed systems. apm-monitor, java, agent, apm, distributed-tracing, monitoring."
 author: BytesAgain
 homepage: https://bytesagain.com

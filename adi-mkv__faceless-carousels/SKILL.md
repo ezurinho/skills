@@ -1,5 +1,5 @@
 ---
-name: faceless-carousels
+name: adi-mkv__faceless-carousels
 description: Create ready-to-post faceless carousels for B2C businesses, using a supplied reference carousel to guide the creative approach, imagery, and on-screen copy.
 ---
 

@@ -1,13 +1,6 @@
 ---
 name: "ai-agent-for-reverseengineering"
-description: >
-  Reverse-engineer legacy numerical/scientific Fortran or C code and translate it into modern
-  Python frameworks (Devito, NumPy, SciPy, FEniCS, etc.) using a multi-stage analysis pipeline
-  with knowledge-graph-guided retrieval, structured code synthesis, and iterative validation.
-  Trigger phrases: "convert this Fortran code to Python", "reverse engineer this finite difference code",
-  "translate this legacy numerical solver to Devito", "modernize this scientific computing code",
-  "what does this Fortran stencil do and how do I write it in Python",
-  "migrate this CFD solver from Fortran to a modern framework"
+description: "Reverse-engineer legacy numerical/scientific Fortran or C code and translate it into modern Python frameworks (Devito, NumPy, SciPy, FEniCS, etc.) using a multi-stage analysis pipeline with knowledge-graph-guided retrieval, structured code synthesis, and iterative validation. Trigger phrases: \"convert this Fortran code to Python\", \"reverse engineer this finite difference code\", \"translate this legacy numerical solver to Devito\", \"modernize this scientific computing code\", \"what does this Fortran stencil do and how do I write it in Python\", \"migrate this CFD solver from Fortran to a modern framework\""
 ---
 
 # Reverse-Engineering Legacy Scientific Code and Translating to Modern Frameworks

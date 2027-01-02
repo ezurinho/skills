@@ -1,5 +1,5 @@
 ---
-name: master-08-devops
+name: 08-DEVOPS
 description: 08-DEVOPS domain of the master skills library (git, docker, CI/CD, cloud, deployment and monitoring). Use when the task needs build, deploy, infrastructure or monitoring work and no more specific installed skill matches. Not when the issue is application code logic.
 ---
 

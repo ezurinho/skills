@@ -1,13 +1,6 @@
 ---
 name: aia-generation
-description: >
-  Run an AI impact assessment — structured intake, risk analysis, regulatory
-  classification per regime in scope, policy consistency diff, and recommendation
-  with conditions. Uses the house-style structure learned from the seed impact
-  assessment in `~/.claude/plugins/config/claude-for-legal/ai-governance-legal/CLAUDE.md`.
-  Use when user says "impact assessment for", "assess this AI use case", "run an
-  AIA", "generate an AIA", "we need to document this AI system", "AI risk
-  assessment for X", or follows a conditional triage result.
+description: Run an AI impact assessment — structured intake, risk analysis, regulatory classification per regime in scope, policy consistency diff, and recommendation with conditions. Uses the house-style structure learned from the seed impact assessment in `~/.claude/plugins/config/claude-for-legal/ai-governance-legal/CLAUDE.md`. Use when user says "impact assessment for", "assess this AI use case", "run an AIA", "generate an AIA", "we need to document this AI system", "AI risk assessment for X", or follows a conditional triage result.
 argument-hint: "[describe the use case or system, or pass a triage result]"
 ---
 

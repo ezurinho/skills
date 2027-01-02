@@ -1,11 +1,6 @@
 ---
 name: "artificial-intelligence-open-source"
-description: >
-  Analyze open-source projects for sustainability risks and apply AI-driven interventions
-  for bug triaging, community health assessment, vulnerability detection, contributor
-  onboarding, and maintenance automation. Trigger phrases: "analyze OSS health",
-  "assess project sustainability", "triage issues automatically", "detect community smells",
-  "onboard new contributors", "audit OSS security posture"
+description: "Analyze open-source projects for sustainability risks and apply AI-driven interventions for bug triaging, community health assessment, vulnerability detection, contributor onboarding, and maintenance automation. Trigger phrases: \"analyze OSS health\", \"assess project sustainability\", \"triage issues automatically\", \"detect community smells\", \"onboard new contributors\", \"audit OSS security posture\""
 ---
 
 # AI-Driven Open Source Sustainability Analysis

@@ -1,8 +1,6 @@
 ---
 name: appliance-repair-metrics-review
-description: |
-  Track, interpret and act on the outcome metrics that matter for a appliance repair technician.
-  TRIGGERS - Use when a appliance repair technician needs a metrics & outcomes review for homeowners, landlords and retailers in customers' homes and workshops.
+description: Track, interpret and act on the outcome metrics that matter for a appliance repair technician. TRIGGERS - Use when a appliance repair technician needs a metrics & outcomes review for homeowners, landlords and retailers in customers' homes and workshops.
 category: Appliance Repair
 license: MIT
 version: 1.0

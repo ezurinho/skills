@@ -1,5 +1,5 @@
 ---
-name: aidd-pm:05:spec
+name: 05-spec
 description: Generates and refines a project spec from a free-form human request. The spec is the immutable target a planner consumes. Use when starting a new run, when an existing spec needs refinement after review, or when a human wants to draft a spec collaboratively.
 ---
 

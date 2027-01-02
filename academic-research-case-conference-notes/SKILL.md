@@ -1,8 +1,6 @@
 ---
 name: academic-research-case-conference-notes
-description: |
-  Prepare for, contribute to and record case conferences and multi-professional meetings.
-  TRIGGERS - Use when a academic researcher needs a case conference & meeting notes for funders, collaborators and the wider research community in a university or research institute.
+description: Prepare for, contribute to and record case conferences and multi-professional meetings. TRIGGERS - Use when a academic researcher needs a case conference & meeting notes for funders, collaborators and the wider research community in a university or research institute.
 category: Academic Research
 license: MIT
 version: 1.0

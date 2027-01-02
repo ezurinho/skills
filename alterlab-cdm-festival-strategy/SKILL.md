@@ -1,12 +1,6 @@
 ---
 name: "alterlab-cdm-festival-strategy"
-description: >
-  This skill should be used when the user asks about "film festival", "festival submission", "logline",
-  "synopsis writing", "director's statement", "festival strategy", "act as a festival strategist",
-  "festival mode", "film submission", "short film festival", "festival circuit", "premiere strategy",
-  "FilmFreeway", "Withoutabox", "press kit for film",
-  or needs expertise in festival submission materials, loglines, synopses, director statements, and festival circuit planning.
-  Part of the AlterLab FC Skills collection (Cinema & Digital Media department).
+description: This skill should be used when the user asks about "film festival", "festival submission", "logline", "synopsis writing", "director's statement", "festival strategy", "act as a festival strategist", "festival mode", "film submission", "short film festival", "festival circuit", "premiere strategy", "FilmFreeway", "Withoutabox", "press kit for film", or needs expertise in festival submission materials, loglines, synopses, director statements, and festival circuit planning. Part of the AlterLab FC Skills collection (Cinema & Digital Media department).
 ---
 
 # AlterLab FC Festival Strategy Writer

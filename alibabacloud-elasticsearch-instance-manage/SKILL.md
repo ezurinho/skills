@@ -1,8 +1,6 @@
 ---
 name: alibabacloud-elasticsearch-instance-manage
-description: |
-  Alibaba Cloud Elasticsearch Instance & Config Management Skill. Use for managing the lifecycle of an Elasticsearch instance (create, query, list, restart, upgrade/downgrade, node info) and for managing instance-side config such as snapshot backup and analyzer dictionaries.
-  Triggers: "elasticsearch", "ES instance", "elasticsearch instance", "create ES", "query ES instance", "restart ES", "ES node", "cluster node", "upgrade ES", "downgrade ES", "scale ES", "resize ES", "ES snapshot", "ES backup", "snapshot setting", "create snapshot", "ES dict", "IK dict", "hot dict", "synonyms dict", "aliws dict", "analyzer dictionary"
+description: "Alibaba Cloud Elasticsearch Instance & Config Management Skill. Use for managing the lifecycle of an Elasticsearch instance (create, query, list, restart, upgrade/downgrade, node info) and for managing instance-side config such as snapshot backup and analyzer dictionaries. Triggers: \"elasticsearch\", \"ES instance\", \"elasticsearch instance\", \"create ES\", \"query ES instance\", \"restart ES\", \"ES node\", \"cluster node\", \"upgrade ES\", \"downgrade ES\", \"scale ES\", \"resize ES\", \"ES snapshot\", \"ES backup\", \"snapshot setting\", \"create snapshot\", \"ES dict\", \"IK dict\", \"hot dict\", \"synonyms dict\", \"aliws dict\", \"analyzer dictionary\""
 ---
 
 # Elasticsearch Instance & Config Management

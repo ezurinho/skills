@@ -1,17 +1,6 @@
 ---
 name: ai-agents-and-tool-use
-description: >-
-  Design, build, and debug LLM agents and tool-using systems: deciding between
-  a fixed workflow and an autonomous agent, the agent loop and its stopping
-  conditions, designing tools (names, schemas, descriptions, return values,
-  error messages), planning, short- and long-term memory, multi-agent
-  orchestration and delegation, human-in-the-loop approval, guardrails on
-  actions, cost and runaway control, and tracing. Use when building an agent,
-  giving a model function or tool calling, writing tool definitions,
-  orchestrating sub-agents, or when an agent loops, picks the wrong tool,
-  hallucinates tool arguments, or takes unsafe actions. For MCP server
-  specifics use mcp-server-development; for general LLM plumbing use
-  llm-application-development.
+description: "Design, build, and debug LLM agents and tool-using systems: deciding between a fixed workflow and an autonomous agent, the agent loop and its stopping conditions, designing tools (names, schemas, descriptions, return values, error messages), planning, short- and long-term memory, multi-agent orchestration and delegation, human-in-the-loop approval, guardrails on actions, cost and runaway control, and tracing. Use when building an agent, giving a model function or tool calling, writing tool definitions, orchestrating sub-agents, or when an agent loops, picks the wrong tool, hallucinates tool arguments, or takes unsafe actions. For MCP server specifics use mcp-server-development; for general LLM plumbing use llm-application-development."
 metadata:
   category: ai-ml
   related: llm-application-development, prompt-engineering, mcp-server-development, ai-safety-and-guardrails, llm-evaluation, rag-systems, workflow-automation, api-design, observability

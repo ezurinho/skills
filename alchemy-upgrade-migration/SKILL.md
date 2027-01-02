@@ -1,7 +1,6 @@
 ---
 name: alchemy-upgrade-migration
-description: >-
-  Migrate archived Alchemy JavaScript SDK integrations to current capability-specific clients with parity, canary, and rollback evidence. Use when removing alchemy-sdk or upgrading Wallet APIs. Trigger with "migrate alchemy-sdk", "replace alchemy-web3", or "upgrade Wallet APIs to v5".
+description: Migrate archived Alchemy JavaScript SDK integrations to current capability-specific clients with parity, canary, and rollback evidence. Use when removing alchemy-sdk or upgrading Wallet APIs. Trigger with "migrate alchemy-sdk", "replace alchemy-web3", or "upgrade Wallet APIs to v5".
 allowed-tools: Read,Glob,Grep,Write,Edit
 argument-hint: "<source-client> <capability-set> <release-scope>"
 version: 2.0.0

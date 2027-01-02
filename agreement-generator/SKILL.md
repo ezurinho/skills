@@ -1,10 +1,6 @@
 ---
 name: agreement-generator
-description: >
-  Draft a business agreement from the selected relationship type, confirmed
-  party and commercial facts, and explicit proposed choices with provenance.
-  Use when preparing a service, partnership, licensing or other business agreement.
-  Trigger with "agreement-generator" or "create a freelancer agreement".
+description: Draft a business agreement from the selected relationship type, confirmed party and commercial facts, and explicit proposed choices with provenance. Use when preparing a service, partnership, licensing or other business agreement. Trigger with "agreement-generator" or "create a freelancer agreement".
 allowed-tools: Read, Write, Glob, Grep
 version: 1.2.0
 author: Intent Solutions <jeremy@intentsolutions.io>

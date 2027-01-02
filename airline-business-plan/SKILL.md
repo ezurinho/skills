@@ -1,8 +1,6 @@
 ---
 name: airline-business-plan
-description: |
-  Plan airline businesses.
-  TRIGGERS - Use when user needs help with airline-business-plan related tasks.
+description: Plan airline businesses. TRIGGERS - Use when user needs help with airline-business-plan related tasks.
 category: Aviation
 version: 1.0
 ---

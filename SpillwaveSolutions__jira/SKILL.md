@@ -1,5 +1,5 @@
 ---
-name: jira
+name: SpillwaveSolutions__jira
 description: Manages JIRA issues, projects, and workflows using Atlassian MCP. Use when asked to "create JIRA ticket", "search JIRA", "update JIRA issue", "transition issue", "sprint planning", or "epic management".
 ---
 

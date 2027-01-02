@@ -1,8 +1,6 @@
 ---
 name: ai-transparency-report
-description: |
-  Write AI transparency reports for stakeholders.
-  TRIGGERS - Use when user needs help with ai-transparency-report related tasks.
+description: Write AI transparency reports for stakeholders. TRIGGERS - Use when user needs help with ai-transparency-report related tasks.
 category: AI & Automation
 version: 1.0
 ---

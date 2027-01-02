@@ -1,23 +1,6 @@
 ---
 name: ai-system-testing
-description: >-
-  Test AI/LLM features that ship in your product. Covers prompt regression
-  testing, response quality evaluation, tool-call validation, hallucination and
-  RAG grounding checks, nondeterministic-output strategies, red-team/safety scans,
-  eval frameworks, and agent-as-target injection (indirect injection via tool
-  output / RAG / scan reports, self-propagating payloads, data exfiltration via an
-  agent) plus a bundled detector for untrusted content, spend limits, leaked provider keys, and
-  what an agent's config files can start. Use when: "test our LLM
-  feature," "prompt regression test," "eval framework," "hallucination test," "RAG
-  grounding," "nondeterministic output," "AI feature testing," "red-team our chatbot,"
-  "indirect prompt injection," "agent reading untrusted tool output," "production AI quality,"
-  "runaway agent cost," "API key in the browser," "agent hooks in a pull request."
-  Not for: using AI to generate your own test code — use ai-test-generation.
-  Not for: classifying CI failures with AI — use ai-bug-triage. Not for: EU AI Act /
-  GDPR conformity of an AI feature — use compliance-testing. Not for: canary/flag
-  rollout of an AI feature — use testing-in-production.
-  Related: ai-test-generation, ai-qa-review, api-testing, compliance-testing,
-  security-testing, risk-based-testing, test-data-management.
+description: "Test AI/LLM features that ship in your product. Covers prompt regression testing, response quality evaluation, tool-call validation, hallucination and RAG grounding checks, nondeterministic-output strategies, red-team/safety scans, eval frameworks, and agent-as-target injection (indirect injection via tool output / RAG / scan reports, self-propagating payloads, data exfiltration via an agent) plus a bundled detector for untrusted content, spend limits, leaked provider keys, and what an agent's config files can start. Use when: \"test our LLM feature,\" \"prompt regression test,\" \"eval framework,\" \"hallucination test,\" \"RAG grounding,\" \"nondeterministic output,\" \"AI feature testing,\" \"red-team our chatbot,\" \"indirect prompt injection,\" \"agent reading untrusted tool output,\" \"production AI quality,\" \"runaway agent cost,\" \"API key in the browser,\" \"agent hooks in a pull request.\" Not for: using AI to generate your own test code — use ai-test-generation. Not for: classifying CI failures with AI — use ai-bug-triage. Not for: EU AI Act / GDPR conformity of an AI feature — use compliance-testing. Not for: canary/flag rollout of an AI feature — use testing-in-production. Related: ai-test-generation, ai-qa-review, api-testing, compliance-testing, security-testing, risk-based-testing, test-data-management."
 license: MIT
 metadata:
   author: kindlmann

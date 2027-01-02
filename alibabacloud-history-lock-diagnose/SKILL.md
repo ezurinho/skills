@@ -1,12 +1,6 @@
 ---
 name: alibabacloud-history-lock-diagnose
-description: |
-  Alibaba Cloud PolarDB/RDS MySQL historical lock wait root cause analysis skill.
-  Diagnoses and analyzes historical lock wait issues, identifies the complete lock chain and lock holder.
-  Triggers: lock diagnosis, lock wait troubleshooting, deadlock analysis, PolarDB lock issue, RDS lock issue,
-  lock wait timeout, transaction blocking, metadata lock wait, InnoDB lock analysis, database lock troubleshooting,
-  MySQL lock wait, database performance troubleshooting, lock conflict analysis.
-  Use when the user mentions database lock, deadlock, lock wait, transaction blocking, or slow queries related to locks.
+description: "Alibaba Cloud PolarDB/RDS MySQL historical lock wait root cause analysis skill. Diagnoses and analyzes historical lock wait issues, identifies the complete lock chain and lock holder. Triggers: lock diagnosis, lock wait troubleshooting, deadlock analysis, PolarDB lock issue, RDS lock issue, lock wait timeout, transaction blocking, metadata lock wait, InnoDB lock analysis, database lock troubleshooting, MySQL lock wait, database performance troubleshooting, lock conflict analysis. Use when the user mentions database lock, deadlock, lock wait, transaction blocking, or slow queries related to locks."
 ---
 
 # Alibaba Cloud Historical Lock Wait Diagnosis

@@ -1,5 +1,5 @@
 ---
-name: master-06-marketing
+name: 06-MARKETING
 description: 06-MARKETING domain of the master skills library (marketing, social, copywriting, email, ads, CRO, growth and market research). Use when the task needs campaign, content, ad, social or conversion work and no more specific installed skill matches. Not when the work is SEO ranking (seo-master).
 ---
 

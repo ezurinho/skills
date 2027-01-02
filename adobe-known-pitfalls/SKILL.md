@@ -1,7 +1,6 @@
 ---
 name: adobe-known-pitfalls
-description: >-
-  Detect current high-risk Adobe integration traps before they become production incidents. Use when the task requires adobe integration pitfall review. Trigger with "Adobe pitfalls", "review Adobe integration", or "find obsolete Adobe code".
+description: Detect current high-risk Adobe integration traps before they become production incidents. Use when the task requires adobe integration pitfall review. Trigger with "Adobe pitfalls", "review Adobe integration", or "find obsolete Adobe code".
 allowed-tools: Read,Glob,Grep,Write,Edit
 argument-hint: "<repository> <services> <environment>"
 version: 1.8.0

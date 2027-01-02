@@ -1,8 +1,6 @@
 ---
 name: aerospace-engineering-follow-up-maintenance
-description: |
-  Plan follow-up and maintenance so gains for aircraft manufacturers, airlines and space agencies are checked and sustained.
-  TRIGGERS - Use when a aerospace engineer needs a follow-up & maintenance schedule for aircraft manufacturers, airlines and space agencies in design offices, test facilities and hangars.
+description: Plan follow-up and maintenance so gains for aircraft manufacturers, airlines and space agencies are checked and sustained. TRIGGERS - Use when a aerospace engineer needs a follow-up & maintenance schedule for aircraft manufacturers, airlines and space agencies in design offices, test facilities and hangars.
 category: Aerospace Engineering
 license: MIT
 version: 1.0

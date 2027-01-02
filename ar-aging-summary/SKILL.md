@@ -1,8 +1,6 @@
 ---
 name: ar-aging-summary
-description: >-
-  Summarizes AR aging from customer invoice rows the user pastes. Use when the
-  user asks for an aged receivables view.
+description: Summarizes AR aging from customer invoice rows the user pastes. Use when the user asks for an aged receivables view.
 license: Apache-2.0
 metadata:
   category: accounting

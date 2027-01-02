@@ -1,8 +1,6 @@
 ---
 name: aircraft-maintenance-incident-report
-description: |
-  Respond to, record and learn from incidents involving airlines, operators and passengers (indirectly) in hangars and line stations.
-  TRIGGERS - Use when a aircraft maintenance engineer needs a incident reporting & response for airlines, operators and passengers (indirectly) in hangars and line stations.
+description: Respond to, record and learn from incidents involving airlines, operators and passengers (indirectly) in hangars and line stations. TRIGGERS - Use when a aircraft maintenance engineer needs a incident reporting & response for airlines, operators and passengers (indirectly) in hangars and line stations.
 category: Aircraft Maintenance
 license: MIT
 version: 1.0

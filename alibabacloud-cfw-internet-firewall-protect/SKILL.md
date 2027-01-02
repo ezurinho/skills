@@ -1,15 +1,6 @@
 ---
 name: alibabacloud-cfw-internet-firewall-protect
-description: >
-  Manage Cloud Firewall (CFW) Internet Firewall public IP protection switches on Alibaba Cloud.
-  Use this Skill when enabling or disabling firewall protection for public IPs,
-  querying asset protection status, batch protecting ECS/EIP/NAT/SLB resources,
-  toggling all public IPs at once, or configuring auto-protection for new assets.
-  Supports multi-account management via member-uid.
-  管理阿里云云防火墙（CFW）互联网防火墙的公网IP防护开关。
-  当用户需要开启云防火墙、管理互联网防火墙开关、查看公网IP是否受保护、
-  批量开启ECS/EIP/NAT/SLB等资源的防火墙、配置新资产自动防护时使用此Skill。
-  支持多账号管理（member-uid）。
+description: Manage Cloud Firewall (CFW) Internet Firewall public IP protection switches on Alibaba Cloud. Use this Skill when enabling or disabling firewall protection for public IPs, querying asset protection status, batch protecting ECS/EIP/NAT/SLB resources, toggling all public IPs at once, or configuring auto-protection for new assets. Supports multi-account management via member-uid. 管理阿里云云防火墙（CFW）互联网防火墙的公网IP防护开关。 当用户需要开启云防火墙、管理互联网防火墙开关、查看公网IP是否受保护、 批量开启ECS/EIP/NAT/SLB等资源的防火墙、配置新资产自动防护时使用此Skill。 支持多账号管理（member-uid）。
 license: Apache-2.0
 compatibility: >
   Requires aliyun CLI >= 3.3.3 with CFW plugin installed.

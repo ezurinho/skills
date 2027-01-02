@@ -1,8 +1,6 @@
 ---
 name: android-debugging
-description: >
-  Use when debugging Android or KMP issues — crashes, ANRs, performance regressions, obfuscated
-  release stack traces, wrong on-screen UI state, or a bad value crossing several layers.
+description: Use when debugging Android or KMP issues — crashes, ANRs, performance regressions, obfuscated release stack traces, wrong on-screen UI state, or a bad value crossing several layers.
 ---
 
 # Android Debugging

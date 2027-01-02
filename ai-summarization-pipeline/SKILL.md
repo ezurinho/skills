@@ -1,8 +1,6 @@
 ---
 name: ai-summarization-pipeline
-description: |
-  Design document summarization pipelines with quality control.
-  TRIGGERS - Use when user needs help with ai-summarization-pipeline related tasks.
+description: Design document summarization pipelines with quality control. TRIGGERS - Use when user needs help with ai-summarization-pipeline related tasks.
 category: AI & Automation
 version: 1.0
 ---

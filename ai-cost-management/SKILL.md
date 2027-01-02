@@ -1,8 +1,6 @@
 ---
 name: ai-cost-management
-description: |
-  Manage AI costs with usage tracking and optimization.
-  TRIGGERS - Use when user needs help with ai-cost-management related tasks.
+description: Manage AI costs with usage tracking and optimization. TRIGGERS - Use when user needs help with ai-cost-management related tasks.
 category: AI & Automation
 version: 1.0
 ---

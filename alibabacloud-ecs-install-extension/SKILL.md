@@ -1,11 +1,6 @@
 ---
 name: alibabacloud-ecs-install-extension
-description: |
-  Alibaba Cloud ECS extension installation skill. Supports querying available extension lists, checking if a specific extension is available,
-  and one-click installation of extensions (e.g., OpenClaw, BT Panel, Python environments, etc.). Extensions are officially provided by Alibaba Cloud
-  with verified installation packages and scripts.
-  Triggers: "extension", "install", "BT Panel",
-  "OpenClaw", "Python", "Node.js", "package", "one-click install"
+description: "Alibaba Cloud ECS extension installation skill. Supports querying available extension lists, checking if a specific extension is available, and one-click installation of extensions (e.g., OpenClaw, BT Panel, Python environments, etc.). Extensions are officially provided by Alibaba Cloud with verified installation packages and scripts. Triggers: \"extension\", \"install\", \"BT Panel\", \"OpenClaw\", \"Python\", \"Node.js\", \"package\", \"one-click install\""
 ---
 
 # ECS Extension Installation Skill

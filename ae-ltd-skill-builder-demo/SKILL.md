@@ -1,5 +1,5 @@
 ---
-name: "example-skill"
+name: ae-ltd-skill-builder-demo
 description: "Demonstrates proper skill structure with all components. Use when learning how to build skills or as a template reference."
 ---
 

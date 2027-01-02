@@ -7,10 +7,7 @@ compatibility:
   OpenAI prompting guides and the agentskills.io specification. Script authoring also requires uv and the relevant
   language tools listed in references/script-standards.md.
 name: agents-brain
-description:
-  Maintain README.md, AGENTS.md/CLAUDE.md, skills, and repo context. Create, scaffold, or initialize AGENTS.md files and
-  project-local agent skills. Use task evidence to delete obsolete skills, merge overlapping skills, and capture
-  recurring workflows.
+description: Maintain README.md, AGENTS.md/CLAUDE.md, skills, and repo context. Create, scaffold, or initialize AGENTS.md files and project-local agent skills. Use task evidence to delete obsolete skills, merge overlapping skills, and capture recurring workflows.
 ---
 
 # Agents Brain

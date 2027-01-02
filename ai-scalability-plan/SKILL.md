@@ -1,8 +1,6 @@
 ---
 name: ai-scalability-plan
-description: |
-  Design scalability plans for AI systems.
-  TRIGGERS - Use when user needs help with ai-scalability-plan related tasks.
+description: Design scalability plans for AI systems. TRIGGERS - Use when user needs help with ai-scalability-plan related tasks.
 category: AI & Automation
 version: 1.0
 ---

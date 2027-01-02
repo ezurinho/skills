@@ -1,8 +1,6 @@
 ---
 name: ai-vendor-matcher
-description: |
-  Build AI vendor matching systems.
-  TRIGGERS - Use when user needs help with ai-vendor-matcher related tasks.
+description: Build AI vendor matching systems. TRIGGERS - Use when user needs help with ai-vendor-matcher related tasks.
 category: AI & Automation
 version: 1.0
 ---

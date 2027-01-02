@@ -1,8 +1,6 @@
 ---
 name: aquaculture-formal-report-writing
-description: |
-  Write formal reports as a fish farm manager that stand up to scrutiny from any reader.
-  TRIGGERS - Use when a fish farm manager needs a formal report writing for seafood buyers and processors in lakes, coastal sites and fish farms.
+description: Write formal reports as a fish farm manager that stand up to scrutiny from any reader. TRIGGERS - Use when a fish farm manager needs a formal report writing for seafood buyers and processors in lakes, coastal sites and fish farms.
 category: Aquaculture
 license: MIT
 version: 1.0

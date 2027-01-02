@@ -1,8 +1,6 @@
 ---
 name: architectural-technology-feedback-complaints
-description: |
-  Collect feedback from architects, developers and homeowners and handle complaints fairly and visibly.
-  TRIGGERS - Use when a architectural technologist needs a feedback & complaints handling for architects, developers and homeowners in design studios and construction sites.
+description: Collect feedback from architects, developers and homeowners and handle complaints fairly and visibly. TRIGGERS - Use when a architectural technologist needs a feedback & complaints handling for architects, developers and homeowners in design studios and construction sites.
 category: Architectural Technology
 license: MIT
 version: 1.0

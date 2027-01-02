@@ -1,15 +1,9 @@
 ---
 name: ansible-role-creator
-description: 'Create ansible role creator operations. Auto-activating skill for DevOps
-  Advanced.
+description: "'Create ansible role creator operations. Auto-activating skill for DevOps Advanced. Triggers on: ansible role creator, ansible role creator Part of the DevOps Advanced skill category. Use when working with ansible role creator functionality. Trigger with phrases like \"ansible role creator\", \"ansible creator\", \"ansible\". '"
 
-  Triggers on: ansible role creator, ansible role creator
 
-  Part of the DevOps Advanced skill category. Use when working with ansible role creator
-  functionality. Trigger with phrases like "ansible role creator", "ansible creator",
-  "ansible".
 
-  '
 allowed-tools: Read, Write, Edit, Bash(cmd:*), Grep
 version: 1.0.0
 license: MIT

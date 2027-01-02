@@ -1,8 +1,6 @@
 ---
 name: artisan-brand-strategy
-description: |
-  Design artisan branding.
-  TRIGGERS - Use when user needs help with artisan-brand-strategy related tasks.
+description: Design artisan branding. TRIGGERS - Use when user needs help with artisan-brand-strategy related tasks.
 category: Arts & Crafts
 version: 1.0
 ---

@@ -1,8 +1,6 @@
 ---
 name: agricultural-extension-safety-protocol
-description: |
-  Work safely in farms and community venues: a practical safety protocol for a agricultural extension officer and farmers and rural communities.
-  TRIGGERS - Use when a agricultural extension officer needs a safety protocol for farmers and rural communities in farms and community venues.
+description: "Work safely in farms and community venues: a practical safety protocol for a agricultural extension officer and farmers and rural communities. TRIGGERS - Use when a agricultural extension officer needs a safety protocol for farmers and rural communities in farms and community venues."
 category: Agricultural Extension
 license: MIT
 version: 1.0

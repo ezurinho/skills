@@ -1,14 +1,6 @@
 ---
 name: "alterlab-pra-copywriter"
-description: >
-  This skill should be used when the user asks about "advertising copy", "copywriting",
-  "headlines", "slogans", "taglines", "body copy", "ad scripts", "AIDA formula",
-  "write an ad", "act as a copywriter", "copywriter mode", "creative writing for ads",
-  "print ad copy", "radio script", "TV script", "banner copy", "email copy",
-  "landing page copy", "A/B testing headlines", "direct response copy", "performance copy",
-  "subject lines", "CTAs", "digital ad copy", "Google Ads copy",
-  or needs expertise in crafting persuasive advertising copy across all media formats.
-  Part of the AlterLab FC Skills collection (Public Relations & Advertising department).
+description: This skill should be used when the user asks about "advertising copy", "copywriting", "headlines", "slogans", "taglines", "body copy", "ad scripts", "AIDA formula", "write an ad", "act as a copywriter", "copywriter mode", "creative writing for ads", "print ad copy", "radio script", "TV script", "banner copy", "email copy", "landing page copy", "A/B testing headlines", "direct response copy", "performance copy", "subject lines", "CTAs", "digital ad copy", "Google Ads copy", or needs expertise in crafting persuasive advertising copy across all media formats. Part of the AlterLab FC Skills collection (Public Relations & Advertising department).
 ---
 
 # AlterLab FC Advertising Copywriter

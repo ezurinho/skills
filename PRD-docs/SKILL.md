@@ -1,5 +1,5 @@
 ---
-name: prd-docs
+name: PRD-docs
 description: Writing Product Requirement Documents (PRDs) and requirements themselves
 ---
 

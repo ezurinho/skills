@@ -1,8 +1,6 @@
 ---
 name: ai-agent-planning
-description: |
-  Design planning capabilities for AI agents.
-  TRIGGERS - Use when user needs help with ai-agent-planning related tasks.
+description: Design planning capabilities for AI agents. TRIGGERS - Use when user needs help with ai-agent-planning related tasks.
 category: AI & Automation
 version: 1.0
 ---

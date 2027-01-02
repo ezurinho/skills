@@ -1,8 +1,6 @@
 ---
-name: ui-polish
-description: |
-  Refina detalhes visuais e interacoes de interfaces existentes.
-  Trigger em: "polish", "deixar mais refinado", "parece meio off", "acabamento", "border radius", "alinhamento optico", "font smoothing", "tabular numbers", "shadow em vez de border", "sombra pra dar profundidade", "stagger na animacao de entrada", "animacao de saida", "scale on press", "stagger animation", "hit area", "image outline", "revisar detalhes visuais".
+name: 52-ui-polish
+description: "Refina detalhes visuais e interacoes de interfaces existentes. Trigger em: \"polish\", \"deixar mais refinado\", \"parece meio off\", \"acabamento\", \"border radius\", \"alinhamento optico\", \"font smoothing\", \"tabular numbers\", \"shadow em vez de border\", \"sombra pra dar profundidade\", \"stagger na animacao de entrada\", \"animacao de saida\", \"scale on press\", \"stagger animation\", \"hit area\", \"image outline\", \"revisar detalhes visuais\"."
 ---
 
 # UI Polish - Detalhes que Fazem a Interface Parecer Melhor

@@ -1,10 +1,6 @@
 ---
 name: api-collection-builder
-description: >-
-  Convert approved API test cases into a Postman/Newman or Bruno collection. Use
-  when asked to build an API collection, make cases runnable in Newman or Bruno,
-  parameterize environments, or package requests, assertions, chaining, and cleanup.
-  Produce a reviewable execution artifact rather than redesigning API coverage.
+description: Convert approved API test cases into a Postman/Newman or Bruno collection. Use when asked to build an API collection, make cases runnable in Newman or Bruno, parameterize environments, or package requests, assertions, chaining, and cleanup. Produce a reviewable execution artifact rather than redesigning API coverage.
 license: MIT
 metadata:
   author: TheTestingAcademy

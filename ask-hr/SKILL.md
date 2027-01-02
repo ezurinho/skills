@@ -1,7 +1,6 @@
 ---
 name: ask-hr
-description: >
-  Review any piece of content through a strict corporate HR lens, flagging offensive language, cultural insensitivity, stereotypes, exclusionary framing, cancel-risk phrasing, and other blindspots. Use this skill whenever the user asks to "HR check", "screen", "review for sensitivity", "check before I post", "is this okay to say", or pastes content and wants to know if it's safe. Also trigger when the user submits emails, social posts, blog drafts, scripts, or any written content and asks for feedback, a review, or a safety check — even if they don't use the words "HR" or "offensive". Err on the side of using this skill for any content review request.
+description: Review any piece of content through a strict corporate HR lens, flagging offensive language, cultural insensitivity, stereotypes, exclusionary framing, cancel-risk phrasing, and other blindspots. Use this skill whenever the user asks to "HR check", "screen", "review for sensitivity", "check before I post", "is this okay to say", or pastes content and wants to know if it's safe. Also trigger when the user submits emails, social posts, blog drafts, scripts, or any written content and asks for feedback, a review, or a safety check — even if they don't use the words "HR" or "offensive". Err on the side of using this skill for any content review request.
 ---
 
 # Ask HR Skill

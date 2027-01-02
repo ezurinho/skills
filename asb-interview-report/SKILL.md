@@ -1,9 +1,6 @@
 ---
 name: asb-interview-report
-description: >-
-  Turns a round of interview debriefs into one report of what is known,
-  disproved, or still untested. Use when the user asks to write up what the
-  interviews found. It does not invent a quote, a customer, or a next strategy.
+description: Turns a round of interview debriefs into one report of what is known, disproved, or still untested. Use when the user asks to write up what the interviews found. It does not invent a quote, a customer, or a next strategy.
 license: CC-BY-4.0
 compatibility: >-
   Python 3.10 or newer for scripts/score_interview.py. No network and no extra packages.

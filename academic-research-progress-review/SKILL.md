@@ -1,8 +1,6 @@
 ---
 name: academic-research-progress-review
-description: |
-  Review progress for funders, collaborators and the wider research community against their plan and adjust it with evidence.
-  TRIGGERS - Use when a academic researcher needs a progress review & adjustment for funders, collaborators and the wider research community in a university or research institute.
+description: Review progress for funders, collaborators and the wider research community against their plan and adjust it with evidence. TRIGGERS - Use when a academic researcher needs a progress review & adjustment for funders, collaborators and the wider research community in a university or research institute.
 category: Academic Research
 license: MIT
 version: 1.0

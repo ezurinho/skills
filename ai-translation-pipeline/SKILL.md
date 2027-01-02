@@ -1,8 +1,6 @@
 ---
 name: ai-translation-pipeline
-description: |
-  Build translation pipelines with quality assurance and terminology.
-  TRIGGERS - Use when user needs help with ai-translation-pipeline related tasks.
+description: Build translation pipelines with quality assurance and terminology. TRIGGERS - Use when user needs help with ai-translation-pipeline related tasks.
 category: AI & Automation
 version: 1.0
 ---

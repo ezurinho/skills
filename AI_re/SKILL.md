@@ -1,5 +1,5 @@
 ---
-name: px-reverse
+name: AI_re
 description: PerimeterX / HUMAN Security SDK 逆向工程 skill —— 从抓包到生成 _px3/_px2 cookie 的端到端工作流。包含 9 个算法模块（payload/PC/OB/SID/UUID/anti-tamper/hash/memory/ns）、7 个 CLI 工具脚本、跨版本定位手册、27 个 OB handler 形状匹配表、23 条真实踩坑清单。Use when the user mentions PerimeterX, HUMAN Security, _pxN cookies, px-cloud.net, sensor.grubhub.com, pxcookie, or any reversing of PX collector POST traffic.
 languages: [zh, en]
 status: validated against ifood.com.br + grubhub.com (宽档) + totalwine.com (严档) + academy.com (严档+); all 10/10 (academy on clean residential IPs)

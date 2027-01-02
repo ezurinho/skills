@@ -1,9 +1,6 @@
 ---
 name: agent-qa-browser-regression
-description: >
-  Use when verifying an existing browser journey with agent-qa against a running
-  Spring Boot application. Covers target selection, scoped execution, run evidence,
-  and memidex provenance while preserving backend tests and security contracts.
+description: Use when verifying an existing browser journey with agent-qa against a running Spring Boot application. Covers target selection, scoped execution, run evidence, and memidex provenance while preserving backend tests and security contracts.
 ---
 
 # agent-qa Browser Regression

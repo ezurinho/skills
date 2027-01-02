@@ -1,16 +1,6 @@
 ---
 name: "alterlab-rma-proposal-writer"
-description: >
-  This skill should be used when the user asks about "research proposal", "grant application",
-  "funding proposal", "grant writing", "research justification", "proposal writing",
-  "act as a proposal writer", "proposal writer mode", "ethics application",
-  "IRB application", "ethics committee", "research budget", "budget planning",
-  "research timeline", "Gantt chart", "proposal defense", "dissertation proposal",
-  "thesis proposal", "research design", "methodology section", "literature gap",
-  "significance of the study", "research objectives", "hypothesis formulation",
-  "funding agency", "project narrative", "specific aims",
-  or needs expertise in writing research proposals, grant applications, and ethics submissions.
-  Part of the AlterLab FC Skills collection (Research Methods & Academic Writing department).
+description: This skill should be used when the user asks about "research proposal", "grant application", "funding proposal", "grant writing", "research justification", "proposal writing", "act as a proposal writer", "proposal writer mode", "ethics application", "IRB application", "ethics committee", "research budget", "budget planning", "research timeline", "Gantt chart", "proposal defense", "dissertation proposal", "thesis proposal", "research design", "methodology section", "literature gap", "significance of the study", "research objectives", "hypothesis formulation", "funding agency", "project narrative", "specific aims", or needs expertise in writing research proposals, grant applications, and ethics submissions. Part of the AlterLab FC Skills collection (Research Methods & Academic Writing department).
 ---
 
 # AlterLab FC Proposal Writer

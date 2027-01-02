@@ -1,8 +1,6 @@
 ---
 name: airdrop-strategy
-description: |
-  Design airdrop strategies for token distribution.
-  TRIGGERS - Use when user needs help with airdrop-strategy related tasks.
+description: Design airdrop strategies for token distribution. TRIGGERS - Use when user needs help with airdrop-strategy related tasks.
 category: Crypto & Blockchain
 version: 1.0
 ---

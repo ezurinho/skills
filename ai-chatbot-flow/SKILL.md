@@ -1,8 +1,6 @@
 ---
 name: ai-chatbot-flow
-description: |
-  Design AI chatbot conversation flows with fallbacks.
-  TRIGGERS - Use when user needs help with ai-chatbot-flow related tasks.
+description: Design AI chatbot conversation flows with fallbacks. TRIGGERS - Use when user needs help with ai-chatbot-flow related tasks.
 category: AI & Automation
 version: 1.0
 ---

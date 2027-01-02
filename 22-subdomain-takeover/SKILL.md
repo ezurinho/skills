@@ -1,5 +1,5 @@
 ---
-name: subdomain-takeover
+name: 22-subdomain-takeover
 description: Detect and exploit subdomain takeover via dangling DNS records pointing to deprovisioned cloud services (S3, GitHub Pages, Heroku, Azure, Shopify, AWS CloudFront, etc.). Use after subdomain enumeration to identify takeover candidates.
 metadata:
   type: skill

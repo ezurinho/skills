@@ -1,8 +1,6 @@
 ---
 name: alibabacloud-hologres-instance-manage
-description: |
-  Alibaba Cloud Hologres Instance Management Skill. Use for listing and querying Hologres instances.
-  Triggers: "hologres", "list instances", "get instance details", "hologres instance", "hologram".
+description: "Alibaba Cloud Hologres Instance Management Skill. Use for listing and querying Hologres instances. Triggers: \"hologres\", \"list instances\", \"get instance details\", \"hologres instance\", \"hologram\"."
 ---
 
 # Hologres Instance Management

@@ -1,8 +1,6 @@
 ---
 name: ai-fine-tuning-guide
-description: |
-  Guide AI model fine-tuning with data preparation.
-  TRIGGERS - Use when user needs help with ai-fine-tuning-guide related tasks.
+description: Guide AI model fine-tuning with data preparation. TRIGGERS - Use when user needs help with ai-fine-tuning-guide related tasks.
 category: AI & Automation
 version: 1.0
 ---

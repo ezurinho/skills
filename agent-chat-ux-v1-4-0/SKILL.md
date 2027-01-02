@@ -1,5 +1,5 @@
 ---
-name: agent-chat-ux
+name: agent-chat-ux-v1-4-0
 version: 1.4.0
 author: Charles Sears
 description: "Multi-agent UX for OpenClaw Control UI — agent selector, per-agent sessions, session history viewer with search, agent-filtered Sessions tab with friendly names, Create Agent wizard, emoji picker, and backend agent CRUD."

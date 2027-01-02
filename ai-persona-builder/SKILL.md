@@ -1,8 +1,6 @@
 ---
 name: ai-persona-builder
-description: |
-  Build AI personas with personality and expertise.
-  TRIGGERS - Use when user needs help with ai-persona-builder related tasks.
+description: Build AI personas with personality and expertise. TRIGGERS - Use when user needs help with ai-persona-builder related tasks.
 category: AI & Automation
 version: 1.0
 ---

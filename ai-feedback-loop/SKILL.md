@@ -1,8 +1,6 @@
 ---
 name: ai-feedback-loop
-description: |
-  Design AI feedback loops for continuous improvement.
-  TRIGGERS - Use when user needs help with ai-feedback-loop related tasks.
+description: Design AI feedback loops for continuous improvement. TRIGGERS - Use when user needs help with ai-feedback-loop related tasks.
 category: AI & Automation
 version: 1.0
 ---

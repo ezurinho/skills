@@ -1,8 +1,6 @@
 ---
 name: ai-usage-dashboard
-description: |
-  Build usage dashboards for AI platforms.
-  TRIGGERS - Use when user needs help with ai-usage-dashboard related tasks.
+description: Build usage dashboards for AI platforms. TRIGGERS - Use when user needs help with ai-usage-dashboard related tasks.
 category: AI & Automation
 version: 1.0
 ---

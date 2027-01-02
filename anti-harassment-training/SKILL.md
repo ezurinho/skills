@@ -1,5 +1,5 @@
 ---
-name: HR-084-anti-harassment-training
+name: anti-harassment-training
 description: "Generated Conversational skill for Human Resources. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

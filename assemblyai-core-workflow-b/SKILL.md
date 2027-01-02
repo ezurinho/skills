@@ -1,7 +1,6 @@
 ---
 name: assemblyai-core-workflow-b
-description: >-
-  Analyze and operate an AssemblyAI Streaming v3 session with safe tokens, audio framing, turn handling, and explicit termination. Use when building live captions or voice agents. Trigger with "AssemblyAI streaming", "AssemblyAI v3 WebSocket", or "live transcript".
+description: Analyze and operate an AssemblyAI Streaming v3 session with safe tokens, audio framing, turn handling, and explicit termination. Use when building live captions or voice agents. Trigger with "AssemblyAI streaming", "AssemblyAI v3 WebSocket", or "live transcript".
 allowed-tools: Read,Glob,Grep,Write,Edit
 argument-hint: "<runtime> <speech-model> <sample-rate>"
 version: 1.12.0

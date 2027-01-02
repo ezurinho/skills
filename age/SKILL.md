@@ -1,11 +1,7 @@
 ---
 name: age
 version: 1.0.0
-description: >
-  age file encryption reference — the modern, simple alternative to GPG.
-  Covers key generation, X25519 encryption, SSH key support, passphrase mode,
-  pipe patterns, SOPS integration, YubiKey plugins, and security considerations.
-  By Filippo Valsorda.
+description: age file encryption reference — the modern, simple alternative to GPG. Covers key generation, X25519 encryption, SSH key support, passphrase mode, pipe patterns, SOPS integration, YubiKey plugins, and security considerations. By Filippo Valsorda.
 author: BytesAgain
 homepage: https://bytesagain.com
 source: https://github.com/bytesagain/ai-skills

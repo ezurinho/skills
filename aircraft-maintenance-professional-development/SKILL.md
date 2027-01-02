@@ -1,8 +1,6 @@
 ---
 name: aircraft-maintenance-professional-development
-description: |
-  Plan and evidence continuing professional development for a practising aircraft maintenance engineer.
-  TRIGGERS - Use when a aircraft maintenance engineer needs a continuing professional development plan for airlines, operators and passengers (indirectly) in hangars and line stations.
+description: Plan and evidence continuing professional development for a practising aircraft maintenance engineer. TRIGGERS - Use when a aircraft maintenance engineer needs a continuing professional development plan for airlines, operators and passengers (indirectly) in hangars and line stations.
 category: Aircraft Maintenance
 license: MIT
 version: 1.0

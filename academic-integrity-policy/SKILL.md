@@ -1,5 +1,5 @@
 ---
-name: EDU-042-academic-integrity-policy
+name: academic-integrity-policy
 description: "Generated Analytical skill for Education. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

@@ -1,11 +1,6 @@
 ---
 name: agent-skills
-description: >-
-  Use this skill when creating, reviewing, or editing Agent Skills-format skills,
-  or when implementing skill discovery and loading in an agent client. It covers
-  directory structure, SKILL.md metadata, progressive disclosure, evals, and
-  repository conventions. Do not use this skill for general software work that
-  does not involve the Agent Skills format or lifecycle.
+description: Use this skill when creating, reviewing, or editing Agent Skills-format skills, or when implementing skill discovery and loading in an agent client. It covers directory structure, SKILL.md metadata, progressive disclosure, evals, and repository conventions. Do not use this skill for general software work that does not involve the Agent Skills format or lifecycle.
 license: MIT
 ---
 

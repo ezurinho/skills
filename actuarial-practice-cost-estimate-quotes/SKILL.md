@@ -1,8 +1,6 @@
 ---
 name: actuarial-practice-cost-estimate-quotes
-description: |
-  Build transparent, defensible cost estimates and quotes as a actuary.
-  TRIGGERS - Use when a actuary needs a cost estimates & quotes for insurers, pension schemes and regulators in insurance and pensions offices.
+description: Build transparent, defensible cost estimates and quotes as a actuary. TRIGGERS - Use when a actuary needs a cost estimates & quotes for insurers, pension schemes and regulators in insurance and pensions offices.
 category: Actuarial Practice
 license: MIT
 version: 1.0

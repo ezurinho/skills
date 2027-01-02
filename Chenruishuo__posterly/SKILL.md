@@ -1,5 +1,5 @@
 ---
-name: posterly
+name: Chenruishuo__posterly
 disable-model-invocation: true
 description: "Create or revise academic conference posters in HTML/CSS and export print-ready PDFs. Use for poster design, layout edits, and print export."
 allowed-tools: Bash(*), Read, Write, Edit, Grep, Glob, Agent, AskUserQuestion, WebFetch, WebSearch

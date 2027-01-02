@@ -1,5 +1,5 @@
 ---
-name: wildberries-api
+name: MissiaL__wildberries-api
 description: Use when the user needs to read or change Wildberries (WB, вайлдберриз, вб) seller data through the official production API, including product cards, prices, orders, supplies, analytics, promotions, reviews, reports, finance, returns, documents, tariffs, and seller operations.
 metadata: {"author":"MissiaL","version":"0.5.2","keywords":["wildberries","wb","вайлдберриз","вб","seller-api","marketplace","product-cards","prices","orders","analytics","promotions","reports","finance","rate-limits"]}
 ---

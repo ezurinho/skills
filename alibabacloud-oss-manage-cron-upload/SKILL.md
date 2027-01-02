@@ -1,14 +1,6 @@
 ---
 name: alibabacloud-oss-manage-cron-upload
-description: |
-  Alibaba Cloud OSS scheduled local-folder sync skill using aliyun CLI, including integrated ossutil commands for incremental upload.
-  Use when the user wants to schedule recurring local-to-OSS uploads, validate OSS backup prerequisites,
-  set up cron or Task Scheduler for OSS sync, or clearly separate what stays on aliyun CLI
-  from what remains OS-local or manual.
-  Conditional write operations: creates the target bucket (PutBucket) only when the user confirms the bucket does not exist yet;
-  optionally deletes test objects (DeleteObject) only when the user explicitly requests cleanup after verification.
-  Triggers: "OSS scheduled sync", "定时同步到OSS", "aliyun ossutil cp --max-age", "aliyun ossutil cp -u",
-  "cron upload to OSS", "Task Scheduler OSS upload", "aliyun CLI OSS sync", "本地目录增量上传 OSS".
+description: "Alibaba Cloud OSS scheduled local-folder sync skill using aliyun CLI, including integrated ossutil commands for incremental upload. Use when the user wants to schedule recurring local-to-OSS uploads, validate OSS backup prerequisites, set up cron or Task Scheduler for OSS sync, or clearly separate what stays on aliyun CLI from what remains OS-local or manual. Conditional write operations: creates the target bucket (PutBucket) only when the user confirms the bucket does not exist yet; optionally deletes test objects (DeleteObject) only when the user explicitly requests cleanup after verification. Triggers: \"OSS scheduled sync\", \"定时同步到OSS\", \"aliyun ossutil cp --max-age\", \"aliyun ossutil cp -u\", \"cron upload to OSS\", \"Task Scheduler OSS upload\", \"aliyun CLI OSS sync\", \"本地目录增量上传 OSS\"."
 ---
 
 # OSS Scheduled Local Sync

@@ -1,5 +1,5 @@
 ---
-name: seedance-faceless-channel
+name: 05-faceless-channel
 description: Generate faceless content video prompts for Seedance 2.0 on Higgsfield. Use for faceless YouTube channels, TikTok content without showing face, anonymous creator content, narration-driven videos, stock-footage-style AI content, or any video where the creator doesn't appear on camera. Triggers on faceless, no face, anonymous, narration, stock footage, b-roll, background video, voiceover video.
 ---
 

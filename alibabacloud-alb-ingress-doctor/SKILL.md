@@ -1,12 +1,6 @@
 ---
 name: alibabacloud-alb-ingress-doctor
-description: >
-  Diagnose Alibaba Cloud ACK cluster ALB Ingress reconcile errors, Warning events,
-  and configuration issues. Use this Skill when users report: ALB Ingress errors,
-  reconcile failures, AlbConfig sync problems, Ingress not working, ALB configuration
-  not taking effect, actions/conditions annotations not working as expected, certificate
-  not updating, listener errors, or any ALB Ingress related abnormal behavior.
-  Supports matching 61+ known error patterns from the knowledge base.
+description: "Diagnose Alibaba Cloud ACK cluster ALB Ingress reconcile errors, Warning events, and configuration issues. Use this Skill when users report: ALB Ingress errors, reconcile failures, AlbConfig sync problems, Ingress not working, ALB configuration not taking effect, actions/conditions annotations not working as expected, certificate not updating, listener errors, or any ALB Ingress related abnormal behavior. Supports matching 61+ known error patterns from the knowledge base."
 license: Apache-2.0
 compatibility: >
   Requires kubectl CLI and Python 3.6+ (JSON parsing).

@@ -1,22 +1,8 @@
 ---
 name: airay-insights-zh
 version: 1.0.0
-description: |
-  翻译或生成 Claude Code 的 insights 中文报告。当用户说以下任一内容时自动触发：
-  - "翻译 insights"、"翻译报告"、"中文版 insights"
-  - "/insights-zh"、"生成中文报告"、"insights 中文翻译"
-  - "把 insights 报告翻译成中文"、"生成中文的 insights HTML"
-  - "中文 insights"、"生成 insights 中文版"、"我的 insights"
-  - 提到将 ~/.claude/usage-data/report.html 翻译为中文
+description: 翻译或生成 Claude Code 的 insights 中文报告。当用户说以下任一内容时自动触发： - "翻译 insights"、"翻译报告"、"中文版 insights" - "/insights-zh"、"生成中文报告"、"insights 中文翻译" - "把 insights 报告翻译成中文"、"生成中文的 insights HTML" - "中文 insights"、"生成 insights 中文版"、"我的 insights" - 提到将 ~/.claude/usage-data/report.html 翻译为中文 功能说明： - 智能判断：如果 report.html 不存在则提示用户先运行 /insights - 自动检查报告年龄（3 天内为新鲜，过期则提示用户） - 使用 TSV 格式提取文本，避免 JSON 转义问题 - 使用 Task 工具启动独立子代理翻译，避免嵌套会话问题 - 保留所有 HTML 标签、CSS 样式、JavaScript 代码 - 只翻译用户可见的文本内容 - 生成 report-zh.html 并在浏览器中打开
 
-  功能说明：
-  - 智能判断：如果 report.html 不存在则提示用户先运行 /insights
-  - 自动检查报告年龄（3 天内为新鲜，过期则提示用户）
-  - 使用 TSV 格式提取文本，避免 JSON 转义问题
-  - 使用 Task 工具启动独立子代理翻译，避免嵌套会话问题
-  - 保留所有 HTML 标签、CSS 样式、JavaScript 代码
-  - 只翻译用户可见的文本内容
-  - 生成 report-zh.html 并在浏览器中打开
 disable-model-invocation: false
 allowed-tools: Bash, Read, Write, Task, Skill
 disable: true

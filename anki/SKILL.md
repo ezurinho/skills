@@ -1,11 +1,7 @@
 ---
 name: anki
 version: 1.0.0
-description: >
-  Anki spaced repetition learning system reference. Covers the science
-  of SRS and SM-2 algorithm, card design principles, optimal deck
-  settings, FSRS scheduler, study workflow, essential add-ons,
-  custom templates, filtered decks, and AnkiConnect API.
+description: Anki spaced repetition learning system reference. Covers the science of SRS and SM-2 algorithm, card design principles, optimal deck settings, FSRS scheduler, study workflow, essential add-ons, custom templates, filtered decks, and AnkiConnect API.
 author: BytesAgain
 homepage: https://bytesagain.com
 source: https://github.com/bytesagain/ai-skills

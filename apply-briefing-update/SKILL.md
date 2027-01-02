@@ -1,11 +1,6 @@
 ---
 name: apply-briefing-update
-description: >-
-  Apply the user's edits to artifacts/current/briefing.md back to the source artifacts
-  (implementation.md, bdd-scenarios.md, verification-plan.md). The briefing is the sole human
-  review surface; direction is always briefing → sources. Use whenever the user edits or
-  comments on the briefing, or gives plan feedback to sync. Do NOT use for initial briefing
-  creation (use generate-briefing) or when the user edits source artifacts directly.
+description: Apply the user's edits to artifacts/current/briefing.md back to the source artifacts (implementation.md, bdd-scenarios.md, verification-plan.md). The briefing is the sole human review surface; direction is always briefing → sources. Use whenever the user edits or comments on the briefing, or gives plan feedback to sync. Do NOT use for initial briefing creation (use generate-briefing) or when the user edits source artifacts directly.
 ---
 
 # Apply Briefing Update

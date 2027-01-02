@@ -1,8 +1,6 @@
 ---
 name: aerospace-engineering-referral-coordination
-description: |
-  Refer aircraft manufacturers, airlines and space agencies onward and coordinate with other professionals and services.
-  TRIGGERS - Use when a aerospace engineer needs a referral & coordination for aircraft manufacturers, airlines and space agencies in design offices, test facilities and hangars.
+description: Refer aircraft manufacturers, airlines and space agencies onward and coordinate with other professionals and services. TRIGGERS - Use when a aerospace engineer needs a referral & coordination for aircraft manufacturers, airlines and space agencies in design offices, test facilities and hangars.
 category: Aerospace Engineering
 license: MIT
 version: 1.0

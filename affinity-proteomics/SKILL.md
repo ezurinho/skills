@@ -1,7 +1,6 @@
 ---
 name: affinity-proteomics
-description: Unified analysis pipeline for affinity-based proteomics platforms — Olink (PEA, NPX) and SomaLogic SomaScan (SOMAmer,
-  RFU). Platform-aware QC, normalisation, differential abundance, volcano plots, heatmaps, and PCA.
+description: Unified analysis pipeline for affinity-based proteomics platforms — Olink (PEA, NPX) and SomaLogic SomaScan (SOMAmer, RFU). Platform-aware QC, normalisation, differential abundance, volcano plots, heatmaps, and PCA.
 license: MIT
 metadata:
   version: 0.1.0

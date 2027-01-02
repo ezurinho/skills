@@ -1,5 +1,5 @@
 ---
-name: stand
+name: ArmorerLabs__stand
 description: Builds, changes, reviews, threat-models, or hardens AI agents and LLM applications that call tools or functions, use MCP or A2A, run RAG or memory, delegate to subagents, execute code, operate a browser, gate actions on human approval, or run autonomously. Applies a versioned control catalog with guardrails enforced outside the model against prompt injection and data exfiltration, adversarial tests through the real execution path, and an evidence record. Not for non-LLM application security, configuring a coding assistant's own MCP servers, or unrelated cosmetic or documentation edits. Maps to the OWASP Top 10 for Agentic Applications 2026 (ASI01-ASI10), AIUC-1, NIST AI RMF 1.0 and ISO/IEC 42001 themes; not affiliated with OWASP and not a certification.
 license: CC-BY-SA-4.0
 metadata:

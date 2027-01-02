@@ -1,8 +1,6 @@
 ---
 name: ai-churn-predictor
-description: |
-  Build AI churn prediction systems.
-  TRIGGERS - Use when user needs help with ai-churn-predictor related tasks.
+description: Build AI churn prediction systems. TRIGGERS - Use when user needs help with ai-churn-predictor related tasks.
 category: AI & Automation
 version: 1.0
 ---

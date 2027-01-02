@@ -1,8 +1,6 @@
 ---
 name: aerospace-engineering-quality-audit
-description: |
-  Audit the quality of aerospace engineer work in design offices, test facilities and hangars and drive measurable improvement.
-  TRIGGERS - Use when a aerospace engineer needs a quality audit for aircraft manufacturers, airlines and space agencies in design offices, test facilities and hangars.
+description: Audit the quality of aerospace engineer work in design offices, test facilities and hangars and drive measurable improvement. TRIGGERS - Use when a aerospace engineer needs a quality audit for aircraft manufacturers, airlines and space agencies in design offices, test facilities and hangars.
 category: Aerospace Engineering
 license: MIT
 version: 1.0

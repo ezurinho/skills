@@ -1,5 +1,5 @@
 ---
-name: WEB-071-ar-vr-web-experience
+name: ar-vr-web-experience
 description: "Generated Generative skill for Web Development. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

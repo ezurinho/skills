@@ -1,5 +1,5 @@
 ---
-name: skill-authoring
+name: Jaylonnet__agent-skill-collection
 description: Create or update Claude Agent Skills. Use this when users want to build a new skill, scaffold a skill folder, improve an existing skill, or validate structure.
 allowed-tools: "Read,Write,Edit,Bash,Glob,Grep"
 ---

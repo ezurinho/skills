@@ -1,4 +1,5 @@
 ---
+name: agent-access-architecture
 description: "Architecture for giving AI agents read access to a content website: the access layers (llms.txt, Markdown twins, HTTP search, MCP endpoint, WebMCP, discovery files), one shared read-only tool core behind all of them, a single manifest as source of truth, the order to build them in, which access an agent should pick, and what stays out of scope (write tools, logins, personal data). Use when planning or reviewing how agents read a site, before building any single layer, or when layers disagree with each other."
 ---
 

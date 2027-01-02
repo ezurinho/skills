@@ -2,10 +2,7 @@
 argument-hint: <task>
 coordination: exempt
 name: agents-introspection
-description:
-  Use local Codex/Claude Code transcripts to assess recurrence risk for agent behavior. Recommend durable fixes to
-  AGENTS.md or skills from that evidence. Not for routine post-success skill-evolution or agent self-improvement
-  reviews.
+description: Use local Codex/Claude Code transcripts to assess recurrence risk for agent behavior. Recommend durable fixes to AGENTS.md or skills from that evidence. Not for routine post-success skill-evolution or agent self-improvement reviews.
 ---
 
 # Agents Introspection

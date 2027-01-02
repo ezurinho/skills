@@ -1,15 +1,10 @@
 ---
 name: anima-performance-tuning
-description: 'Optimize Anima code generation performance with caching, parallelism,
-  and output tuning.
+description: "'Optimize Anima code generation performance with caching, parallelism, and output tuning. Use when reducing generation latency, optimizing batch component generation, or improving generated code quality for production use. Trigger with: \"anima performance\", \"anima slow\", \"anima optimization\", \"anima caching\". '"
 
-  Use when reducing generation latency, optimizing batch component generation,
 
-  or improving generated code quality for production use.
 
-  Trigger with: "anima performance", "anima slow", "anima optimization", "anima caching".
 
-  '
 allowed-tools: Read, Write, Edit, Bash(npm:*)
 version: 2.0.0
 argument-hint: "[generation-workload]"

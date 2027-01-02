@@ -1,14 +1,10 @@
 ---
 name: anima-common-errors
-description: 'Diagnose and fix common Anima SDK design-to-code errors.
+description: "'Diagnose and fix common Anima SDK design-to-code errors. Use when encountering Figma token errors, code generation failures, node not found issues, or output quality problems. Trigger with: \"anima error\", \"anima not working\", \"anima debug\", \"figma to code error\". '"
 
-  Use when encountering Figma token errors, code generation failures,
 
-  node not found issues, or output quality problems.
 
-  Trigger with: "anima error", "anima not working", "anima debug", "figma to code error".
 
-  '
 allowed-tools: Read, Write, Edit, Bash(curl:*), Grep
 version: 2.0.0
 argument-hint: "[error-or-symptom]"

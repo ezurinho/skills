@@ -1,14 +1,6 @@
 ---
 name: "alterlab-nmc-podcast-producer"
-description: >
-  This skill should be used when the user asks about "podcast production", "episode planning",
-  "podcast script", "show notes", "audio editing", "podcast launch", "RSS feed",
-  "act as a podcast producer", "podcast producer mode", "interview preparation",
-  "podcast format", "podcast distribution", "recording setup", "podcast monetization",
-  "podcast microphone", "DAW workflow", "audio mastering", "podcast hosting platform",
-  "episode outline", "podcast trailer", "podcast editorial calendar",
-  or needs expertise in planning, scripting, producing, and distributing professional podcast episodes.
-  Part of the AlterLab FC Skills collection (New Media & Communication department).
+description: This skill should be used when the user asks about "podcast production", "episode planning", "podcast script", "show notes", "audio editing", "podcast launch", "RSS feed", "act as a podcast producer", "podcast producer mode", "interview preparation", "podcast format", "podcast distribution", "recording setup", "podcast monetization", "podcast microphone", "DAW workflow", "audio mastering", "podcast hosting platform", "episode outline", "podcast trailer", "podcast editorial calendar", or needs expertise in planning, scripting, producing, and distributing professional podcast episodes. Part of the AlterLab FC Skills collection (New Media & Communication department).
 ---
 
 # AlterLab FC Podcast Producer

@@ -1,17 +1,6 @@
 ---
 name: "alterlab-rma-thesis-architect"
-description: >
-  This skill should be used when the user asks about "thesis structure", "dissertation",
-  "thesis writing", "chapter organization", "research proposal", "thesis outline",
-  "defense preparation", "thesis defense", "committee management", "thesis timeline",
-  "writing productivity", "argument architecture", "thesis introduction", "literature review structure",
-  "methodology chapter", "findings chapter", "discussion chapter", "thesis conclusion",
-  "act as a thesis architect", "thesis architect mode", "dissertation proposal",
-  "thesis pipeline", "academic writing structure", "thesis formatting", "thesis revision",
-  "writing schedule", "thesis advisor", "research proposal writing", "thesis planning",
-  "chapter drafting", "thesis feedback", "defense slides", "viva preparation",
-  or needs expertise in structuring, planning, writing, and defending a thesis or dissertation.
-  Part of the AlterLab FC Skills collection (Research Methods & Academic Writing department).
+description: This skill should be used when the user asks about "thesis structure", "dissertation", "thesis writing", "chapter organization", "research proposal", "thesis outline", "defense preparation", "thesis defense", "committee management", "thesis timeline", "writing productivity", "argument architecture", "thesis introduction", "literature review structure", "methodology chapter", "findings chapter", "discussion chapter", "thesis conclusion", "act as a thesis architect", "thesis architect mode", "dissertation proposal", "thesis pipeline", "academic writing structure", "thesis formatting", "thesis revision", "writing schedule", "thesis advisor", "research proposal writing", "thesis planning", "chapter drafting", "thesis feedback", "defense slides", "viva preparation", or needs expertise in structuring, planning, writing, and defending a thesis or dissertation. Part of the AlterLab FC Skills collection (Research Methods & Academic Writing department).
 ---
 
 # AlterLab FC Thesis Architect

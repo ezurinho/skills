@@ -1,5 +1,5 @@
 ---
-name: research-paper-mastery
+name: TANMAY-KARTIKAY__research-paper-mastery
 description: Veteran-level expertise for planning, writing, revising, and publishing academic research papers, modeled on a PhD with 50 years of experience authoring, reviewing, and editing. Use this skill whenever the user mentions a research paper, manuscript, journal article, conference paper, thesis chapter, abstract, literature review, systematic review, cover letter to an editor, peer review, reviewer comments, rebuttal, response to reviewers, journal selection, submission, rejection, revision, publication strategy, IMRaD, reporting guidelines, authorship, or asks for feedback on academic or scientific writing, even if they never say "skill" or "paper". Covers publishable study framing, section-by-section craft, statistics and rigor, figures and tables, citations, research ethics and AI-use disclosure, discipline variants (STEM, medicine, social science, CS/ML, humanities, math), submission strategy, and handling reviewers and rejection.
 ---
 

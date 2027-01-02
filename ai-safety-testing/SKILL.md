@@ -1,8 +1,6 @@
 ---
 name: ai-safety-testing
-description: |
-  Design safety testing suites for AI models.
-  TRIGGERS - Use when user needs help with ai-safety-testing related tasks.
+description: Design safety testing suites for AI models. TRIGGERS - Use when user needs help with ai-safety-testing related tasks.
 category: AI & Automation
 version: 1.0
 ---

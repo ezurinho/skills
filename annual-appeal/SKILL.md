@@ -1,8 +1,6 @@
 ---
 name: annual-appeal
-description: |
-  Write annual appeal campaigns with messaging and asks.
-  TRIGGERS - Use when user needs help with annual-appeal related tasks.
+description: Write annual appeal campaigns with messaging and asks. TRIGGERS - Use when user needs help with annual-appeal related tasks.
 category: Nonprofit
 version: 1.0
 ---

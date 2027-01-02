@@ -1,5 +1,5 @@
 ---
-name: HR-009-30-60-90-day-plan-creator
+name: 30-60-90-day-plan-creator
 description: "Generated Conversational skill for Human Resources. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

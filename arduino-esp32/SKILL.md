@@ -1,13 +1,6 @@
 ---
-name: arduino-esp32-skill
-description: >-
-  AI Skill for developing firmware with the arduino-esp32 Arduino core (setup()/loop() Arduino API over ESP-IDF).
-  Used when users need to create, modify, or debug ESP32 / ESP32-S / ESP32-C / ESP32-H / ESP32-P sketches,
-  covering GPIO, Serial, I2C, SPI, LEDC/PWM, ADC, Timer, Wi-Fi (STA/AP), BLE (GATT/beacon), ESP-NOW, Zigbee,
-  Matter, WebServer, OTA, Preferences/NVS, FreeRTOS tasks, deep sleep, partition tables and the v3.x Peripheral Manager API.
-  Trigger words: "ESP32", "arduino-esp32", "Arduino Core ESP32", "ESP32-C3", "ESP32-S3", "乐鑫", "安信可", "安信可ESP32",
-  "Wi-Fi STA", "SoftAP", "BLE", "GATT", "iBeacon", "Eddystone", "Zigbee", "Matter", "HomeKit", "WebServer",
-  "ArduinoOTA", "LEDC", "ESP-NOW", "Preferences", "NVS", "乐鑫 Arduino", "ESP-IDF component"
+name: arduino-esp32
+description: "AI Skill for developing firmware with the arduino-esp32 Arduino core (setup()/loop() Arduino API over ESP-IDF). Used when users need to create, modify, or debug ESP32 / ESP32-S / ESP32-C / ESP32-H / ESP32-P sketches, covering GPIO, Serial, I2C, SPI, LEDC/PWM, ADC, Timer, Wi-Fi (STA/AP), BLE (GATT/beacon), ESP-NOW, Zigbee, Matter, WebServer, OTA, Preferences/NVS, FreeRTOS tasks, deep sleep, partition tables and the v3.x Peripheral Manager API. Trigger words: \"ESP32\", \"arduino-esp32\", \"Arduino Core ESP32\", \"ESP32-C3\", \"ESP32-S3\", \"乐鑫\", \"安信可\", \"安信可ESP32\", \"Wi-Fi STA\", \"SoftAP\", \"BLE\", \"GATT\", \"iBeacon\", \"Eddystone\", \"Zigbee\", \"Matter\", \"HomeKit\", \"WebServer\", \"ArduinoOTA\", \"LEDC\", \"ESP-NOW\", \"Preferences\", \"NVS\", \"乐鑫 Arduino\", \"ESP-IDF component\""
 license: LGPL-2.1
 metadata:
   author: Community

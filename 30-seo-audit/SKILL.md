@@ -1,5 +1,5 @@
 ---
-name: seo-30
+name: 30-seo-audit
 description: 30. SEO Audit (SEO). Use when the request involves: seo audit, site audit, technical audit, on-page audit, backlink audit, ecommerce audit, full audit, seo health check. Not for topics owned by sibling SEO skills or other categories; routed by seo-master.
 ---
 

@@ -1,5 +1,5 @@
 ---
-name: WEB-074-animation-timeline-builder
+name: animation-timeline-builder
 description: "Generated Conversational skill for Web Development. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

@@ -1,11 +1,6 @@
 ---
-name: first-1000-users
-description: >
-  AI-powered Reddit seeding agent for founders. Analyzes a product spec, maps 
-  relevant subreddits, finds real threads where target users need help, drafts 
-  personalized replies and DMs, and posts approved outreach via Reddit API. 
-  Use when someone wants to find and engage their first users on Reddit, seed 
-  a product launch, or do community-led growth without a budget.
+name: acquire-first-1000-users-on-reddit
+description: AI-powered Reddit seeding agent for founders. Analyzes a product spec, maps relevant subreddits, finds real threads where target users need help, drafts personalized replies and DMs, and posts approved outreach via Reddit API. Use when someone wants to find and engage their first users on Reddit, seed a product launch, or do community-led growth without a budget.
 version: 3.1.0
 metadata:
   openclaw:

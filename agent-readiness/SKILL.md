@@ -1,13 +1,6 @@
 ---
 name: agent-readiness
-description: >-
-  Assesses and improves a git repository's readiness for AI coding agents with
-  the agentready tool, and reports the score, the certification level, the
-  failing findings, and where the report was written. Covers one repository or
-  every RHDH repository under a directory, and applies the fixes the report
-  supports. Use for "assess agent readiness", "run agentready", "improve our
-  agent readiness score", "prepare this repository for coding agents", or
-  "assess all the RHDH repositories".
+description: Assesses and improves a git repository's readiness for AI coding agents with the agentready tool, and reports the score, the certification level, the failing findings, and where the report was written. Covers one repository or every RHDH repository under a directory, and applies the fixes the report supports. Use for "assess agent readiness", "run agentready", "improve our agent readiness score", "prepare this repository for coding agents", or "assess all the RHDH repositories".
 compatibility: "The agentready CLI, plus git and Python 3. Windows, macOS, Linux."
 ---
 

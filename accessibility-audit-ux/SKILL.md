@@ -1,8 +1,6 @@
 ---
 name: accessibility-audit-ux
-description: |
-  Audit UX accessibility with WCAG.
-  TRIGGERS - Use when user needs help with accessibility-audit-ux related tasks.
+description: Audit UX accessibility with WCAG. TRIGGERS - Use when user needs help with accessibility-audit-ux related tasks.
 category: UX Design
 version: 1.0
 ---

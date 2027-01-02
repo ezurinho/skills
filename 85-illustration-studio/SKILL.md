@@ -1,8 +1,6 @@
 ---
-name: illustration-studio
-description: |
-  Cria e valida icones e ilustracoes SVG.
-  Trigger em: "conjunto de ícones", "icon set", "ícones SVG", "desenhar ícones", "ilustração", "ilustrações vetoriais", "estilo de ícone", "grade de ícones", "keyline", "sprite de ícones", "pacote de ícones", "design de ícones", "linha de ícones", "icon pack", "line icons", "ícones consistentes", "ícones com traço", "illustration studio".
+name: 85-illustration-studio
+description: "Cria e valida icones e ilustracoes SVG. Trigger em: \"conjunto de ícones\", \"icon set\", \"ícones SVG\", \"desenhar ícones\", \"ilustração\", \"ilustrações vetoriais\", \"estilo de ícone\", \"grade de ícones\", \"keyline\", \"sprite de ícones\", \"pacote de ícones\", \"design de ícones\", \"linha de ícones\", \"icon pack\", \"line icons\", \"ícones consistentes\", \"ícones com traço\", \"illustration studio\"."
 allowed-tools: Read, Grep, Glob, Write, Edit, Bash(node *)
 metadata:
   argument-hint: "<nome do conjunto> <quantidade> [onde aparece e em que tamanho]"

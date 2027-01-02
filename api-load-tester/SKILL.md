@@ -1,7 +1,12 @@
 ---
 name: api-load-tester
 description: Load tests API endpoints with progressive concurrency. Measures response times, error rates, throughput, and identifies breaking points. Generates a detailed report with latency percentiles, throughput curves, bottleneck analysis, and optimization recommendations.
-tools: Bash, Read, Write, Glob, Grep
+tools:
+- Bash
+- Read
+- Write
+- Glob
+- Grep
 model: inherit
 ---
 

@@ -1,8 +1,6 @@
 ---
 name: ai-ad-creative-gen
-description: |
-  Generate ad creatives with AI.
-  TRIGGERS - Use when user needs help with ai-ad-creative-gen related tasks.
+description: Generate ad creatives with AI. TRIGGERS - Use when user needs help with ai-ad-creative-gen related tasks.
 category: AI & Automation
 version: 1.0
 ---

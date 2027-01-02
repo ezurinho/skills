@@ -1,20 +1,6 @@
 ---
-name: x2strategy
-description: >
-  ALAGENT X2Strategy: any research input (PDF paper, Markdown draft,
-  DOCX report, text notes, or keyword search) → structured strategy
-  specification → executable Backtrader code → backtest → diagnosis report.
-  Two core capabilities: (1) paper2spec extracts multi-strategy specs from
-  any document via 5-layer LLM extraction, and (2) spec2code generates
-  validated Backtrader code, runs backtests, and compares against paper
-  metrics. Use this skill whenever the user wants to analyze a quant paper,
-  extract trading strategies, generate strategy code, run a backtest, search
-  for papers, or go end-to-end from any input to executable results. Also
-  triggers on: "look at this paper", "what strategies does this use",
-  "implement this strategy", "search for momentum papers", "turn this into
-  code", or any request about quantitative finance research → implementation.
-  Even if the user doesn't mention "strategy" explicitly — if they provide a
-  finance paper or research document, use this skill.
+name: ALAGENT-HKU__x2strategy
+description: "ALAGENT X2Strategy: any research input (PDF paper, Markdown draft, DOCX report, text notes, or keyword search) → structured strategy specification → executable Backtrader code → backtest → diagnosis report. Two core capabilities: (1) paper2spec extracts multi-strategy specs from any document via 5-layer LLM extraction, and (2) spec2code generates validated Backtrader code, runs backtests, and compares against paper metrics. Use this skill whenever the user wants to analyze a quant paper, extract trading strategies, generate strategy code, run a backtest, search for papers, or go end-to-end from any input to executable results. Also triggers on: \"look at this paper\", \"what strategies does this use\", \"implement this strategy\", \"search for momentum papers\", \"turn this into code\", or any request about quantitative finance research → implementation. Even if the user doesn't mention \"strategy\" explicitly — if they provide a finance paper or research document, use this skill."
 argument-hint: "[paper.pdf | strategy.md | report.docx | search query]"
 metadata:
   version: 0.6.1

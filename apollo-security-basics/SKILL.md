@@ -1,16 +1,11 @@
 ---
 name: apollo-security-basics
-description: 'Apply Apollo.io API security best practices.
+description: "'Apply Apollo.io API security best practices. Use when securing Apollo integrations, managing API keys, or implementing secure data handling. Trigger with phrases like \"apollo security\", \"secure apollo api\", \"apollo api key security\", \"apollo data protection\". '"
 
-  Use when securing Apollo integrations, managing API keys,
 
-  or implementing secure data handling.
 
-  Trigger with phrases like "apollo security", "secure apollo api",
 
-  "apollo api key security", "apollo data protection".
 
-  '
 allowed-tools: Read, Grep, Bash(curl:*)
 version: 1.14.0
 license: MIT

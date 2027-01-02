@@ -1,10 +1,6 @@
 ---
 name: alibabacloud-ecs-advanced-network-diagnostics
-description: |
-  Diagnose advanced ECS network attachments: IPv6 and multi-NIC routing, VPN tunnels, NAT/SNAT port mapping, SLB backends, and auto-scaling (ESS) group behaviour.
-  Use when (customer wording): to apply a configuration change; network is unreachable on an ecs instance; 502 bad gateway through load balancer; certificate not effective on listener; empty reply from server; load balancer ftp; load balancer ftp or port range forwarding; new instance not attached, gets no traffic; port range forwarding; real client ip missing x-forwarded-for.
-  Do NOT use for symptoms covered by alibabacloud-ecs-high-frequency-issues (it routes first); non-ECS products.
-  Triggers: "network is unreachable on an ecs instance", "502 bad gateway through load balancer", "certificate not effective on listener", "port range forwarding", "real client ip missing x-forwarded-for".
+description: "Diagnose advanced ECS network attachments: IPv6 and multi-NIC routing, VPN tunnels, NAT/SNAT port mapping, SLB backends, and auto-scaling (ESS) group behaviour. Use when (customer wording): to apply a configuration change; network is unreachable on an ecs instance; 502 bad gateway through load balancer; certificate not effective on listener; empty reply from server; load balancer ftp; load balancer ftp or port range forwarding; new instance not attached, gets no traffic; port range forwarding; real client ip missing x-forwarded-for. Do NOT use for symptoms covered by alibabacloud-ecs-high-frequency-issues (it routes first); non-ECS products. Triggers: \"network is unreachable on an ecs instance\", \"502 bad gateway through load balancer\", \"certificate not effective on listener\", \"port range forwarding\", \"real client ip missing x-forwarded-for\"."
 ---
 
 # alibabacloud-ecs-advanced-network-diagnostics

@@ -1,5 +1,5 @@
 ---
-name: graphql
+name: 18-graphql
 description: Hunt GraphQL-specific vulns — introspection abuse, field-level authorization (IDOR), batched queries for brute force, alias-based rate limit bypass, deep query DoS, mutation injection, schema disclosure, suggestion leakage, CSRF via GET, and CSRF via POST without preflight. Use when a GraphQL endpoint is present.
 metadata:
   type: skill

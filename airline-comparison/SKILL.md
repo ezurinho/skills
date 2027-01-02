@@ -1,8 +1,6 @@
 ---
 name: airline-comparison
-description: |
-  Compare airlines with routes, service, and pricing.
-  TRIGGERS - Use when user needs help with airline-comparison related tasks.
+description: Compare airlines with routes, service, and pricing. TRIGGERS - Use when user needs help with airline-comparison related tasks.
 category: Travel & Tourism
 version: 1.0
 ---

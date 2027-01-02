@@ -1,10 +1,6 @@
 ---
 name: alibabacloud-ecs-disk-io-and-data-protection
-description: |
-  Diagnose ECS disk performance and data protection: IO bottleneck, performance-level (PL) change, KMS encryption, disk replication and DR configuration.
-  Use when (customer wording): - cloud disk read write limited; - disk access timeout; - disk reads and writes are slow; - fio benchmark far below advertised iops; - high iowait; - iops; - server frozen; - storageperformancereachlimit with sysdiskiops; sysdiskbps; throughput maxed out.
-  Do NOT use for symptoms covered by alibabacloud-ecs-high-frequency-issues (it routes first); non-ECS products.
-  Triggers: "cloud disk read write limited", "disk access timeout", "fio benchmark far below advertised iops", "high iowait", "storageperformancereachlimit with sysdiskiops".
+description: "Diagnose ECS disk performance and data protection: IO bottleneck, performance-level (PL) change, KMS encryption, disk replication and DR configuration. Use when (customer wording): - cloud disk read write limited; - disk access timeout; - disk reads and writes are slow; - fio benchmark far below advertised iops; - high iowait; - iops; - server frozen; - storageperformancereachlimit with sysdiskiops; sysdiskbps; throughput maxed out. Do NOT use for symptoms covered by alibabacloud-ecs-high-frequency-issues (it routes first); non-ECS products. Triggers: \"cloud disk read write limited\", \"disk access timeout\", \"fio benchmark far below advertised iops\", \"high iowait\", \"storageperformancereachlimit with sysdiskiops\"."
 ---
 
 # alibabacloud-ecs-disk-io-and-data-protection

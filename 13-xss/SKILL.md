@@ -1,5 +1,5 @@
 ---
-name: xss
+name: 13-xss
 description: Hunt reflected, stored, and DOM-based Cross-Site Scripting (XSS) including CSP bypass, polyglot payloads, mutation XSS (mXSS), markdown XSS, and template XSS. Use when the user has identified a parameter or input that reflects to the page, or wants to test for XSS in a specific input.
 metadata:
   type: skill

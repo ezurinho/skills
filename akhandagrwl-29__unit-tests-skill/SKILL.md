@@ -1,5 +1,5 @@
 ---
-name: unit-tests-skill
+name: akhandagrwl-29__unit-tests-skill
 description: Writes comprehensive unit tests for source code by first analyzing the target files and enumerating every execution path (basic/happy-path behavior, branches, loops, boundary and edge cases such as empty/null/zero/max inputs, and error/exception states), then implementing tests that cover that full list using the project's existing test framework and conventions. Use when asked to write, generate, improve, or increase coverage of unit tests for a file, function, class, module, or PR diff.
 ---
 

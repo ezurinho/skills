@@ -1,5 +1,5 @@
 ---
-name: ambiguity-handling
+name: ambiguity_handling
 version: "1.0"
 description: Rules and templates for resolving ambiguous user queries
 activation_conditions: [clarifier, planner, intent_classifier]

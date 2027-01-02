@@ -1,13 +1,6 @@
 ---
 name: analyze-stock
-description: >-
-  Deliver an objective, structured equity analysis of a stock covering company
-  overview, peer comparison, financial statements, macroeconomic factors,
-  sectoral rotation, management outlook, and shareholding pattern, with a clear
-  verdict and score out of 5 for each dimension, presented as text plus a dark
-  dashboard of charts (KPI tiles, peer/profitability cards, 7-dimension
-  scorecard, and one chart per section). Use when the user asks to analyze a
-  stock, evaluate a public company, or perform fundamental stock research.
+description: Deliver an objective, structured equity analysis of a stock covering company overview, peer comparison, financial statements, macroeconomic factors, sectoral rotation, management outlook, and shareholding pattern, with a clear verdict and score out of 5 for each dimension, presented as text plus a dark dashboard of charts (KPI tiles, peer/profitability cards, 7-dimension scorecard, and one chart per section). Use when the user asks to analyze a stock, evaluate a public company, or perform fundamental stock research.
 ---
 
 # Analyze Stock

@@ -1,18 +1,17 @@
 ---
-name: Log Analysis & SIEM Integration
+name: 12-log-analysis
 description: Log parsing, anomaly detection, SIEM query building, and correlation rule development
 version: 1.0.0
 author: Masriyan
 tags:
-  [
-    cybersecurity,
-    log-analysis,
-    siem,
-    splunk,
-    elastic,
-    anomaly-detection,
-    correlation,
-  ]
+- "[ cybersecurity"
+- log-analysis
+- siem
+- splunk
+- elastic
+- anomaly-detection
+- correlation
+- "]"
 ---
 
 # 📊 Log Analysis & SIEM Integration

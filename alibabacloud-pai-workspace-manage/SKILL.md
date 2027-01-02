@@ -1,8 +1,6 @@
 ---
 name: alibabacloud-pai-workspace-manage
-description: |
-  Alibaba Cloud PAI Workspace Management Skill. Create, query, and list workspaces on the Platform for AI (PAI).
-  Triggers: "create PAI workspace", "query PAI workspace", "list workspaces", "PAI workspace", "create workspace", "get workspace", "list workspaces", "AIWorkSpace CreateWorkspace", "AIWorkSpace GetWorkspace", "AIWorkSpace ListWorkspaces"
+description: "Alibaba Cloud PAI Workspace Management Skill. Create, query, and list workspaces on the Platform for AI (PAI). Triggers: \"create PAI workspace\", \"query PAI workspace\", \"list workspaces\", \"PAI workspace\", \"create workspace\", \"get workspace\", \"list workspaces\", \"AIWorkSpace CreateWorkspace\", \"AIWorkSpace GetWorkspace\", \"AIWorkSpace ListWorkspaces\""
 ---
 
 # PAI Workspace Management

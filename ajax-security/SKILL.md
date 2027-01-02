@@ -1,13 +1,6 @@
 ---
 name: ajax-security
-description: >
-  Use when registering or handling WordPress AJAX over admin-ajax.php -
-  wp_ajax_{action} / wp_ajax_nopriv_{action} hooks, JavaScript that posts to
-  admin_url('admin-ajax.php'), or wp.apiFetch / fetch calls to custom actions.
-  Verifies the nonce with check_ajax_referer, gates the action with
-  current_user_can, unslashes and sanitizes every field, and replies with
-  wp_send_json_success / wp_send_json_error. Prevents CSRF, broken access
-  control, and injection on the AJAX surface.
+description: Use when registering or handling WordPress AJAX over admin-ajax.php - wp_ajax_{action} / wp_ajax_nopriv_{action} hooks, JavaScript that posts to admin_url('admin-ajax.php'), or wp.apiFetch / fetch calls to custom actions. Verifies the nonce with check_ajax_referer, gates the action with current_user_can, unslashes and sanitizes every field, and replies with wp_send_json_success / wp_send_json_error. Prevents CSRF, broken access control, and injection on the AJAX surface.
 compatibility: "Examples generally use PHP 7.4 syntax; check each API against target WordPress/PHP versions. Use maintained WordPress and supported PHP in production. Shell examples require their named tools."
 license: MIT
 metadata:

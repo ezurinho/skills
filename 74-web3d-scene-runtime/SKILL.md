@@ -1,8 +1,6 @@
 ---
-name: web3d-scene-runtime
-description: |
-  Monta e renderiza cenas 3D interativas na web.
-  Trigger em: "three.js", "WebGPU", "WebGPURenderer", "WebGL", "cena 3D no browser", "landing page com 3D", "produto 3D interativo no site", "configurador 3D", "visualizador 3D", "carregar GLB na pagina", "GLTFLoader", "camera navegavel", "OrbitControls", "raycasting", "scene description", "montar cena proceduralmente", "3D interativo em vez de video", "react-three-fiber", "R3F", "modelo 3D no site", "girar o produto na tela".
+name: 74-web3d-scene-runtime
+description: "Monta e renderiza cenas 3D interativas na web. Trigger em: \"three.js\", \"WebGPU\", \"WebGPURenderer\", \"WebGL\", \"cena 3D no browser\", \"landing page com 3D\", \"produto 3D interativo no site\", \"configurador 3D\", \"visualizador 3D\", \"carregar GLB na pagina\", \"GLTFLoader\", \"camera navegavel\", \"OrbitControls\", \"raycasting\", \"scene description\", \"montar cena proceduralmente\", \"3D interativo em vez de video\", \"react-three-fiber\", \"R3F\", \"modelo 3D no site\", \"girar o produto na tela\"."
 allowed-tools: Read, Grep, Glob, Bash, Edit, Write
 metadata:
   argument-hint: "<scene description | prompt de cena> [--renderer webgpu|webgl] [--stack vanilla|r3f]"

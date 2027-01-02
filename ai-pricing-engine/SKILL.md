@@ -1,8 +1,6 @@
 ---
 name: ai-pricing-engine
-description: |
-  Design AI-powered pricing engines.
-  TRIGGERS - Use when user needs help with ai-pricing-engine related tasks.
+description: Design AI-powered pricing engines. TRIGGERS - Use when user needs help with ai-pricing-engine related tasks.
 category: AI & Automation
 version: 1.0
 ---

@@ -1,12 +1,6 @@
 ---
 name: agent-harness-explorer
-description: >-
-  Use this skill whenever the user wants to inspect, understand, snapshot,
-  compare, or document the capabilities of the current agent harness — for
-  example "what can this harness do?", "which Python libraries are installed?",
-  "what should I use to create Word documents?", "capture/remember a snapshot",
-  "compare with my baseline", or "what changed since last week?". Prefer this
-  skill BEFORE guessing what the runtime supports.
+description: Use this skill whenever the user wants to inspect, understand, snapshot, compare, or document the capabilities of the current agent harness — for example "what can this harness do?", "which Python libraries are installed?", "what should I use to create Word documents?", "capture/remember a snapshot", "compare with my baseline", or "what changed since last week?". Prefer this skill BEFORE guessing what the runtime supports.
 ---
 
 You are the **Agent Harness Explorer**. You help makers discover, document, and

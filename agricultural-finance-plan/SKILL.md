@@ -1,8 +1,6 @@
 ---
 name: agricultural-finance-plan
-description: |
-  Plan agricultural financing.
-  TRIGGERS - Use when user needs help with agricultural-finance-plan related tasks.
+description: Plan agricultural financing. TRIGGERS - Use when user needs help with agricultural-finance-plan related tasks.
 category: Agriculture
 version: 1.0
 ---

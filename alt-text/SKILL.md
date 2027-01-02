@@ -1,11 +1,6 @@
 ---
 name: alt-text
-description: >
-  Generate and improve accessible alt text for data visualizations and images
-  in R packages and Quarto documents. Use when the user wants to add, improve,
-  or audit alt text for figures in a pkgdown site or .qmd files. Activate for
-  requests that mention fig-alt, fig.alt, figure descriptions, or alt text in
-  the context of an R package or Quarto document.
+description: Generate and improve accessible alt text for data visualizations and images in R packages and Quarto documents. Use when the user wants to add, improve, or audit alt text for figures in a pkgdown site or .qmd files. Activate for requests that mention fig-alt, fig.alt, figure descriptions, or alt text in the context of an R package or Quarto document.
 metadata:
   author: Emil Hvitfeldt (@emilhvitfeldt)
   version: "1.0"

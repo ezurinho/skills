@@ -1,5 +1,5 @@
 ---
-name: seo-27
+name: 27-schema-seo
 description: 27. Schema / Structured Data (SEO). Use when the request involves: schema, json-ld, structured data, rich results, schema validation. Not for topics owned by sibling SEO skills or other categories; routed by seo-master.
 ---
 

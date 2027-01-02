@@ -1,8 +1,6 @@
 ---
 name: ai-fine-tuning-plan
-description: |
-  Plan AI fine-tuning projects with data preparation, training, and evaluation.
-  TRIGGERS - Use when user needs help with ai-fine-tuning-plan related tasks.
+description: Plan AI fine-tuning projects with data preparation, training, and evaluation. TRIGGERS - Use when user needs help with ai-fine-tuning-plan related tasks.
 category: AI & Automation
 version: 1.0
 ---

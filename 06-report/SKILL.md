@@ -1,10 +1,6 @@
 ---
-name: hud-local-pov-06-report
-description: >-
-  Step 6 (phase X6) of the hud-local-pov skill: build the one-page HTML run report from
-  generated queries run through the Hud MCP, publish it through the host's artifact
-  feature when there is one, summarise the run per signal, and hand off what the run left
-  behind. Run it from hud-local-pov's SKILL.md, not on its own.
+name: 06-report
+description: "Step 6 (phase X6) of the hud-local-pov skill: build the one-page HTML run report from generated queries run through the Hud MCP, publish it through the host's artifact feature when there is one, summarise the run per signal, and hand off what the run left behind. Run it from hud-local-pov's SKILL.md, not on its own."
 ---
 
 # Step 6 (X6) — Report

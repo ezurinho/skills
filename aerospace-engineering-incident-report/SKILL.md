@@ -1,8 +1,6 @@
 ---
 name: aerospace-engineering-incident-report
-description: |
-  Respond to, record and learn from incidents involving aircraft manufacturers, airlines and space agencies in design offices, test facilities and hangars.
-  TRIGGERS - Use when a aerospace engineer needs a incident reporting & response for aircraft manufacturers, airlines and space agencies in design offices, test facilities and hangars.
+description: Respond to, record and learn from incidents involving aircraft manufacturers, airlines and space agencies in design offices, test facilities and hangars. TRIGGERS - Use when a aerospace engineer needs a incident reporting & response for aircraft manufacturers, airlines and space agencies in design offices, test facilities and hangars.
 category: Aerospace Engineering
 license: MIT
 version: 1.0

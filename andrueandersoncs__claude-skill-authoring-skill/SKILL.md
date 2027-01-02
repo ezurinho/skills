@@ -1,5 +1,5 @@
 ---
-name: authoring-skills
+name: andrueandersoncs__claude-skill-authoring-skill
 description: Guides creation of effective Claude skills with proper structure, naming, and progressive disclosure. Use when creating new skills, improving existing SKILL.md files, reviewing skill quality, or when the user mentions writing skills, skill authoring, or SKILL.md.
 ---
 

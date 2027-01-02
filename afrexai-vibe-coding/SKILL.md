@@ -1,5 +1,5 @@
 ---
-name: Vibe Coding Mastery
+name: afrexai-vibe-coding
 slug: afrexai-vibe-coding
 version: 1.0.0
 description: The complete operating system for building software with AI. From first prompt to production deployment — prompting frameworks, architecture patterns, testing strategies, debugging playbooks, and production graduation checklists. Works with Claude Code, Cursor, Windsurf, Copilot, and any AI coding tool.

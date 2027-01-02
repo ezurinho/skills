@@ -1,5 +1,5 @@
 ---
-name: appkittie
+name: AppKittie__aso-mcp-skills
 description: Use when the user wants mobile app intelligence for the Apple App Store or Google Play with AppKittie, including app discovery, ASO keyword research, metadata optimization, competitor analysis, growth, revenue, ad intelligence, review analysis, or shared marketing context. Use AppKittie MCP tools or the REST API for live data when available.
 ---
 

@@ -1,8 +1,6 @@
 ---
 name: ai-calendar-optimizer
-description: |
-  Build AI calendar optimization systems.
-  TRIGGERS - Use when user needs help with ai-calendar-optimizer related tasks.
+description: Build AI calendar optimization systems. TRIGGERS - Use when user needs help with ai-calendar-optimizer related tasks.
 category: AI & Automation
 version: 1.0
 ---

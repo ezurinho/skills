@@ -1,8 +1,6 @@
 ---
 name: ai-build-vs-buy
-description: |
-  Analyze build vs buy decisions for AI solutions.
-  TRIGGERS - Use when user needs help with ai-build-vs-buy related tasks.
+description: Analyze build vs buy decisions for AI solutions. TRIGGERS - Use when user needs help with ai-build-vs-buy related tasks.
 category: AI & Automation
 version: 1.0
 ---

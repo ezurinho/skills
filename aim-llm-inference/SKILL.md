@@ -2,16 +2,7 @@
 # Copyright © Advanced Micro Devices, Inc., or its affiliates.
 # SPDX-License-Identifier: MIT
 name: aim-llm-inference
-description: >-
-  Recommends a prebuilt AMD Inference Microservice (AIM) container and profile
-  (image, AIM_PROFILE_ID, docker run command or Kubernetes manifest) for
-  serving an LLM on AMD Instinct GPUs. Use when the user asks which AIM, AIM
-  image, container or profile to use for a model on Instinct hardware, which
-  AIMs exist for a GPU, or wants a docker or Kubernetes command for an AIM,
-  e.g. "is there an AIM for GLM-4.7 on MI355X", "which AIMs run on MI325X",
-  "give me the AIM_PROFILE_ID for gpt-oss-120b on MI300X". Do NOT activate for
-  NVIDIA GPUs, Radeon or Ryzen hardware, model training or fine-tuning, or
-  tuning vLLM flags directly. When no AIM matches, it says so.
+description: Recommends a prebuilt AMD Inference Microservice (AIM) container and profile (image, AIM_PROFILE_ID, docker run command or Kubernetes manifest) for serving an LLM on AMD Instinct GPUs. Use when the user asks which AIM, AIM image, container or profile to use for a model on Instinct hardware, which AIMs exist for a GPU, or wants a docker or Kubernetes command for an AIM, e.g. "is there an AIM for GLM-4.7 on MI355X", "which AIMs run on MI325X", "give me the AIM_PROFILE_ID for gpt-oss-120b on MI300X". Do NOT activate for NVIDIA GPUs, Radeon or Ryzen hardware, model training or fine-tuning, or tuning vLLM flags directly. When no AIM matches, it says so.
 license: MIT
 compatibility: Requires python3 (3.10+, standard library only). No network access.
 metadata:

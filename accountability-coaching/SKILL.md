@@ -1,8 +1,6 @@
 ---
 name: accountability-coaching
-description: |
-  Design accountability coaching.
-  TRIGGERS - Use when user needs help with accountability-coaching related tasks.
+description: Design accountability coaching. TRIGGERS - Use when user needs help with accountability-coaching related tasks.
 category: Coaching
 version: 1.0
 ---

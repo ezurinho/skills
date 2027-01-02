@@ -1,11 +1,6 @@
 ---
 name: agr-release
-description: >
-  Release process for the agr package. Handles version bumping (major/minor/patch/beta),
-  changelog updates, pre-release quality checks, git tagging, and monitoring the GitHub Actions
-  publish pipeline. Use this skill whenever the user wants to cut a release, bump the version,
-  publish to PyPI, or asks about the release process — even if they just say "let's ship it"
-  or "time for a new version".
+description: Release process for the agr package. Handles version bumping (major/minor/patch/beta), changelog updates, pre-release quality checks, git tagging, and monitoring the GitHub Actions publish pipeline. Use this skill whenever the user wants to cut a release, bump the version, publish to PyPI, or asks about the release process — even if they just say "let's ship it" or "time for a new version".
 ---
 
 # agr Release Process

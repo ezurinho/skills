@@ -1,5 +1,5 @@
 ---
-name: paper-spine
+name: PaperSpine-main
 description: Motivation-driven academic paper/report writing: target-venue research, exemplar learning, logic-first rewriting, LaTeX integration, and audits without fabricating claims.
 ---
 

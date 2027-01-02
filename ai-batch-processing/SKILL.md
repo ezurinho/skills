@@ -1,8 +1,6 @@
 ---
 name: ai-batch-processing
-description: |
-  Build batch processing systems for AI workloads.
-  TRIGGERS - Use when user needs help with ai-batch-processing related tasks.
+description: Build batch processing systems for AI workloads. TRIGGERS - Use when user needs help with ai-batch-processing related tasks.
 category: AI & Automation
 version: 1.0
 ---

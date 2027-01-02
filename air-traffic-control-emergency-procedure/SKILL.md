@@ -1,8 +1,6 @@
 ---
 name: air-traffic-control-emergency-procedure
-description: |
-  Respond to emergencies in control towers and radar centres calmly, in role and in the right order.
-  TRIGGERS - Use when a air traffic controller needs a emergency response procedure for pilots, airlines and airport operators in control towers and radar centres.
+description: Respond to emergencies in control towers and radar centres calmly, in role and in the right order. TRIGGERS - Use when a air traffic controller needs a emergency response procedure for pilots, airlines and airport operators in control towers and radar centres.
 category: Air Traffic Control
 license: MIT
 version: 1.0

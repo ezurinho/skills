@@ -1,8 +1,6 @@
 ---
 name: air-traffic-control-formal-report-writing
-description: |
-  Write formal reports as a air traffic controller that stand up to scrutiny from any reader.
-  TRIGGERS - Use when a air traffic controller needs a formal report writing for pilots, airlines and airport operators in control towers and radar centres.
+description: Write formal reports as a air traffic controller that stand up to scrutiny from any reader. TRIGGERS - Use when a air traffic controller needs a formal report writing for pilots, airlines and airport operators in control towers and radar centres.
 category: Air Traffic Control
 license: MIT
 version: 1.0

@@ -1,15 +1,6 @@
 ---
 name: agency-os
-description: |
-  Notion-as-source-of-truth dispatch board for running your work like an AI agency.
-  One Tasks database is the source of truth; tasks flow Suggestion through
-  Discussion, To-Do, In Progress, and Done with subtasks, recurring cadences,
-  dependencies, and template subtrees. Batch execution fans approved To-Do rows
-  out to parallel agents with per-task model selection. Use when capturing chat
-  to Notion, running the To-Do queue, suggesting, approving, or discussing tasks,
-  or coordinating multi-task batches. Trigger with "/agency-os" subcommands or
-  natural-language variants ("add a suggestion: …", "let's discuss X",
-  "run the queue").
+description: "Notion-as-source-of-truth dispatch board for running your work like an AI agency. One Tasks database is the source of truth; tasks flow Suggestion through Discussion, To-Do, In Progress, and Done with subtasks, recurring cadences, dependencies, and template subtrees. Batch execution fans approved To-Do rows out to parallel agents with per-task model selection. Use when capturing chat to Notion, running the To-Do queue, suggesting, approving, or discussing tasks, or coordinating multi-task batches. Trigger with \"/agency-os\" subcommands or natural-language variants (\"add a suggestion: …\", \"let's discuss X\", \"run the queue\")."
 allowed-tools: Read, Write, Edit, Bash(python3:*), Bash(npx:*), Glob, Grep
 version: 0.2.0
 author: ratamaha-git <ratamaha@automatelab.tech>

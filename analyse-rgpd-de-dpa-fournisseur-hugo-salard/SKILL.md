@@ -1,16 +1,6 @@
 ---
-name: analyse-dpa-fournisseur-hugo-salard
-description: |
-  Analyse systématique d'un Data Processing Agreement (DPA) au regard de l'article 28 RGPD,
-  des lignes directrices EDPB 07/2020 et 02/2024, des CCT 2021 (décision d'exécution 2021/914),
-  des recommandations EDPB 01/2020 (mesures supplémentaires post-Schrems II), et du Règlement
-  (UE) 2024/1689 (Règlement IA). Produit un rapport structuré clause par clause (18 clauses :
-  13 obligatoires + 5 complémentaires) avec diagnostic 🟢/🟡/🔴, remédiations prêtes à
-  insérer, analyse détaillée des transferts internationaux, vérification Règlement IA, et
-  questions à poser au fournisseur.
-  Triggers : "analyse de DPA", "audit DPA", "vérifier un DPA", "DPA fournisseur",
-  "data processing agreement", "art. 28 RGPD", "sous-traitant RGPD", "négociation DPA",
-  "review DPA", "conformité contrat sous-traitance".
+name: analyse-rgpd-de-dpa-fournisseur-hugo-salard
+description: "Analyse systématique d'un Data Processing Agreement (DPA) au regard de l'article 28 RGPD, des lignes directrices EDPB 07/2020 et 02/2024, des CCT 2021 (décision d'exécution 2021/914), des recommandations EDPB 01/2020 (mesures supplémentaires post-Schrems II), et du Règlement (UE) 2024/1689 (Règlement IA). Produit un rapport structuré clause par clause (18 clauses : 13 obligatoires + 5 complémentaires) avec diagnostic 🟢/🟡/🔴, remédiations prêtes à insérer, analyse détaillée des transferts internationaux, vérification Règlement IA, et questions à poser au fournisseur. Triggers : \"analyse de DPA\", \"audit DPA\", \"vérifier un DPA\", \"DPA fournisseur\", \"data processing agreement\", \"art. 28 RGPD\", \"sous-traitant RGPD\", \"négociation DPA\", \"review DPA\", \"conformité contrat sous-traitance\"."
 metadata:
   author: "Hugo Salard"
   license: "agpl-3.0"

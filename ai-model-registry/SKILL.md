@@ -1,8 +1,6 @@
 ---
 name: ai-model-registry
-description: |
-  Design model registries for AI versioning.
-  TRIGGERS - Use when user needs help with ai-model-registry related tasks.
+description: Design model registries for AI versioning. TRIGGERS - Use when user needs help with ai-model-registry related tasks.
 category: AI & Automation
 version: 1.0
 ---

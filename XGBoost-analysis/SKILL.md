@@ -1,5 +1,5 @@
 ---
-name: xgboost-analysis
+name: XGBoost-analysis
 description: Use when building XGBoost models on tabular data and returning feature importance ranking outputs. Supports binary classification and regression with automatic task detection, train-test split, performance tables, feature importance ranking tables, and PNG importance plots.
 license: MIT
 author: AIPOCH

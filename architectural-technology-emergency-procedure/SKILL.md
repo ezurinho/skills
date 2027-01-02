@@ -1,8 +1,6 @@
 ---
 name: architectural-technology-emergency-procedure
-description: |
-  Respond to emergencies in design studios and construction sites calmly, in role and in the right order.
-  TRIGGERS - Use when a architectural technologist needs a emergency response procedure for architects, developers and homeowners in design studios and construction sites.
+description: Respond to emergencies in design studios and construction sites calmly, in role and in the right order. TRIGGERS - Use when a architectural technologist needs a emergency response procedure for architects, developers and homeowners in design studios and construction sites.
 category: Architectural Technology
 license: MIT
 version: 1.0

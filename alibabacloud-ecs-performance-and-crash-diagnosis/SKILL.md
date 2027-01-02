@@ -1,10 +1,6 @@
 ---
 name: alibabacloud-ecs-performance-and-crash-diagnosis
-description: |
-  Deep performance and crash forensics for ECS: CMS metric and alert checks, GPU driver issues, performance baselines, burstable-instance credits, unexpected-reboot crash logs and cron-task anomalies.
-  Use when (customer wording): blocked for more than 120 seconds; died suddenly; errors=remount-ro; eventlog 6008; instance rebooted with no log; instancefailure.reboot / systemfailure.reboot; kernel-power 41; server hung; server hung or died suddenly.
-  Do NOT use for symptoms covered by alibabacloud-ecs-high-frequency-issues (it routes first); kernel OOM-kill first response stays with the core pack, this pack takes the deeper crash/performance forensics after handoff; non-ECS products.
-  Triggers: "blocked for more than 120 seconds", "died suddenly", "eventlog 6008", "instance rebooted with no log".
+description: "Deep performance and crash forensics for ECS: CMS metric and alert checks, GPU driver issues, performance baselines, burstable-instance credits, unexpected-reboot crash logs and cron-task anomalies. Use when (customer wording): blocked for more than 120 seconds; died suddenly; errors=remount-ro; eventlog 6008; instance rebooted with no log; instancefailure.reboot / systemfailure.reboot; kernel-power 41; server hung; server hung or died suddenly. Do NOT use for symptoms covered by alibabacloud-ecs-high-frequency-issues (it routes first); kernel OOM-kill first response stays with the core pack, this pack takes the deeper crash/performance forensics after handoff; non-ECS products. Triggers: \"blocked for more than 120 seconds\", \"died suddenly\", \"eventlog 6008\", \"instance rebooted with no log\"."
 ---
 
 # alibabacloud-ecs-performance-and-crash-diagnosis

@@ -1,5 +1,5 @@
 ---
-name: seo-01
+name: 01-core-seo
 description: 01. Core SEO (SEO). Use when the request involves: seo strategy, seo plan, roadmap, keyword research, search intent, ranking factors, topical authority, competitor analysis. Not for topics owned by sibling SEO skills or other categories; routed by seo-master.
 ---
 

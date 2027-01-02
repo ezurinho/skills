@@ -1,8 +1,6 @@
 ---
 name: agency-service-packaging
-description: |
-  Package agency services.
-  TRIGGERS - Use when user needs help with agency-service-packaging related tasks.
+description: Package agency services. TRIGGERS - Use when user needs help with agency-service-packaging related tasks.
 category: Agency
 version: 1.0
 ---

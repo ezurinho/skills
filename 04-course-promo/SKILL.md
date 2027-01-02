@@ -1,5 +1,5 @@
 ---
-name: seedance-course-promo
+name: 04-course-promo
 description: Generate online course and coaching program promotional video prompts for Seedance 2.0 on Higgsfield. Use for course trailers, coaching ads, educational content promos, masterclass teasers, webinar promotions, or any educational product video. Triggers on course, coaching, masterclass, webinar, tutorial, education, teaching, training, class, program, academy.
 ---
 

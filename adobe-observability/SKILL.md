@@ -1,7 +1,6 @@
 ---
 name: adobe-observability
-description: >-
-  Instrument Adobe integrations with redacted structured logs, request/job/activation correlation, service-level indicators, alerts, and evidence retention. Use when the task requires adobe content-safe observability. Trigger with "monitor Adobe API", "Adobe observability", or "App Builder logs".
+description: Instrument Adobe integrations with redacted structured logs, request/job/activation correlation, service-level indicators, alerts, and evidence retention. Use when the task requires adobe content-safe observability. Trigger with "monitor Adobe API", "Adobe observability", or "App Builder logs".
 allowed-tools: Read,Glob,Grep,Write,Edit
 argument-hint: "<services> <objectives> <telemetry-destination>"
 version: 1.8.0

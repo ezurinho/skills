@@ -1,5 +1,5 @@
 ---
-name: 10x-vision
+name: 16-10x-vision
 description: Strategic amplification mode that reveals blind spots, untapped opportunities, and hidden leverage points in any business strategy, entrepreneurship idea, or creative content project. Cuts through noise to show what others miss.
 ---
 
