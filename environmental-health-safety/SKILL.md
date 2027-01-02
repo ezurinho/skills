@@ -1,8 +1,6 @@
 ---
 name: environmental-health-safety
-description: |
-  Design EHS programs.
-  TRIGGERS - Use when user needs help with environmental-health-safety related tasks.
+description: Design EHS programs. TRIGGERS - Use when user needs help with environmental-health-safety related tasks.
 category: Manufacturing
 version: 1.0
 ---

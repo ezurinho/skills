@@ -1,8 +1,6 @@
 ---
 name: fall-prevention-plan
-description: |
-  Create fall prevention programs for seniors.
-  TRIGGERS - Use when user needs help with fall-prevention-plan related tasks.
+description: Create fall prevention programs for seniors. TRIGGERS - Use when user needs help with fall-prevention-plan related tasks.
 category: Senior Care
 version: 1.0
 ---

@@ -1,8 +1,6 @@
 ---
 name: film-production-referral-coordination
-description: |
-  Refer production companies, cast, crew and financiers onward and coordinate with other professionals and services.
-  TRIGGERS - Use when a film producer and production manager needs a referral & coordination for production companies, cast, crew and financiers in production offices and filming locations.
+description: Refer production companies, cast, crew and financiers onward and coordinate with other professionals and services. TRIGGERS - Use when a film producer and production manager needs a referral & coordination for production companies, cast, crew and financiers in production offices and filming locations.
 category: Film Production
 license: MIT
 version: 1.0

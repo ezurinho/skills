@@ -1,8 +1,6 @@
 ---
 name: e2e-test-plan
-description: |
-  Plan end-to-end tests with scenarios and automation.
-  TRIGGERS - Use when user needs help with e2e-test-plan related tasks.
+description: Plan end-to-end tests with scenarios and automation. TRIGGERS - Use when user needs help with e2e-test-plan related tasks.
 category: Development
 version: 1.0
 ---

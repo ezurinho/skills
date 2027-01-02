@@ -1,7 +1,7 @@
 ---
 name: elixir-concurrency
 description: "Elixir concurrency patterns: Tasks, GenStage pipelines, Broadway data ingestion, Flow parallel processing, Oban background jobs. Use when building concurrent or parallel data processing systems."
-risk: safe
+risk: low
 source: community
 date_added: "2026-03-18"
 tags:

@@ -1,8 +1,6 @@
 ---
 name: empty-state-designer
-description: |
-  Design empty states for apps.
-  TRIGGERS - Use when user needs help with empty-state-designer related tasks.
+description: Design empty states for apps. TRIGGERS - Use when user needs help with empty-state-designer related tasks.
 category: UX Design
 version: 1.0
 ---

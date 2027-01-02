@@ -1,9 +1,6 @@
 ---
 name: draft-with-nexllm
-description: >
-  Draft or rewrite text via NexLLM MCP generate_text. Use for "draft with
-  NexLLM", "write a changelog", "rewrite this email", "summarize with
-  NexLLM", "blog outline", or "generate text on NexLLM".
+description: Draft or rewrite text via NexLLM MCP generate_text. Use for "draft with NexLLM", "write a changelog", "rewrite this email", "summarize with NexLLM", "blog outline", or "generate text on NexLLM".
 ---
 
 # Draft with NexLLM

@@ -1,10 +1,6 @@
 ---
 name: fondo-sdk-patterns
-description: |
-  Build a typed TypeScript client for Fondo data with error wrapping, a query builder, response
-  types and test mocks.
-  Use when creating an internal tool that reads transactions or R&D credit data.
-  Trigger with "fondo typescript client", "fondo api wrapper", "fondo data types".
+description: Build a typed TypeScript client for Fondo data with error wrapping, a query builder, response types and test mocks. Use when creating an internal tool that reads transactions or R&D credit data. Trigger with "fondo typescript client", "fondo api wrapper", "fondo data types".
 allowed-tools: Read, Write, Edit
 version: 1.7.0
 license: MIT

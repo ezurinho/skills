@@ -1,8 +1,6 @@
 ---
 name: environmental-law-new-client-onboarding
-description: |
-  Onboard developers, businesses and community groups smoothly into a environmental solicitor's service in a law firm and planning inquiries.
-  TRIGGERS - Use when a environmental solicitor needs a new client onboarding pack for developers, businesses and community groups in a law firm and planning inquiries.
+description: Onboard developers, businesses and community groups smoothly into a environmental solicitor's service in a law firm and planning inquiries. TRIGGERS - Use when a environmental solicitor needs a new client onboarding pack for developers, businesses and community groups in a law firm and planning inquiries.
 category: Environmental Law
 license: MIT
 version: 1.0

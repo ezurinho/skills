@@ -1,8 +1,6 @@
 ---
 name: farm-budget
-description: |
-  Create farm budgets with inputs, revenue, and cash flow.
-  TRIGGERS - Use when user needs help with farm-budget related tasks.
+description: Create farm budgets with inputs, revenue, and cash flow. TRIGGERS - Use when user needs help with farm-budget related tasks.
 category: Agriculture
 version: 1.0
 ---

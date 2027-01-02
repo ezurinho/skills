@@ -1,5 +1,5 @@
 ---
-name: "epistemic-fault-line-audit-ignacio-adrian-lerer"
+name: epistemic-fault-line-audit-adrian-lerer
 description: "Audits legal AI outputs, prompts, skills, workflows and MCP/tool instructions for fluent but unsupported reasoning, missing evidence, overconfidence, hidden assumptions, weak causal links and absent human-review gates."
 license: agpl-3.0
 metadata:

@@ -1,5 +1,5 @@
 ---
-name: Expense Tracker
+name: expense-tracker
 description: Automate expense tracking, receipt processing, approval workflows, and reimbursement management
 version: 1.0.0
 author: Claude Office Skills

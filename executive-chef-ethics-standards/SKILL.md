@@ -1,8 +1,6 @@
 ---
 name: executive-chef-ethics-standards
-description: |
-  Apply the ethical codes and professional standards that govern a executive chef.
-  TRIGGERS - Use when a executive chef needs a ethics & professional standards for diners, kitchen teams and restaurant owners in professional kitchens.
+description: Apply the ethical codes and professional standards that govern a executive chef. TRIGGERS - Use when a executive chef needs a ethics & professional standards for diners, kitchen teams and restaurant owners in professional kitchens.
 category: Executive Chef Practice
 license: MIT
 version: 1.0

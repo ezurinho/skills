@@ -1,8 +1,6 @@
 ---
 name: export-control-compliance
-description: |
-  Design export control compliance programs.
-  TRIGGERS - Use when user needs help with export-control-compliance related tasks.
+description: Design export control compliance programs. TRIGGERS - Use when user needs help with export-control-compliance related tasks.
 category: Legal
 version: 1.0
 ---

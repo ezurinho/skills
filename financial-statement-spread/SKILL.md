@@ -1,7 +1,6 @@
 ---
 name: financial-statement-spread
-description: |
-  Build a standalone historical borrower-credit spread with assurance/basis, extraction checks, visible normalization, and live ratios in Input, Normalized, and Ratios tabs. Use when the user says "spread this borrower's statements", "build a credit spread from this tax return", "normalize these borrower financials", "show this borrower's historical coverage", or "use our credit-spread template". Do NOT use for integrated-model population or forecast links — use Finance 3-statements if available instead. Do NOT use for agreement-led tests — use covenant-compliance-check instead. Do NOT use for annual packets — use credit-annual-review-packet instead. Do NOT use for memo narrative — use credit-memo-narrative instead. Do NOT use for workbook formatting — use xlsx instead.
+description: Build a standalone historical borrower-credit spread with assurance/basis, extraction checks, visible normalization, and live ratios in Input, Normalized, and Ratios tabs. Use when the user says "spread this borrower's statements", "build a credit spread from this tax return", "normalize these borrower financials", "show this borrower's historical coverage", or "use our credit-spread template". Do NOT use for integrated-model population or forecast links — use Finance 3-statements if available instead. Do NOT use for agreement-led tests — use covenant-compliance-check instead. Do NOT use for annual packets — use credit-annual-review-packet instead. Do NOT use for memo narrative — use credit-memo-narrative instead. Do NOT use for workbook formatting — use xlsx instead.
 license: MIT
 metadata:
   plugin: fsi-commercial-banking

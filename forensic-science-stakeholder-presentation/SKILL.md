@@ -1,8 +1,6 @@
 ---
 name: forensic-science-stakeholder-presentation
-description: |
-  Present forensic scientist findings and proposals to decision-makers and stakeholders.
-  TRIGGERS - Use when a forensic scientist needs a stakeholder presentation for police, courts and legal teams in laboratories and crime scenes.
+description: Present forensic scientist findings and proposals to decision-makers and stakeholders. TRIGGERS - Use when a forensic scientist needs a stakeholder presentation for police, courts and legal teams in laboratories and crime scenes.
 category: Forensic Science
 license: MIT
 version: 1.0

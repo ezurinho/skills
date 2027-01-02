@@ -1,5 +1,5 @@
 ---
-name: "exemplar-drafting"
+name: exemplar-drafting-elijah-stone
 description: "Drafts pleadings and motions from vetted exemplars: finds filings of the same type that actually succeeded, extracts their structure and authorities, tailors the draft to the assigned judge, builds a compliant shell, drafts from the matter's own facts, then audits every fact and citation. Use when asked to draft, outline or plan a complaint, petition, motion, response or brief. Never invents facts and never pays for documents. Does not draft discovery requests; use written-discovery for those."
 license: "cc-by-4.0"
 metadata:

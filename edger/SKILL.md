@@ -1,5 +1,5 @@
 ---
-name: bioconductor-edger
+name: edger
 description: Estimates differential gene expression for short read sequence count using methods appropriate for count data. If you have paired data you may also want to consider Tophat/Cufflinks. Input must be raw count data for each sequence arranged i
 when_to_use: "Use when: Bulk RNA-seq differential expression; ChIP-seq read count differential binding; ATAC-seq differential accessibility; Multi-group comparisons with contrasts; Complex experimental designs (factorial, nested, batch)"
 user-invocable: false

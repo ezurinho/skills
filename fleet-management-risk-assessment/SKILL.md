@@ -1,8 +1,6 @@
 ---
 name: fleet-management-risk-assessment
-description: |
-  Identify, score and control the risks in work for businesses operating vehicle fleets and their drivers in transport depots and offices.
-  TRIGGERS - Use when a fleet manager needs a risk assessment for businesses operating vehicle fleets and their drivers in transport depots and offices.
+description: Identify, score and control the risks in work for businesses operating vehicle fleets and their drivers in transport depots and offices. TRIGGERS - Use when a fleet manager needs a risk assessment for businesses operating vehicle fleets and their drivers in transport depots and offices.
 category: Fleet Management
 license: MIT
 version: 1.0

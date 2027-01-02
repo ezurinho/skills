@@ -1,8 +1,6 @@
 ---
 name: fleet-management-client-explanation
-description: |
-  Explain complex fleet manager matters to businesses operating vehicle fleets and their drivers in plain, honest language.
-  TRIGGERS - Use when a fleet manager needs a client explanation & communication guide for businesses operating vehicle fleets and their drivers in transport depots and offices.
+description: Explain complex fleet manager matters to businesses operating vehicle fleets and their drivers in plain, honest language. TRIGGERS - Use when a fleet manager needs a client explanation & communication guide for businesses operating vehicle fleets and their drivers in transport depots and offices.
 category: Fleet Management
 license: MIT
 version: 1.0

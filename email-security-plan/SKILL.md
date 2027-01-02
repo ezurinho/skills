@@ -1,8 +1,6 @@
 ---
 name: email-security-plan
-description: |
-  Design email security strategies with filtering.
-  TRIGGERS - Use when user needs help with email-security-plan related tasks.
+description: Design email security strategies with filtering. TRIGGERS - Use when user needs help with email-security-plan related tasks.
 category: Cybersecurity
 version: 1.0
 ---

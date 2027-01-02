@@ -1,8 +1,6 @@
 ---
 name: flash-sale-email
-description: |
-  Write flash sale email campaigns with urgency.
-  TRIGGERS - Use when user needs help with flash-sale-email related tasks.
+description: Write flash sale email campaigns with urgency. TRIGGERS - Use when user needs help with flash-sale-email related tasks.
 category: Ecommerce
 version: 1.0
 ---

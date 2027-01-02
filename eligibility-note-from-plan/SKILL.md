@@ -1,8 +1,6 @@
 ---
 name: eligibility-note-from-plan
-description: >-
-  Writes an eligibility note from plan and member facts the user pastes. Use
-  when the user asks what coverage facts are on hand before a visit.
+description: Writes an eligibility note from plan and member facts the user pastes. Use when the user asks what coverage facts are on hand before a visit.
 license: Apache-2.0
 metadata:
   category: healthcare-ops

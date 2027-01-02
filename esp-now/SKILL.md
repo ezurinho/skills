@@ -1,12 +1,6 @@
 ---
-name: esp-now-skill
-description: >-
-  AI Skill for Espressif ESP-NOW connectionless Wi-Fi protocol component development. Used when
-  users need to create, modify, or debug ESP-NOW based firmware on ESP32-series chips, including
-  data broadcast/unicast, device control & binding, security handshake, OTA, Wi-Fi provisioning,
-  wireless debug, time synchronization, and coin-cell low-power switching.
-  Trigger words: "ESP-NOW", "esp-now", "Espressif", "乐鑫", "ESP32", "ESP32-C3", "ESP32-S3",
-  "ESP32-C2", "ESP32-C6", "无连接通信", "广播", "组网", "绑定", "OTA", "配网", "provisioning"
+name: esp-now
+description: "AI Skill for Espressif ESP-NOW connectionless Wi-Fi protocol component development. Used when users need to create, modify, or debug ESP-NOW based firmware on ESP32-series chips, including data broadcast/unicast, device control & binding, security handshake, OTA, Wi-Fi provisioning, wireless debug, time synchronization, and coin-cell low-power switching. Trigger words: \"ESP-NOW\", \"esp-now\", \"Espressif\", \"乐鑫\", \"ESP32\", \"ESP32-C3\", \"ESP32-S3\", \"ESP32-C2\", \"ESP32-C6\", \"无连接通信\", \"广播\", \"组网\", \"绑定\", \"OTA\", \"配网\", \"provisioning\""
 license: Apache-2.0
 metadata:
   author: Community

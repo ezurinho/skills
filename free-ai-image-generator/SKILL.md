@@ -2,8 +2,7 @@
 name: free-ai-image-generator
 version: "1.0.4"
 displayName: "Free AI Image Generator — Create Stunning Visuals Instantly"
-description: >
-  The free-ai-image-generator skill on ClawHub lets you conjure original images from plain text descriptions — no design background required. Describe a scene, mood, or concept, and the AI renders it in seconds. Supports exporting compositions embedded in video formats including mp4, mov, avi, webm, and mkv for seamless multimedia workflows. Ideal for content creators, indie developers, marketers, and educators who need fresh visuals without subscription fees or creative blocks.
+description: The free-ai-image-generator skill on ClawHub lets you conjure original images from plain text descriptions — no design background required. Describe a scene, mood, or concept, and the AI renders it in seconds. Supports exporting compositions embedded in video formats including mp4, mov, avi, webm, and mkv for seamless multimedia workflows. Ideal for content creators, indie developers, marketers, and educators who need fresh visuals without subscription fees or creative blocks.
 metadata: {"openclaw": {"emoji": "🎨", "requires": {"env": [], "configPaths": ["~/.config/nemovideo/"]}, "primaryEnv": "NEMO_TOKEN"}}
 homepage: https://nemovideo.com
 repository: https://github.com/nemovideo/nemovideo_skills

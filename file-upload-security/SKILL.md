@@ -1,11 +1,6 @@
 ---
 name: file-upload-security
-description: >
-  Use when a WordPress plugin or theme accepts file uploads, processes $_FILES, saves
-  user-provided files, or generates file paths from input. Uses wp_handle_upload and
-  wp_check_filetype_and_ext with a MIME/extension allowlist, blocks executable types,
-  and prevents path traversal. Prevents arbitrary file upload and RCE. Apply proactively
-  to any upload or file-writing code path.
+description: Use when a WordPress plugin or theme accepts file uploads, processes $_FILES, saves user-provided files, or generates file paths from input. Uses wp_handle_upload and wp_check_filetype_and_ext with a MIME/extension allowlist, blocks executable types, and prevents path traversal. Prevents arbitrary file upload and RCE. Apply proactively to any upload or file-writing code path.
 compatibility: "Examples generally use PHP 7.4 syntax; check each API against target WordPress/PHP versions. Use maintained WordPress and supported PHP in production. Shell examples require their named tools."
 license: MIT
 metadata:

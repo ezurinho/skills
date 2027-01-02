@@ -1,8 +1,6 @@
 ---
 name: forestry-management-referral-coordination
-description: |
-  Refer timber buyers, landowners and conservation bodies onward and coordinate with other professionals and services.
-  TRIGGERS - Use when a forest manager needs a referral & coordination for timber buyers, landowners and conservation bodies in forests and woodland estates.
+description: Refer timber buyers, landowners and conservation bodies onward and coordinate with other professionals and services. TRIGGERS - Use when a forest manager needs a referral & coordination for timber buyers, landowners and conservation bodies in forests and woodland estates.
 category: Forestry Management
 license: MIT
 version: 1.0

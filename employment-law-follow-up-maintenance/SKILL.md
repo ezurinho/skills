@@ -1,8 +1,6 @@
 ---
 name: employment-law-follow-up-maintenance
-description: |
-  Plan follow-up and maintenance so gains for employees, employers and HR teams are checked and sustained.
-  TRIGGERS - Use when a employment solicitor needs a follow-up & maintenance schedule for employees, employers and HR teams in a law firm and employment tribunals.
+description: Plan follow-up and maintenance so gains for employees, employers and HR teams are checked and sustained. TRIGGERS - Use when a employment solicitor needs a follow-up & maintenance schedule for employees, employers and HR teams in a law firm and employment tribunals.
 category: Employment Law
 license: MIT
 version: 1.0

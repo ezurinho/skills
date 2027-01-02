@@ -1,8 +1,6 @@
 ---
 name: estate-agency-compliance-checklist
-description: |
-  Check work in estate agency offices and properties against the laws, standards and codes that govern a estate agent.
-  TRIGGERS - Use when a estate agent needs a compliance & standards checklist for home sellers, buyers and landlords in estate agency offices and properties.
+description: Check work in estate agency offices and properties against the laws, standards and codes that govern a estate agent. TRIGGERS - Use when a estate agent needs a compliance & standards checklist for home sellers, buyers and landlords in estate agency offices and properties.
 category: Estate Agency
 license: MIT
 version: 1.0

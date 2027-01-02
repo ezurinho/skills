@@ -1,8 +1,6 @@
 ---
 name: founder-sales-playbook
-description: |
-  Create founder sales playbooks.
-  TRIGGERS - Use when user needs help with founder-sales-playbook related tasks.
+description: Create founder sales playbooks. TRIGGERS - Use when user needs help with founder-sales-playbook related tasks.
 category: Startup
 version: 1.0
 ---

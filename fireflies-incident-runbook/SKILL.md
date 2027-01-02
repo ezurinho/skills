@@ -1,7 +1,6 @@
 ---
 name: fireflies-incident-runbook
-description: >-
-  Triage Fireflies auth, privacy, webhook, quota, data exposure, processing, and privileged-mutation incidents with containment and evidence boundaries. Use when responding during a live failure or suspected leak. Trigger with "Fireflies incident", "Fireflies outage", or "Fireflies data leak".
+description: Triage Fireflies auth, privacy, webhook, quota, data exposure, processing, and privileged-mutation incidents with containment and evidence boundaries. Use when responding during a live failure or suspected leak. Trigger with "Fireflies incident", "Fireflies outage", or "Fireflies data leak".
 allowed-tools: Read,Glob,Grep,Write,Edit
 argument-hint: "<repository-path> <workflow-scope>"
 version: 1.12.0

@@ -1,8 +1,6 @@
 ---
 name: english-language-teaching-referral-coordination
-description: |
-  Refer learners of English of all ages and levels onward and coordinate with other professionals and services.
-  TRIGGERS - Use when a English language teacher needs a referral & coordination for learners of English of all ages and levels in a language school, classroom or online.
+description: Refer learners of English of all ages and levels onward and coordinate with other professionals and services. TRIGGERS - Use when a English language teacher needs a referral & coordination for learners of English of all ages and levels in a language school, classroom or online.
 category: English Language Teaching
 license: MIT
 version: 1.0

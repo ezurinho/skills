@@ -1,9 +1,6 @@
 ---
 name: fathom-debug-bundle
-description: |
-  Create a Fathom diagnostic archive with API status, recent meetings, transcript availability and rate-limit headers to debug an integration.
-  Use when transcripts are missing or a support case needs evidence.
-  Trigger with "debug Fathom errors", "collect Fathom diagnostics".
+description: Create a Fathom diagnostic archive with API status, recent meetings, transcript availability and rate-limit headers to debug an integration. Use when transcripts are missing or a support case needs evidence. Trigger with "debug Fathom errors", "collect Fathom diagnostics".
 allowed-tools: Read, Bash(curl:*), Grep
 version: 1.7.0
 license: MIT

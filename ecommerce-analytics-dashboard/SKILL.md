@@ -1,8 +1,6 @@
 ---
 name: ecommerce-analytics-dashboard
-description: |
-  Design ecommerce analytics dashboards with KPIs.
-  TRIGGERS - Use when user needs help with ecommerce-analytics-dashboard related tasks.
+description: Design ecommerce analytics dashboards with KPIs. TRIGGERS - Use when user needs help with ecommerce-analytics-dashboard related tasks.
 category: Ecommerce
 version: 1.0
 ---

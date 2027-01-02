@@ -1,8 +1,6 @@
 ---
 name: estate-agency-referral-coordination
-description: |
-  Refer home sellers, buyers and landlords onward and coordinate with other professionals and services.
-  TRIGGERS - Use when a estate agent needs a referral & coordination for home sellers, buyers and landlords in estate agency offices and properties.
+description: Refer home sellers, buyers and landlords onward and coordinate with other professionals and services. TRIGGERS - Use when a estate agent needs a referral & coordination for home sellers, buyers and landlords in estate agency offices and properties.
 category: Estate Agency
 license: MIT
 version: 1.0

@@ -1,8 +1,6 @@
 ---
 name: employment-law-mentoring-training
-description: |
-  Train and mentor junior colleagues toward competent, safe employment solicitor practice.
-  TRIGGERS - Use when a employment solicitor needs a mentoring & training junior staff for employees, employers and HR teams in a law firm and employment tribunals.
+description: Train and mentor junior colleagues toward competent, safe employment solicitor practice. TRIGGERS - Use when a employment solicitor needs a mentoring & training junior staff for employees, employers and HR teams in a law firm and employment tribunals.
 category: Employment Law
 license: MIT
 version: 1.0

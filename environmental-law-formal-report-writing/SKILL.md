@@ -1,8 +1,6 @@
 ---
 name: environmental-law-formal-report-writing
-description: |
-  Write formal reports as a environmental solicitor that stand up to scrutiny from any reader.
-  TRIGGERS - Use when a environmental solicitor needs a formal report writing for developers, businesses and community groups in a law firm and planning inquiries.
+description: Write formal reports as a environmental solicitor that stand up to scrutiny from any reader. TRIGGERS - Use when a environmental solicitor needs a formal report writing for developers, businesses and community groups in a law firm and planning inquiries.
 category: Environmental Law
 license: MIT
 version: 1.0

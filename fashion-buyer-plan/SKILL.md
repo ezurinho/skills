@@ -1,8 +1,6 @@
 ---
 name: fashion-buyer-plan
-description: |
-  Plan fashion buying with budget and assortment.
-  TRIGGERS - Use when user needs help with fashion-buyer-plan related tasks.
+description: Plan fashion buying with budget and assortment. TRIGGERS - Use when user needs help with fashion-buyer-plan related tasks.
 category: Fashion
 version: 1.0
 ---

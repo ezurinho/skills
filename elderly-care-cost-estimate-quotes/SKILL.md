@@ -1,8 +1,6 @@
 ---
 name: elderly-care-cost-estimate-quotes
-description: |
-  Build transparent, defensible cost estimates and quotes as a elderly care worker and nurse.
-  TRIGGERS - Use when a elderly care worker and nurse needs a cost estimates & quotes for older people and their families in care homes and people's own homes.
+description: Build transparent, defensible cost estimates and quotes as a elderly care worker and nurse. TRIGGERS - Use when a elderly care worker and nurse needs a cost estimates & quotes for older people and their families in care homes and people's own homes.
 category: Elderly Care
 license: MIT
 version: 1.0

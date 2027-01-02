@@ -2,7 +2,7 @@
 name: ecommerce-data-warehouse
 description: "Build a commerce data warehouse with star-schema tables, ETL pipelines, and dbt models for BigQuery, Snowflake, or Redshift analytics"
 category: data-analytics
-risk: safe
+risk: low
 source: curated
 date_added: "2026-03-12"
 tags: [data-warehouse, star-schema, etl, dbt, analytics, bigquery, snowflake, redshift]

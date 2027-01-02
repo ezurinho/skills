@@ -1,5 +1,5 @@
 ---
-name: HEA-076-end-of-life-care-communicator
+name: end-of-life-care-communicator
 description: "Generated Generative skill for Healthcare. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

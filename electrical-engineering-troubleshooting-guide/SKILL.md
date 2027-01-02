@@ -1,8 +1,6 @@
 ---
 name: electrical-engineering-troubleshooting-guide
-description: |
-  Diagnose and resolve common problems a electrical engineer meets in design offices, plants and substations.
-  TRIGGERS - Use when a electrical engineer needs a troubleshooting & problem solving for energy, manufacturing and building clients in design offices, plants and substations.
+description: Diagnose and resolve common problems a electrical engineer meets in design offices, plants and substations. TRIGGERS - Use when a electrical engineer needs a troubleshooting & problem solving for energy, manufacturing and building clients in design offices, plants and substations.
 category: Electrical Engineering
 license: MIT
 version: 1.0

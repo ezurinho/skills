@@ -1,12 +1,6 @@
 ---
 name: electron-dev-restart
-description: |
-  electron-vite dev 模式下主进程（electron/main/*）修改后**不会**热重启，
-  改完代码用户看到的"还是旧的"现象（连接不存在、API 不识别、no handler registered）
-  几乎都根源于此。触发词：electron-vite dev 主进程没生效、ipcMain.handle 没注册、
-  electron-vite HMR、主进程无 HMR、改 electron/main 要重启、electron 修改不生效、
-  start.bat restart、no handler registered 不存在的 channel、点连接成功但功能异常、
-  api.xxx is not a function。
+description: electron-vite dev 模式下主进程（electron/main/*）修改后**不会**热重启， 改完代码用户看到的"还是旧的"现象（连接不存在、API 不识别、no handler registered） 几乎都根源于此。触发词：electron-vite dev 主进程没生效、ipcMain.handle 没注册、 electron-vite HMR、主进程无 HMR、改 electron/main 要重启、electron 修改不生效、 start.bat restart、no handler registered 不存在的 channel、点连接成功但功能异常、 api.xxx is not a function。
 agent_created: true
 ---
 

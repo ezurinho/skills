@@ -1,13 +1,6 @@
 ---
 name: "exploring-reasoning-reward-agents"
-description: |
-  Apply Agent Reasoning Reward Model (Agent-RRM) structured critique to improve multi-step agent trajectories. Evaluates tool-use chains with explicit reasoning traces, focused critiques, and process scores. Use this skill when:
-  - "Critique this agent's reasoning trace"
-  - "Evaluate my tool-calling workflow and find flaws"
-  - "Score this multi-step agent trajectory"
-  - "Help me build a reward model for agent training"
-  - "Improve this agent's reasoning with structured feedback"
-  - "Debug why my agent pipeline produces wrong answers"
+description: "Apply Agent Reasoning Reward Model (Agent-RRM) structured critique to improve multi-step agent trajectories. Evaluates tool-use chains with explicit reasoning traces, focused critiques, and process scores. Use this skill when: - \"Critique this agent's reasoning trace\" - \"Evaluate my tool-calling workflow and find flaws\" - \"Score this multi-step agent trajectory\" - \"Help me build a reward model for agent training\" - \"Improve this agent's reasoning with structured feedback\" - \"Debug why my agent pipeline produces wrong answers\""
 ---
 
 # Agent Reasoning Reward Model (Agent-RRM) for Structured Trajectory Critique

@@ -1,8 +1,6 @@
 ---
 name: financial-planning-follow-up-maintenance
-description: |
-  Plan follow-up and maintenance so gains for individuals and families planning their financial future are checked and sustained.
-  TRIGGERS - Use when a financial planner needs a follow-up & maintenance schedule for individuals and families planning their financial future in a financial planning firm and client meetings.
+description: Plan follow-up and maintenance so gains for individuals and families planning their financial future are checked and sustained. TRIGGERS - Use when a financial planner needs a follow-up & maintenance schedule for individuals and families planning their financial future in a financial planning firm and client meetings.
 category: Financial Planning
 license: MIT
 version: 1.0

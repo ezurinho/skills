@@ -1,7 +1,7 @@
 ---
 name: ecto-database-patterns
 description: "Ecto database patterns: changesets, composable queries, Multi transactions, migrations, multi-tenancy. Use when designing database interactions in Elixir applications."
-risk: safe
+risk: low
 source: community
 date_added: "2026-03-18"
 tags:

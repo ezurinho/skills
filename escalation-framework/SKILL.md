@@ -1,8 +1,6 @@
 ---
 name: escalation-framework
-description: |
-  Design escalation frameworks for issues.
-  TRIGGERS - Use when user needs help with escalation-framework related tasks.
+description: Design escalation frameworks for issues. TRIGGERS - Use when user needs help with escalation-framework related tasks.
 category: Operations
 version: 1.0
 ---

@@ -1,18 +1,7 @@
 ---
 name: "explicit-multi-head-attention-inter-head"
-description: |
-  Implement Multi-head Explicit Attention (MEA) with inter-head interaction for Transformer models.
-  Adds Head-level Linear Composition (HLC) modules and head-level Group Normalization to standard
-  multi-head attention, enabling cross-head communication, faster convergence with larger learning
-  rates, and 50% KV-cache compression via virtual heads.
+description: "Implement Multi-head Explicit Attention (MEA) with inter-head interaction for Transformer models. Adds Head-level Linear Composition (HLC) modules and head-level Group Normalization to standard multi-head attention, enabling cross-head communication, faster convergence with larger learning rates, and 50% KV-cache compression via virtual heads. Trigger phrases: - \"Add inter-head interaction to my attention layer\" - \"Implement MEA attention with head-level linear composition\" - \"Compress KV-cache using virtual heads\" - \"Replace multi-head attention with explicit cross-head mixing\" - \"Add head-level normalization to my Transformer\" - \"Reduce KV-cache memory with low-rank head reconstruction\""
 
-  Trigger phrases:
-  - "Add inter-head interaction to my attention layer"
-  - "Implement MEA attention with head-level linear composition"
-  - "Compress KV-cache using virtual heads"
-  - "Replace multi-head attention with explicit cross-head mixing"
-  - "Add head-level normalization to my Transformer"
-  - "Reduce KV-cache memory with low-rank head reconstruction"
 ---
 
 # Explicit Multi-head Attention with Inter-head Interaction (MEA)

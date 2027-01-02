@@ -1,8 +1,6 @@
 ---
 name: environmental-engineering-service-plan
-description: |
-  Design a realistic, measurable service plan for water companies, industries and regulators as a environmental engineer.
-  TRIGGERS - Use when a environmental engineer needs a service plan design for water companies, industries and regulators in treatment plants, client sites and design offices.
+description: Design a realistic, measurable service plan for water companies, industries and regulators as a environmental engineer. TRIGGERS - Use when a environmental engineer needs a service plan design for water companies, industries and regulators in treatment plants, client sites and design offices.
 category: Environmental Engineering
 license: MIT
 version: 1.0

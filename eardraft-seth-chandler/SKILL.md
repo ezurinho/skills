@@ -1,17 +1,6 @@
 ---
-name: eardraft
-description: >-
-  Transforms reading-oriented prose into listening-optimized text for flat, neutral vocal
-  delivery — TTS, podcasts, audiobooks, CLE audio. Carries a legal layer: case citations,
-  section symbols, subsection lettering, Latin terms and footnotes are unspeakable as
-  written, so a brief, opinion, statute, contract or memo needs them expanded, restructured
-  or stripped before it can be listened to — and quoted authority is never rewritten. Use
-  when converting written content for audio, preparing oral argument by ear, producing CLE
-  or client-facing audio, or making a document listenable on a commute. Triggers on "make
-  this listenable," "convert for audio," "optimize for reading aloud," "prepare for TTS,"
-  "make an audio version," "podcast script," "read this aloud." Supports English, French,
-  Spanish, Italian, German and Portuguese; outputs plain text, ElevenLabs audio tags, or
-  SSML for Amazon Polly, Google or Azure.
+name: eardraft-seth-chandler
+description: "Transforms reading-oriented prose into listening-optimized text for flat, neutral vocal delivery — TTS, podcasts, audiobooks, CLE audio. Carries a legal layer: case citations, section symbols, subsection lettering, Latin terms and footnotes are unspeakable as written, so a brief, opinion, statute, contract or memo needs them expanded, restructured or stripped before it can be listened to — and quoted authority is never rewritten. Use when converting written content for audio, preparing oral argument by ear, producing CLE or client-facing audio, or making a document listenable on a commute. Triggers on \"make this listenable,\" \"convert for audio,\" \"optimize for reading aloud,\" \"prepare for TTS,\" \"make an audio version,\" \"podcast script,\" \"read this aloud.\" Supports English, French, Spanish, Italian, German and Portuguese; outputs plain text, ElevenLabs audio tags, or SSML for Amazon Polly, Google or Azure."
 metadata:
   author: "Seth J. Chandler"
   author_link: "https://legaled.ai"

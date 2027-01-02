@@ -1,5 +1,5 @@
 ---
-name: photoshop-llm-skill
+name: emptykid__photoshop-llm-skill
 description: Control Adobe Photoshop through LLM conversations by generating and executing JSX scripts. Use when users want to manipulate Photoshop documents, create new documents, edit images, manage layers, apply filters, or perform any Photoshop automation tasks through natural language commands. This skill bridges LLM instructions to Photoshop's JSX scripting API via a local HTTP service.
 ---
 

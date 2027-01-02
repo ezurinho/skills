@@ -1,8 +1,6 @@
 ---
 name: freight-forwarding-tools-equipment-checklist
-description: |
-  Select, check and maintain the tools and equipment a freight forwarder relies on.
-  TRIGGERS - Use when a freight forwarder needs a tools & equipment checklist for importers, exporters and carriers in freight offices, ports and airports.
+description: Select, check and maintain the tools and equipment a freight forwarder relies on. TRIGGERS - Use when a freight forwarder needs a tools & equipment checklist for importers, exporters and carriers in freight offices, ports and airports.
 category: Freight Forwarding
 license: MIT
 version: 1.0

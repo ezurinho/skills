@@ -1,8 +1,6 @@
 ---
 name: educational-leadership-follow-up-maintenance
-description: |
-  Plan follow-up and maintenance so gains for schools, staff, pupils and governing bodies are checked and sustained.
-  TRIGGERS - Use when a headteacher and school leader needs a follow-up & maintenance schedule for schools, staff, pupils and governing bodies in a school or multi-school trust.
+description: Plan follow-up and maintenance so gains for schools, staff, pupils and governing bodies are checked and sustained. TRIGGERS - Use when a headteacher and school leader needs a follow-up & maintenance schedule for schools, staff, pupils and governing bodies in a school or multi-school trust.
 category: Educational Leadership
 license: MIT
 version: 1.0

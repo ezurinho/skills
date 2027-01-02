@@ -1,5 +1,5 @@
 ---
-name: workspace-preflight
+name: f03-bang-line
 description: Loads project context (package manager, framework, test runner) so answers fit the repository.
 allowed-tools: Bash(node *), Bash(npx *)
 ---

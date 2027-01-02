@@ -1,8 +1,6 @@
 ---
 name: employment-law-metrics-review
-description: |
-  Track, interpret and act on the outcome metrics that matter for a employment solicitor.
-  TRIGGERS - Use when a employment solicitor needs a metrics & outcomes review for employees, employers and HR teams in a law firm and employment tribunals.
+description: Track, interpret and act on the outcome metrics that matter for a employment solicitor. TRIGGERS - Use when a employment solicitor needs a metrics & outcomes review for employees, employers and HR teams in a law firm and employment tribunals.
 category: Employment Law
 license: MIT
 version: 1.0

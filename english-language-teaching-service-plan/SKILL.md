@@ -1,8 +1,6 @@
 ---
 name: english-language-teaching-service-plan
-description: |
-  Design a realistic, measurable service plan for learners of English of all ages and levels as a English language teacher.
-  TRIGGERS - Use when a English language teacher needs a service plan design for learners of English of all ages and levels in a language school, classroom or online.
+description: Design a realistic, measurable service plan for learners of English of all ages and levels as a English language teacher. TRIGGERS - Use when a English language teacher needs a service plan design for learners of English of all ages and levels in a language school, classroom or online.
 category: English Language Teaching
 license: MIT
 version: 1.0

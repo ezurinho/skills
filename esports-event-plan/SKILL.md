@@ -1,8 +1,6 @@
 ---
 name: esports-event-plan
-description: |
-  Plan esports events and tournaments.
-  TRIGGERS - Use when user needs help with esports-event-plan related tasks.
+description: Plan esports events and tournaments. TRIGGERS - Use when user needs help with esports-event-plan related tasks.
 category: Gaming
 version: 1.0
 ---

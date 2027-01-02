@@ -1,5 +1,5 @@
 ---
-name: openmm-exchange-setup
+name: exchange-setup
 version: 0.1.0
 description: "Step-by-step guide to configure exchange API credentials for OpenMM."
 tags: [openmm, setup, exchanges, configuration]

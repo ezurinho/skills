@@ -1,8 +1,6 @@
 ---
 name: food-franchise-plan
-description: |
-  Plan food franchise operations with standards.
-  TRIGGERS - Use when user needs help with food-franchise-plan related tasks.
+description: Plan food franchise operations with standards. TRIGGERS - Use when user needs help with food-franchise-plan related tasks.
 category: Food & Beverage
 version: 1.0
 ---

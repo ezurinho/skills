@@ -1,8 +1,6 @@
 ---
 name: elderly-care-case-conference-notes
-description: |
-  Prepare for, contribute to and record case conferences and multi-professional meetings.
-  TRIGGERS - Use when a elderly care worker and nurse needs a case conference & meeting notes for older people and their families in care homes and people's own homes.
+description: Prepare for, contribute to and record case conferences and multi-professional meetings. TRIGGERS - Use when a elderly care worker and nurse needs a case conference & meeting notes for older people and their families in care homes and people's own homes.
 category: Elderly Care
 license: MIT
 version: 1.0

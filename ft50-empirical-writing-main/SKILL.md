@@ -1,5 +1,5 @@
 ---
-name: ft50-empirical-writing
+name: ft50-empirical-writing-main
 description: Use when writing or revising empirical research papers targeting FT50 journals across all management disciplines (Accounting, Finance, Management, Marketing, Operations/IS, Economics). Covers the full empirical pipeline — Research Question → Theory → Identification → Data → Results → Robustness → Mechanism → Implications — with discipline-specific journal guidance, identification strategy design, robustness frameworks, mechanism evidence, and writing patterns. Also use when stuck at any stage of an FT50-targeted empirical paper and needing stage-specific guidance.
 ---
 

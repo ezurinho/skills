@@ -1,8 +1,6 @@
 ---
 name: employment-law-assessment-report
-description: |
-  Assess employees, employers and HR teams and write a defensible findings report as a employment solicitor.
-  TRIGGERS - Use when a employment solicitor needs a assessment & findings report for employees, employers and HR teams in a law firm and employment tribunals.
+description: Assess employees, employers and HR teams and write a defensible findings report as a employment solicitor. TRIGGERS - Use when a employment solicitor needs a assessment & findings report for employees, employers and HR teams in a law firm and employment tribunals.
 category: Employment Law
 license: MIT
 version: 1.0

@@ -1,12 +1,7 @@
 ---
 name: excel-model-builder
-description: |
-  Build financial models, trackers, and spreadsheets with formulas and formatting.
+description: "Build financial models, trackers, and spreadsheets with formulas and formatting. TRIGGERS - Use this skill when: - User wants to create a spreadsheet, financial model, or Excel file - User mentions Excel, Google Sheets, financial projections, or budgets - User needs a tracker, calculator, or data template"
   
-  TRIGGERS - Use this skill when:
-  - User wants to create a spreadsheet, financial model, or Excel file
-  - User mentions Excel, Google Sheets, financial projections, or budgets
-  - User needs a tracker, calculator, or data template
 ---
 
 # Excel Model Builder

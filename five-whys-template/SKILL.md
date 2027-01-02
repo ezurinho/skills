@@ -1,8 +1,6 @@
 ---
 name: five-whys-template
-description: |
-  Apply Five Whys technique for problem analysis.
-  TRIGGERS - Use when user needs help with five-whys-template related tasks.
+description: Apply Five Whys technique for problem analysis. TRIGGERS - Use when user needs help with five-whys-template related tasks.
 category: Operations
 version: 1.0
 ---

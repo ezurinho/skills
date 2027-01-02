@@ -1,8 +1,6 @@
 ---
 name: family-law-safety-protocol
-description: |
-  Work safely in a law firm and family court: a practical safety protocol for a family law solicitor and clients dealing with divorce, children and family finances.
-  TRIGGERS - Use when a family law solicitor needs a safety protocol for clients dealing with divorce, children and family finances in a law firm and family court.
+description: "Work safely in a law firm and family court: a practical safety protocol for a family law solicitor and clients dealing with divorce, children and family finances. TRIGGERS - Use when a family law solicitor needs a safety protocol for clients dealing with divorce, children and family finances in a law firm and family court."
 category: Family Law
 license: MIT
 version: 1.0

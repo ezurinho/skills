@@ -1,16 +1,6 @@
 ---
 name: fix-improve-prompts
-description: >
-  Fix, improve, rewrite, or optimize existing text, code, SQL, designs, or any
-  other content the user provides. Use this skill whenever the user asks Claude
-  to rewrite, fix, improve, clean up, optimize, refactor, debug, or upgrade
-  something they've already created. Trigger on phrases like: "rewrite this",
-  "fix this", "improve this", "make this better", "optimize this query",
-  "clean up this code", "make this clearer", "edit this paragraph", "refactor
-  this function", "this isn't working — fix it". Also trigger when the user pastes
-  content and asks for any form of upgrade or correction. This skill produces
-  targeted, high-quality rewrites with clear explanations of what changed and why
-  — use it for any fix/improve/rewrite task across writing, code, data, and design.
+description: "Fix, improve, rewrite, or optimize existing text, code, SQL, designs, or any other content the user provides. Use this skill whenever the user asks Claude to rewrite, fix, improve, clean up, optimize, refactor, debug, or upgrade something they've already created. Trigger on phrases like: \"rewrite this\", \"fix this\", \"improve this\", \"make this better\", \"optimize this query\", \"clean up this code\", \"make this clearer\", \"edit this paragraph\", \"refactor this function\", \"this isn't working — fix it\". Also trigger when the user pastes content and asks for any form of upgrade or correction. This skill produces targeted, high-quality rewrites with clear explanations of what changed and why — use it for any fix/improve/rewrite task across writing, code, data, and design."
 ---
 
 # Fix / Improve / Rewrite Prompts Skill

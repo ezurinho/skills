@@ -1,8 +1,6 @@
 ---
 name: fleet-management-handover-briefing
-description: |
-  Hand over businesses operating vehicle fleets and their drivers or active work to another professional without losing critical detail.
-  TRIGGERS - Use when a fleet manager needs a handover briefing for businesses operating vehicle fleets and their drivers in transport depots and offices.
+description: Hand over businesses operating vehicle fleets and their drivers or active work to another professional without losing critical detail. TRIGGERS - Use when a fleet manager needs a handover briefing for businesses operating vehicle fleets and their drivers in transport depots and offices.
 category: Fleet Management
 license: MIT
 version: 1.0

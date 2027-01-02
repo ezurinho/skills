@@ -1,8 +1,6 @@
 ---
 name: educational-leadership-emergency-procedure
-description: |
-  Respond to emergencies in a school or multi-school trust calmly, in role and in the right order.
-  TRIGGERS - Use when a headteacher and school leader needs a emergency response procedure for schools, staff, pupils and governing bodies in a school or multi-school trust.
+description: Respond to emergencies in a school or multi-school trust calmly, in role and in the right order. TRIGGERS - Use when a headteacher and school leader needs a emergency response procedure for schools, staff, pupils and governing bodies in a school or multi-school trust.
 category: Educational Leadership
 license: MIT
 version: 1.0

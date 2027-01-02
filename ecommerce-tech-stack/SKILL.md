@@ -1,8 +1,6 @@
 ---
 name: ecommerce-tech-stack
-description: |
-  Design ecommerce tech stacks.
-  TRIGGERS - Use when user needs help with ecommerce-tech-stack related tasks.
+description: Design ecommerce tech stacks. TRIGGERS - Use when user needs help with ecommerce-tech-stack related tasks.
 category: Ecommerce
 version: 1.0
 ---

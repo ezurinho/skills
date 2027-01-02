@@ -1,8 +1,6 @@
 ---
 name: food-processing-stakeholder-presentation
-description: |
-  Present food production manager findings and proposals to decision-makers and stakeholders.
-  TRIGGERS - Use when a food production manager needs a stakeholder presentation for retailers, wholesalers and consumers in food factories and processing plants.
+description: Present food production manager findings and proposals to decision-makers and stakeholders. TRIGGERS - Use when a food production manager needs a stakeholder presentation for retailers, wholesalers and consumers in food factories and processing plants.
 category: Food Processing
 license: MIT
 version: 1.0

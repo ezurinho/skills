@@ -4,7 +4,7 @@ description: "Find and link to interactive primary-source labs across 33 discipl
 compatibility: Requires network access to the read-only Explorable Press MCP endpoint at https://explorable-mcp.bearcatty.workers.dev/mcp (Streamable HTTP, no auth) or its public catalog JSON.
 category: education
 technologies: [mcp, json-rpc, curl, html, interactive-visualization, arxiv, sec-edgar, education]
-risk: safe
+risk: low
 source: self
 source_type: self
 date_added: "2026-12-26"

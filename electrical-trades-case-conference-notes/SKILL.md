@@ -1,8 +1,6 @@
 ---
 name: electrical-trades-case-conference-notes
-description: |
-  Prepare for, contribute to and record case conferences and multi-professional meetings.
-  TRIGGERS - Use when a electrician needs a case conference & meeting notes for homeowners, businesses and contractors in homes, sites and commercial premises.
+description: Prepare for, contribute to and record case conferences and multi-professional meetings. TRIGGERS - Use when a electrician needs a case conference & meeting notes for homeowners, businesses and contractors in homes, sites and commercial premises.
 category: Electrical Trades
 license: MIT
 version: 1.0

@@ -1,5 +1,5 @@
 ---
-name: 环境验证器
+name: env-validator
 description: "当验证环境变量时，检查配置，查找缺失变量，管理密钥。在部署前验证环境。"
 license: MIT
 ---

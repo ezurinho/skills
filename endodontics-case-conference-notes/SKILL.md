@@ -1,8 +1,6 @@
 ---
 name: endodontics-case-conference-notes
-description: |
-  Prepare for, contribute to and record case conferences and multi-professional meetings.
-  TRIGGERS - Use when a endodontist needs a case conference & meeting notes for patients with dental pulp and root canal conditions in a dental practice and referral clinic.
+description: Prepare for, contribute to and record case conferences and multi-professional meetings. TRIGGERS - Use when a endodontist needs a case conference & meeting notes for patients with dental pulp and root canal conditions in a dental practice and referral clinic.
 category: Endodontics
 license: MIT
 version: 1.0

@@ -1,5 +1,5 @@
 ---
-name: bioconductor-dose
+name: dose
 description: This package implements five methods proposed by Resnik, Schlicker, Jiang, Lin and Wang respectively for measuring semantic similarities among DO terms and gene products. Enrichment analyses including hypergeometric model and gene set enric
 when_to_use: "Use when: Disease Ontology Analysis: Performing Disease Ontology Semantic and Enrichment analysis as described by the package authors.. Not for: For formatting R markdown documents, use knitr because DOSE is strictly for Disease Ontology analysis."
 user-invocable: false

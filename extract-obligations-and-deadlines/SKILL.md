@@ -1,15 +1,6 @@
 ---
 name: extract-obligations-and-deadlines
-description: >-
-  Extracts obligations, rights, deadlines, triggers and stated consequences from
-  supplied agreements into a source-linked tracker, one row per distinct action,
-  delivered in chat, Excel or Word. Use when the user asks to "pull the obligations
-  and key dates out of these agreements", "build an obligations tracker from this
-  MSA", "list who must do what, by when and on what trigger", "make a deadline
-  register from these contracts", or "consolidate these agreements into one tracker
-  before renewal". Do NOT use for extracting the same comparison fields across a
-  portfolio — use compare-key-terms instead; for a dated narrative of what happened
-  in a dispute use build-case-chronology.
+description: Extracts obligations, rights, deadlines, triggers and stated consequences from supplied agreements into a source-linked tracker, one row per distinct action, delivered in chat, Excel or Word. Use when the user asks to "pull the obligations and key dates out of these agreements", "build an obligations tracker from this MSA", "list who must do what, by when and on what trigger", "make a deadline register from these contracts", or "consolidate these agreements into one tracker before renewal". Do NOT use for extracting the same comparison fields across a portfolio — use compare-key-terms instead; for a dated narrative of what happened in a dispute use build-case-chronology.
 metadata:
   displayName: Extract obligations and deadlines
   category: analysis

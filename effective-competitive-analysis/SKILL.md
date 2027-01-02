@@ -1,5 +1,5 @@
 ---
-name: competitor-analysis
+name: effective-competitive-analysis
 description: Competitive analysis skill based on Zhang Zaiwang's methodology. Provides systematic competitive analysis framework, tools and templates to help users conduct professional competitive analysis.
 metadata:
   openclaw:

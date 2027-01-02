@@ -1,5 +1,5 @@
 ---
-name: memstack-marketing-facebook-ad
+name: facebook-ad
 description: "Use this skill when the user says 'facebook ad', 'FB ad', 'Meta ad', 'Instagram ad', or needs social media ad copy with targeting, creative direction, and A/B test plans for Meta Ads Manager. Do NOT use for Google search ads or organic social content."
 version: 1.0.0
 license: "Proprietary, MemStack™ Pro by CW Affiliate Investments LLC. See LICENSE.txt"

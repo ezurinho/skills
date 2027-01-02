@@ -1,8 +1,6 @@
 ---
 name: film-production-feedback-complaints
-description: |
-  Collect feedback from production companies, cast, crew and financiers and handle complaints fairly and visibly.
-  TRIGGERS - Use when a film producer and production manager needs a feedback & complaints handling for production companies, cast, crew and financiers in production offices and filming locations.
+description: Collect feedback from production companies, cast, crew and financiers and handle complaints fairly and visibly. TRIGGERS - Use when a film producer and production manager needs a feedback & complaints handling for production companies, cast, crew and financiers in production offices and filming locations.
 category: Film Production
 license: MIT
 version: 1.0

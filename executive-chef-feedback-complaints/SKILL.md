@@ -1,8 +1,6 @@
 ---
 name: executive-chef-feedback-complaints
-description: |
-  Collect feedback from diners, kitchen teams and restaurant owners and handle complaints fairly and visibly.
-  TRIGGERS - Use when a executive chef needs a feedback & complaints handling for diners, kitchen teams and restaurant owners in professional kitchens.
+description: Collect feedback from diners, kitchen teams and restaurant owners and handle complaints fairly and visibly. TRIGGERS - Use when a executive chef needs a feedback & complaints handling for diners, kitchen teams and restaurant owners in professional kitchens.
 category: Executive Chef Practice
 license: MIT
 version: 1.0

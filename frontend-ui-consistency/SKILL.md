@@ -1,10 +1,6 @@
 ---
 name: frontend-ui-consistency
-description: >-
-  Konsultuje, audytuje i uspójnia elementy istniejącego interfejsu na podstawie
-  jego wzorców; chroni kontrakty Twig, Symfony UX Live Components i Stimulus oraz
-  weryfikuje zmiany przez Playwright CLI. Użyj, gdy tworzysz lub opiniujesz
-  widoki przed implementacją.
+description: Konsultuje, audytuje i uspójnia elementy istniejącego interfejsu na podstawie jego wzorców; chroni kontrakty Twig, Symfony UX Live Components i Stimulus oraz weryfikuje zmiany przez Playwright CLI. Użyj, gdy tworzysz lub opiniujesz widoki przed implementacją.
 compatibility: Wymaga Bash, Node.js, Git, Playwright CLI oraz narzędzia do odczytu screenshotów jako obrazów.
 shared_files:
   - _shared/references/runtime-core.md

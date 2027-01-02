@@ -1,8 +1,6 @@
 ---
 name: film-treatment-writer
-description: |
-  Write film treatments with story synopsis, characters, and visual tone.
-  TRIGGERS - Use when user needs help with film-treatment-writer related tasks.
+description: Write film treatments with story synopsis, characters, and visual tone. TRIGGERS - Use when user needs help with film-treatment-writer related tasks.
 category: Content Creation
 version: 1.0
 ---

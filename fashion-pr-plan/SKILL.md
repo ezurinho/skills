@@ -1,8 +1,6 @@
 ---
 name: fashion-pr-plan
-description: |
-  Create PR plans for fashion brands and launches.
-  TRIGGERS - Use when user needs help with fashion-pr-plan related tasks.
+description: Create PR plans for fashion brands and launches. TRIGGERS - Use when user needs help with fashion-pr-plan related tasks.
 category: Fashion & Retail
 version: 1.0
 ---

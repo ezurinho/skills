@@ -1,8 +1,6 @@
 ---
 name: financial-statement-review
-description: |
-  Create financial statement review procedures.
-  TRIGGERS - Use when user needs help with financial-statement-review related tasks.
+description: Create financial statement review procedures. TRIGGERS - Use when user needs help with financial-statement-review related tasks.
 category: Accounting
 version: 1.0
 ---

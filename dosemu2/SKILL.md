@@ -1,5 +1,5 @@
 ---
-name: dosemu
+name: dosemu2
 description: Use this skill to run DOS commands or programs inside dosemu2 from the shell — typing `dir`, executing a `.exe`, mounting a host directory as a DOS drive, or any task where the agent needs DOS output captured back into the terminal. Covers the right invocation flags for headless use, where the C: drive lives on the host, and the noisy-but-harmless errors to ignore.
 ---
 

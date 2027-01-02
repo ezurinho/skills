@@ -1,10 +1,6 @@
 ---
 name: elgg-benchmark
-description: >
-  Use when benchmarking Elgg database/query performance, proving the impact of an
-  index or schema change, or measuring a change across a realistic large site.
-  Triggers on "benchmark elgg", "elgg performance", "does this index help",
-  "before/after query benchmark", "seed a large elgg site".
+description: Use when benchmarking Elgg database/query performance, proving the impact of an index or schema change, or measuring a change across a realistic large site. Triggers on "benchmark elgg", "elgg performance", "does this index help", "before/after query benchmark", "seed a large elgg site".
 ---
 
 # elgg-benchmark

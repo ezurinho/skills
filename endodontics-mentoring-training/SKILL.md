@@ -1,8 +1,6 @@
 ---
 name: endodontics-mentoring-training
-description: |
-  Train and mentor junior colleagues toward competent, safe endodontist practice.
-  TRIGGERS - Use when a endodontist needs a mentoring & training junior staff for patients with dental pulp and root canal conditions in a dental practice and referral clinic.
+description: Train and mentor junior colleagues toward competent, safe endodontist practice. TRIGGERS - Use when a endodontist needs a mentoring & training junior staff for patients with dental pulp and root canal conditions in a dental practice and referral clinic.
 category: Endodontics
 license: MIT
 version: 1.0

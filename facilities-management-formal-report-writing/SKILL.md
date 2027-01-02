@@ -1,8 +1,6 @@
 ---
 name: facilities-management-formal-report-writing
-description: |
-  Write formal reports as a facilities manager that stand up to scrutiny from any reader.
-  TRIGGERS - Use when a facilities manager needs a formal report writing for building occupants, owners and service teams in commercial buildings and campuses.
+description: Write formal reports as a facilities manager that stand up to scrutiny from any reader. TRIGGERS - Use when a facilities manager needs a formal report writing for building occupants, owners and service teams in commercial buildings and campuses.
 category: Facilities Management
 license: MIT
 version: 1.0

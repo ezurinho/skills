@@ -1,16 +1,11 @@
 ---
 name: evernote-security-basics
-description: 'Implement security best practices for Evernote integrations.
+description: "'Implement security best practices for Evernote integrations. Use when securing API credentials, implementing OAuth securely, or hardening Evernote integrations. Trigger with phrases like \"evernote security\", \"secure evernote\", \"evernote credentials\", \"evernote oauth security\". '"
 
-  Use when securing API credentials, implementing OAuth securely,
 
-  or hardening Evernote integrations.
 
-  Trigger with phrases like "evernote security", "secure evernote",
 
-  "evernote credentials", "evernote oauth security".
 
-  '
 allowed-tools: Read, Write, Edit, Grep
 version: 1.13.0
 license: MIT

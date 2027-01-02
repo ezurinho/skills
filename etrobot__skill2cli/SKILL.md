@@ -1,5 +1,5 @@
 ---
-name: skill2cli
+name: etrobot__skill2cli
 description: Turn a SKILL.md skill into a standalone TypeScript CLI with strict config, ordered stages, per-run manifests and AI calls through pi-ai. Use when asked to convert a skill into a CLI or scaffold a CLI. Do not use for authoring skills.
 ---
 

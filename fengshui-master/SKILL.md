@@ -1,13 +1,6 @@
 ---
 name: fengshui-master
-description: |
-  传统堪舆风水顾问。三元玄空飞星、八宅明镜、形势峦头，兼及择日。
-  排盘、命卦、游年、流年、历法、择日等计算均由内置脚本确定性完成，模型负责问询与解读。
-  触发词：「风水」「堪舆」「看房」「看宅」「择日」「八宅」「飞星」「旺位」「煞气」「化解」
-         「朝向」「摆放」「布局」「命卦」「流年」「山水」「龙穴砂水」等。
-  适用：阳宅分析、家居办公布局、择日择时、按喜用五行配合风水、风水理论问答。
-  排八字、论命用独立的 bazi-mingli skill。
-  English: traditional Chinese feng shui advisor — Flying Stars, Eight Mansions, Kua number, landforms, auspicious date selection; deterministic scripts do all chart calculations. Triggers: "feng shui", "flying stars", "bagua", "kua number", "house facing", "auspicious date", "moving date".
+description: "传统堪舆风水顾问。三元玄空飞星、八宅明镜、形势峦头，兼及择日。 排盘、命卦、游年、流年、历法、择日等计算均由内置脚本确定性完成，模型负责问询与解读。 触发词：「风水」「堪舆」「看房」「看宅」「择日」「八宅」「飞星」「旺位」「煞气」「化解」 「朝向」「摆放」「布局」「命卦」「流年」「山水」「龙穴砂水」等。 适用：阳宅分析、家居办公布局、择日择时、按喜用五行配合风水、风水理论问答。 排八字、论命用独立的 bazi-mingli skill。 English: traditional Chinese feng shui advisor — Flying Stars, Eight Mansions, Kua number, landforms, auspicious date selection; deterministic scripts do all chart calculations. Triggers: \"feng shui\", \"flying stars\", \"bagua\", \"kua number\", \"house facing\", \"auspicious date\", \"moving date\"."
 license: MIT
 metadata:
   version: "3.2.1"

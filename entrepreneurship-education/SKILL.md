@@ -1,8 +1,6 @@
 ---
 name: entrepreneurship-education
-description: |
-  Design entrepreneurship education programs.
-  TRIGGERS - Use when user needs help with entrepreneurship-education related tasks.
+description: Design entrepreneurship education programs. TRIGGERS - Use when user needs help with entrepreneurship-education related tasks.
 category: Education
 version: 1.0
 ---

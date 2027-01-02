@@ -1,8 +1,6 @@
 ---
 name: employee-resource-group
-description: |
-  Design employee resource group programs.
-  TRIGGERS - Use when user needs help with employee-resource-group related tasks.
+description: Design employee resource group programs. TRIGGERS - Use when user needs help with employee-resource-group related tasks.
 category: HR & People
 version: 1.0
 ---

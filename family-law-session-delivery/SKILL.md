@@ -1,8 +1,6 @@
 ---
 name: family-law-session-delivery
-description: |
-  Prepare for and deliver a professional session or appointment for clients dealing with divorce, children and family finances in a law firm and family court.
-  TRIGGERS - Use when a family law solicitor needs a session delivery guide for clients dealing with divorce, children and family finances in a law firm and family court.
+description: Prepare for and deliver a professional session or appointment for clients dealing with divorce, children and family finances in a law firm and family court. TRIGGERS - Use when a family law solicitor needs a session delivery guide for clients dealing with divorce, children and family finances in a law firm and family court.
 category: Family Law
 license: MIT
 version: 1.0

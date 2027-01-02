@@ -1,18 +1,6 @@
 ---
 name: fedramp
-description: >
-  Expert guidance for FedRAMP certification and compliance under CR26 (FedRAMP
-  Consolidated Rules for 2026). Use this skill whenever a user asks about FedRAMP
-  authorization, ATO (Authority to Operate), cloud security for federal government,
-  NIST SP 800-53 controls, CSP compliance, or any of the core FedRAMP document types:
-  SSP, SAP, SAR, POA&M, CIS/CRM workbooks. Also trigger for questions about FedRAMP
-  Certification Classes (A, B, C, D - new baseline labels: A = pilot/transitional,
-  B = LI-SaaS/Low, C = Moderate, D = High, per NTC-0004), FedRAMP 20x
-  (now the primary authorization pathway), CR26 machine-readable data requirements, 3PAO
-  assessments, continuous monitoring (ConMon), gap assessments, system boundary
-  definition, or architecture reviews for federal cloud. FedRAMP Ready retired
-  July 28, 2026 (Legacy FedRAMP Ready). When in doubt, use this skill - it covers the full FedRAMP lifecycle
-  from readiness through continuous monitoring.
+description: "Expert guidance for FedRAMP certification and compliance under CR26 (FedRAMP Consolidated Rules for 2026). Use this skill whenever a user asks about FedRAMP authorization, ATO (Authority to Operate), cloud security for federal government, NIST SP 800-53 controls, CSP compliance, or any of the core FedRAMP document types: SSP, SAP, SAR, POA&M, CIS/CRM workbooks. Also trigger for questions about FedRAMP Certification Classes (A, B, C, D - new baseline labels: A = pilot/transitional, B = LI-SaaS/Low, C = Moderate, D = High, per NTC-0004), FedRAMP 20x (now the primary authorization pathway), CR26 machine-readable data requirements, 3PAO assessments, continuous monitoring (ConMon), gap assessments, system boundary definition, or architecture reviews for federal cloud. FedRAMP Ready retired July 28, 2026 (Legacy FedRAMP Ready). When in doubt, use this skill - it covers the full FedRAMP lifecycle from readiness through continuous monitoring."
 ---
 
 # FedRAMP Certification Skill

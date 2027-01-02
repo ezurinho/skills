@@ -1,5 +1,5 @@
 ---
-name: db-novel-writer
+name: dysonai__db-novel-writer
 description: "Database-centered novel writing assistant for long fiction needing strict consistency of characters, timeline, locations, props, and foreshadowing. Models each character's 所见/所闻/所感/所想 per scene in SQLite, tracks prop transitions and foreshadowing payoffs, runs consistency audits. Built for 《红楼：硬件鬼才林黛玉》 but reusable. Trigger: 数据库写小说 / 一致性检查 / 伏笔追踪 / 角色已知状态."
 agent_created: true
 ---

@@ -1,8 +1,6 @@
 ---
 name: environmental-engineering-supplies-procurement
-description: |
-  Specify, source and manage the supplies and materials used in treatment plants, client sites and design offices.
-  TRIGGERS - Use when a environmental engineer needs a supplies & procurement for water companies, industries and regulators in treatment plants, client sites and design offices.
+description: Specify, source and manage the supplies and materials used in treatment plants, client sites and design offices. TRIGGERS - Use when a environmental engineer needs a supplies & procurement for water companies, industries and regulators in treatment plants, client sites and design offices.
 category: Environmental Engineering
 license: MIT
 version: 1.0

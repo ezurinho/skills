@@ -1,8 +1,6 @@
 ---
 name: film-production-client-explanation
-description: |
-  Explain complex film producer and production manager matters to production companies, cast, crew and financiers in plain, honest language.
-  TRIGGERS - Use when a film producer and production manager needs a client explanation & communication guide for production companies, cast, crew and financiers in production offices and filming locations.
+description: Explain complex film producer and production manager matters to production companies, cast, crew and financiers in plain, honest language. TRIGGERS - Use when a film producer and production manager needs a client explanation & communication guide for production companies, cast, crew and financiers in production offices and filming locations.
 category: Film Production
 license: MIT
 version: 1.0

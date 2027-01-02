@@ -1,8 +1,6 @@
 ---
 name: food-truck-plan
-description: |
-  Plan food truck businesses with operations and permits.
-  TRIGGERS - Use when user needs help with food-truck-plan related tasks.
+description: Plan food truck businesses with operations and permits. TRIGGERS - Use when user needs help with food-truck-plan related tasks.
 category: Food & Beverage
 version: 1.0
 ---

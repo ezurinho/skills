@@ -1,31 +1,20 @@
 ---
 name: due-diligence-full-entia-ia
 title: entia-due-diligence-full
-description: 'Generate a complete due-diligence dossier for a business entity:
-
-  identity + cross-source verification (5 registries) + socioeconomic
-
-  profile of the registered postal code + BORME mercantile history +
-
-  digital risk audit + competitive context. ~90 datapoints from 9
-
-  official EU/Spanish sources (AEAT, SEPE, INE, MITMA, MITECO, BORME,
-
-  VIES, GLEIF, Wikidata).
+description: "'Generate a complete due-diligence dossier for a business entity: identity + cross-source verification (5 registries) + socioeconomic profile of the registered postal code + BORME mercantile history + digital risk audit + competitive context. ~90 datapoints from 9 official EU/Spanish sources (AEAT, SEPE, INE, MITMA, MITECO, BORME, VIES, GLEIF, Wikidata). Auto-invoke when user asks for \"due diligence\", \"background check\", \"full report\", \"compliance review\", \"KYC\", \"vendor assessment\", \"M&A check\", or requests a \"complete\" / \"comprehensive\" / \"in-depth\" analysis of a business entity. This is a multi-call workflow (typically 3-5 MCP calls). Each part of the dossier is sourced from the canonical authority for that data.'"
 
 
-  Auto-invoke when user asks for "due diligence", "background check",
-
-  "full report", "compliance review", "KYC", "vendor assessment",
-
-  "M&A check", or requests a "complete" / "comprehensive" / "in-depth"
-
-  analysis of a business entity.
 
 
-  This is a multi-call workflow (typically 3-5 MCP calls). Each part of
 
-  the dossier is sourced from the canonical authority for that data.'
+
+
+
+
+
+
+
+
 author: ENTIA-IA
 author_url: https://github.com/ENTIA-IA/entia-skills/tree/main/_archive_v1.0.0_skills_pending_v0.2/due-diligence-full
 license: Apache-2.0

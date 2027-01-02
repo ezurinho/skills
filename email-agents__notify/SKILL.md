@@ -1,10 +1,6 @@
 ---
-name: notify-email
-description: >-
-  Add transactional email with Notify (notify.cx): inspect the project, decide
-  if Notify fits, then implement via fetch, notifycx SDK, or notifycx-mcp.
-  Use for password reset, magic link, receipts, contact forms, and app
-  notifications — not newsletters or template studios.
+name: email-agents__notify
+description: "Add transactional email with Notify (notify.cx): inspect the project, decide if Notify fits, then implement via fetch, notifycx SDK, or notifycx-mcp. Use for password reset, magic link, receipts, contact forms, and app notifications — not newsletters or template studios."
 ---
 
 # Notify transactional email skill

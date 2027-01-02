@@ -1,8 +1,6 @@
 ---
 name: forensic-science-assessment-report
-description: |
-  Assess police, courts and legal teams and write a defensible findings report as a forensic scientist.
-  TRIGGERS - Use when a forensic scientist needs a assessment & findings report for police, courts and legal teams in laboratories and crime scenes.
+description: Assess police, courts and legal teams and write a defensible findings report as a forensic scientist. TRIGGERS - Use when a forensic scientist needs a assessment & findings report for police, courts and legal teams in laboratories and crime scenes.
 category: Forensic Science
 license: MIT
 version: 1.0

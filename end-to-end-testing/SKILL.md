@@ -1,17 +1,6 @@
 ---
 name: end-to-end-testing
-description: >-
-  Write, stabilize, and run reliable end-to-end and UI automation tests for
-  web, mobile, and desktop apps with tools such as Playwright, Cypress,
-  Selenium/WebDriver, WebdriverIO, Appium, Detox, or XCUITest/Espresso.
-  Covers choosing what deserves an E2E test, resilient selectors, test
-  isolation and data setup, waiting correctly instead of sleeping, diagnosing
-  and fixing flaky tests, page objects and fixtures, running in CI with
-  parallelism and artifacts, and visual regression testing. Use when asked to
-  "write an E2E test", "add Playwright/Cypress tests", "our UI tests are
-  flaky", "test this user flow in the browser", set up visual snapshots, or
-  run browser tests in CI. For overall test-suite strategy use
-  testing-strategy; for one-off browser scripting use browser-automation.
+description: Write, stabilize, and run reliable end-to-end and UI automation tests for web, mobile, and desktop apps with tools such as Playwright, Cypress, Selenium/WebDriver, WebdriverIO, Appium, Detox, or XCUITest/Espresso. Covers choosing what deserves an E2E test, resilient selectors, test isolation and data setup, waiting correctly instead of sleeping, diagnosing and fixing flaky tests, page objects and fixtures, running in CI with parallelism and artifacts, and visual regression testing. Use when asked to "write an E2E test", "add Playwright/Cypress tests", "our UI tests are flaky", "test this user flow in the browser", set up visual snapshots, or run browser tests in CI. For overall test-suite strategy use testing-strategy; for one-off browser scripting use browser-automation.
 metadata:
   category: quality
   related: testing-strategy, qa-test-planning, ci-cd-pipelines, browser-automation, frontend-development, debugging, accessibility-audit, test-driven-development

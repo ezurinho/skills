@@ -1,10 +1,6 @@
 ---
-name: dropbox
-description: |
-  Dropbox API integration with managed OAuth. Files, folders, search, metadata, and cloud storage.
-  Use this skill when users want to manage files and folders in Dropbox, search content, or work with file metadata.
-  For other third party apps, use the api-gateway skill (https://clawhub.ai/byungkyu/api-gateway).
-  Requires network access and valid Maton API key.
+name: dropbox-api
+description: Dropbox API integration with managed OAuth. Files, folders, search, metadata, and cloud storage. Use this skill when users want to manage files and folders in Dropbox, search content, or work with file metadata. For other third party apps, use the api-gateway skill (https://clawhub.ai/byungkyu/api-gateway). Requires network access and valid Maton API key.
 metadata:
   author: maton
   version: "1.0"

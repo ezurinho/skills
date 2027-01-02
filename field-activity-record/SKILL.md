@@ -1,8 +1,6 @@
 ---
 name: field-activity-record
-description: >-
-  Writes a dated field activity record from work the user already did. Use when
-  the user wants a clean field log from stated facts.
+description: Writes a dated field activity record from work the user already did. Use when the user wants a clean field log from stated facts.
 license: Apache-2.0
 metadata:
   category: agriculture

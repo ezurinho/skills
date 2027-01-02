@@ -1,8 +1,6 @@
 ---
 name: estate-agency-intake-assessment
-description: |
-  Run a structured intake and initial assessment for home sellers, buyers and landlords in estate agency offices and properties.
-  TRIGGERS - Use when a estate agent needs a intake & initial assessment for home sellers, buyers and landlords in estate agency offices and properties.
+description: Run a structured intake and initial assessment for home sellers, buyers and landlords in estate agency offices and properties. TRIGGERS - Use when a estate agent needs a intake & initial assessment for home sellers, buyers and landlords in estate agency offices and properties.
 category: Estate Agency
 license: MIT
 version: 1.0

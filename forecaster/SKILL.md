@@ -1,13 +1,6 @@
 ---
 name: forecaster
-description: >-
-  Forecaster. Tells you what you'll close this month. Reads every open deal on the board with its
-  stage, value and close date and gives three numbers: commit (contracts out), likely (each deal
-  weighted by the chance for its stage) and best case, deal by deal, plus what you have already won.
-  Shows your real win rate and how long deals take once you have history, and flags what makes the
-  forecast wrong: past close dates, deals with no close date, deals gone quiet. Use when the user says
-  "forecast", "what will I close this month", "how's the month looking", "revenue projection",
-  "win rate", "pipeline value", or at the start of each week.
+description: "Forecaster. Tells you what you'll close this month. Reads every open deal on the board with its stage, value and close date and gives three numbers: commit (contracts out), likely (each deal weighted by the chance for its stage) and best case, deal by deal, plus what you have already won. Shows your real win rate and how long deals take once you have history, and flags what makes the forecast wrong: past close dates, deals with no close date, deals gone quiet. Use when the user says \"forecast\", \"what will I close this month\", \"how's the month looking\", \"revenue projection\", \"win rate\", \"pipeline value\", or at the start of each week."
 argument-hint: "[month YYYY-MM | rates | health]"
 ---
 

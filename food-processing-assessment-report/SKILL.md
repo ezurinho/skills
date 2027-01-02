@@ -1,8 +1,6 @@
 ---
 name: food-processing-assessment-report
-description: |
-  Assess retailers, wholesalers and consumers and write a defensible findings report as a food production manager.
-  TRIGGERS - Use when a food production manager needs a assessment & findings report for retailers, wholesalers and consumers in food factories and processing plants.
+description: Assess retailers, wholesalers and consumers and write a defensible findings report as a food production manager. TRIGGERS - Use when a food production manager needs a assessment & findings report for retailers, wholesalers and consumers in food factories and processing plants.
 category: Food Processing
 license: MIT
 version: 1.0

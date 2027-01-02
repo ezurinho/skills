@@ -1,9 +1,6 @@
 ---
 name: exec-analytics-mcp
-description: >-
-  Configure and use the Google Analytics MCP server (analytics-mcp) for GA4
-  reports, property lookup, and realtime metrics. Use when the user mentions
-  Google Analytics, GA4, analytics MCP, traffic reports, or conversion funnels.
+description: Configure and use the Google Analytics MCP server (analytics-mcp) for GA4 reports, property lookup, and realtime metrics. Use when the user mentions Google Analytics, GA4, analytics MCP, traffic reports, or conversion funnels.
 ---
 
 # Google Analytics MCP

@@ -1,8 +1,6 @@
 ---
 name: environmental-consulting-service-plan
-description: |
-  Design a realistic, measurable service plan for developers, industries and regulators as a environmental consultant.
-  TRIGGERS - Use when a environmental consultant needs a service plan design for developers, industries and regulators in client sites and consultancy offices.
+description: Design a realistic, measurable service plan for developers, industries and regulators as a environmental consultant. TRIGGERS - Use when a environmental consultant needs a service plan design for developers, industries and regulators in client sites and consultancy offices.
 category: Environmental Consulting
 license: MIT
 version: 1.0

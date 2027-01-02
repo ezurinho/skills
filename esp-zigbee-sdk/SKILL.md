@@ -1,12 +1,6 @@
 ---
-name: esp-zigbee-sdk-skill
-description: >-
-  AI Skill for Espressif ESP Zigbee SDK (v2.x) firmware development. Used when users need to
-  create, modify, or debug Zigbee 3.0 devices on ESP32-H2 / ESP32-C6, including Coordinator /
-  Router / End Device roles, ZHA home-automation device types, ZCL clusters & commands, BDB
-  commissioning (formation / steering / touchlink / finding & binding), gateway/RCP, sleepy
-  end devices, OTA upgrade, and custom clusters.
-  Trigger words: "esp-zigbee-sdk", "ESP Zigbee", "ezbee", "ezb_", "Zigbee", "紫蜂", "ZC", "ZR", "ZED", "ZHA", "ZCL", "BDB", "touchlink", "ESP32-H2", "ESP32-C6", "RCP gateway", "OTA upgrade"
+name: esp-zigbee-sdk
+description: "AI Skill for Espressif ESP Zigbee SDK (v2.x) firmware development. Used when users need to create, modify, or debug Zigbee 3.0 devices on ESP32-H2 / ESP32-C6, including Coordinator / Router / End Device roles, ZHA home-automation device types, ZCL clusters & commands, BDB commissioning (formation / steering / touchlink / finding & binding), gateway/RCP, sleepy end devices, OTA upgrade, and custom clusters. Trigger words: \"esp-zigbee-sdk\", \"ESP Zigbee\", \"ezbee\", \"ezb_\", \"Zigbee\", \"紫蜂\", \"ZC\", \"ZR\", \"ZED\", \"ZHA\", \"ZCL\", \"BDB\", \"touchlink\", \"ESP32-H2\", \"ESP32-C6\", \"RCP gateway\", \"OTA upgrade\""
 license: Apache-2.0
 metadata:
   author: Community

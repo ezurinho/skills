@@ -1,8 +1,6 @@
 ---
 name: environmental-management-plan
-description: |
-  Create environmental management plans.
-  TRIGGERS - Use when user needs help with environmental-management-plan related tasks.
+description: Create environmental management plans. TRIGGERS - Use when user needs help with environmental-management-plan related tasks.
 category: Environmental
 version: 1.0
 ---

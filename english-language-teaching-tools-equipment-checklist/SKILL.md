@@ -1,8 +1,6 @@
 ---
 name: english-language-teaching-tools-equipment-checklist
-description: |
-  Select, check and maintain the tools and equipment a English language teacher relies on.
-  TRIGGERS - Use when a English language teacher needs a tools & equipment checklist for learners of English of all ages and levels in a language school, classroom or online.
+description: Select, check and maintain the tools and equipment a English language teacher relies on. TRIGGERS - Use when a English language teacher needs a tools & equipment checklist for learners of English of all ages and levels in a language school, classroom or online.
 category: English Language Teaching
 license: MIT
 version: 1.0

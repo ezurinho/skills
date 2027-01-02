@@ -1,8 +1,6 @@
 ---
 name: fleet-management-ethics-standards
-description: |
-  Apply the ethical codes and professional standards that govern a fleet manager.
-  TRIGGERS - Use when a fleet manager needs a ethics & professional standards for businesses operating vehicle fleets and their drivers in transport depots and offices.
+description: Apply the ethical codes and professional standards that govern a fleet manager. TRIGGERS - Use when a fleet manager needs a ethics & professional standards for businesses operating vehicle fleets and their drivers in transport depots and offices.
 category: Fleet Management
 license: MIT
 version: 1.0

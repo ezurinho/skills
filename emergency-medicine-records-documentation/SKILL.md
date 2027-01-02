@@ -1,8 +1,6 @@
 ---
 name: emergency-medicine-records-documentation
-description: |
-  Create and maintain accurate, auditable records for work with patients arriving with acute illness or injury.
-  TRIGGERS - Use when a emergency physician needs a records & documentation for patients arriving with acute illness or injury in a hospital emergency department.
+description: Create and maintain accurate, auditable records for work with patients arriving with acute illness or injury. TRIGGERS - Use when a emergency physician needs a records & documentation for patients arriving with acute illness or injury in a hospital emergency department.
 category: Emergency Medicine
 license: MIT
 version: 1.0

@@ -1,17 +1,6 @@
 ---
 name: eu-ja-perheperusteinen-oleskelu
-description: >
-  EU-kansalaisen oleskeluoikeus, perheperusteinen oleskelu, pysyvä
-  oleskelulupa ja Suomen kansalaisuus (ulkomaalaislaki 301/2004,
-  kansalaisuuslaki 359/2003). Käytä tätä skilliä, kun käsitellään
-  EU/ETA-kansalaisen rekisteröintiä ja perheenjäsenten oleskelukortteja,
-  perheenyhdistämistä ja toimeentuloedellytystä, pysyvän oleskeluluvan
-  tai pitkään oleskelleen kolmannen maan kansalaisen aseman edellytyksiä,
-  tai kansalaisuushakemuksen edellytyksiä. Triggeröi sanoista:
-  EU-kansalaisen rekisteröinti, oleskelukortti, perheenyhdistäminen,
-  perheside, toimeentuloedellytys, puolison oleskelulupa, pysyvä
-  oleskelulupa, P-lupa, pitkään oleskellut, kansalaisuushakemus,
-  kielitaitoedellytys, asumisaika.
+description: "EU-kansalaisen oleskeluoikeus, perheperusteinen oleskelu, pysyvä oleskelulupa ja Suomen kansalaisuus (ulkomaalaislaki 301/2004, kansalaisuuslaki 359/2003). Käytä tätä skilliä, kun käsitellään EU/ETA-kansalaisen rekisteröintiä ja perheenjäsenten oleskelukortteja, perheenyhdistämistä ja toimeentuloedellytystä, pysyvän oleskeluluvan tai pitkään oleskelleen kolmannen maan kansalaisen aseman edellytyksiä, tai kansalaisuushakemuksen edellytyksiä. Triggeröi sanoista: EU-kansalaisen rekisteröinti, oleskelukortti, perheenyhdistäminen, perheside, toimeentuloedellytys, puolison oleskelulupa, pysyvä oleskelulupa, P-lupa, pitkään oleskellut, kansalaisuushakemus, kielitaitoedellytys, asumisaika."
 ---
 
 # EU-oleskelu, perheside, pysyvä lupa ja kansalaisuus

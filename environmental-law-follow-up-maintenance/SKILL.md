@@ -1,8 +1,6 @@
 ---
 name: environmental-law-follow-up-maintenance
-description: |
-  Plan follow-up and maintenance so gains for developers, businesses and community groups are checked and sustained.
-  TRIGGERS - Use when a environmental solicitor needs a follow-up & maintenance schedule for developers, businesses and community groups in a law firm and planning inquiries.
+description: Plan follow-up and maintenance so gains for developers, businesses and community groups are checked and sustained. TRIGGERS - Use when a environmental solicitor needs a follow-up & maintenance schedule for developers, businesses and community groups in a law firm and planning inquiries.
 category: Environmental Law
 license: MIT
 version: 1.0

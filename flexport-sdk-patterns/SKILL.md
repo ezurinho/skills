@@ -1,7 +1,6 @@
 ---
 name: flexport-sdk-patterns
-description: >-
-  Design typed adapters for Flexport REST v3 and the Flexport MCP server while preserving their different contracts. Use when building a client library, response parser, MCP transport, or shared integration boundary. Trigger with: "build Flexport client", "type Flexport responses", "connect Flexport MCP".
+description: "Design typed adapters for Flexport REST v3 and the Flexport MCP server while preserving their different contracts. Use when building a client library, response parser, MCP transport, or shared integration boundary. Trigger with: \"build Flexport client\", \"type Flexport responses\", \"connect Flexport MCP\"."
 allowed-tools: Read, Grep, Write, Edit
 version: 2.0.0
 argument-hint: '[language-and-required-capabilities]'

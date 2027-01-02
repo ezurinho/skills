@@ -1,8 +1,6 @@
 ---
 name: financial-planning-feedback-complaints
-description: |
-  Collect feedback from individuals and families planning their financial future and handle complaints fairly and visibly.
-  TRIGGERS - Use when a financial planner needs a feedback & complaints handling for individuals and families planning their financial future in a financial planning firm and client meetings.
+description: Collect feedback from individuals and families planning their financial future and handle complaints fairly and visibly. TRIGGERS - Use when a financial planner needs a feedback & complaints handling for individuals and families planning their financial future in a financial planning firm and client meetings.
 category: Financial Planning
 license: MIT
 version: 1.0

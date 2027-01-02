@@ -1,8 +1,6 @@
 ---
 name: farm-water-management
-description: |
-  Design farm water management.
-  TRIGGERS - Use when user needs help with farm-water-management related tasks.
+description: Design farm water management. TRIGGERS - Use when user needs help with farm-water-management related tasks.
 category: Agriculture
 version: 1.0
 ---

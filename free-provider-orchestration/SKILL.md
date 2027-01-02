@@ -1,13 +1,6 @@
 ---
 name: free-provider-orchestration
-description: >-
-  ALWAYS check before implementing features, multi-file fixes (3+ files),
-  refactors, or new test suites on Neon, and whenever delegating tasks,
-  parallelizing work, choosing models/providers for subagents, or rotating
-  after rate limits. Prioritizes 0%-Pro-quota free models (OpenCode shared +
-  separate promo quotas like iceman-free, Codex GPT-6 Luna, Antigravity Free
-  Hydrogen/Helium) with live model sync, context-aware routing, brief-on-disk
-  handoffs, and surgical Neon orchestration/review.
+description: ALWAYS check before implementing features, multi-file fixes (3+ files), refactors, or new test suites on Neon, and whenever delegating tasks, parallelizing work, choosing models/providers for subagents, or rotating after rate limits. Prioritizes 0%-Pro-quota free models (OpenCode shared + separate promo quotas like iceman-free, Codex GPT-6 Luna, Antigravity Free Hydrogen/Helium) with live model sync, context-aware routing, brief-on-disk handoffs, and surgical Neon orchestration/review.
 ---
 
 # Free Provider Orchestration

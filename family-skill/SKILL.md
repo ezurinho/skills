@@ -1,5 +1,5 @@
 ---
-name: create-family
+name: family-skill
 description: "以庄重与敬意，将对已故亲人的珍贵记忆凝结为 AI Skill。导入聊天记录/照片/书信/音频转写，生成回忆录 + 人物志，支持持续补充与修正。| With solemnity and reverence, crystallize precious memories of deceased family members into an AI Skill. Import chats/photos/letters/audio transcripts, generate Memorial + Portrait, with continuous enrichment."
 argument-hint: "[family-member-name-or-slug]"
 version: "1.0.0"

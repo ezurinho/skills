@@ -1,8 +1,6 @@
 ---
 name: energy-storage-strategy
-description: |
-  Develop energy storage strategies with technology comparison.
-  TRIGGERS - Use when user needs help with energy-storage-strategy related tasks.
+description: Develop energy storage strategies with technology comparison. TRIGGERS - Use when user needs help with energy-storage-strategy related tasks.
 category: Energy
 version: 1.0
 ---

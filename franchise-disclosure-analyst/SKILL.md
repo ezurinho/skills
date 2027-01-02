@@ -1,5 +1,5 @@
 ---
-name: LEG-097-franchise-disclosure-analyst
+name: franchise-disclosure-analyst
 description: "Generated Analytical skill for Legal. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

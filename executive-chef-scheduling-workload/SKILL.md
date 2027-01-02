@@ -1,8 +1,6 @@
 ---
 name: executive-chef-scheduling-workload
-description: |
-  Plan schedules, caseloads and turnaround times for a executive chef in professional kitchens.
-  TRIGGERS - Use when a executive chef needs a scheduling & workload management for diners, kitchen teams and restaurant owners in professional kitchens.
+description: Plan schedules, caseloads and turnaround times for a executive chef in professional kitchens. TRIGGERS - Use when a executive chef needs a scheduling & workload management for diners, kitchen teams and restaurant owners in professional kitchens.
 category: Executive Chef Practice
 license: MIT
 version: 1.0

@@ -1,10 +1,6 @@
 ---
 name: exa-agent-run-verifier
-description: |
-  Verify that a finished Exa Agent run can be used: did it complete or stop at a limit, does the output
-  fit its schema, is every field cited, and did it return as many records as asked. Reads a saved run or
-  gets one by ID; never starts a run. Use when Exa Agent output is about to be relied on, or a run looks
-  short. Trigger with "can I use this Exa research", "did the Exa run finish" or "check this agent run".
+description: "Verify that a finished Exa Agent run can be used: did it complete or stop at a limit, does the output fit its schema, is every field cited, and did it return as many records as asked. Reads a saved run or gets one by ID; never starts a run. Use when Exa Agent output is about to be relied on, or a run looks short. Trigger with \"can I use this Exa research\", \"did the Exa run finish\" or \"check this agent run\"."
 allowed-tools: Read, Glob, Bash(python3:*)
 version: 2.0.0
 author: Jeremy Longshore <jeremy@intentsolutions.io>

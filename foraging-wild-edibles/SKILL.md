@@ -1,7 +1,6 @@
 ---
 name: foraging-wild-edibles
-description: >-
-  Safe identification and harvesting of common wild edible plants. Use when someone wants to supplement food supply with wild plants, learn plant identification skills, or understand what's safe vs dangerous in their local environment.
+description: Safe identification and harvesting of common wild edible plants. Use when someone wants to supplement food supply with wild plants, learn plant identification skills, or understand what's safe vs dangerous in their local environment.
 metadata:
   category: skills
   tagline: >-

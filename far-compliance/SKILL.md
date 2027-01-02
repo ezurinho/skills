@@ -1,8 +1,6 @@
 ---
 name: far-compliance
-description: |
-  Guide Federal Acquisition Regulation compliance.
-  TRIGGERS - Use when user needs help with far-compliance related tasks.
+description: Guide Federal Acquisition Regulation compliance. TRIGGERS - Use when user needs help with far-compliance related tasks.
 category: Government
 version: 1.0
 ---

@@ -1,5 +1,5 @@
 ---
-name: bioconductor-extrachips
+name: extrachips
 description: This package builds on existing tools and adds some simple but extremely useful capabilities for working wth ChIP-Seq data. The focus is on detecting differential binding windows/regions. One set of functions focusses on set-operations retaining mcols for GRanges objects, whilst another group of functions are to aid visualisation of results. Coercion to tibble objects is also implemented.
 when_to_use: Use when: Differential Signal Analysis (Fixed-Width Windows); Differential Signal Analysis (Sliding Windows); Range-Based Operations; ChIP-seq peak analysis (extraChIPs). Not for: Requires R ≥ 4.2.0 and Bioconductor ≥ 3.16
 user-invocable: false

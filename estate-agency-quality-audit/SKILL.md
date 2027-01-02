@@ -1,8 +1,6 @@
 ---
 name: estate-agency-quality-audit
-description: |
-  Audit the quality of estate agent work in estate agency offices and properties and drive measurable improvement.
-  TRIGGERS - Use when a estate agent needs a quality audit for home sellers, buyers and landlords in estate agency offices and properties.
+description: Audit the quality of estate agent work in estate agency offices and properties and drive measurable improvement. TRIGGERS - Use when a estate agent needs a quality audit for home sellers, buyers and landlords in estate agency offices and properties.
 category: Estate Agency
 license: MIT
 version: 1.0

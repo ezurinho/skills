@@ -1,8 +1,6 @@
 ---
 name: facilities-management-service-plan
-description: |
-  Design a realistic, measurable service plan for building occupants, owners and service teams as a facilities manager.
-  TRIGGERS - Use when a facilities manager needs a service plan design for building occupants, owners and service teams in commercial buildings and campuses.
+description: Design a realistic, measurable service plan for building occupants, owners and service teams as a facilities manager. TRIGGERS - Use when a facilities manager needs a service plan design for building occupants, owners and service teams in commercial buildings and campuses.
 category: Facilities Management
 license: MIT
 version: 1.0

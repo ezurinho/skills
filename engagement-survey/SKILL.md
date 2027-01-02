@@ -1,8 +1,6 @@
 ---
 name: engagement-survey
-description: |
-  Create engagement surveys with analysis frameworks.
-  TRIGGERS - Use when user needs help with engagement-survey related tasks.
+description: Create engagement surveys with analysis frameworks. TRIGGERS - Use when user needs help with engagement-survey related tasks.
 category: HR & People
 version: 1.0
 ---

@@ -1,8 +1,6 @@
 ---
 name: experiential-travel-plan
-description: |
-  Design experiential travel packages.
-  TRIGGERS - Use when user needs help with experiential-travel-plan related tasks.
+description: Design experiential travel packages. TRIGGERS - Use when user needs help with experiential-travel-plan related tasks.
 category: Travel & Tourism
 version: 1.0
 ---

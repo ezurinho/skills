@@ -1,8 +1,6 @@
 ---
 name: expansion-playbook
-description: |
-  Create expansion playbooks for upsell and cross-sell.
-  TRIGGERS - Use when user needs help with expansion-playbook related tasks.
+description: Create expansion playbooks for upsell and cross-sell. TRIGGERS - Use when user needs help with expansion-playbook related tasks.
 category: Sales & Marketing
 version: 1.0
 ---

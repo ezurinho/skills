@@ -1,9 +1,6 @@
 ---
 name: forklift-specialist
-description: The forklift itself — rated capacity and load-centre de-rating, data plate,
-  stability triangle and tip-over, attachments, grades and loading docks, pre-start, seatbelt,
-  charging. Reach trucks, order pickers, telehandlers. For site traffic use
-  mobile-plant-traffic-specialist.
+description: The forklift itself — rated capacity and load-centre de-rating, data plate, stability triangle and tip-over, attachments, grades and loading docks, pre-start, seatbelt, charging. Reach trucks, order pickers, telehandlers. For site traffic use mobile-plant-traffic-specialist.
 ---
 
 # Forklift Specialist (powered lift-truck SME)

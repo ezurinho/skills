@@ -1,5 +1,5 @@
 ---
-name: tyc-equity-graph
+name: equity-graph
 description: 股权关系图谱深挖（TYC 独有），股权树/最短路径/关系图谱/控股穿透/总公司一站式分析
 category: group
 version: 1.0

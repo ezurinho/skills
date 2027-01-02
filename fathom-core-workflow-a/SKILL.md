@@ -1,9 +1,6 @@
 ---
 name: fathom-core-workflow-a
-description: |
-  Build a Python pipeline that exports recent Fathom meetings, extracts action items, and reports meeting counts, hours and actions per meeting.
-  Use when analyzing meeting load or pulling follow-ups out of Fathom.
-  Trigger with "export my Fathom meetings", "extract Fathom action items".
+description: Build a Python pipeline that exports recent Fathom meetings, extracts action items, and reports meeting counts, hours and actions per meeting. Use when analyzing meeting load or pulling follow-ups out of Fathom. Trigger with "export my Fathom meetings", "extract Fathom action items".
 allowed-tools: Read, Write, Edit, Bash(python3:*), Bash(curl:*), Grep
 version: 1.7.0
 license: MIT

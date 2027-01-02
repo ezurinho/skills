@@ -1,12 +1,6 @@
 ---
 name: draft-post-batch
-description: >
-  Draft a batch of social media posts directly into Planable as drafts.
-  Use this skill when the user wants to generate multiple posts for a client,
-  create content for a workspace, write a week's worth of posts, batch-create drafts,
-  or says things like "draft posts for [client]", "create 5 posts about [topic]",
-  "fill the calendar for [client]", or "write posts and add them to Planable".
-  Covers posts from a brief for any connected Planable page, Google Business Profile included.
+description: Draft a batch of social media posts directly into Planable as drafts. Use this skill when the user wants to generate multiple posts for a client, create content for a workspace, write a week's worth of posts, batch-create drafts, or says things like "draft posts for [client]", "create 5 posts about [topic]", "fill the calendar for [client]", or "write posts and add them to Planable". Covers posts from a brief for any connected Planable page, Google Business Profile included.
 ---
 
 # Draft a post batch for a client

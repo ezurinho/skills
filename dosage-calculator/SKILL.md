@@ -1,5 +1,5 @@
 ---
-name: HEA-019-dosage-calculator
+name: dosage-calculator
 description: "Generated Conversational skill for Healthcare. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

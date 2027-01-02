@@ -1,8 +1,6 @@
 ---
 name: due-diligence-prep
-description: |
-  Prepare due diligence materials for investment rounds.
-  TRIGGERS - Use when user needs help with due-diligence-prep related tasks.
+description: Prepare due diligence materials for investment rounds. TRIGGERS - Use when user needs help with due-diligence-prep related tasks.
 category: Finance
 version: 1.0
 ---

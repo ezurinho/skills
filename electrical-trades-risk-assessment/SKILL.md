@@ -1,8 +1,6 @@
 ---
 name: electrical-trades-risk-assessment
-description: |
-  Identify, score and control the risks in work for homeowners, businesses and contractors in homes, sites and commercial premises.
-  TRIGGERS - Use when a electrician needs a risk assessment for homeowners, businesses and contractors in homes, sites and commercial premises.
+description: Identify, score and control the risks in work for homeowners, businesses and contractors in homes, sites and commercial premises. TRIGGERS - Use when a electrician needs a risk assessment for homeowners, businesses and contractors in homes, sites and commercial premises.
 category: Electrical Trades
 license: MIT
 version: 1.0

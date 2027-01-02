@@ -1,15 +1,9 @@
 ---
 name: excel-macro-creator
-description: 'Create excel macro creator operations. Auto-activating skill for Business
-  Automation.
+description: "'Create excel macro creator operations. Auto-activating skill for Business Automation. Triggers on: excel macro creator, excel macro creator Part of the Business Automation skill category. Use when working with excel macro creator functionality. Trigger with phrases like \"excel macro creator\", \"excel creator\", \"excel\". '"
 
-  Triggers on: excel macro creator, excel macro creator
 
-  Part of the Business Automation skill category. Use when working with excel macro
-  creator functionality. Trigger with phrases like "excel macro creator", "excel creator",
-  "excel".
 
-  '
 allowed-tools: Read, Write, Edit, Bash(cmd:*)
 version: 1.0.0
 license: MIT

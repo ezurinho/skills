@@ -1,13 +1,6 @@
 ---
 name: engagement-scoping
-description: >
-  Define the scope, success criteria, roles, and boundaries for a consulting engagement.
-  Use when a consultant says "help me scope this engagement", "I need to define what's in
-  and out", "the client keeps adding things", "scope is getting fuzzy", "we need a
-  contracting conversation", "I'm not sure what we actually agreed to", "help me set
-  boundaries with a client", or "what should be in a kickoff". Also trigger when
-  describing an engagement that feels like it is expanding without agreement, or when
-  starting a new client relationship and preparing the initial contract or SOW.
+description: Define the scope, success criteria, roles, and boundaries for a consulting engagement. Use when a consultant says "help me scope this engagement", "I need to define what's in and out", "the client keeps adding things", "scope is getting fuzzy", "we need a contracting conversation", "I'm not sure what we actually agreed to", "help me set boundaries with a client", or "what should be in a kickoff". Also trigger when describing an engagement that feels like it is expanding without agreement, or when starting a new client relationship and preparing the initial contract or SOW.
 ---
 
 ## Overview

@@ -1,9 +1,6 @@
 ---
 name: eval-genius
-description: >-
-  Decide whether an AI/LLM/agent/retrieval system needs an eval, where it fits in the
-  dev process, which one to run, and how to read the result; then design, gate, judge,
-  and defend it. Not ordinary unit tests.
+description: Decide whether an AI/LLM/agent/retrieval system needs an eval, where it fits in the dev process, which one to run, and how to read the result; then design, gate, judge, and defend it. Not ordinary unit tests.
 category: development
 author: Daniel (San) Ávila
 license: MIT

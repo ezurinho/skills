@@ -1,8 +1,6 @@
 ---
 name: forecast-methodology
-description: |
-  Design sales forecasting methodologies.
-  TRIGGERS - Use when user needs help with forecast-methodology related tasks.
+description: Design sales forecasting methodologies. TRIGGERS - Use when user needs help with forecast-methodology related tasks.
 category: Sales & Marketing
 version: 1.0
 ---

@@ -1,8 +1,6 @@
 ---
 name: electrical-business-plan
-description: |
-  Plan electrical businesses.
-  TRIGGERS - Use when user needs help with electrical-business-plan related tasks.
+description: Plan electrical businesses. TRIGGERS - Use when user needs help with electrical-business-plan related tasks.
 category: Skilled Trades
 version: 1.0
 ---

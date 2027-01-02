@@ -1,8 +1,6 @@
 ---
 name: ev-fleet-management
-description: |
-  Manage EV fleet operations.
-  TRIGGERS - Use when user needs help with ev-fleet-management related tasks.
+description: Manage EV fleet operations. TRIGGERS - Use when user needs help with ev-fleet-management related tasks.
 category: Transportation
 version: 1.0
 ---

@@ -1,5 +1,5 @@
 ---
-name: FIN-082-endowment-drawdown-planner
+name: endowment-drawdown-planner
 description: "Generated Analytical skill for Finance. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

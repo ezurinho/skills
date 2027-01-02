@@ -1,8 +1,6 @@
 ---
 name: electrical-engineering-tools-equipment-checklist
-description: |
-  Select, check and maintain the tools and equipment a electrical engineer relies on.
-  TRIGGERS - Use when a electrical engineer needs a tools & equipment checklist for energy, manufacturing and building clients in design offices, plants and substations.
+description: Select, check and maintain the tools and equipment a electrical engineer relies on. TRIGGERS - Use when a electrical engineer needs a tools & equipment checklist for energy, manufacturing and building clients in design offices, plants and substations.
 category: Electrical Engineering
 license: MIT
 version: 1.0

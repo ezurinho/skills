@@ -1,8 +1,6 @@
 ---
 name: elearning-gamification
-description: |
-  Gamify e-learning courses.
-  TRIGGERS - Use when user needs help with elearning-gamification related tasks.
+description: Gamify e-learning courses. TRIGGERS - Use when user needs help with elearning-gamification related tasks.
 category: E-learning
 version: 1.0
 ---

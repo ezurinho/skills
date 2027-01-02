@@ -1,8 +1,6 @@
 ---
 name: ediscovery-plan
-description: |
-  Design eDiscovery plans with workflows.
-  TRIGGERS - Use when user needs help with ediscovery-plan related tasks.
+description: Design eDiscovery plans with workflows. TRIGGERS - Use when user needs help with ediscovery-plan related tasks.
 category: Legal
 version: 1.0
 ---

@@ -1,8 +1,6 @@
 ---
 name: elderly-care-formal-report-writing
-description: |
-  Write formal reports as a elderly care worker and nurse that stand up to scrutiny from any reader.
-  TRIGGERS - Use when a elderly care worker and nurse needs a formal report writing for older people and their families in care homes and people's own homes.
+description: Write formal reports as a elderly care worker and nurse that stand up to scrutiny from any reader. TRIGGERS - Use when a elderly care worker and nurse needs a formal report writing for older people and their families in care homes and people's own homes.
 category: Elderly Care
 license: MIT
 version: 1.0

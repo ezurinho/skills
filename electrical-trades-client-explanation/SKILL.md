@@ -1,8 +1,6 @@
 ---
 name: electrical-trades-client-explanation
-description: |
-  Explain complex electrician matters to homeowners, businesses and contractors in plain, honest language.
-  TRIGGERS - Use when a electrician needs a client explanation & communication guide for homeowners, businesses and contractors in homes, sites and commercial premises.
+description: Explain complex electrician matters to homeowners, businesses and contractors in plain, honest language. TRIGGERS - Use when a electrician needs a client explanation & communication guide for homeowners, businesses and contractors in homes, sites and commercial premises.
 category: Electrical Trades
 license: MIT
 version: 1.0

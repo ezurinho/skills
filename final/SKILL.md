@@ -1,5 +1,5 @@
 ---
-name: event-visual-directions
+name: final
 description: Diagnose fuzzy youth-culture and live-event briefs, translate audience and cultural insights into three structurally distinct visual-experience directions, and screen them for feasibility. Use for early event concept and visual-direction work; do not use for final logo production, finished campaign assets, or generic moodboards based on an already-settled concept.
 ---
 

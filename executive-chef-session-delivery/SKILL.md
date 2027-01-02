@@ -1,8 +1,6 @@
 ---
 name: executive-chef-session-delivery
-description: |
-  Prepare for and deliver a professional session or appointment for diners, kitchen teams and restaurant owners in professional kitchens.
-  TRIGGERS - Use when a executive chef needs a session delivery guide for diners, kitchen teams and restaurant owners in professional kitchens.
+description: Prepare for and deliver a professional session or appointment for diners, kitchen teams and restaurant owners in professional kitchens. TRIGGERS - Use when a executive chef needs a session delivery guide for diners, kitchen teams and restaurant owners in professional kitchens.
 category: Executive Chef Practice
 license: MIT
 version: 1.0

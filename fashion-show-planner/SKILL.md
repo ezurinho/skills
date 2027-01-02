@@ -1,8 +1,6 @@
 ---
 name: fashion-show-planner
-description: |
-  Plan fashion shows with models, venue, and production.
-  TRIGGERS - Use when user needs help with fashion-show-planner related tasks.
+description: Plan fashion shows with models, venue, and production. TRIGGERS - Use when user needs help with fashion-show-planner related tasks.
 category: Fashion & Retail
 version: 1.0
 ---

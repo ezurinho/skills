@@ -1,8 +1,6 @@
 ---
 name: episode-outline
-description: |
-  Outline episodes with scenes and plot progression.
-  TRIGGERS - Use when user needs help with episode-outline related tasks.
+description: Outline episodes with scenes and plot progression. TRIGGERS - Use when user needs help with episode-outline related tasks.
 category: Media
 version: 1.0
 ---

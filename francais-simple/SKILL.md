@@ -1,15 +1,7 @@
 ---
 name: francais-simple
 version: 1.0.0
-description: |
-  Rédiger ou réécrire un texte technique en français clair, précis et sans
-  remplissage. Utiliser ce skill pour la documentation, les README, les
-  procédures, les runbooks, les messages d'erreur, les notes de version, les
-  rapports d'incident et les guides API. L'utiliser aussi quand l'utilisateur
-  demande du « français simple », un texte lisible, un style direct, une
-  rédaction pour des lecteurs non spécialistes ou un texte facile à traduire.
-  Applique des principes adaptés de l'ASD-STE100 : phrases courtes, un terme par
-  concept, voix active, temps simples et condition avant l'action.
+description: "Rédiger ou réécrire un texte technique en français clair, précis et sans remplissage. Utiliser ce skill pour la documentation, les README, les procédures, les runbooks, les messages d'erreur, les notes de version, les rapports d'incident et les guides API. L'utiliser aussi quand l'utilisateur demande du « français simple », un texte lisible, un style direct, une rédaction pour des lecteurs non spécialistes ou un texte facile à traduire. Applique des principes adaptés de l'ASD-STE100 : phrases courtes, un terme par concept, voix active, temps simples et condition avant l'action."
 license: MIT
 compatibility: claude-code cursor codex gemini-cli opencode
 metadata:

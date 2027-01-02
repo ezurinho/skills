@@ -1,7 +1,6 @@
 ---
 name: flexport-common-errors
-description: >-
-  Classify Flexport REST, OAuth, webhook, and MCP failures into safe operator actions. Use when triaging status/code/message errors, permission failures, validation problems, or ambiguous mutations. Trigger with: "debug Flexport error", "Flexport 422", "Flexport permission denied".
+description: "Classify Flexport REST, OAuth, webhook, and MCP failures into safe operator actions. Use when triaging status/code/message errors, permission failures, validation problems, or ambiguous mutations. Trigger with: \"debug Flexport error\", \"Flexport 422\", \"Flexport permission denied\"."
 allowed-tools: Read, Grep, Write, Edit
 version: 2.0.0
 argument-hint: '[redacted-failure-receipt]'

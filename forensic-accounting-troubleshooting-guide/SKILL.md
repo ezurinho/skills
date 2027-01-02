@@ -1,8 +1,6 @@
 ---
 name: forensic-accounting-troubleshooting-guide
-description: |
-  Diagnose and resolve common problems a forensic accountant meets in an accountancy firm and legal proceedings.
-  TRIGGERS - Use when a forensic accountant needs a troubleshooting & problem solving for courts, insurers and businesses investigating financial wrongdoing in an accountancy firm and legal proceedings.
+description: Diagnose and resolve common problems a forensic accountant meets in an accountancy firm and legal proceedings. TRIGGERS - Use when a forensic accountant needs a troubleshooting & problem solving for courts, insurers and businesses investigating financial wrongdoing in an accountancy firm and legal proceedings.
 category: Forensic Accounting
 license: MIT
 version: 1.0

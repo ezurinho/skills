@@ -1,7 +1,6 @@
 ---
 name: fireflies-sdk-patterns
-description: >-
-  Build a typed, bounded Fireflies GraphQL client with operation names, variables, error handling, redaction, and dependency injection. Use when replacing ad hoc requests or a fictional SDK wrapper. Trigger with "Fireflies client pattern", "type Fireflies GraphQL", or "Fireflies API wrapper".
+description: Build a typed, bounded Fireflies GraphQL client with operation names, variables, error handling, redaction, and dependency injection. Use when replacing ad hoc requests or a fictional SDK wrapper. Trigger with "Fireflies client pattern", "type Fireflies GraphQL", or "Fireflies API wrapper".
 allowed-tools: Read,Glob,Grep,Write,Edit
 argument-hint: "<repository-path> <language>"
 version: 1.12.0

@@ -1,5 +1,5 @@
 ---
-name: seo-20-entity-visibility
+name: entity-visibility
 description: Entity visibility (SEO). Use when the request involves: entity authority, knowledge graph. Not for topics owned by sibling SEO skills or other categories; routed by seo-master.
 ---
 

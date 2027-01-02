@@ -1,8 +1,6 @@
 ---
 name: early-childhood-education-new-client-onboarding
-description: |
-  Onboard young children and their families smoothly into a early years educator's service in a nursery or early years setting.
-  TRIGGERS - Use when a early years educator needs a new client onboarding pack for young children and their families in a nursery or early years setting.
+description: Onboard young children and their families smoothly into a early years educator's service in a nursery or early years setting. TRIGGERS - Use when a early years educator needs a new client onboarding pack for young children and their families in a nursery or early years setting.
 category: Early Childhood Education
 license: MIT
 version: 1.0

@@ -1,8 +1,6 @@
 ---
 name: educational-leadership-professional-development
-description: |
-  Plan and evidence continuing professional development for a practising headteacher and school leader.
-  TRIGGERS - Use when a headteacher and school leader needs a continuing professional development plan for schools, staff, pupils and governing bodies in a school or multi-school trust.
+description: Plan and evidence continuing professional development for a practising headteacher and school leader. TRIGGERS - Use when a headteacher and school leader needs a continuing professional development plan for schools, staff, pupils and governing bodies in a school or multi-school trust.
 category: Educational Leadership
 license: MIT
 version: 1.0

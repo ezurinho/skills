@@ -1,5 +1,5 @@
 ---
-name: drinking-culture
+name: drinking-culture-skill
 description: "中国酒桌文化 AI 助手。根据场景、身份、关系，实时生成敬酒词、座次安排、挡酒话术、品酒指南，让你在任何饭局都游刃有余。| Chinese drinking culture AI assistant. Generate toasts, seating arrangements, refusal tactics, and wine knowledge based on context."
 argument-hint: "[场景/scene]"
 version: "1.0.0"

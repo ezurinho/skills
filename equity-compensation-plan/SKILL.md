@@ -1,8 +1,6 @@
 ---
 name: equity-compensation-plan
-description: |
-  Design equity compensation plans.
-  TRIGGERS - Use when user needs help with equity-compensation-plan related tasks.
+description: Design equity compensation plans. TRIGGERS - Use when user needs help with equity-compensation-plan related tasks.
 category: HR & People
 version: 1.0
 ---

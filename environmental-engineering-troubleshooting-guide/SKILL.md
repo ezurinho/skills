@@ -1,8 +1,6 @@
 ---
 name: environmental-engineering-troubleshooting-guide
-description: |
-  Diagnose and resolve common problems a environmental engineer meets in treatment plants, client sites and design offices.
-  TRIGGERS - Use when a environmental engineer needs a troubleshooting & problem solving for water companies, industries and regulators in treatment plants, client sites and design offices.
+description: Diagnose and resolve common problems a environmental engineer meets in treatment plants, client sites and design offices. TRIGGERS - Use when a environmental engineer needs a troubleshooting & problem solving for water companies, industries and regulators in treatment plants, client sites and design offices.
 category: Environmental Engineering
 license: MIT
 version: 1.0

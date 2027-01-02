@@ -1,8 +1,6 @@
 ---
 name: electrical-energy-specialist
-description: Electrical safety and stored-energy release — electric shock, arc flash, live vs
-  de-energised work, isolate and prove dead, overhead and underground power lines and approach
-  distances (NZECP 34), hot work, high-pressure release.
+description: Electrical safety and stored-energy release — electric shock, arc flash, live vs de-energised work, isolate and prove dead, overhead and underground power lines and approach distances (NZECP 34), hot work, high-pressure release.
 ---
 
 # Electrical & Energy Specialist (stored/released energy SME)

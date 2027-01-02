@@ -1,8 +1,6 @@
 ---
 name: fleet-management-referral-coordination
-description: |
-  Refer businesses operating vehicle fleets and their drivers onward and coordinate with other professionals and services.
-  TRIGGERS - Use when a fleet manager needs a referral & coordination for businesses operating vehicle fleets and their drivers in transport depots and offices.
+description: Refer businesses operating vehicle fleets and their drivers onward and coordinate with other professionals and services. TRIGGERS - Use when a fleet manager needs a referral & coordination for businesses operating vehicle fleets and their drivers in transport depots and offices.
 category: Fleet Management
 license: MIT
 version: 1.0

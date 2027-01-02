@@ -1,8 +1,6 @@
 ---
 name: family-law-stakeholder-presentation
-description: |
-  Present family law solicitor findings and proposals to decision-makers and stakeholders.
-  TRIGGERS - Use when a family law solicitor needs a stakeholder presentation for clients dealing with divorce, children and family finances in a law firm and family court.
+description: Present family law solicitor findings and proposals to decision-makers and stakeholders. TRIGGERS - Use when a family law solicitor needs a stakeholder presentation for clients dealing with divorce, children and family finances in a law firm and family court.
 category: Family Law
 license: MIT
 version: 1.0

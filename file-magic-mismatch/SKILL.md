@@ -1,5 +1,5 @@
 ---
-name: file-magic-mismatch-counterexample
+name: file-magic-mismatch
 description: Generated counterexample containing a static asset whose extension does not match its content
 ---
 

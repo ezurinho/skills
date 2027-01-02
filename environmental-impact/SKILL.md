@@ -1,8 +1,6 @@
 ---
 name: environmental-impact
-description: |
-  Write environmental impact assessment outlines.
-  TRIGGERS - Use when user needs help with environmental-impact related tasks.
+description: Write environmental impact assessment outlines. TRIGGERS - Use when user needs help with environmental-impact related tasks.
 category: Architecture
 version: 1.0
 ---

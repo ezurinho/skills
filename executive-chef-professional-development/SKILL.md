@@ -1,8 +1,6 @@
 ---
 name: executive-chef-professional-development
-description: |
-  Plan and evidence continuing professional development for a practising executive chef.
-  TRIGGERS - Use when a executive chef needs a continuing professional development plan for diners, kitchen teams and restaurant owners in professional kitchens.
+description: Plan and evidence continuing professional development for a practising executive chef. TRIGGERS - Use when a executive chef needs a continuing professional development plan for diners, kitchen teams and restaurant owners in professional kitchens.
 category: Executive Chef Practice
 license: MIT
 version: 1.0

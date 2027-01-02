@@ -1,7 +1,6 @@
 ---
 name: fireflies-ci-integration
-description: >-
-  Build a Fireflies CI lane with static GraphQL validation, synthetic fixtures, secret scanning, webhook vectors, and narrowly gated live tests. Use when adding automated verification. Trigger with "Fireflies CI", "test Fireflies GraphQL", or "Fireflies contract test".
+description: Build a Fireflies CI lane with static GraphQL validation, synthetic fixtures, secret scanning, webhook vectors, and narrowly gated live tests. Use when adding automated verification. Trigger with "Fireflies CI", "test Fireflies GraphQL", or "Fireflies contract test".
 allowed-tools: Read,Glob,Grep,Write,Edit
 argument-hint: "<repository-path> <workflow-scope>"
 version: 1.12.0

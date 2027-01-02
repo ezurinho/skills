@@ -1,8 +1,6 @@
 ---
 name: environmental-law-intake-assessment
-description: |
-  Run a structured intake and initial assessment for developers, businesses and community groups in a law firm and planning inquiries.
-  TRIGGERS - Use when a environmental solicitor needs a intake & initial assessment for developers, businesses and community groups in a law firm and planning inquiries.
+description: Run a structured intake and initial assessment for developers, businesses and community groups in a law firm and planning inquiries. TRIGGERS - Use when a environmental solicitor needs a intake & initial assessment for developers, businesses and community groups in a law firm and planning inquiries.
 category: Environmental Law
 license: MIT
 version: 1.0

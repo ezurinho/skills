@@ -1,8 +1,6 @@
 ---
 name: farm-to-table-guide
-description: |
-  Guide farm-to-table restaurant partnerships.
-  TRIGGERS - Use when user needs help with farm-to-table-guide related tasks.
+description: Guide farm-to-table restaurant partnerships. TRIGGERS - Use when user needs help with farm-to-table-guide related tasks.
 category: Agriculture
 version: 1.0
 ---

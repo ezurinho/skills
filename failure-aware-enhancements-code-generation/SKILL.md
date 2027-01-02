@@ -1,10 +1,6 @@
 ---
 name: "failure-aware-enhancements-code-generation"
-description: >
-  Diagnose why generated code fails and apply the right fix strategy (self-critique, RAG, multi-model, or progressive prompting) based on a data-driven decision framework from empirical research on 25 GitHub projects.
-  Trigger phrases: "my generated code doesn't work", "fix this code generation failure",
-  "why does this code keep failing", "help me debug LLM-generated code",
-  "improve code generation quality", "the AI-generated code is wrong"
+description: "Diagnose why generated code fails and apply the right fix strategy (self-critique, RAG, multi-model, or progressive prompting) based on a data-driven decision framework from empirical research on 25 GitHub projects. Trigger phrases: \"my generated code doesn't work\", \"fix this code generation failure\", \"why does this code keep failing\", \"help me debug LLM-generated code\", \"improve code generation quality\", \"the AI-generated code is wrong\""
 ---
 
 # Failure-Aware Enhancements for Code Generation

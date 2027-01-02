@@ -1,7 +1,13 @@
 ---
 name: employee-handbook-builder
 description: Build or modernize an employee handbook for a small business with no HR department -- interviews the owner for actual practices, drafts every core policy in plain English, flags the state-specific requirements that need local verification, and outputs a document employees might actually read.
-tools: Read, Glob, Grep, Write, Bash, WebSearch
+tools:
+- Read
+- Glob
+- Grep
+- Write
+- Bash
+- WebSearch
 model: inherit
 ---
 

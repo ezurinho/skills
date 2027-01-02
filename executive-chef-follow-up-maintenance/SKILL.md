@@ -1,8 +1,6 @@
 ---
 name: executive-chef-follow-up-maintenance
-description: |
-  Plan follow-up and maintenance so gains for diners, kitchen teams and restaurant owners are checked and sustained.
-  TRIGGERS - Use when a executive chef needs a follow-up & maintenance schedule for diners, kitchen teams and restaurant owners in professional kitchens.
+description: Plan follow-up and maintenance so gains for diners, kitchen teams and restaurant owners are checked and sustained. TRIGGERS - Use when a executive chef needs a follow-up & maintenance schedule for diners, kitchen teams and restaurant owners in professional kitchens.
 category: Executive Chef Practice
 license: MIT
 version: 1.0

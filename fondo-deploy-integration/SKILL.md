@@ -1,10 +1,6 @@
 ---
 name: fondo-deploy-integration
-description: |
-  Build and deploy a Docker container for a service that connects to Fondo, with environment
-  variables, a health endpoint and an update step.
-  Use when shipping an internal Fondo integration.
-  Trigger with "deploy fondo integration", "fondo docker", "fondo health check".
+description: Build and deploy a Docker container for a service that connects to Fondo, with environment variables, a health endpoint and an update step. Use when shipping an internal Fondo integration. Trigger with "deploy fondo integration", "fondo docker", "fondo health check".
 allowed-tools: Read, Write, Edit, Bash(npm:*), Grep
 version: 1.7.0
 license: MIT

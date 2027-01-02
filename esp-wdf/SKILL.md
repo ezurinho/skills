@@ -1,12 +1,6 @@
 ---
-name: esp-wdf-skill
-description: >-
-  AI Skill for Espressif ESP-WDF (WebAssembly Development Framework) application development.
-  Used when users need to create, modify, build, or debug WebAssembly (WASM/WAMR) applications
-  targeting ESP32-series chips, including WAMR App Framework (timer/event/request), VFS/ioctl
-  peripheral access (GPIO/UART/I2C/SPI/LEDC), BSD socket networking, pthread concurrency, and
-  extended adapters (LVGL/HTTP/MQTT/RainMaker/Wi-Fi Provisioning).
-  Trigger words: "ESP-WDF", "WASM", "WebAssembly", "WAMR", "esp-wasmachine", "wasm app", "on_init", "api_register_resource_handler", "esp-wdf", "WASM开发框架", "虚拟机应用", "嘉立创WebAssembly", "ESP32", "Espressif"
+name: esp-wdf
+description: "AI Skill for Espressif ESP-WDF (WebAssembly Development Framework) application development. Used when users need to create, modify, build, or debug WebAssembly (WASM/WAMR) applications targeting ESP32-series chips, including WAMR App Framework (timer/event/request), VFS/ioctl peripheral access (GPIO/UART/I2C/SPI/LEDC), BSD socket networking, pthread concurrency, and extended adapters (LVGL/HTTP/MQTT/RainMaker/Wi-Fi Provisioning). Trigger words: \"ESP-WDF\", \"WASM\", \"WebAssembly\", \"WAMR\", \"esp-wasmachine\", \"wasm app\", \"on_init\", \"api_register_resource_handler\", \"esp-wdf\", \"WASM开发框架\", \"虚拟机应用\", \"嘉立创WebAssembly\", \"ESP32\", \"Espressif\""
 license: Apache-2.0
 metadata:
   author: Community

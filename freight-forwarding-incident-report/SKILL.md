@@ -1,8 +1,6 @@
 ---
 name: freight-forwarding-incident-report
-description: |
-  Respond to, record and learn from incidents involving importers, exporters and carriers in freight offices, ports and airports.
-  TRIGGERS - Use when a freight forwarder needs a incident reporting & response for importers, exporters and carriers in freight offices, ports and airports.
+description: Respond to, record and learn from incidents involving importers, exporters and carriers in freight offices, ports and airports. TRIGGERS - Use when a freight forwarder needs a incident reporting & response for importers, exporters and carriers in freight offices, ports and airports.
 category: Freight Forwarding
 license: MIT
 version: 1.0

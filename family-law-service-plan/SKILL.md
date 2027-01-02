@@ -1,8 +1,6 @@
 ---
 name: family-law-service-plan
-description: |
-  Design a realistic, measurable service plan for clients dealing with divorce, children and family finances as a family law solicitor.
-  TRIGGERS - Use when a family law solicitor needs a service plan design for clients dealing with divorce, children and family finances in a law firm and family court.
+description: Design a realistic, measurable service plan for clients dealing with divorce, children and family finances as a family law solicitor. TRIGGERS - Use when a family law solicitor needs a service plan design for clients dealing with divorce, children and family finances in a law firm and family court.
 category: Family Law
 license: MIT
 version: 1.0

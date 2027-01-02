@@ -1,7 +1,6 @@
 ---
 name: flexport-prod-checklist
-description: >-
-  Validate and gate a Flexport integration for production with evidence across auth, versioning, data, mutations, webhooks, recovery, and rollback. Use when preparing to enable live traffic or a new provider capability. Trigger with: "Flexport production checklist", "launch Flexport integration", "go live with Flexport".
+description: "Validate and gate a Flexport integration for production with evidence across auth, versioning, data, mutations, webhooks, recovery, and rollback. Use when preparing to enable live traffic or a new provider capability. Trigger with: \"Flexport production checklist\", \"launch Flexport integration\", \"go live with Flexport\"."
 allowed-tools: Read, Grep, Write, Edit
 version: 2.0.0
 argument-hint: '[release-sha-and-approved-capabilities]'

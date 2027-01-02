@@ -1,8 +1,6 @@
 ---
 name: festival-tourism-plan
-description: |
-  Design festival tourism.
-  TRIGGERS - Use when user needs help with festival-tourism-plan related tasks.
+description: Design festival tourism. TRIGGERS - Use when user needs help with festival-tourism-plan related tasks.
 category: Travel & Tourism
 version: 1.0
 ---

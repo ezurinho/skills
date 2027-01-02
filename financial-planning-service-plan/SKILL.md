@@ -1,8 +1,6 @@
 ---
 name: financial-planning-service-plan
-description: |
-  Design a realistic, measurable service plan for individuals and families planning their financial future as a financial planner.
-  TRIGGERS - Use when a financial planner needs a service plan design for individuals and families planning their financial future in a financial planning firm and client meetings.
+description: Design a realistic, measurable service plan for individuals and families planning their financial future as a financial planner. TRIGGERS - Use when a financial planner needs a service plan design for individuals and families planning their financial future in a financial planning firm and client meetings.
 category: Financial Planning
 license: MIT
 version: 1.0

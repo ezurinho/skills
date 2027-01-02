@@ -1,8 +1,6 @@
 ---
 name: educational-leadership-handover-briefing
-description: |
-  Hand over schools, staff, pupils and governing bodies or active work to another professional without losing critical detail.
-  TRIGGERS - Use when a headteacher and school leader needs a handover briefing for schools, staff, pupils and governing bodies in a school or multi-school trust.
+description: Hand over schools, staff, pupils and governing bodies or active work to another professional without losing critical detail. TRIGGERS - Use when a headteacher and school leader needs a handover briefing for schools, staff, pupils and governing bodies in a school or multi-school trust.
 category: Educational Leadership
 license: MIT
 version: 1.0

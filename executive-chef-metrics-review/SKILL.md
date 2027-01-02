@@ -1,8 +1,6 @@
 ---
 name: executive-chef-metrics-review
-description: |
-  Track, interpret and act on the outcome metrics that matter for a executive chef.
-  TRIGGERS - Use when a executive chef needs a metrics & outcomes review for diners, kitchen teams and restaurant owners in professional kitchens.
+description: Track, interpret and act on the outcome metrics that matter for a executive chef. TRIGGERS - Use when a executive chef needs a metrics & outcomes review for diners, kitchen teams and restaurant owners in professional kitchens.
 category: Executive Chef Practice
 license: MIT
 version: 1.0

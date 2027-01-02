@@ -1,8 +1,6 @@
 ---
 name: film-production-troubleshooting-guide
-description: |
-  Diagnose and resolve common problems a film producer and production manager meets in production offices and filming locations.
-  TRIGGERS - Use when a film producer and production manager needs a troubleshooting & problem solving for production companies, cast, crew and financiers in production offices and filming locations.
+description: Diagnose and resolve common problems a film producer and production manager meets in production offices and filming locations. TRIGGERS - Use when a film producer and production manager needs a troubleshooting & problem solving for production companies, cast, crew and financiers in production offices and filming locations.
 category: Film Production
 license: MIT
 version: 1.0

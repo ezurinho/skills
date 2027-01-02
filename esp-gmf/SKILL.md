@@ -1,13 +1,6 @@
 ---
-name: esp-gmf-skill
-description: >-
-  AI Skill for ESP-GMF (Espressif General Multimedia Framework) development on ESP32 chips.
-  Used when users need to build, modify, or debug ESP-GMF audio/video/image streaming pipelines,
-  including element/pipeline/pool construction, codec decode/encode, audio effects, IO sources
-  (file/http/flash/codec_dev), recording, muxing, and the high-level packages esp_audio_simple_player,
-  esp_player, esp_capture.
-  Trigger words: "ESP-GMF", "GMF", "gmf_core", "gmf_audio", "gmf_io", "esp_player", "esp_capture",
-  "esp_audio_simple_player", "esp_gmf_pipeline", "esp_gmf_element", "esp_gmf_pool", "多媒体框架", "音频流水线", "播放器", "录音"
+name: esp-gmf
+description: "AI Skill for ESP-GMF (Espressif General Multimedia Framework) development on ESP32 chips. Used when users need to build, modify, or debug ESP-GMF audio/video/image streaming pipelines, including element/pipeline/pool construction, codec decode/encode, audio effects, IO sources (file/http/flash/codec_dev), recording, muxing, and the high-level packages esp_audio_simple_player, esp_player, esp_capture. Trigger words: \"ESP-GMF\", \"GMF\", \"gmf_core\", \"gmf_audio\", \"gmf_io\", \"esp_player\", \"esp_capture\", \"esp_audio_simple_player\", \"esp_gmf_pipeline\", \"esp_gmf_element\", \"esp_gmf_pool\", \"多媒体框架\", \"音频流水线\", \"播放器\", \"录音\""
 license: LicenseRef-Espressif-Modified-MIT
 metadata:
   author: Community

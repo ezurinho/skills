@@ -1,8 +1,6 @@
 ---
 name: forensic-accounting-mentoring-training
-description: |
-  Train and mentor junior colleagues toward competent, safe forensic accountant practice.
-  TRIGGERS - Use when a forensic accountant needs a mentoring & training junior staff for courts, insurers and businesses investigating financial wrongdoing in an accountancy firm and legal proceedings.
+description: Train and mentor junior colleagues toward competent, safe forensic accountant practice. TRIGGERS - Use when a forensic accountant needs a mentoring & training junior staff for courts, insurers and businesses investigating financial wrongdoing in an accountancy firm and legal proceedings.
 category: Forensic Accounting
 license: MIT
 version: 1.0

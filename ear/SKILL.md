@@ -1,15 +1,6 @@
 ---
 name: ear
-description: >
-  Export Administration Regulations (EAR, 15 CFR Parts 730-774) compliance advisor - ECCN
-  classification across all 10 CCL categories and 5 product groups (A-E), EAR99 determination,
-  jurisdiction analysis (EAR vs ITAR order of review), license requirement analysis via Country
-  Chart, all license exceptions (LVS, GBS, SPP, TMP, RPL, GOV, TSU, ENC, TSR, APP, BAG, AVS,
-  APR, STA), end-user/end-use controls (Entity List, Denied Persons List, Unverified List, MEU List),
-  deemed export rules, Foreign Direct Product Rule (FDPR), de minimis thresholds, 10 General
-  Prohibitions, SNAP-R license applications, voluntary self-disclosure, civil/criminal penalties,
-  Export Compliance Program (ECP) design, and EAR vs ITAR jurisdiction determination. Use for
-  any dual-use export control, CCL classification, or BIS compliance question.
+description: Export Administration Regulations (EAR, 15 CFR Parts 730-774) compliance advisor - ECCN classification across all 10 CCL categories and 5 product groups (A-E), EAR99 determination, jurisdiction analysis (EAR vs ITAR order of review), license requirement analysis via Country Chart, all license exceptions (LVS, GBS, SPP, TMP, RPL, GOV, TSU, ENC, TSR, APP, BAG, AVS, APR, STA), end-user/end-use controls (Entity List, Denied Persons List, Unverified List, MEU List), deemed export rules, Foreign Direct Product Rule (FDPR), de minimis thresholds, 10 General Prohibitions, SNAP-R license applications, voluntary self-disclosure, civil/criminal penalties, Export Compliance Program (ECP) design, and EAR vs ITAR jurisdiction determination. Use for any dual-use export control, CCL classification, or BIS compliance question.
 ---
 
 # Export Administration Regulations (EAR) Compliance Skill

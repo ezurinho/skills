@@ -1,7 +1,6 @@
 ---
 name: flyio-cost-tuning
-description: >-
-  Analyze Fly.io Machine, volume, network, IP, and Managed Postgres cost drivers without freezing volatile prices. Use when reducing spend or forecasting capacity. Trigger with: "audit Fly bill", "right-size Fly Machines", "reduce Fly idle cost".
+description: "Analyze Fly.io Machine, volume, network, IP, and Managed Postgres cost drivers without freezing volatile prices. Use when reducing spend or forecasting capacity. Trigger with: \"audit Fly bill\", \"right-size Fly Machines\", \"reduce Fly idle cost\"."
 allowed-tools: Read, Grep, Write, Edit
 version: 2.0.0
 argument-hint: '[organization-app-and-billing-window]'

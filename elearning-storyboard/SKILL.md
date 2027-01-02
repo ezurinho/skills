@@ -1,8 +1,6 @@
 ---
 name: elearning-storyboard
-description: |
-  Create e-learning storyboards.
-  TRIGGERS - Use when user needs help with elearning-storyboard related tasks.
+description: Create e-learning storyboards. TRIGGERS - Use when user needs help with elearning-storyboard related tasks.
 category: E-learning
 version: 1.0
 ---

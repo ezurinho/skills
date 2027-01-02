@@ -1,16 +1,6 @@
 ---
 name: drive-automation-session
-description: >-
-  Drive an already-reserved Kobiton device from a natural-language intent.
-  Opens an automation Appium session directly against the Kobiton WebDriver
-  hub, runs an observe-decide-act loop with one action per iteration, pauses
-  to ask the user when stuck (same-action repetition, screen unchanged, or
-  model self-declared blocker), and returns the session id. Use when the
-  user says "drive the device to X", describes a flow they want exercised
-  on a reserved device, or asks to "automate this intent on Kobiton".
-  Complements run-interactive-session (which uses the CLI session type) by
-  using the automation session type so the resulting session is consumable
-  by saveTestCase and the existing test-run authoring flow.
+description: Drive an already-reserved Kobiton device from a natural-language intent. Opens an automation Appium session directly against the Kobiton WebDriver hub, runs an observe-decide-act loop with one action per iteration, pauses to ask the user when stuck (same-action repetition, screen unchanged, or model self-declared blocker), and returns the session id. Use when the user says "drive the device to X", describes a flow they want exercised on a reserved device, or asks to "automate this intent on Kobiton". Complements run-interactive-session (which uses the CLI session type) by using the automation session type so the resulting session is consumable by saveTestCase and the existing test-run authoring flow.
 allowed-tools: >-
   Read, Edit,
   Bash(node:*),

@@ -1,8 +1,6 @@
 ---
 name: ev-transition-plan
-description: |
-  Plan EV fleet transition with charging and economics.
-  TRIGGERS - Use when user needs help with ev-transition-plan related tasks.
+description: Plan EV fleet transition with charging and economics. TRIGGERS - Use when user needs help with ev-transition-plan related tasks.
 category: Automotive
 version: 1.0
 ---

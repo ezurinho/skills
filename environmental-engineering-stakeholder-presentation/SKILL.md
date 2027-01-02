@@ -1,8 +1,6 @@
 ---
 name: environmental-engineering-stakeholder-presentation
-description: |
-  Present environmental engineer findings and proposals to decision-makers and stakeholders.
-  TRIGGERS - Use when a environmental engineer needs a stakeholder presentation for water companies, industries and regulators in treatment plants, client sites and design offices.
+description: Present environmental engineer findings and proposals to decision-makers and stakeholders. TRIGGERS - Use when a environmental engineer needs a stakeholder presentation for water companies, industries and regulators in treatment plants, client sites and design offices.
 category: Environmental Engineering
 license: MIT
 version: 1.0

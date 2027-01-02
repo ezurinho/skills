@@ -1,4 +1,5 @@
 ---
+name: existing-skill
 description: "Lint markdown files for style and grammar issues."
 allowed-tools: Read, Write, Edit
 model: sonnet

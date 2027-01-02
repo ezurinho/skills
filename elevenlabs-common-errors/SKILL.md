@@ -1,11 +1,6 @@
 ---
 name: elevenlabs-common-errors
-description: |
-  Diagnose and fix ElevenLabs API errors by HTTP status code.
-  Use when encountering ElevenLabs errors, debugging failed TTS/STS requests,
-  or troubleshooting voice cloning and streaming issues.
-  Trigger with "elevenlabs error", "fix elevenlabs", "elevenlabs not working",
-  "debug elevenlabs", "elevenlabs 401", "elevenlabs 429", "elevenlabs 400".
+description: Diagnose and fix ElevenLabs API errors by HTTP status code. Use when encountering ElevenLabs errors, debugging failed TTS/STS requests, or troubleshooting voice cloning and streaming issues. Trigger with "elevenlabs error", "fix elevenlabs", "elevenlabs not working", "debug elevenlabs", "elevenlabs 401", "elevenlabs 429", "elevenlabs 400".
 allowed-tools: Bash(curl:*), Bash(node:*)
 version: 1.6.0
 license: MIT

@@ -1,8 +1,6 @@
 ---
 name: food-processing-emergency-procedure
-description: |
-  Respond to emergencies in food factories and processing plants calmly, in role and in the right order.
-  TRIGGERS - Use when a food production manager needs a emergency response procedure for retailers, wholesalers and consumers in food factories and processing plants.
+description: Respond to emergencies in food factories and processing plants calmly, in role and in the right order. TRIGGERS - Use when a food production manager needs a emergency response procedure for retailers, wholesalers and consumers in food factories and processing plants.
 category: Food Processing
 license: MIT
 version: 1.0

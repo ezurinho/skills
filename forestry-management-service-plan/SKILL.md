@@ -1,8 +1,6 @@
 ---
 name: forestry-management-service-plan
-description: |
-  Design a realistic, measurable service plan for timber buyers, landowners and conservation bodies as a forest manager.
-  TRIGGERS - Use when a forest manager needs a service plan design for timber buyers, landowners and conservation bodies in forests and woodland estates.
+description: Design a realistic, measurable service plan for timber buyers, landowners and conservation bodies as a forest manager. TRIGGERS - Use when a forest manager needs a service plan design for timber buyers, landowners and conservation bodies in forests and woodland estates.
 category: Forestry Management
 license: MIT
 version: 1.0

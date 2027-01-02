@@ -1,8 +1,6 @@
 ---
 name: focus-group-guide
-description: |
-  Create focus group discussion guides with facilitation.
-  TRIGGERS - Use when user needs help with focus-group-guide related tasks.
+description: Create focus group discussion guides with facilitation. TRIGGERS - Use when user needs help with focus-group-guide related tasks.
 category: Consulting
 version: 1.0
 ---

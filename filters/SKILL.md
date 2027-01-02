@@ -1,5 +1,5 @@
 ---
-name: seo-09-filters
+name: filters
 description: Filters (SEO). Use when the request involves: woocommerce filter, layered nav. Not for topics owned by sibling SEO skills or other categories; routed by seo-master.
 ---
 

@@ -1,8 +1,6 @@
 ---
 name: ecommerce-migration-plan
-description: |
-  Plan ecommerce platform migrations.
-  TRIGGERS - Use when user needs help with ecommerce-migration-plan related tasks.
+description: Plan ecommerce platform migrations. TRIGGERS - Use when user needs help with ecommerce-migration-plan related tasks.
 category: Ecommerce
 version: 1.0
 ---

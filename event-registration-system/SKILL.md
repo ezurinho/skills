@@ -1,8 +1,6 @@
 ---
 name: event-registration-system
-description: |
-  Design registration systems.
-  TRIGGERS - Use when user needs help with event-registration-system related tasks.
+description: Design registration systems. TRIGGERS - Use when user needs help with event-registration-system related tasks.
 category: Event Management
 version: 1.0
 ---

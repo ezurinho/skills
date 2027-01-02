@@ -1,5 +1,5 @@
 ---
-name: nextjs-app-router
+name: f07-agent-rules-files
 description: Next.js App Router patterns: layouts, server actions, caching and route handlers.
 ---
 

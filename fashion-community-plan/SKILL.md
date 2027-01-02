@@ -1,8 +1,6 @@
 ---
 name: fashion-community-plan
-description: |
-  Design fashion community programs.
-  TRIGGERS - Use when user needs help with fashion-community-plan related tasks.
+description: Design fashion community programs. TRIGGERS - Use when user needs help with fashion-community-plan related tasks.
 category: Fashion
 version: 1.0
 ---

@@ -1,8 +1,6 @@
 ---
 name: family-activity-planner
-description: |
-  Plan family activities.
-  TRIGGERS - Use when user needs help with family-activity-planner related tasks.
+description: Plan family activities. TRIGGERS - Use when user needs help with family-activity-planner related tasks.
 category: Parenting
 version: 1.0
 ---

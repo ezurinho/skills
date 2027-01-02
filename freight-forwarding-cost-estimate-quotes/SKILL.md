@@ -1,8 +1,6 @@
 ---
 name: freight-forwarding-cost-estimate-quotes
-description: |
-  Build transparent, defensible cost estimates and quotes as a freight forwarder.
-  TRIGGERS - Use when a freight forwarder needs a cost estimates & quotes for importers, exporters and carriers in freight offices, ports and airports.
+description: Build transparent, defensible cost estimates and quotes as a freight forwarder. TRIGGERS - Use when a freight forwarder needs a cost estimates & quotes for importers, exporters and carriers in freight offices, ports and airports.
 category: Freight Forwarding
 license: MIT
 version: 1.0

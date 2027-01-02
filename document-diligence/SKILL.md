@@ -1,16 +1,6 @@
 ---
 name: "document-diligence"
-description: >-
-  Digests a set of supplied deal documents (data room files, contracts,
-  financial statements, board decks, cap tables) into a cited summary, a
-  cross-document discrepancy check, and a running issues list and seller Q&A
-  tracker, with every finding cited to document and page. Use when the user
-  asks to "summarize these data room files", "build an issues list from these
-  documents", "extract the key contract terms", "cross-check the CIM against
-  the financials", or "build the seller Q&A tracker". Do NOT use for a
-  single-CIM teardown and add-back challenge — use cim-teardown instead;
-  request status and seller chases — use dd-checklist instead; or
-  public-company background — use company-profile-pack instead.
+description: Digests a set of supplied deal documents (data room files, contracts, financial statements, board decks, cap tables) into a cited summary, a cross-document discrepancy check, and a running issues list and seller Q&A tracker, with every finding cited to document and page. Use when the user asks to "summarize these data room files", "build an issues list from these documents", "extract the key contract terms", "cross-check the CIM against the financials", or "build the seller Q&A tracker". Do NOT use for a single-CIM teardown and add-back challenge — use cim-teardown instead; request status and seller chases — use dd-checklist instead; or public-company background — use company-profile-pack instead.
 metadata:
   icon: DocumentBulletList
 license: MIT

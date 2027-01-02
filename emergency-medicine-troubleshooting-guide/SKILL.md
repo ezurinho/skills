@@ -1,8 +1,6 @@
 ---
 name: emergency-medicine-troubleshooting-guide
-description: |
-  Diagnose and resolve common problems a emergency physician meets in a hospital emergency department.
-  TRIGGERS - Use when a emergency physician needs a troubleshooting & problem solving for patients arriving with acute illness or injury in a hospital emergency department.
+description: Diagnose and resolve common problems a emergency physician meets in a hospital emergency department. TRIGGERS - Use when a emergency physician needs a troubleshooting & problem solving for patients arriving with acute illness or injury in a hospital emergency department.
 category: Emergency Medicine
 license: MIT
 version: 1.0

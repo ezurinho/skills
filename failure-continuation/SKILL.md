@@ -1,5 +1,5 @@
 ---
-name: twitter-failure-continuation
+name: failure-continuation
 description: A test fixture that composes twitter with the packages it calls.
 ---
 

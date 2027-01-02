@@ -1,8 +1,6 @@
 ---
 name: environmental-engineering-ethics-standards
-description: |
-  Apply the ethical codes and professional standards that govern a environmental engineer.
-  TRIGGERS - Use when a environmental engineer needs a ethics & professional standards for water companies, industries and regulators in treatment plants, client sites and design offices.
+description: Apply the ethical codes and professional standards that govern a environmental engineer. TRIGGERS - Use when a environmental engineer needs a ethics & professional standards for water companies, industries and regulators in treatment plants, client sites and design offices.
 category: Environmental Engineering
 license: MIT
 version: 1.0

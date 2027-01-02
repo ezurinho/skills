@@ -1,8 +1,6 @@
 ---
 name: environmental-education
-description: |
-  Design environmental education programs.
-  TRIGGERS - Use when user needs help with environmental-education related tasks.
+description: Design environmental education programs. TRIGGERS - Use when user needs help with environmental-education related tasks.
 category: Environmental
 version: 1.0
 ---

@@ -1,10 +1,6 @@
 ---
-name: drugmechdb-query
-description: >
-  Query the DrugMechDB drug mechanism-of-action database. Use whenever the user
-  asks about drug mechanisms, drug-to-disease paths, biological targets of a drug,
-  or wants to look up any biomedical entity (drug name, protein, disease, DrugBank ID,
-  MESH ID, UniProt ID, GO term, etc.) in DrugMechDB.
+name: drugmechdb
+description: Query the DrugMechDB drug mechanism-of-action database. Use whenever the user asks about drug mechanisms, drug-to-disease paths, biological targets of a drug, or wants to look up any biomedical entity (drug name, protein, disease, DrugBank ID, MESH ID, UniProt ID, GO term, etc.) in DrugMechDB.
 ---
 
 # DrugMechDB Query Skill

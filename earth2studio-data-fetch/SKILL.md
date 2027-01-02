@@ -11,9 +11,7 @@ metadata:
     - data-fetch
     - weather-data
     - xarray
-description: >
-  Fetch weather/climate data via Earth2Studio data sources for specific variables
-  and times. Do NOT use for inference pipelines, model discovery, or installation.
+description: Fetch weather/climate data via Earth2Studio data sources for specific variables and times. Do NOT use for inference pipelines, model discovery, or installation.
 ---
 
 # Earth2Studio Data Fetch Skill

@@ -1,8 +1,6 @@
 ---
 name: fashion-pop-up-plan
-description: |
-  Plan fashion pop-up retail experiences.
-  TRIGGERS - Use when user needs help with fashion-pop-up-plan related tasks.
+description: Plan fashion pop-up retail experiences. TRIGGERS - Use when user needs help with fashion-pop-up-plan related tasks.
 category: Fashion
 version: 1.0
 ---

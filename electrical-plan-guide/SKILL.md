@@ -1,8 +1,6 @@
 ---
 name: electrical-plan-guide
-description: |
-  Guide electrical system planning for construction.
-  TRIGGERS - Use when user needs help with electrical-plan-guide related tasks.
+description: Guide electrical system planning for construction. TRIGGERS - Use when user needs help with electrical-plan-guide related tasks.
 category: Construction
 version: 1.0
 ---

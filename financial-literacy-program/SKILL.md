@@ -1,8 +1,6 @@
 ---
 name: financial-literacy-program
-description: |
-  Design financial literacy training programs.
-  TRIGGERS - Use when user needs help with financial-literacy-program related tasks.
+description: Design financial literacy training programs. TRIGGERS - Use when user needs help with financial-literacy-program related tasks.
 category: Finance
 version: 1.0
 ---

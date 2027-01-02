@@ -1,17 +1,6 @@
 ---
 name: forgeron
-description: >-
-  Creates, improves, tests, audits and packages Agent Skills (SKILL.md folders)
-  for Claude Code, Codex, Gemini CLI and Cursor. Use when the user wants to
-  create or write a skill, turn a workflow or the current conversation into a
-  skill, fix a SKILL.md or its description, run evals on a skill with and
-  without it, benchmark a skill, find why a skill does not trigger or triggers
-  too often, check that a third-party skill is safe before installing it, merge
-  or split overlapping skills, or version and package a skill. Also for French
-  requests: créer un skill, faire un skill de ce qu'on vient de faire, améliorer
-  ou tester un skill, vérifier qu'un skill est sûr avant de l'installer,
-  fusionner deux skills, empaqueter un skill. Not for building MCP servers,
-  hooks or plugins themselves.
+description: "Creates, improves, tests, audits and packages Agent Skills (SKILL.md folders) for Claude Code, Codex, Gemini CLI and Cursor. Use when the user wants to create or write a skill, turn a workflow or the current conversation into a skill, fix a SKILL.md or its description, run evals on a skill with and without it, benchmark a skill, find why a skill does not trigger or triggers too often, check that a third-party skill is safe before installing it, merge or split overlapping skills, or version and package a skill. Also for French requests: créer un skill, faire un skill de ce qu'on vient de faire, améliorer ou tester un skill, vérifier qu'un skill est sûr avant de l'installer, fusionner deux skills, empaqueter un skill. Not for building MCP servers, hooks or plugins themselves."
 license: MIT
 compatibility: Bundled scripts need Python 3.9+ (standard library only). Built for Claude Code; portable to Codex, Gemini CLI and Cursor.
 metadata:

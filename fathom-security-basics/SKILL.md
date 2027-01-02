@@ -1,10 +1,8 @@
 ---
 name: fathom-security-basics
-description: 'Secure Fathom API keys and handle meeting data privacy.
+description: "'Secure Fathom API keys and handle meeting data privacy. Trigger with phrases like \"fathom security\", \"fathom api key safety\", \"fathom privacy\". '"
 
-  Trigger with phrases like "fathom security", "fathom api key safety", "fathom privacy".
 
-  '
 allowed-tools: Read, Write, Edit, Grep
 version: 1.7.0
 license: MIT

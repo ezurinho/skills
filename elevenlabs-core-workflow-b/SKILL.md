@@ -1,14 +1,8 @@
 ---
 name: elevenlabs-core-workflow-b
-description: |
-  Implement ElevenLabs speech-to-speech, sound effects, audio isolation, and
-  speech-to-text.
+description: Implement ElevenLabs speech-to-speech, sound effects, audio isolation, and speech-to-text. Use when converting one voice to another, generating sound effects from a text description, removing background noise from a recording, or transcribing audio. Trigger with "elevenlabs speech to speech", "voice changer", "sound effects", "audio isolation", "remove background noise", "elevenlabs transcribe".
 
-  Use when converting one voice to another, generating sound effects from a text
-  description, removing background noise from a recording, or transcribing audio.
 
-  Trigger with "elevenlabs speech to speech", "voice changer", "sound effects",
-  "audio isolation", "remove background noise", "elevenlabs transcribe".
 allowed-tools: Read, Write, Bash(npm:*), Bash(curl:*)
 version: 1.6.0
 license: MIT

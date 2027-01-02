@@ -1,8 +1,6 @@
 ---
 name: forensic-accounting-safety-protocol
-description: |
-  Work safely in an accountancy firm and legal proceedings: a practical safety protocol for a forensic accountant and courts, insurers and businesses investigating financial wrongdoing.
-  TRIGGERS - Use when a forensic accountant needs a safety protocol for courts, insurers and businesses investigating financial wrongdoing in an accountancy firm and legal proceedings.
+description: "Work safely in an accountancy firm and legal proceedings: a practical safety protocol for a forensic accountant and courts, insurers and businesses investigating financial wrongdoing. TRIGGERS - Use when a forensic accountant needs a safety protocol for courts, insurers and businesses investigating financial wrongdoing in an accountancy firm and legal proceedings."
 category: Forensic Accounting
 license: MIT
 version: 1.0

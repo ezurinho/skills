@@ -1,8 +1,6 @@
 ---
 name: fleet-maintenance-schedule
-description: |
-  Create fleet maintenance schedules with preventive care.
-  TRIGGERS - Use when user needs help with fleet-maintenance-schedule related tasks.
+description: Create fleet maintenance schedules with preventive care. TRIGGERS - Use when user needs help with fleet-maintenance-schedule related tasks.
 category: Automotive
 version: 1.0
 ---

@@ -1,8 +1,6 @@
 ---
 name: fact-checking-program
-description: |
-  Design fact-checking programs.
-  TRIGGERS - Use when user needs help with fact-checking-program related tasks.
+description: Design fact-checking programs. TRIGGERS - Use when user needs help with fact-checking-program related tasks.
 category: Journalism
 version: 1.0
 ---

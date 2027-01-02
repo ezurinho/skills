@@ -1,13 +1,6 @@
 ---
 name: flora-script-to-video
-description: >
-  Turn a script or narrative into an ordered set of animated clips — script to shot
-  list, shot list to consistent keyframe stills, keyframes to motion — through FLORA's
-  MCP server. Runs as a staged pipeline with an explicit approval gate between stages,
-  because each stage spends money animating the previous stage's output. Use for
-  "turn this script into a video", "storyboard this and animate it", "make a video
-  from this scene", or any script → image → video request. Do not use for a single
-  still image, and do not use for a batch of unrelated independent items.
+description: Turn a script or narrative into an ordered set of animated clips — script to shot list, shot list to consistent keyframe stills, keyframes to motion — through FLORA's MCP server. Runs as a staged pipeline with an explicit approval gate between stages, because each stage spends money animating the previous stage's output. Use for "turn this script into a video", "storyboard this and animate it", "make a video from this scene", or any script → image → video request. Do not use for a single still image, and do not use for a batch of unrelated independent items.
 ---
 
 # flora-script-to-video

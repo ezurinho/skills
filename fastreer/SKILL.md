@@ -1,8 +1,6 @@
 ---
 name: fastreer
-description: >-
-  Phylogenetic distance matrices and trees from VCF or FASTA data using the
-  fastreeR hybrid Java/Python toolkit (VCF2TREE, VCF2DIST, DIST2TREE, FASTA2DIST).
+description: Phylogenetic distance matrices and trees from VCF or FASTA data using the fastreeR hybrid Java/Python toolkit (VCF2TREE, VCF2DIST, DIST2TREE, FASTA2DIST).
 license: GPL-3.0
 metadata:
   version: "0.1.0"

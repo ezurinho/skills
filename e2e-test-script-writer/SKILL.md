@@ -1,5 +1,5 @@
 ---
-name: WEB-035-e2e-test-script-writer
+name: e2e-test-script-writer
 description: "Generated Transformative skill for Web Development. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

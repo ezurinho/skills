@@ -1,8 +1,6 @@
 ---
 name: food-processing-new-client-onboarding
-description: |
-  Onboard retailers, wholesalers and consumers smoothly into a food production manager's service in food factories and processing plants.
-  TRIGGERS - Use when a food production manager needs a new client onboarding pack for retailers, wholesalers and consumers in food factories and processing plants.
+description: Onboard retailers, wholesalers and consumers smoothly into a food production manager's service in food factories and processing plants. TRIGGERS - Use when a food production manager needs a new client onboarding pack for retailers, wholesalers and consumers in food factories and processing plants.
 category: Food Processing
 license: MIT
 version: 1.0

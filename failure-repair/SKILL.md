@@ -1,15 +1,6 @@
 ---
 name: failure-repair
-description: >
-  How to diagnose and repair a failing robot program from evidence instead of guesses: find the
-  earliest step that went wrong, express geometry in the object's and target's frames, separate
-  perception bugs from motion bugs using belief checks, change one thing per attempt, revert
-  what does not help, fix collisions with collision-aware plans rather than clearance constants
-  and retries, and treat your own account of the last change as unverified. Use this skill
-  whenever a robot run, trial or episode fails, partly succeeds, or behaves differently than
-  expected: "why did the grasp fail", "it keeps dropping the block", "placement is off", "it
-  worked yesterday", "fix the robot program", a failed rah run, a safety stop, a flaky result, or
-  a report full of failed relations. Use it on simulation and hardware alike.
+description: "How to diagnose and repair a failing robot program from evidence instead of guesses: find the earliest step that went wrong, express geometry in the object's and target's frames, separate perception bugs from motion bugs using belief checks, change one thing per attempt, revert what does not help, fix collisions with collision-aware plans rather than clearance constants and retries, and treat your own account of the last change as unverified. Use this skill whenever a robot run, trial or episode fails, partly succeeds, or behaves differently than expected: \"why did the grasp fail\", \"it keeps dropping the block\", \"placement is off\", \"it worked yesterday\", \"fix the robot program\", a failed rah run, a safety stop, a flaky result, or a report full of failed relations. Use it on simulation and hardware alike."
 ---
 
 # Failure Repair

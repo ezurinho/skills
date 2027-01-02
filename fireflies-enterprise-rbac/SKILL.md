@@ -1,7 +1,6 @@
 ---
 name: fireflies-enterprise-rbac
-description: >-
-  Govern Fireflies team roles, channels, privacy, sharing, and privileged mutations with current permission and rate-limit checks. Use when performing enterprise administration or access review. Trigger with "Fireflies RBAC", "Fireflies admin", or "change meeting access".
+description: Govern Fireflies team roles, channels, privacy, sharing, and privileged mutations with current permission and rate-limit checks. Use when performing enterprise administration or access review. Trigger with "Fireflies RBAC", "Fireflies admin", or "change meeting access".
 allowed-tools: Read,Glob,Grep,Write,Edit
 argument-hint: "<repository-path> <workflow-scope>"
 version: 1.12.0

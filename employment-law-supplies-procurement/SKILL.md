@@ -1,8 +1,6 @@
 ---
 name: employment-law-supplies-procurement
-description: |
-  Specify, source and manage the supplies and materials used in a law firm and employment tribunals.
-  TRIGGERS - Use when a employment solicitor needs a supplies & procurement for employees, employers and HR teams in a law firm and employment tribunals.
+description: Specify, source and manage the supplies and materials used in a law firm and employment tribunals. TRIGGERS - Use when a employment solicitor needs a supplies & procurement for employees, employers and HR teams in a law firm and employment tribunals.
 category: Employment Law
 license: MIT
 version: 1.0

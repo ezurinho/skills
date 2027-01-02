@@ -1,8 +1,6 @@
 ---
 name: endodontics-risk-assessment
-description: |
-  Identify, score and control the risks in work for patients with dental pulp and root canal conditions in a dental practice and referral clinic.
-  TRIGGERS - Use when a endodontist needs a risk assessment for patients with dental pulp and root canal conditions in a dental practice and referral clinic.
+description: Identify, score and control the risks in work for patients with dental pulp and root canal conditions in a dental practice and referral clinic. TRIGGERS - Use when a endodontist needs a risk assessment for patients with dental pulp and root canal conditions in a dental practice and referral clinic.
 category: Endodontics
 license: MIT
 version: 1.0

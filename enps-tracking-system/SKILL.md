@@ -1,8 +1,6 @@
 ---
 name: enps-tracking-system
-description: |
-  Track employee NPS with actions.
-  TRIGGERS - Use when user needs help with enps-tracking-system related tasks.
+description: Track employee NPS with actions. TRIGGERS - Use when user needs help with enps-tracking-system related tasks.
 category: HR & People
 version: 1.0
 ---

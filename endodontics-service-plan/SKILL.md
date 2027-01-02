@@ -1,8 +1,6 @@
 ---
 name: endodontics-service-plan
-description: |
-  Design a realistic, measurable service plan for patients with dental pulp and root canal conditions as a endodontist.
-  TRIGGERS - Use when a endodontist needs a service plan design for patients with dental pulp and root canal conditions in a dental practice and referral clinic.
+description: Design a realistic, measurable service plan for patients with dental pulp and root canal conditions as a endodontist. TRIGGERS - Use when a endodontist needs a service plan design for patients with dental pulp and root canal conditions in a dental practice and referral clinic.
 category: Endodontics
 license: MIT
 version: 1.0

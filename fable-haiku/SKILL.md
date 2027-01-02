@@ -1,15 +1,6 @@
 ---
 name: fable-haiku
-description: >
-  Run fable-mode execution discipline on Claude Haiku. Routes the task to the
-  @fable-worker-haiku agent, whose definition carries the staged loop with
-  tightened verification (no bare "unverified" allowed) and an
-  escalate-don't-improvise rule. Trigger when the user explicitly asks for
-  thorough/systematic handling run cheaply or fast ("fable on haiku", "deep work
-  mode but cheap", "stage this on haiku"). For bulk mechanical work. Do NOT use
-  for tasks needing synthesis — benchmark note: at n=1 the skill's effect on
-  Haiku swung both directions (+25 / −17); route quality-critical work to
-  fable-sonnet instead.
+description: "Run fable-mode execution discipline on Claude Haiku. Routes the task to the @fable-worker-haiku agent, whose definition carries the staged loop with tightened verification (no bare \"unverified\" allowed) and an escalate-don't-improvise rule. Trigger when the user explicitly asks for thorough/systematic handling run cheaply or fast (\"fable on haiku\", \"deep work mode but cheap\", \"stage this on haiku\"). For bulk mechanical work. Do NOT use for tasks needing synthesis — benchmark note: at n=1 the skill's effect on Haiku swung both directions (+25 / −17); route quality-critical work to fable-sonnet instead."
 ---
 
 # Fable Mode — Haiku (v3, agent-routed)

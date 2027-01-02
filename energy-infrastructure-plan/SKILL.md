@@ -1,8 +1,6 @@
 ---
 name: energy-infrastructure-plan
-description: |
-  Plan energy infrastructure.
-  TRIGGERS - Use when user needs help with energy-infrastructure-plan related tasks.
+description: Plan energy infrastructure. TRIGGERS - Use when user needs help with energy-infrastructure-plan related tasks.
 category: Energy
 version: 1.0
 ---

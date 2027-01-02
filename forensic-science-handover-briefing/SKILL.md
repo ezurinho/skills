@@ -1,8 +1,6 @@
 ---
 name: forensic-science-handover-briefing
-description: |
-  Hand over police, courts and legal teams or active work to another professional without losing critical detail.
-  TRIGGERS - Use when a forensic scientist needs a handover briefing for police, courts and legal teams in laboratories and crime scenes.
+description: Hand over police, courts and legal teams or active work to another professional without losing critical detail. TRIGGERS - Use when a forensic scientist needs a handover briefing for police, courts and legal teams in laboratories and crime scenes.
 category: Forensic Science
 license: MIT
 version: 1.0

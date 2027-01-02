@@ -1,8 +1,6 @@
 ---
 name: elderly-care-quality-audit
-description: |
-  Audit the quality of elderly care worker and nurse work in care homes and people's own homes and drive measurable improvement.
-  TRIGGERS - Use when a elderly care worker and nurse needs a quality audit for older people and their families in care homes and people's own homes.
+description: Audit the quality of elderly care worker and nurse work in care homes and people's own homes and drive measurable improvement. TRIGGERS - Use when a elderly care worker and nurse needs a quality audit for older people and their families in care homes and people's own homes.
 category: Elderly Care
 license: MIT
 version: 1.0

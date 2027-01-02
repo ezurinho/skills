@@ -1,12 +1,6 @@
 ---
 name: eval-model
-description: >
-  Measures the task accuracy of text models served by MAX using standard
-  benchmarks such as GSM8K, MMLU, HellaSwag, ARC, AIME, GPQA, TruthfulQA,
-  WinoGrande, and BABILong. Use when benchmarking a served model, comparing it
-  with model-card or reference scores, verifying that a new MAX model produces
-  correct answers, or running repeatable dataset evaluations against a MAX
-  OpenAI-compatible endpoint.
+description: Measures the task accuracy of text models served by MAX using standard benchmarks such as GSM8K, MMLU, HellaSwag, ARC, AIME, GPQA, TruthfulQA, WinoGrande, and BABILong. Use when benchmarking a served model, comparing it with model-card or reference scores, verifying that a new MAX model produces correct answers, or running repeatable dataset evaluations against a MAX OpenAI-compatible endpoint.
 argument-hint: "--model <MODEL_ID> --tasks gsm8k [--host localhost]"
 disable-model-invocation: true
 compatibility: "Pixi, network access for datasets, and a running MAX endpoint."

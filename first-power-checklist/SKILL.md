@@ -1,8 +1,6 @@
 ---
 name: first-power-checklist
-description: >-
-  Writes a first-power checklist from rails and limits the user states. Use when
-  the user asks what to check before applying power to a board.
+description: Writes a first-power checklist from rails and limits the user states. Use when the user asks what to check before applying power to a board.
 license: Apache-2.0
 metadata:
   category: electronics

@@ -1,8 +1,6 @@
 ---
 name: facilities-management-cost-estimate-quotes
-description: |
-  Build transparent, defensible cost estimates and quotes as a facilities manager.
-  TRIGGERS - Use when a facilities manager needs a cost estimates & quotes for building occupants, owners and service teams in commercial buildings and campuses.
+description: Build transparent, defensible cost estimates and quotes as a facilities manager. TRIGGERS - Use when a facilities manager needs a cost estimates & quotes for building occupants, owners and service teams in commercial buildings and campuses.
 category: Facilities Management
 license: MIT
 version: 1.0

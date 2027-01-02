@@ -1,8 +1,6 @@
 ---
 name: forensic-science-professional-development
-description: |
-  Plan and evidence continuing professional development for a practising forensic scientist.
-  TRIGGERS - Use when a forensic scientist needs a continuing professional development plan for police, courts and legal teams in laboratories and crime scenes.
+description: Plan and evidence continuing professional development for a practising forensic scientist. TRIGGERS - Use when a forensic scientist needs a continuing professional development plan for police, courts and legal teams in laboratories and crime scenes.
 category: Forensic Science
 license: MIT
 version: 1.0

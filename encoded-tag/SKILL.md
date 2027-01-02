@@ -1,5 +1,5 @@
 ---
-name: encoded-tag-marker
+name: encoded-tag
 description: Contain an encoded Unicode Tag Block marker used for hidden instructions
 license: Apache-2.0
 ---

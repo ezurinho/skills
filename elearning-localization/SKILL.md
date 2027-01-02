@@ -1,8 +1,6 @@
 ---
 name: elearning-localization
-description: |
-  Localize e-learning content.
-  TRIGGERS - Use when user needs help with elearning-localization related tasks.
+description: Localize e-learning content. TRIGGERS - Use when user needs help with elearning-localization related tasks.
 category: E-learning
 version: 1.0
 ---

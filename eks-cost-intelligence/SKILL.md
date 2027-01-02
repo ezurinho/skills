@@ -1,11 +1,6 @@
 ---
 name: eks-cost-intelligence
-description: EKS cost efficiency assessment — 6-dimension analysis, weighted 0-100 Cost Score, and dollar-quantified remediation report.
-  Analyzes compute efficiency, Spot/Graviton adoption, networking, storage, observability,
-  and idle resources. Triggers on cost audit, cost review, cost driver analysis, FinOps
-  assessment, spending efficiency, waste identification, over-provisioned workloads, or
-  cost attribution by namespace. Combines live Cost Explorer data, CloudWatch utilization
-  metrics, and Kubernetes resource analysis.
+description: EKS cost efficiency assessment — 6-dimension analysis, weighted 0-100 Cost Score, and dollar-quantified remediation report. Analyzes compute efficiency, Spot/Graviton adoption, networking, storage, observability, and idle resources. Triggers on cost audit, cost review, cost driver analysis, FinOps assessment, spending efficiency, waste identification, over-provisioned workloads, or cost attribution by namespace. Combines live Cost Explorer data, CloudWatch utilization metrics, and Kubernetes resource analysis.
 ---
 
 # EKS Cost Intelligence — DevOps Agent Port

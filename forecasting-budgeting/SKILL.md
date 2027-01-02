@@ -1,7 +1,6 @@
 ---
 name: forecasting-budgeting
-description: >
-  Hotel forecasting and budget modeling. Use when the user asks to 'build a forecast', 'create a hotel budget', 'reforecast revenue', 'project GOP', 'model occupancy scenarios', 'forecast F&B revenue', 'labor forecast', or any forward-looking financial projection for a hotel.
+description: Hotel forecasting and budget modeling. Use when the user asks to 'build a forecast', 'create a hotel budget', 'reforecast revenue', 'project GOP', 'model occupancy scenarios', 'forecast F&B revenue', 'labor forecast', or any forward-looking financial projection for a hotel.
 metadata:
   version: "1.0.0"
   author: "HospitalityOS"

@@ -1,8 +1,6 @@
 ---
 name: fitness-class-design
-description: |
-  Design group fitness class programs.
-  TRIGGERS - Use when user needs help with fitness-class-design related tasks.
+description: Design group fitness class programs. TRIGGERS - Use when user needs help with fitness-class-design related tasks.
 category: Sports & Fitness
 version: 1.0
 ---

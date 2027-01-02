@@ -1,5 +1,5 @@
 ---
-name: DAT-034-feature-importance-ranker
+name: feature-importance-ranker
 description: "Generated Conversational skill for Data Science. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

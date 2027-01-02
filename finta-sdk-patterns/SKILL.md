@@ -1,17 +1,11 @@
 ---
 name: finta-sdk-patterns
-description: 'Integration patterns for Finta fundraising CRM with email and calendar
-  APIs.
+description: "'Integration patterns for Finta fundraising CRM with email and calendar APIs. Use when building automated investor outreach, syncing data from Finta exports, or creating custom fundraising dashboards. Trigger with phrases like \"finta integration\", \"finta patterns\", \"finta automation\", \"finta data pipeline\". '"
 
-  Use when building automated investor outreach, syncing data from Finta exports,
 
-  or creating custom fundraising dashboards.
 
-  Trigger with phrases like "finta integration", "finta patterns",
 
-  "finta automation", "finta data pipeline".
 
-  '
 allowed-tools: Read, Write, Edit
 version: 1.8.0
 license: MIT

@@ -1,8 +1,6 @@
 ---
 name: educational-leadership-safety-protocol
-description: |
-  Work safely in a school or multi-school trust: a practical safety protocol for a headteacher and school leader and schools, staff, pupils and governing bodies.
-  TRIGGERS - Use when a headteacher and school leader needs a safety protocol for schools, staff, pupils and governing bodies in a school or multi-school trust.
+description: "Work safely in a school or multi-school trust: a practical safety protocol for a headteacher and school leader and schools, staff, pupils and governing bodies. TRIGGERS - Use when a headteacher and school leader needs a safety protocol for schools, staff, pupils and governing bodies in a school or multi-school trust."
 category: Educational Leadership
 license: MIT
 version: 1.0

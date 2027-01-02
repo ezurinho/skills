@@ -1,5 +1,5 @@
 ---
-name: cad-electrical-drawing
+name: fu1997rui-hash__cad-electrical-drawing
 description: Use when working on AutoCAD electrical drawings, cabinet layouts, electrical schematic symbols, GB4728 symbol libraries, PLC/servo/control-cabinet CAD drafting, or when another agent needs precise instructions for connecting to AutoCAD 2026 through COM on this workstation.
 ---
 

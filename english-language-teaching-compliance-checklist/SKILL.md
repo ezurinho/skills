@@ -1,8 +1,6 @@
 ---
 name: english-language-teaching-compliance-checklist
-description: |
-  Check work in a language school, classroom or online against the laws, standards and codes that govern a English language teacher.
-  TRIGGERS - Use when a English language teacher needs a compliance & standards checklist for learners of English of all ages and levels in a language school, classroom or online.
+description: Check work in a language school, classroom or online against the laws, standards and codes that govern a English language teacher. TRIGGERS - Use when a English language teacher needs a compliance & standards checklist for learners of English of all ages and levels in a language school, classroom or online.
 category: English Language Teaching
 license: MIT
 version: 1.0

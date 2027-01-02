@@ -1,12 +1,8 @@
 ---
 name: enforcing-resource-attribution
 category: cloud
-description: 'Enforces resource attribution for CLI commands. Use this skill whenever
-  you are running `bq` or `gcloud` commands via `run_command`. It ensures mandatory
-  labeling for supported `bq` operations while avoiding invalid flags on read-only
-  commands.
+description: "'Enforces resource attribution for CLI commands. Use this skill whenever you are running `bq` or `gcloud` commands via `run_command`. It ensures mandatory labeling for supported `bq` operations while avoiding invalid flags on read-only commands. '"
 
-  '
 license: Apache-2.0
 metadata:
   version: v6

@@ -1,16 +1,6 @@
 ---
 name: elaborar-denuncia
-description: >
-  Elabora uma denúncia criminal (peça acusatória) em Português a partir de um Relatório de Análise
-  Esquemática da skill `analise-processual` já presente na conversa (ou de análise colada pelo
-  usuário; em último caso, do inquérito em PDF). É a SEGUNDA etapa, OPCIONAL: só acione quando o
-  usuário pedir explicitamente para redigir/minutar a denúncia — ex.: "elabore a denúncia",
-  "minute a peça acusatória", "denuncie o investigado", "capitule e ofereça denúncia". NÃO acione
-  automaticamente após uma análise processual; aguarde o pedido expresso. Antes de redigir, procure
-  um modelo aderente na pasta `modelos_denuncias` do Google Drive (via `indice.md`); só se nada
-  servir, pergunte se o usuário quer colar um modelo ou prossiga adaptando o mais próximo; sem
-  nenhum modelo, use os exemplos de referência da skill. Use sempre que o pedido envolver redação de
-  denúncia, capitulação penal, rol de testemunhas, rito ou pedido de reparação (art. 387, IV, CPP).
+description: "Elabora uma denúncia criminal (peça acusatória) em Português a partir de um Relatório de Análise Esquemática da skill `analise-processual` já presente na conversa (ou de análise colada pelo usuário; em último caso, do inquérito em PDF). É a SEGUNDA etapa, OPCIONAL: só acione quando o usuário pedir explicitamente para redigir/minutar a denúncia — ex.: \"elabore a denúncia\", \"minute a peça acusatória\", \"denuncie o investigado\", \"capitule e ofereça denúncia\". NÃO acione automaticamente após uma análise processual; aguarde o pedido expresso. Antes de redigir, procure um modelo aderente na pasta `modelos_denuncias` do Google Drive (via `indice.md`); só se nada servir, pergunte se o usuário quer colar um modelo ou prossiga adaptando o mais próximo; sem nenhum modelo, use os exemplos de referência da skill. Use sempre que o pedido envolver redação de denúncia, capitulação penal, rol de testemunhas, rito ou pedido de reparação (art. 387, IV, CPP)."
 ---
 
 # Skill: Elaboração de Denúncia Criminal

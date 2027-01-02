@@ -1,8 +1,6 @@
 ---
 name: early-childhood-education-troubleshooting-guide
-description: |
-  Diagnose and resolve common problems a early years educator meets in a nursery or early years setting.
-  TRIGGERS - Use when a early years educator needs a troubleshooting & problem solving for young children and their families in a nursery or early years setting.
+description: Diagnose and resolve common problems a early years educator meets in a nursery or early years setting. TRIGGERS - Use when a early years educator needs a troubleshooting & problem solving for young children and their families in a nursery or early years setting.
 category: Early Childhood Education
 license: MIT
 version: 1.0

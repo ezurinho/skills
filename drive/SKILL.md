@@ -1,5 +1,5 @@
 ---
-name: drive-intake
+name: drive
 description: Drive front example; a governed agent step that drafts a triage summary.
 ---
 # Triage intake

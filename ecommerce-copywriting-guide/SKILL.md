@@ -1,8 +1,6 @@
 ---
 name: ecommerce-copywriting-guide
-description: |
-  Guide ecommerce copywriting.
-  TRIGGERS - Use when user needs help with ecommerce-copywriting-guide related tasks.
+description: Guide ecommerce copywriting. TRIGGERS - Use when user needs help with ecommerce-copywriting-guide related tasks.
 category: Ecommerce
 version: 1.0
 ---

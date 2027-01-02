@@ -1,8 +1,6 @@
 ---
 name: event-recap-writer
-description: |
-  Write event recaps with highlights, photos, and attendee quotes.
-  TRIGGERS - Use when user needs help with event-recap-writer related tasks.
+description: Write event recaps with highlights, photos, and attendee quotes. TRIGGERS - Use when user needs help with event-recap-writer related tasks.
 category: Content Creation
 version: 1.0
 ---

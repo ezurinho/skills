@@ -1,8 +1,6 @@
 ---
 name: early-childhood-education-cost-estimate-quotes
-description: |
-  Build transparent, defensible cost estimates and quotes as a early years educator.
-  TRIGGERS - Use when a early years educator needs a cost estimates & quotes for young children and their families in a nursery or early years setting.
+description: Build transparent, defensible cost estimates and quotes as a early years educator. TRIGGERS - Use when a early years educator needs a cost estimates & quotes for young children and their families in a nursery or early years setting.
 category: Early Childhood Education
 license: MIT
 version: 1.0

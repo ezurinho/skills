@@ -1,8 +1,6 @@
 ---
 name: employment-law-troubleshooting-guide
-description: |
-  Diagnose and resolve common problems a employment solicitor meets in a law firm and employment tribunals.
-  TRIGGERS - Use when a employment solicitor needs a troubleshooting & problem solving for employees, employers and HR teams in a law firm and employment tribunals.
+description: Diagnose and resolve common problems a employment solicitor meets in a law firm and employment tribunals. TRIGGERS - Use when a employment solicitor needs a troubleshooting & problem solving for employees, employers and HR teams in a law firm and employment tribunals.
 category: Employment Law
 license: MIT
 version: 1.0

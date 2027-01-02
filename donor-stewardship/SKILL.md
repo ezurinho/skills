@@ -1,8 +1,6 @@
 ---
 name: donor-stewardship
-description: |
-  Design donor stewardship programs for retention.
-  TRIGGERS - Use when user needs help with donor-stewardship related tasks.
+description: Design donor stewardship programs for retention. TRIGGERS - Use when user needs help with donor-stewardship related tasks.
 category: Nonprofit
 version: 1.0
 ---

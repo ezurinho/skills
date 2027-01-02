@@ -1,5 +1,5 @@
 ---
-name: External Forces Strategic Analysis
+name: external-forces-analysis
 description: Use during project initiation or strategic planning phases to analyze external competitive pressures from suppliers, customers, competitors, and potential substitutes, identifying key drivers for strategic adjustment.
 ---
 

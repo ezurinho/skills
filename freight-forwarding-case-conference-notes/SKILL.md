@@ -1,8 +1,6 @@
 ---
 name: freight-forwarding-case-conference-notes
-description: |
-  Prepare for, contribute to and record case conferences and multi-professional meetings.
-  TRIGGERS - Use when a freight forwarder needs a case conference & meeting notes for importers, exporters and carriers in freight offices, ports and airports.
+description: Prepare for, contribute to and record case conferences and multi-professional meetings. TRIGGERS - Use when a freight forwarder needs a case conference & meeting notes for importers, exporters and carriers in freight offices, ports and airports.
 category: Freight Forwarding
 license: MIT
 version: 1.0

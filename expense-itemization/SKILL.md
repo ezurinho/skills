@@ -1,14 +1,6 @@
 ---
 name: "expense-itemization"
-description: >-
-  Reads receipts and invoices, itemizes every line charge, categorizes each
-  against an expense policy, reconciles the itemized total back to the document
-  total, and produces a submission-ready expense workbook with policy exceptions
-  flagged. Use when the user asks to "itemize these receipts", "build my expense
-  report", "categorize these invoices against policy", "does this receipt tie",
-  or "flag policy exceptions on my expenses". Do NOT use for posting invoices to
-  accounts payable, general ledger or bank reconciliation, or budget planning
-  (use budget-consolidation).
+description: Reads receipts and invoices, itemizes every line charge, categorizes each against an expense policy, reconciles the itemized total back to the document total, and produces a submission-ready expense workbook with policy exceptions flagged. Use when the user asks to "itemize these receipts", "build my expense report", "categorize these invoices against policy", "does this receipt tie", or "flag policy exceptions on my expenses". Do NOT use for posting invoices to accounts payable, general ledger or bank reconciliation, or budget planning (use budget-consolidation).
 metadata:
   icon: ReceiptMoney
 license: MIT

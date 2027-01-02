@@ -1,8 +1,6 @@
 ---
 name: early-literacy-program
-description: |
-  Design early literacy programs for young children.
-  TRIGGERS - Use when user needs help with early-literacy-program related tasks.
+description: Design early literacy programs for young children. TRIGGERS - Use when user needs help with early-literacy-program related tasks.
 category: Childcare
 version: 1.0
 ---

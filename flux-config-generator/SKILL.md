@@ -1,5 +1,5 @@
 ---
-name: DEV-059-flux-config-generator
+name: flux-config-generator
 description: "Generated Conversational skill for DevOps. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

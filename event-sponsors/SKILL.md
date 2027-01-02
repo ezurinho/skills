@@ -1,17 +1,6 @@
 ---
 name: event-sponsors
-description: >
-  For B2B event organizers: create and sell sponsorship packages for YOUR B2B event. Manages
-  programs from the organizer's perspective — designing tiers, pricing, tracking fulfillment.
-  B2B context only — not for cause-based galas, charity fundraisers, or sports/entertainment sponsorships.
-  Generates tier structures, prospectus documents, exhibitor guides, outreach emails,
-  fulfillment trackers, and sponsor ROI reports. Triggers for creating sponsorship
-  packages, writing a prospectus, designing tiers, pricing levels, creating exhibitor
-  guides, writing outreach emails, tracking deliverables, planning activations, or
-  reporting on sponsor ROI. Also handles revenue forecasting, retention strategy,
-  in-kind valuation, and communication sequences. This is the organizer side — for
-  evaluating whether to sponsor someone else's event, use the event-exhibition skill instead.
-  Part of the event-management-skills collection.
+description: "For B2B event organizers: create and sell sponsorship packages for YOUR B2B event. Manages programs from the organizer's perspective — designing tiers, pricing, tracking fulfillment. B2B context only — not for cause-based galas, charity fundraisers, or sports/entertainment sponsorships. Generates tier structures, prospectus documents, exhibitor guides, outreach emails, fulfillment trackers, and sponsor ROI reports. Triggers for creating sponsorship packages, writing a prospectus, designing tiers, pricing levels, creating exhibitor guides, writing outreach emails, tracking deliverables, planning activations, or reporting on sponsor ROI. Also handles revenue forecasting, retention strategy, in-kind valuation, and communication sequences. This is the organizer side — for evaluating whether to sponsor someone else's event, use the event-exhibition skill instead. Part of the event-management-skills collection."
 version: 1
 version_date: 2026-03-28
 io_schema: references/io-schema.json

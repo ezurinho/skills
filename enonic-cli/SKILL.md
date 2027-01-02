@@ -1,11 +1,6 @@
 ---
 name: enonic-cli
-description: >
-  Reference for the Enonic CLI (enonic command). Covers all commands including
-  project creation, sandbox management, data export/import, snapshots, dumps,
-  application lifecycle, cloud deployment, and server administration. Use when
-  the user needs to run enonic commands, manage Enonic XP instances, deploy
-  applications, or perform data operations with the Enonic CLI tool.
+description: Reference for the Enonic CLI (enonic command). Covers all commands including project creation, sandbox management, data export/import, snapshots, dumps, application lifecycle, cloud deployment, and server administration. Use when the user needs to run enonic commands, manage Enonic XP instances, deploy applications, or perform data operations with the Enonic CLI tool.
 allowed-tools: Bash(enonic:*) Read
 metadata:
   author: enonic

@@ -1,13 +1,6 @@
 ---
 name: eks-operation-review
-description: >-
-  Perform a structured EKS operational excellence assessment against a live cluster.
-  Covers 10 areas: cluster lifecycle, infrastructure as code, access and identity,
-  observability, workload configuration, networking, autoscaling, deployment practices,
-  operational processes, and add-on management. Produces a GREEN/AMBER/RED rated report
-  with prioritized recommendations. Activate for any request to audit, review,
-  health-check, or score an EKS cluster operational posture, including section-scoped
-  reviews and version currency / current-state add-on and deprecated-API review with no target version. Not for upgrade readiness assessment against a target version, cluster discovery, or architectural design advice.
+description: "Perform a structured EKS operational excellence assessment against a live cluster. Covers 10 areas: cluster lifecycle, infrastructure as code, access and identity, observability, workload configuration, networking, autoscaling, deployment practices, operational processes, and add-on management. Produces a GREEN/AMBER/RED rated report with prioritized recommendations. Activate for any request to audit, review, health-check, or score an EKS cluster operational posture, including section-scoped reviews and version currency / current-state add-on and deprecated-API review with no target version. Not for upgrade readiness assessment against a target version, cluster discovery, or architectural design advice."
 ---
 
 # EKS Operation Review

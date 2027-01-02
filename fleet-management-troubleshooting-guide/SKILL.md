@@ -1,8 +1,6 @@
 ---
 name: fleet-management-troubleshooting-guide
-description: |
-  Diagnose and resolve common problems a fleet manager meets in transport depots and offices.
-  TRIGGERS - Use when a fleet manager needs a troubleshooting & problem solving for businesses operating vehicle fleets and their drivers in transport depots and offices.
+description: Diagnose and resolve common problems a fleet manager meets in transport depots and offices. TRIGGERS - Use when a fleet manager needs a troubleshooting & problem solving for businesses operating vehicle fleets and their drivers in transport depots and offices.
 category: Fleet Management
 license: MIT
 version: 1.0

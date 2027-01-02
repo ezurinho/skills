@@ -1,8 +1,6 @@
 ---
 name: food-processing-progress-review
-description: |
-  Review progress for retailers, wholesalers and consumers against their plan and adjust it with evidence.
-  TRIGGERS - Use when a food production manager needs a progress review & adjustment for retailers, wholesalers and consumers in food factories and processing plants.
+description: Review progress for retailers, wholesalers and consumers against their plan and adjust it with evidence. TRIGGERS - Use when a food production manager needs a progress review & adjustment for retailers, wholesalers and consumers in food factories and processing plants.
 category: Food Processing
 license: MIT
 version: 1.0

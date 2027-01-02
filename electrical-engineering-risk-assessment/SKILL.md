@@ -1,8 +1,6 @@
 ---
 name: electrical-engineering-risk-assessment
-description: |
-  Identify, score and control the risks in work for energy, manufacturing and building clients in design offices, plants and substations.
-  TRIGGERS - Use when a electrical engineer needs a risk assessment for energy, manufacturing and building clients in design offices, plants and substations.
+description: Identify, score and control the risks in work for energy, manufacturing and building clients in design offices, plants and substations. TRIGGERS - Use when a electrical engineer needs a risk assessment for energy, manufacturing and building clients in design offices, plants and substations.
 category: Electrical Engineering
 license: MIT
 version: 1.0

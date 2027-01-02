@@ -1,21 +1,14 @@
 ---
 name: france-visas-form-torlyai
 title: /france-visas-form
-description: 'Step-by-step companion through the france-visas.gouv.fr official
+description: "'Step-by-step companion through the france-visas.gouv.fr official online application form. Walks the user through the 10 sections (visa-wizard → personal details → travel doc → contact → profession → trip details → accommodation → prior visas → family → submit) with field-level guidance, common pitfalls, and consistency checks against prior skill outputs. Use when the user says \"fill out the France-Visas form\", \"what should I put in section X\", \"official form help\", or is ready to formally apply. (Schengen-master skills)'"
 
-  online application form. Walks the user through the 10 sections
 
-  (visa-wizard → personal details → travel doc → contact → profession
 
-  → trip details → accommodation → prior visas → family → submit) with
 
-  field-level guidance, common pitfalls, and consistency checks against
 
-  prior skill outputs. Use when the user says "fill out the France-Visas
 
-  form", "what should I put in section X", "official form help", or is
 
-  ready to formally apply. (Schengen-master skills)'
 author: torlyai
 author_url: https://github.com/torlyai/Schengen-master/tree/main/skills/france-visas-form
 license: MIT

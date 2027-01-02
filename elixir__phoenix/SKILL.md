@@ -1,5 +1,5 @@
 ---
-name: "phoenix"
+name: elixir__phoenix
 description: "Build Elixir Phoenix web applications with LiveView, channels, and Ecto"
 ---
 

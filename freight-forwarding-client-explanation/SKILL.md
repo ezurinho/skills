@@ -1,8 +1,6 @@
 ---
 name: freight-forwarding-client-explanation
-description: |
-  Explain complex freight forwarder matters to importers, exporters and carriers in plain, honest language.
-  TRIGGERS - Use when a freight forwarder needs a client explanation & communication guide for importers, exporters and carriers in freight offices, ports and airports.
+description: Explain complex freight forwarder matters to importers, exporters and carriers in plain, honest language. TRIGGERS - Use when a freight forwarder needs a client explanation & communication guide for importers, exporters and carriers in freight offices, ports and airports.
 category: Freight Forwarding
 license: MIT
 version: 1.0

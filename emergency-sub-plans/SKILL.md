@@ -1,5 +1,5 @@
 ---
-name: EDU-070-emergency-sub-plans
+name: emergency-sub-plans
 description: "Generated Transformative skill for Education. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

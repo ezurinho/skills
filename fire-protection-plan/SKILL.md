@@ -1,8 +1,6 @@
 ---
 name: fire-protection-plan
-description: |
-  Create fire protection plans for buildings.
-  TRIGGERS - Use when user needs help with fire-protection-plan related tasks.
+description: Create fire protection plans for buildings. TRIGGERS - Use when user needs help with fire-protection-plan related tasks.
 category: Construction
 version: 1.0
 ---

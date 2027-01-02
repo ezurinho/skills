@@ -7,10 +7,7 @@ skill-dependencies:
   - codebase-design
   - code-polish
   - commit
-description:
-  Audit an entire repository with fresh eyes for correctness errors, bugs, omissions, duplication, inconsistencies,
-  stale, duplicate, or tautological tests, stale comments, and other mistakes supported by evidence. Fix every safe
-  issue and verify the result.
+description: Audit an entire repository with fresh eyes for correctness errors, bugs, omissions, duplication, inconsistencies, stale, duplicate, or tautological tests, stale comments, and other mistakes supported by evidence. Fix every safe issue and verify the result.
 ---
 
 # Fresh Eyes Sweep

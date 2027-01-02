@@ -1,8 +1,6 @@
 ---
 name: family-health-plan
-description: |
-  Design family health plans.
-  TRIGGERS - Use when user needs help with family-health-plan related tasks.
+description: Design family health plans. TRIGGERS - Use when user needs help with family-health-plan related tasks.
 category: Parenting
 version: 1.0
 ---

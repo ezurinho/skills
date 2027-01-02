@@ -1,5 +1,5 @@
 ---
-name: DAT-091-federated-learning-coordinator
+name: federated-learning-coordinator
 description: "Generated Generative skill for Data Science. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

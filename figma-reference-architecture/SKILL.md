@@ -1,16 +1,11 @@
 ---
 name: figma-reference-architecture
-description: 'Reference architecture for production Figma API integrations.
+description: "'Reference architecture for production Figma API integrations. Use when designing a new Figma integration, planning project structure, or establishing patterns for design-to-code pipelines. Trigger with phrases like \"figma architecture\", \"figma project structure\", \"figma integration design\", \"figma best practices layout\". '"
 
-  Use when designing a new Figma integration, planning project structure,
 
-  or establishing patterns for design-to-code pipelines.
 
-  Trigger with phrases like "figma architecture", "figma project structure",
 
-  "figma integration design", "figma best practices layout".
 
-  '
 allowed-tools: Read, Grep
 version: 1.7.0
 license: MIT

@@ -1,12 +1,6 @@
 ---
 name: flora-deck-editor
-description: >
-  Read, create, and edit native editable Deck nodes in FLORA through hosted MCP.
-  Use for decks, slides, presentations, and edits to an existing slide's text,
-  layout, styling, or source bindings. Authors saved slide documents; it does not
-  generate campaign/PDP assets or provide headless presentation rendering or PDF
-  export. Use flora-mockup-deck or flora-pdp-deck for those asset sets and their
-  separate HTML/PDF delivery workflows.
+description: Read, create, and edit native editable Deck nodes in FLORA through hosted MCP. Use for decks, slides, presentations, and edits to an existing slide's text, layout, styling, or source bindings. Authors saved slide documents; it does not generate campaign/PDP assets or provide headless presentation rendering or PDF export. Use flora-mockup-deck or flora-pdp-deck for those asset sets and their separate HTML/PDF delivery workflows.
 ---
 
 # flora-deck-editor

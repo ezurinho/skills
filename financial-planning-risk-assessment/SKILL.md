@@ -1,8 +1,6 @@
 ---
 name: financial-planning-risk-assessment
-description: |
-  Identify, score and control the risks in work for individuals and families planning their financial future in a financial planning firm and client meetings.
-  TRIGGERS - Use when a financial planner needs a risk assessment for individuals and families planning their financial future in a financial planning firm and client meetings.
+description: Identify, score and control the risks in work for individuals and families planning their financial future in a financial planning firm and client meetings. TRIGGERS - Use when a financial planner needs a risk assessment for individuals and families planning their financial future in a financial planning firm and client meetings.
 category: Financial Planning
 license: MIT
 version: 1.0

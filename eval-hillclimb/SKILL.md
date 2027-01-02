@@ -1,7 +1,6 @@
 ---
 name: eval-hillclimb
-description: >-
-  Iterative optimization loop for improving an LLM application against a runnable evaluation with train/val/test splits, on-disk state tracking, budget/stopping gates, stall diagnosis, and HTML reporting.
+description: Iterative optimization loop for improving an LLM application against a runnable evaluation with train/val/test splits, on-disk state tracking, budget/stopping gates, stall diagnosis, and HTML reporting.
 ---
 
 > **Local scope note:** Migrated from `anthropics/skills` (`skills/claude-api/shared/evals/eval-hillclimb.md`, commit `c82f95b`). All `subskills/`, `references/`, and `scripts/` paths below are relative to the `llm-eval` skill root. Default runtime state directory is `.eval-hillclimb/<flow>/`. Only `scripts/build-report-lite.mjs` is shipped. Where this guide mentions `AskUserQuestion`, use your host agent's user-question mechanism.

@@ -1,13 +1,6 @@
 ---
 name: due-diligence-dataroom
-description: >
-  Organize, audit, and generate investor or acquirer due diligence data rooms for startups and SMBs.
-  Maps required documents by category (financial, legal, HR, technical, commercial), identifies gaps,
-  generates checklists, drafts document summaries, and produces a readiness score. Supports both
-  fundraising DD (Series A/B, SAFE rounds) and M&A DD (sell-side, buy-side). Outputs structured
-  folder structure, gap report, and investor-ready index.
-  NOT for: tax filing, bookkeeping, smart contract audits, or legal advice on documents flagged as risky
-  (escalate those to counsel). Do not use for public-company SEC filings.
+description: "Organize, audit, and generate investor or acquirer due diligence data rooms for startups and SMBs. Maps required documents by category (financial, legal, HR, technical, commercial), identifies gaps, generates checklists, drafts document summaries, and produces a readiness score. Supports both fundraising DD (Series A/B, SAFE rounds) and M&A DD (sell-side, buy-side). Outputs structured folder structure, gap report, and investor-ready index. NOT for: tax filing, bookkeeping, smart contract audits, or legal advice on documents flagged as risky (escalate those to counsel). Do not use for public-company SEC filings."
 version: 1.0.0
 author: PrecisionLedger
 tags:

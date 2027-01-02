@@ -1,8 +1,6 @@
 ---
 name: estate-agency-formal-report-writing
-description: |
-  Write formal reports as a estate agent that stand up to scrutiny from any reader.
-  TRIGGERS - Use when a estate agent needs a formal report writing for home sellers, buyers and landlords in estate agency offices and properties.
+description: Write formal reports as a estate agent that stand up to scrutiny from any reader. TRIGGERS - Use when a estate agent needs a formal report writing for home sellers, buyers and landlords in estate agency offices and properties.
 category: Estate Agency
 license: MIT
 version: 1.0

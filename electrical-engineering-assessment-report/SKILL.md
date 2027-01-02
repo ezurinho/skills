@@ -1,8 +1,6 @@
 ---
 name: electrical-engineering-assessment-report
-description: |
-  Assess energy, manufacturing and building clients and write a defensible findings report as a electrical engineer.
-  TRIGGERS - Use when a electrical engineer needs a assessment & findings report for energy, manufacturing and building clients in design offices, plants and substations.
+description: Assess energy, manufacturing and building clients and write a defensible findings report as a electrical engineer. TRIGGERS - Use when a electrical engineer needs a assessment & findings report for energy, manufacturing and building clients in design offices, plants and substations.
 category: Electrical Engineering
 license: MIT
 version: 1.0

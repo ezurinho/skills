@@ -1,5 +1,5 @@
 ---
-name: FakeBadSlug
+name: fake-bad-slug
 description: Use when testing failures for bad slug formatting and mismatched names in intentionally broken fixtures.
 ---
 

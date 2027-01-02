@@ -1,8 +1,6 @@
 ---
 name: elderly-care-tools-equipment-checklist
-description: |
-  Select, check and maintain the tools and equipment a elderly care worker and nurse relies on.
-  TRIGGERS - Use when a elderly care worker and nurse needs a tools & equipment checklist for older people and their families in care homes and people's own homes.
+description: Select, check and maintain the tools and equipment a elderly care worker and nurse relies on. TRIGGERS - Use when a elderly care worker and nurse needs a tools & equipment checklist for older people and their families in care homes and people's own homes.
 category: Elderly Care
 license: MIT
 version: 1.0

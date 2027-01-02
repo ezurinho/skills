@@ -1,8 +1,6 @@
 ---
 name: environmental-law-referral-coordination
-description: |
-  Refer developers, businesses and community groups onward and coordinate with other professionals and services.
-  TRIGGERS - Use when a environmental solicitor needs a referral & coordination for developers, businesses and community groups in a law firm and planning inquiries.
+description: Refer developers, businesses and community groups onward and coordinate with other professionals and services. TRIGGERS - Use when a environmental solicitor needs a referral & coordination for developers, businesses and community groups in a law firm and planning inquiries.
 category: Environmental Law
 license: MIT
 version: 1.0

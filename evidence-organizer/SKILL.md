@@ -1,10 +1,7 @@
 ---
 disable-model-invocation: true
 name: evidence-organizer
-description: >-
-  Organise physical, documentary, digital, demonstrative, witness, and expert
-  evidence against disputed facts and legal elements. Use for case preparation,
-  disclosure, admissibility review, hearing bundles, proof charts, or evidence gaps.
+description: Organise physical, documentary, digital, demonstrative, witness, and expert evidence against disputed facts and legal elements. Use for case preparation, disclosure, admissibility review, hearing bundles, proof charts, or evidence gaps.
 ---
 
 # Evidence Organizer

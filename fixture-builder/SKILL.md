@@ -1,8 +1,6 @@
 ---
 name: fixture-builder
-description: |
-  Build test fixtures for consistent test data.
-  TRIGGERS - Use when user needs help with fixture-builder related tasks.
+description: Build test fixtures for consistent test data. TRIGGERS - Use when user needs help with fixture-builder related tasks.
 category: Development
 version: 1.0
 ---

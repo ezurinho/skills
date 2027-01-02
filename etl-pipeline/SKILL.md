@@ -1,5 +1,5 @@
 ---
-name: ETL Pipeline
+name: etl-pipeline
 description: Design and automate Extract, Transform, Load data pipelines for data integration and analytics
 version: 1.0.0
 author: Claude Office Skills

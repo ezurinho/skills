@@ -1,8 +1,6 @@
 ---
 name: estate-agency-safety-protocol
-description: |
-  Work safely in estate agency offices and properties: a practical safety protocol for a estate agent and home sellers, buyers and landlords.
-  TRIGGERS - Use when a estate agent needs a safety protocol for home sellers, buyers and landlords in estate agency offices and properties.
+description: "Work safely in estate agency offices and properties: a practical safety protocol for a estate agent and home sellers, buyers and landlords. TRIGGERS - Use when a estate agent needs a safety protocol for home sellers, buyers and landlords in estate agency offices and properties."
 category: Estate Agency
 license: MIT
 version: 1.0

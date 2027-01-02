@@ -1,8 +1,6 @@
 ---
 name: energy-policy-analysis
-description: |
-  Analyze energy policies.
-  TRIGGERS - Use when user needs help with energy-policy-analysis related tasks.
+description: Analyze energy policies. TRIGGERS - Use when user needs help with energy-policy-analysis related tasks.
 category: Energy
 version: 1.0
 ---

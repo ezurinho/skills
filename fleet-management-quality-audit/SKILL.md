@@ -1,8 +1,6 @@
 ---
 name: fleet-management-quality-audit
-description: |
-  Audit the quality of fleet manager work in transport depots and offices and drive measurable improvement.
-  TRIGGERS - Use when a fleet manager needs a quality audit for businesses operating vehicle fleets and their drivers in transport depots and offices.
+description: Audit the quality of fleet manager work in transport depots and offices and drive measurable improvement. TRIGGERS - Use when a fleet manager needs a quality audit for businesses operating vehicle fleets and their drivers in transport depots and offices.
 category: Fleet Management
 license: MIT
 version: 1.0

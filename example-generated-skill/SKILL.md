@@ -1,5 +1,5 @@
 ---
-name: hook-deduplication-guide
+name: example-generated-skill
 description: Use PROACTIVELY when developing Claude Code hooks to implement content-based deduplication and prevent duplicate insight storage across sessions
 ---
 

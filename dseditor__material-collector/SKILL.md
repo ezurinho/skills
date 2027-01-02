@@ -1,5 +1,5 @@
 ---
-name: material-collector
+name: dseditor__material-collector
 description: 用 gallery-dl 依條件收集與下載素材並自動歸檔。當使用者說「收集素材」、「找參考圖」、「批次下載圖片」、「做情緒板/mood board」、「抓 Pinterest/Unsplash/Behance/Pexels/Flickr/Dribbble 的圖」、「依解析度/方向/主題篩圖」、「整理素材庫」、「gallery-dl」時使用。把創作意圖翻譯成 gallery-dl 的過濾條件、目錄/檔名模板與後處理,聚焦攝影實拍與靈感拼貼來源,按主題歸檔。
 version: 1.0.0
 author: dseditor

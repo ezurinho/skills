@@ -1,12 +1,6 @@
 ---
 name: event-recap-generator
-description: >
-  Use this skill whenever someone shares notes, a transcript, or a summary from an event, webinar,
-  panel, training, workshop, study hall, or open mic and wants it turned into a shareable recap.
-  Triggers on: "write a recap", "summarize this event", "turn this into a blog post", "I need a
-  writeup of this webinar", "recap this for the newsletter", or when event/webinar notes or
-  transcripts are shared with intent to publish or distribute. Also triggers when someone asks
-  for social media posts about an event that happened.
+description: "Use this skill whenever someone shares notes, a transcript, or a summary from an event, webinar, panel, training, workshop, study hall, or open mic and wants it turned into a shareable recap. Triggers on: \"write a recap\", \"summarize this event\", \"turn this into a blog post\", \"I need a writeup of this webinar\", \"recap this for the newsletter\", or when event/webinar notes or transcripts are shared with intent to publish or distribute. Also triggers when someone asks for social media posts about an event that happened."
 ---
 
 # Event Recap Generator

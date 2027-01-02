@@ -1,9 +1,6 @@
 ---
 name: experiment-log
-description: >-
-  Records a hypothesis, the observed result, and a decision to ship, iterate, or
-  stop. Use when the user asks to log an experiment, write up an A/B test, or
-  capture a learning.
+description: Records a hypothesis, the observed result, and a decision to ship, iterate, or stop. Use when the user asks to log an experiment, write up an A/B test, or capture a learning.
 license: Apache-2.0
 metadata:
   category: data-analysis

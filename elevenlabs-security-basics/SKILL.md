@@ -1,13 +1,6 @@
 ---
 name: elevenlabs-security-basics
-description: |
-  Apply ElevenLabs security best practices for API keys, webhook HMAC
-  validation, and voice data protection.
-  Use when securing API keys, validating webhook signatures, or auditing
-  ElevenLabs security configuration.
-  Trigger with "elevenlabs security", "elevenlabs secrets", "secure elevenlabs",
-  "elevenlabs API key security", "elevenlabs webhook signature",
-  "elevenlabs HMAC".
+description: Apply ElevenLabs security best practices for API keys, webhook HMAC validation, and voice data protection. Use when securing API keys, validating webhook signatures, or auditing ElevenLabs security configuration. Trigger with "elevenlabs security", "elevenlabs secrets", "secure elevenlabs", "elevenlabs API key security", "elevenlabs webhook signature", "elevenlabs HMAC".
 allowed-tools: Read, Write, Grep
 version: 1.6.0
 license: MIT

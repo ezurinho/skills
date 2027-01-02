@@ -1,8 +1,6 @@
 ---
 name: financial-compliance-checklist
-description: |
-  Create financial compliance checklists.
-  TRIGGERS - Use when user needs help with financial-compliance-checklist related tasks.
+description: Create financial compliance checklists. TRIGGERS - Use when user needs help with financial-compliance-checklist related tasks.
 category: Finance
 version: 1.0
 ---

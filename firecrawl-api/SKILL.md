@@ -1,9 +1,6 @@
 ---
-name: firecrawl
-description: |
-  Firecrawl API integration with managed authentication. Scrape, crawl, map, and search web content.
-  Use this skill when users want to extract content from websites, crawl entire sites, map URLs, or search the web.
-  For other third party apps, use the api-gateway skill (https://clawhub.ai/byungkyu/api-gateway).
+name: firecrawl-api
+description: Firecrawl API integration with managed authentication. Scrape, crawl, map, and search web content. Use this skill when users want to extract content from websites, crawl entire sites, map URLs, or search the web. For other third party apps, use the api-gateway skill (https://clawhub.ai/byungkyu/api-gateway).
 compatibility: Requires network access and valid Maton API key
 metadata:
   author: maton

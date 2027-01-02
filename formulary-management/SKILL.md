@@ -1,8 +1,6 @@
 ---
 name: formulary-management
-description: |
-  Design formulary management processes.
-  TRIGGERS - Use when user needs help with formulary-management related tasks.
+description: Design formulary management processes. TRIGGERS - Use when user needs help with formulary-management related tasks.
 category: Pharmacy
 version: 1.0
 ---

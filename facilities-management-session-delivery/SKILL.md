@@ -1,8 +1,6 @@
 ---
 name: facilities-management-session-delivery
-description: |
-  Prepare for and deliver a professional session or appointment for building occupants, owners and service teams in commercial buildings and campuses.
-  TRIGGERS - Use when a facilities manager needs a session delivery guide for building occupants, owners and service teams in commercial buildings and campuses.
+description: Prepare for and deliver a professional session or appointment for building occupants, owners and service teams in commercial buildings and campuses. TRIGGERS - Use when a facilities manager needs a session delivery guide for building occupants, owners and service teams in commercial buildings and campuses.
 category: Facilities Management
 license: MIT
 version: 1.0

@@ -1,8 +1,6 @@
 ---
 name: fraud-prevention-banking
-description: |
-  Design banking fraud prevention.
-  TRIGGERS - Use when user needs help with fraud-prevention-banking related tasks.
+description: Design banking fraud prevention. TRIGGERS - Use when user needs help with fraud-prevention-banking related tasks.
 category: Banking
 version: 1.0
 ---

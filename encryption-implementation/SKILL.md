@@ -1,8 +1,6 @@
 ---
 name: encryption-implementation
-description: |
-  Implement encryption for data at rest and transit.
-  TRIGGERS - Use when user needs help with encryption-implementation related tasks.
+description: Implement encryption for data at rest and transit. TRIGGERS - Use when user needs help with encryption-implementation related tasks.
 category: Development
 version: 1.0
 ---

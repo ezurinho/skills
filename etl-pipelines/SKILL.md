@@ -1,14 +1,6 @@
 ---
 name: etl-pipelines
-description: >-
-  Design, build and operate data pipelines that move and transform data
-  between systems: ETL vs ELT, batch vs streaming, full vs incremental loads,
-  change data capture, idempotent and re-runnable loads, schema evolution,
-  orchestration (e.g. Airflow, Dagster, Prefect, dbt, cloud schedulers), data
-  quality checks, backfills, late-arriving data, lineage and monitoring. Use
-  when asked to build or fix a data pipeline, sync data into a warehouse or
-  lake, schedule transformations, backfill historical data, handle schema
-  changes from a source, or investigate missing, duplicated or stale data.
+description: "Design, build and operate data pipelines that move and transform data between systems: ETL vs ELT, batch vs streaming, full vs incremental loads, change data capture, idempotent and re-runnable loads, schema evolution, orchestration (e.g. Airflow, Dagster, Prefect, dbt, cloud schedulers), data quality checks, backfills, late-arriving data, lineage and monitoring. Use when asked to build or fix a data pipeline, sync data into a warehouse or lake, schedule transformations, backfill historical data, handle schema changes from a source, or investigate missing, duplicated or stale data."
 metadata:
   category: automation
   related: data-cleaning-and-validation, database-design, sql-and-queries, scheduled-jobs, api-integrations-and-webhooks, observability, database-migrations, data-analysis

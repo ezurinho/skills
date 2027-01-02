@@ -1,7 +1,6 @@
 ---
 name: fireflies-reference-architecture
-description: >-
-  Design a Fireflies architecture that separates identity, GraphQL reads, privileged mutations, Webhooks V2 intake, queues, sensitive data, and derived outputs. Use when performing system design or review. Trigger with "Fireflies architecture", "design Fireflies pipeline", or "Fireflies integration blueprint".
+description: Design a Fireflies architecture that separates identity, GraphQL reads, privileged mutations, Webhooks V2 intake, queues, sensitive data, and derived outputs. Use when performing system design or review. Trigger with "Fireflies architecture", "design Fireflies pipeline", or "Fireflies integration blueprint".
 allowed-tools: Read,Glob,Grep,Write,Edit
 argument-hint: "<repository-path> <workflow-scope>"
 version: 1.12.0

@@ -1,8 +1,6 @@
 ---
 name: elderly-care-scheduling-workload
-description: |
-  Plan schedules, caseloads and turnaround times for a elderly care worker and nurse in care homes and people's own homes.
-  TRIGGERS - Use when a elderly care worker and nurse needs a scheduling & workload management for older people and their families in care homes and people's own homes.
+description: Plan schedules, caseloads and turnaround times for a elderly care worker and nurse in care homes and people's own homes. TRIGGERS - Use when a elderly care worker and nurse needs a scheduling & workload management for older people and their families in care homes and people's own homes.
 category: Elderly Care
 license: MIT
 version: 1.0

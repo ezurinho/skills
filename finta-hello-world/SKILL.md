@@ -1,17 +1,11 @@
 ---
 name: finta-hello-world
-description: 'Set up your first fundraise pipeline in Finta with investors and deal
-  stages.
+description: "'Set up your first fundraise pipeline in Finta with investors and deal stages. Use when starting a new fundraise, importing investor lists, or learning Finta''s pipeline management features. Trigger with phrases like \"finta hello world\", \"finta first pipeline\", \"start fundraise in finta\", \"finta quick start\". '"
 
-  Use when starting a new fundraise, importing investor lists,
 
-  or learning Finta''s pipeline management features.
 
-  Trigger with phrases like "finta hello world", "finta first pipeline",
 
-  "start fundraise in finta", "finta quick start".
 
-  '
 allowed-tools: Read, Write, Edit
 version: 1.8.0
 license: MIT

@@ -1,8 +1,6 @@
 ---
 name: freight-forwarding-safety-protocol
-description: |
-  Work safely in freight offices, ports and airports: a practical safety protocol for a freight forwarder and importers, exporters and carriers.
-  TRIGGERS - Use when a freight forwarder needs a safety protocol for importers, exporters and carriers in freight offices, ports and airports.
+description: "Work safely in freight offices, ports and airports: a practical safety protocol for a freight forwarder and importers, exporters and carriers. TRIGGERS - Use when a freight forwarder needs a safety protocol for importers, exporters and carriers in freight offices, ports and airports."
 category: Freight Forwarding
 license: MIT
 version: 1.0

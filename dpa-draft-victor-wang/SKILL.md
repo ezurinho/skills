@@ -1,5 +1,5 @@
 ---
-name: dpa-draft
+name: dpa-draft-victor-wang
 description: Draft a provider-side Data Processing Agreement from the bundled DOCX template after structured intake covering party roles, processing details, security, subprocessors, incidents, audits, deletion, international transfers, US privacy terms, and risk allocation. Use when a service provider or vendor asks to draft, prepare, create, or customize its DPA or privacy addendum. Do not use to draft customer-side paper, review counterparty paper, or negotiate an existing DPA.
 license: CC-BY-4.0
 metadata:

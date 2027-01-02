@@ -1,8 +1,6 @@
 ---
 name: financial-planning-safety-protocol
-description: |
-  Work safely in a financial planning firm and client meetings: a practical safety protocol for a financial planner and individuals and families planning their financial future.
-  TRIGGERS - Use when a financial planner needs a safety protocol for individuals and families planning their financial future in a financial planning firm and client meetings.
+description: "Work safely in a financial planning firm and client meetings: a practical safety protocol for a financial planner and individuals and families planning their financial future. TRIGGERS - Use when a financial planner needs a safety protocol for individuals and families planning their financial future in a financial planning firm and client meetings."
 category: Financial Planning
 license: MIT
 version: 1.0

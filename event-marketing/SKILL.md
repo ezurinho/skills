@@ -1,8 +1,6 @@
 ---
 name: event-marketing
-description: |
-  Create event marketing plans with promotion channels.
-  TRIGGERS - Use when user needs help with event-marketing related tasks.
+description: Create event marketing plans with promotion channels. TRIGGERS - Use when user needs help with event-marketing related tasks.
 category: Hospitality
 version: 1.0
 ---

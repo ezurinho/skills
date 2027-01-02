@@ -1,8 +1,6 @@
 ---
 name: environmental-law-professional-development
-description: |
-  Plan and evidence continuing professional development for a practising environmental solicitor.
-  TRIGGERS - Use when a environmental solicitor needs a continuing professional development plan for developers, businesses and community groups in a law firm and planning inquiries.
+description: Plan and evidence continuing professional development for a practising environmental solicitor. TRIGGERS - Use when a environmental solicitor needs a continuing professional development plan for developers, businesses and community groups in a law firm and planning inquiries.
 category: Environmental Law
 license: MIT
 version: 1.0

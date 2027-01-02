@@ -1,8 +1,6 @@
 ---
 name: freight-forwarding-quality-audit
-description: |
-  Audit the quality of freight forwarder work in freight offices, ports and airports and drive measurable improvement.
-  TRIGGERS - Use when a freight forwarder needs a quality audit for importers, exporters and carriers in freight offices, ports and airports.
+description: Audit the quality of freight forwarder work in freight offices, ports and airports and drive measurable improvement. TRIGGERS - Use when a freight forwarder needs a quality audit for importers, exporters and carriers in freight offices, ports and airports.
 category: Freight Forwarding
 license: MIT
 version: 1.0

@@ -1,8 +1,6 @@
 ---
 name: estate-agency-new-client-onboarding
-description: |
-  Onboard home sellers, buyers and landlords smoothly into a estate agent's service in estate agency offices and properties.
-  TRIGGERS - Use when a estate agent needs a new client onboarding pack for home sellers, buyers and landlords in estate agency offices and properties.
+description: Onboard home sellers, buyers and landlords smoothly into a estate agent's service in estate agency offices and properties. TRIGGERS - Use when a estate agent needs a new client onboarding pack for home sellers, buyers and landlords in estate agency offices and properties.
 category: Estate Agency
 license: MIT
 version: 1.0

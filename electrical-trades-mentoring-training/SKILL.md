@@ -1,8 +1,6 @@
 ---
 name: electrical-trades-mentoring-training
-description: |
-  Train and mentor junior colleagues toward competent, safe electrician practice.
-  TRIGGERS - Use when a electrician needs a mentoring & training junior staff for homeowners, businesses and contractors in homes, sites and commercial premises.
+description: Train and mentor junior colleagues toward competent, safe electrician practice. TRIGGERS - Use when a electrician needs a mentoring & training junior staff for homeowners, businesses and contractors in homes, sites and commercial premises.
 category: Electrical Trades
 license: MIT
 version: 1.0

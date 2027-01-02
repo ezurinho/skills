@@ -1,8 +1,6 @@
 ---
 name: financial-model-ecommerce
-description: |
-  Build ecommerce financial models.
-  TRIGGERS - Use when user needs help with financial-model-ecommerce related tasks.
+description: Build ecommerce financial models. TRIGGERS - Use when user needs help with financial-model-ecommerce related tasks.
 category: Finance
 version: 1.0
 ---

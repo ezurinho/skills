@@ -1,8 +1,6 @@
 ---
 name: employment-law-client-explanation
-description: |
-  Explain complex employment solicitor matters to employees, employers and HR teams in plain, honest language.
-  TRIGGERS - Use when a employment solicitor needs a client explanation & communication guide for employees, employers and HR teams in a law firm and employment tribunals.
+description: Explain complex employment solicitor matters to employees, employers and HR teams in plain, honest language. TRIGGERS - Use when a employment solicitor needs a client explanation & communication guide for employees, employers and HR teams in a law firm and employment tribunals.
 category: Employment Law
 license: MIT
 version: 1.0

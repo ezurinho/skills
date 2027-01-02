@@ -1,8 +1,6 @@
 ---
 name: eval-writeup-from-metrics
-description: >-
-  Writes an evaluation summary from metrics and slices the user supplies. Use
-  when the user asks whether a model meets a stated bar.
+description: Writes an evaluation summary from metrics and slices the user supplies. Use when the user asks whether a model meets a stated bar.
 license: Apache-2.0
 metadata:
   category: data-science-ml

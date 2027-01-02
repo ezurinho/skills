@@ -1,8 +1,6 @@
 ---
 name: executive-chef-referral-coordination
-description: |
-  Refer diners, kitchen teams and restaurant owners onward and coordinate with other professionals and services.
-  TRIGGERS - Use when a executive chef needs a referral & coordination for diners, kitchen teams and restaurant owners in professional kitchens.
+description: Refer diners, kitchen teams and restaurant owners onward and coordinate with other professionals and services. TRIGGERS - Use when a executive chef needs a referral & coordination for diners, kitchen teams and restaurant owners in professional kitchens.
 category: Executive Chef Practice
 license: MIT
 version: 1.0

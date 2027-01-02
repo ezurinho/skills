@@ -1,8 +1,6 @@
 ---
 name: forensic-accounting-referral-coordination
-description: |
-  Refer courts, insurers and businesses investigating financial wrongdoing onward and coordinate with other professionals and services.
-  TRIGGERS - Use when a forensic accountant needs a referral & coordination for courts, insurers and businesses investigating financial wrongdoing in an accountancy firm and legal proceedings.
+description: Refer courts, insurers and businesses investigating financial wrongdoing onward and coordinate with other professionals and services. TRIGGERS - Use when a forensic accountant needs a referral & coordination for courts, insurers and businesses investigating financial wrongdoing in an accountancy firm and legal proceedings.
 category: Forensic Accounting
 license: MIT
 version: 1.0

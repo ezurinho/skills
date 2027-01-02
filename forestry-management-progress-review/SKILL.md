@@ -1,8 +1,6 @@
 ---
 name: forestry-management-progress-review
-description: |
-  Review progress for timber buyers, landowners and conservation bodies against their plan and adjust it with evidence.
-  TRIGGERS - Use when a forest manager needs a progress review & adjustment for timber buyers, landowners and conservation bodies in forests and woodland estates.
+description: Review progress for timber buyers, landowners and conservation bodies against their plan and adjust it with evidence. TRIGGERS - Use when a forest manager needs a progress review & adjustment for timber buyers, landowners and conservation bodies in forests and woodland estates.
 category: Forestry Management
 license: MIT
 version: 1.0

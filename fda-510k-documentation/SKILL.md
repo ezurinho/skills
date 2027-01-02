@@ -1,9 +1,6 @@
 ---
 name: fda-510k-documentation
-description: >
-  Automates FDA-required documentation for Software as a Medical Device
-  (SaMD) including 510(k) submissions. Generates traceability matrices
-  linking code to regulatory requirements.
+description: Automates FDA-required documentation for Software as a Medical Device (SaMD) including 510(k) submissions. Generates traceability matrices linking code to regulatory requirements.
 ---
 
 # FDA 510(k) Documentation Automation

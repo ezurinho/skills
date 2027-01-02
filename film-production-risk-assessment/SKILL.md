@@ -1,8 +1,6 @@
 ---
 name: film-production-risk-assessment
-description: |
-  Identify, score and control the risks in work for production companies, cast, crew and financiers in production offices and filming locations.
-  TRIGGERS - Use when a film producer and production manager needs a risk assessment for production companies, cast, crew and financiers in production offices and filming locations.
+description: Identify, score and control the risks in work for production companies, cast, crew and financiers in production offices and filming locations. TRIGGERS - Use when a film producer and production manager needs a risk assessment for production companies, cast, crew and financiers in production offices and filming locations.
 category: Film Production
 license: MIT
 version: 1.0

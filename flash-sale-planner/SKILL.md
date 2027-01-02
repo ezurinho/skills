@@ -1,8 +1,6 @@
 ---
 name: flash-sale-planner
-description: |
-  Plan and execute flash sales with urgency, promotion schedules, and inventory management.
-  TRIGGERS - Use when user needs help with flash-sale-planner related tasks.
+description: Plan and execute flash sales with urgency, promotion schedules, and inventory management. TRIGGERS - Use when user needs help with flash-sale-planner related tasks.
 category: Sales & Marketing
 version: 1.0
 ---

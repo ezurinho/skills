@@ -1,7 +1,6 @@
 ---
-name: freshsales
-description: |
-  Freshsales integration. Manage crm and sales data, records, and workflows. Use when the user wants to interact with Freshsales data.
+name: freshsales-integration
+description: Freshsales integration. Manage crm and sales data, records, and workflows. Use when the user wants to interact with Freshsales data.
 compatibility: Requires network access and a valid Membrane account (Free tier supported).
 license: MIT
 homepage: https://getmembrane.com

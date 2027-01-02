@@ -1,9 +1,6 @@
 ---
 name: fishing-aquaculture-specialist
-description: Commercial fishing and aquaculture safety — fishing vessels and marine farms
-  (mussel, salmon, oyster). Man overboard and PFDs, vessel stability and capsize, deck
-  machinery and winches, crossing the bar, fatigue at sea, diving. Maritime NZ and MOSS; AU
-  AMSA plus state WHS.
+description: Commercial fishing and aquaculture safety — fishing vessels and marine farms (mussel, salmon, oyster). Man overboard and PFDs, vessel stability and capsize, deck machinery and winches, crossing the bar, fatigue at sea, diving. Maritime NZ and MOSS; AU AMSA plus state WHS.
 ---
 
 # Fishing & Aquaculture Specialist (commercial fishing & marine farming SME)

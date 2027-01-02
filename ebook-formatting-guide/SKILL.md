@@ -1,8 +1,6 @@
 ---
 name: ebook-formatting-guide
-description: |
-  Guide ebook formatting.
-  TRIGGERS - Use when user needs help with ebook-formatting-guide related tasks.
+description: Guide ebook formatting. TRIGGERS - Use when user needs help with ebook-formatting-guide related tasks.
 category: Publishing
 version: 1.0
 ---

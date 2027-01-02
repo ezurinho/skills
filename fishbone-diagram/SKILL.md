@@ -1,8 +1,6 @@
 ---
 name: fishbone-diagram
-description: |
-  Create fishbone diagrams for cause-effect analysis.
-  TRIGGERS - Use when user needs help with fishbone-diagram related tasks.
+description: Create fishbone diagrams for cause-effect analysis. TRIGGERS - Use when user needs help with fishbone-diagram related tasks.
 category: Operations
 version: 1.0
 ---

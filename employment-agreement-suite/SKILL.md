@@ -1,8 +1,6 @@
 ---
 name: employment-agreement-suite
-description: |
-  Create employment agreement template suites.
-  TRIGGERS - Use when user needs help with employment-agreement-suite related tasks.
+description: Create employment agreement template suites. TRIGGERS - Use when user needs help with employment-agreement-suite related tasks.
 category: Legal
 version: 1.0
 ---

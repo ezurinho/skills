@@ -1,9 +1,6 @@
 ---
-name: drugcentral-query
-description: >
-  Query the DrugCentral drug pharmacology database. Use whenever the user asks about
-  approved drug structures, drug targets, pharmacological actions, or wants to look up
-  any entity (drug name, DrugCentral ID, CAS number, InChIKey) in DrugCentral.
+name: drugcentral
+description: Query the DrugCentral drug pharmacology database. Use whenever the user asks about approved drug structures, drug targets, pharmacological actions, or wants to look up any entity (drug name, DrugCentral ID, CAS number, InChIKey) in DrugCentral.
 ---
 
 # DrugCentral Query Skill

@@ -1,8 +1,6 @@
 ---
 name: feature-adoption-tracker
-description: |
-  Track feature adoption rates.
-  TRIGGERS - Use when user needs help with feature-adoption-tracker related tasks.
+description: Track feature adoption rates. TRIGGERS - Use when user needs help with feature-adoption-tracker related tasks.
 category: Product Management
 version: 1.0
 ---

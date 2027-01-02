@@ -1,10 +1,6 @@
 ---
 name: e2b-sandboxes
-description: >
-  Run work in E2B cloud sandboxes from a local agent: offload builds, tests, scripts,
-  scraping or browser checks, and run Claude Code or Codex remotely, one or many in
-  parallel. Use when asked to use E2B, move a heavy or risky task to the cloud, or
-  start, steer, fork and collect results from remote agents on E2B.
+description: "Run work in E2B cloud sandboxes from a local agent: offload builds, tests, scripts, scraping or browser checks, and run Claude Code or Codex remotely, one or many in parallel. Use when asked to use E2B, move a heavy or risky task to the cloud, or start, steer, fork and collect results from remote agents on E2B."
 ---
 
 # E2B Sandboxes

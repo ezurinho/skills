@@ -1,8 +1,6 @@
 ---
 name: estate-agency-risk-assessment
-description: |
-  Identify, score and control the risks in work for home sellers, buyers and landlords in estate agency offices and properties.
-  TRIGGERS - Use when a estate agent needs a risk assessment for home sellers, buyers and landlords in estate agency offices and properties.
+description: Identify, score and control the risks in work for home sellers, buyers and landlords in estate agency offices and properties. TRIGGERS - Use when a estate agent needs a risk assessment for home sellers, buyers and landlords in estate agency offices and properties.
 category: Estate Agency
 license: MIT
 version: 1.0

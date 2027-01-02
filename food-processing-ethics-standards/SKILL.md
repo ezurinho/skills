@@ -1,8 +1,6 @@
 ---
 name: food-processing-ethics-standards
-description: |
-  Apply the ethical codes and professional standards that govern a food production manager.
-  TRIGGERS - Use when a food production manager needs a ethics & professional standards for retailers, wholesalers and consumers in food factories and processing plants.
+description: Apply the ethical codes and professional standards that govern a food production manager. TRIGGERS - Use when a food production manager needs a ethics & professional standards for retailers, wholesalers and consumers in food factories and processing plants.
 category: Food Processing
 license: MIT
 version: 1.0

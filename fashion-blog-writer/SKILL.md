@@ -1,8 +1,6 @@
 ---
 name: fashion-blog-writer
-description: |
-  Write fashion blog content with trends and styling.
-  TRIGGERS - Use when user needs help with fashion-blog-writer related tasks.
+description: Write fashion blog content with trends and styling. TRIGGERS - Use when user needs help with fashion-blog-writer related tasks.
 category: Fashion & Retail
 version: 1.0
 ---

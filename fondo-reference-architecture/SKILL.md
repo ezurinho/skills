@@ -1,13 +1,9 @@
 ---
 name: fondo-reference-architecture
-description: 'Reference architecture for startup financial operations using Fondo
-  as the
+description: "'Reference architecture for startup financial operations using Fondo as the bookkeeping backbone with complementary tools for banking, payroll, and reporting. Trigger: \"fondo architecture\", \"startup finance stack\", \"fondo integration architecture\". '"
 
-  bookkeeping backbone with complementary tools for banking, payroll, and reporting.
 
-  Trigger: "fondo architecture", "startup finance stack", "fondo integration architecture".
 
-  '
 allowed-tools: Read, Write, Edit
 version: 1.7.0
 license: MIT

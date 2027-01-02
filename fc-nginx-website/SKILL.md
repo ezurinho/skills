@@ -1,14 +1,6 @@
 ---
 name: fc-nginx-website
-description: >-
-  Hosting-environment rules for AutoClaw's managed static website preview on the
-  function-compute "nginx" environment: what the environment can and cannot
-  serve, how the entry file decides which files get uploaded, and the size
-  limits. Use this whenever a request becomes a hosted website, landing page,
-  docs site, or built front-end (React/Vue/Vite dist, Hugo/Jekyll output).
-  AutoClaw 受控静态网站预览的托管环境规则（function-compute 的 nginx 环境）：
-  能托管什么、入口文件如何决定上传范围、体积上限。凡是要交付可访问网站、落地页、
-  文档站或已构建前端产物时使用。
+description: "Hosting-environment rules for AutoClaw's managed static website preview on the function-compute \"nginx\" environment: what the environment can and cannot serve, how the entry file decides which files get uploaded, and the size limits. Use this whenever a request becomes a hosted website, landing page, docs site, or built front-end (React/Vue/Vite dist, Hugo/Jekyll output). AutoClaw 受控静态网站预览的托管环境规则（function-compute 的 nginx 环境）： 能托管什么、入口文件如何决定上传范围、体积上限。凡是要交付可访问网站、落地页、 文档站或已构建前端产物时使用。"
 ---
 
 # Managed static website hosting on function-compute (nginx)

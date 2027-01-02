@@ -1,8 +1,6 @@
 ---
 name: environmental-sensor-network
-description: |
-  Design environmental sensor networks.
-  TRIGGERS - Use when user needs help with environmental-sensor-network related tasks.
+description: Design environmental sensor networks. TRIGGERS - Use when user needs help with environmental-sensor-network related tasks.
 category: Climate Tech
 version: 1.0
 ---

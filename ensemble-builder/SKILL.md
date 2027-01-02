@@ -1,5 +1,5 @@
 ---
-name: DAT-056-ensemble-builder
+name: ensemble-builder
 description: "Generated Generative skill for Data Science. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

@@ -1,8 +1,6 @@
 ---
 name: facilitation-skills-guide
-description: |
-  Guide facilitation skills.
-  TRIGGERS - Use when user needs help with facilitation-skills-guide related tasks.
+description: Guide facilitation skills. TRIGGERS - Use when user needs help with facilitation-skills-guide related tasks.
 category: Coaching
 version: 1.0
 ---

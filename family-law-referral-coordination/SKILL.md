@@ -1,8 +1,6 @@
 ---
 name: family-law-referral-coordination
-description: |
-  Refer clients dealing with divorce, children and family finances onward and coordinate with other professionals and services.
-  TRIGGERS - Use when a family law solicitor needs a referral & coordination for clients dealing with divorce, children and family finances in a law firm and family court.
+description: Refer clients dealing with divorce, children and family finances onward and coordinate with other professionals and services. TRIGGERS - Use when a family law solicitor needs a referral & coordination for clients dealing with divorce, children and family finances in a law firm and family court.
 category: Family Law
 license: MIT
 version: 1.0

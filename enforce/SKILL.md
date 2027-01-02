@@ -1,9 +1,6 @@
 ---
-name: agent-bom-enforce
-description: >-
-  Enforce security policies on MCP tool calls and block dangerous operations at
-  runtime. Use when: "block risky calls", "apply policy", "proxy",
-  "runtime protection", "policy enforcement", "intercept MCP calls".
+name: enforce
+description: "Enforce security policies on MCP tool calls and block dangerous operations at runtime. Use when: \"block risky calls\", \"apply policy\", \"proxy\", \"runtime protection\", \"policy enforcement\", \"intercept MCP calls\"."
 version: 0.75.10
 license: Apache-2.0
 compatibility: >-

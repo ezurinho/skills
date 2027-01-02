@@ -1,11 +1,7 @@
 ---
 name: fail2ban
 version: 1.0.0
-description: >
-  Fail2Ban intrusion prevention system reference. Covers jail
-  configuration, custom regex filters, testing with fail2ban-regex,
-  progressive banning, SSH/Nginx/WordPress protection, ban/unban
-  management, monitoring, and troubleshooting.
+description: Fail2Ban intrusion prevention system reference. Covers jail configuration, custom regex filters, testing with fail2ban-regex, progressive banning, SSH/Nginx/WordPress protection, ban/unban management, monitoring, and troubleshooting.
 author: BytesAgain
 homepage: https://bytesagain.com
 source: https://github.com/bytesagain/ai-skills

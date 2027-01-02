@@ -1,8 +1,6 @@
 ---
 name: executive-chef-case-conference-notes
-description: |
-  Prepare for, contribute to and record case conferences and multi-professional meetings.
-  TRIGGERS - Use when a executive chef needs a case conference & meeting notes for diners, kitchen teams and restaurant owners in professional kitchens.
+description: Prepare for, contribute to and record case conferences and multi-professional meetings. TRIGGERS - Use when a executive chef needs a case conference & meeting notes for diners, kitchen teams and restaurant owners in professional kitchens.
 category: Executive Chef Practice
 license: MIT
 version: 1.0

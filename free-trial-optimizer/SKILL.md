@@ -1,8 +1,6 @@
 ---
 name: free-trial-optimizer
-description: |
-  Optimize free trial experiences to maximize conversion to paid plans.
-  TRIGGERS - Use when user needs help with free-trial-optimizer related tasks.
+description: Optimize free trial experiences to maximize conversion to paid plans. TRIGGERS - Use when user needs help with free-trial-optimizer related tasks.
 category: Sales & Marketing
 version: 1.0
 ---

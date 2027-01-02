@@ -1,5 +1,5 @@
 ---
-name: "eac-habre-jeanne-sulzer"
+name: extraordinary-african-chambers-jeanne-sulzer
 description: "Méthodologie « verification-first » pour les Chambres Africaines Extraordinaires (procès Hissène Habré, Dakar). Toute citation est vérifiée (forumchambresafricaines.org, legal-tools.org). Couvre le jugement du 30 mai 2016, l'arrêt d'appel du 27 avril 2017 (réparations de 82,290 milliards FCFA pour 7 396 victimes), et la compétence universelle. Aide à la recherche, pas un conseil juridique. Fait partie de la bibliothèque open source « Skills for International Justice » — méthodologie : github.com/jeannesulzer/international-criminal-tribunals-skills"
 metadata:
   author: "Jeanne Sulzer"

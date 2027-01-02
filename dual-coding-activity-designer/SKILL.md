@@ -1,5 +1,5 @@
 ---
-name: EDU-059-dual-coding-activity-designer
+name: dual-coding-activity-designer
 description: "Generated Conversational skill for Education. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

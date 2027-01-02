@@ -1,10 +1,6 @@
 ---
 name: fondo-prod-checklist
-description: |
-  Review a Fondo integration before launch: secrets, bank and payroll sync, filing deadline
-  alerts, monitoring and a readiness check script.
-  Use when going live or preparing for tax season.
-  Trigger with "fondo production checklist", "fondo go live", "fondo tax season readiness".
+description: "Review a Fondo integration before launch: secrets, bank and payroll sync, filing deadline alerts, monitoring and a readiness check script. Use when going live or preparing for tax season. Trigger with \"fondo production checklist\", \"fondo go live\", \"fondo tax season readiness\"."
 allowed-tools: Read, Grep
 version: 1.7.0
 license: MIT

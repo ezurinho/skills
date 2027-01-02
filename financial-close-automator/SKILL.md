@@ -1,5 +1,5 @@
 ---
-name: FIN-059-financial-close-automator
+name: financial-close-automator
 description: "Generated Conversational skill for Finance. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

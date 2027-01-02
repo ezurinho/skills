@@ -1,8 +1,6 @@
 ---
 name: electrical-engineering-handover-briefing
-description: |
-  Hand over energy, manufacturing and building clients or active work to another professional without losing critical detail.
-  TRIGGERS - Use when a electrical engineer needs a handover briefing for energy, manufacturing and building clients in design offices, plants and substations.
+description: Hand over energy, manufacturing and building clients or active work to another professional without losing critical detail. TRIGGERS - Use when a electrical engineer needs a handover briefing for energy, manufacturing and building clients in design offices, plants and substations.
 category: Electrical Engineering
 license: MIT
 version: 1.0

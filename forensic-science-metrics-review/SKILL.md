@@ -1,8 +1,6 @@
 ---
 name: forensic-science-metrics-review
-description: |
-  Track, interpret and act on the outcome metrics that matter for a forensic scientist.
-  TRIGGERS - Use when a forensic scientist needs a metrics & outcomes review for police, courts and legal teams in laboratories and crime scenes.
+description: Track, interpret and act on the outcome metrics that matter for a forensic scientist. TRIGGERS - Use when a forensic scientist needs a metrics & outcomes review for police, courts and legal teams in laboratories and crime scenes.
 category: Forensic Science
 license: MIT
 version: 1.0

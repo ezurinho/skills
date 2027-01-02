@@ -1,8 +1,6 @@
 ---
 name: electrical-engineering-case-conference-notes
-description: |
-  Prepare for, contribute to and record case conferences and multi-professional meetings.
-  TRIGGERS - Use when a electrical engineer needs a case conference & meeting notes for energy, manufacturing and building clients in design offices, plants and substations.
+description: Prepare for, contribute to and record case conferences and multi-professional meetings. TRIGGERS - Use when a electrical engineer needs a case conference & meeting notes for energy, manufacturing and building clients in design offices, plants and substations.
 category: Electrical Engineering
 license: MIT
 version: 1.0

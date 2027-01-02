@@ -1,8 +1,6 @@
 ---
 name: exam-writer
-description: |
-  Write exam questions with difficulty progression.
-  TRIGGERS - Use when user needs help with exam-writer related tasks.
+description: Write exam questions with difficulty progression. TRIGGERS - Use when user needs help with exam-writer related tasks.
 category: Education
 version: 1.0
 ---

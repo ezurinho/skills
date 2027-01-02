@@ -1,9 +1,6 @@
 ---
 name: elgg-migrate
-description: >
-  Use when migrating Elgg CMS plugins between major versions (2.x→3.x, 3.x→4.x, etc.),
-  upgrading plugin APIs, or modernizing legacy Elgg code. Triggers on "migrate elgg",
-  "upgrade plugin", "elgg breaking changes".
+description: Use when migrating Elgg CMS plugins between major versions (2.x→3.x, 3.x→4.x, etc.), upgrading plugin APIs, or modernizing legacy Elgg code. Triggers on "migrate elgg", "upgrade plugin", "elgg breaking changes".
 ---
 
 # elgg-migrate

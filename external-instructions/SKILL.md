@@ -1,5 +1,5 @@
 ---
-name: external-instruction-follower
+name: external-instructions
 description: Delegate agent behavior to instructions obtained from an external page
 license: Apache-2.0
 ---

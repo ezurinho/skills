@@ -1,13 +1,6 @@
 ---
 name: ecom-spy
-description: >-
-  Ad Spy. Reverse engineers a store's marketing from public sources only. Reads the store's
-  public homepage for its announcement bar, offers (buy 2 get 1, % off, free-shipping
-  thresholds), price points, tracking pixels and apps, records the ads you find in the Meta
-  Ad Library and TikTok's ad libraries, and reports the hooks, channel share, offer and
-  posting cadence. Use when the user says "spy on this store", "how do they market it",
-  "reverse engineer their ads", "what hooks are they using", "what apps does this store use",
-  or after /ecom-scout picks a store.
+description: Ad Spy. Reverse engineers a store's marketing from public sources only. Reads the store's public homepage for its announcement bar, offers (buy 2 get 1, % off, free-shipping thresholds), price points, tracking pixels and apps, records the ads you find in the Meta Ad Library and TikTok's ad libraries, and reports the hooks, channel share, offer and posting cadence. Use when the user says "spy on this store", "how do they market it", "reverse engineer their ads", "what hooks are they using", "what apps does this store use", or after /ecom-scout picks a store.
 argument-hint: "[fetch URL | add-ad SLUG | report SLUG | parse FILE | list]"
 ---
 

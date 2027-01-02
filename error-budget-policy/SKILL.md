@@ -1,8 +1,6 @@
 ---
 name: error-budget-policy
-description: |
-  Design error budget policies.
-  TRIGGERS - Use when user needs help with error-budget-policy related tasks.
+description: Design error budget policies. TRIGGERS - Use when user needs help with error-budget-policy related tasks.
 category: DevOps
 version: 1.0
 ---

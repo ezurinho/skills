@@ -1,8 +1,6 @@
 ---
 name: fishing-operations-plan
-description: |
-  Plan fishing operations.
-  TRIGGERS - Use when user needs help with fishing-operations-plan related tasks.
+description: Plan fishing operations. TRIGGERS - Use when user needs help with fishing-operations-plan related tasks.
 category: Marine
 version: 1.0
 ---

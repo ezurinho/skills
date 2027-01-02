@@ -1,8 +1,6 @@
 ---
 name: fleet-management-formal-report-writing
-description: |
-  Write formal reports as a fleet manager that stand up to scrutiny from any reader.
-  TRIGGERS - Use when a fleet manager needs a formal report writing for businesses operating vehicle fleets and their drivers in transport depots and offices.
+description: Write formal reports as a fleet manager that stand up to scrutiny from any reader. TRIGGERS - Use when a fleet manager needs a formal report writing for businesses operating vehicle fleets and their drivers in transport depots and offices.
 category: Fleet Management
 license: MIT
 version: 1.0

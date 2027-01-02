@@ -1,8 +1,6 @@
 ---
 name: electrical-engineering-stakeholder-presentation
-description: |
-  Present electrical engineer findings and proposals to decision-makers and stakeholders.
-  TRIGGERS - Use when a electrical engineer needs a stakeholder presentation for energy, manufacturing and building clients in design offices, plants and substations.
+description: Present electrical engineer findings and proposals to decision-makers and stakeholders. TRIGGERS - Use when a electrical engineer needs a stakeholder presentation for energy, manufacturing and building clients in design offices, plants and substations.
 category: Electrical Engineering
 license: MIT
 version: 1.0

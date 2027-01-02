@@ -1,8 +1,6 @@
 ---
 name: endodontics-handover-briefing
-description: |
-  Hand over patients with dental pulp and root canal conditions or active work to another professional without losing critical detail.
-  TRIGGERS - Use when a endodontist needs a handover briefing for patients with dental pulp and root canal conditions in a dental practice and referral clinic.
+description: Hand over patients with dental pulp and root canal conditions or active work to another professional without losing critical detail. TRIGGERS - Use when a endodontist needs a handover briefing for patients with dental pulp and root canal conditions in a dental practice and referral clinic.
 category: Endodontics
 license: MIT
 version: 1.0

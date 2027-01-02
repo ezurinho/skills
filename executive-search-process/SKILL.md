@@ -1,8 +1,6 @@
 ---
 name: executive-search-process
-description: |
-  Design executive search processes.
-  TRIGGERS - Use when user needs help with executive-search-process related tasks.
+description: Design executive search processes. TRIGGERS - Use when user needs help with executive-search-process related tasks.
 category: HR & People
 version: 1.0
 ---

@@ -1,8 +1,6 @@
 ---
 name: environmental-engineering-session-delivery
-description: |
-  Prepare for and deliver a professional session or appointment for water companies, industries and regulators in treatment plants, client sites and design offices.
-  TRIGGERS - Use when a environmental engineer needs a session delivery guide for water companies, industries and regulators in treatment plants, client sites and design offices.
+description: Prepare for and deliver a professional session or appointment for water companies, industries and regulators in treatment plants, client sites and design offices. TRIGGERS - Use when a environmental engineer needs a session delivery guide for water companies, industries and regulators in treatment plants, client sites and design offices.
 category: Environmental Engineering
 license: MIT
 version: 1.0

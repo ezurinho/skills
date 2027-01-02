@@ -1,7 +1,6 @@
 ---
 name: flyio-upgrade-migration
-description: >-
-  Migrate Fly.io app configuration, runtime images, Machine resources, regions, volumes, or Managed Postgres through staged change control. Use when upgrading a live workload. Trigger with: "upgrade Fly app", "migrate Fly region", "change Fly runtime safely".
+description: "Migrate Fly.io app configuration, runtime images, Machine resources, regions, volumes, or Managed Postgres through staged change control. Use when upgrading a live workload. Trigger with: \"upgrade Fly app\", \"migrate Fly region\", \"change Fly runtime safely\"."
 allowed-tools: Read, Grep, Write, Edit
 version: 2.0.0
 argument-hint: '[app-change-source-and-target]'

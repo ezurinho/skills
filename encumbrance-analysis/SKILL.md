@@ -1,10 +1,6 @@
 ---
 name: encumbrance-analysis
-description: >
-  Deep analysis обременений объекта недвижимости — ипотека, аренда,
-  сервитут, арест, доверительное управление, договорные права третьих
-  лиц, восстановительный охранный режим. Identification + impact +
-  resolution path.
+description: Deep analysis обременений объекта недвижимости — ипотека, аренда, сервитут, арест, доверительное управление, договорные права третьих лиц, восстановительный охранный режим. Identification + impact + resolution path.
 argument-hint: "[объект cadastre № или адрес]"
 user_invocable: true
 ported_at: 2026-05-19

@@ -1,7 +1,6 @@
 ---
 name: flyio-ci-integration
-description: >-
-  Design a least-privilege Fly.io CI lane with deterministic validation, deployment, and rollback evidence. Use when wiring or auditing automated deployments. Trigger with: "add Fly.io CI", "harden Fly deploy workflow", "rotate Fly CI token".
+description: "Design a least-privilege Fly.io CI lane with deterministic validation, deployment, and rollback evidence. Use when wiring or auditing automated deployments. Trigger with: \"add Fly.io CI\", \"harden Fly deploy workflow\", \"rotate Fly CI token\"."
 allowed-tools: Read, Grep, Write, Edit
 version: 2.0.0
 argument-hint: '[app-environment-and-workflow]'

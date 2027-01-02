@@ -1,8 +1,6 @@
 ---
 name: fire-safety-plan
-description: |
-  Design fire safety plans with egress and suppression.
-  TRIGGERS - Use when user needs help with fire-safety-plan related tasks.
+description: Design fire safety plans with egress and suppression. TRIGGERS - Use when user needs help with fire-safety-plan related tasks.
 category: Architecture
 version: 1.0
 ---

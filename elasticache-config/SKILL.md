@@ -1,14 +1,9 @@
 ---
 name: elasticache-config
-description: 'Configure elasticache config operations. Auto-activating skill for AWS
-  Skills.
+description: "'Configure elasticache config operations. Auto-activating skill for AWS Skills. Triggers on: elasticache config, elasticache config Part of the AWS Skills skill category. Use when configuring systems or services. Trigger with phrases like \"elasticache config\", \"elasticache config\", \"elasticache\". '"
 
-  Triggers on: elasticache config, elasticache config
 
-  Part of the AWS Skills skill category. Use when configuring systems or services.
-  Trigger with phrases like "elasticache config", "elasticache config", "elasticache".
 
-  '
 allowed-tools: Read, Write, Edit, Bash(aws:*)
 version: 1.0.0
 license: MIT

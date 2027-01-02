@@ -1,5 +1,5 @@
 ---
-name: vibe-prospecting
+name: explorium-agentsource
 description: "B2B prospecting via Explorium AgentSource API. Requires EXPLORIUM_API_KEY. Find companies, prospects, enrich with firmographics/contacts, track events, export CSV. Trigger keywords: find companies, find leads, find prospects, find contacts, B2B search, sales prospecting, market research, export to CSV, company events, funding signals, hiring signals, buying intent, companies using [technology], decision makers at, CTO/CMO/VP of, enrich companies, enrich contacts, technographics, tech stack, Series A/B/C companies, target list."
 metadata:
   primary_credential: EXPLORIUM_API_KEY

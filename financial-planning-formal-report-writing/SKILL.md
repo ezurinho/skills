@@ -1,8 +1,6 @@
 ---
 name: financial-planning-formal-report-writing
-description: |
-  Write formal reports as a financial planner that stand up to scrutiny from any reader.
-  TRIGGERS - Use when a financial planner needs a formal report writing for individuals and families planning their financial future in a financial planning firm and client meetings.
+description: Write formal reports as a financial planner that stand up to scrutiny from any reader. TRIGGERS - Use when a financial planner needs a formal report writing for individuals and families planning their financial future in a financial planning firm and client meetings.
 category: Financial Planning
 license: MIT
 version: 1.0

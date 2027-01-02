@@ -1,9 +1,6 @@
 ---
 name: fda-drug-information
-description: >
-  Access comprehensive FDA drug databases including adverse events (FAERS),
-  drug labels, NDC directory, recalls, shortages, and 510(k) device
-  clearances via openFDA API.
+description: Access comprehensive FDA drug databases including adverse events (FAERS), drug labels, NDC directory, recalls, shortages, and 510(k) device clearances via openFDA API.
 ---
 
 # FDA Drug Information & Adverse Events

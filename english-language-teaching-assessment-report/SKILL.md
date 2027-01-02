@@ -1,8 +1,6 @@
 ---
 name: english-language-teaching-assessment-report
-description: |
-  Assess learners of English of all ages and levels and write a defensible findings report as a English language teacher.
-  TRIGGERS - Use when a English language teacher needs a assessment & findings report for learners of English of all ages and levels in a language school, classroom or online.
+description: Assess learners of English of all ages and levels and write a defensible findings report as a English language teacher. TRIGGERS - Use when a English language teacher needs a assessment & findings report for learners of English of all ages and levels in a language school, classroom or online.
 category: English Language Teaching
 license: MIT
 version: 1.0

@@ -1,8 +1,6 @@
 ---
 name: endodontics-ethics-standards
-description: |
-  Apply the ethical codes and professional standards that govern a endodontist.
-  TRIGGERS - Use when a endodontist needs a ethics & professional standards for patients with dental pulp and root canal conditions in a dental practice and referral clinic.
+description: Apply the ethical codes and professional standards that govern a endodontist. TRIGGERS - Use when a endodontist needs a ethics & professional standards for patients with dental pulp and root canal conditions in a dental practice and referral clinic.
 category: Endodontics
 license: MIT
 version: 1.0

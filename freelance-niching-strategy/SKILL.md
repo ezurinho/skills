@@ -1,8 +1,6 @@
 ---
 name: freelance-niching-strategy
-description: |
-  Develop freelance niche positioning strategies.
-  TRIGGERS - Use when user needs help with freelance-niching-strategy related tasks.
+description: Develop freelance niche positioning strategies. TRIGGERS - Use when user needs help with freelance-niching-strategy related tasks.
 category: Freelance
 version: 1.0
 ---

@@ -1,8 +1,6 @@
 ---
 name: etsy-shop-strategy
-description: |
-  Design Etsy shop strategies with SEO.
-  TRIGGERS - Use when user needs help with etsy-shop-strategy related tasks.
+description: Design Etsy shop strategies with SEO. TRIGGERS - Use when user needs help with etsy-shop-strategy related tasks.
 category: Ecommerce
 version: 1.0
 ---

@@ -1,12 +1,6 @@
 ---
 name: docutect-ai-mcp
-description: >
-  Connect to DocuTect AI's MCP server to scan GitHub repositories and documentation URLs for
-  API endpoints, run LLM hallucination audits, validate Markdown documentation, generate OpenAPI
-  specs, and retrieve remediation suggestions. Use when the user asks to audit an API, detect
-  hallucinations in docs, scan a repo for endpoints, validate documentation accuracy, generate
-  an OpenAPI spec from source code, or fix inaccurate API documentation. Requires a DocuTect AI
-  account (free, pro, or enterprise) and an API key starting with dtai_.
+description: Connect to DocuTect AI's MCP server to scan GitHub repositories and documentation URLs for API endpoints, run LLM hallucination audits, validate Markdown documentation, generate OpenAPI specs, and retrieve remediation suggestions. Use when the user asks to audit an API, detect hallucinations in docs, scan a repo for endpoints, validate documentation accuracy, generate an OpenAPI spec from source code, or fix inaccurate API documentation. Requires a DocuTect AI account (free, pro, or enterprise) and an API key starting with dtai_.
 license: Proprietary
 compatibility: Requires network access to the DocuTect AI MCP endpoint (HTTPS). Optional LangChain
   integration requires Python 3.10+ with langchain and httpx installed.

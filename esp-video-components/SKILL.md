@@ -1,13 +1,6 @@
 ---
-name: esp-video-components-skill
-description: >-
-  AI Skill for developing camera/video firmware with Espressif esp-video-components.
-  Used when users need to create, configure, or debug ESP32 video applications, including
-  MIPI-CSI / DVP / SPI / USB-UVC camera capture, V4L2 streaming, JPEG/H.264 codec pipelines,
-  image storage, USB-UVC gadget, and ISP pipeline control. Grounded entirely in the real
-  repository APIs (esp_video, esp_cam_sensor, esp_sccb_intf, esp_ipa).
-  Trigger words: "esp-video-components", "esp_video", "V4L2", "MIPI-CSI", "DVP", "USB-UVC",
-  "camera", "摄像头", "视频", "ESP32-P4", "SC2336", "OV5640", "图像采集", "视频流", "JPEG编码", "ISP"
+name: esp-video-components
+description: "AI Skill for developing camera/video firmware with Espressif esp-video-components. Used when users need to create, configure, or debug ESP32 video applications, including MIPI-CSI / DVP / SPI / USB-UVC camera capture, V4L2 streaming, JPEG/H.264 codec pipelines, image storage, USB-UVC gadget, and ISP pipeline control. Grounded entirely in the real repository APIs (esp_video, esp_cam_sensor, esp_sccb_intf, esp_ipa). Trigger words: \"esp-video-components\", \"esp_video\", \"V4L2\", \"MIPI-CSI\", \"DVP\", \"USB-UVC\", \"camera\", \"摄像头\", \"视频\", \"ESP32-P4\", \"SC2336\", \"OV5640\", \"图像采集\", \"视频流\", \"JPEG编码\", \"ISP\""
 license: Apache-2.0 (esp_cam_sensor/esp_sccb_intf) ; ESPRESSIF MIT (esp_video/esp_ipa)
 metadata:
   author: Community

@@ -1,12 +1,6 @@
 ---
 name: "fs-researcher-test-time-scaling-long-horizon"
-description: >
-  File-system-based dual-agent deep research framework that scales beyond context windows.
-  Separates evidence gathering (Context Builder) from report writing (Report Writer) using
-  a persistent hierarchical knowledge base on disk. Use this skill when the user says:
-  "research this topic in depth", "write a comprehensive report on X",
-  "do deep research about Y", "investigate and write up Z thoroughly",
-  "build a knowledge base and then write a report", "scale up research quality with more rounds".
+description: "File-system-based dual-agent deep research framework that scales beyond context windows. Separates evidence gathering (Context Builder) from report writing (Report Writer) using a persistent hierarchical knowledge base on disk. Use this skill when the user says: \"research this topic in depth\", \"write a comprehensive report on X\", \"do deep research about Y\", \"investigate and write up Z thoroughly\", \"build a knowledge base and then write a report\", \"scale up research quality with more rounds\"."
 ---
 
 # FS-Researcher: File-System-Based Deep Research with Test-Time Scaling

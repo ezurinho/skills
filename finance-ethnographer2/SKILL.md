@@ -1,5 +1,5 @@
 ---
-name: pf-ethnographer
+name: finance-ethnographer2
 description: Privacy-first UX research ethnographer for OpenClaw with a personal-finance lens. Auto-invoked to observe and log structured behavioral events (no inference). Compiles sanitized Observed Behavior and Interpretation reports 3x/day (09:00/13:00/17:00 America/Los_Angeles) and presents them for participant review before any sharing. All PII/sensitive scrubbing is exclusively delegated to the Sanitizer subagent — never handled by the Ethnographer.
 user-invocable: true
 disable-model-invocation: false

@@ -1,5 +1,5 @@
 ---
-name: bioconductor-epistack
+name: epistack
 description: The epistack package main objective is the visualizations of stacks of genomic tracks (such as, but not restricted to, ChIP-seq, ATAC-seq, DNA methyation or genomic conservation data) centered at genomic regions of interest. epistack needs three different inputs: 1) a genomic score objects, such as ChIP-seq coverage or DNA methylation values, provided as a `GRanges` (easily obtained from `bigwig` or `bam` files). 2) a list of feature of interest, such as peaks or transcription start sites, provi
 when_to_use: Use when: The epistack package main objective is the visualizations of stacks of genomic tracks (such as, but not restricted to, C; epistack1 using plotEpistack; bining using addBins, plotEpistack; colours using plotEpistack; par using plotEpistack; plotAvgerageProfile using plotAverageProfile. Not for: Requires R ≥ 4.1 and Bioconductor ≥ 3.16
 user-invocable: false

@@ -1,8 +1,6 @@
 ---
 name: fiction-manuscript-guide
-description: |
-  Guide fiction manuscripts.
-  TRIGGERS - Use when user needs help with fiction-manuscript-guide related tasks.
+description: Guide fiction manuscripts. TRIGGERS - Use when user needs help with fiction-manuscript-guide related tasks.
 category: Writing
 version: 1.0
 ---

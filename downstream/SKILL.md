@@ -1,7 +1,6 @@
 ---
 name: downstream
-description: >-
-  Keep an agent-managed record of downstream changes for a skill copied from another public repository, with attribution. Keep a record of changes and decisions so that updates to the upstream skill can be reconciled and merged to forked downstream path
+description: Keep an agent-managed record of downstream changes for a skill copied from another public repository, with attribution. Keep a record of changes and decisions so that updates to the upstream skill can be reconciled and merged to forked downstream path
 disable-model-invocation: false
 ---
 

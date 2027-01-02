@@ -1,8 +1,6 @@
 ---
 name: family-law-risk-assessment
-description: |
-  Identify, score and control the risks in work for clients dealing with divorce, children and family finances in a law firm and family court.
-  TRIGGERS - Use when a family law solicitor needs a risk assessment for clients dealing with divorce, children and family finances in a law firm and family court.
+description: Identify, score and control the risks in work for clients dealing with divorce, children and family finances in a law firm and family court. TRIGGERS - Use when a family law solicitor needs a risk assessment for clients dealing with divorce, children and family finances in a law firm and family court.
 category: Family Law
 license: MIT
 version: 1.0

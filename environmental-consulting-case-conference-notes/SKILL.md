@@ -1,8 +1,6 @@
 ---
 name: environmental-consulting-case-conference-notes
-description: |
-  Prepare for, contribute to and record case conferences and multi-professional meetings.
-  TRIGGERS - Use when a environmental consultant needs a case conference & meeting notes for developers, industries and regulators in client sites and consultancy offices.
+description: Prepare for, contribute to and record case conferences and multi-professional meetings. TRIGGERS - Use when a environmental consultant needs a case conference & meeting notes for developers, industries and regulators in client sites and consultancy offices.
 category: Environmental Consulting
 license: MIT
 version: 1.0

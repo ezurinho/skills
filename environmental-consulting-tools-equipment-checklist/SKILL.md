@@ -1,8 +1,6 @@
 ---
 name: environmental-consulting-tools-equipment-checklist
-description: |
-  Select, check and maintain the tools and equipment a environmental consultant relies on.
-  TRIGGERS - Use when a environmental consultant needs a tools & equipment checklist for developers, industries and regulators in client sites and consultancy offices.
+description: Select, check and maintain the tools and equipment a environmental consultant relies on. TRIGGERS - Use when a environmental consultant needs a tools & equipment checklist for developers, industries and regulators in client sites and consultancy offices.
 category: Environmental Consulting
 license: MIT
 version: 1.0

@@ -1,8 +1,6 @@
 ---
 name: educational-partnership
-description: |
-  Design educational partnership programs.
-  TRIGGERS - Use when user needs help with educational-partnership related tasks.
+description: Design educational partnership programs. TRIGGERS - Use when user needs help with educational-partnership related tasks.
 category: Education
 version: 1.0
 ---

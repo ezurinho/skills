@@ -1,5 +1,5 @@
 ---
-name: DAT-047-etl-script-builder
+name: etl-script-builder
 description: "Generated Analytical skill for Data Science. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

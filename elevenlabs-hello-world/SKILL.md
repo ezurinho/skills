@@ -1,11 +1,6 @@
 ---
 name: elevenlabs-hello-world
-description: |
-  Generate your first ElevenLabs text-to-speech audio file. Use when starting a
-  new ElevenLabs integration, testing your setup, or learning basic TTS API
-  patterns before wiring voice into a real app.
-  Trigger with "elevenlabs hello world", "elevenlabs example", "elevenlabs quick
-  start", "first elevenlabs TTS", "text to speech demo".
+description: Generate your first ElevenLabs text-to-speech audio file. Use when starting a new ElevenLabs integration, testing your setup, or learning basic TTS API patterns before wiring voice into a real app. Trigger with "elevenlabs hello world", "elevenlabs example", "elevenlabs quick start", "first elevenlabs TTS", "text to speech demo".
 allowed-tools: Read, Write, Bash(npm:*), Bash(node:*)
 version: 1.6.0
 license: MIT

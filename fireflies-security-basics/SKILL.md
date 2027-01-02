@@ -1,7 +1,6 @@
 ---
 name: fireflies-security-basics
-description: >-
-  Harden Fireflies bearer authentication, GraphQL selections, webhook signatures, logs, and privileged mutations against secret and meeting-data exposure. Use when performing security review or baseline implementation. Trigger with "secure Fireflies", "Fireflies threat model", or "Fireflies key safety".
+description: Harden Fireflies bearer authentication, GraphQL selections, webhook signatures, logs, and privileged mutations against secret and meeting-data exposure. Use when performing security review or baseline implementation. Trigger with "secure Fireflies", "Fireflies threat model", or "Fireflies key safety".
 allowed-tools: Read,Glob,Grep,Write,Edit
 argument-hint: "<repository-path> <workflow-scope>"
 version: 1.12.0

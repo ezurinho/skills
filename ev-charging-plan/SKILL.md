@@ -1,8 +1,6 @@
 ---
 name: ev-charging-plan
-description: |
-  Plan EV charging infrastructure deployment.
-  TRIGGERS - Use when user needs help with ev-charging-plan related tasks.
+description: Plan EV charging infrastructure deployment. TRIGGERS - Use when user needs help with ev-charging-plan related tasks.
 category: Energy
 version: 1.0
 ---

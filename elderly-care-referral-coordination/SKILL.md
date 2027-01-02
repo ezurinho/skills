@@ -1,8 +1,6 @@
 ---
 name: elderly-care-referral-coordination
-description: |
-  Refer older people and their families onward and coordinate with other professionals and services.
-  TRIGGERS - Use when a elderly care worker and nurse needs a referral & coordination for older people and their families in care homes and people's own homes.
+description: Refer older people and their families onward and coordinate with other professionals and services. TRIGGERS - Use when a elderly care worker and nurse needs a referral & coordination for older people and their families in care homes and people's own homes.
 category: Elderly Care
 license: MIT
 version: 1.0

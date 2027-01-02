@@ -1,4 +1,5 @@
 ---
+name: filament-plugin
 description: Create or upgrade Filament plugins with proper branch strategy (1.x, 2.x, 3.x for different Filament versions).
 ---
 

@@ -1,7 +1,6 @@
 ---
 name: email-client
-description: >-
-  Use when the user asks to access or manage email or a registered email account. Do not use when the primary request is inbox triage or shared Google authentication setup.
+description: Use when the user asks to access or manage email or a registered email account. Do not use when the primary request is inbox triage or shared Google authentication setup.
 ---
 
 <!-- BEGIN BLUEPRINT INTERFACES -->

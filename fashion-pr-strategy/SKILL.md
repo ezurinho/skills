@@ -1,8 +1,6 @@
 ---
 name: fashion-pr-strategy
-description: |
-  Create fashion PR strategies with media outreach.
-  TRIGGERS - Use when user needs help with fashion-pr-strategy related tasks.
+description: Create fashion PR strategies with media outreach. TRIGGERS - Use when user needs help with fashion-pr-strategy related tasks.
 category: Fashion
 version: 1.0
 ---

@@ -1,7 +1,6 @@
 ---
 name: flyio-core-workflow-a
-description: >-
-  Operate a Fly.io application release from configuration review through deploy, scale, secret change, and rollback. Use when shipping or changing a Fly Launch app. Trigger with: "deploy Fly app", "scale Fly Machines", "roll back Fly release".
+description: "Operate a Fly.io application release from configuration review through deploy, scale, secret change, and rollback. Use when shipping or changing a Fly Launch app. Trigger with: \"deploy Fly app\", \"scale Fly Machines\", \"roll back Fly release\"."
 allowed-tools: Read, Grep, Write, Edit
 version: 2.0.0
 argument-hint: '[app-environment-and-release]'

@@ -1,8 +1,6 @@
 ---
 name: fleet-management-assessment-report
-description: |
-  Assess businesses operating vehicle fleets and their drivers and write a defensible findings report as a fleet manager.
-  TRIGGERS - Use when a fleet manager needs a assessment & findings report for businesses operating vehicle fleets and their drivers in transport depots and offices.
+description: Assess businesses operating vehicle fleets and their drivers and write a defensible findings report as a fleet manager. TRIGGERS - Use when a fleet manager needs a assessment & findings report for businesses operating vehicle fleets and their drivers in transport depots and offices.
 category: Fleet Management
 license: MIT
 version: 1.0

@@ -1,8 +1,6 @@
 ---
 name: evening-routine-designer
-description: |
-  Design evening routines for rest.
-  TRIGGERS - Use when user needs help with evening-routine-designer related tasks.
+description: Design evening routines for rest. TRIGGERS - Use when user needs help with evening-routine-designer related tasks.
 category: Personal Development
 version: 1.0
 ---

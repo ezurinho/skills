@@ -1,8 +1,6 @@
 ---
 name: draft-analysis
-description: |
-  Analyze draft prospects with comparisons and rankings.
-  TRIGGERS - Use when user needs help with draft-analysis related tasks.
+description: Analyze draft prospects with comparisons and rankings. TRIGGERS - Use when user needs help with draft-analysis related tasks.
 category: Sports & Fitness
 version: 1.0
 ---

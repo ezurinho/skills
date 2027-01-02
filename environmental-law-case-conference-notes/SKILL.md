@@ -1,8 +1,6 @@
 ---
 name: environmental-law-case-conference-notes
-description: |
-  Prepare for, contribute to and record case conferences and multi-professional meetings.
-  TRIGGERS - Use when a environmental solicitor needs a case conference & meeting notes for developers, businesses and community groups in a law firm and planning inquiries.
+description: Prepare for, contribute to and record case conferences and multi-professional meetings. TRIGGERS - Use when a environmental solicitor needs a case conference & meeting notes for developers, businesses and community groups in a law firm and planning inquiries.
 category: Environmental Law
 license: MIT
 version: 1.0

@@ -1,8 +1,6 @@
 ---
 name: environmental-audit
-description: |
-  Conduct environmental audits.
-  TRIGGERS - Use when user needs help with environmental-audit related tasks.
+description: Conduct environmental audits. TRIGGERS - Use when user needs help with environmental-audit related tasks.
 category: Environmental
 version: 1.0
 ---

@@ -1,5 +1,5 @@
 ---
-name: research-vault-maintainer
+name: ensommeille__research-vault-maintainer
 description: Maintain a local Obsidian academic research knowledge base when an agent has filesystem access to the Vault. Use for ingesting papers from PDFs, arXiv/DOI/publisher/web links or supplied text; multimodal reading of paper text, equations, tables, figures and architecture diagrams; creating standardized paper notes; resolving Topics and Concepts; maintaining a Research Index; integrating evidence-backed cross-paper connections; literature synthesis and comparison; candidate research-gap analysis; Inbox organization; and safe Vault audits. Adapt to the existing Vault and Papers.base instead of imposing a new structure.
 version: 1.0.0
 author: CarlosLiao

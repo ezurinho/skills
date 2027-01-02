@@ -1,8 +1,6 @@
 ---
 name: forestry-management-stakeholder-presentation
-description: |
-  Present forest manager findings and proposals to decision-makers and stakeholders.
-  TRIGGERS - Use when a forest manager needs a stakeholder presentation for timber buyers, landowners and conservation bodies in forests and woodland estates.
+description: Present forest manager findings and proposals to decision-makers and stakeholders. TRIGGERS - Use when a forest manager needs a stakeholder presentation for timber buyers, landowners and conservation bodies in forests and woodland estates.
 category: Forestry Management
 license: MIT
 version: 1.0

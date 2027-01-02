@@ -1,10 +1,6 @@
 ---
 name: fondo-install-auth
-description: |
-  Create a Fondo account, connect payroll, bank and expense tools in the dashboard, and check each
-  connection.
-  Use when onboarding a US startup or fixing an expired OAuth link.
-  Trigger with "set up fondo", "connect gusto to fondo", "fondo reconnect bank".
+description: Create a Fondo account, connect payroll, bank and expense tools in the dashboard, and check each connection. Use when onboarding a US startup or fixing an expired OAuth link. Trigger with "set up fondo", "connect gusto to fondo", "fondo reconnect bank".
 allowed-tools: Read, Write, Edit, Bash(curl:*), Grep
 version: 1.7.0
 license: MIT

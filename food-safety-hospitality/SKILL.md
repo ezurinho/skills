@@ -1,8 +1,6 @@
 ---
 name: food-safety-hospitality
-description: |
-  Design food safety programs for hospitality.
-  TRIGGERS - Use when user needs help with food-safety-hospitality related tasks.
+description: Design food safety programs for hospitality. TRIGGERS - Use when user needs help with food-safety-hospitality related tasks.
 category: Hospitality
 version: 1.0
 ---

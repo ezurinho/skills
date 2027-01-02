@@ -1,8 +1,6 @@
 ---
 name: ebook-creator
-description: |
-  Outline and write ebooks with chapter structure, design notes, and lead capture.
-  TRIGGERS - Use when user needs help with ebook-creator related tasks.
+description: Outline and write ebooks with chapter structure, design notes, and lead capture. TRIGGERS - Use when user needs help with ebook-creator related tasks.
 category: Content Creation
 version: 1.0
 ---

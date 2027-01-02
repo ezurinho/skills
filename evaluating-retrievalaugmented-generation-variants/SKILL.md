@@ -1,16 +1,6 @@
 ---
 name: "evaluating-retrievalaugmented-generation-variants"
-description: |
-  Build production-grade natural language to SQL/API pipelines using RAG variant selection
-  (Standard RAG, Self-RAG, CoRAG). Implements iterative query decomposition, hybrid documentation
-  retrieval, and dynamic task classification for enterprise NL interfaces.
-  Trigger phrases:
-  - "Build a natural language to SQL interface with RAG"
-  - "Generate API calls from user questions using retrieval augmented generation"
-  - "Set up a hybrid SQL and REST API generation pipeline"
-  - "Implement CoRAG for enterprise query generation"
-  - "Create a text-to-SQL system with document retrieval"
-  - "Design a retrieval pipeline that handles both database queries and API calls"
+description: "Build production-grade natural language to SQL/API pipelines using RAG variant selection (Standard RAG, Self-RAG, CoRAG). Implements iterative query decomposition, hybrid documentation retrieval, and dynamic task classification for enterprise NL interfaces. Trigger phrases: - \"Build a natural language to SQL interface with RAG\" - \"Generate API calls from user questions using retrieval augmented generation\" - \"Set up a hybrid SQL and REST API generation pipeline\" - \"Implement CoRAG for enterprise query generation\" - \"Create a text-to-SQL system with document retrieval\" - \"Design a retrieval pipeline that handles both database queries and API calls\""
 ---
 
 # RAG-Based Natural Language to SQL & API Call Generation

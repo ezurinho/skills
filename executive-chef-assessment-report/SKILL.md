@@ -1,8 +1,6 @@
 ---
 name: executive-chef-assessment-report
-description: |
-  Assess diners, kitchen teams and restaurant owners and write a defensible findings report as a executive chef.
-  TRIGGERS - Use when a executive chef needs a assessment & findings report for diners, kitchen teams and restaurant owners in professional kitchens.
+description: Assess diners, kitchen teams and restaurant owners and write a defensible findings report as a executive chef. TRIGGERS - Use when a executive chef needs a assessment & findings report for diners, kitchen teams and restaurant owners in professional kitchens.
 category: Executive Chef Practice
 license: MIT
 version: 1.0

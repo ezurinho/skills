@@ -1,8 +1,6 @@
 ---
 name: faq-writer
-description: |
-  Write FAQ pages with comprehensive answers.
-  TRIGGERS - Use when user needs help with faq-writer related tasks.
+description: Write FAQ pages with comprehensive answers. TRIGGERS - Use when user needs help with faq-writer related tasks.
 category: Content Creation
 version: 1.0
 ---

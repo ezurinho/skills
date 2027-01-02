@@ -1,8 +1,6 @@
 ---
 name: estate-agency-client-explanation
-description: |
-  Explain complex estate agent matters to home sellers, buyers and landlords in plain, honest language.
-  TRIGGERS - Use when a estate agent needs a client explanation & communication guide for home sellers, buyers and landlords in estate agency offices and properties.
+description: Explain complex estate agent matters to home sellers, buyers and landlords in plain, honest language. TRIGGERS - Use when a estate agent needs a client explanation & communication guide for home sellers, buyers and landlords in estate agency offices and properties.
 category: Estate Agency
 license: MIT
 version: 1.0

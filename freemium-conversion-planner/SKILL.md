@@ -1,5 +1,5 @@
 ---
-name: MAR-069-freemium-conversion-planner
+name: freemium-conversion-planner
 description: "Generated Conversational skill for Marketing. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

@@ -1,5 +1,5 @@
 ---
-name: LEG-065-environmental-compliance-checker
+name: environmental-compliance-checker
 description: "Generated Transformative skill for Legal. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

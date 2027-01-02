@@ -1,5 +1,5 @@
 ---
-name: 领域事件
+name: domain-events
 description: "表示领域中发生的重要业务事件，用于聚合间通信和实现最终一致性。"
 ---
 

@@ -1,8 +1,6 @@
 ---
 name: elderly-care-safety-protocol
-description: |
-  Work safely in care homes and people's own homes: a practical safety protocol for a elderly care worker and nurse and older people and their families.
-  TRIGGERS - Use when a elderly care worker and nurse needs a safety protocol for older people and their families in care homes and people's own homes.
+description: "Work safely in care homes and people's own homes: a practical safety protocol for a elderly care worker and nurse and older people and their families. TRIGGERS - Use when a elderly care worker and nurse needs a safety protocol for older people and their families in care homes and people's own homes."
 category: Elderly Care
 license: MIT
 version: 1.0

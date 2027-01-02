@@ -1,8 +1,6 @@
 ---
 name: educational-leadership-tools-equipment-checklist
-description: |
-  Select, check and maintain the tools and equipment a headteacher and school leader relies on.
-  TRIGGERS - Use when a headteacher and school leader needs a tools & equipment checklist for schools, staff, pupils and governing bodies in a school or multi-school trust.
+description: Select, check and maintain the tools and equipment a headteacher and school leader relies on. TRIGGERS - Use when a headteacher and school leader needs a tools & equipment checklist for schools, staff, pupils and governing bodies in a school or multi-school trust.
 category: Educational Leadership
 license: MIT
 version: 1.0

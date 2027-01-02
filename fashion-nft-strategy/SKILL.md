@@ -1,8 +1,6 @@
 ---
 name: fashion-nft-strategy
-description: |
-  Design fashion NFT strategies.
-  TRIGGERS - Use when user needs help with fashion-nft-strategy related tasks.
+description: Design fashion NFT strategies. TRIGGERS - Use when user needs help with fashion-nft-strategy related tasks.
 category: Fashion
 version: 1.0
 ---

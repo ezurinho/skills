@@ -1,12 +1,7 @@
 ---
 disable-model-invocation: true
 name: document-review-protocol-builder
-description: >-
-  Designs defensible document-review protocols for litigation, arbitration,
-  investigations, or regulatory productions. Use when defining review population,
-  responsiveness and issue codes, privilege and confidentiality treatment,
-  document families, technology-assisted review, reviewer instructions, sampling,
-  quality control, escalation, or production readiness.
+description: Designs defensible document-review protocols for litigation, arbitration, investigations, or regulatory productions. Use when defining review population, responsiveness and issue codes, privilege and confidentiality treatment, document families, technology-assisted review, reviewer instructions, sampling, quality control, escalation, or production readiness.
 ---
 
 # Document Review Protocol Builder

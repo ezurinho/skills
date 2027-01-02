@@ -1,14 +1,6 @@
 ---
-name: niche-user-definer
-description: >
-  Define hyper-specific niche user personas for synthetic user research. Use this skill whenever
-  a product marketer, product manager, or researcher needs to stop thinking in broad user categories
-  and start defining precise, researchable personas. Trigger this skill when someone says things
-  like "define my target user", "help me niche down my persona", "who should I research", "I need
-  user personas for my product", "help me figure out who my user is", "synthetic user research",
-  "ICP", "ideal customer profile", or any time someone describes a product and wants to understand
-  who uses it. Also trigger when someone mentions user research, persona development, or wants to
-  explore their user base — even if they don't use those exact words.
+name: find-your-niche-user
+description: Define hyper-specific niche user personas for synthetic user research. Use this skill whenever a product marketer, product manager, or researcher needs to stop thinking in broad user categories and start defining precise, researchable personas. Trigger this skill when someone says things like "define my target user", "help me niche down my persona", "who should I research", "I need user personas for my product", "help me figure out who my user is", "synthetic user research", "ICP", "ideal customer profile", or any time someone describes a product and wants to understand who uses it. Also trigger when someone mentions user research, persona development, or wants to explore their user base — even if they don't use those exact words.
 ---
 
 # Niche User Definer

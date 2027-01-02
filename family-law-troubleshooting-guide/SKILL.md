@@ -1,8 +1,6 @@
 ---
 name: family-law-troubleshooting-guide
-description: |
-  Diagnose and resolve common problems a family law solicitor meets in a law firm and family court.
-  TRIGGERS - Use when a family law solicitor needs a troubleshooting & problem solving for clients dealing with divorce, children and family finances in a law firm and family court.
+description: Diagnose and resolve common problems a family law solicitor meets in a law firm and family court. TRIGGERS - Use when a family law solicitor needs a troubleshooting & problem solving for clients dealing with divorce, children and family finances in a law firm and family court.
 category: Family Law
 license: MIT
 version: 1.0

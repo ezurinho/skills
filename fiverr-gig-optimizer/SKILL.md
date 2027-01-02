@@ -1,8 +1,6 @@
 ---
 name: fiverr-gig-optimizer
-description: |
-  Optimize Fiverr gigs for ranking and conversions.
-  TRIGGERS - Use when user needs help with fiverr-gig-optimizer related tasks.
+description: Optimize Fiverr gigs for ranking and conversions. TRIGGERS - Use when user needs help with fiverr-gig-optimizer related tasks.
 category: Freelance
 version: 1.0
 ---

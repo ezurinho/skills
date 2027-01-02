@@ -1,8 +1,6 @@
 ---
 name: electrical-engineering-quality-audit
-description: |
-  Audit the quality of electrical engineer work in design offices, plants and substations and drive measurable improvement.
-  TRIGGERS - Use when a electrical engineer needs a quality audit for energy, manufacturing and building clients in design offices, plants and substations.
+description: Audit the quality of electrical engineer work in design offices, plants and substations and drive measurable improvement. TRIGGERS - Use when a electrical engineer needs a quality audit for energy, manufacturing and building clients in design offices, plants and substations.
 category: Electrical Engineering
 license: MIT
 version: 1.0

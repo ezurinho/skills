@@ -1,8 +1,6 @@
 ---
 name: educational-leadership-incident-report
-description: |
-  Respond to, record and learn from incidents involving schools, staff, pupils and governing bodies in a school or multi-school trust.
-  TRIGGERS - Use when a headteacher and school leader needs a incident reporting & response for schools, staff, pupils and governing bodies in a school or multi-school trust.
+description: Respond to, record and learn from incidents involving schools, staff, pupils and governing bodies in a school or multi-school trust. TRIGGERS - Use when a headteacher and school leader needs a incident reporting & response for schools, staff, pupils and governing bodies in a school or multi-school trust.
 category: Educational Leadership
 license: MIT
 version: 1.0

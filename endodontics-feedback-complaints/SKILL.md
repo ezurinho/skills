@@ -1,8 +1,6 @@
 ---
 name: endodontics-feedback-complaints
-description: |
-  Collect feedback from patients with dental pulp and root canal conditions and handle complaints fairly and visibly.
-  TRIGGERS - Use when a endodontist needs a feedback & complaints handling for patients with dental pulp and root canal conditions in a dental practice and referral clinic.
+description: Collect feedback from patients with dental pulp and root canal conditions and handle complaints fairly and visibly. TRIGGERS - Use when a endodontist needs a feedback & complaints handling for patients with dental pulp and root canal conditions in a dental practice and referral clinic.
 category: Endodontics
 license: MIT
 version: 1.0

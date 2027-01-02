@@ -1,8 +1,6 @@
 ---
 name: expansion-revenue-strategy
-description: |
-  Design expansion revenue strategies with upsell.
-  TRIGGERS - Use when user needs help with expansion-revenue-strategy related tasks.
+description: Design expansion revenue strategies with upsell. TRIGGERS - Use when user needs help with expansion-revenue-strategy related tasks.
 category: Sales & Marketing
 version: 1.0
 ---

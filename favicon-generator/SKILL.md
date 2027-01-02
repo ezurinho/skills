@@ -1,8 +1,6 @@
 ---
 name: favicon-generator
-description: |
-  Generate favicons and app icons for all platforms.
-  TRIGGERS - Use when user needs help with favicon-generator related tasks.
+description: Generate favicons and app icons for all platforms. TRIGGERS - Use when user needs help with favicon-generator related tasks.
 category: Development
 version: 1.0
 ---

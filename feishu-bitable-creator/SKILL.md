@@ -1,15 +1,7 @@
 ---
 name: feishu-bitable-creator
-description: |
-  Create and populate Feishu (Lark) Bitable (multidimensional tables) with automated cleanup.
-  Use when the user needs to:
-  1. Create a new Bitable from scratch with clean structure (no placeholder rows/columns)
-  2. Batch create fields and records in a Bitable
-  3. Convert structured data into a Bitable format
-  4. Create data tables for research, comparison, or tracking purposes
+description: "Create and populate Feishu (Lark) Bitable (multidimensional tables) with automated cleanup. Use when the user needs to: 1. Create a new Bitable from scratch with clean structure (no placeholder rows/columns) 2. Batch create fields and records in a Bitable 3. Convert structured data into a Bitable format 4. Create data tables for research, comparison, or tracking purposes Automatically handles: empty placeholder row cleanup, default column removal, intelligent primary field naming, and batch record creation."
   
-  Automatically handles: empty placeholder row cleanup, default column removal, 
-  intelligent primary field naming, and batch record creation.
 metadata:
   openclaw:
     requires:

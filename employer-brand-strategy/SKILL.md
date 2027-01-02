@@ -1,8 +1,6 @@
 ---
 name: employer-brand-strategy
-description: |
-  Build employer brand strategies for talent attraction.
-  TRIGGERS - Use when user needs help with employer-brand-strategy related tasks.
+description: Build employer brand strategies for talent attraction. TRIGGERS - Use when user needs help with employer-brand-strategy related tasks.
 category: HR & People
 version: 1.0
 ---

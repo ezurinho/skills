@@ -1,8 +1,6 @@
 ---
 name: facilities-management-metrics-review
-description: |
-  Track, interpret and act on the outcome metrics that matter for a facilities manager.
-  TRIGGERS - Use when a facilities manager needs a metrics & outcomes review for building occupants, owners and service teams in commercial buildings and campuses.
+description: Track, interpret and act on the outcome metrics that matter for a facilities manager. TRIGGERS - Use when a facilities manager needs a metrics & outcomes review for building occupants, owners and service teams in commercial buildings and campuses.
 category: Facilities Management
 license: MIT
 version: 1.0

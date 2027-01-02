@@ -1,8 +1,6 @@
 ---
 name: donor-recognition
-description: |
-  Create donor recognition programs with tiers.
-  TRIGGERS - Use when user needs help with donor-recognition related tasks.
+description: Create donor recognition programs with tiers. TRIGGERS - Use when user needs help with donor-recognition related tasks.
 category: Nonprofit
 version: 1.0
 ---

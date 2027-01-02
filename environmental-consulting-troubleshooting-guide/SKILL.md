@@ -1,8 +1,6 @@
 ---
 name: environmental-consulting-troubleshooting-guide
-description: |
-  Diagnose and resolve common problems a environmental consultant meets in client sites and consultancy offices.
-  TRIGGERS - Use when a environmental consultant needs a troubleshooting & problem solving for developers, industries and regulators in client sites and consultancy offices.
+description: Diagnose and resolve common problems a environmental consultant meets in client sites and consultancy offices. TRIGGERS - Use when a environmental consultant needs a troubleshooting & problem solving for developers, industries and regulators in client sites and consultancy offices.
 category: Environmental Consulting
 license: MIT
 version: 1.0

@@ -1,8 +1,6 @@
 ---
 name: environmental-management-system
-description: |
-  Design environmental management systems with ISO 14001.
-  TRIGGERS - Use when user needs help with environmental-management-system related tasks.
+description: Design environmental management systems with ISO 14001. TRIGGERS - Use when user needs help with environmental-management-system related tasks.
 category: Sustainability
 version: 1.0
 ---

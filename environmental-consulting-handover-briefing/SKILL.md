@@ -1,8 +1,6 @@
 ---
 name: environmental-consulting-handover-briefing
-description: |
-  Hand over developers, industries and regulators or active work to another professional without losing critical detail.
-  TRIGGERS - Use when a environmental consultant needs a handover briefing for developers, industries and regulators in client sites and consultancy offices.
+description: Hand over developers, industries and regulators or active work to another professional without losing critical detail. TRIGGERS - Use when a environmental consultant needs a handover briefing for developers, industries and regulators in client sites and consultancy offices.
 category: Environmental Consulting
 license: MIT
 version: 1.0

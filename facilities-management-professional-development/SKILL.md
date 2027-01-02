@@ -1,8 +1,6 @@
 ---
 name: facilities-management-professional-development
-description: |
-  Plan and evidence continuing professional development for a practising facilities manager.
-  TRIGGERS - Use when a facilities manager needs a continuing professional development plan for building occupants, owners and service teams in commercial buildings and campuses.
+description: Plan and evidence continuing professional development for a practising facilities manager. TRIGGERS - Use when a facilities manager needs a continuing professional development plan for building occupants, owners and service teams in commercial buildings and campuses.
 category: Facilities Management
 license: MIT
 version: 1.0

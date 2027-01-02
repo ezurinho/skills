@@ -1,11 +1,6 @@
 ---
 name: fireflies
-description: >-
-  Query Fireflies.ai meeting transcripts, meeting notes, summaries, contacts, channels,
-  AI meeting analytics, AskFred, audio uploads, and webhook signatures through its GraphQL API.
-  Use when a user mentions Fireflies, Fireflies.ai, meeting transcripts or notes stored in
-  Fireflies, AskFred, or Fireflies webhooks. Do not use for local audio transcription, calendar
-  management, or meetings that are not Fireflies data.
+description: Query Fireflies.ai meeting transcripts, meeting notes, summaries, contacts, channels, AI meeting analytics, AskFred, audio uploads, and webhook signatures through its GraphQL API. Use when a user mentions Fireflies, Fireflies.ai, meeting transcripts or notes stored in Fireflies, AskFred, or Fireflies webhooks. Do not use for local audio transcription, calendar management, or meetings that are not Fireflies data.
 license: MIT
 compatibility: Requires Python 3.9+, network access for API calls, and FIREFLIES_API_KEY for non-dry-run API requests.
 metadata:

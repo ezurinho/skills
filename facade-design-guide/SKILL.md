@@ -1,8 +1,6 @@
 ---
 name: facade-design-guide
-description: |
-  Design facade systems.
-  TRIGGERS - Use when user needs help with facade-design-guide related tasks.
+description: Design facade systems. TRIGGERS - Use when user needs help with facade-design-guide related tasks.
 category: Architecture
 version: 1.0
 ---

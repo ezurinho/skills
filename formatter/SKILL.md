@@ -1,11 +1,7 @@
 ---
 name: formatter
 version: 1.0.0
-description: >
-  Code formatting tools reference. Covers Prettier config and
-  ESLint integration, dprint, Black and Ruff format for Python,
-  gofmt/goimports, rustfmt, clang-format for C/C++, shfmt for
-  shell, PHP-CS-Fixer, and pre-commit hooks setup.
+description: Code formatting tools reference. Covers Prettier config and ESLint integration, dprint, Black and Ruff format for Python, gofmt/goimports, rustfmt, clang-format for C/C++, shfmt for shell, PHP-CS-Fixer, and pre-commit hooks setup.
 author: BytesAgain
 homepage: https://bytesagain.com
 source: https://github.com/bytesagain/ai-skills

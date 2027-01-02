@@ -1,5 +1,5 @@
 ---
-name: seo-08-ecommerce-content
+name: ecommerce-content
 description: E-commerce content (SEO). Use when the request involves: buying guide, ecommerce blog. Not for topics owned by sibling SEO skills or other categories; routed by seo-master.
 ---
 

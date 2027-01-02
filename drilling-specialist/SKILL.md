@@ -1,9 +1,6 @@
 ---
 name: drilling-specialist
-description: The drilling rig and rotary-drilling operation in any sector — oil and gas,
-  geothermal, water-bore, mineral exploration. Rotating drill-string entanglement, making and
-  breaking connections, hoisting and dropped objects, mast rig-up and rig-down, the
-  high-pressure mud system.
+description: The drilling rig and rotary-drilling operation in any sector — oil and gas, geothermal, water-bore, mineral exploration. Rotating drill-string entanglement, making and breaking connections, hoisting and dropped objects, mast rig-up and rig-down, the high-pressure mud system.
 ---
 
 # Drilling Specialist (drill rig & rotary-drilling operation SME)

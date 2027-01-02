@@ -1,8 +1,6 @@
 ---
 name: environmental-law-assessment-report
-description: |
-  Assess developers, businesses and community groups and write a defensible findings report as a environmental solicitor.
-  TRIGGERS - Use when a environmental solicitor needs a assessment & findings report for developers, businesses and community groups in a law firm and planning inquiries.
+description: Assess developers, businesses and community groups and write a defensible findings report as a environmental solicitor. TRIGGERS - Use when a environmental solicitor needs a assessment & findings report for developers, businesses and community groups in a law firm and planning inquiries.
 category: Environmental Law
 license: MIT
 version: 1.0

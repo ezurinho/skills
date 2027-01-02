@@ -1,8 +1,6 @@
 ---
 name: eap-program-design
-description: |
-  Design employee assistance programs.
-  TRIGGERS - Use when user needs help with eap-program-design related tasks.
+description: Design employee assistance programs. TRIGGERS - Use when user needs help with eap-program-design related tasks.
 category: HR & People
 version: 1.0
 ---

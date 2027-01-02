@@ -1,8 +1,6 @@
 ---
 name: food-processing-referral-coordination
-description: |
-  Refer retailers, wholesalers and consumers onward and coordinate with other professionals and services.
-  TRIGGERS - Use when a food production manager needs a referral & coordination for retailers, wholesalers and consumers in food factories and processing plants.
+description: Refer retailers, wholesalers and consumers onward and coordinate with other professionals and services. TRIGGERS - Use when a food production manager needs a referral & coordination for retailers, wholesalers and consumers in food factories and processing plants.
 category: Food Processing
 license: MIT
 version: 1.0

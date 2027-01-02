@@ -1,9 +1,6 @@
 ---
-name: drugbank-query
-description: >
-  Query a locally downloaded DrugBank database. Use whenever the user asks about
-  drug information, drug targets, drug-drug interactions, drug categories, or wants
-  to look up any entity (DrugBank ID, drug name, CAS number, synonym) in DrugBank.
+name: drugbank
+description: Query a locally downloaded DrugBank database. Use whenever the user asks about drug information, drug targets, drug-drug interactions, drug categories, or wants to look up any entity (DrugBank ID, drug name, CAS number, synonym) in DrugBank.
 ---
 
 # DrugBank Local Query Skill

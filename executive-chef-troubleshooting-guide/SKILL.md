@@ -1,8 +1,6 @@
 ---
 name: executive-chef-troubleshooting-guide
-description: |
-  Diagnose and resolve common problems a executive chef meets in professional kitchens.
-  TRIGGERS - Use when a executive chef needs a troubleshooting & problem solving for diners, kitchen teams and restaurant owners in professional kitchens.
+description: Diagnose and resolve common problems a executive chef meets in professional kitchens. TRIGGERS - Use when a executive chef needs a troubleshooting & problem solving for diners, kitchen teams and restaurant owners in professional kitchens.
 category: Executive Chef Practice
 license: MIT
 version: 1.0

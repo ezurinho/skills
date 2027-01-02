@@ -1,8 +1,6 @@
 ---
 name: ecommerce-legal-compliance
-description: |
-  Guide ecommerce legal compliance.
-  TRIGGERS - Use when user needs help with ecommerce-legal-compliance related tasks.
+description: Guide ecommerce legal compliance. TRIGGERS - Use when user needs help with ecommerce-legal-compliance related tasks.
 category: Ecommerce
 version: 1.0
 ---

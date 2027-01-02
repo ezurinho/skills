@@ -1,8 +1,6 @@
 ---
 name: forecast-builder
-description: |
-  Build forecasting models for revenue, demand, and growth projections.
-  TRIGGERS - Use when user needs help with forecast-builder related tasks.
+description: Build forecasting models for revenue, demand, and growth projections. TRIGGERS - Use when user needs help with forecast-builder related tasks.
 category: Data & Analytics
 version: 1.0
 ---

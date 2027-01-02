@@ -1,5 +1,5 @@
 ---
-name: EDU-058-elaborative-interrogation-prompter
+name: elaborative-interrogation-prompter
 description: "Generated Agentic skill for Education. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

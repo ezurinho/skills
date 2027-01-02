@@ -1,8 +1,6 @@
 ---
 name: farm-insurance-guide
-description: |
-  Guide farm insurance selection and crop coverage.
-  TRIGGERS - Use when user needs help with farm-insurance-guide related tasks.
+description: Guide farm insurance selection and crop coverage. TRIGGERS - Use when user needs help with farm-insurance-guide related tasks.
 category: Agriculture
 version: 1.0
 ---

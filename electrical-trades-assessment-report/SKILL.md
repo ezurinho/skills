@@ -1,8 +1,6 @@
 ---
 name: electrical-trades-assessment-report
-description: |
-  Assess homeowners, businesses and contractors and write a defensible findings report as a electrician.
-  TRIGGERS - Use when a electrician needs a assessment & findings report for homeowners, businesses and contractors in homes, sites and commercial premises.
+description: Assess homeowners, businesses and contractors and write a defensible findings report as a electrician. TRIGGERS - Use when a electrician needs a assessment & findings report for homeowners, businesses and contractors in homes, sites and commercial premises.
 category: Electrical Trades
 license: MIT
 version: 1.0

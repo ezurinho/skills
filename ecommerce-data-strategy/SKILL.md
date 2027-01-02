@@ -1,8 +1,6 @@
 ---
 name: ecommerce-data-strategy
-description: |
-  Design ecommerce data strategies.
-  TRIGGERS - Use when user needs help with ecommerce-data-strategy related tasks.
+description: Design ecommerce data strategies. TRIGGERS - Use when user needs help with ecommerce-data-strategy related tasks.
 category: Ecommerce
 version: 1.0
 ---

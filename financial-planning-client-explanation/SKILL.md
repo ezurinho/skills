@@ -1,8 +1,6 @@
 ---
 name: financial-planning-client-explanation
-description: |
-  Explain complex financial planner matters to individuals and families planning their financial future in plain, honest language.
-  TRIGGERS - Use when a financial planner needs a client explanation & communication guide for individuals and families planning their financial future in a financial planning firm and client meetings.
+description: Explain complex financial planner matters to individuals and families planning their financial future in plain, honest language. TRIGGERS - Use when a financial planner needs a client explanation & communication guide for individuals and families planning their financial future in a financial planning firm and client meetings.
 category: Financial Planning
 license: MIT
 version: 1.0

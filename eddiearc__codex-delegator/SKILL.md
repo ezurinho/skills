@@ -1,5 +1,5 @@
 ---
-name: codex-delegator
+name: eddiearc__codex-delegator
 description: Automatically delegate complex, logic-intensive tasks to OpenAI Codex CLI via `codex exec --full-auto`. Claude Code uses this skill to invoke Codex for complex backend logic, intricate algorithms, or persistent bugs. Enables seamless AI-to-AI collaboration where Claude Code analyzes and Codex executes.
 ---
 

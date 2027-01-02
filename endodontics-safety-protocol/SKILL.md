@@ -1,8 +1,6 @@
 ---
 name: endodontics-safety-protocol
-description: |
-  Work safely in a dental practice and referral clinic: a practical safety protocol for a endodontist and patients with dental pulp and root canal conditions.
-  TRIGGERS - Use when a endodontist needs a safety protocol for patients with dental pulp and root canal conditions in a dental practice and referral clinic.
+description: "Work safely in a dental practice and referral clinic: a practical safety protocol for a endodontist and patients with dental pulp and root canal conditions. TRIGGERS - Use when a endodontist needs a safety protocol for patients with dental pulp and root canal conditions in a dental practice and referral clinic."
 category: Endodontics
 license: MIT
 version: 1.0

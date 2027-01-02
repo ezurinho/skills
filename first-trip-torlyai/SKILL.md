@@ -1,19 +1,13 @@
 ---
 name: first-trip-torlyai
 title: /first-trip
-description: 'Post-approval first-Schengen-entry guidance. Visa is granted — now
+description: "'Post-approval first-Schengen-entry guidance. Visa is granted — now what to carry to the border, what border officers may ask, the 90/180-day calendar rule, what to do if questioned, and how to preserve a clean Schengen record so future multi-entry visas come more easily. Use after /track-application shows visa approved, or when the user has the visa sticker in hand and is preparing for travel. (Schengen-master skills)'"
 
-  what to carry to the border, what border officers may ask, the
 
-  90/180-day calendar rule, what to do if questioned, and how to
 
-  preserve a clean Schengen record so future multi-entry visas come
 
-  more easily. Use after /track-application shows visa approved, or
 
-  when the user has the visa sticker in hand and is preparing for
 
-  travel. (Schengen-master skills)'
 author: torlyai
 author_url: https://github.com/torlyai/Schengen-master/tree/main/skills/first-trip
 license: MIT

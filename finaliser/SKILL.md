@@ -1,5 +1,5 @@
 ---
-name: coding-loop-finaliser
+name: finaliser
 description: Close out a completed coding loop by validating final chain readiness, checking for leftover repository state, and optionally preparing and creating a PR or MR when the remote provider is supported.
 ---
 

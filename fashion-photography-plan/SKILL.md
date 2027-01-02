@@ -1,8 +1,6 @@
 ---
 name: fashion-photography-plan
-description: |
-  Plan fashion photography sessions.
-  TRIGGERS - Use when user needs help with fashion-photography-plan related tasks.
+description: Plan fashion photography sessions. TRIGGERS - Use when user needs help with fashion-photography-plan related tasks.
 category: Photography
 version: 1.0
 ---

@@ -1,14 +1,6 @@
 ---
-name: esp-claw-skill
-description: >-
-  AI Skill for ESP-Claw (Espressif "Chat Coding" edge-agent firmware framework on ESP32).
-  Used when users need to build, configure, extend, or debug ESP-Claw firmware and its
-  on-device Agent stack — capabilities, skills, Lua modules, event-router automation,
-  scheduling, MCP, memory, and board adaptation. Targets the edge_agent application
-  built with ESP-IDF v5.5.4 + ESP Board Manager.
-  Trigger words: "ESP-Claw", "esp-claw", "Edge Agent", "edge_agent", "Chat Coding",
-  "聊天造物", "Agent 框架", "乐鑫 Agent", "ESP32 Agent", "claw_core", "claw_event_router",
-  "cap_lua", "claw_skill", "lua_module", "Board Manager", "idf.py bmgr"
+name: esp-claw
+description: "AI Skill for ESP-Claw (Espressif \"Chat Coding\" edge-agent firmware framework on ESP32). Used when users need to build, configure, extend, or debug ESP-Claw firmware and its on-device Agent stack — capabilities, skills, Lua modules, event-router automation, scheduling, MCP, memory, and board adaptation. Targets the edge_agent application built with ESP-IDF v5.5.4 + ESP Board Manager. Trigger words: \"ESP-Claw\", \"esp-claw\", \"Edge Agent\", \"edge_agent\", \"Chat Coding\", \"聊天造物\", \"Agent 框架\", \"乐鑫 Agent\", \"ESP32 Agent\", \"claw_core\", \"claw_event_router\", \"cap_lua\", \"claw_skill\", \"lua_module\", \"Board Manager\", \"idf.py bmgr\""
 license: Apache-2.0
 metadata:
   author: Community

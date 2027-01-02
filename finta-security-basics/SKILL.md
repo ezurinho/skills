@@ -1,10 +1,8 @@
 ---
 name: finta-security-basics
-description: 'Secure Finta fundraising data and investor information.
+description: "'Secure Finta fundraising data and investor information. Trigger with phrases like \"finta security\", \"finta data privacy\". '"
 
-  Trigger with phrases like "finta security", "finta data privacy".
 
-  '
 allowed-tools: Read, Grep
 version: 1.8.0
 license: MIT

@@ -1,17 +1,11 @@
 ---
 name: documenso-reference-architecture
-description: 'Implement Documenso reference architecture with best-practice project
-  layout.
+description: "'Implement Documenso reference architecture with best-practice project layout. Use when designing new Documenso integrations, reviewing project structure, or establishing architecture standards for document signing applications. Trigger with phrases like \"documenso architecture\", \"documenso best practices\", \"documenso project structure\", \"how to organize documenso\". '"
 
-  Use when designing new Documenso integrations, reviewing project structure,
 
-  or establishing architecture standards for document signing applications.
 
-  Trigger with phrases like "documenso architecture", "documenso best practices",
 
-  "documenso project structure", "how to organize documenso".
 
-  '
 allowed-tools: Read, Grep
 version: 1.15.0
 license: MIT

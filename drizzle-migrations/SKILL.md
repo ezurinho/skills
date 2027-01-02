@@ -1,7 +1,6 @@
 ---
 name: drizzle-migrations
-description: Drizzle ORM schema management and SQLite migrations — adding tables, modifying columns, creating indexes, generating and running migrations, Drizzle query patterns. NOT for Prisma, TypeORM,
-  Sequelize, or raw SQL migration tools.
+description: Drizzle ORM schema management and SQLite migrations — adding tables, modifying columns, creating indexes, generating and running migrations, Drizzle query patterns. NOT for Prisma, TypeORM, Sequelize, or raw SQL migration tools.
 allowed-tools: Read,Write,Edit,Bash(npm:*,npx:*)
 metadata:
   category: Data & Analytics

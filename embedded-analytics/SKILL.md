@@ -1,8 +1,6 @@
 ---
 name: embedded-analytics
-description: |
-  Design embedded analytics for products.
-  TRIGGERS - Use when user needs help with embedded-analytics related tasks.
+description: Design embedded analytics for products. TRIGGERS - Use when user needs help with embedded-analytics related tasks.
 category: Data & Analytics
 version: 1.0
 ---

@@ -1,8 +1,6 @@
 ---
 name: english-language-teaching-quality-audit
-description: |
-  Audit the quality of English language teacher work in a language school, classroom or online and drive measurable improvement.
-  TRIGGERS - Use when a English language teacher needs a quality audit for learners of English of all ages and levels in a language school, classroom or online.
+description: Audit the quality of English language teacher work in a language school, classroom or online and drive measurable improvement. TRIGGERS - Use when a English language teacher needs a quality audit for learners of English of all ages and levels in a language school, classroom or online.
 category: English Language Teaching
 license: MIT
 version: 1.0

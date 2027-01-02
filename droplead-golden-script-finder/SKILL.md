@@ -1,7 +1,6 @@
 ---
 name: droplead-golden-script-finder
-description: >
-  Finds script patterns that work in droplead (สินเชื่อรถแลกเงิน) telesales calls, one conversation moment at a time — opening, turning point, objection, commit/closing — plus a response-playbook mode for "ลูกค้าถามอะไรบ่อย ควรตอบยังไง". Judges each agent move by the customer's next reaction, validates direction against call_flow_stage, and exports an executive dashboard. Use when the user has pre-filtered droplead transcripts with a per-call stage label and asks what to say at a given moment, e.g. "หา golden script droplead", "วิเคราะห์ opening", "หาจุดเปลี่ยนใจ", "หาประโยคปิดการขาย". Not for scoring a single call, compliance audits, or call-type filtering.
+description: Finds script patterns that work in droplead (สินเชื่อรถแลกเงิน) telesales calls, one conversation moment at a time — opening, turning point, objection, commit/closing — plus a response-playbook mode for "ลูกค้าถามอะไรบ่อย ควรตอบยังไง". Judges each agent move by the customer's next reaction, validates direction against call_flow_stage, and exports an executive dashboard. Use when the user has pre-filtered droplead transcripts with a per-call stage label and asks what to say at a given moment, e.g. "หา golden script droplead", "วิเคราะห์ opening", "หาจุดเปลี่ยนใจ", "หาประโยคปิดการขาย". Not for scoring a single call, compliance audits, or call-type filtering.
 ---
 
 # Droplead Golden Script Finder

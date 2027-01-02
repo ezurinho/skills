@@ -1,8 +1,6 @@
 ---
 name: fashion-metaverse-plan
-description: |
-  Plan fashion metaverse presence.
-  TRIGGERS - Use when user needs help with fashion-metaverse-plan related tasks.
+description: Plan fashion metaverse presence. TRIGGERS - Use when user needs help with fashion-metaverse-plan related tasks.
 category: Fashion
 version: 1.0
 ---

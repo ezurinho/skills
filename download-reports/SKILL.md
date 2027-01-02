@@ -1,5 +1,5 @@
 ---
-name: amazon-kdp-download-reports
+name: download-reports
 description: Downloads Amazon KDP royalty reports (lifetime merged PMR workbooks) via the local sync server. Use when pulling sales data, royalty Excel files, lifetime earnings, or PMR reports from KDP.
 disable-model-invocation: true
 ---

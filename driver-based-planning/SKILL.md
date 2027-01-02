@@ -1,8 +1,6 @@
 ---
 name: driver-based-planning
-description: |
-  Implement driver-based financial planning.
-  TRIGGERS - Use when user needs help with driver-based-planning related tasks.
+description: Implement driver-based financial planning. TRIGGERS - Use when user needs help with driver-based-planning related tasks.
 category: Finance
 version: 1.0
 ---

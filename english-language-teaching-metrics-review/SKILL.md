@@ -1,8 +1,6 @@
 ---
 name: english-language-teaching-metrics-review
-description: |
-  Track, interpret and act on the outcome metrics that matter for a English language teacher.
-  TRIGGERS - Use when a English language teacher needs a metrics & outcomes review for learners of English of all ages and levels in a language school, classroom or online.
+description: Track, interpret and act on the outcome metrics that matter for a English language teacher. TRIGGERS - Use when a English language teacher needs a metrics & outcomes review for learners of English of all ages and levels in a language school, classroom or online.
 category: English Language Teaching
 license: MIT
 version: 1.0

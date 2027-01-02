@@ -1,8 +1,6 @@
 ---
 name: fleet-management-records-documentation
-description: |
-  Create and maintain accurate, auditable records for work with businesses operating vehicle fleets and their drivers.
-  TRIGGERS - Use when a fleet manager needs a records & documentation for businesses operating vehicle fleets and their drivers in transport depots and offices.
+description: Create and maintain accurate, auditable records for work with businesses operating vehicle fleets and their drivers. TRIGGERS - Use when a fleet manager needs a records & documentation for businesses operating vehicle fleets and their drivers in transport depots and offices.
 category: Fleet Management
 license: MIT
 version: 1.0

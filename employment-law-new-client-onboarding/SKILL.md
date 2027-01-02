@@ -1,8 +1,6 @@
 ---
 name: employment-law-new-client-onboarding
-description: |
-  Onboard employees, employers and HR teams smoothly into a employment solicitor's service in a law firm and employment tribunals.
-  TRIGGERS - Use when a employment solicitor needs a new client onboarding pack for employees, employers and HR teams in a law firm and employment tribunals.
+description: Onboard employees, employers and HR teams smoothly into a employment solicitor's service in a law firm and employment tribunals. TRIGGERS - Use when a employment solicitor needs a new client onboarding pack for employees, employers and HR teams in a law firm and employment tribunals.
 category: Employment Law
 license: MIT
 version: 1.0

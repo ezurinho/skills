@@ -1,8 +1,6 @@
 ---
 name: elt-pipeline-design
-description: |
-  Design ELT pipeline architectures.
-  TRIGGERS - Use when user needs help with elt-pipeline-design related tasks.
+description: Design ELT pipeline architectures. TRIGGERS - Use when user needs help with elt-pipeline-design related tasks.
 category: Data & Analytics
 version: 1.0
 ---

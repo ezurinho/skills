@@ -1,8 +1,6 @@
 ---
 name: expatriate-planning
-description: |
-  Plan expatriate transitions.
-  TRIGGERS - Use when user needs help with expatriate-planning related tasks.
+description: Plan expatriate transitions. TRIGGERS - Use when user needs help with expatriate-planning related tasks.
 category: Life Transitions
 version: 1.0
 ---

@@ -1,5 +1,5 @@
 ---
-name: gift_example_girlfriend
+name: example_girlfriend
 description: 女朋友的生日礼物方案
 user-invocable: true
 ---

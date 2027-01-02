@@ -1,8 +1,6 @@
 ---
 name: financial-planning-stakeholder-presentation
-description: |
-  Present financial planner findings and proposals to decision-makers and stakeholders.
-  TRIGGERS - Use when a financial planner needs a stakeholder presentation for individuals and families planning their financial future in a financial planning firm and client meetings.
+description: Present financial planner findings and proposals to decision-makers and stakeholders. TRIGGERS - Use when a financial planner needs a stakeholder presentation for individuals and families planning their financial future in a financial planning firm and client meetings.
 category: Financial Planning
 license: MIT
 version: 1.0

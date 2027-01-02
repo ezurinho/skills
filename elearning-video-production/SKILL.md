@@ -1,8 +1,6 @@
 ---
 name: elearning-video-production
-description: |
-  Produce e-learning videos.
-  TRIGGERS - Use when user needs help with elearning-video-production related tasks.
+description: Produce e-learning videos. TRIGGERS - Use when user needs help with elearning-video-production related tasks.
 category: E-learning
 version: 1.0
 ---

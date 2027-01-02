@@ -1,11 +1,6 @@
 ---
 name: elasticsearch-cluster-health
-description: >
-  Diagnose a non-green Elasticsearch cluster and surface the single most likely cause
-  with remediation. Use when an operator reports yellow or red status, unassigned
-  shards, allocation failures, or wants read-only triage before deeper investigation.
-  Teaches replica-vs-primary impact, allocation decider classification, and data-loss
-  awareness.
+description: Diagnose a non-green Elasticsearch cluster and surface the single most likely cause with remediation. Use when an operator reports yellow or red status, unassigned shards, allocation failures, or wants read-only triage before deeper investigation. Teaches replica-vs-primary impact, allocation decider classification, and data-loss awareness.
 metadata:
   author: elastic
   version: 0.1.1

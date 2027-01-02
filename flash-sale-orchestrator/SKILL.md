@@ -1,5 +1,5 @@
 ---
-name: MAR-058-flash-sale-orchestrator
+name: flash-sale-orchestrator
 description: "Generated Agentic skill for Marketing. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

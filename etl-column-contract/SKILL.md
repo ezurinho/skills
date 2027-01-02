@@ -1,8 +1,6 @@
 ---
 name: etl-column-contract
-description: >-
-  Writes a source-to-target column contract with types, nulls, and a grain.
-  Use when the user asks for an ETL or dbt mapping before a model is built.
+description: Writes a source-to-target column contract with types, nulls, and a grain. Use when the user asks for an ETL or dbt mapping before a model is built.
 license: Apache-2.0
 metadata:
   category: data-engineering

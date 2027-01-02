@@ -1,9 +1,6 @@
 ---
 name: fix-failing-checks
-description: >-
-  Fixes a failing check reported by scripts/verify.sh, the stop hook, or CI by finding the root
-  cause without weakening tests or suppressing rules, and stops with a report after a bounded
-  number of attempts.
+description: Fixes a failing check reported by scripts/verify.sh, the stop hook, or CI by finding the root cause without weakening tests or suppressing rules, and stops with a report after a bounded number of attempts.
 ---
 
 # Fix failing checks

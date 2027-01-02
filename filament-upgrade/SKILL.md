@@ -1,4 +1,5 @@
 ---
+name: filament-upgrade
 description: Upgrade Filament version (v3→v4 or v4→v5). Handles Tailwind v4, Livewire v4, and breaking changes.
 ---
 

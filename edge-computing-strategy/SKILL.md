@@ -1,8 +1,6 @@
 ---
 name: edge-computing-strategy
-description: |
-  Design edge computing strategies with deployment.
-  TRIGGERS - Use when user needs help with edge-computing-strategy related tasks.
+description: Design edge computing strategies with deployment. TRIGGERS - Use when user needs help with edge-computing-strategy related tasks.
 category: Development
 version: 1.0
 ---

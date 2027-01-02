@@ -1,11 +1,6 @@
 ---
 name: exa-spend-reconciler
-description: |
-  Add up what Exa calls cost by endpoint and search type, and forecast a larger volume. Keeps three
-  figures apart: published list price, the estimate in each response, and billed usage. Reads saved calls;
-  billed usage needs a service key and is free to read. Use when an Exa bill is higher than expected,
-  when setting a budget, or before scaling up. Trigger with "why is the Exa bill high", "what will this
-  cost at 50,000 searches" or "break down our Exa spend".
+description: "Add up what Exa calls cost by endpoint and search type, and forecast a larger volume. Keeps three figures apart: published list price, the estimate in each response, and billed usage. Reads saved calls; billed usage needs a service key and is free to read. Use when an Exa bill is higher than expected, when setting a budget, or before scaling up. Trigger with \"why is the Exa bill high\", \"what will this cost at 50,000 searches\" or \"break down our Exa spend\"."
 allowed-tools: Read, Glob, Bash(python3:*)
 version: 2.0.0
 author: Jeremy Longshore <jeremy@intentsolutions.io>

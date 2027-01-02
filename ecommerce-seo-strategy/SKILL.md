@@ -1,8 +1,6 @@
 ---
 name: ecommerce-seo-strategy
-description: |
-  Design ecommerce SEO strategies with technical and content.
-  TRIGGERS - Use when user needs help with ecommerce-seo-strategy related tasks.
+description: Design ecommerce SEO strategies with technical and content. TRIGGERS - Use when user needs help with ecommerce-seo-strategy related tasks.
 category: Ecommerce
 version: 1.0
 ---

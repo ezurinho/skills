@@ -1,16 +1,11 @@
 ---
 name: evernote-data-handling
-description: 'Best practices for handling Evernote data.
+description: "'Best practices for handling Evernote data. Use when implementing data storage, processing notes, handling attachments, or ensuring data integrity. Trigger with phrases like \"evernote data\", \"handle evernote notes\", \"evernote storage\", \"process evernote content\". '"
 
-  Use when implementing data storage, processing notes,
 
-  handling attachments, or ensuring data integrity.
 
-  Trigger with phrases like "evernote data", "handle evernote notes",
 
-  "evernote storage", "process evernote content".
 
-  '
 allowed-tools: Read, Write, Edit, Grep
 version: 1.13.0
 license: MIT

@@ -1,8 +1,6 @@
 ---
 name: electrical-engineering-compliance-checklist
-description: |
-  Check work in design offices, plants and substations against the laws, standards and codes that govern a electrical engineer.
-  TRIGGERS - Use when a electrical engineer needs a compliance & standards checklist for energy, manufacturing and building clients in design offices, plants and substations.
+description: Check work in design offices, plants and substations against the laws, standards and codes that govern a electrical engineer. TRIGGERS - Use when a electrical engineer needs a compliance & standards checklist for energy, manufacturing and building clients in design offices, plants and substations.
 category: Electrical Engineering
 license: MIT
 version: 1.0

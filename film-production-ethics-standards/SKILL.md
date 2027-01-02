@@ -1,8 +1,6 @@
 ---
 name: film-production-ethics-standards
-description: |
-  Apply the ethical codes and professional standards that govern a film producer and production manager.
-  TRIGGERS - Use when a film producer and production manager needs a ethics & professional standards for production companies, cast, crew and financiers in production offices and filming locations.
+description: Apply the ethical codes and professional standards that govern a film producer and production manager. TRIGGERS - Use when a film producer and production manager needs a ethics & professional standards for production companies, cast, crew and financiers in production offices and filming locations.
 category: Film Production
 license: MIT
 version: 1.0

@@ -1,9 +1,6 @@
 ---
 name: freecad-automation
-description: AI-powered automation agent for FreeCAD CAD operations including natural
-  language processing, batch processing, parametric design, and marine engineering
-  applications. Use for CAD automation, drawing generation, FEM preprocessing, and
-  integration with offshore analysis tools.
+description: AI-powered automation agent for FreeCAD CAD operations including natural language processing, batch processing, parametric design, and marine engineering applications. Use for CAD automation, drawing generation, FEM preprocessing, and integration with offshore analysis tools.
 version: 1.0.0
 updated: 2025-01-02
 category: cad-engineering

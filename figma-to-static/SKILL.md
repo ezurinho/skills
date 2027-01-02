@@ -1,15 +1,6 @@
 ---
 name: figma-to-static
-description: >
-  Convert Figma design files to pixel-level mobile-first static HTML/CSS pages.
-  Use when: (1) user provides a Figma file link and wants a static web page,
-  (2) user sends design screenshots/assets and says "按设计图还原",
-  (3) user asks to build a landing page from Figma,
-  (4) iterating on Figma-to-code pixel accuracy.
-  Handles: Figma MCP-first extraction (metadata/context/screenshots) with REST API fallback,
-  layered DOM reconstruction (not whole-image paste), visual diff pipeline with region heatmap for
-  quality validation, mobile-first responsive layout.
-  NOT for: React/Vue/SPA frameworks, server-side rendering, interactive JS-heavy pages.
+description: "Convert Figma design files to pixel-level mobile-first static HTML/CSS pages. Use when: (1) user provides a Figma file link and wants a static web page, (2) user sends design screenshots/assets and says \"按设计图还原\", (3) user asks to build a landing page from Figma, (4) iterating on Figma-to-code pixel accuracy. Handles: Figma MCP-first extraction (metadata/context/screenshots) with REST API fallback, layered DOM reconstruction (not whole-image paste), visual diff pipeline with region heatmap for quality validation, mobile-first responsive layout. NOT for: React/Vue/SPA frameworks, server-side rendering, interactive JS-heavy pages."
 metadata: {"clawdbot":{"emoji":"🎨","requires":{"bins":["python3"],"env":["FIGMA_MCP_TOKEN","FIGMA_TOKEN"]},"configPaths":["~/.claude/.credentials.json"]}}
 ---
 

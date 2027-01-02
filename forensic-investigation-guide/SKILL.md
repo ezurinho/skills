@@ -1,5 +1,5 @@
 ---
-name: SEC-019-forensic-investigation-guide
+name: forensic-investigation-guide
 description: "Generated Conversational skill for Cybersecurity. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

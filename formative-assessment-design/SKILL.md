@@ -1,8 +1,6 @@
 ---
 name: formative-assessment-design
-description: |
-  Design formative assessment strategies.
-  TRIGGERS - Use when user needs help with formative-assessment-design related tasks.
+description: Design formative assessment strategies. TRIGGERS - Use when user needs help with formative-assessment-design related tasks.
 category: Education
 version: 1.0
 ---

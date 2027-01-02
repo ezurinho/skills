@@ -1,8 +1,6 @@
 ---
 name: fashion-incubator-plan
-description: |
-  Design fashion incubator programs.
-  TRIGGERS - Use when user needs help with fashion-incubator-plan related tasks.
+description: Design fashion incubator programs. TRIGGERS - Use when user needs help with fashion-incubator-plan related tasks.
 category: Fashion
 version: 1.0
 ---

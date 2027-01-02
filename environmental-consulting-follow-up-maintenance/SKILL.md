@@ -1,8 +1,6 @@
 ---
 name: environmental-consulting-follow-up-maintenance
-description: |
-  Plan follow-up and maintenance so gains for developers, industries and regulators are checked and sustained.
-  TRIGGERS - Use when a environmental consultant needs a follow-up & maintenance schedule for developers, industries and regulators in client sites and consultancy offices.
+description: Plan follow-up and maintenance so gains for developers, industries and regulators are checked and sustained. TRIGGERS - Use when a environmental consultant needs a follow-up & maintenance schedule for developers, industries and regulators in client sites and consultancy offices.
 category: Environmental Consulting
 license: MIT
 version: 1.0

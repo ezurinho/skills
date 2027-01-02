@@ -1,8 +1,6 @@
 ---
 name: elearning-platform-selection
-description: |
-  Select e-learning platforms.
-  TRIGGERS - Use when user needs help with elearning-platform-selection related tasks.
+description: Select e-learning platforms. TRIGGERS - Use when user needs help with elearning-platform-selection related tasks.
 category: E-learning
 version: 1.0
 ---

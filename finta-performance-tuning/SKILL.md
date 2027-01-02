@@ -1,10 +1,8 @@
 ---
 name: finta-performance-tuning
-description: 'Optimize Finta fundraise workflow efficiency.
+description: "'Optimize Finta fundraise workflow efficiency. Trigger with phrases like \"finta performance\", \"finta efficiency\", \"optimize finta\". '"
 
-  Trigger with phrases like "finta performance", "finta efficiency", "optimize finta".
 
-  '
 allowed-tools: Read, Grep
 version: 1.8.0
 license: MIT

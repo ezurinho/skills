@@ -1,9 +1,6 @@
 ---
 name: finta-cost-tuning
-description: >-
-  Review Finta spend across seats, deal rooms, investor syncs and payment fees, then optimize it
-  with change-only syncs and budget alerts. Use when a Finta bill grows or a round closes. Trigger
-  with "reduce finta costs", "finta pricing", "which finta plan do we need".
+description: Review Finta spend across seats, deal rooms, investor syncs and payment fees, then optimize it with change-only syncs and budget alerts. Use when a Finta bill grows or a round closes. Trigger with "reduce finta costs", "finta pricing", "which finta plan do we need".
 allowed-tools: Read, Grep
 version: 1.8.0
 license: MIT

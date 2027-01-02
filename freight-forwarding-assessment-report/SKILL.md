@@ -1,8 +1,6 @@
 ---
 name: freight-forwarding-assessment-report
-description: |
-  Assess importers, exporters and carriers and write a defensible findings report as a freight forwarder.
-  TRIGGERS - Use when a freight forwarder needs a assessment & findings report for importers, exporters and carriers in freight offices, ports and airports.
+description: Assess importers, exporters and carriers and write a defensible findings report as a freight forwarder. TRIGGERS - Use when a freight forwarder needs a assessment & findings report for importers, exporters and carriers in freight offices, ports and airports.
 category: Freight Forwarding
 license: MIT
 version: 1.0

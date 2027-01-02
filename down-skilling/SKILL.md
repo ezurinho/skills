@@ -1,12 +1,6 @@
 ---
 name: down-skilling
-description: >-
-  Distill Opus-level reasoning into optimized instructions for Haiku 5.5 or
-  Sonnet 5.6. Generates explicit prompts whose rules and test set make a
-  smaller model reliable on a given task. Use when user says
-  "down-skill", "distill for Haiku", "optimize for Haiku" or "for Sonnet",
-  "make this work on Haiku", "generate Haiku instructions", or needs to
-  delegate a task to a smaller model with high reliability.
+description: Distill Opus-level reasoning into optimized instructions for Haiku 5.5 or Sonnet 5.6. Generates explicit prompts whose rules and test set make a smaller model reliable on a given task. Use when user says "down-skill", "distill for Haiku", "optimize for Haiku" or "for Sonnet", "make this work on Haiku", "generate Haiku instructions", or needs to delegate a task to a smaller model with high reliability.
 metadata:
   author: Oskar Austegard and Opus
   version: 1.9.0

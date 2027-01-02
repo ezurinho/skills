@@ -1,8 +1,6 @@
 ---
 name: executive-chef-client-explanation
-description: |
-  Explain complex executive chef matters to diners, kitchen teams and restaurant owners in plain, honest language.
-  TRIGGERS - Use when a executive chef needs a client explanation & communication guide for diners, kitchen teams and restaurant owners in professional kitchens.
+description: Explain complex executive chef matters to diners, kitchen teams and restaurant owners in plain, honest language. TRIGGERS - Use when a executive chef needs a client explanation & communication guide for diners, kitchen teams and restaurant owners in professional kitchens.
 category: Executive Chef Practice
 license: MIT
 version: 1.0

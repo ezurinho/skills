@@ -1,5 +1,5 @@
 ---
-name: research-brief-ecosystem-composed
+name: ecosystem
 description: A test fixture that composes research-brief with the packages it calls.
 ---
 

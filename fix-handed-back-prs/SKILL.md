@@ -1,18 +1,6 @@
 ---
 name: fix-handed-back-prs
-description: >-
-  Take one repository's handed-back pull requests back to landable: the open
-  PRs a landing batch labelled with the landing record's hand-back label. Use
-  when the owner says "fix the hand-backs", "get the handed-back PRs
-  mergeable", "rework the needs-rework PRs", or names handed-back PRs to fix.
-  Reads each hand-back comment as evidence, rechecks the PR against the
-  current default-branch tip, classifies it, asks only the owner's decisions
-  with a checked recommendation, reworks and verifies in the branch's
-  existing worktree, and ends with one status table. On the owner's own
-  request, and unless they say not to, re-adds the approval label to each PR
-  it brings back to landable; a decision-class PR waits for the owner's
-  answer. Not for running a landing batch, post-merge cleanup, watching one
-  PR's CI and reviews, or reworking a PR that was never handed back.
+description: "Take one repository's handed-back pull requests back to landable: the open PRs a landing batch labelled with the landing record's hand-back label. Use when the owner says \"fix the hand-backs\", \"get the handed-back PRs mergeable\", \"rework the needs-rework PRs\", or names handed-back PRs to fix. Reads each hand-back comment as evidence, rechecks the PR against the current default-branch tip, classifies it, asks only the owner's decisions with a checked recommendation, reworks and verifies in the branch's existing worktree, and ends with one status table. On the owner's own request, and unless they say not to, re-adds the approval label to each PR it brings back to landable; a decision-class PR waits for the owner's answer. Not for running a landing batch, post-merge cleanup, watching one PR's CI and reviews, or reworking a PR that was never handed back."
 ---
 
 # Fix Handed-Back PRs

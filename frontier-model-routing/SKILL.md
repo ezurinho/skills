@@ -1,8 +1,6 @@
 ---
 name: frontier-model-routing
-description: >
-  Route tasks across Gemini Omni/AI Studio, Claude, Codex, capped fast models, and local LLMs by
-  matching workload shape to pricing shape with cross-model verification. Use for model routing.
+description: Route tasks across Gemini Omni/AI Studio, Claude, Codex, capped fast models, and local LLMs by matching workload shape to pricing shape with cross-model verification. Use for model routing.
 license: MIT
 compatibility: Agent Skills portable standard (Claude Code, Codex, Antigravity, Gemini CLI, Cursor, OpenCode)
 metadata:

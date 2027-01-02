@@ -1,5 +1,5 @@
 ---
-name: SEC-089-executive-risk-summary
+name: executive-risk-summary
 description: "Generated Conversational skill for Cybersecurity. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

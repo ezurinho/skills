@@ -1,8 +1,6 @@
 ---
 name: fleet-optimization
-description: |
-  Optimize fleet operations with routing and maintenance.
-  TRIGGERS - Use when user needs help with fleet-optimization related tasks.
+description: Optimize fleet operations with routing and maintenance. TRIGGERS - Use when user needs help with fleet-optimization related tasks.
 category: Transportation
 version: 1.0
 ---

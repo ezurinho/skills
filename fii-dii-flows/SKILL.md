@@ -1,17 +1,7 @@
 ---
 name: fii-dii-flows
-description: |
-  Institutional money flow in Indian equities, from CSVs you download: FII/FPI and DII cash flows
-  (₹ crore) with 5/10/20-session and month-to-date sums, streaks, how much FII selling DIIs
-  absorbed, largest days and NIFTY correlation; NSE participant-wise F&O open interest (FII
-  index-futures long %, day-over-day change, index calls/puts, client positioning, extreme flags);
-  quarterly shareholding changes with pledge red flags; bulk/block deals by symbol and client.
-  flows.py works offline.
+description: "Institutional money flow in Indian equities, from CSVs you download: FII/FPI and DII cash flows (₹ crore) with 5/10/20-session and month-to-date sums, streaks, how much FII selling DIIs absorbed, largest days and NIFTY correlation; NSE participant-wise F&O open interest (FII index-futures long %, day-over-day change, index calls/puts, client positioning, extreme flags); quarterly shareholding changes with pledge red flags; bulk/block deals by symbol and client. flows.py works offline. Use when the user asks: \"FII DII data this week\", \"are FIIs selling\", \"how long have FIIs been selling\", \"are DIIs absorbing FII selling\", \"FII long short ratio\", \"participant wise OI\", \"FII positioning in index futures\", \"who is buying this stock\", \"FII holding change\", \"promoter pledge\", \"bulk deals in X\", \"block deals\", or wants flow context for a market or stock view."
 
-  Use when the user asks: "FII DII data this week", "are FIIs selling", "how long have FIIs been
-  selling", "are DIIs absorbing FII selling", "FII long short ratio", "participant wise OI", "FII
-  positioning in index futures", "who is buying this stock", "FII holding change", "promoter
-  pledge", "bulk deals in X", "block deals", or wants flow context for a market or stock view.
 ---
 
 # FII/DII Flows (India)

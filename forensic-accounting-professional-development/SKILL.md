@@ -1,8 +1,6 @@
 ---
 name: forensic-accounting-professional-development
-description: |
-  Plan and evidence continuing professional development for a practising forensic accountant.
-  TRIGGERS - Use when a forensic accountant needs a continuing professional development plan for courts, insurers and businesses investigating financial wrongdoing in an accountancy firm and legal proceedings.
+description: Plan and evidence continuing professional development for a practising forensic accountant. TRIGGERS - Use when a forensic accountant needs a continuing professional development plan for courts, insurers and businesses investigating financial wrongdoing in an accountancy firm and legal proceedings.
 category: Forensic Accounting
 license: MIT
 version: 1.0

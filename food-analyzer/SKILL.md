@@ -1,9 +1,6 @@
 ---
 name: food-analyzer
-description: >
-  Analyze food photos, nutrition labels, and ingredient lists. Trigger on food images,
-  nutrition label scans, macro questions, glycemic questions, medication interaction checks,
-  and similar food-analysis requests.
+description: Analyze food photos, nutrition labels, and ingredient lists. Trigger on food images, nutrition label scans, macro questions, glycemic questions, medication interaction checks, and similar food-analysis requests.
 version: 1.3.0
 ---
 

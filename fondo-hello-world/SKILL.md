@@ -1,10 +1,6 @@
 ---
 name: fondo-hello-world
-description: |
-  Check a new Fondo account: bank sync, transaction categories, payroll data and R&D tax credit
-  eligibility.
-  Use when reviewing the first sync in the dashboard or finding missing transactions.
-  Trigger with "fondo first sync", "verify fondo setup", "fondo transactions missing".
+description: "Check a new Fondo account: bank sync, transaction categories, payroll data and R&D tax credit eligibility. Use when reviewing the first sync in the dashboard or finding missing transactions. Trigger with \"fondo first sync\", \"verify fondo setup\", \"fondo transactions missing\"."
 allowed-tools: Read, Write, Edit, Grep
 version: 1.7.0
 license: MIT

@@ -1,8 +1,6 @@
 ---
 name: film-production-incident-report
-description: |
-  Respond to, record and learn from incidents involving production companies, cast, crew and financiers in production offices and filming locations.
-  TRIGGERS - Use when a film producer and production manager needs a incident reporting & response for production companies, cast, crew and financiers in production offices and filming locations.
+description: Respond to, record and learn from incidents involving production companies, cast, crew and financiers in production offices and filming locations. TRIGGERS - Use when a film producer and production manager needs a incident reporting & response for production companies, cast, crew and financiers in production offices and filming locations.
 category: Film Production
 license: MIT
 version: 1.0

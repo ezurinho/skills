@@ -1,20 +1,6 @@
 ---
 name: fingerprinting-server-software
-description: |
-  Identify the server software, framework, and component versions a
-  target is running from its HTTP response signatures — Server header,
-  X-Powered-By, Via, X-AspNet-Version, X-Runtime, X-Drupal-Cache,
-  X-Generator, Set-Cookie name patterns, error-page artwork,
-  HTTP method behavior signatures.
-  Use when: penetration test reconnaissance phase, post-deploy audit
-  of fingerprintable exposure, or before reporting "no obvious version
-  disclosure" to an auditor.
-  Threshold: any version string in a response header (e.g.,
-  Server header with nginx/1.18.0, X-Powered-By with PHP/7.4.21,
-  X-Generator with Drupal 9), or any framework-default Set-Cookie
-  name (PHPSESSID, JSESSIONID, connect.sid, _csrf_token).
-  Trigger with: "fingerprint server", "version disclosure",
-  "tech-stack identification", "what's this site running".
+description: "Identify the server software, framework, and component versions a target is running from its HTTP response signatures — Server header, X-Powered-By, Via, X-AspNet-Version, X-Runtime, X-Drupal-Cache, X-Generator, Set-Cookie name patterns, error-page artwork, HTTP method behavior signatures. Use when: penetration test reconnaissance phase, post-deploy audit of fingerprintable exposure, or before reporting \"no obvious version disclosure\" to an auditor. Threshold: any version string in a response header (e.g., Server header with nginx/1.18.0, X-Powered-By with PHP/7.4.21, X-Generator with Drupal 9), or any framework-default Set-Cookie name (PHPSESSID, JSESSIONID, connect.sid, _csrf_token). Trigger with: \"fingerprint server\", \"version disclosure\", \"tech-stack identification\", \"what's this site running\"."
 allowed-tools:
   - Read
   - Bash(python3:*)

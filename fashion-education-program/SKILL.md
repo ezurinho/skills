@@ -1,8 +1,6 @@
 ---
 name: fashion-education-program
-description: |
-  Design fashion education programs.
-  TRIGGERS - Use when user needs help with fashion-education-program related tasks.
+description: Design fashion education programs. TRIGGERS - Use when user needs help with fashion-education-program related tasks.
 category: Fashion
 version: 1.0
 ---

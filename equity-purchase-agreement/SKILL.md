@@ -1,5 +1,5 @@
 ---
-name: LEG-048-equity-purchase-agreement
+name: equity-purchase-agreement
 description: "Generated Agentic skill for Legal. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

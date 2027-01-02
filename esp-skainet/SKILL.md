@@ -1,11 +1,6 @@
 ---
-name: esp-skainet-skill
-description: >-
-  AI Skill for ESP-Skainet intelligent voice assistant development. Used when users need to
-  create, modify, or debug ESP-Skainet firmware projects based on Espressif ESP32 / ESP32-S3 / ESP32-P4,
-  including wake word detection (WakeNet), speech commands recognition (MultiNet), the Audio Front-End
-  (AFE: AEC / VAD / BSS / NS / AGC), voice activity detection, direction of arrival, and Chinese TTS.
-  Trigger words: "ESP-Skainet", "esp-skainet", "Skainet", "WakeNet", "唤醒词", "MultiNet", "命令词", "AFE", "语音识别", "ESP-SR", "乐鑫语音", "TTS", "语音合成", "ESP32-S3", "Korvo"
+name: esp-skainet
+description: "AI Skill for ESP-Skainet intelligent voice assistant development. Used when users need to create, modify, or debug ESP-Skainet firmware projects based on Espressif ESP32 / ESP32-S3 / ESP32-P4, including wake word detection (WakeNet), speech commands recognition (MultiNet), the Audio Front-End (AFE: AEC / VAD / BSS / NS / AGC), voice activity detection, direction of arrival, and Chinese TTS. Trigger words: \"ESP-Skainet\", \"esp-skainet\", \"Skainet\", \"WakeNet\", \"唤醒词\", \"MultiNet\", \"命令词\", \"AFE\", \"语音识别\", \"ESP-SR\", \"乐鑫语音\", \"TTS\", \"语音合成\", \"ESP32-S3\", \"Korvo\""
 license: Apache-2.0
 metadata:
   author: Community

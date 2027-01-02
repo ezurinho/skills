@@ -1,5 +1,5 @@
 ---
-name: dpa-review
+name: dpa-review-victor-wang
 description: Review a supplied Data Processing Agreement, Data Processing Addendum, privacy addendum, or DPA redline for legal-floor and commercial issues, then provide prioritized findings and optional deterministic DOCX edits. Use when a customer or vendor sends DPA paper, a user asks to check or negotiate privacy terms, or an existing DPA must be compared with the bundled house template. Do not use to draft a new DPA from scratch.
 license: CC-BY-4.0
 metadata:

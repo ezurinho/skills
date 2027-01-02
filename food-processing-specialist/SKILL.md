@@ -1,9 +1,6 @@
 ---
 name: food-processing-specialist
-description: Worker safety in food, meat, dairy and seafood processing (not food safety) —
-  abattoirs, meatworks, boning rooms, dairy factories. Knives and cut-resistant PPE, bandsaws
-  and mincers, ammonia refrigeration, wet-floor slips, cold, overuse injuries, zoonoses
-  (leptospirosis, Q fever).
+description: Worker safety in food, meat, dairy and seafood processing (not food safety) — abattoirs, meatworks, boning rooms, dairy factories. Knives and cut-resistant PPE, bandsaws and mincers, ammonia refrigeration, wet-floor slips, cold, overuse injuries, zoonoses (leptospirosis, Q fever).
 ---
 
 # Food Processing Specialist (food, meat & dairy processing SME)

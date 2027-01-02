@@ -1,8 +1,6 @@
 ---
 name: employment-law-cost-estimate-quotes
-description: |
-  Build transparent, defensible cost estimates and quotes as a employment solicitor.
-  TRIGGERS - Use when a employment solicitor needs a cost estimates & quotes for employees, employers and HR teams in a law firm and employment tribunals.
+description: Build transparent, defensible cost estimates and quotes as a employment solicitor. TRIGGERS - Use when a employment solicitor needs a cost estimates & quotes for employees, employers and HR teams in a law firm and employment tribunals.
 category: Employment Law
 license: MIT
 version: 1.0

@@ -1,8 +1,6 @@
 ---
 name: executive-chef-quality-audit
-description: |
-  Audit the quality of executive chef work in professional kitchens and drive measurable improvement.
-  TRIGGERS - Use when a executive chef needs a quality audit for diners, kitchen teams and restaurant owners in professional kitchens.
+description: Audit the quality of executive chef work in professional kitchens and drive measurable improvement. TRIGGERS - Use when a executive chef needs a quality audit for diners, kitchen teams and restaurant owners in professional kitchens.
 category: Executive Chef Practice
 license: MIT
 version: 1.0

@@ -1,7 +1,6 @@
 ---
 name: fireflies-cost-tuning
-description: >-
-  Control Fireflies request quotas, AskFred AI credits, recording volume, storage, and seat utilization without deleting transcripts or changing plans automatically. Use when performing spend review or budget enforcement. Trigger with "Fireflies cost", "AskFred credits", or "right-size Fireflies".
+description: Control Fireflies request quotas, AskFred AI credits, recording volume, storage, and seat utilization without deleting transcripts or changing plans automatically. Use when performing spend review or budget enforcement. Trigger with "Fireflies cost", "AskFred credits", or "right-size Fireflies".
 allowed-tools: Read,Glob,Grep,Write,Edit
 argument-hint: "<repository-path> <workflow-scope>"
 version: 1.12.0

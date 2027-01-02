@@ -1,8 +1,6 @@
 ---
 name: fizzy
-description: |
-  Interact with Fizzy via the Fizzy CLI. Manage boards, cards, columns, comments,
-  steps, reactions, tags, users, notifications, pins, webhooks, and account settings. Use for ANY Fizzy question or action.
+description: Interact with Fizzy via the Fizzy CLI. Manage boards, cards, columns, comments, steps, reactions, tags, users, notifications, pins, webhooks, and account settings. Use for ANY Fizzy question or action.
 triggers:
   # Direct invocations
   - fizzy

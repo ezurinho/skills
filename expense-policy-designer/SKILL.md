@@ -1,8 +1,6 @@
 ---
 name: expense-policy-designer
-description: |
-  Design expense policies with controls.
-  TRIGGERS - Use when user needs help with expense-policy-designer related tasks.
+description: Design expense policies with controls. TRIGGERS - Use when user needs help with expense-policy-designer related tasks.
 category: Operations
 version: 1.0
 ---

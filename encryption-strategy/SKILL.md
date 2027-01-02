@@ -1,8 +1,6 @@
 ---
 name: encryption-strategy
-description: |
-  Design encryption strategies for data protection.
-  TRIGGERS - Use when user needs help with encryption-strategy related tasks.
+description: Design encryption strategies for data protection. TRIGGERS - Use when user needs help with encryption-strategy related tasks.
 category: Cybersecurity
 version: 1.0
 ---

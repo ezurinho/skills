@@ -1,8 +1,6 @@
 ---
 name: financial-controls-design
-description: |
-  Design financial internal controls.
-  TRIGGERS - Use when user needs help with financial-controls-design related tasks.
+description: Design financial internal controls. TRIGGERS - Use when user needs help with financial-controls-design related tasks.
 category: Finance
 version: 1.0
 ---

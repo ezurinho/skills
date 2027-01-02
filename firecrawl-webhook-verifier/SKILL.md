@@ -1,11 +1,6 @@
 ---
 name: firecrawl-webhook-verifier
-description: |
-  Find out why a Firecrawl webhook misses failed jobs, drops events or accepts forgeries, and leave a regression
-  test in your project. Scans code for events Firecrawl never sends (crawl.failed), then sends nine signed and
-  forged deliveries to a receiver on this computer. Never contacts Firecrawl or any other computer. Use when
-  building or reviewing a webhook handler, or when finished jobs go unnoticed. Trigger with "test our Firecrawl
-  webhook", "why did we miss a failed crawl" or "is our webhook signature check right".
+description: Find out why a Firecrawl webhook misses failed jobs, drops events or accepts forgeries, and leave a regression test in your project. Scans code for events Firecrawl never sends (crawl.failed), then sends nine signed and forged deliveries to a receiver on this computer. Never contacts Firecrawl or any other computer. Use when building or reviewing a webhook handler, or when finished jobs go unnoticed. Trigger with "test our Firecrawl webhook", "why did we miss a failed crawl" or "is our webhook signature check right".
 allowed-tools: Read, Write, Edit, Glob, Bash(python3:*)
 version: 2.0.0
 author: Jeremy Longshore <jeremy@intentsolutions.io>

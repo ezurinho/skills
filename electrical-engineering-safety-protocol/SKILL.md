@@ -1,8 +1,6 @@
 ---
 name: electrical-engineering-safety-protocol
-description: |
-  Work safely in design offices, plants and substations: a practical safety protocol for a electrical engineer and energy, manufacturing and building clients.
-  TRIGGERS - Use when a electrical engineer needs a safety protocol for energy, manufacturing and building clients in design offices, plants and substations.
+description: "Work safely in design offices, plants and substations: a practical safety protocol for a electrical engineer and energy, manufacturing and building clients. TRIGGERS - Use when a electrical engineer needs a safety protocol for energy, manufacturing and building clients in design offices, plants and substations."
 category: Electrical Engineering
 license: MIT
 version: 1.0

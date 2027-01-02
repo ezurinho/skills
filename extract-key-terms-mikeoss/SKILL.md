@@ -1,5 +1,5 @@
 ---
-name: "extract-key-terms"
+name: extract-key-terms-mikeoss
 description: "Extract the key legal, commercial, and operational terms from the uploaded documents."
 license: "CC-BY-4.0"
 metadata:

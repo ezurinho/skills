@@ -1,8 +1,6 @@
 ---
 name: financial-planning-session-delivery
-description: |
-  Prepare for and deliver a professional session or appointment for individuals and families planning their financial future in a financial planning firm and client meetings.
-  TRIGGERS - Use when a financial planner needs a session delivery guide for individuals and families planning their financial future in a financial planning firm and client meetings.
+description: Prepare for and deliver a professional session or appointment for individuals and families planning their financial future in a financial planning firm and client meetings. TRIGGERS - Use when a financial planner needs a session delivery guide for individuals and families planning their financial future in a financial planning firm and client meetings.
 category: Financial Planning
 license: MIT
 version: 1.0

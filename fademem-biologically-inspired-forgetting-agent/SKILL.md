@@ -1,12 +1,6 @@
 ---
 name: "fademem-biologically-inspired-forgetting-agent"
-description: >
-  Implement biologically-inspired forgetting mechanisms for LLM agent memory systems.
-  Build dual-layer memory hierarchies with adaptive exponential decay, semantic relevance scoring,
-  and LLM-guided conflict resolution to keep agent context lean and high-quality.
-  Use when: "add forgetting to my agent memory", "implement memory decay for my chatbot",
-  "build an agent memory system with selective retention", "reduce memory bloat in my AI agent",
-  "implement FadeMem-style memory management", "add adaptive memory consolidation to my agent".
+description: "Implement biologically-inspired forgetting mechanisms for LLM agent memory systems. Build dual-layer memory hierarchies with adaptive exponential decay, semantic relevance scoring, and LLM-guided conflict resolution to keep agent context lean and high-quality. Use when: \"add forgetting to my agent memory\", \"implement memory decay for my chatbot\", \"build an agent memory system with selective retention\", \"reduce memory bloat in my AI agent\", \"implement FadeMem-style memory management\", \"add adaptive memory consolidation to my agent\"."
 ---
 
 # FadeMem: Biologically-Inspired Forgetting for Agent Memory

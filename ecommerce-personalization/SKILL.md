@@ -1,8 +1,6 @@
 ---
 name: ecommerce-personalization
-description: |
-  Design ecommerce personalization strategies.
-  TRIGGERS - Use when user needs help with ecommerce-personalization related tasks.
+description: Design ecommerce personalization strategies. TRIGGERS - Use when user needs help with ecommerce-personalization related tasks.
 category: Ecommerce
 version: 1.0
 ---

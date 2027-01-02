@@ -1,8 +1,6 @@
 ---
 name: film-production-case-conference-notes
-description: |
-  Prepare for, contribute to and record case conferences and multi-professional meetings.
-  TRIGGERS - Use when a film producer and production manager needs a case conference & meeting notes for production companies, cast, crew and financiers in production offices and filming locations.
+description: Prepare for, contribute to and record case conferences and multi-professional meetings. TRIGGERS - Use when a film producer and production manager needs a case conference & meeting notes for production companies, cast, crew and financiers in production offices and filming locations.
 category: Film Production
 license: MIT
 version: 1.0

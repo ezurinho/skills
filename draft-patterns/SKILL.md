@@ -1,9 +1,6 @@
 ---
 name: draft-patterns
-description: |
-  Use when asked about UX patterns, interaction best practices, form design,
-  navigation patterns, or loading states. Examples: "best practice for form
-  validation", "navigation pattern for dashboard", "loading state UX"
+description: "Use when asked about UX patterns, interaction best practices, form design, navigation patterns, or loading states. Examples: \"best practice for form validation\", \"navigation pattern for dashboard\", \"loading state UX\""
 allowed-tools: Read, Bash, Glob, Grep
 version: 0.6.6
 author: tonone-ai <hello@tonone.ai>

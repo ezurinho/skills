@@ -1,8 +1,6 @@
 ---
 name: environmental-engineering-formal-report-writing
-description: |
-  Write formal reports as a environmental engineer that stand up to scrutiny from any reader.
-  TRIGGERS - Use when a environmental engineer needs a formal report writing for water companies, industries and regulators in treatment plants, client sites and design offices.
+description: Write formal reports as a environmental engineer that stand up to scrutiny from any reader. TRIGGERS - Use when a environmental engineer needs a formal report writing for water companies, industries and regulators in treatment plants, client sites and design offices.
 category: Environmental Engineering
 license: MIT
 version: 1.0

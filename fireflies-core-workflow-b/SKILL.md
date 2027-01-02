@@ -1,7 +1,6 @@
 ---
 name: fireflies-core-workflow-b
-description: >-
-  Analyze authorized Fireflies meetings with current transcript filters and use AskFred only under explicit AI-credit, privacy, and citation controls. Use when performing scoped discovery or meeting Q&A. Trigger with "search Fireflies meetings", "AskFred analysis", or "query meetings for a topic".
+description: Analyze authorized Fireflies meetings with current transcript filters and use AskFred only under explicit AI-credit, privacy, and citation controls. Use when performing scoped discovery or meeting Q&A. Trigger with "search Fireflies meetings", "AskFred analysis", or "query meetings for a topic".
 allowed-tools: Read,Glob,Grep,Write,Edit
 argument-hint: "<repository-path> <approved-query>"
 version: 1.12.0

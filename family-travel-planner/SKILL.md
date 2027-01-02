@@ -1,8 +1,6 @@
 ---
 name: family-travel-planner
-description: |
-  Plan family travel with kid-friendly activities.
-  TRIGGERS - Use when user needs help with family-travel-planner related tasks.
+description: Plan family travel with kid-friendly activities. TRIGGERS - Use when user needs help with family-travel-planner related tasks.
 category: Travel & Tourism
 version: 1.0
 ---

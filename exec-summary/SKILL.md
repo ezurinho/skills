@@ -1,13 +1,6 @@
 ---
 name: exec-summary
-description: >
-  Write an executive summary using the Pyramid Principle SCQA structure. Use when a
-  consultant says "write an executive summary", "I need a one-pager for the exec",
-  "how do I open this report", "write me the intro for this deck", "draft the cover
-  memo", "I need to frame the findings", "executive doesn't have time to read the full
-  report", "help me write the storyline", or "write the situation-complication-answer".
-  Also trigger when someone has findings or recommendations and needs to communicate
-  them top-down to a time-constrained audience.
+description: Write an executive summary using the Pyramid Principle SCQA structure. Use when a consultant says "write an executive summary", "I need a one-pager for the exec", "how do I open this report", "write me the intro for this deck", "draft the cover memo", "I need to frame the findings", "executive doesn't have time to read the full report", "help me write the storyline", or "write the situation-complication-answer". Also trigger when someone has findings or recommendations and needs to communicate them top-down to a time-constrained audience.
 ---
 
 ## Overview

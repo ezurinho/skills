@@ -1,14 +1,6 @@
 ---
 name: ecom-price
-description: >-
-  Pricer. Works out what one sale really leaves you after the product, the
-  supplier's shipping and the Stripe fee, then the break-even ROAS, the most
-  you can pay for a customer, whether a "buy 2 get 1" bundle still makes
-  money, a charm price for your target margin, and whether a "compare at"
-  (was) price is honest under the FTC's former-price guide. Writes price and
-  bundle into store/product.json. Use when the user says "what should I
-  charge", "what's my margin", "what ROAS do I need", "max CPA", "does the
-  bundle make money", "can I show $89 crossed out", or "price this".
+description: Pricer. Works out what one sale really leaves you after the product, the supplier's shipping and the Stripe fee, then the break-even ROAS, the most you can pay for a customer, whether a "buy 2 get 1" bundle still makes money, a charm price for your target margin, and whether a "compare at" (was) price is honest under the FTC's former-price guide. Writes price and bundle into store/product.json. Use when the user says "what should I charge", "what's my margin", "what ROAS do I need", "max CPA", "does the bundle make money", "can I show $89 crossed out", or "price this".
 argument-hint: "[margin | suggest | bundle --buy 2 --get 1 | tiers | compare | all --write]"
 ---
 

@@ -1,8 +1,6 @@
 ---
 name: exit-interview-framework
-description: |
-  Design exit interview frameworks.
-  TRIGGERS - Use when user needs help with exit-interview-framework related tasks.
+description: Design exit interview frameworks. TRIGGERS - Use when user needs help with exit-interview-framework related tasks.
 category: HR & People
 version: 1.0
 ---

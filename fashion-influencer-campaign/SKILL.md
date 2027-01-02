@@ -1,8 +1,6 @@
 ---
 name: fashion-influencer-campaign
-description: |
-  Create fashion influencer marketing campaigns.
-  TRIGGERS - Use when user needs help with fashion-influencer-campaign related tasks.
+description: Create fashion influencer marketing campaigns. TRIGGERS - Use when user needs help with fashion-influencer-campaign related tasks.
 category: Fashion
 version: 1.0
 ---

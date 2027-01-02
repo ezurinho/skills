@@ -1,8 +1,6 @@
 ---
 name: ev-transition-guide
-description: |
-  Guide electric vehicle transition for fleets and consumers.
-  TRIGGERS - Use when user needs help with ev-transition-guide related tasks.
+description: Guide electric vehicle transition for fleets and consumers. TRIGGERS - Use when user needs help with ev-transition-guide related tasks.
 category: Automotive
 version: 1.0
 ---

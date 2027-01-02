@@ -1,8 +1,6 @@
 ---
 name: "error-taxonomy-guided-prompt-optimization"
-description: |
-  Optimize LLM prompts by systematically collecting errors, building a taxonomy of failure modes, and augmenting prompts with targeted guidance for the most frequent error categories. Based on ETGPO (Singh et al., 2026).
-  Trigger phrases: "optimize this prompt", "my prompt keeps failing", "improve prompt accuracy", "debug prompt errors", "fix LLM failures", "prompt isn't working well"
+description: "Optimize LLM prompts by systematically collecting errors, building a taxonomy of failure modes, and augmenting prompts with targeted guidance for the most frequent error categories. Based on ETGPO (Singh et al., 2026). Trigger phrases: \"optimize this prompt\", \"my prompt keeps failing\", \"improve prompt accuracy\", \"debug prompt errors\", \"fix LLM failures\", \"prompt isn't working well\""
 ---
 
 # Error Taxonomy-Guided Prompt Optimization (ETGPO)

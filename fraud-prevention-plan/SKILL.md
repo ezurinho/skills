@@ -1,8 +1,6 @@
 ---
 name: fraud-prevention-plan
-description: |
-  Design fraud prevention plans.
-  TRIGGERS - Use when user needs help with fraud-prevention-plan related tasks.
+description: Design fraud prevention plans. TRIGGERS - Use when user needs help with fraud-prevention-plan related tasks.
 category: Finance
 version: 1.0
 ---

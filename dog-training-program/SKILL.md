@@ -1,8 +1,6 @@
 ---
 name: dog-training-program
-description: |
-  Design dog training programs.
-  TRIGGERS - Use when user needs help with dog-training-program related tasks.
+description: Design dog training programs. TRIGGERS - Use when user needs help with dog-training-program related tasks.
 category: Pet Care
 version: 1.0
 ---

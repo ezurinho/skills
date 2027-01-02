@@ -1,8 +1,6 @@
 ---
 name: farm-business-plan
-description: |
-  Create farm business plans with financials and operations.
-  TRIGGERS - Use when user needs help with farm-business-plan related tasks.
+description: Create farm business plans with financials and operations. TRIGGERS - Use when user needs help with farm-business-plan related tasks.
 category: Agriculture
 version: 1.0
 ---

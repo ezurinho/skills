@@ -1,9 +1,6 @@
 ---
-name: druglib-reviews
-description: >
-  Query the DrugLib.com Drug Review Dataset (UCI #461). Use whenever the user
-  asks about patient drug reviews, drug effectiveness ratings, side-effect
-  profiles, or condition-specific treatment experiences from DrugLib.com.
+name: drugs_com_reviews
+description: "Query the DrugLib.com Drug Review Dataset (UCI #461). Use whenever the user asks about patient drug reviews, drug effectiveness ratings, side-effect profiles, or condition-specific treatment experiences from DrugLib.com."
 ---
 
 # DrugLib Reviews Query Skill

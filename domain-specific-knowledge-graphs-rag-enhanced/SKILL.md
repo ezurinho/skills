@@ -1,16 +1,6 @@
 ---
 name: "domain-specific-knowledge-graphs-rag-enhanced"
-description: >
-  Build scope-matched knowledge graph RAG pipelines where retrieval precision beats breadth.
-  Constructs domain-specific KGs from scientific literature, selects scope-aligned subgraphs
-  for retrieval, and injects focused context into LLM prompts — avoiding the accuracy loss
-  caused by union-based retrieval. Use when:
-  "Build a knowledge graph RAG pipeline for medical questions",
-  "Add domain-specific retrieval to my LLM app",
-  "My RAG pipeline returns too much irrelevant context",
-  "Help me scope my knowledge graph to match my query domain",
-  "Design a biomedical QA system with knowledge graphs",
-  "Reduce noise in my retrieval-augmented generation system"
+description: "Build scope-matched knowledge graph RAG pipelines where retrieval precision beats breadth. Constructs domain-specific KGs from scientific literature, selects scope-aligned subgraphs for retrieval, and injects focused context into LLM prompts — avoiding the accuracy loss caused by union-based retrieval. Use when: \"Build a knowledge graph RAG pipeline for medical questions\", \"Add domain-specific retrieval to my LLM app\", \"My RAG pipeline returns too much irrelevant context\", \"Help me scope my knowledge graph to match my query domain\", \"Design a biomedical QA system with knowledge graphs\", \"Reduce noise in my retrieval-augmented generation system\""
 ---
 
 # Domain-Specific Knowledge Graph RAG with Scope-Matched Retrieval

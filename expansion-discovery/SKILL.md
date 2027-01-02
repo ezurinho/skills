@@ -1,12 +1,6 @@
 ---
 name: expansion-discovery
-description: >
-  Identify expansion signals and structure upsell or cross-sell conversations using land-and-expand
-  and Net Revenue Retention principles. Use when user says "upsell", "expansion", "cross-sell",
-  "grow the account", "increase ARR", "find expansion opportunities", "NRR improvement",
-  "upgrade conversation", "add-on", "renewal and expand", or "land and expand" - even if they
-  don't say "expansion discovery" explicitly.
-  Applies to CSMs managing account growth or CS teams building expansion playbooks.
+description: Identify expansion signals and structure upsell or cross-sell conversations using land-and-expand and Net Revenue Retention principles. Use when user says "upsell", "expansion", "cross-sell", "grow the account", "increase ARR", "find expansion opportunities", "NRR improvement", "upgrade conversation", "add-on", "renewal and expand", or "land and expand" - even if they don't say "expansion discovery" explicitly. Applies to CSMs managing account growth or CS teams building expansion playbooks.
 ---
 
 ## Overview

@@ -2,8 +2,7 @@
 name: free-video-trimmer
 version: "1.0.6"
 displayName: "Free Video Trimmer — Cut & Crop Clips Instantly Online"
-description: >
-  ClawHub's free-video-trimmer skill lets you trim video clips to exact timestamps through a simple chat interface — no software downloads, no timelines to drag. Just describe the cut you want and the AI handles the rest. Supports trimming long recordings into highlight reels, removing silent intros, or isolating specific scenes. Works with mp4, mov, avi, webm, and mkv formats.
+description: ClawHub's free-video-trimmer skill lets you trim video clips to exact timestamps through a simple chat interface — no software downloads, no timelines to drag. Just describe the cut you want and the AI handles the rest. Supports trimming long recordings into highlight reels, removing silent intros, or isolating specific scenes. Works with mp4, mov, avi, webm, and mkv formats.
 metadata: {"openclaw": {"emoji": "✂️", "requires": {"env": ["NEMO_TOKEN"], "configPaths": ["~/.config/nemovideo/"]}, "primaryEnv": "NEMO_TOKEN"}}
 homepage: https://nemovideo.com
 apiDomain: https://mega-api-prod.nemovideo.ai

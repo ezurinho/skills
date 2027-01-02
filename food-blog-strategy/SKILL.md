@@ -1,8 +1,6 @@
 ---
 name: food-blog-strategy
-description: |
-  Create food blog strategies with content and monetization.
-  TRIGGERS - Use when user needs help with food-blog-strategy related tasks.
+description: Create food blog strategies with content and monetization. TRIGGERS - Use when user needs help with food-blog-strategy related tasks.
 category: Food & Beverage
 version: 1.0
 ---

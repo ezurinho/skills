@@ -1,18 +1,6 @@
 ---
 name: flora-motion-compositor
-description: >
-  Animate assets that already exist. Give it a UI screenshot, a logo, a product
-  photo, a Figma export or a FLORA plate, and it returns real motion-graphics
-  shots — 3D-tilted screens, staggered type reveals, camera moves, drop shadows,
-  grade — rendered deterministically from a JSON scene graph, with type staying
-  pin-sharp because it is real type. Use for SaaS and app launch videos, feature
-  announcements, UI demos, product teasers, title cards, endcards, lower thirds,
-  logo animations, or any shot whose subject is a screenshot rather than an
-  invention. Sibling to flora-launch-video: this makes shots, that one cuts them.
-  Nothing is generated and nothing drifts. Do not use when the subject does not
-  exist yet and has to be invented — that is flora-launch-video. Do not use to
-  change an asset's aspect ratio, which is flora-image-resize, or to place a
-  finished creative into a real-world scene, which is flora-mockup-deck.
+description: "Animate assets that already exist. Give it a UI screenshot, a logo, a product photo, a Figma export or a FLORA plate, and it returns real motion-graphics shots — 3D-tilted screens, staggered type reveals, camera moves, drop shadows, grade — rendered deterministically from a JSON scene graph, with type staying pin-sharp because it is real type. Use for SaaS and app launch videos, feature announcements, UI demos, product teasers, title cards, endcards, lower thirds, logo animations, or any shot whose subject is a screenshot rather than an invention. Sibling to flora-launch-video: this makes shots, that one cuts them. Nothing is generated and nothing drifts. Do not use when the subject does not exist yet and has to be invented — that is flora-launch-video. Do not use to change an asset's aspect ratio, which is flora-image-resize, or to place a finished creative into a real-world scene, which is flora-mockup-deck."
 ---
 
 # flora-motion-compositor

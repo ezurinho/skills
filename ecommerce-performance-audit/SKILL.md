@@ -1,8 +1,6 @@
 ---
 name: ecommerce-performance-audit
-description: |
-  Audit ecommerce performance.
-  TRIGGERS - Use when user needs help with ecommerce-performance-audit related tasks.
+description: Audit ecommerce performance. TRIGGERS - Use when user needs help with ecommerce-performance-audit related tasks.
 category: Ecommerce
 version: 1.0
 ---

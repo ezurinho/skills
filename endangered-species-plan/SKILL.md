@@ -1,8 +1,6 @@
 ---
 name: endangered-species-plan
-description: |
-  Create endangered species management plans.
-  TRIGGERS - Use when user needs help with endangered-species-plan related tasks.
+description: Create endangered species management plans. TRIGGERS - Use when user needs help with endangered-species-plan related tasks.
 category: Environmental
 version: 1.0
 ---

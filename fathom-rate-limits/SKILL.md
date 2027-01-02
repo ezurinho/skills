@@ -1,9 +1,6 @@
 ---
 name: fathom-rate-limits
-description: |
-  Implement a token-bucket limiter, Retry-After backoff and batched transcript fetches for the 60-requests-per-minute Fathom API cap, and monitor throttling.
-  Use when Fathom calls return 429s.
-  Trigger with "Fathom 429 error", "throttle Fathom requests".
+description: Implement a token-bucket limiter, Retry-After backoff and batched transcript fetches for the 60-requests-per-minute Fathom API cap, and monitor throttling. Use when Fathom calls return 429s. Trigger with "Fathom 429 error", "throttle Fathom requests".
 allowed-tools: Read, Write, Edit
 version: 1.7.0
 license: MIT

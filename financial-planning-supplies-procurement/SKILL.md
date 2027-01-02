@@ -1,8 +1,6 @@
 ---
 name: financial-planning-supplies-procurement
-description: |
-  Specify, source and manage the supplies and materials used in a financial planning firm and client meetings.
-  TRIGGERS - Use when a financial planner needs a supplies & procurement for individuals and families planning their financial future in a financial planning firm and client meetings.
+description: Specify, source and manage the supplies and materials used in a financial planning firm and client meetings. TRIGGERS - Use when a financial planner needs a supplies & procurement for individuals and families planning their financial future in a financial planning firm and client meetings.
 category: Financial Planning
 license: MIT
 version: 1.0

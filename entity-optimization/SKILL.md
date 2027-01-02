@@ -1,5 +1,5 @@
 ---
-name: seo-04-entity-optimization
+name: entity-optimization
 description: Entity optimization (SEO). Use when the request involves: entity seo, knowledge graph, sameas, brand entity. Not for topics owned by sibling SEO skills or other categories; routed by seo-master.
 ---
 

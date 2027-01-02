@@ -1,8 +1,6 @@
 ---
 name: email-warmup-strategy
-description: |
-  Design email warmup strategies for deliverability.
-  TRIGGERS - Use when user needs help with email-warmup-strategy related tasks.
+description: Design email warmup strategies for deliverability. TRIGGERS - Use when user needs help with email-warmup-strategy related tasks.
 category: Sales & Marketing
 version: 1.0
 ---

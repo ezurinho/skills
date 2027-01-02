@@ -1,13 +1,6 @@
 ---
-name: alpaca
-description: >
-  Trades stocks, crypto, and options via Alpaca Markets API. Use when the user asks
-  to buy/sell stocks or crypto, check positions or account balance, view market data
-  (prices, bars, quotes, snapshots), read news, find most active stocks or movers,
-  view options chains with greeks, or look up corporate actions. Supports all order
-  types (market, limit, stop, bracket, trailing stop), fractional shares, watchlists,
-  portfolio history, and market clock. Paper trading by default. Requires APCA_PAPER_KEY
-  and APCA_PAPER_SECRET_KEY env vars (or APCA_REAL_KEY for live trading).
+name: foreztgump__alpaca-skill
+description: Trades stocks, crypto, and options via Alpaca Markets API. Use when the user asks to buy/sell stocks or crypto, check positions or account balance, view market data (prices, bars, quotes, snapshots), read news, find most active stocks or movers, view options chains with greeks, or look up corporate actions. Supports all order types (market, limit, stop, bracket, trailing stop), fractional shares, watchlists, portfolio history, and market clock. Paper trading by default. Requires APCA_PAPER_KEY and APCA_PAPER_SECRET_KEY env vars (or APCA_REAL_KEY for live trading).
 allowed-tools: Bash
 ---
 

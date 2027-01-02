@@ -1,12 +1,6 @@
 ---
 name: flora-video-editor
-description: >
-  Assemble and edit existing media in FLORA's Timeline video editor through MCP:
-  author or revise the saved timeline, render it, and put the finished video on
-  the canvas. Use for cutting clips together, arranging tracks, adding titles or
-  audio, and revising an existing edit. Do not use for generating new footage
-  from a prompt or script, resizing a single video, or rendering a motion scene
-  outside the Timeline editor.
+description: "Assemble and edit existing media in FLORA's Timeline video editor through MCP: author or revise the saved timeline, render it, and put the finished video on the canvas. Use for cutting clips together, arranging tracks, adding titles or audio, and revising an existing edit. Do not use for generating new footage from a prompt or script, resizing a single video, or rendering a motion scene outside the Timeline editor."
 ---
 
 # flora-video-editor

@@ -1,5 +1,5 @@
 ---
-name: Expert Interviewing and Information Extraction
+name: expert-interviewing-mckinsey
 description: Use when conducting expert interviews to extract critical business information, handling interviewees who resist with "I don't know" or "I have no ideas", or maintaining professional relationships through proper follow-up protocols.
 ---
 

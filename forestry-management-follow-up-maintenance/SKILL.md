@@ -1,8 +1,6 @@
 ---
 name: forestry-management-follow-up-maintenance
-description: |
-  Plan follow-up and maintenance so gains for timber buyers, landowners and conservation bodies are checked and sustained.
-  TRIGGERS - Use when a forest manager needs a follow-up & maintenance schedule for timber buyers, landowners and conservation bodies in forests and woodland estates.
+description: Plan follow-up and maintenance so gains for timber buyers, landowners and conservation bodies are checked and sustained. TRIGGERS - Use when a forest manager needs a follow-up & maintenance schedule for timber buyers, landowners and conservation bodies in forests and woodland estates.
 category: Forestry Management
 license: MIT
 version: 1.0

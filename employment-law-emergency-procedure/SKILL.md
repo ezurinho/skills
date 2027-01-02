@@ -1,8 +1,6 @@
 ---
 name: employment-law-emergency-procedure
-description: |
-  Respond to emergencies in a law firm and employment tribunals calmly, in role and in the right order.
-  TRIGGERS - Use when a employment solicitor needs a emergency response procedure for employees, employers and HR teams in a law firm and employment tribunals.
+description: Respond to emergencies in a law firm and employment tribunals calmly, in role and in the right order. TRIGGERS - Use when a employment solicitor needs a emergency response procedure for employees, employers and HR teams in a law firm and employment tribunals.
 category: Employment Law
 license: MIT
 version: 1.0

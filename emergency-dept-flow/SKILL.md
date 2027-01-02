@@ -1,8 +1,6 @@
 ---
 name: emergency-dept-flow
-description: |
-  Optimize emergency department patient flow.
-  TRIGGERS - Use when user needs help with emergency-dept-flow related tasks.
+description: Optimize emergency department patient flow. TRIGGERS - Use when user needs help with emergency-dept-flow related tasks.
 category: Healthcare
 version: 1.0
 ---

@@ -1,8 +1,6 @@
 ---
 name: food-manufacturing-plan
-description: |
-  Plan food manufacturing.
-  TRIGGERS - Use when user needs help with food-manufacturing-plan related tasks.
+description: Plan food manufacturing. TRIGGERS - Use when user needs help with food-manufacturing-plan related tasks.
 category: Food & Beverage
 version: 1.0
 ---

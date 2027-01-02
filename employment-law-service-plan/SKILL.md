@@ -1,8 +1,6 @@
 ---
 name: employment-law-service-plan
-description: |
-  Design a realistic, measurable service plan for employees, employers and HR teams as a employment solicitor.
-  TRIGGERS - Use when a employment solicitor needs a service plan design for employees, employers and HR teams in a law firm and employment tribunals.
+description: Design a realistic, measurable service plan for employees, employers and HR teams as a employment solicitor. TRIGGERS - Use when a employment solicitor needs a service plan design for employees, employers and HR teams in a law firm and employment tribunals.
 category: Employment Law
 license: MIT
 version: 1.0

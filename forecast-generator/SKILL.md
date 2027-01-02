@@ -1,15 +1,9 @@
 ---
 name: forecast-generator
-description: 'Generate forecast generator operations. Auto-activating skill for Data
-  Analytics.
+description: "'Generate forecast generator operations. Auto-activating skill for Data Analytics. Triggers on: forecast generator, forecast generator Part of the Data Analytics skill category. Use when working with forecast generator functionality. Trigger with phrases like \"forecast generator\", \"forecast generator\", \"forecast\". '"
 
-  Triggers on: forecast generator, forecast generator
 
-  Part of the Data Analytics skill category. Use when working with forecast generator
-  functionality. Trigger with phrases like "forecast generator", "forecast generator",
-  "forecast".
 
-  '
 allowed-tools: Read, Write, Edit, Bash(cmd:*), Grep
 version: 1.0.0
 license: MIT

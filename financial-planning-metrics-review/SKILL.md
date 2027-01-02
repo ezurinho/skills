@@ -1,8 +1,6 @@
 ---
 name: financial-planning-metrics-review
-description: |
-  Track, interpret and act on the outcome metrics that matter for a financial planner.
-  TRIGGERS - Use when a financial planner needs a metrics & outcomes review for individuals and families planning their financial future in a financial planning firm and client meetings.
+description: Track, interpret and act on the outcome metrics that matter for a financial planner. TRIGGERS - Use when a financial planner needs a metrics & outcomes review for individuals and families planning their financial future in a financial planning firm and client meetings.
 category: Financial Planning
 license: MIT
 version: 1.0

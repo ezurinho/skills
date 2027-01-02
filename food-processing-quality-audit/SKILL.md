@@ -1,8 +1,6 @@
 ---
 name: food-processing-quality-audit
-description: |
-  Audit the quality of food production manager work in food factories and processing plants and drive measurable improvement.
-  TRIGGERS - Use when a food production manager needs a quality audit for retailers, wholesalers and consumers in food factories and processing plants.
+description: Audit the quality of food production manager work in food factories and processing plants and drive measurable improvement. TRIGGERS - Use when a food production manager needs a quality audit for retailers, wholesalers and consumers in food factories and processing plants.
 category: Food Processing
 license: MIT
 version: 1.0

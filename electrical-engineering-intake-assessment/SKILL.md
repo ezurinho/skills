@@ -1,8 +1,6 @@
 ---
 name: electrical-engineering-intake-assessment
-description: |
-  Run a structured intake and initial assessment for energy, manufacturing and building clients in design offices, plants and substations.
-  TRIGGERS - Use when a electrical engineer needs a intake & initial assessment for energy, manufacturing and building clients in design offices, plants and substations.
+description: Run a structured intake and initial assessment for energy, manufacturing and building clients in design offices, plants and substations. TRIGGERS - Use when a electrical engineer needs a intake & initial assessment for energy, manufacturing and building clients in design offices, plants and substations.
 category: Electrical Engineering
 license: MIT
 version: 1.0

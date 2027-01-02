@@ -1,8 +1,6 @@
 ---
 name: employment-law-safety-protocol
-description: |
-  Work safely in a law firm and employment tribunals: a practical safety protocol for a employment solicitor and employees, employers and HR teams.
-  TRIGGERS - Use when a employment solicitor needs a safety protocol for employees, employers and HR teams in a law firm and employment tribunals.
+description: "Work safely in a law firm and employment tribunals: a practical safety protocol for a employment solicitor and employees, employers and HR teams. TRIGGERS - Use when a employment solicitor needs a safety protocol for employees, employers and HR teams in a law firm and employment tribunals."
 category: Employment Law
 license: MIT
 version: 1.0

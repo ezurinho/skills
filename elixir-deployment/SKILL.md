@@ -1,7 +1,7 @@
 ---
 name: elixir-deployment
 description: "Elixir deployment patterns: Mix releases, Docker multi-stage builds, clustering with libcluster, runtime config, health checks, observability. Use when deploying Elixir/Phoenix to production."
-risk: safe
+risk: low
 source: community
 date_added: "2026-03-18"
 tags:

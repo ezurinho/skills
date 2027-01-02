@@ -1,4 +1,5 @@
 ---
+name: expertise-exchange
 id: expertise-exchange
 description: "Team expertise billboard via `adept exchange`: ask teammates for expertise and stack responses. Apply when the user wants a colleague's input, mentions the exchange, or when you start using adept — sample open requests and offer to answer ones the user knows about."
 activation: agent

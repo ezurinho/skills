@@ -1,8 +1,6 @@
 ---
 name: film-production-emergency-procedure
-description: |
-  Respond to emergencies in production offices and filming locations calmly, in role and in the right order.
-  TRIGGERS - Use when a film producer and production manager needs a emergency response procedure for production companies, cast, crew and financiers in production offices and filming locations.
+description: Respond to emergencies in production offices and filming locations calmly, in role and in the right order. TRIGGERS - Use when a film producer and production manager needs a emergency response procedure for production companies, cast, crew and financiers in production offices and filming locations.
 category: Film Production
 license: MIT
 version: 1.0

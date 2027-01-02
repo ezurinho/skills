@@ -1,8 +1,6 @@
 ---
 name: forensic-science-safety-protocol
-description: |
-  Work safely in laboratories and crime scenes: a practical safety protocol for a forensic scientist and police, courts and legal teams.
-  TRIGGERS - Use when a forensic scientist needs a safety protocol for police, courts and legal teams in laboratories and crime scenes.
+description: "Work safely in laboratories and crime scenes: a practical safety protocol for a forensic scientist and police, courts and legal teams. TRIGGERS - Use when a forensic scientist needs a safety protocol for police, courts and legal teams in laboratories and crime scenes."
 category: Forensic Science
 license: MIT
 version: 1.0

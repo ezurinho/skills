@@ -1,7 +1,6 @@
 ---
 name: fastgen-setup
-description: >-
-  Set up or repair an NVIDIA FastGen environment for a chosen task: Docker or Conda installation, credentials and model access, weight and dataset downloads, and an optional bounded smoke test. Use it before any FastGen command whenever the environment, access or inputs are not yet known to work.
+description: "Set up or repair an NVIDIA FastGen environment for a chosen task: Docker or Conda installation, credentials and model access, weight and dataset downloads, and an optional bounded smoke test. Use it before any FastGen command whenever the environment, access or inputs are not yet known to work."
 license: Apache-2.0
 metadata:
   author: "Julius Berner <jberner@nvidia.com>"

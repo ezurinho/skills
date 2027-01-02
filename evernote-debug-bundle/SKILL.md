@@ -1,16 +1,11 @@
 ---
 name: evernote-debug-bundle
-description: 'Debug Evernote API issues with diagnostic tools and techniques.
+description: "'Debug Evernote API issues with diagnostic tools and techniques. Use when troubleshooting API calls, inspecting requests/responses, or diagnosing integration problems. Trigger with phrases like \"debug evernote\", \"evernote diagnostic\", \"troubleshoot evernote\", \"evernote logs\", \"inspect evernote\". '"
 
-  Use when troubleshooting API calls, inspecting requests/responses,
 
-  or diagnosing integration problems.
 
-  Trigger with phrases like "debug evernote", "evernote diagnostic",
 
-  "troubleshoot evernote", "evernote logs", "inspect evernote".
 
-  '
 allowed-tools: Read, Write, Edit, Bash(npm:*), Bash(node:*), Grep
 version: 1.13.0
 license: MIT

@@ -1,8 +1,6 @@
 ---
 name: energy-regulatory-compliance
-description: |
-  Create energy regulatory compliance programs.
-  TRIGGERS - Use when user needs help with energy-regulatory-compliance related tasks.
+description: Create energy regulatory compliance programs. TRIGGERS - Use when user needs help with energy-regulatory-compliance related tasks.
 category: Energy
 version: 1.0
 ---

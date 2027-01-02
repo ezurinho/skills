@@ -1,8 +1,6 @@
 ---
 name: environmental-law-session-delivery
-description: |
-  Prepare for and deliver a professional session or appointment for developers, businesses and community groups in a law firm and planning inquiries.
-  TRIGGERS - Use when a environmental solicitor needs a session delivery guide for developers, businesses and community groups in a law firm and planning inquiries.
+description: Prepare for and deliver a professional session or appointment for developers, businesses and community groups in a law firm and planning inquiries. TRIGGERS - Use when a environmental solicitor needs a session delivery guide for developers, businesses and community groups in a law firm and planning inquiries.
 category: Environmental Law
 license: MIT
 version: 1.0

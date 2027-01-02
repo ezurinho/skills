@@ -1,19 +1,6 @@
 ---
 name: document-generation
-description: >-
-  Produce document files — DOCX, PDF, XLSX, PPTX, Markdown, HTML, CSV — either
-  programmatically (libraries, templates, converters, report pipelines) or by
-  hand, and verify they open and render correctly. Covers choosing the format
-  by how the file will be used, template-based vs. built-from-code generation,
-  using the document's own style system (styles, masters, themes, named
-  formats) instead of ad-hoc formatting, tables, images, page layout, fonts,
-  accessibility of documents, conversion between formats, and checking output
-  by actually opening or rendering it. Use when asked to "generate a Word
-  doc/PDF/spreadsheet/slide file", build a report or invoice generator,
-  mail-merge, export data to Excel, convert Markdown to PDF/DOCX, fill a
-  template, or fix a file that renders wrong. Not for deciding what a document
-  should say (technical-writing, business-communication), deck storyline
-  (presentations), or spreadsheet model logic (spreadsheet-modeling).
+description: Produce document files — DOCX, PDF, XLSX, PPTX, Markdown, HTML, CSV — either programmatically (libraries, templates, converters, report pipelines) or by hand, and verify they open and render correctly. Covers choosing the format by how the file will be used, template-based vs. built-from-code generation, using the document's own style system (styles, masters, themes, named formats) instead of ad-hoc formatting, tables, images, page layout, fonts, accessibility of documents, conversion between formats, and checking output by actually opening or rendering it. Use when asked to "generate a Word doc/PDF/spreadsheet/slide file", build a report or invoice generator, mail-merge, export data to Excel, convert Markdown to PDF/DOCX, fill a template, or fix a file that renders wrong. Not for deciding what a document should say (technical-writing, business-communication), deck storyline (presentations), or spreadsheet model logic (spreadsheet-modeling).
 metadata:
   category: product-and-communication
   related: technical-writing, presentations, spreadsheet-modeling, data-visualization, accessible-design, scripting-and-shell, workflow-automation, verify-before-done

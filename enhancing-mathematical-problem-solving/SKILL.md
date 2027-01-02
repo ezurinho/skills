@@ -1,11 +1,6 @@
 ---
 name: "enhancing-mathematical-problem-solving"
-description: |
-  Solve mathematical problems using IIPC (Iteratively Improved Program Construction) -- a dual-branch approach that
-  combines iterative code execution with independent chain-of-thought reasoning, then merges both for a verified answer.
-  Trigger phrases: "solve this math problem with code verification", "math reasoning with execution feedback",
-  "verify this calculation programmatically", "solve and check with code", "iterative math solving",
-  "math problem with dual reasoning"
+description: "Solve mathematical problems using IIPC (Iteratively Improved Program Construction) -- a dual-branch approach that combines iterative code execution with independent chain-of-thought reasoning, then merges both for a verified answer. Trigger phrases: \"solve this math problem with code verification\", \"math reasoning with execution feedback\", \"verify this calculation programmatically\", \"solve and check with code\", \"iterative math solving\", \"math problem with dual reasoning\""
 ---
 
 # Execution-Driven Mathematical Problem Solving (IIPC)

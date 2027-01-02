@@ -1,16 +1,11 @@
 ---
 name: evernote-hello-world
-description: 'Create a minimal working Evernote example.
+description: "'Create a minimal working Evernote example. Use when starting a new Evernote integration, testing your setup, or learning basic Evernote API patterns. Trigger with phrases like \"evernote hello world\", \"evernote example\", \"evernote quick start\", \"simple evernote code\", \"create first note\". '"
 
-  Use when starting a new Evernote integration, testing your setup,
 
-  or learning basic Evernote API patterns.
 
-  Trigger with phrases like "evernote hello world", "evernote example",
 
-  "evernote quick start", "simple evernote code", "create first note".
 
-  '
 allowed-tools: Read, Write, Edit
 version: 1.13.0
 license: MIT

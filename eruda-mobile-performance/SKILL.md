@@ -1,9 +1,6 @@
 ---
 name: eruda-mobile-performance
-description: >-
-  用 eruda-ai MCP 衡量移动端 H5/WebView 性能：慢 Native-HTTP 与 fetch/XHR、页面加载计时、
-  错误与可选页内 Web Vitals。用户提到卡顿、掉帧、慢 API、白屏、LCP/FCP、长任务、
-  登录慢或 eruda 性能时使用。
+description: 用 eruda-ai MCP 衡量移动端 H5/WebView 性能：慢 Native-HTTP 与 fetch/XHR、页面加载计时、 错误与可选页内 Web Vitals。用户提到卡顿、掉帧、慢 API、白屏、LCP/FCP、长任务、 登录慢或 eruda 性能时使用。
 disable-model-invocation: true
 ---
 

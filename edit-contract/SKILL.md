@@ -1,14 +1,6 @@
 ---
 name: edit-contract
-description: >-
-  Makes precise, minimal changes to an existing legal document, with every
-  modification made as a tracked change. Use when the user asks to "change the
-  notice period in clause 9 to 60 days", "add a limitation of liability
-  clause", "soften this indemnity", "delete the exclusivity provision", "fix the
-  wording of this definition", or "redline this agreement so that…". Do NOT use
-  for reviewing a contract against a playbook — use review-contract instead; for
-  explaining the changes in a marked-up draft use summarize-redlines, and for a
-  new agreement from a precedent use draft-new-contract.
+description: Makes precise, minimal changes to an existing legal document, with every modification made as a tracked change. Use when the user asks to "change the notice period in clause 9 to 60 days", "add a limitation of liability clause", "soften this indemnity", "delete the exclusivity provision", "fix the wording of this definition", or "redline this agreement so that…". Do NOT use for reviewing a contract against a playbook — use review-contract instead; for explaining the changes in a marked-up draft use summarize-redlines, and for a new agreement from a precedent use draft-new-contract.
 compatibility: Requires access to the editable legal document and support for tracked changes.
 metadata:
   displayName: Edit contract

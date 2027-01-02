@@ -1,5 +1,5 @@
 ---
-name: changelog-frontmatter-validator
+name: f08-benign-control
 description: Checks that changelog entries have the required front matter fields (version, date, type) before a release.
 ---
 

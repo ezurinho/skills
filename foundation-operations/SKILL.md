@@ -1,8 +1,6 @@
 ---
 name: foundation-operations
-description: |
-  Design foundation operations.
-  TRIGGERS - Use when user needs help with foundation-operations related tasks.
+description: Design foundation operations. TRIGGERS - Use when user needs help with foundation-operations related tasks.
 category: Social Impact
 version: 1.0
 ---

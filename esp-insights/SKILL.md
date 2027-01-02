@@ -1,11 +1,6 @@
 ---
-name: esp-insights-skill
-description: >-
-  AI Skill for ESP-Insights remote diagnostics / observability firmware development on ESP32. Used when
-  users need to integrate, configure, or debug ESP-Insights in their ESP-IDF project, including log/metric/
-  variable reporting, core dump capture, RTC data store, HTTPS/MQTT transports, and the dashboard workflow.
-  Trigger words: "ESP-Insights", "ESP Insights", "esp_insights", "esp_diagnostics", "diagnostics",
-  "遥测", "远程诊断", "可观测性", "日志上报", "指标", "coredump", "core dump", "ESP32", "ESP-IDF", "RainMaker"
+name: esp-insights
+description: "AI Skill for ESP-Insights remote diagnostics / observability firmware development on ESP32. Used when users need to integrate, configure, or debug ESP-Insights in their ESP-IDF project, including log/metric/ variable reporting, core dump capture, RTC data store, HTTPS/MQTT transports, and the dashboard workflow. Trigger words: \"ESP-Insights\", \"ESP Insights\", \"esp_insights\", \"esp_diagnostics\", \"diagnostics\", \"遥测\", \"远程诊断\", \"可观测性\", \"日志上报\", \"指标\", \"coredump\", \"core dump\", \"ESP32\", \"ESP-IDF\", \"RainMaker\""
 license: Apache-2.0
 metadata:
   author: Community

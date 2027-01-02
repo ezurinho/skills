@@ -1,8 +1,6 @@
 ---
 name: ecommerce-tax-compliance
-description: |
-  Guide ecommerce tax compliance.
-  TRIGGERS - Use when user needs help with ecommerce-tax-compliance related tasks.
+description: Guide ecommerce tax compliance. TRIGGERS - Use when user needs help with ecommerce-tax-compliance related tasks.
 category: Ecommerce
 version: 1.0
 ---

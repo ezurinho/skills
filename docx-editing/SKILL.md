@@ -1,9 +1,6 @@
 ---
 name: docx-editing
-description: >-
-  Surgically edit existing (brownfield) .docx files with formatting preservation
-  and tracked changes via the Safe-DOCX MCP server. Use when reading, searching,
-  editing, commenting on, or comparing Word documents — not for from-scratch generation.
+description: Surgically edit existing (brownfield) .docx files with formatting preservation and tracked changes via the Safe-DOCX MCP server. Use when reading, searching, editing, commenting on, or comparing Word documents — not for from-scratch generation.
 metadata:
   author: usejunior
   version: "0.1.1"

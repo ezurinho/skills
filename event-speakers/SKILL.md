@@ -1,17 +1,6 @@
 ---
 name: event-speakers
-description: >
-  Manage the full speaker lifecycle for B2B events: Call for Papers creation, speaker
-  outreach, proposal review criteria, agenda building, session scheduling, speaker
-  coordination, and presentation logistics. Generates CFP documents, speaker coordination
-  templates, review scorecards, multi-track agendas, speaker briefing documents, and
-  session format guides. Use this skill whenever someone asks to create a Call for Papers, write a CFP,
-  find or invite speakers, review talk proposals, build a conference agenda, schedule
-  sessions across tracks, create speaker briefing documents, manage speaker logistics,
-  design session formats, write speaker invitation emails, plan a panel discussion, or
-  coordinate keynote speakers. Also triggers for talk selection criteria, speaker
-  diversity planning, session time allocation, and workshop design. Part of the
-  event-management-skills collection.
+description: "Manage the full speaker lifecycle for B2B events: Call for Papers creation, speaker outreach, proposal review criteria, agenda building, session scheduling, speaker coordination, and presentation logistics. Generates CFP documents, speaker coordination templates, review scorecards, multi-track agendas, speaker briefing documents, and session format guides. Use this skill whenever someone asks to create a Call for Papers, write a CFP, find or invite speakers, review talk proposals, build a conference agenda, schedule sessions across tracks, create speaker briefing documents, manage speaker logistics, design session formats, write speaker invitation emails, plan a panel discussion, or coordinate keynote speakers. Also triggers for talk selection criteria, speaker diversity planning, session time allocation, and workshop design. Part of the event-management-skills collection."
 version: 1
 version_date: 2026-03-28
 io_schema: references/io-schema.json

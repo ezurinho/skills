@@ -1,8 +1,6 @@
 ---
 name: freelance-dev-business
-description: |
-  Build freelance development businesses.
-  TRIGGERS - Use when user needs help with freelance-dev-business related tasks.
+description: Build freelance development businesses. TRIGGERS - Use when user needs help with freelance-dev-business related tasks.
 category: Freelance
 version: 1.0
 ---

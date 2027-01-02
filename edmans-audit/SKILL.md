@@ -1,13 +1,6 @@
 ---
 name: edmans-audit
-description: >
-  Audit a finance paper against Alex Edmans' "Learnings From 1,000 Rejections"
-  (2025, Financial Management) three-part framework: Contribution, Execution,
-  Exposition. Reads the paper's current LaTeX, applies the framework with
-  per-research-question execution checks, and generates a structured report
-  with severity-labeled findings. Use when the user says "edmans audit",
-  "audit my paper", "run the Edmans check", "referee readiness",
-  "submission audit", "check paper against Edmans", or "pre-submission check".
+description: "Audit a finance paper against Alex Edmans' \"Learnings From 1,000 Rejections\" (2025, Financial Management) three-part framework: Contribution, Execution, Exposition. Reads the paper's current LaTeX, applies the framework with per-research-question execution checks, and generates a structured report with severity-labeled findings. Use when the user says \"edmans audit\", \"audit my paper\", \"run the Edmans check\", \"referee readiness\", \"submission audit\", \"check paper against Edmans\", or \"pre-submission check\"."
 ---
 
 # Edmans Audit: Pre-Submission Paper Audit

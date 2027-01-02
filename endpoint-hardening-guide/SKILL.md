@@ -1,5 +1,5 @@
 ---
-name: SEC-063-endpoint-hardening-guide
+name: endpoint-hardening-guide
 description: "Generated Agentic skill for Cybersecurity. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

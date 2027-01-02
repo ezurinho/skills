@@ -1,8 +1,6 @@
 ---
 name: dog-training-business
-description: |
-  Plan dog training businesses.
-  TRIGGERS - Use when user needs help with dog-training-business related tasks.
+description: Plan dog training businesses. TRIGGERS - Use when user needs help with dog-training-business related tasks.
 category: Pet Business
 version: 1.0
 ---

@@ -1,5 +1,5 @@
 ---
-name: LEG-033-force-majeure-analyzer
+name: force-majeure-analyzer
 description: "Generated Agentic skill for Legal. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

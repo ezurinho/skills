@@ -1,8 +1,6 @@
 ---
 name: food-processing-feedback-complaints
-description: |
-  Collect feedback from retailers, wholesalers and consumers and handle complaints fairly and visibly.
-  TRIGGERS - Use when a food production manager needs a feedback & complaints handling for retailers, wholesalers and consumers in food factories and processing plants.
+description: Collect feedback from retailers, wholesalers and consumers and handle complaints fairly and visibly. TRIGGERS - Use when a food production manager needs a feedback & complaints handling for retailers, wholesalers and consumers in food factories and processing plants.
 category: Food Processing
 license: MIT
 version: 1.0

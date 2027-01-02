@@ -1,5 +1,5 @@
 ---
-name: tyc-financial-deep
+name: financial-deep
 description: 上市公司财务深度分析（TYC 独有），输出三表 + 主要指标 + 股本结构 + 股东 + 董监高 + 违规 + 招股书
 category: invest
 version: 1.0

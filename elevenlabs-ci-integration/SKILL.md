@@ -1,13 +1,6 @@
 ---
 name: elevenlabs-ci-integration
-description: |
-  Configure CI/CD pipelines for ElevenLabs with mocked unit tests and gated
-  integration tests.
-  Use when setting up GitHub Actions for TTS projects, configuring CI test
-  strategies, or automating ElevenLabs integration validation without burning
-  character quota on every PR.
-  Trigger with "elevenlabs CI", "elevenlabs GitHub Actions",
-  "elevenlabs automated tests", "CI elevenlabs", "elevenlabs pipeline".
+description: Configure CI/CD pipelines for ElevenLabs with mocked unit tests and gated integration tests. Use when setting up GitHub Actions for TTS projects, configuring CI test strategies, or automating ElevenLabs integration validation without burning character quota on every PR. Trigger with "elevenlabs CI", "elevenlabs GitHub Actions", "elevenlabs automated tests", "CI elevenlabs", "elevenlabs pipeline".
 allowed-tools: Read, Write, Edit, Bash(gh:*)
 version: 1.6.0
 license: MIT

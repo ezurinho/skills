@@ -1,8 +1,6 @@
 ---
 name: event-driven-design
-description: |
-  Design event-driven architectures with messaging patterns.
-  TRIGGERS - Use when user needs help with event-driven-design related tasks.
+description: Design event-driven architectures with messaging patterns. TRIGGERS - Use when user needs help with event-driven-design related tasks.
 category: Development
 version: 1.0
 ---

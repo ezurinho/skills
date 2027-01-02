@@ -1,15 +1,6 @@
 ---
 name: flora-pdp-deck
-description: >
-  Turn a product into a shoppable PDP asset set with native editable Deck or PDF delivery. Drop a
-  product photo into the chat -- and a model frame if you have one -- and it
-  returns clean studio plates, on-model views, and an annotated deck. Works from a
-  single image. The product is reference-locked and never re-described. Use when
-  someone asks for PDP assets, product detail page imagery, an on-model set, a
-  product gallery, shots of this product on a model, or a product recreated
-  de-branded and shot on a person. Do not use for placing finished artwork in
-  the world -- that is flora-mockup-deck -- or for a one-off image with no set
-  around it. For slide authoring or edits using existing assets, use flora-deck-editor.
+description: Turn a product into a shoppable PDP asset set with native editable Deck or PDF delivery. Drop a product photo into the chat -- and a model frame if you have one -- and it returns clean studio plates, on-model views, and an annotated deck. Works from a single image. The product is reference-locked and never re-described. Use when someone asks for PDP assets, product detail page imagery, an on-model set, a product gallery, shots of this product on a model, or a product recreated de-branded and shot on a person. Do not use for placing finished artwork in the world -- that is flora-mockup-deck -- or for a one-off image with no set around it. For slide authoring or edits using existing assets, use flora-deck-editor.
 ---
 
 # flora-pdp-deck

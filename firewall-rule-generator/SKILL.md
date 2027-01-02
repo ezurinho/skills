@@ -1,15 +1,9 @@
 ---
 name: firewall-rule-generator
-description: 'Generate firewall rule generator operations. Auto-activating skill for
-  GCP Skills.
+description: "'Generate firewall rule generator operations. Auto-activating skill for GCP Skills. Triggers on: firewall rule generator, firewall rule generator Part of the GCP Skills skill category. Use when working with firewall rule generator functionality. Trigger with phrases like \"firewall rule generator\", \"firewall generator\", \"firewall\". '"
 
-  Triggers on: firewall rule generator, firewall rule generator
 
-  Part of the GCP Skills skill category. Use when working with firewall rule generator
-  functionality. Trigger with phrases like "firewall rule generator", "firewall generator",
-  "firewall".
 
-  '
 allowed-tools: Read, Write, Edit, Bash(gcloud:*)
 version: 1.0.0
 license: MIT

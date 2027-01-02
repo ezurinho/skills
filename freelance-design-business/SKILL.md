@@ -1,8 +1,6 @@
 ---
 name: freelance-design-business
-description: |
-  Build freelance design businesses.
-  TRIGGERS - Use when user needs help with freelance-design-business related tasks.
+description: Build freelance design businesses. TRIGGERS - Use when user needs help with freelance-design-business related tasks.
 category: Freelance
 version: 1.0
 ---

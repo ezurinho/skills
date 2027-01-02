@@ -1,8 +1,6 @@
 ---
 name: electrical-trades-emergency-procedure
-description: |
-  Respond to emergencies in homes, sites and commercial premises calmly, in role and in the right order.
-  TRIGGERS - Use when a electrician needs a emergency response procedure for homeowners, businesses and contractors in homes, sites and commercial premises.
+description: Respond to emergencies in homes, sites and commercial premises calmly, in role and in the right order. TRIGGERS - Use when a electrician needs a emergency response procedure for homeowners, businesses and contractors in homes, sites and commercial premises.
 category: Electrical Trades
 license: MIT
 version: 1.0

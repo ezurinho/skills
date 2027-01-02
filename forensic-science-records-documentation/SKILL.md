@@ -1,8 +1,6 @@
 ---
 name: forensic-science-records-documentation
-description: |
-  Create and maintain accurate, auditable records for work with police, courts and legal teams.
-  TRIGGERS - Use when a forensic scientist needs a records & documentation for police, courts and legal teams in laboratories and crime scenes.
+description: Create and maintain accurate, auditable records for work with police, courts and legal teams. TRIGGERS - Use when a forensic scientist needs a records & documentation for police, courts and legal teams in laboratories and crime scenes.
 category: Forensic Science
 license: MIT
 version: 1.0

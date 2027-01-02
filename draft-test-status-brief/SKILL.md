@@ -1,11 +1,6 @@
 ---
 name: draft-test-status-brief
-description: >-
-  Draft an as-of QA status brief from approved execution, defect, plan, and risk
-  snapshots. Use for daily or weekly testing updates, standups, sprint reports,
-  stakeholder summaries, and comparisons with a prior status snapshot. Reports
-  sourced progress, changes, blockers, risks, and next actions without logging test
-  outcomes, filling missing metrics, closing a cycle, or making a release decision.
+description: Draft an as-of QA status brief from approved execution, defect, plan, and risk snapshots. Use for daily or weekly testing updates, standups, sprint reports, stakeholder summaries, and comparisons with a prior status snapshot. Reports sourced progress, changes, blockers, risks, and next actions without logging test outcomes, filling missing metrics, closing a cycle, or making a release decision.
 license: MIT
 metadata:
   author: TheTestingAcademy

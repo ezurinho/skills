@@ -1,8 +1,6 @@
 ---
 name: empty-nest-plan
-description: |
-  Plan empty nest transitions.
-  TRIGGERS - Use when user needs help with empty-nest-plan related tasks.
+description: Plan empty nest transitions. TRIGGERS - Use when user needs help with empty-nest-plan related tasks.
 category: Life Transitions
 version: 1.0
 ---

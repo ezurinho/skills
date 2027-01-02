@@ -1,8 +1,6 @@
 ---
 name: freelance-contract-template
-description: |
-  Create freelance contract templates with terms.
-  TRIGGERS - Use when user needs help with freelance-contract-template related tasks.
+description: Create freelance contract templates with terms. TRIGGERS - Use when user needs help with freelance-contract-template related tasks.
 category: Freelance
 version: 1.0
 ---

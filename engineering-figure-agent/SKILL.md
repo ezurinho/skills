@@ -1,9 +1,6 @@
 ---
-description: >
-  Create engineering and CS paper figures from local paper context, method
-  notes, code, data tables, or existing drafts. Use for figure briefs,
-  conceptual diagrams, architecture figures, algorithm workflows, exact
-  publication plots, prompt refinement, and light figure critique.
+name: engineering-figure-agent
+description: Create engineering and CS paper figures from local paper context, method notes, code, data tables, or existing drafts. Use for figure briefs, conceptual diagrams, architecture figures, algorithm workflows, exact publication plots, prompt refinement, and light figure critique.
 ---
 
 # Engineering Figure Agent For Claude Code

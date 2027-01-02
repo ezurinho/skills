@@ -1,5 +1,5 @@
 ---
-name: bioconductor-fgsea
+name: fgsea
 description: A tabular file with gene symbols in the first column, and a ranked statistic (e.g. t-statistic or log fold-change) in the second column
 when_to_use: "Use when: Fast pathway enrichment analysis on pre-ranked gene lists from differential expression studies; Analyzing transcriptomic or proteomic data with predefined pathway databases; Studies requiring permutation-based statistical testing of gene set enrichment; Researchers needing both tabular results and visualization of top enriched pathways. Not for: Unranked gene lists or raw count data (requires external ranking step); Studies without established gene set databases; Real-time analysis requiring very small p-value thresholds (limited by permutation count); Analyses requiring sample-level enrichm"
 user-invocable: false

@@ -1,8 +1,6 @@
 ---
 name: financial-aid-guide
-description: |
-  Create financial aid guides for students.
-  TRIGGERS - Use when user needs help with financial-aid-guide related tasks.
+description: Create financial aid guides for students. TRIGGERS - Use when user needs help with financial-aid-guide related tasks.
 category: Education
 version: 1.0
 ---

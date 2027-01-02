@@ -1,5 +1,5 @@
 ---
-name: doubao-open-tts
+name: doubao-api-open-tts
 description: Text-to-Speech service using Doubao (Volcano Engine) API with 200+ voices, interactive voice selection, and multilingual support
 license: MIT
 compatibility: opencode

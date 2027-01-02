@@ -1,8 +1,6 @@
 ---
 name: flexibility-program
-description: |
-  Design flexibility programs.
-  TRIGGERS - Use when user needs help with flexibility-program related tasks.
+description: Design flexibility programs. TRIGGERS - Use when user needs help with flexibility-program related tasks.
 category: Fitness & Nutrition
 version: 1.0
 ---

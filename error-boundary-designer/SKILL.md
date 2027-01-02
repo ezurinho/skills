@@ -1,5 +1,5 @@
 ---
-name: WEB-021-error-boundary-designer
+name: error-boundary-designer
 description: "Generated Generative skill for Web Development. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

@@ -1,5 +1,5 @@
 ---
-name: MAR-052-event-marketing-planner
+name: event-marketing-planner
 description: "Generated Analytical skill for Marketing. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

@@ -1,8 +1,6 @@
 ---
 name: feature-plan-from-columns
-description: >-
-  Plans model features from columns and labels the user names. Use when the user
-  asks which features to try from a stated table.
+description: Plans model features from columns and labels the user names. Use when the user asks which features to try from a stated table.
 license: Apache-2.0
 metadata:
   category: data-science-ml

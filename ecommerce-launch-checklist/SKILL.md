@@ -1,8 +1,6 @@
 ---
 name: ecommerce-launch-checklist
-description: |
-  Create ecommerce store launch checklists.
-  TRIGGERS - Use when user needs help with ecommerce-launch-checklist related tasks.
+description: Create ecommerce store launch checklists. TRIGGERS - Use when user needs help with ecommerce-launch-checklist related tasks.
 category: Ecommerce
 version: 1.0
 ---

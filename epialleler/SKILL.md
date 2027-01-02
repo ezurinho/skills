@@ -1,5 +1,5 @@
 ---
-name: bioconductor-epialleler
+name: epialleler
 description: Epialleles are specific DNA methylation patterns that are mitotically and/or meiotically inherited. This package calls and reports cytosine methylation as well as frequencies of hypermethylated epialleles at the level of genomic regions or individual cytosines in next-generation sequencing data using binary alignment map (BAM) files as an input. Among other things, this package can also extract and visualise methylation patterns and assess allele specificity of methylation.
 when_to_use: Use when: Epialleles are specific DNA methylation patterns that are mitotically and/or meiotically inherited. Not for: Requires R ≥ 4.1 and Bioconductor ≥ 3.16
 user-invocable: false

@@ -1,8 +1,6 @@
 ---
 name: electrical-engineering-records-documentation
-description: |
-  Create and maintain accurate, auditable records for work with energy, manufacturing and building clients.
-  TRIGGERS - Use when a electrical engineer needs a records & documentation for energy, manufacturing and building clients in design offices, plants and substations.
+description: Create and maintain accurate, auditable records for work with energy, manufacturing and building clients. TRIGGERS - Use when a electrical engineer needs a records & documentation for energy, manufacturing and building clients in design offices, plants and substations.
 category: Electrical Engineering
 license: MIT
 version: 1.0

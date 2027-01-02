@@ -1,8 +1,6 @@
 ---
 name: financial-planning-case-conference-notes
-description: |
-  Prepare for, contribute to and record case conferences and multi-professional meetings.
-  TRIGGERS - Use when a financial planner needs a case conference & meeting notes for individuals and families planning their financial future in a financial planning firm and client meetings.
+description: Prepare for, contribute to and record case conferences and multi-professional meetings. TRIGGERS - Use when a financial planner needs a case conference & meeting notes for individuals and families planning their financial future in a financial planning firm and client meetings.
 category: Financial Planning
 license: MIT
 version: 1.0

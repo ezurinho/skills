@@ -1,8 +1,6 @@
 ---
 name: emergency-medicine-session-delivery
-description: |
-  Prepare for and deliver a professional session or appointment for patients arriving with acute illness or injury in a hospital emergency department.
-  TRIGGERS - Use when a emergency physician needs a session delivery guide for patients arriving with acute illness or injury in a hospital emergency department.
+description: Prepare for and deliver a professional session or appointment for patients arriving with acute illness or injury in a hospital emergency department. TRIGGERS - Use when a emergency physician needs a session delivery guide for patients arriving with acute illness or injury in a hospital emergency department.
 category: Emergency Medicine
 license: MIT
 version: 1.0

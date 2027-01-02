@@ -1,8 +1,6 @@
 ---
 name: electrical-engineering-follow-up-maintenance
-description: |
-  Plan follow-up and maintenance so gains for energy, manufacturing and building clients are checked and sustained.
-  TRIGGERS - Use when a electrical engineer needs a follow-up & maintenance schedule for energy, manufacturing and building clients in design offices, plants and substations.
+description: Plan follow-up and maintenance so gains for energy, manufacturing and building clients are checked and sustained. TRIGGERS - Use when a electrical engineer needs a follow-up & maintenance schedule for energy, manufacturing and building clients in design offices, plants and substations.
 category: Electrical Engineering
 license: MIT
 version: 1.0

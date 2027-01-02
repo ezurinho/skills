@@ -1,8 +1,6 @@
 ---
 name: environmental-impact-assessment
-description: |
-  Conduct environmental impact assessments.
-  TRIGGERS - Use when user needs help with environmental-impact-assessment related tasks.
+description: Conduct environmental impact assessments. TRIGGERS - Use when user needs help with environmental-impact-assessment related tasks.
 category: Energy & Utilities
 version: 1.0
 ---

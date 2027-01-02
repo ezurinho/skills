@@ -1,8 +1,6 @@
 ---
 name: environmental-engineering-scheduling-workload
-description: |
-  Plan schedules, caseloads and turnaround times for a environmental engineer in treatment plants, client sites and design offices.
-  TRIGGERS - Use when a environmental engineer needs a scheduling & workload management for water companies, industries and regulators in treatment plants, client sites and design offices.
+description: Plan schedules, caseloads and turnaround times for a environmental engineer in treatment plants, client sites and design offices. TRIGGERS - Use when a environmental engineer needs a scheduling & workload management for water companies, industries and regulators in treatment plants, client sites and design offices.
 category: Environmental Engineering
 license: MIT
 version: 1.0

@@ -1,11 +1,6 @@
 ---
 name: fix-issue
-description: |
-  Take a GitHub issue and actually resolve it end to end — read the issue, reproduce it,
-  fix it in an isolated branch with a test, verify, and open a PR that closes the issue.
-  The counterpart to /idea (which files issues): /idea captures, /fix-issue clears. Works
-  off `gh` in whatever repo you're in. Triggers on `/fix-issue <number|url>`, "fix issue
-  #N", "resolve this github issue", "pick up and fix issue N".
+description: "Take a GitHub issue and actually resolve it end to end — read the issue, reproduce it, fix it in an isolated branch with a test, verify, and open a PR that closes the issue. The counterpart to /idea (which files issues): /idea captures, /fix-issue clears. Works off `gh` in whatever repo you're in. Triggers on `/fix-issue <number|url>`, \"fix issue #N\", \"resolve this github issue\", \"pick up and fix issue N\"."
 user_invocable: true
 args: "<issue-number | issue-url> — the GitHub issue to resolve"
 ---

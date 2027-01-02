@@ -1,13 +1,6 @@
 ---
-name: esp-lowcode-matter-skill
-description: >-
-  AI Skill for developing Matter-connected products with Espressif's esp-lowcode-matter
-  framework. Used when users need to create, customise, or debug LowCode Matter products
-  (lights, sockets, sensors, thermostat, occupancy) running on the ESP32-C6 LP core using the
-  Arduino-like setup()/loop() + low_code event/feature model.
-  Trigger words: "esp-lowcode-matter", "LowCode", "low code", "ESP LowCode", "Matter", "esp32-c6",
-  "ESP32-C6", "LP core", "setup loop", "low_code_feature_update_to_system", "嘉立创Matter",
-  "低代码 Matter", "Matter 设备", "Matter 产品"
+name: esp-lowcode-matter
+description: "AI Skill for developing Matter-connected products with Espressif's esp-lowcode-matter framework. Used when users need to create, customise, or debug LowCode Matter products (lights, sockets, sensors, thermostat, occupancy) running on the ESP32-C6 LP core using the Arduino-like setup()/loop() + low_code event/feature model. Trigger words: \"esp-lowcode-matter\", \"LowCode\", \"low code\", \"ESP LowCode\", \"Matter\", \"esp32-c6\", \"ESP32-C6\", \"LP core\", \"setup loop\", \"low_code_feature_update_to_system\", \"嘉立创Matter\", \"低代码 Matter\", \"Matter 设备\", \"Matter 产品\""
 license: Apache-2.0
 metadata:
   author: Community

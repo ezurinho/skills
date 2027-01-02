@@ -1,8 +1,6 @@
 ---
 name: faq-page-writer
-description: |
-  Write comprehensive FAQ pages that address objections and guide buying decisions.
-  TRIGGERS - Use when user needs help with faq-page-writer related tasks.
+description: Write comprehensive FAQ pages that address objections and guide buying decisions. TRIGGERS - Use when user needs help with faq-page-writer related tasks.
 category: Sales & Marketing
 version: 1.0
 ---

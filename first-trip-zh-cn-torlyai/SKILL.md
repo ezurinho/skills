@@ -1,13 +1,10 @@
 ---
 name: first-trip-zh-cn-torlyai
 title: /first-trip
-description: '签证批准后首次申根入境指引。签证已批 — 现在边检带什么、边检官员
+description: "'签证批准后首次申根入境指引。签证已批 — 现在边检带什么、边检官员 可能问什么、90/180 日历规则、被询问时怎么办、如何保持干净的申根 记录以便未来更易拿多次签证。当 /track-application 显示签证批准、或 用户拿到签证贴纸准备出行时使用。(Schengen-master 技能)'"
 
-  可能问什么、90/180 日历规则、被询问时怎么办、如何保持干净的申根
 
-  记录以便未来更易拿多次签证。当 /track-application 显示签证批准、或
 
-  用户拿到签证贴纸准备出行时使用。(Schengen-master 技能)'
 author: torlyai
 author_url: https://github.com/torlyai/Schengen-master/tree/main/skills/i18n/zh-CN/first-trip
 license: MIT

@@ -1,8 +1,6 @@
 ---
 name: financial-planning-compliance-checklist
-description: |
-  Check work in a financial planning firm and client meetings against the laws, standards and codes that govern a financial planner.
-  TRIGGERS - Use when a financial planner needs a compliance & standards checklist for individuals and families planning their financial future in a financial planning firm and client meetings.
+description: Check work in a financial planning firm and client meetings against the laws, standards and codes that govern a financial planner. TRIGGERS - Use when a financial planner needs a compliance & standards checklist for individuals and families planning their financial future in a financial planning firm and client meetings.
 category: Financial Planning
 license: MIT
 version: 1.0

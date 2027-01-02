@@ -1,8 +1,6 @@
 ---
 name: driver-management
-description: |
-  Design driver management programs with safety.
-  TRIGGERS - Use when user needs help with driver-management related tasks.
+description: Design driver management programs with safety. TRIGGERS - Use when user needs help with driver-management related tasks.
 category: Transportation
 version: 1.0
 ---

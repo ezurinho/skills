@@ -1,8 +1,6 @@
 ---
 name: estate-agency-tools-equipment-checklist
-description: |
-  Select, check and maintain the tools and equipment a estate agent relies on.
-  TRIGGERS - Use when a estate agent needs a tools & equipment checklist for home sellers, buyers and landlords in estate agency offices and properties.
+description: Select, check and maintain the tools and equipment a estate agent relies on. TRIGGERS - Use when a estate agent needs a tools & equipment checklist for home sellers, buyers and landlords in estate agency offices and properties.
 category: Estate Agency
 license: MIT
 version: 1.0

@@ -1,12 +1,6 @@
 ---
-name: esp-dsp-skill
-description: >-
-  AI Skill for the Espressif ESP-DSP library (FFT / FIR / IIR / matrix / dot product / Kalman
-  on ESP32, ESP32-S3, ESP32-P4). Use when developing, integrating, or debugging DSP code as an
-  ESP-IDF component: signal generation, windowing, forward/inverse FFT, real-input FFT, FIR/IIR
-  filters, resamplers, matrix math, the C++ dspm::Mat class, and the Extended Kalman Filter.
-  Trigger words: "ESP-DSP", "esp-dsp", "FFT", "FIR", "IIR", "biquad", "dspm::Mat", "dotprod",
-  "Kalman", "EKF", "resampler", "数字信号处理", "DSP库", "快速傅里叶", "滤波器", "矩阵运算", "ESP32-S3", "ESP32"
+name: esp-dsp
+description: "AI Skill for the Espressif ESP-DSP library (FFT / FIR / IIR / matrix / dot product / Kalman on ESP32, ESP32-S3, ESP32-P4). Use when developing, integrating, or debugging DSP code as an ESP-IDF component: signal generation, windowing, forward/inverse FFT, real-input FFT, FIR/IIR filters, resamplers, matrix math, the C++ dspm::Mat class, and the Extended Kalman Filter. Trigger words: \"ESP-DSP\", \"esp-dsp\", \"FFT\", \"FIR\", \"IIR\", \"biquad\", \"dspm::Mat\", \"dotprod\", \"Kalman\", \"EKF\", \"resampler\", \"数字信号处理\", \"DSP库\", \"快速傅里叶\", \"滤波器\", \"矩阵运算\", \"ESP32-S3\", \"ESP32\""
 license: Apache-2.0
 metadata:
   author: Community

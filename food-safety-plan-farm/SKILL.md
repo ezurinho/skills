@@ -1,8 +1,6 @@
 ---
 name: food-safety-plan-farm
-description: |
-  Create food safety plans for farm operations.
-  TRIGGERS - Use when user needs help with food-safety-plan-farm related tasks.
+description: Create food safety plans for farm operations. TRIGGERS - Use when user needs help with food-safety-plan-farm related tasks.
 category: Agriculture
 version: 1.0
 ---

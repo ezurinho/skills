@@ -1,8 +1,6 @@
 ---
 name: exchange-listing-plan
-description: |
-  Plan exchange listing strategies for tokens.
-  TRIGGERS - Use when user needs help with exchange-listing-plan related tasks.
+description: Plan exchange listing strategies for tokens. TRIGGERS - Use when user needs help with exchange-listing-plan related tasks.
 category: Crypto & Blockchain
 version: 1.0
 ---

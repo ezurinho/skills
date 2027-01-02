@@ -1,8 +1,6 @@
 ---
 name: financial-controls
-description: |
-  Implement financial controls for fraud prevention.
-  TRIGGERS - Use when user needs help with financial-controls related tasks.
+description: Implement financial controls for fraud prevention. TRIGGERS - Use when user needs help with financial-controls related tasks.
 category: Finance
 version: 1.0
 ---

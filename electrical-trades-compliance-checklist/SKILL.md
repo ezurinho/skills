@@ -1,8 +1,6 @@
 ---
 name: electrical-trades-compliance-checklist
-description: |
-  Check work in homes, sites and commercial premises against the laws, standards and codes that govern a electrician.
-  TRIGGERS - Use when a electrician needs a compliance & standards checklist for homeowners, businesses and contractors in homes, sites and commercial premises.
+description: Check work in homes, sites and commercial premises against the laws, standards and codes that govern a electrician. TRIGGERS - Use when a electrician needs a compliance & standards checklist for homeowners, businesses and contractors in homes, sites and commercial premises.
 category: Electrical Trades
 license: MIT
 version: 1.0

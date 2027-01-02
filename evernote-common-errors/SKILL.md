@@ -1,16 +1,11 @@
 ---
 name: evernote-common-errors
-description: 'Diagnose and fix common Evernote API errors.
+description: "'Diagnose and fix common Evernote API errors. Use when encountering Evernote API exceptions, debugging failures, or troubleshooting integration issues. Trigger with phrases like \"evernote error\", \"evernote exception\", \"fix evernote issue\", \"debug evernote\", \"evernote troubleshooting\". '"
 
-  Use when encountering Evernote API exceptions, debugging failures,
 
-  or troubleshooting integration issues.
 
-  Trigger with phrases like "evernote error", "evernote exception",
 
-  "fix evernote issue", "debug evernote", "evernote troubleshooting".
 
-  '
 allowed-tools: Read, Write, Edit, Grep
 version: 1.13.0
 license: MIT

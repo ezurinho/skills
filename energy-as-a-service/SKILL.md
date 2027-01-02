@@ -1,8 +1,6 @@
 ---
 name: energy-as-a-service
-description: |
-  Design energy-as-a-service models.
-  TRIGGERS - Use when user needs help with energy-as-a-service related tasks.
+description: Design energy-as-a-service models. TRIGGERS - Use when user needs help with energy-as-a-service related tasks.
 category: Energy
 version: 1.0
 ---

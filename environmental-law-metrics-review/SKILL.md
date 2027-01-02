@@ -1,8 +1,6 @@
 ---
 name: environmental-law-metrics-review
-description: |
-  Track, interpret and act on the outcome metrics that matter for a environmental solicitor.
-  TRIGGERS - Use when a environmental solicitor needs a metrics & outcomes review for developers, businesses and community groups in a law firm and planning inquiries.
+description: Track, interpret and act on the outcome metrics that matter for a environmental solicitor. TRIGGERS - Use when a environmental solicitor needs a metrics & outcomes review for developers, businesses and community groups in a law firm and planning inquiries.
 category: Environmental Law
 license: MIT
 version: 1.0

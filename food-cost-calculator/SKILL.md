@@ -1,8 +1,6 @@
 ---
 name: food-cost-calculator
-description: |
-  Calculate food costs with recipe costing and margins.
-  TRIGGERS - Use when user needs help with food-cost-calculator related tasks.
+description: Calculate food costs with recipe costing and margins. TRIGGERS - Use when user needs help with food-cost-calculator related tasks.
 category: Food & Beverage
 version: 1.0
 ---

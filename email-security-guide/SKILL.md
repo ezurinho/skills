@@ -1,8 +1,6 @@
 ---
 name: email-security-guide
-description: |
-  Design email security programs.
-  TRIGGERS - Use when user needs help with email-security-guide related tasks.
+description: Design email security programs. TRIGGERS - Use when user needs help with email-security-guide related tasks.
 category: Cybersecurity
 version: 1.0
 ---

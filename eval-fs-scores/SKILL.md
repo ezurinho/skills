@@ -1,9 +1,6 @@
 ---
 name: eval-fs-scores
-description: >-
-  只读飞书得分表（表1），按测试人员/模型/系列筛选后回填写入表（表2）的数据集与时间戳。
-  Use when the user asks to sync Feishu eval scores, 回填精度得分, 同步得分表到写入表,
-  eval-fs-scores, sync_fs_eval_scores, or fill humaneval/gpqa from Feishu sheets.
+description: 只读飞书得分表（表1），按测试人员/模型/系列筛选后回填写入表（表2）的数据集与时间戳。 Use when the user asks to sync Feishu eval scores, 回填精度得分, 同步得分表到写入表, eval-fs-scores, sync_fs_eval_scores, or fill humaneval/gpqa from Feishu sheets.
 ---
 
 # eval-fs-scores

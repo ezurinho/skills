@@ -1,5 +1,5 @@
 ---
-name: draft-closing-checklist-ip-asset-purchase
+name: draft-closing-checklist-memorandum
 task_id: intellectual-property/draft-closing-checklist-memorandum
 description: Closing checklist memorandum for an intellectual property and technology asset purchase transaction, organizing pre-closing conditions, closing deliverables, and post-closing obligations derived from the governing transaction documents.
 activates_for: [planner, solver, checker]

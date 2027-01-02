@@ -1,5 +1,5 @@
 ---
-name: rokid-cxr-glasses
+name: fasaiph__rokid-cxr-glasses
 description: Build iOS companion apps and on-glasses Android apps for Rokid Glasses (CXR-L SDK). Use when integrating RGCxrClient, cxr-service-bridge, Custom Views, APK install/launch, touchpad input, or phone↔glasses data sync. Contains field-validated channel reliability data that contradicts naive readings of the official docs.
 ---
 

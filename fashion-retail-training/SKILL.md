@@ -1,8 +1,6 @@
 ---
 name: fashion-retail-training
-description: |
-  Design fashion retail staff training programs.
-  TRIGGERS - Use when user needs help with fashion-retail-training related tasks.
+description: Design fashion retail staff training programs. TRIGGERS - Use when user needs help with fashion-retail-training related tasks.
 category: Fashion
 version: 1.0
 ---

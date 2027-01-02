@@ -1,8 +1,6 @@
 ---
 name: facilities-management-referral-coordination
-description: |
-  Refer building occupants, owners and service teams onward and coordinate with other professionals and services.
-  TRIGGERS - Use when a facilities manager needs a referral & coordination for building occupants, owners and service teams in commercial buildings and campuses.
+description: Refer building occupants, owners and service teams onward and coordinate with other professionals and services. TRIGGERS - Use when a facilities manager needs a referral & coordination for building occupants, owners and service teams in commercial buildings and campuses.
 category: Facilities Management
 license: MIT
 version: 1.0

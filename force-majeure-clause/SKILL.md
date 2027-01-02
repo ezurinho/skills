@@ -1,8 +1,6 @@
 ---
 name: force-majeure-clause
-description: |
-  Design force majeure clauses.
-  TRIGGERS - Use when user needs help with force-majeure-clause related tasks.
+description: Design force majeure clauses. TRIGGERS - Use when user needs help with force-majeure-clause related tasks.
 category: Legal
 version: 1.0
 ---

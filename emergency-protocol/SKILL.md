@@ -1,8 +1,6 @@
 ---
 name: emergency-protocol
-description: |
-  Create emergency response protocols with procedures.
-  TRIGGERS - Use when user needs help with emergency-protocol related tasks.
+description: Create emergency response protocols with procedures. TRIGGERS - Use when user needs help with emergency-protocol related tasks.
 category: Healthcare
 version: 1.0
 ---

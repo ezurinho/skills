@@ -1,8 +1,6 @@
 ---
 name: education-grant-writer
-description: |
-  Write education grants.
-  TRIGGERS - Use when user needs help with education-grant-writer related tasks.
+description: Write education grants. TRIGGERS - Use when user needs help with education-grant-writer related tasks.
 category: Education
 version: 1.0
 ---

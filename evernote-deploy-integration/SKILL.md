@@ -1,16 +1,11 @@
 ---
 name: evernote-deploy-integration
-description: 'Deploy Evernote integrations to production environments.
+description: "'Deploy Evernote integrations to production environments. Use when deploying to cloud platforms, configuring production, or setting up deployment pipelines. Trigger with phrases like \"deploy evernote\", \"evernote production deploy\", \"release evernote\", \"evernote cloud deployment\". '"
 
-  Use when deploying to cloud platforms, configuring production,
 
-  or setting up deployment pipelines.
 
-  Trigger with phrases like "deploy evernote", "evernote production deploy",
 
-  "release evernote", "evernote cloud deployment".
 
-  '
 allowed-tools: Read, Write, Edit, Bash(npm:*), Grep
 version: 1.13.0
 license: MIT

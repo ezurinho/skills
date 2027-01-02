@@ -1,8 +1,6 @@
 ---
 name: freight-forwarding-records-documentation
-description: |
-  Create and maintain accurate, auditable records for work with importers, exporters and carriers.
-  TRIGGERS - Use when a freight forwarder needs a records & documentation for importers, exporters and carriers in freight offices, ports and airports.
+description: Create and maintain accurate, auditable records for work with importers, exporters and carriers. TRIGGERS - Use when a freight forwarder needs a records & documentation for importers, exporters and carriers in freight offices, ports and airports.
 category: Freight Forwarding
 license: MIT
 version: 1.0

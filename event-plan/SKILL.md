@@ -1,8 +1,6 @@
 ---
 name: event-plan
-description: |
-  Create comprehensive event plans with logistics.
-  TRIGGERS - Use when user needs help with event-plan related tasks.
+description: Create comprehensive event plans with logistics. TRIGGERS - Use when user needs help with event-plan related tasks.
 category: Hospitality
 version: 1.0
 ---

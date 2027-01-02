@@ -1,8 +1,6 @@
 ---
 name: elderly-care-stakeholder-presentation
-description: |
-  Present elderly care worker and nurse findings and proposals to decision-makers and stakeholders.
-  TRIGGERS - Use when a elderly care worker and nurse needs a stakeholder presentation for older people and their families in care homes and people's own homes.
+description: Present elderly care worker and nurse findings and proposals to decision-makers and stakeholders. TRIGGERS - Use when a elderly care worker and nurse needs a stakeholder presentation for older people and their families in care homes and people's own homes.
 category: Elderly Care
 license: MIT
 version: 1.0

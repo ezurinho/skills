@@ -1,11 +1,7 @@
 ---
 name: envoy
 version: 1.0.0
-description: >
-  Envoy proxy reference for cloud-native service mesh. Covers
-  listener and cluster configuration, path/header/weighted routing,
-  circuit breakers, outlier detection, retries, rate limiting,
-  TLS/mTLS termination, access logging, and observability.
+description: Envoy proxy reference for cloud-native service mesh. Covers listener and cluster configuration, path/header/weighted routing, circuit breakers, outlier detection, retries, rate limiting, TLS/mTLS termination, access logging, and observability.
 author: BytesAgain
 homepage: https://bytesagain.com
 source: https://github.com/bytesagain/ai-skills

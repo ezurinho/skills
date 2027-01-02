@@ -1,19 +1,6 @@
 ---
 name: executable-plan
-description: >-
-  Drafts an executable plan for a body of engineering work and executes it with
-  many agents at once: a plan document (Markdown or HTML) with one anchored
-  section per task, a graph.yaml of each task's dependencies, touched files,
-  and status, and a coordinator that runs each ready task in its own git
-  worktree lane through a sized workflow of agents (implement, then one or two
-  review-and-fix passes), then integrates the result into the main branch.
-  Use when the user asks to plan a backlog or a multi-task project as a
-  dependency graph, run several planned tasks or plans in parallel with agents,
-  use git worktrees as lanes, orchestrate many agents over a list of work
-  items, turn a plan into something agents can execute, resume such a campaign
-  from graph.yaml, or mentions an executable plan, a work graph, or a
-  coordinator agent. Not for a single change, a single code review, or a build
-  tool's task runner.
+description: "Drafts an executable plan for a body of engineering work and executes it with many agents at once: a plan document (Markdown or HTML) with one anchored section per task, a graph.yaml of each task's dependencies, touched files, and status, and a coordinator that runs each ready task in its own git worktree lane through a sized workflow of agents (implement, then one or two review-and-fix passes), then integrates the result into the main branch. Use when the user asks to plan a backlog or a multi-task project as a dependency graph, run several planned tasks or plans in parallel with agents, use git worktrees as lanes, orchestrate many agents over a list of work items, turn a plan into something agents can execute, resume such a campaign from graph.yaml, or mentions an executable plan, a work graph, or a coordinator agent. Not for a single change, a single code review, or a build tool's task runner."
 license: MPL-2.0
 compatibility: Requires git 2.38 or later (worktrees, merge-tree), Python 3.11 with uv for scripts/plan.py, and an agent runtime that can run subagents in the background.
 metadata:

@@ -1,8 +1,6 @@
 ---
 name: facebook-ads-strategy
-description: |
-  Design Facebook/Meta Ads strategies.
-  TRIGGERS - Use when user needs help with facebook-ads-strategy related tasks.
+description: Design Facebook/Meta Ads strategies. TRIGGERS - Use when user needs help with facebook-ads-strategy related tasks.
 category: Sales & Marketing
 version: 1.0
 ---

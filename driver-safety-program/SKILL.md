@@ -1,8 +1,6 @@
 ---
 name: driver-safety-program
-description: |
-  Design driver safety programs for fleet operations.
-  TRIGGERS - Use when user needs help with driver-safety-program related tasks.
+description: Design driver safety programs for fleet operations. TRIGGERS - Use when user needs help with driver-safety-program related tasks.
 category: Automotive
 version: 1.0
 ---

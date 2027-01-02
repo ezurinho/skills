@@ -1,8 +1,6 @@
 ---
 name: freelance-retainer-proposal
-description: |
-  Create retainer proposals for recurring revenue.
-  TRIGGERS - Use when user needs help with freelance-retainer-proposal related tasks.
+description: Create retainer proposals for recurring revenue. TRIGGERS - Use when user needs help with freelance-retainer-proposal related tasks.
 category: Freelance
 version: 1.0
 ---

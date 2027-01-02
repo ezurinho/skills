@@ -1,8 +1,6 @@
 ---
 name: employee-handbook-writer
-description: |
-  Write employee handbooks with policies.
-  TRIGGERS - Use when user needs help with employee-handbook-writer related tasks.
+description: Write employee handbooks with policies. TRIGGERS - Use when user needs help with employee-handbook-writer related tasks.
 category: HR & People
 version: 1.0
 ---

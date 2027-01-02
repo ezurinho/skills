@@ -1,16 +1,11 @@
 ---
 name: evernote-rate-limits
-description: 'Handle Evernote API rate limits effectively.
+description: "'Handle Evernote API rate limits effectively. Use when implementing rate limit handling, optimizing API usage, or troubleshooting rate limit errors. Trigger with phrases like \"evernote rate limit\", \"evernote throttling\", \"api quota evernote\", \"rate limit exceeded\". '"
 
-  Use when implementing rate limit handling, optimizing API usage,
 
-  or troubleshooting rate limit errors.
 
-  Trigger with phrases like "evernote rate limit", "evernote throttling",
 
-  "api quota evernote", "rate limit exceeded".
 
-  '
 allowed-tools: Read, Write, Edit, Grep
 version: 1.13.0
 license: MIT

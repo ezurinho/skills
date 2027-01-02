@@ -1,8 +1,6 @@
 ---
 name: family-law-cost-estimate-quotes
-description: |
-  Build transparent, defensible cost estimates and quotes as a family law solicitor.
-  TRIGGERS - Use when a family law solicitor needs a cost estimates & quotes for clients dealing with divorce, children and family finances in a law firm and family court.
+description: Build transparent, defensible cost estimates and quotes as a family law solicitor. TRIGGERS - Use when a family law solicitor needs a cost estimates & quotes for clients dealing with divorce, children and family finances in a law firm and family court.
 category: Family Law
 license: MIT
 version: 1.0

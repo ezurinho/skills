@@ -1,8 +1,6 @@
 ---
 name: farm-labor-management
-description: |
-  Design farm labor management with seasonal hiring.
-  TRIGGERS - Use when user needs help with farm-labor-management related tasks.
+description: Design farm labor management with seasonal hiring. TRIGGERS - Use when user needs help with farm-labor-management related tasks.
 category: Agriculture
 version: 1.0
 ---

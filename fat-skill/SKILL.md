@@ -1,5 +1,5 @@
 ---
-name: invoice-processor
+name: fat-skill
 description: Processes invoices.
 ---
 

@@ -1,8 +1,6 @@
 ---
 name: drone-operations-plan
-description: |
-  Plan drone operations.
-  TRIGGERS - Use when user needs help with drone-operations-plan related tasks.
+description: Plan drone operations. TRIGGERS - Use when user needs help with drone-operations-plan related tasks.
 category: Robotics
 version: 1.0
 ---

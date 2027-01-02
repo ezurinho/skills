@@ -1,9 +1,6 @@
 ---
 name: fathom-deploy-integration
-description: |
-  Build and deploy a Fathom meeting service as a Docker container with a health check, webhook secret settings and a container replacement step.
-  Use when moving a Fathom integration to staging or production.
-  Trigger with "deploy my Fathom service", "Dockerize Fathom".
+description: Build and deploy a Fathom meeting service as a Docker container with a health check, webhook secret settings and a container replacement step. Use when moving a Fathom integration to staging or production. Trigger with "deploy my Fathom service", "Dockerize Fathom".
 allowed-tools: Read, Write, Edit, Bash(gcloud:*)
 version: 1.7.0
 license: MIT

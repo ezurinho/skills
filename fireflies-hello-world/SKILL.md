@@ -1,7 +1,6 @@
 ---
 name: fireflies-hello-world
-description: >-
-  Run the smallest current Fireflies GraphQL query and verify identity, response structure, and data-minimization controls without dumping transcripts. Use when testing a new server-side integration. Trigger with "Fireflies hello world", "first Fireflies query", or "verify Fireflies setup".
+description: Run the smallest current Fireflies GraphQL query and verify identity, response structure, and data-minimization controls without dumping transcripts. Use when testing a new server-side integration. Trigger with "Fireflies hello world", "first Fireflies query", or "verify Fireflies setup".
 allowed-tools: Read,Glob,Grep,Write,Edit
 argument-hint: "<repository-path> <environment>"
 version: 1.12.0

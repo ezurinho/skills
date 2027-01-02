@@ -1,8 +1,6 @@
 ---
 name: financial-dashboard
-description: |
-  Design financial dashboards with KPIs and visualizations.
-  TRIGGERS - Use when user needs help with financial-dashboard related tasks.
+description: Design financial dashboards with KPIs and visualizations. TRIGGERS - Use when user needs help with financial-dashboard related tasks.
 category: Finance
 version: 1.0
 ---

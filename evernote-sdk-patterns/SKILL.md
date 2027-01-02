@@ -1,16 +1,11 @@
 ---
 name: evernote-sdk-patterns
-description: 'Advanced Evernote SDK patterns and best practices.
+description: "'Advanced Evernote SDK patterns and best practices. Use when implementing complex note operations, batch processing, search queries, or optimizing SDK usage. Trigger with phrases like \"evernote sdk patterns\", \"evernote best practices\", \"evernote advanced\", \"evernote batch operations\". '"
 
-  Use when implementing complex note operations, batch processing,
 
-  search queries, or optimizing SDK usage.
 
-  Trigger with phrases like "evernote sdk patterns", "evernote best practices",
 
-  "evernote advanced", "evernote batch operations".
 
-  '
 allowed-tools: Read, Write, Edit, Grep
 version: 1.13.0
 license: MIT

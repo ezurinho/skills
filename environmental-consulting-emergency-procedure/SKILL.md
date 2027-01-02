@@ -1,8 +1,6 @@
 ---
 name: environmental-consulting-emergency-procedure
-description: |
-  Respond to emergencies in client sites and consultancy offices calmly, in role and in the right order.
-  TRIGGERS - Use when a environmental consultant needs a emergency response procedure for developers, industries and regulators in client sites and consultancy offices.
+description: Respond to emergencies in client sites and consultancy offices calmly, in role and in the right order. TRIGGERS - Use when a environmental consultant needs a emergency response procedure for developers, industries and regulators in client sites and consultancy offices.
 category: Environmental Consulting
 license: MIT
 version: 1.0

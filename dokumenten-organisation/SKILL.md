@@ -1,10 +1,6 @@
 ---
 name: dokumenten-organisation
-description: >-
-  Use when organizing, naming, and classifying documents. Also: organize, name, and classify files
-  so they stay findable (Aktenplan, RDA/DIN-ISO-690 naming, retrieval, retention). Use for chaotic
-  folders, Downloads cleanup, renaming, tagging, or DMS filing — even without the words
-  cataloguing/Erschließen.
+description: "Use when organizing, naming, and classifying documents. Also: organize, name, and classify files so they stay findable (Aktenplan, RDA/DIN-ISO-690 naming, retrieval, retention). Use for chaotic folders, Downloads cleanup, renaming, tagging, or DMS filing — even without the words cataloguing/Erschließen."
 ---
 
 # Dokumenten-Organisation

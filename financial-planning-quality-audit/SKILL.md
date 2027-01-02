@@ -1,8 +1,6 @@
 ---
 name: financial-planning-quality-audit
-description: |
-  Audit the quality of financial planner work in a financial planning firm and client meetings and drive measurable improvement.
-  TRIGGERS - Use when a financial planner needs a quality audit for individuals and families planning their financial future in a financial planning firm and client meetings.
+description: Audit the quality of financial planner work in a financial planning firm and client meetings and drive measurable improvement. TRIGGERS - Use when a financial planner needs a quality audit for individuals and families planning their financial future in a financial planning firm and client meetings.
 category: Financial Planning
 license: MIT
 version: 1.0

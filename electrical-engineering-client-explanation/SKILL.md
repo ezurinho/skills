@@ -1,8 +1,6 @@
 ---
 name: electrical-engineering-client-explanation
-description: |
-  Explain complex electrical engineer matters to energy, manufacturing and building clients in plain, honest language.
-  TRIGGERS - Use when a electrical engineer needs a client explanation & communication guide for energy, manufacturing and building clients in design offices, plants and substations.
+description: Explain complex electrical engineer matters to energy, manufacturing and building clients in plain, honest language. TRIGGERS - Use when a electrical engineer needs a client explanation & communication guide for energy, manufacturing and building clients in design offices, plants and substations.
 category: Electrical Engineering
 license: MIT
 version: 1.0

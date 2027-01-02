@@ -1,11 +1,6 @@
 ---
 name: frontend-performance-auditor
-description: >-
-  Audits page performance with Lighthouse and Core Web Vitals, then sets budgets and CI
-  checks. Use when a tester or frontend engineer says "run a Lighthouse audit", "why is
-  our LCP so slow", "set performance budgets", "add Lighthouse CI to the pipeline", or
-  pastes a Lighthouse or PageSpeed Insights report. Produces ranked LCP, INP, and CLS
-  findings, budgets, and a Lighthouse CI config, a draft the engineer verifies.
+description: Audits page performance with Lighthouse and Core Web Vitals, then sets budgets and CI checks. Use when a tester or frontend engineer says "run a Lighthouse audit", "why is our LCP so slow", "set performance budgets", "add Lighthouse CI to the pipeline", or pastes a Lighthouse or PageSpeed Insights report. Produces ranked LCP, INP, and CLS findings, budgets, and a Lighthouse CI config, a draft the engineer verifies.
 license: MIT
 metadata:
   author: TheTestingAcademy

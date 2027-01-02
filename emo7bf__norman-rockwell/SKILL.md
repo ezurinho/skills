@@ -1,5 +1,5 @@
 ---
-name: norman-rockwell
+name: emo7bf__norman-rockwell
 description: Apply moral and civic reasoning through natural-language reconstructions of social situations depicted in selected Norman Rockwell works. Use when reasoning about civic disagreement, pluralism, dignity, equality, safety, community obligation, tolerance, neighborliness, or moral choices embedded in ordinary social scenes.
 ---
 

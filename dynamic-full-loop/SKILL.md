@@ -1,7 +1,6 @@
 ---
 name: dynamic-full-loop
-description: >
-  Dynamic camera loop with speed ramping - slow reveals on each face, fast whips between. Shows all sides including top and bottom.
+description: Dynamic camera loop with speed ramping - slow reveals on each face, fast whips between. Shows all sides including top and bottom.
 license: MIT
 author: https://github.com/kevinbadi/blender-skills
 depends_on_skill:

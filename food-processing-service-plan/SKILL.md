@@ -1,8 +1,6 @@
 ---
 name: food-processing-service-plan
-description: |
-  Design a realistic, measurable service plan for retailers, wholesalers and consumers as a food production manager.
-  TRIGGERS - Use when a food production manager needs a service plan design for retailers, wholesalers and consumers in food factories and processing plants.
+description: Design a realistic, measurable service plan for retailers, wholesalers and consumers as a food production manager. TRIGGERS - Use when a food production manager needs a service plan design for retailers, wholesalers and consumers in food factories and processing plants.
 category: Food Processing
 license: MIT
 version: 1.0

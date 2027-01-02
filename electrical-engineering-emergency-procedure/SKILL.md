@@ -1,8 +1,6 @@
 ---
 name: electrical-engineering-emergency-procedure
-description: |
-  Respond to emergencies in design offices, plants and substations calmly, in role and in the right order.
-  TRIGGERS - Use when a electrical engineer needs a emergency response procedure for energy, manufacturing and building clients in design offices, plants and substations.
+description: Respond to emergencies in design offices, plants and substations calmly, in role and in the right order. TRIGGERS - Use when a electrical engineer needs a emergency response procedure for energy, manufacturing and building clients in design offices, plants and substations.
 category: Electrical Engineering
 license: MIT
 version: 1.0

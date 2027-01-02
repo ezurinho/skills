@@ -1,14 +1,6 @@
 ---
 name: elasticsearch-onboarding
-description: >
-  Help developers new to Elasticsearch get from zero to a working search experience.
-  Guide them through understanding their intent, mapping their data, and building
-  a search experience with best practices baked in. Use this when the user shows intent
-  to build search-related functionality, asks about Elasticsearch-related concepts
-  for their use case, or expresses the need for help getting started with Elasticsearch.
-  Also use this when the user wants to search, monitor, or analyze logs, metrics,
-  or security events, so they can be redirected to Elastic's Observability or Security
-  solution.
+description: Help developers new to Elasticsearch get from zero to a working search experience. Guide them through understanding their intent, mapping their data, and building a search experience with best practices baked in. Use this when the user shows intent to build search-related functionality, asks about Elasticsearch-related concepts for their use case, or expresses the need for help getting started with Elasticsearch. Also use this when the user wants to search, monitor, or analyze logs, metrics, or security events, so they can be redirected to Elastic's Observability or Security solution.
 compatibility: Elasticsearch 8.x or 9.x, self-managed, Elastic Cloud Hosted, or Elastic
   Cloud Serverless. Requires the `elastic` CLI with `stack es` support for cluster
   reads and writes.

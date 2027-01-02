@@ -1,8 +1,6 @@
 ---
 name: earnings-call-prep
-description: |
-  Prepare for earnings calls.
-  TRIGGERS - Use when user needs help with earnings-call-prep related tasks.
+description: Prepare for earnings calls. TRIGGERS - Use when user needs help with earnings-call-prep related tasks.
 category: Finance
 version: 1.0
 ---

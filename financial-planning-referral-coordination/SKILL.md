@@ -1,8 +1,6 @@
 ---
 name: financial-planning-referral-coordination
-description: |
-  Refer individuals and families planning their financial future onward and coordinate with other professionals and services.
-  TRIGGERS - Use when a financial planner needs a referral & coordination for individuals and families planning their financial future in a financial planning firm and client meetings.
+description: Refer individuals and families planning their financial future onward and coordinate with other professionals and services. TRIGGERS - Use when a financial planner needs a referral & coordination for individuals and families planning their financial future in a financial planning firm and client meetings.
 category: Financial Planning
 license: MIT
 version: 1.0

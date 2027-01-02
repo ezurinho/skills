@@ -1,8 +1,6 @@
 ---
 name: fiber-optic-plan
-description: |
-  Plan fiber optic network installations.
-  TRIGGERS - Use when user needs help with fiber-optic-plan related tasks.
+description: Plan fiber optic network installations. TRIGGERS - Use when user needs help with fiber-optic-plan related tasks.
 category: Telecom
 version: 1.0
 ---

@@ -1,5 +1,5 @@
 ---
-name: FastAPI Modern Web Development
+name: fastapi-web-development
 skill_id: fastapi-web-development
 version: 1.0.0
 description: Production-grade FastAPI development with async patterns, Pydantic v2, dependency injection, ML/AI endpoint design, and modern Python best practices for building high-performance REST APIs

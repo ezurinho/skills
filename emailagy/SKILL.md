@@ -1,17 +1,7 @@
 ---
-name: smart-email-agent
+name: emailagy
 version: "3.0.0"
-description: >
-  All-in-one Gmail agent for OpenClaw. Fuses email-reader, email-organizer,
-  email-analyzer, email-responder, email-scheduler, and email-reporter into a
-  single skill with token-optimizer integration and a self-improvement engine.
-  Use this skill for ANYTHING email-related: checking inbox, searching messages,
-  organizing labels, classifying/prioritizing, drafting replies, scheduling
-  automation, generating reports, or reviewing costs. Triggers on: correo,
-  email, inbox, bandeja, spam, draft, borrador, responder, organizar, etiquetar,
-  archivar, informe, estadísticas, notificame, automatiza, revisar mensajes,
-  prioriza, cuanto cuesta, presupuesto, mejora el agente.
-  Requires: gog CLI (primary) or Gmail API Python scripts (fallback).
+description: "All-in-one Gmail agent for OpenClaw. Fuses email-reader, email-organizer, email-analyzer, email-responder, email-scheduler, and email-reporter into a single skill with token-optimizer integration and a self-improvement engine. Use this skill for ANYTHING email-related: checking inbox, searching messages, organizing labels, classifying/prioritizing, drafting replies, scheduling automation, generating reports, or reviewing costs. Triggers on: correo, email, inbox, bandeja, spam, draft, borrador, responder, organizar, etiquetar, archivar, informe, estadísticas, notificame, automatiza, revisar mensajes, prioriza, cuanto cuesta, presupuesto, mejora el agente. Requires: gog CLI (primary) or Gmail API Python scripts (fallback)."
 tags: [email, gmail, gog, inbox, spam, organizer, analyzer, responder, scheduler, reporter, cost, optimization, self-improvement, openclaw]
 metadata:
   openclaw:

@@ -1,9 +1,6 @@
 ---
 name: flyway-migrations
-description: >
-  Use when creating database migrations, schema changes, seed data, or any SQL that
-  modifies database structure. Covers Flyway naming conventions, versioning, and safe
-  migration patterns.
+description: Use when creating database migrations, schema changes, seed data, or any SQL that modifies database structure. Covers Flyway naming conventions, versioning, and safe migration patterns.
 ---
 
 # Flyway Migrations

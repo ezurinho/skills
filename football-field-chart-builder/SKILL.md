@@ -1,5 +1,5 @@
 ---
-name: FIN-090-football-field-chart-builder
+name: football-field-chart-builder
 description: "Generated Transformative skill for Finance. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

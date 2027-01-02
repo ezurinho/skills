@@ -1,8 +1,6 @@
 ---
 name: farm-to-table-plan
-description: |
-  Design farm-to-table programs with sourcing and marketing.
-  TRIGGERS - Use when user needs help with farm-to-table-plan related tasks.
+description: Design farm-to-table programs with sourcing and marketing. TRIGGERS - Use when user needs help with farm-to-table-plan related tasks.
 category: Agriculture
 version: 1.0
 ---

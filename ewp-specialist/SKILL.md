@@ -1,8 +1,6 @@
 ---
 name: ewp-specialist
-description: The EWP or MEWP itself — scissor lift, boom lift, cherry picker. Type selection,
-  data plate (platform capacity, max persons), firm level ground and ground bearing, slope and
-  wind limits, crush and entrapment against structures, emergency lowering.
+description: The EWP or MEWP itself — scissor lift, boom lift, cherry picker. Type selection, data plate (platform capacity, max persons), firm level ground and ground bearing, slope and wind limits, crush and entrapment against structures, emergency lowering.
 ---
 
 # EWP Specialist (elevating work platform SME)

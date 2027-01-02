@@ -1,17 +1,6 @@
 ---
 name: fine-tuning-models
-description: >-
-  Decide whether to fine-tune a language or other foundation model versus
-  improving prompts or adding retrieval, and if so, carry it out well:
-  collecting, cleaning, and formatting training data, supervised fine-tuning,
-  parameter-efficient methods such as LoRA, preference tuning, distillation
-  from a larger model, hyperparameters at a practical level, evaluation
-  against the base model and a prompted baseline, detecting overfitting and
-  capability loss, deployment, and cost. Use when someone asks "should we
-  fine-tune?", wants a model to follow a format, style, or domain behaviour
-  more reliably, wants to shrink cost by moving to a smaller tuned model, is
-  preparing a training dataset, or a fine-tuned model underperforms. For
-  classic ML training use machine-learning-workflow.
+description: "Decide whether to fine-tune a language or other foundation model versus improving prompts or adding retrieval, and if so, carry it out well: collecting, cleaning, and formatting training data, supervised fine-tuning, parameter-efficient methods such as LoRA, preference tuning, distillation from a larger model, hyperparameters at a practical level, evaluation against the base model and a prompted baseline, detecting overfitting and capability loss, deployment, and cost. Use when someone asks \"should we fine-tune?\", wants a model to follow a format, style, or domain behaviour more reliably, wants to shrink cost by moving to a smaller tuned model, is preparing a training dataset, or a fine-tuned model underperforms. For classic ML training use machine-learning-workflow."
 metadata:
   category: ai-ml
   related: prompt-engineering, rag-systems, llm-evaluation, machine-learning-workflow, data-cleaning-and-validation, llm-application-development, ai-safety-and-guardrails

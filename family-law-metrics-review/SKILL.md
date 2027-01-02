@@ -1,8 +1,6 @@
 ---
 name: family-law-metrics-review
-description: |
-  Track, interpret and act on the outcome metrics that matter for a family law solicitor.
-  TRIGGERS - Use when a family law solicitor needs a metrics & outcomes review for clients dealing with divorce, children and family finances in a law firm and family court.
+description: Track, interpret and act on the outcome metrics that matter for a family law solicitor. TRIGGERS - Use when a family law solicitor needs a metrics & outcomes review for clients dealing with divorce, children and family finances in a law firm and family court.
 category: Family Law
 license: MIT
 version: 1.0

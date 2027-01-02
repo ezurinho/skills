@@ -1,8 +1,6 @@
 ---
 name: ecommerce-email-flow
-description: |
-  Design complete ecommerce email flows from welcome to post-purchase.
-  TRIGGERS - Use when user needs help with ecommerce-email-flow related tasks.
+description: Design complete ecommerce email flows from welcome to post-purchase. TRIGGERS - Use when user needs help with ecommerce-email-flow related tasks.
 category: Sales & Marketing
 version: 1.0
 ---

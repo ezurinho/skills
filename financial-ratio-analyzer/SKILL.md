@@ -1,8 +1,6 @@
 ---
 name: financial-ratio-analyzer
-description: |
-  Analyze financial ratios for profitability, liquidity, and efficiency.
-  TRIGGERS - Use when user needs help with financial-ratio-analyzer related tasks.
+description: Analyze financial ratios for profitability, liquidity, and efficiency. TRIGGERS - Use when user needs help with financial-ratio-analyzer related tasks.
 category: Data & Analytics
 version: 1.0
 ---

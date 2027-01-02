@@ -1,8 +1,6 @@
 ---
 name: family-law-client-explanation
-description: |
-  Explain complex family law solicitor matters to clients dealing with divorce, children and family finances in plain, honest language.
-  TRIGGERS - Use when a family law solicitor needs a client explanation & communication guide for clients dealing with divorce, children and family finances in a law firm and family court.
+description: Explain complex family law solicitor matters to clients dealing with divorce, children and family finances in plain, honest language. TRIGGERS - Use when a family law solicitor needs a client explanation & communication guide for clients dealing with divorce, children and family finances in a law firm and family court.
 category: Family Law
 license: MIT
 version: 1.0

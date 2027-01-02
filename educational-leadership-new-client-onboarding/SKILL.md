@@ -1,8 +1,6 @@
 ---
 name: educational-leadership-new-client-onboarding
-description: |
-  Onboard schools, staff, pupils and governing bodies smoothly into a headteacher and school leader's service in a school or multi-school trust.
-  TRIGGERS - Use when a headteacher and school leader needs a new client onboarding pack for schools, staff, pupils and governing bodies in a school or multi-school trust.
+description: Onboard schools, staff, pupils and governing bodies smoothly into a headteacher and school leader's service in a school or multi-school trust. TRIGGERS - Use when a headteacher and school leader needs a new client onboarding pack for schools, staff, pupils and governing bodies in a school or multi-school trust.
 category: Educational Leadership
 license: MIT
 version: 1.0

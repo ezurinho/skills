@@ -1,8 +1,6 @@
 ---
 name: environmental-law-cost-estimate-quotes
-description: |
-  Build transparent, defensible cost estimates and quotes as a environmental solicitor.
-  TRIGGERS - Use when a environmental solicitor needs a cost estimates & quotes for developers, businesses and community groups in a law firm and planning inquiries.
+description: Build transparent, defensible cost estimates and quotes as a environmental solicitor. TRIGGERS - Use when a environmental solicitor needs a cost estimates & quotes for developers, businesses and community groups in a law firm and planning inquiries.
 category: Environmental Law
 license: MIT
 version: 1.0

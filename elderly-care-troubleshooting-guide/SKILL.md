@@ -1,8 +1,6 @@
 ---
 name: elderly-care-troubleshooting-guide
-description: |
-  Diagnose and resolve common problems a elderly care worker and nurse meets in care homes and people's own homes.
-  TRIGGERS - Use when a elderly care worker and nurse needs a troubleshooting & problem solving for older people and their families in care homes and people's own homes.
+description: Diagnose and resolve common problems a elderly care worker and nurse meets in care homes and people's own homes. TRIGGERS - Use when a elderly care worker and nurse needs a troubleshooting & problem solving for older people and their families in care homes and people's own homes.
 category: Elderly Care
 license: MIT
 version: 1.0

@@ -1,17 +1,11 @@
 ---
 name: fathom-local-dev-loop
-description: 'Set up local development for Fathom API integrations with mock meeting
-  data.
+description: "'Set up local development for Fathom API integrations with mock meeting data. Use when building meeting analytics tools, testing webhook handlers, or iterating on transcript processing pipelines. Trigger with phrases like \"fathom dev setup\", \"fathom local testing\", \"develop with fathom\", \"fathom mock data\". '"
 
-  Use when building meeting analytics tools, testing webhook handlers,
 
-  or iterating on transcript processing pipelines.
 
-  Trigger with phrases like "fathom dev setup", "fathom local testing",
 
-  "develop with fathom", "fathom mock data".
 
-  '
 allowed-tools: Read, Write, Edit, Bash(npm:*), Bash(python3:*), Grep
 version: 1.7.0
 license: MIT

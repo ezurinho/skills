@@ -1,8 +1,6 @@
 ---
 name: fashion-tech-innovation
-description: |
-  Design fashion technology innovations.
-  TRIGGERS - Use when user needs help with fashion-tech-innovation related tasks.
+description: Design fashion technology innovations. TRIGGERS - Use when user needs help with fashion-tech-innovation related tasks.
 category: Fashion
 version: 1.0
 ---

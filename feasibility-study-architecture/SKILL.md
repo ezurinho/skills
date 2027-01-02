@@ -1,8 +1,6 @@
 ---
 name: feasibility-study-architecture
-description: |
-  Conduct architectural feasibility studies.
-  TRIGGERS - Use when user needs help with feasibility-study-architecture related tasks.
+description: Conduct architectural feasibility studies. TRIGGERS - Use when user needs help with feasibility-study-architecture related tasks.
 category: Architecture
 version: 1.0
 ---

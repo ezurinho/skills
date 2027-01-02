@@ -1,8 +1,6 @@
 ---
 name: forensic-accounting-ethics-standards
-description: |
-  Apply the ethical codes and professional standards that govern a forensic accountant.
-  TRIGGERS - Use when a forensic accountant needs a ethics & professional standards for courts, insurers and businesses investigating financial wrongdoing in an accountancy firm and legal proceedings.
+description: Apply the ethical codes and professional standards that govern a forensic accountant. TRIGGERS - Use when a forensic accountant needs a ethics & professional standards for courts, insurers and businesses investigating financial wrongdoing in an accountancy firm and legal proceedings.
 category: Forensic Accounting
 license: MIT
 version: 1.0

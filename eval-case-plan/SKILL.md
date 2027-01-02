@@ -1,9 +1,6 @@
 ---
 name: eval-case-plan
-description: >-
-  Writes evaluation cases for another agent, each with an input, an observable
-  result, and a way to fail. Use when the user asks to test or benchmark an
-  agent before calling the result a pass.
+description: Writes evaluation cases for another agent, each with an input, an observable result, and a way to fail. Use when the user asks to test or benchmark an agent before calling the result a pass.
 license: Apache-2.0
 metadata:
   category: agent-ops

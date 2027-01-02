@@ -1,8 +1,6 @@
 ---
 name: ecommerce-customer-segmentation
-description: |
-  Segment ecommerce customers.
-  TRIGGERS - Use when user needs help with ecommerce-customer-segmentation related tasks.
+description: Segment ecommerce customers. TRIGGERS - Use when user needs help with ecommerce-customer-segmentation related tasks.
 category: Ecommerce
 version: 1.0
 ---

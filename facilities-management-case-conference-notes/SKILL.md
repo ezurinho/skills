@@ -1,8 +1,6 @@
 ---
 name: facilities-management-case-conference-notes
-description: |
-  Prepare for, contribute to and record case conferences and multi-professional meetings.
-  TRIGGERS - Use when a facilities manager needs a case conference & meeting notes for building occupants, owners and service teams in commercial buildings and campuses.
+description: Prepare for, contribute to and record case conferences and multi-professional meetings. TRIGGERS - Use when a facilities manager needs a case conference & meeting notes for building occupants, owners and service teams in commercial buildings and campuses.
 category: Facilities Management
 license: MIT
 version: 1.0

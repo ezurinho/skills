@@ -1,8 +1,6 @@
 ---
 name: fleet-management-compliance-checklist
-description: |
-  Check work in transport depots and offices against the laws, standards and codes that govern a fleet manager.
-  TRIGGERS - Use when a fleet manager needs a compliance & standards checklist for businesses operating vehicle fleets and their drivers in transport depots and offices.
+description: Check work in transport depots and offices against the laws, standards and codes that govern a fleet manager. TRIGGERS - Use when a fleet manager needs a compliance & standards checklist for businesses operating vehicle fleets and their drivers in transport depots and offices.
 category: Fleet Management
 license: MIT
 version: 1.0

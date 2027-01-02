@@ -1,8 +1,6 @@
 ---
 name: early-childhood-education-assessment-report
-description: |
-  Assess young children and their families and write a defensible findings report as a early years educator.
-  TRIGGERS - Use when a early years educator needs a assessment & findings report for young children and their families in a nursery or early years setting.
+description: Assess young children and their families and write a defensible findings report as a early years educator. TRIGGERS - Use when a early years educator needs a assessment & findings report for young children and their families in a nursery or early years setting.
 category: Early Childhood Education
 license: MIT
 version: 1.0

@@ -1,10 +1,6 @@
 ---
 name: freelancer-review
-description: >
-  Review a freelancer's supplied agreement across fourteen commercial lenses,
-  with clause evidence, actual-work questions and scoped classification limits.
-  Use when assessing a client or independent-contractor agreement. Trigger with
-  "freelancer-review" or "review this contract as a freelancer".
+description: Review a freelancer's supplied agreement across fourteen commercial lenses, with clause evidence, actual-work questions and scoped classification limits. Use when assessing a client or independent-contractor agreement. Trigger with "freelancer-review" or "review this contract as a freelancer".
 allowed-tools: Read, Glob, Grep, Write
 version: 1.2.0
 author: Intent Solutions <jeremy@intentsolutions.io>

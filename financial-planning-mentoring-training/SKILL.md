@@ -1,8 +1,6 @@
 ---
 name: financial-planning-mentoring-training
-description: |
-  Train and mentor junior colleagues toward competent, safe financial planner practice.
-  TRIGGERS - Use when a financial planner needs a mentoring & training junior staff for individuals and families planning their financial future in a financial planning firm and client meetings.
+description: Train and mentor junior colleagues toward competent, safe financial planner practice. TRIGGERS - Use when a financial planner needs a mentoring & training junior staff for individuals and families planning their financial future in a financial planning firm and client meetings.
 category: Financial Planning
 license: MIT
 version: 1.0

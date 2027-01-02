@@ -1,8 +1,6 @@
 ---
 name: employment-law-referral-coordination
-description: |
-  Refer employees, employers and HR teams onward and coordinate with other professionals and services.
-  TRIGGERS - Use when a employment solicitor needs a referral & coordination for employees, employers and HR teams in a law firm and employment tribunals.
+description: Refer employees, employers and HR teams onward and coordinate with other professionals and services. TRIGGERS - Use when a employment solicitor needs a referral & coordination for employees, employers and HR teams in a law firm and employment tribunals.
 category: Employment Law
 license: MIT
 version: 1.0

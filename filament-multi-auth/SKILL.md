@@ -1,4 +1,5 @@
 ---
+name: filament-multi-auth
 description: Configure multi auth guard in Filament with separate panels, tables, models, and guards for different user types (v3, v4, v5).
 ---
 

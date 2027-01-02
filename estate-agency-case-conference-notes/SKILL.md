@@ -1,8 +1,6 @@
 ---
 name: estate-agency-case-conference-notes
-description: |
-  Prepare for, contribute to and record case conferences and multi-professional meetings.
-  TRIGGERS - Use when a estate agent needs a case conference & meeting notes for home sellers, buyers and landlords in estate agency offices and properties.
+description: Prepare for, contribute to and record case conferences and multi-professional meetings. TRIGGERS - Use when a estate agent needs a case conference & meeting notes for home sellers, buyers and landlords in estate agency offices and properties.
 category: Estate Agency
 license: MIT
 version: 1.0

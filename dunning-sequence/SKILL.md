@@ -1,8 +1,6 @@
 ---
 name: dunning-sequence
-description: |
-  Design dunning email sequences for overdue payments.
-  TRIGGERS - Use when user needs help with dunning-sequence related tasks.
+description: Design dunning email sequences for overdue payments. TRIGGERS - Use when user needs help with dunning-sequence related tasks.
 category: Finance
 version: 1.0
 ---

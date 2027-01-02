@@ -1,8 +1,6 @@
 ---
 name: facilities-management-feedback-complaints
-description: |
-  Collect feedback from building occupants, owners and service teams and handle complaints fairly and visibly.
-  TRIGGERS - Use when a facilities manager needs a feedback & complaints handling for building occupants, owners and service teams in commercial buildings and campuses.
+description: Collect feedback from building occupants, owners and service teams and handle complaints fairly and visibly. TRIGGERS - Use when a facilities manager needs a feedback & complaints handling for building occupants, owners and service teams in commercial buildings and campuses.
 category: Facilities Management
 license: MIT
 version: 1.0

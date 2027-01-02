@@ -1,8 +1,6 @@
 ---
 name: forensic-science-session-delivery
-description: |
-  Prepare for and deliver a professional session or appointment for police, courts and legal teams in laboratories and crime scenes.
-  TRIGGERS - Use when a forensic scientist needs a session delivery guide for police, courts and legal teams in laboratories and crime scenes.
+description: Prepare for and deliver a professional session or appointment for police, courts and legal teams in laboratories and crime scenes. TRIGGERS - Use when a forensic scientist needs a session delivery guide for police, courts and legal teams in laboratories and crime scenes.
 category: Forensic Science
 license: MIT
 version: 1.0

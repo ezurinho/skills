@@ -1,8 +1,6 @@
 ---
 name: financial-literacy-curriculum
-description: |
-  Design financial literacy curriculum for students.
-  TRIGGERS - Use when user needs help with financial-literacy-curriculum related tasks.
+description: Design financial literacy curriculum for students. TRIGGERS - Use when user needs help with financial-literacy-curriculum related tasks.
 category: Education
 version: 1.0
 ---

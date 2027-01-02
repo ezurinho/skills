@@ -1,12 +1,6 @@
 ---
 name: enable-worklets-bundle-mode
-description:
-  Enable react-native-worklets Bundle Mode (imports inside worklets, third party libraries on worklet runtimes) in an Expo, RN
-  CLI or brownfield React Native app, including the mandatory metro/metro-runtime patches. Use when the user asks to enable
-  Bundle Mode, wants to import npm libraries inside worklets or offload JS code to worklet runtimes, or hits "Failed to get the
-  SHA-1" errors in a worklets Bundle Mode project / missing Fast Refresh for worklet code. Covers enabling only — not disabling;
-  upgrades react-native-worklets to a compatible version when needed, but never installs it from scratch and never touches
-  Reanimated.
+description: Enable react-native-worklets Bundle Mode (imports inside worklets, third party libraries on worklet runtimes) in an Expo, RN CLI or brownfield React Native app, including the mandatory metro/metro-runtime patches. Use when the user asks to enable Bundle Mode, wants to import npm libraries inside worklets or offload JS code to worklet runtimes, or hits "Failed to get the SHA-1" errors in a worklets Bundle Mode project / missing Fast Refresh for worklet code. Covers enabling only — not disabling; upgrades react-native-worklets to a compatible version when needed, but never installs it from scratch and never touches Reanimated.
 compatibility: Requires network access to raw.githubusercontent.com and api.github.com to fetch metro patches
 metadata:
   author: Tomasz Żelawski

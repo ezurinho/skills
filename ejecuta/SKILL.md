@@ -1,5 +1,5 @@
 ---
-name: ejecuta-plan-por-etapas
+name: ejecuta
 description: Usar cuando el usuario quiera ejecutar un plan ya elaborado. Dispara con "ejecuta", "hazlo", "sigue".
 ---
 

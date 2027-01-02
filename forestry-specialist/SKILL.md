@@ -1,8 +1,6 @@
 ---
 name: forestry-specialist
-description: Forestry and harvesting safety — manual and mechanised tree felling, breaking out
-  and cable (hauler) logging, the cutover, landing and skid site, log trucks, steep-slope and
-  winch-assist harvesting, silviculture. WorkSafe NZ forestry ACOP (2025); Safetree.
+description: Forestry and harvesting safety — manual and mechanised tree felling, breaking out and cable (hauler) logging, the cutover, landing and skid site, log trucks, steep-slope and winch-assist harvesting, silviculture. WorkSafe NZ forestry ACOP (2025); Safetree.
 ---
 
 # Forestry Specialist (forestry & harvesting SME)

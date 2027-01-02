@@ -1,8 +1,6 @@
 ---
 name: facilitation-guide
-description: |
-  Guide workshop facilitation.
-  TRIGGERS - Use when user needs help with facilitation-guide related tasks.
+description: Guide workshop facilitation. TRIGGERS - Use when user needs help with facilitation-guide related tasks.
 category: Consulting
 version: 1.0
 ---

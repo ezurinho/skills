@@ -1,16 +1,9 @@
 ---
 name: finding-security-misconfigurations
-description: 'Configure identify security misconfigurations in infrastructure-as-code,
-  application settings, and system configurations.
+description: "'Configure identify security misconfigurations in infrastructure-as-code, application settings, and system configurations. Use when you need to audit Terraform/CloudFormation templates, check application config files, validate system security settings, or ensure compliance with security best practices. Trigger with phrases like \"find security misconfigurations\", \"audit infrastructure security\", \"check config security\", or \"scan for misconfigured settings\". '"
 
-  Use when you need to audit Terraform/CloudFormation templates, check application
-  config files, validate system security settings, or ensure compliance with security
-  best practices.
 
-  Trigger with phrases like "find security misconfigurations", "audit infrastructure
-  security", "check config security", or "scan for misconfigured settings".
 
-  '
 allowed-tools: Read, Write, Edit, Grep, Glob, Bash(config-scan:*), Bash(iac-check:*)
 version: 1.30.0
 author: Jeremy Longshore <jeremy@intentsolutions.io>

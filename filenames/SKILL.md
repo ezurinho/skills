@@ -1,5 +1,5 @@
 ---
-name: seo-16-filenames
+name: filenames
 description: Filenames (SEO). Use when the request involves: image filename. Not for topics owned by sibling SEO skills or other categories; routed by seo-master.
 ---
 

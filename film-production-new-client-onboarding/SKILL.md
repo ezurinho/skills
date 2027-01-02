@@ -1,8 +1,6 @@
 ---
 name: film-production-new-client-onboarding
-description: |
-  Onboard production companies, cast, crew and financiers smoothly into a film producer and production manager's service in production offices and filming locations.
-  TRIGGERS - Use when a film producer and production manager needs a new client onboarding pack for production companies, cast, crew and financiers in production offices and filming locations.
+description: Onboard production companies, cast, crew and financiers smoothly into a film producer and production manager's service in production offices and filming locations. TRIGGERS - Use when a film producer and production manager needs a new client onboarding pack for production companies, cast, crew and financiers in production offices and filming locations.
 category: Film Production
 license: MIT
 version: 1.0

@@ -1,8 +1,6 @@
 ---
 name: facilities-management-compliance-checklist
-description: |
-  Check work in commercial buildings and campuses against the laws, standards and codes that govern a facilities manager.
-  TRIGGERS - Use when a facilities manager needs a compliance & standards checklist for building occupants, owners and service teams in commercial buildings and campuses.
+description: Check work in commercial buildings and campuses against the laws, standards and codes that govern a facilities manager. TRIGGERS - Use when a facilities manager needs a compliance & standards checklist for building occupants, owners and service teams in commercial buildings and campuses.
 category: Facilities Management
 license: MIT
 version: 1.0

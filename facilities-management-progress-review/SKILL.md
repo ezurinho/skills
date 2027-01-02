@@ -1,8 +1,6 @@
 ---
 name: facilities-management-progress-review
-description: |
-  Review progress for building occupants, owners and service teams against their plan and adjust it with evidence.
-  TRIGGERS - Use when a facilities manager needs a progress review & adjustment for building occupants, owners and service teams in commercial buildings and campuses.
+description: Review progress for building occupants, owners and service teams against their plan and adjust it with evidence. TRIGGERS - Use when a facilities manager needs a progress review & adjustment for building occupants, owners and service teams in commercial buildings and campuses.
 category: Facilities Management
 license: MIT
 version: 1.0

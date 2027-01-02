@@ -1,5 +1,5 @@
 ---
-name: WEB-038-file-upload-manager
+name: file-upload-manager
 description: "Generated Agentic skill for Web Development. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

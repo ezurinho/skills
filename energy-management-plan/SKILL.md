@@ -1,8 +1,6 @@
 ---
 name: energy-management-plan
-description: |
-  Create energy management plans with reduction targets.
-  TRIGGERS - Use when user needs help with energy-management-plan related tasks.
+description: Create energy management plans with reduction targets. TRIGGERS - Use when user needs help with energy-management-plan related tasks.
 category: Energy
 version: 1.0
 ---

@@ -1,9 +1,6 @@
 ---
 name: form-generation
-description: >
-  Reference: DEPRECATED — use `/draft` instead. This skill has been folded into
-  the draft skill, which handles practice-area document generation including
-  form population. Kept as a redirect for migration.
+description: "Reference: DEPRECATED — use `/draft` instead. This skill has been folded into the draft skill, which handles practice-area document generation including form population. Kept as a redirect for migration."
 user-invocable: false
 ---
 

@@ -1,7 +1,6 @@
 ---
 name: flyio-prod-checklist
-description: >-
-  Gate a Fly.io production release across ownership, configuration, identity, health, capacity, data, observability, cost, and rollback. Use when reviewing a first launch or material change. Trigger with: "review Fly production readiness", "approve Fly launch", "run Fly go-live checklist".
+description: "Gate a Fly.io production release across ownership, configuration, identity, health, capacity, data, observability, cost, and rollback. Use when reviewing a first launch or material change. Trigger with: \"review Fly production readiness\", \"approve Fly launch\", \"run Fly go-live checklist\"."
 allowed-tools: Read, Grep, Write, Edit
 version: 2.0.0
 argument-hint: '[app-environment-and-release]'

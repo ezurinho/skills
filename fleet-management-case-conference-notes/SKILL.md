@@ -1,8 +1,6 @@
 ---
 name: fleet-management-case-conference-notes
-description: |
-  Prepare for, contribute to and record case conferences and multi-professional meetings.
-  TRIGGERS - Use when a fleet manager needs a case conference & meeting notes for businesses operating vehicle fleets and their drivers in transport depots and offices.
+description: Prepare for, contribute to and record case conferences and multi-professional meetings. TRIGGERS - Use when a fleet manager needs a case conference & meeting notes for businesses operating vehicle fleets and their drivers in transport depots and offices.
 category: Fleet Management
 license: MIT
 version: 1.0

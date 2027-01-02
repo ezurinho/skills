@@ -1,8 +1,6 @@
 ---
 name: food-processing-scheduling-workload
-description: |
-  Plan schedules, caseloads and turnaround times for a food production manager in food factories and processing plants.
-  TRIGGERS - Use when a food production manager needs a scheduling & workload management for retailers, wholesalers and consumers in food factories and processing plants.
+description: Plan schedules, caseloads and turnaround times for a food production manager in food factories and processing plants. TRIGGERS - Use when a food production manager needs a scheduling & workload management for retailers, wholesalers and consumers in food factories and processing plants.
 category: Food Processing
 license: MIT
 version: 1.0

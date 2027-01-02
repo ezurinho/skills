@@ -1,8 +1,6 @@
 ---
 name: freight-forwarding-stakeholder-presentation
-description: |
-  Present freight forwarder findings and proposals to decision-makers and stakeholders.
-  TRIGGERS - Use when a freight forwarder needs a stakeholder presentation for importers, exporters and carriers in freight offices, ports and airports.
+description: Present freight forwarder findings and proposals to decision-makers and stakeholders. TRIGGERS - Use when a freight forwarder needs a stakeholder presentation for importers, exporters and carriers in freight offices, ports and airports.
 category: Freight Forwarding
 license: MIT
 version: 1.0

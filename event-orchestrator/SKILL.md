@@ -1,13 +1,6 @@
 ---
 name: event-orchestrator
-description: >
-  Coordinate multi-skill workflows for complex B2B event projects. Analyzes the user's
-  request, determines the optimal skill execution order, and manages context passing
-  between skills. Use this skill when a user's request spans multiple event domains
-  (e.g., "plan a full conference" requires planner + budget + speakers + content + logistics),
-  when the user is unsure which skill to start with, or when outputs from one skill need
-  to feed into another. Acts as the intelligent router and workflow manager for the
-  event-management-skills collection.
+description: Coordinate multi-skill workflows for complex B2B event projects. Analyzes the user's request, determines the optimal skill execution order, and manages context passing between skills. Use this skill when a user's request spans multiple event domains (e.g., "plan a full conference" requires planner + budget + speakers + content + logistics), when the user is unsure which skill to start with, or when outputs from one skill need to feed into another. Acts as the intelligent router and workflow manager for the event-management-skills collection.
 version: 1
 version_date: 2026-03-28
 io_schema: references/io-schema.json

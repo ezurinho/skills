@@ -1,10 +1,6 @@
 ---
 name: email-responder
-description: >-
-  Draft and send email replies with context-aware tone matching. Reads incoming
-  emails, understands context and tone, and drafts appropriate replies that
-  match the sender's communication style. Use when the user wants to draft
-  email replies, respond to messages, or compose professional correspondence.
+description: Draft and send email replies with context-aware tone matching. Reads incoming emails, understands context and tone, and drafts appropriate replies that match the sender's communication style. Use when the user wants to draft email replies, respond to messages, or compose professional correspondence.
 version: "0.1.1"
 author: community
 license: MIT

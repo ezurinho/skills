@@ -1,8 +1,6 @@
 ---
 name: financial-goal-setter
-description: |
-  Set financial goals.
-  TRIGGERS - Use when user needs help with financial-goal-setter related tasks.
+description: Set financial goals. TRIGGERS - Use when user needs help with financial-goal-setter related tasks.
 category: Personal Finance
 version: 1.0
 ---

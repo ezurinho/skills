@@ -1,8 +1,6 @@
 ---
 name: freight-forwarding-new-client-onboarding
-description: |
-  Onboard importers, exporters and carriers smoothly into a freight forwarder's service in freight offices, ports and airports.
-  TRIGGERS - Use when a freight forwarder needs a new client onboarding pack for importers, exporters and carriers in freight offices, ports and airports.
+description: Onboard importers, exporters and carriers smoothly into a freight forwarder's service in freight offices, ports and airports. TRIGGERS - Use when a freight forwarder needs a new client onboarding pack for importers, exporters and carriers in freight offices, ports and airports.
 category: Freight Forwarding
 license: MIT
 version: 1.0

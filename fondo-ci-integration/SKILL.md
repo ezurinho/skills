@@ -1,10 +1,6 @@
 ---
 name: fondo-ci-integration
-description: |
-  Build a GitHub Actions workflow for code that uses Fondo data: mocked tests on pull requests and
-  a live compliance-status check on main.
-  Use when testing filing-deadline logic in CI.
-  Trigger with "fondo ci", "fondo github actions", "test fondo integration".
+description: "Build a GitHub Actions workflow for code that uses Fondo data: mocked tests on pull requests and a live compliance-status check on main. Use when testing filing-deadline logic in CI. Trigger with \"fondo ci\", \"fondo github actions\", \"test fondo integration\"."
 allowed-tools: Read, Write, Edit, Bash(npm:*), Grep
 version: 1.7.0
 license: MIT

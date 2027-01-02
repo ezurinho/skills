@@ -1,9 +1,6 @@
 ---
 name: feishu-cron-reminder
-description: >
-  Create scheduled reminders for Feishu chats. This skill now delegates to the
-  unified AutoClaw IM cron flow; use it when the user asks for Feishu scheduled
-  reminders, periodic notifications, cron jobs, or delayed replies.
+description: Create scheduled reminders for Feishu chats. This skill now delegates to the unified AutoClaw IM cron flow; use it when the user asks for Feishu scheduled reminders, periodic notifications, cron jobs, or delayed replies.
 ---
 
 # Feishu Cron Reminder

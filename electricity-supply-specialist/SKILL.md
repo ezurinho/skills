@@ -1,9 +1,6 @@
 ---
 name: electricity-supply-specialist
-description: Electricity supply industry (ESI) — generation, transmission and distribution.
-  Line work and live-line, switching and earthing, substations, cable jointing, SM-EI permits,
-  access authorities, vegetation near lines, hydro and dam safety. For the electrical hazard
-  use electrical-energy-specialist.
+description: Electricity supply industry (ESI) — generation, transmission and distribution. Line work and live-line, switching and earthing, substations, cable jointing, SM-EI permits, access authorities, vegetation near lines, hydro and dam safety. For the electrical hazard use electrical-energy-specialist.
 ---
 
 # Electricity Supply Specialist (electricity supply industry / ESI sector SME)

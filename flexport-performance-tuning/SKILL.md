@@ -1,7 +1,6 @@
 ---
 name: flexport-performance-tuning
-description: >-
-  Tune Flexport integration latency and throughput from measured pagination, expansion, and concurrency evidence. Use when reads are slow, backlogs grow, or MCP browsing needs scaling. Trigger with: "speed up Flexport integration", "tune Flexport pagination", "scale shipment reads".
+description: "Tune Flexport integration latency and throughput from measured pagination, expansion, and concurrency evidence. Use when reads are slow, backlogs grow, or MCP browsing needs scaling. Trigger with: \"speed up Flexport integration\", \"tune Flexport pagination\", \"scale shipment reads\"."
 allowed-tools: Read, Grep, Write, Edit
 version: 2.0.0
 argument-hint: '[operation-and-baseline]'

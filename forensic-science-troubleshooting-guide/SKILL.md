@@ -1,8 +1,6 @@
 ---
 name: forensic-science-troubleshooting-guide
-description: |
-  Diagnose and resolve common problems a forensic scientist meets in laboratories and crime scenes.
-  TRIGGERS - Use when a forensic scientist needs a troubleshooting & problem solving for police, courts and legal teams in laboratories and crime scenes.
+description: Diagnose and resolve common problems a forensic scientist meets in laboratories and crime scenes. TRIGGERS - Use when a forensic scientist needs a troubleshooting & problem solving for police, courts and legal teams in laboratories and crime scenes.
 category: Forensic Science
 license: MIT
 version: 1.0

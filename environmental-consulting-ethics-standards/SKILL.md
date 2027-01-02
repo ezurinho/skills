@@ -1,8 +1,6 @@
 ---
 name: environmental-consulting-ethics-standards
-description: |
-  Apply the ethical codes and professional standards that govern a environmental consultant.
-  TRIGGERS - Use when a environmental consultant needs a ethics & professional standards for developers, industries and regulators in client sites and consultancy offices.
+description: Apply the ethical codes and professional standards that govern a environmental consultant. TRIGGERS - Use when a environmental consultant needs a ethics & professional standards for developers, industries and regulators in client sites and consultancy offices.
 category: Environmental Consulting
 license: MIT
 version: 1.0

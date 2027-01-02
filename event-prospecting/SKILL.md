@@ -1,20 +1,6 @@
 ---
 name: event-prospecting
-description: |
-  Event prospecting skill. Takes a conference / event speakers URL,
-  extracts the people, filters their companies against the user's
-  ICP, then deep-researches only the speakers at ICP-fit companies.
-  Outputs a person-first HTML report where each card answers "why
-  should the AE talk to this person?" with all public links and a
-  one-click DM opener.
-  Use when the user wants to: (1) find leads at a specific
-  conference, (2) prep for an event, (3) research event speakers,
-  (4) build a target list from a sponsor/exhibitor page,
-  (5) scrape conference speakers and rank by ICP fit.
-  Triggers: "find leads at {event}", "research speakers at",
-  "prospect this conference", "stripe sessions leads",
-  "ai engineer summit prospects", "event prospecting",
-  "scrape conference speakers", "who should I meet at".
+description: "Event prospecting skill. Takes a conference / event speakers URL, extracts the people, filters their companies against the user's ICP, then deep-researches only the speakers at ICP-fit companies. Outputs a person-first HTML report where each card answers \"why should the AE talk to this person?\" with all public links and a one-click DM opener. Use when the user wants to: (1) find leads at a specific conference, (2) prep for an event, (3) research event speakers, (4) build a target list from a sponsor/exhibitor page, (5) scrape conference speakers and rank by ICP fit. Triggers: \"find leads at {event}\", \"research speakers at\", \"prospect this conference\", \"stripe sessions leads\", \"ai engineer summit prospects\", \"event prospecting\", \"scrape conference speakers\", \"who should I meet at\"."
 license: MIT
 compatibility: Requires browse CLI (`npm install -g browse`) and BROWSERBASE_API_KEY env var. The same `browse` binary covers both API commands and JS-rendered page fallback.
 allowed-tools: Bash Agent AskUserQuestion

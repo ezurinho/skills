@@ -1,8 +1,6 @@
 ---
 name: elderly-care-ethics-standards
-description: |
-  Apply the ethical codes and professional standards that govern a elderly care worker and nurse.
-  TRIGGERS - Use when a elderly care worker and nurse needs a ethics & professional standards for older people and their families in care homes and people's own homes.
+description: Apply the ethical codes and professional standards that govern a elderly care worker and nurse. TRIGGERS - Use when a elderly care worker and nurse needs a ethics & professional standards for older people and their families in care homes and people's own homes.
 category: Elderly Care
 license: MIT
 version: 1.0

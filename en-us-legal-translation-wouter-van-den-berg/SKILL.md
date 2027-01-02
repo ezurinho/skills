@@ -1,18 +1,10 @@
 ---
-name: legal-translation-US
+name: en-us-legal-translation-wouter-van-den-berg
 metadata:
   author: "Wouter van den Berg - wouter@monteclima.com - linkedin.com/in/wjvandenberg"
   license: "mit"
   version: "2026-05-13"
-description: >
-  Translate legal documents from any language into English while preserving .docx formatting
-  and translating track changes and headers/footers. Use this skill whenever the user asks to
-  translate a legal document, contract, deed, agreement, or any formal legal text into English.
-  Also trigger when the user mentions translating .docx files that contain legal content, or
-  asks for a "format-preserving translation" of a legal document. This skill covers all legal
-  domains: finance, M&A, corporate, IP, real estate, regulatory, consumer, taxes, litigation,
-  SaaS and more. Even if the user just says "translate this contract" or "translate this into
-  English", use this skill if the document is legal in nature.
+description: "Translate legal documents from any language into English while preserving .docx formatting and translating track changes and headers/footers. Use this skill whenever the user asks to translate a legal document, contract, deed, agreement, or any formal legal text into English. Also trigger when the user mentions translating .docx files that contain legal content, or asks for a \"format-preserving translation\" of a legal document. This skill covers all legal domains: finance, M&A, corporate, IP, real estate, regulatory, consumer, taxes, litigation, SaaS and more. Even if the user just says \"translate this contract\" or \"translate this into English\", use this skill if the document is legal in nature."
 ---
 
 # Legal Document Translation Skill

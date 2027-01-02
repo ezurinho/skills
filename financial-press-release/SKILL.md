@@ -1,8 +1,6 @@
 ---
 name: financial-press-release
-description: |
-  Write financial press releases.
-  TRIGGERS - Use when user needs help with financial-press-release related tasks.
+description: Write financial press releases. TRIGGERS - Use when user needs help with financial-press-release related tasks.
 category: Finance
 version: 1.0
 ---

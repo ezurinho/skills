@@ -1,9 +1,6 @@
 ---
 name: elasticsearch-reindex
-description: >
-  Guide Elasticsearch reindex for performance: local and remote, slicing, throttling,
-  task API. Use when copying or migrating indices, changing mappings, or transforming
-  during reindex.
+description: "Guide Elasticsearch reindex for performance: local and remote, slicing, throttling, task API. Use when copying or migrating indices, changing mappings, or transforming during reindex."
 metadata:
   author: elastic
   version: 0.2.2

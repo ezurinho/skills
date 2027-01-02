@@ -1,8 +1,6 @@
 ---
 name: employment-law-audit
-description: |
-  Conduct employment law compliance audits.
-  TRIGGERS - Use when user needs help with employment-law-audit related tasks.
+description: Conduct employment law compliance audits. TRIGGERS - Use when user needs help with employment-law-audit related tasks.
 category: Legal
 version: 1.0
 ---

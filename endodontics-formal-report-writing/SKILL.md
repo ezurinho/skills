@@ -1,8 +1,6 @@
 ---
 name: endodontics-formal-report-writing
-description: |
-  Write formal reports as a endodontist that stand up to scrutiny from any reader.
-  TRIGGERS - Use when a endodontist needs a formal report writing for patients with dental pulp and root canal conditions in a dental practice and referral clinic.
+description: Write formal reports as a endodontist that stand up to scrutiny from any reader. TRIGGERS - Use when a endodontist needs a formal report writing for patients with dental pulp and root canal conditions in a dental practice and referral clinic.
 category: Endodontics
 license: MIT
 version: 1.0

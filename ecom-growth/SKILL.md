@@ -1,15 +1,6 @@
 ---
 name: ecom-growth
-description: >-
-  Growth Analyst. Connects Claude to the user's OWN PostHog project through
-  PostHog's official MCP, finds the funnel step where visitors leave, takes
-  that step to the session replays to learn why, reads A/B test results as a
-  Bayesian chance of winning on conversion and on revenue per visitor, and
-  writes a one-line daily summary. Every fix is proposed and waits for the
-  owner's yes. No data means no findings. Use when the user says "connect
-  PostHog", "where do visitors drop off", "why aren't they buying", "fix my
-  conversion", "which version makes more money", "read my A/B test", or "how
-  is the store doing today".
+description: Growth Analyst. Connects Claude to the user's OWN PostHog project through PostHog's official MCP, finds the funnel step where visitors leave, takes that step to the session replays to learn why, reads A/B test results as a Bayesian chance of winning on conversion and on revenue per visitor, and writes a one-line daily summary. Every fix is proposed and waits for the owner's yes. No data means no findings. Use when the user says "connect PostHog", "where do visitors drop off", "why aren't they buying", "fix my conversion", "which version makes more money", "read my A/B test", or "how is the store doing today".
 argument-hint: "[funnel | experiment | propose | approve | daily]"
 ---
 

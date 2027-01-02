@@ -1,11 +1,7 @@
 ---
 name: document-review
 class: workflow
-description: >-
-  Reviews a plan, spec, ADR, or other document against the code and against
-  itself: false claims, contradictions, missing decisions. Use when a document
-  should be reviewed, refined, or approved before the next step. For exploring
-  a new idea, use ia-brainstorming.
+description: "Reviews a plan, spec, ADR, or other document against the code and against itself: false claims, contradictions, missing decisions. Use when a document should be reviewed, refined, or approved before the next step. For exploring a new idea, use ia-brainstorming."
 ---
 
 # Document review

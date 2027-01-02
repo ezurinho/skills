@@ -1,8 +1,6 @@
 ---
 name: forestry-management-formal-report-writing
-description: |
-  Write formal reports as a forest manager that stand up to scrutiny from any reader.
-  TRIGGERS - Use when a forest manager needs a formal report writing for timber buyers, landowners and conservation bodies in forests and woodland estates.
+description: Write formal reports as a forest manager that stand up to scrutiny from any reader. TRIGGERS - Use when a forest manager needs a formal report writing for timber buyers, landowners and conservation bodies in forests and woodland estates.
 category: Forestry Management
 license: MIT
 version: 1.0

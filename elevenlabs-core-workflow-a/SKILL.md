@@ -1,12 +1,6 @@
 ---
 name: elevenlabs-core-workflow-a
-description: |
-  Implement ElevenLabs text-to-speech and voice cloning workflows.
-  Use when building TTS features, cloning voices from audio samples, streaming
-  speech to a chatbot, or implementing the primary ElevenLabs money-path: voice
-  generation.
-  Trigger with "elevenlabs TTS", "text to speech", "voice cloning elevenlabs",
-  "clone a voice", "generate speech", "elevenlabs voice".
+description: "Implement ElevenLabs text-to-speech and voice cloning workflows. Use when building TTS features, cloning voices from audio samples, streaming speech to a chatbot, or implementing the primary ElevenLabs money-path: voice generation. Trigger with \"elevenlabs TTS\", \"text to speech\", \"voice cloning elevenlabs\", \"clone a voice\", \"generate speech\", \"elevenlabs voice\"."
 allowed-tools: Read, Write, Bash(npm:*), Bash(curl:*)
 version: 1.6.0
 license: MIT

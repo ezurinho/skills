@@ -1,5 +1,5 @@
 ---
-name: FIN-037-esg-scorer
+name: esg-scorer
 description: "Generated Analytical skill for Finance. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

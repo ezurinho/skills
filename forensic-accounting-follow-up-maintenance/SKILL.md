@@ -1,8 +1,6 @@
 ---
 name: forensic-accounting-follow-up-maintenance
-description: |
-  Plan follow-up and maintenance so gains for courts, insurers and businesses investigating financial wrongdoing are checked and sustained.
-  TRIGGERS - Use when a forensic accountant needs a follow-up & maintenance schedule for courts, insurers and businesses investigating financial wrongdoing in an accountancy firm and legal proceedings.
+description: Plan follow-up and maintenance so gains for courts, insurers and businesses investigating financial wrongdoing are checked and sustained. TRIGGERS - Use when a forensic accountant needs a follow-up & maintenance schedule for courts, insurers and businesses investigating financial wrongdoing in an accountancy firm and legal proceedings.
 category: Forensic Accounting
 license: MIT
 version: 1.0

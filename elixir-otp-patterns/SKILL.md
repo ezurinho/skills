@@ -1,7 +1,7 @@
 ---
 name: elixir-otp-patterns
 description: "OTP architecture patterns for Elixir: GenServer, Supervisor, DynamicSupervisor, Registry, Application. Use when designing fault-tolerant process architectures, supervision trees, or stateful services."
-risk: safe
+risk: low
 source: community
 date_added: "2026-03-18"
 tags:

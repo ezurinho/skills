@@ -1,9 +1,6 @@
 ---
 name: draft-landing
-description: |
-  Use when asked to structure a landing page, design page layout for conversion,
-  or plan landing page information architecture. Examples: "landing page structure
-  for SaaS", "conversion-optimized layout"
+description: "Use when asked to structure a landing page, design page layout for conversion, or plan landing page information architecture. Examples: \"landing page structure for SaaS\", \"conversion-optimized layout\""
 allowed-tools: Read, Bash, Glob, Grep
 version: 0.6.6
 author: tonone-ai <hello@tonone.ai>

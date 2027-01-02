@@ -1,7 +1,6 @@
 ---
 name: flyio-deploy-integration
-description: >-
-  Plan a Fly.io rolling, canary, or blue-green release with health, capacity, storage, and rollback constraints. Use when a release needs progressive exposure. Trigger with: "canary deploy on Fly", "use Fly blue-green", "design Fly rollout".
+description: "Plan a Fly.io rolling, canary, or blue-green release with health, capacity, storage, and rollback constraints. Use when a release needs progressive exposure. Trigger with: \"canary deploy on Fly\", \"use Fly blue-green\", \"design Fly rollout\"."
 allowed-tools: Read, Grep, Write, Edit
 version: 2.0.0
 argument-hint: '[app-release-and-strategy]'

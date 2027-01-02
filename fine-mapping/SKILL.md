@@ -1,7 +1,6 @@
 ---
 name: fine-mapping
-description: Statistical fine-mapping of GWAS loci using SuSiE and Approximate Bayes Factors to identify credible sets
-  and posterior inclusion probabilities (PIPs) for causal variant discovery.
+description: Statistical fine-mapping of GWAS loci using SuSiE and Approximate Bayes Factors to identify credible sets and posterior inclusion probabilities (PIPs) for causal variant discovery.
 license: MIT
 metadata:
   version: 0.4.0

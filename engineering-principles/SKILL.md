@@ -1,12 +1,6 @@
 ---
 name: engineering-principles
-description: >-
-  The engineering principles every mimukodik codebase is designed, written
-  and reviewed by: one shared foundation, enforced guardrails that stop named
-  failures, evidence over role, the fleet's repeated work as the cost, and the
-  smallest working step first. Load before writing, planning or reviewing
-  code in any mimukodik repository, and cite a principle's id wherever it
-  decides a choice.
+description: "The engineering principles every mimukodik codebase is designed, written and reviewed by: one shared foundation, enforced guardrails that stop named failures, evidence over role, the fleet's repeated work as the cost, and the smallest working step first. Load before writing, planning or reviewing code in any mimukodik repository, and cite a principle's id wherever it decides a choice."
 ---
 
 # Engineering principles

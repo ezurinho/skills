@@ -1,8 +1,6 @@
 ---
 name: engagement-rate-calculator
-description: |
-  Calculate and benchmark engagement rates across social platforms.
-  TRIGGERS - Use when user needs help with engagement-rate-calculator related tasks.
+description: Calculate and benchmark engagement rates across social platforms. TRIGGERS - Use when user needs help with engagement-rate-calculator related tasks.
 category: Data & Analytics
 version: 1.0
 ---

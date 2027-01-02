@@ -1,17 +1,9 @@
 ---
 name: finding-arbitrage-opportunities
-description: 'Compare live best bid and ask for one crypto pair across exchanges and
-  report every cross-venue spread, gross and net of stated taker fees; search
-  three-trade cycles within one exchange. Read-only, no API keys.
+description: "'Compare live best bid and ask for one crypto pair across exchanges and report every cross-venue spread, gross and net of stated taker fees; search three-trade cycles within one exchange. Read-only, no API keys. Use when checking whether a coin trades at different prices on different exchanges, sizing a spread against fees, or looking for triangular price gaps on OKX, KuCoin or Gate. Trigger with phrases like \"find arbitrage\", \"scan for arb\", \"price spread\", \"exchange price difference\", \"triangular arb\", or \"cross-exchange spread\". '"
 
-  Use when checking whether a coin trades at different prices on different
-  exchanges, sizing a spread against fees, or looking for triangular price gaps on
-  OKX, KuCoin or Gate.
 
-  Trigger with phrases like "find arbitrage", "scan for arb", "price spread",
-  "exchange price difference", "triangular arb", or "cross-exchange spread".
 
-  '
 allowed-tools: Bash(python3 ${CLAUDE_SKILL_DIR}/scripts/arb_finder.py:*)
 argument-hint: "<scan BASE QUOTE | triangular VENUE | monitor BASE QUOTE>"
 version: 2.0.0

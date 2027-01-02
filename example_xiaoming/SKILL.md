@@ -1,5 +1,5 @@
 ---
-name: pig_xiao-ming
+name: example_xiaoming
 description: 小明，25岁 男 程序员，MBTI ENFP
 user-invocable: true
 ---

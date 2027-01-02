@@ -1,8 +1,6 @@
 ---
 name: fig
-description: >-
-  One self-contained HTML file holding a looping animated SVG, for ideas that move: flows, loops,
-  retries, queues, fan-outs. Use when the user says "fig" or a diagram would be better animated.
+description: "One self-contained HTML file holding a looping animated SVG, for ideas that move: flows, loops, retries, queues, fan-outs. Use when the user says \"fig\" or a diagram would be better animated."
 ---
 
 Some ideas are explained better by a 5-second looping animation than by 100 lines of text.

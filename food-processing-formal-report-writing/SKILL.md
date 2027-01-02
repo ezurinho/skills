@@ -1,8 +1,6 @@
 ---
 name: food-processing-formal-report-writing
-description: |
-  Write formal reports as a food production manager that stand up to scrutiny from any reader.
-  TRIGGERS - Use when a food production manager needs a formal report writing for retailers, wholesalers and consumers in food factories and processing plants.
+description: Write formal reports as a food production manager that stand up to scrutiny from any reader. TRIGGERS - Use when a food production manager needs a formal report writing for retailers, wholesalers and consumers in food factories and processing plants.
 category: Food Processing
 license: MIT
 version: 1.0

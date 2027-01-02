@@ -2,7 +2,7 @@
 name: financial-compliance-sox
 description: "Implement SOX-compliant financial controls for ecommerce with audit trails, segregation of duties, access controls, and compliance-ready transaction logging"
 category: security-compliance
-risk: safe
+risk: low
 source: curated
 date_added: "2026-03-12"
 tags: [sox, financial-compliance, audit, controls]

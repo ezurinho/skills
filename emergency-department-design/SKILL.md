@@ -1,8 +1,6 @@
 ---
 name: emergency-department-design
-description: |
-  Design emergency department workflows.
-  TRIGGERS - Use when user needs help with emergency-department-design related tasks.
+description: Design emergency department workflows. TRIGGERS - Use when user needs help with emergency-department-design related tasks.
 category: Healthcare
 version: 1.0
 ---

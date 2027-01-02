@@ -1,8 +1,6 @@
 ---
 name: executive-chef-new-client-onboarding
-description: |
-  Onboard diners, kitchen teams and restaurant owners smoothly into a executive chef's service in professional kitchens.
-  TRIGGERS - Use when a executive chef needs a new client onboarding pack for diners, kitchen teams and restaurant owners in professional kitchens.
+description: Onboard diners, kitchen teams and restaurant owners smoothly into a executive chef's service in professional kitchens. TRIGGERS - Use when a executive chef needs a new client onboarding pack for diners, kitchen teams and restaurant owners in professional kitchens.
 category: Executive Chef Practice
 license: MIT
 version: 1.0

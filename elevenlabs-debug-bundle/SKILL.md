@@ -1,13 +1,6 @@
 ---
 name: elevenlabs-debug-bundle
-description: |
-  Collect ElevenLabs debug evidence for support tickets and troubleshooting.
-  Use when encountering persistent issues, preparing a support ticket, or
-  gathering diagnostic information (SDK version, API connectivity, quota, voice
-  inventory, model availability) for an ElevenLabs problem, with secrets
-  redacted automatically. Trigger with "elevenlabs debug", "elevenlabs support
-  bundle", "collect elevenlabs logs", "elevenlabs diagnostic", "elevenlabs
-  support ticket".
+description: Collect ElevenLabs debug evidence for support tickets and troubleshooting. Use when encountering persistent issues, preparing a support ticket, or gathering diagnostic information (SDK version, API connectivity, quota, voice inventory, model availability) for an ElevenLabs problem, with secrets redacted automatically. Trigger with "elevenlabs debug", "elevenlabs support bundle", "collect elevenlabs logs", "elevenlabs diagnostic", "elevenlabs support ticket".
 allowed-tools: Bash(grep:*), Bash(curl:*), Bash(tar:*), Bash(node:*)
 version: 1.6.0
 license: MIT

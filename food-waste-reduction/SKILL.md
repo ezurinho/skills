@@ -1,8 +1,6 @@
 ---
 name: food-waste-reduction
-description: |
-  Design food waste reduction programs with tracking.
-  TRIGGERS - Use when user needs help with food-waste-reduction related tasks.
+description: Design food waste reduction programs with tracking. TRIGGERS - Use when user needs help with food-waste-reduction related tasks.
 category: Food & Beverage
 version: 1.0
 ---

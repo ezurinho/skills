@@ -1,13 +1,6 @@
 ---
 name: dynamic-long-context-reasoning
-description: |
-  Process extremely long documents and contexts by compressing them into memory chunks, selectively retrieving relevant blocks via a gating mechanism, and reasoning iteratively with working memory. Based on the CogMem framework (arXiv:2602.08382). Use this skill when the user says:
-  - "Analyze this huge codebase and answer questions about it"
-  - "Process this long document and find the relevant sections"
-  - "Reason over multiple files to trace a bug"
-  - "Summarize and query across a 100K+ token context"
-  - "Handle this context that's too long to fit in one pass"
-  - "Multi-hop reasoning over a large repository"
+description: "Process extremely long documents and contexts by compressing them into memory chunks, selectively retrieving relevant blocks via a gating mechanism, and reasoning iteratively with working memory. Based on the CogMem framework (arXiv:2602.08382). Use this skill when the user says: - \"Analyze this huge codebase and answer questions about it\" - \"Process this long document and find the relevant sections\" - \"Reason over multiple files to trace a bug\" - \"Summarize and query across a 100K+ token context\" - \"Handle this context that's too long to fit in one pass\" - \"Multi-hop reasoning over a large repository\""
 ---
 
 # Dynamic Long Context Reasoning over Compressed Memory

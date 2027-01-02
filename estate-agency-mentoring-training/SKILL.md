@@ -1,8 +1,6 @@
 ---
 name: estate-agency-mentoring-training
-description: |
-  Train and mentor junior colleagues toward competent, safe estate agent practice.
-  TRIGGERS - Use when a estate agent needs a mentoring & training junior staff for home sellers, buyers and landlords in estate agency offices and properties.
+description: Train and mentor junior colleagues toward competent, safe estate agent practice. TRIGGERS - Use when a estate agent needs a mentoring & training junior staff for home sellers, buyers and landlords in estate agency offices and properties.
 category: Estate Agency
 license: MIT
 version: 1.0

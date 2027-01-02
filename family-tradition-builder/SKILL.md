@@ -1,8 +1,6 @@
 ---
 name: family-tradition-builder
-description: |
-  Build family traditions.
-  TRIGGERS - Use when user needs help with family-tradition-builder related tasks.
+description: Build family traditions. TRIGGERS - Use when user needs help with family-tradition-builder related tasks.
 category: Parenting
 version: 1.0
 ---

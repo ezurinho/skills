@@ -1,8 +1,6 @@
 ---
 name: educational-leadership-metrics-review
-description: |
-  Track, interpret and act on the outcome metrics that matter for a headteacher and school leader.
-  TRIGGERS - Use when a headteacher and school leader needs a metrics & outcomes review for schools, staff, pupils and governing bodies in a school or multi-school trust.
+description: Track, interpret and act on the outcome metrics that matter for a headteacher and school leader. TRIGGERS - Use when a headteacher and school leader needs a metrics & outcomes review for schools, staff, pupils and governing bodies in a school or multi-school trust.
 category: Educational Leadership
 license: MIT
 version: 1.0

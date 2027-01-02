@@ -1,5 +1,5 @@
 ---
-name: image-prompt-spec
+name: double2tea__image-prompt-spec
 description: Write still and video prompts for Nano Banana, Seedream, GPT Image, Qwen, Seedance, Kling, and Veo. Use for generation, editing, reference roles, model choice, or a shot that must stay consistent. Includes production experience from long-form AI film work. Does not cover vendor UI, credits, CLI, or Soul slots.
 license: MIT
 metadata:

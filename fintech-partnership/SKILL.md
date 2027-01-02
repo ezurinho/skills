@@ -1,8 +1,6 @@
 ---
 name: fintech-partnership
-description: |
-  Design fintech partnership evaluation and integration.
-  TRIGGERS - Use when user needs help with fintech-partnership related tasks.
+description: Design fintech partnership evaluation and integration. TRIGGERS - Use when user needs help with fintech-partnership related tasks.
 category: Banking
 version: 1.0
 ---

@@ -1,9 +1,6 @@
 ---
 name: fathom-core-workflow-b
-description: |
-  Build Fathom follow-up automation: log meeting summaries to matching CRM contacts, generate recap emails, and create a meeting history table.
-  Use when post-meeting notes must reach CRM records.
-  Trigger with "Fathom CRM sync", "draft a Fathom follow-up email".
+description: "Build Fathom follow-up automation: log meeting summaries to matching CRM contacts, generate recap emails, and create a meeting history table. Use when post-meeting notes must reach CRM records. Trigger with \"Fathom CRM sync\", \"draft a Fathom follow-up email\"."
 allowed-tools: Read, Write, Edit, Bash(python3:*), Grep
 version: 1.7.0
 license: MIT

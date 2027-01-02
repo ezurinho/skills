@@ -1,8 +1,6 @@
 ---
 name: educational-leadership-formal-report-writing
-description: |
-  Write formal reports as a headteacher and school leader that stand up to scrutiny from any reader.
-  TRIGGERS - Use when a headteacher and school leader needs a formal report writing for schools, staff, pupils and governing bodies in a school or multi-school trust.
+description: Write formal reports as a headteacher and school leader that stand up to scrutiny from any reader. TRIGGERS - Use when a headteacher and school leader needs a formal report writing for schools, staff, pupils and governing bodies in a school or multi-school trust.
 category: Educational Leadership
 license: MIT
 version: 1.0

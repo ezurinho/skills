@@ -1,14 +1,6 @@
 ---
 name: flora-batch-generate
-description: >
-  Turn a structured list — products, campaign variants, SKUs, scenes, localisations —
-  into one parallel batch of FLORA generations under a single consistent style. Fires
-  every item at once through flora_create_generations, polls the whole batch with one
-  flora_list_generations call, and settles cost and failures per item. Use when the input
-  is a list, spreadsheet, folder, or set of variants and the output is one asset per
-  row. Also use when someone asks for "a bunch of", "one for each", "all our", or
-  hands over a CSV. Do not use for a single item, and do not use when each item needs
-  a genuinely different treatment.
+description: Turn a structured list — products, campaign variants, SKUs, scenes, localisations — into one parallel batch of FLORA generations under a single consistent style. Fires every item at once through flora_create_generations, polls the whole batch with one flora_list_generations call, and settles cost and failures per item. Use when the input is a list, spreadsheet, folder, or set of variants and the output is one asset per row. Also use when someone asks for "a bunch of", "one for each", "all our", or hands over a CSV. Do not use for a single item, and do not use when each item needs a genuinely different treatment.
 ---
 
 # flora-batch-generate

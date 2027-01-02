@@ -1,8 +1,6 @@
 ---
-name: drugcombdb-query
-description: >
-  Query canonical DrugCombDB combination records. Use when the user asks about
-  drug pairs, synergy values, or cell-line-specific combination evidence.
+name: drugcombdb
+description: Query canonical DrugCombDB combination records. Use when the user asks about drug pairs, synergy values, or cell-line-specific combination evidence.
 ---
 
 # DrugCombDB Query Skill

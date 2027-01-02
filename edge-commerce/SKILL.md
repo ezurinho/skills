@@ -2,7 +2,7 @@
 name: edge-commerce
 description: "Reduce latency globally by running geo-routing, A/B tests, and personalization logic at the network edge using Cloudflare Workers or Vercel"
 category: infrastructure-performance
-risk: safe
+risk: low
 source: curated
 date_added: "2026-03-12"
 tags: [edge, cloudflare-workers, vercel-edge, geo-routing, personalization, kv-store, edge-middleware, latency]

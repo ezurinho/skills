@@ -1,8 +1,6 @@
 ---
 name: facilities-management-quality-audit
-description: |
-  Audit the quality of facilities manager work in commercial buildings and campuses and drive measurable improvement.
-  TRIGGERS - Use when a facilities manager needs a quality audit for building occupants, owners and service teams in commercial buildings and campuses.
+description: Audit the quality of facilities manager work in commercial buildings and campuses and drive measurable improvement. TRIGGERS - Use when a facilities manager needs a quality audit for building occupants, owners and service teams in commercial buildings and campuses.
 category: Facilities Management
 license: MIT
 version: 1.0

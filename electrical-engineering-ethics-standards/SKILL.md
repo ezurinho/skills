@@ -1,8 +1,6 @@
 ---
 name: electrical-engineering-ethics-standards
-description: |
-  Apply the ethical codes and professional standards that govern a electrical engineer.
-  TRIGGERS - Use when a electrical engineer needs a ethics & professional standards for energy, manufacturing and building clients in design offices, plants and substations.
+description: Apply the ethical codes and professional standards that govern a electrical engineer. TRIGGERS - Use when a electrical engineer needs a ethics & professional standards for energy, manufacturing and building clients in design offices, plants and substations.
 category: Electrical Engineering
 license: MIT
 version: 1.0

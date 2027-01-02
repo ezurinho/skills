@@ -1,13 +1,6 @@
 ---
 name: elevenlabs-cost-tuning
-description: |
-  Optimize ElevenLabs costs through model selection, character-efficient patterns,
-  caching, and usage monitoring with budget alerts.
-  Use when analyzing ElevenLabs billing, reducing character usage, hunting down bill
-  shock, or implementing quota monitoring for TTS workloads.
-  Trigger with "elevenlabs cost", "elevenlabs billing", "reduce elevenlabs costs",
-  "elevenlabs pricing", "elevenlabs expensive", "elevenlabs budget",
-  "elevenlabs characters", "elevenlabs quota".
+description: Optimize ElevenLabs costs through model selection, character-efficient patterns, caching, and usage monitoring with budget alerts. Use when analyzing ElevenLabs billing, reducing character usage, hunting down bill shock, or implementing quota monitoring for TTS workloads. Trigger with "elevenlabs cost", "elevenlabs billing", "reduce elevenlabs costs", "elevenlabs pricing", "elevenlabs expensive", "elevenlabs budget", "elevenlabs characters", "elevenlabs quota".
 allowed-tools: Read, Bash(curl:*), Bash(node:*)
 version: 1.6.0
 license: MIT

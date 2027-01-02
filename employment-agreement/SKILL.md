@@ -1,8 +1,6 @@
 ---
 name: employment-agreement
-description: |
-  Draft employment agreement outlines with key terms.
-  TRIGGERS - Use when user needs help with employment-agreement related tasks.
+description: Draft employment agreement outlines with key terms. TRIGGERS - Use when user needs help with employment-agreement related tasks.
 category: HR & People
 version: 1.0
 ---

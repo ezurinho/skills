@@ -1,15 +1,6 @@
 ---
 name: dotnet-architecture
-description: >
-  Best practices for .NET application architecture based on Domain-Driven Design (DDD), SOLID principles,
-  and layered architecture. Covers aggregate design, value objects, domain events, bounded contexts,
-  domain services, application services, repository patterns, specification patterns, and infrastructure
-  concerns. Includes testing standards (unit, integration, acceptance) with minimum coverage targets,
-  step-by-step implementation workflows, and financial domain considerations (monetary value handling,
-  saga patterns, audit trails, regulatory compliance). Apply this skill whenever designing, building,
-  reviewing, or refactoring .NET application architecture -- including when the user mentions domain
-  models, aggregates, bounded contexts, domain events, layered architecture, SOLID violations,
-  repository patterns, or DDD concepts, even if they do not explicitly say "architecture."
+description: Best practices for .NET application architecture based on Domain-Driven Design (DDD), SOLID principles, and layered architecture. Covers aggregate design, value objects, domain events, bounded contexts, domain services, application services, repository patterns, specification patterns, and infrastructure concerns. Includes testing standards (unit, integration, acceptance) with minimum coverage targets, step-by-step implementation workflows, and financial domain considerations (monetary value handling, saga patterns, audit trails, regulatory compliance). Apply this skill whenever designing, building, reviewing, or refactoring .NET application architecture -- including when the user mentions domain models, aggregates, bounded contexts, domain events, layered architecture, SOLID violations, repository patterns, or DDD concepts, even if they do not explicitly say "architecture."
 user-invocable: false
 ---
 

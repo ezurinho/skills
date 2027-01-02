@@ -1,8 +1,6 @@
 ---
 name: executive-chef-risk-assessment
-description: |
-  Identify, score and control the risks in work for diners, kitchen teams and restaurant owners in professional kitchens.
-  TRIGGERS - Use when a executive chef needs a risk assessment for diners, kitchen teams and restaurant owners in professional kitchens.
+description: Identify, score and control the risks in work for diners, kitchen teams and restaurant owners in professional kitchens. TRIGGERS - Use when a executive chef needs a risk assessment for diners, kitchen teams and restaurant owners in professional kitchens.
 category: Executive Chef Practice
 license: MIT
 version: 1.0

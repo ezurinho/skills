@@ -1,8 +1,6 @@
 ---
 name: executive-chef-progress-review
-description: |
-  Review progress for diners, kitchen teams and restaurant owners against their plan and adjust it with evidence.
-  TRIGGERS - Use when a executive chef needs a progress review & adjustment for diners, kitchen teams and restaurant owners in professional kitchens.
+description: Review progress for diners, kitchen teams and restaurant owners against their plan and adjust it with evidence. TRIGGERS - Use when a executive chef needs a progress review & adjustment for diners, kitchen teams and restaurant owners in professional kitchens.
 category: Executive Chef Practice
 license: MIT
 version: 1.0

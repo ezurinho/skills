@@ -1,8 +1,6 @@
 ---
 name: facilities-management-new-client-onboarding
-description: |
-  Onboard building occupants, owners and service teams smoothly into a facilities manager's service in commercial buildings and campuses.
-  TRIGGERS - Use when a facilities manager needs a new client onboarding pack for building occupants, owners and service teams in commercial buildings and campuses.
+description: Onboard building occupants, owners and service teams smoothly into a facilities manager's service in commercial buildings and campuses. TRIGGERS - Use when a facilities manager needs a new client onboarding pack for building occupants, owners and service teams in commercial buildings and campuses.
 category: Facilities Management
 license: MIT
 version: 1.0

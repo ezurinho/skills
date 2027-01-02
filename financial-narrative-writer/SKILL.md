@@ -1,8 +1,6 @@
 ---
 name: financial-narrative-writer
-description: |
-  Write financial narratives.
-  TRIGGERS - Use when user needs help with financial-narrative-writer related tasks.
+description: Write financial narratives. TRIGGERS - Use when user needs help with financial-narrative-writer related tasks.
 category: Finance
 version: 1.0
 ---

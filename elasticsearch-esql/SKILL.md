@@ -1,11 +1,6 @@
 ---
 name: elasticsearch-esql
-description: >
-  Write and run ES|QL (Elasticsearch Query Language) queries: discover the schema,
-  choose commands the cluster version supports, and execute them through the elastic
-  CLI. Use when the user wants to query, search, or analyze Elasticsearch data, aggregate
-  logs or metrics (including TS and PROMQL on time series data streams), translate
-  Query DSL to ES|QL, or build ES|QL for Kibana charts and dashboards.
+description: "Write and run ES|QL (Elasticsearch Query Language) queries: discover the schema, choose commands the cluster version supports, and execute them through the elastic CLI. Use when the user wants to query, search, or analyze Elasticsearch data, aggregate logs or metrics (including TS and PROMQL on time series data streams), translate Query DSL to ES|QL, or build ES|QL for Kibana charts and dashboards."
 metadata:
   author: elastic
   version: 0.11.3

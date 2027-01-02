@@ -1,8 +1,6 @@
 ---
 name: early-childhood-education-session-delivery
-description: |
-  Prepare for and deliver a professional session or appointment for young children and their families in a nursery or early years setting.
-  TRIGGERS - Use when a early years educator needs a session delivery guide for young children and their families in a nursery or early years setting.
+description: Prepare for and deliver a professional session or appointment for young children and their families in a nursery or early years setting. TRIGGERS - Use when a early years educator needs a session delivery guide for young children and their families in a nursery or early years setting.
 category: Early Childhood Education
 license: MIT
 version: 1.0

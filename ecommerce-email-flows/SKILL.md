@@ -1,8 +1,6 @@
 ---
 name: ecommerce-email-flows
-description: |
-  Design ecommerce email automation flows.
-  TRIGGERS - Use when user needs help with ecommerce-email-flows related tasks.
+description: Design ecommerce email automation flows. TRIGGERS - Use when user needs help with ecommerce-email-flows related tasks.
 category: Ecommerce
 version: 1.0
 ---

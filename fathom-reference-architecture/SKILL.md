@@ -1,11 +1,8 @@
 ---
 name: fathom-reference-architecture
-description: 'Reference architecture for Fathom meeting intelligence integrations.
+description: "'Reference architecture for Fathom meeting intelligence integrations. Trigger with phrases like \"fathom architecture\", \"fathom design\", \"fathom integration pattern\". '"
 
-  Trigger with phrases like "fathom architecture", "fathom design", "fathom integration
-  pattern".
 
-  '
 allowed-tools: Read, Grep
 version: 1.7.0
 license: MIT

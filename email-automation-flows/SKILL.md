@@ -1,8 +1,6 @@
 ---
 name: email-automation-flows
-description: |
-  Design email automation flows with triggers.
-  TRIGGERS - Use when user needs help with email-automation-flows related tasks.
+description: Design email automation flows with triggers. TRIGGERS - Use when user needs help with email-automation-flows related tasks.
 category: Sales & Marketing
 version: 1.0
 ---

@@ -1,13 +1,6 @@
 ---
 name: fabric-spark-compute-perf-remediate
-description: >-
-  Diagnose and resolve performance issues in Microsoft Fabric Delta Lake and Spark workloads.
-  Use when remediate slow Spark notebooks, long-running Spark jobs, Delta table query
-  degradation, small file problems, VOrder configuration, resource profile tuning, autotune
-  configuration, capacity throttling (HTTP 430), session startup delays, executor memory
-  errors, skewed partitions, or streaming ingestion bottlenecks. Covers Lakehouse, SQL
-  analytics endpoint, Spark compute, environment configuration, Delta OPTIMIZE, VACUUM,
-  Z-Order, bin-compaction, and Fabric capacity SKU sizing.
+description: Diagnose and resolve performance issues in Microsoft Fabric Delta Lake and Spark workloads. Use when remediate slow Spark notebooks, long-running Spark jobs, Delta table query degradation, small file problems, VOrder configuration, resource profile tuning, autotune configuration, capacity throttling (HTTP 430), session startup delays, executor memory errors, skewed partitions, or streaming ingestion bottlenecks. Covers Lakehouse, SQL analytics endpoint, Spark compute, environment configuration, Delta OPTIMIZE, VACUUM, Z-Order, bin-compaction, and Fabric capacity SKU sizing.
 license: Complete terms in LICENSE.txt
 ---
 # Fabric Delta Lake & Spark Performance remediate

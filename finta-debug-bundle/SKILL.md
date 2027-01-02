@@ -1,9 +1,6 @@
 ---
 name: finta-debug-bundle
-description: >-
-  Build a Finta diagnostic archive of API status, rate headers and record counts for rounds,
-  investors and integrations, with no investor details. Use when a Finta sync fails or support needs evidence.
-  Trigger with "debug finta", "finta support bundle", "finta investors not syncing".
+description: Build a Finta diagnostic archive of API status, rate headers and record counts for rounds, investors and integrations, with no investor details. Use when a Finta sync fails or support needs evidence. Trigger with "debug finta", "finta support bundle", "finta investors not syncing".
 allowed-tools: Read, Grep
 version: 1.8.0
 license: MIT

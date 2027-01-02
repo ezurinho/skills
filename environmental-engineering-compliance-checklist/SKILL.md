@@ -1,8 +1,6 @@
 ---
 name: environmental-engineering-compliance-checklist
-description: |
-  Check work in treatment plants, client sites and design offices against the laws, standards and codes that govern a environmental engineer.
-  TRIGGERS - Use when a environmental engineer needs a compliance & standards checklist for water companies, industries and regulators in treatment plants, client sites and design offices.
+description: Check work in treatment plants, client sites and design offices against the laws, standards and codes that govern a environmental engineer. TRIGGERS - Use when a environmental engineer needs a compliance & standards checklist for water companies, industries and regulators in treatment plants, client sites and design offices.
 category: Environmental Engineering
 license: MIT
 version: 1.0

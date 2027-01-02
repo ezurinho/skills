@@ -1,8 +1,6 @@
 ---
 name: electrical-trades-incident-report
-description: |
-  Respond to, record and learn from incidents involving homeowners, businesses and contractors in homes, sites and commercial premises.
-  TRIGGERS - Use when a electrician needs a incident reporting & response for homeowners, businesses and contractors in homes, sites and commercial premises.
+description: Respond to, record and learn from incidents involving homeowners, businesses and contractors in homes, sites and commercial premises. TRIGGERS - Use when a electrician needs a incident reporting & response for homeowners, businesses and contractors in homes, sites and commercial premises.
 category: Electrical Trades
 license: MIT
 version: 1.0

@@ -1,15 +1,9 @@
 ---
 name: file-format-converter
-description: 'Convert file format converter operations. Auto-activating skill for
-  Data Pipelines.
+description: "'Convert file format converter operations. Auto-activating skill for Data Pipelines. Triggers on: file format converter, file format converter Part of the Data Pipelines skill category. Use when working with file format converter functionality. Trigger with phrases like \"file format converter\", \"file converter\", \"file\". '"
 
-  Triggers on: file format converter, file format converter
 
-  Part of the Data Pipelines skill category. Use when working with file format converter
-  functionality. Trigger with phrases like "file format converter", "file converter",
-  "file".
 
-  '
 allowed-tools: Read, Write, Edit, Bash(cmd:*), Grep
 version: 1.0.0
 license: MIT

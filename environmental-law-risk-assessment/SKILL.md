@@ -1,8 +1,6 @@
 ---
 name: environmental-law-risk-assessment
-description: |
-  Identify, score and control the risks in work for developers, businesses and community groups in a law firm and planning inquiries.
-  TRIGGERS - Use when a environmental solicitor needs a risk assessment for developers, businesses and community groups in a law firm and planning inquiries.
+description: Identify, score and control the risks in work for developers, businesses and community groups in a law firm and planning inquiries. TRIGGERS - Use when a environmental solicitor needs a risk assessment for developers, businesses and community groups in a law firm and planning inquiries.
 category: Environmental Law
 license: MIT
 version: 1.0

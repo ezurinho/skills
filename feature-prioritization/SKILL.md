@@ -1,8 +1,6 @@
 ---
 name: feature-prioritization
-description: |
-  Prioritize features with frameworks.
-  TRIGGERS - Use when user needs help with feature-prioritization related tasks.
+description: Prioritize features with frameworks. TRIGGERS - Use when user needs help with feature-prioritization related tasks.
 category: Product Management
 version: 1.0
 ---

@@ -1,13 +1,7 @@
 ---
 name: embl-ebi-ols
 category: science
-description: >
-  Query and search the EMBL-EBI Ontology Lookup Service (OLS) for biomedical
-  ontology terms, definitions, and hierarchies across 250+ ontologies (e.g., GO,
-  DOID, HP). Use when the user asks to search for terms, retrieve details,
-  navigate hierarchies (parents, children, ancestors), look up properties and
-  individuals, get autocomplete suggestions, or access ontology metadata and
-  statistics.
+description: Query and search the EMBL-EBI Ontology Lookup Service (OLS) for biomedical ontology terms, definitions, and hierarchies across 250+ ontologies (e.g., GO, DOID, HP). Use when the user asks to search for terms, retrieve details, navigate hierarchies (parents, children, ancestors), look up properties and individuals, get autocomplete suggestions, or access ontology metadata and statistics.
 ---
 
 # EMBL-EBI Ontology Lookup Service (OLS)

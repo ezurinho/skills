@@ -1,5 +1,5 @@
 ---
-name: somark-to-feishu
+name: feishu
 description: Convert PDF, image, Word, or PPT files through SoMark and create editable Feishu cloud documents, layout-preserving Feishu spreadsheets, or mapped records in Feishu Bitable. Use when a user asks to parse an unstructured or scanned document with SoMark and import the result into Feishu, or when existing SoMark Markdown and JSON need a Feishu-compatible document, spreadsheet, or Bitable output.
 ---
 

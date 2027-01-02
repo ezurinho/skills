@@ -1,8 +1,6 @@
 ---
 name: elgg-site-upgrade
-description: >
-  Use when upgrading an entire Elgg installation (core + all plugins) between
-  major versions, or running a production upgrade with backup and rollback.
+description: Use when upgrading an entire Elgg installation (core + all plugins) between major versions, or running a production upgrade with backup and rollback.
 ---
 
 # elgg-site-upgrade

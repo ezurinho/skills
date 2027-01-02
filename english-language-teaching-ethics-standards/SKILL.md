@@ -1,8 +1,6 @@
 ---
 name: english-language-teaching-ethics-standards
-description: |
-  Apply the ethical codes and professional standards that govern a English language teacher.
-  TRIGGERS - Use when a English language teacher needs a ethics & professional standards for learners of English of all ages and levels in a language school, classroom or online.
+description: Apply the ethical codes and professional standards that govern a English language teacher. TRIGGERS - Use when a English language teacher needs a ethics & professional standards for learners of English of all ages and levels in a language school, classroom or online.
 category: English Language Teaching
 license: MIT
 version: 1.0

@@ -1,12 +1,6 @@
 ---
 name: domain-finder
-description: >
-  Find creative, available domain names for projects, products, and businesses. Generates candidates
-  across 5 naming strategies (invented words, blends, metaphors, compressed phrases, modified words),
-  checks real availability via whois, and optionally checks package registries and GitHub. Use when
-  the user mentions finding a domain, naming a project, brand naming, checking domain availability,
-  or needs name ideas. Also trigger when the user describes a project concept and wants naming
-  suggestions, rejects names and wants more options, or asks "what should I call this."
+description: Find creative, available domain names for projects, products, and businesses. Generates candidates across 5 naming strategies (invented words, blends, metaphors, compressed phrases, modified words), checks real availability via whois, and optionally checks package registries and GitHub. Use when the user mentions finding a domain, naming a project, brand naming, checking domain availability, or needs name ideas. Also trigger when the user describes a project concept and wants naming suggestions, rejects names and wants more options, or asks "what should I call this."
 ---
 
 # Domain Finder

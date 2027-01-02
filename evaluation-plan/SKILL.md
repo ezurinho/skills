@@ -1,14 +1,6 @@
 ---
 name: evaluation-plan
-description: |
-  Evidence-based evaluation plan for a course or a training program. Starts from the
-  decisions that the results must support, then plans measures of reaction, learning,
-  behavior on the job and results (the Kirkpatrick levels), a data collection schedule,
-  and the support that learners need to use the skills after the course. Works
-  standalone or reads the idstack project manifest. Use when asked to plan a course or
-  training evaluation, measure training effectiveness or impact, write a learner survey,
-  show ROI, or apply Kirkpatrick.
-  Framework phase: ADDIE Evaluate (summative). (idstack)
+description: "Evidence-based evaluation plan for a course or a training program. Starts from the decisions that the results must support, then plans measures of reaction, learning, behavior on the job and results (the Kirkpatrick levels), a data collection schedule, and the support that learners need to use the skills after the course. Works standalone or reads the idstack project manifest. Use when asked to plan a course or training evaluation, measure training effectiveness or impact, write a learner survey, show ROI, or apply Kirkpatrick. Framework phase: ADDIE Evaluate (summative). (idstack)"
 allowed-tools:
   - Bash
   - Read

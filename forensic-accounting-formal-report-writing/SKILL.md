@@ -1,8 +1,6 @@
 ---
 name: forensic-accounting-formal-report-writing
-description: |
-  Write formal reports as a forensic accountant that stand up to scrutiny from any reader.
-  TRIGGERS - Use when a forensic accountant needs a formal report writing for courts, insurers and businesses investigating financial wrongdoing in an accountancy firm and legal proceedings.
+description: Write formal reports as a forensic accountant that stand up to scrutiny from any reader. TRIGGERS - Use when a forensic accountant needs a formal report writing for courts, insurers and businesses investigating financial wrongdoing in an accountancy firm and legal proceedings.
 category: Forensic Accounting
 license: MIT
 version: 1.0

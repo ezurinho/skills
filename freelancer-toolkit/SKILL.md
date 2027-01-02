@@ -1,5 +1,5 @@
 ---
-name: memstack-business-freelancer-toolkit
+name: freelancer-toolkit
 description: "Use when the user says 'track my time', 'freelancer invoice', 'billable hours', 'time tracking', 'freelance finances', 'client billing', 'project hours', or needs invoicing, time tracking, or analytics patterns for freelance work. Do NOT use for general invoice templates or proposal writing."
 version: 1.0.0
 ---

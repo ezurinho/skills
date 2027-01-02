@@ -1,8 +1,6 @@
 ---
 name: environmental-monitoring
-description: |
-  Design environmental monitoring programs.
-  TRIGGERS - Use when user needs help with environmental-monitoring related tasks.
+description: Design environmental monitoring programs. TRIGGERS - Use when user needs help with environmental-monitoring related tasks.
 category: Environmental
 version: 1.0
 ---

@@ -1,5 +1,5 @@
 ---
-name: etabs
+name: etabs-router
 version: 1.0.5
 display_name: ETABS
 display_name_en: ETABS

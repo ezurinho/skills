@@ -1,7 +1,6 @@
 ---
 name: explicit-alpha-yield-intersection
-description: |
-  当显式 UMAT 的弹性试探路径可能一次或多次穿越屈服面，需要确定弹性比例 α、yield intersection、bracket、bisection 或 Pegasus 时调用。用于先按路径拓扑构造物理搜索区间，再找首个可接受交点；不用于塑性乘子 Δλ、局部子步控制、漂移修正或一般全局 cutback。
+description: 当显式 UMAT 的弹性试探路径可能一次或多次穿越屈服面，需要确定弹性比例 α、yield intersection、bracket、bisection 或 Pegasus 时调用。用于先按路径拓扑构造物理搜索区间，再找首个可接受交点；不用于塑性乘子 Δλ、局部子步控制、漂移修正或一般全局 cutback。
 ---
 
 # 显式路径的 α 屈服交点与物理分段

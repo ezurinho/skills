@@ -1,11 +1,7 @@
 ---
 name: fauna
 version: 1.0.0
-description: >
-  Fauna serverless document-relational database reference. Covers
-  FQL v10 query language, document CRUD, native relations with
-  joins, ACID transactions, index design, GraphQL API, temporal
-  queries, JS/Python SDKs, and comparison with MongoDB/DynamoDB.
+description: Fauna serverless document-relational database reference. Covers FQL v10 query language, document CRUD, native relations with joins, ACID transactions, index design, GraphQL API, temporal queries, JS/Python SDKs, and comparison with MongoDB/DynamoDB.
 author: BytesAgain
 homepage: https://bytesagain.com
 source: https://github.com/bytesagain/ai-skills

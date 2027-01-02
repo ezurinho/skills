@@ -1,5 +1,5 @@
 ---
-name: WEB-008-form-validator
+name: form-validator
 description: "Generated Agentic skill for Web Development. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

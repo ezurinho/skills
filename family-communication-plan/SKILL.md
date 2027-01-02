@@ -1,8 +1,6 @@
 ---
 name: family-communication-plan
-description: |
-  Design family communication.
-  TRIGGERS - Use when user needs help with family-communication-plan related tasks.
+description: Design family communication. TRIGGERS - Use when user needs help with family-communication-plan related tasks.
 category: Parenting
 version: 1.0
 ---

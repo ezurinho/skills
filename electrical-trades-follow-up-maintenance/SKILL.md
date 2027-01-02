@@ -1,8 +1,6 @@
 ---
 name: electrical-trades-follow-up-maintenance
-description: |
-  Plan follow-up and maintenance so gains for homeowners, businesses and contractors are checked and sustained.
-  TRIGGERS - Use when a electrician needs a follow-up & maintenance schedule for homeowners, businesses and contractors in homes, sites and commercial premises.
+description: Plan follow-up and maintenance so gains for homeowners, businesses and contractors are checked and sustained. TRIGGERS - Use when a electrician needs a follow-up & maintenance schedule for homeowners, businesses and contractors in homes, sites and commercial premises.
 category: Electrical Trades
 license: MIT
 version: 1.0

@@ -1,8 +1,6 @@
 ---
 name: facilities-management-incident-report
-description: |
-  Respond to, record and learn from incidents involving building occupants, owners and service teams in commercial buildings and campuses.
-  TRIGGERS - Use when a facilities manager needs a incident reporting & response for building occupants, owners and service teams in commercial buildings and campuses.
+description: Respond to, record and learn from incidents involving building occupants, owners and service teams in commercial buildings and campuses. TRIGGERS - Use when a facilities manager needs a incident reporting & response for building occupants, owners and service teams in commercial buildings and campuses.
 category: Facilities Management
 license: MIT
 version: 1.0

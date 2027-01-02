@@ -1,5 +1,5 @@
 ---
-name: FIN-015-expense-categorizer
+name: expense-categorizer
 description: "Generated Transformative skill for Finance. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

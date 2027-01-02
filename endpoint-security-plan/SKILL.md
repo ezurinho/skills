@@ -1,8 +1,6 @@
 ---
 name: endpoint-security-plan
-description: |
-  Design endpoint security strategies.
-  TRIGGERS - Use when user needs help with endpoint-security-plan related tasks.
+description: Design endpoint security strategies. TRIGGERS - Use when user needs help with endpoint-security-plan related tasks.
 category: Cybersecurity
 version: 1.0
 ---

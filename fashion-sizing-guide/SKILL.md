@@ -1,8 +1,6 @@
 ---
 name: fashion-sizing-guide
-description: |
-  Create comprehensive sizing guides for apparel.
-  TRIGGERS - Use when user needs help with fashion-sizing-guide related tasks.
+description: Create comprehensive sizing guides for apparel. TRIGGERS - Use when user needs help with fashion-sizing-guide related tasks.
 category: Fashion
 version: 1.0
 ---

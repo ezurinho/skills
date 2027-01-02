@@ -1,8 +1,6 @@
 ---
 name: family-law-case-conference-notes
-description: |
-  Prepare for, contribute to and record case conferences and multi-professional meetings.
-  TRIGGERS - Use when a family law solicitor needs a case conference & meeting notes for clients dealing with divorce, children and family finances in a law firm and family court.
+description: Prepare for, contribute to and record case conferences and multi-professional meetings. TRIGGERS - Use when a family law solicitor needs a case conference & meeting notes for clients dealing with divorce, children and family finances in a law firm and family court.
 category: Family Law
 license: MIT
 version: 1.0

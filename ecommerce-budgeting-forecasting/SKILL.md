@@ -2,7 +2,7 @@
 name: ecommerce-budgeting-forecasting
 description: "Build rolling operating budgets for marketing spend, inventory purchases, and operations with variance analysis, scenario modeling, and budget utilization alerts"
 category: data-analytics
-risk: safe
+risk: low
 source: curated
 date_added: "2026-03-12"
 tags: [budgeting, forecasting, financial-planning]

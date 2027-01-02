@@ -1,8 +1,6 @@
 ---
 name: freelance-automation-setup
-description: |
-  Automate freelance workflows.
-  TRIGGERS - Use when user needs help with freelance-automation-setup related tasks.
+description: Automate freelance workflows. TRIGGERS - Use when user needs help with freelance-automation-setup related tasks.
 category: Freelance
 version: 1.0
 ---

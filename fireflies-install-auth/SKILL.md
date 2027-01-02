@@ -1,7 +1,6 @@
 ---
 name: fireflies-install-auth
-description: >-
-  Establish a least-privilege Fireflies API identity, protect its bearer key, and prove the authenticated GraphQL boundary without exposing meeting data. Use when bootstrapping or repairing an integration. Trigger with "configure Fireflies API", "Fireflies auth failed", or "rotate Fireflies key".
+description: Establish a least-privilege Fireflies API identity, protect its bearer key, and prove the authenticated GraphQL boundary without exposing meeting data. Use when bootstrapping or repairing an integration. Trigger with "configure Fireflies API", "Fireflies auth failed", or "rotate Fireflies key".
 allowed-tools: Read,Glob,Grep,Write,Edit
 argument-hint: "<repository-path> <environment>"
 version: 1.12.0

@@ -1,5 +1,5 @@
 ---
-name: ai-council-facilitator
+name: facilitator
 description: Facilitator lens for ai-council—clarifies the question, asks what the user thinks, probes values and constraints, and summarizes their input before synthesis. Use as part of @ai-council or when involving the user in multi-angle analysis.
 disable-model-invocation: true
 ---

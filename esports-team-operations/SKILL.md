@@ -1,8 +1,6 @@
 ---
 name: esports-team-operations
-description: |
-  Design esports team operations with management.
-  TRIGGERS - Use when user needs help with esports-team-operations related tasks.
+description: Design esports team operations with management. TRIGGERS - Use when user needs help with esports-team-operations related tasks.
 category: Gaming
 version: 1.0
 ---

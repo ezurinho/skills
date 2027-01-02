@@ -1,8 +1,6 @@
 ---
 name: elderly-care-progress-review
-description: |
-  Review progress for older people and their families against their plan and adjust it with evidence.
-  TRIGGERS - Use when a elderly care worker and nurse needs a progress review & adjustment for older people and their families in care homes and people's own homes.
+description: Review progress for older people and their families against their plan and adjust it with evidence. TRIGGERS - Use when a elderly care worker and nurse needs a progress review & adjustment for older people and their families in care homes and people's own homes.
 category: Elderly Care
 license: MIT
 version: 1.0

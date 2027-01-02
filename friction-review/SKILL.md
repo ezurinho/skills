@@ -1,15 +1,6 @@
 ---
 name: friction-review
-description: >-
-  Multi-axis adversarial review using friction engineering. Routes a spec,
-  plan, ADR, service design, schema, or any design artifact through 5 specialized
-  reviewers with explicit prohibitions. Each reviewer tags positions as [sound],
-  [contestable], [blind_spot], or [refuted]. Returns a consolidated friction
-  report for human arbitration before implementation begins.
-  Use when reviewing feature specs, architecture decisions, service designs,
-  database schemas, or any artifact where hidden assumptions must be surfaced.
-  WHEN NOT: code already written (use code-review), routine CRUD with no design
-  decisions, quick one-off questions, or post-implementation reviews.
+description: "Multi-axis adversarial review using friction engineering. Routes a spec, plan, ADR, service design, schema, or any design artifact through 5 specialized reviewers with explicit prohibitions. Each reviewer tags positions as [sound], [contestable], [blind_spot], or [refuted]. Returns a consolidated friction report for human arbitration before implementation begins. Use when reviewing feature specs, architecture decisions, service designs, database schemas, or any artifact where hidden assumptions must be surfaced. WHEN NOT: code already written (use code-review), routine CRUD with no design decisions, quick one-off questions, or post-implementation reviews."
 model: opus
 effort: high
 allowed-tools: Read, Grep, Glob, Bash, Agent

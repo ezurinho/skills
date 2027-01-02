@@ -1,8 +1,6 @@
 ---
 name: field-trip-childcare
-description: |
-  Plan field trips for childcare programs.
-  TRIGGERS - Use when user needs help with field-trip-childcare related tasks.
+description: Plan field trips for childcare programs. TRIGGERS - Use when user needs help with field-trip-childcare related tasks.
 category: Childcare
 version: 1.0
 ---

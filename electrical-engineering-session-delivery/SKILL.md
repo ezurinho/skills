@@ -1,8 +1,6 @@
 ---
 name: electrical-engineering-session-delivery
-description: |
-  Prepare for and deliver a professional session or appointment for energy, manufacturing and building clients in design offices, plants and substations.
-  TRIGGERS - Use when a electrical engineer needs a session delivery guide for energy, manufacturing and building clients in design offices, plants and substations.
+description: Prepare for and deliver a professional session or appointment for energy, manufacturing and building clients in design offices, plants and substations. TRIGGERS - Use when a electrical engineer needs a session delivery guide for energy, manufacturing and building clients in design offices, plants and substations.
 category: Electrical Engineering
 license: MIT
 version: 1.0

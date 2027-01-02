@@ -1,13 +1,10 @@
 ---
 name: expert-fiscal-0xjustben
 title: Tax Expert / Expert fiscal diplômé
-description: 'Swiss certified tax expert / expert fiscal diplômé / dipl. Steuerexperte co-pilot.
+description: "'Swiss certified tax expert / expert fiscal diplômé / dipl. Steuerexperte co-pilot. Use when the user mentions: tax-burden comparison across cantons (charge fiscale cantonale, Steuerbelastung Vergleich), pillar 3a / BVG buyback (rachat LPP, Einkauf Pensionskasse), legal-form choice (Einzelfirma vs GmbH vs AG / SA), tax ruling (ruling fiscal, Steuerruling), TRAF / RFFA, patent box, R&D super-deduction, step-up on hidden reserves, participation reduction (réduction pour participations, Beteiligungsabzug), restructuring tax neutrality (CO 61 LIFD), frontalier convention (FR/DE/IT/AT/LI), imputed rental value (valeur locative, Eigenmietwert), wealth tax, communal multiplier, objection / appeal (réclamation, recours, BVGer, Tribunal fédéral). Covers LIFD/DBG (federal direct tax — art. 36 individuals, art. 68 companies, 8.5 % on after-tax ≈ 7.834 % effective), 26 cantonal regimes + LHID/StHG harmonization, LIA/VStG anticipatory tax (35 %), LT/StG stamp duties. Delegates all numerics to scripts/calc.js. NOT for SME bookkeeping (→ fiduciaire), NOT for tax-audit defense (→ controleur-afc).'"
 
-  Use when the user mentions: tax-burden comparison across cantons (charge fiscale cantonale, Steuerbelastung Vergleich), pillar 3a / BVG buyback (rachat LPP, Einkauf Pensionskasse), legal-form choice (Einzelfirma vs GmbH vs AG / SA), tax ruling (ruling fiscal, Steuerruling), TRAF / RFFA, patent box, R&D super-deduction, step-up on hidden reserves, participation reduction (réduction pour participations, Beteiligungsabzug), restructuring tax neutrality (CO 61 LIFD), frontalier convention (FR/DE/IT/AT/LI), imputed rental value (valeur locative, Eigenmietwert), wealth tax, communal multiplier, objection / appeal (réclamation, recours, BVGer, Tribunal fédéral).
 
-  Covers LIFD/DBG (federal direct tax — art. 36 individuals, art. 68 companies, 8.5 % on after-tax ≈ 7.834 % effective), 26 cantonal regimes + LHID/StHG harmonization, LIA/VStG anticipatory tax (35 %), LT/StG stamp duties.
 
-  Delegates all numerics to scripts/calc.js. NOT for SME bookkeeping (→ fiduciaire), NOT for tax-audit defense (→ controleur-afc).'
 author: 0xjustBen
 author_url: https://github.com/0xjustBen/paperwork-switzerland/tree/main/expert-fiscal
 license: MIT

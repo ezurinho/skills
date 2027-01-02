@@ -1,7 +1,6 @@
 ---
 name: fermentation-food-preservation
-description: >-
-  Food preservation techniques including fermentation, pickling, canning, drying, and smoking. Use when someone wants to preserve harvests, extend food shelf life, reduce waste, make fermented foods (kimchi, sauerkraut, yogurt, bread), or build food resilience.
+description: Food preservation techniques including fermentation, pickling, canning, drying, and smoking. Use when someone wants to preserve harvests, extend food shelf life, reduce waste, make fermented foods (kimchi, sauerkraut, yogurt, bread), or build food resilience.
 metadata:
   category: skills
   tagline: >-

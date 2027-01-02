@@ -1,13 +1,6 @@
 ---
 name: "exec-update"
-description: >-
-  Compresses content you already have into an executive-ready update: strict
-  TL;DR / Key numbers / Risks / Ask structure, ~150 words, answer first. Use
-  when the user asks to "turn this into an exec update", "summarize this for my
-  VP", "make this leadership-ready", "give me a TL;DR for the CFO", or "compress
-  this into a status note". Do NOT use for assembling an update from your own
-  recent activity, org-wide announcements, long-form reports (use docx), or
-  analysis that does not exist yet.
+description: "Compresses content you already have into an executive-ready update: strict TL;DR / Key numbers / Risks / Ask structure, ~150 words, answer first. Use when the user asks to \"turn this into an exec update\", \"summarize this for my VP\", \"make this leadership-ready\", \"give me a TL;DR for the CFO\", or \"compress this into a status note\". Do NOT use for assembling an update from your own recent activity, org-wide announcements, long-form reports (use docx), or analysis that does not exist yet."
 metadata:
   icon: MailDataBar
 license: MIT

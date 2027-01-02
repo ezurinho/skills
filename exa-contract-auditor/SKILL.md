@@ -1,11 +1,6 @@
 ---
 name: exa-contract-auditor
-description: |
-  Audit source code and saved requests for Exa search API fields that are removed, ignored, misplaced,
-  deprecated or legacy, and report each by file and line with its replacement. Rules are generated from
-  Exa's OpenAPI spec and dated. Reads files only: no key, no network, no edits. Use when upgrading an Exa
-  integration, reviewing code that calls Exa, or finding out why a parameter has no effect. Trigger with
-  "is our Exa code out of date", "why is this Exa parameter ignored" or "check before the Exa upgrade".
+description: "Audit source code and saved requests for Exa search API fields that are removed, ignored, misplaced, deprecated or legacy, and report each by file and line with its replacement. Rules are generated from Exa's OpenAPI spec and dated. Reads files only: no key, no network, no edits. Use when upgrading an Exa integration, reviewing code that calls Exa, or finding out why a parameter has no effect. Trigger with \"is our Exa code out of date\", \"why is this Exa parameter ignored\" or \"check before the Exa upgrade\"."
 allowed-tools: Read, Glob, Bash(python3:*)
 version: 2.0.0
 author: Jeremy Longshore <jeremy@intentsolutions.io>

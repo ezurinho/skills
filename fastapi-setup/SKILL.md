@@ -1,5 +1,5 @@
 ---
-name: FastAPI高性能API
+name: fastapi-setup
 description: "当开发FastAPI应用时，分析路由设计，优化异步处理，解决性能问题。验证API架构，设计高性能服务，和最佳实践。"
 license: MIT
 ---

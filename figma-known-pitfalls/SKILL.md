@@ -1,16 +1,11 @@
 ---
 name: figma-known-pitfalls
-description: 'Avoid the most common Figma API integration mistakes and anti-patterns.
+description: "'Avoid the most common Figma API integration mistakes and anti-patterns. Use when reviewing Figma code, onboarding new developers, or auditing an existing Figma integration. Trigger with phrases like \"figma mistakes\", \"figma anti-patterns\", \"figma pitfalls\", \"figma code review\", \"figma what not to do\". '"
 
-  Use when reviewing Figma code, onboarding new developers,
 
-  or auditing an existing Figma integration.
 
-  Trigger with phrases like "figma mistakes", "figma anti-patterns",
 
-  "figma pitfalls", "figma code review", "figma what not to do".
 
-  '
 allowed-tools: Read, Grep
 version: 1.7.0
 license: MIT

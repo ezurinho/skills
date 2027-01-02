@@ -1,8 +1,6 @@
 ---
 name: fleet-management-follow-up-maintenance
-description: |
-  Plan follow-up and maintenance so gains for businesses operating vehicle fleets and their drivers are checked and sustained.
-  TRIGGERS - Use when a fleet manager needs a follow-up & maintenance schedule for businesses operating vehicle fleets and their drivers in transport depots and offices.
+description: Plan follow-up and maintenance so gains for businesses operating vehicle fleets and their drivers are checked and sustained. TRIGGERS - Use when a fleet manager needs a follow-up & maintenance schedule for businesses operating vehicle fleets and their drivers in transport depots and offices.
 category: Fleet Management
 license: MIT
 version: 1.0

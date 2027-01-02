@@ -1,5 +1,5 @@
 ---
-name: 实体 (Entity)
+name: entity
 description: "在DDD中具有唯一身份标识和生命周期的对象，通过身份而非属性值相等判断。"
 ---
 

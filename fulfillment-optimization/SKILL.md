@@ -1,8 +1,6 @@
 ---
 name: fulfillment-optimization
-description: |
-  Optimize fulfillment operations for speed and cost.
-  TRIGGERS - Use when user needs help with fulfillment-optimization related tasks.
+description: Optimize fulfillment operations for speed and cost. TRIGGERS - Use when user needs help with fulfillment-optimization related tasks.
 category: Ecommerce
 version: 1.0
 ---

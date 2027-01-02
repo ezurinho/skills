@@ -1,12 +1,6 @@
 ---
 name: elevenlabs-local-dev-loop
-description: |
-  Use when setting up a local ElevenLabs dev environment for a TTS/voice
-  project and you need SDK mocking, hot reload, quota-aware iteration, and
-  audio-output testing that does not burn character quota during development.
-  Trigger with "elevenlabs dev setup", "elevenlabs local development",
-  "elevenlabs dev environment", "develop with elevenlabs", "test elevenlabs
-  locally".
+description: Use when setting up a local ElevenLabs dev environment for a TTS/voice project and you need SDK mocking, hot reload, quota-aware iteration, and audio-output testing that does not burn character quota during development. Trigger with "elevenlabs dev setup", "elevenlabs local development", "elevenlabs dev environment", "develop with elevenlabs", "test elevenlabs locally".
 allowed-tools: Read, Write, Edit, Bash(npm:*), Bash(pnpm:*)
 version: 1.6.0
 license: MIT

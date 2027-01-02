@@ -1,8 +1,6 @@
 ---
 name: excess-surplus-guide
-description: |
-  Guide excess and surplus lines.
-  TRIGGERS - Use when user needs help with excess-surplus-guide related tasks.
+description: Guide excess and surplus lines. TRIGGERS - Use when user needs help with excess-surplus-guide related tasks.
 category: Insurance
 version: 1.0
 ---

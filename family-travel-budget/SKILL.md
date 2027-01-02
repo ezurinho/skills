@@ -1,8 +1,6 @@
 ---
 name: family-travel-budget
-description: |
-  Plan family travel budgets.
-  TRIGGERS - Use when user needs help with family-travel-budget related tasks.
+description: Plan family travel budgets. TRIGGERS - Use when user needs help with family-travel-budget related tasks.
 category: Parenting
 version: 1.0
 ---

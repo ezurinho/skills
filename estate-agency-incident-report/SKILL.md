@@ -1,8 +1,6 @@
 ---
 name: estate-agency-incident-report
-description: |
-  Respond to, record and learn from incidents involving home sellers, buyers and landlords in estate agency offices and properties.
-  TRIGGERS - Use when a estate agent needs a incident reporting & response for home sellers, buyers and landlords in estate agency offices and properties.
+description: Respond to, record and learn from incidents involving home sellers, buyers and landlords in estate agency offices and properties. TRIGGERS - Use when a estate agent needs a incident reporting & response for home sellers, buyers and landlords in estate agency offices and properties.
 category: Estate Agency
 license: MIT
 version: 1.0

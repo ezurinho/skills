@@ -1,8 +1,6 @@
 ---
 name: event-invitation-email
-description: |
-  Write event invitation email series.
-  TRIGGERS - Use when user needs help with event-invitation-email related tasks.
+description: Write event invitation email series. TRIGGERS - Use when user needs help with event-invitation-email related tasks.
 category: Content Creation
 version: 1.0
 ---

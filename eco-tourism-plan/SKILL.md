@@ -1,8 +1,6 @@
 ---
 name: eco-tourism-plan
-description: |
-  Design eco-tourism programs with sustainability.
-  TRIGGERS - Use when user needs help with eco-tourism-plan related tasks.
+description: Design eco-tourism programs with sustainability. TRIGGERS - Use when user needs help with eco-tourism-plan related tasks.
 category: Travel
 version: 1.0
 ---

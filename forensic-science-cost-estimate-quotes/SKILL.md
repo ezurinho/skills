@@ -1,8 +1,6 @@
 ---
 name: forensic-science-cost-estimate-quotes
-description: |
-  Build transparent, defensible cost estimates and quotes as a forensic scientist.
-  TRIGGERS - Use when a forensic scientist needs a cost estimates & quotes for police, courts and legal teams in laboratories and crime scenes.
+description: Build transparent, defensible cost estimates and quotes as a forensic scientist. TRIGGERS - Use when a forensic scientist needs a cost estimates & quotes for police, courts and legal teams in laboratories and crime scenes.
 category: Forensic Science
 license: MIT
 version: 1.0

@@ -1,8 +1,6 @@
 ---
 name: financial-aid-strategy
-description: |
-  Design financial aid strategies.
-  TRIGGERS - Use when user needs help with financial-aid-strategy related tasks.
+description: Design financial aid strategies. TRIGGERS - Use when user needs help with financial-aid-strategy related tasks.
 category: Education
 version: 1.0
 ---

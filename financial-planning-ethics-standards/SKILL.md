@@ -1,8 +1,6 @@
 ---
 name: financial-planning-ethics-standards
-description: |
-  Apply the ethical codes and professional standards that govern a financial planner.
-  TRIGGERS - Use when a financial planner needs a ethics & professional standards for individuals and families planning their financial future in a financial planning firm and client meetings.
+description: Apply the ethical codes and professional standards that govern a financial planner. TRIGGERS - Use when a financial planner needs a ethics & professional standards for individuals and families planning their financial future in a financial planning firm and client meetings.
 category: Financial Planning
 license: MIT
 version: 1.0

@@ -1,15 +1,6 @@
 ---
 name: flora-refine-loop
-description: >
-  Drive a FLORA generation to a stated goal with a generate → evaluate → refine loop
-  that stops. Uses a free vision judge to score each candidate against the goal, names
-  the specific defect, changes the prompt to fix it, and halts when the goal is met, the
-  defect stops moving, or the budget cap is hit. Use when the user has a precise target
-  and the first result is wrong — "make it more…", "that's not quite right", "closer but
-  the X is off", "keep going until it looks like Y". Use it especially when someone is
-  re-running the same prompt hoping for a better roll. Do not use for exploratory work
-  with no defined goal, and do not use to generate many different items — that is
-  flora-batch-generate.
+description: Drive a FLORA generation to a stated goal with a generate → evaluate → refine loop that stops. Uses a free vision judge to score each candidate against the goal, names the specific defect, changes the prompt to fix it, and halts when the goal is met, the defect stops moving, or the budget cap is hit. Use when the user has a precise target and the first result is wrong — "make it more…", "that's not quite right", "closer but the X is off", "keep going until it looks like Y". Use it especially when someone is re-running the same prompt hoping for a better roll. Do not use for exploratory work with no defined goal, and do not use to generate many different items — that is flora-batch-generate.
 ---
 
 # flora-refine-loop

@@ -1,8 +1,6 @@
 ---
 name: forensic-accounting-scheduling-workload
-description: |
-  Plan schedules, caseloads and turnaround times for a forensic accountant in an accountancy firm and legal proceedings.
-  TRIGGERS - Use when a forensic accountant needs a scheduling & workload management for courts, insurers and businesses investigating financial wrongdoing in an accountancy firm and legal proceedings.
+description: Plan schedules, caseloads and turnaround times for a forensic accountant in an accountancy firm and legal proceedings. TRIGGERS - Use when a forensic accountant needs a scheduling & workload management for courts, insurers and businesses investigating financial wrongdoing in an accountancy firm and legal proceedings.
 category: Forensic Accounting
 license: MIT
 version: 1.0

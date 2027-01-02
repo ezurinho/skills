@@ -1,8 +1,6 @@
 ---
 name: electrical-trades-records-documentation
-description: |
-  Create and maintain accurate, auditable records for work with homeowners, businesses and contractors.
-  TRIGGERS - Use when a electrician needs a records & documentation for homeowners, businesses and contractors in homes, sites and commercial premises.
+description: Create and maintain accurate, auditable records for work with homeowners, businesses and contractors. TRIGGERS - Use when a electrician needs a records & documentation for homeowners, businesses and contractors in homes, sites and commercial premises.
 category: Electrical Trades
 license: MIT
 version: 1.0

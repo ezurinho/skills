@@ -1,4 +1,5 @@
 ---
+name: eu-tarkistus
 description: Use when the user asks for an analysis, report or summary of customer data that must not leave the EU, or asks what happened to the data during processing.
 ---
 

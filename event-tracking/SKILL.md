@@ -1,12 +1,6 @@
 ---
 name: event-tracking
-description: >-
-  Builds event tracking, activity feeds, and webhook systems following 37signals
-  patterns with a generic Event model and Eventable concern. Use when implementing
-  audit trails, activity feeds, event recording, webhooks, or when user mentions
-  events, tracking, webhooks, or activity logs.
-  WHEN NOT: For state changes as records (use state-records), for background
-  job patterns (use job-patterns), for mailer delivery (use mailer-patterns).
+description: "Builds event tracking, activity feeds, and webhook systems following 37signals patterns with a generic Event model and Eventable concern. Use when implementing audit trails, activity feeds, event recording, webhooks, or when user mentions events, tracking, webhooks, or activity logs. WHEN NOT: For state changes as records (use state-records), for background job patterns (use job-patterns), for mailer delivery (use mailer-patterns)."
 license: MIT
 compatibility: Ruby 3.3+, Rails 8.0+, Solid Queue
 ---

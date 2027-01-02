@@ -1,8 +1,6 @@
 ---
 name: early-childhood-education-intake-assessment
-description: |
-  Run a structured intake and initial assessment for young children and their families in a nursery or early years setting.
-  TRIGGERS - Use when a early years educator needs a intake & initial assessment for young children and their families in a nursery or early years setting.
+description: Run a structured intake and initial assessment for young children and their families in a nursery or early years setting. TRIGGERS - Use when a early years educator needs a intake & initial assessment for young children and their families in a nursery or early years setting.
 category: Early Childhood Education
 license: MIT
 version: 1.0

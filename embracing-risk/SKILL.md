@@ -1,7 +1,6 @@
 ---
 name: embracing-risk
-description: >-
-  Apply Google SRE risk thinking: reliability targets below 100%, cost of reliability, and risk as a product decision. Use when setting targets, debating uptime goals, or pushing back on perfectionism.
+description: "Apply Google SRE risk thinking: reliability targets below 100%, cost of reliability, and risk as a product decision. Use when setting targets, debating uptime goals, or pushing back on perfectionism."
 ---
 
 # Embracing Risk

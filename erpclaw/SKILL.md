@@ -1,11 +1,7 @@
 ---
 name: erpclaw
 version: 3.1.1
-description: >
-  AI-native ERP system. Full accounting, invoicing, inventory, purchasing,
-  tax, billing, HR, payroll, advanced accounting (ASC 606/842, intercompany, consolidation),
-  and financial reporting in a single install. 365+ actions across 14 domains.
-  Modular expansion via GitHub-hosted modules. Double-entry GL, immutable audit trail, US GAAP.
+description: AI-native ERP system. Full accounting, invoicing, inventory, purchasing, tax, billing, HR, payroll, advanced accounting (ASC 606/842, intercompany, consolidation), and financial reporting in a single install. 365+ actions across 14 domains. Modular expansion via GitHub-hosted modules. Double-entry GL, immutable audit trail, US GAAP.
 author: AvanSaber / Nikhil Jathar
 homepage: https://www.erpclaw.ai
 source: https://github.com/avansaber/erpclaw

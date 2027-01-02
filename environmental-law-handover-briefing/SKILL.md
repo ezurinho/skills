@@ -1,8 +1,6 @@
 ---
 name: environmental-law-handover-briefing
-description: |
-  Hand over developers, businesses and community groups or active work to another professional without losing critical detail.
-  TRIGGERS - Use when a environmental solicitor needs a handover briefing for developers, businesses and community groups in a law firm and planning inquiries.
+description: Hand over developers, businesses and community groups or active work to another professional without losing critical detail. TRIGGERS - Use when a environmental solicitor needs a handover briefing for developers, businesses and community groups in a law firm and planning inquiries.
 category: Environmental Law
 license: MIT
 version: 1.0

@@ -1,8 +1,6 @@
 ---
 name: food-packaging-design
-description: |
-  Design food packaging with branding and compliance.
-  TRIGGERS - Use when user needs help with food-packaging-design related tasks.
+description: Design food packaging with branding and compliance. TRIGGERS - Use when user needs help with food-packaging-design related tasks.
 category: Food & Beverage
 version: 1.0
 ---

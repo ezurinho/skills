@@ -1,8 +1,6 @@
 ---
 name: fashion-rental-platform
-description: |
-  Design fashion rental platforms.
-  TRIGGERS - Use when user needs help with fashion-rental-platform related tasks.
+description: Design fashion rental platforms. TRIGGERS - Use when user needs help with fashion-rental-platform related tasks.
 category: Fashion
 version: 1.0
 ---

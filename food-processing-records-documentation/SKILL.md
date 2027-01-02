@@ -1,8 +1,6 @@
 ---
 name: food-processing-records-documentation
-description: |
-  Create and maintain accurate, auditable records for work with retailers, wholesalers and consumers.
-  TRIGGERS - Use when a food production manager needs a records & documentation for retailers, wholesalers and consumers in food factories and processing plants.
+description: Create and maintain accurate, auditable records for work with retailers, wholesalers and consumers. TRIGGERS - Use when a food production manager needs a records & documentation for retailers, wholesalers and consumers in food factories and processing plants.
 category: Food Processing
 license: MIT
 version: 1.0

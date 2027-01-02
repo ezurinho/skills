@@ -1,8 +1,6 @@
 ---
 name: engagement-letter
-description: |
-  Write engagement letter templates for accounting.
-  TRIGGERS - Use when user needs help with engagement-letter related tasks.
+description: Write engagement letter templates for accounting. TRIGGERS - Use when user needs help with engagement-letter related tasks.
 category: Accounting
 version: 1.0
 ---

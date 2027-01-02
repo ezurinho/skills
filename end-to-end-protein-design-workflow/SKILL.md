@@ -1,15 +1,7 @@
 ---
 name: end-to-end-protein-design-workflow
-description: >
-  End-to-end protein design pipeline guide across preparation, generation, validation, and filtering.
-  Use this skill when: (1) Starting a new protein design project,
-  (2) Need step-by-step workflow guidance,
-  (3) Understanding the full design pipeline,
-  (4) Planning compute resources and timelines,
-  (5) Integrating multiple design tools.
+description: "End-to-end protein design pipeline guide across preparation, generation, validation, and filtering. Use this skill when: (1) Starting a new protein design project, (2) Need step-by-step workflow guidance, (3) Understanding the full design pipeline, (4) Planning compute resources and timelines, (5) Integrating multiple design tools. For tool selection, use binder-design-tool-selection. For QC thresholds, use protein-design-qc."
 
-  For tool selection, use binder-design-tool-selection.
-  For QC thresholds, use protein-design-qc.
 license: MIT
 category: orchestration
 tags: [guidance, pipeline, workflow]

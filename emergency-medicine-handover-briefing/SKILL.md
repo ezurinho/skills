@@ -1,8 +1,6 @@
 ---
 name: emergency-medicine-handover-briefing
-description: |
-  Hand over patients arriving with acute illness or injury or active work to another professional without losing critical detail.
-  TRIGGERS - Use when a emergency physician needs a handover briefing for patients arriving with acute illness or injury in a hospital emergency department.
+description: Hand over patients arriving with acute illness or injury or active work to another professional without losing critical detail. TRIGGERS - Use when a emergency physician needs a handover briefing for patients arriving with acute illness or injury in a hospital emergency department.
 category: Emergency Medicine
 license: MIT
 version: 1.0

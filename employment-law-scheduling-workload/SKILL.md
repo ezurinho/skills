@@ -1,8 +1,6 @@
 ---
 name: employment-law-scheduling-workload
-description: |
-  Plan schedules, caseloads and turnaround times for a employment solicitor in a law firm and employment tribunals.
-  TRIGGERS - Use when a employment solicitor needs a scheduling & workload management for employees, employers and HR teams in a law firm and employment tribunals.
+description: Plan schedules, caseloads and turnaround times for a employment solicitor in a law firm and employment tribunals. TRIGGERS - Use when a employment solicitor needs a scheduling & workload management for employees, employers and HR teams in a law firm and employment tribunals.
 category: Employment Law
 license: MIT
 version: 1.0

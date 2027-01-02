@@ -1,8 +1,6 @@
 ---
 name: employment-law-progress-review
-description: |
-  Review progress for employees, employers and HR teams against their plan and adjust it with evidence.
-  TRIGGERS - Use when a employment solicitor needs a progress review & adjustment for employees, employers and HR teams in a law firm and employment tribunals.
+description: Review progress for employees, employers and HR teams against their plan and adjust it with evidence. TRIGGERS - Use when a employment solicitor needs a progress review & adjustment for employees, employers and HR teams in a law firm and employment tribunals.
 category: Employment Law
 license: MIT
 version: 1.0

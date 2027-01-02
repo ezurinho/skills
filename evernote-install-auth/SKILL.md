@@ -1,16 +1,11 @@
 ---
 name: evernote-install-auth
-description: 'Install and configure Evernote SDK and OAuth authentication.
+description: "'Install and configure Evernote SDK and OAuth authentication. Use when setting up a new Evernote integration, configuring API keys, or initializing Evernote in your project. Trigger with phrases like \"install evernote\", \"setup evernote\", \"evernote auth\", \"configure evernote API\", \"evernote oauth\". '"
 
-  Use when setting up a new Evernote integration, configuring API keys,
 
-  or initializing Evernote in your project.
 
-  Trigger with phrases like "install evernote", "setup evernote",
 
-  "evernote auth", "configure evernote API", "evernote oauth".
 
-  '
 allowed-tools: Read, Write, Edit, Bash(npm:*), Bash(pip:*), Grep
 version: 1.13.0
 license: MIT

@@ -1,8 +1,6 @@
 ---
 name: founder-agreement
-description: |
-  Write founder agreements.
-  TRIGGERS - Use when user needs help with founder-agreement related tasks.
+description: Write founder agreements. TRIGGERS - Use when user needs help with founder-agreement related tasks.
 category: Startup
 version: 1.0
 ---

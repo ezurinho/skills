@@ -1,8 +1,6 @@
 ---
 name: f-and-i-menu
-description: |
-  Design F&I product menus for dealership presentations.
-  TRIGGERS - Use when user needs help with f-and-i-menu related tasks.
+description: Design F&I product menus for dealership presentations. TRIGGERS - Use when user needs help with f-and-i-menu related tasks.
 category: Automotive
 version: 1.0
 ---

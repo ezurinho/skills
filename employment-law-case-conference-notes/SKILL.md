@@ -1,8 +1,6 @@
 ---
 name: employment-law-case-conference-notes
-description: |
-  Prepare for, contribute to and record case conferences and multi-professional meetings.
-  TRIGGERS - Use when a employment solicitor needs a case conference & meeting notes for employees, employers and HR teams in a law firm and employment tribunals.
+description: Prepare for, contribute to and record case conferences and multi-professional meetings. TRIGGERS - Use when a employment solicitor needs a case conference & meeting notes for employees, employers and HR teams in a law firm and employment tribunals.
 category: Employment Law
 license: MIT
 version: 1.0

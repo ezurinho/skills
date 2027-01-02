@@ -1,8 +1,6 @@
 ---
 name: forestry-management-client-explanation
-description: |
-  Explain complex forest manager matters to timber buyers, landowners and conservation bodies in plain, honest language.
-  TRIGGERS - Use when a forest manager needs a client explanation & communication guide for timber buyers, landowners and conservation bodies in forests and woodland estates.
+description: Explain complex forest manager matters to timber buyers, landowners and conservation bodies in plain, honest language. TRIGGERS - Use when a forest manager needs a client explanation & communication guide for timber buyers, landowners and conservation bodies in forests and woodland estates.
 category: Forestry Management
 license: MIT
 version: 1.0

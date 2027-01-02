@@ -1,16 +1,6 @@
 ---
 name: dotnet-central-package-management
-description: >
-  Set up Central Package Management (CPM) and a shared build policy in a .NET
-  repository: `Directory.Packages.props` owns every package version,
-  `Directory.Build.props` owns common compiler settings and analyzer packages,
-  and `.editorconfig` owns analyzer severities. Use when asked to centralize
-  package versions, migrate to `Directory.Packages.props` / `Directory.Build.props`,
-  make a build warning-free, enable `TreatWarningsAsErrors`, or wire up
-  Roslynator / Meziantou / SDK analyzers. Triggers: CPM, central package
-  management, Directory.Packages.props, Directory.Build.props, PackageVersion,
-  централизованные версии пакетов, централизованное управление пакетами,
-  анализаторы кода.
+description: "Set up Central Package Management (CPM) and a shared build policy in a .NET repository: `Directory.Packages.props` owns every package version, `Directory.Build.props` owns common compiler settings and analyzer packages, and `.editorconfig` owns analyzer severities. Use when asked to centralize package versions, migrate to `Directory.Packages.props` / `Directory.Build.props`, make a build warning-free, enable `TreatWarningsAsErrors`, or wire up Roslynator / Meziantou / SDK analyzers. Triggers: CPM, central package management, Directory.Packages.props, Directory.Build.props, PackageVersion, централизованные версии пакетов, централизованное управление пакетами, анализаторы кода."
 ---
 
 # Central Package Management + shared build policy for .NET

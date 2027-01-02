@@ -1,12 +1,6 @@
 ---
-name: esp-who-skill
-description: >-
-  AI Skill for Espressif ESP-WHO image processing / AI vision framework. Used when developing
-  face detection, face recognition, pedestrian/cat/dog detection, and QR code recognition
-  firmware on ESP32-S3 and ESP32-P4 using the ESP-WHO component library and its examples.
-  Trigger words: "ESP-WHO", "esp-who", "人脸检测", "人脸识别", "行人检测", "二维码识别",
-  "WhoDetect", "WhoRecognition", "WhoQRCode", "WhoFrameCap", "ESP32-S3-EYE", "ESP32-P4",
-  "ESP-DL", "目标检测", "face recognition", "object detect"
+name: esp-who
+description: "AI Skill for Espressif ESP-WHO image processing / AI vision framework. Used when developing face detection, face recognition, pedestrian/cat/dog detection, and QR code recognition firmware on ESP32-S3 and ESP32-P4 using the ESP-WHO component library and its examples. Trigger words: \"ESP-WHO\", \"esp-who\", \"人脸检测\", \"人脸识别\", \"行人检测\", \"二维码识别\", \"WhoDetect\", \"WhoRecognition\", \"WhoQRCode\", \"WhoFrameCap\", \"ESP32-S3-EYE\", \"ESP32-P4\", \"ESP-DL\", \"目标检测\", \"face recognition\", \"object detect\""
 license: MIT
 metadata:
   author: Community

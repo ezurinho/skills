@@ -1,13 +1,6 @@
 ---
-name: esp-sr-skill
-description: >-
-  AI Skill for Espressif ESP-SR speech recognition framework (WakeNet wake word,
-  MultiNet command word, AFE audio front-end, VADNet, AEC, Chinese TTS). Used when
-  users need to create, modify, or debug offline speech recognition / voice
-  applications on ESP32 / ESP32-S3 / ESP32-P4 / ESP32-S31 / ESP32-C3 / ESP32-C5 /
-  ESP32-C6 built with ESP-IDF.
-  Trigger words: "ESP-SR", "WakeNet", "MultiNet", "AFE", "VADNet", "AEC", "esp-tts",
-  "wake word", "speech command", "语音识别", "唤醒词", "命令词", "乐鑫语音", "嗨乐鑫", "Hi ESP"
+name: esp-sr
+description: "AI Skill for Espressif ESP-SR speech recognition framework (WakeNet wake word, MultiNet command word, AFE audio front-end, VADNet, AEC, Chinese TTS). Used when users need to create, modify, or debug offline speech recognition / voice applications on ESP32 / ESP32-S3 / ESP32-P4 / ESP32-S31 / ESP32-C3 / ESP32-C5 / ESP32-C6 built with ESP-IDF. Trigger words: \"ESP-SR\", \"WakeNet\", \"MultiNet\", \"AFE\", \"VADNet\", \"AEC\", \"esp-tts\", \"wake word\", \"speech command\", \"语音识别\", \"唤醒词\", \"命令词\", \"乐鑫语音\", \"嗨乐鑫\", \"Hi ESP\""
 license: ESPRESSIF MIT
 metadata:
   author: Community

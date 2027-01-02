@@ -1,14 +1,6 @@
 ---
 name: fractional-cfo-playbook
-description: >
-  Complete operational playbook for Fractional CFO engagements. Covers client onboarding financial
-  assessment, monthly close cadence, board-ready reporting packages, cash flow management, strategic
-  financial advisory, and engagement scope templates. Use when setting up or running a Fractional CFO
-  service, onboarding a new client, preparing monthly CFO deliverables, or advising on financial
-  strategy as an outsourced finance executive.
-  NOT for: building financial models from scratch (use startup-financial-model), bookkeeping or
-  transaction recording (use qbo-automation), tax filing preparation (PTIN-required service), or
-  one-time financial analysis without an ongoing advisory context.
+description: "Complete operational playbook for Fractional CFO engagements. Covers client onboarding financial assessment, monthly close cadence, board-ready reporting packages, cash flow management, strategic financial advisory, and engagement scope templates. Use when setting up or running a Fractional CFO service, onboarding a new client, preparing monthly CFO deliverables, or advising on financial strategy as an outsourced finance executive. NOT for: building financial models from scratch (use startup-financial-model), bookkeeping or transaction recording (use qbo-automation), tax filing preparation (PTIN-required service), or one-time financial analysis without an ongoing advisory context."
 version: 1.0.0
 author: PrecisionLedger
 tags:

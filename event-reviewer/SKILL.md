@@ -1,13 +1,6 @@
 ---
 name: event-reviewer
-description: >
-  Review and validate outputs from other B2B event skills for cross-skill consistency,
-  completeness, and quality. Checks that budget figures match timeline assumptions,
-  sponsorship tiers align with venue capacity, email timing matches registration
-  deadlines, and GDPR compliance is consistent across all outputs. Use this skill
-  after generating outputs from multiple event skills to catch inconsistencies,
-  before presenting a complete event plan to stakeholders, or when the user asks
-  to review or validate their event planning outputs.
+description: Review and validate outputs from other B2B event skills for cross-skill consistency, completeness, and quality. Checks that budget figures match timeline assumptions, sponsorship tiers align with venue capacity, email timing matches registration deadlines, and GDPR compliance is consistent across all outputs. Use this skill after generating outputs from multiple event skills to catch inconsistencies, before presenting a complete event plan to stakeholders, or when the user asks to review or validate their event planning outputs.
 version: 1
 version_date: 2026-03-28
 io_schema: references/io-schema.json

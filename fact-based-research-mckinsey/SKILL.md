@@ -1,5 +1,5 @@
 ---
-name: Fact-Based Research and Solution Development
+name: fact-based-research-mckinsey
 description: Use when developing business solutions to avoid template-based answers, or when initiating research to efficiently leverage internal databases, expert networks, and existing knowledge rather than reinventing solutions.
 ---
 

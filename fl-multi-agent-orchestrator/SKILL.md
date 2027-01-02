@@ -1,5 +1,5 @@
 ---
-name: multi-agent-orchestrator
+name: fl-multi-agent-orchestrator
 description: Production-grade multi-agent orchestration patterns. Decompose complex tasks into parallel subtasks, coordinate agent swarms, build sequential pipelines, and run review cycles. Battle-tested patterns from real codebases running 20-50 agents in parallel.
 version: 1.0.0
 license: MIT

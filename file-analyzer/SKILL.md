@@ -1,5 +1,5 @@
 ---
-name: 文件分析器
+name: file-analyzer
 description: "当分析文件时，分析文件结构，优化存储空间，解决重复文件。验证文件架构，设计清理策略，和最佳实践。"
 license: MIT
 ---

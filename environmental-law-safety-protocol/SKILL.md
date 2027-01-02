@@ -1,8 +1,6 @@
 ---
 name: environmental-law-safety-protocol
-description: |
-  Work safely in a law firm and planning inquiries: a practical safety protocol for a environmental solicitor and developers, businesses and community groups.
-  TRIGGERS - Use when a environmental solicitor needs a safety protocol for developers, businesses and community groups in a law firm and planning inquiries.
+description: "Work safely in a law firm and planning inquiries: a practical safety protocol for a environmental solicitor and developers, businesses and community groups. TRIGGERS - Use when a environmental solicitor needs a safety protocol for developers, businesses and community groups in a law firm and planning inquiries."
 category: Environmental Law
 license: MIT
 version: 1.0

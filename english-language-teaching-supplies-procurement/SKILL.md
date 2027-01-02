@@ -1,8 +1,6 @@
 ---
 name: english-language-teaching-supplies-procurement
-description: |
-  Specify, source and manage the supplies and materials used in a language school, classroom or online.
-  TRIGGERS - Use when a English language teacher needs a supplies & procurement for learners of English of all ages and levels in a language school, classroom or online.
+description: Specify, source and manage the supplies and materials used in a language school, classroom or online. TRIGGERS - Use when a English language teacher needs a supplies & procurement for learners of English of all ages and levels in a language school, classroom or online.
 category: English Language Teaching
 license: MIT
 version: 1.0

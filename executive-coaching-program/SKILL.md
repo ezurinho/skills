@@ -1,8 +1,6 @@
 ---
 name: executive-coaching-program
-description: |
-  Design executive coaching programs.
-  TRIGGERS - Use when user needs help with executive-coaching-program related tasks.
+description: Design executive coaching programs. TRIGGERS - Use when user needs help with executive-coaching-program related tasks.
 category: Coaching
 version: 1.0
 ---

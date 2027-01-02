@@ -1,8 +1,6 @@
 ---
 name: food-processing-compliance-checklist
-description: |
-  Check work in food factories and processing plants against the laws, standards and codes that govern a food production manager.
-  TRIGGERS - Use when a food production manager needs a compliance & standards checklist for retailers, wholesalers and consumers in food factories and processing plants.
+description: Check work in food factories and processing plants against the laws, standards and codes that govern a food production manager. TRIGGERS - Use when a food production manager needs a compliance & standards checklist for retailers, wholesalers and consumers in food factories and processing plants.
 category: Food Processing
 license: MIT
 version: 1.0

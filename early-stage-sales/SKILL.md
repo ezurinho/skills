@@ -1,8 +1,6 @@
 ---
 name: early-stage-sales
-description: |
-  Build early-stage sales processes.
-  TRIGGERS - Use when user needs help with early-stage-sales related tasks.
+description: Build early-stage sales processes. TRIGGERS - Use when user needs help with early-stage-sales related tasks.
 category: Startup
 version: 1.0
 ---

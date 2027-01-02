@@ -1,5 +1,5 @@
 ---
-name: LEG-075-expense-policy-builder
+name: expense-policy-builder
 description: "Generated Transformative skill for Legal. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

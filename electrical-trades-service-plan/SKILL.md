@@ -1,8 +1,6 @@
 ---
 name: electrical-trades-service-plan
-description: |
-  Design a realistic, measurable service plan for homeowners, businesses and contractors as a electrician.
-  TRIGGERS - Use when a electrician needs a service plan design for homeowners, businesses and contractors in homes, sites and commercial premises.
+description: Design a realistic, measurable service plan for homeowners, businesses and contractors as a electrician. TRIGGERS - Use when a electrician needs a service plan design for homeowners, businesses and contractors in homes, sites and commercial premises.
 category: Electrical Trades
 license: MIT
 version: 1.0

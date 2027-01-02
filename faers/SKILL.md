@@ -1,10 +1,6 @@
 ---
-name: faers-query
-description: >
-  Query the FDA Adverse Event Reporting System (FAERS) via openFDA API.
-  Use whenever the user asks about adverse drug reactions, side effects,
-  drug safety signals, or wants to look up reported adverse events for
-  one or more drug names.
+name: faers
+description: Query the FDA Adverse Event Reporting System (FAERS) via openFDA API. Use whenever the user asks about adverse drug reactions, side effects, drug safety signals, or wants to look up reported adverse events for one or more drug names.
 ---
 
 # FAERS Query Skill

@@ -1,8 +1,6 @@
 ---
 name: electrical-engineering-feedback-complaints
-description: |
-  Collect feedback from energy, manufacturing and building clients and handle complaints fairly and visibly.
-  TRIGGERS - Use when a electrical engineer needs a feedback & complaints handling for energy, manufacturing and building clients in design offices, plants and substations.
+description: Collect feedback from energy, manufacturing and building clients and handle complaints fairly and visibly. TRIGGERS - Use when a electrical engineer needs a feedback & complaints handling for energy, manufacturing and building clients in design offices, plants and substations.
 category: Electrical Engineering
 license: MIT
 version: 1.0

@@ -1,8 +1,6 @@
 ---
 name: electrical-trades-ethics-standards
-description: |
-  Apply the ethical codes and professional standards that govern a electrician.
-  TRIGGERS - Use when a electrician needs a ethics & professional standards for homeowners, businesses and contractors in homes, sites and commercial premises.
+description: Apply the ethical codes and professional standards that govern a electrician. TRIGGERS - Use when a electrician needs a ethics & professional standards for homeowners, businesses and contractors in homes, sites and commercial premises.
 category: Electrical Trades
 license: MIT
 version: 1.0

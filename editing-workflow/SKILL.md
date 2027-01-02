@@ -1,4 +1,5 @@
 ---
+name: editing-workflow
 description: Turning a draft into publishable text — separating writing from editing, the sequence of revision passes from structure down to proofreading, self-editing techniques that work, reading text aloud and other detection methods, testing with real readers, style guide and terminology management, automated checks in CI, review roles, and localisation handover. Use when revising a draft, planning review rounds, or setting up style and terminology checks.
 ---
 

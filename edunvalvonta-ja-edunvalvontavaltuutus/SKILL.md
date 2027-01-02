@@ -1,16 +1,6 @@
 ---
 name: edunvalvonta-ja-edunvalvontavaltuutus
-description: >
-  Edunvalvonta ja siihen varautuminen Suomessa (laki holhoustoimesta
-  442/1999 ja laki edunvalvontavaltuutuksesta 648/2007). Käytä tätä
-  skilliä, kun selvitetään täysi-ikäisen tai alaikäisen edunvalvonnan
-  tarvetta, laaditaan tai arvioidaan edunvalvontavaltuutusta tulevan
-  toimintakyvyttömyyden varalle, jäsennetään edunvalvojan tehtäviä ja
-  tilivelvollisuutta, tai arvioidaan eturistiriitaa ja edunvalvojan
-  sijaisen tarvetta. Triggeröi sanoista: edunvalvonta, edunvalvoja,
-  edunvalvontavaltuutus, valtuutus, holhous, vajaavaltainen,
-  toimintakyky, DVV, holhousviranomainen, edunvalvojan sijainen,
-  tilivelvollisuus, päämies.
+description: "Edunvalvonta ja siihen varautuminen Suomessa (laki holhoustoimesta 442/1999 ja laki edunvalvontavaltuutuksesta 648/2007). Käytä tätä skilliä, kun selvitetään täysi-ikäisen tai alaikäisen edunvalvonnan tarvetta, laaditaan tai arvioidaan edunvalvontavaltuutusta tulevan toimintakyvyttömyyden varalle, jäsennetään edunvalvojan tehtäviä ja tilivelvollisuutta, tai arvioidaan eturistiriitaa ja edunvalvojan sijaisen tarvetta. Triggeröi sanoista: edunvalvonta, edunvalvoja, edunvalvontavaltuutus, valtuutus, holhous, vajaavaltainen, toimintakyky, DVV, holhousviranomainen, edunvalvojan sijainen, tilivelvollisuus, päämies."
 ---
 
 # Edunvalvonta ja edunvalvontavaltuutus — varautuminen ja tehtävät

@@ -1,8 +1,6 @@
 ---
 name: fact-checking-protocol
-description: |
-  Create fact-checking protocols with verification steps.
-  TRIGGERS - Use when user needs help with fact-checking-protocol related tasks.
+description: Create fact-checking protocols with verification steps. TRIGGERS - Use when user needs help with fact-checking-protocol related tasks.
 category: Journalism
 version: 1.0
 ---

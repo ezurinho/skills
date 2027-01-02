@@ -1,8 +1,6 @@
 ---
 name: electrical-trades-quality-audit
-description: |
-  Audit the quality of electrician work in homes, sites and commercial premises and drive measurable improvement.
-  TRIGGERS - Use when a electrician needs a quality audit for homeowners, businesses and contractors in homes, sites and commercial premises.
+description: Audit the quality of electrician work in homes, sites and commercial premises and drive measurable improvement. TRIGGERS - Use when a electrician needs a quality audit for homeowners, businesses and contractors in homes, sites and commercial premises.
 category: Electrical Trades
 license: MIT
 version: 1.0

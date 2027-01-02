@@ -1,8 +1,6 @@
 ---
 name: first-ten-customers
-description: |
-  Find first ten customers.
-  TRIGGERS - Use when user needs help with first-ten-customers related tasks.
+description: Find first ten customers. TRIGGERS - Use when user needs help with first-ten-customers related tasks.
 category: Startup
 version: 1.0
 ---

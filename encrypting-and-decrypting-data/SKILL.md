@@ -1,8 +1,6 @@
 ---
 name: encrypting-and-decrypting-data
-description: Validate encryption implementations and cryptographic practices. Use
-  when reviewing data security measures. Trigger with 'check encryption', 'validate
-  crypto', or 'review security keys'.
+description: Validate encryption implementations and cryptographic practices. Use when reviewing data security measures. Trigger with 'check encryption', 'validate crypto', or 'review security keys'.
 version: 1.24.0
 allowed-tools: Read, Write, Edit, Grep, Glob, Bash(security:*), Bash(scan:*), Bash(audit:*)
 license: MIT

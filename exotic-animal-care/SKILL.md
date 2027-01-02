@@ -1,8 +1,6 @@
 ---
 name: exotic-animal-care
-description: |
-  Create exotic animal care guides with requirements.
-  TRIGGERS - Use when user needs help with exotic-animal-care related tasks.
+description: Create exotic animal care guides with requirements. TRIGGERS - Use when user needs help with exotic-animal-care related tasks.
 category: Veterinary
 version: 1.0
 ---

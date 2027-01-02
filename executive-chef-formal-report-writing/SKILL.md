@@ -1,8 +1,6 @@
 ---
 name: executive-chef-formal-report-writing
-description: |
-  Write formal reports as a executive chef that stand up to scrutiny from any reader.
-  TRIGGERS - Use when a executive chef needs a formal report writing for diners, kitchen teams and restaurant owners in professional kitchens.
+description: Write formal reports as a executive chef that stand up to scrutiny from any reader. TRIGGERS - Use when a executive chef needs a formal report writing for diners, kitchen teams and restaurant owners in professional kitchens.
 category: Executive Chef Practice
 license: MIT
 version: 1.0

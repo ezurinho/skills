@@ -1,16 +1,11 @@
 ---
 name: finta-core-workflow-a
-description: 'Manage a fundraise pipeline end-to-end with Finta.
+description: "'Manage a fundraise pipeline end-to-end with Finta. Use when running a fundraise, tracking investor conversations, managing deal rooms, or collecting commitments. Trigger with phrases like \"finta fundraise\", \"finta pipeline management\", \"finta investor tracking\", \"run fundraise with finta\". '"
 
-  Use when running a fundraise, tracking investor conversations,
 
-  managing deal rooms, or collecting commitments.
 
-  Trigger with phrases like "finta fundraise", "finta pipeline management",
 
-  "finta investor tracking", "run fundraise with finta".
 
-  '
 allowed-tools: Read, Write, Edit, Grep
 version: 1.8.0
 license: MIT

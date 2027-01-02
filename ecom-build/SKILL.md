@@ -1,14 +1,6 @@
 ---
 name: ecom-build
-description: >-
-  Site Builder. Builds your own store as a fast static site from your own
-  brand.json and product.json: a modern product page with gallery, bundle
-  options, a Stripe Payment Link button, an honest delivery promise, FAQ and
-  real policy pages, plus PostHog analytics if you add your key. A clean-room
-  sweep checks it never reuses the studied store's name, text, photos, logo
-  or reviews. Nothing goes live until you say yes. Use when the user says
-  "build my store", "rebuild their site for my brand", "make my product
-  page", "add my Stripe link", "add PostHog", or "is my site ready".
+description: "Site Builder. Builds your own store as a fast static site from your own brand.json and product.json: a modern product page with gallery, bundle options, a Stripe Payment Link button, an honest delivery promise, FAQ and real policy pages, plus PostHog analytics if you add your key. A clean-room sweep checks it never reuses the studied store's name, text, photos, logo or reviews. Nothing goes live until you say yes. Use when the user says \"build my store\", \"rebuild their site for my brand\", \"make my product page\", \"add my Stripe link\", \"add PostHog\", or \"is my site ready\"."
 argument-hint: "[init | render | sweep | check | approve --yes \"yes, publish DOMAIN\"]"
 ---
 

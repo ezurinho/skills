@@ -1,8 +1,6 @@
 ---
 name: emergency-medicine-case-conference-notes
-description: |
-  Prepare for, contribute to and record case conferences and multi-professional meetings.
-  TRIGGERS - Use when a emergency physician needs a case conference & meeting notes for patients arriving with acute illness or injury in a hospital emergency department.
+description: Prepare for, contribute to and record case conferences and multi-professional meetings. TRIGGERS - Use when a emergency physician needs a case conference & meeting notes for patients arriving with acute illness or injury in a hospital emergency department.
 category: Emergency Medicine
 license: MIT
 version: 1.0

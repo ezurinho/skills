@@ -1,8 +1,6 @@
 ---
 name: finops-implementation
-description: |
-  Implement FinOps practices.
-  TRIGGERS - Use when user needs help with finops-implementation related tasks.
+description: Implement FinOps practices. TRIGGERS - Use when user needs help with finops-implementation related tasks.
 category: DevOps
 version: 1.0
 ---

@@ -1,9 +1,6 @@
 ---
 name: finta-upgrade-migration
-description: >-
-  Detect Finta API version and field changes, migrate round schemas, and test the new mapping in
-  staging with a canary and rollback. Use when a Finta update changes the fields an integration
-  reads. Trigger with "finta upgrade", "finta migration", "finta api changed".
+description: Detect Finta API version and field changes, migrate round schemas, and test the new mapping in staging with a canary and rollback. Use when a Finta update changes the fields an integration reads. Trigger with "finta upgrade", "finta migration", "finta api changed".
 allowed-tools: Read, Grep
 version: 1.8.0
 license: MIT

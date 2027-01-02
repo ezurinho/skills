@@ -1,18 +1,7 @@
 ---
 name: event-calendar
-description: |
-  Offline calendar of the dates that move Indian markets: NSE/BSE F&O expiries (holiday-shifted),
-  exchange holidays, long weekends and special sessions, results-season windows (SEBI LODR),
-  trader tax dates, India macro releases (CPI, WPI, IIP, GDP, PMI, auto sales, GST, AMFI), RBI MPC,
-  Union Budget, US FOMC/CPI/jobs, NIFTY and MSCI rebalances, plus your own results, board-meeting,
-  ex-date and lock-in events. Every date is labelled computed, expected-by-rule, verified (with
-  source) or unverified. events.py exports .ics and answers "is there event risk in my holding
-  window?".
+description: "Offline calendar of the dates that move Indian markets: NSE/BSE F&O expiries (holiday-shifted), exchange holidays, long weekends and special sessions, results-season windows (SEBI LODR), trader tax dates, India macro releases (CPI, WPI, IIP, GDP, PMI, auto sales, GST, AMFI), RBI MPC, Union Budget, US FOMC/CPI/jobs, NIFTY and MSCI rebalances, plus your own results, board-meeting, ex-date and lock-in events. Every date is labelled computed, expected-by-rule, verified (with source) or unverified. events.py exports .ics and answers \"is there event risk in my holding window?\". Use when the user asks: \"what's on this week\", \"economic calendar India\", \"when is the next RBI policy\", \"when is expiry\", \"is Monday a holiday\", \"events before my exit date\", \"any event risk in this trade\", \"Fed meeting date\", \"when is CPI\", \"Budget date\", \"results season dates\", \"advance tax due date\", \"export market calendar to Google Calendar\", or before any multi-day trade."
 
-  Use when the user asks: "what's on this week", "economic calendar India", "when is the next RBI
-  policy", "when is expiry", "is Monday a holiday", "events before my exit date", "any event risk
-  in this trade", "Fed meeting date", "when is CPI", "Budget date", "results season dates",
-  "advance tax due date", "export market calendar to Google Calendar", or before any multi-day trade.
 ---
 
 # Event Calendar (India)

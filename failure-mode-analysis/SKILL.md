@@ -1,8 +1,6 @@
 ---
 name: failure-mode-analysis
-description: |
-  Conduct failure mode and effects analysis.
-  TRIGGERS - Use when user needs help with failure-mode-analysis related tasks.
+description: Conduct failure mode and effects analysis. TRIGGERS - Use when user needs help with failure-mode-analysis related tasks.
 category: Operations
 version: 1.0
 ---

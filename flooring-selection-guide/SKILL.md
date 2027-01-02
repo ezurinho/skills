@@ -1,8 +1,6 @@
 ---
 name: flooring-selection-guide
-description: |
-  Guide flooring selection with comparison.
-  TRIGGERS - Use when user needs help with flooring-selection-guide related tasks.
+description: Guide flooring selection with comparison. TRIGGERS - Use when user needs help with flooring-selection-guide related tasks.
 category: Interior Design
 version: 1.0
 ---

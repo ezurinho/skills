@@ -1,8 +1,6 @@
 ---
 name: family-law-formal-report-writing
-description: |
-  Write formal reports as a family law solicitor that stand up to scrutiny from any reader.
-  TRIGGERS - Use when a family law solicitor needs a formal report writing for clients dealing with divorce, children and family finances in a law firm and family court.
+description: Write formal reports as a family law solicitor that stand up to scrutiny from any reader. TRIGGERS - Use when a family law solicitor needs a formal report writing for clients dealing with divorce, children and family finances in a law firm and family court.
 category: Family Law
 license: MIT
 version: 1.0

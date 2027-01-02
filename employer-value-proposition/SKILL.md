@@ -1,8 +1,6 @@
 ---
 name: employer-value-proposition
-description: |
-  Develop employer value propositions.
-  TRIGGERS - Use when user needs help with employer-value-proposition related tasks.
+description: Develop employer value propositions. TRIGGERS - Use when user needs help with employer-value-proposition related tasks.
 category: HR & People
 version: 1.0
 ---

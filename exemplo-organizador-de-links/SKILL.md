@@ -1,5 +1,5 @@
 ---
-name: organizador-de-links
+name: exemplo-organizador-de-links
 description: Use quando o usuário mandar vários links soltos e pedir para organizar, catalogar ou transformar em lista. Gatilhos: organiza esses links, junta esses links, monta uma lista com isso, catálogo de links. Não usar para salvar uma nota ou link único.
 ---
 

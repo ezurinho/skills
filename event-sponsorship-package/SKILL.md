@@ -1,8 +1,6 @@
 ---
 name: event-sponsorship-package
-description: |
-  Create sponsorship packages.
-  TRIGGERS - Use when user needs help with event-sponsorship-package related tasks.
+description: Create sponsorship packages. TRIGGERS - Use when user needs help with event-sponsorship-package related tasks.
 category: Event Management
 version: 1.0
 ---

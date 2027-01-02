@@ -1,8 +1,6 @@
 ---
 name: ecommerce-growth-strategy
-description: |
-  Design ecommerce growth strategies.
-  TRIGGERS - Use when user needs help with ecommerce-growth-strategy related tasks.
+description: Design ecommerce growth strategies. TRIGGERS - Use when user needs help with ecommerce-growth-strategy related tasks.
 category: Ecommerce
 version: 1.0
 ---

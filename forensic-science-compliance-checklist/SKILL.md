@@ -1,8 +1,6 @@
 ---
 name: forensic-science-compliance-checklist
-description: |
-  Check work in laboratories and crime scenes against the laws, standards and codes that govern a forensic scientist.
-  TRIGGERS - Use when a forensic scientist needs a compliance & standards checklist for police, courts and legal teams in laboratories and crime scenes.
+description: Check work in laboratories and crime scenes against the laws, standards and codes that govern a forensic scientist. TRIGGERS - Use when a forensic scientist needs a compliance & standards checklist for police, courts and legal teams in laboratories and crime scenes.
 category: Forensic Science
 license: MIT
 version: 1.0

@@ -1,14 +1,6 @@
 ---
 name: ecom-ads
-description: >-
-  Ad Maker. Builds a hook bank for your product, turns a hook into a 9:16
-  TikTok, Reels or Shorts script with a timed shot list, and lints ads and
-  creator posts before anything runs: missing or buried #ad disclosure,
-  unclear tags like #sp or #collab, claims you cannot prove, and lines copied
-  from the stores you studied. Nothing goes live until you say yes, and you
-  launch it in your own ad account. Use when the user says "make me an ad",
-  "write TikTok hooks", "script a UGC video", "brief a creator", "check this
-  caption", or "is this disclosed right".
+description: "Ad Maker. Builds a hook bank for your product, turns a hook into a 9:16 TikTok, Reels or Shorts script with a timed shot list, and lints ads and creator posts before anything runs: missing or buried #ad disclosure, unclear tags like #sp or #collab, claims you cannot prove, and lines copied from the stores you studied. Nothing goes live until you say yes, and you launch it in your own ad account. Use when the user says \"make me an ad\", \"write TikTok hooks\", \"script a UGC video\", \"brief a creator\", \"check this caption\", or \"is this disclosed right\"."
 argument-hint: "[hooks --write | script --hook h1 [--paid --creator NAME] | lint --file F [--paid] | approve SLUG --yes \"...\"]"
 ---
 

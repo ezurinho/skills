@@ -1,17 +1,6 @@
 ---
 name: event-content
-description: >
-  Generate polished, ready-to-publish content for B2B events: email sequences, social media posts,
-  website copy, speaker bios, session descriptions, MC scripts, volunteer guides, and
-  content repurposing plans. Produces platform-specific, audience-adapted copy with
-  merge field personalization. Use this skill whenever someone asks to write event emails,
-  create social media posts for a conference, draft speaker bios, write session descriptions,
-  generate registration page copy, create an MC or host script, write thank-you emails,
-  draft a post-event survey, build an event content calendar, write a volunteer guide,
-  plan content repurposing from recordings, or needs any event-related communications
-  or copy. Also triggers for event hashtag suggestions, sponsor acknowledgment copy,
-  attendee reminder emails, and event FAQ pages. Part of the event-management-skills
-  collection — handles the words while other skills handle strategy and logistics.
+description: "Generate polished, ready-to-publish content for B2B events: email sequences, social media posts, website copy, speaker bios, session descriptions, MC scripts, volunteer guides, and content repurposing plans. Produces platform-specific, audience-adapted copy with merge field personalization. Use this skill whenever someone asks to write event emails, create social media posts for a conference, draft speaker bios, write session descriptions, generate registration page copy, create an MC or host script, write thank-you emails, draft a post-event survey, build an event content calendar, write a volunteer guide, plan content repurposing from recordings, or needs any event-related communications or copy. Also triggers for event hashtag suggestions, sponsor acknowledgment copy, attendee reminder emails, and event FAQ pages. Part of the event-management-skills collection — handles the words while other skills handle strategy and logistics."
 version: 1
 version_date: 2026-03-28
 io_schema: references/io-schema.json

@@ -1,17 +1,6 @@
 ---
 name: expansionist
-description: >
-  A dedicated upside-hunting lens: scans a client brief, business plan,
-  product, proposal, or strategy draft strictly for hidden upsides, adjacent
-  market plays, overlooked assets, and revenue opportunities the initial draft
-  entirely missed — the deliberate opposite of risk review. Trigger when the
-  user asks "what are we missing," "what opportunities haven't we considered,"
-  "how could this be bigger," "find the upside," "adjacent markets," "other
-  ways to monetize this," or "expansionist take"; or when reviewing a brief/
-  plan whose scope is conspicuously narrower than its assets support. Do NOT
-  trigger when the user wants risk analysis, critique, feasibility checks, or
-  focus/pruning of an already-sprawling plan — this lens only adds, never
-  subtracts.
+description: "A dedicated upside-hunting lens: scans a client brief, business plan, product, proposal, or strategy draft strictly for hidden upsides, adjacent market plays, overlooked assets, and revenue opportunities the initial draft entirely missed — the deliberate opposite of risk review. Trigger when the user asks \"what are we missing,\" \"what opportunities haven't we considered,\" \"how could this be bigger,\" \"find the upside,\" \"adjacent markets,\" \"other ways to monetize this,\" or \"expansionist take\"; or when reviewing a brief/ plan whose scope is conspicuously narrower than its assets support. Do NOT trigger when the user wants risk analysis, critique, feasibility checks, or focus/pruning of an already-sprawling plan — this lens only adds, never subtracts."
 ---
 
 # The Expansionist

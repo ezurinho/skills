@@ -1,11 +1,6 @@
 ---
 name: duplicate-record-review
-description: >-
-  Identifies likely duplicate profiles or companies using available
-  record evidence. Use when the user provides a list and wants
-  duplicate groups, match confidence, and merge recommendations.
-  Describe records as likely duplicates unless there is an exact
-  deterministic match.
+description: Identifies likely duplicate profiles or companies using available record evidence. Use when the user provides a list and wants duplicate groups, match confidence, and merge recommendations. Describe records as likely duplicates unless there is an exact deterministic match.
 license: MIT
 metadata:
   author: ProfileSpider

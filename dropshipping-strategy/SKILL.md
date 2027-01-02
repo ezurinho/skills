@@ -1,8 +1,6 @@
 ---
 name: dropshipping-strategy
-description: |
-  Design dropshipping business strategies.
-  TRIGGERS - Use when user needs help with dropshipping-strategy related tasks.
+description: Design dropshipping business strategies. TRIGGERS - Use when user needs help with dropshipping-strategy related tasks.
 category: Ecommerce
 version: 1.0
 ---

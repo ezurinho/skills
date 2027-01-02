@@ -1,8 +1,6 @@
 ---
 name: executive-chef-service-plan
-description: |
-  Design a realistic, measurable service plan for diners, kitchen teams and restaurant owners as a executive chef.
-  TRIGGERS - Use when a executive chef needs a service plan design for diners, kitchen teams and restaurant owners in professional kitchens.
+description: Design a realistic, measurable service plan for diners, kitchen teams and restaurant owners as a executive chef. TRIGGERS - Use when a executive chef needs a service plan design for diners, kitchen teams and restaurant owners in professional kitchens.
 category: Executive Chef Practice
 license: MIT
 version: 1.0

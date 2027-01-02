@@ -1,7 +1,6 @@
 ---
 name: feishu-drive
-description: |
-  Feishu cloud storage file management. Activate when user mentions cloud space, folders, drive.
+description: Feishu cloud storage file management. Activate when user mentions cloud space, folders, drive.
 ---
 
 # Feishu Drive Tool

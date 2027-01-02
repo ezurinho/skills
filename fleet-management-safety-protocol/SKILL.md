@@ -1,8 +1,6 @@
 ---
 name: fleet-management-safety-protocol
-description: |
-  Work safely in transport depots and offices: a practical safety protocol for a fleet manager and businesses operating vehicle fleets and their drivers.
-  TRIGGERS - Use when a fleet manager needs a safety protocol for businesses operating vehicle fleets and their drivers in transport depots and offices.
+description: "Work safely in transport depots and offices: a practical safety protocol for a fleet manager and businesses operating vehicle fleets and their drivers. TRIGGERS - Use when a fleet manager needs a safety protocol for businesses operating vehicle fleets and their drivers in transport depots and offices."
 category: Fleet Management
 license: MIT
 version: 1.0

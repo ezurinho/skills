@@ -1,7 +1,6 @@
 ---
 name: flyio-rate-limits
-description: >-
-  Implement Fly.io Machines API pacing, per-resource serialization, retry, and reconciliation from the documented action limits. Use when automating Machine or app operations. Trigger with: "handle Fly 429", "throttle Machines API", "batch Fly Machine updates".
+description: "Implement Fly.io Machines API pacing, per-resource serialization, retry, and reconciliation from the documented action limits. Use when automating Machine or app operations. Trigger with: \"handle Fly 429\", \"throttle Machines API\", \"batch Fly Machine updates\"."
 allowed-tools: Read, Grep, Write, Edit
 version: 2.0.0
 argument-hint: '[app-operation-and-worker-count]'

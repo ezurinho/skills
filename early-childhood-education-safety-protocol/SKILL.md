@@ -1,8 +1,6 @@
 ---
 name: early-childhood-education-safety-protocol
-description: |
-  Work safely in a nursery or early years setting: a practical safety protocol for a early years educator and young children and their families.
-  TRIGGERS - Use when a early years educator needs a safety protocol for young children and their families in a nursery or early years setting.
+description: "Work safely in a nursery or early years setting: a practical safety protocol for a early years educator and young children and their families. TRIGGERS - Use when a early years educator needs a safety protocol for young children and their families in a nursery or early years setting."
 category: Early Childhood Education
 license: MIT
 version: 1.0

@@ -1,12 +1,6 @@
 ---
 name: figmamcp
-description: >-
-  Use when reading or editing a Figma file through the figmamcp server —
-  inspecting nodes; creating or modifying shapes, frames, text, styles,
-  variables, components, instances, annotations, or prototype reactions; and
-  recovering from the server's structured errors. Explains the plugin's hard
-  constraints (scope locking, name verification, batch validation) and how to
-  pick the right tool.
+description: Use when reading or editing a Figma file through the figmamcp server — inspecting nodes; creating or modifying shapes, frames, text, styles, variables, components, instances, annotations, or prototype reactions; and recovering from the server's structured errors. Explains the plugin's hard constraints (scope locking, name verification, batch validation) and how to pick the right tool.
 category: design
 author: Daniel (San) Ávila
 license: MIT

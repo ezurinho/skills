@@ -1,11 +1,6 @@
 ---
 name: editorial-html-report
-description: >-
-  Composite skill for turning Markdown documents into clean, single-file paper-white editorial HTML communication reports, cleaning up visual clutter and redundant secondary labels, and polishing Chinese technical prose into a natural, plain tone.
-  Acts as the router for 3 on-demand subskills under subskills/<name>:
-  build-html-report (single-file HTML generation, inline light-mode SVGs, left-tree right-change diagrams, headless Chrome visual QA),
-  cleanup-html-report (removing right-aligned secondary tags/hints, replacing dense text walls with unordered lists, pruning redundant sections and checking cross-section consistency),
-  polish-tone (keeping natural 的/地/得, eliminating numeral+noun shorthands, stiff engineering abbreviations, corporate jargon, and personification).
+description: "Composite skill for turning Markdown documents into clean, single-file paper-white editorial HTML communication reports, cleaning up visual clutter and redundant secondary labels, and polishing Chinese technical prose into a natural, plain tone. Acts as the router for 3 on-demand subskills under subskills/<name>: build-html-report (single-file HTML generation, inline light-mode SVGs, left-tree right-change diagrams, headless Chrome visual QA), cleanup-html-report (removing right-aligned secondary tags/hints, replacing dense text walls with unordered lists, pruning redundant sections and checking cross-section consistency), polish-tone (keeping natural 的/地/得, eliminating numeral+noun shorthands, stiff engineering abbreviations, corporate jargon, and personification)."
 license: Apache-2.0
 author: github/cafe3310
 depends_on_skill: []

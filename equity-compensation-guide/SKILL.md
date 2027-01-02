@@ -1,8 +1,6 @@
 ---
 name: equity-compensation-guide
-description: |
-  Guide equity compensation with vesting and tax implications.
-  TRIGGERS - Use when user needs help with equity-compensation-guide related tasks.
+description: Guide equity compensation with vesting and tax implications. TRIGGERS - Use when user needs help with equity-compensation-guide related tasks.
 category: HR & People
 version: 1.0
 ---

@@ -1,8 +1,6 @@
 ---
 name: food-safety-plan
-description: |
-  Create food safety plans with HACCP and compliance.
-  TRIGGERS - Use when user needs help with food-safety-plan related tasks.
+description: Create food safety plans with HACCP and compliance. TRIGGERS - Use when user needs help with food-safety-plan related tasks.
 category: Agriculture
 version: 1.0
 ---

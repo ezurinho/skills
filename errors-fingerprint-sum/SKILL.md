@@ -1,11 +1,6 @@
 ---
 name: errors-fingerprint-sum
-description: >-
-  读飞书精度得分表报错行，对 server log 归类并按指纹跨模型聚合，生成 markdown
-  导入飞书云盘；可选发汇总卡片。单 log 也可本地 classify。
-  Use when the user asks for 报错指纹提取, 共同报错汇总, 指纹聚合,
-  errors-fingerprint-sum, sum_common_errors, classify_server_log_errors,
-  or Feishu eval error fingerprint / common error report.
+description: 读飞书精度得分表报错行，对 server log 归类并按指纹跨模型聚合，生成 markdown 导入飞书云盘；可选发汇总卡片。单 log 也可本地 classify。 Use when the user asks for 报错指纹提取, 共同报错汇总, 指纹聚合, errors-fingerprint-sum, sum_common_errors, classify_server_log_errors, or Feishu eval error fingerprint / common error report.
 ---
 
 # 报错指纹提取（errors-fingerprint-sum）

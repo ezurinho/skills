@@ -1,12 +1,6 @@
 ---
 name: fable-5-2-prompt-audit
-description: >
-  Audit project prompts and instructions for lines written for earlier Claude
-  models that Anthropic says to reconsider on Claude Fable 5.2 (delegation
-  rules, prompt token budgets, turn-editing harnesses, think-less lines, hard
-  style caps). Reports file, line, rationale, and proposed edit without changing
-  files. USE WHEN: audit/review/migrate prompts or CLAUDE.md for Fable 5.2,
-  fable-5-2-prompt-audit. NOT FOR: general prompt writing or effort tuning.
+description: "Audit project prompts and instructions for lines written for earlier Claude models that Anthropic says to reconsider on Claude Fable 5.2 (delegation rules, prompt token budgets, turn-editing harnesses, think-less lines, hard style caps). Reports file, line, rationale, and proposed edit without changing files. USE WHEN: audit/review/migrate prompts or CLAUDE.md for Fable 5.2, fable-5-2-prompt-audit. NOT FOR: general prompt writing or effort tuning."
 ---
 
 # Fable 5.2 prompt audit

@@ -1,8 +1,6 @@
 ---
 name: educational-leadership-referral-coordination
-description: |
-  Refer schools, staff, pupils and governing bodies onward and coordinate with other professionals and services.
-  TRIGGERS - Use when a headteacher and school leader needs a referral & coordination for schools, staff, pupils and governing bodies in a school or multi-school trust.
+description: Refer schools, staff, pupils and governing bodies onward and coordinate with other professionals and services. TRIGGERS - Use when a headteacher and school leader needs a referral & coordination for schools, staff, pupils and governing bodies in a school or multi-school trust.
 category: Educational Leadership
 license: MIT
 version: 1.0

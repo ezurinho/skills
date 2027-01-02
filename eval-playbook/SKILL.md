@@ -1,12 +1,6 @@
 ---
 name: eval-playbook
-description: >-
-  Measure whether the android-workflow agents (aw-setup, aw-planner, …) still do their job after
-  a change to their instructions: each case runs the real agent on a synthetic app, checks what it
-  wrote by code, has a judge of another model score it against a rubric, and compares the score
-  with the last run. Use after editing the SKILL.md of android-workflow, android-review,
-  android-bug-triage, android-workflow-improve or device-driving, or an agents/aw-*.md, or when the user types /eval-playbook, asks to "run the evals", "rodar os evals",
-  "avaliar as skills", or to keep improving a skill until it scores 10.
+description: "Measure whether the android-workflow agents (aw-setup, aw-planner, …) still do their job after a change to their instructions: each case runs the real agent on a synthetic app, checks what it wrote by code, has a judge of another model score it against a rubric, and compares the score with the last run. Use after editing the SKILL.md of android-workflow, android-review, android-bug-triage, android-workflow-improve or device-driving, or an agents/aw-*.md, or when the user types /eval-playbook, asks to \"run the evals\", \"rodar os evals\", \"avaliar as skills\", or to keep improving a skill until it scores 10."
 ---
 
 # Eval playbook

@@ -1,8 +1,6 @@
 ---
 name: environmental-law-stakeholder-presentation
-description: |
-  Present environmental solicitor findings and proposals to decision-makers and stakeholders.
-  TRIGGERS - Use when a environmental solicitor needs a stakeholder presentation for developers, businesses and community groups in a law firm and planning inquiries.
+description: Present environmental solicitor findings and proposals to decision-makers and stakeholders. TRIGGERS - Use when a environmental solicitor needs a stakeholder presentation for developers, businesses and community groups in a law firm and planning inquiries.
 category: Environmental Law
 license: MIT
 version: 1.0

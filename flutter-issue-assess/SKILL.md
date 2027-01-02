@@ -1,14 +1,6 @@
 ---
 name: flutter-issue-assess
-description: >-
-  Evaluates a Flutter GitHub issue's validity, gathers code and contributor
-  context, reproduces and refines the reported steps locally, determines
-  affected platforms, compares native platform and peer framework behavior, and
-  produces a decision report on what Flutter should do. Use when assessing,
-  investigating, triaging in depth, or deciding how to act on a single GitHub
-  issue in flutter/flutter, flutter/packages, or related Flutter repositories.
-  Don't use for reviewing pull requests (use flutter-pr-review) or batch team
-  triage queues (use flutter-triage).
+description: Evaluates a Flutter GitHub issue's validity, gathers code and contributor context, reproduces and refines the reported steps locally, determines affected platforms, compares native platform and peer framework behavior, and produces a decision report on what Flutter should do. Use when assessing, investigating, triaging in depth, or deciding how to act on a single GitHub issue in flutter/flutter, flutter/packages, or related Flutter repositories. Don't use for reviewing pull requests (use flutter-pr-review) or batch team triage queues (use flutter-triage).
 ---
 
 # Flutter Issue Assessment

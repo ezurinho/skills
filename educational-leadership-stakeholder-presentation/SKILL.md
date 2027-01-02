@@ -1,8 +1,6 @@
 ---
 name: educational-leadership-stakeholder-presentation
-description: |
-  Present headteacher and school leader findings and proposals to decision-makers and stakeholders.
-  TRIGGERS - Use when a headteacher and school leader needs a stakeholder presentation for schools, staff, pupils and governing bodies in a school or multi-school trust.
+description: Present headteacher and school leader findings and proposals to decision-makers and stakeholders. TRIGGERS - Use when a headteacher and school leader needs a stakeholder presentation for schools, staff, pupils and governing bodies in a school or multi-school trust.
 category: Educational Leadership
 license: MIT
 version: 1.0

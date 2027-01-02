@@ -1,5 +1,5 @@
 ---
-name: find-skill
+name: fockus__claude-skill-find-skill
 description: Finds and installs Claude Code Skills for your project. 14 sources, ranked by GitHub stars. Examples: "find a skill for Docker", "search for testing skills", "show all React skills". Supports parameters: limit (how many to show), page (pagination), --all (show all results).
 ---
 

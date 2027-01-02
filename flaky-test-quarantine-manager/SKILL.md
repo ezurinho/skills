@@ -1,12 +1,6 @@
 ---
 name: flaky-test-quarantine-manager
-description: >-
-  Detects flaky tests from run history (pass/fail flips on the same code), quarantines
-  them with tags or annotations, and tracks owners and exit criteria. Use when an SDET
-  says "find our flaky tests", "quarantine this flaky test", "our pipeline fails
-  randomly", or pastes CI run history or several JUnit reports. Produces a ranked flaky
-  list, quarantine annotations, and a tracking registry, a draft the engineer applies
-  and verifies in CI.
+description: Detects flaky tests from run history (pass/fail flips on the same code), quarantines them with tags or annotations, and tracks owners and exit criteria. Use when an SDET says "find our flaky tests", "quarantine this flaky test", "our pipeline fails randomly", or pastes CI run history or several JUnit reports. Produces a ranked flaky list, quarantine annotations, and a tracking registry, a draft the engineer applies and verifies in CI.
 license: MIT
 metadata:
   author: TheTestingAcademy

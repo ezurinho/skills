@@ -1,8 +1,6 @@
 ---
 name: donor-database-management
-description: |
-  Design donor database management systems.
-  TRIGGERS - Use when user needs help with donor-database-management related tasks.
+description: Design donor database management systems. TRIGGERS - Use when user needs help with donor-database-management related tasks.
 category: Nonprofit
 version: 1.0
 ---

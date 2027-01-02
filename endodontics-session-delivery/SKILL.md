@@ -1,8 +1,6 @@
 ---
 name: endodontics-session-delivery
-description: |
-  Prepare for and deliver a professional session or appointment for patients with dental pulp and root canal conditions in a dental practice and referral clinic.
-  TRIGGERS - Use when a endodontist needs a session delivery guide for patients with dental pulp and root canal conditions in a dental practice and referral clinic.
+description: Prepare for and deliver a professional session or appointment for patients with dental pulp and root canal conditions in a dental practice and referral clinic. TRIGGERS - Use when a endodontist needs a session delivery guide for patients with dental pulp and root canal conditions in a dental practice and referral clinic.
 category: Endodontics
 license: MIT
 version: 1.0

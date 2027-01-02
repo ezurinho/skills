@@ -1,8 +1,6 @@
 ---
 name: election-campaign-plan
-description: |
-  Plan election campaigns with strategy and outreach.
-  TRIGGERS - Use when user needs help with election-campaign-plan related tasks.
+description: Plan election campaigns with strategy and outreach. TRIGGERS - Use when user needs help with election-campaign-plan related tasks.
 category: Government
 version: 1.0
 ---

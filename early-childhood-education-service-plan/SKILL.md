@@ -1,8 +1,6 @@
 ---
 name: early-childhood-education-service-plan
-description: |
-  Design a realistic, measurable service plan for young children and their families as a early years educator.
-  TRIGGERS - Use when a early years educator needs a service plan design for young children and their families in a nursery or early years setting.
+description: Design a realistic, measurable service plan for young children and their families as a early years educator. TRIGGERS - Use when a early years educator needs a service plan design for young children and their families in a nursery or early years setting.
 category: Early Childhood Education
 license: MIT
 version: 1.0

@@ -1,8 +1,6 @@
 ---
 name: fan-club-design
-description: |
-  Design fan club programs with benefits.
-  TRIGGERS - Use when user needs help with fan-club-design related tasks.
+description: Design fan club programs with benefits. TRIGGERS - Use when user needs help with fan-club-design related tasks.
 category: Music Industry
 version: 1.0
 ---

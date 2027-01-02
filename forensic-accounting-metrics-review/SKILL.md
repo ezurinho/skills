@@ -1,8 +1,6 @@
 ---
 name: forensic-accounting-metrics-review
-description: |
-  Track, interpret and act on the outcome metrics that matter for a forensic accountant.
-  TRIGGERS - Use when a forensic accountant needs a metrics & outcomes review for courts, insurers and businesses investigating financial wrongdoing in an accountancy firm and legal proceedings.
+description: Track, interpret and act on the outcome metrics that matter for a forensic accountant. TRIGGERS - Use when a forensic accountant needs a metrics & outcomes review for courts, insurers and businesses investigating financial wrongdoing in an accountancy firm and legal proceedings.
 category: Forensic Accounting
 license: MIT
 version: 1.0

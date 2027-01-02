@@ -1,16 +1,11 @@
 ---
 name: evernote-incident-runbook
-description: 'Manage incident response for Evernote integration issues.
+description: "'Manage incident response for Evernote integration issues. Use when troubleshooting production incidents, handling outages, or responding to Evernote service issues. Trigger with phrases like \"evernote incident\", \"evernote outage\", \"evernote emergency\", \"troubleshoot evernote production\". '"
 
-  Use when troubleshooting production incidents, handling outages,
 
-  or responding to Evernote service issues.
 
-  Trigger with phrases like "evernote incident", "evernote outage",
 
-  "evernote emergency", "troubleshoot evernote production".
 
-  '
 allowed-tools: Read, Write, Edit, Bash(curl:*), Grep
 version: 1.13.0
 license: MIT

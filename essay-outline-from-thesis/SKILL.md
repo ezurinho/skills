@@ -1,8 +1,6 @@
 ---
 name: essay-outline-from-thesis
-description: >-
-  Builds an essay outline from a thesis and audience the user states. Use when
-  the user asks for a structured outline before drafting.
+description: Builds an essay outline from a thesis and audience the user states. Use when the user asks for a structured outline before drafting.
 license: Apache-2.0
 metadata:
   category: writing

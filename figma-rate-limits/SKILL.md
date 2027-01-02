@@ -1,9 +1,6 @@
 ---
 name: figma-rate-limits
-description: >-
-  Implement Retry-After handling, exponential backoff, request queues and batched node fetches for
-  the Figma REST API, and monitor request volume. Use when Figma calls return 429 or a sync job is
-  throttled. Trigger with "figma 429", "figma rate limit", "figma api throttling".
+description: Implement Retry-After handling, exponential backoff, request queues and batched node fetches for the Figma REST API, and monitor request volume. Use when Figma calls return 429 or a sync job is throttled. Trigger with "figma 429", "figma rate limit", "figma api throttling".
 allowed-tools: Read, Write, Edit
 version: 1.7.0
 license: MIT

@@ -1,8 +1,6 @@
 ---
 name: elevator-pitch-writer
-description: |
-  Write elevator pitches.
-  TRIGGERS - Use when user needs help with elevator-pitch-writer related tasks.
+description: Write elevator pitches. TRIGGERS - Use when user needs help with elevator-pitch-writer related tasks.
 category: Startup
 version: 1.0
 ---

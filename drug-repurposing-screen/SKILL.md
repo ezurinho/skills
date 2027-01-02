@@ -1,9 +1,6 @@
 ---
 name: drug-repurposing-screen
-description: >-
-  Objective-driven pooled viability screen analysis: QC, hit calling,
-  context-selectivity, biomarker sweep, and ranked repurposing candidates.
-  Format-agnostic via schema.yaml + objective.yaml; includes offline demo.
+description: "Objective-driven pooled viability screen analysis: QC, hit calling, context-selectivity, biomarker sweep, and ranked repurposing candidates. Format-agnostic via schema.yaml + objective.yaml; includes offline demo."
 license: MIT
 metadata:
   version: "0.1.0"

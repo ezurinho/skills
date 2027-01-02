@@ -1,8 +1,6 @@
 ---
 name: emergency-medicine-client-explanation
-description: |
-  Explain complex emergency physician matters to patients arriving with acute illness or injury in plain, honest language.
-  TRIGGERS - Use when a emergency physician needs a client explanation & communication guide for patients arriving with acute illness or injury in a hospital emergency department.
+description: Explain complex emergency physician matters to patients arriving with acute illness or injury in plain, honest language. TRIGGERS - Use when a emergency physician needs a client explanation & communication guide for patients arriving with acute illness or injury in a hospital emergency department.
 category: Emergency Medicine
 license: MIT
 version: 1.0

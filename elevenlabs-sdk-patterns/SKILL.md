@@ -1,11 +1,6 @@
 ---
 name: elevenlabs-sdk-patterns
-description: |
-  Apply production-ready ElevenLabs SDK patterns for TypeScript and Python.
-  Use when implementing ElevenLabs integrations, refactoring SDK usage, or
-  establishing team coding standards for audio AI applications.
-  Trigger with "elevenlabs SDK patterns", "elevenlabs best practices",
-  "elevenlabs code patterns", "idiomatic elevenlabs", "elevenlabs typescript".
+description: Apply production-ready ElevenLabs SDK patterns for TypeScript and Python. Use when implementing ElevenLabs integrations, refactoring SDK usage, or establishing team coding standards for audio AI applications. Trigger with "elevenlabs SDK patterns", "elevenlabs best practices", "elevenlabs code patterns", "idiomatic elevenlabs", "elevenlabs typescript".
 allowed-tools: Read, Write, Edit
 version: 1.6.0
 license: MIT

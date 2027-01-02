@@ -1,8 +1,6 @@
 ---
 name: english-language-teaching-feedback-complaints
-description: |
-  Collect feedback from learners of English of all ages and levels and handle complaints fairly and visibly.
-  TRIGGERS - Use when a English language teacher needs a feedback & complaints handling for learners of English of all ages and levels in a language school, classroom or online.
+description: Collect feedback from learners of English of all ages and levels and handle complaints fairly and visibly. TRIGGERS - Use when a English language teacher needs a feedback & complaints handling for learners of English of all ages and levels in a language school, classroom or online.
 category: English Language Teaching
 license: MIT
 version: 1.0

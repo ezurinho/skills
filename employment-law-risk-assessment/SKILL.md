@@ -1,8 +1,6 @@
 ---
 name: employment-law-risk-assessment
-description: |
-  Identify, score and control the risks in work for employees, employers and HR teams in a law firm and employment tribunals.
-  TRIGGERS - Use when a employment solicitor needs a risk assessment for employees, employers and HR teams in a law firm and employment tribunals.
+description: Identify, score and control the risks in work for employees, employers and HR teams in a law firm and employment tribunals. TRIGGERS - Use when a employment solicitor needs a risk assessment for employees, employers and HR teams in a law firm and employment tribunals.
 category: Employment Law
 license: MIT
 version: 1.0

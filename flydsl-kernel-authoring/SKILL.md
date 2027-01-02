@@ -1,10 +1,6 @@
 ---
 name: flydsl-kernel-authoring
-description: >
-  Comprehensive reference for authoring FlyDSL GPU kernels on AMD GPUs.
-  Covers the layout algebra, tiled copy/MMA, buffer ops, loop-carried range loops,
-  SharedAllocator (LDS), autotuning, and common patterns. Use when writing,
-  reviewing, or understanding FlyDSL kernel code.
+description: Comprehensive reference for authoring FlyDSL GPU kernels on AMD GPUs. Covers the layout algebra, tiled copy/MMA, buffer ops, loop-carried range loops, SharedAllocator (LDS), autotuning, and common patterns. Use when writing, reviewing, or understanding FlyDSL kernel code.
 allowed-tools: Read Edit Bash Grep Glob Agent
 ---
 

@@ -1,8 +1,6 @@
 ---
 name: early-childhood-education-professional-development
-description: |
-  Plan and evidence continuing professional development for a practising early years educator.
-  TRIGGERS - Use when a early years educator needs a continuing professional development plan for young children and their families in a nursery or early years setting.
+description: Plan and evidence continuing professional development for a practising early years educator. TRIGGERS - Use when a early years educator needs a continuing professional development plan for young children and their families in a nursery or early years setting.
 category: Early Childhood Education
 license: MIT
 version: 1.0

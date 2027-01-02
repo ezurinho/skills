@@ -1,8 +1,6 @@
 ---
 name: erg-program-design
-description: |
-  Design employee resource group programs.
-  TRIGGERS - Use when user needs help with erg-program-design related tasks.
+description: Design employee resource group programs. TRIGGERS - Use when user needs help with erg-program-design related tasks.
 category: HR & People
 version: 1.0
 ---

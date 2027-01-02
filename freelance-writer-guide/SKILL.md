@@ -1,8 +1,6 @@
 ---
 name: freelance-writer-guide
-description: |
-  Create freelance writing guides with pitching.
-  TRIGGERS - Use when user needs help with freelance-writer-guide related tasks.
+description: Create freelance writing guides with pitching. TRIGGERS - Use when user needs help with freelance-writer-guide related tasks.
 category: Journalism
 version: 1.0
 ---

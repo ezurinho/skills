@@ -1,8 +1,6 @@
 ---
 name: environmental-law-client-explanation
-description: |
-  Explain complex environmental solicitor matters to developers, businesses and community groups in plain, honest language.
-  TRIGGERS - Use when a environmental solicitor needs a client explanation & communication guide for developers, businesses and community groups in a law firm and planning inquiries.
+description: Explain complex environmental solicitor matters to developers, businesses and community groups in plain, honest language. TRIGGERS - Use when a environmental solicitor needs a client explanation & communication guide for developers, businesses and community groups in a law firm and planning inquiries.
 category: Environmental Law
 license: MIT
 version: 1.0

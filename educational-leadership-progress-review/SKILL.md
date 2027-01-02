@@ -1,8 +1,6 @@
 ---
 name: educational-leadership-progress-review
-description: |
-  Review progress for schools, staff, pupils and governing bodies against their plan and adjust it with evidence.
-  TRIGGERS - Use when a headteacher and school leader needs a progress review & adjustment for schools, staff, pupils and governing bodies in a school or multi-school trust.
+description: Review progress for schools, staff, pupils and governing bodies against their plan and adjust it with evidence. TRIGGERS - Use when a headteacher and school leader needs a progress review & adjustment for schools, staff, pupils and governing bodies in a school or multi-school trust.
 category: Educational Leadership
 license: MIT
 version: 1.0

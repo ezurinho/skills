@@ -1,11 +1,6 @@
 ---
 name: feature-risk-assessment
-description: >
-  Deeper risk assessment for a single feature or product area when the launch
-  review found something that needs more than a line item. Structured analysis:
-  what could go wrong, how likely, how bad, what mitigates it. Use when user
-  says "deep dive on this risk", "risk assessment for [feature]", "what could
-  go wrong with", or when launch-review flags a novel issue.
+description: "Deeper risk assessment for a single feature or product area when the launch review found something that needs more than a line item. Structured analysis: what could go wrong, how likely, how bad, what mitigates it. Use when user says \"deep dive on this risk\", \"risk assessment for [feature]\", \"what could go wrong with\", or when launch-review flags a novel issue."
 ---
 
 # Feature Risk Assessment

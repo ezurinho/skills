@@ -1,5 +1,5 @@
 ---
-name: "fennec-seo-audit-en"
+name: fennecseo-audit
 description: "Uses Fennec SEO Auditor results to audit a URL. Invoke when user wants a quick on‑page/technical SEO health check or to verify favicon/meta/schema and GEO readiness."
 ---
 

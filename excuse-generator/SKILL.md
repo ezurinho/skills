@@ -1,6 +1,6 @@
 ---
 version: "2.0.0"
-name: Excuse Generator
+name: excuse-generator
 description: "Generate polite excuses for work, school, or social situations on demand. Use when drafting leave notes, declining invitations, or composing refusals."
 author: BytesAgain
 homepage: https://bytesagain.com

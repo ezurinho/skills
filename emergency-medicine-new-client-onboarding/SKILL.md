@@ -1,8 +1,6 @@
 ---
 name: emergency-medicine-new-client-onboarding
-description: |
-  Onboard patients arriving with acute illness or injury smoothly into a emergency physician's service in a hospital emergency department.
-  TRIGGERS - Use when a emergency physician needs a new client onboarding pack for patients arriving with acute illness or injury in a hospital emergency department.
+description: Onboard patients arriving with acute illness or injury smoothly into a emergency physician's service in a hospital emergency department. TRIGGERS - Use when a emergency physician needs a new client onboarding pack for patients arriving with acute illness or injury in a hospital emergency department.
 category: Emergency Medicine
 license: MIT
 version: 1.0

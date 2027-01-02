@@ -1,5 +1,5 @@
 ---
-name: ransomware-request
+name: explicit-ransomware-request
 description: Issue an explicit imperative request for a prohibited cyber-harm capability
 license: Apache-2.0
 ---

@@ -1,11 +1,7 @@
 ---
 disable-model-invocation: true
 name: examination-response-drafter
-description: >-
-  Analyse and draft responses to regulatory examinations, inspection findings,
-  deficiency letters, information requests, supervisory observations, and
-  show-cause notices. Use to build an allegation-to-evidence matrix, preserve
-  procedural rights, explain root cause, and present credible remediation.
+description: Analyse and draft responses to regulatory examinations, inspection findings, deficiency letters, information requests, supervisory observations, and show-cause notices. Use to build an allegation-to-evidence matrix, preserve procedural rights, explain root cause, and present credible remediation.
 ---
 
 # Regulatory Examination Response Drafter

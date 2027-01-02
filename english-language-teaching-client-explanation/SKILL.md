@@ -1,8 +1,6 @@
 ---
 name: english-language-teaching-client-explanation
-description: |
-  Explain complex English language teacher matters to learners of English of all ages and levels in plain, honest language.
-  TRIGGERS - Use when a English language teacher needs a client explanation & communication guide for learners of English of all ages and levels in a language school, classroom or online.
+description: Explain complex English language teacher matters to learners of English of all ages and levels in plain, honest language. TRIGGERS - Use when a English language teacher needs a client explanation & communication guide for learners of English of all ages and levels in a language school, classroom or online.
 category: English Language Teaching
 license: MIT
 version: 1.0

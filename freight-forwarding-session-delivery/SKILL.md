@@ -1,8 +1,6 @@
 ---
 name: freight-forwarding-session-delivery
-description: |
-  Prepare for and deliver a professional session or appointment for importers, exporters and carriers in freight offices, ports and airports.
-  TRIGGERS - Use when a freight forwarder needs a session delivery guide for importers, exporters and carriers in freight offices, ports and airports.
+description: Prepare for and deliver a professional session or appointment for importers, exporters and carriers in freight offices, ports and airports. TRIGGERS - Use when a freight forwarder needs a session delivery guide for importers, exporters and carriers in freight offices, ports and airports.
 category: Freight Forwarding
 license: MIT
 version: 1.0

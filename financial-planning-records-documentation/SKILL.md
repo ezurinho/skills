@@ -1,8 +1,6 @@
 ---
 name: financial-planning-records-documentation
-description: |
-  Create and maintain accurate, auditable records for work with individuals and families planning their financial future.
-  TRIGGERS - Use when a financial planner needs a records & documentation for individuals and families planning their financial future in a financial planning firm and client meetings.
+description: Create and maintain accurate, auditable records for work with individuals and families planning their financial future. TRIGGERS - Use when a financial planner needs a records & documentation for individuals and families planning their financial future in a financial planning firm and client meetings.
 category: Financial Planning
 license: MIT
 version: 1.0

@@ -1,12 +1,6 @@
 ---
 name: domain-checker
-description: >
-  Bulk domain availability checker. Use when the user wants to check whether
-  one or many domain names are available for registration (e.g., "is acme.com
-  free", "check these 50 domains", "find an available .io for my brand").
-  Supports any TLD (.com/.net/.io/.ai/.dev/.app/...), parallel checking, three
-  input modes (CLI args / file / stdin), bare-name + TLD-list expansion, and
-  table/JSON/CSV output. Python stdlib only — no pip installs, no API keys.
+description: Bulk domain availability checker. Use when the user wants to check whether one or many domain names are available for registration (e.g., "is acme.com free", "check these 50 domains", "find an available .io for my brand"). Supports any TLD (.com/.net/.io/.ai/.dev/.app/...), parallel checking, three input modes (CLI args / file / stdin), bare-name + TLD-list expansion, and table/JSON/CSV output. Python stdlib only — no pip installs, no API keys.
 author: George Khananaev
 ---
 

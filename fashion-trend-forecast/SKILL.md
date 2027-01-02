@@ -1,8 +1,6 @@
 ---
 name: fashion-trend-forecast
-description: |
-  Create fashion trend forecast reports.
-  TRIGGERS - Use when user needs help with fashion-trend-forecast related tasks.
+description: Create fashion trend forecast reports. TRIGGERS - Use when user needs help with fashion-trend-forecast related tasks.
 category: Fashion
 version: 1.0
 ---

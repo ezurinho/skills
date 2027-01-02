@@ -1,8 +1,6 @@
 ---
 name: due-diligence-checklist
-description: |
-  Create due diligence checklists for M&A and investments.
-  TRIGGERS - Use when user needs help with due-diligence-checklist related tasks.
+description: Create due diligence checklists for M&A and investments. TRIGGERS - Use when user needs help with due-diligence-checklist related tasks.
 category: Consulting
 version: 1.0
 ---

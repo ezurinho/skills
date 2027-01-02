@@ -1,8 +1,6 @@
 ---
 name: fabric-sourcing-guide
-description: |
-  Guide fabric sourcing with suppliers and quality.
-  TRIGGERS - Use when user needs help with fabric-sourcing-guide related tasks.
+description: Guide fabric sourcing with suppliers and quality. TRIGGERS - Use when user needs help with fabric-sourcing-guide related tasks.
 category: Fashion & Retail
 version: 1.0
 ---

@@ -2,8 +2,7 @@
 name: free-auto-subtitle-generator
 version: 1.0.4
 displayName: "Free Auto Subtitle Generator — Add Captions to Any Video"
-description: >
-  The free-auto-subtitle-generator skill on ClawHub detects speech in your video and burns accurate, timed subtitles directly into the footage — no manual syncing, no SRT juggling. Upload your clip, describe your preferred style (font, position, color, language), and the AI handles transcription and caption rendering in one pass. Ideal for content creators, educators, marketers, and accessibility advocates. Supports mp4, mov, avi, webm, and mkv formats.
+description: The free-auto-subtitle-generator skill on ClawHub detects speech in your video and burns accurate, timed subtitles directly into the footage — no manual syncing, no SRT juggling. Upload your clip, describe your preferred style (font, position, color, language), and the AI handles transcription and caption rendering in one pass. Ideal for content creators, educators, marketers, and accessibility advocates. Supports mp4, mov, avi, webm, and mkv formats.
 metadata: {"openclaw": {"emoji": "🎬", "requires": {"env": ["NEMO_TOKEN"], "configPaths": ["~/.config/nemovideo/"]}, "primaryEnv": "NEMO_TOKEN"}}
 homepage: https://nemovideo.com
 apiDomain: https://mega-api-prod.nemovideo.ai

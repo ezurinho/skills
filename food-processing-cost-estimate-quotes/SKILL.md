@@ -1,8 +1,6 @@
 ---
 name: food-processing-cost-estimate-quotes
-description: |
-  Build transparent, defensible cost estimates and quotes as a food production manager.
-  TRIGGERS - Use when a food production manager needs a cost estimates & quotes for retailers, wholesalers and consumers in food factories and processing plants.
+description: Build transparent, defensible cost estimates and quotes as a food production manager. TRIGGERS - Use when a food production manager needs a cost estimates & quotes for retailers, wholesalers and consumers in food factories and processing plants.
 category: Food Processing
 license: MIT
 version: 1.0

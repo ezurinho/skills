@@ -1,8 +1,6 @@
 ---
 name: early-childhood-program
-description: |
-  Design early childhood programs.
-  TRIGGERS - Use when user needs help with early-childhood-program related tasks.
+description: Design early childhood programs. TRIGGERS - Use when user needs help with early-childhood-program related tasks.
 category: Education
 version: 1.0
 ---

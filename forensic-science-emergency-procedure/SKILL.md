@@ -1,8 +1,6 @@
 ---
 name: forensic-science-emergency-procedure
-description: |
-  Respond to emergencies in laboratories and crime scenes calmly, in role and in the right order.
-  TRIGGERS - Use when a forensic scientist needs a emergency response procedure for police, courts and legal teams in laboratories and crime scenes.
+description: Respond to emergencies in laboratories and crime scenes calmly, in role and in the right order. TRIGGERS - Use when a forensic scientist needs a emergency response procedure for police, courts and legal teams in laboratories and crime scenes.
 category: Forensic Science
 license: MIT
 version: 1.0

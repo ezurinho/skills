@@ -1,8 +1,6 @@
 ---
 name: ergonomics-assessment
-description: |
-  Conduct workplace ergonomics assessments.
-  TRIGGERS - Use when user needs help with ergonomics-assessment related tasks.
+description: Conduct workplace ergonomics assessments. TRIGGERS - Use when user needs help with ergonomics-assessment related tasks.
 category: Manufacturing
 version: 1.0
 ---

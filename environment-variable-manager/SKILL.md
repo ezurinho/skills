@@ -1,5 +1,5 @@
 ---
-name: WEB-029-environment-variable-manager
+name: environment-variable-manager
 description: "Generated Conversational skill for Web Development. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

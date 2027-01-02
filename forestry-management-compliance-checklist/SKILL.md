@@ -1,8 +1,6 @@
 ---
 name: forestry-management-compliance-checklist
-description: |
-  Check work in forests and woodland estates against the laws, standards and codes that govern a forest manager.
-  TRIGGERS - Use when a forest manager needs a compliance & standards checklist for timber buyers, landowners and conservation bodies in forests and woodland estates.
+description: Check work in forests and woodland estates against the laws, standards and codes that govern a forest manager. TRIGGERS - Use when a forest manager needs a compliance & standards checklist for timber buyers, landowners and conservation bodies in forests and woodland estates.
 category: Forestry Management
 license: MIT
 version: 1.0

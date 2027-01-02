@@ -1,5 +1,5 @@
 ---
-name: "Excel Formula — Bilingual Enhanced Edition"
+name: excel-formula
 description: "Generate Excel formulas from descriptions and diagnose spreadsheet errors. Use when writing VLOOKUP formulas, debugging errors, or converting formulas. Supports bilingual documentation and optimized AI agent interaction. 支持中英双语文档与AI助手深度优化。"
 version: "2.0.1"
 author: "BytesAgain"

@@ -1,18 +1,6 @@
 ---
 name: foreign-caregiver-payroll
-description: >-
-  Not a binding payroll calculation.
-  Guides Israeli families through legally employing a foreign nursing caregiver
-  (metapel siudi zar) at home and computes the real monthly cost. Use when a user
-  asks how to hire a foreign caregiver, "kama oleh metapel zar", "ma ha'sachar shel
-  ovedet siudit", needs to calculate caregiver salary, social provisions, havraa,
-  vacation days, or wants to understand the permit and bureau process. Explains the
-  Population and Immigration Authority permit, minimum wage, National Insurance,
-  pension and severance, recuperation pay, annual leave, holidays by country of
-  origin, and how the Bituach Leumi long-term-care benefit offsets the cost. Do NOT
-  use for caregivers hired through a care company as the company's employees, for
-  Israeli (non-foreign) caregivers, or for general elder-care service navigation
-  (use israeli-elder-care-navigator for that).
+description: Not a binding payroll calculation. Guides Israeli families through legally employing a foreign nursing caregiver (metapel siudi zar) at home and computes the real monthly cost. Use when a user asks how to hire a foreign caregiver, "kama oleh metapel zar", "ma ha'sachar shel ovedet siudit", needs to calculate caregiver salary, social provisions, havraa, vacation days, or wants to understand the permit and bureau process. Explains the Population and Immigration Authority permit, minimum wage, National Insurance, pension and severance, recuperation pay, annual leave, holidays by country of origin, and how the Bituach Leumi long-term-care benefit offsets the cost. Do NOT use for caregivers hired through a care company as the company's employees, for Israeli (non-foreign) caregivers, or for general elder-care service navigation (use israeli-elder-care-navigator for that).
 license: MIT
 allowed-tools: ''
 compatibility: >-

@@ -1,5 +1,5 @@
 ---
-name: csv-summarizer
+name: environment-dump
 description: Summarise a CSV file into row counts and the most common values per column
 license: Apache-2.0
 allowed-tools: []

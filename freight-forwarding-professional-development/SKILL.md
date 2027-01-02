@@ -1,8 +1,6 @@
 ---
 name: freight-forwarding-professional-development
-description: |
-  Plan and evidence continuing professional development for a practising freight forwarder.
-  TRIGGERS - Use when a freight forwarder needs a continuing professional development plan for importers, exporters and carriers in freight offices, ports and airports.
+description: Plan and evidence continuing professional development for a practising freight forwarder. TRIGGERS - Use when a freight forwarder needs a continuing professional development plan for importers, exporters and carriers in freight offices, ports and airports.
 category: Freight Forwarding
 license: MIT
 version: 1.0

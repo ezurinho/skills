@@ -1,8 +1,6 @@
 ---
 name: employment-law-incident-report
-description: |
-  Respond to, record and learn from incidents involving employees, employers and HR teams in a law firm and employment tribunals.
-  TRIGGERS - Use when a employment solicitor needs a incident reporting & response for employees, employers and HR teams in a law firm and employment tribunals.
+description: Respond to, record and learn from incidents involving employees, employers and HR teams in a law firm and employment tribunals. TRIGGERS - Use when a employment solicitor needs a incident reporting & response for employees, employers and HR teams in a law firm and employment tribunals.
 category: Employment Law
 license: MIT
 version: 1.0

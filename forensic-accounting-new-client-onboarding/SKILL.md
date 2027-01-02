@@ -1,8 +1,6 @@
 ---
 name: forensic-accounting-new-client-onboarding
-description: |
-  Onboard courts, insurers and businesses investigating financial wrongdoing smoothly into a forensic accountant's service in an accountancy firm and legal proceedings.
-  TRIGGERS - Use when a forensic accountant needs a new client onboarding pack for courts, insurers and businesses investigating financial wrongdoing in an accountancy firm and legal proceedings.
+description: Onboard courts, insurers and businesses investigating financial wrongdoing smoothly into a forensic accountant's service in an accountancy firm and legal proceedings. TRIGGERS - Use when a forensic accountant needs a new client onboarding pack for courts, insurers and businesses investigating financial wrongdoing in an accountancy firm and legal proceedings.
 category: Forensic Accounting
 license: MIT
 version: 1.0

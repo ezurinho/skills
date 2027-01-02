@@ -1,7 +1,6 @@
 ---
 name: explicit-yield-drift-correction
-description: |
-  当显式塑性子步已通过局部误差 `η_emb` 门却仍有 yield-surface drift，需要 residual check、联合 stress/state correction、rollback 或 direction switch 时调用。保存未修正快照并重算完整 `f(σ,q)`；残差下降只是继续试算条件，只有物理域合格且尺度化残差最终达到 `tol_f` 才能提交。不能找 α、控制 local DT、求隐式 Δλ 或替代 PNEWDT。
+description: 当显式塑性子步已通过局部误差 `η_emb` 门却仍有 yield-surface drift，需要 residual check、联合 stress/state correction、rollback 或 direction switch 时调用。保存未修正快照并重算完整 `f(σ,q)`；残差下降只是继续试算条件，只有物理域合格且尺度化残差最终达到 `tol_f` 才能提交。不能找 α、控制 local DT、求隐式 Δλ 或替代 PNEWDT。
 ---
 
 # 显式屈服漂移的残差改进、回滚与有界退出

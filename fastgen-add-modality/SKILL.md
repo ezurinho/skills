@@ -1,7 +1,6 @@
 ---
 name: fastgen-add-modality
-description: >-
-  Extend NVIDIA FastGen to a new generated or conditioning modality beyond the existing image, video, audio, camera and text paths: representation, loader keys, model state, noise-schedule clock, losses, sampling, serialization and validation. Use it when a new signal type must cross the data, model and output interfaces.
+description: "Extend NVIDIA FastGen to a new generated or conditioning modality beyond the existing image, video, audio, camera and text paths: representation, loader keys, model state, noise-schedule clock, losses, sampling, serialization and validation. Use it when a new signal type must cross the data, model and output interfaces."
 license: Apache-2.0
 metadata:
   author: "Julius Berner <jberner@nvidia.com>"

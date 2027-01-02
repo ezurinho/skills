@@ -1,16 +1,11 @@
 ---
 name: evernote-core-workflow-b
-description: 'Execute Evernote secondary workflow: Search and Retrieval.
+description: "'Execute Evernote secondary workflow: Search and Retrieval. Use when implementing search features, finding notes, filtering content, or building search interfaces. Trigger with phrases like \"search evernote\", \"find evernote notes\", \"evernote search\", \"query evernote\". '"
 
-  Use when implementing search features, finding notes,
 
-  filtering content, or building search interfaces.
 
-  Trigger with phrases like "search evernote", "find evernote notes",
 
-  "evernote search", "query evernote".
 
-  '
 allowed-tools: Read, Write, Edit, Bash(npm:*), Grep
 version: 1.13.0
 license: MIT

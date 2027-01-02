@@ -1,16 +1,11 @@
 ---
 name: evernote-enterprise-rbac
-description: 'Implement enterprise RBAC for Evernote integrations.
+description: "'Implement enterprise RBAC for Evernote integrations. Use when building multi-tenant systems, implementing role-based access, or handling business accounts. Trigger with phrases like \"evernote enterprise\", \"evernote rbac\", \"evernote business\", \"evernote permissions\". '"
 
-  Use when building multi-tenant systems, implementing
 
-  role-based access, or handling business accounts.
 
-  Trigger with phrases like "evernote enterprise", "evernote rbac",
 
-  "evernote business", "evernote permissions".
 
-  '
 allowed-tools: Read, Write, Edit, Grep
 version: 1.13.0
 license: MIT

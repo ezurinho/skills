@@ -1,8 +1,6 @@
 ---
 name: financial-planning-professional-development
-description: |
-  Plan and evidence continuing professional development for a practising financial planner.
-  TRIGGERS - Use when a financial planner needs a continuing professional development plan for individuals and families planning their financial future in a financial planning firm and client meetings.
+description: Plan and evidence continuing professional development for a practising financial planner. TRIGGERS - Use when a financial planner needs a continuing professional development plan for individuals and families planning their financial future in a financial planning firm and client meetings.
 category: Financial Planning
 license: MIT
 version: 1.0

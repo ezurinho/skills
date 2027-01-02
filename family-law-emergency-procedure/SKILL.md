@@ -1,8 +1,6 @@
 ---
 name: family-law-emergency-procedure
-description: |
-  Respond to emergencies in a law firm and family court calmly, in role and in the right order.
-  TRIGGERS - Use when a family law solicitor needs a emergency response procedure for clients dealing with divorce, children and family finances in a law firm and family court.
+description: Respond to emergencies in a law firm and family court calmly, in role and in the right order. TRIGGERS - Use when a family law solicitor needs a emergency response procedure for clients dealing with divorce, children and family finances in a law firm and family court.
 category: Family Law
 license: MIT
 version: 1.0

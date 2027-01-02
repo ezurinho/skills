@@ -1,8 +1,6 @@
 ---
 name: event-run-sheet
-description: |
-  Create event run sheets with minute-by-minute schedules.
-  TRIGGERS - Use when user needs help with event-run-sheet related tasks.
+description: Create event run sheets with minute-by-minute schedules. TRIGGERS - Use when user needs help with event-run-sheet related tasks.
 category: Hospitality
 version: 1.0
 ---

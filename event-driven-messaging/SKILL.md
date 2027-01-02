@@ -1,8 +1,6 @@
 ---
 name: event-driven-messaging
-description: >
-  Use when implementing Kafka, RabbitMQ, Pulsar, or JMS producers and consumers in Spring Boot 3.
-  Covers event contracts, idempotency, retries, dead-letter handling, ordering, and outbox delivery.
+description: Use when implementing Kafka, RabbitMQ, Pulsar, or JMS producers and consumers in Spring Boot 3. Covers event contracts, idempotency, retries, dead-letter handling, ordering, and outbox delivery.
 ---
 
 # Event-Driven Messaging

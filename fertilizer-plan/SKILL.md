@@ -1,8 +1,6 @@
 ---
 name: fertilizer-plan
-description: |
-  Create fertilizer application plans with nutrient management.
-  TRIGGERS - Use when user needs help with fertilizer-plan related tasks.
+description: Create fertilizer application plans with nutrient management. TRIGGERS - Use when user needs help with fertilizer-plan related tasks.
 category: Agriculture
 version: 1.0
 ---

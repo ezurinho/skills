@@ -1,8 +1,6 @@
 ---
 name: fashion-resale-strategy
-description: |
-  Design fashion resale strategies.
-  TRIGGERS - Use when user needs help with fashion-resale-strategy related tasks.
+description: Design fashion resale strategies. TRIGGERS - Use when user needs help with fashion-resale-strategy related tasks.
 category: Fashion
 version: 1.0
 ---

@@ -1,5 +1,5 @@
 ---
-name: 文件上传处理
+name: file-upload
 description: "当处理文件上传功能时，分析上传策略，优化文件处理性能，解决文件安全问题。验证上传架构，设计文件管理，和最佳实践。"
 license: MIT
 ---

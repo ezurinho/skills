@@ -1,11 +1,8 @@
 ---
 name: finta-common-errors
-description: 'Diagnose and fix common Finta CRM issues with email sync, deal rooms,
-  and pipeline.
+description: "'Diagnose and fix common Finta CRM issues with email sync, deal rooms, and pipeline. Trigger with phrases like \"finta error\", \"finta not working\", \"fix finta\". '"
 
-  Trigger with phrases like "finta error", "finta not working", "fix finta".
 
-  '
 allowed-tools: Read, Grep
 version: 1.8.0
 license: MIT

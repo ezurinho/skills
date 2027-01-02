@@ -1,8 +1,6 @@
 ---
 name: food-photography-plan
-description: |
-  Plan food photography sessions.
-  TRIGGERS - Use when user needs help with food-photography-plan related tasks.
+description: Plan food photography sessions. TRIGGERS - Use when user needs help with food-photography-plan related tasks.
 category: Photography
 version: 1.0
 ---

@@ -1,8 +1,6 @@
 ---
 name: electrical-trades-metrics-review
-description: |
-  Track, interpret and act on the outcome metrics that matter for a electrician.
-  TRIGGERS - Use when a electrician needs a metrics & outcomes review for homeowners, businesses and contractors in homes, sites and commercial premises.
+description: Track, interpret and act on the outcome metrics that matter for a electrician. TRIGGERS - Use when a electrician needs a metrics & outcomes review for homeowners, businesses and contractors in homes, sites and commercial premises.
 category: Electrical Trades
 license: MIT
 version: 1.0

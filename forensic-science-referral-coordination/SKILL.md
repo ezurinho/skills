@@ -1,8 +1,6 @@
 ---
 name: forensic-science-referral-coordination
-description: |
-  Refer police, courts and legal teams onward and coordinate with other professionals and services.
-  TRIGGERS - Use when a forensic scientist needs a referral & coordination for police, courts and legal teams in laboratories and crime scenes.
+description: Refer police, courts and legal teams onward and coordinate with other professionals and services. TRIGGERS - Use when a forensic scientist needs a referral & coordination for police, courts and legal teams in laboratories and crime scenes.
 category: Forensic Science
 license: MIT
 version: 1.0

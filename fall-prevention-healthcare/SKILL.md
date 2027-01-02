@@ -1,8 +1,6 @@
 ---
 name: fall-prevention-healthcare
-description: |
-  Design fall prevention programs.
-  TRIGGERS - Use when user needs help with fall-prevention-healthcare related tasks.
+description: Design fall prevention programs. TRIGGERS - Use when user needs help with fall-prevention-healthcare related tasks.
 category: Healthcare
 version: 1.0
 ---

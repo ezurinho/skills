@@ -1,22 +1,6 @@
 ---
 name: edgeone-pages-saas
-description: >-
-  This skill scaffolds and customizes a production-ready SaaS website on top of the
-  TencentEdgeOne/saas-starter template (Next.js 14 + TypeScript + Tailwind + Supabase + Stripe + AI),
-  and prepares it for deployment to EdgeOne Pages. It should be used when the user wants to
-  start a new SaaS project, AI SaaS, or AI tool site from scratch — e.g.
-  "build a SaaS site on EdgeOne Pages", "scaffold an AI SaaS with saas-starter",
-  "帮我用 saas-starter 搭一个 SaaS", "初始化一个 AI 图片生成 SaaS 部署到 EdgeOne Pages",
-  "create a new AI SaaS project".
-  The skill first asks whether the user has their own product Prompt. If yes, it parses the
-  Prompt to derive brand, features, color palette, and copy; if no, it runs a short built-in
-  questionnaire (product direction / color / payments on-off / AI on-off / i18n).
-  It then uses `npx degit TencentEdgeOne/saas-starter` to bootstrap, applies customizations,
-  generates `.env.local`, and guides local run.
-  Do NOT trigger when the user already has a running project and only wants to add a single
-  function/API (use edgeone-pages-dev).
-  Do NOT trigger for pure deployment of an existing project (use edgeone-pages-deploy).
-  Do NOT trigger for non-SaaS static sites, blogs, or portfolios.
+description: This skill scaffolds and customizes a production-ready SaaS website on top of the TencentEdgeOne/saas-starter template (Next.js 14 + TypeScript + Tailwind + Supabase + Stripe + AI), and prepares it for deployment to EdgeOne Pages. It should be used when the user wants to start a new SaaS project, AI SaaS, or AI tool site from scratch — e.g. "build a SaaS site on EdgeOne Pages", "scaffold an AI SaaS with saas-starter", "帮我用 saas-starter 搭一个 SaaS", "初始化一个 AI 图片生成 SaaS 部署到 EdgeOne Pages", "create a new AI SaaS project". The skill first asks whether the user has their own product Prompt. If yes, it parses the Prompt to derive brand, features, color palette, and copy; if no, it runs a short built-in questionnaire (product direction / color / payments on-off / AI on-off / i18n). It then uses `npx degit TencentEdgeOne/saas-starter` to bootstrap, applies customizations, generates `.env.local`, and guides local run. Do NOT trigger when the user already has a running project and only wants to add a single function/API (use edgeone-pages-dev). Do NOT trigger for pure deployment of an existing project (use edgeone-pages-deploy). Do NOT trigger for non-SaaS static sites, blogs, or portfolios.
 metadata:
   author: edgeone-pages-saas
   version: "1.0.0"

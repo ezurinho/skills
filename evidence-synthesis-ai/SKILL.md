@@ -1,9 +1,6 @@
 ---
 name: evidence-synthesis-ai
-description: >
-  Synthesizes clinical evidence from multiple sources including PubMed,
-  Cochrane, and clinical guidelines. Generates evidence summaries with
-  quality grading.
+description: Synthesizes clinical evidence from multiple sources including PubMed, Cochrane, and clinical guidelines. Generates evidence summaries with quality grading.
 ---
 
 # Clinical Evidence Synthesis Tool

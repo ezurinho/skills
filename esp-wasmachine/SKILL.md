@@ -1,12 +1,6 @@
 ---
-name: esp-wasmachine-skill
-description: >-
-  AI Skill for ESP-WASMachine WebAssembly virtual-machine firmware development on ESP32 chips.
-  Used when users need to create, configure, build, or debug an ESP-WASMachine project, including
-  running WASM apps via the WAMR runtime, enabling WASM Native extensions (libc/libm/HTTP/MQTT/LVGL/
-  RainMaker/Wi-Fi provisioning), exposing hardware through Extended VFS, and managing applications
-  through the shell or the host_tool.
-  Trigger words: "ESP-WASMachine", "WASMachine", "WASM", "WebAssembly", "WAMR", "iwasm", "wasm-micro-runtime", "虚拟机", "ESP32", "Espressif", "host_tool", "install wasm", "esp32s3", "esp32c6", "esp32p4"
+name: esp-wasmachine
+description: "AI Skill for ESP-WASMachine WebAssembly virtual-machine firmware development on ESP32 chips. Used when users need to create, configure, build, or debug an ESP-WASMachine project, including running WASM apps via the WAMR runtime, enabling WASM Native extensions (libc/libm/HTTP/MQTT/LVGL/ RainMaker/Wi-Fi provisioning), exposing hardware through Extended VFS, and managing applications through the shell or the host_tool. Trigger words: \"ESP-WASMachine\", \"WASMachine\", \"WASM\", \"WebAssembly\", \"WAMR\", \"iwasm\", \"wasm-micro-runtime\", \"虚拟机\", \"ESP32\", \"Espressif\", \"host_tool\", \"install wasm\", \"esp32s3\", \"esp32c6\", \"esp32p4\""
 license: Apache-2.0
 metadata:
   author: Community

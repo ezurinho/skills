@@ -1,8 +1,6 @@
 ---
 name: electrical-trades-tools-equipment-checklist
-description: |
-  Select, check and maintain the tools and equipment a electrician relies on.
-  TRIGGERS - Use when a electrician needs a tools & equipment checklist for homeowners, businesses and contractors in homes, sites and commercial premises.
+description: Select, check and maintain the tools and equipment a electrician relies on. TRIGGERS - Use when a electrician needs a tools & equipment checklist for homeowners, businesses and contractors in homes, sites and commercial premises.
 category: Electrical Trades
 license: MIT
 version: 1.0

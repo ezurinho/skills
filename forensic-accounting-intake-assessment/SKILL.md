@@ -1,8 +1,6 @@
 ---
 name: forensic-accounting-intake-assessment
-description: |
-  Run a structured intake and initial assessment for courts, insurers and businesses investigating financial wrongdoing in an accountancy firm and legal proceedings.
-  TRIGGERS - Use when a forensic accountant needs a intake & initial assessment for courts, insurers and businesses investigating financial wrongdoing in an accountancy firm and legal proceedings.
+description: Run a structured intake and initial assessment for courts, insurers and businesses investigating financial wrongdoing in an accountancy firm and legal proceedings. TRIGGERS - Use when a forensic accountant needs a intake & initial assessment for courts, insurers and businesses investigating financial wrongdoing in an accountancy firm and legal proceedings.
 category: Forensic Accounting
 license: MIT
 version: 1.0

@@ -1,8 +1,6 @@
 ---
 name: fleet-management-service-plan
-description: |
-  Design a realistic, measurable service plan for businesses operating vehicle fleets and their drivers as a fleet manager.
-  TRIGGERS - Use when a fleet manager needs a service plan design for businesses operating vehicle fleets and their drivers in transport depots and offices.
+description: Design a realistic, measurable service plan for businesses operating vehicle fleets and their drivers as a fleet manager. TRIGGERS - Use when a fleet manager needs a service plan design for businesses operating vehicle fleets and their drivers in transport depots and offices.
 category: Fleet Management
 license: MIT
 version: 1.0

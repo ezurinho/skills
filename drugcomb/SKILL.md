@@ -1,10 +1,6 @@
 ---
-name: DrugComb
-description: >
-  Query the DrugComb drug combination database for cancer cell-line synergy
-  and sensitivity data. Use whenever the user asks about drug combinations,
-  synergy scores (ZIP/Bliss/Loewe/HSA), combination sensitivity (CSS),
-  or wants to look up how two drugs interact in a specific cancer cell line.
+name: drugcomb
+description: Query the DrugComb drug combination database for cancer cell-line synergy and sensitivity data. Use whenever the user asks about drug combinations, synergy scores (ZIP/Bliss/Loewe/HSA), combination sensitivity (CSS), or wants to look up how two drugs interact in a specific cancer cell line.
 ---
 
 # DrugComb Query Skill

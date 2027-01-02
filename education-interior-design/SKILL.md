@@ -1,8 +1,6 @@
 ---
 name: education-interior-design
-description: |
-  Design educational interiors.
-  TRIGGERS - Use when user needs help with education-interior-design related tasks.
+description: Design educational interiors. TRIGGERS - Use when user needs help with education-interior-design related tasks.
 category: Interior Design
 version: 1.0
 ---

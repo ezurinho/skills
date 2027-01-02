@@ -1,15 +1,10 @@
 ---
 name: fathom-common-errors
-description: 'Diagnose and fix Fathom API errors including auth failures and missing
-  data.
+description: "'Diagnose and fix Fathom API errors including auth failures and missing data. Use when API calls fail, transcripts are empty, or webhooks are not firing. Trigger with phrases like \"fathom error\", \"fathom not working\", \"fathom api failure\", \"fix fathom\". '"
 
-  Use when API calls fail, transcripts are empty, or webhooks are not firing.
 
-  Trigger with phrases like "fathom error", "fathom not working",
 
-  "fathom api failure", "fix fathom".
 
-  '
 allowed-tools: Read, Bash(curl:*), Grep
 version: 1.7.0
 license: MIT

@@ -1,8 +1,6 @@
 ---
 name: emergency-management-plan
-description: |
-  Design emergency management plans with coordination.
-  TRIGGERS - Use when user needs help with emergency-management-plan related tasks.
+description: Design emergency management plans with coordination. TRIGGERS - Use when user needs help with emergency-management-plan related tasks.
 category: Government
 version: 1.0
 ---

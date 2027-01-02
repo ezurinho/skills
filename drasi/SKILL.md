@@ -1,11 +1,6 @@
 ---
 name: drasi
-description: >-
-  USE FOR: Drasi continuous-query solutions - real-time queries, change detection,
-  reactive events, data-trigger pipelines on Drasi Server, Drasi for Kubernetes, or
-  drasi-lib. Router: load bundle guides as needed. DO NOT USE for non-Drasi messaging
-  (event-driven-messaging) or pure AKS/ACA hosting (aks-cluster-architecture,
-  azure-container-apps).
+description: "USE FOR: Drasi continuous-query solutions - real-time queries, change detection, reactive events, data-trigger pipelines on Drasi Server, Drasi for Kubernetes, or drasi-lib. Router: load bundle guides as needed. DO NOT USE for non-Drasi messaging (event-driven-messaging) or pure AKS/ACA hosting (aks-cluster-architecture, azure-container-apps)."
 metadata:
   last_verified: "2026-08-25"
 ---

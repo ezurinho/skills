@@ -1,8 +1,6 @@
 ---
 name: freight-forwarding-intake-assessment
-description: |
-  Run a structured intake and initial assessment for importers, exporters and carriers in freight offices, ports and airports.
-  TRIGGERS - Use when a freight forwarder needs a intake & initial assessment for importers, exporters and carriers in freight offices, ports and airports.
+description: Run a structured intake and initial assessment for importers, exporters and carriers in freight offices, ports and airports. TRIGGERS - Use when a freight forwarder needs a intake & initial assessment for importers, exporters and carriers in freight offices, ports and airports.
 category: Freight Forwarding
 license: MIT
 version: 1.0

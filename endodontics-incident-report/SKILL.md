@@ -1,8 +1,6 @@
 ---
 name: endodontics-incident-report
-description: |
-  Respond to, record and learn from incidents involving patients with dental pulp and root canal conditions in a dental practice and referral clinic.
-  TRIGGERS - Use when a endodontist needs a incident reporting & response for patients with dental pulp and root canal conditions in a dental practice and referral clinic.
+description: Respond to, record and learn from incidents involving patients with dental pulp and root canal conditions in a dental practice and referral clinic. TRIGGERS - Use when a endodontist needs a incident reporting & response for patients with dental pulp and root canal conditions in a dental practice and referral clinic.
 category: Endodontics
 license: MIT
 version: 1.0

@@ -1,8 +1,6 @@
 ---
 name: ecommerce-fraud-prevention
-description: |
-  Design ecommerce fraud prevention programs.
-  TRIGGERS - Use when user needs help with ecommerce-fraud-prevention related tasks.
+description: Design ecommerce fraud prevention programs. TRIGGERS - Use when user needs help with ecommerce-fraud-prevention related tasks.
 category: Ecommerce
 version: 1.0
 ---

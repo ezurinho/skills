@@ -1,7 +1,12 @@
 ---
 name: expansion-revenue-finder
 description: Identifies upsell and cross-sell opportunities within existing customer accounts. Analyzes product usage, feature gaps, team growth, industry benchmarks, and competitive pressure to surface revenue expansion plays scored by potential, effort, and likelihood. Generates an expansion-playbook.md with account-by-account opportunities, recommended pitch, timing, and approach.
-tools: Read, Write, Bash, Grep, Glob
+tools:
+- Read
+- Write
+- Bash
+- Grep
+- Glob
 model: inherit
 ---
 

@@ -1,8 +1,6 @@
 ---
 name: emergency-medicine-quality-audit
-description: |
-  Audit the quality of emergency physician work in a hospital emergency department and drive measurable improvement.
-  TRIGGERS - Use when a emergency physician needs a quality audit for patients arriving with acute illness or injury in a hospital emergency department.
+description: Audit the quality of emergency physician work in a hospital emergency department and drive measurable improvement. TRIGGERS - Use when a emergency physician needs a quality audit for patients arriving with acute illness or injury in a hospital emergency department.
 category: Emergency Medicine
 license: MIT
 version: 1.0

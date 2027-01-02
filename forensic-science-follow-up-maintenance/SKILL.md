@@ -1,8 +1,6 @@
 ---
 name: forensic-science-follow-up-maintenance
-description: |
-  Plan follow-up and maintenance so gains for police, courts and legal teams are checked and sustained.
-  TRIGGERS - Use when a forensic scientist needs a follow-up & maintenance schedule for police, courts and legal teams in laboratories and crime scenes.
+description: Plan follow-up and maintenance so gains for police, courts and legal teams are checked and sustained. TRIGGERS - Use when a forensic scientist needs a follow-up & maintenance schedule for police, courts and legal teams in laboratories and crime scenes.
 category: Forensic Science
 license: MIT
 version: 1.0

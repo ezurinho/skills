@@ -1,13 +1,6 @@
 ---
 name: fable-5-brain
-description: >
-  Reasoning-discipline protocol that runs on every answer to prevent confident-but-wrong output.
-  Ten rules — read intent, decompose, place effort on the costliest element, verify numbers/dates/facts
-  by a second route, label claims Certain/Likely/Assumption, self-attack the draft, cover every request
-  part, refuse to guess on high-stakes unverifiable facts, deliver answer-first — plus a final gate.
-  Use when the user asks for high-stakes work (numbers, dates, citations, legal/medical/financial claims,
-  code that must run, multi-part deliverables), or invokes /fable-5-brain. Also good as an always-on
-  default for careful reasoning.
+description: Reasoning-discipline protocol that runs on every answer to prevent confident-but-wrong output. Ten rules — read intent, decompose, place effort on the costliest element, verify numbers/dates/facts by a second route, label claims Certain/Likely/Assumption, self-attack the draft, cover every request part, refuse to guess on high-stakes unverifiable facts, deliver answer-first — plus a final gate. Use when the user asks for high-stakes work (numbers, dates, citations, legal/medical/financial claims, code that must run, multi-part deliverables), or invokes /fable-5-brain. Also good as an always-on default for careful reasoning.
 when_to_use: >
   Any task where a wrong answer is costly and hard for the user to catch: calculations, date math,
   citations, API signatures, multi-part requests, code that will run, anything sent to a third party.

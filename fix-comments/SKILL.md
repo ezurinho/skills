@@ -1,23 +1,6 @@
 ---
 name: fix-comments
-description: >-
-  Clean up and condense comments in source code. Scope covers all comment
-  forms — ddoc (`/** */`, `///`, `/++ ...`) is not protected — plus comments
-  and descriptive strings in unittests (UDA description strings, assert
-  messages). Remove redundant, obvious, and outdated comments while keeping
-  those that explain non-obvious behavior. Also strips references to
-  plan/requirement artifacts (task IDs, phases, decision points, gates) from
-  comments, test strings, and docs; plan references are never kept because
-  plan documents are ephemeral. Also strips temporal/change-log comments
-  ("no longer", "used to", "is gone") and design-doc citations (section
-  references like §N.N, decision tags like D-ESC, requirement IDs like
-  FR-09). Use when asked to review, clean, fix,
-  improve, or refactor comments in any source code, or to remove dangling
-  plan-artifact references. Triggers on: fix comments, clean comments,
-  remove comments, comment cleanup, comment quality, redundant comments,
-  outdated comments, plan artifact references, requirement ID cleanup, strip
-  task references, remove gate references, line reference cleanup, temporal
-  comments, change-log comments, design section references, decision tags.
+description: "Clean up and condense comments in source code. Scope covers all comment forms — ddoc (`/** */`, `///`, `/++ ...`) is not protected — plus comments and descriptive strings in unittests (UDA description strings, assert messages). Remove redundant, obvious, and outdated comments while keeping those that explain non-obvious behavior. Also strips references to plan/requirement artifacts (task IDs, phases, decision points, gates) from comments, test strings, and docs; plan references are never kept because plan documents are ephemeral. Also strips temporal/change-log comments (\"no longer\", \"used to\", \"is gone\") and design-doc citations (section references like §N.N, decision tags like D-ESC, requirement IDs like FR-09). Use when asked to review, clean, fix, improve, or refactor comments in any source code, or to remove dangling plan-artifact references. Triggers on: fix comments, clean comments, remove comments, comment cleanup, comment quality, redundant comments, outdated comments, plan artifact references, requirement ID cleanup, strip task references, remove gate references, line reference cleanup, temporal comments, change-log comments, design section references, decision tags."
 version: 1.6.4
 ---
 

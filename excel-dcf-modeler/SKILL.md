@@ -1,14 +1,9 @@
 ---
 name: excel-dcf-modeler
-description: 'Build discounted cash flow (DCF) valuation models in Excel. Use when
-  creating
+description: "'Build discounted cash flow (DCF) valuation models in Excel. Use when creating DCF models, calculating enterprise value, or valuing companies. Trigger with phrases like ''excel dcf'', ''build dcf model'', ''calculate enterprise value''. '"
 
-  DCF models, calculating enterprise value, or valuing companies.
 
-  Trigger with phrases like ''excel dcf'', ''build dcf model'', ''calculate enterprise
-  value''.
 
-  '
 allowed-tools: Read, Write, Edit, Grep, Glob, Bash(cmd:*)
 version: 1.23.0
 author: Jeremy Longshore <jeremy@intentsolutions.io>

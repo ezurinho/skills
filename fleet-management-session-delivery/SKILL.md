@@ -1,8 +1,6 @@
 ---
 name: fleet-management-session-delivery
-description: |
-  Prepare for and deliver a professional session or appointment for businesses operating vehicle fleets and their drivers in transport depots and offices.
-  TRIGGERS - Use when a fleet manager needs a session delivery guide for businesses operating vehicle fleets and their drivers in transport depots and offices.
+description: Prepare for and deliver a professional session or appointment for businesses operating vehicle fleets and their drivers in transport depots and offices. TRIGGERS - Use when a fleet manager needs a session delivery guide for businesses operating vehicle fleets and their drivers in transport depots and offices.
 category: Fleet Management
 license: MIT
 version: 1.0

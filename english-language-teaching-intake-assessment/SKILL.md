@@ -1,8 +1,6 @@
 ---
 name: english-language-teaching-intake-assessment
-description: |
-  Run a structured intake and initial assessment for learners of English of all ages and levels in a language school, classroom or online.
-  TRIGGERS - Use when a English language teacher needs a intake & initial assessment for learners of English of all ages and levels in a language school, classroom or online.
+description: Run a structured intake and initial assessment for learners of English of all ages and levels in a language school, classroom or online. TRIGGERS - Use when a English language teacher needs a intake & initial assessment for learners of English of all ages and levels in a language school, classroom or online.
 category: English Language Teaching
 license: MIT
 version: 1.0

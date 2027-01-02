@@ -1,12 +1,6 @@
 ---
-name: esp-secure-cert-mgr-skill
-description: >-
-  AI Skill for developing ESP-IDF firmware with the Espressif esp_secure_cert_mgr component,
-  used to read, write, and verify PKI credentials (device cert, CA cert, private key, DS context)
-  stored in the esp_secure_cert partition of pre-provisioned ESP modules.
-  Trigger words: "esp_secure_cert", "esp_secure_cert_mgr", "secure cert", "pre-provisioning",
-  "预置证书", "安全证书", "数字签名 DS", "Digital Signature", "PKI", "TLS 凭据", "esp_secure_cert partition",
-  "ECDSA peripheral", "HMAC ECDSA", "secure boot v2"
+name: esp_secure_cert_mgr
+description: "AI Skill for developing ESP-IDF firmware with the Espressif esp_secure_cert_mgr component, used to read, write, and verify PKI credentials (device cert, CA cert, private key, DS context) stored in the esp_secure_cert partition of pre-provisioned ESP modules. Trigger words: \"esp_secure_cert\", \"esp_secure_cert_mgr\", \"secure cert\", \"pre-provisioning\", \"预置证书\", \"安全证书\", \"数字签名 DS\", \"Digital Signature\", \"PKI\", \"TLS 凭据\", \"esp_secure_cert partition\", \"ECDSA peripheral\", \"HMAC ECDSA\", \"secure boot v2\""
 license: Apache-2.0
 metadata:
   author: Community

@@ -1,7 +1,6 @@
 ---
 name: flyio-performance-tuning
-description: >-
-  Analyze and tune Fly.io placement, VM resources, concurrency, autostart behavior, networking, and data locality from measured service objectives. Use when latency or saturation is unacceptable. Trigger with: "speed up Fly app", "tune Fly concurrency", "reduce Fly cold starts".
+description: "Analyze and tune Fly.io placement, VM resources, concurrency, autostart behavior, networking, and data locality from measured service objectives. Use when latency or saturation is unacceptable. Trigger with: \"speed up Fly app\", \"tune Fly concurrency\", \"reduce Fly cold starts\"."
 allowed-tools: Read, Grep, Write, Edit
 version: 2.0.0
 argument-hint: '[app-slo-and-observation-window]'

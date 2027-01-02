@@ -1,10 +1,6 @@
 ---
 name: drawbridge
-description: |
-  Generate Excalidraw diagrams with a hand-drawn aesthetic using Drawbridge.
-  Use when user asks for: flowcharts, dependency diagrams, project visualization,
-  task maps, or "make a diagram of this". Pushes elements to a live Excalidraw
-  canvas via HTTP API, or renders to PNG/SVG.
+description: "Generate Excalidraw diagrams with a hand-drawn aesthetic using Drawbridge. Use when user asks for: flowcharts, dependency diagrams, project visualization, task maps, or \"make a diagram of this\". Pushes elements to a live Excalidraw canvas via HTTP API, or renders to PNG/SVG."
 ---
 
 # Drawbridge Diagram Skill

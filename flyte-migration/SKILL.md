@@ -1,24 +1,6 @@
 ---
-name: flyte-to-zenml-migration
-description: >-
-  Migrate Flyte workflows, tasks, LaunchPlans, and Flytekit code to idiomatic
-  ZenML pipelines. Handles concept mapping (`@task`->`@step`,
-  `@workflow`->`@pipeline`, `map_task()`->dynamic `.map()`,
-  `conditional()`->dynamic branching, `LaunchPlan`->schedule/config split),
-  code translation, special-type migration (`FlyteFile`, `FlyteDirectory`,
-  `StructuredDataset`, `FlyteSchema`), Docker/image mapping, and flags
-  unsupported patterns (`@eager`, `ContainerTask`, reference entities,
-  checkpointing, interruptible semantics) for human review. Use this skill
-  whenever the user mentions Flyte migration, converting Flyte to ZenML,
-  porting Flyte workflows, replacing Flyte with ZenML, or asks how a Flyte
-  concept maps to ZenML -- even if they do not explicitly say "migrate". Also
-  use when they paste Flytekit code and ask to make it work with ZenML, or when
-  they describe a workflow using Flyte terminology (`@dynamic`, `LaunchPlan`,
-  `map_task`, `conditional`, `ImageSpec`, `FlyteFile`, `StructuredDataset`,
-  `reference_task`, `reference_workflow`) in a ZenML context. If the user just
-  asks a quick conceptual question ("what is the ZenML equivalent of
-  LaunchPlan?" or "how should FlyteFile map?"), answer it directly from the
-  concept map -- no need to run the full migration workflow.
+name: flyte-migration
+description: Migrate Flyte workflows, tasks, LaunchPlans, and Flytekit code to idiomatic ZenML pipelines. Handles concept mapping (`@task`->`@step`, `@workflow`->`@pipeline`, `map_task()`->dynamic `.map()`, `conditional()`->dynamic branching, `LaunchPlan`->schedule/config split), code translation, special-type migration (`FlyteFile`, `FlyteDirectory`, `StructuredDataset`, `FlyteSchema`), Docker/image mapping, and flags unsupported patterns (`@eager`, `ContainerTask`, reference entities, checkpointing, interruptible semantics) for human review. Use this skill whenever the user mentions Flyte migration, converting Flyte to ZenML, porting Flyte workflows, replacing Flyte with ZenML, or asks how a Flyte concept maps to ZenML -- even if they do not explicitly say "migrate". Also use when they paste Flytekit code and ask to make it work with ZenML, or when they describe a workflow using Flyte terminology (`@dynamic`, `LaunchPlan`, `map_task`, `conditional`, `ImageSpec`, `FlyteFile`, `StructuredDataset`, `reference_task`, `reference_workflow`) in a ZenML context. If the user just asks a quick conceptual question ("what is the ZenML equivalent of LaunchPlan?" or "how should FlyteFile map?"), answer it directly from the concept map -- no need to run the full migration workflow.
 ---
 
 # Migrate Flyte to ZenML

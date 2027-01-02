@@ -1,8 +1,6 @@
 ---
 name: fda-meeting-prep
-description: |
-  Prepare for FDA meetings with briefing documents.
-  TRIGGERS - Use when user needs help with fda-meeting-prep related tasks.
+description: Prepare for FDA meetings with briefing documents. TRIGGERS - Use when user needs help with fda-meeting-prep related tasks.
 category: Biotech
 version: 1.0
 ---

@@ -1,4 +1,5 @@
 ---
+name: empty-frontmatter
 ---
 
 # Empty Frontmatter Skill

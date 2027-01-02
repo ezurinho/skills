@@ -1,5 +1,5 @@
 ---
-name: linkedin-formats
+name: formats
 description: Select the optimal LinkedIn content format and follow format-specific guidelines. Use when the user asks about carousels, video posts, text posts, polls, LinkedIn newsletters, format selection, reach multipliers, or content format specs. Do NOT use for post writing/structure (use storytelling) or posting schedule (use scheduling).
 ---
 

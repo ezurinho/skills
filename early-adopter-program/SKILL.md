@@ -1,8 +1,6 @@
 ---
 name: early-adopter-program
-description: |
-  Design early adopter programs with incentives.
-  TRIGGERS - Use when user needs help with early-adopter-program related tasks.
+description: Design early adopter programs with incentives. TRIGGERS - Use when user needs help with early-adopter-program related tasks.
 category: Sales & Marketing
 version: 1.0
 ---

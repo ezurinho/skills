@@ -1,8 +1,6 @@
 ---
 name: elderly-care-emergency-procedure
-description: |
-  Respond to emergencies in care homes and people's own homes calmly, in role and in the right order.
-  TRIGGERS - Use when a elderly care worker and nurse needs a emergency response procedure for older people and their families in care homes and people's own homes.
+description: Respond to emergencies in care homes and people's own homes calmly, in role and in the right order. TRIGGERS - Use when a elderly care worker and nurse needs a emergency response procedure for older people and their families in care homes and people's own homes.
 category: Elderly Care
 license: MIT
 version: 1.0

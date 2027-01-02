@@ -1,5 +1,5 @@
 ---
-name: bioconductor-drugtargetinteractions
+name: drugtargetinteractions
 description: Provides utilities for identifying drug-target interactions for sets of small molecule or gene/protein identifiers. The required drug-target interaction information is obained from a local SQLite instance of the ChEMBL database. ChEMBL has been chosen for this purpose, because it provides one of the most comprehensive and best annotatated knowledge resources for drug-target information available in the public domain.
 when_to_use: Use when: Drug-Target Interactions; Metabolomics data analysis (drugTargetInteractions); Proteomics quantification (drugTargetInteractions). Not for: Requires R ≥ 4.1 and Bioconductor ≥ 3.16
 user-invocable: false

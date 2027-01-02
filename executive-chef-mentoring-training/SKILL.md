@@ -1,8 +1,6 @@
 ---
 name: executive-chef-mentoring-training
-description: |
-  Train and mentor junior colleagues toward competent, safe executive chef practice.
-  TRIGGERS - Use when a executive chef needs a mentoring & training junior staff for diners, kitchen teams and restaurant owners in professional kitchens.
+description: Train and mentor junior colleagues toward competent, safe executive chef practice. TRIGGERS - Use when a executive chef needs a mentoring & training junior staff for diners, kitchen teams and restaurant owners in professional kitchens.
 category: Executive Chef Practice
 license: MIT
 version: 1.0

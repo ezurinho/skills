@@ -2,7 +2,7 @@
 name: financial-analytics-dashboard
 description: "Build interactive financial KPI dashboards with customizable metrics, drill-down analysis, variance explanations, and automated threshold-based alerting"
 category: data-analytics
-risk: safe
+risk: low
 source: curated
 date_added: "2026-03-12"
 tags: [financial-analytics, kpi-dashboard, reporting]

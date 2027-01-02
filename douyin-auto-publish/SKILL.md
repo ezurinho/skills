@@ -1,5 +1,5 @@
 ---
-name: douyin-upload
+name: douyin-auto-publish
 description: 抖音创作者平台视频上传发布。触发条件：用户要求上传视频到抖音、发布抖音视频、自动上传视频到抖音创作者平台
 ---
 

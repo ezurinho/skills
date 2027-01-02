@@ -1,8 +1,6 @@
 ---
 name: forensic-accounting-emergency-procedure
-description: |
-  Respond to emergencies in an accountancy firm and legal proceedings calmly, in role and in the right order.
-  TRIGGERS - Use when a forensic accountant needs a emergency response procedure for courts, insurers and businesses investigating financial wrongdoing in an accountancy firm and legal proceedings.
+description: Respond to emergencies in an accountancy firm and legal proceedings calmly, in role and in the right order. TRIGGERS - Use when a forensic accountant needs a emergency response procedure for courts, insurers and businesses investigating financial wrongdoing in an accountancy firm and legal proceedings.
 category: Forensic Accounting
 license: MIT
 version: 1.0

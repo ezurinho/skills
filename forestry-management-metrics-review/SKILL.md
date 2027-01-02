@@ -1,8 +1,6 @@
 ---
 name: forestry-management-metrics-review
-description: |
-  Track, interpret and act on the outcome metrics that matter for a forest manager.
-  TRIGGERS - Use when a forest manager needs a metrics & outcomes review for timber buyers, landowners and conservation bodies in forests and woodland estates.
+description: Track, interpret and act on the outcome metrics that matter for a forest manager. TRIGGERS - Use when a forest manager needs a metrics & outcomes review for timber buyers, landowners and conservation bodies in forests and woodland estates.
 category: Forestry Management
 license: MIT
 version: 1.0

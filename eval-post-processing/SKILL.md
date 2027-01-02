@@ -1,11 +1,6 @@
 ---
 name: eval-post-processing
-description: >-
-  Aggregates TraceLens analysis repeatability CSVs, classifies failures using
-  report_section_rules.yaml, writes PR and fix-ticket markdown reports, and builds
-  reproducer tarballs. Use when the user runs eval post processing, aggregates
-  repeatability results after the harness, or asks for automated eval reports from
-  results_root / report_dir parameters.
+description: Aggregates TraceLens analysis repeatability CSVs, classifies failures using report_section_rules.yaml, writes PR and fix-ticket markdown reports, and builds reproducer tarballs. Use when the user runs eval post processing, aggregates repeatability results after the harness, or asks for automated eval reports from results_root / report_dir parameters.
 ---
 
 <!--

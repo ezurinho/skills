@@ -1,8 +1,6 @@
 ---
 name: financial-planning-intake-assessment
-description: |
-  Run a structured intake and initial assessment for individuals and families planning their financial future in a financial planning firm and client meetings.
-  TRIGGERS - Use when a financial planner needs a intake & initial assessment for individuals and families planning their financial future in a financial planning firm and client meetings.
+description: Run a structured intake and initial assessment for individuals and families planning their financial future in a financial planning firm and client meetings. TRIGGERS - Use when a financial planner needs a intake & initial assessment for individuals and families planning their financial future in a financial planning firm and client meetings.
 category: Financial Planning
 license: MIT
 version: 1.0

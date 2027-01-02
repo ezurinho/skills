@@ -2,7 +2,7 @@
 name: first-party-data-collection
 description: "Build a first-party data strategy with progressive profiling, zero-party surveys, preference centers, and quiz-based product recommendations"
 category: marketing-growth
-risk: safe
+risk: low
 source: curated
 date_added: "2026-03-12"
 tags: [first-party-data, privacy, zero-party, preference-center, quiz, progressive-profiling]

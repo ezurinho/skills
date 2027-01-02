@@ -1,8 +1,6 @@
 ---
 name: ecommerce-influencer-strategy
-description: |
-  Design ecommerce influencer strategies.
-  TRIGGERS - Use when user needs help with ecommerce-influencer-strategy related tasks.
+description: Design ecommerce influencer strategies. TRIGGERS - Use when user needs help with ecommerce-influencer-strategy related tasks.
 category: Ecommerce
 version: 1.0
 ---

@@ -1,14 +1,6 @@
 ---
 name: founder-board
-description: >-
-  Your board of directors. Puts a business idea in front of a three-member board,
-  each a sub-agent reading the idea through one published framework: the Offers
-  lens (from Alex Hormozi's $100M Offers), the Monopoly lens (from Peter Thiel's
-  Zero to One) and the Product lens (from Walter Isaacson's biography of Steve
-  Jobs). Each member scores the idea, names the risks that would kill it and votes
-  fund, fund with conditions, or pass. Use when the user says "test my business
-  idea", "would this work", "pressure-test this", "what would a board say", "is
-  this a good business", or starts the founder pack on a new idea.
+description: "Your board of directors. Puts a business idea in front of a three-member board, each a sub-agent reading the idea through one published framework: the Offers lens (from Alex Hormozi's $100M Offers), the Monopoly lens (from Peter Thiel's Zero to One) and the Product lens (from Walter Isaacson's biography of Steve Jobs). Each member scores the idea, names the risks that would kill it and votes fund, fund with conditions, or pass. Use when the user says \"test my business idea\", \"would this work\", \"pressure-test this\", \"what would a board say\", \"is this a good business\", or starts the founder pack on a new idea."
 argument-hint: "<the business idea, or leave blank to use the conversation>"
 ---
 

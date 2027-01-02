@@ -1,5 +1,5 @@
 ---
-name: fact-chronology
+name: fact-chronology-wordsmith-ai
 description: Builds a chronology of facts for a dispute from the case papers (pleadings, witness statements, correspondence, contracts, emails, expert reports, court orders, notes). Records every dated event with its exact source reference, how precise the date is, and whether the event is agreed, disputed or asserted by one side only. Compares what each side says with the documents, flags conflicting dates and missing evidence, works out dates from relative wording ("three days later"), lists undated items separately and picks out the key events. Produces a cast list, a chronology table, a disputed points table and a gaps list. Works for any court, tribunal or arbitration and any jurisdiction. Use when someone asks for a chronology, timeline or schedule of facts from litigation or dispute documents. Does not assess the merits, give advice on evidence, or calculate procedural deadlines or limitation periods.
 license: Proprietary. See the licence shown on the Lawve listing.
 metadata:

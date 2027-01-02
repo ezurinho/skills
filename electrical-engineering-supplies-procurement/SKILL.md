@@ -1,8 +1,6 @@
 ---
 name: electrical-engineering-supplies-procurement
-description: |
-  Specify, source and manage the supplies and materials used in design offices, plants and substations.
-  TRIGGERS - Use when a electrical engineer needs a supplies & procurement for energy, manufacturing and building clients in design offices, plants and substations.
+description: Specify, source and manage the supplies and materials used in design offices, plants and substations. TRIGGERS - Use when a electrical engineer needs a supplies & procurement for energy, manufacturing and building clients in design offices, plants and substations.
 category: Electrical Engineering
 license: MIT
 version: 1.0

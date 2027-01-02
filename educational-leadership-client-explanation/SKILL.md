@@ -1,8 +1,6 @@
 ---
 name: educational-leadership-client-explanation
-description: |
-  Explain complex headteacher and school leader matters to schools, staff, pupils and governing bodies in plain, honest language.
-  TRIGGERS - Use when a headteacher and school leader needs a client explanation & communication guide for schools, staff, pupils and governing bodies in a school or multi-school trust.
+description: Explain complex headteacher and school leader matters to schools, staff, pupils and governing bodies in plain, honest language. TRIGGERS - Use when a headteacher and school leader needs a client explanation & communication guide for schools, staff, pupils and governing bodies in a school or multi-school trust.
 category: Educational Leadership
 license: MIT
 version: 1.0

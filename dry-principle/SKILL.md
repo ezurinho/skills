@@ -1,5 +1,5 @@
 ---
-name: DRY原则
+name: dry-principle
 description: "Don't Repeat Yourself - 系统中每一个知识点都应该有唯一、权威的表示，避免重复代码和重复逻辑。"
 license: MIT
 ---

@@ -1,8 +1,6 @@
 ---
 name: drug-development-plan
-description: |
-  Plan drug development programs with phases and timelines.
-  TRIGGERS - Use when user needs help with drug-development-plan related tasks.
+description: Plan drug development programs with phases and timelines. TRIGGERS - Use when user needs help with drug-development-plan related tasks.
 category: Biotech
 version: 1.0
 ---

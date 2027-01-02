@@ -1,8 +1,6 @@
 ---
 name: electrical-engineering-cost-estimate-quotes
-description: |
-  Build transparent, defensible cost estimates and quotes as a electrical engineer.
-  TRIGGERS - Use when a electrical engineer needs a cost estimates & quotes for energy, manufacturing and building clients in design offices, plants and substations.
+description: Build transparent, defensible cost estimates and quotes as a electrical engineer. TRIGGERS - Use when a electrical engineer needs a cost estimates & quotes for energy, manufacturing and building clients in design offices, plants and substations.
 category: Electrical Engineering
 license: MIT
 version: 1.0

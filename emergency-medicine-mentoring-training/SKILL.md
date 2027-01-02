@@ -1,8 +1,6 @@
 ---
 name: emergency-medicine-mentoring-training
-description: |
-  Train and mentor junior colleagues toward competent, safe emergency physician practice.
-  TRIGGERS - Use when a emergency physician needs a mentoring & training junior staff for patients arriving with acute illness or injury in a hospital emergency department.
+description: Train and mentor junior colleagues toward competent, safe emergency physician practice. TRIGGERS - Use when a emergency physician needs a mentoring & training junior staff for patients arriving with acute illness or injury in a hospital emergency department.
 category: Emergency Medicine
 license: MIT
 version: 1.0

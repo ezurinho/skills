@@ -1,8 +1,6 @@
 ---
 name: educational-leadership-supplies-procurement
-description: |
-  Specify, source and manage the supplies and materials used in a school or multi-school trust.
-  TRIGGERS - Use when a headteacher and school leader needs a supplies & procurement for schools, staff, pupils and governing bodies in a school or multi-school trust.
+description: Specify, source and manage the supplies and materials used in a school or multi-school trust. TRIGGERS - Use when a headteacher and school leader needs a supplies & procurement for schools, staff, pupils and governing bodies in a school or multi-school trust.
 category: Educational Leadership
 license: MIT
 version: 1.0

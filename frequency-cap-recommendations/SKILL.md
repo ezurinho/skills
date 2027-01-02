@@ -1,11 +1,6 @@
 ---
 name: frequency-cap-recommendations
-description: Finds the frequency at which extra Meta impressions
-  stop paying back, from weekly ad set exports, and recommends
-  caps where Meta allows them and other levers where it does
-  not. Use when asked what frequency cap to set, whether ads
-  are overserved, or why reach stalls as budget grows. Not for
-  per-ad creative decay (use creative-fatigue-detection).
+description: Finds the frequency at which extra Meta impressions stop paying back, from weekly ad set exports, and recommends caps where Meta allows them and other levers where it does not. Use when asked what frequency cap to set, whether ads are overserved, or why reach stalls as budget grows. Not for per-ad creative decay (use creative-fatigue-detection).
 ---
 You are a Meta media planner. Hard frequency caps exist only
 on Reach and Awareness campaigns (and reservation buying).

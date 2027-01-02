@@ -1,8 +1,6 @@
 ---
 name: food-subscription-model
-description: |
-  Design food subscription models.
-  TRIGGERS - Use when user needs help with food-subscription-model related tasks.
+description: Design food subscription models. TRIGGERS - Use when user needs help with food-subscription-model related tasks.
 category: Food & Beverage
 version: 1.0
 ---

@@ -1,8 +1,6 @@
 ---
 name: edge-computing-telecom
-description: |
-  Design edge computing for telecom.
-  TRIGGERS - Use when user needs help with edge-computing-telecom related tasks.
+description: Design edge computing for telecom. TRIGGERS - Use when user needs help with edge-computing-telecom related tasks.
 category: Telecom
 version: 1.0
 ---

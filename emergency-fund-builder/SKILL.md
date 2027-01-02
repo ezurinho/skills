@@ -1,7 +1,6 @@
 ---
 name: emergency-fund-builder
-description: >-
-  Step-by-step protocol for building an emergency fund from zero. Use when someone has no savings buffer, lives paycheck to paycheck, or wants a concrete system to build financial resilience starting with whatever they have.
+description: Step-by-step protocol for building an emergency fund from zero. Use when someone has no savings buffer, lives paycheck to paycheck, or wants a concrete system to build financial resilience starting with whatever they have.
 metadata:
   category: money
   tagline: >-

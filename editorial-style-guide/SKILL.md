@@ -1,8 +1,6 @@
 ---
 name: editorial-style-guide
-description: |
-  Create editorial style guides with standards.
-  TRIGGERS - Use when user needs help with editorial-style-guide related tasks.
+description: Create editorial style guides with standards. TRIGGERS - Use when user needs help with editorial-style-guide related tasks.
 category: Journalism
 version: 1.0
 ---

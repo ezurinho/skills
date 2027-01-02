@@ -1,8 +1,6 @@
 ---
 name: executive-chef-tools-equipment-checklist
-description: |
-  Select, check and maintain the tools and equipment a executive chef relies on.
-  TRIGGERS - Use when a executive chef needs a tools & equipment checklist for diners, kitchen teams and restaurant owners in professional kitchens.
+description: Select, check and maintain the tools and equipment a executive chef relies on. TRIGGERS - Use when a executive chef needs a tools & equipment checklist for diners, kitchen teams and restaurant owners in professional kitchens.
 category: Executive Chef Practice
 license: MIT
 version: 1.0

@@ -1,8 +1,6 @@
 ---
 name: environmental-law-compliance-checklist
-description: |
-  Check work in a law firm and planning inquiries against the laws, standards and codes that govern a environmental solicitor.
-  TRIGGERS - Use when a environmental solicitor needs a compliance & standards checklist for developers, businesses and community groups in a law firm and planning inquiries.
+description: Check work in a law firm and planning inquiries against the laws, standards and codes that govern a environmental solicitor. TRIGGERS - Use when a environmental solicitor needs a compliance & standards checklist for developers, businesses and community groups in a law firm and planning inquiries.
 category: Environmental Law
 license: MIT
 version: 1.0

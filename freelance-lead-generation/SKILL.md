@@ -1,8 +1,6 @@
 ---
 name: freelance-lead-generation
-description: |
-  Design freelance lead generation strategies.
-  TRIGGERS - Use when user needs help with freelance-lead-generation related tasks.
+description: Design freelance lead generation strategies. TRIGGERS - Use when user needs help with freelance-lead-generation related tasks.
 category: Freelance
 version: 1.0
 ---

@@ -1,15 +1,9 @@
 ---
 name: ecs-task-definition-creator
-description: 'Create ecs task definition creator operations. Auto-activating skill
-  for AWS Skills.
+description: "'Create ecs task definition creator operations. Auto-activating skill for AWS Skills. Triggers on: ecs task definition creator, ecs task definition creator Part of the AWS Skills skill category. Use when working with ecs task definition creator functionality. Trigger with phrases like \"ecs task definition creator\", \"ecs creator\", \"ecs\". '"
 
-  Triggers on: ecs task definition creator, ecs task definition creator
 
-  Part of the AWS Skills skill category. Use when working with ecs task definition
-  creator functionality. Trigger with phrases like "ecs task definition creator",
-  "ecs creator", "ecs".
 
-  '
 allowed-tools: Read, Write, Edit, Bash(aws:*)
 version: 1.0.0
 license: MIT

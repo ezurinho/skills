@@ -1,8 +1,6 @@
 ---
 name: early-childhood-education-compliance-checklist
-description: |
-  Check work in a nursery or early years setting against the laws, standards and codes that govern a early years educator.
-  TRIGGERS - Use when a early years educator needs a compliance & standards checklist for young children and their families in a nursery or early years setting.
+description: Check work in a nursery or early years setting against the laws, standards and codes that govern a early years educator. TRIGGERS - Use when a early years educator needs a compliance & standards checklist for young children and their families in a nursery or early years setting.
 category: Early Childhood Education
 license: MIT
 version: 1.0

@@ -1,8 +1,6 @@
 ---
 name: freight-forwarding-supplies-procurement
-description: |
-  Specify, source and manage the supplies and materials used in freight offices, ports and airports.
-  TRIGGERS - Use when a freight forwarder needs a supplies & procurement for importers, exporters and carriers in freight offices, ports and airports.
+description: Specify, source and manage the supplies and materials used in freight offices, ports and airports. TRIGGERS - Use when a freight forwarder needs a supplies & procurement for importers, exporters and carriers in freight offices, ports and airports.
 category: Freight Forwarding
 license: MIT
 version: 1.0

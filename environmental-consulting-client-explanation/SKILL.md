@@ -1,8 +1,6 @@
 ---
 name: environmental-consulting-client-explanation
-description: |
-  Explain complex environmental consultant matters to developers, industries and regulators in plain, honest language.
-  TRIGGERS - Use when a environmental consultant needs a client explanation & communication guide for developers, industries and regulators in client sites and consultancy offices.
+description: Explain complex environmental consultant matters to developers, industries and regulators in plain, honest language. TRIGGERS - Use when a environmental consultant needs a client explanation & communication guide for developers, industries and regulators in client sites and consultancy offices.
 category: Environmental Consulting
 license: MIT
 version: 1.0

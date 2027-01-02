@@ -1,8 +1,6 @@
 ---
 name: environmental-compliance-plan
-description: |
-  Create environmental compliance programs.
-  TRIGGERS - Use when user needs help with environmental-compliance-plan related tasks.
+description: Create environmental compliance programs. TRIGGERS - Use when user needs help with environmental-compliance-plan related tasks.
 category: Environmental
 version: 1.0
 ---

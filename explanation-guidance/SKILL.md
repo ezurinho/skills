@@ -1,13 +1,6 @@
 ---
 name: explanation-guidance
-description: >
-  Surfaces Han's shared standard for explaining technical work to a reader who will not implement it into the calling
-  skill's own context, so the caller writes its escalations, confirmation turns, and stops as a concrete outcome the
-  reader could observe rather than as a mechanism. Use when a skill is about to ask a person a question, stop for an
-  input, or explain a technical consequence to someone who will not open the code. Governs what a run says to a person
-  in a turn, where readability-guidance governs the shape of a written deliverable. Runs in the caller's context and
-  hands control straight back; it does not produce a deliverable of its own, rewrite anything, or judge the caller's
-  work. Carries guidance only and adds no self-check step.
+description: Surfaces Han's shared standard for explaining technical work to a reader who will not implement it into the calling skill's own context, so the caller writes its escalations, confirmation turns, and stops as a concrete outcome the reader could observe rather than as a mechanism. Use when a skill is about to ask a person a question, stop for an input, or explain a technical consequence to someone who will not open the code. Governs what a run says to a person in a turn, where readability-guidance governs the shape of a written deliverable. Runs in the caller's context and hands control straight back; it does not produce a deliverable of its own, rewrite anything, or judge the caller's work. Carries guidance only and adds no self-check step.
 allowed-tools: Read, Bash(bash "${CLAUDE_PLUGIN_ROOT}/scripts/han-config-dir.sh")
 ---
 

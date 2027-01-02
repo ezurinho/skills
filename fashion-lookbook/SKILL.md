@@ -1,8 +1,6 @@
 ---
 name: fashion-lookbook
-description: |
-  Create fashion lookbook layouts with styling.
-  TRIGGERS - Use when user needs help with fashion-lookbook related tasks.
+description: Create fashion lookbook layouts with styling. TRIGGERS - Use when user needs help with fashion-lookbook related tasks.
 category: Fashion & Retail
 version: 1.0
 ---

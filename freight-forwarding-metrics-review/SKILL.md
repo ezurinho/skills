@@ -1,8 +1,6 @@
 ---
 name: freight-forwarding-metrics-review
-description: |
-  Track, interpret and act on the outcome metrics that matter for a freight forwarder.
-  TRIGGERS - Use when a freight forwarder needs a metrics & outcomes review for importers, exporters and carriers in freight offices, ports and airports.
+description: Track, interpret and act on the outcome metrics that matter for a freight forwarder. TRIGGERS - Use when a freight forwarder needs a metrics & outcomes review for importers, exporters and carriers in freight offices, ports and airports.
 category: Freight Forwarding
 license: MIT
 version: 1.0

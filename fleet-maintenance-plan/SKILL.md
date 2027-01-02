@@ -1,8 +1,6 @@
 ---
 name: fleet-maintenance-plan
-description: |
-  Design fleet maintenance programs with scheduling.
-  TRIGGERS - Use when user needs help with fleet-maintenance-plan related tasks.
+description: Design fleet maintenance programs with scheduling. TRIGGERS - Use when user needs help with fleet-maintenance-plan related tasks.
 category: Automotive
 version: 1.0
 ---

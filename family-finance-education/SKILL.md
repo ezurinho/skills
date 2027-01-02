@@ -1,8 +1,6 @@
 ---
 name: family-finance-education
-description: |
-  Educate families about finance.
-  TRIGGERS - Use when user needs help with family-finance-education related tasks.
+description: Educate families about finance. TRIGGERS - Use when user needs help with family-finance-education related tasks.
 category: Parenting
 version: 1.0
 ---

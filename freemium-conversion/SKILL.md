@@ -1,8 +1,6 @@
 ---
 name: freemium-conversion
-description: |
-  Optimize freemium-to-paid conversion with feature gating, nudges, and upgrade flows.
-  TRIGGERS - Use when user needs help with freemium-conversion related tasks.
+description: Optimize freemium-to-paid conversion with feature gating, nudges, and upgrade flows. TRIGGERS - Use when user needs help with freemium-conversion related tasks.
 category: Sales & Marketing
 version: 1.0
 ---

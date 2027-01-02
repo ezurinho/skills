@@ -1,7 +1,6 @@
 ---
 name: effective-troubleshooting
-description: >-
-  Run structured troubleshooting: problem statement, hypothesis tree, divide-and-conquer, and evidence logging per Google SRE. Use during incidents or deep production debugging.
+description: "Run structured troubleshooting: problem statement, hypothesis tree, divide-and-conquer, and evidence logging per Google SRE. Use during incidents or deep production debugging."
 ---
 
 # Effective Troubleshooting

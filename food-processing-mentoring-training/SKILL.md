@@ -1,8 +1,6 @@
 ---
 name: food-processing-mentoring-training
-description: |
-  Train and mentor junior colleagues toward competent, safe food production manager practice.
-  TRIGGERS - Use when a food production manager needs a mentoring & training junior staff for retailers, wholesalers and consumers in food factories and processing plants.
+description: Train and mentor junior colleagues toward competent, safe food production manager practice. TRIGGERS - Use when a food production manager needs a mentoring & training junior staff for retailers, wholesalers and consumers in food factories and processing plants.
 category: Food Processing
 license: MIT
 version: 1.0

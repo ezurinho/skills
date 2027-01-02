@@ -1,8 +1,6 @@
 ---
 name: flight-school-plan
-description: |
-  Plan flight school operations.
-  TRIGGERS - Use when user needs help with flight-school-plan related tasks.
+description: Plan flight school operations. TRIGGERS - Use when user needs help with flight-school-plan related tasks.
 category: Aviation
 version: 1.0
 ---

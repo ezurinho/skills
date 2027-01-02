@@ -1,8 +1,6 @@
 ---
 name: employment-law-feedback-complaints
-description: |
-  Collect feedback from employees, employers and HR teams and handle complaints fairly and visibly.
-  TRIGGERS - Use when a employment solicitor needs a feedback & complaints handling for employees, employers and HR teams in a law firm and employment tribunals.
+description: Collect feedback from employees, employers and HR teams and handle complaints fairly and visibly. TRIGGERS - Use when a employment solicitor needs a feedback & complaints handling for employees, employers and HR teams in a law firm and employment tribunals.
 category: Employment Law
 license: MIT
 version: 1.0

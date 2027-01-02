@@ -1,5 +1,5 @@
 ---
-name: seo-08-faceted-navigation
+name: faceted-navigation
 description: Faceted navigation (SEO). Use when the request involves: filters, facets, parameters. Not for topics owned by sibling SEO skills or other categories; routed by seo-master.
 ---
 

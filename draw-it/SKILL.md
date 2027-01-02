@@ -1,9 +1,6 @@
 ---
 name: draw-it
-description: >-
-  Alias for universal-diagram. Use when the user says /draw-it, "draw it",
-  "draw-it", "画个图", or wants a presentation-ready 16:9 architecture / system /
-  data-flow / roadmap / comparison diagram without naming universal-diagram.
+description: Alias for universal-diagram. Use when the user says /draw-it, "draw it", "draw-it", "画个图", or wants a presentation-ready 16:9 architecture / system / data-flow / roadmap / comparison diagram without naming universal-diagram.
 ---
 
 # Draw It (`/draw-it`)

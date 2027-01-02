@@ -1,8 +1,6 @@
 ---
 name: freelance-burnout-prevention
-description: |
-  Design burnout prevention plans for freelancers.
-  TRIGGERS - Use when user needs help with freelance-burnout-prevention related tasks.
+description: Design burnout prevention plans for freelancers. TRIGGERS - Use when user needs help with freelance-burnout-prevention related tasks.
 category: Freelance
 version: 1.0
 ---

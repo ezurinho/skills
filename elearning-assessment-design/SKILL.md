@@ -1,8 +1,6 @@
 ---
 name: elearning-assessment-design
-description: |
-  Design e-learning assessments.
-  TRIGGERS - Use when user needs help with elearning-assessment-design related tasks.
+description: Design e-learning assessments. TRIGGERS - Use when user needs help with elearning-assessment-design related tasks.
 category: E-learning
 version: 1.0
 ---

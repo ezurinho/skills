@@ -1,5 +1,5 @@
 ---
-name: seo-12-feature-pages
+name: feature-pages
 description: Feature pages (SEO). Use when the request involves: feature page, use case. Not for topics owned by sibling SEO skills or other categories; routed by seo-master.
 ---
 

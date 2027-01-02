@@ -1,20 +1,6 @@
 ---
-name: meteora-dlmm-lp
-description: >
-  Expert advisor for Meteora DLMM (Dynamic Liquidity Market Maker) liquidity provision on Solana.
-  Grounds every recommendation in live Data API numbers (real pool, position, portfolio, and PnL
-  endpoints) before advising. Covers bin-step and liquidity-shape selection (Spot / Spot-Concentrated /
-  Spot-Spread / Spot-Wide / Curve / Bid-Ask), dynamic and base fees, the protocol fee cut and 10% fee
-  cap, impermanent-loss management, position sizing, and in-place rebalancing. Use this skill whenever
-  the user asks about Meteora, DLMM, providing liquidity on Solana, concentrated-liquidity LP strategy,
-  bin steps, liquidity shapes, dynamic fees, impermanent loss on DLMM, or managing/rebalancing DLMM
-  positions. Also trigger for DLMM Launch Pools and launch/memecoin LPing, single-sided and DCA-in/DCA-out
-  liquidity, DLMM native limit orders (bid/ask on-chain buy/sell walls), dynamic position resizing
-  (widening or shrinking a live position without closing it), Collect Fee Mode (earning fees in the input
-  token vs token Y), liquidity-mining / farm rewards, pool function modes (liquidity mining vs limit
-  order), Token-2022 pool due diligence, and which bin step, price range, or shape to choose.
-  Do NOT use for other DEXes (Raydium, Orca, Uniswap, PancakeSwap), Meteora DAMM or Dynamic Vaults,
-  SOL staking, bridging, or general Solana program development.
+name: fciaf420__meteora-dlmm-lp-skill
+description: Expert advisor for Meteora DLMM (Dynamic Liquidity Market Maker) liquidity provision on Solana. Grounds every recommendation in live Data API numbers (real pool, position, portfolio, and PnL endpoints) before advising. Covers bin-step and liquidity-shape selection (Spot / Spot-Concentrated / Spot-Spread / Spot-Wide / Curve / Bid-Ask), dynamic and base fees, the protocol fee cut and 10% fee cap, impermanent-loss management, position sizing, and in-place rebalancing. Use this skill whenever the user asks about Meteora, DLMM, providing liquidity on Solana, concentrated-liquidity LP strategy, bin steps, liquidity shapes, dynamic fees, impermanent loss on DLMM, or managing/rebalancing DLMM positions. Also trigger for DLMM Launch Pools and launch/memecoin LPing, single-sided and DCA-in/DCA-out liquidity, DLMM native limit orders (bid/ask on-chain buy/sell walls), dynamic position resizing (widening or shrinking a live position without closing it), Collect Fee Mode (earning fees in the input token vs token Y), liquidity-mining / farm rewards, pool function modes (liquidity mining vs limit order), Token-2022 pool due diligence, and which bin step, price range, or shape to choose. Do NOT use for other DEXes (Raydium, Orca, Uniswap, PancakeSwap), Meteora DAMM or Dynamic Vaults, SOL staking, bridging, or general Solana program development.
 ---
 
 # Meteora DLMM LP Expert

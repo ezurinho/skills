@@ -1,8 +1,6 @@
 ---
 name: environmental-consulting-quality-audit
-description: |
-  Audit the quality of environmental consultant work in client sites and consultancy offices and drive measurable improvement.
-  TRIGGERS - Use when a environmental consultant needs a quality audit for developers, industries and regulators in client sites and consultancy offices.
+description: Audit the quality of environmental consultant work in client sites and consultancy offices and drive measurable improvement. TRIGGERS - Use when a environmental consultant needs a quality audit for developers, industries and regulators in client sites and consultancy offices.
 category: Environmental Consulting
 license: MIT
 version: 1.0

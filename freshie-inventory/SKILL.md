@@ -1,13 +1,6 @@
 ---
 name: freshie-inventory
-description: "Manage the freshie ecosystem inventory database \u2014 a CMDB tracking\
-  \ all plugins,\nskills, packs, and compliance grades across 51 SQLite tables. Use\
-  \ when checking\necosystem health, running discovery scans, validating compliance,\
-  \ remediating\nissues, querying inventory data, comparing runs, exporting data,\
-  \ or generating\nstatus reports. Trigger with \"freshie status\", \"inventory scan\"\
-  , \"ecosystem audit\",\n\"grade report\", \"compliance check\", \"remediate skills\"\
-  , \"query freshie\",\n\"compare runs\", \"export grades\", or \"freshie report\"\
-  .\n"
+description: "\"Manage the freshie ecosystem inventory database \\u2014 a CMDB tracking\\ \\ all plugins,\\nskills, packs, and compliance grades across 51 SQLite tables. Use\\ \\ when checking\\necosystem health, running discovery scans, validating compliance,\\ \\ remediating\\nissues, querying inventory data, comparing runs, exporting data,\\ \\ or generating\\nstatus reports. Trigger with \\\"freshie status\\\", \\\"inventory scan\\\"\\ , \\\"ecosystem audit\\\",\\n\\\"grade report\\\", \\\"compliance check\\\", \\\"remediate skills\\\"\\ , \\\"query freshie\\\",\\n\\\"compare runs\\\", \\\"export grades\\\", or \\\"freshie report\\\"\\ .\\n\""
 allowed-tools: Read, Write, Edit, Bash(sqlite3:*), Bash(python3:*), Bash(node:*),
   Bash(mkdir:*), Bash(wc:*), Glob, Grep, AskUserQuestion, Skill, Task
 argument-hint: "<subcommand> [--query SQL] [--run-id N]"

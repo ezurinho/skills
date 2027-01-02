@@ -1,8 +1,6 @@
 ---
 name: expense-management-policy
-description: |
-  Create expense management policies.
-  TRIGGERS - Use when user needs help with expense-management-policy related tasks.
+description: Create expense management policies. TRIGGERS - Use when user needs help with expense-management-policy related tasks.
 category: Finance
 version: 1.0
 ---

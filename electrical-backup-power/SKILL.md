@@ -1,7 +1,6 @@
 ---
 name: electrical-backup-power
-description: >-
-  Electrical fundamentals and backup power systems. Use when someone needs to understand their electrical panel, safely connect a generator, evaluate solar options, or prepare for extended power outages.
+description: Electrical fundamentals and backup power systems. Use when someone needs to understand their electrical panel, safely connect a generator, evaluate solar options, or prepare for extended power outages.
 metadata:
   category: skills
   tagline: >-

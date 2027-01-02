@@ -1,8 +1,6 @@
 ---
 name: executive-chef-supplies-procurement
-description: |
-  Specify, source and manage the supplies and materials used in professional kitchens.
-  TRIGGERS - Use when a executive chef needs a supplies & procurement for diners, kitchen teams and restaurant owners in professional kitchens.
+description: Specify, source and manage the supplies and materials used in professional kitchens. TRIGGERS - Use when a executive chef needs a supplies & procurement for diners, kitchen teams and restaurant owners in professional kitchens.
 category: Executive Chef Practice
 license: MIT
 version: 1.0

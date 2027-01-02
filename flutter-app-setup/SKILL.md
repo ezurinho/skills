@@ -1,8 +1,6 @@
 ---
 name: flutter-app-setup
-description: |
-  Set up Flutter projects with architecture.
-  TRIGGERS - Use when user needs help with flutter-app-setup related tasks.
+description: Set up Flutter projects with architecture. TRIGGERS - Use when user needs help with flutter-app-setup related tasks.
 category: Development
 version: 1.0
 ---

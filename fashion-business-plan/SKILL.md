@@ -1,8 +1,6 @@
 ---
 name: fashion-business-plan
-description: |
-  Create fashion business plans with collection and distribution.
-  TRIGGERS - Use when user needs help with fashion-business-plan related tasks.
+description: Create fashion business plans with collection and distribution. TRIGGERS - Use when user needs help with fashion-business-plan related tasks.
 category: Fashion & Retail
 version: 1.0
 ---

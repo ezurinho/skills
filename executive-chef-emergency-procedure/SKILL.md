@@ -1,8 +1,6 @@
 ---
 name: executive-chef-emergency-procedure
-description: |
-  Respond to emergencies in professional kitchens calmly, in role and in the right order.
-  TRIGGERS - Use when a executive chef needs a emergency response procedure for diners, kitchen teams and restaurant owners in professional kitchens.
+description: Respond to emergencies in professional kitchens calmly, in role and in the right order. TRIGGERS - Use when a executive chef needs a emergency response procedure for diners, kitchen teams and restaurant owners in professional kitchens.
 category: Executive Chef Practice
 license: MIT
 version: 1.0

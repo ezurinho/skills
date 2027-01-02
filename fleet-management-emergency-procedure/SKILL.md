@@ -1,8 +1,6 @@
 ---
 name: fleet-management-emergency-procedure
-description: |
-  Respond to emergencies in transport depots and offices calmly, in role and in the right order.
-  TRIGGERS - Use when a fleet manager needs a emergency response procedure for businesses operating vehicle fleets and their drivers in transport depots and offices.
+description: Respond to emergencies in transport depots and offices calmly, in role and in the right order. TRIGGERS - Use when a fleet manager needs a emergency response procedure for businesses operating vehicle fleets and their drivers in transport depots and offices.
 category: Fleet Management
 license: MIT
 version: 1.0

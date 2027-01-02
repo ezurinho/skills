@@ -1,14 +1,6 @@
 ---
 name: "fat-cat-document-driven-metacognitive-multi-agent"
-description: >
-  Implement the Fat-Cat document-driven metacognitive agent architecture for complex
-  multi-step reasoning tasks. Uses Markdown documents as global state instead of JSON,
-  a four-stage reasoning pipeline (metacognitive analysis, strategy selection, step
-  decomposition, execution), textual strategy evolution for accumulating task-solving
-  knowledge, and a closed-loop watcher to prevent hallucinations and infinite loops.
-  Trigger phrases: "use fat-cat for this task", "document-driven agent",
-  "metacognitive reasoning pipeline", "markdown state management",
-  "multi-agent with strategy evolution", "fat-cat agent workflow"
+description: "Implement the Fat-Cat document-driven metacognitive agent architecture for complex multi-step reasoning tasks. Uses Markdown documents as global state instead of JSON, a four-stage reasoning pipeline (metacognitive analysis, strategy selection, step decomposition, execution), textual strategy evolution for accumulating task-solving knowledge, and a closed-loop watcher to prevent hallucinations and infinite loops. Trigger phrases: \"use fat-cat for this task\", \"document-driven agent\", \"metacognitive reasoning pipeline\", \"markdown state management\", \"multi-agent with strategy evolution\", \"fat-cat agent workflow\""
 ---
 
 # Fat-Cat: Document-Driven Metacognitive Multi-Agent System

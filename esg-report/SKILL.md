@@ -1,8 +1,6 @@
 ---
 name: esg-report
-description: |
-  Write ESG reports with metrics and disclosure.
-  TRIGGERS - Use when user needs help with esg-report related tasks.
+description: Write ESG reports with metrics and disclosure. TRIGGERS - Use when user needs help with esg-report related tasks.
 category: Sustainability
 version: 1.0
 ---

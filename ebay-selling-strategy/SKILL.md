@@ -1,8 +1,6 @@
 ---
 name: ebay-selling-strategy
-description: |
-  Design eBay selling strategies.
-  TRIGGERS - Use when user needs help with ebay-selling-strategy related tasks.
+description: Design eBay selling strategies. TRIGGERS - Use when user needs help with ebay-selling-strategy related tasks.
 category: Ecommerce
 version: 1.0
 ---

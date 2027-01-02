@@ -1,8 +1,6 @@
 ---
 name: endodontics-progress-review
-description: |
-  Review progress for patients with dental pulp and root canal conditions against their plan and adjust it with evidence.
-  TRIGGERS - Use when a endodontist needs a progress review & adjustment for patients with dental pulp and root canal conditions in a dental practice and referral clinic.
+description: Review progress for patients with dental pulp and root canal conditions against their plan and adjust it with evidence. TRIGGERS - Use when a endodontist needs a progress review & adjustment for patients with dental pulp and root canal conditions in a dental practice and referral clinic.
 category: Endodontics
 license: MIT
 version: 1.0

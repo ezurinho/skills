@@ -1,8 +1,6 @@
 ---
 name: endodontics-scheduling-workload
-description: |
-  Plan schedules, caseloads and turnaround times for a endodontist in a dental practice and referral clinic.
-  TRIGGERS - Use when a endodontist needs a scheduling & workload management for patients with dental pulp and root canal conditions in a dental practice and referral clinic.
+description: Plan schedules, caseloads and turnaround times for a endodontist in a dental practice and referral clinic. TRIGGERS - Use when a endodontist needs a scheduling & workload management for patients with dental pulp and root canal conditions in a dental practice and referral clinic.
 category: Endodontics
 license: MIT
 version: 1.0

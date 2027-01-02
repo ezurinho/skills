@@ -1,8 +1,6 @@
 ---
 name: film-production-handover-briefing
-description: |
-  Hand over production companies, cast, crew and financiers or active work to another professional without losing critical detail.
-  TRIGGERS - Use when a film producer and production manager needs a handover briefing for production companies, cast, crew and financiers in production offices and filming locations.
+description: Hand over production companies, cast, crew and financiers or active work to another professional without losing critical detail. TRIGGERS - Use when a film producer and production manager needs a handover briefing for production companies, cast, crew and financiers in production offices and filming locations.
 category: Film Production
 license: MIT
 version: 1.0

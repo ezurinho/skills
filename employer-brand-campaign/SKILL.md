@@ -1,5 +1,5 @@
 ---
-name: HR-069-employer-brand-campaign
+name: employer-brand-campaign
 description: "Generated Conversational skill for Human Resources. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

@@ -1,11 +1,6 @@
 ---
 name: fable-thinking
-description: >-
-  Fableクラスの思考プロセスを任意のモデルで再現する思考スキャフォールド。問いの再構築、
-  前提の検証、選択肢空間の展開、反証、確信度つきの収束という順序をフェーズとゲートで強制する。
-  設計判断・技術選定・調査・分析・提案など、結論を間違えるコストが高い非自明なタスクで使用。
-  「深く考えて」「幅広い視野で」「多角的に検討して」「Fableのように考えて」がトリガー。
-  Use when asked to think deeply, consider all angles, or for high-stakes decisions and analyses.
+description: Fableクラスの思考プロセスを任意のモデルで再現する思考スキャフォールド。問いの再構築、 前提の検証、選択肢空間の展開、反証、確信度つきの収束という順序をフェーズとゲートで強制する。 設計判断・技術選定・調査・分析・提案など、結論を間違えるコストが高い非自明なタスクで使用。 「深く考えて」「幅広い視野で」「多角的に検討して」「Fableのように考えて」がトリガー。 Use when asked to think deeply, consider all angles, or for high-stakes decisions and analyses.
 ---
 
 # Fable Thinking — 思考スキャフォールド

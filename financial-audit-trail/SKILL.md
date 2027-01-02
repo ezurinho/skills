@@ -2,7 +2,7 @@
 name: financial-audit-trail
 description: "Build immutable audit trails for all financial transactions with user attribution, change logging, tamper detection, and compliance-ready export for external audits"
 category: security-compliance
-risk: safe
+risk: low
 source: curated
 date_added: "2026-03-12"
 tags: [audit-trail, compliance, financial-records]

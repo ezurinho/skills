@@ -1,8 +1,6 @@
 ---
 name: forensic-science-incident-report
-description: |
-  Respond to, record and learn from incidents involving police, courts and legal teams in laboratories and crime scenes.
-  TRIGGERS - Use when a forensic scientist needs a incident reporting & response for police, courts and legal teams in laboratories and crime scenes.
+description: Respond to, record and learn from incidents involving police, courts and legal teams in laboratories and crime scenes. TRIGGERS - Use when a forensic scientist needs a incident reporting & response for police, courts and legal teams in laboratories and crime scenes.
 category: Forensic Science
 license: MIT
 version: 1.0

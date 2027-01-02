@@ -1,8 +1,6 @@
 ---
 name: estate-agency-cost-estimate-quotes
-description: |
-  Build transparent, defensible cost estimates and quotes as a estate agent.
-  TRIGGERS - Use when a estate agent needs a cost estimates & quotes for home sellers, buyers and landlords in estate agency offices and properties.
+description: Build transparent, defensible cost estimates and quotes as a estate agent. TRIGGERS - Use when a estate agent needs a cost estimates & quotes for home sellers, buyers and landlords in estate agency offices and properties.
 category: Estate Agency
 license: MIT
 version: 1.0

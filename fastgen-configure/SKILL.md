@@ -1,7 +1,6 @@
 ---
 name: fastgen-configure
-description: >-
-  Create or adapt an NVIDIA FastGen experiment config for a network, task, dataset and training objective, and pick a distillation method when none was chosen. Use it whenever a FastGen run needs a new or modified config file or non-trivial overrides.
+description: Create or adapt an NVIDIA FastGen experiment config for a network, task, dataset and training objective, and pick a distillation method when none was chosen. Use it whenever a FastGen run needs a new or modified config file or non-trivial overrides.
 license: Apache-2.0
 metadata:
   author: "Julius Berner <jberner@nvidia.com>"

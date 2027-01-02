@@ -1,7 +1,6 @@
 ---
 name: dolly-rotate
-description: >
-  Camera moves forward while rotating around the product. More dynamic than a straight zoom.
+description: Camera moves forward while rotating around the product. More dynamic than a straight zoom.
 license: MIT
 author: https://github.com/kevinbadi/blender-skills
 depends_on_skill:

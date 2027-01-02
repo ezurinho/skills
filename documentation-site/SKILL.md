@@ -1,16 +1,6 @@
 ---
 name: documentation-site
-description: >-
-  Plan, build and maintain a documentation website for a product, API, library,
-  platform or internal system: information architecture (tutorials, how-to
-  guides, reference, explanation), choosing a static site generator or hosted
-  docs platform, navigation and search, versioning for multiple releases,
-  generated API reference, code samples that are tested and actually run,
-  docs-as-code workflow with review, previews, link checking and CI, plus
-  accessibility, internationalisation and analytics. Use when someone asks to
-  create a docs site, developer portal, knowledge base, handbook site, migrate
-  docs to a new generator, add versioning or search to docs, or fix docs that
-  users cannot navigate or that have drifted from the product.
+description: "Plan, build and maintain a documentation website for a product, API, library, platform or internal system: information architecture (tutorials, how-to guides, reference, explanation), choosing a static site generator or hosted docs platform, navigation and search, versioning for multiple releases, generated API reference, code samples that are tested and actually run, docs-as-code workflow with review, previews, link checking and CI, plus accessibility, internationalisation and analytics. Use when someone asks to create a docs site, developer portal, knowledge base, handbook site, migrate docs to a new generator, add versioning or search to docs, or fix docs that users cannot navigate or that have drifted from the product."
 metadata:
   category: app-generation
   related: technical-writing, code-documentation, information-architecture, api-design, ci-cd-pipelines, seo, accessible-design, website-and-landing-pages, ux-writing, release-management

@@ -1,5 +1,5 @@
 ---
-name: "EU-Legislation"
+name: eu-legislation-malik-taiar
 description: "Access EU law. Search and retrieve Directives, Regulations, Treaties and CJEU case law from EUR-Lex."
 allowed-tools: Bash(curl:*), WebFetch
 metadata:

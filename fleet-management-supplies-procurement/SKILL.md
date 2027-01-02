@@ -1,8 +1,6 @@
 ---
 name: fleet-management-supplies-procurement
-description: |
-  Specify, source and manage the supplies and materials used in transport depots and offices.
-  TRIGGERS - Use when a fleet manager needs a supplies & procurement for businesses operating vehicle fleets and their drivers in transport depots and offices.
+description: Specify, source and manage the supplies and materials used in transport depots and offices. TRIGGERS - Use when a fleet manager needs a supplies & procurement for businesses operating vehicle fleets and their drivers in transport depots and offices.
 category: Fleet Management
 license: MIT
 version: 1.0

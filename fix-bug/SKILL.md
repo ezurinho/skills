@@ -1,18 +1,6 @@
 ---
 name: fix-bug
-description: >-
-  Use this skill when debugging any failure before proposing a fix — a bug, test
-  failure, flaky test, regression, build break, crash, slow/latency symptom, or
-  unexpected behavior. It enforces a four-phase discipline: investigate the root
-  cause first, analyze the pattern/context, test ONE hypothesis at a time, then
-  fix the cause (not the symptom) behind a failing test. Hard rule: no fix
-  without root-cause investigation first, and after 3 failed fixes, stop and
-  question the architecture instead of trying a 4th. Trigger for "why is this
-  broken", "why is this slow", "this test is flaky", "my fix didn't work", "this
-  keeps failing", "it works locally but not in CI", "latency" or "performance
-  regression", a crash/stack trace, or any repeated failed-fix loop. Do NOT
-  trigger for trivial, self-evident edits with no failure to diagnose — a typo,
-  a rename, an obvious one-line correction.
+description: "Use this skill when debugging any failure before proposing a fix — a bug, test failure, flaky test, regression, build break, crash, slow/latency symptom, or unexpected behavior. It enforces a four-phase discipline: investigate the root cause first, analyze the pattern/context, test ONE hypothesis at a time, then fix the cause (not the symptom) behind a failing test. Hard rule: no fix without root-cause investigation first, and after 3 failed fixes, stop and question the architecture instead of trying a 4th. Trigger for \"why is this broken\", \"why is this slow\", \"this test is flaky\", \"my fix didn't work\", \"this keeps failing\", \"it works locally but not in CI\", \"latency\" or \"performance regression\", a crash/stack trace, or any repeated failed-fix loop. Do NOT trigger for trivial, self-evident edits with no failure to diagnose — a typo, a rename, an obvious one-line correction."
 allowed-tools: Read, Grep, Glob, Bash, Edit, Write
 ---
 

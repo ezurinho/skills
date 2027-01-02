@@ -1,17 +1,11 @@
 ---
 name: figma-install-auth
-description: 'Set up Figma REST API authentication with personal access tokens or
-  OAuth 2.0.
+description: "'Set up Figma REST API authentication with personal access tokens or OAuth 2.0. Use when connecting to the Figma API, generating tokens, configuring scopes, or setting up OAuth flows for Figma integrations. Trigger with phrases like \"install figma\", \"setup figma API\", \"figma auth\", \"figma personal access token\", \"figma OAuth\". '"
 
-  Use when connecting to the Figma API, generating tokens, configuring scopes,
 
-  or setting up OAuth flows for Figma integrations.
 
-  Trigger with phrases like "install figma", "setup figma API",
 
-  "figma auth", "figma personal access token", "figma OAuth".
 
-  '
 allowed-tools: Read, Write, Edit, Bash(npm:*), Bash(curl:*), Grep
 version: 1.7.0
 license: MIT

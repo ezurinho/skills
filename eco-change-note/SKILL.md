@@ -1,8 +1,6 @@
 ---
 name: eco-change-note
-description: >-
-  Drafts an engineering change note from before/after BOM facts the user
-  supplies. Use when the user asks to document a parts change.
+description: Drafts an engineering change note from before/after BOM facts the user supplies. Use when the user asks to document a parts change.
 license: Apache-2.0
 metadata:
   category: manufacturing

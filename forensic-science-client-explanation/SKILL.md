@@ -1,8 +1,6 @@
 ---
 name: forensic-science-client-explanation
-description: |
-  Explain complex forensic scientist matters to police, courts and legal teams in plain, honest language.
-  TRIGGERS - Use when a forensic scientist needs a client explanation & communication guide for police, courts and legal teams in laboratories and crime scenes.
+description: Explain complex forensic scientist matters to police, courts and legal teams in plain, honest language. TRIGGERS - Use when a forensic scientist needs a client explanation & communication guide for police, courts and legal teams in laboratories and crime scenes.
 category: Forensic Science
 license: MIT
 version: 1.0

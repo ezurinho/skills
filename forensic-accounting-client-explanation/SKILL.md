@@ -1,8 +1,6 @@
 ---
 name: forensic-accounting-client-explanation
-description: |
-  Explain complex forensic accountant matters to courts, insurers and businesses investigating financial wrongdoing in plain, honest language.
-  TRIGGERS - Use when a forensic accountant needs a client explanation & communication guide for courts, insurers and businesses investigating financial wrongdoing in an accountancy firm and legal proceedings.
+description: Explain complex forensic accountant matters to courts, insurers and businesses investigating financial wrongdoing in plain, honest language. TRIGGERS - Use when a forensic accountant needs a client explanation & communication guide for courts, insurers and businesses investigating financial wrongdoing in an accountancy firm and legal proceedings.
 category: Forensic Accounting
 license: MIT
 version: 1.0

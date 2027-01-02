@@ -1,17 +1,6 @@
 ---
 name: event-exhibition
-description: >
-  For B2B participants: plan YOUR participation at others' B2B trade shows, expos, and
-  sponsored conferences as an exhibitor or sponsor. B2B context only — not for consumer expos. Generates booth planning briefs, stand personnel
-  training guides, lead capture strategies, sponsorship evaluation scorecards, pre-show
-  marketing plans, and post-event ROI reports. Use this skill whenever someone asks to
-  plan a trade show booth, prepare for a trade show, train booth staff, evaluate a
-  sponsorship package, decide which events to sponsor, create a booth briefing, set up
-  lead capture, plan pre-event outreach to target accounts, submit a CFP proposal for
-  an external conference, or analyze ROI from event sponsorship. Also triggers for
-  exhibit design briefs, stand personnel shift plans, giveaway planning, and post-show
-  lead follow-up sequences. Part of the event-management-skills collection — covers
-  the participant perspective while other skills cover the organizer perspective.
+description: "For B2B participants: plan YOUR participation at others' B2B trade shows, expos, and sponsored conferences as an exhibitor or sponsor. B2B context only — not for consumer expos. Generates booth planning briefs, stand personnel training guides, lead capture strategies, sponsorship evaluation scorecards, pre-show marketing plans, and post-event ROI reports. Use this skill whenever someone asks to plan a trade show booth, prepare for a trade show, train booth staff, evaluate a sponsorship package, decide which events to sponsor, create a booth briefing, set up lead capture, plan pre-event outreach to target accounts, submit a CFP proposal for an external conference, or analyze ROI from event sponsorship. Also triggers for exhibit design briefs, stand personnel shift plans, giveaway planning, and post-show lead follow-up sequences. Part of the event-management-skills collection — covers the participant perspective while other skills cover the organizer perspective."
 version: 1
 version_date: 2026-03-28
 io_schema: references/io-schema.json

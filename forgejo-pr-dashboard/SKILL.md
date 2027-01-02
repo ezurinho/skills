@@ -1,7 +1,6 @@
 ---
 name: forgejo-pr-dashboard
-description: >-
-  Use when the user asks which pull requests are open and what each one waits for — «покажи PR», «какие PR открыты», «что ждёт моего ревью», "list open PRs". Read-only, changes nothing.
+description: Use when the user asks which pull requests are open and what each one waits for — «покажи PR», «какие PR открыты», «что ждёт моего ревью», "list open PRs". Read-only, changes nothing.
 ---
 
 # Forgejo PR Dashboard

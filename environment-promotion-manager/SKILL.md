@@ -1,5 +1,5 @@
 ---
-name: DEV-084-environment-promotion-manager
+name: environment-promotion-manager
 description: "Generated Conversational skill for DevOps. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

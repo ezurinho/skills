@@ -1,7 +1,6 @@
 ---
 name: dont-acquire-for-data
-description: |
-  应用从 AI for Everyone 蒸馏出的「不为数据而收购 — 数据投资的价值验证原则」方法论。Use when the user needs practical guidance, diagnosis, workflow design, decision support, or an action plan related to dont-acquire-for-data.
+description: 应用从 AI for Everyone 蒸馏出的「不为数据而收购 — 数据投资的价值验证原则」方法论。Use when the user needs practical guidance, diagnosis, workflow design, decision support, or an action plan related to dont-acquire-for-data.
 ---
 
 ## Source Metadata

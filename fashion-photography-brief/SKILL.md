@@ -1,8 +1,6 @@
 ---
 name: fashion-photography-brief
-description: |
-  Write fashion photography briefs with creative direction.
-  TRIGGERS - Use when user needs help with fashion-photography-brief related tasks.
+description: Write fashion photography briefs with creative direction. TRIGGERS - Use when user needs help with fashion-photography-brief related tasks.
 category: Fashion
 version: 1.0
 ---

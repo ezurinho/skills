@@ -1,8 +1,6 @@
 ---
 name: environmental-engineering-assessment-report
-description: |
-  Assess water companies, industries and regulators and write a defensible findings report as a environmental engineer.
-  TRIGGERS - Use when a environmental engineer needs a assessment & findings report for water companies, industries and regulators in treatment plants, client sites and design offices.
+description: Assess water companies, industries and regulators and write a defensible findings report as a environmental engineer. TRIGGERS - Use when a environmental engineer needs a assessment & findings report for water companies, industries and regulators in treatment plants, client sites and design offices.
 category: Environmental Engineering
 license: MIT
 version: 1.0

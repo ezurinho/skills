@@ -1,12 +1,7 @@
 ---
 name: financial-data-collector
 disable-model-invocation: true
-description: >-
-  Collects real financial data for any US publicly traded company from free public sources
-  (yfinance) and outputs structured JSON for downstream skills (DCF modeling, comps analysis,
-  earnings review): market data, historical financials, WACC inputs, analyst estimates — never
-  fabricated fallback values. Use to collect or pull financial/market data, or gather DCF inputs,
-  for a ticker.
+description: "Collects real financial data for any US publicly traded company from free public sources (yfinance) and outputs structured JSON for downstream skills (DCF modeling, comps analysis, earnings review): market data, historical financials, WACC inputs, analyst estimates — never fabricated fallback values. Use to collect or pull financial/market data, or gather DCF inputs, for a ticker."
 ---
 
 # Financial Data Collector

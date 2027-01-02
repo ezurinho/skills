@@ -1,8 +1,6 @@
 ---
 name: forestry-management-supplies-procurement
-description: |
-  Specify, source and manage the supplies and materials used in forests and woodland estates.
-  TRIGGERS - Use when a forest manager needs a supplies & procurement for timber buyers, landowners and conservation bodies in forests and woodland estates.
+description: Specify, source and manage the supplies and materials used in forests and woodland estates. TRIGGERS - Use when a forest manager needs a supplies & procurement for timber buyers, landowners and conservation bodies in forests and woodland estates.
 category: Forestry Management
 license: MIT
 version: 1.0

@@ -3,7 +3,7 @@ name: doi-bibtex-retraction-audit
 description: "Verify academic DOIs, detect retracted papers, and audit BibTeX, LaTeX, Markdown, or Quarto citations against live Crossref and OpenAlex registries."
 category: research
 technologies: [Python, BibTeX, LaTeX, Markdown, Quarto, MCP]
-risk: safe
+risk: low
 source: self
 source_type: self
 license: MIT

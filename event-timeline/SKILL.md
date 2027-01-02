@@ -1,8 +1,6 @@
 ---
 name: event-timeline
-description: |
-  Create event timelines with milestones and deadlines.
-  TRIGGERS - Use when user needs help with event-timeline related tasks.
+description: Create event timelines with milestones and deadlines. TRIGGERS - Use when user needs help with event-timeline related tasks.
 category: Hospitality
 version: 1.0
 ---

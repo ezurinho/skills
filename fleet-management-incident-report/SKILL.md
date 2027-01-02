@@ -1,8 +1,6 @@
 ---
 name: fleet-management-incident-report
-description: |
-  Respond to, record and learn from incidents involving businesses operating vehicle fleets and their drivers in transport depots and offices.
-  TRIGGERS - Use when a fleet manager needs a incident reporting & response for businesses operating vehicle fleets and their drivers in transport depots and offices.
+description: Respond to, record and learn from incidents involving businesses operating vehicle fleets and their drivers in transport depots and offices. TRIGGERS - Use when a fleet manager needs a incident reporting & response for businesses operating vehicle fleets and their drivers in transport depots and offices.
 category: Fleet Management
 license: MIT
 version: 1.0

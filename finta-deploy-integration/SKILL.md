@@ -1,10 +1,8 @@
 ---
 name: finta-deploy-integration
-description: 'Deploy Finta integrations and reporting dashboards.
+description: "'Deploy Finta integrations and reporting dashboards. Trigger with phrases like \"deploy finta\", \"finta dashboard\". '"
 
-  Trigger with phrases like "deploy finta", "finta dashboard".
 
-  '
 allowed-tools: Read, Write, Edit
 version: 1.8.0
 license: MIT

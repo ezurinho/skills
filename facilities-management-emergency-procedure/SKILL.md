@@ -1,8 +1,6 @@
 ---
 name: facilities-management-emergency-procedure
-description: |
-  Respond to emergencies in commercial buildings and campuses calmly, in role and in the right order.
-  TRIGGERS - Use when a facilities manager needs a emergency response procedure for building occupants, owners and service teams in commercial buildings and campuses.
+description: Respond to emergencies in commercial buildings and campuses calmly, in role and in the right order. TRIGGERS - Use when a facilities manager needs a emergency response procedure for building occupants, owners and service teams in commercial buildings and campuses.
 category: Facilities Management
 license: MIT
 version: 1.0

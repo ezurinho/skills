@@ -1,8 +1,6 @@
 ---
 name: freelance-content-creation
-description: |
-  Design freelance content workflows.
-  TRIGGERS - Use when user needs help with freelance-content-creation related tasks.
+description: Design freelance content workflows. TRIGGERS - Use when user needs help with freelance-content-creation related tasks.
 category: Freelance
 version: 1.0
 ---

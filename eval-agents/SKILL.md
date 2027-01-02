@@ -1,10 +1,6 @@
 ---
 name: eval-agents
-description: >
-  Run structural-conformance evals against the harness's sdlc-* subagents using
-  fixtures in evals/. Only invoke when the user explicitly runs /eval-agents,
-  says "run the agent evals", "check agent output shape", or after editing a
-  .claude/agents/*.md file (model, prompt, or tools change).
+description: Run structural-conformance evals against the harness's sdlc-* subagents using fixtures in evals/. Only invoke when the user explicitly runs /eval-agents, says "run the agent evals", "check agent output shape", or after editing a .claude/agents/*.md file (model, prompt, or tools change).
 user-invocable: true
 allowed-tools: Bash, Read, Glob, Write, Agent
 ---

@@ -1,8 +1,6 @@
 ---
 name: forensic-science-scheduling-workload
-description: |
-  Plan schedules, caseloads and turnaround times for a forensic scientist in laboratories and crime scenes.
-  TRIGGERS - Use when a forensic scientist needs a scheduling & workload management for police, courts and legal teams in laboratories and crime scenes.
+description: Plan schedules, caseloads and turnaround times for a forensic scientist in laboratories and crime scenes. TRIGGERS - Use when a forensic scientist needs a scheduling & workload management for police, courts and legal teams in laboratories and crime scenes.
 category: Forensic Science
 license: MIT
 version: 1.0

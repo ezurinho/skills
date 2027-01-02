@@ -1,7 +1,7 @@
 ---
 name: elixir-testing
 description: "Elixir testing patterns: ExUnit, Mox behaviour-based mocking, StreamData property testing, Phoenix integration tests. Use when writing tests for Elixir/Phoenix applications."
-risk: safe
+risk: low
 source: community
 date_added: "2026-03-18"
 tags:

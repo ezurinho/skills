@@ -1,8 +1,6 @@
 ---
 name: forestry-management-case-conference-notes
-description: |
-  Prepare for, contribute to and record case conferences and multi-professional meetings.
-  TRIGGERS - Use when a forest manager needs a case conference & meeting notes for timber buyers, landowners and conservation bodies in forests and woodland estates.
+description: Prepare for, contribute to and record case conferences and multi-professional meetings. TRIGGERS - Use when a forest manager needs a case conference & meeting notes for timber buyers, landowners and conservation bodies in forests and woodland estates.
 category: Forestry Management
 license: MIT
 version: 1.0

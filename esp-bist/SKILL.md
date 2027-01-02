@@ -1,11 +1,6 @@
 ---
-name: esp-bist-skill
-description: >-
-  AI Skill for Espressif ESP-BIST (Built-In Self Test) safety library development. Used when
-  users need to create, integrate, or debug IEC 60730 Class B self-test firmware on Espressif
-  RISC-V SoCs, including CPU/CSR/PC integrity tests, RAM March A/X, Flash CRC, clock monitoring,
-  stack overflow detection, and watchdog/windowed-WDT integration.
-  Trigger words: "ESP-BIST", "BIST", "IEC 60730", "Class B", "自检", "内置自测", "安全关键", "safety-critical", "March A", "March X", "windowed watchdog", "CRC32", "ESP32-C3", "ESP32-C6", "ESP32-H2", "ESP32-C5"
+name: esp-bist
+description: "AI Skill for Espressif ESP-BIST (Built-In Self Test) safety library development. Used when users need to create, integrate, or debug IEC 60730 Class B self-test firmware on Espressif RISC-V SoCs, including CPU/CSR/PC integrity tests, RAM March A/X, Flash CRC, clock monitoring, stack overflow detection, and watchdog/windowed-WDT integration. Trigger words: \"ESP-BIST\", \"BIST\", \"IEC 60730\", \"Class B\", \"自检\", \"内置自测\", \"安全关键\", \"safety-critical\", \"March A\", \"March X\", \"windowed watchdog\", \"CRC32\", \"ESP32-C3\", \"ESP32-C6\", \"ESP32-H2\", \"ESP32-C5\""
 license: LGPL-3.0-or-later
 metadata:
   author: Community

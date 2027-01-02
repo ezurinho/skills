@@ -1,8 +1,6 @@
 ---
 name: elderly-care-professional-development
-description: |
-  Plan and evidence continuing professional development for a practising elderly care worker and nurse.
-  TRIGGERS - Use when a elderly care worker and nurse needs a continuing professional development plan for older people and their families in care homes and people's own homes.
+description: Plan and evidence continuing professional development for a practising elderly care worker and nurse. TRIGGERS - Use when a elderly care worker and nurse needs a continuing professional development plan for older people and their families in care homes and people's own homes.
 category: Elderly Care
 license: MIT
 version: 1.0

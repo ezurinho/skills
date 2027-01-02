@@ -1,8 +1,6 @@
 ---
 name: environmental-consulting-safety-protocol
-description: |
-  Work safely in client sites and consultancy offices: a practical safety protocol for a environmental consultant and developers, industries and regulators.
-  TRIGGERS - Use when a environmental consultant needs a safety protocol for developers, industries and regulators in client sites and consultancy offices.
+description: "Work safely in client sites and consultancy offices: a practical safety protocol for a environmental consultant and developers, industries and regulators. TRIGGERS - Use when a environmental consultant needs a safety protocol for developers, industries and regulators in client sites and consultancy offices."
 category: Environmental Consulting
 license: MIT
 version: 1.0

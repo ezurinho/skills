@@ -1,16 +1,6 @@
 ---
 name: event-logistics
-description: >
-  Manage venue selection, vendor coordination, and on-site operations for B2B events.
-  Generates venue evaluation scorecards, vendor RFP templates, vendor briefing documents,
-  run-of-show documents, floor plan briefs, load-in schedules, and on-site operations
-  guides. Use this skill whenever someone asks to evaluate a venue, compare venues, write
-  a vendor RFP, create a vendor brief, build a run-of-show, plan event setup and teardown,
-  coordinate catering, manage AV requirements, plan on-site registration flow, create a
-  floor plan brief, write a load-in schedule, or coordinate event day operations. Also
-  triggers for venue site visit checklists, vendor contract review, emergency procedures,
-  and staff deployment plans. Part of the event-management-skills collection — handles
-  physical execution while other skills handle planning, content, and finance.
+description: Manage venue selection, vendor coordination, and on-site operations for B2B events. Generates venue evaluation scorecards, vendor RFP templates, vendor briefing documents, run-of-show documents, floor plan briefs, load-in schedules, and on-site operations guides. Use this skill whenever someone asks to evaluate a venue, compare venues, write a vendor RFP, create a vendor brief, build a run-of-show, plan event setup and teardown, coordinate catering, manage AV requirements, plan on-site registration flow, create a floor plan brief, write a load-in schedule, or coordinate event day operations. Also triggers for venue site visit checklists, vendor contract review, emergency procedures, and staff deployment plans. Part of the event-management-skills collection — handles physical execution while other skills handle planning, content, and finance.
 version: 1
 version_date: 2026-03-28
 io_schema: references/io-schema.json

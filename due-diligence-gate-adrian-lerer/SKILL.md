@@ -1,5 +1,5 @@
 ---
-name: "lawve-public-due-diligence-gate-ignacio-adrian-lerer"
+name: due-diligence-gate-adrian-lerer
 description: "Use for due diligence, legal-financial risk review, investment or business transaction checklists, and preliminary screening where facts, documents, assumptions, legal uncertainty, debt/equity, assets/liabilities, contracts, tax, regulatory, compliance, technology/product, and financial-model issues must be separated clearly."
 metadata:
   author: "Ignacio Adrián Lerer"

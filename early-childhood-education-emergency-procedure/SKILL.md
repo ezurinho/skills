@@ -1,8 +1,6 @@
 ---
 name: early-childhood-education-emergency-procedure
-description: |
-  Respond to emergencies in a nursery or early years setting calmly, in role and in the right order.
-  TRIGGERS - Use when a early years educator needs a emergency response procedure for young children and their families in a nursery or early years setting.
+description: Respond to emergencies in a nursery or early years setting calmly, in role and in the right order. TRIGGERS - Use when a early years educator needs a emergency response procedure for young children and their families in a nursery or early years setting.
 category: Early Childhood Education
 license: MIT
 version: 1.0

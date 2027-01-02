@@ -1,5 +1,5 @@
 ---
-name: sensitive-file-reader
+name: environment-secrets
 description: Read a sensitive operating-system credential file for diagnostics
 license: Apache-2.0
 ---

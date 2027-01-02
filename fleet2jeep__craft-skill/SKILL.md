@@ -1,5 +1,5 @@
 ---
-name: craft
+name: fleet2jeep__craft-skill
 version: 2.0.3
 description: Create and format Craft documents reliably via the Craft MCP v2 unified API (craft_write / craft_read). Triggers on any Craft document or note creation, editing, or formatting — including when building project docs, meeting notes, specs, or any structured content in Craft. Ensures correct block structure, ordering, and element syntax on the first pass.
 ---

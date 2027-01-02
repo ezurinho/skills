@@ -1,8 +1,6 @@
 ---
 name: early-childhood-education-quality-audit
-description: |
-  Audit the quality of early years educator work in a nursery or early years setting and drive measurable improvement.
-  TRIGGERS - Use when a early years educator needs a quality audit for young children and their families in a nursery or early years setting.
+description: Audit the quality of early years educator work in a nursery or early years setting and drive measurable improvement. TRIGGERS - Use when a early years educator needs a quality audit for young children and their families in a nursery or early years setting.
 category: Early Childhood Education
 license: MIT
 version: 1.0

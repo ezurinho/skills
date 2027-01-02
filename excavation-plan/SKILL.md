@@ -1,8 +1,6 @@
 ---
 name: excavation-plan
-description: |
-  Create excavation plans with safety and utility locates.
-  TRIGGERS - Use when user needs help with excavation-plan related tasks.
+description: Create excavation plans with safety and utility locates. TRIGGERS - Use when user needs help with excavation-plan related tasks.
 category: Construction
 version: 1.0
 ---

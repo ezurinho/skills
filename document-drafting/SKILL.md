@@ -1,8 +1,6 @@
 ---
 name: document-drafting
-description: 'Draft structured documents from source material: choose the document shape first (memo,
-  report, summary), ground every claim in a source, and mark anything inferred. Use for reports, memos
-  and write-ups.'
+description: "'Draft structured documents from source material: choose the document shape first (memo, report, summary), ground every claim in a source, and mark anything inferred. Use for reports, memos and write-ups.'"
 ---
 
 # document-drafting

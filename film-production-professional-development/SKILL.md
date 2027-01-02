@@ -1,8 +1,6 @@
 ---
 name: film-production-professional-development
-description: |
-  Plan and evidence continuing professional development for a practising film producer and production manager.
-  TRIGGERS - Use when a film producer and production manager needs a continuing professional development plan for production companies, cast, crew and financiers in production offices and filming locations.
+description: Plan and evidence continuing professional development for a practising film producer and production manager. TRIGGERS - Use when a film producer and production manager needs a continuing professional development plan for production companies, cast, crew and financiers in production offices and filming locations.
 category: Film Production
 license: MIT
 version: 1.0

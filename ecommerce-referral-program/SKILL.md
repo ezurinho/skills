@@ -1,8 +1,6 @@
 ---
 name: ecommerce-referral-program
-description: |
-  Design ecommerce referral programs.
-  TRIGGERS - Use when user needs help with ecommerce-referral-program related tasks.
+description: Design ecommerce referral programs. TRIGGERS - Use when user needs help with ecommerce-referral-program related tasks.
 category: Ecommerce
 version: 1.0
 ---

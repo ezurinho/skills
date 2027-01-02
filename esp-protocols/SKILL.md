@@ -1,11 +1,6 @@
 ---
-name: esp-protocols-skill
-description: >-
-  AI Skill for ESP-IDF networking protocol components (esp-protocols). Used when developing
-  cellular modem (esp_modem) command/PPP/CMUX applications, mDNS service discovery, WebSocket
-  client, PPP link (eppp_link), DNS over TLS/HTTPS (esp_dns), and other protocol components.
-  Trigger words: "esp_modem", "esp-protocols", "mDNS", "WebSocket", "PPPoS", "CMUX", "蜂窝模组",
-  "SIM7600", "SIM800", "BG96", "esp_dns", "DoT", "DoH", "eppp_link", "协议组件"
+name: esp-protocols
+description: "AI Skill for ESP-IDF networking protocol components (esp-protocols). Used when developing cellular modem (esp_modem) command/PPP/CMUX applications, mDNS service discovery, WebSocket client, PPP link (eppp_link), DNS over TLS/HTTPS (esp_dns), and other protocol components. Trigger words: \"esp_modem\", \"esp-protocols\", \"mDNS\", \"WebSocket\", \"PPPoS\", \"CMUX\", \"蜂窝模组\", \"SIM7600\", \"SIM800\", \"BG96\", \"esp_dns\", \"DoT\", \"DoH\", \"eppp_link\", \"协议组件\""
 license: Apache-2.0
 metadata:
   author: Community

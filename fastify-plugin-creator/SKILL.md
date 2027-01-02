@@ -1,15 +1,9 @@
 ---
 name: fastify-plugin-creator
-description: 'Create fastify plugin creator operations. Auto-activating skill for
-  Backend Development.
+description: "'Create fastify plugin creator operations. Auto-activating skill for Backend Development. Triggers on: fastify plugin creator, fastify plugin creator Part of the Backend Development skill category. Use when working with fastify plugin creator functionality. Trigger with phrases like \"fastify plugin creator\", \"fastify creator\", \"fastify\". '"
 
-  Triggers on: fastify plugin creator, fastify plugin creator
 
-  Part of the Backend Development skill category. Use when working with fastify plugin
-  creator functionality. Trigger with phrases like "fastify plugin creator", "fastify
-  creator", "fastify".
 
-  '
 allowed-tools: Read, Write, Edit, Bash(cmd:*), Grep
 version: 1.0.0
 license: MIT

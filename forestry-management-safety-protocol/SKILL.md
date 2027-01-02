@@ -1,8 +1,6 @@
 ---
 name: forestry-management-safety-protocol
-description: |
-  Work safely in forests and woodland estates: a practical safety protocol for a forest manager and timber buyers, landowners and conservation bodies.
-  TRIGGERS - Use when a forest manager needs a safety protocol for timber buyers, landowners and conservation bodies in forests and woodland estates.
+description: "Work safely in forests and woodland estates: a practical safety protocol for a forest manager and timber buyers, landowners and conservation bodies. TRIGGERS - Use when a forest manager needs a safety protocol for timber buyers, landowners and conservation bodies in forests and woodland estates."
 category: Forestry Management
 license: MIT
 version: 1.0

@@ -1,8 +1,6 @@
 ---
 name: fashion-brand-identity
-description: |
-  Develop fashion brand identities with positioning.
-  TRIGGERS - Use when user needs help with fashion-brand-identity related tasks.
+description: Develop fashion brand identities with positioning. TRIGGERS - Use when user needs help with fashion-brand-identity related tasks.
 category: Fashion
 version: 1.0
 ---

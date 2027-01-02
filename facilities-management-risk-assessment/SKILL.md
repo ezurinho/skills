@@ -1,8 +1,6 @@
 ---
 name: facilities-management-risk-assessment
-description: |
-  Identify, score and control the risks in work for building occupants, owners and service teams in commercial buildings and campuses.
-  TRIGGERS - Use when a facilities manager needs a risk assessment for building occupants, owners and service teams in commercial buildings and campuses.
+description: Identify, score and control the risks in work for building occupants, owners and service teams in commercial buildings and campuses. TRIGGERS - Use when a facilities manager needs a risk assessment for building occupants, owners and service teams in commercial buildings and campuses.
 category: Facilities Management
 license: MIT
 version: 1.0

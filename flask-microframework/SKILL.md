@@ -1,5 +1,5 @@
 ---
-name: Flask轻量级应用
+name: flask-microframework
 description: "当开发Flask应用时，分析路由设计，优化中间件配置，解决性能问题。验证API架构，设计RESTful服务，和最佳实践。"
 license: MIT
 ---

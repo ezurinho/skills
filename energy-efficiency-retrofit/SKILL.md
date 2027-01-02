@@ -1,8 +1,6 @@
 ---
 name: energy-efficiency-retrofit
-description: |
-  Plan building energy efficiency retrofits.
-  TRIGGERS - Use when user needs help with energy-efficiency-retrofit related tasks.
+description: Plan building energy efficiency retrofits. TRIGGERS - Use when user needs help with energy-efficiency-retrofit related tasks.
 category: Energy
 version: 1.0
 ---

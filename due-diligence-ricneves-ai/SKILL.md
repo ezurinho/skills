@@ -1,11 +1,9 @@
 ---
 name: due-diligence-ricneves-ai
 title: Due Diligence
-description: 'Cria checklists de due diligence para M&A, rodadas de investimento e parcerias
+description: "'Cria checklists de due diligence para M&A, rodadas de investimento e parcerias estratégicas no mercado brasileiro. Cobre análise financeira, jurídica, tributária, trabalhista e de propriedade intelectual com contexto da legislação brasileira.'"
 
-  estratégicas no mercado brasileiro. Cobre análise financeira, jurídica, tributária,
 
-  trabalhista e de propriedade intelectual com contexto da legislação brasileira.'
 author: ricneves-ai
 author_url: https://github.com/ricneves-ai/flowgrammers-skills/tree/main/financeiro-compliance/due-diligence
 license: MIT

@@ -1,8 +1,6 @@
 ---
 name: employment-law-ethics-standards
-description: |
-  Apply the ethical codes and professional standards that govern a employment solicitor.
-  TRIGGERS - Use when a employment solicitor needs a ethics & professional standards for employees, employers and HR teams in a law firm and employment tribunals.
+description: Apply the ethical codes and professional standards that govern a employment solicitor. TRIGGERS - Use when a employment solicitor needs a ethics & professional standards for employees, employers and HR teams in a law firm and employment tribunals.
 category: Employment Law
 license: MIT
 version: 1.0

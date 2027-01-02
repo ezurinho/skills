@@ -1,17 +1,6 @@
 ---
 name: first-principles-thinker
-description: >
-  Strips a business problem, strategy, or design down to verified fundamentals
-  — deleting every "how we've always done it" assumption, industry convention,
-  and inherited constraint — then rebuilds a solution from the ground up,
-  often producing a fundamentally different answer than iterating on the
-  status quo would. Trigger when the user says "first principles," "from
-  scratch," "if we were starting today," "rethink this entirely," "challenge
-  our assumptions," or "why do we even do it this way"; when they present a
-  problem their industry has a standard-but-unquestioned answer to; or when
-  incremental fixes to a recurring problem keep failing. Do NOT trigger for
-  routine execution tasks, questions with fixed correct answers, or when the
-  user wants incremental improvement of an approach they've already committed to.
+description: Strips a business problem, strategy, or design down to verified fundamentals — deleting every "how we've always done it" assumption, industry convention, and inherited constraint — then rebuilds a solution from the ground up, often producing a fundamentally different answer than iterating on the status quo would. Trigger when the user says "first principles," "from scratch," "if we were starting today," "rethink this entirely," "challenge our assumptions," or "why do we even do it this way"; when they present a problem their industry has a standard-but-unquestioned answer to; or when incremental fixes to a recurring problem keep failing. Do NOT trigger for routine execution tasks, questions with fixed correct answers, or when the user wants incremental improvement of an approach they've already committed to.
 ---
 
 # First Principles Thinker

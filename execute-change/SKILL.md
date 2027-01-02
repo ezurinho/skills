@@ -1,12 +1,6 @@
 ---
 name: execute-change
-description: >-
-  Autonomous execution of a plan brief in an OpenSpec-managed repo: one
-  lead session drives the feature routine in fresh subagents, committing
-  per checkpoint and stopping after the local commits. Takes a plan-brief
-  path or a free-text idea, on the full route or the light one, chosen at
-  preflight. Pauses only for a human decision; never deploys, pushes,
-  opens a PR, or archives the change.
+description: "Autonomous execution of a plan brief in an OpenSpec-managed repo: one lead session drives the feature routine in fresh subagents, committing per checkpoint and stopping after the local commits. Takes a plan-brief path or a free-text idea, on the full route or the light one, chosen at preflight. Pauses only for a human decision; never deploys, pushes, opens a PR, or archives the change."
 argument-hint: "<plan-brief path | free-text idea>"
 disable-model-invocation: true
 ---

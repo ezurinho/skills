@@ -1,11 +1,6 @@
 ---
 name: frd-writer
-description: >
-  Write a Functional Requirements Document. Use when the user says "write an FRD",
-  "functional requirements", "system requirements", "SRS", "what should the system do",
-  "document the functional specs", "software requirements specification",
-  "detailed requirements for engineering", "functional spec" - even if they don't
-  explicitly say "FRD".
+description: Write a Functional Requirements Document. Use when the user says "write an FRD", "functional requirements", "system requirements", "SRS", "what should the system do", "document the functional specs", "software requirements specification", "detailed requirements for engineering", "functional spec" - even if they don't explicitly say "FRD".
 ---
 
 ## Reference Files

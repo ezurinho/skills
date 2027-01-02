@@ -1,7 +1,6 @@
 ---
 name: explicit-adaptive-substepping
-description: |
-  当显式 UMAT 用 embedded Euler/改进 Euler、adaptive substepping、accept/reject 与 local DT 控制局部误差时调用。应力和全部状态按最坏分量验收；每步先截断 `DT≤1−T`，仅接受后推进 T，所有接受步无遗漏到达 `T=1` 才成功。拒步回滚并缩步。不能找 α、求隐式 Δλ、单独修漂移或直接设 PNEWDT；纯 trial/committed 污染转事务更新。
+description: 当显式 UMAT 用 embedded Euler/改进 Euler、adaptive substepping、accept/reject 与 local DT 控制局部误差时调用。应力和全部状态按最坏分量验收；每步先截断 `DT≤1−T`，仅接受后推进 T，所有接受步无遗漏到达 `T=1` 才成功。拒步回滚并缩步。不能找 α、求隐式 Δλ、单独修漂移或直接设 PNEWDT；纯 trial/committed 污染转事务更新。
 ---
 
 # 显式 UMAT 的联合状态自适应子步

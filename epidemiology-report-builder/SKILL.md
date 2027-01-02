@@ -1,5 +1,5 @@
 ---
-name: HEA-078-epidemiology-report-builder
+name: epidemiology-report-builder
 description: "Generated Agentic skill for Healthcare. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

@@ -1,8 +1,6 @@
 ---
 name: equipment-rental-plan
-description: |
-  Plan equipment rental needs for construction projects.
-  TRIGGERS - Use when user needs help with equipment-rental-plan related tasks.
+description: Plan equipment rental needs for construction projects. TRIGGERS - Use when user needs help with equipment-rental-plan related tasks.
 category: Construction
 version: 1.0
 ---

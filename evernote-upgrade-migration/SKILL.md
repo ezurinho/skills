@@ -1,16 +1,11 @@
 ---
 name: evernote-upgrade-migration
-description: 'Upgrade Evernote SDK versions and migrate between API versions.
+description: "'Upgrade Evernote SDK versions and migrate between API versions. Use when upgrading SDK, handling breaking changes, or migrating to newer API patterns. Trigger with phrases like \"upgrade evernote sdk\", \"evernote migration\", \"update evernote\", \"evernote breaking changes\". '"
 
-  Use when upgrading SDK, handling breaking changes,
 
-  or migrating to newer API patterns.
 
-  Trigger with phrases like "upgrade evernote sdk", "evernote migration",
 
-  "update evernote", "evernote breaking changes".
 
-  '
 allowed-tools: Read, Write, Edit, Bash(npm:*), Grep
 version: 1.13.0
 license: MIT

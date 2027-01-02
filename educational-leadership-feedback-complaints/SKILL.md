@@ -1,8 +1,6 @@
 ---
 name: educational-leadership-feedback-complaints
-description: |
-  Collect feedback from schools, staff, pupils and governing bodies and handle complaints fairly and visibly.
-  TRIGGERS - Use when a headteacher and school leader needs a feedback & complaints handling for schools, staff, pupils and governing bodies in a school or multi-school trust.
+description: Collect feedback from schools, staff, pupils and governing bodies and handle complaints fairly and visibly. TRIGGERS - Use when a headteacher and school leader needs a feedback & complaints handling for schools, staff, pupils and governing bodies in a school or multi-school trust.
 category: Educational Leadership
 license: MIT
 version: 1.0

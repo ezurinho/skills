@@ -1,8 +1,6 @@
 ---
 name: financial-planning-handover-briefing
-description: |
-  Hand over individuals and families planning their financial future or active work to another professional without losing critical detail.
-  TRIGGERS - Use when a financial planner needs a handover briefing for individuals and families planning their financial future in a financial planning firm and client meetings.
+description: Hand over individuals and families planning their financial future or active work to another professional without losing critical detail. TRIGGERS - Use when a financial planner needs a handover briefing for individuals and families planning their financial future in a financial planning firm and client meetings.
 category: Financial Planning
 license: MIT
 version: 1.0

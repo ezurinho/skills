@@ -1,8 +1,6 @@
 ---
 name: executive-briefing-plan
-description: |
-  Plan executive briefing center programs.
-  TRIGGERS - Use when user needs help with executive-briefing-plan related tasks.
+description: Plan executive briefing center programs. TRIGGERS - Use when user needs help with executive-briefing-plan related tasks.
 category: Sales & Marketing
 version: 1.0
 ---

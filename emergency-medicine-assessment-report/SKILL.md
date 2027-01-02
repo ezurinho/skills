@@ -1,8 +1,6 @@
 ---
 name: emergency-medicine-assessment-report
-description: |
-  Assess patients arriving with acute illness or injury and write a defensible findings report as a emergency physician.
-  TRIGGERS - Use when a emergency physician needs a assessment & findings report for patients arriving with acute illness or injury in a hospital emergency department.
+description: Assess patients arriving with acute illness or injury and write a defensible findings report as a emergency physician. TRIGGERS - Use when a emergency physician needs a assessment & findings report for patients arriving with acute illness or injury in a hospital emergency department.
 category: Emergency Medicine
 license: MIT
 version: 1.0

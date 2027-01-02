@@ -1,7 +1,6 @@
 ---
 name: firecrawl-download
-description: |
-  Save a site or section as local files (markdown, screenshots). Use for "download the site", offline docs, or a local copy for reference.
+description: Save a site or section as local files (markdown, screenshots). Use for "download the site", offline docs, or a local copy for reference.
 allowed-tools:
   - Bash(firecrawl *)
   - Bash(npx firecrawl-cli *)

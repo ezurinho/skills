@@ -1,8 +1,6 @@
 ---
 name: facilities-management
-description: |
-  Design facilities management programs.
-  TRIGGERS - Use when user needs help with facilities-management related tasks.
+description: Design facilities management programs. TRIGGERS - Use when user needs help with facilities-management related tasks.
 category: Operations
 version: 1.0
 ---

@@ -1,9 +1,6 @@
 ---
 name: forget
-description: >
-  Delete a memory from Origin by ID. Destructive and cannot be undone —
-  prefer `/capture` with `supersedes` for corrections. Invoked as
-  `/forget <source_id>`.
+description: Delete a memory from Origin by ID. Destructive and cannot be undone — prefer `/capture` with `supersedes` for corrections. Invoked as `/forget <source_id>`.
 argument-hint: "<source_id>"
 allowed-tools: ["Bash", "mcp__plugin_origin_origin__forget", "mcp__plugin_origin_origin__recall"]
 ---

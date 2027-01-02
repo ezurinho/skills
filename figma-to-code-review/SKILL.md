@@ -1,13 +1,6 @@
 ---
 name: figma-to-code-review
-description: >
-  Reviews a coded UI component against its Figma source design and produces a structured fidelity report.
-  Use this skill whenever the user asks to compare a Figma design to code, check implementation fidelity,
-  audit design-to-code accuracy, review a component against its design spec, or mentions visual drift
-  between design and implementation. Also trigger when the user provides both a Figma reference and
-  component code and asks for a review, comparison, or audit — even if they don't use the word "Figma"
-  explicitly (e.g. "does this match the design?", "check this against the mockup", "is my component
-  faithful to the spec?").
+description: Reviews a coded UI component against its Figma source design and produces a structured fidelity report. Use this skill whenever the user asks to compare a Figma design to code, check implementation fidelity, audit design-to-code accuracy, review a component against its design spec, or mentions visual drift between design and implementation. Also trigger when the user provides both a Figma reference and component code and asks for a review, comparison, or audit — even if they don't use the word "Figma" explicitly (e.g. "does this match the design?", "check this against the mockup", "is my component faithful to the spec?").
 ---
 
 # Figma-to-Code Review

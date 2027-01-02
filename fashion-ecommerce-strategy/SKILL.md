@@ -1,8 +1,6 @@
 ---
 name: fashion-ecommerce-strategy
-description: |
-  Create fashion ecommerce strategies with UX.
-  TRIGGERS - Use when user needs help with fashion-ecommerce-strategy related tasks.
+description: Create fashion ecommerce strategies with UX. TRIGGERS - Use when user needs help with fashion-ecommerce-strategy related tasks.
 category: Fashion
 version: 1.0
 ---

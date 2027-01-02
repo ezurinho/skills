@@ -1,8 +1,6 @@
 ---
 name: evergreen-content-strategy
-description: |
-  Design evergreen content strategies for long-term value.
-  TRIGGERS - Use when user needs help with evergreen-content-strategy related tasks.
+description: Design evergreen content strategies for long-term value. TRIGGERS - Use when user needs help with evergreen-content-strategy related tasks.
 category: Content Creation
 version: 1.0
 ---

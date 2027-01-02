@@ -1,8 +1,6 @@
 ---
 name: ecommerce-ux-audit
-description: |
-  Audit ecommerce user experience.
-  TRIGGERS - Use when user needs help with ecommerce-ux-audit related tasks.
+description: Audit ecommerce user experience. TRIGGERS - Use when user needs help with ecommerce-ux-audit related tasks.
 category: Ecommerce
 version: 1.0
 ---

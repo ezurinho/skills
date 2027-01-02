@@ -1,16 +1,11 @@
 ---
 name: finta-core-workflow-b
-description: 'Manage ongoing investor relations and updates with Finta.
+description: "'Manage ongoing investor relations and updates with Finta. Use when sending investor updates, tracking cap table changes, or maintaining LP relationships post-close. Trigger with phrases like \"finta investor updates\", \"finta LP management\", \"finta post-close\", \"finta investor relations\". '"
 
-  Use when sending investor updates, tracking cap table changes,
 
-  or maintaining LP relationships post-close.
 
-  Trigger with phrases like "finta investor updates", "finta LP management",
 
-  "finta post-close", "finta investor relations".
 
-  '
 allowed-tools: Read, Write, Edit, Grep
 version: 1.8.0
 license: MIT

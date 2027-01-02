@@ -1,8 +1,6 @@
 ---
 name: employment-law-formal-report-writing
-description: |
-  Write formal reports as a employment solicitor that stand up to scrutiny from any reader.
-  TRIGGERS - Use when a employment solicitor needs a formal report writing for employees, employers and HR teams in a law firm and employment tribunals.
+description: Write formal reports as a employment solicitor that stand up to scrutiny from any reader. TRIGGERS - Use when a employment solicitor needs a formal report writing for employees, employers and HR teams in a law firm and employment tribunals.
 category: Employment Law
 license: MIT
 version: 1.0

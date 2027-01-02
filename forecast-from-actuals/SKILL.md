@@ -1,9 +1,6 @@
 ---
 name: forecast-from-actuals
-description: >-
-  Projects a next period as the average of actuals the user supplies, and labels
-  it as a projection. Use when the user asks for a forecast, a run-rate, or a
-  simple forward view from past figures.
+description: Projects a next period as the average of actuals the user supplies, and labels it as a projection. Use when the user asks for a forecast, a run-rate, or a simple forward view from past figures.
 license: Apache-2.0
 metadata:
   category: finance-ops

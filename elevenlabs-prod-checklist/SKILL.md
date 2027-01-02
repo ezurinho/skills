@@ -1,11 +1,6 @@
 ---
 name: elevenlabs-prod-checklist
-description: |
-  Execute an ElevenLabs production deployment checklist with health checks and rollback.
-  Use when deploying TTS/voice integrations to production, preparing for launch, or
-  implementing go-live procedures for ElevenLabs-powered apps.
-  Trigger with "elevenlabs production", "deploy elevenlabs", "elevenlabs go-live",
-  "elevenlabs launch checklist", or "production TTS".
+description: Execute an ElevenLabs production deployment checklist with health checks and rollback. Use when deploying TTS/voice integrations to production, preparing for launch, or implementing go-live procedures for ElevenLabs-powered apps. Trigger with "elevenlabs production", "deploy elevenlabs", "elevenlabs go-live", "elevenlabs launch checklist", or "production TTS".
 allowed-tools: Read, Bash(curl:*), Bash(jq:*), Grep
 version: 1.6.0
 license: MIT

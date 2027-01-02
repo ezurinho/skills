@@ -1,8 +1,6 @@
 ---
 name: emergency-medicine-progress-review
-description: |
-  Review progress for patients arriving with acute illness or injury against their plan and adjust it with evidence.
-  TRIGGERS - Use when a emergency physician needs a progress review & adjustment for patients arriving with acute illness or injury in a hospital emergency department.
+description: Review progress for patients arriving with acute illness or injury against their plan and adjust it with evidence. TRIGGERS - Use when a emergency physician needs a progress review & adjustment for patients arriving with acute illness or injury in a hospital emergency department.
 category: Emergency Medicine
 license: MIT
 version: 1.0

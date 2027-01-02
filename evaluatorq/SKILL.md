@@ -1,18 +1,6 @@
 ---
 name: evaluatorq
-description: >
-  Write and run evaluatorq evaluation scripts (Python or TypeScript) for one
-  or more agents, deployments or functions — framework job patterns, custom scorers, built-in evaluators, LLM
-  judges and juries, pairwise preference judging, and evaluation driven by
-  datasets, past experiments or production traces. For CLI workflows, use the companion skills:
-  `orq-red-team` for `eq redteam` adversarial testing and `orq-simulate-agent` for
-  `eq sim` multi-turn user simulation. Use when the user wants an evaluation
-  script, custom or code-defined scorers, or to re-score a past run, or when
-  orq-run-experiment hands over a comparison with an external agent. Do NOT use to plan a head-to-head
-  agent comparison (start with orq-run-experiment, which hands the script here
-  when an agent is external) or when running orq.ai-native experiments on
-  prompts or orq.ai agents with platform evaluators (use orq-run-experiment,
-  which drives the Experiments API).
+description: "Write and run evaluatorq evaluation scripts (Python or TypeScript) for one or more agents, deployments or functions — framework job patterns, custom scorers, built-in evaluators, LLM judges and juries, pairwise preference judging, and evaluation driven by datasets, past experiments or production traces. For CLI workflows, use the companion skills: `orq-red-team` for `eq redteam` adversarial testing and `orq-simulate-agent` for `eq sim` multi-turn user simulation. Use when the user wants an evaluation script, custom or code-defined scorers, or to re-score a past run, or when orq-run-experiment hands over a comparison with an external agent. Do NOT use to plan a head-to-head agent comparison (start with orq-run-experiment, which hands the script here when an agent is external) or when running orq.ai-native experiments on prompts or orq.ai agents with platform evaluators (use orq-run-experiment, which drives the Experiments API)."
 allowed-tools: Bash(eq redteam *), Bash(eq sim *), Bash(eq dashboard *), Bash(pip install evaluatorq*), Bash(pip install 'evaluatorq*), Bash(pip install orq-ai-sdk*), Bash(python evaluate.py*), Bash(npx tsx evaluate.ts*), Read, Write, Edit, Grep, Glob, WebFetch, Task, AskUserQuestion, mcp__orq-workspace__search_entities
 ---
 

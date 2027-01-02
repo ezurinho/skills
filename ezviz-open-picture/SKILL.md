@@ -1,10 +1,7 @@
 ---
-name: ezviz-device-capture
-description: |
-  萤石设备批量抓图技能。支持多设备同时抓图，自动管理 Token 并可选下载图片到本地。
-  Use when: 需要获取多个摄像头实时画面、批量抓图存档、监控画面采集、定时抓图任务。
+name: ezviz-open-picture
+description: "萤石设备批量抓图技能。支持多设备同时抓图，自动管理 Token 并可选下载图片到本地。 Use when: 需要获取多个摄像头实时画面、批量抓图存档、监控画面采集、定时抓图任务。 ⚠️ 安全要求：必须设置 EZVIZ_APP_KEY 和 EZVIZ_APP_SECRET 环境变量，使用最小权限凭证。"
   
-  ⚠️ 安全要求：必须设置 EZVIZ_APP_KEY 和 EZVIZ_APP_SECRET 环境变量，使用最小权限凭证。
 metadata:
   openclaw:
     emoji: "📸"

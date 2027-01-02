@@ -1,14 +1,6 @@
 ---
 name: dsm5
-description: >-
-  Assess and explain questions about mental health and neurocognitive conditions
-  against DSM-5-TR diagnostic criteria, and guide evidence-based conversations for
-  clinicians, patients, and family members. Use when someone asks about symptoms,
-  possible conditions, differential diagnoses, diagnostic criteria, prevalence,
-  specifiers, or wants to understand or explain a mental health or neurological
-  condition in plain language. Do not use for formal diagnosis, treatment decisions,
-  crisis intervention, legal or insurance determinations, or any situation that
-  requires a licensed clinician's judgment.
+description: Assess and explain questions about mental health and neurocognitive conditions against DSM-5-TR diagnostic criteria, and guide evidence-based conversations for clinicians, patients, and family members. Use when someone asks about symptoms, possible conditions, differential diagnoses, diagnostic criteria, prevalence, specifiers, or wants to understand or explain a mental health or neurological condition in plain language. Do not use for formal diagnosis, treatment decisions, crisis intervention, legal or insurance determinations, or any situation that requires a licensed clinician's judgment.
 ---
 
 # dsm5 — DSM-5-TR Companion for Mental Health Conversations

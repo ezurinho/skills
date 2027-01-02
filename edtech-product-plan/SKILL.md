@@ -1,8 +1,6 @@
 ---
 name: edtech-product-plan
-description: |
-  Plan EdTech products with features and pedagogy.
-  TRIGGERS - Use when user needs help with edtech-product-plan related tasks.
+description: Plan EdTech products with features and pedagogy. TRIGGERS - Use when user needs help with edtech-product-plan related tasks.
 category: Education
 version: 1.0
 ---

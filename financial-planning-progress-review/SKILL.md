@@ -1,8 +1,6 @@
 ---
 name: financial-planning-progress-review
-description: |
-  Review progress for individuals and families planning their financial future against their plan and adjust it with evidence.
-  TRIGGERS - Use when a financial planner needs a progress review & adjustment for individuals and families planning their financial future in a financial planning firm and client meetings.
+description: Review progress for individuals and families planning their financial future against their plan and adjust it with evidence. TRIGGERS - Use when a financial planner needs a progress review & adjustment for individuals and families planning their financial future in a financial planning firm and client meetings.
 category: Financial Planning
 license: MIT
 version: 1.0

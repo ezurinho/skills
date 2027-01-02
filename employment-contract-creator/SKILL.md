@@ -1,5 +1,5 @@
 ---
-name: LEG-006-employment-contract-creator
+name: employment-contract-creator
 description: "Generated Generative skill for Legal. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

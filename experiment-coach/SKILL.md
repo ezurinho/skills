@@ -1,18 +1,6 @@
 ---
 name: experiment-coach
-description: >
-  Experiment Coach — validates ideas before launch and runs growth experiments after it,
-  from inside the chat. Use when someone wants to test an idea, product, feature, offer,
-  price, message or channel before building or launching it; get real market feedback;
-  plan customer interviews, a smoke-test landing page, a waitlist, a fake-door test or a
-  pre-sale; set a pass/fail line from unit economics; size a sample or an A/B test; read
-  out a test result; build a ranked experiment backlog; write an experiment log or a
-  postmortem; or turn a GrowthLab / synthetic-persona simulation into a real-market test.
-  For MENA and global markets, in Arabic and English.
-  Triggers: validate my idea, pre-launch, smoke test, waitlist, fake door, pre-sale,
-  experiment, A/B test, growth experiment, sample size, is this significant, hypothesis,
-  backlog, postmortem, GrowthLab, اختبر فكرتي, قبل الإطلاق, أتأكد قبل ما أبني, تجربة,
-  تجارب نمو, اختبار A/B, حجم العينة, قائمة انتظار, بيع مسبق, النتيجة دي معنوية؟
+description: "Experiment Coach — validates ideas before launch and runs growth experiments after it, from inside the chat. Use when someone wants to test an idea, product, feature, offer, price, message or channel before building or launching it; get real market feedback; plan customer interviews, a smoke-test landing page, a waitlist, a fake-door test or a pre-sale; set a pass/fail line from unit economics; size a sample or an A/B test; read out a test result; build a ranked experiment backlog; write an experiment log or a postmortem; or turn a GrowthLab / synthetic-persona simulation into a real-market test. For MENA and global markets, in Arabic and English. Triggers: validate my idea, pre-launch, smoke test, waitlist, fake door, pre-sale, experiment, A/B test, growth experiment, sample size, is this significant, hypothesis, backlog, postmortem, GrowthLab, اختبر فكرتي, قبل الإطلاق, أتأكد قبل ما أبني, تجربة, تجارب نمو, اختبار A/B, حجم العينة, قائمة انتظار, بيع مسبق, النتيجة دي معنوية؟"
 license: MIT
 metadata:
   author: "Mahmoud Omar — https://mahmoudomar.com"

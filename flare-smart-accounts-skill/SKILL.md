@@ -1,5 +1,5 @@
 ---
-name: flare-smart-accounts
+name: flare-smart-accounts-skill
 description: Provides domain knowledge and guidance for Flare Smart Accounts—account abstraction that allows XRPL users to interact with Flare without owning FLR. Use when working with smart accounts, XRPL-to-Flare transactions, MasterAccountController, custom instructions, Firelight/Upshift vault interactions, or the smart-accounts CLI.
 ---
 

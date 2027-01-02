@@ -1,8 +1,6 @@
 ---
 name: error-handling-strategy
-description: |
-  Design error handling strategies.
-  TRIGGERS - Use when user needs help with error-handling-strategy related tasks.
+description: Design error handling strategies. TRIGGERS - Use when user needs help with error-handling-strategy related tasks.
 category: Development
 version: 1.0
 ---

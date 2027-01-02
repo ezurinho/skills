@@ -1,5 +1,5 @@
 ---
-name: brand-voice-forward-writing-context
+name: forward-writing-context
 description: A test fixture that composes brand-voice with the packages it calls.
 ---
 

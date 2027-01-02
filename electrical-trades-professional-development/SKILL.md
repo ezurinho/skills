@@ -1,8 +1,6 @@
 ---
 name: electrical-trades-professional-development
-description: |
-  Plan and evidence continuing professional development for a practising electrician.
-  TRIGGERS - Use when a electrician needs a continuing professional development plan for homeowners, businesses and contractors in homes, sites and commercial premises.
+description: Plan and evidence continuing professional development for a practising electrician. TRIGGERS - Use when a electrician needs a continuing professional development plan for homeowners, businesses and contractors in homes, sites and commercial premises.
 category: Electrical Trades
 license: MIT
 version: 1.0

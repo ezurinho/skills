@@ -1,8 +1,6 @@
 ---
 name: error-state-designer
-description: |
-  Design error states for apps.
-  TRIGGERS - Use when user needs help with error-state-designer related tasks.
+description: Design error states for apps. TRIGGERS - Use when user needs help with error-state-designer related tasks.
 category: UX Design
 version: 1.0
 ---

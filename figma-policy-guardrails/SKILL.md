@@ -1,16 +1,11 @@
 ---
 name: figma-policy-guardrails
-description: 'Enforce security policies and coding standards for Figma API integrations.
+description: "'Enforce security policies and coding standards for Figma API integrations. Use when setting up linting rules for Figma tokens, preventing accidental credential leaks, or enforcing API usage best practices. Trigger with phrases like \"figma policy\", \"figma lint\", \"figma guardrails\", \"figma security rules\", \"figma best practices check\". '"
 
-  Use when setting up linting rules for Figma tokens, preventing accidental
 
-  credential leaks, or enforcing API usage best practices.
 
-  Trigger with phrases like "figma policy", "figma lint",
 
-  "figma guardrails", "figma security rules", "figma best practices check".
 
-  '
 allowed-tools: Read, Write, Edit, Bash(npx:*)
 version: 1.7.0
 license: MIT

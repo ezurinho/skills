@@ -1,17 +1,6 @@
 ---
 name: done-done
-description: >
-  Drive a pull request all the way to merged — not just check whether it is. Use this skill
-  whenever the user wants a PR finished, says "get this PR done", "babysit this until it
-  merges", "see this through", "make sure PROJ-123 ships", "push this over the line", or
-  shares a PR they want completed. Built for the common case of an agent-drafted PR that
-  needs the last mile: resolve review comments, fix the lint/type/test failures the drafting
-  agent missed, rebase if it won't merge cleanly, mark it ready, request the right reviewer,
-  keep the description honest, and merge once it's approved and green. It reads the PR state
-  deterministically to decide what's blocking, then does every mechanical fix it safely can,
-  escalating only genuine judgment calls. Never uses admin override or auto-merge. Automates
-  as much as possible unattended; pair with `/loop` to keep driving across CI runs and review
-  waits.
+description: "Drive a pull request all the way to merged — not just check whether it is. Use this skill whenever the user wants a PR finished, says \"get this PR done\", \"babysit this until it merges\", \"see this through\", \"make sure PROJ-123 ships\", \"push this over the line\", or shares a PR they want completed. Built for the common case of an agent-drafted PR that needs the last mile: resolve review comments, fix the lint/type/test failures the drafting agent missed, rebase if it won't merge cleanly, mark it ready, request the right reviewer, keep the description honest, and merge once it's approved and green. It reads the PR state deterministically to decide what's blocking, then does every mechanical fix it safely can, escalating only genuine judgment calls. Never uses admin override or auto-merge. Automates as much as possible unattended; pair with `/loop` to keep driving across CI runs and review waits."
 ---
 
 # Done-Done

@@ -1,12 +1,9 @@
 ---
 name: fondo-common-errors
-description: 'Diagnose and fix common Fondo issues including integration sync failures,
+description: "'Diagnose and fix common Fondo issues including integration sync failures, categorization errors, and R&D credit qualification problems. Trigger: \"fondo error\", \"fondo sync issue\", \"fondo not syncing\", \"fondo problem\". '"
 
-  categorization errors, and R&D credit qualification problems.
 
-  Trigger: "fondo error", "fondo sync issue", "fondo not syncing", "fondo problem".
 
-  '
 allowed-tools: Read, Grep
 version: 1.7.0
 license: MIT

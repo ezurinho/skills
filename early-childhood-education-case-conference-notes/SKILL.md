@@ -1,8 +1,6 @@
 ---
 name: early-childhood-education-case-conference-notes
-description: |
-  Prepare for, contribute to and record case conferences and multi-professional meetings.
-  TRIGGERS - Use when a early years educator needs a case conference & meeting notes for young children and their families in a nursery or early years setting.
+description: Prepare for, contribute to and record case conferences and multi-professional meetings. TRIGGERS - Use when a early years educator needs a case conference & meeting notes for young children and their families in a nursery or early years setting.
 category: Early Childhood Education
 license: MIT
 version: 1.0

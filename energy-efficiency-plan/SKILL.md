@@ -1,8 +1,6 @@
 ---
 name: energy-efficiency-plan
-description: |
-  Create energy efficiency plans for buildings.
-  TRIGGERS - Use when user needs help with energy-efficiency-plan related tasks.
+description: Create energy efficiency plans for buildings. TRIGGERS - Use when user needs help with energy-efficiency-plan related tasks.
 category: Energy & Utilities
 version: 1.0
 ---

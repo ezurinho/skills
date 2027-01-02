@@ -1,11 +1,6 @@
 ---
 name: form-brief
-description: |
-  Translate a design brief — structured I-Lang or plain English — into a concrete DESIGN.md and
-  optional HTML token preview. Resolves 8 dimensions (palette, accent, typography, display font,
-  layout, mood, density, constraints) to specific CSS tokens. Use when asked to "create a design
-  brief", "write a DESIGN.md", "define the design system", "design brief for X", "what tokens
-  should we use", or "I-Lang brief".
+description: Translate a design brief — structured I-Lang or plain English — into a concrete DESIGN.md and optional HTML token preview. Resolves 8 dimensions (palette, accent, typography, display font, layout, mood, density, constraints) to specific CSS tokens. Use when asked to "create a design brief", "write a DESIGN.md", "define the design system", "design brief for X", "what tokens should we use", or "I-Lang brief".
 allowed-tools: Read, Write, Edit, Bash, Glob, Grep, WebFetch, WebSearch, Task, TodoWrite, AskUserQuestion
 version: 0.1.0
 author: tonone-ai <hello@tonone.ai>

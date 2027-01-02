@@ -2,7 +2,7 @@
 name: exit-intent-popups
 description: "Capture leaving visitors with targeted exit-intent popups that show personalized offers, email capture forms, and respect frequency capping rules"
 category: marketing-growth
-risk: safe
+risk: low
 source: curated
 date_added: "2026-03-12"
 tags: [exit-intent, popup, conversion, offer, frequency-capping, a-b-testing, email-capture, coupon]

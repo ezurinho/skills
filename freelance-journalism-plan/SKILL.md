@@ -1,8 +1,6 @@
 ---
 name: freelance-journalism-plan
-description: |
-  Plan freelance journalism careers.
-  TRIGGERS - Use when user needs help with freelance-journalism-plan related tasks.
+description: Plan freelance journalism careers. TRIGGERS - Use when user needs help with freelance-journalism-plan related tasks.
 category: Journalism
 version: 1.0
 ---

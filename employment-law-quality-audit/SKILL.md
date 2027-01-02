@@ -1,8 +1,6 @@
 ---
 name: employment-law-quality-audit
-description: |
-  Audit the quality of employment solicitor work in a law firm and employment tribunals and drive measurable improvement.
-  TRIGGERS - Use when a employment solicitor needs a quality audit for employees, employers and HR teams in a law firm and employment tribunals.
+description: Audit the quality of employment solicitor work in a law firm and employment tribunals and drive measurable improvement. TRIGGERS - Use when a employment solicitor needs a quality audit for employees, employers and HR teams in a law firm and employment tribunals.
 category: Employment Law
 license: MIT
 version: 1.0

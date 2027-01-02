@@ -1,8 +1,6 @@
 ---
 name: electrical-trades-new-client-onboarding
-description: |
-  Onboard homeowners, businesses and contractors smoothly into a electrician's service in homes, sites and commercial premises.
-  TRIGGERS - Use when a electrician needs a new client onboarding pack for homeowners, businesses and contractors in homes, sites and commercial premises.
+description: Onboard homeowners, businesses and contractors smoothly into a electrician's service in homes, sites and commercial premises. TRIGGERS - Use when a electrician needs a new client onboarding pack for homeowners, businesses and contractors in homes, sites and commercial premises.
 category: Electrical Trades
 license: MIT
 version: 1.0

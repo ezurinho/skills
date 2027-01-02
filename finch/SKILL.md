@@ -1,15 +1,6 @@
 ---
 name: finch
-description: >-
-  Use whenever you are an agent that needs to act on X/Twitter — post (with media),
-  reply, build a thread, publish an article, read a timeline or search, manage
-  bookmarks, or engage (like, repost, follow) — through the `finch` CLI or its
-  bundled MCP server. Trigger on: "post this to X/Twitter", "reply to this tweet",
-  "check my timeline", "search X for...", "like/repost/follow this", "who am I on X",
-  "bookmark this", "publish an article on X", or any request to read or write to a
-  Twitter/X account where a `finch`-backed MCP server is available. Also trigger if
-  a `finch` tool call fails with an auth error and you need to explain to the human
-  what to do next, since agents cannot complete Finch's interactive auth flow themselves.
+description: "Use whenever you are an agent that needs to act on X/Twitter — post (with media), reply, build a thread, publish an article, read a timeline or search, manage bookmarks, or engage (like, repost, follow) — through the `finch` CLI or its bundled MCP server. Trigger on: \"post this to X/Twitter\", \"reply to this tweet\", \"check my timeline\", \"search X for...\", \"like/repost/follow this\", \"who am I on X\", \"bookmark this\", \"publish an article on X\", or any request to read or write to a Twitter/X account where a `finch`-backed MCP server is available. Also trigger if a `finch` tool call fails with an auth error and you need to explain to the human what to do next, since agents cannot complete Finch's interactive auth flow themselves."
 compatibility: Requires the `finch` binary (build from ~/code/finch with `bun build --compile`,
   or a brew install once packaged) with `~/.finch/config` already populated by a human via
   `finch auth` — an agent calling Finch's MCP server (`finch mcp`) assumes auth is already

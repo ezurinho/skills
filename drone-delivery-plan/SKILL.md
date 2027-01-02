@@ -1,8 +1,6 @@
 ---
 name: drone-delivery-plan
-description: |
-  Plan drone delivery operations with regulations.
-  TRIGGERS - Use when user needs help with drone-delivery-plan related tasks.
+description: Plan drone delivery operations with regulations. TRIGGERS - Use when user needs help with drone-delivery-plan related tasks.
 category: Transportation
 version: 1.0
 ---

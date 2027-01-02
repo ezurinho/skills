@@ -1,8 +1,6 @@
 ---
 name: elderly-care-records-documentation
-description: |
-  Create and maintain accurate, auditable records for work with older people and their families.
-  TRIGGERS - Use when a elderly care worker and nurse needs a records & documentation for older people and their families in care homes and people's own homes.
+description: Create and maintain accurate, auditable records for work with older people and their families. TRIGGERS - Use when a elderly care worker and nurse needs a records & documentation for older people and their families in care homes and people's own homes.
 category: Elderly Care
 license: MIT
 version: 1.0

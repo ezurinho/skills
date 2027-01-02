@@ -1,8 +1,6 @@
 ---
 name: fmea-guide
-description: |
-  Conduct failure mode and effects analyses.
-  TRIGGERS - Use when user needs help with fmea-guide related tasks.
+description: Conduct failure mode and effects analyses. TRIGGERS - Use when user needs help with fmea-guide related tasks.
 category: Manufacturing
 version: 1.0
 ---

@@ -1,8 +1,6 @@
 ---
 name: financial-planning-troubleshooting-guide
-description: |
-  Diagnose and resolve common problems a financial planner meets in a financial planning firm and client meetings.
-  TRIGGERS - Use when a financial planner needs a troubleshooting & problem solving for individuals and families planning their financial future in a financial planning firm and client meetings.
+description: Diagnose and resolve common problems a financial planner meets in a financial planning firm and client meetings. TRIGGERS - Use when a financial planner needs a troubleshooting & problem solving for individuals and families planning their financial future in a financial planning firm and client meetings.
 category: Financial Planning
 license: MIT
 version: 1.0

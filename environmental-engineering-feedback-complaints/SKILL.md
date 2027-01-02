@@ -1,8 +1,6 @@
 ---
 name: environmental-engineering-feedback-complaints
-description: |
-  Collect feedback from water companies, industries and regulators and handle complaints fairly and visibly.
-  TRIGGERS - Use when a environmental engineer needs a feedback & complaints handling for water companies, industries and regulators in treatment plants, client sites and design offices.
+description: Collect feedback from water companies, industries and regulators and handle complaints fairly and visibly. TRIGGERS - Use when a environmental engineer needs a feedback & complaints handling for water companies, industries and regulators in treatment plants, client sites and design offices.
 category: Environmental Engineering
 license: MIT
 version: 1.0

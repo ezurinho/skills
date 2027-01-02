@@ -1,11 +1,6 @@
 ---
-name: esp-detection-skill
-description: >-
-  AI Skill for developing with Espressif esp-detection, a lightweight real-time object detection
-  project based on Ultralytics YOLOv11. Used when users need to train a custom detection model,
-  export/quantize it to ESP-DL (.espdl) format, and deploy inference on ESP32-P4 / ESP32-S3 chips.
-  Trigger words: "esp-detection", "ESPDet", "espdet_pico", "ESP-DL", "espdl", "YOLOv11", "object detection",
-  "目标检测", "esp32p4", "esp32-s3", "esp-dl", "量化", "quantize", "esp-ppq", "deployment", "部署"
+name: esp-detection
+description: "AI Skill for developing with Espressif esp-detection, a lightweight real-time object detection project based on Ultralytics YOLOv11. Used when users need to train a custom detection model, export/quantize it to ESP-DL (.espdl) format, and deploy inference on ESP32-P4 / ESP32-S3 chips. Trigger words: \"esp-detection\", \"ESPDet\", \"espdet_pico\", \"ESP-DL\", \"espdl\", \"YOLOv11\", \"object detection\", \"目标检测\", \"esp32p4\", \"esp32-s3\", \"esp-dl\", \"量化\", \"quantize\", \"esp-ppq\", \"deployment\", \"部署\""
 license: AGPL-3.0
 metadata:
   author: Community

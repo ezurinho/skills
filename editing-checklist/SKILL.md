@@ -1,8 +1,6 @@
 ---
 name: editing-checklist
-description: |
-  Create editing checklists.
-  TRIGGERS - Use when user needs help with editing-checklist related tasks.
+description: Create editing checklists. TRIGGERS - Use when user needs help with editing-checklist related tasks.
 category: Writing
 version: 1.0
 ---

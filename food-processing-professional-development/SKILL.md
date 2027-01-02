@@ -1,8 +1,6 @@
 ---
 name: food-processing-professional-development
-description: |
-  Plan and evidence continuing professional development for a practising food production manager.
-  TRIGGERS - Use when a food production manager needs a continuing professional development plan for retailers, wholesalers and consumers in food factories and processing plants.
+description: Plan and evidence continuing professional development for a practising food production manager. TRIGGERS - Use when a food production manager needs a continuing professional development plan for retailers, wholesalers and consumers in food factories and processing plants.
 category: Food Processing
 license: MIT
 version: 1.0

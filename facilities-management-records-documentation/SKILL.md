@@ -1,8 +1,6 @@
 ---
 name: facilities-management-records-documentation
-description: |
-  Create and maintain accurate, auditable records for work with building occupants, owners and service teams.
-  TRIGGERS - Use when a facilities manager needs a records & documentation for building occupants, owners and service teams in commercial buildings and campuses.
+description: Create and maintain accurate, auditable records for work with building occupants, owners and service teams. TRIGGERS - Use when a facilities manager needs a records & documentation for building occupants, owners and service teams in commercial buildings and campuses.
 category: Facilities Management
 license: MIT
 version: 1.0

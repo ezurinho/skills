@@ -1,8 +1,6 @@
 ---
 name: early-childhood-education-incident-report
-description: |
-  Respond to, record and learn from incidents involving young children and their families in a nursery or early years setting.
-  TRIGGERS - Use when a early years educator needs a incident reporting & response for young children and their families in a nursery or early years setting.
+description: Respond to, record and learn from incidents involving young children and their families in a nursery or early years setting. TRIGGERS - Use when a early years educator needs a incident reporting & response for young children and their families in a nursery or early years setting.
 category: Early Childhood Education
 license: MIT
 version: 1.0

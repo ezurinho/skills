@@ -1,8 +1,6 @@
 ---
 name: documentation-system
-description: |
-  Design organizational documentation systems.
-  TRIGGERS - Use when user needs help with documentation-system related tasks.
+description: Design organizational documentation systems. TRIGGERS - Use when user needs help with documentation-system related tasks.
 category: Operations
 version: 1.0
 ---

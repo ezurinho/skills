@@ -1,8 +1,6 @@
 ---
 name: file-upload-system
-description: |
-  Design file upload systems with processing.
-  TRIGGERS - Use when user needs help with file-upload-system related tasks.
+description: Design file upload systems with processing. TRIGGERS - Use when user needs help with file-upload-system related tasks.
 category: Development
 version: 1.0
 ---

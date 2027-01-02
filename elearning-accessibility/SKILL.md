@@ -1,8 +1,6 @@
 ---
 name: elearning-accessibility
-description: |
-  Design accessible e-learning.
-  TRIGGERS - Use when user needs help with elearning-accessibility related tasks.
+description: Design accessible e-learning. TRIGGERS - Use when user needs help with elearning-accessibility related tasks.
 category: E-learning
 version: 1.0
 ---

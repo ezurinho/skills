@@ -1,7 +1,6 @@
 ---
 name: flexport-hello-world
-description: >-
-  Prove a Flexport integration with one read-only shipment request and a defensively parsed receipt. Use when validating new credentials, network access, version selection, or response handling. Trigger with: "test Flexport API", "Flexport hello world", "verify shipment access".
+description: "Prove a Flexport integration with one read-only shipment request and a defensively parsed receipt. Use when validating new credentials, network access, version selection, or response handling. Trigger with: \"test Flexport API\", \"Flexport hello world\", \"verify shipment access\"."
 allowed-tools: Read, Grep, Write, Edit
 version: 2.0.0
 argument-hint: '[credential-alias-and-test-scope]'

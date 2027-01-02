@@ -1,8 +1,6 @@
 ---
 name: esports-team-plan
-description: |
-  Plan esports teams.
-  TRIGGERS - Use when user needs help with esports-team-plan related tasks.
+description: Plan esports teams. TRIGGERS - Use when user needs help with esports-team-plan related tasks.
 category: Sports Business
 version: 1.0
 ---

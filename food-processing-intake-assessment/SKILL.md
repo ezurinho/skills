@@ -1,8 +1,6 @@
 ---
 name: food-processing-intake-assessment
-description: |
-  Run a structured intake and initial assessment for retailers, wholesalers and consumers in food factories and processing plants.
-  TRIGGERS - Use when a food production manager needs a intake & initial assessment for retailers, wholesalers and consumers in food factories and processing plants.
+description: Run a structured intake and initial assessment for retailers, wholesalers and consumers in food factories and processing plants. TRIGGERS - Use when a food production manager needs a intake & initial assessment for retailers, wholesalers and consumers in food factories and processing plants.
 category: Food Processing
 license: MIT
 version: 1.0

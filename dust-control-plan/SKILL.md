@@ -1,8 +1,6 @@
 ---
 name: dust-control-plan
-description: |
-  Design dust control plans for construction sites.
-  TRIGGERS - Use when user needs help with dust-control-plan related tasks.
+description: Design dust control plans for construction sites. TRIGGERS - Use when user needs help with dust-control-plan related tasks.
 category: Construction
 version: 1.0
 ---

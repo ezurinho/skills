@@ -1,9 +1,6 @@
 ---
 name: finta-prod-checklist
-description: >-
-  Review a Finta CRM integration before go-live: check secrets, pipeline sync, deal room links,
-  alerts, canary and rollback. Use when launching a Finta integration ahead of a fundraising round.
-  Trigger with "finta go-live checklist", "finta production ready", "launch finta integration".
+description: "Review a Finta CRM integration before go-live: check secrets, pipeline sync, deal room links, alerts, canary and rollback. Use when launching a Finta integration ahead of a fundraising round. Trigger with \"finta go-live checklist\", \"finta production ready\", \"launch finta integration\"."
 allowed-tools: Read, Grep
 version: 1.8.0
 license: MIT

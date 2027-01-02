@@ -1,12 +1,6 @@
 ---
-name: esp-at-skill
-description: >-
-  AI Skill for Espressif ESP-AT AT-command firmware development. Used when users
-  need to build, customize, or debug ESP-AT firmware, add user-defined AT commands,
-  customize partitions/BLE services/AT port pins, perform OTA, and integrate
-  Wi-Fi/BLE/TCP-IP/HTTP/MQTT/WebSocket functionality via AT commands on
-  ESP32, ESP32-C2, ESP32-C3, ESP32-C5, ESP32-C6, ESP32-C61, and ESP32-S2.
-  Trigger words: "ESP-AT", "AT command", "AT固件", "AT指令", "esp-at", "嘉立创 AT", "Espressif AT", "自定义AT命令", "AT+USEROTA", "AT through UART", "AT via SPI", "AT via SDIO"
+name: esp-at
+description: "AI Skill for Espressif ESP-AT AT-command firmware development. Used when users need to build, customize, or debug ESP-AT firmware, add user-defined AT commands, customize partitions/BLE services/AT port pins, perform OTA, and integrate Wi-Fi/BLE/TCP-IP/HTTP/MQTT/WebSocket functionality via AT commands on ESP32, ESP32-C2, ESP32-C3, ESP32-C5, ESP32-C6, ESP32-C61, and ESP32-S2. Trigger words: \"ESP-AT\", \"AT command\", \"AT固件\", \"AT指令\", \"esp-at\", \"嘉立创 AT\", \"Espressif AT\", \"自定义AT命令\", \"AT+USEROTA\", \"AT through UART\", \"AT via SPI\", \"AT via SDIO\""
 license: Apache-2.0
 metadata:
   author: Community

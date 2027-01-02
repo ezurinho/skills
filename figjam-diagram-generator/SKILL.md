@@ -1,16 +1,6 @@
 ---
 name: figjam-diagram-generator
-description: >-
-  Generates Mermaid.js diagrams in FigJam from requirements documents, user
-  flows, state descriptions, or verbal input. Supports flowcharts, sequence
-  diagrams, state diagrams, and gantt charts via the Figma MCP generate_diagram
-  tool. Applies client-reviewed flow modeling conventions (shape vocabulary,
-  actor naming, audit nodes, cross-system handoffs). Runs a 6-priority
-  verification gate (accuracy, clarity, readability, completeness, conciseness,
-  structure) before generating. Use when asked to: create a FigJam diagram,
-  generate a user flow in FigJam, create a flowchart from requirements, build a
-  sequence diagram, generate a state diagram, visualize a user flow, or any
-  request involving Mermaid diagrams in FigJam.
+description: "Generates Mermaid.js diagrams in FigJam from requirements documents, user flows, state descriptions, or verbal input. Supports flowcharts, sequence diagrams, state diagrams, and gantt charts via the Figma MCP generate_diagram tool. Applies client-reviewed flow modeling conventions (shape vocabulary, actor naming, audit nodes, cross-system handoffs). Runs a 6-priority verification gate (accuracy, clarity, readability, completeness, conciseness, structure) before generating. Use when asked to: create a FigJam diagram, generate a user flow in FigJam, create a flowchart from requirements, build a sequence diagram, generate a state diagram, visualize a user flow, or any request involving Mermaid diagrams in FigJam."
 ---
 
 # FigJam Diagram Generator

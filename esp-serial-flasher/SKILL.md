@@ -1,14 +1,6 @@
 ---
-name: esp-serial-flasher-skill
-description: >-
-  AI Skill for the ESP Serial Flasher portable C library, used to flash Espressif SoCs
-  (ESP8266/ESP32/ESP32-S2/S3/C2/C3/C5/C6/H2/P4/C61) from another host MCU over UART, USB CDC-ACM,
-  SPI, or SDIO. Use when users need to build host firmware that programs a target ESP device, read
-  MAC/flash/security info, load code to RAM, do MD5-verified or deflate-compressed flashing, or
-  implement a custom port. Covers the v2 API (esp_loader_t context, per-protocol init, port vtable).
-  Trigger words: "ESP Serial Flasher", "esp-serial-flasher", "esp_serial_flasher", "esp_loader",
-  "flash ESP from MCU", "cross-MCU flashing", "serial flasher", "ESP 串口烧录", "跨 MCU 烧录",
-  "烧录 ESP", "从 MCU 烧录", "RAM 下载", "loader stub", "flasher stub"
+name: esp-serial-flasher
+description: "AI Skill for the ESP Serial Flasher portable C library, used to flash Espressif SoCs (ESP8266/ESP32/ESP32-S2/S3/C2/C3/C5/C6/H2/P4/C61) from another host MCU over UART, USB CDC-ACM, SPI, or SDIO. Use when users need to build host firmware that programs a target ESP device, read MAC/flash/security info, load code to RAM, do MD5-verified or deflate-compressed flashing, or implement a custom port. Covers the v2 API (esp_loader_t context, per-protocol init, port vtable). Trigger words: \"ESP Serial Flasher\", \"esp-serial-flasher\", \"esp_serial_flasher\", \"esp_loader\", \"flash ESP from MCU\", \"cross-MCU flashing\", \"serial flasher\", \"ESP 串口烧录\", \"跨 MCU 烧录\", \"烧录 ESP\", \"从 MCU 烧录\", \"RAM 下载\", \"loader stub\", \"flasher stub\""
 license: Apache-2.0
 metadata:
   author: Community

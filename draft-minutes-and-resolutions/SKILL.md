@@ -1,15 +1,6 @@
 ---
 name: draft-minutes-and-resolutions
-description: >-
-  Turns a board, committee, trustee or governance meeting transcript into formal
-  draft minutes and written resolutions in the body's house format, with every
-  outcome classified and anchored to a speaker and timestamp. Use when the user
-  asks to "draft minutes from this transcript", "write up the board meeting",
-  "turn this recording into minutes", "prepare the committee resolutions", or
-  "produce minutes in our house format". Do NOT use for matter activity gathered
-  from mail, Teams and calendar — use summarize-legal-matters instead; for dated
-  events reconstructed from case papers use build-case-chronology; for a
-  governance question answered for a lawyer use legal-reasoning.
+description: Turns a board, committee, trustee or governance meeting transcript into formal draft minutes and written resolutions in the body's house format, with every outcome classified and anchored to a speaker and timestamp. Use when the user asks to "draft minutes from this transcript", "write up the board meeting", "turn this recording into minutes", "prepare the committee resolutions", or "produce minutes in our house format". Do NOT use for matter activity gathered from mail, Teams and calendar — use summarize-legal-matters instead; for dated events reconstructed from case papers use build-case-chronology; for a governance question answered for a lawyer use legal-reasoning.
 metadata:
   displayName: Draft minutes and resolutions
   category: writing

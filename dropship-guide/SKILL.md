@@ -1,8 +1,6 @@
 ---
 name: dropship-guide
-description: |
-  Guide dropshipping setup with suppliers and operations.
-  TRIGGERS - Use when user needs help with dropship-guide related tasks.
+description: Guide dropshipping setup with suppliers and operations. TRIGGERS - Use when user needs help with dropship-guide related tasks.
 category: Ecommerce
 version: 1.0
 ---

@@ -1,8 +1,6 @@
 ---
 name: educational-technology-plan
-description: |
-  Plan educational technology implementations.
-  TRIGGERS - Use when user needs help with educational-technology-plan related tasks.
+description: Plan educational technology implementations. TRIGGERS - Use when user needs help with educational-technology-plan related tasks.
 category: Education
 version: 1.0
 ---

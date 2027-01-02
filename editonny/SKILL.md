@@ -2,7 +2,7 @@
 name: editonny
 description: Use when installing, preparing, diagnosing, or updating editonny, or editing local videos, Reels, ads, sales videos, lessons, combining takes, adding captions or visual scenes, adapting a reference, or refining an existing edit.
 category: media
-risk: safe
+risk: low
 author: Matheus Gomes
 license: MIT
 source_repo: soumatheusgomes/editonny

@@ -1,8 +1,6 @@
 ---
 name: electrical-trades-handover-briefing
-description: |
-  Hand over homeowners, businesses and contractors or active work to another professional without losing critical detail.
-  TRIGGERS - Use when a electrician needs a handover briefing for homeowners, businesses and contractors in homes, sites and commercial premises.
+description: Hand over homeowners, businesses and contractors or active work to another professional without losing critical detail. TRIGGERS - Use when a electrician needs a handover briefing for homeowners, businesses and contractors in homes, sites and commercial premises.
 category: Electrical Trades
 license: MIT
 version: 1.0

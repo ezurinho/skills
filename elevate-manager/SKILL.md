@@ -1,16 +1,6 @@
 ---
 name: elevate-manager
-description: |
-  Manage the Amazon **Elevate** cohort end-to-end for internal ATIL operators (MCP-connected).
-  Use when the user says "Elevate status", "run Elevate", "audit Elevate account X", "where are
-  the HVAs not hitting", "which Elevate sellers are at payout / eligibility risk", "Elevate billing
-  risk", "build the Elevate campaigns/rules for X", "Elevate weekly review", "Elevate scorecard",
-  or asks to evaluate / analyze / act on any Elevate-tagged account. Drives a staged loop —
-  EVALUATE → ANALYZE → BUILD — against Amazon's 5 input HVAs + 4 output HVAs, at single-account OR
-  whole-cohort scale, plus a TRACK surface that a single command can hit. Writes ONLY through the
-  human-gated tasks pipeline (new campaigns proposed ACTIVE-on-approval; automation rules created
-  PAUSED). NOT for generic PPC on non-Elevate accounts (use ppc-manager), pure data lookups, or
-  direct Amazon writes.
+description: Manage the Amazon **Elevate** cohort end-to-end for internal ATIL operators (MCP-connected). Use when the user says "Elevate status", "run Elevate", "audit Elevate account X", "where are the HVAs not hitting", "which Elevate sellers are at payout / eligibility risk", "Elevate billing risk", "build the Elevate campaigns/rules for X", "Elevate weekly review", "Elevate scorecard", or asks to evaluate / analyze / act on any Elevate-tagged account. Drives a staged loop — EVALUATE → ANALYZE → BUILD — against Amazon's 5 input HVAs + 4 output HVAs, at single-account OR whole-cohort scale, plus a TRACK surface that a single command can hit. Writes ONLY through the human-gated tasks pipeline (new campaigns proposed ACTIVE-on-approval; automation rules created PAUSED). NOT for generic PPC on non-Elevate accounts (use ppc-manager), pure data lookups, or direct Amazon writes.
 ---
 
 # Amazon Elevate — Cohort Manager

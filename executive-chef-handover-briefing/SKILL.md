@@ -1,8 +1,6 @@
 ---
 name: executive-chef-handover-briefing
-description: |
-  Hand over diners, kitchen teams and restaurant owners or active work to another professional without losing critical detail.
-  TRIGGERS - Use when a executive chef needs a handover briefing for diners, kitchen teams and restaurant owners in professional kitchens.
+description: Hand over diners, kitchen teams and restaurant owners or active work to another professional without losing critical detail. TRIGGERS - Use when a executive chef needs a handover briefing for diners, kitchen teams and restaurant owners in professional kitchens.
 category: Executive Chef Practice
 license: MIT
 version: 1.0

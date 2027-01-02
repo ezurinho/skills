@@ -1,8 +1,6 @@
 ---
 name: email-system-design
-description: |
-  Design transactional email systems with templates.
-  TRIGGERS - Use when user needs help with email-system-design related tasks.
+description: Design transactional email systems with templates. TRIGGERS - Use when user needs help with email-system-design related tasks.
 category: Development
 version: 1.0
 ---

@@ -1,8 +1,6 @@
 ---
 name: early-childhood-education-mentoring-training
-description: |
-  Train and mentor junior colleagues toward competent, safe early years educator practice.
-  TRIGGERS - Use when a early years educator needs a mentoring & training junior staff for young children and their families in a nursery or early years setting.
+description: Train and mentor junior colleagues toward competent, safe early years educator practice. TRIGGERS - Use when a early years educator needs a mentoring & training junior staff for young children and their families in a nursery or early years setting.
 category: Early Childhood Education
 license: MIT
 version: 1.0

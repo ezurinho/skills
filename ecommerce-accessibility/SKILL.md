@@ -1,8 +1,6 @@
 ---
 name: ecommerce-accessibility
-description: |
-  Design accessible ecommerce experiences with ADA.
-  TRIGGERS - Use when user needs help with ecommerce-accessibility related tasks.
+description: Design accessible ecommerce experiences with ADA. TRIGGERS - Use when user needs help with ecommerce-accessibility related tasks.
 category: Ecommerce
 version: 1.0
 ---

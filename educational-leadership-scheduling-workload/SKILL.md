@@ -1,8 +1,6 @@
 ---
 name: educational-leadership-scheduling-workload
-description: |
-  Plan schedules, caseloads and turnaround times for a headteacher and school leader in a school or multi-school trust.
-  TRIGGERS - Use when a headteacher and school leader needs a scheduling & workload management for schools, staff, pupils and governing bodies in a school or multi-school trust.
+description: Plan schedules, caseloads and turnaround times for a headteacher and school leader in a school or multi-school trust. TRIGGERS - Use when a headteacher and school leader needs a scheduling & workload management for schools, staff, pupils and governing bodies in a school or multi-school trust.
 category: Educational Leadership
 license: MIT
 version: 1.0

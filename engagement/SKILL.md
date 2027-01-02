@@ -1,5 +1,5 @@
 ---
-name: linkedin-engagement
+name: engagement
 description: LinkedIn engagement strategy including comment tactics, DM sequences, dwell time optimization, and platform limits. Use when the user asks about LinkedIn comments, engagement strategy, DM outreach, LinkedIn limits, connection requests, community building, or growing engagement. Do NOT use for post writing (use storytelling) or posting schedule (use scheduling).
 ---
 

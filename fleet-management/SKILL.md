@@ -1,8 +1,6 @@
 ---
 name: fleet-management
-description: |
-  Design fleet management systems with maintenance.
-  TRIGGERS - Use when user needs help with fleet-management related tasks.
+description: Design fleet management systems with maintenance. TRIGGERS - Use when user needs help with fleet-management related tasks.
 category: Manufacturing
 version: 1.0
 ---

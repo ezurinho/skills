@@ -1,12 +1,6 @@
 ---
 name: "egss-entropy-guided-stepwise-scaling"
-description: >
-  Apply Entropy-Guided Stepwise Scaling (EGSS) to complex software engineering tasks like bug fixing,
-  code generation, and refactoring. Uses entropy-based uncertainty detection to selectively branch
-  exploration at high-uncertainty decision points, then consolidates test suites across trajectories
-  and uses multi-model voting to select the best patch. Trigger phrases: "use EGSS to fix this bug",
-  "entropy-guided scaling", "stepwise scaling for this task", "try multiple approaches with EGSS",
-  "scale test-time compute for this fix", "use adaptive branching to solve this".
+description: "Apply Entropy-Guided Stepwise Scaling (EGSS) to complex software engineering tasks like bug fixing, code generation, and refactoring. Uses entropy-based uncertainty detection to selectively branch exploration at high-uncertainty decision points, then consolidates test suites across trajectories and uses multi-model voting to select the best patch. Trigger phrases: \"use EGSS to fix this bug\", \"entropy-guided scaling\", \"stepwise scaling for this task\", \"try multiple approaches with EGSS\", \"scale test-time compute for this fix\", \"use adaptive branching to solve this\"."
 ---
 
 # Entropy-Guided Stepwise Scaling (EGSS)

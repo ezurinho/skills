@@ -1,11 +1,6 @@
 ---
 name: elevenlabs-rate-limits
-description: |
-  Implement ElevenLabs rate limiting, concurrency queuing, and backoff patterns.
-  Use when handling 429 errors, implementing retry logic, or managing concurrent
-  TTS request throughput for an ElevenLabs integration.
-  Trigger with "elevenlabs rate limit", "elevenlabs throttling", "elevenlabs 429",
-  "elevenlabs retry", "elevenlabs backoff", "elevenlabs concurrent requests".
+description: Implement ElevenLabs rate limiting, concurrency queuing, and backoff patterns. Use when handling 429 errors, implementing retry logic, or managing concurrent TTS request throughput for an ElevenLabs integration. Trigger with "elevenlabs rate limit", "elevenlabs throttling", "elevenlabs 429", "elevenlabs retry", "elevenlabs backoff", "elevenlabs concurrent requests".
 allowed-tools: Read, Write, Edit
 version: 1.6.0
 license: MIT

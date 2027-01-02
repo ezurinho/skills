@@ -1,8 +1,6 @@
 ---
 name: estate-agency-stakeholder-presentation
-description: |
-  Present estate agent findings and proposals to decision-makers and stakeholders.
-  TRIGGERS - Use when a estate agent needs a stakeholder presentation for home sellers, buyers and landlords in estate agency offices and properties.
+description: Present estate agent findings and proposals to decision-makers and stakeholders. TRIGGERS - Use when a estate agent needs a stakeholder presentation for home sellers, buyers and landlords in estate agency offices and properties.
 category: Estate Agency
 license: MIT
 version: 1.0

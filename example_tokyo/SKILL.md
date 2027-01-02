@@ -1,5 +1,5 @@
 ---
-name: trip_tokyo-kyoto
+name: example_tokyo
 description: 东京+京都 7天深度游
 user-invocable: true
 ---

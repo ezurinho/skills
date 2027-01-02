@@ -1,5 +1,5 @@
 ---
-name: es-legal-litigation-audit
+name: es-legal-litigation-audit-2-mery-janes
 description: Auditar expedientes, demandas, contestaciones, recursos y prueba del ordenamiento español antes de decidir una estrategia o presentar un escrito. Reconstruir la cronología probatoria, simular una primera lectura judicial, formular objeciones de contraparte, contrastar fuentes y rectificar conclusiones. Usar al revisar contradicciones, hechos nuevos, plazos, cuantías, requisitos procesales y suficiencia probatoria en laboral, Seguridad Social, ejecución y FOGASA, civil, inmobiliario y administrativo-contencioso. Entregar un diagnóstico trazable, con incertidumbres, riesgos y tareas de subsanación. Funciona con documentos y texto, sin código, claves ni servicios adicionales; las fuentes oficiales requieren acceso a ellas. No predice sentencias ni sustituye la revisión profesional.
 ---
 # ES-LEGAL-LITIGATION-AUDIT · V1.0.0 LAWVE — candidata de distribución

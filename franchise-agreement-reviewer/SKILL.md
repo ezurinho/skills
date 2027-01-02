@@ -1,5 +1,5 @@
 ---
-name: LEG-096-franchise-agreement-reviewer
+name: franchise-agreement-reviewer
 description: "Generated Generative skill for Legal. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

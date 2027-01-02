@@ -1,8 +1,6 @@
 ---
 name: elderly-care-client-explanation
-description: |
-  Explain complex elderly care worker and nurse matters to older people and their families in plain, honest language.
-  TRIGGERS - Use when a elderly care worker and nurse needs a client explanation & communication guide for older people and their families in care homes and people's own homes.
+description: Explain complex elderly care worker and nurse matters to older people and their families in plain, honest language. TRIGGERS - Use when a elderly care worker and nurse needs a client explanation & communication guide for older people and their families in care homes and people's own homes.
 category: Elderly Care
 license: MIT
 version: 1.0

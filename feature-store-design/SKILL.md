@@ -1,8 +1,6 @@
 ---
 name: feature-store-design
-description: |
-  Design feature stores for ML systems.
-  TRIGGERS - Use when user needs help with feature-store-design related tasks.
+description: Design feature stores for ML systems. TRIGGERS - Use when user needs help with feature-store-design related tasks.
 category: Data & Analytics
 version: 1.0
 ---

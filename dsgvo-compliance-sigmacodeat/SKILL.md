@@ -1,13 +1,10 @@
 ---
 name: dsgvo-compliance-sigmacodeat
 title: DSGVO-Compliance Skill
-description: 'Checks data processing activities for GDPR (DSGVO) compliance.
+description: "'Checks data processing activities for GDPR (DSGVO) compliance. Identifies required legal bases, data subject rights, documentation obligations, and breach notification requirements. Produces a compliance checklist and gap report. Covers Germany, Austria, and EU-wide rules.'"
 
-  Identifies required legal bases, data subject rights, documentation
 
-  obligations, and breach notification requirements. Produces a compliance
 
-  checklist and gap report. Covers Germany, Austria, and EU-wide rules.'
 author: Sigmacodeat
 author_url: https://github.com/Sigmacodeat/Sigmabrain/tree/main/server/skills/dsgvo-compliance
 license: MIT

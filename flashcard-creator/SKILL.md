@@ -1,8 +1,6 @@
 ---
 name: flashcard-creator
-description: |
-  Create flashcard sets for effective memorization.
-  TRIGGERS - Use when user needs help with flashcard-creator related tasks.
+description: Create flashcard sets for effective memorization. TRIGGERS - Use when user needs help with flashcard-creator related tasks.
 category: Education
 version: 1.0
 ---

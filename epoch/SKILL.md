@@ -1,5 +1,5 @@
 ---
-name: Epoch
+name: epoch
 description: "Convert Unix timestamps, compare epochs, and do time arithmetic. Use when converting dates, debugging timestamps, or checking timezone offsets."
 version: "3.0.0"
 author: "BytesAgain"

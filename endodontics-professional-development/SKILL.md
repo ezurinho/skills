@@ -1,8 +1,6 @@
 ---
 name: endodontics-professional-development
-description: |
-  Plan and evidence continuing professional development for a practising endodontist.
-  TRIGGERS - Use when a endodontist needs a continuing professional development plan for patients with dental pulp and root canal conditions in a dental practice and referral clinic.
+description: Plan and evidence continuing professional development for a practising endodontist. TRIGGERS - Use when a endodontist needs a continuing professional development plan for patients with dental pulp and root canal conditions in a dental practice and referral clinic.
 category: Endodontics
 license: MIT
 version: 1.0

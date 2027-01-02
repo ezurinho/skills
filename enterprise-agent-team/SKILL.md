@@ -1,11 +1,6 @@
 ---
 name: enterprise-agent-team
-description: >-
-  Runs XingAI multi-agent team workflows with shared enterprise coding behavior
-  and role overlays for Planner, Research, Coding, Reviewer, and Architect. Use
-  when designing agent teams, writing orchestrator prompts, splitting Cursor Task
-  agents, reviewing multi-agent POCs, or aligning Sedgwick/MCP/enterprise demos
-  on one behavior bar.
+description: Runs XingAI multi-agent team workflows with shared enterprise coding behavior and role overlays for Planner, Research, Coding, Reviewer, and Architect. Use when designing agent teams, writing orchestrator prompts, splitting Cursor Task agents, reviewing multi-agent POCs, or aligning Sedgwick/MCP/enterprise demos on one behavior bar.
 ---
 
 # Enterprise Agent Team

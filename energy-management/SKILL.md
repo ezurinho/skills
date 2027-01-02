@@ -1,8 +1,6 @@
 ---
 name: energy-management
-description: |
-  Design energy management strategies.
-  TRIGGERS - Use when user needs help with energy-management related tasks.
+description: Design energy management strategies. TRIGGERS - Use when user needs help with energy-management related tasks.
 category: Personal Development
 version: 1.0
 ---

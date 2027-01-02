@@ -1,12 +1,6 @@
 ---
-name: esp-hosted-mcu-skill
-description: >-
-  AI Skill for ESP-Hosted-MCU firmware development, where an ESP chip is used as a
-  Wi-Fi/Bluetooth/OpenThread/Zigbee communication co-processor driven by a host MCU over
-  SDIO/SPI/UART. Used when creating, configuring, building, or debugging ESP-Hosted host
-  and co-processor (slave) projects, transport setup, RPC-based Wi-Fi, BT Hosted HCI / VHCI,
-  co-processor OTA, GPIO expander, host power save, and transport recovery.
-  Trigger words: "ESP-Hosted", "esp-hosted-mcu", "co-processor", "协处理器", "Hosted", "RPC", "SDIO slave", "SPI Full Duplex", "SPI Half Duplex", "esp_hosted", "esp_wifi_remote", "esp_hosted_init", "transport", "slave firmware", "OpenThread RCP", "Hosted HCI", "ESP32-P4 + C6", "Bluedroid", "NimBLE", "TIWT", "iTWT", "GPIO expander"
+name: esp-hosted-mcu
+description: "AI Skill for ESP-Hosted-MCU firmware development, where an ESP chip is used as a Wi-Fi/Bluetooth/OpenThread/Zigbee communication co-processor driven by a host MCU over SDIO/SPI/UART. Used when creating, configuring, building, or debugging ESP-Hosted host and co-processor (slave) projects, transport setup, RPC-based Wi-Fi, BT Hosted HCI / VHCI, co-processor OTA, GPIO expander, host power save, and transport recovery. Trigger words: \"ESP-Hosted\", \"esp-hosted-mcu\", \"co-processor\", \"协处理器\", \"Hosted\", \"RPC\", \"SDIO slave\", \"SPI Full Duplex\", \"SPI Half Duplex\", \"esp_hosted\", \"esp_wifi_remote\", \"esp_hosted_init\", \"transport\", \"slave firmware\", \"OpenThread RCP\", \"Hosted HCI\", \"ESP32-P4 + C6\", \"Bluedroid\", \"NimBLE\", \"TIWT\", \"iTWT\", \"GPIO expander\""
 license: Apache-2.0
 metadata:
   author: Community

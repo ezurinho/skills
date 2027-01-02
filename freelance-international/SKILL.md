@@ -1,8 +1,6 @@
 ---
 name: freelance-international
-description: |
-  Manage international freelancing.
-  TRIGGERS - Use when user needs help with freelance-international related tasks.
+description: Manage international freelancing. TRIGGERS - Use when user needs help with freelance-international related tasks.
 category: Freelance
 version: 1.0
 ---

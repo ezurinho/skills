@@ -1,8 +1,6 @@
 ---
 name: family-law-feedback-complaints
-description: |
-  Collect feedback from clients dealing with divorce, children and family finances and handle complaints fairly and visibly.
-  TRIGGERS - Use when a family law solicitor needs a feedback & complaints handling for clients dealing with divorce, children and family finances in a law firm and family court.
+description: Collect feedback from clients dealing with divorce, children and family finances and handle complaints fairly and visibly. TRIGGERS - Use when a family law solicitor needs a feedback & complaints handling for clients dealing with divorce, children and family finances in a law firm and family court.
 category: Family Law
 license: MIT
 version: 1.0

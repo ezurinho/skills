@@ -1,12 +1,7 @@
 ---
 id: figure_styling_skills_index
-name: Figure Styling Skills Index
-description: |
-  Aesthetic guidelines for scientific figure production. Each style file
-  specifies palettes, typography, layout, and domain-specific sub-styles
-  for a given target venue (NeurIPS, Nature, IEEE, etc.) and figure class
-  (methodology diagram vs. statistical plot). Used by the Graph Maker
-  Team's `illustrator` and `data_plotter` agents.
+name: figure_styling
+description: Aesthetic guidelines for scientific figure production. Each style file specifies palettes, typography, layout, and domain-specific sub-styles for a given target venue (NeurIPS, Nature, IEEE, etc.) and figure class (methodology diagram vs. statistical plot). Used by the Graph Maker Team's `illustrator` and `data_plotter` agents.
 ---
 
 # Figure Styling Skills

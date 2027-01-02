@@ -1,8 +1,6 @@
 ---
 name: focus-management-plan
-description: |
-  Design focus management strategies.
-  TRIGGERS - Use when user needs help with focus-management-plan related tasks.
+description: Design focus management strategies. TRIGGERS - Use when user needs help with focus-management-plan related tasks.
 category: Personal Development
 version: 1.0
 ---

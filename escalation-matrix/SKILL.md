@@ -1,8 +1,6 @@
 ---
 name: escalation-matrix
-description: |
-  Design escalation matrices with severity levels and contacts.
-  TRIGGERS - Use when user needs help with escalation-matrix related tasks.
+description: Design escalation matrices with severity levels and contacts. TRIGGERS - Use when user needs help with escalation-matrix related tasks.
 category: AI & Automation
 version: 1.0
 ---

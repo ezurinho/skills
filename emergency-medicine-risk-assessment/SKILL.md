@@ -1,8 +1,6 @@
 ---
 name: emergency-medicine-risk-assessment
-description: |
-  Identify, score and control the risks in work for patients arriving with acute illness or injury in a hospital emergency department.
-  TRIGGERS - Use when a emergency physician needs a risk assessment for patients arriving with acute illness or injury in a hospital emergency department.
+description: Identify, score and control the risks in work for patients arriving with acute illness or injury in a hospital emergency department. TRIGGERS - Use when a emergency physician needs a risk assessment for patients arriving with acute illness or injury in a hospital emergency department.
 category: Emergency Medicine
 license: MIT
 version: 1.0

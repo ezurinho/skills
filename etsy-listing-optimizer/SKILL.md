@@ -1,8 +1,6 @@
 ---
 name: etsy-listing-optimizer
-description: |
-  Optimize Etsy listings with titles, tags, descriptions, and photography guidelines.
-  TRIGGERS - Use when user needs help with etsy-listing-optimizer related tasks.
+description: Optimize Etsy listings with titles, tags, descriptions, and photography guidelines. TRIGGERS - Use when user needs help with etsy-listing-optimizer related tasks.
 category: Sales & Marketing
 version: 1.0
 ---

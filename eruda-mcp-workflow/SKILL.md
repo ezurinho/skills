@@ -1,10 +1,6 @@
 ---
 name: eruda-mcp-workflow
-description: >-
-  eruda-server + eruda-ai MCP 全链路：list_sessions、get_events、query_app_logs，
-  下行 inspect/eval/reload。业务排障分流到 eruda-mobile-inspect（加密 API 明文、布局、Cookie）
-  或 eruda-mobile-performance（慢请求、卡顿、页面计时）。
-  用户提到 eruda 中继、MCP 断连、服务端日志、会话无日志或 eruda-server 能力时使用。
+description: eruda-server + eruda-ai MCP 全链路：list_sessions、get_events、query_app_logs， 下行 inspect/eval/reload。业务排障分流到 eruda-mobile-inspect（加密 API 明文、布局、Cookie） 或 eruda-mobile-performance（慢请求、卡顿、页面计时）。 用户提到 eruda 中继、MCP 断连、服务端日志、会话无日志或 eruda-server 能力时使用。
 ---
 
 # Eruda MCP 工作流（开发 → AI → 服务端 → 真机）

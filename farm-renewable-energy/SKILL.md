@@ -1,8 +1,6 @@
 ---
 name: farm-renewable-energy
-description: |
-  Plan farm renewable energy.
-  TRIGGERS - Use when user needs help with farm-renewable-energy related tasks.
+description: Plan farm renewable energy. TRIGGERS - Use when user needs help with farm-renewable-energy related tasks.
 category: Agriculture
 version: 1.0
 ---

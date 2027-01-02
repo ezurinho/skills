@@ -1,5 +1,5 @@
 ---
-name: tyc-esg-assessment
+name: esg-assessment
 description: ESG 风险评估 — 环境 / 社会 / 治理三维评分，ESG 基金 / 绿色金融 / 可持续投资筛选
 category: invest
 version: 1.0

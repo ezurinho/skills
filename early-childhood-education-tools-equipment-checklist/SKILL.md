@@ -1,8 +1,6 @@
 ---
 name: early-childhood-education-tools-equipment-checklist
-description: |
-  Select, check and maintain the tools and equipment a early years educator relies on.
-  TRIGGERS - Use when a early years educator needs a tools & equipment checklist for young children and their families in a nursery or early years setting.
+description: Select, check and maintain the tools and equipment a early years educator relies on. TRIGGERS - Use when a early years educator needs a tools & equipment checklist for young children and their families in a nursery or early years setting.
 category: Early Childhood Education
 license: MIT
 version: 1.0

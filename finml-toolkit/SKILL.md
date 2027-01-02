@@ -1,6 +1,6 @@
 ---
 version: "1.0.0"
-name: Financial Machine Learning
+name: finml-toolkit
 description: "A curated list of practical financial machine learning tools and applications. financial machine learning, python, algorithmic-trading, cryptocurrency."
 ---
 # FinML Toolkit

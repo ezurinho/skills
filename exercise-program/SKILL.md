@@ -1,8 +1,6 @@
 ---
 name: exercise-program
-description: |
-  Design exercise programs with progressions and safety.
-  TRIGGERS - Use when user needs help with exercise-program related tasks.
+description: Design exercise programs with progressions and safety. TRIGGERS - Use when user needs help with exercise-program related tasks.
 category: Healthcare
 version: 1.0
 ---

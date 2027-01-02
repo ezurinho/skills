@@ -1,8 +1,6 @@
 ---
 name: forestry-management-emergency-procedure
-description: |
-  Respond to emergencies in forests and woodland estates calmly, in role and in the right order.
-  TRIGGERS - Use when a forest manager needs a emergency response procedure for timber buyers, landowners and conservation bodies in forests and woodland estates.
+description: Respond to emergencies in forests and woodland estates calmly, in role and in the right order. TRIGGERS - Use when a forest manager needs a emergency response procedure for timber buyers, landowners and conservation bodies in forests and woodland estates.
 category: Forestry Management
 license: MIT
 version: 1.0

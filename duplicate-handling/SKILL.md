@@ -1,5 +1,5 @@
 ---
-name: bio-duplicate-handling
+name: duplicate-handling
 description: Mark and remove PCR/optical duplicates using samtools fixmate and markdup. Use when preparing alignments for variant calling or when duplicate reads would bias analysis.
 tool_type: cli
 primary_tool: samtools

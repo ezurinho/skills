@@ -1,8 +1,6 @@
 ---
 name: fitness-studio-marketing
-description: |
-  Create marketing plans for fitness studios.
-  TRIGGERS - Use when user needs help with fitness-studio-marketing related tasks.
+description: Create marketing plans for fitness studios. TRIGGERS - Use when user needs help with fitness-studio-marketing related tasks.
 category: Beauty & Wellness
 version: 1.0
 ---

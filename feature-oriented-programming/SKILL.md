@@ -1,5 +1,5 @@
 ---
-name: 面向特征编程
+name: feature-oriented-programming
 description: "以特征（Feature）为基本单元组织软件，每个特征封装完整的端到端功能切片。"
 license: MIT
 ---

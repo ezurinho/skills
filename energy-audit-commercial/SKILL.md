@@ -1,8 +1,6 @@
 ---
 name: energy-audit-commercial
-description: |
-  Conduct commercial energy audits with recommendations.
-  TRIGGERS - Use when user needs help with energy-audit-commercial related tasks.
+description: Conduct commercial energy audits with recommendations. TRIGGERS - Use when user needs help with energy-audit-commercial related tasks.
 category: Energy & Utilities
 version: 1.0
 ---

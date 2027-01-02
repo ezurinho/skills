@@ -1,5 +1,5 @@
 ---
-name: EDU-033-feedback-generator
+name: feedback-generator
 description: "Generated Agentic skill for Education. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

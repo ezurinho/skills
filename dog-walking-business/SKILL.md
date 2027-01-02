@@ -1,8 +1,6 @@
 ---
 name: dog-walking-business
-description: |
-  Create dog walking business plans.
-  TRIGGERS - Use when user needs help with dog-walking-business related tasks.
+description: Create dog walking business plans. TRIGGERS - Use when user needs help with dog-walking-business related tasks.
 category: Pet & Veterinary
 version: 1.0
 ---

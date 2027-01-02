@@ -1,8 +1,6 @@
 ---
 name: facilities-management-intake-assessment
-description: |
-  Run a structured intake and initial assessment for building occupants, owners and service teams in commercial buildings and campuses.
-  TRIGGERS - Use when a facilities manager needs a intake & initial assessment for building occupants, owners and service teams in commercial buildings and campuses.
+description: Run a structured intake and initial assessment for building occupants, owners and service teams in commercial buildings and campuses. TRIGGERS - Use when a facilities manager needs a intake & initial assessment for building occupants, owners and service teams in commercial buildings and campuses.
 category: Facilities Management
 license: MIT
 version: 1.0

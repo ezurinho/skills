@@ -1,8 +1,6 @@
 ---
 name: educational-leadership-case-conference-notes
-description: |
-  Prepare for, contribute to and record case conferences and multi-professional meetings.
-  TRIGGERS - Use when a headteacher and school leader needs a case conference & meeting notes for schools, staff, pupils and governing bodies in a school or multi-school trust.
+description: Prepare for, contribute to and record case conferences and multi-professional meetings. TRIGGERS - Use when a headteacher and school leader needs a case conference & meeting notes for schools, staff, pupils and governing bodies in a school or multi-school trust.
 category: Educational Leadership
 license: MIT
 version: 1.0

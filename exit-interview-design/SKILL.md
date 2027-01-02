@@ -1,8 +1,6 @@
 ---
 name: exit-interview-design
-description: |
-  Design exit interview processes.
-  TRIGGERS - Use when user needs help with exit-interview-design related tasks.
+description: Design exit interview processes. TRIGGERS - Use when user needs help with exit-interview-design related tasks.
 category: HR & People
 version: 1.0
 ---

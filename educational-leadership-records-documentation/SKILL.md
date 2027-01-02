@@ -1,8 +1,6 @@
 ---
 name: educational-leadership-records-documentation
-description: |
-  Create and maintain accurate, auditable records for work with schools, staff, pupils and governing bodies.
-  TRIGGERS - Use when a headteacher and school leader needs a records & documentation for schools, staff, pupils and governing bodies in a school or multi-school trust.
+description: Create and maintain accurate, auditable records for work with schools, staff, pupils and governing bodies. TRIGGERS - Use when a headteacher and school leader needs a records & documentation for schools, staff, pupils and governing bodies in a school or multi-school trust.
 category: Educational Leadership
 license: MIT
 version: 1.0

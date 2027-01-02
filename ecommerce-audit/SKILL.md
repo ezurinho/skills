@@ -1,5 +1,5 @@
 ---
-name: seo-30-ecommerce-audit
+name: ecommerce-audit
 description: E-commerce audit (SEO). Use when the request involves: ecommerce audit, woocommerce audit, shopify audit. Not for topics owned by sibling SEO skills or other categories; routed by seo-master.
 ---
 

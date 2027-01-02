@@ -1,5 +1,5 @@
 ---
-name: LEG-069-fmla-policy-writer
+name: fmla-policy-writer
 description: "Generated Conversational skill for Legal. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

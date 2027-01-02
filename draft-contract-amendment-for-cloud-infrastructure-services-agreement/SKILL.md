@@ -1,5 +1,5 @@
 ---
-name: draft-contract-amendment-cloud-msa
+name: draft-contract-amendment-for-cloud-infrastructure-services-agreement
 task_id: intellectual-property/draft-contract-amendment-for-cloud-infrastructure-services-agreement
 description: Amendment to an existing cloud infrastructure services master services agreement resolving conflicts between a proposed revision and internal requirements, with a cover memo detailing discrepancies, resolutions, and residual risks.
 activates_for: [planner, solver, checker]

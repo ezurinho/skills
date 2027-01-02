@@ -1,11 +1,6 @@
 ---
 name: excalidraw-use
-description: >-
-  Places existing images onto an Excalidraw whiteboard, turns a slide deck into clean per-slide
-  images, and inspects a .excalidraw file. Use whenever someone mentions Excalidraw, a
-  whiteboard/canvas, .excalidraw, 白板 or 画板 — e.g. "put these screenshots on my board" — or a
-  workshop delivered by hand-drawing over screenshots on a shared canvas. Not for generating a
-  diagram from a text description.
+description: Places existing images onto an Excalidraw whiteboard, turns a slide deck into clean per-slide images, and inspects a .excalidraw file. Use whenever someone mentions Excalidraw, a whiteboard/canvas, .excalidraw, 白板 or 画板 — e.g. "put these screenshots on my board" — or a workshop delivered by hand-drawing over screenshots on a shared canvas. Not for generating a diagram from a text description.
 ---
 
 # Excalidraw: images onto a board

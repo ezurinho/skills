@@ -1,8 +1,6 @@
 ---
 name: ecommerce-internationalization
-description: |
-  Plan ecommerce internationalization.
-  TRIGGERS - Use when user needs help with ecommerce-internationalization related tasks.
+description: Plan ecommerce internationalization. TRIGGERS - Use when user needs help with ecommerce-internationalization related tasks.
 category: Ecommerce
 version: 1.0
 ---

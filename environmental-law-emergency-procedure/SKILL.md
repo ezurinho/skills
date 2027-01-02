@@ -1,8 +1,6 @@
 ---
 name: environmental-law-emergency-procedure
-description: |
-  Respond to emergencies in a law firm and planning inquiries calmly, in role and in the right order.
-  TRIGGERS - Use when a environmental solicitor needs a emergency response procedure for developers, businesses and community groups in a law firm and planning inquiries.
+description: Respond to emergencies in a law firm and planning inquiries calmly, in role and in the right order. TRIGGERS - Use when a environmental solicitor needs a emergency response procedure for developers, businesses and community groups in a law firm and planning inquiries.
 category: Environmental Law
 license: MIT
 version: 1.0

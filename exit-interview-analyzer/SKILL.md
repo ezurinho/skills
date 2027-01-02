@@ -1,5 +1,5 @@
 ---
-name: HR-038-exit-interview-analyzer
+name: exit-interview-analyzer
 description: "Generated Agentic skill for Human Resources. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

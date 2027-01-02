@@ -1,8 +1,6 @@
 ---
 name: ecommerce-sustainability
-description: |
-  Design sustainable ecommerce practices.
-  TRIGGERS - Use when user needs help with ecommerce-sustainability related tasks.
+description: Design sustainable ecommerce practices. TRIGGERS - Use when user needs help with ecommerce-sustainability related tasks.
 category: Ecommerce
 version: 1.0
 ---

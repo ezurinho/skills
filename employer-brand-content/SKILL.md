@@ -1,8 +1,6 @@
 ---
 name: employer-brand-content
-description: |
-  Create employer brand content.
-  TRIGGERS - Use when user needs help with employer-brand-content related tasks.
+description: Create employer brand content. TRIGGERS - Use when user needs help with employer-brand-content related tasks.
 category: Content Creation
 version: 1.0
 ---

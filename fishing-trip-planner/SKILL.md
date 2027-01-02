@@ -1,8 +1,6 @@
 ---
 name: fishing-trip-planner
-description: |
-  Plan fishing trips.
-  TRIGGERS - Use when user needs help with fishing-trip-planner related tasks.
+description: Plan fishing trips. TRIGGERS - Use when user needs help with fishing-trip-planner related tasks.
 category: Outdoor & Adventure
 version: 1.0
 ---

@@ -1,16 +1,11 @@
 ---
 name: fathom-sdk-patterns
-description: 'Production-ready Fathom API client patterns in Python and TypeScript.
+description: "'Production-ready Fathom API client patterns in Python and TypeScript. Use when building reusable Fathom clients, implementing meeting data pipelines, or wrapping the Fathom REST API. Trigger with phrases like \"fathom API patterns\", \"fathom client wrapper\", \"fathom Python client\", \"fathom TypeScript\". '"
 
-  Use when building reusable Fathom clients, implementing meeting data pipelines,
 
-  or wrapping the Fathom REST API.
 
-  Trigger with phrases like "fathom API patterns", "fathom client wrapper",
 
-  "fathom Python client", "fathom TypeScript".
 
-  '
 allowed-tools: Read, Write, Edit
 version: 1.7.0
 license: MIT

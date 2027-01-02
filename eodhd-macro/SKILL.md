@@ -1,9 +1,6 @@
 ---
 name: eodhd-macro
-description: >-
-  Macro-economic dashboard using EODHD data — GDP, CPI, unemployment, interest
-  rates, Treasury yield curve, real yields, and the economic events calendar.
-  Invoke as /eodhd-macro [country or region].
+description: Macro-economic dashboard using EODHD data — GDP, CPI, unemployment, interest rates, Treasury yield curve, real yields, and the economic events calendar. Invoke as /eodhd-macro [country or region].
 argument-hint: "[country or region, e.g. USA, EU, G7]"
 ---
 

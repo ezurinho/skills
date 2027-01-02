@@ -1,8 +1,6 @@
 ---
 name: freelance-time-tracker
-description: |
-  Design freelance time tracking systems.
-  TRIGGERS - Use when user needs help with freelance-time-tracker related tasks.
+description: Design freelance time tracking systems. TRIGGERS - Use when user needs help with freelance-time-tracker related tasks.
 category: Freelance
 version: 1.0
 ---

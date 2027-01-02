@@ -1,7 +1,13 @@
 ---
 name: fresh-library-docs
 description: Use before writing code against a library, SDK, API, or framework whose current version you are not certain of — especially fast-moving ones. Trigger when an import fails, a method does not exist, a config key is rejected, a deprecation warning appears, or the user says the code was written against an old version.
-tools: Read, Glob, Grep, Bash, WebFetch, WebSearch
+tools:
+- Read
+- Glob
+- Grep
+- Bash
+- WebFetch
+- WebSearch
 ---
 
 # Fresh Library Docs

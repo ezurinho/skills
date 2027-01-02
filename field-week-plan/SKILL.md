@@ -1,8 +1,6 @@
 ---
 name: field-week-plan
-description: >-
-  Builds a field week plan from crops, tasks, and weather constraints the user
-  states. Use when the user asks what field work to schedule.
+description: Builds a field week plan from crops, tasks, and weather constraints the user states. Use when the user asks what field work to schedule.
 license: Apache-2.0
 metadata:
   category: agriculture

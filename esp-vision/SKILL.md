@@ -1,12 +1,6 @@
 ---
-name: esp-vision-skill
-description: >-
-  AI Skill for ESP-VISION (乐鑫低代码端侧 AI 与计算机视觉框架) 的 MicroPython 脚本与固件开发。
-  适用于在 ESP32-P4 / ESP32-S3 / ESP32-S31 开发板上编写摄像头采集、图像处理、ESP-DL 模型推理、
-  LCD 显示、H.264 编码、RTSP 推流等应用，以及客制化 ESP-VISION 固件、添加模型与自定义 Python 模块。
-  Trigger words: "ESP-VISION", "ESP32-P4", "ESP32-S3", "ESP32-S31", "ESP32_P4X_EYE", "ESP32_S3_EYE",
-  "esp-vision", "乐鑫视觉", "端侧 AI", "edge AI", "computer vision", "计算机视觉", "ESP-DL",
-  "espdl", "MicroPython", "imlib", "OpenMV", "sensor.snapshot", "图像处理", "摄像头", "目标检测", "姿态估计"
+name: esp-vision
+description: "AI Skill for ESP-VISION (乐鑫低代码端侧 AI 与计算机视觉框架) 的 MicroPython 脚本与固件开发。 适用于在 ESP32-P4 / ESP32-S3 / ESP32-S31 开发板上编写摄像头采集、图像处理、ESP-DL 模型推理、 LCD 显示、H.264 编码、RTSP 推流等应用，以及客制化 ESP-VISION 固件、添加模型与自定义 Python 模块。 Trigger words: \"ESP-VISION\", \"ESP32-P4\", \"ESP32-S3\", \"ESP32-S31\", \"ESP32_P4X_EYE\", \"ESP32_S3_EYE\", \"esp-vision\", \"乐鑫视觉\", \"端侧 AI\", \"edge AI\", \"computer vision\", \"计算机视觉\", \"ESP-DL\", \"espdl\", \"MicroPython\", \"imlib\", \"OpenMV\", \"sensor.snapshot\", \"图像处理\", \"摄像头\", \"目标检测\", \"姿态估计\""
 license: Apache-2.0
 metadata:
   author: Community

@@ -1,15 +1,9 @@
 ---
 name: dynamodb-table-designer
-description: 'Build dynamodb table designer operations. Auto-activating skill for
-  AWS Skills.
+description: "'Build dynamodb table designer operations. Auto-activating skill for AWS Skills. Triggers on: dynamodb table designer, dynamodb table designer Part of the AWS Skills skill category. Use when working with dynamodb table designer functionality. Trigger with phrases like \"dynamodb table designer\", \"dynamodb designer\", \"dynamodb\". '"
 
-  Triggers on: dynamodb table designer, dynamodb table designer
 
-  Part of the AWS Skills skill category. Use when working with dynamodb table designer
-  functionality. Trigger with phrases like "dynamodb table designer", "dynamodb designer",
-  "dynamodb".
 
-  '
 allowed-tools: Read, Write, Edit, Bash(aws:*)
 version: 1.0.0
 license: MIT

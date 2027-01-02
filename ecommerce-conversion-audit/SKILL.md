@@ -1,8 +1,6 @@
 ---
 name: ecommerce-conversion-audit
-description: |
-  Audit ecommerce conversion rates.
-  TRIGGERS - Use when user needs help with ecommerce-conversion-audit related tasks.
+description: Audit ecommerce conversion rates. TRIGGERS - Use when user needs help with ecommerce-conversion-audit related tasks.
 category: Ecommerce
 version: 1.0
 ---

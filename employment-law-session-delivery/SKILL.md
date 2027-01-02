@@ -1,8 +1,6 @@
 ---
 name: employment-law-session-delivery
-description: |
-  Prepare for and deliver a professional session or appointment for employees, employers and HR teams in a law firm and employment tribunals.
-  TRIGGERS - Use when a employment solicitor needs a session delivery guide for employees, employers and HR teams in a law firm and employment tribunals.
+description: Prepare for and deliver a professional session or appointment for employees, employers and HR teams in a law firm and employment tribunals. TRIGGERS - Use when a employment solicitor needs a session delivery guide for employees, employers and HR teams in a law firm and employment tribunals.
 category: Employment Law
 license: MIT
 version: 1.0

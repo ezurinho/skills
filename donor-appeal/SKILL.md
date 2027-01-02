@@ -1,8 +1,6 @@
 ---
 name: donor-appeal
-description: |
-  Write donor appeal letters with stories and impact.
-  TRIGGERS - Use when user needs help with donor-appeal related tasks.
+description: Write donor appeal letters with stories and impact. TRIGGERS - Use when user needs help with donor-appeal related tasks.
 category: Nonprofit
 version: 1.0
 ---

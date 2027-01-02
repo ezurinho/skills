@@ -1,8 +1,6 @@
 ---
 name: engineering-firm-plan
-description: |
-  Plan engineering firms.
-  TRIGGERS - Use when user needs help with engineering-firm-plan related tasks.
+description: Plan engineering firms. TRIGGERS - Use when user needs help with engineering-firm-plan related tasks.
 category: Professional Services
 version: 1.0
 ---

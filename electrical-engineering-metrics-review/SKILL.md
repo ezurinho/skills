@@ -1,8 +1,6 @@
 ---
 name: electrical-engineering-metrics-review
-description: |
-  Track, interpret and act on the outcome metrics that matter for a electrical engineer.
-  TRIGGERS - Use when a electrical engineer needs a metrics & outcomes review for energy, manufacturing and building clients in design offices, plants and substations.
+description: Track, interpret and act on the outcome metrics that matter for a electrical engineer. TRIGGERS - Use when a electrical engineer needs a metrics & outcomes review for energy, manufacturing and building clients in design offices, plants and substations.
 category: Electrical Engineering
 license: MIT
 version: 1.0

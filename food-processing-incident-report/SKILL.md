@@ -1,8 +1,6 @@
 ---
 name: food-processing-incident-report
-description: |
-  Respond to, record and learn from incidents involving retailers, wholesalers and consumers in food factories and processing plants.
-  TRIGGERS - Use when a food production manager needs a incident reporting & response for retailers, wholesalers and consumers in food factories and processing plants.
+description: Respond to, record and learn from incidents involving retailers, wholesalers and consumers in food factories and processing plants. TRIGGERS - Use when a food production manager needs a incident reporting & response for retailers, wholesalers and consumers in food factories and processing plants.
 category: Food Processing
 license: MIT
 version: 1.0

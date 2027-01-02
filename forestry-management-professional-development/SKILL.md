@@ -1,8 +1,6 @@
 ---
 name: forestry-management-professional-development
-description: |
-  Plan and evidence continuing professional development for a practising forest manager.
-  TRIGGERS - Use when a forest manager needs a continuing professional development plan for timber buyers, landowners and conservation bodies in forests and woodland estates.
+description: Plan and evidence continuing professional development for a practising forest manager. TRIGGERS - Use when a forest manager needs a continuing professional development plan for timber buyers, landowners and conservation bodies in forests and woodland estates.
 category: Forestry Management
 license: MIT
 version: 1.0

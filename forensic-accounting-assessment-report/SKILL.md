@@ -1,8 +1,6 @@
 ---
 name: forensic-accounting-assessment-report
-description: |
-  Assess courts, insurers and businesses investigating financial wrongdoing and write a defensible findings report as a forensic accountant.
-  TRIGGERS - Use when a forensic accountant needs a assessment & findings report for courts, insurers and businesses investigating financial wrongdoing in an accountancy firm and legal proceedings.
+description: Assess courts, insurers and businesses investigating financial wrongdoing and write a defensible findings report as a forensic accountant. TRIGGERS - Use when a forensic accountant needs a assessment & findings report for courts, insurers and businesses investigating financial wrongdoing in an accountancy firm and legal proceedings.
 category: Forensic Accounting
 license: MIT
 version: 1.0

@@ -1,9 +1,6 @@
 ---
 name: forgejo-pr-review
-description: >-
-  Use only when delegated from `forgejo-pr-feedback` for someone else's Forgejo/Gitea pull request whose `pr route` action is
-  `review-session`. Opens the diff in Plannotator with test, doc and roadmap files hidden, reports the history of the reviewer's earlier discussions and a preliminary risk analysis of hidden tests after Plannotator closes,
-  explains code on request and publishes the reviewer's line-bound comments as one Forgejo review. Never trigger it from a user phrase directly.
+description: Use only when delegated from `forgejo-pr-feedback` for someone else's Forgejo/Gitea pull request whose `pr route` action is `review-session`. Opens the diff in Plannotator with test, doc and roadmap files hidden, reports the history of the reviewer's earlier discussions and a preliminary risk analysis of hidden tests after Plannotator closes, explains code on request and publishes the reviewer's line-bound comments as one Forgejo review. Never trigger it from a user phrase directly.
 ---
 
 <!-- TODO(remove-flag): features.forgejoPrReview — убрать флаг после отладки (напоминание ниже и сам скилл) -->

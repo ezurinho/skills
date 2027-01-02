@@ -1,8 +1,6 @@
 ---
 name: drone-photography-plan
-description: |
-  Plan drone photography with flight and compliance.
-  TRIGGERS - Use when user needs help with drone-photography-plan related tasks.
+description: Plan drone photography with flight and compliance. TRIGGERS - Use when user needs help with drone-photography-plan related tasks.
 category: Photography
 version: 1.0
 ---

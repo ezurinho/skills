@@ -1,8 +1,6 @@
 ---
 name: electrical-trades-scheduling-workload
-description: |
-  Plan schedules, caseloads and turnaround times for a electrician in homes, sites and commercial premises.
-  TRIGGERS - Use when a electrician needs a scheduling & workload management for homeowners, businesses and contractors in homes, sites and commercial premises.
+description: Plan schedules, caseloads and turnaround times for a electrician in homes, sites and commercial premises. TRIGGERS - Use when a electrician needs a scheduling & workload management for homeowners, businesses and contractors in homes, sites and commercial premises.
 category: Electrical Trades
 license: MIT
 version: 1.0

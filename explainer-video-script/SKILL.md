@@ -1,8 +1,6 @@
 ---
 name: explainer-video-script
-description: |
-  Write explainer video scripts.
-  TRIGGERS - Use when user needs help with explainer-video-script related tasks.
+description: Write explainer video scripts. TRIGGERS - Use when user needs help with explainer-video-script related tasks.
 category: Content Creation
 version: 1.0
 ---

@@ -1,8 +1,6 @@
 ---
 name: elderly-care-session-delivery
-description: |
-  Prepare for and deliver a professional session or appointment for older people and their families in care homes and people's own homes.
-  TRIGGERS - Use when a elderly care worker and nurse needs a session delivery guide for older people and their families in care homes and people's own homes.
+description: Prepare for and deliver a professional session or appointment for older people and their families in care homes and people's own homes. TRIGGERS - Use when a elderly care worker and nurse needs a session delivery guide for older people and their families in care homes and people's own homes.
 category: Elderly Care
 license: MIT
 version: 1.0

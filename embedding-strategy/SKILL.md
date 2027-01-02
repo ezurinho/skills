@@ -1,8 +1,6 @@
 ---
 name: embedding-strategy
-description: |
-  Develop embedding strategies for text, images, and multimodal content.
-  TRIGGERS - Use when user needs help with embedding-strategy related tasks.
+description: Develop embedding strategies for text, images, and multimodal content. TRIGGERS - Use when user needs help with embedding-strategy related tasks.
 category: AI & Automation
 version: 1.0
 ---

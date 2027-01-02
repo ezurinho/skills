@@ -1,8 +1,6 @@
 ---
 name: engagement-survey-designer
-description: |
-  Design employee engagement surveys.
-  TRIGGERS - Use when user needs help with engagement-survey-designer related tasks.
+description: Design employee engagement surveys. TRIGGERS - Use when user needs help with engagement-survey-designer related tasks.
 category: HR & People
 version: 1.0
 ---

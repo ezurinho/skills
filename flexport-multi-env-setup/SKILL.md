@@ -1,7 +1,6 @@
 ---
 name: flexport-multi-env-setup
-description: >-
-  Separate Flexport development, test, staging, and production configuration without inventing provider hostnames or key prefixes. Use when creating environments, test credentials, receivers, or promotion rules. Trigger with: "Flexport environments", "Flexport staging setup", "separate Flexport credentials".
+description: "Separate Flexport development, test, staging, and production configuration without inventing provider hostnames or key prefixes. Use when creating environments, test credentials, receivers, or promotion rules. Trigger with: \"Flexport environments\", \"Flexport staging setup\", \"separate Flexport credentials\"."
 allowed-tools: Read, Grep, Write, Edit
 version: 2.0.0
 argument-hint: '[environment-matrix]'

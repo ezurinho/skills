@@ -1,8 +1,6 @@
 ---
 name: estate-planning-guide
-description: |
-  Guide estate planning basics for seniors.
-  TRIGGERS - Use when user needs help with estate-planning-guide related tasks.
+description: Guide estate planning basics for seniors. TRIGGERS - Use when user needs help with estate-planning-guide related tasks.
 category: Senior Care
 version: 1.0
 ---

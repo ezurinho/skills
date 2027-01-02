@@ -1,10 +1,6 @@
 ---
 name: fabric-agentic-platform
-description: >-
-  Route and execute Microsoft Fabric administration, data engineering, real-time intelligence,
-  SQL, Spark, Power BI, Git integration, migration, cost estimation, and end-to-end architecture
-  workflows. Use when a request spans Fabric workloads or needs the correct specialist guide, MCP
-  server, REST/CLI path, safety gate, and verification sequence.
+description: Route and execute Microsoft Fabric administration, data engineering, real-time intelligence, SQL, Spark, Power BI, Git integration, migration, cost estimation, and end-to-end architecture workflows. Use when a request spans Fabric workloads or needs the correct specialist guide, MCP server, REST/CLI path, safety gate, and verification sequence.
 ---
 
 <!-- Generated from harness/github-copilot/plugins/fabric-agentic-plugin/skills/fabric-agentic-platform/SKILL.md by harness/claude-code/scripts/convert_from_copilot.py. Edit the source, not this file. -->

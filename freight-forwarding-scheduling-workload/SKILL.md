@@ -1,8 +1,6 @@
 ---
 name: freight-forwarding-scheduling-workload
-description: |
-  Plan schedules, caseloads and turnaround times for a freight forwarder in freight offices, ports and airports.
-  TRIGGERS - Use when a freight forwarder needs a scheduling & workload management for importers, exporters and carriers in freight offices, ports and airports.
+description: Plan schedules, caseloads and turnaround times for a freight forwarder in freight offices, ports and airports. TRIGGERS - Use when a freight forwarder needs a scheduling & workload management for importers, exporters and carriers in freight offices, ports and airports.
 category: Freight Forwarding
 license: MIT
 version: 1.0

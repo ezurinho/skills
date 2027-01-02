@@ -1,15 +1,9 @@
 ---
 name: fastapi-ml-endpoint
-description: 'Configure fastapi ml endpoint operations. Auto-activating skill for
-  ML Deployment.
+description: "'Configure fastapi ml endpoint operations. Auto-activating skill for ML Deployment. Triggers on: fastapi ml endpoint, fastapi ml endpoint Part of the ML Deployment skill category. Use when working with APIs or building integrations. Trigger with phrases like \"fastapi ml endpoint\", \"fastapi endpoint\", \"fastapi\". '"
 
-  Triggers on: fastapi ml endpoint, fastapi ml endpoint
 
-  Part of the ML Deployment skill category. Use when working with APIs or building
-  integrations. Trigger with phrases like "fastapi ml endpoint", "fastapi endpoint",
-  "fastapi".
 
-  '
 allowed-tools: Read, Write, Edit, Bash(cmd:*), Grep
 version: 1.0.0
 license: MIT

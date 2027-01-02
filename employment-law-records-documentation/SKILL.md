@@ -1,8 +1,6 @@
 ---
 name: employment-law-records-documentation
-description: |
-  Create and maintain accurate, auditable records for work with employees, employers and HR teams.
-  TRIGGERS - Use when a employment solicitor needs a records & documentation for employees, employers and HR teams in a law firm and employment tribunals.
+description: Create and maintain accurate, auditable records for work with employees, employers and HR teams. TRIGGERS - Use when a employment solicitor needs a records & documentation for employees, employers and HR teams in a law firm and employment tribunals.
 category: Employment Law
 license: MIT
 version: 1.0

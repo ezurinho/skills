@@ -1,8 +1,6 @@
 ---
 name: endodontics-client-explanation
-description: |
-  Explain complex endodontist matters to patients with dental pulp and root canal conditions in plain, honest language.
-  TRIGGERS - Use when a endodontist needs a client explanation & communication guide for patients with dental pulp and root canal conditions in a dental practice and referral clinic.
+description: Explain complex endodontist matters to patients with dental pulp and root canal conditions in plain, honest language. TRIGGERS - Use when a endodontist needs a client explanation & communication guide for patients with dental pulp and root canal conditions in a dental practice and referral clinic.
 category: Endodontics
 license: MIT
 version: 1.0

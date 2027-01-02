@@ -1,8 +1,6 @@
 ---
 name: environmental-engineering-handover-briefing
-description: |
-  Hand over water companies, industries and regulators or active work to another professional without losing critical detail.
-  TRIGGERS - Use when a environmental engineer needs a handover briefing for water companies, industries and regulators in treatment plants, client sites and design offices.
+description: Hand over water companies, industries and regulators or active work to another professional without losing critical detail. TRIGGERS - Use when a environmental engineer needs a handover briefing for water companies, industries and regulators in treatment plants, client sites and design offices.
 category: Environmental Engineering
 license: MIT
 version: 1.0

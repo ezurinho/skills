@@ -1,19 +1,6 @@
 ---
 name: flora-mockup-deck
-description: >
-  Turn one ad creative into a campaign deck — handed over as artwork, or described in
-  words. Give it a poster, billboard ad, campaign key visual or any finished artwork on
-  a FLORA canvas, or just a line like "a campaign deck of a flower", and it returns four
-  square-on out-of-home placements (gable end, transit platform, bus shelter,
-  construction hoarding), three social resizes (1:1, 4:5, 9:16), and a native editable
-  Deck or annotated A4 PDF
-  laying all of it out with the brief printed beside each placement. Use when someone asks
-  to mock up an ad, see a poster in the wild, in situ or out of home, wants social sizes of
-  an ad, asks for a placement deck or a PDF of one, or asks for a campaign deck of
-  something they have no artwork for. Once the creative exists it is reproduced exactly and
-  never regenerated. One shot, four billable generations plus one when the creative is
-  written rather than supplied. For slide authoring or edits using existing assets,
-  use flora-deck-editor.
+description: Turn one ad creative into a campaign deck — handed over as artwork, or described in words. Give it a poster, billboard ad, campaign key visual or any finished artwork on a FLORA canvas, or just a line like "a campaign deck of a flower", and it returns four square-on out-of-home placements (gable end, transit platform, bus shelter, construction hoarding), three social resizes (1:1, 4:5, 9:16), and a native editable Deck or annotated A4 PDF laying all of it out with the brief printed beside each placement. Use when someone asks to mock up an ad, see a poster in the wild, in situ or out of home, wants social sizes of an ad, asks for a placement deck or a PDF of one, or asks for a campaign deck of something they have no artwork for. Once the creative exists it is reproduced exactly and never regenerated. One shot, four billable generations plus one when the creative is written rather than supplied. For slide authoring or edits using existing assets, use flora-deck-editor.
 ---
 
 # flora-mockup-deck

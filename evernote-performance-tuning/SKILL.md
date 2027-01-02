@@ -1,16 +1,11 @@
 ---
 name: evernote-performance-tuning
-description: 'Optimize Evernote integration performance.
+description: "'Optimize Evernote integration performance. Use when improving response times, reducing API calls, or scaling Evernote integrations. Trigger with phrases like \"evernote performance\", \"optimize evernote\", \"evernote speed\", \"evernote caching\". '"
 
-  Use when improving response times, reducing API calls,
 
-  or scaling Evernote integrations.
 
-  Trigger with phrases like "evernote performance", "optimize evernote",
 
-  "evernote speed", "evernote caching".
 
-  '
 allowed-tools: Read, Write, Edit, Grep
 version: 1.13.0
 license: MIT

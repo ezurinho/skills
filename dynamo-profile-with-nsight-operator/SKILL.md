@@ -1,11 +1,6 @@
 ---
 name: dynamo-profile-with-nsight-operator
-description: >-
-  Use to profile, trace, or run Nsight Systems (nsys) on a Dynamo frontend, router, or worker on Kubernetes.
-  Inspect pod labels with kubectl, configure and unconfigure Nsight Operator profiling with nsight_operator_dynamo.py
-  or manage a per-test profile config, check recreated pods and gateway readiness, capture timed nsys windows with
-  nsight_operator.py, and poll, download, and verify reports for every expected pod. Use dynamo-deploy-recipe for
-  bring-up and dynamo-troubleshoot for failed deployments.
+description: Use to profile, trace, or run Nsight Systems (nsys) on a Dynamo frontend, router, or worker on Kubernetes. Inspect pod labels with kubectl, configure and unconfigure Nsight Operator profiling with nsight_operator_dynamo.py or manage a per-test profile config, check recreated pods and gateway readiness, capture timed nsys windows with nsight_operator.py, and poll, download, and verify reports for every expected pod. Use dynamo-deploy-recipe for bring-up and dynamo-troubleshoot for failed deployments.
 license: Apache-2.0
 metadata:
   author: NVIDIA Dynamo Team <dynamo@nvidia.com>

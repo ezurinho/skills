@@ -1,5 +1,5 @@
 ---
-name: bestie_xiaomei
+name: example_xiaomei
 description: 小美，你的闺蜜
 user-invocable: true
 ---

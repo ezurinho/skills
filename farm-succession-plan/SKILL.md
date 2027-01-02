@@ -1,8 +1,6 @@
 ---
 name: farm-succession-plan
-description: |
-  Plan farm succession with ownership transfer and continuity.
-  TRIGGERS - Use when user needs help with farm-succession-plan related tasks.
+description: Plan farm succession with ownership transfer and continuity. TRIGGERS - Use when user needs help with farm-succession-plan related tasks.
 category: Agriculture
 version: 1.0
 ---

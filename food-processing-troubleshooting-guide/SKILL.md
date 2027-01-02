@@ -1,8 +1,6 @@
 ---
 name: food-processing-troubleshooting-guide
-description: |
-  Diagnose and resolve common problems a food production manager meets in food factories and processing plants.
-  TRIGGERS - Use when a food production manager needs a troubleshooting & problem solving for retailers, wholesalers and consumers in food factories and processing plants.
+description: Diagnose and resolve common problems a food production manager meets in food factories and processing plants. TRIGGERS - Use when a food production manager needs a troubleshooting & problem solving for retailers, wholesalers and consumers in food factories and processing plants.
 category: Food Processing
 license: MIT
 version: 1.0

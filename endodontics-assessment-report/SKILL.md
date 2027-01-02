@@ -1,8 +1,6 @@
 ---
 name: endodontics-assessment-report
-description: |
-  Assess patients with dental pulp and root canal conditions and write a defensible findings report as a endodontist.
-  TRIGGERS - Use when a endodontist needs a assessment & findings report for patients with dental pulp and root canal conditions in a dental practice and referral clinic.
+description: Assess patients with dental pulp and root canal conditions and write a defensible findings report as a endodontist. TRIGGERS - Use when a endodontist needs a assessment & findings report for patients with dental pulp and root canal conditions in a dental practice and referral clinic.
 category: Endodontics
 license: MIT
 version: 1.0

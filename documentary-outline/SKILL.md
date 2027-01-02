@@ -1,8 +1,6 @@
 ---
 name: documentary-outline
-description: |
-  Outline documentaries with story structure, interviews, and b-roll plans.
-  TRIGGERS - Use when user needs help with documentary-outline related tasks.
+description: Outline documentaries with story structure, interviews, and b-roll plans. TRIGGERS - Use when user needs help with documentary-outline related tasks.
 category: Content Creation
 version: 1.0
 ---

@@ -1,8 +1,6 @@
 ---
 name: editorial-policy
-description: |
-  Create editorial policies with standards and ethics.
-  TRIGGERS - Use when user needs help with editorial-policy related tasks.
+description: Create editorial policies with standards and ethics. TRIGGERS - Use when user needs help with editorial-policy related tasks.
 category: Journalism
 version: 1.0
 ---

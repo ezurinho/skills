@@ -1,8 +1,6 @@
 ---
 name: freelance-project-management
-description: |
-  Manage freelance projects.
-  TRIGGERS - Use when user needs help with freelance-project-management related tasks.
+description: Manage freelance projects. TRIGGERS - Use when user needs help with freelance-project-management related tasks.
 category: Freelance
 version: 1.0
 ---

@@ -1,8 +1,6 @@
 ---
 name: forestry-management-scheduling-workload
-description: |
-  Plan schedules, caseloads and turnaround times for a forest manager in forests and woodland estates.
-  TRIGGERS - Use when a forest manager needs a scheduling & workload management for timber buyers, landowners and conservation bodies in forests and woodland estates.
+description: Plan schedules, caseloads and turnaround times for a forest manager in forests and woodland estates. TRIGGERS - Use when a forest manager needs a scheduling & workload management for timber buyers, landowners and conservation bodies in forests and woodland estates.
 category: Forestry Management
 license: MIT
 version: 1.0

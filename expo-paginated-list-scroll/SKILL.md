@@ -1,11 +1,6 @@
 ---
 name: expo-paginated-list-scroll
-description: >-
-  Expo/RN merchant & customer paginated lists: FlatList virtualization,
-  onEndReached infinite load, preserve scroll when returning from detail,
-  forbid focus replace-reload. Use when building or fixing list→detail
-  scroll jump, long product/order/partner/invoice lists, ScrollView+map
-  lists, load-more buttons, or useFocusEffect page-1 replace on blur return.
+description: "Expo/RN merchant & customer paginated lists: FlatList virtualization, onEndReached infinite load, preserve scroll when returning from detail, forbid focus replace-reload. Use when building or fixing list→detail scroll jump, long product/order/partner/invoice lists, ScrollView+map lists, load-more buttons, or useFocusEffect page-1 replace on blur return."
 ---
 
 # Expo Paginated List + Scroll Restore

@@ -1,7 +1,6 @@
 ---
 name: fastgen-train
-description: >-
-  Run, resume or troubleshoot NVIDIA FastGen training: SFT or distillation with train.py, bounded smoke tests, distributed launches, checkpoints, validation and W&B evidence. Use it whenever training is executed or a training run misbehaves.
+description: "Run, resume or troubleshoot NVIDIA FastGen training: SFT or distillation with train.py, bounded smoke tests, distributed launches, checkpoints, validation and W&B evidence. Use it whenever training is executed or a training run misbehaves."
 license: Apache-2.0
 metadata:
   author: "Julius Berner <jberner@nvidia.com>"

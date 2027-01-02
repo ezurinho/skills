@@ -1,8 +1,6 @@
 ---
 name: freight-forwarding-ethics-standards
-description: |
-  Apply the ethical codes and professional standards that govern a freight forwarder.
-  TRIGGERS - Use when a freight forwarder needs a ethics & professional standards for importers, exporters and carriers in freight offices, ports and airports.
+description: Apply the ethical codes and professional standards that govern a freight forwarder. TRIGGERS - Use when a freight forwarder needs a ethics & professional standards for importers, exporters and carriers in freight offices, ports and airports.
 category: Freight Forwarding
 license: MIT
 version: 1.0

@@ -1,16 +1,11 @@
 ---
 name: evernote-ci-integration
-description: 'Configure CI/CD pipelines for Evernote integrations.
+description: "'Configure CI/CD pipelines for Evernote integrations. Use when setting up automated testing, continuous integration, or deployment pipelines for Evernote projects. Trigger with phrases like \"evernote ci\", \"evernote github actions\", \"evernote pipeline\", \"automate evernote tests\". '"
 
-  Use when setting up automated testing, continuous integration,
 
-  or deployment pipelines for Evernote projects.
 
-  Trigger with phrases like "evernote ci", "evernote github actions",
 
-  "evernote pipeline", "automate evernote tests".
 
-  '
 allowed-tools: Read, Write, Edit, Bash(npm:*), Grep
 version: 1.13.0
 license: MIT

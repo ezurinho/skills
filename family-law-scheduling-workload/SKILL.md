@@ -1,8 +1,6 @@
 ---
 name: family-law-scheduling-workload
-description: |
-  Plan schedules, caseloads and turnaround times for a family law solicitor in a law firm and family court.
-  TRIGGERS - Use when a family law solicitor needs a scheduling & workload management for clients dealing with divorce, children and family finances in a law firm and family court.
+description: Plan schedules, caseloads and turnaround times for a family law solicitor in a law firm and family court. TRIGGERS - Use when a family law solicitor needs a scheduling & workload management for clients dealing with divorce, children and family finances in a law firm and family court.
 category: Family Law
 license: MIT
 version: 1.0

@@ -1,10 +1,6 @@
 ---
 name: domain-dispute
-description: >
-  RU-unique. Споры по доменным именам в зонах .RU / .РФ / .SU. Через Координационный
-  центр доменов (КЦ) — мирное урегулирование; АДРД (Альтернативное разрешение
-  доменных споров) — арбитраж по правилам КЦ; СИП — судебный путь. Critical
-  для cybersquatting + typosquatting + brand protection.
+description: RU-unique. Споры по доменным именам в зонах .RU / .РФ / .SU. Через Координационный центр доменов (КЦ) — мирное урегулирование; АДРД (Альтернативное разрешение доменных споров) — арбитраж по правилам КЦ; СИП — судебный путь. Critical для cybersquatting + typosquatting + brand protection.
 argument-hint: "[доменное имя + наш ТЗ]"
 user_invocable: true
 ported_at: 2026-05-19

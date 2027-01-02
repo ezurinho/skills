@@ -1,8 +1,6 @@
 ---
 name: flipped-classroom-design
-description: |
-  Design flipped classroom models with content.
-  TRIGGERS - Use when user needs help with flipped-classroom-design related tasks.
+description: Design flipped classroom models with content. TRIGGERS - Use when user needs help with flipped-classroom-design related tasks.
 category: Education
 version: 1.0
 ---

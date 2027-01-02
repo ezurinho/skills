@@ -1,11 +1,6 @@
 ---
 name: fetch-concalls
-description: >
-  Fetch and optionally download conference call (concall/earnings call) transcript PDFs for any
-  Indian listed company. Use when user asks to "get concall links", "fetch concall transcripts",
-  "find earnings call links", "download concall PDFs", "download concalls for [company]",
-  or mentions getting conference call links for a company symbol.
-  Accepts a BSE/NSE stock symbol as argument (e.g., YATHARTH, GRSE, TCS).
+description: Fetch and optionally download conference call (concall/earnings call) transcript PDFs for any Indian listed company. Use when user asks to "get concall links", "fetch concall transcripts", "find earnings call links", "download concall PDFs", "download concalls for [company]", or mentions getting conference call links for a company symbol. Accepts a BSE/NSE stock symbol as argument (e.g., YATHARTH, GRSE, TCS).
 ---
 
 # Fetch & Download Concall Links

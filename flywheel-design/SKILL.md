@@ -1,8 +1,6 @@
 ---
 name: flywheel-design
-description: |
-  Design business flywheels.
-  TRIGGERS - Use when user needs help with flywheel-design related tasks.
+description: Design business flywheels. TRIGGERS - Use when user needs help with flywheel-design related tasks.
 category: Mental Models
 version: 1.0
 ---

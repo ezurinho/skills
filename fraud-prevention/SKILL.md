@@ -1,8 +1,6 @@
 ---
 name: fraud-prevention
-description: |
-  Design fraud prevention programs with detection and response.
-  TRIGGERS - Use when user needs help with fraud-prevention related tasks.
+description: Design fraud prevention programs with detection and response. TRIGGERS - Use when user needs help with fraud-prevention related tasks.
 category: Finance
 version: 1.0
 ---

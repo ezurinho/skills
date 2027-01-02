@@ -1,8 +1,6 @@
 ---
 name: early-childhood-education-progress-review
-description: |
-  Review progress for young children and their families against their plan and adjust it with evidence.
-  TRIGGERS - Use when a early years educator needs a progress review & adjustment for young children and their families in a nursery or early years setting.
+description: Review progress for young children and their families against their plan and adjust it with evidence. TRIGGERS - Use when a early years educator needs a progress review & adjustment for young children and their families in a nursery or early years setting.
 category: Early Childhood Education
 license: MIT
 version: 1.0

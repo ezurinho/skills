@@ -1,8 +1,6 @@
 ---
 name: elevator-pitch
-description: |
-  Craft elevator pitches for different audiences.
-  TRIGGERS - Use when user needs help with elevator-pitch related tasks.
+description: Craft elevator pitches for different audiences. TRIGGERS - Use when user needs help with elevator-pitch related tasks.
 category: Personal Development
 version: 1.0
 ---

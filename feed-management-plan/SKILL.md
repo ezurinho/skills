@@ -1,8 +1,6 @@
 ---
 name: feed-management-plan
-description: |
-  Plan livestock feed management with nutrition and costs.
-  TRIGGERS - Use when user needs help with feed-management-plan related tasks.
+description: Plan livestock feed management with nutrition and costs. TRIGGERS - Use when user needs help with feed-management-plan related tasks.
 category: Agriculture
 version: 1.0
 ---

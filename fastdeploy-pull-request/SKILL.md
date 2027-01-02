@@ -1,8 +1,6 @@
 ---
 name: fastdeploy-pull-request
-description: |
-  自动创建或更新 GitHub Pull Request。
-  当需要为 FastDeploy 仓库创建 PR 时，优先使用本 skill。
+description: 自动创建或更新 GitHub Pull Request。 当需要为 FastDeploy 仓库创建 PR 时，优先使用本 skill。
 ---
 
 # FastDeploy 仓库 PR 创建与更新

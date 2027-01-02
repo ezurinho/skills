@@ -1,5 +1,5 @@
 ---
-name: EDU-089-financial-literacy-lesson
+name: financial-literacy-lesson
 description: "Generated Conversational skill for Education. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

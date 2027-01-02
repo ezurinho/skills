@@ -1,9 +1,6 @@
 ---
 name: fathom-prod-checklist
-description: |
-  Review a Fathom integration before launch: check secrets, consent, retention, webhooks, retries, alerts and rollback.
-  Use when deciding whether a Fathom integration is ready for production.
-  Trigger with "Fathom go-live checklist", "is my Fathom integration ready".
+description: "Review a Fathom integration before launch: check secrets, consent, retention, webhooks, retries, alerts and rollback. Use when deciding whether a Fathom integration is ready for production. Trigger with \"Fathom go-live checklist\", \"is my Fathom integration ready\"."
 allowed-tools: Read, Grep
 version: 1.7.0
 license: MIT

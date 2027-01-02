@@ -1,8 +1,6 @@
 ---
 name: emergency-preparedness-childcare
-description: |
-  Create emergency preparedness plans for childcare.
-  TRIGGERS - Use when user needs help with emergency-preparedness-childcare related tasks.
+description: Create emergency preparedness plans for childcare. TRIGGERS - Use when user needs help with emergency-preparedness-childcare related tasks.
 category: Childcare
 version: 1.0
 ---

@@ -1,9 +1,6 @@
 ---
 name: fathom-cost-tuning
-description: |
-  Optimize Fathom spend by auditing seats, archiving old transcripts, caching API reads and replacing polling with webhooks.
-  Use when Fathom seat, storage or API costs are climbing.
-  Trigger with "reduce Fathom costs", "audit Fathom seats".
+description: Optimize Fathom spend by auditing seats, archiving old transcripts, caching API reads and replacing polling with webhooks. Use when Fathom seat, storage or API costs are climbing. Trigger with "reduce Fathom costs", "audit Fathom seats".
 allowed-tools: Read, Grep
 version: 1.7.0
 license: MIT

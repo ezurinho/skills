@@ -1,7 +1,6 @@
 ---
 name: fireflies-migration-deep-dive
-description: >-
-  Migrate authorized recordings into Fireflies through current uploadAudio or addToLiveMeeting contracts with provenance, consent, limits, callbacks, and rollback planning. Use when performing import or live-meeting onboarding. Trigger with "upload audio to Fireflies", "import recordings", or "add Fireflies to live meeting".
+description: Migrate authorized recordings into Fireflies through current uploadAudio or addToLiveMeeting contracts with provenance, consent, limits, callbacks, and rollback planning. Use when performing import or live-meeting onboarding. Trigger with "upload audio to Fireflies", "import recordings", or "add Fireflies to live meeting".
 allowed-tools: Read,Glob,Grep,Write,Edit
 argument-hint: "<repository-path> <workflow-scope>"
 version: 1.12.0

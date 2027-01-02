@@ -1,10 +1,6 @@
 ---
 name: fondo-debug-bundle
-description: |
-  Generate a diagnostic archive for a Fondo support ticket and check API access, integration sync
-  and recent filing status.
-  Use when debugging a lost bank connection, sync gap or R&D credit mismatch.
-  Trigger with "fondo debug", "fondo support ticket", "fondo sync not working".
+description: Generate a diagnostic archive for a Fondo support ticket and check API access, integration sync and recent filing status. Use when debugging a lost bank connection, sync gap or R&D credit mismatch. Trigger with "fondo debug", "fondo support ticket", "fondo sync not working".
 allowed-tools: Read, Grep
 version: 1.7.0
 license: MIT

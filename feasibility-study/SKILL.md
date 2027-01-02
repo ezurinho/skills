@@ -1,8 +1,6 @@
 ---
 name: feasibility-study
-description: |
-  Conduct feasibility studies for new initiatives.
-  TRIGGERS - Use when user needs help with feasibility-study related tasks.
+description: Conduct feasibility studies for new initiatives. TRIGGERS - Use when user needs help with feasibility-study related tasks.
 category: Consulting
 version: 1.0
 ---

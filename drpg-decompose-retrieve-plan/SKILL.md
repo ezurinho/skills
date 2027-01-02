@@ -1,18 +1,6 @@
 ---
 name: "drpg-decompose-retrieve-plan"
-description: >
-  Structured rebuttal and critique-response generation using the DRPG framework
-  (Decompose, Retrieve, Plan, Generate). Breaks down multi-point feedback into
-  atomic concerns, retrieves supporting evidence from source documents, selects
-  a rebuttal strategy (clarification vs. justification), and generates targeted
-  point-by-point responses.
-  Trigger phrases:
-  - "Write a rebuttal to this review"
-  - "Respond to reviewer comments"
-  - "Address this feedback point by point"
-  - "Help me respond to this code review / PR review"
-  - "Draft a response to these critique points"
-  - "Decompose this review and plan responses"
+description: "Structured rebuttal and critique-response generation using the DRPG framework (Decompose, Retrieve, Plan, Generate). Breaks down multi-point feedback into atomic concerns, retrieves supporting evidence from source documents, selects a rebuttal strategy (clarification vs. justification), and generates targeted point-by-point responses. Trigger phrases: - \"Write a rebuttal to this review\" - \"Respond to reviewer comments\" - \"Address this feedback point by point\" - \"Help me respond to this code review / PR review\" - \"Draft a response to these critique points\" - \"Decompose this review and plan responses\""
 ---
 
 # DRPG: Decompose, Retrieve, Plan, Generate

@@ -1,5 +1,5 @@
 ---
-name: firecrawl
+name: firecrawl-search
 description: Web search and scraping via Firecrawl API. Use when you need to search the web, scrape websites (including JS-heavy pages), crawl entire sites, or extract structured data from web pages. Requires FIRECRAWL_API_KEY environment variable.
 ---
 

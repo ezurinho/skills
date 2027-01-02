@@ -1,8 +1,6 @@
 ---
 name: freight-forwarding-mentoring-training
-description: |
-  Train and mentor junior colleagues toward competent, safe freight forwarder practice.
-  TRIGGERS - Use when a freight forwarder needs a mentoring & training junior staff for importers, exporters and carriers in freight offices, ports and airports.
+description: Train and mentor junior colleagues toward competent, safe freight forwarder practice. TRIGGERS - Use when a freight forwarder needs a mentoring & training junior staff for importers, exporters and carriers in freight offices, ports and airports.
 category: Freight Forwarding
 license: MIT
 version: 1.0

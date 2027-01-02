@@ -1,14 +1,6 @@
 ---
 name: ecom-copy
-description: >-
-  Copywriter. Writes your product page in your own words from your own
-  facts, then lints it for the claims that get stores fined or banned: fake
-  scarcity ("only 3 left"), fake countdowns, reviews and star ratings you do
-  not have, sold counts you cannot prove, fake "was" prices, health and
-  safety claims, certification marks you do not hold, and the name of the
-  store you studied. Also checks reading level and length, citing the FTC
-  page for each rule. Use when the user says "write the product page",
-  "write my copy", "check my copy", "is this claim ok", or "lint this".
+description: "Copywriter. Writes your product page in your own words from your own facts, then lints it for the claims that get stores fined or banned: fake scarcity (\"only 3 left\"), fake countdowns, reviews and star ratings you do not have, sold counts you cannot prove, fake \"was\" prices, health and safety claims, certification marks you do not hold, and the name of the store you studied. Also checks reading level and length, citing the FTC page for each rule. Use when the user says \"write the product page\", \"write my copy\", \"check my copy\", \"is this claim ok\", or \"lint this\"."
 argument-hint: "[outline --write | lint | lint --text \"...\" | lint --file F | grade --text \"...\"]"
 ---
 

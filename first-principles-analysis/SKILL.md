@@ -1,8 +1,6 @@
 ---
 name: first-principles-analysis
-description: |
-  Apply first principles thinking.
-  TRIGGERS - Use when user needs help with first-principles-analysis related tasks.
+description: Apply first principles thinking. TRIGGERS - Use when user needs help with first-principles-analysis related tasks.
 category: Mental Models
 version: 1.0
 ---

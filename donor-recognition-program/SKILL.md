@@ -1,8 +1,6 @@
 ---
 name: donor-recognition-program
-description: |
-  Design donor recognition programs.
-  TRIGGERS - Use when user needs help with donor-recognition-program related tasks.
+description: Design donor recognition programs. TRIGGERS - Use when user needs help with donor-recognition-program related tasks.
 category: Nonprofit
 version: 1.0
 ---

@@ -1,5 +1,5 @@
 ---
-name: "draft-from-template"
+name: draft-from-template-mikeoss
 description: "Edit a copy of an uploaded template using the user's instructions and source materials while preserving the original file."
 license: "CC-BY-4.0"
 metadata:

@@ -1,8 +1,6 @@
 ---
 name: electrical-trades-supplies-procurement
-description: |
-  Specify, source and manage the supplies and materials used in homes, sites and commercial premises.
-  TRIGGERS - Use when a electrician needs a supplies & procurement for homeowners, businesses and contractors in homes, sites and commercial premises.
+description: Specify, source and manage the supplies and materials used in homes, sites and commercial premises. TRIGGERS - Use when a electrician needs a supplies & procurement for homeowners, businesses and contractors in homes, sites and commercial premises.
 category: Electrical Trades
 license: MIT
 version: 1.0

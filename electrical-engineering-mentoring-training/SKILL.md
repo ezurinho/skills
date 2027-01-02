@@ -1,8 +1,6 @@
 ---
 name: electrical-engineering-mentoring-training
-description: |
-  Train and mentor junior colleagues toward competent, safe electrical engineer practice.
-  TRIGGERS - Use when a electrical engineer needs a mentoring & training junior staff for energy, manufacturing and building clients in design offices, plants and substations.
+description: Train and mentor junior colleagues toward competent, safe electrical engineer practice. TRIGGERS - Use when a electrical engineer needs a mentoring & training junior staff for energy, manufacturing and building clients in design offices, plants and substations.
 category: Electrical Engineering
 license: MIT
 version: 1.0

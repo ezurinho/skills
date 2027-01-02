@@ -1,8 +1,6 @@
 ---
 name: foundation-setup-guide
-description: |
-  Guide foundation setup.
-  TRIGGERS - Use when user needs help with foundation-setup-guide related tasks.
+description: Guide foundation setup. TRIGGERS - Use when user needs help with foundation-setup-guide related tasks.
 category: Philanthropy
 version: 1.0
 ---

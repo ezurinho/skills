@@ -1,8 +1,6 @@
 ---
 name: english-language-teaching-cost-estimate-quotes
-description: |
-  Build transparent, defensible cost estimates and quotes as a English language teacher.
-  TRIGGERS - Use when a English language teacher needs a cost estimates & quotes for learners of English of all ages and levels in a language school, classroom or online.
+description: Build transparent, defensible cost estimates and quotes as a English language teacher. TRIGGERS - Use when a English language teacher needs a cost estimates & quotes for learners of English of all ages and levels in a language school, classroom or online.
 category: English Language Teaching
 license: MIT
 version: 1.0

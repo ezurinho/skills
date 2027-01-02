@@ -1,4 +1,5 @@
 ---
+name: flashcard-page
 description: Building a flashcard page from a finished summary for spaced-repetition tools — RemNote `::` syntax by default, with Anki and plain question-answer variants — one copyable code block per section inside a toggle heading, rules for atomic cards, card types worth writing, how many cards per section, and keeping cards usable as a compact knowledge base for agents. Use after the section pages of a summary are written, or when asked for flashcards from a summary.
 ---
 

@@ -1,15 +1,7 @@
 ---
 name: esm2-sequence-scoring
-description: >
-  ESM2 protein language model for sequence scoring, embeddings, and plausibility checks.
-  Use this skill when: (1) Computing pseudo-log-likelihood (PLL) scores,
-  (2) Getting protein embeddings for clustering,
-  (3) Filtering designs by sequence plausibility,
-  (4) Zero-shot variant effect prediction,
-  (5) Analyzing sequence-function relationships.
+description: "ESM2 protein language model for sequence scoring, embeddings, and plausibility checks. Use this skill when: (1) Computing pseudo-log-likelihood (PLL) scores, (2) Getting protein embeddings for clustering, (3) Filtering designs by sequence plausibility, (4) Zero-shot variant effect prediction, (5) Analyzing sequence-function relationships. For structure prediction, use chai1-structure-prediction or boltz-structure-prediction. For QC thresholds, use protein-design-qc."
 
-  For structure prediction, use chai1-structure-prediction or boltz-structure-prediction.
-  For QC thresholds, use protein-design-qc.
 license: MIT
 category: design-tools
 tags: [sequence-design, embeddings, scoring]

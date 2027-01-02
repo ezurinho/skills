@@ -1,8 +1,6 @@
 ---
 name: fulfillment-strategy
-description: |
-  Design fulfillment strategies with 3PL.
-  TRIGGERS - Use when user needs help with fulfillment-strategy related tasks.
+description: Design fulfillment strategies with 3PL. TRIGGERS - Use when user needs help with fulfillment-strategy related tasks.
 category: Ecommerce
 version: 1.0
 ---

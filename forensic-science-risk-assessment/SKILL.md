@@ -1,8 +1,6 @@
 ---
 name: forensic-science-risk-assessment
-description: |
-  Identify, score and control the risks in work for police, courts and legal teams in laboratories and crime scenes.
-  TRIGGERS - Use when a forensic scientist needs a risk assessment for police, courts and legal teams in laboratories and crime scenes.
+description: Identify, score and control the risks in work for police, courts and legal teams in laboratories and crime scenes. TRIGGERS - Use when a forensic scientist needs a risk assessment for police, courts and legal teams in laboratories and crime scenes.
 category: Forensic Science
 license: MIT
 version: 1.0

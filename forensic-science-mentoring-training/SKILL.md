@@ -1,8 +1,6 @@
 ---
 name: forensic-science-mentoring-training
-description: |
-  Train and mentor junior colleagues toward competent, safe forensic scientist practice.
-  TRIGGERS - Use when a forensic scientist needs a mentoring & training junior staff for police, courts and legal teams in laboratories and crime scenes.
+description: Train and mentor junior colleagues toward competent, safe forensic scientist practice. TRIGGERS - Use when a forensic scientist needs a mentoring & training junior staff for police, courts and legal teams in laboratories and crime scenes.
 category: Forensic Science
 license: MIT
 version: 1.0

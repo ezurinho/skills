@@ -1,8 +1,6 @@
 ---
 name: excavation-safety-plan
-description: |
-  Design excavation safety plans.
-  TRIGGERS - Use when user needs help with excavation-safety-plan related tasks.
+description: Design excavation safety plans. TRIGGERS - Use when user needs help with excavation-safety-plan related tasks.
 category: Construction
 version: 1.0
 ---

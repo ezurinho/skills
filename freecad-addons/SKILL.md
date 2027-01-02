@@ -1,16 +1,6 @@
 ---
 name: freecad-addons
-description: >-
-  Use when creating, reviewing, refactoring, packaging, or debugging a FreeCAD
-  addon (Mod) or a FreeCAD macro (.FCMacro, single or multi-file) for FreeCAD
-  1.1+ — workbenches, toolbar or menu extensions, file importers and exporters,
-  preferences, translations, FeaturePython document objects, properties,
-  extensions, observers, Pivy/Coin3D view providers, or Qt Quick/QML
-  (QQuickWidget) interfaces and task panels. Covers the modern namespaced
-  layout, package.xml metadata, macro dunder metadata and distribution,
-  commands, resources, testing, security, Addon
-  Index admission, AI/MCP safety, and release quality. Do NOT use for FreeCAD
-  core C++ development.
+description: Use when creating, reviewing, refactoring, packaging, or debugging a FreeCAD addon (Mod) or a FreeCAD macro (.FCMacro, single or multi-file) for FreeCAD 1.1+ — workbenches, toolbar or menu extensions, file importers and exporters, preferences, translations, FeaturePython document objects, properties, extensions, observers, Pivy/Coin3D view providers, or Qt Quick/QML (QQuickWidget) interfaces and task panels. Covers the modern namespaced layout, package.xml metadata, macro dunder metadata and distribution, commands, resources, testing, security, Addon Index admission, AI/MCP safety, and release quality. Do NOT use for FreeCAD core C++ development.
 metadata:
   author: mnesarco
   version: "1.6"

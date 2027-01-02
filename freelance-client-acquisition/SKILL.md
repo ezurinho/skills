@@ -1,8 +1,6 @@
 ---
 name: freelance-client-acquisition
-description: |
-  Acquire freelance clients.
-  TRIGGERS - Use when user needs help with freelance-client-acquisition related tasks.
+description: Acquire freelance clients. TRIGGERS - Use when user needs help with freelance-client-acquisition related tasks.
 category: Freelance
 version: 1.0
 ---

@@ -1,9 +1,6 @@
 ---
 name: finta-rate-limits
-description: >-
-  Manage Finta plan caps and webhook throttling: monitor usage, implement bounded retries with
-  idempotency keys, and batch investor syncs. Use when a plan limit is reached or webhook delivery
-  returns 429. Trigger with "finta plan limits", "finta 429", "finta webhook throttled".
+description: "Manage Finta plan caps and webhook throttling: monitor usage, implement bounded retries with idempotency keys, and batch investor syncs. Use when a plan limit is reached or webhook delivery returns 429. Trigger with \"finta plan limits\", \"finta 429\", \"finta webhook throttled\"."
 allowed-tools: Read
 version: 1.8.0
 license: MIT

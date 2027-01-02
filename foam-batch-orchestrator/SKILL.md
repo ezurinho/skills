@@ -1,7 +1,6 @@
 ---
 name: foam-batch-orchestrator
-description: >-
-  Archived. Former deprecated alias for cda-dev (mode=intake). Not installed.
+description: Archived. Former deprecated alias for cda-dev (mode=intake). Not installed.
 ---
 
 # Foam batch orchestrator (archived)

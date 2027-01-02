@@ -1,12 +1,6 @@
 ---
 name: ecco-evidence-driven-causal-reasoning
-description: >
-  Apply evidence-driven causal reasoning to compiler optimization pass selection and ordering.
-  Uses the ECCO framework: analyze static code features, build causal explanations linking
-  features to pass effectiveness, then guide search-based optimization with LLM-generated
-  optimization intents. Triggers: "optimize compiler passes", "find best LLVM pass order",
-  "reduce execution cycles for this code", "causal compiler optimization",
-  "why does this optimization pass help", "tune LLVM pass sequence for performance".
+description: "Apply evidence-driven causal reasoning to compiler optimization pass selection and ordering. Uses the ECCO framework: analyze static code features, build causal explanations linking features to pass effectiveness, then guide search-based optimization with LLM-generated optimization intents. Triggers: \"optimize compiler passes\", \"find best LLVM pass order\", \"reduce execution cycles for this code\", \"causal compiler optimization\", \"why does this optimization pass help\", \"tune LLVM pass sequence for performance\"."
 ---
 
 This skill enables Claude to apply the ECCO (Evidence-driven Causal Reasoning for Compiler Optimization) framework to analyze C/C++ code, identify static features that causally determine which compiler optimization passes are beneficial, and produce reasoned pass sequences that outperform default `-O3`. Rather than guessing pass orderings or blindly searching, Claude constructs explicit causal chains from code structure to optimization decisions, then uses those chains to guide targeted search over pass orderings.

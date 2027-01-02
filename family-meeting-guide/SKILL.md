@@ -1,8 +1,6 @@
 ---
 name: family-meeting-guide
-description: |
-  Design family meeting guides.
-  TRIGGERS - Use when user needs help with family-meeting-guide related tasks.
+description: Design family meeting guides. TRIGGERS - Use when user needs help with family-meeting-guide related tasks.
 category: Parenting
 version: 1.0
 ---

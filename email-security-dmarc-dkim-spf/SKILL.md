@@ -1,5 +1,5 @@
 ---
-name: SEC-062-email-security-dmarc-dkim-spf
+name: email-security-dmarc-dkim-spf
 description: "Generated Analytical skill for Cybersecurity. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

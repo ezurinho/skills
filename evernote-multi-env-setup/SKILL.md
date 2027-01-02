@@ -1,16 +1,11 @@
 ---
 name: evernote-multi-env-setup
-description: 'Configure multi-environment setup for Evernote integrations.
+description: "'Configure multi-environment setup for Evernote integrations. Use when setting up dev, staging, and production environments, or managing environment-specific configurations. Trigger with phrases like \"evernote environments\", \"evernote staging\", \"evernote dev setup\", \"multiple environments evernote\". '"
 
-  Use when setting up dev, staging, and production environments,
 
-  or managing environment-specific configurations.
 
-  Trigger with phrases like "evernote environments", "evernote staging",
 
-  "evernote dev setup", "multiple environments evernote".
 
-  '
 allowed-tools: Read, Write, Edit, Bash(npm:*), Grep
 version: 1.13.0
 license: MIT

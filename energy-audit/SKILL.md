@@ -1,8 +1,6 @@
 ---
 name: energy-audit
-description: |
-  Conduct energy audits with efficiency recommendations.
-  TRIGGERS - Use when user needs help with energy-audit related tasks.
+description: Conduct energy audits with efficiency recommendations. TRIGGERS - Use when user needs help with energy-audit related tasks.
 category: Energy
 version: 1.0
 ---

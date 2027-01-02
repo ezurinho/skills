@@ -1,12 +1,6 @@
 ---
 name: elevenlabs-webhooks-events
-description: |
-  Implement ElevenLabs webhook HMAC signature verification and event handling.
-  Use when setting up webhook endpoints for transcription completion, call
-  recording, or agent conversation events from ElevenLabs.
-  Trigger with "elevenlabs webhook", "elevenlabs events",
-  "elevenlabs webhook signature", "handle elevenlabs notifications",
-  "elevenlabs post-call webhook", "elevenlabs transcription webhook".
+description: Implement ElevenLabs webhook HMAC signature verification and event handling. Use when setting up webhook endpoints for transcription completion, call recording, or agent conversation events from ElevenLabs. Trigger with "elevenlabs webhook", "elevenlabs events", "elevenlabs webhook signature", "handle elevenlabs notifications", "elevenlabs post-call webhook", "elevenlabs transcription webhook".
 allowed-tools: Read, Write, Edit, Bash(curl:*)
 version: 1.6.0
 license: MIT

@@ -1,12 +1,6 @@
 ---
 name: elevenlabs-reference-architecture
-description: |
-  Implement an ElevenLabs reference architecture for production TTS/voice
-  applications. Use when designing new ElevenLabs integrations, reviewing
-  project structure, or building a scalable audio generation service.
-  Trigger with "elevenlabs architecture", "elevenlabs project structure",
-  "how to organize elevenlabs", "TTS service architecture",
-  "elevenlabs design patterns", "voice API architecture".
+description: Implement an ElevenLabs reference architecture for production TTS/voice applications. Use when designing new ElevenLabs integrations, reviewing project structure, or building a scalable audio generation service. Trigger with "elevenlabs architecture", "elevenlabs project structure", "how to organize elevenlabs", "TTS service architecture", "elevenlabs design patterns", "voice API architecture".
 allowed-tools: Read
 version: 1.6.0
 license: MIT

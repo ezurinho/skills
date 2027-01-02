@@ -1,9 +1,6 @@
 ---
 name: elasticsearch-anomaly-detection-explainer
-description: >
-  Explain Elasticsearch ML anomaly detection scores, model behavior, and result interpretation.
-  Use when the user asks why a score is high or low, how the model learns, what the
-  numbers mean, or how to troubleshoot unexpected anomaly scores.
+description: Explain Elasticsearch ML anomaly detection scores, model behavior, and result interpretation. Use when the user asks why a score is high or low, how the model learns, what the numbers mean, or how to troubleshoot unexpected anomaly scores.
 compatibility: >
   Requires Elasticsearch 8.x+ or Elastic Cloud Serverless with ML anomaly detection.
   Uses the ML REST API and the standard _search API against .ml-anomalies-* — no ES|QL.

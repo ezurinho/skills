@@ -1,8 +1,6 @@
 ---
 name: electrical-engineering-scheduling-workload
-description: |
-  Plan schedules, caseloads and turnaround times for a electrical engineer in design offices, plants and substations.
-  TRIGGERS - Use when a electrical engineer needs a scheduling & workload management for energy, manufacturing and building clients in design offices, plants and substations.
+description: Plan schedules, caseloads and turnaround times for a electrical engineer in design offices, plants and substations. TRIGGERS - Use when a electrical engineer needs a scheduling & workload management for energy, manufacturing and building clients in design offices, plants and substations.
 category: Electrical Engineering
 license: MIT
 version: 1.0

@@ -1,5 +1,5 @@
 ---
-name: dpia-sentinel
+name: dpia-sentinel-oliver-schmidt-prietz
 description: Checks whether a GDPR data protection impact assessment (DPIA, DSFA, Art. 35) is required for a described processing, carries out the full assessment with a residual risk assessment, and prepares the Art. 36 prior consultation. Use for "do I need a DPIA", "Datenschutz-Folgenabschätzung", national DPIA lists, the EDPB template, Art. 35 or 36 questions, and new monitoring, scoring, AI or special-category processing. EU GDPR only; Germany for non-public bodies; other countries only where a checked file exists. Gives a recommendation that the controller decides on, not legal advice. Not for personal data breaches, records of processing, transfer assessments, UK GDPR or AI Act classification.
 license: AGPL-3.0
 metadata:

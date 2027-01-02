@@ -1,10 +1,6 @@
 ---
 name: exploratory-testing
-description: >
-  Run structured exploratory testing sessions using test charters, timeboxing, and heuristics.
-  Use when user says "exploratory testing", "charter-based testing", "explore the app", "unscripted
-  testing", "session-based testing", "find unknown bugs", or needs to test an area without predefined
-  scripts - even if they don't explicitly say "exploratory".
+description: Run structured exploratory testing sessions using test charters, timeboxing, and heuristics. Use when user says "exploratory testing", "charter-based testing", "explore the app", "unscripted testing", "session-based testing", "find unknown bugs", or needs to test an area without predefined scripts - even if they don't explicitly say "exploratory".
 ---
 
 ## Overview

@@ -1,11 +1,6 @@
 ---
 name: esg-reporter
-description: |
-  ESG(環境・社会・ガバナンス)レポート作成支援スキル。GRI、SASB、TCFD、CDP等の国際基準に準拠した
-  サステナビリティレポート作成、マテリアリティ分析、KPI設定、データ収集・開示をサポート。
-  Use when creating sustainability reports, conducting materiality assessments, setting ESG targets,
-  or preparing disclosures aligned with GRI, SASB, TCFD, CDP, or CSRD standards.
-  Triggers: "ESG report", "sustainability report", "TCFD", "GRI", "SASB", "CDP", "materiality assessment", "carbon footprint".
+description: "ESG(環境・社会・ガバナンス)レポート作成支援スキル。GRI、SASB、TCFD、CDP等の国際基準に準拠した サステナビリティレポート作成、マテリアリティ分析、KPI設定、データ収集・開示をサポート。 Use when creating sustainability reports, conducting materiality assessments, setting ESG targets, or preparing disclosures aligned with GRI, SASB, TCFD, CDP, or CSRD standards. Triggers: \"ESG report\", \"sustainability report\", \"TCFD\", \"GRI\", \"SASB\", \"CDP\", \"materiality assessment\", \"carbon footprint\"."
 ---
 
 # ESG Reporter（ESGレポート作成支援）

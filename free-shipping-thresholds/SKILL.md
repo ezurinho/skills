@@ -2,7 +2,7 @@
 name: free-shipping-thresholds
 description: "Motivate larger orders by showing a progress bar toward free shipping and nudging customers to add more items to qualify"
 category: fulfillment-shipping
-risk: safe
+risk: low
 source: curated
 date_added: "2026-03-12"
 tags: [free-shipping, threshold, upsell, progress-indicator, cart, shipping-rules]

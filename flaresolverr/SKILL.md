@@ -1,11 +1,6 @@
 ---
 name: flaresolverr
-description: >-
-  Use FlareSolverr for readiness checks, authorized browser-backed GET or POST
-  requests when Cloudflare or DDoS-GUARD presents a browser challenge, and
-  session management on a private service, including flaresolverr-cli requests.
-  Do not use for ordinary static retrieval, authentication
-  bypass or access to restricted content without permission.
+description: Use FlareSolverr for readiness checks, authorized browser-backed GET or POST requests when Cloudflare or DDoS-GUARD presents a browser challenge, and session management on a private service, including flaresolverr-cli requests. Do not use for ordinary static retrieval, authentication bypass or access to restricted content without permission.
 license: MIT
 compatibility: Python 3.8+ standard library and a private FlareSolverr instance.
 metadata:

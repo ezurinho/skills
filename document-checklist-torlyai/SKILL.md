@@ -1,21 +1,14 @@
 ---
 name: document-checklist-torlyai
 title: /document-checklist
-description: 'Generates a personalised document checklist for a France Schengen visa
+description: "'Generates a personalised document checklist for a France Schengen visa application based on the applicant''s purpose, family composition, sponsor situation, and prior visa history. Outputs a printable, ordered list organised by section (Identity / Purpose / Financial / Insurance / Accommodation / Special-cases). Use when the user asks \"what documents do I need\", \"checklist for my application\", or has finished /start-here and is ready to gather documents. (Schengen-master skills)'"
 
-  application based on the applicant''s purpose, family composition,
 
-  sponsor situation, and prior visa history. Outputs a printable,
 
-  ordered list organised by section (Identity / Purpose / Financial /
 
-  Insurance / Accommodation / Special-cases). Use when the user asks
 
-  "what documents do I need", "checklist for my application", or has
 
-  finished /start-here and is ready to gather documents.
 
-  (Schengen-master skills)'
 author: torlyai
 author_url: https://github.com/torlyai/Schengen-master/tree/main/skills/document-checklist
 license: MIT

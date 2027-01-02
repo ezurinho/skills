@@ -1,16 +1,11 @@
 ---
 name: fathom-webhooks-events
-description: 'Configure Fathom webhooks for real-time meeting notifications.
+description: "'Configure Fathom webhooks for real-time meeting notifications. Use when setting up automated meeting processing, receiving real-time transcripts, or triggering workflows when meetings complete. Trigger with phrases like \"fathom webhook\", \"fathom notifications\", \"fathom real-time\", \"fathom event handler\". '"
 
-  Use when setting up automated meeting processing, receiving real-time
 
-  transcripts, or triggering workflows when meetings complete.
 
-  Trigger with phrases like "fathom webhook", "fathom notifications",
 
-  "fathom real-time", "fathom event handler".
 
-  '
 allowed-tools: Read, Write, Edit, Bash(curl:*)
 version: 1.7.0
 license: MIT

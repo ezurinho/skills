@@ -1,8 +1,6 @@
 ---
 name: early-childhood-education-metrics-review
-description: |
-  Track, interpret and act on the outcome metrics that matter for a early years educator.
-  TRIGGERS - Use when a early years educator needs a metrics & outcomes review for young children and their families in a nursery or early years setting.
+description: Track, interpret and act on the outcome metrics that matter for a early years educator. TRIGGERS - Use when a early years educator needs a metrics & outcomes review for young children and their families in a nursery or early years setting.
 category: Early Childhood Education
 license: MIT
 version: 1.0

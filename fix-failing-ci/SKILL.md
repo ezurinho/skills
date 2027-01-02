@@ -1,8 +1,6 @@
 ---
 name: fix-failing-ci
-description: 'Get a failing CI pipeline green: find the first real failure (not the cascade), classify
-  it (code, test, environment, flake), apply the minimal fix, and state what would prove it. Use when
-  a build goes red.'
+description: "'Get a failing CI pipeline green: find the first real failure (not the cascade), classify it (code, test, environment, flake), apply the minimal fix, and state what would prove it. Use when a build goes red.'"
 ---
 
 # fix-failing-ci

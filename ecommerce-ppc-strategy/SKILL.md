@@ -1,8 +1,6 @@
 ---
 name: ecommerce-ppc-strategy
-description: |
-  Design ecommerce PPC strategies across platforms.
-  TRIGGERS - Use when user needs help with ecommerce-ppc-strategy related tasks.
+description: Design ecommerce PPC strategies across platforms. TRIGGERS - Use when user needs help with ecommerce-ppc-strategy related tasks.
 category: Ecommerce
 version: 1.0
 ---

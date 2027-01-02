@@ -1,12 +1,6 @@
 ---
 name: elevenlabs-performance-tuning
-description: |
-  Optimize ElevenLabs TTS latency with model selection, streaming, caching, and
-  audio format tuning. Use when experiencing slow TTS responses, implementing
-  real-time voice features, or optimizing audio generation throughput.
-  Trigger with "elevenlabs performance", "optimize elevenlabs", "elevenlabs
-  latency", "elevenlabs slow", "fast TTS", "reduce elevenlabs latency", or
-  "TTS streaming".
+description: Optimize ElevenLabs TTS latency with model selection, streaming, caching, and audio format tuning. Use when experiencing slow TTS responses, implementing real-time voice features, or optimizing audio generation throughput. Trigger with "elevenlabs performance", "optimize elevenlabs", "elevenlabs latency", "elevenlabs slow", "fast TTS", "reduce elevenlabs latency", or "TTS streaming".
 allowed-tools: Read, Write, Edit
 version: 1.6.0
 license: MIT

@@ -1,8 +1,6 @@
 ---
 name: food-import-export
-description: |
-  Guide food import/export with compliance.
-  TRIGGERS - Use when user needs help with food-import-export related tasks.
+description: Guide food import/export with compliance. TRIGGERS - Use when user needs help with food-import-export related tasks.
 category: Food & Beverage
 version: 1.0
 ---

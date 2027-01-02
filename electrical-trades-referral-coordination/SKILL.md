@@ -1,8 +1,6 @@
 ---
 name: electrical-trades-referral-coordination
-description: |
-  Refer homeowners, businesses and contractors onward and coordinate with other professionals and services.
-  TRIGGERS - Use when a electrician needs a referral & coordination for homeowners, businesses and contractors in homes, sites and commercial premises.
+description: Refer homeowners, businesses and contractors onward and coordinate with other professionals and services. TRIGGERS - Use when a electrician needs a referral & coordination for homeowners, businesses and contractors in homes, sites and commercial premises.
 category: Electrical Trades
 license: MIT
 version: 1.0

@@ -1,7 +1,6 @@
 ---
 name: emotional-regulation
-description: >-
-  Daily emotional regulation practices and anger management techniques. Use when someone overreacts to situations, struggles with emotional flooding, has anger episodes they regret, or wants to develop steadier emotional responses.
+description: Daily emotional regulation practices and anger management techniques. Use when someone overreacts to situations, struggles with emotional flooding, has anger episodes they regret, or wants to develop steadier emotional responses.
 metadata:
   category: mind
   tagline: >-

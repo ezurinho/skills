@@ -1,8 +1,6 @@
 ---
 name: electrical-trades-troubleshooting-guide
-description: |
-  Diagnose and resolve common problems a electrician meets in homes, sites and commercial premises.
-  TRIGGERS - Use when a electrician needs a troubleshooting & problem solving for homeowners, businesses and contractors in homes, sites and commercial premises.
+description: Diagnose and resolve common problems a electrician meets in homes, sites and commercial premises. TRIGGERS - Use when a electrician needs a troubleshooting & problem solving for homeowners, businesses and contractors in homes, sites and commercial premises.
 category: Electrical Trades
 license: MIT
 version: 1.0

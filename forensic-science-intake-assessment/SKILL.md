@@ -1,8 +1,6 @@
 ---
 name: forensic-science-intake-assessment
-description: |
-  Run a structured intake and initial assessment for police, courts and legal teams in laboratories and crime scenes.
-  TRIGGERS - Use when a forensic scientist needs a intake & initial assessment for police, courts and legal teams in laboratories and crime scenes.
+description: Run a structured intake and initial assessment for police, courts and legal teams in laboratories and crime scenes. TRIGGERS - Use when a forensic scientist needs a intake & initial assessment for police, courts and legal teams in laboratories and crime scenes.
 category: Forensic Science
 license: MIT
 version: 1.0

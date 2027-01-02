@@ -1,7 +1,6 @@
 ---
 name: flyio-reference-architecture
-description: >-
-  Design a Fly.io multi-region architecture with explicit routing, Machine, data, private-network, observability, and recovery boundaries. Use when reviewing a production topology. Trigger with: "architect app on Fly", "design multi-region Fly service", "review Fly platform topology".
+description: "Design a Fly.io multi-region architecture with explicit routing, Machine, data, private-network, observability, and recovery boundaries. Use when reviewing a production topology. Trigger with: \"architect app on Fly\", \"design multi-region Fly service\", \"review Fly platform topology\"."
 allowed-tools: Read, Grep, Write, Edit
 version: 2.0.0
 argument-hint: '[workload-regions-and-data-contract]'

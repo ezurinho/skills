@@ -1,8 +1,6 @@
 ---
 name: facilities-management-plan
-description: |
-  Design facilities management plans.
-  TRIGGERS - Use when user needs help with facilities-management-plan related tasks.
+description: Design facilities management plans. TRIGGERS - Use when user needs help with facilities-management-plan related tasks.
 category: Operations
 version: 1.0
 ---

@@ -1,8 +1,6 @@
 ---
 name: employment-law-professional-development
-description: |
-  Plan and evidence continuing professional development for a practising employment solicitor.
-  TRIGGERS - Use when a employment solicitor needs a continuing professional development plan for employees, employers and HR teams in a law firm and employment tribunals.
+description: Plan and evidence continuing professional development for a practising employment solicitor. TRIGGERS - Use when a employment solicitor needs a continuing professional development plan for employees, employers and HR teams in a law firm and employment tribunals.
 category: Employment Law
 license: MIT
 version: 1.0

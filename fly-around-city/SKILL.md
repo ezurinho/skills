@@ -3,7 +3,7 @@ name: fly-around-city
 description: Turns a city's name into a real 3D version of it that people fly through in the browser, with real buildings, streets, water, trees, traffic and weather, using the flyaroundbkk map pipeline and Three.js engine. Use this whenever someone wants "this for my city", a 3D Rotterdam, Miami or Singapore, a flyable or explorable city, or wants to add landmarks to one, change what flies, fix a city that looks wrong, or put one online, even if they never say "pipeline" or "skill".
 license: MIT
 category: game-development
-risk: safe
+risk: low
 source_repo: pk-code-pk/flyaroundbkk
 source_type: community
 source: https://github.com/pk-code-pk/flyaroundbkk/tree/d8bcd562d879fd5d26343ec099de0c035b338ce8/.claude/skills/fly-around-city

@@ -1,8 +1,6 @@
 ---
 name: environmental-consulting-stakeholder-presentation
-description: |
-  Present environmental consultant findings and proposals to decision-makers and stakeholders.
-  TRIGGERS - Use when a environmental consultant needs a stakeholder presentation for developers, industries and regulators in client sites and consultancy offices.
+description: Present environmental consultant findings and proposals to decision-makers and stakeholders. TRIGGERS - Use when a environmental consultant needs a stakeholder presentation for developers, industries and regulators in client sites and consultancy offices.
 category: Environmental Consulting
 license: MIT
 version: 1.0

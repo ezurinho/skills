@@ -1,13 +1,6 @@
 ---
 name: fabric-data-agent-perf-remediate
-description: >-
-  Diagnose and resolve Microsoft Fabric Data Agent performance issues including slow query
-  generation, capacity throttling (HTTP 430), Spark session startup delays, KQL/SQL/DAX query
-  timeouts, data source misconfiguration, example query validation failures, resource profile
-  tuning, VOrder optimization, autotune settings, and Lakehouse table maintenance. Use when
-  asked to troubleshoot Fabric Data Agent response times, fix agent query accuracy, debug
-  Operations Agent playbook performance, resolve capacity SKU limits, optimize Spark compute
-  for agents, or diagnose Data Agent data source connection issues.
+description: Diagnose and resolve Microsoft Fabric Data Agent performance issues including slow query generation, capacity throttling (HTTP 430), Spark session startup delays, KQL/SQL/DAX query timeouts, data source misconfiguration, example query validation failures, resource profile tuning, VOrder optimization, autotune settings, and Lakehouse table maintenance. Use when asked to troubleshoot Fabric Data Agent response times, fix agent query accuracy, debug Operations Agent playbook performance, resolve capacity SKU limits, optimize Spark compute for agents, or diagnose Data Agent data source connection issues.
 license: Complete terms in LICENSE.txt
 ---
 # Fabric Data Agent Performance remediate

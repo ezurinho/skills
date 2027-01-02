@@ -1,12 +1,6 @@
 ---
 name: flat-isometric-motion
-description: >-
-  Draw playful looping flat-isometric SVG illustrations (hopping blocks, wallets, keyboards, mice, terminals,
-  coins) for websites and apps. 3D poses are re-projected to 2D paths every frame and animate live in the page
-  as an embeddable inline SVG + JS/CSS loop, with velocity-scaled Echo motion blur, reduced-motion support, and
-  a 60 rAF budget. Use for isometric / iso / dimetric UI illustrations, bold-outline flat-fill object loops,
-  SVG motion blur, 3D-to-2D projection in SVG, GSAP loops in a web page, or reviewing such a scene for stroke,
-  paint-order and loop-seam bugs. Optional: export the same scene as a deterministic 60fps H.264 MP4.
+description: "Draw playful looping flat-isometric SVG illustrations (hopping blocks, wallets, keyboards, mice, terminals, coins) for websites and apps. 3D poses are re-projected to 2D paths every frame and animate live in the page as an embeddable inline SVG + JS/CSS loop, with velocity-scaled Echo motion blur, reduced-motion support, and a 60 rAF budget. Use for isometric / iso / dimetric UI illustrations, bold-outline flat-fill object loops, SVG motion blur, 3D-to-2D projection in SVG, GSAP loops in a web page, or reviewing such a scene for stroke, paint-order and loop-seam bugs. Optional: export the same scene as a deterministic 60fps H.264 MP4."
 category: design
 author: julianromli
 license: MIT

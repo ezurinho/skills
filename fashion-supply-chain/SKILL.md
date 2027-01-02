@@ -1,8 +1,6 @@
 ---
 name: fashion-supply-chain
-description: |
-  Design fashion supply chains with sourcing.
-  TRIGGERS - Use when user needs help with fashion-supply-chain related tasks.
+description: Design fashion supply chains with sourcing. TRIGGERS - Use when user needs help with fashion-supply-chain related tasks.
 category: Fashion
 version: 1.0
 ---

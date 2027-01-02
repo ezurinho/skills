@@ -1,11 +1,6 @@
 ---
 name: frappe-code-review
-description: >-
-  Review code for any Frappe application — a checklist distilled from years of
-  engineering practice on correctness, security, performance, concurrency,
-  readability, API design, and testing. Use this when reviewing a diff, a PR, or
-  a piece of code for quality and security, or when you want a reviewer's
-  checklist grounded in hard-won Frappe/ERPNext lessons.
+description: Review code for any Frappe application — a checklist distilled from years of engineering practice on correctness, security, performance, concurrency, readability, API design, and testing. Use this when reviewing a diff, a PR, or a piece of code for quality and security, or when you want a reviewer's checklist grounded in hard-won Frappe/ERPNext lessons.
 ---
 
 # Quality Code Review

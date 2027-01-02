@@ -1,8 +1,6 @@
 ---
 name: environmental-consulting-feedback-complaints
-description: |
-  Collect feedback from developers, industries and regulators and handle complaints fairly and visibly.
-  TRIGGERS - Use when a environmental consultant needs a feedback & complaints handling for developers, industries and regulators in client sites and consultancy offices.
+description: Collect feedback from developers, industries and regulators and handle complaints fairly and visibly. TRIGGERS - Use when a environmental consultant needs a feedback & complaints handling for developers, industries and regulators in client sites and consultancy offices.
 category: Environmental Consulting
 license: MIT
 version: 1.0

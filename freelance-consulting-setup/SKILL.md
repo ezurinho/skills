@@ -1,8 +1,6 @@
 ---
 name: freelance-consulting-setup
-description: |
-  Set up freelance consulting.
-  TRIGGERS - Use when user needs help with freelance-consulting-setup related tasks.
+description: Set up freelance consulting. TRIGGERS - Use when user needs help with freelance-consulting-setup related tasks.
 category: Freelance
 version: 1.0
 ---

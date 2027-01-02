@@ -1,7 +1,6 @@
 ---
 name: fastgen-validate
-description: >-
-  Validate NVIDIA FastGen integrations and training quality: numerical parity against reference implementations, seeded side-by-side media, gradient and trainability checks, checkpoint round trips and repository tests. Use it whenever a claim about correctness, parity or quality needs evidence.
+description: "Validate NVIDIA FastGen integrations and training quality: numerical parity against reference implementations, seeded side-by-side media, gradient and trainability checks, checkpoint round trips and repository tests. Use it whenever a claim about correctness, parity or quality needs evidence."
 license: Apache-2.0
 metadata:
   author: "Julius Berner <jberner@nvidia.com>"

@@ -1,8 +1,6 @@
 ---
 name: enterprise-sales-plan
-description: |
-  Plan enterprise sales strategies with long cycles.
-  TRIGGERS - Use when user needs help with enterprise-sales-plan related tasks.
+description: Plan enterprise sales strategies with long cycles. TRIGGERS - Use when user needs help with enterprise-sales-plan related tasks.
 category: Sales & Marketing
 version: 1.0
 ---

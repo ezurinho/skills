@@ -1,8 +1,6 @@
 ---
 name: franchise-agreement-template
-description: |
-  Create franchise agreement templates.
-  TRIGGERS - Use when user needs help with franchise-agreement-template related tasks.
+description: Create franchise agreement templates. TRIGGERS - Use when user needs help with franchise-agreement-template related tasks.
 category: Legal
 version: 1.0
 ---

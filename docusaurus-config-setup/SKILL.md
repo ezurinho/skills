@@ -1,15 +1,9 @@
 ---
 name: docusaurus-config-setup
-description: 'Configure docusaurus config setup operations. Auto-activating skill
-  for Technical Documentation.
+description: "'Configure docusaurus config setup operations. Auto-activating skill for Technical Documentation. Triggers on: docusaurus config setup, docusaurus config setup Part of the Technical Documentation skill category. Use when configuring systems or services. Trigger with phrases like \"docusaurus config setup\", \"docusaurus setup\", \"docusaurus\". '"
 
-  Triggers on: docusaurus config setup, docusaurus config setup
 
-  Part of the Technical Documentation skill category. Use when configuring systems
-  or services. Trigger with phrases like "docusaurus config setup", "docusaurus setup",
-  "docusaurus".
 
-  '
 allowed-tools: Read, Write, Edit, Bash(cmd:*), Grep
 version: 1.0.0
 license: MIT

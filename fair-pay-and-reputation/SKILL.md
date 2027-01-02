@@ -1,14 +1,6 @@
 ---
 name: fair-pay-and-reputation
-description: |
-  Use when the user is setting up payment or screening for a survey, OR has reputation problems on a platform.
-  Triggers: "how much should I pay survey respondents?" / "what's the right pay rate for Prolific/MTurk?" /
-  "should I pay screeners who fail?" / "my Turker reviews are bad" / "is this pay rate ethical?" /
-  "I want to avoid having workers avoid my study" / "I'm blocked from MTurk".
-  Two failure modes: under-paying (selects for low-quality respondents, professional survey-gamers drop out,
-  sample quietly degenerates); stiffing screened-out (reputation damage, future respondents avoid).
-  Different platforms have different pay-rate norms. Pay-even-when-screened is the basic ethical floor.
-  Not for: which platform (use platform-selection); what items to ask (use design-layer skills).
+description: "Use when the user is setting up payment or screening for a survey, OR has reputation problems on a platform. Triggers: \"how much should I pay survey respondents?\" / \"what's the right pay rate for Prolific/MTurk?\" / \"should I pay screeners who fail?\" / \"my Turker reviews are bad\" / \"is this pay rate ethical?\" / \"I want to avoid having workers avoid my study\" / \"I'm blocked from MTurk\". Two failure modes: under-paying (selects for low-quality respondents, professional survey-gamers drop out, sample quietly degenerates); stiffing screened-out (reputation damage, future respondents avoid). Different platforms have different pay-rate norms. Pay-even-when-screened is the basic ethical floor. Not for: which platform (use platform-selection); what items to ask (use design-layer skills)."
 source_book: "Survey Curious? Start-Up Guide" — Bergman, Chinco, Hartzmark, Sussman (2020)
 source_chapter: §3.3, §3.4
 tags: [survey, payment, reputation, ethics, turkerview]

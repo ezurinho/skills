@@ -1,8 +1,6 @@
 ---
 name: forestry-management-tools-equipment-checklist
-description: |
-  Select, check and maintain the tools and equipment a forest manager relies on.
-  TRIGGERS - Use when a forest manager needs a tools & equipment checklist for timber buyers, landowners and conservation bodies in forests and woodland estates.
+description: Select, check and maintain the tools and equipment a forest manager relies on. TRIGGERS - Use when a forest manager needs a tools & equipment checklist for timber buyers, landowners and conservation bodies in forests and woodland estates.
 category: Forestry Management
 license: MIT
 version: 1.0

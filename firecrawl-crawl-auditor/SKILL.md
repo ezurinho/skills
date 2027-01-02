@@ -1,11 +1,6 @@
 ---
 name: firecrawl-crawl-auditor
-description: |
-  Find out which pages of a finished Firecrawl crawl, batch or scrape can be used, and leave a CSV that says
-  keep, drop, retry or check for every URL. Catches login walls, error pages, empty and duplicate pages, cut-off
-  PDFs and missing pages that hide behind "completed". Reads a saved result, or fetches one by job ID at no credit
-  cost. Use when a crawl looks short, before loading pages into a search index, or when answers cite junk pages.
-  Trigger with "did the crawl get everything", "why are pages missing" or "audit this Firecrawl job".
+description: Find out which pages of a finished Firecrawl crawl, batch or scrape can be used, and leave a CSV that says keep, drop, retry or check for every URL. Catches login walls, error pages, empty and duplicate pages, cut-off PDFs and missing pages that hide behind "completed". Reads a saved result, or fetches one by job ID at no credit cost. Use when a crawl looks short, before loading pages into a search index, or when answers cite junk pages. Trigger with "did the crawl get everything", "why are pages missing" or "audit this Firecrawl job".
 allowed-tools: Read, Glob, Bash(python3:*)
 version: 2.0.0
 author: Jeremy Longshore <jeremy@intentsolutions.io>

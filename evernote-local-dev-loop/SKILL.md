@@ -1,16 +1,11 @@
 ---
 name: evernote-local-dev-loop
-description: 'Set up efficient local development workflow for Evernote integrations.
+description: "'Set up efficient local development workflow for Evernote integrations. Use when configuring dev environment, setting up sandbox testing, or optimizing development iteration speed. Trigger with phrases like \"evernote dev setup\", \"evernote local development\", \"evernote sandbox\", \"test evernote locally\". '"
 
-  Use when configuring dev environment, setting up sandbox testing,
 
-  or optimizing development iteration speed.
 
-  Trigger with phrases like "evernote dev setup", "evernote local development",
 
-  "evernote sandbox", "test evernote locally".
 
-  '
 allowed-tools: Read, Write, Edit, Bash(npm:*), Bash(node:*), Grep
 version: 1.13.0
 license: MIT

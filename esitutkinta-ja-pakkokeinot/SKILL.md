@@ -1,16 +1,6 @@
 ---
 name: esitutkinta-ja-pakkokeinot
-description: >
-  Esitutkinta ja pakkokeinot Suomen rikosprosessissa (esitutkintalaki
-  805/2011, pakkokeinolaki 806/2011) avustajan näkökulmasta. Käytä tätä
-  skilliä, kun päämies on saanut kutsun kuulusteluun tai tiedon
-  rikosepäilystä, valmistaudutaan kuulusteluun, arvioidaan pidätyksen tai
-  vangitsemisvaatimuksen edellytyksiä, kotietsinnän tai takavarikon
-  laillisuutta, laaditaan loppulausuntoa tai pyydetään tutkintatoimia tai
-  esitutkinnan rajoittamista. Käytä myös asianomistajan avustamiseen
-  esitutkinnassa. Triggeröi sanoista: esitutkinta, kuulustelu, rikosepäily,
-  epäilty, kiinniotto, pidätys, vangitseminen, kotietsintä, takavarikko,
-  matkustuskielto, salainen pakkokeino, loppulausunto, tutkinnanjohtaja.
+description: "Esitutkinta ja pakkokeinot Suomen rikosprosessissa (esitutkintalaki 805/2011, pakkokeinolaki 806/2011) avustajan näkökulmasta. Käytä tätä skilliä, kun päämies on saanut kutsun kuulusteluun tai tiedon rikosepäilystä, valmistaudutaan kuulusteluun, arvioidaan pidätyksen tai vangitsemisvaatimuksen edellytyksiä, kotietsinnän tai takavarikon laillisuutta, laaditaan loppulausuntoa tai pyydetään tutkintatoimia tai esitutkinnan rajoittamista. Käytä myös asianomistajan avustamiseen esitutkinnassa. Triggeröi sanoista: esitutkinta, kuulustelu, rikosepäily, epäilty, kiinniotto, pidätys, vangitseminen, kotietsintä, takavarikko, matkustuskielto, salainen pakkokeino, loppulausunto, tutkinnanjohtaja."
 ---
 
 # Esitutkinta ja pakkokeinot — avustajan työkalu

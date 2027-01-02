@@ -1,8 +1,6 @@
 ---
 name: estate-agency-progress-review
-description: |
-  Review progress for home sellers, buyers and landlords against their plan and adjust it with evidence.
-  TRIGGERS - Use when a estate agent needs a progress review & adjustment for home sellers, buyers and landlords in estate agency offices and properties.
+description: Review progress for home sellers, buyers and landlords against their plan and adjust it with evidence. TRIGGERS - Use when a estate agent needs a progress review & adjustment for home sellers, buyers and landlords in estate agency offices and properties.
 category: Estate Agency
 license: MIT
 version: 1.0

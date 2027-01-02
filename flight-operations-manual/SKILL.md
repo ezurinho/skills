@@ -1,8 +1,6 @@
 ---
 name: flight-operations-manual
-description: |
-  Create flight operations manuals with procedures.
-  TRIGGERS - Use when user needs help with flight-operations-manual related tasks.
+description: Create flight operations manuals with procedures. TRIGGERS - Use when user needs help with flight-operations-manual related tasks.
 category: Aviation
 version: 1.0
 ---

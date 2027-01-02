@@ -1,8 +1,6 @@
 ---
 name: emergency-medicine-scheduling-workload
-description: |
-  Plan schedules, caseloads and turnaround times for a emergency physician in a hospital emergency department.
-  TRIGGERS - Use when a emergency physician needs a scheduling & workload management for patients arriving with acute illness or injury in a hospital emergency department.
+description: Plan schedules, caseloads and turnaround times for a emergency physician in a hospital emergency department. TRIGGERS - Use when a emergency physician needs a scheduling & workload management for patients arriving with acute illness or injury in a hospital emergency department.
 category: Emergency Medicine
 license: MIT
 version: 1.0

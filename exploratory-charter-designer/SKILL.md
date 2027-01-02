@@ -1,12 +1,6 @@
 ---
 name: exploratory-charter-designer
-description: >-
-  Design session-based exploratory testing charters with a mission, target areas,
-  heuristics (SFDPOT, FEW HICCUPPS) and a timebox, plus a session report template.
-  Use when a tester says "write exploratory charters for this feature",
-  "plan an exploratory session", "what should we explore before release", or describes a
-  risky area. Produces charters and a report template as a draft that stops for human
-  review.
+description: Design session-based exploratory testing charters with a mission, target areas, heuristics (SFDPOT, FEW HICCUPPS) and a timebox, plus a session report template. Use when a tester says "write exploratory charters for this feature", "plan an exploratory session", "what should we explore before release", or describes a risky area. Produces charters and a report template as a draft that stops for human review.
 license: MIT
 metadata:
   author: TheTestingAcademy

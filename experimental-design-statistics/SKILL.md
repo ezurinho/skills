@@ -1,6 +1,6 @@
 ---
 id: experimental-design-statistics
-name: Experimental Design
+name: experimental-design-statistics
 category: experimental_design
 short-description: Design genomics experiments with power analysis, sample size estimation, batch design, and multiple testing correction.
 detailed-description: Guide statistical experimental design for genomics studies including power analysis, sample size estimation, batch-balanced layouts, and multiple testing correction. Use when planning new experiments, justifying sample sizes for grants, optimizing budget constraints (depth vs. replicates), or designing batch structures. Supports RNA-seq, ATAC-seq, scRNA-seq, ChIP-seq, methylation, and proteomics. Includes pilot data-based power estimation, optimal batch assignment algorithms, and modern multiple testing methods (IHW, adaptive shrinkage). Best for pre-experiment planning with 4+ samples per group.

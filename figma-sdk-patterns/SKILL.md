@@ -1,16 +1,11 @@
 ---
 name: figma-sdk-patterns
-description: 'Production-ready patterns for the Figma REST API and Plugin API.
+description: "'Production-ready patterns for the Figma REST API and Plugin API. Use when building reusable Figma client wrappers, extracting design tokens, traversing node trees, or creating typed API helpers. Trigger with phrases like \"figma patterns\", \"figma best practices\", \"figma client wrapper\", \"figma typed API\". '"
 
-  Use when building reusable Figma client wrappers, extracting design tokens,
 
-  traversing node trees, or creating typed API helpers.
 
-  Trigger with phrases like "figma patterns", "figma best practices",
 
-  "figma client wrapper", "figma typed API".
 
-  '
 allowed-tools: Read, Write, Edit
 version: 1.7.0
 license: MIT

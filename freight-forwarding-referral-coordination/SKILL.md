@@ -1,8 +1,6 @@
 ---
 name: freight-forwarding-referral-coordination
-description: |
-  Refer importers, exporters and carriers onward and coordinate with other professionals and services.
-  TRIGGERS - Use when a freight forwarder needs a referral & coordination for importers, exporters and carriers in freight offices, ports and airports.
+description: Refer importers, exporters and carriers onward and coordinate with other professionals and services. TRIGGERS - Use when a freight forwarder needs a referral & coordination for importers, exporters and carriers in freight offices, ports and airports.
 category: Freight Forwarding
 license: MIT
 version: 1.0

@@ -1,5 +1,5 @@
 ---
-name: dynamic-film-studio
+name: dynamiccode-agent__dynamic-film-studio
 description: Direct and write production-ready Seedance 2.5 video prompts for cinematic scenes, continuous takes, trailers, UGC, product films, dialogue, and physics-heavy action. Use when a user wants to create, improve, diagnose, or adapt a Seedance prompt or plan reference-driven AI video generation.
 ---
 

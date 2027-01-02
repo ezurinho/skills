@@ -1,8 +1,6 @@
 ---
 name: fleet-management-professional-development
-description: |
-  Plan and evidence continuing professional development for a practising fleet manager.
-  TRIGGERS - Use when a fleet manager needs a continuing professional development plan for businesses operating vehicle fleets and their drivers in transport depots and offices.
+description: Plan and evidence continuing professional development for a practising fleet manager. TRIGGERS - Use when a fleet manager needs a continuing professional development plan for businesses operating vehicle fleets and their drivers in transport depots and offices.
 category: Fleet Management
 license: MIT
 version: 1.0

@@ -1,17 +1,7 @@
 ---
 name: exhaustion-reversal
-description: |
-  When a move on NSE/BSE has run out of buyers or sellers. exhaustion.py scores a vertical run-up
-  0-100 (stretch above the 20/50/200 DMA, acceleration, run length, range/volume blow-off, late
-  gaps, upper-circuit streaks, price-band cuts), labels it extended, climax or reversal confirmed,
-  and plans the exit: scale out and trail with a GTT if you hold, or short only via stock futures or
-  puts on F&O names after a trigger, sized in lots. Also finds selling-exhaustion hammers for long
-  entries, judges whether a stock failed to react to news, and scans a universe with F&O tags.
+description: "When a move on NSE/BSE has run out of buyers or sellers. exhaustion.py scores a vertical run-up 0-100 (stretch above the 20/50/200 DMA, acceleration, run length, range/volume blow-off, late gaps, upper-circuit streaks, price-band cuts), labels it extended, climax or reversal confirmed, and plans the exit: scale out and trail with a GTT if you hold, or short only via stock futures or puts on F&O names after a trigger, sized in lots. Also finds selling-exhaustion hammers for long entries, judges whether a stock failed to react to news, and scans a universe with F&O tags. Use when the user asks: \"is this stock parabolic\", \"has the rally topped\", \"my stock hit upper circuit five days running, should I sell\", \"how do I book profit on a multibagger\", \"can I short this\", \"short a stock that ran up 80%\", \"capitulation or hammer setup\", \"selling exhaustion\", \"results were good but the stock fell, what does it mean\", or wants a blow-off top scan."
 
-  Use when the user asks: "is this stock parabolic", "has the rally topped", "my stock hit upper
-  circuit five days running, should I sell", "how do I book profit on a multibagger", "can I short
-  this", "short a stock that ran up 80%", "capitulation or hammer setup", "selling exhaustion",
-  "results were good but the stock fell, what does it mean", or wants a blow-off top scan.
 ---
 
 # Exhaustion & Reversal (NSE/BSE)

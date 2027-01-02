@@ -1,8 +1,6 @@
 ---
 name: emergency-medicine-stakeholder-presentation
-description: |
-  Present emergency physician findings and proposals to decision-makers and stakeholders.
-  TRIGGERS - Use when a emergency physician needs a stakeholder presentation for patients arriving with acute illness or injury in a hospital emergency department.
+description: Present emergency physician findings and proposals to decision-makers and stakeholders. TRIGGERS - Use when a emergency physician needs a stakeholder presentation for patients arriving with acute illness or injury in a hospital emergency department.
 category: Emergency Medicine
 license: MIT
 version: 1.0

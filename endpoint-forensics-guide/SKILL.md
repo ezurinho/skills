@@ -1,5 +1,5 @@
 ---
-name: SEC-079-endpoint-forensics-guide
+name: endpoint-forensics-guide
 description: "Generated Conversational skill for Cybersecurity. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

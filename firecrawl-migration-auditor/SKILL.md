@@ -1,11 +1,6 @@
 ---
 name: firecrawl-migration-auditor
-description: |
-  Find and fix Firecrawl code that broke when Firecrawl shut down API v1 and /extract in December 2026. Reports
-  each dead or changed call by file and line with its replacement, lists v2 changes that raise no error, makes
-  the edits you approve, and runs again to show what was fixed. Use when Firecrawl calls return HTTP 410 or
-  ENDPOINT_REMOVED, fail only sometimes, or before an SDK upgrade. Trigger with "Firecrawl returns 410", "is our
-  Firecrawl code still v1" or "migrate us off Firecrawl extract".
+description: Find and fix Firecrawl code that broke when Firecrawl shut down API v1 and /extract in December 2026. Reports each dead or changed call by file and line with its replacement, lists v2 changes that raise no error, makes the edits you approve, and runs again to show what was fixed. Use when Firecrawl calls return HTTP 410 or ENDPOINT_REMOVED, fail only sometimes, or before an SDK upgrade. Trigger with "Firecrawl returns 410", "is our Firecrawl code still v1" or "migrate us off Firecrawl extract".
 allowed-tools: Read, Edit, Glob, Bash(python3:*)
 version: 2.0.0
 author: Jeremy Longshore <jeremy@intentsolutions.io>

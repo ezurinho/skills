@@ -1,5 +1,5 @@
 ---
-name: excel
+name: excel-1kl
 description: Use when you need to work with Excel files from Clawdbot, including reading, writing, analyzing data, creating charts, and manipulating spreadsheets.
 ---
 

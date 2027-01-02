@@ -1,8 +1,6 @@
 ---
 name: english-language-teaching-follow-up-maintenance
-description: |
-  Plan follow-up and maintenance so gains for learners of English of all ages and levels are checked and sustained.
-  TRIGGERS - Use when a English language teacher needs a follow-up & maintenance schedule for learners of English of all ages and levels in a language school, classroom or online.
+description: Plan follow-up and maintenance so gains for learners of English of all ages and levels are checked and sustained. TRIGGERS - Use when a English language teacher needs a follow-up & maintenance schedule for learners of English of all ages and levels in a language school, classroom or online.
 category: English Language Teaching
 license: MIT
 version: 1.0

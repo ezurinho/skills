@@ -1,8 +1,6 @@
 ---
 name: food-blog-writer
-description: |
-  Write food blog content with recipes and stories.
-  TRIGGERS - Use when user needs help with food-blog-writer related tasks.
+description: Write food blog content with recipes and stories. TRIGGERS - Use when user needs help with food-blog-writer related tasks.
 category: Food & Beverage
 version: 1.0
 ---

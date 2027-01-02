@@ -1,8 +1,6 @@
 ---
 name: family-budget-planner
-description: |
-  Plan family budgets.
-  TRIGGERS - Use when user needs help with family-budget-planner related tasks.
+description: Plan family budgets. TRIGGERS - Use when user needs help with family-budget-planner related tasks.
 category: Parenting
 version: 1.0
 ---

@@ -1,8 +1,6 @@
 ---
 name: environmental-law-supplies-procurement
-description: |
-  Specify, source and manage the supplies and materials used in a law firm and planning inquiries.
-  TRIGGERS - Use when a environmental solicitor needs a supplies & procurement for developers, businesses and community groups in a law firm and planning inquiries.
+description: Specify, source and manage the supplies and materials used in a law firm and planning inquiries. TRIGGERS - Use when a environmental solicitor needs a supplies & procurement for developers, businesses and community groups in a law firm and planning inquiries.
 category: Environmental Law
 license: MIT
 version: 1.0

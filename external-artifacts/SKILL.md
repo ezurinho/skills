@@ -1,7 +1,6 @@
 ---
 name: external-artifacts
-description: >-
-  Создание, сборка, разборка и проверка внешних обработок EPF и отчётов ERF.
+description: Создание, сборка, разборка и проверка внешних обработок EPF и отчётов ERF.
 allowed-tools:
   - Read
   - Glob

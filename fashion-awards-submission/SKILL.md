@@ -1,8 +1,6 @@
 ---
 name: fashion-awards-submission
-description: |
-  Write fashion awards submissions.
-  TRIGGERS - Use when user needs help with fashion-awards-submission related tasks.
+description: Write fashion awards submissions. TRIGGERS - Use when user needs help with fashion-awards-submission related tasks.
 category: Fashion
 version: 1.0
 ---

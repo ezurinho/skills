@@ -1,8 +1,6 @@
 ---
 name: environmental-consulting-compliance-checklist
-description: |
-  Check work in client sites and consultancy offices against the laws, standards and codes that govern a environmental consultant.
-  TRIGGERS - Use when a environmental consultant needs a compliance & standards checklist for developers, industries and regulators in client sites and consultancy offices.
+description: Check work in client sites and consultancy offices against the laws, standards and codes that govern a environmental consultant. TRIGGERS - Use when a environmental consultant needs a compliance & standards checklist for developers, industries and regulators in client sites and consultancy offices.
 category: Environmental Consulting
 license: MIT
 version: 1.0

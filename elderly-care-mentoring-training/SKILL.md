@@ -1,8 +1,6 @@
 ---
 name: elderly-care-mentoring-training
-description: |
-  Train and mentor junior colleagues toward competent, safe elderly care worker and nurse practice.
-  TRIGGERS - Use when a elderly care worker and nurse needs a mentoring & training junior staff for older people and their families in care homes and people's own homes.
+description: Train and mentor junior colleagues toward competent, safe elderly care worker and nurse practice. TRIGGERS - Use when a elderly care worker and nurse needs a mentoring & training junior staff for older people and their families in care homes and people's own homes.
 category: Elderly Care
 license: MIT
 version: 1.0

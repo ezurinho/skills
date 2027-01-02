@@ -1,5 +1,5 @@
 ---
-name: webflow-mcp:flowkit-naming
+name: flowkit-naming
 description: Apply Flowkit CSS naming system in Webflow. Use when creating classes, auditing existing naming, or building new components following Flowkit conventions. Flowkit is Webflow's official CSS framework with utility-first approach. Runs headlessly against a page ID — no Designer connection required, except for the optional live-canvas conveniences (current page, interactive element selection).
 mcp-version: 2.0.1
 ---

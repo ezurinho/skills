@@ -1,8 +1,6 @@
 ---
 name: food-product-launch
-description: |
-  Launch food products with marketing and distribution.
-  TRIGGERS - Use when user needs help with food-product-launch related tasks.
+description: Launch food products with marketing and distribution. TRIGGERS - Use when user needs help with food-product-launch related tasks.
 category: Food & Beverage
 version: 1.0
 ---

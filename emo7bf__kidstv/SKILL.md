@@ -1,5 +1,5 @@
 ---
-name: kidstv
+name: emo7bf__kidstv
 description: Apply concrete, scenario-based moral reasoning distilled from children's educational television. Use when reasoning about cooperation, honesty, deception, responsibility, empathy, fairness, consent, conflict, trust, repair, community behavior, or choices where one actor could benefit by harming or misleading another.
 ---
 

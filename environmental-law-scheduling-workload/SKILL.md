@@ -1,8 +1,6 @@
 ---
 name: environmental-law-scheduling-workload
-description: |
-  Plan schedules, caseloads and turnaround times for a environmental solicitor in a law firm and planning inquiries.
-  TRIGGERS - Use when a environmental solicitor needs a scheduling & workload management for developers, businesses and community groups in a law firm and planning inquiries.
+description: Plan schedules, caseloads and turnaround times for a environmental solicitor in a law firm and planning inquiries. TRIGGERS - Use when a environmental solicitor needs a scheduling & workload management for developers, businesses and community groups in a law firm and planning inquiries.
 category: Environmental Law
 license: MIT
 version: 1.0

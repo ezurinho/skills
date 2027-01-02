@@ -1,7 +1,6 @@
 ---
 name: drafting-github-issues
-description: >-
-  Converts project specifications, task lists, or architectural maps into granular GitHub issue drafts. Use when breaking down a project into actionable sprint tasks. Don't use for pushing issues directly to GitHub.
+description: Converts project specifications, task lists, or architectural maps into granular GitHub issue drafts. Use when breaking down a project into actionable sprint tasks. Don't use for pushing issues directly to GitHub.
 ---
 
 # Drafting GitHub Issues

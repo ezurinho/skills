@@ -1,10 +1,6 @@
 ---
-name: anti-hallucination
-description: >
-  ALWAYS activate this skill. Apply these rules to every task regardless of domain.
-  This skill governs how Claude Code verifies information, writes code, references
-  documentation, and avoids fabricating functions, arguments, APIs, file paths,
-  data structures, or facts. These rules override any inclination to guess.
+name: dont-lie
+description: ALWAYS activate this skill. Apply these rules to every task regardless of domain. This skill governs how Claude Code verifies information, writes code, references documentation, and avoids fabricating functions, arguments, APIs, file paths, data structures, or facts. These rules override any inclination to guess.
 ---
 
 # Anti-Hallucination Protocol

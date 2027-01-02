@@ -1,8 +1,6 @@
 ---
 name: electrical-engineering-progress-review
-description: |
-  Review progress for energy, manufacturing and building clients against their plan and adjust it with evidence.
-  TRIGGERS - Use when a electrical engineer needs a progress review & adjustment for energy, manufacturing and building clients in design offices, plants and substations.
+description: Review progress for energy, manufacturing and building clients against their plan and adjust it with evidence. TRIGGERS - Use when a electrical engineer needs a progress review & adjustment for energy, manufacturing and building clients in design offices, plants and substations.
 category: Electrical Engineering
 license: MIT
 version: 1.0

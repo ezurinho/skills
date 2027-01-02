@@ -1,8 +1,6 @@
 ---
 name: electrical-engineering-service-plan
-description: |
-  Design a realistic, measurable service plan for energy, manufacturing and building clients as a electrical engineer.
-  TRIGGERS - Use when a electrical engineer needs a service plan design for energy, manufacturing and building clients in design offices, plants and substations.
+description: Design a realistic, measurable service plan for energy, manufacturing and building clients as a electrical engineer. TRIGGERS - Use when a electrical engineer needs a service plan design for energy, manufacturing and building clients in design offices, plants and substations.
 category: Electrical Engineering
 license: MIT
 version: 1.0

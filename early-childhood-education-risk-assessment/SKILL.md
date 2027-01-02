@@ -1,8 +1,6 @@
 ---
 name: early-childhood-education-risk-assessment
-description: |
-  Identify, score and control the risks in work for young children and their families in a nursery or early years setting.
-  TRIGGERS - Use when a early years educator needs a risk assessment for young children and their families in a nursery or early years setting.
+description: Identify, score and control the risks in work for young children and their families in a nursery or early years setting. TRIGGERS - Use when a early years educator needs a risk assessment for young children and their families in a nursery or early years setting.
 category: Early Childhood Education
 license: MIT
 version: 1.0

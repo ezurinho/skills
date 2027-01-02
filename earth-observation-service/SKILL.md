@@ -1,8 +1,6 @@
 ---
 name: earth-observation-service
-description: |
-  Plan earth observation services.
-  TRIGGERS - Use when user needs help with earth-observation-service related tasks.
+description: Plan earth observation services. TRIGGERS - Use when user needs help with earth-observation-service related tasks.
 category: Space
 version: 1.0
 ---

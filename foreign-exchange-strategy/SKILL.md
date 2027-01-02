@@ -1,8 +1,6 @@
 ---
 name: foreign-exchange-strategy
-description: |
-  Design FX risk management strategies.
-  TRIGGERS - Use when user needs help with foreign-exchange-strategy related tasks.
+description: Design FX risk management strategies. TRIGGERS - Use when user needs help with foreign-exchange-strategy related tasks.
 category: Finance
 version: 1.0
 ---

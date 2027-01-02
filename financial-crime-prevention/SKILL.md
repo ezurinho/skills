@@ -1,8 +1,6 @@
 ---
 name: financial-crime-prevention
-description: |
-  Design financial crime prevention programs.
-  TRIGGERS - Use when user needs help with financial-crime-prevention related tasks.
+description: Design financial crime prevention programs. TRIGGERS - Use when user needs help with financial-crime-prevention related tasks.
 category: Banking
 version: 1.0
 ---

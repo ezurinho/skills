@@ -1,14 +1,6 @@
 ---
 name: "forecast-review-prep"
-description: >-
-  Builds a one-page pre-read for an upcoming forecast review, business review,
-  or operating review by pulling the calendar event, recent email and chat
-  discussion, attendee roles, and last cycle's open items into a structured
-  brief. Use when the user asks to "prep me for the forecast review", "build the
-  pre-read for the QBR", "brief me for the business review", "get me ready for
-  the operating review", or "what is still open from last cycle". Do NOT use for
-  anticipating specific questions (use stakeholder-qa-prep), building the
-  forecast itself, or general meeting prep.
+description: Builds a one-page pre-read for an upcoming forecast review, business review, or operating review by pulling the calendar event, recent email and chat discussion, attendee roles, and last cycle's open items into a structured brief. Use when the user asks to "prep me for the forecast review", "build the pre-read for the QBR", "brief me for the business review", "get me ready for the operating review", or "what is still open from last cycle". Do NOT use for anticipating specific questions (use stakeholder-qa-prep), building the forecast itself, or general meeting prep.
 metadata:
   icon: ChartMultiple
 license: MIT

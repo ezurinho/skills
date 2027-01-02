@@ -1,13 +1,6 @@
 ---
-name: esp-adf-skill
-description: >-
-  AI Skill for Espressif Audio Development Framework (ESP-ADF) firmware development. Used when users
-  need to create, modify, or debug audio/multimedia applications on ESP32 / ESP32-S2 / ESP32-S3 /
-  ESP32-C3 / ESP32-C6 / ESP32-C5 / ESP32-P4 SoCs, including audio playback, recording, streaming
-  (HTTP / HLS / FatFs / SPIFFS), codec decoding/encoding (MP3/AAC/FLAC/OGG/OPUS/AMR/WAV), audio
-  pipelines, peripherals, services (Wi-Fi/BT/OTA), and speech recognition integration.
-  Trigger words: "ESP-ADF", "esp-adf", "audio_pipeline", "i2s_stream", "mp3_decoder", "http_stream",
-  "音频", "音频流水线", "录音", "播放", "Espressif Audio", "ESP32 音频", "LyraT", "Korvo", "audio_board"
+name: esp-adf
+description: "AI Skill for Espressif Audio Development Framework (ESP-ADF) firmware development. Used when users need to create, modify, or debug audio/multimedia applications on ESP32 / ESP32-S2 / ESP32-S3 / ESP32-C3 / ESP32-C6 / ESP32-C5 / ESP32-P4 SoCs, including audio playback, recording, streaming (HTTP / HLS / FatFs / SPIFFS), codec decoding/encoding (MP3/AAC/FLAC/OGG/OPUS/AMR/WAV), audio pipelines, peripherals, services (Wi-Fi/BT/OTA), and speech recognition integration. Trigger words: \"ESP-ADF\", \"esp-adf\", \"audio_pipeline\", \"i2s_stream\", \"mp3_decoder\", \"http_stream\", \"音频\", \"音频流水线\", \"录音\", \"播放\", \"Espressif Audio\", \"ESP32 音频\", \"LyraT\", \"Korvo\", \"audio_board\""
 license: ESPRESSIF MIT
 metadata:
   author: Community

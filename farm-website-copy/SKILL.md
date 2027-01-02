@@ -1,8 +1,6 @@
 ---
 name: farm-website-copy
-description: |
-  Write farm website copy with story and product descriptions.
-  TRIGGERS - Use when user needs help with farm-website-copy related tasks.
+description: Write farm website copy with story and product descriptions. TRIGGERS - Use when user needs help with farm-website-copy related tasks.
 category: Agriculture
 version: 1.0
 ---

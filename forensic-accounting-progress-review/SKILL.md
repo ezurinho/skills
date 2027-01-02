@@ -1,8 +1,6 @@
 ---
 name: forensic-accounting-progress-review
-description: |
-  Review progress for courts, insurers and businesses investigating financial wrongdoing against their plan and adjust it with evidence.
-  TRIGGERS - Use when a forensic accountant needs a progress review & adjustment for courts, insurers and businesses investigating financial wrongdoing in an accountancy firm and legal proceedings.
+description: Review progress for courts, insurers and businesses investigating financial wrongdoing against their plan and adjust it with evidence. TRIGGERS - Use when a forensic accountant needs a progress review & adjustment for courts, insurers and businesses investigating financial wrongdoing in an accountancy firm and legal proceedings.
 category: Forensic Accounting
 license: MIT
 version: 1.0

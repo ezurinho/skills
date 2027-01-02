@@ -1,7 +1,6 @@
 ---
 name: flexport-deploy-integration
-description: >-
-  Deploy a Flexport REST, MCP, or webhook integration through provider-neutral canaries and rollback gates. Use when releasing credential, receiver, schema, or workflow changes. Trigger with: "deploy Flexport integration", "canary Flexport webhook", "roll back Flexport release".
+description: "Deploy a Flexport REST, MCP, or webhook integration through provider-neutral canaries and rollback gates. Use when releasing credential, receiver, schema, or workflow changes. Trigger with: \"deploy Flexport integration\", \"canary Flexport webhook\", \"roll back Flexport release\"."
 allowed-tools: Read, Grep, Write, Edit
 version: 2.0.0
 argument-hint: '[release-sha-and-surface]'

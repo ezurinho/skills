@@ -1,8 +1,6 @@
 ---
 name: food-processing-metrics-review
-description: |
-  Track, interpret and act on the outcome metrics that matter for a food production manager.
-  TRIGGERS - Use when a food production manager needs a metrics & outcomes review for retailers, wholesalers and consumers in food factories and processing plants.
+description: Track, interpret and act on the outcome metrics that matter for a food production manager. TRIGGERS - Use when a food production manager needs a metrics & outcomes review for retailers, wholesalers and consumers in food factories and processing plants.
 category: Food Processing
 license: MIT
 version: 1.0

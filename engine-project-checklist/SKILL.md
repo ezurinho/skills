@@ -1,8 +1,6 @@
 ---
 name: engine-project-checklist
-description: >-
-  Builds an engine project checklist from the stack and modules the user names.
-  Use when the user asks what to set up before gameplay work.
+description: Builds an engine project checklist from the stack and modules the user names. Use when the user asks what to set up before gameplay work.
 license: Apache-2.0
 metadata:
   category: gaming

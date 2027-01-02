@@ -1,8 +1,6 @@
 ---
 name: equipment-log
-description: |
-  Create equipment logs for tracking and maintenance.
-  TRIGGERS - Use when user needs help with equipment-log related tasks.
+description: Create equipment logs for tracking and maintenance. TRIGGERS - Use when user needs help with equipment-log related tasks.
 category: Manufacturing
 version: 1.0
 ---

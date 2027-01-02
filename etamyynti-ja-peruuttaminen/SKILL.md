@@ -1,16 +1,6 @@
 ---
 name: etamyynti-ja-peruuttaminen
-description: >
-  Etä- ja kotimyynnin tiedonantovelvollisuudet ja kuluttajan
-  peruuttamisoikeus (kuluttajansuojalaki 38/1978) sekä sopimaton ja
-  harhaanjohtava markkinointi. Käytä tätä skilliä, kun arvioidaan
-  verkkokaupan tai puhelinmyynnin ennakkotietoja, peruuttamisoikeutta ja
-  sen poikkeuksia, laaditaan peruuttamislomaketta tai -ohjetta,
-  arvioidaan markkinoinnin lainmukaisuutta tai laaditaan kuluttajalle
-  vastaus peruuttamistilanteessa. Triggeröi sanoista: etämyynti,
-  verkkokauppa, kotimyynti, peruuttamisoikeus, peruutusoikeus,
-  14 päivää, ennakkotiedot, tiedonantovelvollisuus, palautus,
-  markkinointi, sopimaton menettely, harhaanjohtava mainonta.
+description: "Etä- ja kotimyynnin tiedonantovelvollisuudet ja kuluttajan peruuttamisoikeus (kuluttajansuojalaki 38/1978) sekä sopimaton ja harhaanjohtava markkinointi. Käytä tätä skilliä, kun arvioidaan verkkokaupan tai puhelinmyynnin ennakkotietoja, peruuttamisoikeutta ja sen poikkeuksia, laaditaan peruuttamislomaketta tai -ohjetta, arvioidaan markkinoinnin lainmukaisuutta tai laaditaan kuluttajalle vastaus peruuttamistilanteessa. Triggeröi sanoista: etämyynti, verkkokauppa, kotimyynti, peruuttamisoikeus, peruutusoikeus, 14 päivää, ennakkotiedot, tiedonantovelvollisuus, palautus, markkinointi, sopimaton menettely, harhaanjohtava mainonta."
 ---
 
 # Etämyynti ja peruuttaminen — ennakkotiedot, peruutus ja markkinointi

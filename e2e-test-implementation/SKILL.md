@@ -1,9 +1,6 @@
 ---
 name: e2e-test-implementation
-description: |
-  Build end-to-end test scenarios using Playwright with Page Object Model pattern for complete
-  user workflow testing. Use when implementing E2E tests, browser automation, user flow testing,
-  UI testing, or testing critical paths from the user's perspective.
+description: Build end-to-end test scenarios using Playwright with Page Object Model pattern for complete user workflow testing. Use when implementing E2E tests, browser automation, user flow testing, UI testing, or testing critical paths from the user's perspective.
 ---
 
 # E2E Test Implementation

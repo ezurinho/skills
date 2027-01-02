@@ -1,8 +1,6 @@
 ---
 name: feature-benefit-translator
-description: |
-  Transform technical features into compelling customer benefits and value statements.
-  TRIGGERS - Use when user needs help with feature-benefit-translator related tasks.
+description: Transform technical features into compelling customer benefits and value statements. TRIGGERS - Use when user needs help with feature-benefit-translator related tasks.
 category: Sales & Marketing
 version: 1.0
 ---

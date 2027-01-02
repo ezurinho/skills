@@ -1,8 +1,6 @@
 ---
 name: follow-up-sequence-auto
-description: |
-  Design follow-up email sequences for auto sales leads.
-  TRIGGERS - Use when user needs help with follow-up-sequence-auto related tasks.
+description: Design follow-up email sequences for auto sales leads. TRIGGERS - Use when user needs help with follow-up-sequence-auto related tasks.
 category: Automotive
 version: 1.0
 ---

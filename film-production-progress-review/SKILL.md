@@ -1,8 +1,6 @@
 ---
 name: film-production-progress-review
-description: |
-  Review progress for production companies, cast, crew and financiers against their plan and adjust it with evidence.
-  TRIGGERS - Use when a film producer and production manager needs a progress review & adjustment for production companies, cast, crew and financiers in production offices and filming locations.
+description: Review progress for production companies, cast, crew and financiers against their plan and adjust it with evidence. TRIGGERS - Use when a film producer and production manager needs a progress review & adjustment for production companies, cast, crew and financiers in production offices and filming locations.
 category: Film Production
 license: MIT
 version: 1.0

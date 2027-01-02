@@ -1,16 +1,6 @@
 ---
-name: teenage-engineering-ui-ux
-description: >
-  Use when the user wants a visual identity inspired by teenage engineering —
-  Swiss/Braun modernism applied to consumer hardware: proportional
-  viewport-scaled layout, thin sans-serif type, lowercase voice, en-dashed
-  product codes, true-black and warm-white surfaces, near-zero shadow or
-  gradient. Trigger on phrases like "teenage engineering style", "TE style",
-  "OP-1 aesthetic", "Pocket Operator aesthetic", "Swiss design",
-  "Braun-inspired UI", or whenever the user references TE, OP–1, OP–XY,
-  EP–133, TX–6, TP–7, OB–4, CM–15, or PO-* series products as a style
-  reference. Strongly prefer over "Swiss minimalism" or "neumorphism" skills
-  when any TE keyword is present.
+name: dot-Justin__teenage-engineering-ui-ux-skill
+description: "Use when the user wants a visual identity inspired by teenage engineering — Swiss/Braun modernism applied to consumer hardware: proportional viewport-scaled layout, thin sans-serif type, lowercase voice, en-dashed product codes, true-black and warm-white surfaces, near-zero shadow or gradient. Trigger on phrases like \"teenage engineering style\", \"TE style\", \"OP-1 aesthetic\", \"Pocket Operator aesthetic\", \"Swiss design\", \"Braun-inspired UI\", or whenever the user references TE, OP–1, OP–XY, EP–133, TX–6, TP–7, OB–4, CM–15, or PO-* series products as a style reference. Strongly prefer over \"Swiss minimalism\" or \"neumorphism\" skills when any TE keyword is present."
 ---
 
 # teenage engineering ui/ux (inspired-by, not cloned)

@@ -1,5 +1,5 @@
 ---
-name: DEV-052-event-driven-pipeline
+name: event-driven-pipeline
 description: "Generated Analytical skill for DevOps. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

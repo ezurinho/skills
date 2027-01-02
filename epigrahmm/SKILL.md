@@ -1,5 +1,5 @@
 ---
-name: bioconductor-epigrahmm
+name: epigrahmm
 description: epigraHMM provides a set of tools for the analysis of epigenomic data based on hidden Markov Models. It contains two separate peak callers, one for consensus peaks from biological or technical replicates, and one for differential peaks from multi-replicate multi-condition experiments. In differential peak calling, epigraHMM provides window-specific posterior probabilities associated with every possible combinatorial pattern of read enrichment across conditions.
 when_to_use: Use when: Consensus and Differential Peak Calling With epigraHMM; ChIP-seq peak analysis (epigraHMM); ATAC-seq chromatin accessibility (epigraHMM). Not for: Requires biological replicates for statistical analysis; Requires R ≥ 3.5.0 and Bioconductor ≥ 3.16
 user-invocable: false

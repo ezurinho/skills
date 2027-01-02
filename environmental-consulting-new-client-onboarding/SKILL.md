@@ -1,8 +1,6 @@
 ---
 name: environmental-consulting-new-client-onboarding
-description: |
-  Onboard developers, industries and regulators smoothly into a environmental consultant's service in client sites and consultancy offices.
-  TRIGGERS - Use when a environmental consultant needs a new client onboarding pack for developers, industries and regulators in client sites and consultancy offices.
+description: Onboard developers, industries and regulators smoothly into a environmental consultant's service in client sites and consultancy offices. TRIGGERS - Use when a environmental consultant needs a new client onboarding pack for developers, industries and regulators in client sites and consultancy offices.
 category: Environmental Consulting
 license: MIT
 version: 1.0

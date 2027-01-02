@@ -1,8 +1,6 @@
 ---
 name: employment-law-handover-briefing
-description: |
-  Hand over employees, employers and HR teams or active work to another professional without losing critical detail.
-  TRIGGERS - Use when a employment solicitor needs a handover briefing for employees, employers and HR teams in a law firm and employment tribunals.
+description: Hand over employees, employers and HR teams or active work to another professional without losing critical detail. TRIGGERS - Use when a employment solicitor needs a handover briefing for employees, employers and HR teams in a law firm and employment tribunals.
 category: Employment Law
 license: MIT
 version: 1.0

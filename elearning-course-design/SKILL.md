@@ -1,8 +1,6 @@
 ---
 name: elearning-course-design
-description: |
-  Design e-learning courses.
-  TRIGGERS - Use when user needs help with elearning-course-design related tasks.
+description: Design e-learning courses. TRIGGERS - Use when user needs help with elearning-course-design related tasks.
 category: E-learning
 version: 1.0
 ---

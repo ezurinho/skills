@@ -1,28 +1,9 @@
 ---
 name: exam-notes-generator
-description: >
-  Use this skill whenever the user wants to generate study notes, revision material, 
-  summaries, cheatsheets, flashcards, or any exam-prep content from course material files.
-  Triggers on phrases like: "make notes", "create notes", "study notes", "exam notes",
-  "summarize my lecture", "notes from slides", "notes from PDF", "notes from this file",
-  "prepare me for exam", "revise this topic", "make a cheatsheet", or any request to
-  understand and extract structured knowledge from uploaded DOCX, PPTX, PPT, or PDF files.
+description: "Use this skill whenever the user wants to generate study notes, revision material, summaries, cheatsheets, flashcards, or any exam-prep content from course material files. Triggers on phrases like: \"make notes\", \"create notes\", \"study notes\", \"exam notes\", \"summarize my lecture\", \"notes from slides\", \"notes from PDF\", \"notes from this file\", \"prepare me for exam\", \"revise this topic\", \"make a cheatsheet\", or any request to understand and extract structured knowledge from uploaded DOCX, PPTX, PPT, or PDF files. This skill MUST be used when: - User uploads any course material (lecture slides, textbook chapters, handouts) and asks for notes, summaries, or exam prep - User provides a syllabus and wants topic-by-topic notes organized to it - User asks to \"go through\" a folder or set of files and create notes - All note content must come ONLY from the actual files — never hallucinated or assumed Supports: PDF (including scanned/image-based), DOCX, DOC, PPTX, PPT Extracts: Text, embedded images (diagrams, charts, figures), tables Outputs: Complete, compilable LaTeX (.tex) documents, one per module/unit Also triggers on: - \"solutions for these practice questions\" - \"solve the questions in this file\" - \"generate answers for the practice questions\""
 
-  This skill MUST be used when:
-  - User uploads any course material (lecture slides, textbook chapters, handouts) and
-    asks for notes, summaries, or exam prep
-  - User provides a syllabus and wants topic-by-topic notes organized to it
-  - User asks to "go through" a folder or set of files and create notes
-  - All note content must come ONLY from the actual files — never hallucinated or assumed
 
-  Supports: PDF (including scanned/image-based), DOCX, DOC, PPTX, PPT
-  Extracts: Text, embedded images (diagrams, charts, figures), tables
-  Outputs: Complete, compilable LaTeX (.tex) documents, one per module/unit
 
-  Also triggers on:
-  - "solutions for these practice questions"
-  - "solve the questions in this file"
-  - "generate answers for the practice questions"
 ---
 
 # Exam Notes Generator

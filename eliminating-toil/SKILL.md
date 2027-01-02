@@ -1,7 +1,6 @@
 ---
 name: eliminating-toil
-description: >-
-  Identify, measure, and eliminate toil using Google SRE definitions and automation strategy. Use when on-call is drowning in repetitive work, planning automation, or defending engineering time.
+description: Identify, measure, and eliminate toil using Google SRE definitions and automation strategy. Use when on-call is drowning in repetitive work, planning automation, or defending engineering time.
 ---
 
 # Eliminating Toil

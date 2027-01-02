@@ -1,8 +1,6 @@
 ---
 name: forestry-management-mentoring-training
-description: |
-  Train and mentor junior colleagues toward competent, safe forest manager practice.
-  TRIGGERS - Use when a forest manager needs a mentoring & training junior staff for timber buyers, landowners and conservation bodies in forests and woodland estates.
+description: Train and mentor junior colleagues toward competent, safe forest manager practice. TRIGGERS - Use when a forest manager needs a mentoring & training junior staff for timber buyers, landowners and conservation bodies in forests and woodland estates.
 category: Forestry Management
 license: MIT
 version: 1.0

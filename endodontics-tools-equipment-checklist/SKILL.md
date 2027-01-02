@@ -1,8 +1,6 @@
 ---
 name: endodontics-tools-equipment-checklist
-description: |
-  Select, check and maintain the tools and equipment a endodontist relies on.
-  TRIGGERS - Use when a endodontist needs a tools & equipment checklist for patients with dental pulp and root canal conditions in a dental practice and referral clinic.
+description: Select, check and maintain the tools and equipment a endodontist relies on. TRIGGERS - Use when a endodontist needs a tools & equipment checklist for patients with dental pulp and root canal conditions in a dental practice and referral clinic.
 category: Endodontics
 license: MIT
 version: 1.0

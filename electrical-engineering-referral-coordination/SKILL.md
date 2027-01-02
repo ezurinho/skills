@@ -1,8 +1,6 @@
 ---
 name: electrical-engineering-referral-coordination
-description: |
-  Refer energy, manufacturing and building clients onward and coordinate with other professionals and services.
-  TRIGGERS - Use when a electrical engineer needs a referral & coordination for energy, manufacturing and building clients in design offices, plants and substations.
+description: Refer energy, manufacturing and building clients onward and coordinate with other professionals and services. TRIGGERS - Use when a electrical engineer needs a referral & coordination for energy, manufacturing and building clients in design offices, plants and substations.
 category: Electrical Engineering
 license: MIT
 version: 1.0

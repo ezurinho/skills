@@ -1,8 +1,6 @@
 ---
 name: family-law-tools-equipment-checklist
-description: |
-  Select, check and maintain the tools and equipment a family law solicitor relies on.
-  TRIGGERS - Use when a family law solicitor needs a tools & equipment checklist for clients dealing with divorce, children and family finances in a law firm and family court.
+description: Select, check and maintain the tools and equipment a family law solicitor relies on. TRIGGERS - Use when a family law solicitor needs a tools & equipment checklist for clients dealing with divorce, children and family finances in a law firm and family court.
 category: Family Law
 license: MIT
 version: 1.0

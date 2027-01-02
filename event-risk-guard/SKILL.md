@@ -1,10 +1,6 @@
 ---
 name: event-risk-guard
-description: >-
-  Builds a blackout window around high-impact releases the user supplies (CPI,
-  FOMC, NFP, EIA crude inventories) and gives a go, reduce, or stand-aside call
-  for each planned trade. Use when the user asks whether a trade sits on an
-  economic release. Advisory only. It does not place trades.
+description: Builds a blackout window around high-impact releases the user supplies (CPI, FOMC, NFP, EIA crude inventories) and gives a go, reduce, or stand-aside call for each planned trade. Use when the user asks whether a trade sits on an economic release. Advisory only. It does not place trades.
 license: Apache-2.0
 compatibility: >-
   Python 3.10 or newer for scripts/blackout_table.py. No network and no extra

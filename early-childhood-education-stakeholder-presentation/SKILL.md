@@ -1,8 +1,6 @@
 ---
 name: early-childhood-education-stakeholder-presentation
-description: |
-  Present early years educator findings and proposals to decision-makers and stakeholders.
-  TRIGGERS - Use when a early years educator needs a stakeholder presentation for young children and their families in a nursery or early years setting.
+description: Present early years educator findings and proposals to decision-makers and stakeholders. TRIGGERS - Use when a early years educator needs a stakeholder presentation for young children and their families in a nursery or early years setting.
 category: Early Childhood Education
 license: MIT
 version: 1.0

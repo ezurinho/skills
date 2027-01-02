@@ -1,10 +1,6 @@
 ---
 name: frontend-visual-qa
-description: >-
-  Audits rendered UI, whole-site route censuses and task/object-link handoffs in web apps, decks, dashboards,
-  design systems, Markdown/Obsidian and Electron. Uses real-browser journeys and Playwright for typography,
-  overflow, responsive, routing, data-viz, browser-output or native-shell defects and reference comparisons.
-  Excludes source-only citation checks, greenfield design (ui-designer) and QA setup (qa-expert).
+description: Audits rendered UI, whole-site route censuses and task/object-link handoffs in web apps, decks, dashboards, design systems, Markdown/Obsidian and Electron. Uses real-browser journeys and Playwright for typography, overflow, responsive, routing, data-viz, browser-output or native-shell defects and reference comparisons. Excludes source-only citation checks, greenfield design (ui-designer) and QA setup (qa-expert).
 ---
 
 # Frontend Visual QA

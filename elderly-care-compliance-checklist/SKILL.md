@@ -1,8 +1,6 @@
 ---
 name: elderly-care-compliance-checklist
-description: |
-  Check work in care homes and people's own homes against the laws, standards and codes that govern a elderly care worker and nurse.
-  TRIGGERS - Use when a elderly care worker and nurse needs a compliance & standards checklist for older people and their families in care homes and people's own homes.
+description: Check work in care homes and people's own homes against the laws, standards and codes that govern a elderly care worker and nurse. TRIGGERS - Use when a elderly care worker and nurse needs a compliance & standards checklist for older people and their families in care homes and people's own homes.
 category: Elderly Care
 license: MIT
 version: 1.0

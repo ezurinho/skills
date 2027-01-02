@@ -1,10 +1,6 @@
 ---
 name: eda-report
-description: >
-  Run exploratory data analysis on a dataset and produce a structured report. Use when the user says
-  "explore this dataset", "EDA on X", "analyze this data", "what's in this dataset", "summarize
-  this data", "first look at the data", "understand this dataset before modeling", "data quality check",
-  "describe this dataframe", or wants to understand a new dataset before building models or dashboards.
+description: Run exploratory data analysis on a dataset and produce a structured report. Use when the user says "explore this dataset", "EDA on X", "analyze this data", "what's in this dataset", "summarize this data", "first look at the data", "understand this dataset before modeling", "data quality check", "describe this dataframe", or wants to understand a new dataset before building models or dashboards.
 ---
 
 ## Overview

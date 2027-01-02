@@ -1,8 +1,6 @@
 ---
 name: environmental-engineering-metrics-review
-description: |
-  Track, interpret and act on the outcome metrics that matter for a environmental engineer.
-  TRIGGERS - Use when a environmental engineer needs a metrics & outcomes review for water companies, industries and regulators in treatment plants, client sites and design offices.
+description: Track, interpret and act on the outcome metrics that matter for a environmental engineer. TRIGGERS - Use when a environmental engineer needs a metrics & outcomes review for water companies, industries and regulators in treatment plants, client sites and design offices.
 category: Environmental Engineering
 license: MIT
 version: 1.0

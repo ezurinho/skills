@@ -1,8 +1,6 @@
 ---
 name: financial-model-hardware
-description: |
-  Build hardware startup financial models.
-  TRIGGERS - Use when user needs help with financial-model-hardware related tasks.
+description: Build hardware startup financial models. TRIGGERS - Use when user needs help with financial-model-hardware related tasks.
 category: Finance
 version: 1.0
 ---

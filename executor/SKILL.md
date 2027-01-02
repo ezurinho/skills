@@ -1,5 +1,5 @@
 ---
-name: coding-loop-executor
+name: executor
 description: Execute an approved coding plan in staged steps with tight scope control, planner-defined verification strategy, deferred automated verification by default, and mandatory isolated sub-agent dispatch when the runtime supports safe worktree execution.
 ---
 

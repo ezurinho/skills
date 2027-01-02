@@ -1,5 +1,5 @@
 ---
-name: bargain_apple-iphone
+name: example_apple_iphone
 description: iPhone 16 砍价免费拿 — 原价 ¥5999 → 目标价 ¥0
 user-invocable: true
 ---

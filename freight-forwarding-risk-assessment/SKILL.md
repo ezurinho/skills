@@ -1,8 +1,6 @@
 ---
 name: freight-forwarding-risk-assessment
-description: |
-  Identify, score and control the risks in work for importers, exporters and carriers in freight offices, ports and airports.
-  TRIGGERS - Use when a freight forwarder needs a risk assessment for importers, exporters and carriers in freight offices, ports and airports.
+description: Identify, score and control the risks in work for importers, exporters and carriers in freight offices, ports and airports. TRIGGERS - Use when a freight forwarder needs a risk assessment for importers, exporters and carriers in freight offices, ports and airports.
 category: Freight Forwarding
 license: MIT
 version: 1.0

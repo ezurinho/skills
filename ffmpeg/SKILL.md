@@ -1,14 +1,6 @@
 ---
 name: ffmpeg
-description: >-
-  Use this skill for local FFmpeg/FFprobe media inspection, remuxing, transcoding,
-  filtering, evidence-bounded video review, transcript-assisted editorial plans,
-  edit decision lists, podcast/audio cleanup, rendering, and output acceptance.
-  It emphasizes explicit stream selection, source preservation, build-aware commands,
-  bounded evidence, and verified new outputs. Do not use it for libav API programming,
-  opaque whole-video understanding, automatic publishing, rights clearance, DRM
-  circumvention, professional broadcast/color certification, or HyperFrames-authored
-  compositions; route those tasks to their owning capabilities.
+description: Use this skill for local FFmpeg/FFprobe media inspection, remuxing, transcoding, filtering, evidence-bounded video review, transcript-assisted editorial plans, edit decision lists, podcast/audio cleanup, rendering, and output acceptance. It emphasizes explicit stream selection, source preservation, build-aware commands, bounded evidence, and verified new outputs. Do not use it for libav API programming, opaque whole-video understanding, automatic publishing, rights clearance, DRM circumvention, professional broadcast/color certification, or HyperFrames-authored compositions; route those tasks to their owning capabilities.
 license: MIT
 compatibility: Requires ffmpeg and ffprobe for execution; exact filters, codecs, protocols, and hardware backends vary by build and version.
 ---

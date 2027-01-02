@@ -1,10 +1,6 @@
 ---
 name: fortigate-firewall-audit
-description: >-
-  FortiOS VDOM segmentation audit with UTM profile binding validation,
-  FortiGuard service health assessment, SD-WAN security evaluation, and
-  HA cluster posture check. Systematic per-VDOM policy analysis for
-  FortiGate appliances and FortiGate-VM instances.
+description: FortiOS VDOM segmentation audit with UTM profile binding validation, FortiGuard service health assessment, SD-WAN security evaluation, and HA cluster posture check. Systematic per-VDOM policy analysis for FortiGate appliances and FortiGate-VM instances.
 license: Apache-2.0
 metadata:
   safety: read-only

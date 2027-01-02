@@ -1,8 +1,6 @@
 ---
 name: film-production-mentoring-training
-description: |
-  Train and mentor junior colleagues toward competent, safe film producer and production manager practice.
-  TRIGGERS - Use when a film producer and production manager needs a mentoring & training junior staff for production companies, cast, crew and financiers in production offices and filming locations.
+description: Train and mentor junior colleagues toward competent, safe film producer and production manager practice. TRIGGERS - Use when a film producer and production manager needs a mentoring & training junior staff for production companies, cast, crew and financiers in production offices and filming locations.
 category: Film Production
 license: MIT
 version: 1.0

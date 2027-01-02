@@ -1,8 +1,6 @@
 ---
 name: film-production-supplies-procurement
-description: |
-  Specify, source and manage the supplies and materials used in production offices and filming locations.
-  TRIGGERS - Use when a film producer and production manager needs a supplies & procurement for production companies, cast, crew and financiers in production offices and filming locations.
+description: Specify, source and manage the supplies and materials used in production offices and filming locations. TRIGGERS - Use when a film producer and production manager needs a supplies & procurement for production companies, cast, crew and financiers in production offices and filming locations.
 category: Film Production
 license: MIT
 version: 1.0

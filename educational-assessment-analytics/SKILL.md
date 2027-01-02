@@ -1,8 +1,6 @@
 ---
 name: educational-assessment-analytics
-description: |
-  Design educational assessment analytics systems.
-  TRIGGERS - Use when user needs help with educational-assessment-analytics related tasks.
+description: Design educational assessment analytics systems. TRIGGERS - Use when user needs help with educational-assessment-analytics related tasks.
 category: Education
 version: 1.0
 ---

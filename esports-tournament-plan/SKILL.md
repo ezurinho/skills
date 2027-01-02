@@ -1,8 +1,6 @@
 ---
 name: esports-tournament-plan
-description: |
-  Plan esports tournaments with brackets and production.
-  TRIGGERS - Use when user needs help with esports-tournament-plan related tasks.
+description: Plan esports tournaments with brackets and production. TRIGGERS - Use when user needs help with esports-tournament-plan related tasks.
 category: Gaming
 version: 1.0
 ---

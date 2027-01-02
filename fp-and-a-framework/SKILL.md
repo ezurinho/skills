@@ -1,8 +1,6 @@
 ---
 name: fp-and-a-framework
-description: |
-  Design FP&A frameworks for organizations.
-  TRIGGERS - Use when user needs help with fp-and-a-framework related tasks.
+description: Design FP&A frameworks for organizations. TRIGGERS - Use when user needs help with fp-and-a-framework related tasks.
 category: Finance
 version: 1.0
 ---

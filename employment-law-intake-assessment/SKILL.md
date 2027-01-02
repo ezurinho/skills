@@ -1,8 +1,6 @@
 ---
 name: employment-law-intake-assessment
-description: |
-  Run a structured intake and initial assessment for employees, employers and HR teams in a law firm and employment tribunals.
-  TRIGGERS - Use when a employment solicitor needs a intake & initial assessment for employees, employers and HR teams in a law firm and employment tribunals.
+description: Run a structured intake and initial assessment for employees, employers and HR teams in a law firm and employment tribunals. TRIGGERS - Use when a employment solicitor needs a intake & initial assessment for employees, employers and HR teams in a law firm and employment tribunals.
 category: Employment Law
 license: MIT
 version: 1.0

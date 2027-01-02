@@ -1,8 +1,6 @@
 ---
 name: financial-planning-new-client-onboarding
-description: |
-  Onboard individuals and families planning their financial future smoothly into a financial planner's service in a financial planning firm and client meetings.
-  TRIGGERS - Use when a financial planner needs a new client onboarding pack for individuals and families planning their financial future in a financial planning firm and client meetings.
+description: Onboard individuals and families planning their financial future smoothly into a financial planner's service in a financial planning firm and client meetings. TRIGGERS - Use when a financial planner needs a new client onboarding pack for individuals and families planning their financial future in a financial planning firm and client meetings.
 category: Financial Planning
 license: MIT
 version: 1.0

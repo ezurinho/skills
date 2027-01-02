@@ -1,8 +1,6 @@
 ---
 name: forensic-science-supplies-procurement
-description: |
-  Specify, source and manage the supplies and materials used in laboratories and crime scenes.
-  TRIGGERS - Use when a forensic scientist needs a supplies & procurement for police, courts and legal teams in laboratories and crime scenes.
+description: Specify, source and manage the supplies and materials used in laboratories and crime scenes. TRIGGERS - Use when a forensic scientist needs a supplies & procurement for police, courts and legal teams in laboratories and crime scenes.
 category: Forensic Science
 license: MIT
 version: 1.0

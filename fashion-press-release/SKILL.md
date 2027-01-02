@@ -1,8 +1,6 @@
 ---
 name: fashion-press-release
-description: |
-  Write fashion press releases for collections and events.
-  TRIGGERS - Use when user needs help with fashion-press-release related tasks.
+description: Write fashion press releases for collections and events. TRIGGERS - Use when user needs help with fashion-press-release related tasks.
 category: Fashion & Retail
 version: 1.0
 ---

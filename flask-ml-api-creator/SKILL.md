@@ -1,15 +1,9 @@
 ---
 name: flask-ml-api-creator
-description: 'Create flask ml api creator operations. Auto-activating skill for ML
-  Deployment.
+description: "'Create flask ml api creator operations. Auto-activating skill for ML Deployment. Triggers on: flask ml api creator, flask ml api creator Part of the ML Deployment skill category. Use when working with APIs or building integrations. Trigger with phrases like \"flask ml api creator\", \"flask creator\", \"flask\". '"
 
-  Triggers on: flask ml api creator, flask ml api creator
 
-  Part of the ML Deployment skill category. Use when working with APIs or building
-  integrations. Trigger with phrases like "flask ml api creator", "flask creator",
-  "flask".
 
-  '
 allowed-tools: Read, Write, Edit, Bash(cmd:*), Grep
 version: 1.0.0
 license: MIT

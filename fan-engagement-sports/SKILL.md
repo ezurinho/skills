@@ -1,8 +1,6 @@
 ---
 name: fan-engagement-sports
-description: |
-  Design fan engagement programs for sports.
-  TRIGGERS - Use when user needs help with fan-engagement-sports related tasks.
+description: Design fan engagement programs for sports. TRIGGERS - Use when user needs help with fan-engagement-sports related tasks.
 category: Sports & Fitness
 version: 1.0
 ---

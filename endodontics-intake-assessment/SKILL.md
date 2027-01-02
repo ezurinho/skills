@@ -1,8 +1,6 @@
 ---
 name: endodontics-intake-assessment
-description: |
-  Run a structured intake and initial assessment for patients with dental pulp and root canal conditions in a dental practice and referral clinic.
-  TRIGGERS - Use when a endodontist needs a intake & initial assessment for patients with dental pulp and root canal conditions in a dental practice and referral clinic.
+description: Run a structured intake and initial assessment for patients with dental pulp and root canal conditions in a dental practice and referral clinic. TRIGGERS - Use when a endodontist needs a intake & initial assessment for patients with dental pulp and root canal conditions in a dental practice and referral clinic.
 category: Endodontics
 license: MIT
 version: 1.0

@@ -1,8 +1,6 @@
 ---
 name: executive-summary-writer
-description: |
-  Write executive summaries for reports.
-  TRIGGERS - Use when user needs help with executive-summary-writer related tasks.
+description: Write executive summaries for reports. TRIGGERS - Use when user needs help with executive-summary-writer related tasks.
 category: Consulting
 version: 1.0
 ---

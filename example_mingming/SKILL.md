@@ -1,5 +1,5 @@
 ---
-name: partner_example_mingming
+name: example_mingming
 description: 明明，男 · 29 岁 · 软件工程师，MBTI ISTP / 摩羯座 / 回避型依恋
 user-invocable: true
 ---

@@ -1,11 +1,6 @@
 ---
 name: frontend-test-writing
-description: >-
-  Best practices for React Testing Library (Vitest) unit/integration tests and Playwright E2E
-  tests: test user-visible behavior over implementation details, correct query priority, web-
-  first assertions, MSW mocking, fake timers, a11y checks, and the RTL-vs-E2E layer split. Use
-  whenever writing, editing, reviewing, or debugging frontend tests, planning test coverage, or
-  deciding what (not) to test in a component.
+description: "Best practices for React Testing Library (Vitest) unit/integration tests and Playwright E2E tests: test user-visible behavior over implementation details, correct query priority, web- first assertions, MSW mocking, fake timers, a11y checks, and the RTL-vs-E2E layer split. Use whenever writing, editing, reviewing, or debugging frontend tests, planning test coverage, or deciding what (not) to test in a component."
 ---
 
 # Frontend Test Writing

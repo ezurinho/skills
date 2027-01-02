@@ -1,8 +1,6 @@
 ---
 name: forensic-accounting-stakeholder-presentation
-description: |
-  Present forensic accountant findings and proposals to decision-makers and stakeholders.
-  TRIGGERS - Use when a forensic accountant needs a stakeholder presentation for courts, insurers and businesses investigating financial wrongdoing in an accountancy firm and legal proceedings.
+description: Present forensic accountant findings and proposals to decision-makers and stakeholders. TRIGGERS - Use when a forensic accountant needs a stakeholder presentation for courts, insurers and businesses investigating financial wrongdoing in an accountancy firm and legal proceedings.
 category: Forensic Accounting
 license: MIT
 version: 1.0

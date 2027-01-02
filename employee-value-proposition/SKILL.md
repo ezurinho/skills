@@ -1,8 +1,6 @@
 ---
 name: employee-value-proposition
-description: |
-  Develop EVPs that attract and retain talent.
-  TRIGGERS - Use when user needs help with employee-value-proposition related tasks.
+description: Develop EVPs that attract and retain talent. TRIGGERS - Use when user needs help with employee-value-proposition related tasks.
 category: HR & People
 version: 1.0
 ---

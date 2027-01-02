@@ -1,16 +1,11 @@
 ---
 name: evernote-reference-architecture
-description: 'Reference architecture for Evernote integrations.
+description: "'Reference architecture for Evernote integrations. Use when designing system architecture, planning integrations, or building scalable Evernote applications. Trigger with phrases like \"evernote architecture\", \"design evernote system\", \"evernote integration pattern\", \"evernote scale\". '"
 
-  Use when designing system architecture, planning integrations,
 
-  or building scalable Evernote applications.
 
-  Trigger with phrases like "evernote architecture", "design evernote system",
 
-  "evernote integration pattern", "evernote scale".
 
-  '
 allowed-tools: Read, Write, Edit, Grep
 version: 1.13.0
 license: MIT

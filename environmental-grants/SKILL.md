@@ -1,8 +1,6 @@
 ---
 name: environmental-grants
-description: |
-  Write environmental grant applications.
-  TRIGGERS - Use when user needs help with environmental-grants related tasks.
+description: Write environmental grant applications. TRIGGERS - Use when user needs help with environmental-grants related tasks.
 category: Environmental
 version: 1.0
 ---

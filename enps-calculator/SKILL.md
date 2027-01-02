@@ -1,5 +1,5 @@
 ---
-name: HR-035-enps-calculator
+name: enps-calculator
 description: "Generated Transformative skill for Human Resources. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

@@ -1,12 +1,6 @@
 ---
-name: esp-dl-skill
-description: >-
-  AI Skill for ESP-DL deep learning inference framework development on ESP chips. Used when users need to
-  deploy, load, run, quantize, or debug neural network models (.espdl) on ESP32 / ESP32-S3 / ESP32-P4 and other
-  ESP targets, including model quantization with ESP-PPQ, inference profiling, vision/audio post-processing,
-  streaming models, and per-tensor / per-channel quantization.
-  Trigger words: "ESP-DL", "espdl", "ESP-PPQ", "model quantization", "模型量化", "模型部署", "神经网络推理",
-  "深度学习", "ESP32", "ESP32-S3", "ESP32-P4", "inference", "deployment"
+name: esp-dl
+description: "AI Skill for ESP-DL deep learning inference framework development on ESP chips. Used when users need to deploy, load, run, quantize, or debug neural network models (.espdl) on ESP32 / ESP32-S3 / ESP32-P4 and other ESP targets, including model quantization with ESP-PPQ, inference profiling, vision/audio post-processing, streaming models, and per-tensor / per-channel quantization. Trigger words: \"ESP-DL\", \"espdl\", \"ESP-PPQ\", \"model quantization\", \"模型量化\", \"模型部署\", \"神经网络推理\", \"深度学习\", \"ESP32\", \"ESP32-S3\", \"ESP32-P4\", \"inference\", \"deployment\""
 license: MIT
 metadata:
   author: Community

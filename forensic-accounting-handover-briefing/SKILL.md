@@ -1,8 +1,6 @@
 ---
 name: forensic-accounting-handover-briefing
-description: |
-  Hand over courts, insurers and businesses investigating financial wrongdoing or active work to another professional without losing critical detail.
-  TRIGGERS - Use when a forensic accountant needs a handover briefing for courts, insurers and businesses investigating financial wrongdoing in an accountancy firm and legal proceedings.
+description: Hand over courts, insurers and businesses investigating financial wrongdoing or active work to another professional without losing critical detail. TRIGGERS - Use when a forensic accountant needs a handover briefing for courts, insurers and businesses investigating financial wrongdoing in an accountancy firm and legal proceedings.
 category: Forensic Accounting
 license: MIT
 version: 1.0

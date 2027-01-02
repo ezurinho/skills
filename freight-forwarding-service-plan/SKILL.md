@@ -1,8 +1,6 @@
 ---
 name: freight-forwarding-service-plan
-description: |
-  Design a realistic, measurable service plan for importers, exporters and carriers as a freight forwarder.
-  TRIGGERS - Use when a freight forwarder needs a service plan design for importers, exporters and carriers in freight offices, ports and airports.
+description: Design a realistic, measurable service plan for importers, exporters and carriers as a freight forwarder. TRIGGERS - Use when a freight forwarder needs a service plan design for importers, exporters and carriers in freight offices, ports and airports.
 category: Freight Forwarding
 license: MIT
 version: 1.0

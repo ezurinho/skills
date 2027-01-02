@@ -1,8 +1,6 @@
 ---
 name: financial-planning-emergency-procedure
-description: |
-  Respond to emergencies in a financial planning firm and client meetings calmly, in role and in the right order.
-  TRIGGERS - Use when a financial planner needs a emergency response procedure for individuals and families planning their financial future in a financial planning firm and client meetings.
+description: Respond to emergencies in a financial planning firm and client meetings calmly, in role and in the right order. TRIGGERS - Use when a financial planner needs a emergency response procedure for individuals and families planning their financial future in a financial planning firm and client meetings.
 category: Financial Planning
 license: MIT
 version: 1.0

@@ -1,5 +1,5 @@
 ---
-name: finance-district
+name: financedistrict-platform__fd-cli-skills
 description: Manage agent crypto wallets and merchant payments via the Finance District platform (fdx CLI). Use when the user mentions wallets, tokens, crypto, DeFi, or merchant payments. Wallet operations — create/setup wallet, send/receive/transfer tokens, swap/trade/exchange crypto, check balance/portfolio, token prices, earn yield, stake, deposit/withdraw from DeFi vaults, x402 payments, pay for API services, fund wallet, bridge tokens, supported chains. Prism merchant operations — Projects, create/list/manage Project Identify Tokens, settlement wallets, payment history, list payments, earnings, revenue, staff management (invite staff to a project, revoke staff access from a project, list staff members). Trigger phrases include "set up wallet", "send ETH", "swap tokens", "check my balance", "show portfolio", "how much do I have", "earn yield", "buy/sell crypto", "use fdx", "create project identify token", "project", "payment history", "Prism", "invite staff", "revoke staff", "staff access", "manage staff", "list staff". Covers EVM chains (Ethereum, Base, Polygon, Arbitrum, Optimism), Solana, and Bitcoin. Do NOT use for general payment processing unrelated to Finance District or fdx.
 user-invocable: true
 disable-model-invocation: false

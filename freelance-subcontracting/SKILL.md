@@ -1,8 +1,6 @@
 ---
 name: freelance-subcontracting
-description: |
-  Design subcontracting systems for scaling.
-  TRIGGERS - Use when user needs help with freelance-subcontracting related tasks.
+description: Design subcontracting systems for scaling. TRIGGERS - Use when user needs help with freelance-subcontracting related tasks.
 category: Freelance
 version: 1.0
 ---

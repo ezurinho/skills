@@ -1,8 +1,6 @@
 ---
 name: financial-planning-incident-report
-description: |
-  Respond to, record and learn from incidents involving individuals and families planning their financial future in a financial planning firm and client meetings.
-  TRIGGERS - Use when a financial planner needs a incident reporting & response for individuals and families planning their financial future in a financial planning firm and client meetings.
+description: Respond to, record and learn from incidents involving individuals and families planning their financial future in a financial planning firm and client meetings. TRIGGERS - Use when a financial planner needs a incident reporting & response for individuals and families planning their financial future in a financial planning firm and client meetings.
 category: Financial Planning
 license: MIT
 version: 1.0

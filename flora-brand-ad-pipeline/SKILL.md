@@ -1,14 +1,6 @@
 ---
 name: flora-brand-ad-pipeline
-description: >
-  Produce brand-controlled ad creative for a product launch and carry it all the way
-  through archive, hosting and ad creation — FLORA generation under a locked brand
-  treatment, then Google Drive for archive, then Supabase storage for hosting, then
-  Meta Ads creatives left in paused state for a human to review. Use when someone asks
-  for launch creative, campaign assets for a new product line, ads for a store or a
-  season, "a set of ads for the strawberry launch", or "get these staged for me to
-  review". Do not use for a one-off image with no campaign around it — that is
-  flora-batch-generate — and never use it to unpause, publish, or set a budget on an ad.
+description: Produce brand-controlled ad creative for a product launch and carry it all the way through archive, hosting and ad creation — FLORA generation under a locked brand treatment, then Google Drive for archive, then Supabase storage for hosting, then Meta Ads creatives left in paused state for a human to review. Use when someone asks for launch creative, campaign assets for a new product line, ads for a store or a season, "a set of ads for the strawberry launch", or "get these staged for me to review". Do not use for a one-off image with no campaign around it — that is flora-batch-generate — and never use it to unpause, publish, or set a budget on an ad.
 ---
 
 # flora-brand-ad-pipeline

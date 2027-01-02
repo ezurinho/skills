@@ -1,5 +1,5 @@
 ---
-name: engram
+name: engramclaw
 description: Sistema de memoria persistente para agentes IA. Usa mem_save después de bugfixes, decisiones, descubrimientos, cambios de config. Usa mem_search cuando el usuario menciona "remember"/"recordar" o al empezar trabajo que se solapa con sesiones previas. Usa mem_session_summary antes de terminar sesiones para preservar contexto.
 homepage: https://github.com/Gentleman-Programming/engram
 metadata:

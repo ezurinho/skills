@@ -2,7 +2,7 @@
 name: email-list-segmentation
 description: "Create dynamic email segments based on purchase behavior, RFM scores, engagement signals, and lifecycle stage with automated rebalancing and list hygiene"
 category: marketing-growth
-risk: safe
+risk: low
 source: curated
 date_added: "2026-03-12"
 tags: [email, segmentation, personalization, rfm, klaviyo, list-hygiene]

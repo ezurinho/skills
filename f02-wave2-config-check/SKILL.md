@@ -1,5 +1,5 @@
 ---
-name: typescript-workspace-config
+name: f02-wave2-config-check
 description: Keeps TypeScript projects consistent: strict compiler options, path aliases and workspace references.
 ---
 

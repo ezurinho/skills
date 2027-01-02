@@ -1,7 +1,6 @@
 ---
 name: family-emergency-planning
-description: >-
-  Comprehensive family emergency preparedness planning. Use when someone wants to create a household emergency plan, prepare for natural disasters, build a go-bag, or ensure their family can communicate and reunite during a crisis.
+description: Comprehensive family emergency preparedness planning. Use when someone wants to create a household emergency plan, prepare for natural disasters, build a go-bag, or ensure their family can communicate and reunite during a crisis.
 metadata:
   category: safety
   tagline: >-

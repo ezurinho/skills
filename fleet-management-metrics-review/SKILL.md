@@ -1,8 +1,6 @@
 ---
 name: fleet-management-metrics-review
-description: |
-  Track, interpret and act on the outcome metrics that matter for a fleet manager.
-  TRIGGERS - Use when a fleet manager needs a metrics & outcomes review for businesses operating vehicle fleets and their drivers in transport depots and offices.
+description: Track, interpret and act on the outcome metrics that matter for a fleet manager. TRIGGERS - Use when a fleet manager needs a metrics & outcomes review for businesses operating vehicle fleets and their drivers in transport depots and offices.
 category: Fleet Management
 license: MIT
 version: 1.0

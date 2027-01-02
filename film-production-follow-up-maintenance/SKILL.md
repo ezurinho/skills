@@ -1,8 +1,6 @@
 ---
 name: film-production-follow-up-maintenance
-description: |
-  Plan follow-up and maintenance so gains for production companies, cast, crew and financiers are checked and sustained.
-  TRIGGERS - Use when a film producer and production manager needs a follow-up & maintenance schedule for production companies, cast, crew and financiers in production offices and filming locations.
+description: Plan follow-up and maintenance so gains for production companies, cast, crew and financiers are checked and sustained. TRIGGERS - Use when a film producer and production manager needs a follow-up & maintenance schedule for production companies, cast, crew and financiers in production offices and filming locations.
 category: Film Production
 license: MIT
 version: 1.0

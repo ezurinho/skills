@@ -1,12 +1,6 @@
 ---
-name: esp-idf-skill
-description: >-
-  AI Skill for Espressif ESP-IDF firmware development. Used when users need to
-  create, modify, build, or debug ESP-IDF (Espressif IoT Development Framework)
-  projects on ESP32 / ESP32-S / ESP32-C / ESP32-H / ESP32-P SoCs, covering Wi-Fi,
-  BLE, peripherals, NVS storage, OTA updates, partition tables, FreeRTOS tasks,
-  and the idf.py / CMake build system.
-  Trigger words: "ESP-IDF", "esp-idf", "Espressif", "ESP32", "ESP32-S3", "ESP32-C3", "ESP32-C6", "ESP32-H2", "idf.py", "app_main", "FreeRTOS", "乐鑫", "安信可", "Wi-Fi 配网", "OTA", "NVS", "外设", "分区表"
+name: esp-idf
+description: "AI Skill for Espressif ESP-IDF firmware development. Used when users need to create, modify, build, or debug ESP-IDF (Espressif IoT Development Framework) projects on ESP32 / ESP32-S / ESP32-C / ESP32-H / ESP32-P SoCs, covering Wi-Fi, BLE, peripherals, NVS storage, OTA updates, partition tables, FreeRTOS tasks, and the idf.py / CMake build system. Trigger words: \"ESP-IDF\", \"esp-idf\", \"Espressif\", \"ESP32\", \"ESP32-S3\", \"ESP32-C3\", \"ESP32-C6\", \"ESP32-H2\", \"idf.py\", \"app_main\", \"FreeRTOS\", \"乐鑫\", \"安信可\", \"Wi-Fi 配网\", \"OTA\", \"NVS\", \"外设\", \"分区表\""
 license: Apache-2.0
 metadata:
   author: Community

@@ -1,17 +1,7 @@
 ---
 name: "efficient-table-retrieval-understanding"
-description: |
-  Build TabRAG-style pipelines that retrieve relevant tables from large image collections
-  and answer natural language queries over them using multimodal LLMs. Implements a
-  three-stage retrieve-rerank-reason architecture for table question answering at scale.
+description: "Build TabRAG-style pipelines that retrieve relevant tables from large image collections and answer natural language queries over them using multimodal LLMs. Implements a three-stage retrieve-rerank-reason architecture for table question answering at scale. Trigger phrases: - \"find the right table and answer my question\" - \"search across table images to answer a query\" - \"build a table retrieval pipeline\" - \"RAG over table images\" - \"table QA from document scans\" - \"retrieve and reason over tabular data\""
 
-  Trigger phrases:
-  - "find the right table and answer my question"
-  - "search across table images to answer a query"
-  - "build a table retrieval pipeline"
-  - "RAG over table images"
-  - "table QA from document scans"
-  - "retrieve and reason over tabular data"
 ---
 
 # Efficient Table Retrieval and Understanding (TabRAG)

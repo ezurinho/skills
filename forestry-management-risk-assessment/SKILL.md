@@ -1,8 +1,6 @@
 ---
 name: forestry-management-risk-assessment
-description: |
-  Identify, score and control the risks in work for timber buyers, landowners and conservation bodies in forests and woodland estates.
-  TRIGGERS - Use when a forest manager needs a risk assessment for timber buyers, landowners and conservation bodies in forests and woodland estates.
+description: Identify, score and control the risks in work for timber buyers, landowners and conservation bodies in forests and woodland estates. TRIGGERS - Use when a forest manager needs a risk assessment for timber buyers, landowners and conservation bodies in forests and woodland estates.
 category: Forestry Management
 license: MIT
 version: 1.0

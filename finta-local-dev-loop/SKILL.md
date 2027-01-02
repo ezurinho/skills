@@ -1,16 +1,11 @@
 ---
 name: finta-local-dev-loop
-description: 'Set up Finta workflow automation and data export for local analysis.
+description: "'Set up Finta workflow automation and data export for local analysis. Use when building fundraising reports, exporting pipeline data, or automating investor outreach workflows. Trigger with phrases like \"finta workflow\", \"finta automation\", \"finta data export\", \"finta reporting\". '"
 
-  Use when building fundraising reports, exporting pipeline data,
 
-  or automating investor outreach workflows.
 
-  Trigger with phrases like "finta workflow", "finta automation",
 
-  "finta data export", "finta reporting".
 
-  '
 allowed-tools: Read, Write, Edit, Bash(python3:*), Grep
 version: 1.8.0
 license: MIT

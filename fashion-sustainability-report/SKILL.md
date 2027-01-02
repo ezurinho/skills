@@ -1,8 +1,6 @@
 ---
 name: fashion-sustainability-report
-description: |
-  Write fashion sustainability reports.
-  TRIGGERS - Use when user needs help with fashion-sustainability-report related tasks.
+description: Write fashion sustainability reports. TRIGGERS - Use when user needs help with fashion-sustainability-report related tasks.
 category: Fashion
 version: 1.0
 ---

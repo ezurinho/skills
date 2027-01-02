@@ -1,8 +1,6 @@
 ---
 name: emotional-intelligence-plan
-description: |
-  Develop emotional intelligence skills.
-  TRIGGERS - Use when user needs help with emotional-intelligence-plan related tasks.
+description: Develop emotional intelligence skills. TRIGGERS - Use when user needs help with emotional-intelligence-plan related tasks.
 category: Personal Development
 version: 1.0
 ---

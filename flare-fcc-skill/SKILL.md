@@ -1,5 +1,5 @@
 ---
-name: flare-fcc
+name: flare-fcc-skill
 description: Provides domain knowledge and guidance for Flare Confidential Compute (FCC) and TEE extensions—how confidential extensions run inside a Trusted Execution Environment, the FlareTeeManager diamond (IExtensionManager, IMachineManager, IInstructions, IOperationFees, owner allowlists, wallet facets), the InstructionSender/ExtensionBase contract pattern, instructions vs direct actions, OPType/OPCommand routing, instruction fees and quoteFee, TEE-signed results verified onchain, Protocol Managed Wallet keys and backup, attestation, and production deployment on Confidential Space. Use when building, deploying, or reasoning about Flare confidential extensions, TEE machines, FCC, confidential compute, the fce-go-scaffold, the fce CLI (fce deploy/run/send/direct), the external-api, direct, or wallets examples, sealed-bid auctions or secret provisioning on TEE, Confidential Space VMs, code-hash attestation, owner allowlists, wallet-key backup, or registering a TEE on Coston/Coston2.
 ---
 

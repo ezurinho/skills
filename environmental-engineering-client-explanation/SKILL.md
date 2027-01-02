@@ -1,8 +1,6 @@
 ---
 name: environmental-engineering-client-explanation
-description: |
-  Explain complex environmental engineer matters to water companies, industries and regulators in plain, honest language.
-  TRIGGERS - Use when a environmental engineer needs a client explanation & communication guide for water companies, industries and regulators in treatment plants, client sites and design offices.
+description: Explain complex environmental engineer matters to water companies, industries and regulators in plain, honest language. TRIGGERS - Use when a environmental engineer needs a client explanation & communication guide for water companies, industries and regulators in treatment plants, client sites and design offices.
 category: Environmental Engineering
 license: MIT
 version: 1.0

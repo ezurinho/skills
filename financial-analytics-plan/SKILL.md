@@ -1,8 +1,6 @@
 ---
 name: financial-analytics-plan
-description: |
-  Design financial analytics dashboards.
-  TRIGGERS - Use when user needs help with financial-analytics-plan related tasks.
+description: Design financial analytics dashboards. TRIGGERS - Use when user needs help with financial-analytics-plan related tasks.
 category: Data & Analytics
 version: 1.0
 ---

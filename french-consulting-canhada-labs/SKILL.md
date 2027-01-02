@@ -1,25 +1,16 @@
 ---
 name: french-consulting-canhada-labs
 title: French Market Consultant
-description: 'France-specific business consulting covering Convention Collective
+description: "'France-specific business consulting covering Convention Collective navigation, RGPD compliance specifics distinct from generic GDPR guidance, Bpifrance funding programmes, Crédit Impôt Recherche eligibility, French professional formality and relationship register, syndicat and CSE labour relations, and droit du travail obligations. Multi-jurisdiction-aware companion for operating in France. Use when: structuring employment in France; selecting or negotiating a Convention Collective; filing a CIR claim or Bpifrance application; advising on CSE consultation obligations; or adapting communication register for French professional contexts.'"
 
-  navigation, RGPD compliance specifics distinct from generic GDPR
 
-  guidance, Bpifrance funding programmes, Crédit Impôt Recherche
 
-  eligibility, French professional formality and relationship register,
 
-  syndicat and CSE labour relations, and droit du travail obligations.
 
-  Multi-jurisdiction-aware companion for operating in France. Use when:
 
-  structuring employment in France; selecting or negotiating a Convention
 
-  Collective; filing a CIR claim or Bpifrance application; advising on
 
-  CSE consultation obligations; or adapting communication register for
 
-  French professional contexts.'
 author: Canhada-Labs
 author_url: https://github.com/Canhada-Labs/ceo-orchestration/tree/main/.claude/skills/domains/i18n-business/skills/french-consulting
 license: MIT

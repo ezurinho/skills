@@ -1,8 +1,6 @@
 ---
 name: elder-care-planning
-description: |
-  Plan elder care transitions.
-  TRIGGERS - Use when user needs help with elder-care-planning related tasks.
+description: Plan elder care transitions. TRIGGERS - Use when user needs help with elder-care-planning related tasks.
 category: Life Transitions
 version: 1.0
 ---

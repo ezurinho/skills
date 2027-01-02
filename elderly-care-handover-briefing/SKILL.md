@@ -1,8 +1,6 @@
 ---
 name: elderly-care-handover-briefing
-description: |
-  Hand over older people and their families or active work to another professional without losing critical detail.
-  TRIGGERS - Use when a elderly care worker and nurse needs a handover briefing for older people and their families in care homes and people's own homes.
+description: Hand over older people and their families or active work to another professional without losing critical detail. TRIGGERS - Use when a elderly care worker and nurse needs a handover briefing for older people and their families in care homes and people's own homes.
 category: Elderly Care
 license: MIT
 version: 1.0

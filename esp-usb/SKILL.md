@@ -1,13 +1,6 @@
 ---
-name: esp-usb-skill
-description: >-
-  AI Skill for ESP-USB (esp_tinyusb device stack + USB Host Library and host class drivers
-  CDC/MSC/HID/UAC/UVC). Used when users need to create, modify, or debug USB device or USB host
-  firmware on Espressif chips, including CDC-ACM serial, MSC storage, HID, composite devices,
-  VBUS monitoring, external PHY, and host class driver integration.
-  Trigger words: "esp-usb", "esp_tinyusb", "TinyUSB", "USB device", "USB host", "CDC-ACM",
-  "MSC", "HID", "UVC", "UAC", "usb_host", "USB-OTG", "USB serial", "USB", "USB主机", "USB设备",
-  "大容量存储", "USB摄像头", "USB串口"
+name: esp-usb
+description: "AI Skill for ESP-USB (esp_tinyusb device stack + USB Host Library and host class drivers CDC/MSC/HID/UAC/UVC). Used when users need to create, modify, or debug USB device or USB host firmware on Espressif chips, including CDC-ACM serial, MSC storage, HID, composite devices, VBUS monitoring, external PHY, and host class driver integration. Trigger words: \"esp-usb\", \"esp_tinyusb\", \"TinyUSB\", \"USB device\", \"USB host\", \"CDC-ACM\", \"MSC\", \"HID\", \"UVC\", \"UAC\", \"usb_host\", \"USB-OTG\", \"USB serial\", \"USB\", \"USB主机\", \"USB设备\", \"大容量存储\", \"USB摄像头\", \"USB串口\""
 license: Apache-2.0
 metadata:
   author: Community

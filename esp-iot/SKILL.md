@@ -1,7 +1,6 @@
 ---
 name: esp-iot
-description: >
-  Develop and flash firmware for Espressif IoT boards (ESP32-S3, ESP32-C5, ESP8266) directly over USB: write the program, compile it, upload it to the connected device, and read the serial monitor. Covers choosing the board and toolchain (arduino-cli by default, PlatformIO, or ESP-IDF for the newest chips), finding the USB serial port and fixing permissions, setting flash size and PSRAM for N16R8 boards, compiling, flashing, monitoring, and common WiFi, BLE, and sensor patterns. Use when the user wants to build an IoT program for an ESP32 or ESP8266 board and run it on real hardware connected by USB. Kata kunci: IoT, ESP32, ESP32-S3, ESP32-C5, ESP8266, firmware, mikrokontroler, arduino-cli, PlatformIO, ESP-IDF, flash USB, upload serial, WiFi, BLE, sensor.
+description: "Develop and flash firmware for Espressif IoT boards (ESP32-S3, ESP32-C5, ESP8266) directly over USB: write the program, compile it, upload it to the connected device, and read the serial monitor. Covers choosing the board and toolchain (arduino-cli by default, PlatformIO, or ESP-IDF for the newest chips), finding the USB serial port and fixing permissions, setting flash size and PSRAM for N16R8 boards, compiling, flashing, monitoring, and common WiFi, BLE, and sensor patterns. Use when the user wants to build an IoT program for an ESP32 or ESP8266 board and run it on real hardware connected by USB. Kata kunci: IoT, ESP32, ESP32-S3, ESP32-C5, ESP8266, firmware, mikrokontroler, arduino-cli, PlatformIO, ESP-IDF, flash USB, upload serial, WiFi, BLE, sensor."
 license: GPL-3.0
 compatibility: >
   Butuh salah satu toolchain: arduino-cli (disarankan, dengan core esp32 dan esp8266), PlatformIO (pio), atau ESP-IDF (idf.py)

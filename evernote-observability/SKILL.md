@@ -1,16 +1,11 @@
 ---
 name: evernote-observability
-description: 'Implement observability for Evernote integrations.
+description: "'Implement observability for Evernote integrations. Use when setting up monitoring, logging, tracing, or alerting for Evernote applications. Trigger with phrases like \"evernote monitoring\", \"evernote logging\", \"evernote metrics\", \"evernote observability\". '"
 
-  Use when setting up monitoring, logging, tracing,
 
-  or alerting for Evernote applications.
 
-  Trigger with phrases like "evernote monitoring", "evernote logging",
 
-  "evernote metrics", "evernote observability".
 
-  '
 allowed-tools: Read, Write, Edit, Bash(npm:*), Grep
 version: 1.13.0
 license: MIT

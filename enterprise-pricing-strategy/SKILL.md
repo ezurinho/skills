@@ -1,8 +1,6 @@
 ---
 name: enterprise-pricing-strategy
-description: |
-  Design enterprise pricing with custom deals.
-  TRIGGERS - Use when user needs help with enterprise-pricing-strategy related tasks.
+description: Design enterprise pricing with custom deals. TRIGGERS - Use when user needs help with enterprise-pricing-strategy related tasks.
 category: Sales & Marketing
 version: 1.0
 ---

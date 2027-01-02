@@ -1,8 +1,6 @@
 ---
 name: electrical-engineering-professional-development
-description: |
-  Plan and evidence continuing professional development for a practising electrical engineer.
-  TRIGGERS - Use when a electrical engineer needs a continuing professional development plan for energy, manufacturing and building clients in design offices, plants and substations.
+description: Plan and evidence continuing professional development for a practising electrical engineer. TRIGGERS - Use when a electrical engineer needs a continuing professional development plan for energy, manufacturing and building clients in design offices, plants and substations.
 category: Electrical Engineering
 license: MIT
 version: 1.0

@@ -1,12 +1,6 @@
 ---
 name: dreamina-seedance-2.5-image-to-video
-description: >
-  First-frame image-to-video for official byteplus/Dreamina-Seedance-2.5
-  only, via NexLLM MCP generate_video. Use for "Dreamina Seedance 2.5 image
-  to video", "Dreamina 2.5 I2V", "animate this still on Dreamina 2.5", or
-  "first frame to video" on that model. Pass image (https URL or data URI).
-  Omit ratio. Minimum 4 seconds; cheapest check is 4s 480p. Text-to-video
-  and other models stay on generate-video.
+description: First-frame image-to-video for official byteplus/Dreamina-Seedance-2.5 only, via NexLLM MCP generate_video. Use for "Dreamina Seedance 2.5 image to video", "Dreamina 2.5 I2V", "animate this still on Dreamina 2.5", or "first frame to video" on that model. Pass image (https URL or data URI). Omit ratio. Minimum 4 seconds; cheapest check is 4s 480p. Text-to-video and other models stay on generate-video.
 ---
 
 # Dreamina Seedance 2.5 image-to-video

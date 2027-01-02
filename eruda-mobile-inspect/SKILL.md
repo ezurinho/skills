@@ -1,9 +1,6 @@
 ---
 name: eruda-mobile-inspect
-description: >-
-  用 eruda-ai MCP 拉取真机 console，解析 H5/WebView API 明文（Network 常为密文）、布局问题与 Cookie。
-  用户提到加密 API、解密数据、Native-HTTP、console 请求参数、移动端布局、Cookie 会话、
-  真机 eruda 或 MCP 日志检视时使用。
+description: 用 eruda-ai MCP 拉取真机 console，解析 H5/WebView API 明文（Network 常为密文）、布局问题与 Cookie。 用户提到加密 API、解密数据、Native-HTTP、console 请求参数、移动端布局、Cookie 会话、 真机 eruda 或 MCP 日志检视时使用。
 disable-model-invocation: true
 ---
 

@@ -1,8 +1,6 @@
 ---
 name: environmental-law-ethics-standards
-description: |
-  Apply the ethical codes and professional standards that govern a environmental solicitor.
-  TRIGGERS - Use when a environmental solicitor needs a ethics & professional standards for developers, businesses and community groups in a law firm and planning inquiries.
+description: Apply the ethical codes and professional standards that govern a environmental solicitor. TRIGGERS - Use when a environmental solicitor needs a ethics & professional standards for developers, businesses and community groups in a law firm and planning inquiries.
 category: Environmental Law
 license: MIT
 version: 1.0

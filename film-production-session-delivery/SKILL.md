@@ -1,8 +1,6 @@
 ---
 name: film-production-session-delivery
-description: |
-  Prepare for and deliver a professional session or appointment for production companies, cast, crew and financiers in production offices and filming locations.
-  TRIGGERS - Use when a film producer and production manager needs a session delivery guide for production companies, cast, crew and financiers in production offices and filming locations.
+description: Prepare for and deliver a professional session or appointment for production companies, cast, crew and financiers in production offices and filming locations. TRIGGERS - Use when a film producer and production manager needs a session delivery guide for production companies, cast, crew and financiers in production offices and filming locations.
 category: Film Production
 license: MIT
 version: 1.0

@@ -1,8 +1,6 @@
 ---
 name: film-production-cost-estimate-quotes
-description: |
-  Build transparent, defensible cost estimates and quotes as a film producer and production manager.
-  TRIGGERS - Use when a film producer and production manager needs a cost estimates & quotes for production companies, cast, crew and financiers in production offices and filming locations.
+description: Build transparent, defensible cost estimates and quotes as a film producer and production manager. TRIGGERS - Use when a film producer and production manager needs a cost estimates & quotes for production companies, cast, crew and financiers in production offices and filming locations.
 category: Film Production
 license: MIT
 version: 1.0

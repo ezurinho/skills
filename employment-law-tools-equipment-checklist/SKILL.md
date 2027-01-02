@@ -1,8 +1,6 @@
 ---
 name: employment-law-tools-equipment-checklist
-description: |
-  Select, check and maintain the tools and equipment a employment solicitor relies on.
-  TRIGGERS - Use when a employment solicitor needs a tools & equipment checklist for employees, employers and HR teams in a law firm and employment tribunals.
+description: Select, check and maintain the tools and equipment a employment solicitor relies on. TRIGGERS - Use when a employment solicitor needs a tools & equipment checklist for employees, employers and HR teams in a law firm and employment tribunals.
 category: Employment Law
 license: MIT
 version: 1.0

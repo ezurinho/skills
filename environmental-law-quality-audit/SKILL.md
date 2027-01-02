@@ -1,8 +1,6 @@
 ---
 name: environmental-law-quality-audit
-description: |
-  Audit the quality of environmental solicitor work in a law firm and planning inquiries and drive measurable improvement.
-  TRIGGERS - Use when a environmental solicitor needs a quality audit for developers, businesses and community groups in a law firm and planning inquiries.
+description: Audit the quality of environmental solicitor work in a law firm and planning inquiries and drive measurable improvement. TRIGGERS - Use when a environmental solicitor needs a quality audit for developers, businesses and community groups in a law firm and planning inquiries.
 category: Environmental Law
 license: MIT
 version: 1.0

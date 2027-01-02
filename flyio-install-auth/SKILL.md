@@ -1,7 +1,6 @@
 ---
 name: flyio-install-auth
-description: >-
-  Install or upgrade flyctl and establish least-privilege Fly.io authentication with expiry and rotation evidence. Use when onboarding an operator or automation identity. Trigger with: "install flyctl", "create Fly deploy token", "test Fly API auth".
+description: "Install or upgrade flyctl and establish least-privilege Fly.io authentication with expiry and rotation evidence. Use when onboarding an operator or automation identity. Trigger with: \"install flyctl\", \"create Fly deploy token\", \"test Fly API auth\"."
 allowed-tools: Read, Grep, Write, Edit
 version: 2.0.0
 argument-hint: '[interactive-or-automation-scope]'

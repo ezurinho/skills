@@ -1,8 +1,6 @@
 ---
 name: endodontics-referral-coordination
-description: |
-  Refer patients with dental pulp and root canal conditions onward and coordinate with other professionals and services.
-  TRIGGERS - Use when a endodontist needs a referral & coordination for patients with dental pulp and root canal conditions in a dental practice and referral clinic.
+description: Refer patients with dental pulp and root canal conditions onward and coordinate with other professionals and services. TRIGGERS - Use when a endodontist needs a referral & coordination for patients with dental pulp and root canal conditions in a dental practice and referral clinic.
 category: Endodontics
 license: MIT
 version: 1.0

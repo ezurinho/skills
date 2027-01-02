@@ -1,8 +1,6 @@
 ---
 name: family-law-handover-briefing
-description: |
-  Hand over clients dealing with divorce, children and family finances or active work to another professional without losing critical detail.
-  TRIGGERS - Use when a family law solicitor needs a handover briefing for clients dealing with divorce, children and family finances in a law firm and family court.
+description: Hand over clients dealing with divorce, children and family finances or active work to another professional without losing critical detail. TRIGGERS - Use when a family law solicitor needs a handover briefing for clients dealing with divorce, children and family finances in a law firm and family court.
 category: Family Law
 license: MIT
 version: 1.0

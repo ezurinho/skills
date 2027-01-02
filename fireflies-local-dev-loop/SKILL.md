@@ -1,7 +1,6 @@
 ---
 name: fireflies-local-dev-loop
-description: >-
-  Build a deterministic Fireflies development loop with recorded synthetic GraphQL fixtures, schema-contract tests, and no dependency on production meeting data. Use when implementing or debugging locally. Trigger with "Fireflies local development", "mock Fireflies GraphQL", or "Fireflies test fixture".
+description: Build a deterministic Fireflies development loop with recorded synthetic GraphQL fixtures, schema-contract tests, and no dependency on production meeting data. Use when implementing or debugging locally. Trigger with "Fireflies local development", "mock Fireflies GraphQL", or "Fireflies test fixture".
 allowed-tools: Read,Glob,Grep,Write,Edit
 argument-hint: "<repository-path> <test-command>"
 version: 1.12.0

@@ -1,10 +1,6 @@
 ---
 name: fondo-rate-limits
-description: |
-  Implement rate limiting, retries and batching for the Gusto, QuickBooks, Plaid, Stripe and
-  Mercury APIs that Fondo also connects to.
-  Use when debugging 429 errors in a parallel integration.
-  Trigger with "gusto rate limit", "quickbooks 429", "fondo sync api limits".
+description: Implement rate limiting, retries and batching for the Gusto, QuickBooks, Plaid, Stripe and Mercury APIs that Fondo also connects to. Use when debugging 429 errors in a parallel integration. Trigger with "gusto rate limit", "quickbooks 429", "fondo sync api limits".
 allowed-tools: Read, Write, Edit
 version: 1.7.0
 license: MIT

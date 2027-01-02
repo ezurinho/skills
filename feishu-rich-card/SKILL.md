@@ -1,10 +1,6 @@
 ---
 name: feishu-rich-card
-description: >
-  Send rich interactive cards with embedded images in Feishu group chats.
-  Use when reporting progress, sharing analysis results, or presenting any content
-  that benefits from mixed text+image layout in Feishu.
-  Combines SVG UI templates (or matplotlib/PIL charts) with Feishu Card Kit API.
+description: Send rich interactive cards with embedded images in Feishu group chats. Use when reporting progress, sharing analysis results, or presenting any content that benefits from mixed text+image layout in Feishu. Combines SVG UI templates (or matplotlib/PIL charts) with Feishu Card Kit API.
 ---
 
 # Feishu Rich Card — 飞书图文混排卡片

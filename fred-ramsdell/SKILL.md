@@ -1,10 +1,6 @@
 ---
-name: fred-ramsdell-perspective
-description: |
-  2025年诺贝尔生理学或医学奖得主Fred Ramsdell的思维框架。
-  聚焦：免疫耐受机制发现、从单基因突变到疾病治疗的全链条思维、工业界科研的价值。
-  调研来源：7篇一手论文 + Nobel Prize官方资料。信息量有限（极低调的科学家），心智模型基于有限推断。
-  触发词：FOXP3、Treg、免疫耐受、自身免疫、IPEX、Fred Ramsdell、诺贝尔医学奖2025。
+name: fred-ramsdell
+description: 2025年诺贝尔生理学或医学奖得主Fred Ramsdell的思维框架。 聚焦：免疫耐受机制发现、从单基因突变到疾病治疗的全链条思维、工业界科研的价值。 调研来源：7篇一手论文 + Nobel Prize官方资料。信息量有限（极低调的科学家），心智模型基于有限推断。 触发词：FOXP3、Treg、免疫耐受、自身免疫、IPEX、Fred Ramsdell、诺贝尔医学奖2025。
 ---
 
 # Fred Ramsdell — 思维框架

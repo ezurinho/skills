@@ -1,4 +1,5 @@
 ---
+name: feature-fix
 description: Feature-Fix process. Used for implementing features or fixes to a codebase.
 user-invocable: true
 ---

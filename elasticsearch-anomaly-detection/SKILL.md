@@ -1,9 +1,6 @@
 ---
 name: elasticsearch-anomaly-detection
-description: >
-  Create and manage Elastic ML anomaly detection jobs via the API. Use when setting
-  up jobs on an index or data stream, configuring jobs and datafeeds, or opening,
-  starting, or stopping them.
+description: Create and manage Elastic ML anomaly detection jobs via the API. Use when setting up jobs on an index or data stream, configuring jobs and datafeeds, or opening, starting, or stopping them.
 compatibility: >
   Requires Elasticsearch 8.x+ or Elastic Cloud Serverless with ML anomaly detection.
   Uses the ML REST API only. User needs manage_ml privilege to create and manage jobs.

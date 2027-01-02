@@ -1,8 +1,6 @@
 ---
 name: freelance-to-agency
-description: |
-  Transition from freelance to agency.
-  TRIGGERS - Use when user needs help with freelance-to-agency related tasks.
+description: Transition from freelance to agency. TRIGGERS - Use when user needs help with freelance-to-agency related tasks.
 category: Freelance
 version: 1.0
 ---

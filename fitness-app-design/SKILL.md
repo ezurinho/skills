@@ -1,8 +1,6 @@
 ---
 name: fitness-app-design
-description: |
-  Design fitness applications.
-  TRIGGERS - Use when user needs help with fitness-app-design related tasks.
+description: Design fitness applications. TRIGGERS - Use when user needs help with fitness-app-design related tasks.
 category: Wellness
 version: 1.0
 ---

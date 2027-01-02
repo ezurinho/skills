@@ -1,8 +1,6 @@
 ---
 name: environmental-engineering-safety-protocol
-description: |
-  Work safely in treatment plants, client sites and design offices: a practical safety protocol for a environmental engineer and water companies, industries and regulators.
-  TRIGGERS - Use when a environmental engineer needs a safety protocol for water companies, industries and regulators in treatment plants, client sites and design offices.
+description: "Work safely in treatment plants, client sites and design offices: a practical safety protocol for a environmental engineer and water companies, industries and regulators. TRIGGERS - Use when a environmental engineer needs a safety protocol for water companies, industries and regulators in treatment plants, client sites and design offices."
 category: Environmental Engineering
 license: MIT
 version: 1.0

@@ -1,10 +1,6 @@
 ---
 name: figma-copy-rewriter
-description: |
-  Rewrite UI copy directly on Figma files to be simpler, jargon-free, and terminologically consistent.
-  Trigger when: user says "rewrite copy", "simplify copy", "fix the text", "copy audit",
-  "UX copy review", "clean up the wording", shares a Figma URL and mentions copy/text/wording,
-  or asks to make text simpler/clearer/more consistent on a Figma file.
+description: "Rewrite UI copy directly on Figma files to be simpler, jargon-free, and terminologically consistent. Trigger when: user says \"rewrite copy\", \"simplify copy\", \"fix the text\", \"copy audit\", \"UX copy review\", \"clean up the wording\", shares a Figma URL and mentions copy/text/wording, or asks to make text simpler/clearer/more consistent on a Figma file."
 ---
 
 # Figma Copy Rewriter

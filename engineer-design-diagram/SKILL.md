@@ -1,16 +1,6 @@
 ---
 name: engineer-design-diagram
-description: "Generate production-grade engineering design diagrams (architecture,\
-  \ sequence, delta, drift) as\nself-contained dark-themed HTML files with accessible\
-  \ inline SVG. Grounds every diagram in real\nrepo topology via DCI \u2014 package\
-  \ manifests, docker-compose, k8s, terraform, import graph. Four\nmodes: generate\
-  \ from a live repo, diff a PR, trace a stack into a sequence diagram, or watch for\n\
-  drift against a fingerprint. Semantic OKLCH palette; Mermaid fallback for large\
-  \ graphs.\nUse when visualizing system architecture, reviewing a PR for structural\
-  \ change, diagnosing an\nincident from a trace, onboarding to a codebase, or detecting\
-  \ architectural drift.\nTrigger with \"/design:generate\", \"/design:diff\", \"\
-  /design:trace\", \"/design:watch\", \"draw the\narchitecture\", \"diagram this PR\"\
-  , \"engineer design diagram\", or \"architecture diagram\".\n"
+description: "\"Generate production-grade engineering design diagrams (architecture,\\ \\ sequence, delta, drift) as\\nself-contained dark-themed HTML files with accessible\\ \\ inline SVG. Grounds every diagram in real\\nrepo topology via DCI \\u2014 package\\ \\ manifests, docker-compose, k8s, terraform, import graph. Four\\nmodes: generate\\ \\ from a live repo, diff a PR, trace a stack into a sequence diagram, or watch for\\n\\ drift against a fingerprint. Semantic OKLCH palette; Mermaid fallback for large\\ \\ graphs.\\nUse when visualizing system architecture, reviewing a PR for structural\\ \\ change, diagnosing an\\nincident from a trace, onboarding to a codebase, or detecting\\ \\ architectural drift.\\nTrigger with \\\"/design:generate\\\", \\\"/design:diff\\\", \\\"\\ /design:trace\\\", \\\"/design:watch\\\", \\\"draw the\\narchitecture\\\", \\\"diagram this PR\\\"\\ , \\\"engineer design diagram\\\", or \\\"architecture diagram\\\".\\n\""
 allowed-tools: Read,Write,Glob,Grep,Bash(git:*),Bash(ls:*),Bash(cat:*),Bash(jq:*),Bash(docker:*),Bash(kubectl:*),Bash(terraform:*),Bash(python3:*),Bash(xdg-open:*),Bash(open:*),Bash(wslview:*),AskUserQuestion
 version: 0.6.0
 author: Jeremy Longshore <jeremy@intentsolutions.io>

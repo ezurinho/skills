@@ -1,8 +1,6 @@
 ---
 name: drone-inspection-plan
-description: |
-  Plan drone inspection programs.
-  TRIGGERS - Use when user needs help with drone-inspection-plan related tasks.
+description: Plan drone inspection programs. TRIGGERS - Use when user needs help with drone-inspection-plan related tasks.
 category: Construction
 version: 1.0
 ---

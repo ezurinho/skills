@@ -1,8 +1,6 @@
 ---
 name: endowment-strategy
-description: |
-  Design endowment strategies.
-  TRIGGERS - Use when user needs help with endowment-strategy related tasks.
+description: Design endowment strategies. TRIGGERS - Use when user needs help with endowment-strategy related tasks.
 category: Nonprofit
 version: 1.0
 ---

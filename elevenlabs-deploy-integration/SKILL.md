@@ -1,11 +1,6 @@
 ---
 name: elevenlabs-deploy-integration
-description: |
-  Deploy ElevenLabs TTS applications to Vercel, Fly.io, and Cloud Run.
-  Use when deploying ElevenLabs-powered apps to production, configuring
-  platform-specific secrets, or setting up serverless TTS.
-  Trigger with "deploy elevenlabs", "elevenlabs Vercel", "elevenlabs Cloud Run",
-  "elevenlabs Fly.io", "elevenlabs serverless", "host TTS API".
+description: Deploy ElevenLabs TTS applications to Vercel, Fly.io, and Cloud Run. Use when deploying ElevenLabs-powered apps to production, configuring platform-specific secrets, or setting up serverless TTS. Trigger with "deploy elevenlabs", "elevenlabs Vercel", "elevenlabs Cloud Run", "elevenlabs Fly.io", "elevenlabs serverless", "host TTS API".
 allowed-tools: Read, Write, Edit, Bash(vercel:*), Bash(fly:*), Bash(gcloud:*)
 version: 1.6.0
 license: MIT

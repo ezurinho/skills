@@ -1,17 +1,12 @@
 ---
 name: eu-ai-act-inventory-sigmacodeat
 title: EU-AI-Act-Inventory Skill
-description: 'Maintains the organisation''s EU AI Act inventory: classifies each AI system
+description: "'Maintains the organisation''s EU AI Act inventory: classifies each AI system (prohibited / high-risk per Annex III / limited-risk per Art. 50 / minimal), lists the obligations that follow, and flags the evidence still missing before the 2 Aug 2026 deadline (Art. 50 labeling, logged human oversight, Annex-III classification memo, risk-management doc). Supports the compliance officer; classification is per-system and requires sign-off.'"
 
-  (prohibited / high-risk per Annex III / limited-risk per Art. 50 / minimal),
 
-  lists the obligations that follow, and flags the evidence still missing before
 
-  the 2 Aug 2026 deadline (Art. 50 labeling, logged human oversight, Annex-III
 
-  classification memo, risk-management doc). Supports the compliance officer;
 
-  classification is per-system and requires sign-off.'
 author: Sigmacodeat
 author_url: https://github.com/Sigmacodeat/Sigmabrain/tree/main/server/skills/eu-ai-act-inventory
 license: MIT

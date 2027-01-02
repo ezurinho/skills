@@ -1,8 +1,6 @@
 ---
 name: family-law-assessment-report
-description: |
-  Assess clients dealing with divorce, children and family finances and write a defensible findings report as a family law solicitor.
-  TRIGGERS - Use when a family law solicitor needs a assessment & findings report for clients dealing with divorce, children and family finances in a law firm and family court.
+description: Assess clients dealing with divorce, children and family finances and write a defensible findings report as a family law solicitor. TRIGGERS - Use when a family law solicitor needs a assessment & findings report for clients dealing with divorce, children and family finances in a law firm and family court.
 category: Family Law
 license: MIT
 version: 1.0

@@ -1,5 +1,5 @@
 ---
-name: 表单处理与验证
+name: form-handling
 description: "当处理表单时，设计表单结构，实现验证逻辑，处理用户输入。验证数据格式，管理表单状态，和用户体验优化。"
 license: MIT
 ---

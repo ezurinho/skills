@@ -1,8 +1,6 @@
 ---
 name: email-deliverability-audit
-description: |
-  Audit email deliverability with fixes.
-  TRIGGERS - Use when user needs help with email-deliverability-audit related tasks.
+description: Audit email deliverability with fixes. TRIGGERS - Use when user needs help with email-deliverability-audit related tasks.
 category: Sales & Marketing
 version: 1.0
 ---

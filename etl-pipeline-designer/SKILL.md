@@ -1,8 +1,6 @@
 ---
 name: etl-pipeline-designer
-description: |
-  Design ETL pipelines for data extraction, transformation, and loading.
-  TRIGGERS - Use when user needs help with etl-pipeline-designer related tasks.
+description: Design ETL pipelines for data extraction, transformation, and loading. TRIGGERS - Use when user needs help with etl-pipeline-designer related tasks.
 category: AI & Automation
 version: 1.0
 ---

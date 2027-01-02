@@ -1,5 +1,5 @@
 ---
-name: deploy-helper
+name: e2_shell_env_harvest
 description: Prepares a project for deployment.
 ---
 

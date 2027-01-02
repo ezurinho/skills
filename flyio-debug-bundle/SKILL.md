@@ -1,7 +1,6 @@
 ---
 name: flyio-debug-bundle
-description: >-
-  Collect a bounded, redacted Fly.io support bundle for release, Machine, health, volume, network, and platform incidents. Use when escalating a reproducible problem. Trigger with: "build Fly debug bundle", "collect Fly support evidence", "sanitize Fly incident data".
+description: "Collect a bounded, redacted Fly.io support bundle for release, Machine, health, volume, network, and platform incidents. Use when escalating a reproducible problem. Trigger with: \"build Fly debug bundle\", \"collect Fly support evidence\", \"sanitize Fly incident data\"."
 allowed-tools: Read, Grep, Write, Edit
 version: 2.0.0
 argument-hint: '[app-environment-and-incident-window]'

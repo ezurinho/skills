@@ -1,15 +1,6 @@
 ---
 name: edit-for-readability
-description: >
-  Applies Han's shared Human-Readable Output Standard to a target you already have — a file on disk, text pasted into
-  the prompt, or a draft already produced in the conversation — by dispatching the readability-editor to rewrite its
-  prose so the main point comes first, headings are descriptive, each paragraph carries one idea, and sentences stay
-  short and active, while preserving every fact. Use when you want to make a document or draft readable, edit or polish
-  prose for readability, clean up writing, tighten wording, or re-apply the readability standard to something already
-  written. Rewrites prose only, leaving code, diagrams, and citation identifiers unchanged. Does not write new feature
-  or system documentation — use project-documentation. Does not restructure code or review it — use refactor to
-  restructure code and code-review to audit it. Does not judge the underlying work or raise findings; it only rewrites
-  the writing.
+description: Applies Han's shared Human-Readable Output Standard to a target you already have — a file on disk, text pasted into the prompt, or a draft already produced in the conversation — by dispatching the readability-editor to rewrite its prose so the main point comes first, headings are descriptive, each paragraph carries one idea, and sentences stay short and active, while preserving every fact. Use when you want to make a document or draft readable, edit or polish prose for readability, clean up writing, tighten wording, or re-apply the readability standard to something already written. Rewrites prose only, leaving code, diagrams, and citation identifiers unchanged. Does not write new feature or system documentation — use project-documentation. Does not restructure code or review it — use refactor to restructure code and code-review to audit it. Does not judge the underlying work or raise findings; it only rewrites the writing.
 argument-hint: "[path to a file, pasted text, or 'the draft above']"
 allowed-tools: Read, Write, Glob, Grep, Agent, Bash(bash "${CLAUDE_PLUGIN_ROOT}/scripts/han-config-dir.sh")
 ---

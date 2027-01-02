@@ -1,11 +1,6 @@
 ---
-name: esp-brookesia-skill
-description: >-
-  AI Skill for ESP-Brookesia HMI/AIoT application development on ESP-IDF. Used when users need to
-  create, modify, or debug ESP-Brookesia projects, including the service framework (Wi-Fi, Audio,
-  NVS, SNTP, Device, Video, Custom), the AI Agent framework (XiaoZhi, Coze, OpenAI), the HAL
-  adaptor/boards layer, and the expression (emote) module.
-  Trigger words: "ESP-Brookesia", "Brookesia", "esp-brookesia", "brookesia_service_*", "brookesia_agent_*", "brookesia_hal_*", "brookesia_expression_emote", "ServiceManager", "service_helper", "agent_helper", "HMI", "AIoT", "XiaoZhi", "小智", "人机交互", "乐鑫", "Espressif", "MCP"
+name: esp-brookesia
+description: "AI Skill for ESP-Brookesia HMI/AIoT application development on ESP-IDF. Used when users need to create, modify, or debug ESP-Brookesia projects, including the service framework (Wi-Fi, Audio, NVS, SNTP, Device, Video, Custom), the AI Agent framework (XiaoZhi, Coze, OpenAI), the HAL adaptor/boards layer, and the expression (emote) module. Trigger words: \"ESP-Brookesia\", \"Brookesia\", \"esp-brookesia\", \"brookesia_service_*\", \"brookesia_agent_*\", \"brookesia_hal_*\", \"brookesia_expression_emote\", \"ServiceManager\", \"service_helper\", \"agent_helper\", \"HMI\", \"AIoT\", \"XiaoZhi\", \"小智\", \"人机交互\", \"乐鑫\", \"Espressif\", \"MCP\""
 license: Apache-2.0
 metadata:
   author: Community

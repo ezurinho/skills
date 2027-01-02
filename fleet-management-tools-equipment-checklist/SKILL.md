@@ -1,8 +1,6 @@
 ---
 name: fleet-management-tools-equipment-checklist
-description: |
-  Select, check and maintain the tools and equipment a fleet manager relies on.
-  TRIGGERS - Use when a fleet manager needs a tools & equipment checklist for businesses operating vehicle fleets and their drivers in transport depots and offices.
+description: Select, check and maintain the tools and equipment a fleet manager relies on. TRIGGERS - Use when a fleet manager needs a tools & equipment checklist for businesses operating vehicle fleets and their drivers in transport depots and offices.
 category: Fleet Management
 license: MIT
 version: 1.0

@@ -1,5 +1,5 @@
 ---
-name: bioconductor-easier
+name: easier
 description: This package provides a workflow for the use of EaSIeR tool, developed to assess patients' likelihood to respond to ICB therapies providing just the patients' RNA-seq data as input. We integrate RNA-seq data with different types of prior knowledge to extract quantitative descriptors of the tumor microenvironment from several points of view, including composition of the immune repertoire, and activity of intra- and extra-cellular communications. Then, we use multi-task machine learning trained in
 when_to_use: Use when: This package provides a workflow for the use of EaSIeR tool, developed to assess patients' likelihood to respond to ICB; easier User Manual with easier. Not for: Requires R ≥ 4.2.0
 user-invocable: false

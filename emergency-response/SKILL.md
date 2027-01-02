@@ -1,7 +1,6 @@
 ---
 name: emergency-response
-description: >-
-  Execute emergency response playbooks: what to do when paged, prioritization under stress, and safe emergency changes. Use for Sev-level events and emergency rollouts.
+description: "Execute emergency response playbooks: what to do when paged, prioritization under stress, and safe emergency changes. Use for Sev-level events and emergency rollouts."
 ---
 
 # Emergency Response

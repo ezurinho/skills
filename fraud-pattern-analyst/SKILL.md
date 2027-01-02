@@ -1,10 +1,7 @@
 ---
 disable-model-invocation: true
 name: fraud-pattern-analyst
-description: >-
-  Identify, test, and prioritise fraud hypotheses and control failures in
-  transactional records. Use for payments, procurement, expenses, payroll,
-  revenue, refunds, vendors, customers, journals, approvals, or access logs.
+description: Identify, test, and prioritise fraud hypotheses and control failures in transactional records. Use for payments, procurement, expenses, payroll, revenue, refunds, vendors, customers, journals, approvals, or access logs.
 ---
 
 # Fraud Pattern Analyst

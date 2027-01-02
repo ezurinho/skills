@@ -1,13 +1,7 @@
 ---
 name: evaluating-agent-skills
 disable-model-invocation: true
-description: >
-  Use when building an eval suite for an existing agent Skill: defining success
-  criteria, building a prompt set, and running layered checks (offline code
-  tests, live CLI trajectory probes, LLM-as-judge) before shipping or after
-  changing a skill. Do NOT use for authoring a skill's SKILL.md itself (see
-  writing-agent-skills), and do NOT use for general product/application evals
-  unrelated to agent Skills.
+description: "Use when building an eval suite for an existing agent Skill: defining success criteria, building a prompt set, and running layered checks (offline code tests, live CLI trajectory probes, LLM-as-judge) before shipping or after changing a skill. Do NOT use for authoring a skill's SKILL.md itself (see writing-agent-skills), and do NOT use for general product/application evals unrelated to agent Skills."
 ---
 
 # Evaluating Agent Skills

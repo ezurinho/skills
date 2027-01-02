@@ -1,8 +1,6 @@
 ---
 name: environmental-law-mentoring-training
-description: |
-  Train and mentor junior colleagues toward competent, safe environmental solicitor practice.
-  TRIGGERS - Use when a environmental solicitor needs a mentoring & training junior staff for developers, businesses and community groups in a law firm and planning inquiries.
+description: Train and mentor junior colleagues toward competent, safe environmental solicitor practice. TRIGGERS - Use when a environmental solicitor needs a mentoring & training junior staff for developers, businesses and community groups in a law firm and planning inquiries.
 category: Environmental Law
 license: MIT
 version: 1.0

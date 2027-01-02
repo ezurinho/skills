@@ -1,8 +1,6 @@
 ---
 name: food-safety-haccp
-description: |
-  Create HACCP food safety plans with monitoring.
-  TRIGGERS - Use when user needs help with food-safety-haccp related tasks.
+description: Create HACCP food safety plans with monitoring. TRIGGERS - Use when user needs help with food-safety-haccp related tasks.
 category: Food & Beverage
 version: 1.0
 ---

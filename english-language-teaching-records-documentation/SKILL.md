@@ -1,8 +1,6 @@
 ---
 name: english-language-teaching-records-documentation
-description: |
-  Create and maintain accurate, auditable records for work with learners of English of all ages and levels.
-  TRIGGERS - Use when a English language teacher needs a records & documentation for learners of English of all ages and levels in a language school, classroom or online.
+description: Create and maintain accurate, auditable records for work with learners of English of all ages and levels. TRIGGERS - Use when a English language teacher needs a records & documentation for learners of English of all ages and levels in a language school, classroom or online.
 category: English Language Teaching
 license: MIT
 version: 1.0

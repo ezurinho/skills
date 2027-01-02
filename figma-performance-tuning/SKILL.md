@@ -1,17 +1,11 @@
 ---
 name: figma-performance-tuning
-description: 'Optimize Figma REST API performance with caching, partial fetches, and
-  connection reuse.
+description: "'Optimize Figma REST API performance with caching, partial fetches, and connection reuse. Use when experiencing slow API responses, reducing bandwidth for large files, or optimizing request throughput for Figma integrations. Trigger with phrases like \"figma performance\", \"figma slow\", \"figma caching\", \"figma optimize\", \"figma large file\". '"
 
-  Use when experiencing slow API responses, reducing bandwidth for large files,
 
-  or optimizing request throughput for Figma integrations.
 
-  Trigger with phrases like "figma performance", "figma slow",
 
-  "figma caching", "figma optimize", "figma large file".
 
-  '
 allowed-tools: Read, Write, Edit
 version: 1.7.0
 license: MIT

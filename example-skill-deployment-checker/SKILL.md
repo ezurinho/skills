@@ -1,14 +1,6 @@
 ---
-name: checking-production-readiness
-description: Audits a service for production readiness before its first deploy or a
-  major rollout — verifies health endpoints, graceful shutdown, structured logging,
-  12-factor config, observability hooks, secrets handling, and container/runtime
-  basics. Use when the user asks to "check production readiness", "pre-deploy
-  audit", "is this ready to ship?", or mentions SLOs, health checks, graceful
-  shutdown, or observability gaps. Covers a deterministic 40-item checklist,
-  severity scoring, and a punch-list output. Do NOT use for security audits of
-  secrets in source (use auditing-env-files), cloud cost review, pen testing, or
-  load testing — those are separate skills.
+name: example-skill-deployment-checker
+description: Audits a service for production readiness before its first deploy or a major rollout — verifies health endpoints, graceful shutdown, structured logging, 12-factor config, observability hooks, secrets handling, and container/runtime basics. Use when the user asks to "check production readiness", "pre-deploy audit", "is this ready to ship?", or mentions SLOs, health checks, graceful shutdown, or observability gaps. Covers a deterministic 40-item checklist, severity scoring, and a punch-list output. Do NOT use for security audits of secrets in source (use auditing-env-files), cloud cost review, pen testing, or load testing — those are separate skills.
 ---
 
 # Checking Production Readiness

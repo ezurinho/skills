@@ -1,8 +1,6 @@
 ---
 name: fleet-management-auto
-description: |
-  Design fleet management programs for businesses.
-  TRIGGERS - Use when user needs help with fleet-management-auto related tasks.
+description: Design fleet management programs for businesses. TRIGGERS - Use when user needs help with fleet-management-auto related tasks.
 category: Automotive
 version: 1.0
 ---

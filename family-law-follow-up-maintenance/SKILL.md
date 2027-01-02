@@ -1,8 +1,6 @@
 ---
 name: family-law-follow-up-maintenance
-description: |
-  Plan follow-up and maintenance so gains for clients dealing with divorce, children and family finances are checked and sustained.
-  TRIGGERS - Use when a family law solicitor needs a follow-up & maintenance schedule for clients dealing with divorce, children and family finances in a law firm and family court.
+description: Plan follow-up and maintenance so gains for clients dealing with divorce, children and family finances are checked and sustained. TRIGGERS - Use when a family law solicitor needs a follow-up & maintenance schedule for clients dealing with divorce, children and family finances in a law firm and family court.
 category: Family Law
 license: MIT
 version: 1.0

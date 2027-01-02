@@ -1,9 +1,6 @@
 ---
 name: frappe-app-dev
-description: >-
-  How to run and change Frappe apps with Pilot. Use before any work in a Frappe
-  app (a repository with hooks.py and DocTypes): writing or reviewing code,
-  running migrate or tests, or getting a test site for a PR.
+description: "How to run and change Frappe apps with Pilot. Use before any work in a Frappe app (a repository with hooks.py and DocTypes): writing or reviewing code, running migrate or tests, or getting a test site for a PR."
 ---
 
 # Frappe app development

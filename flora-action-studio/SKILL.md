@@ -1,21 +1,6 @@
 ---
 name: flora-action-studio
-description: >
-  Open FLORA's live action studio: run a prebuilt action, a workspace's own
-  custom action, or a technique (custom action flow) so the result shows inline
-  with the action's declared parameters as live controls the user adjusts
-  themselves. Use when the user wants to tweak, tune or iterate on a transform
-  rather than describe it — "let me adjust the colour grade", "give me sliders
-  for this", "I want to play with the settings", "quantize this logo to a few
-  colours and let me pick how many", "run my custom action on this", "turn my
-  own code into an action I can tune" — or names an action or technique and
-  wants to see and refine its output. Also use when the user wants to create,
-  write or fix their own action ("can we create our own action", "make me a
-  pixelate action", "turn this into an action", "my action failed, fix it")
-  and when they name a transform to apply ("color grade it", "pixelate this",
-  "quantize the logo"). Do not use for a plain generation with no source media
-  (flora_create_generations), to inspect existing work (flora-canvas-iterate),
-  or when the user wants one fixed result with no adjustment.
+description: "Open FLORA's live action studio: run a prebuilt action, a workspace's own custom action, or a technique (custom action flow) so the result shows inline with the action's declared parameters as live controls the user adjusts themselves. Use when the user wants to tweak, tune or iterate on a transform rather than describe it — \"let me adjust the colour grade\", \"give me sliders for this\", \"I want to play with the settings\", \"quantize this logo to a few colours and let me pick how many\", \"run my custom action on this\", \"turn my own code into an action I can tune\" — or names an action or technique and wants to see and refine its output. Also use when the user wants to create, write or fix their own action (\"can we create our own action\", \"make me a pixelate action\", \"turn this into an action\", \"my action failed, fix it\") and when they name a transform to apply (\"color grade it\", \"pixelate this\", \"quantize the logo\"). Do not use for a plain generation with no source media (flora_create_generations), to inspect existing work (flora-canvas-iterate), or when the user wants one fixed result with no adjustment."
 ---
 
 # FLORA action studio

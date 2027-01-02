@@ -1,8 +1,6 @@
 ---
 name: elearning-marketing-plan
-description: |
-  Market e-learning courses.
-  TRIGGERS - Use when user needs help with elearning-marketing-plan related tasks.
+description: Market e-learning courses. TRIGGERS - Use when user needs help with elearning-marketing-plan related tasks.
 category: E-learning
 version: 1.0
 ---

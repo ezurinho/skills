@@ -1,8 +1,6 @@
 ---
 name: enrollment-management
-description: |
-  Design enrollment management strategies.
-  TRIGGERS - Use when user needs help with enrollment-management related tasks.
+description: Design enrollment management strategies. TRIGGERS - Use when user needs help with enrollment-management related tasks.
 category: Education
 version: 1.0
 ---

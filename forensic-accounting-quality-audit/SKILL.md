@@ -1,8 +1,6 @@
 ---
 name: forensic-accounting-quality-audit
-description: |
-  Audit the quality of forensic accountant work in an accountancy firm and legal proceedings and drive measurable improvement.
-  TRIGGERS - Use when a forensic accountant needs a quality audit for courts, insurers and businesses investigating financial wrongdoing in an accountancy firm and legal proceedings.
+description: Audit the quality of forensic accountant work in an accountancy firm and legal proceedings and drive measurable improvement. TRIGGERS - Use when a forensic accountant needs a quality audit for courts, insurers and businesses investigating financial wrongdoing in an accountancy firm and legal proceedings.
 category: Forensic Accounting
 license: MIT
 version: 1.0

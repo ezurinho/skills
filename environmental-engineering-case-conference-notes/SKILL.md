@@ -1,8 +1,6 @@
 ---
 name: environmental-engineering-case-conference-notes
-description: |
-  Prepare for, contribute to and record case conferences and multi-professional meetings.
-  TRIGGERS - Use when a environmental engineer needs a case conference & meeting notes for water companies, industries and regulators in treatment plants, client sites and design offices.
+description: Prepare for, contribute to and record case conferences and multi-professional meetings. TRIGGERS - Use when a environmental engineer needs a case conference & meeting notes for water companies, industries and regulators in treatment plants, client sites and design offices.
 category: Environmental Engineering
 license: MIT
 version: 1.0

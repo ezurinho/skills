@@ -1,8 +1,6 @@
 ---
 name: etsy-shop-optimizer
-description: |
-  Optimize Etsy shop performance.
-  TRIGGERS - Use when user needs help with etsy-shop-optimizer related tasks.
+description: Optimize Etsy shop performance. TRIGGERS - Use when user needs help with etsy-shop-optimizer related tasks.
 category: Ecommerce
 version: 1.0
 ---

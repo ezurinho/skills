@@ -1,8 +1,6 @@
 ---
 name: employment-law-stakeholder-presentation
-description: |
-  Present employment solicitor findings and proposals to decision-makers and stakeholders.
-  TRIGGERS - Use when a employment solicitor needs a stakeholder presentation for employees, employers and HR teams in a law firm and employment tribunals.
+description: Present employment solicitor findings and proposals to decision-makers and stakeholders. TRIGGERS - Use when a employment solicitor needs a stakeholder presentation for employees, employers and HR teams in a law firm and employment tribunals.
 category: Employment Law
 license: MIT
 version: 1.0

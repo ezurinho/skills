@@ -1,5 +1,5 @@
 ---
-name: bioconductor-escher
+name: escher
 description: The creation of effective visualizations is a fundamental component of data analysis. In biomedical research, new challenges are emerging to visualize multi-dimensional data in a 2D space, but current data visualization tools have limited capabilities. To address this problem, we leverage Gestalt principles to improve the design and interpretability of multi-dimensional data in 2D data visualizations, layering aesthetics to display multiple variables. The proposed visualization can be applied to
 when_to_use: Use when: The creation of effective visualizations is a fundamental component of data analysis; install bioc using install; install github using install_github, install; data.import using Visium_humanDLPFC; create plot using make_escheR; creat fill using add_fill. Not for: Requires R ≥ 4.3
 user-invocable: false

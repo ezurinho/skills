@@ -1,5 +1,5 @@
 ---
-name: "environment-in-the-loop-rethinking-code-migration-"
+name: environment-in-the-loop-rethinking-code-migration
 description: "Perform code migrations (dependency upgrades, API changes, framework transitions) with integrated environment verification. Instead of migrating code then hoping it builds, this skill builds and tests inside a real environment at every step, using feedback loops to fix both code and configuration issues. Use when: 'migrate this project from X to Y', 'upgrade dependency version', 'port this codebase to a new framework', 'fix build after dependency update', 'help me upgrade NumPy/React/Django/Spring', 'automate this library migration'."
 ---
 

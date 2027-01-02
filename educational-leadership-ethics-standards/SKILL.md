@@ -1,8 +1,6 @@
 ---
 name: educational-leadership-ethics-standards
-description: |
-  Apply the ethical codes and professional standards that govern a headteacher and school leader.
-  TRIGGERS - Use when a headteacher and school leader needs a ethics & professional standards for schools, staff, pupils and governing bodies in a school or multi-school trust.
+description: Apply the ethical codes and professional standards that govern a headteacher and school leader. TRIGGERS - Use when a headteacher and school leader needs a ethics & professional standards for schools, staff, pupils and governing bodies in a school or multi-school trust.
 category: Educational Leadership
 license: MIT
 version: 1.0

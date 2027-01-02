@@ -1,8 +1,6 @@
 ---
 name: elderly-care-new-client-onboarding
-description: |
-  Onboard older people and their families smoothly into a elderly care worker and nurse's service in care homes and people's own homes.
-  TRIGGERS - Use when a elderly care worker and nurse needs a new client onboarding pack for older people and their families in care homes and people's own homes.
+description: Onboard older people and their families smoothly into a elderly care worker and nurse's service in care homes and people's own homes. TRIGGERS - Use when a elderly care worker and nurse needs a new client onboarding pack for older people and their families in care homes and people's own homes.
 category: Elderly Care
 license: MIT
 version: 1.0

@@ -1,7 +1,6 @@
 ---
 name: flyio-hello-world
-description: >-
-  Prepare and verify a minimal Fly.io application launch with reviewable configuration and a safe first deployment. Use when onboarding a new service. Trigger with: "launch first Fly app", "deploy hello world to Fly", "create Fly launch plan".
+description: "Prepare and verify a minimal Fly.io application launch with reviewable configuration and a safe first deployment. Use when onboarding a new service. Trigger with: \"launch first Fly app\", \"deploy hello world to Fly\", \"create Fly launch plan\"."
 allowed-tools: Read, Grep, Write, Edit
 version: 2.0.0
 argument-hint: '[source-directory-app-and-region]'

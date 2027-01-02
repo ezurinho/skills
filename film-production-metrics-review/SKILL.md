@@ -1,8 +1,6 @@
 ---
 name: film-production-metrics-review
-description: |
-  Track, interpret and act on the outcome metrics that matter for a film producer and production manager.
-  TRIGGERS - Use when a film producer and production manager needs a metrics & outcomes review for production companies, cast, crew and financiers in production offices and filming locations.
+description: Track, interpret and act on the outcome metrics that matter for a film producer and production manager. TRIGGERS - Use when a film producer and production manager needs a metrics & outcomes review for production companies, cast, crew and financiers in production offices and filming locations.
 category: Film Production
 license: MIT
 version: 1.0

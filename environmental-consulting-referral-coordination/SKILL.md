@@ -1,8 +1,6 @@
 ---
 name: environmental-consulting-referral-coordination
-description: |
-  Refer developers, industries and regulators onward and coordinate with other professionals and services.
-  TRIGGERS - Use when a environmental consultant needs a referral & coordination for developers, industries and regulators in client sites and consultancy offices.
+description: Refer developers, industries and regulators onward and coordinate with other professionals and services. TRIGGERS - Use when a environmental consultant needs a referral & coordination for developers, industries and regulators in client sites and consultancy offices.
 category: Environmental Consulting
 license: MIT
 version: 1.0

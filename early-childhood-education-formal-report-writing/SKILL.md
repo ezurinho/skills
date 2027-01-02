@@ -1,8 +1,6 @@
 ---
 name: early-childhood-education-formal-report-writing
-description: |
-  Write formal reports as a early years educator that stand up to scrutiny from any reader.
-  TRIGGERS - Use when a early years educator needs a formal report writing for young children and their families in a nursery or early years setting.
+description: Write formal reports as a early years educator that stand up to scrutiny from any reader. TRIGGERS - Use when a early years educator needs a formal report writing for young children and their families in a nursery or early years setting.
 category: Early Childhood Education
 license: MIT
 version: 1.0

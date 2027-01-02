@@ -1,7 +1,6 @@
 ---
 name: flexport-debug-bundle
-description: >-
-  Assemble a metadata-only Flexport diagnostic package without sweeping environment files, logs, or payloads. Use when escalating an API, MCP, OAuth, or webhook defect. Trigger with: "create Flexport debug bundle", "escalate Flexport issue", "collect Flexport diagnostics".
+description: "Assemble a metadata-only Flexport diagnostic package without sweeping environment files, logs, or payloads. Use when escalating an API, MCP, OAuth, or webhook defect. Trigger with: \"create Flexport debug bundle\", \"escalate Flexport issue\", \"collect Flexport diagnostics\"."
 allowed-tools: Read, Grep, Write, Edit
 version: 2.0.0
 argument-hint: '[incident-id-and-failing-operation]'

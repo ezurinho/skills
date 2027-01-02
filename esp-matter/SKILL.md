@@ -1,13 +1,6 @@
 ---
-name: esp-matter-skill
-description: >-
-  AI Skill for developing Matter (over CHIP) firmware on ESP32 using the Espressif esp-matter SDK.
-  Used when users need to create, modify, or debug Matter devices, define data models
-  (endpoints/clusters/attributes/commands), commission devices with chip-tool, build bridges,
-  implement sensors/switches/lighting, configure factory data providers, or enable OTA.
-  Trigger words: "esp-matter", "Matter", "CHIP", "commissioning", "fabric", "endpoint",
-  "cluster", "attribute", "chip-tool", "matter设备", "入网", "Matter SDK", "connectedhomeip",
-  "On/Off Light", "Window Covering", "Door Lock", "data model", "数据模型"
+name: esp-matter
+description: "AI Skill for developing Matter (over CHIP) firmware on ESP32 using the Espressif esp-matter SDK. Used when users need to create, modify, or debug Matter devices, define data models (endpoints/clusters/attributes/commands), commission devices with chip-tool, build bridges, implement sensors/switches/lighting, configure factory data providers, or enable OTA. Trigger words: \"esp-matter\", \"Matter\", \"CHIP\", \"commissioning\", \"fabric\", \"endpoint\", \"cluster\", \"attribute\", \"chip-tool\", \"matter设备\", \"入网\", \"Matter SDK\", \"connectedhomeip\", \"On/Off Light\", \"Window Covering\", \"Door Lock\", \"data model\", \"数据模型\""
 license: Apache-2.0
 metadata:
   author: Community

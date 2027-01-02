@@ -1,12 +1,6 @@
 ---
 name: fto-triage
-description: >
-  Freedom-to-operate triage — a structured first look at potentially blocking
-  patents, not an FTO opinion. Use when a product, process, or feature is
-  being evaluated for blocking patents, when asked whether anything stops a
-  launch, or to build a claim-chart first pass against the most plausible
-  patents before patent counsel review. This skill never concludes a product
-  is clear to launch.
+description: Freedom-to-operate triage — a structured first look at potentially blocking patents, not an FTO opinion. Use when a product, process, or feature is being evaluated for blocking patents, when asked whether anything stops a launch, or to build a claim-chart first pass against the most plausible patents before patent counsel review. This skill never concludes a product is clear to launch.
 argument-hint: "[describe the product / process / feature and jurisdictions — or just the subject and I'll ask]"
 ---
 

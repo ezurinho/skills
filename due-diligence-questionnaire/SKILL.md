@@ -1,5 +1,5 @@
 ---
-name: LEG-038-due-diligence-questionnaire
+name: due-diligence-questionnaire
 description: "Generated Agentic skill for Legal. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

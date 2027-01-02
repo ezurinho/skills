@@ -1,8 +1,6 @@
 ---
 name: forensic-accounting-service-plan
-description: |
-  Design a realistic, measurable service plan for courts, insurers and businesses investigating financial wrongdoing as a forensic accountant.
-  TRIGGERS - Use when a forensic accountant needs a service plan design for courts, insurers and businesses investigating financial wrongdoing in an accountancy firm and legal proceedings.
+description: Design a realistic, measurable service plan for courts, insurers and businesses investigating financial wrongdoing as a forensic accountant. TRIGGERS - Use when a forensic accountant needs a service plan design for courts, insurers and businesses investigating financial wrongdoing in an accountancy firm and legal proceedings.
 category: Forensic Accounting
 license: MIT
 version: 1.0

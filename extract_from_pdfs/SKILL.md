@@ -1,5 +1,5 @@
 ---
-name: extract-from-pdfs
+name: extract_from_pdfs
 description: This skill should be used when extracting structured data from scientific PDFs for systematic reviews, meta-analyses, or database creation. Use when working with collections of research papers that need to be converted into analyzable datasets with validation metrics.
 ---
 

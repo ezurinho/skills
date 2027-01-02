@@ -1,15 +1,9 @@
 ---
 name: eventbridge-rule-creator
-description: 'Create eventbridge rule creator operations. Auto-activating skill for
-  AWS Skills.
+description: "'Create eventbridge rule creator operations. Auto-activating skill for AWS Skills. Triggers on: eventbridge rule creator, eventbridge rule creator Part of the AWS Skills skill category. Use when working with eventbridge rule creator functionality. Trigger with phrases like \"eventbridge rule creator\", \"eventbridge creator\", \"eventbridge\". '"
 
-  Triggers on: eventbridge rule creator, eventbridge rule creator
 
-  Part of the AWS Skills skill category. Use when working with eventbridge rule creator
-  functionality. Trigger with phrases like "eventbridge rule creator", "eventbridge
-  creator", "eventbridge".
 
-  '
 allowed-tools: Read, Write, Edit, Bash(aws:*)
 version: 1.0.0
 license: MIT

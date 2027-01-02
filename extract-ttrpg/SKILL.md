@@ -1,10 +1,6 @@
 ---
 name: extract-ttrpg
-description: >
-  Extract and document a TTRPG system from one or more PDFs. Reads the PDFs,
-  identifies the game system's mechanics, and produces structured Obsidian markdown
-  documentation under Resources/ttrpg-systems/<System Name>/<Version>/.
-  Use when the user passes one or more PDF paths pointing to a tabletop RPG rulebook.
+description: Extract and document a TTRPG system from one or more PDFs. Reads the PDFs, identifies the game system's mechanics, and produces structured Obsidian markdown documentation under Resources/ttrpg-systems/<System Name>/<Version>/. Use when the user passes one or more PDF paths pointing to a tabletop RPG rulebook.
 argument-hint: "<pdf-path> [pdf-path...] [--system 'Name'] [--version 'V X.Y']"
 ---
 

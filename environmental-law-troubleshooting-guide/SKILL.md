@@ -1,8 +1,6 @@
 ---
 name: environmental-law-troubleshooting-guide
-description: |
-  Diagnose and resolve common problems a environmental solicitor meets in a law firm and planning inquiries.
-  TRIGGERS - Use when a environmental solicitor needs a troubleshooting & problem solving for developers, businesses and community groups in a law firm and planning inquiries.
+description: Diagnose and resolve common problems a environmental solicitor meets in a law firm and planning inquiries. TRIGGERS - Use when a environmental solicitor needs a troubleshooting & problem solving for developers, businesses and community groups in a law firm and planning inquiries.
 category: Environmental Law
 license: MIT
 version: 1.0

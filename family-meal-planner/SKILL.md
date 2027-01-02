@@ -1,8 +1,6 @@
 ---
 name: family-meal-planner
-description: |
-  Plan family meals.
-  TRIGGERS - Use when user needs help with family-meal-planner related tasks.
+description: Plan family meals. TRIGGERS - Use when user needs help with family-meal-planner related tasks.
 category: Parenting
 version: 1.0
 ---

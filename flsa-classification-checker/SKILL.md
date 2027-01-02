@@ -1,5 +1,5 @@
 ---
-name: HR-049-flsa-classification-checker
+name: flsa-classification-checker
 description: "Generated Conversational skill for Human Resources. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

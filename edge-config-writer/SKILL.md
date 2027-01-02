@@ -1,5 +1,5 @@
 ---
-name: DEV-056-edge-config-writer
+name: edge-config-writer
 description: "Generated Generative skill for DevOps. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

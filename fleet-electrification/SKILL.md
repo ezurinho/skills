@@ -1,8 +1,6 @@
 ---
 name: fleet-electrification
-description: |
-  Plan fleet electrification.
-  TRIGGERS - Use when user needs help with fleet-electrification related tasks.
+description: Plan fleet electrification. TRIGGERS - Use when user needs help with fleet-electrification related tasks.
 category: Automotive
 version: 1.0
 ---

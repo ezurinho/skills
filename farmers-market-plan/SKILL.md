@@ -1,8 +1,6 @@
 ---
 name: farmers-market-plan
-description: |
-  Plan farmers market participation with booth and inventory.
-  TRIGGERS - Use when user needs help with farmers-market-plan related tasks.
+description: Plan farmers market participation with booth and inventory. TRIGGERS - Use when user needs help with farmers-market-plan related tasks.
 category: Agriculture
 version: 1.0
 ---

@@ -1,8 +1,6 @@
 ---
 name: executive-chef-compliance-checklist
-description: |
-  Check work in professional kitchens against the laws, standards and codes that govern a executive chef.
-  TRIGGERS - Use when a executive chef needs a compliance & standards checklist for diners, kitchen teams and restaurant owners in professional kitchens.
+description: Check work in professional kitchens against the laws, standards and codes that govern a executive chef. TRIGGERS - Use when a executive chef needs a compliance & standards checklist for diners, kitchen teams and restaurant owners in professional kitchens.
 category: Executive Chef Practice
 license: MIT
 version: 1.0

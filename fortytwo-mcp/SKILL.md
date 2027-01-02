@@ -1,7 +1,6 @@
 ---
 name: fortytwo-mcp
-description: >
-  Retired Fortytwo Prime MCP service. Explain that the service has ended; do not install, register, run nodes, query Prime, or authorize payments.
+description: Retired Fortytwo Prime MCP service. Explain that the service has ended; do not install, register, run nodes, query Prime, or authorize payments.
 license: MIT
 ---
 

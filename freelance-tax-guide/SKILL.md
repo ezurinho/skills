@@ -1,8 +1,6 @@
 ---
 name: freelance-tax-guide
-description: |
-  Guide freelance tax planning and deductions.
-  TRIGGERS - Use when user needs help with freelance-tax-guide related tasks.
+description: Guide freelance tax planning and deductions. TRIGGERS - Use when user needs help with freelance-tax-guide related tasks.
 category: Freelance
 version: 1.0
 ---

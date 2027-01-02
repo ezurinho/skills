@@ -1,15 +1,7 @@
 ---
 name: fno-options-analysis
-description: |
-  Indian F&O analysis for NIFTY, BANKNIFTY, FINNIFTY, MIDCPNIFTY, SENSEX and stock derivatives: lot
-  sizes, holiday-adjusted expiry calendar (NIFTY Tuesday weekly, SENSEX Thursday weekly), option-chain
-  reading (OI walls, change in OI, PCR, max pain, ATM straddle, IV skew), India VIX and expected move,
-  Black-Scholes Greeks and IV, futures OI buildup, margins, F&O ban, physical settlement and SEBI's
-  2024–26 rule changes. options.py computes all of it from numbers or an NSE option-chain CSV.
+description: "Indian F&O analysis for NIFTY, BANKNIFTY, FINNIFTY, MIDCPNIFTY, SENSEX and stock derivatives: lot sizes, holiday-adjusted expiry calendar (NIFTY Tuesday weekly, SENSEX Thursday weekly), option-chain reading (OI walls, change in OI, PCR, max pain, ATM straddle, IV skew), India VIX and expected move, Black-Scholes Greeks and IV, futures OI buildup, margins, F&O ban, physical settlement and SEBI's 2024–26 rule changes. options.py computes all of it from numbers or an NSE option-chain CSV. Use when the user asks about option chains, PCR, max pain, OI data, India VIX, IV, Greeks, \"what is NIFTY's expected move\", \"when is the next expiry\", lot sizes, long/short buildup, F&O ban, margin or expiry-day rules."
 
-  Use when the user asks about option chains, PCR, max pain, OI data, India VIX, IV, Greeks, "what is
-  NIFTY's expected move", "when is the next expiry", lot sizes, long/short buildup, F&O ban, margin or
-  expiry-day rules.
 ---
 
 # F&O and Option-Chain Analysis (India)

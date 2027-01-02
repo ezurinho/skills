@@ -1,5 +1,5 @@
 ---
-name: Excel / XLSX
+name: excel-xlsx
 slug: excel-xlsx
 version: 1.0.1
 homepage: https://clawic.com/skills/excel-xlsx

@@ -1,8 +1,6 @@
 ---
 name: environmental-law-feedback-complaints
-description: |
-  Collect feedback from developers, businesses and community groups and handle complaints fairly and visibly.
-  TRIGGERS - Use when a environmental solicitor needs a feedback & complaints handling for developers, businesses and community groups in a law firm and planning inquiries.
+description: Collect feedback from developers, businesses and community groups and handle complaints fairly and visibly. TRIGGERS - Use when a environmental solicitor needs a feedback & complaints handling for developers, businesses and community groups in a law firm and planning inquiries.
 category: Environmental Law
 license: MIT
 version: 1.0

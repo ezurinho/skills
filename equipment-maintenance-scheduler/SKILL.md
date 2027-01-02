@@ -1,5 +1,5 @@
 ---
-name: HEA-052-equipment-maintenance-scheduler
+name: equipment-maintenance-scheduler
 description: "Generated Analytical skill for Healthcare. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

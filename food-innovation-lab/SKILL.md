@@ -1,8 +1,6 @@
 ---
 name: food-innovation-lab
-description: |
-  Design food innovation labs.
-  TRIGGERS - Use when user needs help with food-innovation-lab related tasks.
+description: Design food innovation labs. TRIGGERS - Use when user needs help with food-innovation-lab related tasks.
 category: Food & Beverage
 version: 1.0
 ---

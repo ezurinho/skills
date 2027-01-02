@@ -1,8 +1,6 @@
 ---
 name: findings-presentation
-description: |
-  Create findings and recommendations presentations.
-  TRIGGERS - Use when user needs help with findings-presentation related tasks.
+description: Create findings and recommendations presentations. TRIGGERS - Use when user needs help with findings-presentation related tasks.
 category: Consulting
 version: 1.0
 ---

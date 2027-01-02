@@ -1,7 +1,6 @@
 ---
-name: eu-ai-act-report-oliver-schmidt-prietz
-description: |
-  Generates a formal, structured AI Act compliance assessment report suitable for legal files, audit trails, and regulatory inquiries. This skill should be used when the user asks to "generate an AI Act report", "create a compliance assessment report", "document the AI Act analysis", "create a Prüfbericht", "export as Word document", or wants to consolidate prior AI Act skill outputs into a formal documented assessment.
+name: eu-ai-act-examination-report-generator-oliver-schmidt-prietz
+description: Generates a formal, structured AI Act compliance assessment report suitable for legal files, audit trails, and regulatory inquiries. This skill should be used when the user asks to "generate an AI Act report", "create a compliance assessment report", "document the AI Act analysis", "create a Prüfbericht", "export as Word document", or wants to consolidate prior AI Act skill outputs into a formal documented assessment.
 metadata:
   author: Oliver Schmidt-Prietz
   license: AGPL-3.0

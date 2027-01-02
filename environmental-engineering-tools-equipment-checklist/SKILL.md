@@ -1,8 +1,6 @@
 ---
 name: environmental-engineering-tools-equipment-checklist
-description: |
-  Select, check and maintain the tools and equipment a environmental engineer relies on.
-  TRIGGERS - Use when a environmental engineer needs a tools & equipment checklist for water companies, industries and regulators in treatment plants, client sites and design offices.
+description: Select, check and maintain the tools and equipment a environmental engineer relies on. TRIGGERS - Use when a environmental engineer needs a tools & equipment checklist for water companies, industries and regulators in treatment plants, client sites and design offices.
 category: Environmental Engineering
 license: MIT
 version: 1.0

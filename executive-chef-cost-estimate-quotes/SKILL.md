@@ -1,8 +1,6 @@
 ---
 name: executive-chef-cost-estimate-quotes
-description: |
-  Build transparent, defensible cost estimates and quotes as a executive chef.
-  TRIGGERS - Use when a executive chef needs a cost estimates & quotes for diners, kitchen teams and restaurant owners in professional kitchens.
+description: Build transparent, defensible cost estimates and quotes as a executive chef. TRIGGERS - Use when a executive chef needs a cost estimates & quotes for diners, kitchen teams and restaurant owners in professional kitchens.
 category: Executive Chef Practice
 license: MIT
 version: 1.0

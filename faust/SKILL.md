@@ -1,11 +1,7 @@
 ---
 name: faust
 version: 1.0.0
-description: >
-  Faust Python stream processing reference with Kafka. Covers
-  agents for consuming topics, distributed tables with windowing,
-  models and serialization, group-by and filtering, channels,
-  web views, scaling workers, and deployment.
+description: Faust Python stream processing reference with Kafka. Covers agents for consuming topics, distributed tables with windowing, models and serialization, group-by and filtering, channels, web views, scaling workers, and deployment.
 author: BytesAgain
 homepage: https://bytesagain.com
 source: https://github.com/bytesagain/ai-skills

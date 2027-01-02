@@ -1,7 +1,6 @@
 ---
 name: flyio-local-dev-loop
-description: >-
-  Build a repeatable local Fly.io development loop with containers, config validation, private-service access, and disposable remote verification. Use when aligning local behavior with Fly Machines. Trigger with: "develop Fly app locally", "proxy Fly database", "test fly.toml before deploy".
+description: "Build a repeatable local Fly.io development loop with containers, config validation, private-service access, and disposable remote verification. Use when aligning local behavior with Fly Machines. Trigger with: \"develop Fly app locally\", \"proxy Fly database\", \"test fly.toml before deploy\"."
 allowed-tools: Read, Grep, Write, Edit
 version: 2.0.0
 argument-hint: '[app-service-and-dev-environment]'

@@ -1,8 +1,6 @@
 ---
 name: executive-chef-safety-protocol
-description: |
-  Work safely in professional kitchens: a practical safety protocol for a executive chef and diners, kitchen teams and restaurant owners.
-  TRIGGERS - Use when a executive chef needs a safety protocol for diners, kitchen teams and restaurant owners in professional kitchens.
+description: "Work safely in professional kitchens: a practical safety protocol for a executive chef and diners, kitchen teams and restaurant owners. TRIGGERS - Use when a executive chef needs a safety protocol for diners, kitchen teams and restaurant owners in professional kitchens."
 category: Executive Chef Practice
 license: MIT
 version: 1.0

@@ -1,5 +1,5 @@
 ---
-name: tyc-exec-bg
+name: exec-bg
 description: 投资决策前的关键人员背调工具 V2.0，对创始人/董事/核心高管执行 18 维现状 + 14 维历史穿透
 category: invest
 version: 2.0

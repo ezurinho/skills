@@ -1,8 +1,6 @@
 ---
 name: executive-chef-incident-report
-description: |
-  Respond to, record and learn from incidents involving diners, kitchen teams and restaurant owners in professional kitchens.
-  TRIGGERS - Use when a executive chef needs a incident reporting & response for diners, kitchen teams and restaurant owners in professional kitchens.
+description: Respond to, record and learn from incidents involving diners, kitchen teams and restaurant owners in professional kitchens. TRIGGERS - Use when a executive chef needs a incident reporting & response for diners, kitchen teams and restaurant owners in professional kitchens.
 category: Executive Chef Practice
 license: MIT
 version: 1.0

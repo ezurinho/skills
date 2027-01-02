@@ -1,8 +1,6 @@
 ---
 name: family-law-records-documentation
-description: |
-  Create and maintain accurate, auditable records for work with clients dealing with divorce, children and family finances.
-  TRIGGERS - Use when a family law solicitor needs a records & documentation for clients dealing with divorce, children and family finances in a law firm and family court.
+description: Create and maintain accurate, auditable records for work with clients dealing with divorce, children and family finances. TRIGGERS - Use when a family law solicitor needs a records & documentation for clients dealing with divorce, children and family finances in a law firm and family court.
 category: Family Law
 license: MIT
 version: 1.0

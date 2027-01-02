@@ -1,8 +1,6 @@
 ---
 name: educational-leadership-service-plan
-description: |
-  Design a realistic, measurable service plan for schools, staff, pupils and governing bodies as a headteacher and school leader.
-  TRIGGERS - Use when a headteacher and school leader needs a service plan design for schools, staff, pupils and governing bodies in a school or multi-school trust.
+description: Design a realistic, measurable service plan for schools, staff, pupils and governing bodies as a headteacher and school leader. TRIGGERS - Use when a headteacher and school leader needs a service plan design for schools, staff, pupils and governing bodies in a school or multi-school trust.
 category: Educational Leadership
 license: MIT
 version: 1.0

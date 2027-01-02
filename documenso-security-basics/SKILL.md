@@ -1,16 +1,11 @@
 ---
 name: documenso-security-basics
-description: 'Implement security best practices for Documenso document signing integrations.
+description: "'Implement security best practices for Documenso document signing integrations. Use when securing API keys, configuring webhooks securely, or implementing document security measures. Trigger with phrases like \"documenso security\", \"secure documenso\", \"documenso API key security\", \"documenso webhook security\". '"
 
-  Use when securing API keys, configuring webhooks securely,
 
-  or implementing document security measures.
 
-  Trigger with phrases like "documenso security", "secure documenso",
 
-  "documenso API key security", "documenso webhook security".
 
-  '
 allowed-tools: Read, Write, Edit
 version: 1.15.0
 license: MIT

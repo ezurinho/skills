@@ -1,8 +1,6 @@
 ---
 name: floor-maintenance-plan
-description: |
-  Design floor maintenance programs.
-  TRIGGERS - Use when user needs help with floor-maintenance-plan related tasks.
+description: Design floor maintenance programs. TRIGGERS - Use when user needs help with floor-maintenance-plan related tasks.
 category: Cleaning
 version: 1.0
 ---

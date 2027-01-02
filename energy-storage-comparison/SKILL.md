@@ -1,8 +1,6 @@
 ---
 name: energy-storage-comparison
-description: |
-  Compare energy storage technologies and economics.
-  TRIGGERS - Use when user needs help with energy-storage-comparison related tasks.
+description: Compare energy storage technologies and economics. TRIGGERS - Use when user needs help with energy-storage-comparison related tasks.
 category: Energy & Utilities
 version: 1.0
 ---

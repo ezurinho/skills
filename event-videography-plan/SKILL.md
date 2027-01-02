@@ -1,8 +1,6 @@
 ---
 name: event-videography-plan
-description: |
-  Plan event videography with equipment and crew.
-  TRIGGERS - Use when user needs help with event-videography-plan related tasks.
+description: Plan event videography with equipment and crew. TRIGGERS - Use when user needs help with event-videography-plan related tasks.
 category: Photography
 version: 1.0
 ---

@@ -1,8 +1,6 @@
 ---
 name: film-production-assessment-report
-description: |
-  Assess production companies, cast, crew and financiers and write a defensible findings report as a film producer and production manager.
-  TRIGGERS - Use when a film producer and production manager needs a assessment & findings report for production companies, cast, crew and financiers in production offices and filming locations.
+description: Assess production companies, cast, crew and financiers and write a defensible findings report as a film producer and production manager. TRIGGERS - Use when a film producer and production manager needs a assessment & findings report for production companies, cast, crew and financiers in production offices and filming locations.
 category: Film Production
 license: MIT
 version: 1.0

@@ -1,7 +1,6 @@
 ---
 name: evidence-package-for-education
-description: |
-  Maintains requirements, evidence, gaps, owners, and review packages for accreditation, program review, grant reporting, and research compliance in education. Searches approved repositories and preserves requirement-to-evidence traceability. Use when the user asks to "build the evidence package", "what evidence do we have for this standard", "find the gaps in our accreditation evidence", "update the evidence ledger", or "prepare the review submission". Do NOT use for authoring the narrative report alone, or for reviewing AI tools and connectors (use governance-review-for-education).
+description: Maintains requirements, evidence, gaps, owners, and review packages for accreditation, program review, grant reporting, and research compliance in education. Searches approved repositories and preserves requirement-to-evidence traceability. Use when the user asks to "build the evidence package", "what evidence do we have for this standard", "find the gaps in our accreditation evidence", "update the evidence ledger", or "prepare the review submission". Do NOT use for authoring the narrative report alone, or for reviewing AI tools and connectors (use governance-review-for-education).
 metadata:
   category: analysis
   icon: DocumentBulletListMultiple

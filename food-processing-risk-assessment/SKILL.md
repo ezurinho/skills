@@ -1,8 +1,6 @@
 ---
 name: food-processing-risk-assessment
-description: |
-  Identify, score and control the risks in work for retailers, wholesalers and consumers in food factories and processing plants.
-  TRIGGERS - Use when a food production manager needs a risk assessment for retailers, wholesalers and consumers in food factories and processing plants.
+description: Identify, score and control the risks in work for retailers, wholesalers and consumers in food factories and processing plants. TRIGGERS - Use when a food production manager needs a risk assessment for retailers, wholesalers and consumers in food factories and processing plants.
 category: Food Processing
 license: MIT
 version: 1.0

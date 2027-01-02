@@ -1,12 +1,7 @@
 ---
 name: email-sequence-builder
-description: |
-  Build automated email nurture sequences for sales, onboarding, or engagement.
+description: "Build automated email nurture sequences for sales, onboarding, or engagement. TRIGGERS - Use this skill when: - User wants to create email sequences or drip campaigns - User mentions email automation, nurture sequences, or email funnels - User wants welcome sequences, onboarding emails, or sales follow-ups"
   
-  TRIGGERS - Use this skill when:
-  - User wants to create email sequences or drip campaigns
-  - User mentions email automation, nurture sequences, or email funnels
-  - User wants welcome sequences, onboarding emails, or sales follow-ups
 ---
 
 # Email Sequence Builder

@@ -1,8 +1,6 @@
 ---
 name: employee-wellness-program
-description: |
-  Design employee wellness programs.
-  TRIGGERS - Use when user needs help with employee-wellness-program related tasks.
+description: Design employee wellness programs. TRIGGERS - Use when user needs help with employee-wellness-program related tasks.
 category: Wellness
 version: 1.0
 ---

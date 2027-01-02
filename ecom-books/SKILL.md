@@ -1,14 +1,6 @@
 ---
 name: ecom-books
-description: >-
-  Bookkeeper. Tracks every dollar the store makes and spends in one plain
-  ledger: sales, refunds, product cost, shipping, card fees, ads, apps and
-  samples. Shows profit and loss by month, unit economics per order (profit,
-  ROAS, break-even ROAS), and checks every planned spend against the monthly
-  cap before anything is paid. Card fees default to Stripe's published rate.
-  Use when the user says "how much did I make", "am I profitable", "log this
-  sale", "log my ad spend", "what does one order make me", "can I afford
-  this", or before /ecom-source orders a sample.
+description: "Bookkeeper. Tracks every dollar the store makes and spends in one plain ledger: sales, refunds, product cost, shipping, card fees, ads, apps and samples. Shows profit and loss by month, unit economics per order (profit, ROAS, break-even ROAS), and checks every planned spend against the monthly cap before anything is paid. Card fees default to Stripe's published rate. Use when the user says \"how much did I make\", \"am I profitable\", \"log this sale\", \"log my ad spend\", \"what does one order make me\", \"can I afford this\", or before /ecom-source orders a sample."
 argument-hint: "[add | pnl | per-order | check]"
 ---
 

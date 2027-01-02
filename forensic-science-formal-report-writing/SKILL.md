@@ -1,8 +1,6 @@
 ---
 name: forensic-science-formal-report-writing
-description: |
-  Write formal reports as a forensic scientist that stand up to scrutiny from any reader.
-  TRIGGERS - Use when a forensic scientist needs a formal report writing for police, courts and legal teams in laboratories and crime scenes.
+description: Write formal reports as a forensic scientist that stand up to scrutiny from any reader. TRIGGERS - Use when a forensic scientist needs a formal report writing for police, courts and legal teams in laboratories and crime scenes.
 category: Forensic Science
 license: MIT
 version: 1.0

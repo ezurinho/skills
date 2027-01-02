@@ -1,8 +1,6 @@
 ---
 name: fleet-management-mentoring-training
-description: |
-  Train and mentor junior colleagues toward competent, safe fleet manager practice.
-  TRIGGERS - Use when a fleet manager needs a mentoring & training junior staff for businesses operating vehicle fleets and their drivers in transport depots and offices.
+description: Train and mentor junior colleagues toward competent, safe fleet manager practice. TRIGGERS - Use when a fleet manager needs a mentoring & training junior staff for businesses operating vehicle fleets and their drivers in transport depots and offices.
 category: Fleet Management
 license: MIT
 version: 1.0

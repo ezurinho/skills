@@ -1,8 +1,6 @@
 ---
 name: electrical-trades-cost-estimate-quotes
-description: |
-  Build transparent, defensible cost estimates and quotes as a electrician.
-  TRIGGERS - Use when a electrician needs a cost estimates & quotes for homeowners, businesses and contractors in homes, sites and commercial premises.
+description: Build transparent, defensible cost estimates and quotes as a electrician. TRIGGERS - Use when a electrician needs a cost estimates & quotes for homeowners, businesses and contractors in homes, sites and commercial premises.
 category: Electrical Trades
 license: MIT
 version: 1.0

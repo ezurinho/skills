@@ -1,7 +1,6 @@
 ---
-name: fda-orange-book-query
-description: >
-  Query or inspect the FDA Orange Book - FDA-Approved Drug Products Listing resource for drug-centric tasks with emphasis on drug knowledgebase Use whenever Codex needs the calling pattern, downloadable entrypoint, or example query flow from this skill example script.
+name: fda_orange_book
+description: Query or inspect the FDA Orange Book - FDA-Approved Drug Products Listing resource for drug-centric tasks with emphasis on drug knowledgebase Use whenever Codex needs the calling pattern, downloadable entrypoint, or example query flow from this skill example script.
 ---
 
 # FDA Orange Book - FDA-Approved Drug Products Listing

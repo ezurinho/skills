@@ -1,8 +1,6 @@
 ---
 name: environmental-engineering-mentoring-training
-description: |
-  Train and mentor junior colleagues toward competent, safe environmental engineer practice.
-  TRIGGERS - Use when a environmental engineer needs a mentoring & training junior staff for water companies, industries and regulators in treatment plants, client sites and design offices.
+description: Train and mentor junior colleagues toward competent, safe environmental engineer practice. TRIGGERS - Use when a environmental engineer needs a mentoring & training junior staff for water companies, industries and regulators in treatment plants, client sites and design offices.
 category: Environmental Engineering
 license: MIT
 version: 1.0

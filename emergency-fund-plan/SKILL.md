@@ -1,8 +1,6 @@
 ---
 name: emergency-fund-plan
-description: |
-  Plan emergency funds.
-  TRIGGERS - Use when user needs help with emergency-fund-plan related tasks.
+description: Plan emergency funds. TRIGGERS - Use when user needs help with emergency-fund-plan related tasks.
 category: Personal Finance
 version: 1.0
 ---

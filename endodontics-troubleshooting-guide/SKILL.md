@@ -1,8 +1,6 @@
 ---
 name: endodontics-troubleshooting-guide
-description: |
-  Diagnose and resolve common problems a endodontist meets in a dental practice and referral clinic.
-  TRIGGERS - Use when a endodontist needs a troubleshooting & problem solving for patients with dental pulp and root canal conditions in a dental practice and referral clinic.
+description: Diagnose and resolve common problems a endodontist meets in a dental practice and referral clinic. TRIGGERS - Use when a endodontist needs a troubleshooting & problem solving for patients with dental pulp and root canal conditions in a dental practice and referral clinic.
 category: Endodontics
 license: MIT
 version: 1.0

@@ -1,5 +1,5 @@
 ---
-name: "Fitness Plan — Science-Based Training & Workout Auditor"
+name: fitness-plan
 description: "Track workouts, calculate BMI/1RM, and access exercise science guides. 支持科学健身计划制定、BMI/最大力量计算及运动解剖学参考。Use when planning gym sessions, calculating macro needs, or auditing training splits."
 version: "6.0.3"
 author: "BytesAgain"

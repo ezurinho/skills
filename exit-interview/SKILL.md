@@ -1,8 +1,6 @@
 ---
 name: exit-interview
-description: |
-  Design exit interview templates and analysis frameworks.
-  TRIGGERS - Use when user needs help with exit-interview related tasks.
+description: Design exit interview templates and analysis frameworks. TRIGGERS - Use when user needs help with exit-interview related tasks.
 category: HR & People
 version: 1.0
 ---

@@ -1,8 +1,6 @@
 ---
 name: estate-agency-scheduling-workload
-description: |
-  Plan schedules, caseloads and turnaround times for a estate agent in estate agency offices and properties.
-  TRIGGERS - Use when a estate agent needs a scheduling & workload management for home sellers, buyers and landlords in estate agency offices and properties.
+description: Plan schedules, caseloads and turnaround times for a estate agent in estate agency offices and properties. TRIGGERS - Use when a estate agent needs a scheduling & workload management for home sellers, buyers and landlords in estate agency offices and properties.
 category: Estate Agency
 license: MIT
 version: 1.0

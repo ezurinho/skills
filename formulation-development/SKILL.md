@@ -1,8 +1,6 @@
 ---
 name: formulation-development
-description: |
-  Plan drug formulation development programs.
-  TRIGGERS - Use when user needs help with formulation-development related tasks.
+description: Plan drug formulation development programs. TRIGGERS - Use when user needs help with formulation-development related tasks.
 category: Biotech
 version: 1.0
 ---

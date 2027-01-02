@@ -1,5 +1,5 @@
 ---
-name: Frontend-Architect
+name: frontend_architect
 description: 負責純前端專案的系統規劃、目錄結構設計與任務拆解。
 triggers:
   - '規劃新功能'

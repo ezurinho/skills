@@ -1,8 +1,6 @@
 ---
 name: environmental-law-records-documentation
-description: |
-  Create and maintain accurate, auditable records for work with developers, businesses and community groups.
-  TRIGGERS - Use when a environmental solicitor needs a records & documentation for developers, businesses and community groups in a law firm and planning inquiries.
+description: Create and maintain accurate, auditable records for work with developers, businesses and community groups. TRIGGERS - Use when a environmental solicitor needs a records & documentation for developers, businesses and community groups in a law firm and planning inquiries.
 category: Environmental Law
 license: MIT
 version: 1.0

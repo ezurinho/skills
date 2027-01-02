@@ -1,8 +1,6 @@
 ---
 name: employee-spotlight
-description: |
-  Create employee spotlight content for employer branding and culture.
-  TRIGGERS - Use when user needs help with employee-spotlight related tasks.
+description: Create employee spotlight content for employer branding and culture. TRIGGERS - Use when user needs help with employee-spotlight related tasks.
 category: Content Creation
 version: 1.0
 ---

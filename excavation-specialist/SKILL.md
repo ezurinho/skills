@@ -1,8 +1,6 @@
 ---
 name: excavation-specialist
-description: Excavation, trenching and ground disturbance — trench collapse and engulfment,
-  locating underground services and avoiding cable strike, shoring, benching and battering,
-  potholing and hydrovac, exclusion zones and rescue.
+description: Excavation, trenching and ground disturbance — trench collapse and engulfment, locating underground services and avoiding cable strike, shoring, benching and battering, potholing and hydrovac, exclusion zones and rescue.
 ---
 
 # Excavation Specialist (ground disturbance SME)

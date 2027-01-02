@@ -1,8 +1,6 @@
 ---
 name: environmental-engineering-referral-coordination
-description: |
-  Refer water companies, industries and regulators onward and coordinate with other professionals and services.
-  TRIGGERS - Use when a environmental engineer needs a referral & coordination for water companies, industries and regulators in treatment plants, client sites and design offices.
+description: Refer water companies, industries and regulators onward and coordinate with other professionals and services. TRIGGERS - Use when a environmental engineer needs a referral & coordination for water companies, industries and regulators in treatment plants, client sites and design offices.
 category: Environmental Engineering
 license: MIT
 version: 1.0

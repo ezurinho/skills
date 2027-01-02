@@ -1,5 +1,5 @@
 ---
-name: techstack-frontend
+name: frontend
 description: Frontend tech-stack identification — JavaScript frameworks, meta-frameworks, CSS frameworks, UI libraries, build tools, and CMS via DOM, JS globals, HTML, and bundle patterns.
 ---
 

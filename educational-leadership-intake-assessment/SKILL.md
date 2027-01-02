@@ -1,8 +1,6 @@
 ---
 name: educational-leadership-intake-assessment
-description: |
-  Run a structured intake and initial assessment for schools, staff, pupils and governing bodies in a school or multi-school trust.
-  TRIGGERS - Use when a headteacher and school leader needs a intake & initial assessment for schools, staff, pupils and governing bodies in a school or multi-school trust.
+description: Run a structured intake and initial assessment for schools, staff, pupils and governing bodies in a school or multi-school trust. TRIGGERS - Use when a headteacher and school leader needs a intake & initial assessment for schools, staff, pupils and governing bodies in a school or multi-school trust.
 category: Educational Leadership
 license: MIT
 version: 1.0

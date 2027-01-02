@@ -1,8 +1,6 @@
 ---
 name: flight-dispatch-procedure
-description: |
-  Create flight dispatch procedures with weather analysis.
-  TRIGGERS - Use when user needs help with flight-dispatch-procedure related tasks.
+description: Create flight dispatch procedures with weather analysis. TRIGGERS - Use when user needs help with flight-dispatch-procedure related tasks.
 category: Aviation
 version: 1.0
 ---

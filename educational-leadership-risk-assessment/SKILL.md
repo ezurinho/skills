@@ -1,8 +1,6 @@
 ---
 name: educational-leadership-risk-assessment
-description: |
-  Identify, score and control the risks in work for schools, staff, pupils and governing bodies in a school or multi-school trust.
-  TRIGGERS - Use when a headteacher and school leader needs a risk assessment for schools, staff, pupils and governing bodies in a school or multi-school trust.
+description: Identify, score and control the risks in work for schools, staff, pupils and governing bodies in a school or multi-school trust. TRIGGERS - Use when a headteacher and school leader needs a risk assessment for schools, staff, pupils and governing bodies in a school or multi-school trust.
 category: Educational Leadership
 license: MIT
 version: 1.0

@@ -1,8 +1,6 @@
 ---
 name: event-led-growth
-description: |
-  Design event-led growth strategies.
-  TRIGGERS - Use when user needs help with event-led-growth related tasks.
+description: Design event-led growth strategies. TRIGGERS - Use when user needs help with event-led-growth related tasks.
 category: Sales & Marketing
 version: 1.0
 ---

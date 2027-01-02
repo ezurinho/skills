@@ -1,8 +1,6 @@
 ---
 name: food-processing-handover-briefing
-description: |
-  Hand over retailers, wholesalers and consumers or active work to another professional without losing critical detail.
-  TRIGGERS - Use when a food production manager needs a handover briefing for retailers, wholesalers and consumers in food factories and processing plants.
+description: Hand over retailers, wholesalers and consumers or active work to another professional without losing critical detail. TRIGGERS - Use when a food production manager needs a handover briefing for retailers, wholesalers and consumers in food factories and processing plants.
 category: Food Processing
 license: MIT
 version: 1.0

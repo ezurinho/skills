@@ -1,8 +1,6 @@
 ---
 name: fleet-management-feedback-complaints
-description: |
-  Collect feedback from businesses operating vehicle fleets and their drivers and handle complaints fairly and visibly.
-  TRIGGERS - Use when a fleet manager needs a feedback & complaints handling for businesses operating vehicle fleets and their drivers in transport depots and offices.
+description: Collect feedback from businesses operating vehicle fleets and their drivers and handle complaints fairly and visibly. TRIGGERS - Use when a fleet manager needs a feedback & complaints handling for businesses operating vehicle fleets and their drivers in transport depots and offices.
 category: Fleet Management
 license: MIT
 version: 1.0

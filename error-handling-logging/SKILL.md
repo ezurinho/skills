@@ -1,5 +1,5 @@
 ---
-name: 错误处理与日志系统
+name: error-handling-logging
 description: "当设计错误处理和日志系统时，分析异常处理策略，优化日志记录性能，解决系统监控问题。验证错误架构，设计日志模式，和最佳实践。"
 license: MIT
 ---

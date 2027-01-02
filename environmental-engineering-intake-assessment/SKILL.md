@@ -1,8 +1,6 @@
 ---
 name: environmental-engineering-intake-assessment
-description: |
-  Run a structured intake and initial assessment for water companies, industries and regulators in treatment plants, client sites and design offices.
-  TRIGGERS - Use when a environmental engineer needs a intake & initial assessment for water companies, industries and regulators in treatment plants, client sites and design offices.
+description: Run a structured intake and initial assessment for water companies, industries and regulators in treatment plants, client sites and design offices. TRIGGERS - Use when a environmental engineer needs a intake & initial assessment for water companies, industries and regulators in treatment plants, client sites and design offices.
 category: Environmental Engineering
 license: MIT
 version: 1.0

@@ -1,5 +1,5 @@
 ---
-name: Facebook/Meta Ads
+name: facebook-ads
 description: Automate Facebook and Instagram advertising campaigns, audience targeting, and performance optimization
 version: 1.0.0
 author: Claude Office Skills

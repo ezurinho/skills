@@ -1,9 +1,6 @@
 ---
 name: figma-frame-spec
-description: >-
-  Turns a pasted frame description into a component spec with the tokens and
-  states the user named. Use when the user asks to go from a Figma frame, a
-  design-system note, or a redline to something an engineer can build.
+description: Turns a pasted frame description into a component spec with the tokens and states the user named. Use when the user asks to go from a Figma frame, a design-system note, or a redline to something an engineer can build.
 license: Apache-2.0
 metadata:
   category: design-frontend

@@ -1,8 +1,6 @@
 ---
 name: educational-leadership-cost-estimate-quotes
-description: |
-  Build transparent, defensible cost estimates and quotes as a headteacher and school leader.
-  TRIGGERS - Use when a headteacher and school leader needs a cost estimates & quotes for schools, staff, pupils and governing bodies in a school or multi-school trust.
+description: Build transparent, defensible cost estimates and quotes as a headteacher and school leader. TRIGGERS - Use when a headteacher and school leader needs a cost estimates & quotes for schools, staff, pupils and governing bodies in a school or multi-school trust.
 category: Educational Leadership
 license: MIT
 version: 1.0

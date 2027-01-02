@@ -1,8 +1,6 @@
 ---
 name: estate-agency-session-delivery
-description: |
-  Prepare for and deliver a professional session or appointment for home sellers, buyers and landlords in estate agency offices and properties.
-  TRIGGERS - Use when a estate agent needs a session delivery guide for home sellers, buyers and landlords in estate agency offices and properties.
+description: Prepare for and deliver a professional session or appointment for home sellers, buyers and landlords in estate agency offices and properties. TRIGGERS - Use when a estate agent needs a session delivery guide for home sellers, buyers and landlords in estate agency offices and properties.
 category: Estate Agency
 license: MIT
 version: 1.0

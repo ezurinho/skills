@@ -5,9 +5,7 @@ license: Apache-2.0
 metadata:
   author: NVIDIA Earth-2 Team <agent-skills@nvidia.com>
   tags: [earth2studio, prognostic-model, python]
-description: >
-  Create Earth2Studio prognostic (time-stepping forecast) model wrappers.
-  Do NOT use for diagnostic models, data sources, or installation.
+description: Create Earth2Studio prognostic (time-stepping forecast) model wrappers. Do NOT use for diagnostic models, data sources, or installation.
 argument-hint: URL or local path to reference inference script (optional)
 ---
 

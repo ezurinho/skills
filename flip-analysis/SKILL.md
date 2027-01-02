@@ -1,8 +1,6 @@
 ---
 name: flip-analysis
-description: |
-  Analyze fix-and-flip opportunities with cost estimates.
-  TRIGGERS - Use when user needs help with flip-analysis related tasks.
+description: Analyze fix-and-flip opportunities with cost estimates. TRIGGERS - Use when user needs help with flip-analysis related tasks.
 category: Real Estate
 version: 1.0
 ---

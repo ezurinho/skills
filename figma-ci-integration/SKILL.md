@@ -1,9 +1,6 @@
 ---
 name: figma-ci-integration
-description: >-
-  Build GitHub Actions workflows that sync Figma design tokens on a schedule, export icons when a
-  pull request changes asset config, and validate the token CSS. Use when automating Figma in CI.
-  Trigger with "figma github actions", "sync figma tokens in CI", "automate figma icon export".
+description: Build GitHub Actions workflows that sync Figma design tokens on a schedule, export icons when a pull request changes asset config, and validate the token CSS. Use when automating Figma in CI. Trigger with "figma github actions", "sync figma tokens in CI", "automate figma icon export".
 allowed-tools: Read, Write, Edit, Bash(gh:*)
 version: 1.7.0
 license: MIT

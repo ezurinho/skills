@@ -1,8 +1,6 @@
 ---
 name: film-production-safety-protocol
-description: |
-  Work safely in production offices and filming locations: a practical safety protocol for a film producer and production manager and production companies, cast, crew and financiers.
-  TRIGGERS - Use when a film producer and production manager needs a safety protocol for production companies, cast, crew and financiers in production offices and filming locations.
+description: "Work safely in production offices and filming locations: a practical safety protocol for a film producer and production manager and production companies, cast, crew and financiers. TRIGGERS - Use when a film producer and production manager needs a safety protocol for production companies, cast, crew and financiers in production offices and filming locations."
 category: Film Production
 license: MIT
 version: 1.0

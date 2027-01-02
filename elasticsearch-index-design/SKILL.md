@@ -1,11 +1,6 @@
 ---
 name: elasticsearch-index-design
-description: >
-  Design and review Elasticsearch index mappings for stated access patterns: correct
-  field types, text+keyword multi-fields, doc_values tuning, mapping-explosion avoidance,
-  and explicit shard settings. Use when creating a new index, reviewing a mapping
-  for storage or query performance, fixing wrong field types, or when the user asks
-  which type to use for search, filter, sort, or aggregation on a field.
+description: "Design and review Elasticsearch index mappings for stated access patterns: correct field types, text+keyword multi-fields, doc_values tuning, mapping-explosion avoidance, and explicit shard settings. Use when creating a new index, reviewing a mapping for storage or query performance, fixing wrong field types, or when the user asks which type to use for search, filter, sort, or aggregation on a field."
 metadata:
   author: elastic
   version: 0.1.1

@@ -1,8 +1,6 @@
 ---
 name: freight-management
-description: |
-  Design freight management systems with carriers.
-  TRIGGERS - Use when user needs help with freight-management related tasks.
+description: Design freight management systems with carriers. TRIGGERS - Use when user needs help with freight-management related tasks.
 category: Transportation
 version: 1.0
 ---

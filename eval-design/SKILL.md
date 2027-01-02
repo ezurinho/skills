@@ -1,13 +1,6 @@
 ---
 name: eval-design
-description: >-
-  End-to-end evaluation design for LLM and AI agent systems, synthesized from Anthropic's
-  "Demystifying evals for AI agents", OpenAI's evaluation best practices, and Google's Agent
-  Quality whitepaper, implemented on Braintrust (offline evals) with Langfuse as the production
-  trace source. Covers the full lifecycle: objective definition, failure analysis, dataset
-  design, grader design, LLM-judge calibration, baseline runs, CI integration, and the
-  production-failure harvest loop. Produces artifacts/current/eval-design.md as the human
-  review surface.
+description: "End-to-end evaluation design for LLM and AI agent systems, synthesized from Anthropic's \"Demystifying evals for AI agents\", OpenAI's evaluation best practices, and Google's Agent Quality whitepaper, implemented on Braintrust (offline evals) with Langfuse as the production trace source. Covers the full lifecycle: objective definition, failure analysis, dataset design, grader design, LLM-judge calibration, baseline runs, CI integration, and the production-failure harvest loop. Produces artifacts/current/eval-design.md as the human review surface."
 disable-model-invocation: true
 ---
 

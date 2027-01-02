@@ -1,17 +1,11 @@
 ---
 name: figma-core-workflow-a
-description: 'Extract design tokens, colors, typography, and spacing from Figma files
-  via REST API.
+description: "'Extract design tokens, colors, typography, and spacing from Figma files via REST API. Use when building a design-to-code pipeline, syncing design tokens, or extracting styles from a Figma design system file. Trigger with phrases like \"figma design tokens\", \"extract figma styles\", \"figma to CSS\", \"sync figma colors\", \"figma typography\". '"
 
-  Use when building a design-to-code pipeline, syncing design tokens,
 
-  or extracting styles from a Figma design system file.
 
-  Trigger with phrases like "figma design tokens", "extract figma styles",
 
-  "figma to CSS", "sync figma colors", "figma typography".
 
-  '
 allowed-tools: Read, Write, Edit, Bash(npm:*), Bash(node:*), Grep
 version: 1.7.0
 license: MIT

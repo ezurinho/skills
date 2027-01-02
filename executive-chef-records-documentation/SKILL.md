@@ -1,8 +1,6 @@
 ---
 name: executive-chef-records-documentation
-description: |
-  Create and maintain accurate, auditable records for work with diners, kitchen teams and restaurant owners.
-  TRIGGERS - Use when a executive chef needs a records & documentation for diners, kitchen teams and restaurant owners in professional kitchens.
+description: Create and maintain accurate, auditable records for work with diners, kitchen teams and restaurant owners. TRIGGERS - Use when a executive chef needs a records & documentation for diners, kitchen teams and restaurant owners in professional kitchens.
 category: Executive Chef Practice
 license: MIT
 version: 1.0

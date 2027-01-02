@@ -1,7 +1,6 @@
 ---
 name: flyio-core-workflow-b
-description: >-
-  Design Fly.io Managed Postgres, Fly Volumes, and private 6PN connectivity with explicit durability boundaries. Use when an app needs persistent data or private service access. Trigger with: "add Fly Managed Postgres", "plan Fly volume storage", "connect Fly apps privately".
+description: "Design Fly.io Managed Postgres, Fly Volumes, and private 6PN connectivity with explicit durability boundaries. Use when an app needs persistent data or private service access. Trigger with: \"add Fly Managed Postgres\", \"plan Fly volume storage\", \"connect Fly apps privately\"."
 allowed-tools: Read, Grep, Write, Edit
 version: 2.0.0
 argument-hint: '[app-database-storage-and-region-plan]'

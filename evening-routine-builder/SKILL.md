@@ -1,8 +1,6 @@
 ---
 name: evening-routine-builder
-description: |
-  Build evening routines for rest.
-  TRIGGERS - Use when user needs help with evening-routine-builder related tasks.
+description: Build evening routines for rest. TRIGGERS - Use when user needs help with evening-routine-builder related tasks.
 category: Personal Development
 version: 1.0
 ---

@@ -1,8 +1,6 @@
 ---
 name: drug-utilization-review
-description: |
-  Design drug utilization review programs.
-  TRIGGERS - Use when user needs help with drug-utilization-review related tasks.
+description: Design drug utilization review programs. TRIGGERS - Use when user needs help with drug-utilization-review related tasks.
 category: Pharmacy
 version: 1.0
 ---

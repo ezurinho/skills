@@ -1,5 +1,5 @@
 ---
-name: HEA-033-evidence-based-guideline-retriever
+name: evidence-based-guideline-retriever
 description: "Generated Agentic skill for Healthcare. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

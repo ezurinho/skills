@@ -1,8 +1,6 @@
 ---
 name: dotnet-minimal-api
-description:
-  Guide for creating .NET Minimal API projects following best practices. Use this when asked to
-  create, scaffold, or extend a .NET Minimal API application.
+description: Guide for creating .NET Minimal API projects following best practices. Use this when asked to create, scaffold, or extend a .NET Minimal API application.
 user-invocable: true
 argument-hint: "create a new .NET Minimal API project"
 metadata:

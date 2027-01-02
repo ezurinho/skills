@@ -1,8 +1,6 @@
 ---
 name: early-childhood-education-referral-coordination
-description: |
-  Refer young children and their families onward and coordinate with other professionals and services.
-  TRIGGERS - Use when a early years educator needs a referral & coordination for young children and their families in a nursery or early years setting.
+description: Refer young children and their families onward and coordinate with other professionals and services. TRIGGERS - Use when a early years educator needs a referral & coordination for young children and their families in a nursery or early years setting.
 category: Early Childhood Education
 license: MIT
 version: 1.0

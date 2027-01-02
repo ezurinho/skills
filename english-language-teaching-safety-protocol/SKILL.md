@@ -1,8 +1,6 @@
 ---
 name: english-language-teaching-safety-protocol
-description: |
-  Work safely in a language school, classroom or online: a practical safety protocol for a English language teacher and learners of English of all ages and levels.
-  TRIGGERS - Use when a English language teacher needs a safety protocol for learners of English of all ages and levels in a language school, classroom or online.
+description: "Work safely in a language school, classroom or online: a practical safety protocol for a English language teacher and learners of English of all ages and levels. TRIGGERS - Use when a English language teacher needs a safety protocol for learners of English of all ages and levels in a language school, classroom or online."
 category: English Language Teaching
 license: MIT
 version: 1.0

@@ -1,11 +1,6 @@
 ---
 name: expansion-kickoff
-description: >
-  Kick off international expansion planning for a new country — gathers intake,
-  runs EOR vs. entity framing, drafts cross-functional questions, surfaces
-  country-specific flags, and creates a persistent tracker. Use when someone
-  says "we're hiring in [country]", "expansion to [country]", or "first hire
-  in [country]".
+description: Kick off international expansion planning for a new country — gathers intake, runs EOR vs. entity framing, drafts cross-functional questions, surfaces country-specific flags, and creates a persistent tracker. Use when someone says "we're hiring in [country]", "expansion to [country]", or "first hire in [country]".
 argument-hint: "[country name]"
 ---
 

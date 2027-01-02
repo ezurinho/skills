@@ -1,8 +1,6 @@
 ---
 name: educational-leadership-session-delivery
-description: |
-  Prepare for and deliver a professional session or appointment for schools, staff, pupils and governing bodies in a school or multi-school trust.
-  TRIGGERS - Use when a headteacher and school leader needs a session delivery guide for schools, staff, pupils and governing bodies in a school or multi-school trust.
+description: Prepare for and deliver a professional session or appointment for schools, staff, pupils and governing bodies in a school or multi-school trust. TRIGGERS - Use when a headteacher and school leader needs a session delivery guide for schools, staff, pupils and governing bodies in a school or multi-school trust.
 category: Educational Leadership
 license: MIT
 version: 1.0

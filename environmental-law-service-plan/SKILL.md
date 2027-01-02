@@ -1,8 +1,6 @@
 ---
 name: environmental-law-service-plan
-description: |
-  Design a realistic, measurable service plan for developers, businesses and community groups as a environmental solicitor.
-  TRIGGERS - Use when a environmental solicitor needs a service plan design for developers, businesses and community groups in a law firm and planning inquiries.
+description: Design a realistic, measurable service plan for developers, businesses and community groups as a environmental solicitor. TRIGGERS - Use when a environmental solicitor needs a service plan design for developers, businesses and community groups in a law firm and planning inquiries.
 category: Environmental Law
 license: MIT
 version: 1.0

@@ -1,8 +1,6 @@
 ---
 name: freight-rate-negotiation
-description: |
-  Negotiate freight rates.
-  TRIGGERS - Use when user needs help with freight-rate-negotiation related tasks.
+description: Negotiate freight rates. TRIGGERS - Use when user needs help with freight-rate-negotiation related tasks.
 category: Supply Chain
 version: 1.0
 ---

@@ -1,8 +1,6 @@
 ---
 name: event-registration
-description: |
-  Design event registration processes and forms.
-  TRIGGERS - Use when user needs help with event-registration related tasks.
+description: Design event registration processes and forms. TRIGGERS - Use when user needs help with event-registration related tasks.
 category: Hospitality
 version: 1.0
 ---

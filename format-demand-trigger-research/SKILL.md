@@ -1,18 +1,6 @@
 ---
 name: format-demand-trigger-research
-description: >
-  Report on what made customers start looking for a solution like yours, over
-  a period the user names — the moment something broke, the tool that hit a
-  wall, the mandate from above, the peer who showed them, or nothing at all
-  beyond an outbound call that landed. Reads voice-of-customer evidence in
-  Format, ranks the trigger patterns by how many companies each reaches,
-  segments them by what those buyers were trying to fix, and writes an
-  authored Format report where every claim carries the customer's own words.
-  Read-only except the single report it authors, left as a draft. Trigger
-  phrases: "demand triggers report", "why did customers come to us", "what
-  made people start looking", "what drives buying decisions", "why now",
-  "what triggers demand", "why are prospects evaluating us", "what prompted
-  them to look", "buying trigger analysis".
+description: "Report on what made customers start looking for a solution like yours, over a period the user names — the moment something broke, the tool that hit a wall, the mandate from above, the peer who showed them, or nothing at all beyond an outbound call that landed. Reads voice-of-customer evidence in Format, ranks the trigger patterns by how many companies each reaches, segments them by what those buyers were trying to fix, and writes an authored Format report where every claim carries the customer's own words. Read-only except the single report it authors, left as a draft. Trigger phrases: \"demand triggers report\", \"why did customers come to us\", \"what made people start looking\", \"what drives buying decisions\", \"why now\", \"what triggers demand\", \"why are prospects evaluating us\", \"what prompted them to look\", \"buying trigger analysis\"."
 metadata:
   display_order: 110
   title: Demand Trigger Research

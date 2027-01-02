@@ -1,8 +1,6 @@
 ---
 name: freight-forwarding-formal-report-writing
-description: |
-  Write formal reports as a freight forwarder that stand up to scrutiny from any reader.
-  TRIGGERS - Use when a freight forwarder needs a formal report writing for importers, exporters and carriers in freight offices, ports and airports.
+description: Write formal reports as a freight forwarder that stand up to scrutiny from any reader. TRIGGERS - Use when a freight forwarder needs a formal report writing for importers, exporters and carriers in freight offices, ports and airports.
 category: Freight Forwarding
 license: MIT
 version: 1.0

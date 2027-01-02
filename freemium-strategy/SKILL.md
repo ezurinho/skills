@@ -1,8 +1,6 @@
 ---
 name: freemium-strategy
-description: |
-  Design freemium strategies with upgrade paths.
-  TRIGGERS - Use when user needs help with freemium-strategy related tasks.
+description: Design freemium strategies with upgrade paths. TRIGGERS - Use when user needs help with freemium-strategy related tasks.
 category: Sales & Marketing
 version: 1.0
 ---

@@ -1,8 +1,6 @@
 ---
 name: fan-engagement
-description: |
-  Design fan engagement strategies across platforms.
-  TRIGGERS - Use when user needs help with fan-engagement related tasks.
+description: Design fan engagement strategies across platforms. TRIGGERS - Use when user needs help with fan-engagement related tasks.
 category: Media
 version: 1.0
 ---

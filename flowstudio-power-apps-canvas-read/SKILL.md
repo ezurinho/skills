@@ -1,13 +1,6 @@
 ---
 name: flowstudio-power-apps-canvas-read
-description: >-
-  Inspect, audit and diagnose Power Apps canvas apps through FlowStudio MCP:
-  control trees, formulas, data sources and their columns, formula checks, a
-  quality score, version diffs, and what the published app actually contains.
-  Load this skill when asked to: find the formula or control behind a
-  behavior, check formulas for errors, list data sources and columns, score an
-  app's quality, compare versions, find when something broke, or confirm what
-  users are running. Requires a FlowStudio MCP subscription; see https://mcp.flowstudio.app
+description: "Inspect, audit and diagnose Power Apps canvas apps through FlowStudio MCP: control trees, formulas, data sources and their columns, formula checks, a quality score, version diffs, and what the published app actually contains. Load this skill when asked to: find the formula or control behind a behavior, check formulas for errors, list data sources and columns, score an app's quality, compare versions, find when something broke, or confirm what users are running. Requires a FlowStudio MCP subscription; see https://mcp.flowstudio.app"
 ---
 
 # Reading and Diagnosing Power Apps Canvas Apps with FlowStudio MCP

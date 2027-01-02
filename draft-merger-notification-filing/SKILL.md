@@ -1,5 +1,5 @@
 ---
-name: draft-hsr-merger-notification
+name: draft-merger-notification-filing
 task_id: corporate-ma/draft-merger-notification-filing
 description: Guides drafting of an HSR premerger notification package where multi-jurisdictional analysis, document-log obligations, and internal filing-issues identification must all be completed from deal documents.
 activates_for: [planner, solver, checker]

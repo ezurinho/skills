@@ -1,8 +1,6 @@
 ---
 name: firmware-flash-checklist
-description: >-
-  Builds a firmware flash checklist from image identity and recovery steps the
-  user states. Use when the user asks what to verify before flashing.
+description: Builds a firmware flash checklist from image identity and recovery steps the user states. Use when the user asks what to verify before flashing.
 license: Apache-2.0
 metadata:
   category: hardware-iot

@@ -1,8 +1,6 @@
 ---
 name: forensic-science-new-client-onboarding
-description: |
-  Onboard police, courts and legal teams smoothly into a forensic scientist's service in laboratories and crime scenes.
-  TRIGGERS - Use when a forensic scientist needs a new client onboarding pack for police, courts and legal teams in laboratories and crime scenes.
+description: Onboard police, courts and legal teams smoothly into a forensic scientist's service in laboratories and crime scenes. TRIGGERS - Use when a forensic scientist needs a new client onboarding pack for police, courts and legal teams in laboratories and crime scenes.
 category: Forensic Science
 license: MIT
 version: 1.0

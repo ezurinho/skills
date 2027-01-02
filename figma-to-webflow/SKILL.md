@@ -1,13 +1,6 @@
 ---
-name: webflow-mcp:figma-to-webflow
-description: >-
-  Build a Webflow page, section, component, or full site from a Figma design
-  using the Figma MCP and the Webflow MCP (Designer Bridge + Data API). Use
-  whenever translating a Figma file/frame into Webflow, building directly in a
-  Webflow project, or implementing a design as live Webflow elements/styles
-  (not a copy-paste fragment). Triggers: "build this Figma in Webflow",
-  "Figma to Webflow", "implement this design in Webflow", a figma.com URL +
-  a Webflow site, "recreate this in my Webflow project".
+name: figma-to-webflow
+description: "Build a Webflow page, section, component, or full site from a Figma design using the Figma MCP and the Webflow MCP (Designer Bridge + Data API). Use whenever translating a Figma file/frame into Webflow, building directly in a Webflow project, or implementing a design as live Webflow elements/styles (not a copy-paste fragment). Triggers: \"build this Figma in Webflow\", \"Figma to Webflow\", \"implement this design in Webflow\", a figma.com URL + a Webflow site, \"recreate this in my Webflow project\"."
 ---
 
 # Figma → Webflow

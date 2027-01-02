@@ -1,8 +1,6 @@
 ---
 name: environmental-compliance
-description: |
-  Design environmental compliance programs.
-  TRIGGERS - Use when user needs help with environmental-compliance related tasks.
+description: Design environmental compliance programs. TRIGGERS - Use when user needs help with environmental-compliance related tasks.
 category: Manufacturing
 version: 1.0
 ---

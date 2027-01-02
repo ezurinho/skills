@@ -1,8 +1,6 @@
 ---
 name: family-law-compliance-checklist
-description: |
-  Check work in a law firm and family court against the laws, standards and codes that govern a family law solicitor.
-  TRIGGERS - Use when a family law solicitor needs a compliance & standards checklist for clients dealing with divorce, children and family finances in a law firm and family court.
+description: Check work in a law firm and family court against the laws, standards and codes that govern a family law solicitor. TRIGGERS - Use when a family law solicitor needs a compliance & standards checklist for clients dealing with divorce, children and family finances in a law firm and family court.
 category: Family Law
 license: MIT
 version: 1.0

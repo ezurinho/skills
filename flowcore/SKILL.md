@@ -1,5 +1,5 @@
 ---
-name: bioconductor-flowcore
+name: flowcore
 description: Provides S4 data structures and basic functions to deal with flow cytometry data.
 when_to_use: "Use when: FCS3.0 Standard Parsing: Reading and interpreting Flow Cytometry Data File Standard Version FCS3.0 files.; Segment Extraction: Locating and extracting HEADER, TEXT, DATA, and ANALYSIS segments from flow cytometry data sets.; Large File Handling: Processing data sets of 100 megabytes and larger where byte offsets exceed standard limits.; Compensation Matrix Retrieval: Extracting the fluorescence co. Not for: Automated Cell Clustering: For automated cell clustering, use flowMeans instead because flowCore focuses on file standard specifications and data structures.; Probability Binning: For generating multivariate probability distribution fingerprints, use"
 user-invocable: false

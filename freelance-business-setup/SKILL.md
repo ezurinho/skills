@@ -1,8 +1,6 @@
 ---
 name: freelance-business-setup
-description: |
-  Set up freelance businesses with legal and financial.
-  TRIGGERS - Use when user needs help with freelance-business-setup related tasks.
+description: Set up freelance businesses with legal and financial. TRIGGERS - Use when user needs help with freelance-business-setup related tasks.
 category: Freelance
 version: 1.0
 ---

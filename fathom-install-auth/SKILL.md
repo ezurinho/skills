@@ -1,16 +1,11 @@
 ---
 name: fathom-install-auth
-description: 'Configure Fathom AI meeting assistant API access with API key authentication.
+description: "'Configure Fathom AI meeting assistant API access with API key authentication. Use when setting up Fathom API integration, generating API keys, or configuring webhook access for meeting data. Trigger with phrases like \"install fathom\", \"setup fathom api\", \"fathom auth\", \"fathom api key\", \"configure fathom\". '"
 
-  Use when setting up Fathom API integration, generating API keys,
 
-  or configuring webhook access for meeting data.
 
-  Trigger with phrases like "install fathom", "setup fathom api",
 
-  "fathom auth", "fathom api key", "configure fathom".
 
-  '
 allowed-tools: Read, Write, Edit, Bash(curl:*), Grep
 version: 1.7.0
 license: MIT

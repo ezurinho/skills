@@ -1,8 +1,6 @@
 ---
 name: forensic-science-case-conference-notes
-description: |
-  Prepare for, contribute to and record case conferences and multi-professional meetings.
-  TRIGGERS - Use when a forensic scientist needs a case conference & meeting notes for police, courts and legal teams in laboratories and crime scenes.
+description: Prepare for, contribute to and record case conferences and multi-professional meetings. TRIGGERS - Use when a forensic scientist needs a case conference & meeting notes for police, courts and legal teams in laboratories and crime scenes.
 category: Forensic Science
 license: MIT
 version: 1.0

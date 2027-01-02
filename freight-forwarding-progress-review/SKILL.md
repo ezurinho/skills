@@ -1,8 +1,6 @@
 ---
 name: freight-forwarding-progress-review
-description: |
-  Review progress for importers, exporters and carriers against their plan and adjust it with evidence.
-  TRIGGERS - Use when a freight forwarder needs a progress review & adjustment for importers, exporters and carriers in freight offices, ports and airports.
+description: Review progress for importers, exporters and carriers against their plan and adjust it with evidence. TRIGGERS - Use when a freight forwarder needs a progress review & adjustment for importers, exporters and carriers in freight offices, ports and airports.
 category: Freight Forwarding
 license: MIT
 version: 1.0

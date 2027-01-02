@@ -1,8 +1,6 @@
 ---
 name: environmental-consulting-assessment-report
-description: |
-  Assess developers, industries and regulators and write a defensible findings report as a environmental consultant.
-  TRIGGERS - Use when a environmental consultant needs a assessment & findings report for developers, industries and regulators in client sites and consultancy offices.
+description: Assess developers, industries and regulators and write a defensible findings report as a environmental consultant. TRIGGERS - Use when a environmental consultant needs a assessment & findings report for developers, industries and regulators in client sites and consultancy offices.
 category: Environmental Consulting
 license: MIT
 version: 1.0

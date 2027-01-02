@@ -1,13 +1,6 @@
 ---
-name: esp-modbus-skill
-description: >-
-  AI Skill for Espressif esp-modbus (Modbus RTU / ASCII / TCP) firmware development on ESP-IDF.
-  Used when users need to create, modify, or debug Modbus master/slave applications, configure the
-  Data Dictionary and register area descriptors, map CIDs to Modbus registers, register custom
-  function-code handlers, or resolve Modbus communication errors on ESP32 family chips.
-  Trigger words: "Modbus", "RTU", "ASCII", "Modbus TCP", "RS485", "esp-modbus", "freemodbus",
-  "Modbus 主站", "Modbus 从站", "保持寄存器", "输入寄存器", "线圈", "离散输入", "Holding", "Coil",
-  "mbc_master", "mbc_slave", "Data Dictionary", "数据字典"
+name: esp-modbus
+description: "AI Skill for Espressif esp-modbus (Modbus RTU / ASCII / TCP) firmware development on ESP-IDF. Used when users need to create, modify, or debug Modbus master/slave applications, configure the Data Dictionary and register area descriptors, map CIDs to Modbus registers, register custom function-code handlers, or resolve Modbus communication errors on ESP32 family chips. Trigger words: \"Modbus\", \"RTU\", \"ASCII\", \"Modbus TCP\", \"RS485\", \"esp-modbus\", \"freemodbus\", \"Modbus 主站\", \"Modbus 从站\", \"保持寄存器\", \"输入寄存器\", \"线圈\", \"离散输入\", \"Holding\", \"Coil\", \"mbc_master\", \"mbc_slave\", \"Data Dictionary\", \"数据字典\""
 license: Apache-2.0
 metadata:
   author: Community

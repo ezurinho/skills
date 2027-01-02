@@ -1,8 +1,6 @@
 ---
 name: freight-forwarding-feedback-complaints
-description: |
-  Collect feedback from importers, exporters and carriers and handle complaints fairly and visibly.
-  TRIGGERS - Use when a freight forwarder needs a feedback & complaints handling for importers, exporters and carriers in freight offices, ports and airports.
+description: Collect feedback from importers, exporters and carriers and handle complaints fairly and visibly. TRIGGERS - Use when a freight forwarder needs a feedback & complaints handling for importers, exporters and carriers in freight offices, ports and airports.
 category: Freight Forwarding
 license: MIT
 version: 1.0

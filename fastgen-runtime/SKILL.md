@@ -1,7 +1,6 @@
 ---
 name: fastgen-runtime
-description: >-
-  Resolve the execution context for an NVIDIA FastGen command: checkout and interpreter, config path and override syntax, output/cache/data roots, run identity, and distributed launch variables. Use it when preparing or debugging execution; method selection belongs to fastgen-configure.
+description: "Resolve the execution context for an NVIDIA FastGen command: checkout and interpreter, config path and override syntax, output/cache/data roots, run identity, and distributed launch variables. Use it when preparing or debugging execution; method selection belongs to fastgen-configure."
 license: Apache-2.0
 metadata:
   author: "Julius Berner <jberner@nvidia.com>"

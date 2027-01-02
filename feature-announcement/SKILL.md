@@ -1,8 +1,6 @@
 ---
 name: feature-announcement
-description: |
-  Write feature announcement content.
-  TRIGGERS - Use when user needs help with feature-announcement related tasks.
+description: Write feature announcement content. TRIGGERS - Use when user needs help with feature-announcement related tasks.
 category: Content Creation
 version: 1.0
 ---

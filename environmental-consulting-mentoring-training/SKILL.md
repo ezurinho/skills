@@ -1,8 +1,6 @@
 ---
 name: environmental-consulting-mentoring-training
-description: |
-  Train and mentor junior colleagues toward competent, safe environmental consultant practice.
-  TRIGGERS - Use when a environmental consultant needs a mentoring & training junior staff for developers, industries and regulators in client sites and consultancy offices.
+description: Train and mentor junior colleagues toward competent, safe environmental consultant practice. TRIGGERS - Use when a environmental consultant needs a mentoring & training junior staff for developers, industries and regulators in client sites and consultancy offices.
 category: Environmental Consulting
 license: MIT
 version: 1.0

@@ -1,7 +1,6 @@
 ---
 name: fireflies-core-workflow-a
-description: >-
-  Analyze and retrieve an authorized Fireflies transcript with minimal fields, explicit ownership checks, pagination awareness, and safe handling of sentences and summaries. Use when integrating meeting records. Trigger with "fetch Fireflies transcript", "read meeting summary", or "Fireflies transcript fields".
+description: Analyze and retrieve an authorized Fireflies transcript with minimal fields, explicit ownership checks, pagination awareness, and safe handling of sentences and summaries. Use when integrating meeting records. Trigger with "fetch Fireflies transcript", "read meeting summary", or "Fireflies transcript fields".
 allowed-tools: Read,Glob,Grep,Write,Edit
 argument-hint: "<repository-path> <transcript-id>"
 version: 1.12.0

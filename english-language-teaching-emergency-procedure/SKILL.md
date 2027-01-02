@@ -1,8 +1,6 @@
 ---
 name: english-language-teaching-emergency-procedure
-description: |
-  Respond to emergencies in a language school, classroom or online calmly, in role and in the right order.
-  TRIGGERS - Use when a English language teacher needs a emergency response procedure for learners of English of all ages and levels in a language school, classroom or online.
+description: Respond to emergencies in a language school, classroom or online calmly, in role and in the right order. TRIGGERS - Use when a English language teacher needs a emergency response procedure for learners of English of all ages and levels in a language school, classroom or online.
 category: English Language Teaching
 license: MIT
 version: 1.0

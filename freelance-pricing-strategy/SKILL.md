@@ -1,8 +1,6 @@
 ---
 name: freelance-pricing-strategy
-description: |
-  Design freelance pricing strategies with value-based rates.
-  TRIGGERS - Use when user needs help with freelance-pricing-strategy related tasks.
+description: Design freelance pricing strategies with value-based rates. TRIGGERS - Use when user needs help with freelance-pricing-strategy related tasks.
 category: Freelance
 version: 1.0
 ---

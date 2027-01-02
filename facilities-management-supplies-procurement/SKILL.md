@@ -1,8 +1,6 @@
 ---
 name: facilities-management-supplies-procurement
-description: |
-  Specify, source and manage the supplies and materials used in commercial buildings and campuses.
-  TRIGGERS - Use when a facilities manager needs a supplies & procurement for building occupants, owners and service teams in commercial buildings and campuses.
+description: Specify, source and manage the supplies and materials used in commercial buildings and campuses. TRIGGERS - Use when a facilities manager needs a supplies & procurement for building occupants, owners and service teams in commercial buildings and campuses.
 category: Facilities Management
 license: MIT
 version: 1.0

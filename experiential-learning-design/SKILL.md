@@ -1,8 +1,6 @@
 ---
 name: experiential-learning-design
-description: |
-  Design experiential learning programs.
-  TRIGGERS - Use when user needs help with experiential-learning-design related tasks.
+description: Design experiential learning programs. TRIGGERS - Use when user needs help with experiential-learning-design related tasks.
 category: Education
 version: 1.0
 ---

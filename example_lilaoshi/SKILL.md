@@ -1,5 +1,5 @@
 ---
-name: mentor-lilaoshi
+name: example_lilaoshi
 description: 李老师，清华大学副教授，NLP方向
 user-invocable: true
 ---

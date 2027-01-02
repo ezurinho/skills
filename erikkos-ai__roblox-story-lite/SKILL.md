@@ -1,5 +1,5 @@
 ---
-name: roblox-story
+name: erikkos-ai__roblox-story-lite
 description: (Free starter version) One sentence to a finished Roblox-style "In this town" story Short (9:16, 30-90 s) - blocky avatars with expressive faces, real places, the story's things on screen on their word, word-by-word captions, a free voice, music and sound made in code. Own three.js engine rendered frame-exact on your computer (Playwright + ffmpeg). No Roblox Studio, no Blender, no AI video. Use when someone asks for a Roblox short, an "In this town / In this world" story, a Roblox story video, or says "use the roblox story skill".
 ---
 

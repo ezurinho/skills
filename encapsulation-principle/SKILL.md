@@ -1,5 +1,5 @@
 ---
-name: 封装原则
+name: encapsulation-principle
 description: "隐藏对象的内部实现细节，只通过公共接口暴露必要的操作，保护数据完整性。"
 license: MIT
 ---

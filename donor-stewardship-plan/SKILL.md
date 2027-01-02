@@ -1,8 +1,6 @@
 ---
 name: donor-stewardship-plan
-description: |
-  Design donor stewardship programs.
-  TRIGGERS - Use when user needs help with donor-stewardship-plan related tasks.
+description: Design donor stewardship programs. TRIGGERS - Use when user needs help with donor-stewardship-plan related tasks.
 category: Nonprofit
 version: 1.0
 ---

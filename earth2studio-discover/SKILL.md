@@ -11,9 +11,7 @@ metadata:
     - discovery
     - models
     - data-sources
-description: >
-  Find Earth2Studio models, data sources, and examples for a weather/climate use
-  case. Do NOT use for writing inference code, downloading data, or installation.
+description: Find Earth2Studio models, data sources, and examples for a weather/climate use case. Do NOT use for writing inference code, downloading data, or installation.
 ---
 
 # Earth2Studio Discoverability Skill

@@ -1,8 +1,6 @@
 ---
 name: estate-agency-emergency-procedure
-description: |
-  Respond to emergencies in estate agency offices and properties calmly, in role and in the right order.
-  TRIGGERS - Use when a estate agent needs a emergency response procedure for home sellers, buyers and landlords in estate agency offices and properties.
+description: Respond to emergencies in estate agency offices and properties calmly, in role and in the right order. TRIGGERS - Use when a estate agent needs a emergency response procedure for home sellers, buyers and landlords in estate agency offices and properties.
 category: Estate Agency
 license: MIT
 version: 1.0

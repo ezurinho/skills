@@ -1,8 +1,6 @@
 ---
 name: freelance-scope-creep
-description: |
-  Manage scope creep with boundaries and change orders.
-  TRIGGERS - Use when user needs help with freelance-scope-creep related tasks.
+description: Manage scope creep with boundaries and change orders. TRIGGERS - Use when user needs help with freelance-scope-creep related tasks.
 category: Freelance
 version: 1.0
 ---

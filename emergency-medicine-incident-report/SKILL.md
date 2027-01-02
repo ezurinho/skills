@@ -1,8 +1,6 @@
 ---
 name: emergency-medicine-incident-report
-description: |
-  Respond to, record and learn from incidents involving patients arriving with acute illness or injury in a hospital emergency department.
-  TRIGGERS - Use when a emergency physician needs a incident reporting & response for patients arriving with acute illness or injury in a hospital emergency department.
+description: Respond to, record and learn from incidents involving patients arriving with acute illness or injury in a hospital emergency department. TRIGGERS - Use when a emergency physician needs a incident reporting & response for patients arriving with acute illness or injury in a hospital emergency department.
 category: Emergency Medicine
 license: MIT
 version: 1.0

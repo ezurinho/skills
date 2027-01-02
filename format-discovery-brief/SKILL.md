@@ -1,18 +1,6 @@
 ---
 name: format-discovery-brief
-description: >
-  Use when a product manager is about to start discovery on one product area, feature
-  or phase of the user's work and wants what customers have already said about it,
-  before any interviews. Takes the area in the PM's own words ("exporting data", "onboarding a new
-  client", "permissions and roles"), searches the conversations
-  in Format by meaning, clusters what came back into problems in the customer's own
-  terms, ranks them by how many distinct companies raised each with a customer and
-  prospect split, reads the calls behind the biggest problems for the moment it bit,
-  the workaround and the cost, and writes it all up as a Format report the PM can
-  share and iterate on. Triggers on "discovery brief for [area]", "what do customers
-  say about [feature]", "problems behind [area]", "brief me on [area] before we
-  build", "pain points for [phase of the work]". Produces evidence, ranked; it never
-  recommends what to build.
+description: Use when a product manager is about to start discovery on one product area, feature or phase of the user's work and wants what customers have already said about it, before any interviews. Takes the area in the PM's own words ("exporting data", "onboarding a new client", "permissions and roles"), searches the conversations in Format by meaning, clusters what came back into problems in the customer's own terms, ranks them by how many distinct companies raised each with a customer and prospect split, reads the calls behind the biggest problems for the moment it bit, the workaround and the cost, and writes it all up as a Format report the PM can share and iterate on. Triggers on "discovery brief for [area]", "what do customers say about [feature]", "problems behind [area]", "brief me on [area] before we build", "pain points for [phase of the work]". Produces evidence, ranked; it never recommends what to build.
 metadata:
   display_order: 22
   title: Discovery Brief

@@ -1,8 +1,6 @@
 ---
 name: event-vendor-management
-description: |
-  Manage event vendors.
-  TRIGGERS - Use when user needs help with event-vendor-management related tasks.
+description: Manage event vendors. TRIGGERS - Use when user needs help with event-vendor-management related tasks.
 category: Event Management
 version: 1.0
 ---

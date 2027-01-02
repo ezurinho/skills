@@ -1,19 +1,8 @@
 ---
 name: feishu-doc-collab
-description: |
-  Enable real-time AI collaboration in Feishu (Lark) documents. When a user edits a Feishu doc,
-  the agent automatically detects the change, reads the document, and responds inline —
-  turning any Feishu document into a live human-AI conversation.
+description: "Enable real-time AI collaboration in Feishu (Lark) documents. When a user edits a Feishu doc, the agent automatically detects the change, reads the document, and responds inline — turning any Feishu document into a live human-AI conversation. Features: - Feishu document edit event → triggers isolated agent session automatically - Structured in-doc chat protocol (status flags prevent premature AI responses while user is still typing) - Multi-party support: multiple humans + multiple AI agents in one document - Bitable (spreadsheet) task board integration for collaborative task management - Anti-loop: bot's own edits are automatically ignored Triggers: Feishu doc collaboration, 飞书文档协作, document edit event, in-doc chat, 文档内对话, Lark document AI, feishu doc auto-reply, 飞书文档自动回复"
 
-  Features:
-  - Feishu document edit event → triggers isolated agent session automatically
-  - Structured in-doc chat protocol (status flags prevent premature AI responses while user is still typing)
-  - Multi-party support: multiple humans + multiple AI agents in one document
-  - Bitable (spreadsheet) task board integration for collaborative task management
-  - Anti-loop: bot's own edits are automatically ignored
 
-  Triggers: Feishu doc collaboration, 飞书文档协作, document edit event, in-doc chat, 文档内对话,
-  Lark document AI, feishu doc auto-reply, 飞书文档自动回复
 ---
 
 # Feishu Document Collaboration Skill

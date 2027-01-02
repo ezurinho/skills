@@ -1,8 +1,6 @@
 ---
 name: environmental-engineering-new-client-onboarding
-description: |
-  Onboard water companies, industries and regulators smoothly into a environmental engineer's service in treatment plants, client sites and design offices.
-  TRIGGERS - Use when a environmental engineer needs a new client onboarding pack for water companies, industries and regulators in treatment plants, client sites and design offices.
+description: Onboard water companies, industries and regulators smoothly into a environmental engineer's service in treatment plants, client sites and design offices. TRIGGERS - Use when a environmental engineer needs a new client onboarding pack for water companies, industries and regulators in treatment plants, client sites and design offices.
 category: Environmental Engineering
 license: MIT
 version: 1.0

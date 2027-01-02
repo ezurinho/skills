@@ -1,8 +1,6 @@
 ---
 name: elgg-js-test-writer
-description: >
-  Use when writing JavaScript tests for Elgg plugins, testing AMD or ES modules,
-  or setting up Vitest/Playwright for Elgg JS code.
+description: Use when writing JavaScript tests for Elgg plugins, testing AMD or ES modules, or setting up Vitest/Playwright for Elgg JS code.
 ---
 
 # elgg-js-test-writer

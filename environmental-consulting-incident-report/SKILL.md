@@ -1,8 +1,6 @@
 ---
 name: environmental-consulting-incident-report
-description: |
-  Respond to, record and learn from incidents involving developers, industries and regulators in client sites and consultancy offices.
-  TRIGGERS - Use when a environmental consultant needs a incident reporting & response for developers, industries and regulators in client sites and consultancy offices.
+description: Respond to, record and learn from incidents involving developers, industries and regulators in client sites and consultancy offices. TRIGGERS - Use when a environmental consultant needs a incident reporting & response for developers, industries and regulators in client sites and consultancy offices.
 category: Environmental Consulting
 license: MIT
 version: 1.0

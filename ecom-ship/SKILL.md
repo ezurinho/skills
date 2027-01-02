@@ -1,14 +1,6 @@
 ---
 name: ecom-ship
-description: >-
-  Shipper. Keeps every order in one file, imports the store's order export
-  (emails stored only as a hash), records tracking and delivery, flags every
-  late order with the reason and the next step (chase the supplier, trace the
-  parcel, offer the customer a refund), counts orders by status and carrier,
-  and writes the delivery promise the site can show honestly, checked against
-  real deliveries. Use when the user says "ship my orders", "import my
-  orders", "which orders are late", "where are my parcels", "add tracking",
-  or "what delivery time should I promise".
+description: Shipper. Keeps every order in one file, imports the store's order export (emails stored only as a hash), records tracking and delivery, flags every late order with the reason and the next step (chase the supplier, trace the parcel, offer the customer a refund), counts orders by status and carrier, and writes the delivery promise the site can show honestly, checked against real deliveries. Use when the user says "ship my orders", "import my orders", "which orders are late", "where are my parcels", "add tracking", or "what delivery time should I promise".
 argument-hint: "[import | track | delivered | late | status | promise]"
 ---
 

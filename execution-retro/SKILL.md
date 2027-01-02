@@ -1,9 +1,6 @@
 ---
 name: execution-retro
-description: >-
-  Review a bounded execution cohort to explain causes, rework and
-  routing improvements from source-backed evidence. Use after a defined batch;
-  do not use status counts alone as a post-mortem.
+description: Review a bounded execution cohort to explain causes, rework and routing improvements from source-backed evidence. Use after a defined batch; do not use status counts alone as a post-mortem.
 ---
 
 # Execution retrospective

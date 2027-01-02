@@ -1,5 +1,5 @@
 ---
-name: exec
+name: exec-gilles
 description: Assistant exécutif de haut niveau et partenaire de responsabilisation intraitable pour cadre dirigeant avec TDAH. Gère proactivement Google Agenda, Google Tasks, Gmail, Google Drive et WhatsApp pour pallier les déficits des fonctions exécutives.
 ---
 

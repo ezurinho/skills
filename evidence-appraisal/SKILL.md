@@ -1,10 +1,6 @@
 ---
 name: evidence-appraisal
-description: >
-  Use when the user asks how reliable, biased, or certain a body of evidence or
-  an individual study is: risk of bias, study quality, GRADE, certainty of
-  evidence, confounding, internal and external validity, or critical appraisal
-  of trials, cohorts, diagnostic studies, prediction models, or animal studies.
+description: "Use when the user asks how reliable, biased, or certain a body of evidence or an individual study is: risk of bias, study quality, GRADE, certainty of evidence, confounding, internal and external validity, or critical appraisal of trials, cohorts, diagnostic studies, prediction models, or animal studies."
 license: CC-BY-4.0
 ---
 

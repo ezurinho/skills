@@ -1,8 +1,6 @@
 ---
 name: environmental-consulting-supplies-procurement
-description: |
-  Specify, source and manage the supplies and materials used in client sites and consultancy offices.
-  TRIGGERS - Use when a environmental consultant needs a supplies & procurement for developers, industries and regulators in client sites and consultancy offices.
+description: Specify, source and manage the supplies and materials used in client sites and consultancy offices. TRIGGERS - Use when a environmental consultant needs a supplies & procurement for developers, industries and regulators in client sites and consultancy offices.
 category: Environmental Consulting
 license: MIT
 version: 1.0

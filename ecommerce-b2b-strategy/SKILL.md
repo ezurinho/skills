@@ -1,8 +1,6 @@
 ---
 name: ecommerce-b2b-strategy
-description: |
-  Design B2B ecommerce strategies.
-  TRIGGERS - Use when user needs help with ecommerce-b2b-strategy related tasks.
+description: Design B2B ecommerce strategies. TRIGGERS - Use when user needs help with ecommerce-b2b-strategy related tasks.
 category: Ecommerce
 version: 1.0
 ---

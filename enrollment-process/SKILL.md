@@ -1,8 +1,6 @@
 ---
 name: enrollment-process
-description: |
-  Design enrollment processes for childcare.
-  TRIGGERS - Use when user needs help with enrollment-process related tasks.
+description: Design enrollment processes for childcare. TRIGGERS - Use when user needs help with enrollment-process related tasks.
 category: Childcare
 version: 1.0
 ---

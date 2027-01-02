@@ -1,8 +1,6 @@
 ---
 name: forestry-management-handover-briefing
-description: |
-  Hand over timber buyers, landowners and conservation bodies or active work to another professional without losing critical detail.
-  TRIGGERS - Use when a forest manager needs a handover briefing for timber buyers, landowners and conservation bodies in forests and woodland estates.
+description: Hand over timber buyers, landowners and conservation bodies or active work to another professional without losing critical detail. TRIGGERS - Use when a forest manager needs a handover briefing for timber buyers, landowners and conservation bodies in forests and woodland estates.
 category: Forestry Management
 license: MIT
 version: 1.0

@@ -1,5 +1,5 @@
 ---
-name: MAR-009-email-subject-line-tester
+name: email-subject-line-tester
 description: "Generated Conversational skill for Marketing. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

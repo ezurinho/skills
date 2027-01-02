@@ -1,5 +1,5 @@
 ---
-name: camera-provider-eufy
+name: eufy
 description: "Eufy camera integration — local RTSP streaming and event clips"
 version: 1.0.0
 

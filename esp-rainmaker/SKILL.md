@@ -1,11 +1,6 @@
 ---
-name: esp-rainmaker-skill
-description: >-
-  AI Skill for ESP RainMaker cloud IoT agent firmware development on ESP32 SoCs. Used when
-  users need to create, modify, or debug ESP RainMaker projects, including node/device/param
-  modeling, claiming, OTA, scheduling, scenes, local control, timezones, and MQTT connectivity.
-  Trigger words: "ESP RainMaker", "RainMaker", "esp-rainmaker", "ESP32", "esp_rmaker", "claiming",
-  "self claim", "assisted claim", "RainMaker OTA", "esp.device", "esp.param", "节点", "乐鑫云", "远程控制"
+name: esp-rainmaker
+description: "AI Skill for ESP RainMaker cloud IoT agent firmware development on ESP32 SoCs. Used when users need to create, modify, or debug ESP RainMaker projects, including node/device/param modeling, claiming, OTA, scheduling, scenes, local control, timezones, and MQTT connectivity. Trigger words: \"ESP RainMaker\", \"RainMaker\", \"esp-rainmaker\", \"ESP32\", \"esp_rmaker\", \"claiming\", \"self claim\", \"assisted claim\", \"RainMaker OTA\", \"esp.device\", \"esp.param\", \"节点\", \"乐鑫云\", \"远程控制\""
 license: Apache-2.0
 metadata:
   author: Community

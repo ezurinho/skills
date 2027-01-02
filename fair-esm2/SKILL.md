@@ -1,10 +1,6 @@
 ---
 name: fair-esm2
-description: >
-  Embed proteins with Meta AI's ESM-2 (`fair-esm` package). Use this skill
-  when: (1) Extracting per-residue or per-sequence embeddings for downstream
-  ML, (2) Masked-LM likelihood / mutation effect scoring, (3) Contact
-  prediction from a sequence.
+description: "Embed proteins with Meta AI's ESM-2 (`fair-esm` package). Use this skill when: (1) Extracting per-residue or per-sequence embeddings for downstream ML, (2) Masked-LM likelihood / mutation effect scoring, (3) Contact prediction from a sequence."
 license: Apache-2.0
 category: biomodels
 requirements: [gpu]

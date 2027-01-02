@@ -1,15 +1,6 @@
 ---
-name: esp-iot-solution-skill
-description: >-
-  AI Skill for Espressif ESP-IoT-Solution firmware/component development. Used when users need to
-  create, modify, or debug ESP-IoT-Solution based IoT projects, including device drivers
-  (button, knob, led_indicator, i2c_bus, spi_bus), USB host/device (usb_stream, iot_usbh_cdc),
-  sensors (sensor_hub, power_measure), motor (servo, BLDC), BLE profiles, displays/LCD, and
-  power-save workflows. Built on top of ESP-IDF and targeting ESP32 / ESP32-S2 / ESP32-S3 /
-  ESP32-C2 / ESP32-C3 / ESP32-C6 / ESP32-H2 / ESP32-P4 chips.
-  Trigger words: "ESP-IoT-Solution", "esp-iot-solution", "iot_button", "led_indicator", "i2c_bus",
-  "spi_bus", "iot_knob", "sensor_hub", "usb_stream", "iot_usbh_cdc", "iot_servo", "BLE", "蓝牙",
-  "IoT 组件", "乐鑫", "Espressif", "ESP32", "ESP-IDF", "传感器", "按键", "灯效"
+name: esp-iot-solution
+description: "AI Skill for Espressif ESP-IoT-Solution firmware/component development. Used when users need to create, modify, or debug ESP-IoT-Solution based IoT projects, including device drivers (button, knob, led_indicator, i2c_bus, spi_bus), USB host/device (usb_stream, iot_usbh_cdc), sensors (sensor_hub, power_measure), motor (servo, BLDC), BLE profiles, displays/LCD, and power-save workflows. Built on top of ESP-IDF and targeting ESP32 / ESP32-S2 / ESP32-S3 / ESP32-C2 / ESP32-C3 / ESP32-C6 / ESP32-H2 / ESP32-P4 chips. Trigger words: \"ESP-IoT-Solution\", \"esp-iot-solution\", \"iot_button\", \"led_indicator\", \"i2c_bus\", \"spi_bus\", \"iot_knob\", \"sensor_hub\", \"usb_stream\", \"iot_usbh_cdc\", \"iot_servo\", \"BLE\", \"蓝牙\", \"IoT 组件\", \"乐鑫\", \"Espressif\", \"ESP32\", \"ESP-IDF\", \"传感器\", \"按键\", \"灯效\""
 license: Apache-2.0
 metadata:
   author: Community

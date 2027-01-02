@@ -1,8 +1,6 @@
 ---
 name: faq-content-strategy
-description: |
-  Design FAQ content strategies with SEO.
-  TRIGGERS - Use when user needs help with faq-content-strategy related tasks.
+description: Design FAQ content strategies with SEO. TRIGGERS - Use when user needs help with faq-content-strategy related tasks.
 category: Content Creation
 version: 1.0
 ---

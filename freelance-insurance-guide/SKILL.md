@@ -1,8 +1,6 @@
 ---
 name: freelance-insurance-guide
-description: |
-  Guide freelance insurance needs and options.
-  TRIGGERS - Use when user needs help with freelance-insurance-guide related tasks.
+description: Guide freelance insurance needs and options. TRIGGERS - Use when user needs help with freelance-insurance-guide related tasks.
 category: Freelance
 version: 1.0
 ---

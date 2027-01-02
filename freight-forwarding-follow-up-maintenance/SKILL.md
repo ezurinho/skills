@@ -1,8 +1,6 @@
 ---
 name: freight-forwarding-follow-up-maintenance
-description: |
-  Plan follow-up and maintenance so gains for importers, exporters and carriers are checked and sustained.
-  TRIGGERS - Use when a freight forwarder needs a follow-up & maintenance schedule for importers, exporters and carriers in freight offices, ports and airports.
+description: Plan follow-up and maintenance so gains for importers, exporters and carriers are checked and sustained. TRIGGERS - Use when a freight forwarder needs a follow-up & maintenance schedule for importers, exporters and carriers in freight offices, ports and airports.
 category: Freight Forwarding
 license: MIT
 version: 1.0

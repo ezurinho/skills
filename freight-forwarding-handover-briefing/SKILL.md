@@ -1,8 +1,6 @@
 ---
 name: freight-forwarding-handover-briefing
-description: |
-  Hand over importers, exporters and carriers or active work to another professional without losing critical detail.
-  TRIGGERS - Use when a freight forwarder needs a handover briefing for importers, exporters and carriers in freight offices, ports and airports.
+description: Hand over importers, exporters and carriers or active work to another professional without losing critical detail. TRIGGERS - Use when a freight forwarder needs a handover briefing for importers, exporters and carriers in freight offices, ports and airports.
 category: Freight Forwarding
 license: MIT
 version: 1.0

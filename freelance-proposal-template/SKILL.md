@@ -1,8 +1,6 @@
 ---
 name: freelance-proposal-template
-description: |
-  Create freelance proposal templates with scope.
-  TRIGGERS - Use when user needs help with freelance-proposal-template related tasks.
+description: Create freelance proposal templates with scope. TRIGGERS - Use when user needs help with freelance-proposal-template related tasks.
 category: Freelance
 version: 1.0
 ---

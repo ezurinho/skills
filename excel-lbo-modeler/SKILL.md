@@ -1,11 +1,6 @@
 ---
 name: excel-lbo-modeler
-description: |
-  Build a leveraged buyout model as a real Excel workbook in which every
-  calculated cell is a formula linked to one Assumptions sheet, then prove it
-  recalculates. Use when structuring a buyout, sizing debt, or estimating private
-  equity returns from supplied financials. Trigger with phrases like
-  "excel lbo", "build lbo model", "calculate pe returns".
+description: Build a leveraged buyout model as a real Excel workbook in which every calculated cell is a formula linked to one Assumptions sheet, then prove it recalculates. Use when structuring a buyout, sizing debt, or estimating private equity returns from supplied financials. Trigger with phrases like "excel lbo", "build lbo model", "calculate pe returns".
 allowed-tools: Read, Write, Edit, Bash(python3:*)
 argument-hint: "[financials-or-inputs.json]"
 version: 1.23.0

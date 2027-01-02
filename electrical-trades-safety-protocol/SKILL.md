@@ -1,8 +1,6 @@
 ---
 name: electrical-trades-safety-protocol
-description: |
-  Work safely in homes, sites and commercial premises: a practical safety protocol for a electrician and homeowners, businesses and contractors.
-  TRIGGERS - Use when a electrician needs a safety protocol for homeowners, businesses and contractors in homes, sites and commercial premises.
+description: "Work safely in homes, sites and commercial premises: a practical safety protocol for a electrician and homeowners, businesses and contractors. TRIGGERS - Use when a electrician needs a safety protocol for homeowners, businesses and contractors in homes, sites and commercial premises."
 category: Electrical Trades
 license: MIT
 version: 1.0

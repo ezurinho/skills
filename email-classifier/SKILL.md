@@ -4,7 +4,7 @@
 # ═══════════════════════════════════════════════════════════════════════════════
 
 # Basic Information
-name: Email Classifier
+name: email-classifier
 description: "Automatically categorize emails by type, priority, and required action"
 version: "1.0"
 author: claude-office-skills

@@ -1,8 +1,6 @@
 ---
 name: emissions-compliance
-description: |
-  Create emissions compliance programs and documentation.
-  TRIGGERS - Use when user needs help with emissions-compliance related tasks.
+description: Create emissions compliance programs and documentation. TRIGGERS - Use when user needs help with emissions-compliance related tasks.
 category: Automotive
 version: 1.0
 ---

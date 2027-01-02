@@ -1,12 +1,6 @@
 ---
-name: esp-thread-br-skill
-description: >-
-  AI Skill for Espressif Thread Border Router (esp-thread-br) SDK firmware development on ESP-IDF.
-  Use when creating, configuring, building, or debugging a Thread Border Router based on ESP32 host SoC
-  plus ESP32-H2/C6 RCP, including Wi-Fi/Ethernet backbone, IPv6 connectivity, mDNS, NAT64, TREL, RCP
-  update, HTTP OTA, Web GUI, and OpenThread CLI extensions.
-  Trigger words: "esp-thread-br", "Thread Border Router", "OpenThread", "border router", "RCP", "ESP32-H2",
-  "ESP32-S3", "802.15.4", "NAT64", "TREL", "SRP", "Thread", "线程边界路由器", "Thread 边界路由器", "嘉立创", "乐鑫"
+name: esp-thread-br
+description: "AI Skill for Espressif Thread Border Router (esp-thread-br) SDK firmware development on ESP-IDF. Use when creating, configuring, building, or debugging a Thread Border Router based on ESP32 host SoC plus ESP32-H2/C6 RCP, including Wi-Fi/Ethernet backbone, IPv6 connectivity, mDNS, NAT64, TREL, RCP update, HTTP OTA, Web GUI, and OpenThread CLI extensions. Trigger words: \"esp-thread-br\", \"Thread Border Router\", \"OpenThread\", \"border router\", \"RCP\", \"ESP32-H2\", \"ESP32-S3\", \"802.15.4\", \"NAT64\", \"TREL\", \"SRP\", \"Thread\", \"线程边界路由器\", \"Thread 边界路由器\", \"嘉立创\", \"乐鑫\""
 license: Apache-2.0
 metadata:
   author: Community

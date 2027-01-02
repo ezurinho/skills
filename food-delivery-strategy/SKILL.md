@@ -1,8 +1,6 @@
 ---
 name: food-delivery-strategy
-description: |
-  Design food delivery strategies with platforms.
-  TRIGGERS - Use when user needs help with food-delivery-strategy related tasks.
+description: Design food delivery strategies with platforms. TRIGGERS - Use when user needs help with food-delivery-strategy related tasks.
 category: Food & Beverage
 version: 1.0
 ---

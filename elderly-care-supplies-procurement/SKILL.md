@@ -1,8 +1,6 @@
 ---
 name: elderly-care-supplies-procurement
-description: |
-  Specify, source and manage the supplies and materials used in care homes and people's own homes.
-  TRIGGERS - Use when a elderly care worker and nurse needs a supplies & procurement for older people and their families in care homes and people's own homes.
+description: Specify, source and manage the supplies and materials used in care homes and people's own homes. TRIGGERS - Use when a elderly care worker and nurse needs a supplies & procurement for older people and their families in care homes and people's own homes.
 category: Elderly Care
 license: MIT
 version: 1.0

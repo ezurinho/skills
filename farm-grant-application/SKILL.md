@@ -1,8 +1,6 @@
 ---
 name: farm-grant-application
-description: |
-  Write farm grant applications for USDA and state programs.
-  TRIGGERS - Use when user needs help with farm-grant-application related tasks.
+description: Write farm grant applications for USDA and state programs. TRIGGERS - Use when user needs help with farm-grant-application related tasks.
 category: Agriculture
 version: 1.0
 ---

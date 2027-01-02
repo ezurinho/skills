@@ -1,5 +1,5 @@
 ---
-name: family-history-planning
+name: emaynard__claude-family-history-research-skill
 description: Provides assistance with planning family history and genealogy research projects.
 ---
 

@@ -1,8 +1,6 @@
 ---
 name: edit-pass-clarity
-description: >-
-  Edits a passage for clarity while preserving the author's claims. Use when the
-  user asks for a clarity edit without changing meaning.
+description: Edits a passage for clarity while preserving the author's claims. Use when the user asks for a clarity edit without changing meaning.
 license: Apache-2.0
 metadata:
   category: writing

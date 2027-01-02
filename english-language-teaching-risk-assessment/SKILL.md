@@ -1,8 +1,6 @@
 ---
 name: english-language-teaching-risk-assessment
-description: |
-  Identify, score and control the risks in work for learners of English of all ages and levels in a language school, classroom or online.
-  TRIGGERS - Use when a English language teacher needs a risk assessment for learners of English of all ages and levels in a language school, classroom or online.
+description: Identify, score and control the risks in work for learners of English of all ages and levels in a language school, classroom or online. TRIGGERS - Use when a English language teacher needs a risk assessment for learners of English of all ages and levels in a language school, classroom or online.
 category: English Language Teaching
 license: MIT
 version: 1.0

@@ -1,8 +1,6 @@
 ---
 name: food-photography-guide
-description: |
-  Create food photography guides with styling tips.
-  TRIGGERS - Use when user needs help with food-photography-guide related tasks.
+description: Create food photography guides with styling tips. TRIGGERS - Use when user needs help with food-photography-guide related tasks.
 category: Food & Beverage
 version: 1.0
 ---

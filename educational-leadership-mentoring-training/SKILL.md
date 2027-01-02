@@ -1,8 +1,6 @@
 ---
 name: educational-leadership-mentoring-training
-description: |
-  Train and mentor junior colleagues toward competent, safe headteacher and school leader practice.
-  TRIGGERS - Use when a headteacher and school leader needs a mentoring & training junior staff for schools, staff, pupils and governing bodies in a school or multi-school trust.
+description: Train and mentor junior colleagues toward competent, safe headteacher and school leader practice. TRIGGERS - Use when a headteacher and school leader needs a mentoring & training junior staff for schools, staff, pupils and governing bodies in a school or multi-school trust.
 category: Educational Leadership
 license: MIT
 version: 1.0

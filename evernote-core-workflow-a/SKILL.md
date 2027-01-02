@@ -1,16 +1,11 @@
 ---
 name: evernote-core-workflow-a
-description: 'Execute Evernote primary workflow: Note Creation and Management.
+description: "'Execute Evernote primary workflow: Note Creation and Management. Use when creating notes, organizing content, managing notebooks, or implementing note-taking features. Trigger with phrases like \"create evernote note\", \"evernote note workflow\", \"manage evernote notes\", \"evernote content\". '"
 
-  Use when creating notes, organizing content, managing notebooks,
 
-  or implementing note-taking features.
 
-  Trigger with phrases like "create evernote note", "evernote note workflow",
 
-  "manage evernote notes", "evernote content".
 
-  '
 allowed-tools: Read, Write, Edit, Bash(npm:*), Grep
 version: 1.13.0
 license: MIT

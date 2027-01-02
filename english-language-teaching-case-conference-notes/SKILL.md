@@ -1,8 +1,6 @@
 ---
 name: english-language-teaching-case-conference-notes
-description: |
-  Prepare for, contribute to and record case conferences and multi-professional meetings.
-  TRIGGERS - Use when a English language teacher needs a case conference & meeting notes for learners of English of all ages and levels in a language school, classroom or online.
+description: Prepare for, contribute to and record case conferences and multi-professional meetings. TRIGGERS - Use when a English language teacher needs a case conference & meeting notes for learners of English of all ages and levels in a language school, classroom or online.
 category: English Language Teaching
 license: MIT
 version: 1.0

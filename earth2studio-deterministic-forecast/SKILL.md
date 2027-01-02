@@ -11,10 +11,7 @@ metadata:
     - inference
     - forecast
     - deterministic
-description: >
-  Build deterministic forecast scripts with Earth2Studio (model, data source,
-  IO, inference). Do NOT use for ensemble, diagnostics, data-only fetch, or
-  install.
+description: Build deterministic forecast scripts with Earth2Studio (model, data source, IO, inference). Do NOT use for ensemble, diagnostics, data-only fetch, or install.
 ---
 
 # Earth2Studio Deterministic Forecast Skill

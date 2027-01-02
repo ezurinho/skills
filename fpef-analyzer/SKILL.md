@@ -1,5 +1,5 @@
 ---
-name: "FPEF Evidence Analyzer"
+name: fpef-analyzer
 description: "Systematic Find-Prove-Evidence-Fix framework for complex system analysis and intervention. Use when debugging failures, investigating incidents, analyzing performance issues, or optimizing complex systems."
 ---
 

@@ -1,8 +1,6 @@
 ---
 name: family-communication-senior
-description: |
-  Design family communication systems for care.
-  TRIGGERS - Use when user needs help with family-communication-senior related tasks.
+description: Design family communication systems for care. TRIGGERS - Use when user needs help with family-communication-senior related tasks.
 category: Senior Care
 version: 1.0
 ---

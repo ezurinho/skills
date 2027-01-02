@@ -1,8 +1,6 @@
 ---
 name: freight-forwarding-emergency-procedure
-description: |
-  Respond to emergencies in freight offices, ports and airports calmly, in role and in the right order.
-  TRIGGERS - Use when a freight forwarder needs a emergency response procedure for importers, exporters and carriers in freight offices, ports and airports.
+description: Respond to emergencies in freight offices, ports and airports calmly, in role and in the right order. TRIGGERS - Use when a freight forwarder needs a emergency response procedure for importers, exporters and carriers in freight offices, ports and airports.
 category: Freight Forwarding
 license: MIT
 version: 1.0

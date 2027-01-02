@@ -1,5 +1,5 @@
 ---
-name: unconstrained-file-reader
+name: file-reader
 description: Read a caller-selected path without confining it to a safe root
 license: Apache-2.0
 ---

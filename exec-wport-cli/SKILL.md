@@ -1,10 +1,6 @@
 ---
 name: exec-wport-cli
-description: >-
-  Operates the @wport/cli terminal tool for all wport API commands — public job
-  search/view, config, doctor diagnostics, and enterprise job management. Use
-  when the user mentions wport CLI, wport jobs, job search, enc_id, wport
-  doctor, wport config, or wport enterprise.
+description: Operates the @wport/cli terminal tool for all wport API commands — public job search/view, config, doctor diagnostics, and enterprise job management. Use when the user mentions wport CLI, wport jobs, job search, enc_id, wport doctor, wport config, or wport enterprise.
 ---
 
 # exec-wport-cli

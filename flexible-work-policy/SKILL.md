@@ -1,8 +1,6 @@
 ---
 name: flexible-work-policy
-description: |
-  Create flexible work arrangement policies.
-  TRIGGERS - Use when user needs help with flexible-work-policy related tasks.
+description: Create flexible work arrangement policies. TRIGGERS - Use when user needs help with flexible-work-policy related tasks.
 category: HR & People
 version: 1.0
 ---

@@ -1,8 +1,6 @@
 ---
 name: endodontics-records-documentation
-description: |
-  Create and maintain accurate, auditable records for work with patients with dental pulp and root canal conditions.
-  TRIGGERS - Use when a endodontist needs a records & documentation for patients with dental pulp and root canal conditions in a dental practice and referral clinic.
+description: Create and maintain accurate, auditable records for work with patients with dental pulp and root canal conditions. TRIGGERS - Use when a endodontist needs a records & documentation for patients with dental pulp and root canal conditions in a dental practice and referral clinic.
 category: Endodontics
 license: MIT
 version: 1.0

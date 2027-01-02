@@ -1,5 +1,5 @@
 ---
-name: WEB-065-drag-and-drop-interface
+name: drag-and-drop-interface
 description: "Generated Transformative skill for Web Development. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

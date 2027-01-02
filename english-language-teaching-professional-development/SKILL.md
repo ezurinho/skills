@@ -1,8 +1,6 @@
 ---
 name: english-language-teaching-professional-development
-description: |
-  Plan and evidence continuing professional development for a practising English language teacher.
-  TRIGGERS - Use when a English language teacher needs a continuing professional development plan for learners of English of all ages and levels in a language school, classroom or online.
+description: Plan and evidence continuing professional development for a practising English language teacher. TRIGGERS - Use when a English language teacher needs a continuing professional development plan for learners of English of all ages and levels in a language school, classroom or online.
 category: English Language Teaching
 license: MIT
 version: 1.0

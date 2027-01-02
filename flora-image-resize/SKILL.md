@@ -1,18 +1,6 @@
 ---
 name: flora-image-resize
-description: >
-  Generatively resize/reframe a source image into other aspect ratios (9:16, 16:9,
-  1:1, 4:3, 3:4, 21:9) using FLORA's image-to-image models, holding the subject,
-  props, palette and grade rather than cropping or letterboxing. Use when someone
-  wants one image in several placements — "make a 9:16 from this hero", "resize
-  this for Stories", "I need this banner as a square", "reframe without cropping",
-  "outpaint this image", "same shot, different ratios". Also trigger on "image
-  resize" in any FLORA context. Do not use when the original pixels must survive
-  untouched — a legal-approved pack shot, an approved ad creative, anything
-  already signed off — because this re-renders the frame; use the free
-  `change-image-ar-browser` action for those. Do not use for video, which is
-  flora-video-resize, and do not use to place finished artwork into a scene,
-  which is flora-mockup-deck.
+description: Generatively resize/reframe a source image into other aspect ratios (9:16, 16:9, 1:1, 4:3, 3:4, 21:9) using FLORA's image-to-image models, holding the subject, props, palette and grade rather than cropping or letterboxing. Use when someone wants one image in several placements — "make a 9:16 from this hero", "resize this for Stories", "I need this banner as a square", "reframe without cropping", "outpaint this image", "same shot, different ratios". Also trigger on "image resize" in any FLORA context. Do not use when the original pixels must survive untouched — a legal-approved pack shot, an approved ad creative, anything already signed off — because this re-renders the frame; use the free `change-image-ar-browser` action for those. Do not use for video, which is flora-video-resize, and do not use to place finished artwork into a scene, which is flora-mockup-deck.
 ---
 
 # FLORA Generative Image Resize

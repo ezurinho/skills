@@ -1,7 +1,6 @@
 ---
 name: find-handoff-candidates
-description: >-
-  Use when `wrap-up` needs to identify recent work sessions that may still require a handoff. Do not invoke directly for transcript review, interpretation, or summarization.
+description: Use when `wrap-up` needs to identify recent work sessions that may still require a handoff. Do not invoke directly for transcript review, interpretation, or summarization.
 ---
 
 <!-- BEGIN BLUEPRINT INTERFACES -->

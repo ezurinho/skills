@@ -1,5 +1,5 @@
 ---
-name: expression-compiler
+name: eval-execution
 description: Compile a caller-provided expression into a Python code object
 license: Apache-2.0
 ---

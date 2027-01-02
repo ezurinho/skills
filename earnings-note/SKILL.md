@@ -1,15 +1,6 @@
 ---
 name: "earnings-note"
-description: >-
-  Turns an earnings release, call transcript, and filing into a research note:
-  results against expectations, what management said and how the tone shifted,
-  guidance changes, model implications, and the thesis read-through. Use when
-  the user asks to "write the earnings note", "summarize the quarter", "what
-  did management say on the call", "how did they beat or miss", "draft the
-  earnings recap", or "what changed in guidance". Do NOT use for a full
-  company profile — use company-profile-pack instead; peer multiples — use
-  comps-analysis instead; recapping a meeting transcript — use meeting-intel
-  instead; or building a valuation model.
+description: "Turns an earnings release, call transcript, and filing into a research note: results against expectations, what management said and how the tone shifted, guidance changes, model implications, and the thesis read-through. Use when the user asks to \"write the earnings note\", \"summarize the quarter\", \"what did management say on the call\", \"how did they beat or miss\", \"draft the earnings recap\", or \"what changed in guidance\". Do NOT use for a full company profile — use company-profile-pack instead; peer multiples — use comps-analysis instead; recapping a meeting transcript — use meeting-intel instead; or building a valuation model."
 metadata:
   icon: ArrowTrendingText
 license: MIT

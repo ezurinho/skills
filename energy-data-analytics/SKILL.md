@@ -1,8 +1,6 @@
 ---
 name: energy-data-analytics
-description: |
-  Design energy data analytics dashboards.
-  TRIGGERS - Use when user needs help with energy-data-analytics related tasks.
+description: Design energy data analytics dashboards. TRIGGERS - Use when user needs help with energy-data-analytics related tasks.
 category: Energy
 version: 1.0
 ---

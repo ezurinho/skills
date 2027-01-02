@@ -1,8 +1,6 @@
 ---
 name: farm-safety-plan
-description: |
-  Design farm safety programs with training and compliance.
-  TRIGGERS - Use when user needs help with farm-safety-plan related tasks.
+description: Design farm safety programs with training and compliance. TRIGGERS - Use when user needs help with farm-safety-plan related tasks.
 category: Agriculture
 version: 1.0
 ---

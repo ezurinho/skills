@@ -1,11 +1,6 @@
 ---
 name: empathy-reviewer
-description: >
-  Reviews each drafted section for tone, voice, and client-centricity. Flags where
-  the proposal sounds like it was written for a generic client rather than this
-  specific one. This is a relationship pass, not a grammar pass. Trigger when the
-  user says "review for tone," "empathy pass," "check the voice," "does this sound
-  right," or after the section drafter has produced sections/*.md files.
+description: Reviews each drafted section for tone, voice, and client-centricity. Flags where the proposal sounds like it was written for a generic client rather than this specific one. This is a relationship pass, not a grammar pass. Trigger when the user says "review for tone," "empathy pass," "check the voice," "does this sound right," or after the section drafter has produced sections/*.md files.
 ---
 
 ## Inputs

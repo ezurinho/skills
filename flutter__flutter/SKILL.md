@@ -1,5 +1,5 @@
 ---
-name: "flutter"
+name: flutter__flutter
 description: "Build cross-platform mobile apps with Flutter and Dart"
 ---
 

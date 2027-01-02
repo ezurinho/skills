@@ -1,8 +1,6 @@
 ---
 name: electrical-trades-feedback-complaints
-description: |
-  Collect feedback from homeowners, businesses and contractors and handle complaints fairly and visibly.
-  TRIGGERS - Use when a electrician needs a feedback & complaints handling for homeowners, businesses and contractors in homes, sites and commercial premises.
+description: Collect feedback from homeowners, businesses and contractors and handle complaints fairly and visibly. TRIGGERS - Use when a electrician needs a feedback & complaints handling for homeowners, businesses and contractors in homes, sites and commercial premises.
 category: Electrical Trades
 license: MIT
 version: 1.0

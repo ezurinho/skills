@@ -1,8 +1,6 @@
 ---
 name: english-language-teaching-handover-briefing
-description: |
-  Hand over learners of English of all ages and levels or active work to another professional without losing critical detail.
-  TRIGGERS - Use when a English language teacher needs a handover briefing for learners of English of all ages and levels in a language school, classroom or online.
+description: Hand over learners of English of all ages and levels or active work to another professional without losing critical detail. TRIGGERS - Use when a English language teacher needs a handover briefing for learners of English of all ages and levels in a language school, classroom or online.
 category: English Language Teaching
 license: MIT
 version: 1.0

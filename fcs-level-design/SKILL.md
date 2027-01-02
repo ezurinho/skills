@@ -1,7 +1,6 @@
 ---
-name: level-design
-description: >-
-  Level layout, pacing, encounter placement and difficulty curves for any genre. Use when planning a new level or area, fixing players who get lost, stuck or bored, tuning how difficulty rises across a game, or writing a level design document.
+name: fcs-level-design
+description: Level layout, pacing, encounter placement and difficulty curves for any genre. Use when planning a new level or area, fixing players who get lost, stuck or bored, tuning how difficulty rises across a game, or writing a level design document.
 category: game-development
 author: SDF-01
 license: MIT

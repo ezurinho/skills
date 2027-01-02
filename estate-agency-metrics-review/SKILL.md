@@ -1,8 +1,6 @@
 ---
 name: estate-agency-metrics-review
-description: |
-  Track, interpret and act on the outcome metrics that matter for a estate agent.
-  TRIGGERS - Use when a estate agent needs a metrics & outcomes review for home sellers, buyers and landlords in estate agency offices and properties.
+description: Track, interpret and act on the outcome metrics that matter for a estate agent. TRIGGERS - Use when a estate agent needs a metrics & outcomes review for home sellers, buyers and landlords in estate agency offices and properties.
 category: Estate Agency
 license: MIT
 version: 1.0

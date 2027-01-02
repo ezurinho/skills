@@ -1,5 +1,5 @@
 ---
-name: Facade
+name: facade-pattern
 description: "为复杂的系统提供统一的、简化的接口"
 license: MIT
 ---

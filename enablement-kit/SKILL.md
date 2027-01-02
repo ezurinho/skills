@@ -1,7 +1,6 @@
 ---
 name: enablement-kit
-description: Use to plan rollout communications, trainings, and assets after pricing
-  changes.
+description: Use to plan rollout communications, trainings, and assets after pricing changes.
 ---
 
 # Pricing Enablement Kit Skill

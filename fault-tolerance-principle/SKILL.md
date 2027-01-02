@@ -1,5 +1,5 @@
 ---
-name: 容错性原则
+name: fault-tolerance-principle
 description: "设计系统使其在部分组件失败时仍能继续提供服务，优雅地处理和恢复错误。"
 license: MIT
 ---

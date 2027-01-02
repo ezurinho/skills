@@ -1,8 +1,6 @@
 ---
 name: estate-agency-records-documentation
-description: |
-  Create and maintain accurate, auditable records for work with home sellers, buyers and landlords.
-  TRIGGERS - Use when a estate agent needs a records & documentation for home sellers, buyers and landlords in estate agency offices and properties.
+description: Create and maintain accurate, auditable records for work with home sellers, buyers and landlords. TRIGGERS - Use when a estate agent needs a records & documentation for home sellers, buyers and landlords in estate agency offices and properties.
 category: Estate Agency
 license: MIT
 version: 1.0

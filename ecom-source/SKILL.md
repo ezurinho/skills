@@ -1,13 +1,6 @@
 ---
 name: ecom-source
-description: >-
-  Sourcer. Sources the product for you without buying anything on its own. Records supplier
-  quotes, compares landed cost and margin after card fees at your selling price, flags
-  counterfeits, trademarks, licensed characters and missing safety marks (FCC, CE, RoHS,
-  UN 38.3, CPC) with the official source, writes product.json for the supplier you pick, and
-  proposes a sample order that waits for your exact yes and your budget. Use when the user
-  says "source this product", "find me a supplier", "compare suppliers", "what's my margin",
-  "is this safe to sell", "order a sample".
+description: Sourcer. Sources the product for you without buying anything on its own. Records supplier quotes, compares landed cost and margin after card fees at your selling price, flags counterfeits, trademarks, licensed characters and missing safety marks (FCC, CE, RoHS, UN 38.3, CPC) with the official source, writes product.json for the supplier you pick, and proposes a sample order that waits for your exact yes and your budget. Use when the user says "source this product", "find me a supplier", "compare suppliers", "what's my margin", "is this safe to sell", "order a sample".
 argument-hint: "[add-quote | compare | check | pick ID | sample propose|yes|show|cancel]"
 ---
 

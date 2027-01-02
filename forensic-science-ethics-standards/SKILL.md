@@ -1,8 +1,6 @@
 ---
 name: forensic-science-ethics-standards
-description: |
-  Apply the ethical codes and professional standards that govern a forensic scientist.
-  TRIGGERS - Use when a forensic scientist needs a ethics & professional standards for police, courts and legal teams in laboratories and crime scenes.
+description: Apply the ethical codes and professional standards that govern a forensic scientist. TRIGGERS - Use when a forensic scientist needs a ethics & professional standards for police, courts and legal teams in laboratories and crime scenes.
 category: Forensic Science
 license: MIT
 version: 1.0

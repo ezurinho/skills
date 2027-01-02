@@ -1,8 +1,6 @@
 ---
 name: ecommerce-photography-guide
-description: |
-  Guide ecommerce photography.
-  TRIGGERS - Use when user needs help with ecommerce-photography-guide related tasks.
+description: Guide ecommerce photography. TRIGGERS - Use when user needs help with ecommerce-photography-guide related tasks.
 category: Ecommerce
 version: 1.0
 ---

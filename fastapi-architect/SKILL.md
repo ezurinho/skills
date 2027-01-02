@@ -1,16 +1,6 @@
 ---
 name: fastapi-architect
-description: >
-  Проектирование и ревью FastAPI-приложений (Pydantic v2): структура проекта
-  (APIRouter, lifespan, pydantic-settings, сервисный слой), dependency
-  injection, модели vs схемы, async-корректность (блокировка event loop,
-  SQLAlchemy 2.x async, def vs async def, BackgroundTasks vs очередь), формат
-  ошибок, OpenAPI, тесты (httpx AsyncClient, dependency_overrides). Используй
-  когда пользователь проектирует или ревьюит FastAPI-приложение, спрашивает
-  «правильно ли устроен мой FastAPI», «почему ручка тормозит/блокирует», «как
-  структурировать/тестировать FastAPI», пишет роутеры, зависимости или
-  Pydantic-схемы, или упоминает FastAPI, Depends, response_model, lifespan,
-  pydantic-settings. Только FastAPI.
+description: "Проектирование и ревью FastAPI-приложений (Pydantic v2): структура проекта (APIRouter, lifespan, pydantic-settings, сервисный слой), dependency injection, модели vs схемы, async-корректность (блокировка event loop, SQLAlchemy 2.x async, def vs async def, BackgroundTasks vs очередь), формат ошибок, OpenAPI, тесты (httpx AsyncClient, dependency_overrides). Используй когда пользователь проектирует или ревьюит FastAPI-приложение, спрашивает «правильно ли устроен мой FastAPI», «почему ручка тормозит/блокирует», «как структурировать/тестировать FastAPI», пишет роутеры, зависимости или Pydantic-схемы, или упоминает FastAPI, Depends, response_model, lifespan, pydantic-settings. Только FastAPI."
 metadata:
   version: 1.2.1
   verified: 2026-09-10

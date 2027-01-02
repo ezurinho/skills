@@ -1,9 +1,6 @@
 ---
 name: explore-skills
-description: >
-  Explore and browse available ShipSwift components. Use when the user says
-  "explore", "browse", "show skills", "list components", "what's available",
-  or wants to discover what ShipSwift offers.
+description: Explore and browse available ShipSwift components. Use when the user says "explore", "browse", "show skills", "list components", "what's available", or wants to discover what ShipSwift offers.
 ---
 
 # Explore ShipSwift Skills

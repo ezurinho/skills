@@ -1,8 +1,6 @@
 ---
 name: family-law-ethics-standards
-description: |
-  Apply the ethical codes and professional standards that govern a family law solicitor.
-  TRIGGERS - Use when a family law solicitor needs a ethics & professional standards for clients dealing with divorce, children and family finances in a law firm and family court.
+description: Apply the ethical codes and professional standards that govern a family law solicitor. TRIGGERS - Use when a family law solicitor needs a ethics & professional standards for clients dealing with divorce, children and family finances in a law firm and family court.
 category: Family Law
 license: MIT
 version: 1.0

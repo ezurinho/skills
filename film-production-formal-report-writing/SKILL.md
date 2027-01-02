@@ -1,8 +1,6 @@
 ---
 name: film-production-formal-report-writing
-description: |
-  Write formal reports as a film producer and production manager that stand up to scrutiny from any reader.
-  TRIGGERS - Use when a film producer and production manager needs a formal report writing for production companies, cast, crew and financiers in production offices and filming locations.
+description: Write formal reports as a film producer and production manager that stand up to scrutiny from any reader. TRIGGERS - Use when a film producer and production manager needs a formal report writing for production companies, cast, crew and financiers in production offices and filming locations.
 category: Film Production
 license: MIT
 version: 1.0

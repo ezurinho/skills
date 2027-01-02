@@ -1,15 +1,6 @@
 ---
 name: "extracting-recurring-vulnerabilities-black-box"
-description: >
-  Predict and prevent recurring vulnerabilities in LLM-generated code using the FSTab
-  (Feature-Security Table) technique. Maps observable frontend features to likely backend
-  vulnerabilities based on which LLM generated the code. Use this skill when:
-  - "Audit this LLM-generated app for security vulnerabilities"
-  - "What vulnerabilities does this generated code likely have?"
-  - "Check this AI-generated backend for recurring security issues"
-  - "Build an FSTab mapping for this codebase"
-  - "Run a black-box vulnerability prediction on this web app"
-  - "Assess vulnerability persistence in code from GPT/Claude/Gemini"
+description: "Predict and prevent recurring vulnerabilities in LLM-generated code using the FSTab (Feature-Security Table) technique. Maps observable frontend features to likely backend vulnerabilities based on which LLM generated the code. Use this skill when: - \"Audit this LLM-generated app for security vulnerabilities\" - \"What vulnerabilities does this generated code likely have?\" - \"Check this AI-generated backend for recurring security issues\" - \"Build an FSTab mapping for this codebase\" - \"Run a black-box vulnerability prediction on this web app\" - \"Assess vulnerability persistence in code from GPT/Claude/Gemini\""
 ---
 
 # Extracting Recurring Vulnerabilities from Black-Box LLM-Generated Software

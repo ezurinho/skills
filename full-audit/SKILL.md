@@ -1,5 +1,5 @@
 ---
-name: seo-30-full-audit
+name: full-audit
 description: Full audit (SEO). Use when the request involves: seo audit, full site audit, what is wrong with my seo. Not for topics owned by sibling SEO skills or other categories; routed by seo-master.
 ---
 

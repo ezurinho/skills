@@ -1,8 +1,6 @@
 ---
 name: food-processing-case-conference-notes
-description: |
-  Prepare for, contribute to and record case conferences and multi-professional meetings.
-  TRIGGERS - Use when a food production manager needs a case conference & meeting notes for retailers, wholesalers and consumers in food factories and processing plants.
+description: Prepare for, contribute to and record case conferences and multi-professional meetings. TRIGGERS - Use when a food production manager needs a case conference & meeting notes for retailers, wholesalers and consumers in food factories and processing plants.
 category: Food Processing
 license: MIT
 version: 1.0

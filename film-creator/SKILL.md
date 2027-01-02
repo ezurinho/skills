@@ -1,10 +1,6 @@
 ---
 name: film-creator
-description: |
-  AI-powered film creation assistant that transforms a single sentence or image into a complete 30-second film.
-  Automatically generates screenplay with scenes, dialogue, and camera directions, then produces cinematic video.
-  Use when user wants to create a movie, film, or video story from text or image input.
-  Trigger phrases: '创作电影', '生成电影', 'film creator', 'make a movie', 'create a film'.
+description: "AI-powered film creation assistant that transforms a single sentence or image into a complete 30-second film. Automatically generates screenplay with scenes, dialogue, and camera directions, then produces cinematic video. Use when user wants to create a movie, film, or video story from text or image input. Trigger phrases: '创作电影', '生成电影', 'film creator', 'make a movie', 'create a film'."
 allowed-tools: Bash, Read, Write, Edit
 version: 1.0.0
 license: MIT

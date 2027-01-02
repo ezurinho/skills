@@ -1,19 +1,6 @@
 ---
 name: eu-ai-act
-description: >
-  EU AI Act (Regulation (EU) 2024/1689) compliance advisor - risk classification
-  across all four tiers, all prohibited practices (Art. 5, including the
-  nudification/CSAM prohibitions of Art. 5(1)(ba)/(bb), in force since Dec 2, 2026),
-  all 8 Annex III high-risk use case areas, provider and deployer obligations
-  (Arts. 9–17, 26), GPAI model obligations including the July 2025 Code of Practice
-  (Arts. 51–55), conformity assessment and CE marking (Arts. 43–48), EU AI database
-  registration, Art. 50 transparency (chatbots, synthetic media, AI-generated
-  content), governance (AI Office, AI Board), penalties (Art. 99), fixed phase-in
-  timeline (Digital Omnibus, Reg. (EU) 2026/1744: Annex III Dec 2, 2027; Annex I
-  Aug 2, 2028), and cross-framework mapping to ISO 42001, NIST AI RMF, and GDPR. Use for any EU AI regulation, AI system
-  classification, or AI compliance question. Current as of December 2026. GPAI
-  enforcement active: Art. 91 information requests reported since Aug 2026
-  (procedures: Reg. (EU) 2026/1755).
+description: "EU AI Act (Regulation (EU) 2024/1689) compliance advisor - risk classification across all four tiers, all prohibited practices (Art. 5, including the nudification/CSAM prohibitions of Art. 5(1)(ba)/(bb), in force since Dec 2, 2026), all 8 Annex III high-risk use case areas, provider and deployer obligations (Arts. 9–17, 26), GPAI model obligations including the July 2025 Code of Practice (Arts. 51–55), conformity assessment and CE marking (Arts. 43–48), EU AI database registration, Art. 50 transparency (chatbots, synthetic media, AI-generated content), governance (AI Office, AI Board), penalties (Art. 99), fixed phase-in timeline (Digital Omnibus, Reg. (EU) 2026/1744: Annex III Dec 2, 2027; Annex I Aug 2, 2028), and cross-framework mapping to ISO 42001, NIST AI RMF, and GDPR. Use for any EU AI regulation, AI system classification, or AI compliance question. Current as of December 2026. GPAI enforcement active: Art. 91 information requests reported since Aug 2026 (procedures: Reg. (EU) 2026/1755)."
 ---
 
 # EU AI Act - Compliance Advisor

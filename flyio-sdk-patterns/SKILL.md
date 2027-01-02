@@ -1,7 +1,6 @@
 ---
 name: flyio-sdk-patterns
-description: >-
-  Build a typed local adapter for the Fly.io Machines REST API with scoped auth, state waits, limits, reconciliation, and contract tests. Use when code must manage Machines or volumes. Trigger with: "wrap Machines API", "build Fly API client", "type Fly Machine states".
+description: "Build a typed local adapter for the Fly.io Machines REST API with scoped auth, state waits, limits, reconciliation, and contract tests. Use when code must manage Machines or volumes. Trigger with: \"wrap Machines API\", \"build Fly API client\", \"type Fly Machine states\"."
 allowed-tools: Read, Grep, Write, Edit
 version: 2.0.0
 argument-hint: '[language-app-and-operation-set]'

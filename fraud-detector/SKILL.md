@@ -1,5 +1,5 @@
 ---
-name: DAT-020-fraud-detector
+name: fraud-detector
 description: "Generated Transformative skill for Data Science. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

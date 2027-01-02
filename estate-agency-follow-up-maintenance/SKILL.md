@@ -1,8 +1,6 @@
 ---
 name: estate-agency-follow-up-maintenance
-description: |
-  Plan follow-up and maintenance so gains for home sellers, buyers and landlords are checked and sustained.
-  TRIGGERS - Use when a estate agent needs a follow-up & maintenance schedule for home sellers, buyers and landlords in estate agency offices and properties.
+description: Plan follow-up and maintenance so gains for home sellers, buyers and landlords are checked and sustained. TRIGGERS - Use when a estate agent needs a follow-up & maintenance schedule for home sellers, buyers and landlords in estate agency offices and properties.
 category: Estate Agency
 license: MIT
 version: 1.0

@@ -1,8 +1,6 @@
 ---
 name: film-production-stakeholder-presentation
-description: |
-  Present film producer and production manager findings and proposals to decision-makers and stakeholders.
-  TRIGGERS - Use when a film producer and production manager needs a stakeholder presentation for production companies, cast, crew and financiers in production offices and filming locations.
+description: Present film producer and production manager findings and proposals to decision-makers and stakeholders. TRIGGERS - Use when a film producer and production manager needs a stakeholder presentation for production companies, cast, crew and financiers in production offices and filming locations.
 category: Film Production
 license: MIT
 version: 1.0

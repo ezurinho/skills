@@ -1,8 +1,6 @@
 ---
 name: fashion-show-plan
-description: |
-  Plan fashion shows with production and logistics.
-  TRIGGERS - Use when user needs help with fashion-show-plan related tasks.
+description: Plan fashion shows with production and logistics. TRIGGERS - Use when user needs help with fashion-show-plan related tasks.
 category: Fashion
 version: 1.0
 ---

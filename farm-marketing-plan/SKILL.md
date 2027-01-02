@@ -1,8 +1,6 @@
 ---
 name: farm-marketing-plan
-description: |
-  Create marketing plans for farm products and brand.
-  TRIGGERS - Use when user needs help with farm-marketing-plan related tasks.
+description: Create marketing plans for farm products and brand. TRIGGERS - Use when user needs help with farm-marketing-plan related tasks.
 category: Agriculture
 version: 1.0
 ---

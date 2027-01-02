@@ -1,8 +1,6 @@
 ---
 name: event-budget-template
-description: |
-  Create event budgets.
-  TRIGGERS - Use when user needs help with event-budget-template related tasks.
+description: Create event budgets. TRIGGERS - Use when user needs help with event-budget-template related tasks.
 category: Event Management
 version: 1.0
 ---

@@ -1,8 +1,6 @@
 ---
 name: employee-survey
-description: |
-  Create employee surveys for engagement and satisfaction.
-  TRIGGERS - Use when user needs help with employee-survey related tasks.
+description: Create employee surveys for engagement and satisfaction. TRIGGERS - Use when user needs help with employee-survey related tasks.
 category: Operations
 version: 1.0
 ---

@@ -1,8 +1,6 @@
 ---
 name: financial-projection
-description: |
-  Create financial projections with revenue and expense models.
-  TRIGGERS - Use when user needs help with financial-projection related tasks.
+description: Create financial projections with revenue and expense models. TRIGGERS - Use when user needs help with financial-projection related tasks.
 category: Finance
 version: 1.0
 ---

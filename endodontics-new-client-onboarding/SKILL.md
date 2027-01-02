@@ -1,8 +1,6 @@
 ---
 name: endodontics-new-client-onboarding
-description: |
-  Onboard patients with dental pulp and root canal conditions smoothly into a endodontist's service in a dental practice and referral clinic.
-  TRIGGERS - Use when a endodontist needs a new client onboarding pack for patients with dental pulp and root canal conditions in a dental practice and referral clinic.
+description: Onboard patients with dental pulp and root canal conditions smoothly into a endodontist's service in a dental practice and referral clinic. TRIGGERS - Use when a endodontist needs a new client onboarding pack for patients with dental pulp and root canal conditions in a dental practice and referral clinic.
 category: Endodontics
 license: MIT
 version: 1.0

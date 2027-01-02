@@ -1,13 +1,10 @@
 ---
 name: document-checklist-zh-cn-torlyai
 title: /document-checklist
-description: '根据申请人的目的、家庭组成、担保情况和过往签证记录，生成法国申根签证申请的
+description: "'根据申请人的目的、家庭组成、担保情况和过往签证记录，生成法国申根签证申请的 个性化文件清单。按章节（身份/目的/财务/保险/住宿/特殊情况）组织成可打印、 按优先级排序的清单。当用户问\"我需要哪些文件\"、\"申请清单\"，或刚完成 /start-here 准备收集文件时使用。(Schengen-master 技能)'"
 
-  个性化文件清单。按章节（身份/目的/财务/保险/住宿/特殊情况）组织成可打印、
 
-  按优先级排序的清单。当用户问"我需要哪些文件"、"申请清单"，或刚完成
 
-  /start-here 准备收集文件时使用。(Schengen-master 技能)'
 author: torlyai
 author_url: https://github.com/torlyai/Schengen-master/tree/main/skills/i18n/zh-CN/document-checklist
 license: MIT

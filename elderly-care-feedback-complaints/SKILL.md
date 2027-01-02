@@ -1,8 +1,6 @@
 ---
 name: elderly-care-feedback-complaints
-description: |
-  Collect feedback from older people and their families and handle complaints fairly and visibly.
-  TRIGGERS - Use when a elderly care worker and nurse needs a feedback & complaints handling for older people and their families in care homes and people's own homes.
+description: Collect feedback from older people and their families and handle complaints fairly and visibly. TRIGGERS - Use when a elderly care worker and nurse needs a feedback & complaints handling for older people and their families in care homes and people's own homes.
 category: Elderly Care
 license: MIT
 version: 1.0

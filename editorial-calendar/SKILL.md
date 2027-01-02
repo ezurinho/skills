@@ -1,8 +1,6 @@
 ---
 name: editorial-calendar
-description: |
-  Build editorial calendars with themes, deadlines, and distribution schedules.
-  TRIGGERS - Use when user needs help with editorial-calendar related tasks.
+description: Build editorial calendars with themes, deadlines, and distribution schedules. TRIGGERS - Use when user needs help with editorial-calendar related tasks.
 category: Content Creation
 version: 1.0
 ---

@@ -1,9 +1,6 @@
 ---
 name: form-palette
-description: |
-  Use when asked to generate a color palette, create industry-matched colors, or
-  pick colors for a product type. Examples: "color palette for fintech",
-  "healthcare app colors", "SaaS brand colors"
+description: "Use when asked to generate a color palette, create industry-matched colors, or pick colors for a product type. Examples: \"color palette for fintech\", \"healthcare app colors\", \"SaaS brand colors\""
 allowed-tools: Read, Bash, Glob, Grep
 version: 0.6.6
 author: tonone-ai <hello@tonone.ai>

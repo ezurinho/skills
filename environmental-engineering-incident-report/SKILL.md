@@ -1,8 +1,6 @@
 ---
 name: environmental-engineering-incident-report
-description: |
-  Respond to, record and learn from incidents involving water companies, industries and regulators in treatment plants, client sites and design offices.
-  TRIGGERS - Use when a environmental engineer needs a incident reporting & response for water companies, industries and regulators in treatment plants, client sites and design offices.
+description: Respond to, record and learn from incidents involving water companies, industries and regulators in treatment plants, client sites and design offices. TRIGGERS - Use when a environmental engineer needs a incident reporting & response for water companies, industries and regulators in treatment plants, client sites and design offices.
 category: Environmental Engineering
 license: MIT
 version: 1.0

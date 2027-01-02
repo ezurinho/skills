@@ -1,5 +1,5 @@
 ---
-name: Executive Communication and Professional Integrity
+name: executive-communication-integrity
 description: Use when communicating with executives under severe time constraints, delivering concise solution pitches, or facing situations requiring admission of knowledge gaps to maintain professional integrity and trust.
 ---
 

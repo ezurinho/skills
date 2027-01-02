@@ -1,9 +1,6 @@
 ---
 name: fathom-performance-tuning
-description: |
-  Optimize Fathom transcript syncs with caching, paced batches, keep-alive connections and code to monitor latency and cache hits.
-  Use when bulk transcript downloads are slow or time out.
-  Trigger with "speed up Fathom sync", "cache Fathom transcripts".
+description: Optimize Fathom transcript syncs with caching, paced batches, keep-alive connections and code to monitor latency and cache hits. Use when bulk transcript downloads are slow or time out. Trigger with "speed up Fathom sync", "cache Fathom transcripts".
 allowed-tools: Read, Write, Edit
 version: 1.7.0
 license: MIT

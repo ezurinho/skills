@@ -1,12 +1,6 @@
 ---
-name: esp-mqtt-skill
-description: >-
-  AI Skill for the Espressif ESP-MQTT client component. Use when developing ESP-IDF
-  firmware that publishes/subscribes over MQTT (TCP, TLS/SSL, WebSocket, WebSocket Secure)
-  and MQTT 5.0, including event handling, last-will, QoS/outbox, mutual-auth TLS, PSK,
-  digital-signature, and custom outbox scenarios.
-  Trigger words: "esp-mqtt", "MQTT", "MQTT 5", "mqtt client", "ESP32", "ESP-IDF",
-  "subscribe", "publish", "broker", "last will", "QoS", "TLS", "WebSocket", "消息队列", "订阅", "发布", "遗嘱消息"
+name: esp-mqtt
+description: "AI Skill for the Espressif ESP-MQTT client component. Use when developing ESP-IDF firmware that publishes/subscribes over MQTT (TCP, TLS/SSL, WebSocket, WebSocket Secure) and MQTT 5.0, including event handling, last-will, QoS/outbox, mutual-auth TLS, PSK, digital-signature, and custom outbox scenarios. Trigger words: \"esp-mqtt\", \"MQTT\", \"MQTT 5\", \"mqtt client\", \"ESP32\", \"ESP-IDF\", \"subscribe\", \"publish\", \"broker\", \"last will\", \"QoS\", \"TLS\", \"WebSocket\", \"消息队列\", \"订阅\", \"发布\", \"遗嘱消息\""
 license: Apache-2.0
 metadata:
   author: Community

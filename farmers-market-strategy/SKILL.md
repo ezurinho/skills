@@ -1,8 +1,6 @@
 ---
 name: farmers-market-strategy
-description: |
-  Create farmers market strategies with booth setup and sales.
-  TRIGGERS - Use when user needs help with farmers-market-strategy related tasks.
+description: Create farmers market strategies with booth setup and sales. TRIGGERS - Use when user needs help with farmers-market-strategy related tasks.
 category: Agriculture
 version: 1.0
 ---

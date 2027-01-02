@@ -1,8 +1,6 @@
 ---
 name: freight-brokerage-plan
-description: |
-  Plan freight brokerage businesses.
-  TRIGGERS - Use when user needs help with freight-brokerage-plan related tasks.
+description: Plan freight brokerage businesses. TRIGGERS - Use when user needs help with freight-brokerage-plan related tasks.
 category: Transportation
 version: 1.0
 ---

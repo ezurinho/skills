@@ -1,14 +1,6 @@
 ---
 name: enonic-docs
-description: >
-  Conventions for writing and maintaining Enonic reference documentation and tutorials:
-  AsciiDoc under a docs/ directory, published to developer.enonic.com by the
-  Enonic docgen workflow. Use when editing .adoc files, menu.json,
-  versions.json or .variables.adoc in any Enonic repository (doc-* repositories,
-  or product repositories such as starters, libraries and apps that carry their
-  own docs/), when adding, moving or restructuring documentation pages, when
-  documenting library functions and types, or when setting up the docgen
-  workflow and versioned documentation for a repository.
+description: "Conventions for writing and maintaining Enonic reference documentation and tutorials: AsciiDoc under a docs/ directory, published to developer.enonic.com by the Enonic docgen workflow. Use when editing .adoc files, menu.json, versions.json or .variables.adoc in any Enonic repository (doc-* repositories, or product repositories such as starters, libraries and apps that carry their own docs/), when adding, moving or restructuring documentation pages, when documenting library functions and types, or when setting up the docgen workflow and versioned documentation for a repository."
 metadata:
   author: enonic
 ---

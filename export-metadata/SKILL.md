@@ -1,5 +1,5 @@
 ---
-name: amazon-kdp-export-metadata
+name: export-metadata
 description: Exports cached KDP book metadata to Excel spreadsheet. Use when the user wants an xlsx catalog, spreadsheet of keywords, or offline metadata review.
 disable-model-invocation: true
 ---

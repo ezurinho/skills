@@ -1,8 +1,6 @@
 ---
 name: educational-leadership-assessment-report
-description: |
-  Assess schools, staff, pupils and governing bodies and write a defensible findings report as a headteacher and school leader.
-  TRIGGERS - Use when a headteacher and school leader needs a assessment & findings report for schools, staff, pupils and governing bodies in a school or multi-school trust.
+description: Assess schools, staff, pupils and governing bodies and write a defensible findings report as a headteacher and school leader. TRIGGERS - Use when a headteacher and school leader needs a assessment & findings report for schools, staff, pupils and governing bodies in a school or multi-school trust.
 category: Educational Leadership
 license: MIT
 version: 1.0

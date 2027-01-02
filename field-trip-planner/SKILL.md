@@ -1,8 +1,6 @@
 ---
 name: field-trip-planner
-description: |
-  Plan field trips with logistics, learning, and safety.
-  TRIGGERS - Use when user needs help with field-trip-planner related tasks.
+description: Plan field trips with logistics, learning, and safety. TRIGGERS - Use when user needs help with field-trip-planner related tasks.
 category: Education
 version: 1.0
 ---

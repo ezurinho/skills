@@ -1,8 +1,6 @@
 ---
 name: forensic-accounting-risk-assessment
-description: |
-  Identify, score and control the risks in work for courts, insurers and businesses investigating financial wrongdoing in an accountancy firm and legal proceedings.
-  TRIGGERS - Use when a forensic accountant needs a risk assessment for courts, insurers and businesses investigating financial wrongdoing in an accountancy firm and legal proceedings.
+description: Identify, score and control the risks in work for courts, insurers and businesses investigating financial wrongdoing in an accountancy firm and legal proceedings. TRIGGERS - Use when a forensic accountant needs a risk assessment for courts, insurers and businesses investigating financial wrongdoing in an accountancy firm and legal proceedings.
 category: Forensic Accounting
 license: MIT
 version: 1.0

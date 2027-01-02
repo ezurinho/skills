@@ -1,8 +1,6 @@
 ---
 name: event-photography-plan
-description: |
-  Plan event photography with coverage.
-  TRIGGERS - Use when user needs help with event-photography-plan related tasks.
+description: Plan event photography with coverage. TRIGGERS - Use when user needs help with event-photography-plan related tasks.
 category: Photography
 version: 1.0
 ---

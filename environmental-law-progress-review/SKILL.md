@@ -1,8 +1,6 @@
 ---
 name: environmental-law-progress-review
-description: |
-  Review progress for developers, businesses and community groups against their plan and adjust it with evidence.
-  TRIGGERS - Use when a environmental solicitor needs a progress review & adjustment for developers, businesses and community groups in a law firm and planning inquiries.
+description: Review progress for developers, businesses and community groups against their plan and adjust it with evidence. TRIGGERS - Use when a environmental solicitor needs a progress review & adjustment for developers, businesses and community groups in a law firm and planning inquiries.
 category: Environmental Law
 license: MIT
 version: 1.0

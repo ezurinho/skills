@@ -1,8 +1,6 @@
 ---
 name: english-language-teaching-scheduling-workload
-description: |
-  Plan schedules, caseloads and turnaround times for a English language teacher in a language school, classroom or online.
-  TRIGGERS - Use when a English language teacher needs a scheduling & workload management for learners of English of all ages and levels in a language school, classroom or online.
+description: Plan schedules, caseloads and turnaround times for a English language teacher in a language school, classroom or online. TRIGGERS - Use when a English language teacher needs a scheduling & workload management for learners of English of all ages and levels in a language school, classroom or online.
 category: English Language Teaching
 license: MIT
 version: 1.0

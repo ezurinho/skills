@@ -1,8 +1,6 @@
 ---
 name: event-follow-up
-description: |
-  Design event follow-up communications and surveys.
-  TRIGGERS - Use when user needs help with event-follow-up related tasks.
+description: Design event follow-up communications and surveys. TRIGGERS - Use when user needs help with event-follow-up related tasks.
 category: Hospitality
 version: 1.0
 ---

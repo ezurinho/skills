@@ -1,7 +1,6 @@
 ---
 name: fire-skills
-description: >-
-  Practical fire building, management, and safety skills. Use when someone needs to build a campfire, use a fireplace safely, learn to grill, or needs fire emergency response guidance.
+description: Practical fire building, management, and safety skills. Use when someone needs to build a campfire, use a fireplace safely, learn to grill, or needs fire emergency response guidance.
 metadata:
   category: skills
   tagline: >-

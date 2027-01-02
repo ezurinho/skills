@@ -1,5 +1,5 @@
 ---
-name: Feature Grid Sections
+name: feature-grid-sections
 description: Create two-column feature sections with content and visual demos
 ---
 

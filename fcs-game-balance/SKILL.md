@@ -1,5 +1,5 @@
 ---
-name: game-balance
+name: fcs-game-balance
 description: Analyzes the economy, difficulty curve, progression costs and reward schedules in docs/mvp-first-draft.md and reports imbalances by severity. Use when the MVP plan exists and you want it checked for balance before building. It takes a scope in `$ARGUMENTS` (economy, difficulty, progression, rewards or all) and falls back to the user's message.
 argument-hint: '"economy", "difficulty", "progression", "rewards", or "all" (default: all)'
 category: game-development

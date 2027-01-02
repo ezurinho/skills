@@ -1,8 +1,6 @@
 ---
 name: food-app-strategy
-description: |
-  Design food app strategies.
-  TRIGGERS - Use when user needs help with food-app-strategy related tasks.
+description: Design food app strategies. TRIGGERS - Use when user needs help with food-app-strategy related tasks.
 category: Food & Beverage
 version: 1.0
 ---

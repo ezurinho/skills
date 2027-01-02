@@ -1,9 +1,6 @@
 ---
 name: exec-vercel-cli
-description: >-
-  Runs Vercel CLI for login, project linking, deploy, and env vars for hosting
-  resume HTML (and related career reports) from this repo. Use when the user
-  mentions Vercel, vercel deploy, preview URL, or putting resume HTML online.
+description: Runs Vercel CLI for login, project linking, deploy, and env vars for hosting resume HTML (and related career reports) from this repo. Use when the user mentions Vercel, vercel deploy, preview URL, or putting resume HTML online.
 ---
 
 # Vercel CLI

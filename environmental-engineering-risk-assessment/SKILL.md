@@ -1,8 +1,6 @@
 ---
 name: environmental-engineering-risk-assessment
-description: |
-  Identify, score and control the risks in work for water companies, industries and regulators in treatment plants, client sites and design offices.
-  TRIGGERS - Use when a environmental engineer needs a risk assessment for water companies, industries and regulators in treatment plants, client sites and design offices.
+description: Identify, score and control the risks in work for water companies, industries and regulators in treatment plants, client sites and design offices. TRIGGERS - Use when a environmental engineer needs a risk assessment for water companies, industries and regulators in treatment plants, client sites and design offices.
 category: Environmental Engineering
 license: MIT
 version: 1.0

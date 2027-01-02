@@ -1,15 +1,6 @@
 ---
 name: "fmbench-adaptive-output-formatting"
-description: |
-  Adaptive Markdown output formatting that balances semantic fidelity with structural correctness.
-  Applies the FMBench methodology to detect and fix broken lists, malformed tables, inconsistent
-  headings, and invalid code blocks in LLM-generated Markdown. Use this skill when asked to:
-  - "Format this output as clean Markdown"
-  - "Fix the formatting in this document"
-  - "Generate a well-structured report with tables and code blocks"
-  - "Convert this content into properly nested Markdown"
-  - "Clean up this Markdown — the lists and headings are broken"
-  - "Reformat this response so it renders correctly"
+description: "Adaptive Markdown output formatting that balances semantic fidelity with structural correctness. Applies the FMBench methodology to detect and fix broken lists, malformed tables, inconsistent headings, and invalid code blocks in LLM-generated Markdown. Use this skill when asked to: - \"Format this output as clean Markdown\" - \"Fix the formatting in this document\" - \"Generate a well-structured report with tables and code blocks\" - \"Convert this content into properly nested Markdown\" - \"Clean up this Markdown — the lists and headings are broken\" - \"Reformat this response so it renders correctly\""
 ---
 
 # FMBench: Adaptive Large Language Model Output Formatting

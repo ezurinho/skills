@@ -1,8 +1,6 @@
 ---
 name: drone-operations-manual
-description: |
-  Create drone operations manuals with FAA compliance.
-  TRIGGERS - Use when user needs help with drone-operations-manual related tasks.
+description: Create drone operations manuals with FAA compliance. TRIGGERS - Use when user needs help with drone-operations-manual related tasks.
 category: Aviation
 version: 1.0
 ---

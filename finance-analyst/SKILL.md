@@ -1,6 +1,6 @@
 ---
 slug: finance-analyst
-name: FA Advisor
+name: finance-analyst
 display_name: FA Advisor
 description: Professional Financial Advisor (FA) skill for primary market financing - replaces traditional investment advisory services with AI-powered project assessment, pitch deck generation, valuation analysis, and investor matching
 version: 0.1.0

@@ -1,8 +1,6 @@
 ---
 name: estate-agency-ethics-standards
-description: |
-  Apply the ethical codes and professional standards that govern a estate agent.
-  TRIGGERS - Use when a estate agent needs a ethics & professional standards for home sellers, buyers and landlords in estate agency offices and properties.
+description: Apply the ethical codes and professional standards that govern a estate agent. TRIGGERS - Use when a estate agent needs a ethics & professional standards for home sellers, buyers and landlords in estate agency offices and properties.
 category: Estate Agency
 license: MIT
 version: 1.0

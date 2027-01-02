@@ -1,8 +1,6 @@
 ---
 name: energy-workforce-plan
-description: |
-  Plan energy workforce development.
-  TRIGGERS - Use when user needs help with energy-workforce-plan related tasks.
+description: Plan energy workforce development. TRIGGERS - Use when user needs help with energy-workforce-plan related tasks.
 category: Energy
 version: 1.0
 ---

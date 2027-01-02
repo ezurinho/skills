@@ -1,8 +1,6 @@
 ---
 name: energy-management-system
-description: |
-  Guide energy management system implementation.
-  TRIGGERS - Use when user needs help with energy-management-system related tasks.
+description: Guide energy management system implementation. TRIGGERS - Use when user needs help with energy-management-system related tasks.
 category: Energy & Utilities
 version: 1.0
 ---

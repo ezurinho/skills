@@ -1,8 +1,6 @@
 ---
 name: early-childhood-education-ethics-standards
-description: |
-  Apply the ethical codes and professional standards that govern a early years educator.
-  TRIGGERS - Use when a early years educator needs a ethics & professional standards for young children and their families in a nursery or early years setting.
+description: Apply the ethical codes and professional standards that govern a early years educator. TRIGGERS - Use when a early years educator needs a ethics & professional standards for young children and their families in a nursery or early years setting.
 category: Early Childhood Education
 license: MIT
 version: 1.0

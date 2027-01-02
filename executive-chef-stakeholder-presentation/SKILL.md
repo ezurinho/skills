@@ -1,8 +1,6 @@
 ---
 name: executive-chef-stakeholder-presentation
-description: |
-  Present executive chef findings and proposals to decision-makers and stakeholders.
-  TRIGGERS - Use when a executive chef needs a stakeholder presentation for diners, kitchen teams and restaurant owners in professional kitchens.
+description: Present executive chef findings and proposals to decision-makers and stakeholders. TRIGGERS - Use when a executive chef needs a stakeholder presentation for diners, kitchen teams and restaurant owners in professional kitchens.
 category: Executive Chef Practice
 license: MIT
 version: 1.0

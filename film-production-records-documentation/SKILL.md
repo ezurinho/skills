@@ -1,8 +1,6 @@
 ---
 name: film-production-records-documentation
-description: |
-  Create and maintain accurate, auditable records for work with production companies, cast, crew and financiers.
-  TRIGGERS - Use when a film producer and production manager needs a records & documentation for production companies, cast, crew and financiers in production offices and filming locations.
+description: Create and maintain accurate, auditable records for work with production companies, cast, crew and financiers. TRIGGERS - Use when a film producer and production manager needs a records & documentation for production companies, cast, crew and financiers in production offices and filming locations.
 category: Film Production
 license: MIT
 version: 1.0

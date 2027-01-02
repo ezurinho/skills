@@ -1,11 +1,6 @@
 ---
 name: formal-verify
-description: >
-  Create or update a Quint model and check or prove properties of a design,
-  conversation, spec, code change or subsystem. Use when asked to formally
-  verify, model-check or prove a behavioral guarantee. During brainstorming
-  or development, if a race, retry or recovery could break a guarantee,
-  suggest /formal-verify with a concrete property and wait for a request.
+description: Create or update a Quint model and check or prove properties of a design, conversation, spec, code change or subsystem. Use when asked to formally verify, model-check or prove a behavioral guarantee. During brainstorming or development, if a race, retry or recovery could break a guarantee, suggest /formal-verify with a concrete property and wait for a request.
 allowed-tools:
   - Bash(git:*)
   - Bash(gh:*)

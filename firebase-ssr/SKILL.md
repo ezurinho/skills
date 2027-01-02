@@ -1,16 +1,6 @@
 ---
 name: firebase-ssr
-description: >-
-  Guides using the Firebase JS SDK in Server-Side Rendering (SSR) environments
-  with per-request isolation, server-to-client serialization, and client state
-  resumption. Use when building SSR routes, loaders, actions, or server
-  components in Next.js, React Router (Framework Mode), Angular SSR, Nuxt,
-  SvelteKit, or other JS server frameworks using initializeServerApp,
-  authIdToken, appCheckToken, onSnapshotResume, or Firebase SQL Connect
-  (formerly known as Firebase Data Connect) subscribe. Don't use for deploying
-  SSR apps, configuring apphosting.yaml, or managing secrets and rollouts (use
-  firebase-app-hosting-basics), privileged backend tasks using firebase-admin,
-  or standalone Analytics and Crashlytics setup.
+description: Guides using the Firebase JS SDK in Server-Side Rendering (SSR) environments with per-request isolation, server-to-client serialization, and client state resumption. Use when building SSR routes, loaders, actions, or server components in Next.js, React Router (Framework Mode), Angular SSR, Nuxt, SvelteKit, or other JS server frameworks using initializeServerApp, authIdToken, appCheckToken, onSnapshotResume, or Firebase SQL Connect (formerly known as Firebase Data Connect) subscribe. Don't use for deploying SSR apps, configuring apphosting.yaml, or managing secrets and rollouts (use firebase-app-hosting-basics), privileged backend tasks using firebase-admin, or standalone Analytics and Crashlytics setup.
 metadata:
   author: Google LLC
   category: WebDevelopment

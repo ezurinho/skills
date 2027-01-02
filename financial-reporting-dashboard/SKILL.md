@@ -2,7 +2,7 @@
 name: financial-reporting-dashboard
 description: "Build P&L, balance sheet, and cash flow dashboards for ecommerce with drill-down by product, channel, and time period for management and investor reporting"
 category: data-analytics
-risk: safe
+risk: low
 source: curated
 date_added: "2026-03-12"
 tags: [financial-reporting, dashboard, p-and-l]

@@ -1,8 +1,6 @@
 ---
 name: esports-sponsorship
-description: |
-  Design esports sponsorship proposals and packages.
-  TRIGGERS - Use when user needs help with esports-sponsorship related tasks.
+description: Design esports sponsorship proposals and packages. TRIGGERS - Use when user needs help with esports-sponsorship related tasks.
 category: Gaming
 version: 1.0
 ---

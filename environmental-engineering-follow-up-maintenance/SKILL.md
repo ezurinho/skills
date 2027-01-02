@@ -1,8 +1,6 @@
 ---
 name: environmental-engineering-follow-up-maintenance
-description: |
-  Plan follow-up and maintenance so gains for water companies, industries and regulators are checked and sustained.
-  TRIGGERS - Use when a environmental engineer needs a follow-up & maintenance schedule for water companies, industries and regulators in treatment plants, client sites and design offices.
+description: Plan follow-up and maintenance so gains for water companies, industries and regulators are checked and sustained. TRIGGERS - Use when a environmental engineer needs a follow-up & maintenance schedule for water companies, industries and regulators in treatment plants, client sites and design offices.
 category: Environmental Engineering
 license: MIT
 version: 1.0

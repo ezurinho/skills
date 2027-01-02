@@ -1,8 +1,6 @@
 ---
 name: financial-plan-personal
-description: |
-  Create personal financial plans with budgeting and goals.
-  TRIGGERS - Use when user needs help with financial-plan-personal related tasks.
+description: Create personal financial plans with budgeting and goals. TRIGGERS - Use when user needs help with financial-plan-personal related tasks.
 category: Finance
 version: 1.0
 ---

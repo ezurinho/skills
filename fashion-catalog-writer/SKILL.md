@@ -1,8 +1,6 @@
 ---
 name: fashion-catalog-writer
-description: |
-  Write fashion catalog copy with descriptions.
-  TRIGGERS - Use when user needs help with fashion-catalog-writer related tasks.
+description: Write fashion catalog copy with descriptions. TRIGGERS - Use when user needs help with fashion-catalog-writer related tasks.
 category: Fashion
 version: 1.0
 ---

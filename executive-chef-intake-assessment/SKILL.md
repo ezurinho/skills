@@ -1,8 +1,6 @@
 ---
 name: executive-chef-intake-assessment
-description: |
-  Run a structured intake and initial assessment for diners, kitchen teams and restaurant owners in professional kitchens.
-  TRIGGERS - Use when a executive chef needs a intake & initial assessment for diners, kitchen teams and restaurant owners in professional kitchens.
+description: Run a structured intake and initial assessment for diners, kitchen teams and restaurant owners in professional kitchens. TRIGGERS - Use when a executive chef needs a intake & initial assessment for diners, kitchen teams and restaurant owners in professional kitchens.
 category: Executive Chef Practice
 license: MIT
 version: 1.0

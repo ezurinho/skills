@@ -1,11 +1,6 @@
 ---
 name: exa-response-auditor
-description: |
-  Audit saved Exa search and contents calls to find which pages really came back. Reports each URL as
-  usable, failed, empty or missing, says whether content was live or cached, and catches throttle notices
-  and HTML pages that arrive as success. Reads files; an optional capture spends money under a set
-  ceiling. Use when answers cite dead or empty pages, results look thin, or freshness matters.
-  Trigger with "check these Exa results", "why are Exa results empty" or "is this Exa content current".
+description: Audit saved Exa search and contents calls to find which pages really came back. Reports each URL as usable, failed, empty or missing, says whether content was live or cached, and catches throttle notices and HTML pages that arrive as success. Reads files; an optional capture spends money under a set ceiling. Use when answers cite dead or empty pages, results look thin, or freshness matters. Trigger with "check these Exa results", "why are Exa results empty" or "is this Exa content current".
 allowed-tools: Read, Glob, Bash(python3:*)
 version: 2.0.0
 author: Jeremy Longshore <jeremy@intentsolutions.io>

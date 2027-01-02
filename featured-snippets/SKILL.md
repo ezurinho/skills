@@ -1,5 +1,5 @@
 ---
-name: seo-21-featured-snippets
+name: featured-snippets
 description: Featured snippets and PAA (SEO). Use when the request involves: featured snippet, people also ask, paa. Not for topics owned by sibling SEO skills or other categories; routed by seo-master.
 ---
 

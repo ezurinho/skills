@@ -2,7 +2,7 @@
 name: email-service-integration
 description: "Send reliable transactional emails (order confirmations, shipping updates) via SendGrid, SES, or Postmark with templates and deliverability best practices"
 category: integrations-apis
-risk: safe
+risk: low
 source: curated
 date_added: "2026-03-12"
 tags: [email, sendgrid, ses, postmark, transactional-email, templates, deliverability, spf, dkim, dmarc]

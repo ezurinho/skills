@@ -1,8 +1,6 @@
 ---
 name: feedback-collector
-description: |
-  Design feedback surveys, NPS systems, and customer feedback frameworks.
-  TRIGGERS - Use when user wants to collect feedback, create surveys, or measure customer satisfaction.
+description: Design feedback surveys, NPS systems, and customer feedback frameworks. TRIGGERS - Use when user wants to collect feedback, create surveys, or measure customer satisfaction.
 ---
 
 # Feedback Collector

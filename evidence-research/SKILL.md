@@ -1,12 +1,6 @@
 ---
 name: evidence-research
-description: >-
-  Find, assess and synthesize evidence from web sources, papers, documents and
-  supplied data. Use for literature reviews, current-state research, comparing
-  conflicting claims, mapping an unfamiliar topic, or gathering evidence before
-  an experiment round. Produces cited findings, gaps and actionable research
-  leads. Not for a simple fact lookup, executing a settled test plan, or curating
-  completed experiment lessons.
+description: Find, assess and synthesize evidence from web sources, papers, documents and supplied data. Use for literature reviews, current-state research, comparing conflicting claims, mapping an unfamiliar topic, or gathering evidence before an experiment round. Produces cited findings, gaps and actionable research leads. Not for a simple fact lookup, executing a settled test plan, or curating completed experiment lessons.
 ---
 
 # Evidence research

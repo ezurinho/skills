@@ -1,8 +1,6 @@
 ---
 name: form-design-guide
-description: |
-  Design form UX guidelines.
-  TRIGGERS - Use when user needs help with form-design-guide related tasks.
+description: Design form UX guidelines. TRIGGERS - Use when user needs help with form-design-guide related tasks.
 category: UX Design
 version: 1.0
 ---

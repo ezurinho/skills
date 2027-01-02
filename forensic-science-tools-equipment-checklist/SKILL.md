@@ -1,8 +1,6 @@
 ---
 name: forensic-science-tools-equipment-checklist
-description: |
-  Select, check and maintain the tools and equipment a forensic scientist relies on.
-  TRIGGERS - Use when a forensic scientist needs a tools & equipment checklist for police, courts and legal teams in laboratories and crime scenes.
+description: Select, check and maintain the tools and equipment a forensic scientist relies on. TRIGGERS - Use when a forensic scientist needs a tools & equipment checklist for police, courts and legal teams in laboratories and crime scenes.
 category: Forensic Science
 license: MIT
 version: 1.0

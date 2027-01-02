@@ -1,13 +1,6 @@
 ---
 name: evidence-first-research
-description: >-
-  Use when a question needs investigating and the answer will be acted on — "research X", "look
-  into whether Y", "find out how Z works", "is this worth doing", "compare these options", a
-  benchmark someone will quote, or a claim that has to survive being challenged. Produces a dated
-  record where every finding carries how it is known — measured, read, inferred, or unverified —
-  plus a self-contained HTML view. Not for locating code (that is explore-codebase), tracing one
-  symptom (debug-issue), or judging a diff (review-changes); reach for this when the output is a
-  set of findings someone else will rely on.
+description: Use when a question needs investigating and the answer will be acted on — "research X", "look into whether Y", "find out how Z works", "is this worth doing", "compare these options", a benchmark someone will quote, or a claim that has to survive being challenged. Produces a dated record where every finding carries how it is known — measured, read, inferred, or unverified — plus a self-contained HTML view. Not for locating code (that is explore-codebase), tracing one symptom (debug-issue), or judging a diff (review-changes); reach for this when the output is a set of findings someone else will rely on.
 version: 1.0.0
 author: ai-badger
 license: MIT

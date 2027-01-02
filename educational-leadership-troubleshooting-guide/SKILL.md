@@ -1,8 +1,6 @@
 ---
 name: educational-leadership-troubleshooting-guide
-description: |
-  Diagnose and resolve common problems a headteacher and school leader meets in a school or multi-school trust.
-  TRIGGERS - Use when a headteacher and school leader needs a troubleshooting & problem solving for schools, staff, pupils and governing bodies in a school or multi-school trust.
+description: Diagnose and resolve common problems a headteacher and school leader meets in a school or multi-school trust. TRIGGERS - Use when a headteacher and school leader needs a troubleshooting & problem solving for schools, staff, pupils and governing bodies in a school or multi-school trust.
 category: Educational Leadership
 license: MIT
 version: 1.0

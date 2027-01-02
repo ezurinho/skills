@@ -1,8 +1,6 @@
 ---
 name: financial-planning-tools-equipment-checklist
-description: |
-  Select, check and maintain the tools and equipment a financial planner relies on.
-  TRIGGERS - Use when a financial planner needs a tools & equipment checklist for individuals and families planning their financial future in a financial planning firm and client meetings.
+description: Select, check and maintain the tools and equipment a financial planner relies on. TRIGGERS - Use when a financial planner needs a tools & equipment checklist for individuals and families planning their financial future in a financial planning firm and client meetings.
 category: Financial Planning
 license: MIT
 version: 1.0

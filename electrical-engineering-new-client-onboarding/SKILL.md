@@ -1,8 +1,6 @@
 ---
 name: electrical-engineering-new-client-onboarding
-description: |
-  Onboard energy, manufacturing and building clients smoothly into a electrical engineer's service in design offices, plants and substations.
-  TRIGGERS - Use when a electrical engineer needs a new client onboarding pack for energy, manufacturing and building clients in design offices, plants and substations.
+description: Onboard energy, manufacturing and building clients smoothly into a electrical engineer's service in design offices, plants and substations. TRIGGERS - Use when a electrical engineer needs a new client onboarding pack for energy, manufacturing and building clients in design offices, plants and substations.
 category: Electrical Engineering
 license: MIT
 version: 1.0

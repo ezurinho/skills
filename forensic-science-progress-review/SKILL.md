@@ -1,8 +1,6 @@
 ---
 name: forensic-science-progress-review
-description: |
-  Review progress for police, courts and legal teams against their plan and adjust it with evidence.
-  TRIGGERS - Use when a forensic scientist needs a progress review & adjustment for police, courts and legal teams in laboratories and crime scenes.
+description: Review progress for police, courts and legal teams against their plan and adjust it with evidence. TRIGGERS - Use when a forensic scientist needs a progress review & adjustment for police, courts and legal teams in laboratories and crime scenes.
 category: Forensic Science
 license: MIT
 version: 1.0

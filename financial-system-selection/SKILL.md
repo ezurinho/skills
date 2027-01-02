@@ -1,8 +1,6 @@
 ---
 name: financial-system-selection
-description: |
-  Select financial systems.
-  TRIGGERS - Use when user needs help with financial-system-selection related tasks.
+description: Select financial systems. TRIGGERS - Use when user needs help with financial-system-selection related tasks.
 category: Finance
 version: 1.0
 ---

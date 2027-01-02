@@ -1,8 +1,6 @@
 ---
 name: food-sustainability-plan
-description: |
-  Design food sustainability plans.
-  TRIGGERS - Use when user needs help with food-sustainability-plan related tasks.
+description: Design food sustainability plans. TRIGGERS - Use when user needs help with food-sustainability-plan related tasks.
 category: Food & Beverage
 version: 1.0
 ---

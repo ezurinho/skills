@@ -1,15 +1,6 @@
 ---
 name: forward-deployed-engineering
-description: >-
-  Guide embedded technical engagements from ambiguous stakeholder need through
-  discovery, framing, hypothesis, build, evaluation, deployment, adoption,
-  measurement, and generalization while preserving evidence, decision rights,
-  and field learning. Use when one accountable technical lead must carry
-  continuity across customer or stakeholder discovery, implementation,
-  production fit, adoption, and measurable outcomes. Do not use for a bounded
-  repository change, product investment governance, ongoing reliability or
-  platform ownership, an isolated specialist task, or advisory work that ends
-  before implementation and adoption.
+description: Guide embedded technical engagements from ambiguous stakeholder need through discovery, framing, hypothesis, build, evaluation, deployment, adoption, measurement, and generalization while preserving evidence, decision rights, and field learning. Use when one accountable technical lead must carry continuity across customer or stakeholder discovery, implementation, production fit, adoption, and measurable outcomes. Do not use for a bounded repository change, product investment governance, ongoing reliability or platform ownership, an isolated specialist task, or advisory work that ends before implementation and adoption.
 license: MIT
 compatibility: Agent harness with file read/write, terminal, and skill loading. No network or runtime dependency required by the bundle itself.
 metadata:

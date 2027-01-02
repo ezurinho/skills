@@ -1,8 +1,6 @@
 ---
 name: draft-from-notes
-description: >-
-  Drafts prose from notes the user already wrote. Use when the user asks to turn
-  notes into a first draft without new facts.
+description: Drafts prose from notes the user already wrote. Use when the user asks to turn notes into a first draft without new facts.
 license: Apache-2.0
 metadata:
   category: writing

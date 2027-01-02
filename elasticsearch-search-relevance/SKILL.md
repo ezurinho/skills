@@ -1,12 +1,6 @@
 ---
 name: elasticsearch-search-relevance
-description: >
-  Improve Elasticsearch search relevance for content and catalog indices: pin or promote
-  results with query rules (correct rule type, criteria, and rule-query wiring) and
-  tune organic ranking with multi_match, field boosts, and analysis grounded in the
-  index mapping. Use when search results rank poorly, a specific document must appear
-  first for a query, or the user asks to tune full-text matching — not for ES|QL analytics,
-  index ingest, or cluster health.
+description: "Improve Elasticsearch search relevance for content and catalog indices: pin or promote results with query rules (correct rule type, criteria, and rule-query wiring) and tune organic ranking with multi_match, field boosts, and analysis grounded in the index mapping. Use when search results rank poorly, a specific document must appear first for a query, or the user asks to tune full-text matching — not for ES|QL analytics, index ingest, or cluster health."
 metadata:
   author: elastic
   version: 0.1.1

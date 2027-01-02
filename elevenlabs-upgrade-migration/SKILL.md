@@ -1,13 +1,6 @@
 ---
 name: elevenlabs-upgrade-migration
-description: |
-  Upgrade ElevenLabs SDK versions and migrate between API model generations.
-  Use when upgrading the elevenlabs-js or elevenlabs Python SDK, migrating from
-  v1 to v2 models, or handling deprecations across the JS package rename and
-  model ID changes.
-  Trigger with: "upgrade elevenlabs", "elevenlabs migration",
-  "elevenlabs breaking changes", "update elevenlabs SDK",
-  "migrate elevenlabs model", "eleven_v3 migration".
+description: "Upgrade ElevenLabs SDK versions and migrate between API model generations. Use when upgrading the elevenlabs-js or elevenlabs Python SDK, migrating from v1 to v2 models, or handling deprecations across the JS package rename and model ID changes. Trigger with: \"upgrade elevenlabs\", \"elevenlabs migration\", \"elevenlabs breaking changes\", \"update elevenlabs SDK\", \"migrate elevenlabs model\", \"eleven_v3 migration\"."
 allowed-tools: Read, Write, Edit, Bash(npm:*), Bash(pip:*), Bash(git:*)
 version: 1.6.0
 license: MIT

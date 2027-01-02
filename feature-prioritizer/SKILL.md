@@ -1,8 +1,6 @@
 ---
 name: feature-prioritizer
-description: |
-  Prioritize features using RICE, MoSCoW, and value/effort.
-  TRIGGERS - Use when user needs help with feature-prioritizer related tasks.
+description: Prioritize features using RICE, MoSCoW, and value/effort. TRIGGERS - Use when user needs help with feature-prioritizer related tasks.
 category: Operations
 version: 1.0
 ---

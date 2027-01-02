@@ -1,9 +1,6 @@
 ---
 name: earnings-monitor
-description: >-
-  Monitor upcoming and recent earnings — calendar, trends, news context, and
-  options activity around earnings dates. Use when the user asks about earnings
-  season, upcoming reports, earnings surprises, or pre/post-earnings analysis.
+description: Monitor upcoming and recent earnings — calendar, trends, news context, and options activity around earnings dates. Use when the user asks about earnings season, upcoming reports, earnings surprises, or pre/post-earnings analysis.
 version: 0.4.0
 ---
 

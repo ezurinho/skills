@@ -1,8 +1,6 @@
 ---
 name: environmental-engineering-emergency-procedure
-description: |
-  Respond to emergencies in treatment plants, client sites and design offices calmly, in role and in the right order.
-  TRIGGERS - Use when a environmental engineer needs a emergency response procedure for water companies, industries and regulators in treatment plants, client sites and design offices.
+description: Respond to emergencies in treatment plants, client sites and design offices calmly, in role and in the right order. TRIGGERS - Use when a environmental engineer needs a emergency response procedure for water companies, industries and regulators in treatment plants, client sites and design offices.
 category: Environmental Engineering
 license: MIT
 version: 1.0

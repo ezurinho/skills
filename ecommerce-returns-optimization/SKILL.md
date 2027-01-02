@@ -1,8 +1,6 @@
 ---
 name: ecommerce-returns-optimization
-description: |
-  Optimize ecommerce returns with processes.
-  TRIGGERS - Use when user needs help with ecommerce-returns-optimization related tasks.
+description: Optimize ecommerce returns with processes. TRIGGERS - Use when user needs help with ecommerce-returns-optimization related tasks.
 category: Ecommerce
 version: 1.0
 ---

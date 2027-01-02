@@ -1,8 +1,6 @@
 ---
 name: ehr-template
-description: |
-  Design EHR templates for clinical documentation.
-  TRIGGERS - Use when user needs help with ehr-template related tasks.
+description: Design EHR templates for clinical documentation. TRIGGERS - Use when user needs help with ehr-template related tasks.
 category: Healthcare
 version: 1.0
 ---

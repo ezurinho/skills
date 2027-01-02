@@ -1,11 +1,7 @@
 ---
 name: eleventy
 version: 1.0.0
-description: >
-  Eleventy (11ty) static site generator reference. Covers template
-  languages (Nunjucks, Markdown, Liquid), layouts, data cascade,
-  collections from tags, pagination, global data files, custom
-  filters, shortcodes, plugins, and project configuration.
+description: Eleventy (11ty) static site generator reference. Covers template languages (Nunjucks, Markdown, Liquid), layouts, data cascade, collections from tags, pagination, global data files, custom filters, shortcodes, plugins, and project configuration.
 author: BytesAgain
 homepage: https://bytesagain.com
 source: https://github.com/bytesagain/ai-skills

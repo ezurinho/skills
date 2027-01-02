@@ -1,5 +1,5 @@
 ---
-name: frontend-design
+name: frontend-design-skill
 description: "Build polished, conversion-aware frontends with strong visual taste, clear hierarchy, and production-grade HTML/CSS/JS. Landing pages, dashboards, components, emails, redesigns — all as working files. Avoids generic AI aesthetics. Every design has a point of view."
 metadata:
   openclaw:

@@ -1,8 +1,6 @@
 ---
 name: estate-agency-professional-development
-description: |
-  Plan and evidence continuing professional development for a practising estate agent.
-  TRIGGERS - Use when a estate agent needs a continuing professional development plan for home sellers, buyers and landlords in estate agency offices and properties.
+description: Plan and evidence continuing professional development for a practising estate agent. TRIGGERS - Use when a estate agent needs a continuing professional development plan for home sellers, buyers and landlords in estate agency offices and properties.
 category: Estate Agency
 license: MIT
 version: 1.0

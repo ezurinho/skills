@@ -11,11 +11,7 @@ metadata:
     - data-source
     - forecast-source
     - integration
-description: >
-  Create and validate Earth2Studio data source wrappers (DataSource,
-  ForecastSource, DataFrameSource, ForecastFrameSource) from remote stores.
-  Do NOT use for fetching data with existing sources, model inference, or
-  installation tasks.
+description: Create and validate Earth2Studio data source wrappers (DataSource, ForecastSource, DataFrameSource, ForecastFrameSource) from remote stores. Do NOT use for fetching data with existing sources, model inference, or installation tasks.
 argument-hint: URL or description of remote data store (optional)
 ---
 

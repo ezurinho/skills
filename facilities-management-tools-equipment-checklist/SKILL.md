@@ -1,8 +1,6 @@
 ---
 name: facilities-management-tools-equipment-checklist
-description: |
-  Select, check and maintain the tools and equipment a facilities manager relies on.
-  TRIGGERS - Use when a facilities manager needs a tools & equipment checklist for building occupants, owners and service teams in commercial buildings and campuses.
+description: Select, check and maintain the tools and equipment a facilities manager relies on. TRIGGERS - Use when a facilities manager needs a tools & equipment checklist for building occupants, owners and service teams in commercial buildings and campuses.
 category: Facilities Management
 license: MIT
 version: 1.0

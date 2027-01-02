@@ -1,8 +1,6 @@
 ---
 name: festival-planning
-description: |
-  Plan festivals.
-  TRIGGERS - Use when user needs help with festival-planning related tasks.
+description: Plan festivals. TRIGGERS - Use when user needs help with festival-planning related tasks.
 category: Event Management
 version: 1.0
 ---

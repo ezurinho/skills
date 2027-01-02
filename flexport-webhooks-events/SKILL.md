@@ -1,7 +1,6 @@
 ---
 name: flexport-webhooks-events
-description: >-
-  Verify Flexport webhook signatures on the raw request body and reconcile real event types. Use when building a receiver, rotating webhook secrets, processing shipment or purchase-order events, or recovering delivery gaps. Trigger with: "verify Flexport webhook", "handle Flexport event", "reconcile webhook gap".
+description: "Verify Flexport webhook signatures on the raw request body and reconcile real event types. Use when building a receiver, rotating webhook secrets, processing shipment or purchase-order events, or recovering delivery gaps. Trigger with: \"verify Flexport webhook\", \"handle Flexport event\", \"reconcile webhook gap\"."
 allowed-tools: Read, Grep, Write, Edit
 version: 2.0.0
 argument-hint: '[receiver-event-types-and-secret-alias]'

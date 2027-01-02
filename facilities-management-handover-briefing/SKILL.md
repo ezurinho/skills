@@ -1,8 +1,6 @@
 ---
 name: facilities-management-handover-briefing
-description: |
-  Hand over building occupants, owners and service teams or active work to another professional without losing critical detail.
-  TRIGGERS - Use when a facilities manager needs a handover briefing for building occupants, owners and service teams in commercial buildings and campuses.
+description: Hand over building occupants, owners and service teams or active work to another professional without losing critical detail. TRIGGERS - Use when a facilities manager needs a handover briefing for building occupants, owners and service teams in commercial buildings and campuses.
 category: Facilities Management
 license: MIT
 version: 1.0

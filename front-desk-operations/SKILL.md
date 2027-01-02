@@ -1,8 +1,6 @@
 ---
 name: front-desk-operations
-description: |
-  Design front desk operations.
-  TRIGGERS - Use when user needs help with front-desk-operations related tasks.
+description: Design front desk operations. TRIGGERS - Use when user needs help with front-desk-operations related tasks.
 category: Hospitality
 version: 1.0
 ---

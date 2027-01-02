@@ -1,8 +1,6 @@
 ---
 name: educational-leadership-quality-audit
-description: |
-  Audit the quality of headteacher and school leader work in a school or multi-school trust and drive measurable improvement.
-  TRIGGERS - Use when a headteacher and school leader needs a quality audit for schools, staff, pupils and governing bodies in a school or multi-school trust.
+description: Audit the quality of headteacher and school leader work in a school or multi-school trust and drive measurable improvement. TRIGGERS - Use when a headteacher and school leader needs a quality audit for schools, staff, pupils and governing bodies in a school or multi-school trust.
 category: Educational Leadership
 license: MIT
 version: 1.0

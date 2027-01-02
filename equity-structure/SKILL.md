@@ -1,5 +1,5 @@
 ---
-name: tyc-equity-structure
+name: equity-structure
 description: 投资决策前的控制权核查工具，自动完成多层股权穿透并生成可视化结构图
 category: invest
 version: 1.0

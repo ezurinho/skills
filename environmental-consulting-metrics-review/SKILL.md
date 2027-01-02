@@ -1,8 +1,6 @@
 ---
 name: environmental-consulting-metrics-review
-description: |
-  Track, interpret and act on the outcome metrics that matter for a environmental consultant.
-  TRIGGERS - Use when a environmental consultant needs a metrics & outcomes review for developers, industries and regulators in client sites and consultancy offices.
+description: Track, interpret and act on the outcome metrics that matter for a environmental consultant. TRIGGERS - Use when a environmental consultant needs a metrics & outcomes review for developers, industries and regulators in client sites and consultancy offices.
 category: Environmental Consulting
 license: MIT
 version: 1.0

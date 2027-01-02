@@ -1,8 +1,6 @@
 ---
 name: energy-audit-building
-description: |
-  Conduct building energy audits with efficiency recommendations.
-  TRIGGERS - Use when user needs help with energy-audit-building related tasks.
+description: Conduct building energy audits with efficiency recommendations. TRIGGERS - Use when user needs help with energy-audit-building related tasks.
 category: Architecture
 version: 1.0
 ---

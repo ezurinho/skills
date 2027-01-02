@@ -1,8 +1,6 @@
 ---
 name: environmental-remediation
-description: |
-  Plan environmental remediation projects.
-  TRIGGERS - Use when user needs help with environmental-remediation related tasks.
+description: Plan environmental remediation projects. TRIGGERS - Use when user needs help with environmental-remediation related tasks.
 category: Sustainability
 version: 1.0
 ---

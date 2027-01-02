@@ -1,8 +1,6 @@
 ---
 name: emergency-medicine-supplies-procurement
-description: |
-  Specify, source and manage the supplies and materials used in a hospital emergency department.
-  TRIGGERS - Use when a emergency physician needs a supplies & procurement for patients arriving with acute illness or injury in a hospital emergency department.
+description: Specify, source and manage the supplies and materials used in a hospital emergency department. TRIGGERS - Use when a emergency physician needs a supplies & procurement for patients arriving with acute illness or injury in a hospital emergency department.
 category: Emergency Medicine
 license: MIT
 version: 1.0

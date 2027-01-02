@@ -1,5 +1,5 @@
 ---
-name: docx-operational-integrity-check
+name: docx-operational-integrity-check-adrian-lerer
 description: Reviews whether an AI-assisted Word or DOCX workflow preserves the original, tracked changes, comments, numbering, sections, edit identity, document structure, save/verify cycles, and professional review. Use before relying on a DOCX that an AI tool read, edited, redlined, reformatted, or generated. Do not use as a legal review of the document's substance or as proof that every rendering defect was detected.
 ---
 

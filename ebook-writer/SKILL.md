@@ -1,8 +1,6 @@
 ---
 name: ebook-writer
-description: |
-  Write ebooks with chapters and design.
-  TRIGGERS - Use when user needs help with ebook-writer related tasks.
+description: Write ebooks with chapters and design. TRIGGERS - Use when user needs help with ebook-writer related tasks.
 category: Content Creation
 version: 1.0
 ---

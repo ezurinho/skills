@@ -1,12 +1,9 @@
 ---
 name: fondo-performance-tuning
-description: 'Optimize Fondo workflows including faster month-end close, efficient
+description: "'Optimize Fondo workflows including faster month-end close, efficient data exports, and streamlined CPA communication. Trigger: \"fondo performance\", \"fondo faster close\", \"optimize fondo workflow\". '"
 
-  data exports, and streamlined CPA communication.
 
-  Trigger: "fondo performance", "fondo faster close", "optimize fondo workflow".
 
-  '
 allowed-tools: Read, Write, Edit, Grep
 version: 1.7.0
 license: MIT

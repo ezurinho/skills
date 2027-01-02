@@ -1,8 +1,6 @@
 ---
 name: financial-independence-plan
-description: |
-  Plan financial independence strategies.
-  TRIGGERS - Use when user needs help with financial-independence-plan related tasks.
+description: Plan financial independence strategies. TRIGGERS - Use when user needs help with financial-independence-plan related tasks.
 category: Personal Development
 version: 1.0
 ---

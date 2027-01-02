@@ -1,8 +1,6 @@
 ---
 name: estate-agency-supplies-procurement
-description: |
-  Specify, source and manage the supplies and materials used in estate agency offices and properties.
-  TRIGGERS - Use when a estate agent needs a supplies & procurement for home sellers, buyers and landlords in estate agency offices and properties.
+description: Specify, source and manage the supplies and materials used in estate agency offices and properties. TRIGGERS - Use when a estate agent needs a supplies & procurement for home sellers, buyers and landlords in estate agency offices and properties.
 category: Estate Agency
 license: MIT
 version: 1.0

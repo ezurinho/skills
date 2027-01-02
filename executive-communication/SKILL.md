@@ -1,8 +1,6 @@
 ---
 name: executive-communication
-description: |
-  Write executive communications with messaging.
-  TRIGGERS - Use when user needs help with executive-communication related tasks.
+description: Write executive communications with messaging. TRIGGERS - Use when user needs help with executive-communication related tasks.
 category: Content Creation
 version: 1.0
 ---

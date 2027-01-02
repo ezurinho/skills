@@ -1,7 +1,6 @@
 ---
 name: fastgen-develop
-description: >-
-  Implement, refactor or review NVIDIA FastGen library code using its shared design, formatting, documentation and testing conventions. Use for source changes and code reviews; configuring or running an existing workflow alone does not need this skill.
+description: Implement, refactor or review NVIDIA FastGen library code using its shared design, formatting, documentation and testing conventions. Use for source changes and code reviews; configuring or running an existing workflow alone does not need this skill.
 license: Apache-2.0
 metadata:
   author: "Julius Berner <jberner@nvidia.com>"

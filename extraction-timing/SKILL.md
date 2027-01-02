@@ -1,14 +1,6 @@
 ---
 name: extraction-timing
-description: >-
-  Guides decisions about when and how to extract code into services, queries,
-  concerns, form objects, or other patterns. Use when deciding whether to
-  extract code, choosing between patterns (service vs concern vs query),
-  evaluating if a base class or abstraction is needed, or when user mentions
-  refactoring, extraction, code organization, or "where should this go."
-  WHEN NOT: Implementing a specific pattern already decided on (use specialist
-  agents like service-agent, query-agent, or model-agent), writing tests
-  (use rspec-agent), or architecture-level design (use rails-architecture).
+description: "Guides decisions about when and how to extract code into services, queries, concerns, form objects, or other patterns. Use when deciding whether to extract code, choosing between patterns (service vs concern vs query), evaluating if a base class or abstraction is needed, or when user mentions refactoring, extraction, code organization, or \"where should this go.\" WHEN NOT: Implementing a specific pattern already decided on (use specialist agents like service-agent, query-agent, or model-agent), writing tests (use rspec-agent), or architecture-level design (use rails-architecture)."
 user-invocable: false
 ---
 

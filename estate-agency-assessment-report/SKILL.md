@@ -1,8 +1,6 @@
 ---
 name: estate-agency-assessment-report
-description: |
-  Assess home sellers, buyers and landlords and write a defensible findings report as a estate agent.
-  TRIGGERS - Use when a estate agent needs a assessment & findings report for home sellers, buyers and landlords in estate agency offices and properties.
+description: Assess home sellers, buyers and landlords and write a defensible findings report as a estate agent. TRIGGERS - Use when a estate agent needs a assessment & findings report for home sellers, buyers and landlords in estate agency offices and properties.
 category: Estate Agency
 license: MIT
 version: 1.0

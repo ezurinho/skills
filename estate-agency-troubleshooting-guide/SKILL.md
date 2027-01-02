@@ -1,8 +1,6 @@
 ---
 name: estate-agency-troubleshooting-guide
-description: |
-  Diagnose and resolve common problems a estate agent meets in estate agency offices and properties.
-  TRIGGERS - Use when a estate agent needs a troubleshooting & problem solving for home sellers, buyers and landlords in estate agency offices and properties.
+description: Diagnose and resolve common problems a estate agent meets in estate agency offices and properties. TRIGGERS - Use when a estate agent needs a troubleshooting & problem solving for home sellers, buyers and landlords in estate agency offices and properties.
 category: Estate Agency
 license: MIT
 version: 1.0

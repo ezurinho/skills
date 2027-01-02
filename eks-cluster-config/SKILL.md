@@ -1,14 +1,9 @@
 ---
 name: eks-cluster-config
-description: 'Configure eks cluster config operations. Auto-activating skill for AWS
-  Skills.
+description: "'Configure eks cluster config operations. Auto-activating skill for AWS Skills. Triggers on: eks cluster config, eks cluster config Part of the AWS Skills skill category. Use when configuring systems or services. Trigger with phrases like \"eks cluster config\", \"eks config\", \"eks\". '"
 
-  Triggers on: eks cluster config, eks cluster config
 
-  Part of the AWS Skills skill category. Use when configuring systems or services.
-  Trigger with phrases like "eks cluster config", "eks config", "eks".
 
-  '
 allowed-tools: Read, Write, Edit, Bash(aws:*)
 version: 1.0.0
 license: MIT

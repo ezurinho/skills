@@ -1,8 +1,6 @@
 ---
 name: environmental-consulting-progress-review
-description: |
-  Review progress for developers, industries and regulators against their plan and adjust it with evidence.
-  TRIGGERS - Use when a environmental consultant needs a progress review & adjustment for developers, industries and regulators in client sites and consultancy offices.
+description: Review progress for developers, industries and regulators against their plan and adjust it with evidence. TRIGGERS - Use when a environmental consultant needs a progress review & adjustment for developers, industries and regulators in client sites and consultancy offices.
 category: Environmental Consulting
 license: MIT
 version: 1.0

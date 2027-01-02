@@ -1,8 +1,6 @@
 ---
 name: electrical-trades-intake-assessment
-description: |
-  Run a structured intake and initial assessment for homeowners, businesses and contractors in homes, sites and commercial premises.
-  TRIGGERS - Use when a electrician needs a intake & initial assessment for homeowners, businesses and contractors in homes, sites and commercial premises.
+description: Run a structured intake and initial assessment for homeowners, businesses and contractors in homes, sites and commercial premises. TRIGGERS - Use when a electrician needs a intake & initial assessment for homeowners, businesses and contractors in homes, sites and commercial premises.
 category: Electrical Trades
 license: MIT
 version: 1.0

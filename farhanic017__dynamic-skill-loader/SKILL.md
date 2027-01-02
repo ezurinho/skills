@@ -1,11 +1,6 @@
 ---
-name: skill-dispatcher
-description: >
-  Universal MCP skill dispatcher for AI coding agents. Loads Claude Code,
-  OpenCode, Cursor, Gemini-style, command, plain markdown, and GitHub-hosted
-  skills on demand. Includes agent routing, active skill lifecycle tracking,
-  external repo import, nested skill discovery, origin filtering, and hardened
-  parsing for secure context management.
+name: farhanic017__dynamic-skill-loader
+description: Universal MCP skill dispatcher for AI coding agents. Loads Claude Code, OpenCode, Cursor, Gemini-style, command, plain markdown, and GitHub-hosted skills on demand. Includes agent routing, active skill lifecycle tracking, external repo import, nested skill discovery, origin filtering, and hardened parsing for secure context management.
 triggers:
   - skill-dispatcher
   - dynamic skill loader

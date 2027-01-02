@@ -1,13 +1,6 @@
 ---
 name: ecom-scout
-description: >-
-  Store Scout. Finds the ecom stores and products that are taking off right now and ranks
-  them. Collects public evidence for each one (the post or ad with the views, active ads in
-  the Meta Ad Library and TikTok's ad library, the day it first showed up, the price), scores
-  it 0 to 100 with a formula anyone can read, and reads a store's public Shopify catalogue
-  for product count, prices and launch dates. Use when the user says "find viral stores",
-  "what's selling right now", "find me a winning product", "scout this store", "is this store
-  new", or on a weekly schedule.
+description: Store Scout. Finds the ecom stores and products that are taking off right now and ranks them. Collects public evidence for each one (the post or ad with the views, active ads in the Meta Ad Library and TikTok's ad library, the day it first showed up, the price), scores it 0 to 100 with a formula anyone can read, and reads a store's public Shopify catalogue for product count, prices and launch dates. Use when the user says "find viral stores", "what's selling right now", "find me a winning product", "scout this store", "is this store new", or on a weekly schedule.
 argument-hint: "[add | score | show | inspect URL]"
 ---
 

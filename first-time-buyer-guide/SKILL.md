@@ -1,8 +1,6 @@
 ---
 name: first-time-buyer-guide
-description: |
-  Write guides for first-time home buyers.
-  TRIGGERS - Use when user needs help with first-time-buyer-guide related tasks.
+description: Write guides for first-time home buyers. TRIGGERS - Use when user needs help with first-time-buyer-guide related tasks.
 category: Real Estate
 version: 1.0
 ---

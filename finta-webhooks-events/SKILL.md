@@ -1,16 +1,11 @@
 ---
 name: finta-webhooks-events
-description: 'Automate Finta pipeline events with Zapier and email triggers.
+description: "'Automate Finta pipeline events with Zapier and email triggers. Use when setting up notifications for investor responses, automating follow-up reminders, or syncing events to other tools. Trigger with phrases like \"finta automation\", \"finta notifications\", \"finta pipeline events\", \"finta zapier\". '"
 
-  Use when setting up notifications for investor responses,
 
-  automating follow-up reminders, or syncing events to other tools.
 
-  Trigger with phrases like "finta automation", "finta notifications",
 
-  "finta pipeline events", "finta zapier".
 
-  '
 allowed-tools: Read, Write, Edit
 version: 1.8.0
 license: MIT

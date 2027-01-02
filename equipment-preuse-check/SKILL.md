@@ -1,8 +1,6 @@
 ---
 name: equipment-preuse-check
-description: >-
-  Produces a pre-use equipment checklist from the machine and failure modes the
-  user names. Use when the user asks what to check before operating equipment.
+description: Produces a pre-use equipment checklist from the machine and failure modes the user names. Use when the user asks what to check before operating equipment.
 license: Apache-2.0
 metadata:
   category: agriculture

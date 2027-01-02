@@ -1,8 +1,6 @@
 ---
 name: emergency-medicine-metrics-review
-description: |
-  Track, interpret and act on the outcome metrics that matter for a emergency physician.
-  TRIGGERS - Use when a emergency physician needs a metrics & outcomes review for patients arriving with acute illness or injury in a hospital emergency department.
+description: Track, interpret and act on the outcome metrics that matter for a emergency physician. TRIGGERS - Use when a emergency physician needs a metrics & outcomes review for patients arriving with acute illness or injury in a hospital emergency department.
 category: Emergency Medicine
 license: MIT
 version: 1.0

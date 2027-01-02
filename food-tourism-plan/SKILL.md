@@ -1,8 +1,6 @@
 ---
 name: food-tourism-plan
-description: |
-  Design food tourism experiences.
-  TRIGGERS - Use when user needs help with food-tourism-plan related tasks.
+description: Design food tourism experiences. TRIGGERS - Use when user needs help with food-tourism-plan related tasks.
 category: Travel & Tourism
 version: 1.0
 ---

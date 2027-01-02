@@ -1,8 +1,6 @@
 ---
 name: food-processing-plan
-description: |
-  Plan food processing operations.
-  TRIGGERS - Use when user needs help with food-processing-plan related tasks.
+description: Plan food processing operations. TRIGGERS - Use when user needs help with food-processing-plan related tasks.
 category: Agriculture
 version: 1.0
 ---

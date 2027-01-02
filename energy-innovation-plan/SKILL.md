@@ -1,8 +1,6 @@
 ---
 name: energy-innovation-plan
-description: |
-  Design energy innovation programs.
-  TRIGGERS - Use when user needs help with energy-innovation-plan related tasks.
+description: Design energy innovation programs. TRIGGERS - Use when user needs help with energy-innovation-plan related tasks.
 category: Energy
 version: 1.0
 ---

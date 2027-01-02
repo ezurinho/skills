@@ -1,8 +1,6 @@
 ---
 name: fashion-licensing
-description: |
-  Design fashion licensing programs with terms.
-  TRIGGERS - Use when user needs help with fashion-licensing related tasks.
+description: Design fashion licensing programs with terms. TRIGGERS - Use when user needs help with fashion-licensing related tasks.
 category: Fashion
 version: 1.0
 ---

@@ -1,5 +1,5 @@
 ---
-name: HR-033-engagement-survey-builder
+name: engagement-survey-builder
 description: "Generated Agentic skill for Human Resources. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

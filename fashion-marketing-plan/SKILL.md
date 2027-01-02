@@ -1,8 +1,6 @@
 ---
 name: fashion-marketing-plan
-description: |
-  Create fashion marketing strategies with campaigns.
-  TRIGGERS - Use when user needs help with fashion-marketing-plan related tasks.
+description: Create fashion marketing strategies with campaigns. TRIGGERS - Use when user needs help with fashion-marketing-plan related tasks.
 category: Fashion
 version: 1.0
 ---

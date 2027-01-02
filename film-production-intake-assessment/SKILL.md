@@ -1,8 +1,6 @@
 ---
 name: film-production-intake-assessment
-description: |
-  Run a structured intake and initial assessment for production companies, cast, crew and financiers in production offices and filming locations.
-  TRIGGERS - Use when a film producer and production manager needs a intake & initial assessment for production companies, cast, crew and financiers in production offices and filming locations.
+description: Run a structured intake and initial assessment for production companies, cast, crew and financiers in production offices and filming locations. TRIGGERS - Use when a film producer and production manager needs a intake & initial assessment for production companies, cast, crew and financiers in production offices and filming locations.
 category: Film Production
 license: MIT
 version: 1.0

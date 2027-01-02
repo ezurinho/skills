@@ -1,7 +1,6 @@
 ---
 name: flexport-reference-architecture
-description: >-
-  Analyze and design a Flexport integration that separates REST v3 resources, MCP tools, webhook ingress, approval, and reconciliation. Use when producing an architecture, threat model, or service boundary. Trigger with: "design Flexport architecture", "Flexport MCP architecture", "Flexport integration boundaries".
+description: "Analyze and design a Flexport integration that separates REST v3 resources, MCP tools, webhook ingress, approval, and reconciliation. Use when producing an architecture, threat model, or service boundary. Trigger with: \"design Flexport architecture\", \"Flexport MCP architecture\", \"Flexport integration boundaries\"."
 allowed-tools: Read, Grep, Write, Edit
 version: 2.0.0
 argument-hint: '[capabilities-and-trust-boundaries]'

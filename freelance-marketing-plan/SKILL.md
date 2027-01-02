@@ -1,8 +1,6 @@
 ---
 name: freelance-marketing-plan
-description: |
-  Design freelance marketing plans.
-  TRIGGERS - Use when user needs help with freelance-marketing-plan related tasks.
+description: Design freelance marketing plans. TRIGGERS - Use when user needs help with freelance-marketing-plan related tasks.
 category: Freelance
 version: 1.0
 ---

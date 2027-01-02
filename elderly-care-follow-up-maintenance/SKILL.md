@@ -1,8 +1,6 @@
 ---
 name: elderly-care-follow-up-maintenance
-description: |
-  Plan follow-up and maintenance so gains for older people and their families are checked and sustained.
-  TRIGGERS - Use when a elderly care worker and nurse needs a follow-up & maintenance schedule for older people and their families in care homes and people's own homes.
+description: Plan follow-up and maintenance so gains for older people and their families are checked and sustained. TRIGGERS - Use when a elderly care worker and nurse needs a follow-up & maintenance schedule for older people and their families in care homes and people's own homes.
 category: Elderly Care
 license: MIT
 version: 1.0

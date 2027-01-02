@@ -1,7 +1,6 @@
 ---
 name: escrita-em-linguagem-simples-pt-br
-description: >
-  Escreve ou reescreve conteúdo em português brasileiro em Linguagem Simples, com clareza, precisão e acessibilidade para o Público-alvo informado ou para Cidadão. Use esta skill quando o usuário pedir que um texto, documento, comunicado, orientação ou página seja escrito, reescrito, reformulado, simplificado, tornado claro, direto, acessível ou menos burocrático, inclusive em pedidos de Linguagem Simples ou linguagem cidadã. Aceita conteúdo colado, arquivos, anexos e URLs acessíveis.
+description: Escreve ou reescreve conteúdo em português brasileiro em Linguagem Simples, com clareza, precisão e acessibilidade para o Público-alvo informado ou para Cidadão. Use esta skill quando o usuário pedir que um texto, documento, comunicado, orientação ou página seja escrito, reescrito, reformulado, simplificado, tornado claro, direto, acessível ou menos burocrático, inclusive em pedidos de Linguagem Simples ou linguagem cidadã. Aceita conteúdo colado, arquivos, anexos e URLs acessíveis.
 compatibility: Requer texto legível ou URLs acessíveis; para páginas HTML, identifique e obtenha o título e o conteúdo principal.
 ---
 

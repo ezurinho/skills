@@ -1,14 +1,6 @@
 ---
-name: esp-agents-firmware-skill
-description: >-
-  AI Skill for Espressif ESP Private Agents device-side firmware development. Used when users need to
-  build, customise, or debug firmware that talks to the ESP Private Agents AI platform, including
-  voice chat agents, Matter Controller / Thread Border Router agents, local tool development,
-  board customisation, device setup (Wi-Fi provisioning + agent ID/token), and audio pipeline
-  tuning. Targets ESP32-S3 based boards (ESP-BOX-3, ESP-VoCat, M5Stack CoreS3) using ESP-IDF.
-  Trigger words: "ESP Private Agents", "esp-agents-firmware", "ESP Agent", "voice chat agent",
-  "Matter Controller", "Thread Border Router", "ESP-BOX-3", "ESP-VoCat", "M5Stack CoreS3",
-  "AI Agent firmware", "ESP 智能体", "ESP 语音助手", "嘉立创", "智能体固件", "语音对话", "Matter 控制"
+name: esp-agents-firmware
+description: "AI Skill for Espressif ESP Private Agents device-side firmware development. Used when users need to build, customise, or debug firmware that talks to the ESP Private Agents AI platform, including voice chat agents, Matter Controller / Thread Border Router agents, local tool development, board customisation, device setup (Wi-Fi provisioning + agent ID/token), and audio pipeline tuning. Targets ESP32-S3 based boards (ESP-BOX-3, ESP-VoCat, M5Stack CoreS3) using ESP-IDF. Trigger words: \"ESP Private Agents\", \"esp-agents-firmware\", \"ESP Agent\", \"voice chat agent\", \"Matter Controller\", \"Thread Border Router\", \"ESP-BOX-3\", \"ESP-VoCat\", \"M5Stack CoreS3\", \"AI Agent firmware\", \"ESP 智能体\", \"ESP 语音助手\", \"嘉立创\", \"智能体固件\", \"语音对话\", \"Matter 控制\""
 license: Apache-2.0
 metadata:
   author: Community

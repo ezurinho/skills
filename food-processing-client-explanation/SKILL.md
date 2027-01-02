@@ -1,8 +1,6 @@
 ---
 name: food-processing-client-explanation
-description: |
-  Explain complex food production manager matters to retailers, wholesalers and consumers in plain, honest language.
-  TRIGGERS - Use when a food production manager needs a client explanation & communication guide for retailers, wholesalers and consumers in food factories and processing plants.
+description: Explain complex food production manager matters to retailers, wholesalers and consumers in plain, honest language. TRIGGERS - Use when a food production manager needs a client explanation & communication guide for retailers, wholesalers and consumers in food factories and processing plants.
 category: Food Processing
 license: MIT
 version: 1.0

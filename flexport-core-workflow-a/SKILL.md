@@ -1,7 +1,6 @@
 ---
 name: flexport-core-workflow-a
-description: >-
-  Run Flexport MCP rate discovery through a human-approved booking decision. Use when searching lanes, evaluating full price, requesting a quote, or booking freight with an auditable approval boundary. Trigger with: "search Flexport rates", "book Flexport freight", "approve Flexport quote".
+description: "Run Flexport MCP rate discovery through a human-approved booking decision. Use when searching lanes, evaluating full price, requesting a quote, or booking freight with an auditable approval boundary. Trigger with: \"search Flexport rates\", \"book Flexport freight\", \"approve Flexport quote\"."
 allowed-tools: Read, Grep, Write, Edit
 version: 2.0.0
 argument-hint: '[lane-cargo-and-approval-policy]'

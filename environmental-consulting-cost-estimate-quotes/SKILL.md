@@ -1,8 +1,6 @@
 ---
 name: environmental-consulting-cost-estimate-quotes
-description: |
-  Build transparent, defensible cost estimates and quotes as a environmental consultant.
-  TRIGGERS - Use when a environmental consultant needs a cost estimates & quotes for developers, industries and regulators in client sites and consultancy offices.
+description: Build transparent, defensible cost estimates and quotes as a environmental consultant. TRIGGERS - Use when a environmental consultant needs a cost estimates & quotes for developers, industries and regulators in client sites and consultancy offices.
 category: Environmental Consulting
 license: MIT
 version: 1.0

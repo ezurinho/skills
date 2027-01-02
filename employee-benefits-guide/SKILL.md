@@ -1,8 +1,6 @@
 ---
 name: employee-benefits-guide
-description: |
-  Create employee benefits enrollment guides and communications.
-  TRIGGERS - Use when user needs help with employee-benefits-guide related tasks.
+description: Create employee benefits enrollment guides and communications. TRIGGERS - Use when user needs help with employee-benefits-guide related tasks.
 category: Insurance
 version: 1.0
 ---

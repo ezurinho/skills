@@ -1,8 +1,6 @@
 ---
 name: elearning-pricing-strategy
-description: |
-  Price e-learning products.
-  TRIGGERS - Use when user needs help with elearning-pricing-strategy related tasks.
+description: Price e-learning products. TRIGGERS - Use when user needs help with elearning-pricing-strategy related tasks.
 category: E-learning
 version: 1.0
 ---

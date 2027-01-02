@@ -1,8 +1,6 @@
 ---
 name: energy-trading-strategy
-description: |
-  Design energy trading strategies.
-  TRIGGERS - Use when user needs help with energy-trading-strategy related tasks.
+description: Design energy trading strategies. TRIGGERS - Use when user needs help with energy-trading-strategy related tasks.
 category: Energy
 version: 1.0
 ---

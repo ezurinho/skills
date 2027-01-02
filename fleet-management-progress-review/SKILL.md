@@ -1,8 +1,6 @@
 ---
 name: fleet-management-progress-review
-description: |
-  Review progress for businesses operating vehicle fleets and their drivers against their plan and adjust it with evidence.
-  TRIGGERS - Use when a fleet manager needs a progress review & adjustment for businesses operating vehicle fleets and their drivers in transport depots and offices.
+description: Review progress for businesses operating vehicle fleets and their drivers against their plan and adjust it with evidence. TRIGGERS - Use when a fleet manager needs a progress review & adjustment for businesses operating vehicle fleets and their drivers in transport depots and offices.
 category: Fleet Management
 license: MIT
 version: 1.0

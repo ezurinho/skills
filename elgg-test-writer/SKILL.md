@@ -1,9 +1,6 @@
 ---
 name: elgg-test-writer
-description: >
-  Use when writing PHPUnit tests for Elgg plugins, generating test suites,
-  or adapting tests between Elgg versions. Triggers on "test elgg plugin",
-  "write elgg tests", "elgg integration test".
+description: Use when writing PHPUnit tests for Elgg plugins, generating test suites, or adapting tests between Elgg versions. Triggers on "test elgg plugin", "write elgg tests", "elgg integration test".
 ---
 
 # elgg-test-writer

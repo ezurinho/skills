@@ -1,8 +1,6 @@
 ---
 name: forensic-science-quality-audit
-description: |
-  Audit the quality of forensic scientist work in laboratories and crime scenes and drive measurable improvement.
-  TRIGGERS - Use when a forensic scientist needs a quality audit for police, courts and legal teams in laboratories and crime scenes.
+description: Audit the quality of forensic scientist work in laboratories and crime scenes and drive measurable improvement. TRIGGERS - Use when a forensic scientist needs a quality audit for police, courts and legal teams in laboratories and crime scenes.
 category: Forensic Science
 license: MIT
 version: 1.0

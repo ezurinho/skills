@@ -1,8 +1,6 @@
 ---
 name: endodontics-emergency-procedure
-description: |
-  Respond to emergencies in a dental practice and referral clinic calmly, in role and in the right order.
-  TRIGGERS - Use when a endodontist needs a emergency response procedure for patients with dental pulp and root canal conditions in a dental practice and referral clinic.
+description: Respond to emergencies in a dental practice and referral clinic calmly, in role and in the right order. TRIGGERS - Use when a endodontist needs a emergency response procedure for patients with dental pulp and root canal conditions in a dental practice and referral clinic.
 category: Endodontics
 license: MIT
 version: 1.0

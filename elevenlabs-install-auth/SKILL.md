@@ -1,11 +1,6 @@
 ---
 name: elevenlabs-install-auth
-description: |
-  Install and configure ElevenLabs SDK authentication for Node.js or Python.
-  Use when setting up a new ElevenLabs project, configuring API keys, or
-  initializing the elevenlabs npm/pip package.
-  Trigger with "install elevenlabs", "setup elevenlabs", "elevenlabs auth",
-  "configure elevenlabs API key", "elevenlabs credentials".
+description: Install and configure ElevenLabs SDK authentication for Node.js or Python. Use when setting up a new ElevenLabs project, configuring API keys, or initializing the elevenlabs npm/pip package. Trigger with "install elevenlabs", "setup elevenlabs", "elevenlabs auth", "configure elevenlabs API key", "elevenlabs credentials".
 allowed-tools: Write, Bash(npm:*), Bash(pip:*), Bash(pnpm:*)
 version: 1.6.0
 license: MIT

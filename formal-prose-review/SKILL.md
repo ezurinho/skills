@@ -1,7 +1,6 @@
 ---
 name: formal-prose-review
-description: >-
-  Use when the user asks for sentence-level editing of technical prose while preserving its substance. Do not use for proof, notation, document-flow, or substantive review.
+description: Use when the user asks for sentence-level editing of technical prose while preserving its substance. Do not use for proof, notation, document-flow, or substantive review.
 ---
 
 <!-- BEGIN BLUEPRINT INTERFACES -->

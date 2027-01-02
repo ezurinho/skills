@@ -1,16 +1,11 @@
 ---
 name: evernote-cost-tuning
-description: 'Optimize Evernote integration costs and resource usage.
+description: "'Optimize Evernote integration costs and resource usage. Use when managing API quotas, reducing storage usage, or optimizing upload limits. Trigger with phrases like \"evernote cost\", \"evernote quota\", \"evernote limits\", \"evernote upload\". '"
 
-  Use when managing API quotas, reducing storage usage,
 
-  or optimizing upload limits.
 
-  Trigger with phrases like "evernote cost", "evernote quota",
 
-  "evernote limits", "evernote upload".
 
-  '
 allowed-tools: Read, Write, Edit, Grep
 version: 1.13.0
 license: MIT

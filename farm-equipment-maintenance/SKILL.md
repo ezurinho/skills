@@ -1,8 +1,6 @@
 ---
 name: farm-equipment-maintenance
-description: |
-  Create farm equipment maintenance schedules and logs.
-  TRIGGERS - Use when user needs help with farm-equipment-maintenance related tasks.
+description: Create farm equipment maintenance schedules and logs. TRIGGERS - Use when user needs help with farm-equipment-maintenance related tasks.
 category: Agriculture
 version: 1.0
 ---

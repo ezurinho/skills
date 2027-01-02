@@ -1,8 +1,6 @@
 ---
 name: family-law-professional-development
-description: |
-  Plan and evidence continuing professional development for a practising family law solicitor.
-  TRIGGERS - Use when a family law solicitor needs a continuing professional development plan for clients dealing with divorce, children and family finances in a law firm and family court.
+description: Plan and evidence continuing professional development for a practising family law solicitor. TRIGGERS - Use when a family law solicitor needs a continuing professional development plan for clients dealing with divorce, children and family finances in a law firm and family court.
 category: Family Law
 license: MIT
 version: 1.0

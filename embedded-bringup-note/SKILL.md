@@ -1,9 +1,6 @@
 ---
 name: embedded-bringup-note
-description: >-
-  Writes a first-power bring-up note for a robot board or MCU from stated rails,
-  boot pins, and console facts. Use when the user asks for a bring-up checklist
-  before applying power.
+description: Writes a first-power bring-up note for a robot board or MCU from stated rails, boot pins, and console facts. Use when the user asks for a bring-up checklist before applying power.
 license: Apache-2.0
 metadata:
   category: robotics

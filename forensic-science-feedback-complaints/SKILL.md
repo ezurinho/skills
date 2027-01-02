@@ -1,8 +1,6 @@
 ---
 name: forensic-science-feedback-complaints
-description: |
-  Collect feedback from police, courts and legal teams and handle complaints fairly and visibly.
-  TRIGGERS - Use when a forensic scientist needs a feedback & complaints handling for police, courts and legal teams in laboratories and crime scenes.
+description: Collect feedback from police, courts and legal teams and handle complaints fairly and visibly. TRIGGERS - Use when a forensic scientist needs a feedback & complaints handling for police, courts and legal teams in laboratories and crime scenes.
 category: Forensic Science
 license: MIT
 version: 1.0

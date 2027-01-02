@@ -1,8 +1,6 @@
 ---
 name: environmental-consulting-professional-development
-description: |
-  Plan and evidence continuing professional development for a practising environmental consultant.
-  TRIGGERS - Use when a environmental consultant needs a continuing professional development plan for developers, industries and regulators in client sites and consultancy offices.
+description: Plan and evidence continuing professional development for a practising environmental consultant. TRIGGERS - Use when a environmental consultant needs a continuing professional development plan for developers, industries and regulators in client sites and consultancy offices.
 category: Environmental Consulting
 license: MIT
 version: 1.0

@@ -1,14 +1,6 @@
 ---
-name: esp-nimble-skill
-description: >-
-  AI Skill for developing BLE firmware on top of the Apache NimBLE BLE stack
-  (Espressif esp-nimble fork). Used when creating, modifying, or debugging
-  NimBLE host applications including GAP advertising/scanning/connection,
-  GATT server/client, SMP pairing/bonding, extended/periodic advertising,
-  and Bluetooth Mesh. Covers the NimBLE Host API surface (ble_gap / ble_gatt /
-  ble_sm / ble_hs_id) and the FreeRTOS NPL port used by ESP chips.
-  Trigger words: "NimBLE", "esp-nimble", "BLE", "bluetooth", "蓝牙", "GAP", "GATT", "SMP",
-  "advertising", "广播", "scan", "扫描", "pairing", "配对", "ESP32", "ESP32-C3", "ESP32-S3", "ESP32-H2"
+name: esp-nimble
+description: "AI Skill for developing BLE firmware on top of the Apache NimBLE BLE stack (Espressif esp-nimble fork). Used when creating, modifying, or debugging NimBLE host applications including GAP advertising/scanning/connection, GATT server/client, SMP pairing/bonding, extended/periodic advertising, and Bluetooth Mesh. Covers the NimBLE Host API surface (ble_gap / ble_gatt / ble_sm / ble_hs_id) and the FreeRTOS NPL port used by ESP chips. Trigger words: \"NimBLE\", \"esp-nimble\", \"BLE\", \"bluetooth\", \"蓝牙\", \"GAP\", \"GATT\", \"SMP\", \"advertising\", \"广播\", \"scan\", \"扫描\", \"pairing\", \"配对\", \"ESP32\", \"ESP32-C3\", \"ESP32-S3\", \"ESP32-H2\""
 license: Apache-2.0
 metadata:
   author: Community

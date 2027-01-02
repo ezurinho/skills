@@ -1,8 +1,6 @@
 ---
 name: fleet-management-stakeholder-presentation
-description: |
-  Present fleet manager findings and proposals to decision-makers and stakeholders.
-  TRIGGERS - Use when a fleet manager needs a stakeholder presentation for businesses operating vehicle fleets and their drivers in transport depots and offices.
+description: Present fleet manager findings and proposals to decision-makers and stakeholders. TRIGGERS - Use when a fleet manager needs a stakeholder presentation for businesses operating vehicle fleets and their drivers in transport depots and offices.
 category: Fleet Management
 license: MIT
 version: 1.0

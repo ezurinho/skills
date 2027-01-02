@@ -1,16 +1,6 @@
 ---
 name: explain-legal-concepts
-description: >-
-  Explains what a contract or legal concept actually says in everyday language
-  for a NON-LEGAL reader, keeping every number, deadline, condition, owner and
-  clause reference intact, and delivers it in chat or as an email or Teams draft.
-  Use when the user asks to "explain this contract in plain English", "translate
-  this agreement for the deal team", "summarise this NDA for the business", "what
-  do we have to do under this deal?", or "draft an email explaining these terms
-  to sales". Do NOT use for a reasoned legal answer written for a lawyer — use
-  legal-reasoning instead, and route here only when the audience is non-legal;
-  for a same-fields comparison grid use compare-key-terms; for a document tested
-  against legislation or policy use identify-regulatory-gaps.
+description: Explains what a contract or legal concept actually says in everyday language for a NON-LEGAL reader, keeping every number, deadline, condition, owner and clause reference intact, and delivers it in chat or as an email or Teams draft. Use when the user asks to "explain this contract in plain English", "translate this agreement for the deal team", "summarise this NDA for the business", "what do we have to do under this deal?", or "draft an email explaining these terms to sales". Do NOT use for a reasoned legal answer written for a lawyer — use legal-reasoning instead, and route here only when the audience is non-legal; for a same-fields comparison grid use compare-key-terms; for a document tested against legislation or policy use identify-regulatory-gaps.
 metadata:
   displayName: Explain legal concepts
   category: communication

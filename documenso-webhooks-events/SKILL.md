@@ -1,16 +1,11 @@
 ---
 name: documenso-webhooks-events
-description: 'Implement Documenso webhook configuration and event handling.
+description: "'Implement Documenso webhook configuration and event handling. Use when setting up webhook endpoints, handling document events, or implementing real-time notifications for document signing. Trigger with phrases like \"documenso webhook\", \"documenso events\", \"document completed webhook\", \"signing notification\". '"
 
-  Use when setting up webhook endpoints, handling document events,
 
-  or implementing real-time notifications for document signing.
 
-  Trigger with phrases like "documenso webhook", "documenso events",
 
-  "document completed webhook", "signing notification".
 
-  '
 allowed-tools: Read, Write, Edit, Bash(curl:*), Bash(ngrok:*)
 version: 1.15.0
 license: MIT

@@ -1,16 +1,11 @@
 ---
 name: evernote-prod-checklist
-description: 'Production readiness checklist for Evernote integrations.
+description: "'Production readiness checklist for Evernote integrations. Use when preparing to deploy Evernote integration to production, or auditing production readiness. Trigger with phrases like \"evernote production\", \"deploy evernote\", \"evernote go live\", \"production checklist evernote\". '"
 
-  Use when preparing to deploy Evernote integration to production,
 
-  or auditing production readiness.
 
-  Trigger with phrases like "evernote production", "deploy evernote",
 
-  "evernote go live", "production checklist evernote".
 
-  '
 allowed-tools: Read, Write, Edit, Grep
 version: 1.13.0
 license: MIT

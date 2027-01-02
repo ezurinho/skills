@@ -1,7 +1,6 @@
 ---
 name: flyio-security-basics
-description: >-
-  Harden Fly.io tokens, deploy authority, App secrets, private networking, images, and operational evidence with least privilege. Use when establishing or reviewing platform security. Trigger with: "secure Fly app", "audit Fly tokens", "harden Fly private network".
+description: "Harden Fly.io tokens, deploy authority, App secrets, private networking, images, and operational evidence with least privilege. Use when establishing or reviewing platform security. Trigger with: \"secure Fly app\", \"audit Fly tokens\", \"harden Fly private network\"."
 allowed-tools: Read, Grep, Write, Edit
 version: 2.0.0
 argument-hint: '[organization-app-and-environment]'

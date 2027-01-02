@@ -1,5 +1,5 @@
 ---
-name: bioconductor-findit2
+name: findit2
 description: This package implements functions to find influential TF and target based on different input type. It have five module: Multi-peak multi-gene annotaion(mmPeakAnno module), Calculate regulation potential(calcRP module), Find influential Target based on ChIP-Seq and RNA-Seq data(Find influential Target module), Find influential TF based on different input(Find influential TF module), Calculate peak-gene or peak-peak correlation(peakGeneCor module). And there are also some other useful function lik
 when_to_use: Use when: Introduction to FindIT2; ChIP-seq peak analysis (FindIT2); ATAC-seq chromatin accessibility (FindIT2). Not for: Requires R ≥ 3.5.0 and Bioconductor ≥ 3.16
 user-invocable: false

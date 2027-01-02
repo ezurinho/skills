@@ -1,8 +1,6 @@
 ---
 name: estate-agency-handover-briefing
-description: |
-  Hand over home sellers, buyers and landlords or active work to another professional without losing critical detail.
-  TRIGGERS - Use when a estate agent needs a handover briefing for home sellers, buyers and landlords in estate agency offices and properties.
+description: Hand over home sellers, buyers and landlords or active work to another professional without losing critical detail. TRIGGERS - Use when a estate agent needs a handover briefing for home sellers, buyers and landlords in estate agency offices and properties.
 category: Estate Agency
 license: MIT
 version: 1.0

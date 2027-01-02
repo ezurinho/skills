@@ -1,8 +1,6 @@
 ---
 name: executive-dashboard
-description: |
-  Design executive dashboards with KPIs.
-  TRIGGERS - Use when user needs help with executive-dashboard related tasks.
+description: Design executive dashboards with KPIs. TRIGGERS - Use when user needs help with executive-dashboard related tasks.
 category: Data & Analytics
 version: 1.0
 ---

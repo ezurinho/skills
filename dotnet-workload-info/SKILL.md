@@ -1,14 +1,6 @@
 ---
 name: dotnet-workload-info
-description: >-
-  Discover .NET SDK versions, workload sets, workload manifest versions, and
-  platform dependencies from live .NET metadata and NuGet feeds. USE FOR:
-  Xcode or JDK requirements, Android SDK packages, MAUI package versions,
-  prerelease workloads, custom NuGet sources, pinned workload set versions, and
-  manifest version lookups. DO NOT USE FOR: writing release-notes markdown
-  itself (use maui-release-notes), app troubleshooting, or binding work.
-  FOR SINGLE OPERATIONS: answer the version/dependency question directly without
-  producing docs. INVOKES: curl, dotnet, unzip, jq.
+description: "Discover .NET SDK versions, workload sets, workload manifest versions, and platform dependencies from live .NET metadata and NuGet feeds. USE FOR: Xcode or JDK requirements, Android SDK packages, MAUI package versions, prerelease workloads, custom NuGet sources, pinned workload set versions, and manifest version lookups. DO NOT USE FOR: writing release-notes markdown itself (use maui-release-notes), app troubleshooting, or binding work. FOR SINGLE OPERATIONS: answer the version/dependency question directly without producing docs. INVOKES: curl, dotnet, unzip, jq."
 ---
 
 # .NET Workload Info Discovery

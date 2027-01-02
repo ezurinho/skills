@@ -1,8 +1,6 @@
 ---
 name: eco-label-certification
-description: |
-  Guide eco-label certification processes.
-  TRIGGERS - Use when user needs help with eco-label-certification related tasks.
+description: Guide eco-label certification processes. TRIGGERS - Use when user needs help with eco-label-certification related tasks.
 category: Sustainability
 version: 1.0
 ---

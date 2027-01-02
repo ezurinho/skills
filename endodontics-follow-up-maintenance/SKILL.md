@@ -1,8 +1,6 @@
 ---
 name: endodontics-follow-up-maintenance
-description: |
-  Plan follow-up and maintenance so gains for patients with dental pulp and root canal conditions are checked and sustained.
-  TRIGGERS - Use when a endodontist needs a follow-up & maintenance schedule for patients with dental pulp and root canal conditions in a dental practice and referral clinic.
+description: Plan follow-up and maintenance so gains for patients with dental pulp and root canal conditions are checked and sustained. TRIGGERS - Use when a endodontist needs a follow-up & maintenance schedule for patients with dental pulp and root canal conditions in a dental practice and referral clinic.
 category: Endodontics
 license: MIT
 version: 1.0

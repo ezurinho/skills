@@ -1,8 +1,6 @@
 ---
 name: film-production-compliance-checklist
-description: |
-  Check work in production offices and filming locations against the laws, standards and codes that govern a film producer and production manager.
-  TRIGGERS - Use when a film producer and production manager needs a compliance & standards checklist for production companies, cast, crew and financiers in production offices and filming locations.
+description: Check work in production offices and filming locations against the laws, standards and codes that govern a film producer and production manager. TRIGGERS - Use when a film producer and production manager needs a compliance & standards checklist for production companies, cast, crew and financiers in production offices and filming locations.
 category: Film Production
 license: MIT
 version: 1.0

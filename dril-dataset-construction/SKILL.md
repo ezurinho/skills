@@ -1,18 +1,6 @@
 ---
 name: dril-dataset-construction
-description: >
-  Implement the DRIL (Deep Research on a Loop) methodology to construct economic
-  datasets from primary sources using AI agents. Use this skill whenever the user
-  wants to build a dataset, construct panel data, collect cross-country or
-  cross-sectional data, compile institutional or legal variables, automate
-  research-assistant data collection, or create a codebook for systematic source
-  coding. This includes tasks like "collect corporate tax rates by country,"
-  "build a dataset on central bank independence," "code subnational borrowing
-  rules," or "create a panel of regulatory indicators." Even if the user does
-  not mention "DRIL" or "dataset construction" explicitly, use this skill when
-  the task involves gathering structured data from scattered primary sources
-  (laws, reports, filings, gazettes) across multiple units (countries, firms,
-  years) with formal coding rules and documented evidence.
+description: Implement the DRIL (Deep Research on a Loop) methodology to construct economic datasets from primary sources using AI agents. Use this skill whenever the user wants to build a dataset, construct panel data, collect cross-country or cross-sectional data, compile institutional or legal variables, automate research-assistant data collection, or create a codebook for systematic source coding. This includes tasks like "collect corporate tax rates by country," "build a dataset on central bank independence," "code subnational borrowing rules," or "create a panel of regulatory indicators." Even if the user does not mention "DRIL" or "dataset construction" explicitly, use this skill when the task involves gathering structured data from scattered primary sources (laws, reports, filings, gazettes) across multiple units (countries, firms, years) with formal coding rules and documented evidence.
 ---
 
 # DRIL Dataset Construction

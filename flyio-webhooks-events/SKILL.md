@@ -1,7 +1,6 @@
 ---
 name: flyio-webhooks-events
-description: >-
-  Detect Fly.io Machine, health, release, and log changes through supported reads, waits, and log export without claiming general app webhooks. Use when building operational event automation. Trigger with: "monitor Fly Machine changes", "replace Fly webhook", "stream Fly health events".
+description: "Detect Fly.io Machine, health, release, and log changes through supported reads, waits, and log export without claiming general app webhooks. Use when building operational event automation. Trigger with: \"monitor Fly Machine changes\", \"replace Fly webhook\", \"stream Fly health events\"."
 allowed-tools: Read, Grep, Write, Edit
 version: 2.0.0
 argument-hint: '[app-signal-and-observation-window]'

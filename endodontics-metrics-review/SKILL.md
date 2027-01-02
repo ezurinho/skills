@@ -1,8 +1,6 @@
 ---
 name: endodontics-metrics-review
-description: |
-  Track, interpret and act on the outcome metrics that matter for a endodontist.
-  TRIGGERS - Use when a endodontist needs a metrics & outcomes review for patients with dental pulp and root canal conditions in a dental practice and referral clinic.
+description: Track, interpret and act on the outcome metrics that matter for a endodontist. TRIGGERS - Use when a endodontist needs a metrics & outcomes review for patients with dental pulp and root canal conditions in a dental practice and referral clinic.
 category: Endodontics
 license: MIT
 version: 1.0

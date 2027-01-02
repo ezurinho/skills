@@ -1,8 +1,6 @@
 ---
 name: elearning-analytics-setup
-description: |
-  Set up e-learning analytics.
-  TRIGGERS - Use when user needs help with elearning-analytics-setup related tasks.
+description: Set up e-learning analytics. TRIGGERS - Use when user needs help with elearning-analytics-setup related tasks.
 category: E-learning
 version: 1.0
 ---

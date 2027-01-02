@@ -1,8 +1,6 @@
 ---
 name: entity-management
-description: |
-  Manage corporate entities.
-  TRIGGERS - Use when user needs help with entity-management related tasks.
+description: Manage corporate entities. TRIGGERS - Use when user needs help with entity-management related tasks.
 category: Legal
 version: 1.0
 ---

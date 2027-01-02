@@ -1,8 +1,6 @@
 ---
 name: e2e-testing-framework
-description: |
-  Build end-to-end testing frameworks.
-  TRIGGERS - Use when user needs help with e2e-testing-framework related tasks.
+description: Build end-to-end testing frameworks. TRIGGERS - Use when user needs help with e2e-testing-framework related tasks.
 category: Development
 version: 1.0
 ---

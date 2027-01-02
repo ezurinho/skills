@@ -1,8 +1,6 @@
 ---
 name: environmental-engineering-records-documentation
-description: |
-  Create and maintain accurate, auditable records for work with water companies, industries and regulators.
-  TRIGGERS - Use when a environmental engineer needs a records & documentation for water companies, industries and regulators in treatment plants, client sites and design offices.
+description: Create and maintain accurate, auditable records for work with water companies, industries and regulators. TRIGGERS - Use when a environmental engineer needs a records & documentation for water companies, industries and regulators in treatment plants, client sites and design offices.
 category: Environmental Engineering
 license: MIT
 version: 1.0

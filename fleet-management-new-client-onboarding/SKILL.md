@@ -1,8 +1,6 @@
 ---
 name: fleet-management-new-client-onboarding
-description: |
-  Onboard businesses operating vehicle fleets and their drivers smoothly into a fleet manager's service in transport depots and offices.
-  TRIGGERS - Use when a fleet manager needs a new client onboarding pack for businesses operating vehicle fleets and their drivers in transport depots and offices.
+description: Onboard businesses operating vehicle fleets and their drivers smoothly into a fleet manager's service in transport depots and offices. TRIGGERS - Use when a fleet manager needs a new client onboarding pack for businesses operating vehicle fleets and their drivers in transport depots and offices.
 category: Fleet Management
 license: MIT
 version: 1.0

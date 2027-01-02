@@ -1,10 +1,8 @@
 ---
 name: finta-ci-integration
-description: 'Automate Finta data export and reporting in CI pipelines.
+description: "'Automate Finta data export and reporting in CI pipelines. Trigger with phrases like \"finta CI\", \"finta automated reporting\". '"
 
-  Trigger with phrases like "finta CI", "finta automated reporting".
 
-  '
 allowed-tools: Read, Write, Edit
 version: 1.8.0
 license: MIT

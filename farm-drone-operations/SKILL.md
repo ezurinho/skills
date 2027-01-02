@@ -1,8 +1,6 @@
 ---
 name: farm-drone-operations
-description: |
-  Plan farm drone operations.
-  TRIGGERS - Use when user needs help with farm-drone-operations related tasks.
+description: Plan farm drone operations. TRIGGERS - Use when user needs help with farm-drone-operations related tasks.
 category: Agriculture
 version: 1.0
 ---

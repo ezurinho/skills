@@ -1,8 +1,6 @@
 ---
 name: english-language-teaching-troubleshooting-guide
-description: |
-  Diagnose and resolve common problems a English language teacher meets in a language school, classroom or online.
-  TRIGGERS - Use when a English language teacher needs a troubleshooting & problem solving for learners of English of all ages and levels in a language school, classroom or online.
+description: Diagnose and resolve common problems a English language teacher meets in a language school, classroom or online. TRIGGERS - Use when a English language teacher needs a troubleshooting & problem solving for learners of English of all ages and levels in a language school, classroom or online.
 category: English Language Teaching
 license: MIT
 version: 1.0

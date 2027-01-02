@@ -1,14 +1,6 @@
 ---
 name: evaluador-academico-tesis
-description: >
-  Evalúa un Trabajo Final de Investigación Aplicada (TFIA) de maestría
-  profesional en la Universidad de Costa Rica (PADE) contra 13 criterios
-  académicos (coherencia objetivo-contenido, marco teórico, consistencia
-  lógica, metodología, fuentes, profundidad analítica, propuesta, claridad,
-  estado del arte, estructura formal). Se invoca solo por nombre, no se
-  autodetecta. [DO NOT] usar para revisión de prosa/estilo/redacción (eso
-  es `revisor-textos`) ni para planificar o avanzar la escritura de la
-  tesis (eso es `thesis-planning`).
+description: Evalúa un Trabajo Final de Investigación Aplicada (TFIA) de maestría profesional en la Universidad de Costa Rica (PADE) contra 13 criterios académicos (coherencia objetivo-contenido, marco teórico, consistencia lógica, metodología, fuentes, profundidad analítica, propuesta, claridad, estado del arte, estructura formal). Se invoca solo por nombre, no se autodetecta. [DO NOT] usar para revisión de prosa/estilo/redacción (eso es `revisor-textos`) ni para planificar o avanzar la escritura de la tesis (eso es `thesis-planning`).
 ---
 
 # Evaluador académico de tesis

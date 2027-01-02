@@ -1,8 +1,6 @@
 ---
 name: documentation-site-builder
-description: |
-  Build documentation sites with generators.
-  TRIGGERS - Use when user needs help with documentation-site-builder related tasks.
+description: Build documentation sites with generators. TRIGGERS - Use when user needs help with documentation-site-builder related tasks.
 category: Development
 version: 1.0
 ---

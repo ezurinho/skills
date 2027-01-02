@@ -1,10 +1,6 @@
 ---
-name: DrugRepoBank-query
-description: >
-  Query the DrugRepoBank drug repurposing evidence database. Use whenever the
-  user asks about repurposing candidates, drug–disease–target repurposing
-  evidence, or wants to look up any entity (drug name, DrugBank ID, ChEMBL ID,
-  PubChem CID, TTD target ID, UniProt ID, disease name) in DrugRepoBank.
+name: drugrepobank
+description: Query the DrugRepoBank drug repurposing evidence database. Use whenever the user asks about repurposing candidates, drug–disease–target repurposing evidence, or wants to look up any entity (drug name, DrugBank ID, ChEMBL ID, PubChem CID, TTD target ID, UniProt ID, disease name) in DrugRepoBank.
 ---
 
 # DrugRepoBank Query Skill

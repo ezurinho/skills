@@ -1,8 +1,6 @@
 ---
 name: franchise-model
-description: |
-  Design franchise models with unit economics, operations, and growth frameworks.
-  TRIGGERS - Use when user needs help with franchise-model related tasks.
+description: Design franchise models with unit economics, operations, and growth frameworks. TRIGGERS - Use when user needs help with franchise-model related tasks.
 category: Sales & Marketing
 version: 1.0
 ---

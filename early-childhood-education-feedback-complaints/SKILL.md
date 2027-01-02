@@ -1,8 +1,6 @@
 ---
 name: early-childhood-education-feedback-complaints
-description: |
-  Collect feedback from young children and their families and handle complaints fairly and visibly.
-  TRIGGERS - Use when a early years educator needs a feedback & complaints handling for young children and their families in a nursery or early years setting.
+description: Collect feedback from young children and their families and handle complaints fairly and visibly. TRIGGERS - Use when a early years educator needs a feedback & complaints handling for young children and their families in a nursery or early years setting.
 category: Early Childhood Education
 license: MIT
 version: 1.0

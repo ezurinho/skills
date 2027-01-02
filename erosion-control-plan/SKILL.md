@@ -1,8 +1,6 @@
 ---
 name: erosion-control-plan
-description: |
-  Create erosion control plans for construction sites.
-  TRIGGERS - Use when user needs help with erosion-control-plan related tasks.
+description: Create erosion control plans for construction sites. TRIGGERS - Use when user needs help with erosion-control-plan related tasks.
 category: Construction
 version: 1.0
 ---

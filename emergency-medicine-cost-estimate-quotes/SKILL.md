@@ -1,8 +1,6 @@
 ---
 name: emergency-medicine-cost-estimate-quotes
-description: |
-  Build transparent, defensible cost estimates and quotes as a emergency physician.
-  TRIGGERS - Use when a emergency physician needs a cost estimates & quotes for patients arriving with acute illness or injury in a hospital emergency department.
+description: Build transparent, defensible cost estimates and quotes as a emergency physician. TRIGGERS - Use when a emergency physician needs a cost estimates & quotes for patients arriving with acute illness or injury in a hospital emergency department.
 category: Emergency Medicine
 license: MIT
 version: 1.0

@@ -1,8 +1,6 @@
 ---
 name: experiment-analysis
-description: |
-  Design experiment analysis frameworks.
-  TRIGGERS - Use when user needs help with experiment-analysis related tasks.
+description: Design experiment analysis frameworks. TRIGGERS - Use when user needs help with experiment-analysis related tasks.
 category: Data & Analytics
 version: 1.0
 ---

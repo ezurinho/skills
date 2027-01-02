@@ -1,8 +1,6 @@
 ---
 name: fashion-social-strategy
-description: |
-  Create social media strategies for fashion brands.
-  TRIGGERS - Use when user needs help with fashion-social-strategy related tasks.
+description: Create social media strategies for fashion brands. TRIGGERS - Use when user needs help with fashion-social-strategy related tasks.
 category: Fashion & Retail
 version: 1.0
 ---

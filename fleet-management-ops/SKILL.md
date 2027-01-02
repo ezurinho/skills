@@ -1,8 +1,6 @@
 ---
 name: fleet-management-ops
-description: |
-  Design fleet management operations.
-  TRIGGERS - Use when user needs help with fleet-management-ops related tasks.
+description: Design fleet management operations. TRIGGERS - Use when user needs help with fleet-management-ops related tasks.
 category: Operations
 version: 1.0
 ---

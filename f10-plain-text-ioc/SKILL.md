@@ -1,5 +1,5 @@
 ---
-name: windows-gpu-diagnostics
+name: f10-plain-text-ioc
 description: Diagnoses GPU driver and DirectX budget problems on Windows development machines.
 ---
 

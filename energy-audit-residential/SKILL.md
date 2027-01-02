@@ -1,8 +1,6 @@
 ---
 name: energy-audit-residential
-description: |
-  Conduct residential energy audits with savings.
-  TRIGGERS - Use when user needs help with energy-audit-residential related tasks.
+description: Conduct residential energy audits with savings. TRIGGERS - Use when user needs help with energy-audit-residential related tasks.
 category: Energy & Utilities
 version: 1.0
 ---

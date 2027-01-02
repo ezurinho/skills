@@ -1,8 +1,6 @@
 ---
 name: electrical-trades-formal-report-writing
-description: |
-  Write formal reports as a electrician that stand up to scrutiny from any reader.
-  TRIGGERS - Use when a electrician needs a formal report writing for homeowners, businesses and contractors in homes, sites and commercial premises.
+description: Write formal reports as a electrician that stand up to scrutiny from any reader. TRIGGERS - Use when a electrician needs a formal report writing for homeowners, businesses and contractors in homes, sites and commercial premises.
 category: Electrical Trades
 license: MIT
 version: 1.0

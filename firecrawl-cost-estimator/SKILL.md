@@ -1,11 +1,6 @@
 ---
 name: firecrawl-cost-estimator
-description: |
-  Work out what a planned Firecrawl crawl, batch, search or agent run can cost before it starts, and which limit
-  keeps it inside a credit budget. Prices the real request from a dated copy of Firecrawl's billing rules and
-  refuses to guess unknown prices. Never starts a job. Use when planning a large crawl, when credits run out early,
-  or when choosing a limit. Trigger with "what will this crawl cost", "keep this under 2,000 credits" or "why is
-  Firecrawl so expensive".
+description: Work out what a planned Firecrawl crawl, batch, search or agent run can cost before it starts, and which limit keeps it inside a credit budget. Prices the real request from a dated copy of Firecrawl's billing rules and refuses to guess unknown prices. Never starts a job. Use when planning a large crawl, when credits run out early, or when choosing a limit. Trigger with "what will this crawl cost", "keep this under 2,000 credits" or "why is Firecrawl so expensive".
 allowed-tools: Read, Glob, Bash(python3:*)
 version: 2.0.0
 author: Jeremy Longshore <jeremy@intentsolutions.io>

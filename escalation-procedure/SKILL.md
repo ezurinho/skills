@@ -1,8 +1,6 @@
 ---
 name: escalation-procedure
-description: |
-  Design escalation procedures for service issues.
-  TRIGGERS - Use when user needs help with escalation-procedure related tasks.
+description: Design escalation procedures for service issues. TRIGGERS - Use when user needs help with escalation-procedure related tasks.
 category: Consulting
 version: 1.0
 ---

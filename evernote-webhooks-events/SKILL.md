@@ -1,16 +1,11 @@
 ---
 name: evernote-webhooks-events
-description: 'Implement Evernote webhook notifications and sync events.
+description: "'Implement Evernote webhook notifications and sync events. Use when handling note changes, implementing real-time sync, or processing Evernote notifications. Trigger with phrases like \"evernote webhook\", \"evernote events\", \"evernote sync\", \"evernote notifications\". '"
 
-  Use when handling note changes, implementing real-time sync,
 
-  or processing Evernote notifications.
 
-  Trigger with phrases like "evernote webhook", "evernote events",
 
-  "evernote sync", "evernote notifications".
 
-  '
 allowed-tools: Read, Write, Edit, Bash(curl:*)
 version: 1.13.0
 license: MIT

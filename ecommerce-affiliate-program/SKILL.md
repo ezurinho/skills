@@ -1,8 +1,6 @@
 ---
 name: ecommerce-affiliate-program
-description: |
-  Design ecommerce affiliate programs.
-  TRIGGERS - Use when user needs help with ecommerce-affiliate-program related tasks.
+description: Design ecommerce affiliate programs. TRIGGERS - Use when user needs help with ecommerce-affiliate-program related tasks.
 category: Ecommerce
 version: 1.0
 ---

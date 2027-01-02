@@ -1,8 +1,6 @@
 ---
 name: estate-agency-feedback-complaints
-description: |
-  Collect feedback from home sellers, buyers and landlords and handle complaints fairly and visibly.
-  TRIGGERS - Use when a estate agent needs a feedback & complaints handling for home sellers, buyers and landlords in estate agency offices and properties.
+description: Collect feedback from home sellers, buyers and landlords and handle complaints fairly and visibly. TRIGGERS - Use when a estate agent needs a feedback & complaints handling for home sellers, buyers and landlords in estate agency offices and properties.
 category: Estate Agency
 license: MIT
 version: 1.0

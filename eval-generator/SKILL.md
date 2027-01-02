@@ -1,9 +1,6 @@
 ---
-name: Eval Generator
-description: >-
-  Autonomously generates comprehensive tests, datasets, and evaluation suites.
-  When invoked, generates EVERYTHING needed without asking what to generate.
-  Fills ALL coverage gaps in a single pass.
+name: eval-generator
+description: Autonomously generates comprehensive tests, datasets, and evaluation suites. When invoked, generates EVERYTHING needed without asking what to generate. Fills ALL coverage gaps in a single pass.
 triggers:
   - "generate tests"
   - "generate evals"

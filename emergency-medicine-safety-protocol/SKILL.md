@@ -1,8 +1,6 @@
 ---
 name: emergency-medicine-safety-protocol
-description: |
-  Work safely in a hospital emergency department: a practical safety protocol for a emergency physician and patients arriving with acute illness or injury.
-  TRIGGERS - Use when a emergency physician needs a safety protocol for patients arriving with acute illness or injury in a hospital emergency department.
+description: "Work safely in a hospital emergency department: a practical safety protocol for a emergency physician and patients arriving with acute illness or injury. TRIGGERS - Use when a emergency physician needs a safety protocol for patients arriving with acute illness or injury in a hospital emergency department."
 category: Emergency Medicine
 license: MIT
 version: 1.0

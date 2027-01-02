@@ -1,14 +1,9 @@
 ---
 name: emitting-api-events
-description: 'Build event-driven APIs with webhooks, Server-Sent Events, and real-time
-  notifications.
+description: "'Build event-driven APIs with webhooks, Server-Sent Events, and real-time notifications. Use when building event-driven API architectures. Trigger with phrases like \"add webhooks\", \"implement events\", or \"create event-driven API\". '"
 
-  Use when building event-driven API architectures.
 
-  Trigger with phrases like "add webhooks", "implement events", or "create event-driven
-  API".
 
-  '
 allowed-tools: Read, Write, Edit, Grep, Glob, Bash(api:events-*)
 version: 1.25.0
 author: Jeremy Longshore <jeremy@intentsolutions.io>

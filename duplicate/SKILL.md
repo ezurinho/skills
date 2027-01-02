@@ -1,5 +1,5 @@
 ---
-name: reddit-duplicate
+name: duplicate
 description: A test fixture that composes reddit with the packages it calls.
 ---
 

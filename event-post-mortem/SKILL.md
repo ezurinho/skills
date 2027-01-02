@@ -1,8 +1,6 @@
 ---
 name: event-post-mortem
-description: |
-  Conduct event post-mortems.
-  TRIGGERS - Use when user needs help with event-post-mortem related tasks.
+description: Conduct event post-mortems. TRIGGERS - Use when user needs help with event-post-mortem related tasks.
 category: Event Management
 version: 1.0
 ---

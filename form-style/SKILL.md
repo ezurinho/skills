@@ -1,10 +1,6 @@
 ---
 name: form-style
-description: |
-  Use when asked to select a UI style, choose a design direction, pick a visual
-  approach for a product, or match a style to an industry. Examples: "what style
-  fits a fintech app", "choose between neumorphism and glassmorphism", "design
-  direction for healthcare SaaS"
+description: "Use when asked to select a UI style, choose a design direction, pick a visual approach for a product, or match a style to an industry. Examples: \"what style fits a fintech app\", \"choose between neumorphism and glassmorphism\", \"design direction for healthcare SaaS\""
 allowed-tools: Read, Bash, Glob, Grep
 version: 0.6.6
 author: tonone-ai <hello@tonone.ai>

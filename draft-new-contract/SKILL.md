@@ -1,16 +1,6 @@
 ---
 name: draft-new-contract
-description: >-
-  Turns ONE precedent agreement into a new working draft as an editable Word
-  document (.docx), replacing every party-specific and transaction-specific
-  detail with a visible placeholder — then, optionally and often later, fills
-  those placeholders with values grounded in the user's own instructions, email
-  and files. Use when the user asks to "draft an NDA based on this one", "use
-  this MSA as a precedent for the Acme deal", "turn this into a new agreement
-  for the new supplier", "templatise this agreement", or "fill in the blanks on
-  that draft". Do NOT use to derive review guidance or standard positions from
-  many approved precedents — use create-playbook instead; for questions
-  about what a document says use legal-reasoning.
+description: Turns ONE precedent agreement into a new working draft as an editable Word document (.docx), replacing every party-specific and transaction-specific detail with a visible placeholder — then, optionally and often later, fills those placeholders with values grounded in the user's own instructions, email and files. Use when the user asks to "draft an NDA based on this one", "use this MSA as a precedent for the Acme deal", "turn this into a new agreement for the new supplier", "templatise this agreement", or "fill in the blanks on that draft". Do NOT use to derive review guidance or standard positions from many approved precedents — use create-playbook instead; for questions about what a document says use legal-reasoning.
 metadata:
   displayName: Draft new contract
   category: writing

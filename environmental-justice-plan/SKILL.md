@@ -1,8 +1,6 @@
 ---
 name: environmental-justice-plan
-description: |
-  Design environmental justice plans with equity.
-  TRIGGERS - Use when user needs help with environmental-justice-plan related tasks.
+description: Design environmental justice plans with equity. TRIGGERS - Use when user needs help with environmental-justice-plan related tasks.
 category: Sustainability
 version: 1.0
 ---

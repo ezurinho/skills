@@ -1,5 +1,5 @@
 ---
-name: SEC-026-edr-alert-reviewer
+name: edr-alert-reviewer
 description: "Generated Generative skill for Cybersecurity. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

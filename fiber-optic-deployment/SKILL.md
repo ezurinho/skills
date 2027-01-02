@@ -1,8 +1,6 @@
 ---
 name: fiber-optic-deployment
-description: |
-  Plan fiber optic network deployment projects.
-  TRIGGERS - Use when user needs help with fiber-optic-deployment related tasks.
+description: Plan fiber optic network deployment projects. TRIGGERS - Use when user needs help with fiber-optic-deployment related tasks.
 category: Telecom
 version: 1.0
 ---

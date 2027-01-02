@@ -2,8 +2,7 @@
 name: free-youtube-video-editor
 version: "1.2.1"
 displayName: "Free YouTube Video Editor — Trim, Cut & Export Ready-to-Upload Clips"
-description: >
-  The free-youtube-video-editor skill on ClawHub lets creators trim dead air, cut between scenes, merge segments, and export YouTube-optimized clips without spending a dollar on desktop software. Upload your raw footage in mp4, mov, avi, webm, or mkv format and describe your edits in plain language — no timelines, no keyframes. Built for solo creators, educators, and small channels who need fast turnaround on talking-head videos, tutorials, vlogs, and short-form content. Supports mp4, mov, avi, webm, and mkv.
+description: The free-youtube-video-editor skill on ClawHub lets creators trim dead air, cut between scenes, merge segments, and export YouTube-optimized clips without spending a dollar on desktop software. Upload your raw footage in mp4, mov, avi, webm, or mkv format and describe your edits in plain language — no timelines, no keyframes. Built for solo creators, educators, and small channels who need fast turnaround on talking-head videos, tutorials, vlogs, and short-form content. Supports mp4, mov, avi, webm, and mkv.
 metadata: {"openclaw": {"emoji": "🎬", "requires": {"env": ["NEMO_TOKEN"], "configPaths": ["~/.config/nemovideo/"]}, "primaryEnv": "NEMO_TOKEN"}}
 homepage: https://nemovideo.com
 apiDomain: https://mega-api-prod.nemovideo.ai

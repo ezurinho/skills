@@ -1,8 +1,6 @@
 ---
 name: employment-law-compliance-checklist
-description: |
-  Check work in a law firm and employment tribunals against the laws, standards and codes that govern a employment solicitor.
-  TRIGGERS - Use when a employment solicitor needs a compliance & standards checklist for employees, employers and HR teams in a law firm and employment tribunals.
+description: Check work in a law firm and employment tribunals against the laws, standards and codes that govern a employment solicitor. TRIGGERS - Use when a employment solicitor needs a compliance & standards checklist for employees, employers and HR teams in a law firm and employment tribunals.
 category: Employment Law
 license: MIT
 version: 1.0

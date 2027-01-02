@@ -1,8 +1,6 @@
 ---
 name: educational-leadership-compliance-checklist
-description: |
-  Check work in a school or multi-school trust against the laws, standards and codes that govern a headteacher and school leader.
-  TRIGGERS - Use when a headteacher and school leader needs a compliance & standards checklist for schools, staff, pupils and governing bodies in a school or multi-school trust.
+description: Check work in a school or multi-school trust against the laws, standards and codes that govern a headteacher and school leader. TRIGGERS - Use when a headteacher and school leader needs a compliance & standards checklist for schools, staff, pupils and governing bodies in a school or multi-school trust.
 category: Educational Leadership
 license: MIT
 version: 1.0

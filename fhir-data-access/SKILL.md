@@ -1,9 +1,6 @@
 ---
 name: fhir-data-access
-description: >
-  Connect to FHIR-compliant electronic health record systems to query,
-  retrieve, and analyze patient data using natural language. Supports full
-  CRUD operations on FHIR resources with SMART-on-FHIR authentication.
+description: Connect to FHIR-compliant electronic health record systems to query, retrieve, and analyze patient data using natural language. Supports full CRUD operations on FHIR resources with SMART-on-FHIR authentication.
 ---
 
 # FHIR Healthcare Data Access

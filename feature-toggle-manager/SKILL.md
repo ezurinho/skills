@@ -1,5 +1,5 @@
 ---
-name: DEV-020-feature-toggle-manager
+name: feature-toggle-manager
 description: "Generated Transformative skill for DevOps. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

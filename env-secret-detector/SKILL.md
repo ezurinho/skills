@@ -1,15 +1,9 @@
 ---
 name: env-secret-detector
-description: 'Detect env secret detector operations. Auto-activating skill for Security
-  Fundamentals.
+description: "'Detect env secret detector operations. Auto-activating skill for Security Fundamentals. Triggers on: env secret detector, env secret detector Part of the Security Fundamentals skill category. Use when working with env secret detector functionality. Trigger with phrases like \"env secret detector\", \"env detector\", \"env\". '"
 
-  Triggers on: env secret detector, env secret detector
 
-  Part of the Security Fundamentals skill category. Use when working with env secret
-  detector functionality. Trigger with phrases like "env secret detector", "env detector",
-  "env".
 
-  '
 allowed-tools: Read, Write, Grep, Bash(npm:*)
 version: 1.0.0
 license: MIT

@@ -1,12 +1,6 @@
 ---
-name: skill-digest
-description: |
-  Analyze and explain any agent skill in a standardized digest format. Use when asked to
-  "explain this skill", "what does this skill do", "analyze skill", "digest skill",
-  "how does this skill work", "summarize skill", "skill overview", "skill digest",
-  "understand this skill", or when a user installs a new skill and wants to understand
-  it quickly. Also use when asked to "quiz me", "compare skills", "practice skill",
-  "skill map", or "deep dive into skill".
+name: egoing__skill-digest
+description: Analyze and explain any agent skill in a standardized digest format. Use when asked to "explain this skill", "what does this skill do", "analyze skill", "digest skill", "how does this skill work", "summarize skill", "skill overview", "skill digest", "understand this skill", or when a user installs a new skill and wants to understand it quickly. Also use when asked to "quiz me", "compare skills", "practice skill", "skill map", or "deep dive into skill".
 argument-hint: "<skill-name | github-url | user/repo>"
 allowed-tools: Read, Glob, Grep, WebFetch
 ---

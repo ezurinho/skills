@@ -1,8 +1,6 @@
 ---
 name: energy-based-safety-specialist
-description: Energy-based safety and the CHASNZ Energy Wheel — sweep a task for energy sources,
-  classify hazards against the ~1,500 J high-energy (STCKY/SIF) threshold, test direct
-  controls, score HECA, and rate risk remaining (CSRA RR/EBRA) when planning work.
+description: Energy-based safety and the CHASNZ Energy Wheel — sweep a task for energy sources, classify hazards against the ~1,500 J high-energy (STCKY/SIF) threshold, test direct controls, score HECA, and rate risk remaining (CSRA RR/EBRA) when planning work.
 ---
 
 # Energy-Based Safety Specialist

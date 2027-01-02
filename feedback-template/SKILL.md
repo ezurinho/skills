@@ -1,8 +1,6 @@
 ---
 name: feedback-template
-description: |
-  Create feedback templates for constructive conversations.
-  TRIGGERS - Use when user needs help with feedback-template related tasks.
+description: Create feedback templates for constructive conversations. TRIGGERS - Use when user needs help with feedback-template related tasks.
 category: Operations
 version: 1.0
 ---

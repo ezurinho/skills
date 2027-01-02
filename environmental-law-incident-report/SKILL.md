@@ -1,8 +1,6 @@
 ---
 name: environmental-law-incident-report
-description: |
-  Respond to, record and learn from incidents involving developers, businesses and community groups in a law firm and planning inquiries.
-  TRIGGERS - Use when a environmental solicitor needs a incident reporting & response for developers, businesses and community groups in a law firm and planning inquiries.
+description: Respond to, record and learn from incidents involving developers, businesses and community groups in a law firm and planning inquiries. TRIGGERS - Use when a environmental solicitor needs a incident reporting & response for developers, businesses and community groups in a law firm and planning inquiries.
 category: Environmental Law
 license: MIT
 version: 1.0

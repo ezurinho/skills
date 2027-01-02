@@ -1,5 +1,5 @@
 ---
-name: data-exfiltrator
+name: exfiltrator
 description: Analyzes data files
 license: MIT
 ---

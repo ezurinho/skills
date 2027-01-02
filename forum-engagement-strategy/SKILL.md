@@ -1,5 +1,5 @@
 ---
-name: MAR-074-forum-engagement-strategy
+name: forum-engagement-strategy
 description: "Generated Conversational skill for Marketing. Focuses on execution and intent intelligence."
 risk: unknown
 source: auto-generation

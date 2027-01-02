@@ -1,5 +1,5 @@
 ---
-name: 领域服务
+name: domain-service
 description: "封装不属于任何单个实体或值对象的领域逻辑，是无状态的纯业务操作。"
 ---
 

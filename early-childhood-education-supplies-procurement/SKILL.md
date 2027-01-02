@@ -1,8 +1,6 @@
 ---
 name: early-childhood-education-supplies-procurement
-description: |
-  Specify, source and manage the supplies and materials used in a nursery or early years setting.
-  TRIGGERS - Use when a early years educator needs a supplies & procurement for young children and their families in a nursery or early years setting.
+description: Specify, source and manage the supplies and materials used in a nursery or early years setting. TRIGGERS - Use when a early years educator needs a supplies & procurement for young children and their families in a nursery or early years setting.
 category: Early Childhood Education
 license: MIT
 version: 1.0

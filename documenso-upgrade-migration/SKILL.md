@@ -1,16 +1,11 @@
 ---
 name: documenso-upgrade-migration
-description: 'Manage Documenso API version upgrades and SDK migrations.
+description: "'Manage Documenso API version upgrades and SDK migrations. Use when upgrading from v1 to v2 API, updating SDK versions, or migrating between Documenso versions. Trigger with phrases like \"documenso upgrade\", \"documenso v2 migration\", \"update documenso SDK\", \"documenso API version\". '"
 
-  Use when upgrading from v1 to v2 API, updating SDK versions,
 
-  or migrating between Documenso versions.
 
-  Trigger with phrases like "documenso upgrade", "documenso v2 migration",
 
-  "update documenso SDK", "documenso API version".
 
-  '
 allowed-tools: Read, Write, Edit, Bash(npm:*)
 version: 1.15.0
 license: MIT

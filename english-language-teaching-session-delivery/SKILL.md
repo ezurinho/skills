@@ -1,8 +1,6 @@
 ---
 name: english-language-teaching-session-delivery
-description: |
-  Prepare for and deliver a professional session or appointment for learners of English of all ages and levels in a language school, classroom or online.
-  TRIGGERS - Use when a English language teacher needs a session delivery guide for learners of English of all ages and levels in a language school, classroom or online.
+description: Prepare for and deliver a professional session or appointment for learners of English of all ages and levels in a language school, classroom or online. TRIGGERS - Use when a English language teacher needs a session delivery guide for learners of English of all ages and levels in a language school, classroom or online.
 category: English Language Teaching
 license: MIT
 version: 1.0

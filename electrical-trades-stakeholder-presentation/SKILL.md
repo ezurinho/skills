@@ -1,8 +1,6 @@
 ---
 name: electrical-trades-stakeholder-presentation
-description: |
-  Present electrician findings and proposals to decision-makers and stakeholders.
-  TRIGGERS - Use when a electrician needs a stakeholder presentation for homeowners, businesses and contractors in homes, sites and commercial premises.
+description: Present electrician findings and proposals to decision-makers and stakeholders. TRIGGERS - Use when a electrician needs a stakeholder presentation for homeowners, businesses and contractors in homes, sites and commercial premises.
 category: Electrical Trades
 license: MIT
 version: 1.0

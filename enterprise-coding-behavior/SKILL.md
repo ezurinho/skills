@@ -1,12 +1,6 @@
 ---
 name: enterprise-coding-behavior
-description: >-
-  Applies XingAI enterprise coding behavior: Think Before Coding, Simplicity
-  First, Surgical Changes, Goal-Driven Execution, Architecture Consistency, and
-  Production Mindset. Use when implementing features, fixing bugs, refactoring,
-  reviewing agent diffs, writing CLAUDE.md/AGENTS.md fragments, or when the user
-  mentions Karpathy skills, over-engineering, drive-by edits, or unverified
-  changes.
+description: "Applies XingAI enterprise coding behavior: Think Before Coding, Simplicity First, Surgical Changes, Goal-Driven Execution, Architecture Consistency, and Production Mindset. Use when implementing features, fixing bugs, refactoring, reviewing agent diffs, writing CLAUDE.md/AGENTS.md fragments, or when the user mentions Karpathy skills, over-engineering, drive-by edits, or unverified changes."
 ---
 
 # Enterprise Coding Behavior

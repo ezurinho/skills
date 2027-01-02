@@ -1,12 +1,6 @@
 ---
-name: esp-amp-skill
-description: >-
-  AI Skill for ESP-AMP asymmetric multiprocessing firmware development on ESP32-C5/C6/P4.
-  Used when users need to create, modify, or debug ESP-AMP projects, including
-  maincore + subcore (LP/HP core) inter-core IPC: shared memory, software interrupt,
-  event, virtqueue, RPMsg, RPC, build system configuration, subcore life-cycle
-  management, and automatic light sleep power optimization.
-  Trigger words: "ESP-AMP", "esp-amp", "AMP", "maincore", "subcore", "main core", "sub core", "LP core", "HP core", "inter-core", "IPC", "RPMsg", "virtqueue", "非对称多核", "主核", "副核", "跨核通信", "核间通信"
+name: esp-amp
+description: "AI Skill for ESP-AMP asymmetric multiprocessing firmware development on ESP32-C5/C6/P4. Used when users need to create, modify, or debug ESP-AMP projects, including maincore + subcore (LP/HP core) inter-core IPC: shared memory, software interrupt, event, virtqueue, RPMsg, RPC, build system configuration, subcore life-cycle management, and automatic light sleep power optimization. Trigger words: \"ESP-AMP\", \"esp-amp\", \"AMP\", \"maincore\", \"subcore\", \"main core\", \"sub core\", \"LP core\", \"HP core\", \"inter-core\", \"IPC\", \"RPMsg\", \"virtqueue\", \"非对称多核\", \"主核\", \"副核\", \"跨核通信\", \"核间通信\""
 license: Apache-2.0
 metadata:
   author: Community

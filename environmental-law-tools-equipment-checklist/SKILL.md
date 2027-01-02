@@ -1,8 +1,6 @@
 ---
 name: environmental-law-tools-equipment-checklist
-description: |
-  Select, check and maintain the tools and equipment a environmental solicitor relies on.
-  TRIGGERS - Use when a environmental solicitor needs a tools & equipment checklist for developers, businesses and community groups in a law firm and planning inquiries.
+description: Select, check and maintain the tools and equipment a environmental solicitor relies on. TRIGGERS - Use when a environmental solicitor needs a tools & equipment checklist for developers, businesses and community groups in a law firm and planning inquiries.
 category: Environmental Law
 license: MIT
 version: 1.0

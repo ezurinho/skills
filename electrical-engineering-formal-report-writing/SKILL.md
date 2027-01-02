@@ -1,8 +1,6 @@
 ---
 name: electrical-engineering-formal-report-writing
-description: |
-  Write formal reports as a electrical engineer that stand up to scrutiny from any reader.
-  TRIGGERS - Use when a electrical engineer needs a formal report writing for energy, manufacturing and building clients in design offices, plants and substations.
+description: Write formal reports as a electrical engineer that stand up to scrutiny from any reader. TRIGGERS - Use when a electrical engineer needs a formal report writing for energy, manufacturing and building clients in design offices, plants and substations.
 category: Electrical Engineering
 license: MIT
 version: 1.0

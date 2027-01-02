@@ -1,8 +1,6 @@
 ---
 name: employer-marketing
-description: |
-  Create employer marketing campaigns for recruiting.
-  TRIGGERS - Use when user needs help with employer-marketing related tasks.
+description: Create employer marketing campaigns for recruiting. TRIGGERS - Use when user needs help with employer-marketing related tasks.
 category: Sales & Marketing
 version: 1.0
 ---

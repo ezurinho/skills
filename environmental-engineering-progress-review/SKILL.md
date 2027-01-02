@@ -1,8 +1,6 @@
 ---
 name: environmental-engineering-progress-review
-description: |
-  Review progress for water companies, industries and regulators against their plan and adjust it with evidence.
-  TRIGGERS - Use when a environmental engineer needs a progress review & adjustment for water companies, industries and regulators in treatment plants, client sites and design offices.
+description: Review progress for water companies, industries and regulators against their plan and adjust it with evidence. TRIGGERS - Use when a environmental engineer needs a progress review & adjustment for water companies, industries and regulators in treatment plants, client sites and design offices.
 category: Environmental Engineering
 license: MIT
 version: 1.0

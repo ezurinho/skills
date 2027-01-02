@@ -1,12 +1,6 @@
 ---
 name: entity-compliance
-description: >
-  Entity compliance tracker — initialize, report upcoming deadlines, update
-  status, run health audit, export to CSV. Maintains a compliance-tracker.yaml
-  built from the entity table, calculates filing deadlines by entity and
-  jurisdiction, and surfaces what's due in the next 30/60/90 days. Use when
-  user says "entity compliance", "filing deadlines", "annual reports due",
-  "entity tracker", "what filings are due", "entity health", or "good standing".
+description: Entity compliance tracker — initialize, report upcoming deadlines, update status, run health audit, export to CSV. Maintains a compliance-tracker.yaml built from the entity table, calculates filing deadlines by entity and jurisdiction, and surfaces what's due in the next 30/60/90 days. Use when user says "entity compliance", "filing deadlines", "annual reports due", "entity tracker", "what filings are due", "entity health", or "good standing".
 argument-hint: "[--init | --report [--days N] | --update [--from-report] | --sweep | --audit | --export [--format csv|table]]"
 ---
 

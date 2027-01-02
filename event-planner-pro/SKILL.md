@@ -1,6 +1,6 @@
 ---
 version: "2.0.0"
-name: Event Planner
+name: event-planner-pro
 description: "Plan weddings, birthdays, and corporate events with budgets and checklists. Use when drafting budgets, building checklists, or coordinating vendors."
 author: BytesAgain
 homepage: https://bytesagain.com

@@ -1,9 +1,6 @@
 ---
 name: evidence-driven-testing
-description: >
-  Capture or upload screenshot and video evidence for UI changes, pull requests,
-  and tracker issues. Use when posting PR evidence, including files already captured
-  by Playwright. Use native gh --attach for uploads; do not upload through computer use.
+description: Capture or upload screenshot and video evidence for UI changes, pull requests, and tracker issues. Use when posting PR evidence, including files already captured by Playwright. Use native gh --attach for uploads; do not upload through computer use.
 metadata:
   version: "1.2"
 ---

@@ -1,8 +1,6 @@
 ---
 name: equipment-maintenance-farm
-description: |
-  Plan farm equipment maintenance schedules.
-  TRIGGERS - Use when user needs help with equipment-maintenance-farm related tasks.
+description: Plan farm equipment maintenance schedules. TRIGGERS - Use when user needs help with equipment-maintenance-farm related tasks.
 category: Agriculture
 version: 1.0
 ---

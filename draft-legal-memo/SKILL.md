@@ -1,16 +1,6 @@
 ---
 name: draft-legal-memo
-description: >-
-  Drafts a source-grounded legal memorandum, in chat or as a Word document,
-  answering one defined legal question from supplied matter documents for a
-  named represented party and audience. Every statement is anchored to a clause,
-  section or cited authority, and the memo is always marked a draft for counsel
-  review. Use when the user says "draft a legal memo", "write a memorandum of
-  advice", "give me a written legal analysis of this contract", "prepare a memo
-  on whether we can terminate", or "advise me in writing on this dispute". Do
-  NOT use for drafting or redlining clause wording (use edit-contract), for
-  producing a new agreement from a precedent (use draft-new-contract), or for
-  a short reasoned answer with no memo deliverable (use legal-reasoning).
+description: Drafts a source-grounded legal memorandum, in chat or as a Word document, answering one defined legal question from supplied matter documents for a named represented party and audience. Every statement is anchored to a clause, section or cited authority, and the memo is always marked a draft for counsel review. Use when the user says "draft a legal memo", "write a memorandum of advice", "give me a written legal analysis of this contract", "prepare a memo on whether we can terminate", or "advise me in writing on this dispute". Do NOT use for drafting or redlining clause wording (use edit-contract), for producing a new agreement from a precedent (use draft-new-contract), or for a short reasoned answer with no memo deliverable (use legal-reasoning).
 metadata:
   displayName: Draft legal memo
   category: writing

@@ -1,8 +1,6 @@
 ---
 name: exhibit-plan
-description: |
-  Plan exhibition booths and experiences.
-  TRIGGERS - Use when user needs help with exhibit-plan related tasks.
+description: Plan exhibition booths and experiences. TRIGGERS - Use when user needs help with exhibit-plan related tasks.
 category: Hospitality
 version: 1.0
 ---

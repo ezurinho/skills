@@ -1,16 +1,11 @@
 ---
 name: fathom-hello-world
-description: 'Retrieve meeting transcripts and summaries from the Fathom API.
+description: "'Retrieve meeting transcripts and summaries from the Fathom API. Use when fetching meeting data, testing API access, or learning Fathom API response structure. Trigger with phrases like \"fathom hello world\", \"fathom first api call\", \"get fathom transcript\", \"fathom meeting data\". '"
 
-  Use when fetching meeting data, testing API access,
 
-  or learning Fathom API response structure.
 
-  Trigger with phrases like "fathom hello world", "fathom first api call",
 
-  "get fathom transcript", "fathom meeting data".
 
-  '
 allowed-tools: Read, Write, Edit, Bash(curl:*)
 version: 1.7.0
 license: MIT

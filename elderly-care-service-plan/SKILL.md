@@ -1,8 +1,6 @@
 ---
 name: elderly-care-service-plan
-description: |
-  Design a realistic, measurable service plan for older people and their families as a elderly care worker and nurse.
-  TRIGGERS - Use when a elderly care worker and nurse needs a service plan design for older people and their families in care homes and people's own homes.
+description: Design a realistic, measurable service plan for older people and their families as a elderly care worker and nurse. TRIGGERS - Use when a elderly care worker and nurse needs a service plan design for older people and their families in care homes and people's own homes.
 category: Elderly Care
 license: MIT
 version: 1.0

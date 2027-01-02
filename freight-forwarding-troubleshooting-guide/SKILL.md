@@ -1,8 +1,6 @@
 ---
 name: freight-forwarding-troubleshooting-guide
-description: |
-  Diagnose and resolve common problems a freight forwarder meets in freight offices, ports and airports.
-  TRIGGERS - Use when a freight forwarder needs a troubleshooting & problem solving for importers, exporters and carriers in freight offices, ports and airports.
+description: Diagnose and resolve common problems a freight forwarder meets in freight offices, ports and airports. TRIGGERS - Use when a freight forwarder needs a troubleshooting & problem solving for importers, exporters and carriers in freight offices, ports and airports.
 category: Freight Forwarding
 license: MIT
 version: 1.0

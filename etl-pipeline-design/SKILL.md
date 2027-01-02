@@ -1,8 +1,6 @@
 ---
 name: etl-pipeline-design
-description: |
-  Design ETL pipelines with orchestration.
-  TRIGGERS - Use when user needs help with etl-pipeline-design related tasks.
+description: Design ETL pipelines with orchestration. TRIGGERS - Use when user needs help with etl-pipeline-design related tasks.
 category: Development
 version: 1.0
 ---

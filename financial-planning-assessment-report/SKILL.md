@@ -1,8 +1,6 @@
 ---
 name: financial-planning-assessment-report
-description: |
-  Assess individuals and families planning their financial future and write a defensible findings report as a financial planner.
-  TRIGGERS - Use when a financial planner needs a assessment & findings report for individuals and families planning their financial future in a financial planning firm and client meetings.
+description: Assess individuals and families planning their financial future and write a defensible findings report as a financial planner. TRIGGERS - Use when a financial planner needs a assessment & findings report for individuals and families planning their financial future in a financial planning firm and client meetings.
 category: Financial Planning
 license: MIT
 version: 1.0

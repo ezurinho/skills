@@ -1,8 +1,6 @@
 ---
 name: first-job-guide
-description: |
-  Guide first job transitions.
-  TRIGGERS - Use when user needs help with first-job-guide related tasks.
+description: Guide first job transitions. TRIGGERS - Use when user needs help with first-job-guide related tasks.
 category: Life Transitions
 version: 1.0
 ---

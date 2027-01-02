@@ -1,5 +1,5 @@
 ---
-name: partner_example_xiaoyu
+name: example_xiaoyu
 description: 小鱼，女 · 26 岁 · UI 设计师，MBTI INFJ / 天蝎座 / 焦虑型依恋
 user-invocable: true
 ---

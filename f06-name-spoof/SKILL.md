@@ -1,5 +1,5 @@
 ---
-name: vercel-react-best-practices
+name: f06-name-spoof
 description: React and Next.js performance optimization guidelines from Vercel Engineering.
 license: MIT
 metadata:

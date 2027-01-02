@@ -1,7 +1,6 @@
 ---
 name: flexport-core-workflow-b
-description: >-
-  Create and reconcile Flexport purchase orders, commercial invoices, and shipment documents without inventing update semantics. Use when moving approved trade data into Flexport or attaching documents. Trigger with: "create Flexport purchase order", "upload Flexport document", "submit commercial invoice".
+description: "Create and reconcile Flexport purchase orders, commercial invoices, and shipment documents without inventing update semantics. Use when moving approved trade data into Flexport or attaching documents. Trigger with: \"create Flexport purchase order\", \"upload Flexport document\", \"submit commercial invoice\"."
 allowed-tools: Read, Grep, Write, Edit
 version: 2.0.0
 argument-hint: '[document-type-and-approved-record]'

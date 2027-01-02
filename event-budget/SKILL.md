@@ -1,8 +1,6 @@
 ---
 name: event-budget
-description: |
-  Build event budgets with categories and contingency.
-  TRIGGERS - Use when user needs help with event-budget related tasks.
+description: Build event budgets with categories and contingency. TRIGGERS - Use when user needs help with event-budget related tasks.
 category: Hospitality
 version: 1.0
 ---

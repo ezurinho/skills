@@ -1,8 +1,6 @@
 ---
 name: electric-scooter-plan
-description: |
-  Plan electric scooter programs.
-  TRIGGERS - Use when user needs help with electric-scooter-plan related tasks.
+description: Plan electric scooter programs. TRIGGERS - Use when user needs help with electric-scooter-plan related tasks.
 category: Transportation
 version: 1.0
 ---

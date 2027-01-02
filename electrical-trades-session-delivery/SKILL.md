@@ -1,8 +1,6 @@
 ---
 name: electrical-trades-session-delivery
-description: |
-  Prepare for and deliver a professional session or appointment for homeowners, businesses and contractors in homes, sites and commercial premises.
-  TRIGGERS - Use when a electrician needs a session delivery guide for homeowners, businesses and contractors in homes, sites and commercial premises.
+description: Prepare for and deliver a professional session or appointment for homeowners, businesses and contractors in homes, sites and commercial premises. TRIGGERS - Use when a electrician needs a session delivery guide for homeowners, businesses and contractors in homes, sites and commercial premises.
 category: Electrical Trades
 license: MIT
 version: 1.0

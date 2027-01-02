@@ -1,8 +1,6 @@
 ---
 name: event-checklist
-description: |
-  Build event checklists for execution management.
-  TRIGGERS - Use when user needs help with event-checklist related tasks.
+description: Build event checklists for execution management. TRIGGERS - Use when user needs help with event-checklist related tasks.
 category: Hospitality
 version: 1.0
 ---

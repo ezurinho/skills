@@ -1,10 +1,6 @@
 ---
 name: eruda-mobile-flow
-description: >-
-  真机多终端 H5/WebView 流程自动化主职能：init 操作路径与期望、/eruda-run 多机执行、自省与
-  eruda-data 落盘。SSR 登录/注册分流场景见 ssr-auth-branch（仅手机号探测 vs 期望分支不一致则中断）。
-  用户给 pagePath 或场景时，仅在需要反查 URL 时参阅 routing-rules（非扫描、非本 Skill 核心）。
-  须先 eruda-mcp-workflow 已连接；API/布局/性能失败分流 inspect / performance。
+description: 真机多终端 H5/WebView 流程自动化主职能：init 操作路径与期望、/eruda-run 多机执行、自省与 eruda-data 落盘。SSR 登录/注册分流场景见 ssr-auth-branch（仅手机号探测 vs 期望分支不一致则中断）。 用户给 pagePath 或场景时，仅在需要反查 URL 时参阅 routing-rules（非扫描、非本 Skill 核心）。 须先 eruda-mcp-workflow 已连接；API/布局/性能失败分流 inspect / performance。
 ---
 
 # 移动端流程自动化（eruda-mobile-flow）

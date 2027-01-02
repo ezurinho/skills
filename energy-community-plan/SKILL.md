@@ -1,8 +1,6 @@
 ---
 name: energy-community-plan
-description: |
-  Design community energy programs with shared resources.
-  TRIGGERS - Use when user needs help with energy-community-plan related tasks.
+description: Design community energy programs with shared resources. TRIGGERS - Use when user needs help with energy-community-plan related tasks.
 category: Energy
 version: 1.0
 ---

@@ -1,8 +1,6 @@
 ---
 name: elderly-care-incident-report
-description: |
-  Respond to, record and learn from incidents involving older people and their families in care homes and people's own homes.
-  TRIGGERS - Use when a elderly care worker and nurse needs a incident reporting & response for older people and their families in care homes and people's own homes.
+description: Respond to, record and learn from incidents involving older people and their families in care homes and people's own homes. TRIGGERS - Use when a elderly care worker and nurse needs a incident reporting & response for older people and their families in care homes and people's own homes.
 category: Elderly Care
 license: MIT
 version: 1.0

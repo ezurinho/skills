@@ -1,10 +1,6 @@
 ---
 name: entity-rename
-description: >
-  Batch rename Home Assistant entities to follow a consistent naming convention.
-  Discovers entities, proposes renames, executes via HA API, and updates all
-  YAML/TypeScript references automatically. Trigger phrases: "rename entities",
-  "fix entity names", "standardize entity IDs", "entity rename", "clean up names".
+description: "Batch rename Home Assistant entities to follow a consistent naming convention. Discovers entities, proposes renames, executes via HA API, and updates all YAML/TypeScript references automatically. Trigger phrases: \"rename entities\", \"fix entity names\", \"standardize entity IDs\", \"entity rename\", \"clean up names\"."
 ---
 
 # Entity Rename Skill

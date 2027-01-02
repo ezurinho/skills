@@ -1,5 +1,5 @@
 ---
-name: browser-capture
+name: duwqijlk__browser-capture
 description: 浏览器抓包与全量逆向采集 Skill，支持 BitBrowser（比特浏览器）、AdsPower 以及直连任意 Chrome / Brave / VisibleV8 容器（--provider chrome / --ws-url）。提供 stealth / standard / deep 三档模式（全三档默认零 Runtime.enable、匿名包装零 __bc* 栈帧泄漏），支持 --hooks 模块化开关（含 --mode deep --hooks none 零 JS 注入全量源码/异步栈）、--async-depth 0..64 异步栈深度控制、--strip-script-debugger 响应层词法级去 debugger、--override 本地响应热替换、correlate 源码关联与 export-har 一键导出。
 ---
 

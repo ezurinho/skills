@@ -1,8 +1,6 @@
 ---
 name: elearning-authoring-guide
-description: |
-  Guide e-learning authoring.
-  TRIGGERS - Use when user needs help with elearning-authoring-guide related tasks.
+description: Guide e-learning authoring. TRIGGERS - Use when user needs help with elearning-authoring-guide related tasks.
 category: E-learning
 version: 1.0
 ---

@@ -1,8 +1,6 @@
 ---
 name: food-processing-follow-up-maintenance
-description: |
-  Plan follow-up and maintenance so gains for retailers, wholesalers and consumers are checked and sustained.
-  TRIGGERS - Use when a food production manager needs a follow-up & maintenance schedule for retailers, wholesalers and consumers in food factories and processing plants.
+description: Plan follow-up and maintenance so gains for retailers, wholesalers and consumers are checked and sustained. TRIGGERS - Use when a food production manager needs a follow-up & maintenance schedule for retailers, wholesalers and consumers in food factories and processing plants.
 category: Food Processing
 license: MIT
 version: 1.0

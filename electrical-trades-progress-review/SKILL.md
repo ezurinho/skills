@@ -1,8 +1,6 @@
 ---
 name: electrical-trades-progress-review
-description: |
-  Review progress for homeowners, businesses and contractors against their plan and adjust it with evidence.
-  TRIGGERS - Use when a electrician needs a progress review & adjustment for homeowners, businesses and contractors in homes, sites and commercial premises.
+description: Review progress for homeowners, businesses and contractors against their plan and adjust it with evidence. TRIGGERS - Use when a electrician needs a progress review & adjustment for homeowners, businesses and contractors in homes, sites and commercial premises.
 category: Electrical Trades
 license: MIT
 version: 1.0

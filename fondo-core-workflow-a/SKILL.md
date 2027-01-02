@@ -1,15 +1,10 @@
 ---
 name: fondo-core-workflow-a
-description: 'Execute Fondo primary workflow: monthly bookkeeping close and financial
-  reporting.
+description: "'Execute Fondo primary workflow: monthly bookkeeping close and financial reporting. Use when managing month-end close, reviewing financial statements, or preparing for board meetings and fundraising. Trigger: \"fondo bookkeeping\", \"fondo month close\", \"fondo financial reports\". '"
 
-  Use when managing month-end close, reviewing financial statements,
 
-  or preparing for board meetings and fundraising.
 
-  Trigger: "fondo bookkeeping", "fondo month close", "fondo financial reports".
 
-  '
 allowed-tools: Read, Write, Edit, Grep
 version: 1.7.0
 license: MIT

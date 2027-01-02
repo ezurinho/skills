@@ -1,5 +1,5 @@
 ---
-name: FigCraft
+name: figcraft
 description: Design and edit FigCraft documents in the FigCraft app (pages, frames, shapes, text, components, auto layout, styles, variables, prototyping). Use when the user mentions FigCraft, a .figcraft file, or asks to build, inspect, or change a design inside FigCraft. Loads the figcraft MCP tools on demand so no FigCraft window opens for other work.
 ---
 

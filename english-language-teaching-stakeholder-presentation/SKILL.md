@@ -1,8 +1,6 @@
 ---
 name: english-language-teaching-stakeholder-presentation
-description: |
-  Present English language teacher findings and proposals to decision-makers and stakeholders.
-  TRIGGERS - Use when a English language teacher needs a stakeholder presentation for learners of English of all ages and levels in a language school, classroom or online.
+description: Present English language teacher findings and proposals to decision-makers and stakeholders. TRIGGERS - Use when a English language teacher needs a stakeholder presentation for learners of English of all ages and levels in a language school, classroom or online.
 category: English Language Teaching
 license: MIT
 version: 1.0

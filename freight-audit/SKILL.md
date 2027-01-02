@@ -1,8 +1,6 @@
 ---
 name: freight-audit
-description: |
-  Conduct freight audits for cost savings.
-  TRIGGERS - Use when user needs help with freight-audit related tasks.
+description: Conduct freight audits for cost savings. TRIGGERS - Use when user needs help with freight-audit related tasks.
 category: Logistics
 version: 1.0
 ---

@@ -1,8 +1,6 @@
 ---
 name: family-law-new-client-onboarding
-description: |
-  Onboard clients dealing with divorce, children and family finances smoothly into a family law solicitor's service in a law firm and family court.
-  TRIGGERS - Use when a family law solicitor needs a new client onboarding pack for clients dealing with divorce, children and family finances in a law firm and family court.
+description: Onboard clients dealing with divorce, children and family finances smoothly into a family law solicitor's service in a law firm and family court. TRIGGERS - Use when a family law solicitor needs a new client onboarding pack for clients dealing with divorce, children and family finances in a law firm and family court.
 category: Family Law
 license: MIT
 version: 1.0

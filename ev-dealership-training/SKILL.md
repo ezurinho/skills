@@ -1,8 +1,6 @@
 ---
 name: ev-dealership-training
-description: |
-  Design EV dealership training.
-  TRIGGERS - Use when user needs help with ev-dealership-training related tasks.
+description: Design EV dealership training. TRIGGERS - Use when user needs help with ev-dealership-training related tasks.
 category: Automotive
 version: 1.0
 ---

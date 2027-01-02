@@ -11,10 +11,7 @@ metadata:
     - install
     - deployment
     - environment
-description: >
-  Guide installing Earth2Studio via uv or pip, selecting model extras, and
-  configuring the environment. Do NOT use for writing inference code, choosing
-  models, or PhysicsNeMo questions.
+description: Guide installing Earth2Studio via uv or pip, selecting model extras, and configuring the environment. Do NOT use for writing inference code, choosing models, or PhysicsNeMo questions.
 ---
 
 # Earth2Studio Installation Skill

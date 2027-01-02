@@ -1,8 +1,6 @@
 ---
 name: food-processing-safety-protocol
-description: |
-  Work safely in food factories and processing plants: a practical safety protocol for a food production manager and retailers, wholesalers and consumers.
-  TRIGGERS - Use when a food production manager needs a safety protocol for retailers, wholesalers and consumers in food factories and processing plants.
+description: "Work safely in food factories and processing plants: a practical safety protocol for a food production manager and retailers, wholesalers and consumers. TRIGGERS - Use when a food production manager needs a safety protocol for retailers, wholesalers and consumers in food factories and processing plants."
 category: Food Processing
 license: MIT
 version: 1.0

@@ -3,7 +3,7 @@ name: domain-name-finder
 description: "Find a name whose domain can still be registered, checked live at the registries with first-year and renewal prices. Use when naming a project, app or business, or before suggesting any domain."
 category: business
 technologies: []
-risk: safe
+risk: low
 source: self
 source_type: self
 source_repo: founden-bot/domain-name-skill

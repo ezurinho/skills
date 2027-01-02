@@ -1,8 +1,6 @@
 ---
 name: english-language-teaching-incident-report
-description: |
-  Respond to, record and learn from incidents involving learners of English of all ages and levels in a language school, classroom or online.
-  TRIGGERS - Use when a English language teacher needs a incident reporting & response for learners of English of all ages and levels in a language school, classroom or online.
+description: Respond to, record and learn from incidents involving learners of English of all ages and levels in a language school, classroom or online. TRIGGERS - Use when a English language teacher needs a incident reporting & response for learners of English of all ages and levels in a language school, classroom or online.
 category: English Language Teaching
 license: MIT
 version: 1.0
