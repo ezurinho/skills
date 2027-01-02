@@ -1,0 +1,111 @@
+---
+name: link
+description: Link the current Codex session to a durable Markdown task note.
+dependencies: []
+---
+
+# link
+
+Use this skill to turn a markdown file into the current task's durable source of truth.
+
+## Workflow
+
+1. Resolve the note path from the user's argument. Require a concrete `.md` path; expand `~`; preserve existing frontmatter and user-authored content.
+2. Resolve the current Codex session id and URI scheme using the rules below.
+3. Add `session: <session-uri>` to the note's YAML frontmatter. If the note has no frontmatter, create one. Store the full URI, not a bare id or a body-only link. For a request limited to adding or correcting this field, preserve the existing body and skip steps 4–7; remove an assistant-added body link only when moving it into frontmatter.
+4. Ensure the note has these sections, in this order when creating a new body:
+
+```markdown
+## Summary
+
+## Tasks
+
+## Notes
+
+## Log
+```
+
+5. Write the task template into the note: concise summary, actionable checkbox tasks, notable findings under `## Notes`, and timestamped notable events under `## Log`.
+6. During the rest of the turn, update the linked note whenever you take a major action, verify a major finding, make a recommendation, hit a blocker, or materially change diagnosis.
+7. Before final response, skim the note and make sure the final answer matches the note's latest Summary / Tasks / Notes / Log.
+
+## Session Id
+
+Resolve the session id in this order:
+
+1. `$CODEX_THREAD_ID`, if set.
+2. The first `payload.id` from the current rollout file under `${CODEX_HOME:-~/.codex}/sessions/`, when the current session file is known.
+3. The newest matching `session_id` from `${CODEX_HOME:-~/.codex}/history.jsonl`, only when the current user request text is searchable there.
+
+Build the URI as `codex[-af]://{session-id}`; the brackets denote an optional `-af`, not literal characters:
+
+- Use `codex-af://` for a Codex AF session. The active runtime context or `CODEX_HOME` pointing to the `codex-af` state directory identifies AF (for example, `~/.local/state/codex-af`).
+- Use `codex://` for a main-home Codex session (normally `~/.codex`).
+- Honor an explicitly requested scheme. Otherwise identify the runtime that owns the session; do not infer it from the note location or an installed skill's path. Ask if that ownership is unknown.
+- Add exactly one scheme. If the resolved value is already a URI, extract its id before applying the selected scheme.
+
+Use the frontmatter key exactly:
+
+```yaml
+session: codex-af://019d6f5f-eb08-7052-b950-5038716be8da
+```
+
+For main-home Codex, the same field uses `session: codex://{session-id}`.
+
+If the note has a bare id matching the current session, normalize it to the full URI. Leave an identical URI unchanged. If it identifies another session or runtime, ask before replacing it unless the user explicitly requested replacement or correction. Do not add a duplicate `session` key.
+
+## Note Template
+
+Use this structure for new notes or sparse notes:
+
+```markdown
+---
+id: <preserve existing id or omit>
+title: <preserve existing title or concise title>
+desc:
+tags:
+status: ""
+due: ""
+updated: <epoch-ms when available>
+created: <preserve existing created or epoch-ms>
+session: <session-uri>
+---
+
+## Summary
+
+One or two concise paragraphs describing the task, current diagnosis / state, and verified scope.
+
+## Tasks
+
+- [ ] Concrete next task with enough context that another agent can resume it.
+- [x] Completed task with the verified outcome, not just the activity.
+
+## Notes
+
+### Notable Findings
+
+- Finding, evidence, and implication.
+
+### Recommendations
+
+- Task-shaped recommendation with owner / next verifier when known.
+
+### Caveats
+
+- Important uncertainty, residual risk, wrong turns, or evidence gap.
+
+## Log
+
+- YYYY-MM-DD HH:MM TZ: Created linked task note and associated session `<session-uri>`.
+- YYYY-MM-DD HH:MM TZ: Major action/finding/blocker.
+```
+
+## Update Rules
+
+- Keep `## Summary` current; revise it when diagnosis changes.
+- Keep `## Tasks` task-shaped; use checkboxes; check off only verified completion.
+- Keep `## Notes` evidence-focused; include IDs, URLs, file paths, request IDs, timestamps, and code symbols when they matter.
+- Keep `## Log` append-only; use short timestamped bullets.
+- Update an `updated:` frontmatter field when it already exists. Prefer epoch milliseconds.
+- Do not paste huge logs, raw transcripts, or long command outputs. Summarize the evidence and point to local artifact paths when useful.
+- Do not replace a user's existing note wholesale. Patch the smallest section that keeps the task state accurate.

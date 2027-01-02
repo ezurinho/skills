@@ -1,0 +1,412 @@
+---
+name: kubesense-mcp
+description: The KubeSense MCP tool layer — connection and auth, the full tool inventory, tool selection, the discovery-first rule, the catalog-label field contract shared by every logs/traces/RUM query, WHERE syntax, multi-datasource formula queries, and how to read the TSV/columnar output formats. Read this when a tool returns a field-name or WHERE error.
+metadata:
+  version: "2.5.0"
+  author: kubesense
+  repository: https://github.com/kubesense-ai/kubesense-mcp-skills
+  tags: kubesense,mcp,observability,tools,where-clause,discovery,field-catalog,auth
+---
+
+# KubeSense MCP
+
+The tool layer every KubeSense query skill sits on. This skill owns the **shared
+contract** — field names, WHERE syntax, output formats — so the per-signal skills don't
+each have to redefine it.
+
+## Routing
+
+| The user is asking… | Read |
+|---|---|
+| logs, error messages, grep | [kubesense-logs](../kubesense-logs/SKILL.md) |
+| latency, p99, requests, spans, which hop broke | [kubesense-traces](../kubesense-traces/SKILL.md) |
+| CPU, memory, disk, PromQL | [kubesense-metrics](../kubesense-metrics/SKILL.md) |
+| what's running, pod restarts, what changed | [kubesense-infra](../kubesense-infra/SKILL.md) |
+| alerts — list, investigate, create | [kubesense-alerts](../kubesense-alerts/SKILL.md) |
+| dashboards — read, create, edit | [kubesense-dashboards](../kubesense-dashboards/SKILL.md) |
+| real user monitoring — sessions, page views, web vitals, frontend errors, slow requests | [kubesense-rum](../kubesense-rum/SKILL.md) |
+
+## Connection
+
+Served by kubeapi at **`/mcp`** over Streamable HTTP, mounted outside the `/api` group.
+Same credentials as the REST API.
+
+```bash
+# API key — recommended for agents, does not expire
+claude mcp add --scope user --transport http kubesense \
+  https://<your-kubesense-host>/mcp \
+  --header "x-api-key: <your-api-key>"
+
+# JWT access token — expires
+claude mcp add --scope user --transport http kubesense \
+  https://<your-kubesense-host>/mcp \
+  --header "Authorization: Bearer <access-token>"
+```
+
+An API key only works in `x-api-key`. Sent as `Authorization: Bearer <api-key>` it is
+read as a JWT and refused with 401.
+
+Liveness: `GET /mcp_health`. To confirm *who* you are authenticated as, call
+`get-current-user` — no arguments, cheap, resolved from the request credentials.
+
+**RBAC** is resolved per tool call against the modules `logs`, `traces`,
+`infrastructure` (metrics + nodes/pods), `alerts`, and `rum`. A permission error names the
+module. `analyze-telemetry` resolves every module its sub-queries touch.
+
+Set `MCP_LOG_LEVEL=debug` server-side to log per-call argument payloads without raising
+the global log level.
+
+## Tools (41)
+
+**Discovery — call before querying**
+
+| Tool | Returns |
+|---|---|
+| `get-fields` | Field catalog for one `signal` (`logs`, `traces`, `events`, or a RUM signal: `rum_session`, `rum_view`, `rum_action`, `rum_error`, `rum_resource`, `rum_long_task`) in a window |
+| `get-available-metrics` | Metric names |
+| `get-metric-labels` | Label names on one metric |
+
+RUM data (browser and mobile sessions, views, actions, errors, resources, long tasks) is
+aggregated through `analyze-telemetry` and read as raw rows through `search-rum`; there is
+no `analyze-rum`. See [kubesense-rum](../kubesense-rum/SKILL.md).
+
+`get-trace-or-log-fields` is a deprecated alias of `get-fields` with the same arguments and
+output. Use `get-fields`.
+
+**Query**
+
+| Tool | Returns |
+|---|---|
+| `search-logs` | Raw log rows (default 10) |
+| `search-traces` | Raw span rows (default 10) |
+| `search-rum` | Raw RUM rows for one `rum_<type>` signal (default 10, max 200), paged with `next_cursor` |
+| `analyze-logs` | Aggregated log series |
+| `analyze-traces` | Aggregated span series |
+| `analyze-metrics` | PromQL result |
+| `analyze-telemetry` | Multiple queries + formulas in one call; sub-queries may be logs, traces, metrics, events or RUM (`selectedMode: rum_<type>`) |
+| `get-distributed-trace` | Full span tree for one `trace_id` |
+| `execute-sql` | Rows from a raw ClickHouse SELECT over logs or traces |
+| `validate-sql` | Dry-run verdict for a SQL query, plus the SQL that would run |
+| `validate-spl` | Dry-run verdict for an SPL query, plus the SQL it compiles to |
+| `execute-spl` | Rows from an SPL pipeline over logs |
+
+`execute-sql` / `validate-sql` are the escape hatch for what `analyze-*` cannot express —
+joins, CTE chains, window functions, arithmetic across aggregates. They take the same
+catalog labels as everything else, plus a few fields discovery does not list. Refused for
+scope-restricted roles. See [kubesense-sql](../kubesense-sql/SKILL.md).
+
+A filter is never the reason to reach for SQL. If the condition fits the `where` string
+(the **Advanced** query language), use `search-*` / `analyze-*`: the server compiles it
+to use the indexes, while SQL runs it as typed — a bare `body LIKE '%…%'` in SQL scans
+every log line in the window.
+
+`execute-spl` / `validate-spl` are the Logs explorer's piped SPL language, logs only. Validate
+first: SPL's parser accepts unknown fields AND unknown functions, so a wrong name compiles and only
+fails once `execute-spl` has paid for the scan. Note SPL takes STORAGE column names
+(`level`, `pod_name`, `cluster`) — the inverse of the catalog labels every other tool here requires —
+and its parser accepts unknown fields and functions, so validating is the only way to find out a
+query is broken before it is run. See [kubesense-spl](../kubesense-spl/SKILL.md).
+
+**Inventory** — see [kubesense-infra](../kubesense-infra/SKILL.md)
+
+`list-clusters` · `list-nodes` · `get-node-detail` · `list-pods` · `get-pod-detail` ·
+`list-workloads` · `get-workload-detail` · `list-issues` · `get-infra-issues` ·
+`get-recent-changes`
+
+**Cloud inventory** — see [kubesense-metrics](../kubesense-metrics/SKILL.md)
+
+`list-cloud-integrations` — every connected cloud account (AWS, GCP, Azure, MongoDB Atlas,
+Confluent Cloud, Kong) with its `provider`, `account_id`, `status` and last sync, plus
+`reporting`: each `resource_type` with series in the last hour and how many resources
+report it. Call it before any cloud metric query: it gives the real `provider`,
+`account_id` and `resource_type` label values, and it explains an empty result (an account
+`paused` or in `error`, or one with nothing reporting). Optional `provider` filter.
+
+**Alerts** — see [kubesense-alerts](../kubesense-alerts/SKILL.md)
+
+`list-alerts` (external Alertmanager) · `list-active-alerts` (native store, firing) ·
+`list-alert-rules` (rule definitions) · `get-alert-details` · `get-alert-history` ·
+`list-notification-channels` · `find-investigation-for-alert`
+
+**Dashboards** — see [kubesense-dashboards](../kubesense-dashboards/SKILL.md)
+
+`list-dashboards` (id, name, description, `type` and `integration_id`; optional
+`type: "system" | "user"` filter) · `get-dashboard-details` (each panel's queries, plus the
+`tab_id`, `sub_grid_id`, `position` and `preset_version` that `update-dashboard` needs, and
+`tab_title` and the tab list on a tabbed dashboard; `raw=true` adds the whole stored preset)
+· `run-dashboard-panel` (runs one saved panel and returns its data)
+
+To show what a panel says, call `run-dashboard-panel` with the `dashboard_id` and the
+panel's name (`panel`, case-insensitive, exact match first and then substring) or its
+`tab_id` / `sub_grid_id` / `position`. It runs the panel's saved queries the way the
+dashboard draws them. It resolves dashboard variables from their saved values, takes
+optional `variables` overrides as `[{"name": "cluster", "values": ["prod"]}]` (an empty
+`values` means All), uses the panel's own `time_frame` over `from_time` / `to_time` (default
+the last hour), and applies the stat reducer. The result names the window, the resolved
+variables and the exact query each label ran, so you can re-run one with `analyze-*`
+over another range. A name that matches no panel, or several, returns the candidate
+panels. Pick one and retry by its exact name or address. It runs metrics, logs, traces,
+events, synthetics and formula queries on timeSeries, bar, stat, pie, topList, table and
+treemap panels. A list panel returns its rows (log lines, events or spans) as TSV, in the
+panel's saved sort order and columns, from its first visible query. It returns at most 50
+rows, and `truncated=true` means the panel has more. SPL and SQL panels run their saved
+text, with dashboard variables substituted and the `$__timeFilter` / `$__clusters` macros
+expanded, and return one TSV block per query in the `execute-spl` / `execute-sql` format.
+The header shows the exact text that ran. SLO panels return what the widget shows: status
+counts (summary), the SLO table (list, at most 50 rows) or one SLO's compliance and error
+budget per window (single). They use the SLO's own windows, not `from_time` / `to_time`, and
+need SLO access. Alert panels return the rule's chart with its thresholds (graph, the
+engine's view of the rule's queries over the panel's window), the rule's state and active
+alerts (value), or the alert counts and active alerts matching the panel's filters (summary).
+Host map and synthetics monitor panels return an error that names the tool to use instead.
+
+A builder-mode metrics query stores no PromQL, so `get-dashboard-details` adds
+`rendered_promql`: the exact PromQL the panel runs, with dashboard variables left as
+`$name`. To run a panel as it is, prefer `run-dashboard-panel`, which resolves them. To run
+the query by hand, resolve them against the variables table and use `analyze-metrics`.
+A `$$name` elsewhere in a query (a filter key, an advanced query, a code-mode selector) is a
+field reference: `<that variable's field> = $name`, dropped when nothing is selected.
+
+**Identity**
+
+`get-current-user` — returns `username`, `name`, `email`, `role`, `auth_type`. Note
+`username` and `email` are frequently **different**; ownership fields such as
+`list-alert-rules`' `created_by` match on **username**.
+
+**Validation — checks a document, stores nothing**
+
+`validate-alert-json` · `validate-dashboard-json`
+
+Both take a `document` (a JSON object, or a string containing one) and report every
+schema problem at once as `path` / `rule` / `message`, where `path` is a JSON Pointer to
+the value to fix. Read-only and free to call repeatedly. Run whatever you assembled by
+hand through the matching one before creating it or handing it over.
+
+**Write — mutates state**
+
+`create-alert` · `create-dashboard` · `update-dashboard`
+
+All carry write annotations and expect user approval. State exactly what you are about
+to create or change before calling. `update-dashboard` edits a dashboard by id: read it
+with `get-dashboard-details` first, and prefer `panel_operations` over a whole `preset`.
+On a tabbed dashboard each panel operation needs `tab_id`, and a whole `preset` must keep
+its `tabs` key. Each validates against the same schema as the tool above and
+refuses with the same findings, so validating first turns a refusal into a fix.
+
+## Discovery-First Rule
+
+**Never guess a name.** Not a field, metric, cluster, or label.
+
+```
+logs / traces:  get-fields (signal)       →  search-* / analyze-*
+rum:            get-fields (rum_<type>)   →  analyze-telemetry / search-rum
+metrics:        get-available-metrics     →  get-metric-labels  →  analyze-metrics
+clusters:       list-clusters             →  anything with a "clusters" filter
+```
+
+Two reasons this matters more than usual here:
+
+1. Field names are **rejected** with an error naming the correct label — good, but only
+   if you read it rather than retrying.
+2. A wrong **cluster** name or **metric** name is *not* an error — it returns an empty
+   result indistinguishable from "the value is zero".
+
+Pass the **same `signal` and time window** to `get-fields` that you will use for the
+query: attribute keys are window-scoped and differ across windows.
+
+## The Field-Name Contract
+
+Logs/traces inputs — `where`, `required_fields`, `group_by_fields`, `fields`, `sort_by` —
+accept **catalog labels only**. Storage column names are rejected:
+
+```
+field "pod_name" is a storage column; use the catalog label "instance" instead
+  (call get-fields with signal=logs to see all labels)
+
+unknown field "service" for signal=logs; call get-fields with signal=logs to
+  discover valid fields (attributes carry an @ prefix)
+```
+
+| Concept | Logs | Traces |
+|---|---|---|
+| severity / outcome | `type` (`ERROR` — **UPPER**) | `status` (`error` — **lower**) |
+| pod | `instance` | `instance` |
+| container | `container` | `container` |
+| **node** | **`node`** | **`node_name`** |
+| **service identity** | **not available** — use `workload` | **`service`** |
+| workload | `workload` | `workload` |
+| HTTP method | — | `method` |
+| HTTP status | — | `status_code` |
+| endpoint | — | `resource` |
+| span role | — | `role` |
+| protocol | — | `protocol` |
+| message text | `body` | not available |
+| latency | — | `duration` |
+
+The full per-signal tables, including hidden-but-accepted fields and every storage
+mapping, are in **[references/field-catalog.md](./references/field-catalog.md)**. The
+six RUM event types have their own field sets, listed in
+[kubesense-rum/references/field-catalog.md](../kubesense-rum/references/field-catalog.md).
+
+> [!WARNING]
+> The two signals disagree on `node`/`node_name` and on severity name *and* casing, and
+> `service` exists only on traces. Carrying a field name from one signal to the other is
+> the most common failure.
+
+Read enum casing from the **`enum_values`** column of discovery output, never the
+`example` column — the example generator silently returns blanks for several enum fields
+(logs `type`; traces `method`, `protocol`, `status_code`).
+
+## WHERE Syntax
+
+```
+type = ERROR AND namespace = production
+status = error AND role = server
+namespace IN (production, staging)
+NOT (env_type = dev)
+body ILIKE "%timeout%"
+duration > 500
+@user.id = abc-123
+```
+
+**Operators the parser accepts:** `=` `!=` `<` `>` `<=` `>=` `LIKE` `ILIKE`
+`SUBSTR_ILIKE` `IN` — combined with `AND` / `OR` / `NOT` and parentheses.
+
+> [!WARNING]
+> Discovery's `operators` column **over-advertises**. `HAS_TOKEN`, `HAS_ALL`, `HAS_ANY`,
+> `LIKE_AND`, `ILIKE_LOG`, `IS_IP_ADDRESS`, `EXIST` appear in the legend but have **no
+> WHERE-string syntax**. `body HAS_TOKEN oom` is a parse error. `exist(@field)` is broken
+> on both signals (it emits a value-bearing `EXIST` the validator rejects) — there is no
+> working existence check.
+
+**Quoting.** Bare values may contain only letters, digits, `_`, `.`, `-`. Anything with a
+slash, colon, `%`, or space must be double-quoted:
+
+```
+resource = "/api/v1/checkout"           ✓
+timestamp > "2026-07-30T10:00:00Z"      ✓
+resource = /api/v1/checkout             ✗ parse error
+```
+
+**`NOT IN` is not a leaf operator.** Write `NOT (namespace IN (kube-system, default))`.
+
+**Attributes** carry `@` in WHERE — **but only on logs.** On traces, `@attr` filters are
+rejected as unknown fields (a server-side defect; the tool descriptions claim otherwise).
+Trace attributes still work in `group_by_fields` / `fields` / `required_fields` /
+`sort_by` via `{"field": "db.system", "is_attribute": true}` — no `@` there, for either
+signal.
+
+**`duration` is millisecond-in, nanosecond-out** — see
+[kubesense-traces](../kubesense-traces/SKILL.md).
+
+**RUM** takes the same operators but differs on three points: `LIKE`
+and `ILIKE` work only on low-cardinality fields (the catalog's `LIKE` column), `@attr`
+filters never take `LIKE`, and raw durations are nanoseconds, and their `_ms` / `_s` twins are filter-only.
+See [kubesense-rum](../kubesense-rum/SKILL.md#rules).
+
+## Choosing a Tool
+
+| Question | Tool |
+|---|---|
+| "show me recent errors" | `search-logs` |
+| "list the crashes / slowest sessions / failed requests" | `search-rum` |
+| "how many errors in the last hour" | `analyze-logs`, `row_count` |
+| "p99 latency for checkout" | `analyze-traces`, `p99` over `duration` |
+| "why did this request fail" | `get-distributed-trace` |
+| "CPU usage" | `get-available-metrics` → `analyze-metrics` |
+| "error rate as a percentage" | `analyze-telemetry` with a formula |
+| "what's running / what's broken / what changed" | inventory tools — one call for what would otherwise be several queries |
+
+**Aggregate with `analyze-*`, don't paginate `search-*`.** Reading raw rows to compute a
+count is slower, costs far more tokens, and — because paged scans are ordered
+hour-bucket-first across clusters — is not even guaranteed complete.
+
+`query_type` on every `analyze-*`: `range` = time series (trends), `instant` = one value
+per series (totals, current state, top-N).
+
+Time ranges are RFC3339 (`2026-07-30T10:00:00Z`). Start narrow (15–30 min) and widen.
+Discovery tools default to the last hour; inventory tools too.
+
+## Multi-Datasource Queries and Formulas
+
+`analyze-telemetry` runs several queries in one call and composes them. This is the only
+way to get a ratio, error rate, or percentage.
+
+```json
+{
+  "from_time": "2026-07-30T10:00:00Z",
+  "to_time": "2026-07-30T11:00:00Z",
+  "query_type": "instant",
+  "queries": {
+    "A": { "selectedMode": "traces", "value_operation": "row_count" },
+    "B": { "selectedMode": "traces", "where": "status = error", "value_operation": "row_count" },
+    "C": { "query_type": "formula", "expression": "(B/A)*100" }
+  }
+}
+```
+
+Queries are keyed by single-letter labels. Formula entries use
+`"query_type": "formula"` with an `expression` referencing other labels. See
+**[references/multi-query.md](./references/multi-query.md)** for cross-signal examples.
+
+## Reading the Output
+
+Three shapes, all designed to save tokens:
+
+**TSV** (`search-*` including `search-rum`, all inventory and alert list tools) — a `# key=value` metadata line,
+then a header row, then one row per record. Empty cell = field absent. A `## name` line
+starts a labelled sub-table (e.g. `## services`, `## silences`).
+
+**Columnar JSON** (all `analyze-*`) — `results` keyed by query label:
+
+- `range`: one shared `timestamps` array (Unix seconds, emitted **once**), and each series
+  carries a bare `values` array aligned positionally — `values[i]` is the value at
+  `timestamps[i]`, `null` = no data in that bucket.
+- `instant`: no `timestamps`; each series carries a single scalar `value`.
+- Every series has `labels`; an unlabelled one (an ungrouped `sum`) has `labels: {}`.
+- `analyze-logs` / `analyze-traces` only: `total_series` / `truncated` report how many
+  non-zero series existed **before** the top-N cap. `analyze-metrics` has no `limit`.
+- A failed query's `error_message` keeps the reason (`connection refused`, `i/o timeout`)
+  but not the metrics store's internal address, which reads `<metrics store>`.
+
+**Record with sub-tables** (`get-*-detail`) — `field<TAB>value` lines for scalars, `## name`
+TSV blocks for nested arrays, compact JSON for maps. Empty fields omitted.
+
+Timestamps are always RFC3339 UTC at millisecond precision — exactly the format
+`from_time`/`to_time` accept, so a cell can be copied straight back as a cursor.
+
+## Pagination
+
+`search-logs` / `search-traces` have **no `page` or `offset`**. You page by narrowing
+`to_time`; the window is half-open so the cursor row isn't repeated.
+
+Take the **minimum** timestamp from the page (`timestamp` for logs, `start_timestamp` for
+traces) and pass it verbatim as the next `to_time`. Copy the millisecond precision exactly.
+
+`search-rum` is the exception: it returns a `next_cursor`, a page token bound to the query, that you pass back with the same query arguments. See
+[kubesense-rum](../kubesense-rum/SKILL.md#search-rum).
+
+Inventory and alert tools *do* paginate conventionally, with `page`/`page_size` (default
+50) or `limit`/`offset`.
+
+See the per-signal skills for the ordering caveats that make exhaustive raw scans
+unreliable — and prefer aggregation whenever the answer is a number.
+
+## Rules
+
+1. Discover before querying — fields, metrics, clusters. Never guess.
+2. Pass the same signal and window to `get-fields` that you'll query.
+3. Catalog labels only. On a field error, read the suggested label; don't retry the same
+   name.
+4. Never carry a field name across signals (`node` vs `node_name`; `type` vs `status`;
+   `service` is traces-only).
+5. Enum casing from `enum_values`, not `example`.
+6. WHERE operators: `= != < > <= >= LIKE ILIKE SUBSTR_ILIKE IN` only. Quote values with
+   `/`, `:`, `%`, or spaces. `NOT (x IN (...))`, never `x NOT IN (...)`.
+7. `value_operation` is `row_count` — never `count`.
+8. `analyze-*` for numbers, `search-*` only to read records.
+9. `analyze-telemetry` + formula for ratios and percentages.
+10. An empty result is not zero — verify names and widen the window before reporting a
+    value.
+11. `create-alert` mutates state: say what you're creating, and call
+    `list-notification-channels` first or it will notify nobody.

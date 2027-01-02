@@ -1,0 +1,26 @@
+---
+name: latent-space-thumbnail-director
+description: Create, revise, or review Latent Space or Forward Deployed Engineering YouTube thumbnails and track their A/B test results. Use for episode thumbnail direction and artwork, not unrelated channels or general publishing.
+---
+
+# Latent Space Thumbnail Director
+
+Before proposing angles, follow [test history](references/test-history.md) to retrieve comparable completed packages. Record verified launches and outcomes during reviews.
+
+Build editable compositions. Keep the real guest cutout, background, verified evidence, typeset headline, attribution and official transparent brand files on separate layers. Use built-in `$imagegen` for generated backgrounds or illustrations with one brief per concept. Typeset copy and place original assets separately with deterministic layout tools. Never generate logos, fabricate evidence or regenerate an entire thumbnail for one correction. Preserve approved layers and save the layout with its assets.
+
+Mine the edited conversation for three distinct editorial bets. Default A to a definitive category or product deep dive, B to a defensible controversial thesis and C to a surprising engineering mechanism or measured result. Offer a fourth alternative in open workshops. Respect requested counts and ordering. Replace any angle the episode cannot sustain. Give each option equal depth with exact title, thumbnail line, source timestamp, visual composition, audience hypothesis and strongest objection. Clearly distinguish paraphrases from quotes. Include the guest's verified role, company and full name in the title when authority earns the click.
+
+Read [preferences](references/preferences.md); consult [resources](references/resource-index.md) for assets and [examples](references/example-index.md) for relevant approved work. Apply the FDE template only when that series is requested.
+
+For a thumbnail workshop, start with the words a viewer would use to name the topic. Read the guest’s cited post or the relevant exchange before writing hooks. Try the plain topic, a specific audience or use case, and a recognizable company or product when each offers a distinct reason to watch. At channel-grid size, can a stranger tell what this episode covers from the artwork alone? Drop any line that needs the title or a spoken explanation to make sense.
+
+Before recommending a headline, check the edited chapters or transcript. Estimate how long the guests develop the idea and where they return to it. If a vivid demo occupies one short stretch, use it as supporting artwork or a chapter hook. Lead with a question the interview spends time answering. When a guest’s earlier work lends authority to a current topic, pair their name with a short, verified “known for” credit.
+
+If swyx asks for thumbnails only, workshop the words on the image and keep the approved video title fixed across variants. If swyx supplies the words and order, carry them verbatim into the artwork brief. See the Resend workshop in [examples](references/example-index.md).
+
+1. Ground ideas in the episode. Review several recent thumbnails on the target channel or series, and compare their composition, type, scale and imagery; distinguish observed patterns from a rigid template.
+2. Workshop new thumbnail angles with swyx before generating artwork. Offer at least four distinct title-and-hook pairs unless swyx specifies a different count. For each, name the episode moment that earns the hook, sketch what a viewer would see in one sentence, and give the strongest reason to pass. Recommend one. Use specific sentence-case hooks and verify claims, numbers and roles. Invite swyx to pick, combine, rewrite or reject the directions, then refine them from that feedback. Start artwork only when swyx selects an angle for artwork or explicitly delegates the thumbnail angle decision. A request to package, upload, or work in parallel authorizes those tasks; it does not delegate the thumbnail angle. Bring the workshop to the user while independent draft work proceeds. Reuse an already selected angle on resume.
+3. For the chosen hook, show distinct visual directions in context alongside recent channel examples, with their tradeoffs. A choice of title or words is not a choice of artwork: obtain visual selection before applying it unless the user explicitly asks you to choose. Independent packaging and private preparation can continue.
+4. Build for the episode: one clear idea and a meaningful visual, not generic decorative tech. Show each requested guest and company once, with no unrequested host. Use real interview frames or photo cutouts as the portrait base. Put each verified X handle beside its guest’s name when available. Follow [portrait fidelity](references/preferences.md#portrait-fidelity) for expression edits. Use the official LS mark and relevant company wordmark together. Verify case, color, clear space and background variant against the brand kit. Identify Lightning Pod or AI for Science when applicable. FDE branding is for FDE episodes only.
+5. Inspect full size and at 320 × 180 and 160 × 90, including against the channel grid. Check legibility, resemblance, headline, company and guest coverage, contrast, branding, and clearance for YouTube’s bottom-right duration badge. Repair defects; export a 16:9 master and 1280 × 720 JPG.
